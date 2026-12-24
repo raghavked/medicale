@@ -11,8 +11,8 @@ const C = require('../site/js/core.js'), Deal = require('../site/js/deal.js');
 const root = fileURLToPath(new URL('../site/', import.meta.url)), shots = process.env.SHOTS, [, , kind = 'desktop', only] = process.argv;
 if (shots) mkdirSync(shots, { recursive: true });
 const cache = new Map(), load = n => { if (!cache.has(n)) cache.set(n, existsSync(join(root, n + '.json')) ? JSON.parse(readFileSync(join(root, n + '.json'))) : null); return cache.get(n); };
-const day = C.dayKey(), ix = load('bank/index'), traits = load('bank/traits'), maps = load('bank/maps'), names = load('bank/names');
-const plan = (load('daily/' + C.weekOf(day)) || {})[day] || await Deal.day(day, ix, (k, s) => load(`bank/${k}-${s}`) || [], traits);
+const day = C.dayKey(), ix = load('bank/index'), traits = load('bank/traits'), maps = load('bank/maps'), names = load('bank/names'), spell = load('bank/spell'), net = Deal.network(load('bank/links'));
+const plan = (load('daily/' + C.weekOf(day)) || {})[day] || await Deal.day(day, ix, (k, s) => load(`bank/${k}-${s}`) || [], traits, net);
 
 const port = 5200 + Math.floor(Math.random() * 700), base = `http://127.0.0.1:${port}/`;
 const server = spawn(process.execPath, [fileURLToPath(new URL('../server.mjs', import.meta.url))], { env: { ...process.env, PORT: port }, stdio: ['ignore', 'pipe', 'inherit'] });
@@ -39,13 +39,19 @@ async function open(name, opts = {}) {
     assert.equal(await p.textContent('.earned'), C.RANKS[C.rankOf(want)].name);
     await p.wide('result');
     /* The finished day opens again after a reload, with the same answers on show. */
-    const before = await p.textContent('.recap');
-    await p.reload(); await p.waitForSelector('.recap');
+    const whole = () => p.waitForFunction(() => { const l = [...document.querySelectorAll('.recap .joint')]; return document.querySelector('.recap') && l.every(x => x.textContent !== '…'); });
+    await whole(); const before = await p.textContent('.recap');
+    await p.reload(); await whole();
     assert.equal(await p.textContent('.recap'), before, `${name}: the same score sheet after a reload`);
     return r;
   };
   return p;
 }
+/* How the letters of a word ought to be marked, worked out in another way than the page does it: from each letter's own places. */
+const marks = (guess, word) => [...guess].map((l, i) => { if (word[i] === l) return 'stamp'; const spare = [...word].filter((x, k) => x === l && guess[k] !== l).length, before = [...guess].filter((x, k) => k < i && x === l && word[k] !== l).length; return before < spare ? 'ring' : 'gone'; });
+const wrong = (word, k = 0) => spell[word.length].split(' ').filter(w => w !== word.toLowerCase())[k * 37 + 11];
+/* The doors in one place of a route, as the page has to show them. */
+const ways = (it, path) => { const [here, back] = [path[path.length - 1], path[path.length - 2]].map(i => net.at.get(i)), far = Deal.stepsTo(net, net.at.get(it.i)); return { far, here, list: Deal.doors(net, here, far, it.seed, back) }; };
 const tests = {
   async 'on call, first and second tries'() {
     const p = await open('oncall'); await p.goto(base + '#oncall');
@@ -177,8 +183,49 @@ const tests = {
   },
   async 'cascade, out of checks'() { const p = await open('cascade lose'), it = plan.cascade; await p.goto(base + '#cascade'); await p.waitForSelector('.steps li'); for (let i = 0; i < 4; i++) await p.click('#steps-go'); await p.waitForSelector('.score'); const r = (await p.saved()).state.days[day].cascade; assert.ok(r.s <= 20 * (it.o.length - 1) / it.o.length); await p.result('cascade', r.s); },
 
+  async 'dictation: a slip, a second try, a word at once, one given up'() {
+    const p = await open('dictation win'), notes = plan.dictation, words = notes.map(n => n.a.toLowerCase()); await p.goto(base + '#dictation'); await p.waitForSelector('#memo-topic');
+    /* Real keys on a computer, the keys on the page on a phone. */
+    const type = async w => { if (kind === 'desktop') await p.keyboard.type(w); else for (const l of w) await p.click('#key-' + l); }, send = () => kind === 'desktop' ? p.keyboard.press('Enter') : p.click('#key-send'), note = () => p.textContent('.stage .note'), tries = () => p.locator('.proofs li').count();
+    assert.equal(await p.textContent('#memo-topic'), notes[0].t); assert.equal(await p.locator('.gap span').count(), words[0].length); assert.ok(!(await p.textContent('.memo p')).toLowerCase().includes(words[0])); await p.wide('note'); await p.shot('dictation-note');
+    await type(words[0].slice(0, 3)); await send(); assert.match(await note(), new RegExp(`has ${words[0].length} letters`)); for (let i = 0; i < 3; i++) if (kind === 'desktop') await p.keyboard.press('Backspace'); else await p.click('#key-erase');
+    await type('z'.repeat(words[0].length)); assert.equal(await p.textContent('.gap'), 'z'.repeat(words[0].length)); await send(); assert.match(await note(), /not in the word list/); assert.equal(await tries(), 0); for (let i = 0; i < words[0].length; i++) if (kind === 'desktop') await p.keyboard.press('Backspace'); else await p.click('#key-erase');
+    const w = wrong(words[0]); await type(w); await send(); await p.waitForSelector('.proofs li'); assert.deepEqual(await p.$$eval('.proofs span', l => l.map(x => x.className)), marks(w, words[0])); assert.equal(await p.getAttribute('#key-' + w[0], 'class'), 'key ' + (marks(w, words[0]).filter((_, i) => w[i] === w[0]).sort((a, b) => ['stamp', 'ring', 'gone'].indexOf(a) - ['stamp', 'ring', 'gone'].indexOf(b))[0]));
+    await p.reload(); await p.waitForSelector('.proofs li'); assert.equal(await tries(), 1); await type(w); await send(); assert.match(await note(), /tried that word already/); for (let i = 0; i < w.length; i++) if (kind === 'desktop') await p.keyboard.press('Backspace'); else await p.click('#key-erase');
+    await type(words[0]); await p.shot('dictation-typed'); await send(); await p.waitForSelector('#memo-next'); assert.match(await p.textContent('.verdict'), /second try/); assert.equal(await p.textContent('.memo mark'), notes[0].a); assert.ok(await p.isVisible('.sources summary')); await p.shot('dictation-read');
+    await p.reload(); await p.waitForSelector('#memo-next'); await p.click('#memo-next'); assert.equal(await p.textContent('#memo-topic'), notes[1].t); await type(words[1]); await send(); await p.waitForSelector('#memo-next'); assert.match(await p.textContent('.verdict'), /first try/); await p.click('#memo-next'); await p.click('#memo-quit');
+    const r = await p.result('dictation', C.average([90, 100, 0])); assert.deepEqual(r.d.map(x => x[0]), [2, 1, 0]); await p.shot('dictation-result'); const s = (await p.saved()).state.seen.dictation; assert.deepEqual(notes.map(n => Math.sign(s[n.i])), [1, 1, -1]);
+  },
+  async 'dictation: six wrong words each time'() {
+    const p = await open('dictation lose'); await p.goto(base + '#dictation'); await p.waitForSelector('#memo-topic');
+    for (const [i, n] of plan.dictation.entries()) { for (let k = 0; k < 6; k++) { await p.keyboard.type(wrong(n.a, k)); await p.keyboard.press('Enter'); if (k < 5) await p.waitForFunction(k => document.querySelectorAll('.proofs li').length === k, k + 1); } if (i < 2) { await p.waitForSelector('#memo-next'); assert.match(await p.textContent('.verdict'), /stayed unread/); await p.wide('six tries'); if (!i) await p.shot('dictation-unread'); await p.keyboard.press('Enter'); await p.waitForFunction(t => document.getElementById('memo-topic').textContent === t && !document.querySelector('.proofs'), plan.dictation[i + 1].t); } }
+    await p.result('dictation', 0);
+  },
+  async 'referral: the shortest way'() {
+    const p = await open('referral win'), it = plan.referral, path = [it.from]; await p.goto(base + '#referral'); await p.waitForSelector('.ways'); await p.wide('doors'); await p.shot('referral-start');
+    assert.equal(await p.textContent('.aim b'), it.t);
+    while (path[path.length - 1] !== it.i) {
+      const { far, here, list } = ways(it, path); assert.equal(await p.textContent('#here'), net.names[here]); assert.deepEqual(await p.locator('.way b').allTextContents(), list.map(b => net.names[b])); assert.match(await p.textContent('.left-to-go'), new RegExp(`is ${far[here]} step`));
+      const k = list.findIndex(b => far[b] < far[here]); if (kind === 'desktop') await p.keyboard.press(String(k + 1)); else await p.click('#way-' + (k + 1)); path.push(net.id(list[k]));
+      if (path[path.length - 1] !== it.i) { await p.waitForFunction(n => document.getElementById('here').textContent === n, net.names[list[k]]); await p.waitForSelector('.spot .joint mark'); await p.shot('referral-step-' + path.length); }
+      if (path.length === 2) { await p.reload(); await p.waitForSelector('.ways'); }
+    }
+    const r = await p.result('referral', 100); assert.deepEqual(r.d[1], path); assert.equal(path.length, it.n + 1); assert.match(await p.textContent('.recap'), /There is no shorter way/); assert.equal(await p.locator('.trail').count(), 1); assert.equal(await p.locator('.trail .joint').count(), it.n); await p.waitForSelector('.trail .joint mark'); await p.shot('referral-result'); assert.ok((await p.saved()).state.seen.referral[it.i] > 0);
+  },
+  async 'referral: astray, back, and home'() {
+    const p = await open('referral detour'), it = plan.referral, path = [it.from]; await p.goto(base + '#referral'); await p.waitForSelector('.ways');
+    const { far, here, list } = ways(it, path), off = list.findIndex(b => far[b] >= far[here]); assert.ok(off >= 0); await p.click('#way-' + (off + 1)); await p.waitForSelector('#way-back'); assert.match(await p.textContent('.left-to-go'), far[list[off]] > far[here] ? /Farther away/ : /No nearer/); await p.wide('astray'); await p.shot('referral-astray'); await p.reload(); await p.waitForSelector('#way-back'); await p.click('#way-back'); path.push(net.id(list[off]), it.from); await p.waitForFunction(n => document.getElementById('here').textContent === n, net.names[here]);
+    while (path[path.length - 1] !== it.i) { const { far, here, list, back = net.at.get(path[path.length - 2]) } = ways(it, path), k = list.findIndex(b => far[b] < far[here]), to = k < 0 ? back : list[k]; await p.click(k < 0 ? '#way-back' : '#way-' + (k + 1)); path.push(net.id(to)); if (net.id(to) !== it.i) await p.waitForFunction(n => document.getElementById('here').textContent === n, net.names[to]); }
+    const r = await p.result('referral', 100 - 15 * (path.length - 1 - it.n)); assert.equal(r.d[2].length, path.length - 1); assert.match(await p.textContent('.recap'), new RegExp(`Reached in ${path.length - 1} steps. The shortest way takes ${it.n}`)); assert.equal(await p.locator('.trail').count(), 2); assert.equal(await p.locator('.trail').last().locator('li').count(), it.n + 1); await p.shot('referral-detour');
+  },
+  async 'referral: lost'() {
+    const p = await open('referral lose'), it = plan.referral, path = [it.from]; await p.goto(base + '#referral'); await p.waitForSelector('.ways');
+    for (let k = 0; k < it.n + 4 && !await p.$('.score'); k++) { const { far, list } = ways(it, path), to = list.reduce((a, b) => far[b] > far[a] ? b : a); assert.ok(far[to] > 0); await p.click('#way-' + (list.indexOf(to) + 1)); path.push(net.id(to)); await p.waitForFunction(n => document.querySelector('.score') || document.getElementById('here').textContent === n, net.names[to]); }
+    const r = await p.result('referral', 0); assert.equal(r.d[0], 0); assert.match(await p.textContent('.recap'), /Not reached this time/); assert.equal(await p.locator('.trail').count(), 2); await p.shot('referral-lost'); assert.ok((await p.saved()).state.seen.referral[it.i] < 0);
+  },
+
   async 'practice: choices, counts, endless questions'() {
-    const p = await open('practice'); await p.goto(base + '#practice'); await p.waitForSelector('#practice-oncall'); assert.equal(await p.locator('.lobby-list li').count(), 8); await p.wide('practice'); await p.shot('practice'); await p.click('#practice-oncall'); await p.waitForSelector('#f-deck-pa');
+    const p = await open('practice'); await p.goto(base + '#practice'); await p.waitForSelector('#practice-oncall'); assert.equal(await p.locator('.lobby-list li').count(), 10); await p.wide('practice'); await p.shot('practice'); await p.click('#practice-oncall'); await p.waitForSelector('#f-deck-pa');
     const fits = await p.textContent('.fits'); await p.click('#f-deck-pa'); await p.click('#units-heme'); await p.click('#f-u-heme-anemia'); await p.click('#f-y-H'); assert.notEqual(await p.textContent('.fits'), fits); assert.equal(await p.getAttribute('#f-u-heme', 'aria-pressed'), 'mixed'); await p.wide('choices'); await p.shot('practice-choices');
     const n = +(await p.textContent('.fits')).replace(/\D/g, ''), want = f => ix.count[f].filter(r => r[0].some(u => ix.unit[u] === 'heme.anemia') && r[2] === 'H' && r[1] >> ix.subjects.indexOf('path') & 1); assert.equal(n, want('calls').reduce((a, r) => a + r[3], 0) + want('cards').reduce((a, r) => a + r[4], 0), 'the count is the real one');
     await p.reload(); await p.waitForSelector('#f-deck-pa'); assert.equal(await p.getAttribute('#f-u-heme-anemia', 'aria-pressed'), 'true', 'choices are kept'); await p.click('#start-practice');
@@ -190,7 +237,8 @@ const tests = {
   },
   async 'practice: every other game'() {
     const p = await open('practice all'), start = async g => { await p.goto(base + '#practice-' + g); await p.waitForSelector('#start-practice'); await p.click('#start-practice'); };
-    for (const [g, sel, quit] of [['workup', '#dx', async () => { for (let i = 0; i < 5; i++) await p.click('#dx-skip'); }], ['assay', '#sample', () => p.click('#sample-quit')], ['localize', '#site', () => p.click('#site-quit')], ['cascade', '.steps li', async () => { for (let i = 0; i < 4 && !await p.$('.score'); i++) await p.click('#steps-go'); }], ['crossmatch', '.cell', async () => { await p.click('#grid-end'); await p.click('#grid-end'); }]]) {
+    for (const [g, sel, quit] of [['workup', '#dx', async () => { for (let i = 0; i < 5; i++) await p.click('#dx-skip'); }], ['assay', '#sample', () => p.click('#sample-quit')], ['localize', '#site', () => p.click('#site-quit')], ['cascade', '.steps li', async () => { for (let i = 0; i < 4 && !await p.$('.score'); i++) await p.click('#steps-go'); }], ['crossmatch', '.cell', async () => { await p.click('#grid-end'); await p.click('#grid-end'); }],
+      ['dictation', '#memo-topic', () => p.click('#memo-quit')], ['referral', '.ways', async () => { for (let i = 0; i < 9 && !await p.$('.score'); i++) { const n = await p.textContent('#here'); await p.click('#way-1'); await p.waitForFunction(n => document.querySelector('.score') || document.getElementById('here').textContent !== n, n); } }]]) {
       await start(g); for (let i = 0; i < 3; i++) { await p.waitForSelector(sel); await quit(); await p.waitForSelector('#another'); await p.wide(g); if (i < 2) await p.click('#another'); } await p.shot('practice-' + g);
     }
     await start('tetrads'); await p.waitForSelector('.tile'); await start('rounds'); await p.click('#rounds-start'); for (let i = 0; i < 6; i++) { await p.click('#rounds-pass'); await p.click('#rounds-next'); } assert.match(await p.textContent('.tally'), /^6 answered, 0% right/); await p.shot('practice-rounds');
@@ -205,10 +253,10 @@ const tests = {
     }
   },
   async 'the hospital, a full day, scores, career and doctor'() {
-    const p = await open('home', { dark: true }); await p.goto(base); await p.waitForSelector('.room'); assert.equal(await p.locator('.rooms li').count(), 8); await p.shot('home-dark');
+    const p = await open('home', { dark: true }); await p.goto(base); await p.waitForSelector('.room'); assert.equal(await p.locator('.rooms li').count(), 10); await p.shot('home-dark');
     await p.evaluate(({ day, prev, keys }) => { const s = JSON.parse(localStorage.getItem('medicale.v2')) || { state: { v: 2, days: {}, seen: {}, topic: {}, stat: {}, prefs: {} }, prog: {}, device: 'x' }; keys.forEach((k, i) => { (s.state.days[day] ||= {})[k] = { s: 30 + i * 10, at: 1, d: null }; (s.state.days[prev] ||= {})[k] = { s: 50, at: 1 }; }); s.state.stat = { x: { pts: 5200, n: 20, sys: { cardio: [6, 9], neuro: [2, 8] }, d: { path: [5, 8] } } }; localStorage.setItem('medicale.v2', JSON.stringify(s)); }, { day, prev: C.addDays(day, -1), keys: C.GAMES.map(g => g.key).slice(1) });
     await p.reload(); await p.waitForSelector('.streak'); assert.match(await p.textContent('.hello'), /1 puzzle to go/); assert.match(await p.textContent('.streak'), /2 days/); assert.match(await p.textContent('#start'), /On Call/); await p.wide('home'); await p.shot('home-played');
-    await p.goto(base + '#board'); await p.waitForSelector('.table .me'); await p.wide('scores'); await p.shot('board'); await p.click('#span-week'); assert.match(await p.textContent('.table .me'), /14 puzzles/);
+    await p.goto(base + '#board'); await p.waitForSelector('.table .me'); await p.wide('scores'); await p.shot('board'); await p.click('#span-week'); assert.match(await p.textContent('.table .me'), new RegExp(`${C.weekOf(day) === C.weekOf(C.addDays(day, -1)) ? 18 : 9} puzzles`));
     await p.goto(base + '#progress'); await p.waitForSelector('.bars li'); assert.equal(await p.locator('.career li').count(), 11); assert.match(await p.textContent('.career .now'), new RegExp(C.RANKS[C.career(5200).rank].name)); await p.wide('career'); await p.shot('career'); await p.click('#weak'); await p.waitForSelector('#f-u-neuro'); assert.equal(await p.getAttribute('#f-u-neuro', 'aria-pressed'), 'true');
     await p.goto(base + '#account'); await p.waitForSelector('#look-skin-3'); await p.click('#look-skin-3'); await p.click('#look-glasses'); assert.match(await p.textContent('#status'), /this browser/); await p.wide('doctor'); await p.shot('doctor'); const [, look] = (await p.saved()).state.prefs.look; assert.equal(look.skin, 3); assert.equal(look.glasses, false);
     await p.goto(base + '#sources'); await p.waitForSelector('.licences li'); await p.wide('sources'); await p.shot('sources');

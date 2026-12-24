@@ -5,10 +5,10 @@ const ServerHome = (() => {
 
 let shown = '';   /* the player this page shows. It goes along with every change, so that an old tab never writes into the account of whoever signed in after them */
 const fail = code => Object.assign(new Error(code), { code });
-async function call(what, body) {
-  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 20000);
+async function call(what, body, seat, wait = 20000) {
+  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), wait);
   try {
-    const r = await fetch('api/' + what, { signal: stop.signal, cache: 'no-store', ...(body && { method: 'POST', headers: { 'Content-Type': 'application/json', ...(shown && { 'X-Player': shown }) }, body: JSON.stringify(body) }) });
+    const r = await fetch('api/' + what, { signal: stop.signal, cache: 'no-store', headers: { ...(seat && { 'X-Seat': seat }), ...(body && { 'Content-Type': 'application/json', ...(shown && { 'X-Player': shown }) }) }, ...(body && { method: 'POST', body: JSON.stringify(body) }) });
     const x = await r.json().catch(() => ({}));
     if (!r.ok) throw fail(x.error || 'unavailable');
     return x;
@@ -82,5 +82,6 @@ function open(page) {
     async remove(password) { await safe(call('remove', { password })); left(); page.signedOut(); },
   } };
 }
-return { open };
+/* Group rounds (group.js) need no account, only the key of a seat. */
+return { open, room: (what, body, seat) => call(what, body, seat, body ? 20000 : 8000) };
 })();

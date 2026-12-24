@@ -40,7 +40,9 @@ function home() {
         h('a.room.lobby', { href: '#progress', id: 'lobby' }, pic('lobby', { who: left ? null : me('cheer') }, 'slim'), pic('lobby-wide', { who: left ? null : me('cheer') }, 'broad'),
           h('span.door', h('b', Core.RANKS[c.rank].name), h('span', c.to ? `${Core.figure(c.to - c.points)} points to ${Core.RANKS[c.rank + 1].name}` : `${Core.figure(c.points)} points`)))),
       h('div.street', Array.from({ length: 5 }, () => pic('street')))),
-    sheet(h('div.pitch', h('div', h('h2', 'Practice without end'), h('p', 'Every game also runs endlessly, for free. In each one you choose the deck, the organ system or a single unit, and nothing comes back until you have met everything in it.'), go('practice', 'Choose a game to practice')),
+    sheet(Store.auth ? h('div.together', pic('night-shift', {}, 'shift'), h('div', h('h2', 'Grand Rounds in a group'),
+      h('p', 'One prompt, one pager, two to twelve doctors. Name something nobody has said yet and pass the pager on, before it goes off in your hands. The last one awake wins.'), go('group', 'Open or join a room'))) : null,
+    h('div.pitch', h('div', h('h2', 'Practice without end'), h('p', 'Every game also runs endlessly, for free. In each one you choose the deck, the organ system or a single unit, and nothing comes back until you have met everything in it.'), go('practice', 'Choose a game to practice')),
       h('div', h('h2', 'Compare with friends'), h('p', 'Your result copies as a few lines with no answers in it, ready for any chat. Whoever opens the site today gets the same ten puzzles.'), n ? h('div.row', share(dayText())) : null),
       h('div#bank-note', h('h2', 'Where the questions come from')))));
   Bank.index().then(ix => { const el = document.getElementById('bank-note'); if (el) mount(el, h('h2', 'Where the questions come from'), h('p', bankLine(ix)), go('sources', 'See the sources', 'quiet')); }).catch(() => {});
@@ -53,12 +55,13 @@ const bankLine = ix => `${Core.figure(ix.totals.facts + ix.totals.calls + ix.tot
 function frame(key, mode, extra) {
   const g = GAME[key], room = pic('room-' + key, { who: me() }, 'big-room'), stage = h('div.stage', { id: 'stage', class: key });
   let back = 0;
-  const now = {};   /* what the room shows besides the doctor: the picture on the screen, the groups solved on the board */
-  const react = (pose, more) => { Object.assign(now, more); clearTimeout(back); Art.draw(room, { ...now, who: me(pose) }); if (pose !== 'idle') back = setTimeout(() => Art.draw(room, { ...now, who: me() }), 2600); };
-  const how = h('details.howto', h('summary#howto', 'How to play'), h('ul.how', Games[key].how.map(t => h('li', t))));
+  const now = {};   /* what the room shows besides the doctor: the picture on the screen, the groups solved on the board. as: how the doctor looks, if not as usual */
+  const react = (pose, more) => { Object.assign(now, more); clearTimeout(back); const draw = pose => Art.draw(room, { ...now, who: { ...me(pose), ...now.as } }); draw(pose); if (pose !== 'idle') back = setTimeout(draw, 2600); };
+  const how = h('details.howto', h('summary#howto', 'How to play'), h('ul.how', (mode === 'group' ? Group : Games[key]).how.map(t => h('li', t))));
+  const tab = (name, to, label) => h('a', { href: '#' + to, id: 'mode-' + name, 'aria-current': mode === name ? 'page' : null }, label);
   const side = h('div.side-more');
-  mount(main, h('div.play.wide', h('aside', h('div.sign', room, h('div', h('h1', g.name), h('p', g.line))),
-    h('nav.modes', { 'aria-label': 'Mode' }, h('a', { href: '#' + key, id: 'mode-daily', 'aria-current': mode === 'daily' ? 'page' : null }, 'Daily'), h('a', { href: '#practice-' + key, id: 'mode-practice', 'aria-current': mode === 'practice' ? 'page' : null }, 'Practice')),
+  mount(main, h('div.play.wide', h('aside', h('div.sign', room, h('div', h('h1', g.name), h('p', mode === 'group' ? Group.line : g.line))),
+    h('nav.modes', { 'aria-label': 'Mode', class: key === 'rounds' && Store.auth ? 'three' : null }, tab('daily', key, 'Daily'), tab('practice', 'practice-' + key, 'Practice'), key === 'rounds' && Store.auth ? tab('group', 'group', 'Group') : null),
     how, side, extra), stage));
   return { stage, side, react, how };
 }
@@ -157,16 +160,10 @@ async function practiceGame(key, mine) {
       start.disabled = !n && !(key === 'tetrads' && !f.miss && Bank.fits(ix, 'oncall', full));
       clear.hidden = !(f.miss || ['deck', 'u', 'd', 'y'].some(k => f[k].length));
     };
-    const flip = (list, val) => list.includes(val) ? list.filter(v => v !== val) : [...list, val];
-    const chip = (k, val, label, sub) => h('button.chip', { id: `f-${k}-${val}`, 'aria-pressed': String(f[k].includes(val)), onclick: e => { f[k] = flip(f[k], val); e.currentTarget.setAttribute('aria-pressed', String(f[k].includes(val))); set(); } }, label, sub ? h('small', sub) : null);
     const clear = h('button.quiet#f-clear', { onclick: () => { keep(key, undefined); setup(); } }, 'Clear the choices');
     const toggles = key === 'rounds' ? h('fieldset', h('legend', 'Clock'), h('div.chips', h('button.chip#clock', { 'aria-pressed': String(!Store.pref('noclock')), onclick: e => { Store.setPref('noclock', !Store.pref('noclock')); e.currentTarget.setAttribute('aria-pressed', String(!Store.pref('noclock'))); } }, '25 seconds for each prompt'))) : null;
     mount(stage, h('div.go-line', line, h('div.row', start, clear)),
-      h('fieldset', h('legend', 'Deck'), h('div.chips', Object.entries(Core.DECKS).map(([k, d]) => chip('deck', k, d.name, d.line)))),
-      h('fieldset', h('legend', 'Organ system and unit'), h('div.systems', ix.systems.map(s => system(s, f, set, flip)))),
-      h('fieldset', h('legend', 'Subject'), h('div.chips', ix.subjects.map(d => chip('d', d, Core.SUBJECTS[d])))),
-      h('fieldset', h('legend', 'Yield'), h('div.chips', chip('y', 'H', 'High yield'), chip('y', 'L', 'Low yield'), h('button.chip#f-miss', { 'aria-pressed': String(f.miss), onclick: e => { f.miss = !f.miss; e.currentTarget.setAttribute('aria-pressed', String(f.miss)); set(); } }, 'Only what I missed'))),
-      toggles, h('p.fine', 'Leave a row empty to include all of it. Deck choices go by subject: First Aid covers the whole exam, Boards & Beyond physiology and pathology, Pathoma pathology, Sketchy microbiology. No text from these products is used here.'));
+      choices(ix, f, set, h('button.chip#f-miss', { 'aria-pressed': String(f.miss), onclick: e => { f.miss = !f.miss; e.currentTarget.setAttribute('aria-pressed', String(f.miss)); set(); } }, 'Only what I missed'), toggles));
     count();
   }
 
@@ -222,6 +219,16 @@ async function practiceGame(key, mine) {
     }
   }
 }
+/* The buttons that narrow the questions: deck, system and unit, subject, yield. f is changed in place, and set() hears of it. */
+function choices(ix, f, set, last, more) {
+  const flip = (list, val) => list.includes(val) ? list.filter(v => v !== val) : [...list, val];
+  const chip = (k, val, label, sub) => h('button.chip', { type: 'button', id: `f-${k}-${val}`, 'aria-pressed': String(f[k].includes(val)), onclick: e => { f[k] = flip(f[k], val); e.currentTarget.setAttribute('aria-pressed', String(f[k].includes(val))); set(); } }, label, sub ? h('small', sub) : null);
+  return [h('fieldset', h('legend', 'Deck'), h('div.chips', Object.entries(Core.DECKS).map(([k, d]) => chip('deck', k, d.name, d.line)))),
+    h('fieldset', h('legend', 'Organ system and unit'), h('div.systems', ix.systems.map(s => system(s, f, set, flip)))),
+    h('fieldset', h('legend', 'Subject'), h('div.chips', ix.subjects.map(d => chip('d', d, Core.SUBJECTS[d])))),
+    h('fieldset', h('legend', 'Yield'), h('div.chips', chip('y', 'H', 'High yield'), chip('y', 'L', 'Low yield'), last)),
+    more, h('p.fine', 'Leave a row empty to include all of it. Deck choices go by subject: First Aid covers the whole exam, Boards & Beyond physiology and pathology, Pathoma pathology, Sketchy microbiology. No text from these products is used here.')];
+}
 const unitOf = key => ({ oncall: 'question', rounds: 'prompt', workup: 'written case', tetrads: 'written board', crossmatch: 'clue', assay: 'sample', localize: 'lesion', cascade: 'sequence', dictation: 'note', referral: 'goal' })[key];
 /* One organ system: a button for all of it, and its units behind a second one. */
 function system(s, f, set, flip) {
@@ -237,6 +244,19 @@ function system(s, f, set, flip) {
   }
   draw();
   return box;
+}
+
+/* ---------- Grand Rounds in a group ---------- */
+
+async function groupPage(code, mine) {
+  const { stage, react } = frame('rounds', 'group');
+  if (!Store.auth) return mount(stage, h('div.empty', h('p', 'Group rounds need the server of the site, and there is none here.'), go('rounds', 'Play today’s Grand Rounds')));
+  wait(stage);
+  let ix;
+  try { ix = await Bank.index(); } catch (e) { if (mine === turn) broken(stage, e); return; }
+  if (mine !== turn) return;
+  playing = Group.enter({ stage, react, code, site: SITE, leave: show, card: () => ({ ...me(), name: Store.user ? Store.user.name : '' }),
+    fits: f => Bank.fits(ix, 'rounds', f), chosen: f => chosen({ miss: false, ...f }, ix), choices: (f, set) => choices(ix, f, set), saved: () => ({ ...saved('group'), miss: false }), keep: f => keep('group', f) });
 }
 
 /* ---------- leaderboard ---------- */
@@ -377,10 +397,11 @@ function show() {
   today = Core.dayKey();
   page = location.hash.slice(1);
   const mine = ++turn, [first, rest] = page.split('-');
-  document.body.dataset.page = GAME[page] || (first === 'practice' && GAME[rest]) ? 'game' : page || 'home';
-  document.body.dataset.game = GAME[page] ? page : GAME[rest] ? rest : '';
+  document.body.dataset.page = GAME[page] || first === 'group' || (first === 'practice' && GAME[rest]) ? 'game' : page || 'home';
+  document.body.dataset.game = GAME[page] ? page : first === 'group' ? 'rounds' : GAME[rest] ? rest : '';
   if (GAME[page]) playDaily(page, mine);
   else if (first === 'practice' && GAME[rest]) practiceGame(rest, mine);
+  else if (first === 'group') groupPage(rest, mine);
   else if (page === 'practice') practice();
   else if (page === 'board') board(mine);
   else if (page === 'progress') progress();
@@ -397,7 +418,7 @@ function who() {
 Store.on(what => {
   if (what !== 'status' && what !== 'players') who();
   if (live) { if (what === 'state' && results(live.day)[live.key]) show(); return; }
-  if (playing) return;
+  if (playing) { if (what === 'user' && playing.known) playing.known(); return; }
   if (what === 'status') { const s = document.getElementById('status'); if (s) s.textContent = STATUS[Store.status]; const r = document.getElementById('reach'); if (r) r.textContent = reach(); if (page === 'board' && Store.status === 'synced') board(++turn); return; }
   if (what === 'user' && page === 'account') { mode = 'in'; return account(); }
   if (what === 'user' && (page === 'board' || page === '')) return show();

@@ -4,6 +4,7 @@
      GET  board?period=      a leaderboard: of a day (d-2026-12-24), of a week (w- and its Monday) or of all time (all)
      GET  counts?of=a,b      how often players gave each answer to these Grand Rounds questions
      POST join, enter, recover, leave, save, rename, password, code, remove, vote, report      JSON in, JSON out
+     and the group rounds, which are in rooms.mjs
 
    A player signs in with a name and a password. The site has no way to send mail, so nobody is asked for an address, and a
    recovery code, shown once, stands in for the usual "forgot my password" mail. */
@@ -12,9 +13,10 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { promisify } from 'node:util';
 import { gzip } from 'node:zlib';
+import { rooms } from './rooms.mjs';
 const Core = createRequire(import.meta.url)('./site/js/core.js');
 
-const STAY = 180, TOP = 50, LONGEST = 1.5e6, MOST = 60000, TABLES = ['players', 'sessions', 'scores', 'votes', 'reports', 'tries', 'about'];
+const STAY = 180, TOP = 50, LONGEST = 1.5e6, MOST = 60000, TABLES = ['players', 'sessions', 'scores', 'votes', 'reports', 'tries', 'about'], NEWER = ['rooms', 'seats'];
 const fail = (status, code) => Object.assign(new Error(code), { status, code });
 const sha = s => createHash('sha256').update(s).digest('base64url');
 
@@ -104,8 +106,10 @@ export function accounts({ url, published = false, preview = false, log = consol
     const { default: pg } = await import('pg'), made = new pg.Pool({ connectionString: url, max: 5, idleTimeoutMillis: 20000, connectionTimeoutMillis: 8000, query_timeout: 8000 });
     made.on('error', () => {}); made.on('connect', c => c.on('error', () => {}));
     try {
-      const there = async () => (await made.query('select count(*)::int as n from information_schema.tables where table_schema = \'public\' and table_name = any($1)', [TABLES])).rows[0].n === TABLES.length;
-      if (!await twice(there)) {
+      const { rows } = await twice(() => made.query('select table_name as name from information_schema.tables where table_schema = \'public\''));
+      const without = list => list.some(t => !rows.some(r => r.name === t));
+      if (published && !without(TABLES)) { if (without(NEWER)) log.error('Group rounds are off: the live database has not got their tables yet. Press Run once in the Replit workspace, then publish again'); }
+      else if (without([...TABLES, ...NEWER])) {
         if (published) throw Object.assign(new Error('the live database has no tables yet. Press Run once in the Replit workspace, then publish again'), { lasting: true });
         await made.query(readFileSync(new URL('./tables.sql', import.meta.url), 'utf8'));
         log.log('Accounts: made the tables');
@@ -348,6 +352,9 @@ export function accounts({ url, published = false, preview = false, log = consol
     ballot = { day: now, prompts: list };
     return list;
   }
+
+  const group = rooms({ ask, together, limited, from, fail, nameOf, face });
+  Object.assign(GET, group.GET); Object.assign(POST, group.POST);
 
   /* ---------- one request ---------- */
 
