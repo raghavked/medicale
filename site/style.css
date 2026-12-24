@@ -75,7 +75,7 @@ header::after,.top::after,footer::before{content:"";display:block;height:9px;bac
 .room.done .door{background:light-dark(#e2ebf1,#23204a)}
 .lobby .door{grid-template-columns:auto 1fr;gap:12px;align-items:baseline}.lobby .door span{text-align:right}
 .street{display:flex;justify-content:center;width:100%;overflow:hidden}.street .pix{margin-inline:0}
-@media(min-width:560px){.outside{--k:3px}}
+@media(min-width:560px){.outside{--k:3px}.outside>.sky{--px:3px}}
 @media(min-width:720px){.outside{--k:2px}.slim{display:none}.broad{display:block}.outside>.sky{--px:4px;--px:max(3px,round(up,calc(100vw/320),1px))}.hello{--tw:332}
 .rooms{grid-template-columns:repeat(4,auto);gap:0;padding-inline:0}.rooms li{padding-inline:calc(1*var(--k))}.rooms li:nth-child(odd){padding-left:calc(2*var(--k))}.rooms li:nth-child(even){padding-right:calc(2*var(--k))}}
 @media(min-width:1040px){.outside{--k:3px}.hello{grid-template-columns:1fr auto;align-items:end;padding-block:30px 0}.hello h1,.hello p{grid-column:1}.hello .row{grid-column:2;grid-row:1/3}}

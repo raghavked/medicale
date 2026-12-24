@@ -196,6 +196,14 @@ const tests = {
     await start('tetrads'); await p.waitForSelector('.tile'); await start('rounds'); await p.click('#rounds-start'); for (let i = 0; i < 6; i++) { await p.click('#rounds-pass'); await p.click('#rounds-next'); } assert.match(await p.textContent('.tally'), /^6 answered, 0% right/); await p.shot('practice-rounds');
     await p.click('#mode-practice'); await p.waitForSelector('#clock'); await p.click('#clock'); await p.click('#start-practice'); await p.click('#rounds-start'); assert.equal(await p.locator('.meter').count(), 0, 'the clock can be switched off');
   },
+  async 'the sky reaches both edges of the window'() {
+    if (kind !== 'desktop') return;
+    const p = await open('sky'); await p.goto(base); await p.waitForSelector('.room');
+    for (const w of [320, 390, 559, 560, 640, 641, 700, 719, 720, 960, 961, 1040, 1280, 1500, 1920, 2560]) {
+      await p.setViewportSize({ width: w, height: 800 }); const gap = await p.evaluate(() => { const b = [...document.querySelectorAll('.outside>.sky')].map(e => e.getBoundingClientRect()).find(b => b.width); return Math.max(b.left, document.documentElement.clientWidth - b.right); });
+      assert.ok(gap <= 0, `${gap}px of the sky are missing at a width of ${w}`);
+    }
+  },
   async 'the hospital, a full day, scores, career and doctor'() {
     const p = await open('home', { dark: true }); await p.goto(base); await p.waitForSelector('.room'); assert.equal(await p.locator('.rooms li').count(), 8); await p.shot('home-dark');
     await p.evaluate(({ day, prev, keys }) => { const s = JSON.parse(localStorage.getItem('medicale.v2')) || { state: { v: 2, days: {}, seen: {}, topic: {}, stat: {}, prefs: {} }, prog: {}, device: 'x' }; keys.forEach((k, i) => { (s.state.days[day] ||= {})[k] = { s: 30 + i * 10, at: 1, d: null }; (s.state.days[prev] ||= {})[k] = { s: 50, at: 1 }; }); s.state.stat = { x: { pts: 5200, n: 20, sys: { cardio: [6, 9], neuro: [2, 8] }, d: { path: [5, 8] } } }; localStorage.setItem('medicale.v2', JSON.stringify(s)); }, { day, prev: C.addDays(day, -1), keys: C.GAMES.map(g => g.key).slice(1) });
