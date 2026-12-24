@@ -18,14 +18,21 @@ async function daily(day) {
   const week = await load('daily/' + Core.weekOf(day)).catch(() => ({}));
   if (week[day]) return week[day];
   /* Past the end of the calendar: dealt here, by a rule that gives everybody the same. */
-  if (!files.has('day ' + day)) files.set('day ' + day, Promise.all([index(), load('bank/traits')]).then(([ix, traits]) => Deal.day(day, ix, part, traits)));
+  if (!files.has('day ' + day)) files.set('day ' + day, Promise.all([index(), load('bank/traits'), net()]).then(([ix, traits, n]) => Deal.day(day, ix, part, traits, n)));
   return files.get('day ' + day);
 }
 
+/* ---------- the net of links between topics ---------- */
+
+let ready = null;
+const net = () => load('bank/links').then(raw => ready = ready || Deal.network(raw));
+/* A fact of the topic with this number on the net: [text, sources, {the other topic: where the text names it}]. */
+const line = (whose, bit) => load('bank/lines-' + whose % 16).then(all => all[`${whose}:${bit}`]);
+
 /* ---------- filters and counts ---------- */
 
-/* Which column of the index counts what a game can deal: entries, facts, cases, crossword clues or trait lines. */
-const FROM = { oncall: [['calls', 3], ['cards', 4]], rounds: [['rounds', 3]], workup: [['cards', 5]], tetrads: [['tetrads', 3]], crossmatch: [['cards', 6]], assay: [['cards', 7]], localize: [['localize', 3]], cascade: [['cascade', 3]] };
+/* Which column of the index counts what a game can deal: entries, facts, cases, crossword clues, trait lines, facts with a gap, topics on the net. */
+const FROM = { dictation: [['cards', 8]], referral: [['cards', 9]], oncall: [['calls', 3], ['cards', 4]], rounds: [['rounds', 3]], workup: [['cards', 5]], tetrads: [['tetrads', 3]], crossmatch: [['cards', 6]], assay: [['cards', 7]], localize: [['localize', 3]], cascade: [['cascade', 3]] };
 function rowsThatFit(ix, kind, f) {
   return ix.count[kind].filter(r => Core.passes({ u: r[0].map(u => ix.unit[u]), d: ix.subjects.filter((_, b) => r[1] >> b & 1), y: r[2] }, f));
 }
@@ -33,7 +40,8 @@ function rowsThatFit(ix, kind, f) {
 const fits = (ix, game, f) => FROM[game].reduce((a, [kind, col]) => a + rowsThatFit(ix, kind, f).reduce((b, r) => b + r[col], 0), 0);
 const missedTopics = () => Object.entries(Store.state.topic).filter(([, t]) => t[1]).map(([i]) => i);
 const missedIds = kind => Object.entries(Store.state.seen[kind] || {}).filter(([, t]) => t < 0).map(([i]) => i);
-const missed = game => FROM[game].flatMap(([kind]) => kind === 'cards' ? missedTopics() : missedIds(kind));
+/* Dictation remembers words and Referral goals, each under its own name; the other games that draw on topics share what is known of them. */
+const missed = game => game === 'dictation' || game === 'referral' ? missedIds(game) : FROM[game].flatMap(([kind]) => kind === 'cards' ? missedTopics() : missedIds(kind));
 
 /* ---------- practice ---------- */
 
@@ -46,8 +54,8 @@ async function practice(game, f) {
   /* What this week's daily puzzles use stays out of practice until it has been played. */
   const week = await load('daily/' + Core.weekOf(today)).catch(() => ({}));
   for (const [day, all] of Object.entries(week)) for (const [g, x] of Object.entries(all)) if (day >= today && !(Store.state.days[day] || {})[g]) for (const it of g === 'crossmatch' ? x.words : [].concat(x)) away.add(it.i);
-  const only = f.miss ? new Set(missed(game)) : null, wanted = x => Core.passes(x, f) && (!only || only.has(x.i));
-  const has = kind => { const got = new Set(rowsThatFit(ix, kind, f).flatMap(r => r[0].map(u => ix.unit[u].split('.')[0]))); return s => got.has(s) && (!chosen || chosen.includes(s)) && (!only || [...only].some(i => i[0] === letters[ix.systems.findIndex(x => x.key === s)] || chosen)); };
+  const only = f.miss ? new Set(missed(game)) : null, byWord = game === 'dictation', wanted = x => Core.passes(x, f) && (!only || byWord || only.has(x.i));
+  const has = kind => { const got = new Set(rowsThatFit(ix, kind, f).flatMap(r => r[0].map(u => ix.unit[u].split('.')[0]))); return s => got.has(s) && (!chosen || chosen.includes(s)) && (!only || byWord || [...only].some(i => i[0] === letters[ix.systems.findIndex(x => x.key === s)] || chosen)); };
   const order = kind => { const ok = has(kind); return ix.systems.filter(s => ok(s.key)).map(s => [Math.pow(rand(), 1 / (chosen ? 1 : s.share)), s.key]).sort((a, b) => b[0] - a[0]).map(x => x[1]); };
   /* Read files until enough unseen things are at hand, then deal the least seen first. */
   async function gather(kind, count, need, first = 1) {
@@ -113,9 +121,22 @@ async function practice(game, f) {
     },
     localize: () => things('localize', 1),
     cascade: () => things('cascade', 1),
+    /* By word, not by fact: no word comes back before every other one of the choice has had its turn. */
+    async dictation() {
+      const kept = seen('dictation'), open = c => Deal.gapsOf(c).filter(g => !away.has(g.i) && (!only || only.has(g.i))), by = new Map();
+      const list = await gather('cards', l => new Set(l.flatMap(open).map(g => g.i).filter(w => only || !kept[w])).size, only ? Math.min(3, only.size) : 40);
+      for (const c of list) for (const g of open(c)) if (by.has(g.i)) by.get(g.i).push([c, g]); else by.set(g.i, [[c, g]]);
+      const [word] = Core.draw([...by.keys()].map(i => ({ i })), 1, kept);
+      return word ? [Deal.toNote(...Core.shuffle(by.get(word.i), rand)[0])] : [];
+    },
+    async referral() {
+      const n = await net(), kept = seen('referral'), on = l => l.filter(c => n.at.has(c.i)), list = on(await gather('cards', l => on(l).filter(c => only || !kept[c.i]).length, only ? 1 : 12));
+      for (const goal of Core.draw(list, 6, kept)) { const x = Deal.route(n, goal, list.map(c => n.at.get(c.i)), 'practice ' + rand(), rand); if (x) return [x]; }
+      return [];
+    },
   };
   return { next: (k = 1, extra) => deal[game](k, extra), size: only ? only.size : fits(ix, game, f) };
 }
 
-return { load, index, part, daily, fits, missed, practice };
+return { load, index, part, net, line, daily, fits, missed, practice };
 })();

@@ -3,6 +3,7 @@
 'use strict';
 const { h, mount, pic, icon, plural, longDate, say, copy, pct, calm } = UI;
 const G = Core.GAMES, GAME = Object.fromEntries(G.map(g => [g.key, g])), main = document.getElementById('main');
+const MOST = Core.figure(G.length * 100);
 const SITE = window.claude ? '' : (location.origin + location.pathname).replace(/index\.html$/, '').replace(/\/$/, '');
 let today = Core.dayKey(), page = '', turn = 0, live = null, playing = null;
 
@@ -23,8 +24,8 @@ const dayText = () => Core.shareText(today, results(today), { site: SITE, rank: 
 
 function home() {
   const got = results(today), left = nextUp(), n = Object.keys(got).length, run = Core.streak(Store.state.days, today), c = Store.career();
-  const lead = !n ? 'Eight short Step 1 puzzles. Everyone gets the same eight today.'
-    : left ? `${Core.dayTotal(got)} points so far, with ${plural(G.length - n, 'puzzle')} to go.` : `All eight done: ${Core.dayTotal(got)} of ${G.length * 100}. New ones come at midnight.`;
+  const lead = !n ? 'Ten short Step 1 puzzles. Everyone gets the same ten today.'
+    : left ? `${Core.dayTotal(got)} points so far, with ${plural(G.length - n, 'puzzle')} to go.` : `All ten done: ${Core.figure(Core.dayTotal(got))} of ${MOST}. New ones come at midnight.`;
   const act = left ? go(left.key, underWay(left.key) ? `Carry on with ${left.name}` : n ? `Next: ${left.name}` : `Start with ${left.name}`, 'big', 'start') : h('button.big#share-day', { onclick: e => copy(dayText(), e.currentTarget) }, 'Copy my result');
   const room = g => {
     const r = got[g.key], here = left && g.key === left.key;
@@ -37,14 +38,14 @@ function home() {
       h('div.hello', h('h1', longDate(today)), h('p', lead), h('div.row', act, run > 1 ? h('p.streak', icon('flame'), `${run} days in a row`) : null)),
       h('div.tower', pic('roof', {}, 'roof slim'), pic('roof-wide', {}, 'roof broad'), h('ol.rooms', G.map(room)),
         h('a.room.lobby', { href: '#progress', id: 'lobby' }, pic('lobby', { who: left ? null : me('cheer') }, 'slim'), pic('lobby-wide', { who: left ? null : me('cheer') }, 'broad'),
-          h('span.door', h('b', Core.RANKS[c.rank].name), h('span', c.to ? `${(c.to - c.points).toLocaleString('en-US')} points to ${Core.RANKS[c.rank + 1].name}` : `${c.points.toLocaleString('en-US')} points`)))),
+          h('span.door', h('b', Core.RANKS[c.rank].name), h('span', c.to ? `${Core.figure(c.to - c.points)} points to ${Core.RANKS[c.rank + 1].name}` : `${Core.figure(c.points)} points`)))),
       h('div.street', Array.from({ length: 5 }, () => pic('street')))),
     sheet(h('div.pitch', h('div', h('h2', 'Practice without end'), h('p', 'Every game also runs endlessly, for free. In each one you choose the deck, the organ system or a single unit, and nothing comes back until you have met everything in it.'), go('practice', 'Choose a game to practice')),
-      h('div', h('h2', 'Compare with friends'), h('p', 'Your result copies as a few lines with no answers in it, ready for any chat. Whoever opens the site today gets the same eight puzzles.'), n ? h('div.row', share(dayText())) : null),
+      h('div', h('h2', 'Compare with friends'), h('p', 'Your result copies as a few lines with no answers in it, ready for any chat. Whoever opens the site today gets the same ten puzzles.'), n ? h('div.row', share(dayText())) : null),
       h('div#bank-note', h('h2', 'Where the questions come from')))));
   Bank.index().then(ix => { const el = document.getElementById('bank-note'); if (el) mount(el, h('h2', 'Where the questions come from'), h('p', bankLine(ix)), go('sources', 'See the sources', 'quiet')); }).catch(() => {});
 }
-const bankLine = ix => `${(ix.totals.facts + ix.totals.calls + ix.totals.answers + ix.totals.groups + ix.totals.steps + ix.totals.lesions + ix.totals.cases).toLocaleString('en-US')} facts, questions and answers on ${ix.totals.topics.toLocaleString('en-US')} topics, filed under the official Step 1 content outline. Each one names the open source it was checked against.`;
+const bankLine = ix => `${Core.figure(ix.totals.facts + ix.totals.calls + ix.totals.answers + ix.totals.groups + ix.totals.steps + ix.totals.lesions + ix.totals.cases)} facts, questions and answers on ${Core.figure(ix.totals.topics)} topics, filed under the official Step 1 content outline. Each one names the open source it was checked against.`;
 
 /* ---------- a game page ---------- */
 
@@ -61,7 +62,7 @@ function frame(key, mode, extra) {
     how, side, extra), stage));
   return { stage, side, react, how };
 }
-let lexicon = null, names = null;
+let lexicon = null, names = null, spell = null;
 const code = n => Core.hash(Core.norm(n)).toString(36);
 /* Everything a game needs besides its puzzle. */
 async function equip(r) {
@@ -82,6 +83,8 @@ async function equip(r) {
   }
   if (r.game === 'assay') r.traits = await Bank.load('bank/traits');
   if (r.game === 'localize') r.maps = await Bank.load('bank/maps');
+  if (r.game === 'dictation') { spell = spell || Object.fromEntries(Object.entries(await Bank.load('bank/spell')).map(([n, words]) => [n, new Set(words.split(' '))])); r.words = spell; }
+  if (r.game === 'referral') { r.net = await Bank.net(); r.line = Bank.line; }
   return r;
 }
 const wait = stage => mount(stage, h('p.wait', 'Fetching the chart…'));
@@ -115,7 +118,7 @@ async function playDaily(key, mine) {
 function score(r, s, d, stage, f, just) {
   const left = nextUp(), day = r.day, games = results(day), n = Object.keys(games).length, rank = Core.rankOf(s);
   f.how.remove();
-  mount(stage, h('div.score', pic('badge-' + rank, {}, 'badge large'), h('div', h('p.figure', h('b', String(s)), ' of 100'), h('p.earned', Core.RANKS[rank].name), h('p', left ? `${Core.dayTotal(games)} of ${G.length * 100} today, ${plural(G.length - n, 'puzzle')} to go.` : `All eight done, ${Core.dayTotal(games)} of ${G.length * 100} today.`)),
+  mount(stage, h('div.score', pic('badge-' + rank, {}, 'badge large'), h('div', h('p.figure', h('b', String(s)), ' of 100'), h('p.earned', Core.RANKS[rank].name), h('p', left ? `${Core.figure(Core.dayTotal(games))} of ${MOST} today, ${plural(G.length - n, 'puzzle')} to go.` : `All ten done, ${Core.figure(Core.dayTotal(games))} of ${MOST} today.`)),
     just && s >= 59 && !calm() ? UI.confetti() : null),
   h('div.row', left ? go(left.key, `Next: ${left.name}`) : go('', 'Back to the hospital', 'big', 'go-home'), share(n > 1 ? dayText() : Core.shareOne(r.game, day, games[r.game], { site: SITE })), go('practice-' + r.game, 'Practice this game', 'quiet')),
   Games[r.game].recap(r, d));
@@ -219,7 +222,7 @@ async function practiceGame(key, mine) {
     }
   }
 }
-const unitOf = key => ({ oncall: 'question', rounds: 'prompt', workup: 'written case', tetrads: 'written board', crossmatch: 'clue', assay: 'sample', localize: 'lesion', cascade: 'sequence' })[key];
+const unitOf = key => ({ oncall: 'question', rounds: 'prompt', workup: 'written case', tetrads: 'written board', crossmatch: 'clue', assay: 'sample', localize: 'lesion', cascade: 'sequence', dictation: 'note', referral: 'goal' })[key];
 /* One organ system: a button for all of it, and its units behind a second one. */
 function system(s, f, set, flip) {
   const units = s.units.map(([k]) => `${s.key}.${k}`), some = () => f.u.filter(u => units.includes(u)).length;
@@ -242,7 +245,7 @@ let span = 'day';
 const SPANS = { day: 'Today', week: 'This week', all: 'All time' };
 async function board(mine) {
   const list = h('ol.table');
-  mount(main, top('Leaderboard', Store.user ? 'Everyone plays the same eight puzzles, so scores compare fairly. All time counts practice too.' : 'Daily scores are out of 800.'),
+  mount(main, top('Leaderboard', Store.user ? 'Everyone plays the same ten puzzles, so scores compare fairly. All time counts practice too.' : `Daily scores are out of ${MOST}.`),
     sheet(h('div.chips', Object.entries(SPANS).map(([k, label]) => h('button.chip', { id: 'span-' + k, 'aria-pressed': String(span === k), onclick: () => { span = k; show(); } }, label))), list, Store.user && !Store.canSave && Store.status === 'viewonly' ? h('p.fine', 'You can play here, but this copy does not let you post a score.') : null));
   mount(list, h('li.wait', 'Adding up the scores…'));
   let all;
@@ -250,7 +253,7 @@ async function board(mine) {
   if (mine !== turn) return;
   if (!all.length) mount(list, h('li.empty', h('p', span === 'day' ? 'Nobody has finished a puzzle today. Yours could be first.' : 'No scores here yet.'), go((nextUp() || G[0]).key, 'Play now')));
   else mount(list, all.map(r => h('li', { class: r.me ? 'me' : '' }, h('span.rank', String(r.place)), pic('face', { rank: r.rank, look: r.look }, 'face'),
-    h('span.who', h('b', r.me && Store.user ? `${r.name} (you)` : r.name), h('span', Core.RANKS[r.rank] ? Core.RANKS[r.rank].name : ''), h('span.barline', h('i', { style: { '--w': r.total / (all[0].total || 1) } }))), h('span.mark', h('b', r.total.toLocaleString('en-US')), h('span', plural(r.games, 'puzzle'))))));
+    h('span.who', h('b', r.me && Store.user ? `${r.name} (you)` : r.name), h('span', Core.RANKS[r.rank] ? Core.RANKS[r.rank].name : ''), h('span.barline', h('i', { style: { '--w': r.total / (all[0].total || 1) } }))), h('span.mark', h('b', Core.figure(r.total)), h('span', plural(r.games, 'puzzle'))))));
   if (!Store.user) list.append(h('li.empty', h('p', Store.auth ? 'Sign in and your score goes up here too.' : 'Only your own scores show here until accounts are switched on.'), Store.auth ? go('account', 'Sign in or join') : null));
 }
 
@@ -260,10 +263,10 @@ function progress() {
   const days = Store.state.days, t = Core.totals(Store.state), c = Store.career(), played = Object.keys(days).filter(d => Object.keys(days[d]).length);
   const best = played.length ? Math.max(...played.map(d => Core.dayTotal(days[d]))) : 0, two = h('div.two', h('p.wait', 'Reading your record…'));
   const last = Core.addDays(Core.weekOf(today), 6), cal = Array.from({ length: 35 }, (_, i) => Core.addDays(last, i - 34));
-  mount(main, top('Career', c.to ? `${c.points.toLocaleString('en-US')} points. ${(c.to - c.points).toLocaleString('en-US')} more and you are ${/^[AEIOU]|^M\d/.test(Core.RANKS[c.rank + 1].name) ? 'an' : c.rank === 9 ? '' : 'a'} ${Core.RANKS[c.rank + 1].name}.`.replace('are  ', 'are ') : `${c.points.toLocaleString('en-US')} points. The department is yours.`),
-    sheet(h('ol.career', Core.RANKS.map((x, i) => h('li', { class: i < c.rank ? 'past' : i === c.rank ? 'now' : 'later', 'aria-current': i === c.rank ? 'step' : null }, pic('doctor', { ...me(i === c.rank ? 'cheer' : 'idle'), rank: i, flat: i > c.rank }), h('b', x.name), h('span', x.at.toLocaleString('en-US'))))),
+  mount(main, top('Career', c.to ? `${Core.figure(c.points)} points. ${Core.figure(c.to - c.points)} more and you are ${/^[AEIOU]|^M\d/.test(Core.RANKS[c.rank + 1].name) ? 'an' : c.rank === 9 ? '' : 'a'} ${Core.RANKS[c.rank + 1].name}.`.replace('are  ', 'are ') : `${Core.figure(c.points)} points. The department is yours.`),
+    sheet(h('ol.career', Core.RANKS.map((x, i) => h('li', { class: i < c.rank ? 'past' : i === c.rank ? 'now' : 'later', 'aria-current': i === c.rank ? 'step' : null }, pic('doctor', { ...me(i === c.rank ? 'cheer' : 'idle'), rank: i, flat: i > c.rank }), h('b', x.name), h('span', Core.figure(x.at))))),
       h('p.fine', 'A daily puzzle earns its score. Practice earns half.'),
-      h('dl.figures', [[String(Core.streak(days, today)), 'days in a row'], [String(Core.bestStreak(days)), 'longest run'], [String(played.length), 'days played'], [String(best), 'best day, of 800']].map(([v, k]) => h('div', h('dd', v), h('dt', k)))), two,
+      h('dl.figures', [[String(Core.streak(days, today)), 'days in a row'], [String(Core.bestStreak(days)), 'longest run'], [String(played.length), 'days played'], [String(best), `best day, of ${MOST}`]].map(([v, k]) => h('div', h('dd', v), h('dt', k)))), two,
       h('h2', 'Last five weeks'), h('ol.cal', cal.map(d => { const n = Object.keys(days[d] || {}).length; return h('li', { class: d > today ? 'later' : d === today ? 'today' : '', style: { '--n': n / G.length }, 'aria-label': `${longDate(d)}: ${plural(n, 'puzzle')}` }, String(+d.slice(8))); }))));
   const now = main.querySelector('.career .now');
   if (now) now.parentNode.scrollLeft = now.offsetLeft - now.parentNode.clientWidth / 2 + now.offsetWidth / 2;
@@ -351,6 +354,7 @@ const LICENCE = [
   ['Disease Ontology', 'https://disease-ontology.org/', 'Names, causes and kinds of disease. Public domain (CC0).'],
   ['Human Phenotype Ontology', 'https://hpo.jax.org/', 'Which findings go with which inherited disease, and how often.'],
   ['Wikipedia', 'https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Medicine', 'Medical articles. Creative Commons BY-SA 4.0. Read for facts; no wording is reused.'],
+  ['SCOWL word lists', 'english-copyright.txt', 'The English words that Dictation accepts. Copyright 2000 to 2016 by Kevin Atkinson.'],
 ];
 function sourcesPage() {
   const count = h('p.lead'), read = h('span');

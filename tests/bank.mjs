@@ -12,7 +12,7 @@ let ran = 0;
 const test = async (name, f) => { const t = performance.now(); await f(); ran++; console.log(`ok   ${name}  (${Math.round(performance.now() - t)} ms)`); };
 
 const span = Array.from({ length: days }, (_, i) => Core.addDays(Core.LAUNCH, i)), used = {}, made = [];
-await test(`${days} days are dealt, each with all eight games`, async () => {
+await test(`${days} days are dealt, each with all ten games`, async () => {
   for (const d of span) {
     const x = await Deal.day(d, ix, get, traits, used);
     for (const g of Core.GAMES) assert.ok(x[g.key], `${d}: no ${g.key}`);

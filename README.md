@@ -1,14 +1,16 @@
 # Medicale
 
-Eight short USMLE Step 1 puzzles a day in a pixel-art hospital. Everyone gets the same eight, and every game also has free, endless practice by deck, organ system, unit, subject and yield.
+Ten short USMLE Step 1 puzzles a day in a pixel-art hospital. Everyone gets the same ten, and every game also has free, endless practice by deck, organ system, unit, subject and yield.
 
 | Game | What you do |
 | --- | --- |
 | On Call | Ten quick questions from the ward |
 | Grand Rounds | Name the correct answer that the fewest players will think of |
 | Workup | Reach the diagnosis with as few clues as possible |
+| Dictation | Find the missing word of a note, letter by letter |
 | Tetrads | Sort sixteen terms into four groups |
 | Crossmatch | A small medical crossword |
+| Referral | Get from one topic to another through the facts they share, in as few steps as possible |
 | Assay | Find the hidden drug, microbe or disease by comparing its traits |
 | Localize | Put the lesion where the findings point |
 | Cascade | Put the steps in order |
@@ -79,6 +81,8 @@ checks that no question comes back within the calendar, tries every part of the 
 ## Sources
 
 The list of topics follows the public USMLE Step 1 content outline. Facts were written from, and cite, OpenStax textbooks (CC BY-NC-SA 4.0), Wikipedia (CC BY-SA 4.0), MeSH (National Library of Medicine), the NCI Thesaurus (CC BY 4.0), the Disease Ontology (CC0) and the Human Phenotype Ontology. The wording is the site's own. Nothing was copied from First Aid, Boards & Beyond, Pathoma, Sketchy, UWorld, AnKing or official practice questions; their names only label study filters.
+
+The words that Dictation accepts come from SCOWL, the Spell Checker Oriented Word Lists by Kevin Atkinson. Its copyright notice is in `site/english-copyright.txt`.
 
 Questions were written and checked by AI. No doctor has reviewed them, so treat the site as practice and not as medical advice.
 
