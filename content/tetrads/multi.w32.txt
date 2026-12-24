@@ -1,9 +1,9 @@
 @tw32_scleroderma | path immuno | multi.immune | L
 Limited systemic sclerosis: Anticentromere antibody | CREST pattern | High lung artery pressure | Skin spared above the elbows
-Diffuse systemic sclerosis: Anti-topoisomerase I antibody | Hard skin from hands to torso | Renal crisis | Interstitial lung disease
+Diffuse systemic sclerosis: Anti-topoisomerase I antibody | Hard skin from hands to torso | Renal crisis | Antibody to RNA polymerase
 Morphea: Isolated hard patches of skin | No organ disease at all | Plaque a few centimeters wide | Localized form of scleroderma
 Nephrogenic systemic fibrosis: Gadolinium contrast | Dialysis patient after an MRI | Yellow plaques on the sclera | Absence of facial involvement
-> Both forms of systemic sclerosis can harm the lungs. In the limited form the pressure in the lung arteries rises; in the diffuse form the lung tissue scars and the kidneys can fail in a sudden crisis.
+> Both forms of systemic sclerosis can harm the lungs. High lung artery pressure is most typical of the limited form, lung scarring of the diffuse form. A kidney crisis with antibodies to RNA polymerase points to the diffuse form.
 ~ W:Systemic_scleroderma W:CREST_syndrome N:C70646 N:C116791 M:D045743 W:Scleroderma W:Morphea W:Nephrogenic_systemic_fibrosis
 @tw32_drugs | pharm immuno | multi.immune | H
 Well-known cause of drug-induced lupus: Hydralazine | Procainamide | Isoniazid | Quinidine
@@ -49,11 +49,11 @@ Raises the risk of colorectal cancer: Ulcerative colitis | Acromegaly | Primary 
 ~ W:Sjögren_syndrome W:Hashimoto's_thyroiditis W:Coeliac_disease W:Ataxia–telangiectasia W:Marjolin's_ulcer H:ORPHA:79431 W:Psoriasis W:Endometrial_cancer W:Colorectal_cancer W:Acromegaly W:Primary_sclerosing_cholangitis W:MUTYH-associated_polyposis
 @tw32_activation | gen path | multi.cancer | H
 Too many copies of the gene: HER2 in breast cancer | MYCN in neuroblastoma | MDM2 in liposarcoma | EGFR in glioblastoma
-Translocation moves the gene: MYC in Burkitt lymphoma | BCL2 in follicular lymphoma | ABL1 in CML | RET in papillary thyroid tumor
+Chromosome rearrangement moves the gene: MYC in Burkitt lymphoma | BCL2 in follicular lymphoma | ABL1 in CML | RET in papillary thyroid tumor
 Point mutation keeps the protein on: KRAS in pancreatic cancer | BRAF in melanoma | JAK2 in polycythemia vera | RET in medullary thyroid tumor
 Both copies must be lost: RB1 in retinoblastoma | VHL in kidney cancer | APC in colon polyps | NF2 in vestibular schwannoma
 > One gene, two routes: RET is broken and rejoined to a new partner in papillary thyroid cancer, but carries a point mutation in medullary thyroid cancer. MYC is moved in Burkitt lymphoma, while MYCN is copied many times in neuroblastoma.
-~ W:HER2 W:N-Myc W:Liposarcoma W:Glioblastoma W:Burkitt_lymphoma W:Follicular_lymphoma W:Chronic_myelogenous_leukemia W:Papillary_thyroid_cancer W:RET_proto-oncogene W:Pancreatic_cancer W:BRAF_(gene) W:Polycythemia_vera W:Retinoblastoma W:Von_Hippel–Lindau_tumor_suppressor W:Familial_adenomatous_polyposis W:Vestibular_schwannoma
+~ W:HER2 W:N-Myc W:Liposarcoma W:Glioblastoma W:Burkitt_lymphoma W:Follicular_lymphoma W:Chronic_myelogenous_leukemia W:Papillary_thyroid_cancer W:RET_proto-oncogene N:C18573 W:Pancreatic_cancer W:BRAF_(gene) W:Polycythemia_vera W:Retinoblastoma W:Von_Hippel–Lindau_tumor_suppressor W:Familial_adenomatous_polyposis W:Vestibular_schwannoma
 @tw32_exposure | path biochem | multi.cancer | H
 Ionizing radiation: Breaks both strands of DNA | Radon in the basement | Thorotrast given long ago | Chernobyl thyroid cancers
 Ultraviolet light: Pyrimidine dimers | CC changed to TT | Actinic keratosis | Melanin shields against it
@@ -67,13 +67,13 @@ Usually reaches lymph nodes first: Papillary thyroid cancer | Seminoma | Squamou
 Known for seeding the spinal fluid: Medulloblastoma | Choroid plexus carcinoma | Pineoblastoma | Atypical teratoid tumor
 Invades locally, rarely spreads far: Basal cell carcinoma | Ameloblastoma | Desmoid tumor | Dermatofibrosarcoma
 > Carcinomas usually go to lymph nodes and sarcomas to the blood, but four carcinomas break the rule: follicular thyroid, renal cell, hepatocellular and choriocarcinoma.
-~ W:Thyroid_cancer N:C2948 W:Renal_cell_carcinoma W:Hepatocellular_carcinoma W:Papillary_thyroid_cancer W:Scrotal_ultrasound W:Neck_dissection W:Axilla W:Medulloblastoma W:Choroid_plexus_carcinoma W:Pineoblastoma W:Atypical_teratoid_rhabdoid_tumor W:Basal-cell_carcinoma W:Ameloblastoma N:C9182 N:C4683
+~ W:Thyroid_cancer N:C2948 W:Renal_cell_carcinoma W:Hepatocellular_carcinoma W:Papillary_thyroid_cancer W:Scrotal_ultrasound W:Neck_dissection W:Axilla W:Medulloblastoma W:Choroid_plexus_carcinoma W:Pineoblastoma W:Atypical_teratoid_rhabdoid_tumor W:Basal-cell_carcinoma W:Ameloblastoma W:Metastasis N:C9182 N:C4683
 @tw32_germline | gen path | multi.cancer | H
 Inherited RB1 mutation: Leukocoria | High risk of osteosarcoma | E2F is set free | Eye tumor plus pineal tumor
-Inherited NF2 mutation: Tumors on both hearing nerves | Meningioma | Early cataract | Loss of merlin
+Inherited NF2 mutation: Tumors of both eighth nerves | Meningioma | Early cataract | Loss of merlin
 Inherited CDH1 mutation: Lobular breast cancer | Signet ring stomach cancer | Loss of E-cadherin | Stomach removed as prevention
 Inherited BRCA2 mutation: Breast cancer in a man | Fallopian tube cancer | Sensitive to olaparib | Fanconi anemia if both are hit
-> Breast cancer alone does not name the gene. The lobular type with diffuse stomach cancer points to CDH1; breast cancer in a man, or with ovarian or pancreatic cancer, points to BRCA2.
+> Breast cancer alone does not name the gene. The lobular type with diffuse stomach cancer points to CDH1; breast cancer in a man, or together with pancreatic cancer, points to BRCA2.
 ~ W:Retinoblastoma M:D012175 W:Osteosarcoma W:Neurofibromatosis_type_II H:OMIM:101000 N:C41424 W:Hereditary_diffuse_gastric_cancer D:0080764 N:C36101 N:C19636 W:BRCA_mutation W:Olaparib
 @tw32_celltype | histo path | multi.cancer | H
 Small round blue cell tumor: Neuroblastoma | Ewing sarcoma | Retinoblastoma | Wilms tumor

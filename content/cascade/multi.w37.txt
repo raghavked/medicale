@@ -6,7 +6,7 @@ Glycine is attached
 The purine ring closes to form IMP
 Adenylosuccinate forms
 A lyase releases AMP
-> The purine ring is built atom by atom on the sugar. The step from PRPP to phosphoribosylamine is the committed one, and AMP, GMP and IMP all slow it down.
+> The purine ring is built piece by piece on the sugar. The step from PRPP to phosphoribosylamine is the committed one, and AMP, GMP and IMP all slow it down.
 ~ W:Purine_metabolism W:5-Aminoimidazole_ribotide W:Biosynthesis W:Inosinic_acid
 
 @cw37_palmitate | biochem | multi.biochem | H | Extra sugar becomes a fatty acid
@@ -18,7 +18,7 @@ Acetyl-CoA carboxylase makes malonyl-CoA
 Fatty acid synthase condenses two- and three-carbon units
 Palmitate is released
 > Acetyl-CoA cannot cross the inner mitochondrial membrane, so it leaves as citrate. Citrate also turns on acetyl-CoA carboxylase, the regulated enzyme, which needs biotin.
-~ W:Fatty_acid_synthesis W:Fatty_acid_synthase O:organic-chemistry/29-4-biosynthesis-of-fatty-acids
+~ W:Fatty_acid_synthesis W:Fatty_acid_synthase O:organic-chemistry/29-4-biosynthesis-of-fatty-acids W:Acetyl-CoA_carboxylase
 
 @cw37_ketones | biochem | multi.biochem | H | A fasting liver sends ketone fuel to the brain
 Beta-oxidation makes more acetyl-CoA than the liver can burn
@@ -85,12 +85,12 @@ Lactase splits lactose in the gut
 Galactokinase adds a phosphate
 A uridylyltransferase makes UDP-galactose
 An epimerase makes UDP-glucose
-A new uridylyltransferase round frees glucose 1-phosphate
+The carbons leave UDP-glucose as glucose 1-phosphate
 Phosphoglucomutase makes glucose 6-phosphate
-> Classic galactosemia is lack of the uridylyltransferase (GALT), so galactose 1-phosphate builds up and harms liver and brain.
+> Classic galactosemia is lack of the uridylyltransferase (GALT), so galactose 1-phosphate builds up and harms liver and brain. GALT acts twice here: it puts galactose onto UDP, and in a later round it frees the glucose 1-phosphate.
 ~ W:Leloir_pathway W:Galactosemia W:UDP-glucose_4-epimerase W:Galactose-1-phosphate_uridylyltransferase W:Galactose
 
-@cw37_dttp | biochem pharm | multi.biochem | H | UMP is remodeled into the T of DNA
+@cw37_dttp | biochem pharm | multi.biochem | H | A uracil nucleotide is remodeled into the T of DNA
 UMP
 UDP
 dUDP
@@ -112,7 +112,7 @@ Phosphofructokinase-1 speeds up
 > Fructose 2,6-bisphosphate pushes glycolysis forward and at the same time holds back fructose 1,6-bisphosphatase, so the liver does not make glucose while it burns it.
 ~ W:Phosphofructokinase_2 W:Phosphofructokinase_1 W:Insulin
 
-@cw37_cori | biochem physio | multi.biochem | H | A sprinter's muscle borrows energy from the liver
+@cw37_cori | biochem physio | multi.biochem | H | A sprinter's muscle uses up glucose and the liver sends it back
 Muscle glycolysis makes pyruvate
 Pyruvate is reduced, which regenerates NAD+
 Lactate travels in the blood to the liver
@@ -122,7 +122,7 @@ Glucose returns to the muscle
 > The Cori cycle costs energy overall: the liver spends six ATP to rebuild what gave the muscle two. In return, the muscle can keep working when oxygen is short.
 ~ W:Cori_cycle W:Lactate_dehydrogenase
 
-@cw37_drinker | path biochem | multi.biochem | H | Vodka after two days without food drops the blood glucose
+@cw37_drinker | path biochem | multi.biochem | H | A man drinks vodka after two days without food
 Fasting empties the liver of glycogen
 Blood glucose comes to depend on gluconeogenesis
 Alcohol dehydrogenase oxidizes ethanol

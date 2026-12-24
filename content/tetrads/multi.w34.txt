@@ -1,0 +1,95 @@
+@tw34_gases | path biochem | multi.toxin | H
+Carbon monoxide: Carboxyhemoglobin | Gas space heater | Falsely high pulse oximetry | Memory loss weeks later
+Cyanide: Bitter almond odor | Hydroxocobalamin | Nitroprusside infusion | Sodium thiosulfate
+Hydrogen sulfide: Odor of rotten eggs | Sewer worker collapses | Manure storage on farms | Sense of smell disappears
+Nitrous oxide: Whipped cream canister | Subacute combined degeneration | Laughing gas at the dentist | Inactivates vitamin B12
+> Vitamin B12 is on both sides here. Hydroxocobalamin, a form of it, mops up cyanide. Nitrous oxide oxidizes the cobalt in it, so heavy users get the nerve damage of B12 deficiency.
+~ W:Carbon_monoxide_poisoning W:Pulse_oximetry W:Hydrogen_cyanide W:Cyanide_poisoning W:Hydrogen_sulfide W:Nitrous_oxide W:Recreational_use_of_nitrous_oxide W:Subacute_combined_degeneration_of_spinal_cord
+
+@tw34_burns | path | multi.toxin | H
+First-degree burn: Mild sunburn | Red skin without blisters | Affects only the epidermis | Peeling over a few days
+Second-degree burn: Painful blisters | Part of the dermis is burned | Moist, weeping surface | Can take eight weeks to heal
+Third-degree burn: Leathery, dry skin | Insensitive to a puncture | Skin graft | Escharotomy
+Electrical injury: Ventricular fibrillation | Hand cannot let go | Deep tissue heated by current | Rhabdomyolysis
+> Pain runs opposite to depth: a sunburn hurts, a third-degree burn is numb because the nerve endings are gone. With current, the skin tells you little, since the heat is made deep inside.
+~ W:Burn N:C76130 N:C76131 N:C76132 W:Escharotomy W:Injury W:Electrical_injury W:Rhabdomyolysis W:Pediatric_burn O:anatomy-and-physiology-2e/5-4-diseases-disorders-and-injuries-of-the-integumentary-system
+
+@tw34_radiation | path | multi.toxin | H
+Normal cell that radiation kills easily: Lymphocyte | Spermatogonium | Erythroblast | Intestinal stem cell
+Cell or tumor that resists radiation: Nerve cell | Muscle fiber | Melanoma | Renal cell carcinoma
+Cancer that ionizing radiation can cause: Acute myeloid leukemia | Thyroid cancer | Lung cancer in uranium miner | Angiosarcoma of the breast
+Type of ionizing radiation: Alpha particle | Gamma ray | X-ray | Neutron beam
+> Cells that divide fast die first. The lymphocyte is the exception: it rests, yet it is among the most sensitive cells. Melanoma is tied to ultraviolet light, and it stands up well to radiation therapy.
+~ W:Radiosensitivity W:Radiation_therapy W:Acute_myeloid_leukemia W:Lung_cancer W:Thyroid_cancer W:Angiosarcoma N:C40378 N:C16279 N:C18070 M:D011839 M:D017687 O:chemistry-2e/21-6-biological-effects-of-radiation
+
+@tw34_swallowed | path pharm | multi.toxin | H
+Lye in a drain cleaner: Saponifies fats in tissue | Liquefactive necrosis | Esophageal stricture | Esophageal cancer years later
+Hydrofluoric acid: Glass etching | Calcium gluconate gel | Hypocalcemia | Long QT interval
+Iron tablets: Deferoxamine | Urine turns pinkish red | Supplement resembling sweets | Charcoal does not bind it
+Petroleum product: Furniture polish | Kerosene | Paint thinner | Aspiration harms the lungs
+> Most strong acids coagulate the surface, which slows them down. Lye liquefies tissue and sinks in. Hydrofluoric acid is special: its fluoride grabs calcium. The pinkish red urine comes from the antidote for iron, not from bleeding.
+~ W:Caustic_ingestion W:Hydrofluoric_acid_burn W:Calcium_gluconate W:Deferoxamine W:Metal_toxicity W:Whole_bowel_irrigation W:Hydrocarbon_poisoning W:Occupational_lung_disease
+
+@tw34_stings | path physio | multi.toxin | L
+Fire ant: Sterile pustules | Alkaloids in the venom | Solenopsis | Anaphylaxis
+Scorpion: Centruroides | Sodium channels kept open | Acute pancreatitis | Stinger called a telson
+Box jellyfish: Nematocysts | Flushing with vinegar | Catecholamine excess | Contact with a tentacle
+Coral snake: Blocks nicotinic receptors | Drooping eyelids | Little or no pain at first | Micrurus
+> Two of these venoms hit nerves in opposite ways. Scorpion toxin holds sodium channels open, so nerves fire on and on. Coral snake toxin blocks the end plate, so muscles go limp, from the eyelids down to the diaphragm.
+~ W:Toxicology_of_red_imported_fire_ant_venom W:Scorpion_sting W:Irukandji_syndrome W:Snakebite M:D000073181 W:Mipartoxin-I
+
+@tw34_seafood | micro path | multi.toxin | H
+Ciguatera: Reversal of hot and cold | Barracuda | Toxin made on coral reefs | Grouper
+Scombroid poisoning: Histidine becomes histamine | Tuna kept too warm | Peppery taste | Diphenhydramine
+Paralytic shellfish poisoning: Saxitoxin | Red tide | Mussels and clams | Blocked sodium channels
+Vibrio vulnificus infection: Raw oysters | Wound in marine water | Septic shock, blistering skin | Hemochromatosis raises risk
+> Cooking kills Vibrio vulnificus, but it does not remove histamine from spoiled tuna. A flushed diner is not always allergic to fish: in scombroid poisoning the histamine was in the food.
+~ W:Ciguatera_fish_poisoning W:Ciguatoxin W:Scombroid_food_poisoning W:Paralytic_shellfish_poisoning W:Decarbamoylsaxitoxin W:Vibrio_vulnificus W:Hereditary_haemochromatosis
+
+@tw34_gapacids | biochem path | multi.fluid | H
+Lactate, because cells lack oxygen: Hypovolemic shock | Tonic-clonic seizure | Carbon monoxide poisoning | Sprinting
+Lactate, though oxygen is plentiful: Metformin | Linezolid | Zidovudine | Thiamine deficiency
+Acid is made of ketone bodies: Empagliflozin | Drinking binge without food | Type 1 diabetes, no insulin | Prolonged fasting
+Poison is turned into a toxic acid: Methanol | Ethylene glycol | Diethylene glycol | Formaldehyde
+> Two diabetes drugs part ways here: metformin can raise lactate, an SGLT2 inhibitor can bring on ketoacidosis even when glucose is near normal. Linezolid and zidovudine poison mitochondria, so pyruvate becomes lactate.
+~ W:Hypovolemic_shock W:Postictal_state W:Carbon_monoxide_poisoning W:Lactic_acid W:Metformin W:Linezolid W:Zidovudine W:Mitochondrial_toxicity W:Thiamine_deficiency W:Empagliflozin W:Alcoholic_ketoacidosis W:Diabetic_ketoacidosis W:Ketosis W:Fomepizole W:Diethylene_glycol
+
+@tw34_ivfluids | physio | multi.fluid | H
+Stays inside the blood vessels: 25% albumin | Hetastarch | Dextran 70 | Packed red blood cells
+Spreads outside cells only: 0.9% saline | Lactated Ringer solution | Ringer's acetate | Plasma-Lyte
+Makes cells swell: 5% dextrose in water | 0.45% saline | 0.33% saline | Distilled water
+Makes cells shrink: 3% saline | Mannitol | Intravenous urea | Glycerol
+> Follow the sodium: at 0.9% saline stays outside cells, at 0.45% part of it is free water, at 3% it shrinks cells. Dextrose 5% is isotonic in the bag, but cells take up the sugar and plain water is left.
+~ O:pharmacology/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products W:Volume_expander W:Fluid_replacement W:Plasma-lyte W:Intravenous_therapy W:Intravenous_sugar_solution W:Tonicity W:Osmotherapy
+
+@tw34_electrolytes | path physio | multi.fluid | H
+Low phosphate: Respiratory muscle weakness | Rhabdomyolysis | Red cells short of 2,3-BPG | Refeeding syndrome
+High magnesium: Lost tendon reflexes | Antacids in kidney failure | Acts as a calcium blocker | Calcium given as treatment
+Low sodium, not yet treated: Marathon runner drinks water | Water enters brain cells | Brain herniation | Small dose of 3% saline helps
+Low sodium, corrected too fast: Myelin lost in the pons | Locked-in syndrome | Trouble swallowing days later | Spastic quadriparesis
+> Weakness has three causes here. Low phosphate starves muscle of ATP, high magnesium blocks calcium, and a rush to fix sodium strips myelin in the pons. Low sodium swells brain cells; raising it too fast shrinks them.
+~ W:Hypophosphatemia W:Hypermagnesemia W:Hyponatremia W:Central_pontine_myelinolysis W:Locked-in_syndrome
+
+@tw34_sirs | path immuno | multi.shock | H
+Counts toward SIRS: Heart rate over 90 | Temperature under 36 °C | Over 10% band forms | Low PaCO2
+Sign that an organ is failing: Confusion | Low platelet count | Elevated bilirubin | Oliguria
+Microbe part that sets off sepsis: Lipid A | Lipoteichoic acid | Flagellin | Muramyl dipeptide
+Host molecule that spreads inflammation: TNF | Interleukin-6 | Platelet-activating factor | Nitric oxide
+> SIRS needs no germ: burns or pancreatitis can do it. Now sepsis means infection plus a failing organ. Cold counts as much as fever, and a low PaCO2 counts because it shows fast breathing.
+~ W:Systemic_inflammatory_response_syndrome W:Sepsis W:Septic_shock W:Multiple_organ_dysfunction_syndrome W:Platelet-activating_factor W:SOFA_score
+
+@tw34_shockorgans | path | multi.shock | H
+Kidney after shock: Muddy brown casts | Dead tubular cells | Also caused by nephrotoxins | Oliguria
+Liver after shock: AST above 10,000 U/L | Cells by the central vein die | Zone of acetaminophen toxicity | Prolonged prothrombin time
+Lung after shock: Hyaline membranes | Edema without heart failure | Surfactant dysfunction | Low PaO2 to FiO2 ratio
+Colon after shock: Splenic flexure | Rectosigmoid junction | Bloody stools | Later stricture
+> Shock kills where blood arrives last. In the liver that is zone 3, around the central vein. In the colon it is the border between two arteries, at the splenic flexure and the rectosigmoid junction.
+~ W:Acute_kidney_injury W:Hepatorenal_syndrome M:D007683 N:C34749 W:Ischemic_hepatitis W:Lobules_of_liver W:Acute_liver_failure W:Acute_respiratory_distress_syndrome W:Ischemic_colitis W:Elevated_transaminases
+
+@tw34_abuse | behav | multi.shock | H
+Neglect: Food is withheld | No medical care when sick | No hygiene products | Not kept in school
+Emotional abuse: Name-calling | Shaming in front of others | Gaslighting | Threats of harm
+Financial abuse: Savings taken in secret | Aide who overcharges | Partner controls the money | Allowance as a punishment
+Factitious disorder imposed on another: Child is well if parent leaves | Altered laboratory sample | Demands for more procedures | Sibling's unexplained death
+> Both can end in a sick child, but the direction differs. In neglect, care is missing. In factitious disorder imposed on another, a caregiver seeks more and more care for an illness that was invented or caused.
+~ O:population-health/28-5-family-violence O:lifespan-development/6-3-families-as-context-in-early-childhood W:Influence_of_childhood_trauma_in_psychopathy O:lifespan-development/16-4-living-environments-and-aging-in-late-adulthood W:Abusive_power_and_control W:Factitious_disorder_imposed_on_another

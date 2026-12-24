@@ -1,0 +1,198 @@
+@ Adoption study
+1 A classic research tool of behavioral genetics ~W:Adoption_study
+2 Helped show that schizophrenia is partly inherited ~W:Adoption_study O:psychology-2e/15-8-schizophrenia
+2 Agencies that pick homes resembling the birth family can bias its results ~W:Selective_placement
+3 Likeness between unrelated children raised in one home points to shared environment ~W:Adoption_study
+3 Used to show that a child's IQ resembles that of the rearing parents early on, but no longer in adolescence ~W:Adoption_study
+4 Heston found schizophrenia in 11% of children born to affected mothers but raised by others ~O:psychology-2e/15-8-schizophrenia
+4 Resemblance to a birth parent who did not raise the child suggests heredity ~W:Adoption_study
+5 Compares a child with both the biological parents and the parents who raised the child ~W:Adoption_study
+! Twin study, Genome-wide association study, Cross-sectional study, Case-control study, Ecological study
+> Like the birth parents: genes. Like the parents who raised the child: shared home environment. ~W:Adoption_study
+
+@ Factorial design
+1 Participants are assigned to its study arms at random ~W:Randomized_controlled_trial
+2 Gives more information than testing one variable at a time, at similar or lower cost ~W:Factorial_experiment
+2 The Women's Health Initiative used a partial form to study diet, hormones and calcium with vitamin D ~W:Women's_Health_Initiative
+3 If the number of arms gets too large, some of the planned combinations can be left out ~W:Factorial_experiment
+4 Can reveal an interaction, where the effect of one drug depends on another ~W:Factorial_experiment
+4 Four arms get aspirin plus streptokinase, aspirin alone, streptokinase alone, or only placebos ~W:International_Studies_of_Infarct_Survival W:Randomized_controlled_trial
+4 With three treatments, each given or withheld, there are eight groups ~W:Factorial_experiment
+5 Tests two or more treatments alone and in every possible combination ~N:C82638
+! Crossover study, Parallel study, Cluster randomized trial, Non-inferiority trial, N of 1 trial
+> A 2x2 design has four arms: A, B, both, neither. It tests two treatments and their interaction at once. ~W:Factorial_experiment W:Randomized_controlled_trial
+
+@ Cluster randomized trial
+1 An experiment that compares an intervention with a control condition ~W:Randomized_controlled_trial
+2 Needs more participants than individual assignment to reach the same statistical power ~W:Cluster-randomised_controlled_trial
+3 The stepped-wedge method, which starts treatment in waves, is most often of this type ~W:Stepped-wedge_trial
+3 Suits an experiment on mass drug treatment for malaria, whose effect on spread shows only in a whole community ~W:Mass_drug_administration
+4 Fits an intervention that cannot be aimed at one person, such as a radio show about healthy habits ~W:Cluster-randomised_controlled_trial
+4 Individuals within the same group are likely similar, so analysis must account for intraclass correlation ~W:Cluster-randomised_controlled_trial
+4 Limits contamination, where one person's changed behavior rubs off on a control subject ~W:Cluster-randomised_controlled_trial
+5 Whole villages or schools, not single people, are allotted by chance to an intervention ~W:Randomized_controlled_trial W:Cluster-randomised_controlled_trial
+! Crossover study, Factorial design, Stratified randomization, Ecological study, Parallel study
+> Assign whole groups when treated people would influence controls; the price is more participants for the same power. ~W:Cluster-randomised_controlled_trial
+
+@ Nested case-control study
+1 An observational design: nobody is assigned a treatment ~W:Case–control_study
+2 Often used when the outcome is rare ~W:Nested_case–control_study
+2 Conditional logistic regression is one suitable way to analyze it ~W:Nested_case–control_study
+3 Cuts cost when an exposure is expensive to measure, since only some participants have it measured ~W:Nested_case–control_study
+3 Combines the strengths of two types of observational study ~N:C48202 W:Case–control_study
+4 Reuses data from a large follow-up study, then picks 1 to 4 unaffected members for each patient ~W:Nested_case–control_study
+4 Members of a followed group who develop the disease are compared with a few who have not ~W:Cohort_study W:Nested_case–control_study
+5 Both the sick and the comparison subjects are drawn from one fully listed cohort ~W:Nested_case–control_study
+! Cohort study, Cross-sectional study, Ecological study, Crossover study, Case series
+> Follow a cohort, wait for cases, then sample controls from that same cohort: far fewer exposure tests are needed. ~W:Nested_case–control_study W:Cohort_study
+
+@ Natural experiment
+1 Counts as observational, because the investigator does not control who is exposed ~W:Natural_experiment
+2 Useful when a controlled trial would be unethical or very hard to run ~W:Natural_experiment
+2 The groups may differ in income or religion as well, so cause and effect stay uncertain ~O:lifespan-development/1-5-lifespan-development-as-a-science-research-methods
+3 To study how divorce affects teenagers, researchers wait for the events of life to form the groups ~O:lifespan-development/1-5-lifespan-development-as-a-science-research-methods
+3 One studied health by radiation dose in people living near Hiroshima ~W:Natural_experiment
+4 Heart attacks in a small city fell 40% while its smoking ban was in force, then rose again ~W:Natural_experiment
+4 John Snow compared cholera in London districts whose water companies drew from different parts of the Thames ~W:Natural_experiment
+5 Factors outside the control of investigators decide who is exposed, in a way that resembles random assignment ~W:Natural_experiment
+! Randomized controlled trial, Case-control study, Case series, Crossover study, Factorial design
+> Nature or policy assigns the exposure; the investigator only watches and compares. ~W:Natural_experiment
+
+@ Composite endpoint
+1 One way to state what a clinical trial will count as its result ~W:Clinical_endpoint
+2 Frequently used in cardiovascular trials ~W:Major_adverse_cardiovascular_events
+2 A drug can improve it without lowering the risk of death ~W:Prasugrel
+3 Trials may put different events into it under the same label, which makes them hard to compare ~W:Major_adverse_cardiovascular_events
+4 Disease-free survival is one, because either recurrence or death counts ~W:Clinical_endpoint
+4 A trial reports cardiovascular death or first heart failure hospitalization as a single result ~W:Sacubitril/valsartan
+4 "Major adverse cardiovascular events" is a well-known example ~W:Major_adverse_cardiovascular_events
+5 Merges several different outcomes into one measure of benefit ~N:C170561 W:Clinical_endpoint
+! Surrogate endpoint, Overall survival, Case fatality rate, Hazard ratio, Interim analysis
+> Stroke, infarction or cardiovascular death counted as one result: ask which part of it actually improved. ~W:Major_adverse_cardiovascular_events W:Dronedarone
+
+@ Washout period
+1 A planned stretch of time in some drug trials ~N:C42872 W:Crossover_study
+2 Varies in length depending on the agents involved ~N:C42872
+2 May come before entry into a trial, when the treatments participants were using are discontinued ~W:Run-in_period
+3 Must outlast a treatment's effects, so planning it takes expert knowledge of how that treatment behaves ~W:Crossover_study
+4 If it is too short, carry-over from the first treatment distorts the estimated effect of the second ~W:Crossover_study
+4 Lasted four to eight weeks in an ivacaftor trial, before the drug and placebo groups swapped ~W:Ivacaftor
+5 Gives one drug time to clear the body before the next one is started ~N:C42872
+5 The gap placed between the two treatments of a crossover study ~W:Crossover_study
+! Follow-up period, Latent period, Half-life, Interim analysis, Loading dose
+> In a crossover study, a sufficiently long washout between treatments avoids carry-over effects. ~W:Crossover_study
+
+@ Dependent variable
+1 One of the things that can change during an experiment ~O:psychology-2e/2-3-analyzing-findings
+2 Sometimes called the output of an experiment ~W:Design_of_experiments
+3 If its scores bunch at the top of the scale, a real treatment effect can be missed ~W:Ceiling_effect_(statistics)
+3 Logistic regression suits it when it has only two possible values ~W:Stimulus–response_model W:Categorical_variable
+4 Plotted on the y-axis in linear regression ~W:Predictive_analytics
+4 A regression line predicts its value from a given x ~O:introductory-statistics-2e/12-2-scatter-plots
+5 What the researcher measures to see how much effect the manipulation had ~O:psychology-2e/2-3-analyzing-findings
+5 In a study of computer lessons against a live teacher, it is how much the students learn ~O:psychology-2e/2-3-analyzing-findings
+! Independent variable, Confounding variable, Control variable, Mediator variable, Effect modifier
+> The researcher sets the independent variable (x) and measures the dependent variable (y). ~O:psychology-2e/2-3-analyzing-findings O:introductory-statistics-2e/12-1-linear-equations
+
+@ Independent variable
+1 Careful choice of it is part of planning a sound experiment ~W:Design_of_experiments
+2 May have several levels, each one a different study condition ~O:lifespan-development/1-5-lifespan-development-as-a-science-research-methods
+3 When it cannot be manipulated, such as a person's sex, the study is only quasi-experimental ~O:psychology-2e/2-3-analyzing-findings
+4 Plotted on the x-axis in linear regression ~W:Predictive_analytics
+4 The presumed cause of the result that is being measured ~O:lifespan-development/1-5-lifespan-development-as-a-science-research-methods
+4 In a study of computer lessons against a live teacher, it is the way the students are taught ~O:psychology-2e/2-3-analyzing-findings
+5 The factor that the experimenter manipulates ~O:psychology-2e/2-3-analyzing-findings N:C164385
+5 Ideally the only important difference between the experimental and control groups ~O:psychology-2e/2-3-analyzing-findings
+! Dependent variable, Confounding variable, Control variable, Effect modifier
+> Manipulated and plotted on x: independent. Measured and plotted on y: dependent. ~O:psychology-2e/2-3-analyzing-findings W:Predictive_analytics
+
+@ Inclusion criteria
+1 Set out in the study protocol ~N:C25532
+2 Keeping them broad makes trial results more generalizable to real clinical patients ~W:STAR*D
+3 Meeting them is not sufficient for entry, because other characteristics can limit eligibility ~N:C25532
+3 A sponsor's waiver is needed to enroll someone who fails them ~N:C42580
+4 Limit a trial to subjects with, for example, one stage of disease, treatment history or age range ~W:Inclusion_and_exclusion_criteria
+4 Define the target population to which the results should apply ~W:Inclusion_and_exclusion_criteria
+5 Traits a person must have to be allowed into a clinical study ~N:C25532
+! Informed consent, Randomization, Stratified randomization, Blinding, Clinical endpoint
+> Inclusion criteria describe the target population; exclusion criteria say who is left out of the sample. ~W:Inclusion_and_exclusion_criteria
+
+@ Random sampling
+1 Used because studying a whole population is often too costly or impossible ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+2 A Student t-test assumes that the data were gathered this way ~O:introductory-statistics-2e/9-3-probability-distribution-needed-for-hypothesis-testing
+2 In surveys, a person already picked is usually not put back to be picked again ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+3 If the group is large enough, it should mirror the population in sex, ethnicity and income ~O:psychology-2e/2-3-analyzing-findings
+4 Stratified, systematic and cluster methods are forms of it ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+4 Three classmates are chosen by drawing names from a hat that holds the whole class ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+5 Every member of the population has an equal chance of being picked for the study ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+! Convenience sampling, Random assignment, Snowball sampling, Matching, Blinding
+> Random sampling decides who enters the study; random assignment decides which group each person joins. ~O:psychology-2e/2-3-analyzing-findings
+
+@ Convenience sampling
+1 A way of choosing people for a study ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+2 Its results may be very good in some cases and badly biased in others ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+3 Filling a quota from each subgroup is seen as better, as it tries to represent every subgroup properly ~W:Stratification_(clinical_trials)
+3 No random method decides who gets picked ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+4 A brain imaging study scans 90 student volunteers from the researcher's own college ~W:Biology_and_political_orientation
+4 A store interviews customers who happen to be browsing that day ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+5 Selects whoever is easiest to reach ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+! Simple random sampling, Stratified sampling, Systematic sampling, Cluster sampling
+> Easy to reach is not the same as representative: this nonrandom method often gives biased data. ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+
+@ Qualitative research
+1 Used in psychology, sociology and education ~W:Qualitative_research
+2 Notes, videos and documents can all serve as its data ~W:Qualitative_research
+3 The design may be changed while the data are still being collected ~W:Qualitative_research
+3 Explores people's attitudes, beliefs and motives in depth ~W:Qualitative_research
+4 Collection may stop at saturation, when further observations are no longer needed ~W:Qualitative_research
+4 Ethnography and grounded theory are among its methods ~W:Qualitative_research
+4 Interview transcripts are coded into short phrases that capture ideas ~W:Qualitative_research
+5 Works with words instead of numbers, and does not reach its findings through statistics ~M:D036301 O:population-health/11-1-what-is-evidence-based-decision-making
+! Meta-analysis, Cross-sectional study, Randomized controlled trial, Case-control study, Ecological study
+> Numbers show how many; interviews and observation show why people act as they do. ~W:Qualitative_research O:population-health/11-1-what-is-evidence-based-decision-making
+
+@ Focus group
+1 Can help to evaluate a health program ~O:population-health/11-1-what-is-evidence-based-decision-making
+2 Gives researchers opinions and beliefs, not measurements ~M:D017144 O:population-health/11-1-what-is-evidence-based-decision-making
+2 Can be used to develop the items of a new quality-of-life questionnaire ~W:Asthma_Life_Impact_Scale
+3 Participants' talk yields more information in less time than interviewing each one alone ~W:Qualitative_psychological_research
+3 Its discussion is harder for the researcher to control than a one-to-one interview ~W:Qualitative_psychological_research
+4 Participants share a trait that fits the topic, and they react to each other's comments ~W:Qualitative_psychological_research O:population-health/11-1-what-is-evidence-based-decision-making
+4 Its discussion lets a researcher explore the level of consensus on a topic ~W:Qualitative_psychological_research
+5 A few people are brought together to discuss their views on a set topic for a study ~M:D017144
+! Individual interview, Mailed questionnaire, Participant observation, Case report, Cross-sectional study
+> A group interview: the talk between participants brings out views on one set topic. ~M:D017144 O:population-health/11-1-what-is-evidence-based-decision-making
+
+@ Propensity score matching
+1 Aims to reduce bias from confounding ~W:Propensity_score_matching
+2 Applied to observational data, where treatment was not assigned at random ~W:Propensity_score_matching
+2 Needs a large sample ~W:Propensity_score_matching
+3 Evens out the confounders on record, but not the ones that nobody measured ~W:Propensity_score_matching
+4 Tries to mimic a randomized trial after the treatments have already been given ~W:Propensity_score_matching
+4 Boils many patient traits down to one number, usually by logistic regression ~W:Propensity_score_matching
+5 Pairs treated and untreated patients who had a similar predicted chance of getting the treatment ~W:Propensity_score_matching M:D057216
+! Randomization, Stratified randomization, Blinding, Intention-to-treat analysis, Crossover study
+> It balances only the traits that were measured; randomization also balances the hidden ones, on average. ~W:Propensity_score_matching
+
+@ Hierarchy of evidence
+1 Sets the relative weight that studies carry in decisions about clinical interventions ~W:Hierarchy_of_evidence
+2 More than 80 versions have been proposed for medicine ~W:Hierarchy_of_evidence
+3 Takes into account both the study design and the endpoint that was measured ~W:Hierarchy_of_evidence
+4 Expert opinion sits at the bottom ~W:Hierarchy_of_evidence
+4 Places cohort studies above case-control studies, and case reports below both ~W:Hierarchy_of_evidence
+4 Its top level in the US task force version calls for at least one well-designed randomized trial ~W:Hierarchy_of_evidence
+5 Meta-analyses of randomized controlled trials usually rank highest in it ~W:Hierarchy_of_evidence
+! Bradford Hill criteria, Forest plot, Funnel plot, Clinical trial phases, Number needed to treat
+> Strongest to weakest: meta-analysis of trials, randomized trial, cohort, case-control, cross-sectional, case report. ~W:Hierarchy_of_evidence
+
+@ Patient compliance
+1 Improves when there is trust between a person and the doctor ~W:Adherence_(medicine)
+2 High drug costs, complex regimens and unexplained side effects all lower it ~W:Adherence_(medicine)
+2 Young males are relatively poor at it ~W:Adherence_(medicine)
+3 Only about half of people with chronic disease in developed countries manage it ~W:Adherence_(medicine)
+3 When it is poor during long antibiotic courses, drug-resistant strains emerge ~O:microbiology/14-2-fundamentals-of-antimicrobial-chemotherapy O:microbiology/14-5-drug-resistance
+4 Long-acting depot injections of an antipsychotic can improve it ~W:Adherence_(medicine)
+4 In tuberculosis it is supported by having an observer watch each dose being taken ~O:pharmacology/7-5-introduction-to-tuberculosis-and-antitubercular-drugs
+5 How closely a person follows medical advice about drugs, diet and follow-up ~N:C39490 W:Adherence_(medicine)
+! Health literacy, Informed consent, Shared decision-making, Patient satisfaction, Therapeutic privilege
+> Simpler regimens, reminders, education and depot injections all aim to help people take treatment as advised. ~W:Adherence_(medicine)

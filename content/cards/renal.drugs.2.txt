@@ -5,9 +5,8 @@
 2 Stops NKCC2 in the thick ascending limb, so calcium and magnesium are lost too ~O:pharmacology/34-2-loop-diuretics
 2 Chronic use may drain body thiamine, which can worsen heart failure ~W:Torasemide
 3 Very tightly protein bound, with a long half-life for its class ~N:C29506
-4 Loop diuretic that is a substrate of CYP2C8 ~M:D065727 N:C29506
-4 Causes relatively less potassium loss than furosemide, and its effect lasts longer ~W:Torasemide
-5 Loop diuretic tied to fewer repeat heart failure admissions than furosemide ~W:Torasemide
+4 Loop diuretic with an oral bioavailability of about 80% ~O:pharmacology/34-2-loop-diuretics
+5 Loop diuretic that wastes relatively less potassium than furosemide, even though it acts longer ~W:Torasemide
 ! Furosemide, Hydrochlorothiazide, Spironolactone, Acetazolamide, Mannitol, Amiloride
 > Torsemide and furosemide block the same transporter; torsemide lasts longer and wastes relatively less potassium. ~W:Torasemide N:C29506
 
@@ -18,7 +17,7 @@
 2 Lowers sodium, potassium and magnesium but raises calcium and uric acid ~W:Metolazone
 2 Aplastic anemia, pancreatitis and angioedema are rare but serious side effects ~W:Metolazone
 3 About ten times as potent as hydrochlorothiazide, with a half-life near fourteen hours ~W:Metolazone
-4 Often added to furosemide when edema has become resistant to a loop diuretic alone ~W:Metolazone O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics
+4 Thiazide-like drug often added to furosemide when edema resists a loop diuretic alone ~W:Metolazone O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics
 5 Acts like a thiazide yet still works when the GFR is below 30 ~W:Metolazone O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics
 ! Hydrochlorothiazide, Triamterene, Amiloride, Acetazolamide, Mannitol, Eplerenone
 > Metolazone plus a loop diuretic blocks sodium uptake at two sites in a row: strong diuresis, but watch volume and electrolytes. ~W:Metolazone
@@ -44,11 +43,11 @@
 3 Vaginal yeast infections are a common side effect ~W:Canagliflozin
 3 Ketoacidosis may occur although blood sugar is nearly normal ~W:Canagliflozin
 3 Blocks the carrier responsible for at least 90% of glucose reabsorption in the kidney ~W:Canagliflozin
-3 Makes serum 1,5-anhydroglucitol falsely low ~W:Canagliflozin
+3 Keeps the kidney from reabsorbing 1,5-anhydroglucitol, so its serum level reads falsely low ~W:Canagliflozin
 4 SGLT2 blocker linked to amputations of the toes and foot ~W:Canagliflozin W:SGLT2_inhibitor
 4 SGLT2 blocker with an FDA warning about bone fractures and falling bone density ~W:Canagliflozin W:SGLT2_inhibitor
 ! Metformin, Glipizide, Sitagliptin, Pioglitazone, Liraglutide, Acarbose
-> Among SGLT2 blockers, canagliflozin is the one tied to lost toes and broken bones. ~W:Canagliflozin W:SGLT2_inhibitor
+> Canagliflozin, an SGLT2 inhibitor, carries warnings about leg and foot amputations, mostly of the toes, and about bone fractures. ~W:Canagliflozin W:SGLT2_inhibitor
 
 @ Conivaptan
 = Kidney and fluid | Receptor | Blocks | Injection | Liver | Brain and mind
@@ -83,7 +82,7 @@
 2 Swelling is a common side effect ~W:Sodium_zirconium_cyclosilicate
 2 Onset of effect comes in one to six hours ~W:Sodium_zirconium_cyclosilicate
 2 Used in chronic kidney disease to remove an ion through the stool ~W:Metals_in_medicine W:Sodium_zirconium_cyclosilicate
-3 Traps ammonium as well as potassium ions in the gut ~W:Sodium_zirconium_cyclosilicate
+3 Its crystal traps single-charge ions, potassium and ammonium, in the gut ~W:Sodium_zirconium_cyclosilicate
 4 Binds K+ in the gut in exchange for both Na+ and H+ ions ~W:Hyperkalemia
 5 Inorganic crystal that picks out potassium, seemingly by mimicking potassium channels ~W:Sodium_zirconium_cyclosilicate
 ! Sodium polystyrene sulfonate, Patiromer, Sevelamer, Insulin, Albuterol, Furosemide
@@ -122,8 +121,8 @@
 2 Lowers detrusor pressure and leaves more residual urine ~N:C62083
 2 QT prolongation and angioedema are among its serious side effects ~W:Tolterodine
 2 Its effect is seen within an hour of a dose ~W:Tolterodine
-4 Bladder drug that acts on M2 as well as M3 receptors ~W:Tolterodine
-4 Has fewer side effects than oxybutynin because it favors the bladder over other tissues ~W:Tolterodine
+4 Overactive-bladder drug that blocks M2 as well as M3 receptors ~W:Tolterodine
+4 Acts on all muscarinic subtypes, yet has fewer side effects than oxybutynin in overactive bladder ~W:Tolterodine
 5 Its active 5-hydroxymethyl metabolite is the same one that fesoterodine forms ~N:C62083 N:C74138
 ! Oxybutynin, Mirabegron, Solifenacin, Bethanechol, Tamsulosin
 > Tolterodine blocks M2 and M3 receptors and spares the salivary glands more than oxybutynin does. ~W:Tolterodine
@@ -135,7 +134,7 @@
 2 Contraindicated in urinary or gastric retention ~W:Solifenacin
 2 Ketoconazole raises its level by blocking CYP3A4 ~W:Solifenacin
 2 Binds hERG channels in the heart and may prolong the QT interval ~W:Solifenacin
-3 Peaks three to eight hours after absorption and is 98% protein bound ~W:Solifenacin
+3 Its blood level peaks three to eight hours after a dose, and 98% is protein bound ~W:Solifenacin
 4 Overactive-bladder drug that is selective for one muscarinic subtype, M3 ~W:Solifenacin
 5 M3-selective blocker also used for neurogenic detrusor overactivity from the age of two ~W:Solifenacin
 ! Tolterodine, Oxybutynin, Mirabegron, Bethanechol, Tamsulosin
@@ -168,7 +167,7 @@
 + A 52-year-old woman from a farming village in Bosnia and Herzegovina has been tired for a year.
 + Blood pressure is 118/74 mm Hg, and her palms and soles look yellow.
 + Creatinine is 3.1 mg/dL and hemoglobin 9.2 g/dL with pale red cells; a urine dipstick shows no protein.
-+ CT urography shows a filling defect in the left renal pelvis.
++ Retrograde pyelography shows a filling defect in the left renal pelvis.
 + For decades her family baked bread from wheat that grew among birthwort plants.
 
 @ Acute phosphate nephropathy

@@ -199,10 +199,10 @@
 @ Atezolizumab
 = Cancer | Receptor | Blocks | Injection | Breakdown in blood or tissue | Lungs
 1 Fatigue, cough and poor appetite are common ~W:Atezolizumab
-2 Urinary tract infection is its most common severe side effect ~W:Atezolizumab
+4 Keeps one tumor ligand from binding both PD-1 and CD80 on T cells ~N:C106250
 2 Frees cytotoxic T cells to attack a tumor ~W:Atezolizumab
 2 Its drug class can inflame the lungs, colon, liver or thyroid ~W:PD-1_and_PD-L1_inhibitors
-2 Can treat triple-negative breast cancer ~W:Atezolizumab
+2 Its Fc region is altered so that it does not kill cells through complement or antibody-dependent cytotoxicity ~N:C106250
 3 Added to carboplatin and etoposide for small cell lung cancer ~N:C160561
 4 Combined with bevacizumab, it outperforms sorafenib in hepatocellular carcinoma ~W:Hepatocellular_carcinoma
 5 Checkpoint inhibitor that binds the ligand PD-L1 rather than its receptor PD-1 ~N:C106250 W:Atezolizumab
@@ -329,7 +329,7 @@
 > Carmustine goes into a vein and its sister goes in the mouth. Both nitrosoureas reach the brain. ~O:pharmacology/8-2-chemotherapeutic-drugs
 
 @ Streptozocin
-= Cancer | DNA or RNA | Damages | Injection | Kidney | Sugar; weight or lipids
+= Cancer | DNA or RNA | Damages | Injection | Kidney | Kidney
 1 Rarely cures the cancer it is used for ~W:Streptozotocin
 2 An antitumor antibiotic isolated from a soil bacterium ~W:Streptozotocin N:C845
 2 Alkylates DNA and crosslinks its strands ~N:C845
@@ -353,7 +353,7 @@
 4 Oral alkylator teamed with obinutuzumab for small lymphocytic lymphoma ~N:C160522 W:Chlorambucil
 5 Well-tolerated alkylating pill used mainly for chronic lymphocytic leukemia ~W:Chlorambucil
 ! Carmustine, Melphalan, Fludarabine, Busulfan, Rituximab, Hydroxyurea
-> A gentle oral alkylator for CLL. Fludarabine has replaced it as first choice in younger patients. ~W:Chlorambucil
+> A gentle oral alkylator for CLL. Fludarabine gave higher response rates, and BTK inhibitors such as ibrutinib are now often chosen first. ~W:Chlorambucil W:Chronic_lymphocytic_leukemia
 
 @ Mechlorethamine
 = Cancer | DNA or RNA | Damages | Injection | Breakdown in blood or tissue | Bone marrow
@@ -391,7 +391,7 @@
 4 Combined with prednisone for metastatic, hormone-refractory prostate cancer ~W:Mitoxantrone N:C63483
 5 Topoisomerase II inhibitor that also slows secondary progressive multiple sclerosis ~W:Mitoxantrone W:Multiple_sclerosis
 ! Etoposide, Dactinomycin, Cytarabine, Natalizumab, Bleomycin, Daunorubicin
-> The one chemotherapy drug to link with progressive multiple sclerosis. Its lifetime dose is capped to protect the heart. ~W:Mitoxantrone
+> A chemotherapy drug that also slows secondary progressive multiple sclerosis. Its lifetime dose is capped to protect the heart. ~W:Mitoxantrone
 
 @ Vorinostat
 = Cancer | Enzyme | Blocks | Mouth | Liver | Gut
@@ -429,7 +429,7 @@
 3 White cell count often climbs instead of falling during leukemia treatment ~N:C78597 W:Tretinoin
 4 Dexamethasone treats it, and tretinoin is held in severe cases ~W:Retinoic_acid_syndrome
 4 Enasidenib, an inhibitor of mutant IDH, may cause it ~W:Enasidenib N:C168571
-5 Complicates treatment of acute promyelocytic leukemia with tretinoin or arsenic trioxide ~W:Retinoic_acid_syndrome
+5 Brought on by tretinoin or arsenic trioxide in people with acute promyelocytic leukemia ~W:Retinoic_acid_syndrome
 ! Tumor lysis syndrome, Cytokine release syndrome, Transfusion-related acute lung injury, Disseminated intravascular coagulation, Neutropenic sepsis
 > Maturing promyelocytes release cytokines and may enter the lungs. Give dexamethasone. ~W:Retinoic_acid_syndrome W:Acute_promyelocytic_leukemia
 + A 41-year-old man in the hospital for leukemia becomes short of breath.
@@ -465,7 +465,7 @@
 
 @ Fractional kill
 1 Toxicity to the patient limits how often doses can be given ~W:Fractional_kill
-2 Poor access of a drug to a solid tumor makes it worse ~W:Fractional_kill
+2 Poor access of a drug to a solid tumor can lower it ~W:Fractional_kill
 2 Cells outside S phase escape cytarabine, which is one proposed cause ~W:Fractional_kill
 2 Seen in human leukemia and lymphoma as well as in animal models ~W:Fractional_kill
 3 Random differences in protein levels may explain it even in genetically identical cells ~W:Fractional_kill
@@ -483,7 +483,7 @@
 2 Even partial loss of the enzyme raises the risk of severe drug toxicity ~M:D054067
 2 Low blood counts and hand-foot syndrome can reveal it after chemotherapy ~W:Fluorouracil
 3 The initial, rate-limiting step of pyrimidine catabolism is impaired ~W:Dihydropyrimidine_dehydrogenase_(NADP+)
-4 Uridine triacetate treats the drug toxicity that it causes ~O:pharmacology/8-2-chemotherapeutic-drugs
+4 Uridine triacetate treats the fluoropyrimidine poisoning that it allows ~O:pharmacology/8-2-chemotherapeutic-drugs
 5 Uracil and thymine spill into the urine ~M:D054067 W:Dihydropyrimidine_dehydrogenase_(NADP+)
 5 Usual doses of fluorouracil or capecitabine can be lethal ~W:Dihydropyrimidine_dehydrogenase_deficiency
 ! TPMT deficiency, Gilbert syndrome, Orotic aciduria, Lesch-Nyhan syndrome, G6PD deficiency

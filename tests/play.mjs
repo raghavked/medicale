@@ -124,6 +124,13 @@ const tests = {
     }
     const r = await p.result('crossmatch', 95); assert.ok(r.d[0].every(Boolean)); await p.shot('cross-result');
   },
+  async 'crossmatch, the word stays in view on a low screen'() {
+    const p = await open('cross view'); await p.setViewportSize({ width: kind === 'phone' ? 390 : 1100, height: 440 }); await p.goto(base + '#crossmatch'); await p.waitForSelector('#grid-on');
+    const seen = where => p.evaluate(where => { const c = document.querySelector('.cell.at').getBoundingClientRect(), b = document.querySelector('.cluebar').getBoundingClientRect(); return c.top >= 0 && c.bottom <= innerHeight && (c.top >= b.bottom || c.bottom <= b.top) ? '' : `${where}: square ${c.top} to ${c.bottom}, clue ${b.top} to ${b.bottom}`; }, where);
+    for (let i = 0, n = await p.locator('.lists button').count(); i <= n; i++) { await p.evaluate(() => document.getElementById('grid-on').click()); assert.equal(await seen('clue ' + i), ''); }
+    for (const k of 'QWERTY') { await p.keyboard.press(k); assert.equal(await seen('letter ' + k), ''); }
+    await p.evaluate(() => { scrollTo(0, 1e5); document.getElementById('clue-0').click(); }); assert.equal(await seen('from the list'), '');
+  },
   async 'crossmatch, reveal, wrong letters and finish'() {
     const p = await open('cross lose'), e = C.unpackGrid(plan.crossmatch.grid, plan.crossmatch.words); await p.goto(base + '#crossmatch'); await p.waitForSelector('.cell'); await p.click('#clue-0'); await p.keyboard.type('QQ'); await p.keyboard.press('Backspace'); await p.click('#grid-check'); assert.equal(await p.locator('.cell.wrong').count(), 1); await p.shot('cross-wrong');
     await p.keyboard.press('ArrowRight'); await p.keyboard.press('ArrowDown'); await p.keyboard.press('Enter'); await p.click('#clue-0'); await p.click('#grid-show'); assert.equal(await p.locator('.cell.shown').count(), e[0].w.length); await p.click('#grid-on'); await p.click('#grid-back');

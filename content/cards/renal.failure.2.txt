@@ -5,7 +5,7 @@
 2 An enlarged prostate or stones in the ureters can bring it on ~W:Azotemia
 3 It has three classes: poor blood flow to the kidney, damage within it, or blocked urine below it ~W:Azotemia
 4 The ratio of its two markers separates poor perfusion from tubular damage ~W:Azotemia
-4 Nitrogen waste in the blood is high, but not yet high enough to cause symptoms ~W:Uremia
+4 Urea in the blood is high, but not yet high enough to cause symptoms ~W:Uremia
 5 Both urea nitrogen and creatinine are raised in the blood ~M:D053099
 5 It becomes uremia once a cluster of signs and symptoms joins the lab finding ~M:D053099 W:Uremia
 ! Hyperammonemia, Hyperuricemia, Hyperkalemia, Hyperphosphatemia, Lactic acidosis, Hyperbilirubinemia
@@ -29,7 +29,7 @@
 2 Antifreeze poisoning can lead to it ~W:Anuria
 2 When the outlet is blocked, a bladder catheter often solves it ~W:Anuria
 3 Mannitol should not be given when renal disease has caused it ~W:Anuria O:pharmacology/34-3-osmotic-diuretics
-4 Twelve hours of it puts acute kidney injury in the failure class ~W:Acute_kidney_injury
+4 Twelve hours of it puts acute kidney injury in the Failure class of the RIFLE scale ~W:Acute_kidney_injury
 4 Complete blockage of both ureters is a typical cause ~M:D001002
 4 One blocked ureter is enough to cause it when there is a solitary kidney ~M:D001002
 5 Less than 100 mL of urine is passed in a whole day ~W:Anuria
@@ -81,11 +81,11 @@
 3 Kidney damage often sets in between the teenage years and early adulthood ~W:Primary_hyperoxaluria
 4 Once the kidneys fail, crystals settle in bone, joints and marrow ~W:Primary_hyperoxaluria
 4 Vitamin B6 lowers the stone-forming acid in about one third of type 1 patients ~W:Primary_hyperoxaluria
-5 Transplanting a liver along with a kidney works best, since the fault lies in the liver ~W:Hyperoxaluria
+5 A liver may be transplanted along with the kidney, since the fault lies in the liver ~W:Hyperoxaluria
 5 A liver enzyme that should reach peroxisomes is sent to mitochondria instead ~W:Hyperoxaluria
 5 Glyoxylate is not broken down normally, so its end product is overproduced ~W:Primary_hyperoxaluria D:2977
 ! Enteric hyperoxaluria, Cystinuria, Idiopathic hypercalciuria, Dent disease, Hereditary xanthinuria
-> The liver lacks alanine-glyoxylate aminotransferase, which needs vitamin B6. Glyoxylate becomes oxalate, and stones wreck the kidneys. ~N:C123212 W:Primary_hyperoxaluria
+> In type 1, the liver lacks alanine-glyoxylate aminotransferase, which needs vitamin B6. Glyoxylate becomes oxalate, and stones wreck the kidneys. ~N:C123212 W:Primary_hyperoxaluria
 + A 7-year-old boy has belly pain and pink urine.
 + He has passed two stones already, and a cousin needed dialysis at 15.
 + His bowels are healthy, and he eats an ordinary diet.
@@ -105,11 +105,11 @@
 > Cyanide splits cystine into cysteine; nitroprusside then turns the free sulfhydryl groups red-purple. Homocystine reacts too. ~W:Sodium_nitroprusside
 
 @ Calciphylaxis
-= Vascular | Older adult | More women | Months to years | Not single-gene
+= Vascular | Older adult | More women | Days to weeks | Not single-gene
 1 The wounds heal poorly and often become infected ~W:Calciphylaxis
 2 Sepsis is the most common cause of death ~W:Calciphylaxis
 2 Obesity, diabetes and warfarin raise the risk ~W:Calciphylaxis
-3 Pain can be so severe that high-dose opioids fail ~W:Calciphylaxis
+2 Pain can be so severe that high-dose opioids fail ~W:Calciphylaxis
 3 Lesions tend to be multiple on the legs, belly and buttocks ~W:Calciphylaxis
 4 Net-like mottling hardens into plaques, then breaks down under a black, leathery crust ~W:Calciphylaxis
 4 Sodium thiosulfate is commonly given for it ~W:Calciphylaxis
@@ -143,7 +143,7 @@
 2 Muscles may jerk without warning ~W:Myoclonus W:Encephalopathy
 3 It is rare where dialysis is easy to get ~W:Encephalopathy
 4 The breath of a confused patient smells of urine or ammonia ~W:Uremia W:Uremic_fetor
-4 A confused patient breathes fast and shallow and has acidosis and a very low GFR ~W:Uremia
+4 Tremor and stupor in a patient with a very low GFR ease once dialysis is started ~W:Uremia
 5 Poisons that the kidneys normally clear reach the brain ~W:Encephalopathy W:Uremia
 ! Hepatic encephalopathy, Dialysis disequilibrium syndrome, Wernicke encephalopathy, Hypertensive encephalopathy, Dialysis dementia
 > Flapping hands do not prove liver failure: failing kidneys do it too. Dialysis clears the retained toxins. ~W:Asterixis W:Uremia
@@ -202,9 +202,9 @@
 1 Headache and nausea are typical first complaints ~W:Dialysis_disequilibrium_syndrome N:C114781
 2 Restlessness, blurred vision and muscle cramps may follow ~D:0070564
 2 The worst cases have seizures or coma ~D:0070564
-3 Papilledema may show that the brain is swelling ~W:Dialysis_disequilibrium_syndrome
+2 Papilledema may show that the brain is swelling ~W:Dialysis_disequilibrium_syndrome
 4 The classic patient has just started treatment for end-stage kidney disease ~W:Dialysis_disequilibrium_syndrome
-4 Keeping the first few sessions short and gentle prevents it ~W:Dialysis_disequilibrium_syndrome
+4 Keeping the first few sessions short and gentle helps prevent it ~W:Dialysis_disequilibrium_syndrome
 5 Blood urea falls faster than brain urea, so water moves into the brain ~W:Dialysis_disequilibrium_syndrome N:C114781
 ! Uremic encephalopathy, Dialysis dementia, Subdural hematoma, Hypertensive encephalopathy, Osmotic demyelination syndrome
 > Clean the blood too fast and urea lags behind in the brain. Water follows it in, and the brain swells. Start slowly. ~W:Dialysis_disequilibrium_syndrome N:C114781

@@ -9,7 +9,7 @@ This adjusted rate is compared with that of another town
 ~ W:Age_adjustment W:Standardized_mortality_ratio
 
 @cw39_course | path stats | stats.epi | H | The course of a disease and the levels of prevention
-Vaccines or healthy habits protect a susceptible person
+A susceptible person goes without a protective vaccine
 That person is exposed to a cause of the disease
 Tissue changes begin that the person does not notice
 Screening could now find the disease before any symptom
@@ -24,7 +24,7 @@ Stillbirth
 Early neonatal death
 Late neonatal death
 Postneonatal death
-Death that counts only toward under-5 mortality
+Death counted in under-5 but not in infant mortality
 > Neonatal means the first 28 days, split at day 7. Postneonatal runs from there to the first birthday. Infant mortality is neonatal plus postneonatal deaths per 1,000 live births; perinatal mortality joins stillbirths with deaths in the first week.
 ~ W:Perinatal_mortality M:D007226 N:C116772 N:C116773 N:C121303 W:Stillbirth W:Child_mortality O:population-health/12-5-epidemiologic-measures
 
@@ -40,7 +40,7 @@ Immunity clears the virus and the traveler is not contagious
 
 @cw39_cohort | stats | stats.design | H | A prospective cohort study asks if night work harms the heart
 Select participants who do not have heart disease
-Record at baseline who works nights and who works days
+Record which of them work nights and which work days
 Follow both groups for ten years
 Count the new cases of heart disease in each group
 Turn the counts into a ten-year risk for each group
@@ -50,7 +50,7 @@ Divide the night workers' risk by the day workers' risk
 
 @cw39_casecontrol | stats | stats.design | H | A case-control study links a solvent to a rare cancer
 Identify patients who already have the cancer
-Match each one to a similar person without the cancer
+For comparison, pick similar people without the cancer
 Ask both groups about past contact with the solvent
 Sort everyone into a table by disease and exposure
 Work out the odds of exposure in each group
@@ -65,7 +65,7 @@ Over the years some of the women develop breast cancer
 Controls are picked from women still free of the cancer
 Stored samples of cases and controls are thawed and tested
 Marker levels in cases are compared with those in controls
-> Testing only cases and a few controls each saves money and scarce samples. Because the blood was drawn before anyone fell ill, the disease cannot have caused the marker level.
+> Testing only cases and a few controls each saves money and scarce samples. Because the blood was drawn before diagnosis, the marker level is less likely to be a result of the disease.
 ~ W:Nested_case–control_study W:Cohort_study N:C48202
 
 @cw39_publication | stats | stats.design | H | Publication bias makes a weak drug look strong
@@ -95,7 +95,7 @@ At a time of death, count those still being followed
 Divide those who outlive that moment by this count
 Multiply the fraction by the survival estimate so far
 Draw a step down to this new survival estimate
-Find the median survival, where the finished curve meets 50%
+Read the median survival where the curve crosses 50%
 > Each step down is an event. Patients lost to follow-up are censored: they leave the number at risk without a step. The log-rank test compares two curves, and a hazard ratio sums up the difference.
 ~ M:D053208 W:Survival_analysis W:Logrank_test
 

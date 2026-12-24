@@ -5,8 +5,8 @@
 3 A hospital risk manager tracks these and looks for trends ~N:C53448
 3 Starts the inquiry into how an event occurred, so that the system can be made safer ~W:Confidential_incident_reporting
 4 Besides case note review, a way for a hospital to find its medication errors ~W:Medical_error
-4 US law keeps it privileged and confidential when it is sent to a patient safety organization ~W:Patient_Safety_and_Quality_Improvement_Act W:Patient_safety_organization
-4 Voluntary step after a near miss that put a patient at risk but did no harm ~M:D012308 M:D000067491 W:Patient_Safety_and_Quality_Improvement_Act
+2 US law keeps it privileged and confidential when it is sent to a patient safety organization ~W:Patient_Safety_and_Quality_Improvement_Act W:Patient_safety_organization
+4 Voluntary write-up after a near miss that put a patient at risk but did no harm ~M:D012308 M:D000067491 W:Patient_Safety_and_Quality_Improvement_Act
 5 A staff member's account of an adverse event, near miss or dangerous condition ~W:Patient_Safety_and_Quality_Improvement_Act W:Confidential_incident_reporting
 ! Root cause analysis, Failure mode and effects analysis, Surgical safety checklist, Malpractice claim, Informed consent
 > Confidential, blame-free reporting brings events to light, so the system can be made safer. ~W:Confidential_incident_reporting W:Blame_in_organizations
@@ -58,7 +58,7 @@
 3 One vivid story sways people more than a large body of statistics ~W:Heuristic_(psychology)
 4 People overestimate their chance of dying in a tornado or a terrorist attack ~W:Heuristic_(psychology)
 4 Students suspect rare "zebra" diseases because striking cases are easily remembered ~W:Zebra_(medicine)
-4 A physician finds a disorder in a patient after recently reading a much-discussed paper on it ~W:Confirmation_bias
+4 A physician suspects a disorder too readily after recently reading a much-discussed paper on it ~W:Confirmation_bias
 4 People wrongly think that more English words start with K than have K as the third letter ~W:Heuristic_(psychology)
 5 A recent or dramatic case comes quickly to mind and colors the next diagnosis ~W:Medical_error
 5 Judges how likely an event is by how easily examples come to mind ~W:Heuristic_(psychology)
@@ -122,7 +122,7 @@
 1 Also reaches people under 65 who have been eligible for disability for more than two years ~M:D016344
 2 Pays for some home health care ~O:population-health/5-1-demographic-factors
 2 Does not pay for an open-ended stay in long-term care ~W:Long-term_care
-3 People who need dialysis or a kidney transplant are automatically enrolled ~M:D016344
+3 A payroll tax on wages helps to pay for it ~W:History_of_health_care_reform_in_the_United_States
 4 For older adults, pays for the hospice benefit ~O:population-health/5-1-demographic-factors N:C203290
 4 Compulsory portion of the federal insurance for people 65 and older ~M:D016344
 4 Pays for skilled nursing facility care after a hospital admission of an older adult ~O:population-health/5-1-demographic-factors W:Long-term_care
@@ -145,8 +145,8 @@
 @ Medicare Part C
 1 A form of managed care ~N:C203275
 2 Set up under the Balanced Budget Act of 1997 ~M:D020398
-2 Can pay for hospice services ~N:C203290
-3 Some of these plans also offer drug coverage ~W:Medicare_Part_D_coverage_gap
+3 Many older adults buy it because the original program leaves out vision and dental care ~O:lifespan-development/15-2-health-risks-in-late-adulthood
+2 Can include prescription drug coverage ~W:Medicare_Part_D_coverage_gap
 3 Has a special plan for people expected to need nursing facility care for 90 days or longer ~N:C203277
 3 One version combines a high deductible with a pre-tax savings account ~N:C203288
 4 Lets a person over 65 elect to get the federal benefits through a managed care plan ~M:D020398 M:D006278
@@ -160,9 +160,9 @@
 2 Provided through private plans that contract with the federal government ~N:C203287
 2 Usually does not pay for tadalafil prescribed for erectile dysfunction ~W:Tadalafil
 3 Came with a Modernization Act passed in 2003 ~M:D054524
-4 Covers the zoster vaccine for older adults ~W:Zoster_vaccine
+4 Federal benefit that covers the zoster vaccine for older adults ~W:Zoster_vaccine
 5 Known for a "donut hole" that was phased out by 2020 ~W:Medicare_Part_D_coverage_gap
-5 Covers outpatient prescription drugs for older adults ~N:C203287 O:population-health/5-1-demographic-factors
+5 Federal benefit that covers the outpatient prescription drugs of older adults ~N:C203287 O:population-health/5-1-demographic-factors
 ! Medicare Part A, Medicare Part B, Medicaid, Children's Health Insurance Program, Supplemental Security Income
 > D for drugs: a voluntary outpatient prescription benefit sold through private plans. ~N:C203287
 
@@ -172,8 +172,8 @@
 2 Run by the states within federal requirements ~N:C203301
 2 Enrollment rises when unemployment goes up ~W:Health_insurance_coverage_in_the_United_States
 3 Enacted in 1997 to protect low-income families against erosion of employer coverage ~M:D065326
-4 PeachCare for Kids is what it became in Georgia ~W:PeachCare
-4 Gives low-cost coverage to minors whose parents cannot buy a private plan ~N:C157359
+4 Georgia runs its version under the name PeachCare for Kids ~W:PeachCare
+3 A 2015 law that changed how Medicare pays physicians also renewed it ~M:D000072641
 5 For kids in families that earn too much for Medicaid but not enough to buy a private plan ~N:C157359
 ! Medicaid, Medicare, Supplemental Security Income, Tricare, Preferred provider organization
 > It fills the gap for children between Medicaid and private insurance. ~N:C157359
@@ -183,7 +183,7 @@
 2 Can contract with an association of independent physicians to treat its members ~W:Independent_practice_association
 2 By law, must help give patients information on advance directives ~M:D019726
 2 Controls hospital admissions and reviews whether specific services are medically necessary ~M:D008329
-3 Serves a voluntarily enrolled group in a defined geographic area ~M:D006279
+2 Serves a voluntarily enrolled group in a defined geographic area ~M:D006279
 4 Kaiser Permanente was an early one ~W:Primary_care_behavioral_health
 4 Its point-of-service version lets members get certain services outside the network ~N:C203279
 4 Tricare's plan in this style requires a primary care physician and referrals for specialty care ~W:Tricare
@@ -196,12 +196,12 @@
 1 One of the plan options for civilian federal employees ~N:C203496
 2 A type of managed care ~N:C203278
 2 Uses selective contracting to reduce unnecessary costs ~M:D008329
-3 The payer behind it is often a self-insured company or a union trust fund ~M:D011243
+2 The payer behind it is often a self-insured company or a union trust fund ~M:D011243
 3 The self-managed Tricare Select plan is of this type ~N:C203477
 4 Only its "gatekeeper" version sends all referrals through a primary care physician ~N:C203636
 4 Encourages enrollees to stay in the network but allows outside care for higher out-of-pocket charges ~N:C203278
 5 Doctors accept lower fees from the payer in return for prompt payment and more patients ~M:D011243
-! Health maintenance organization, Accountable care organization, Exclusive provider organization, Medicare, Medicaid
+! Health maintenance organization, Accountable care organization, Fee-for-service plan, Medicare, Medicaid
 > The network is a preference, not a fence: outside doctors are allowed at a higher price. ~N:C203278
 
 @ Accountable care organization

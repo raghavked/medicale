@@ -5,7 +5,7 @@ Digestion breaks the bacterium into peptides
 HLA-DM helps swap CLIP for a bacterial peptide
 MHC class II carries the peptide to the cell surface
 A T cell receptor binds the peptide and MHC class II
-CD28 on the T cell binds B7 as the second signal
+With CD28 bound to B7, the T cell starts to divide
 > Peptide and MHC class II give signal 1; CD28 with B7 gives signal 2. Without signal 2 the T cell becomes anergic. Abatacept blocks B7.
 ~ W:Phagosome W:MHC_class_II W:Antigen_presentation W:Antigen_processing W:T_helper_cell W:Co-stimulation W:Abatacept
 
@@ -48,7 +48,7 @@ Canalicular stage
 Saccular stage
 Alveolar stage
 > The pseudoglandular stage is named for early air spaces that look like gland tissue. The alveolar stage starts near week 36 and goes on after birth.
-~ W:Pulmonary_alveolus W:Lung_bud
+~ W:Pulmonary_alveolus W:Lung_bud W:Lung
 
 @cv1_airway | anat histo | pulm.normal | H | A breath travels from the windpipe to the air sacs
 Trachea
@@ -88,22 +88,22 @@ Efferent arteriole
 
 @cv1_kidneydev | anat | renal.normal | H | The embryo builds its lasting kidney
 The pronephros appears in the neck region
-Mesonephric tubules form and filter blood
+Mesonephric tubules form and join the mesonephric duct
 The ureteric bud grows from the mesonephric duct
 The bud pushes into the metanephric blastema
 Signals from the bud turn the blastema into renal tubules
 The renal tubules join the collecting ducts
 The full number of nephrons is reached
-> The ureteric bud makes the ureter, pelvis, calyces and collecting ducts; the blastema makes the rest of the nephron. No new nephrons form after about week 36.
+> The ureteric bud makes the ureter, pelvis, calyces and collecting ducts; the blastema makes the nephrons. No new nephrons form after about week 36.
 ~ W:Kidney_development W:Mammalian_kidney
 
 @cv1_crcgenes | gen path | gi.tumor | H | Gene by gene, a colon cell becomes a cancer
 A colon cell loses the APC tumor suppressor
-A small polyp grows
-KRAS becomes activated
-The polyp becomes a small benign adenoma
-The cell loses DCC and p53
-The adenoma turns into an invasive adenocarcinoma
+Beta-catenin builds up and moves into the nucleus
+A small benign polyp forms
+An activating KRAS mutation speeds the polyp's growth
+The benign tumor loses p53
+The tumor becomes an invasive adenocarcinoma
 > APC goes at the start, p53 near the end. In Lynch syndrome the route is different: faulty mismatch repair causes microsatellite instability.
 ~ W:Adenocarcinoma W:Colorectal_cancer N:C8494 W:Microsatellite_instability
 
@@ -116,7 +116,7 @@ UDP-glucuronyl transferase conjugates the bilirubin
 Bile takes the conjugated bilirubin to the intestine
 Gut bacteria turn it into urobilinogen
 The kidneys receive some and urine turns yellow
-> Gilbert and Crigler-Najjar syndromes fail at conjugation; Dubin-Johnson syndrome fails at moving conjugated bilirubin into bile. With a blocked bile duct, no urobilinogen forms.
+> Gilbert and Crigler-Najjar syndromes fail at conjugation; Dubin-Johnson syndrome fails at moving conjugated bilirubin into bile. With a fully blocked bile duct, no urobilinogen forms.
 ~ W:Jaundice W:Urobilin O:anatomy-and-physiology-2e/18-3-erythrocytes W:Gilbert's_syndrome W:Dubin–Johnson_syndrome W:Crigler–Najjar_syndrome
 
 @cv1_fatmuscle | biochem physio | gi.normal | H | Fat from a meal feeds a muscle
@@ -171,7 +171,7 @@ Sporozoites invade liver cells
 Some parasites go dormant as hypnozoites
 Chloroquine clears the parasites from the blood
 The dormant liver forms reactivate
-Merozoites escape from the liver into the blood
+The woken parasites send merozoites into the blood
 Red cells burst in waves and fever returns
 > Chloroquine clears the blood but leaves hypnozoites in the liver. Primaquine or tafenoquine kills them; both can cause hemolysis in G6PD deficiency.
 ~ W:Malaria W:Primaquine W:Plasmodium_vivax W:Tafenoquine
@@ -196,7 +196,7 @@ Luteinizing hormone restarts meiosis
 Meiosis I yields a secondary oocyte and a polar body
 The secondary oocyte pauses in metaphase II
 A sperm fertilizes the oocyte
-Another polar body forms as meiosis II ends
+A polar body forms as meiosis II ends
 > The first pause lasts from before birth until just before ovulation. The second lasts until fertilization, so an unfertilized egg never completes meiosis.
 ~ W:Oogenesis O:biology-2e/43-3-human-reproductive-anatomy-and-gametogenesis N:C33401 M:D009867 W:Meiosis
 

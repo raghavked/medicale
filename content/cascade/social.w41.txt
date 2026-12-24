@@ -19,7 +19,7 @@ At follow-up they review how well the decision is working
 ~ W:Management_of_depression W:Shared_decision-making_in_medicine
 
 @cw41_interpreter | behav | social.talk | H | A clinic visit with a patient who speaks no English
-Certified medical interpreter takes over from a relative
+Certified interpreter is called in to replace a relative
 Interpreter is told of the patient's background and goals
 Clinician speaks directly to the patient in clear language
 Interpreter conveys the clinician's words to the patient
@@ -43,7 +43,7 @@ Surgeons there operate, and the emergency is resolved
 @cw41_refusal | behav | social.ethics | H | A sober, clear-thinking adult says no to surgery
 Physician finds an operation necessary and recommends it
 Patient says that he does not want the operation
-Physician explains the risks of going without it
+Physician explains the risks of that refusal
 Patient understands those risks and still refuses
 Physician gives him an informed refusal form to sign
 Patient will not sign the form
@@ -70,7 +70,7 @@ Hold is about to run out, and he is still judged dangerous
 Hospital asks a court for longer commitment
 Judge hears the case
 Judge orders long-term commitment
-> Mental illness alone does not justify commitment; danger to self or others does. A short emergency hold needs a clinician's exam, while longer commitment usually needs a court hearing. State laws vary.
+> Mental illness alone does not justify commitment; danger to self or others does, and in some states so does grave disability. A short emergency hold needs a clinician's exam, while longer commitment usually needs a court hearing.
 ~ W:Involuntary_commitment
 
 @cw41_partner | behav micro | social.ethics | H | HIV, a health department and a partner who does not know
@@ -84,16 +84,17 @@ Partner starts antiretroviral therapy
 > Reporting certain infections is a lawful exception to confidentiality. The exception is narrow: contacts learn that they were exposed, but not who exposed them.
 ~ W:Contact_tracing W:Partner_notification W:HIV/AIDS
 
-@cw41_sharps | behav | social.safety | H | Preventing needlestick injuries, most to least effective control
-Elimination: give the drug by a route that needs no needle
-Substitution: replace plain needles with safety needles
-Engineering: put sharps containers within reach of each bed
-Administrative: train staff not to recap used needles
-Personal protective equipment: have staff wear gloves
-> Controls that remove the hazard beat controls that rely on people behaving perfectly every time. That is why gloves and training rank below a change in the equipment.
-~ W:Blood-borne_disease W:Occupational_hearing_loss
+@cw41_sharps | behav micro | social.safety | H | A nurse's needlestick injury and HIV prevention
+Used needle punctures the nurse's skin
+Nurse reports the injury to occupational health
+Antiretroviral drugs are begun before any HIV result is back
+Source patient's HIV test comes back positive
+Nurse completes 4 weeks of antiretroviral drugs
+Follow-up test after the drug course shows no HIV
+> Post-exposure drugs work best within hours, so they do not wait for the source patient's result. Even untreated, a needlestick with HIV-infected blood transmits HIV only about 0.3% of the time; hepatitis B is the greater risk for a person who is not immune.
+~ W:Needlestick_injury W:Post-exposure_prophylaxis
 
-@cw41_alerts | behav pharm | social.safety | H | A safety feature ends in a major bleed
+@cw41_alerts | behav pharm | social.safety | H | Order-entry alerts and a patient on warfarin
 New order-entry software warns about trivial interactions
 Constant pop-up warnings interrupt the clinicians' work
 Clinicians get used to overriding warnings unread

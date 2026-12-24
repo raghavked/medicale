@@ -49,6 +49,11 @@ const plural = (n, one, many = one + 's') => `${n.toLocaleString('en-US')} ${n =
 const pct = x => Math.round(x * 100) + '%';
 const longDate = key => { const [y, m, d] = key.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const glide = () => calm() ? 'auto' : 'smooth';
+/* On a phone the puzzle sits below its room: bring it to the top of the window. */
+const toStage = el => scrollTo({ top: innerWidth < 900 ? Math.max(0, el.getBoundingClientRect().top + scrollY - 10) : 0, behavior: glide() });
+/* The least scrolling that shows all of it. */
+const intoView = el => el && el.scrollIntoView({ block: 'nearest', behavior: glide() });
 
 /* ---------- where a fact comes from ---------- */
 
@@ -142,5 +147,5 @@ async function copy(text, button) {
   setTimeout(() => { button.textContent = was; }, 1800);
 }
 
-return { h, mount, pic, icon, confetti, say, sources, plural, pct, longDate, calm, picker, countdown, copy };
+return { h, mount, pic, icon, confetti, say, sources, plural, pct, longDate, calm, glide, toStage, intoView, picker, countdown, copy };
 })();

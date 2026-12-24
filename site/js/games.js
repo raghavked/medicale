@@ -11,7 +11,7 @@
    recap() rebuilds the answers from the saved detail, so a finished day can be opened again. */
 const Games = (() => {
 'use strict';
-const { h, mount, pic, icon, say, sources, plural, picker, countdown, calm } = UI;
+const { h, mount, pic, icon, say, sources, plural, picker, countdown, calm, glide, toStage, intoView } = UI;
 const one = r => r.items[0];
 const mark = (it, ok, game) => ({ game, i: it.i, bits: it.bits, u: it.u, d: it.d, ok });
 const why = it => h('div.why', it.w ? h('p', it.w) : null, sources(it.s));
@@ -56,6 +56,7 @@ const oncall = {
       } else { r.react('think'); say('Not that one. One more try.'); }
       r.save(st); draw(false);
       if (!right) shake(el.querySelector('.choices'));
+      if (over()) intoView(el.querySelector('.after-answer'));
     }
     async function next() {
       if (!r.endless && st.i === r.items.length - 1) {
@@ -66,7 +67,7 @@ const oncall = {
       if (r.endless && st.i >= r.items.length - 3) { const wait = r.more(); if (st.i >= r.items.length) await wait; }
       if (!cur()) return;
       r.react('idle'); draw(true);
-      focusOn(el.querySelector('#oncall-q')); scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' });
+      focusOn(el.querySelector('#oncall-q')); toStage(el);
     }
   },
   recap(r, d) {
@@ -99,7 +100,7 @@ const rounds = {
     function ready() {
       mount(el, h('div.ready', h('ul.how', rounds.how.map(t => h('li', t))), h('button.big#rounds-start', { onclick: begin }, r.clock ? 'Start the clock' : 'Start')));
     }
-    function begin() { st.at = Date.now(); st.tries = []; r.save(st); r.react('think', { slide: st.picks.length % 2 ? 'brain' : 'heart' }); ask(); }
+    function begin() { st.at = Date.now(); st.tries = []; r.save(st); r.react('think', { slide: st.picks.length % 2 ? 'brain' : 'heart' }); ask(); toStage(el); }
     function ask() {
       const it = cur(), match = Core.matcher(it.a.map(a => [a[1], ...a[2]]), r.lexicon);
       const bar = h('i'), left = h('span.left', { role: 'timer' }), note = h('p.note', { 'aria-live': 'polite' });
@@ -134,7 +135,7 @@ const rounds = {
         st.at = 0; r.save(st);
         r.react(p.pts >= 59 ? 'cheer' : p.pts ? 'idle' : 'oops');
         if (r.endless) r.tally([mark(it, k === null ? 0 : 1, 'rounds')], p.pts / Core.GAMES.find(g => g.key === 'rounds').per, it, k === null ? 0 : 1);
-        between();
+        between(); toStage(el);
       }
     }
     function between() {
@@ -198,7 +199,7 @@ const workup = {
     function draw(moved) {
       skip.textContent = st.n < 5 ? 'Show the next clue' : 'Give up';
       mount(el, it.k && it.k !== 'dx' ? h('p.asked', `Which ${label.toLowerCase()} is this?`) : null, chart(it, st.n), tried(st.tries), h('div.dock', box.el, h('div.under', h('span', `Right now: ${WORTH[st.n - 1]} points`), skip)));
-      if (moved) { const c = el.querySelector('.clues li:nth-child(' + st.n + ')'); c.classList.add('fresh'); c.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); say(it.c[st.n - 1]); }
+      if (moved) { const c = el.querySelector('.clues li:nth-child(' + st.n + ')'); c.classList.add('fresh'); intoView(c); say(it.c[st.n - 1]); }
     }
     function guess(o) {
       if (o.id === it.i) { r.react('cheer'); return r.done(WORTH[st.n - 1], [st.n, st.tries], [mark(it, WORTH[st.n - 1] / 100)]); }
@@ -243,7 +244,7 @@ const tetrads = {
       mount(el, h('div.board', st.found.map(g => band(it, g)),
         h('div.tiles', left.map(k => h('button.tile', { id: 'tile-' + k, 'aria-pressed': String(pick.has(k)), class: text(k).length > 14 ? 'long' : '', onclick: () => toggle(k) }, text(k))))),
         note, h('div.row', lives(4 - misses(), 'mistakes left'), h('button.quiet#tet-mix', { onclick: () => { st.order = Core.shuffle(st.order); r.save(st); draw(); } }, 'Shuffle'),
-          h('button.quiet#tet-clear', { onclick: () => { pick.clear(); draw(); }, disabled: !pick.size }, 'Clear')), go);
+          h('button.quiet#tet-clear', { onclick: () => { pick.clear(); draw(); }, disabled: !pick.size }, 'Clear')), h('div.dock', go));
     }
     function toggle(k) {
       if (pick.has(k)) pick.delete(k); else if (pick.size < 4) pick.add(k); else return;
@@ -305,7 +306,7 @@ const crossmatch = {
       box.append(c ? h('div.cell', { 'data-k': k }, c.n ? h('small', String(c.n)) : null, h('span')) : h('div.gap'));
     }
     const bar = h('div.cluebar', h('button.step#grid-back', { 'aria-label': 'Previous clue', onclick: () => hop(-1) }, icon('left')), h('p', { 'aria-live': 'polite' }), h('button.step#grid-on', { 'aria-label': 'Next clue', onclick: () => hop(1) }, icon('right')));
-    const lists = h('div.lists', [0, 1].map(d => h('div', h('h2', d ? 'Down' : 'Across'), h('ol', E.map((e, k) => e.d === d ? h('li', h('button', { id: 'clue-' + k, onclick: () => { at = e.cells.find(c => !st.fill[c]) ?? e.cells[0]; dir = d; draw(); input.focus({ preventScroll: true }); } }, h('b', String(e.n)), h('span', e.c, ' ', h('em', size(e))))) : null)))));
+    const lists = h('div.lists', [0, 1].map(d => h('div', h('h2', d ? 'Down' : 'Across'), h('ol', E.map((e, k) => e.d === d ? h('li', h('button', { id: 'clue-' + k, onclick: () => { at = e.cells.find(c => !st.fill[c]) ?? e.cells[0]; dir = d; draw(); follow(); input.focus({ preventScroll: true }); } }, h('b', String(e.n)), h('span', e.c, ' ', h('em', size(e))))) : null)))));
     mount(el, one(r).wide ? h('p.fine', 'This unit has too few short names to fill a grid, so some words come from the rest of its system.') : null,
       h('div.xword', h('div.xleft', h('div.xframe', box, input), bar, note,
         h('div.row', h('button.quiet#grid-check', { onclick: check }, 'Check, −5 points'), h('button.quiet#grid-show', { onclick: reveal }, 'Reveal this word'), h('button.quiet#grid-end', { onclick: giveUp }, 'Finish'))), lists));
@@ -325,6 +326,16 @@ const crossmatch = {
       mount(bar.children[1], h('b', `${w.n} ${w.d ? 'down' : 'across'}`), ' ', w.c, ' ', h('em', size(w)));
       E.forEach((e, k) => { const b = lists.querySelector('#clue-' + k); b.classList.toggle('now', e === w); b.classList.toggle('full', e.cells.every(c => st.fill[c])); });
     }
+    /* Keeps the word in view, between the clue and the keyboard of a phone. */
+    function follow() {
+      const v = window.visualViewport || { offsetTop: 0, height: innerHeight }, side = k => box.querySelector(`[data-k="${k}"]`).getBoundingClientRect(), w = word().cells;
+      const top = v.offsetTop + (getComputedStyle(bar).position === 'sticky' ? bar.offsetHeight + 12 : 6), end = v.offsetTop + v.height - 8;
+      let a = side(w[0]).top, z = side(w[w.length - 1]).bottom;
+      if (z - a > end - top) { a = side(at).top; z = side(at).bottom; }
+      if (z > end) scrollBy(0, Math.min(z - end, a - top)); else if (a < top) scrollBy(0, a - top);
+    }
+    const resized = () => { if (!box.isConnected) window.visualViewport.removeEventListener('resize', resized); else if (document.activeElement === input) follow(); };
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', resized);
     function tap(e) {
       const c = e.target.closest('.cell');
       const k = c ? +c.dataset.k : null;
@@ -339,7 +350,7 @@ const crossmatch = {
       input.value = SENT; input.setSelectionRange(1, 1);
       if (!v.includes(SENT) && !/[a-z]/i.test(v)) return erase();
       for (const l of v.toUpperCase().replace(/[^A-Z]/g, '')) if (put(l)) return;
-      draw();
+      draw(); follow();
     }
     function put(l) {
       if (!st.shown.includes(at)) { st.fill[at] = l; wrong.delete(at); r.save(st); }
@@ -352,7 +363,7 @@ const crossmatch = {
       const w = word(), i = w.cells.indexOf(at);
       if (!st.fill[at] || st.shown.includes(at)) { if (i > 0) at = w.cells[i - 1]; }
       if (!st.shown.includes(at)) { delete st.fill[at]; wrong.delete(at); }
-      r.save(st); draw();
+      r.save(st); draw(); follow();
     }
     function key(e) {
       const move = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
@@ -362,7 +373,7 @@ const crossmatch = {
         if (cells.get(at).in[d] !== null && d !== dir) { dir = d; return draw(); }
         let x = at % W + move[0], y = Math.floor(at / W) + move[1];
         while (x >= 0 && x < W && y >= 0 && y < H && !cells.has(y * W + x)) { x += move[0]; y += move[1]; }
-        if (x >= 0 && x < W && y >= 0 && y < H) { at = y * W + x; dir = cells.get(at).in[d] !== null ? d : 1 - d; draw(); }
+        if (x >= 0 && x < W && y >= 0 && y < H) { at = y * W + x; dir = cells.get(at).in[d] !== null ? d : 1 - d; draw(); follow(); }
       } else if (e.key === 'Backspace') { e.preventDefault(); erase(); }
       else if (e.key === ' ') { e.preventDefault(); if (cells.get(at).in[1 - dir] !== null) { dir = 1 - dir; draw(); } }
       else if (e.key === 'Enter') { e.preventDefault(); hop(1); }
@@ -371,7 +382,7 @@ const crossmatch = {
       const i = E.indexOf(word());
       const w = E[(i + n + E.length) % E.length];
       dir = w.d; at = w.cells.find(c => !st.fill[c]) ?? w.cells[0];
-      draw(); input.focus({ preventScroll: true });
+      draw(); follow(); input.focus({ preventScroll: true });
     }
     const isRight = k => st.fill[k] === cells.get(k).l;
     /* True once the grid is solved and the score is on its way. */
@@ -533,7 +544,7 @@ const cascade = {
       st = { order, locked: [], checks: 0, log: [] };
     }
     const note = h('p.note', { 'aria-live': 'polite' }), list = h('ol.steps');
-    mount(el, h('h2.title', it.t), list, note, h('div.row', lives(4 - st.checks, 'checks left')), h('button.big#steps-go', { onclick: check }, 'Check the order'));
+    mount(el, h('h2.title', it.t), list, note, h('div.row', lives(4 - st.checks, 'checks left')), h('div.dock', h('button.big#steps-go', { onclick: check }, 'Check the order')));
     const locked = i => st.locked.includes(i);
     draw();
     function draw(focus) {

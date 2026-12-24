@@ -14,7 +14,7 @@
 1 The cell swells, ruptures and releases what is inside ~W:Caspase
 2 HIV destroys some CD4 T cells in this way ~O:microbiology/19-4-immunodeficiency
 2 Too much of it may lead to sepsis and shock ~W:Caspase_11
-3 Infection with Salmonella or Legionella often induces it ~W:Immunogenic_cell_death
+2 Infection with Salmonella or Legionella often induces it ~W:Immunogenic_cell_death
 4 Caspases 4 and 5 start it when lipopolysaccharide gets into the cytoplasm ~W:Caspase
 4 Inflammasome assembly sets it in motion ~M:D000069292 W:Caspase_1
 5 The caspase that carries it out also activates IL-1β and IL-18 ~W:Caspase_1
@@ -27,7 +27,7 @@
 2 Its failure is linked to neurodegeneration such as Parkinson disease ~W:Autophagy
 2 It can help starved tumor cells survive ~W:Autophagy
 3 Starvation raises it, so that amino acids can be reused ~W:Autophagy
-4 mTORC1 holds it back while it promotes cell growth ~W:RPTOR
+4 mTORC1, which promotes cell growth, inhibits it ~W:RPTOR
 4 Chloroquine blocks its late stages by building up in lysosomes ~W:Bafilomycin W:Autophagy
 5 A double membrane closes around worn-out organelles and then joins a lysosome ~M:D000071182 W:Autophagosome
 5 A cell digests its own organelles in lysosomes ~O:anatomy-and-physiology-2e/3-2-the-cytoplasm-and-cellular-organelles
@@ -67,7 +67,7 @@
 4 A few cases of autoimmune lymphoproliferative syndrome come from mutations in its gene ~W:Autoimmune_lymphoproliferative_syndrome
 4 It clusters its death receptor in threes on the target cell ~W:Fas_ligand
 5 Cytotoxic T cells kill with this surface signal or, as the other main way, with perforin ~W:Fas_ligand
-! Perforin, Granzyme B, CD40 ligand, PD-L1, Interferon gamma
+! Perforin, Granzyme B, CD40 ligand, CTLA-4, Interferon gamma
 > Cytotoxic T cells have two weapons: perforin with granzymes, and Fas ligand, which starts the extrinsic path to caspase 8. ~W:Fas_ligand
 
 @ Karyorrhexis
@@ -83,7 +83,7 @@
 
 @ Pale infarct
 1 Fibrosis of the affected area follows, starting at its margins ~W:Anemic_infarct
-2 In the spleen, it can cause sharp pain in the left upper abdomen ~W:Splenic_infarction
+2 In the spleen, it can cause severe pain in the left upper abdomen ~W:Splenic_infarction
 2 It is often a wedge with its base at the edge of the organ ~W:Anemic_infarct
 2 A blocked artery is the usual cause ~W:Anemic_infarct
 4 The heart, kidney and spleen are its usual sites ~W:Anemic_infarct
@@ -100,9 +100,9 @@
 3 Repeated blood transfusions feed it by loading tissues with metal ~W:Transfusion_hemosiderosis W:Ferritin
 3 Copper can drive it when iron does not ~W:Antioxidant
 4 Ferritin limits it by storing iron in the ferric form ~W:Ferritin
-5 Ferrous iron is its catalyst ~W:Free_radical_damage_to_DNA W:Respiratory_burst
+5 Ferrous iron is its usual catalyst ~W:Free_radical_damage_to_DNA W:Respiratory_burst
 5 It turns hydrogen peroxide into the hydroxyl radical ~W:Free_radical_damage_to_DNA
-! Lipid peroxidation, Glycation, Superoxide dismutation, Transamination, Oxidative phosphorylation
+! Saponification, Glycation, Superoxide dismutation, Transamination, Oxidative phosphorylation
 > Free ferrous iron plus hydrogen peroxide gives the hydroxyl radical. This is why cells lock iron away in ferritin. ~W:Ferritin
 
 @ Lipid peroxidation
@@ -122,7 +122,7 @@
 1 It protects cells that live with oxygen ~W:Superoxide_dismutase
 2 Some bacteria make it to survive attack by white blood cells ~W:Superoxide_dismutase
 2 Humans have three forms: in the cytoplasm, in mitochondria and outside cells ~W:Superoxide_dismutase
-3 Its product is still harmful and must be broken down by catalase ~W:Superoxide_dismutase
+3 Its product is still harmful and is broken down by other enzymes such as catalase ~W:Superoxide_dismutase
 4 The form in the cytoplasm needs copper and zinc ~M:D000072105
 4 Making too much of it has been linked to the neural disorders of Down syndrome ~W:Superoxide_dismutase
 5 Mutations in it can cause familial amyotrophic lateral sclerosis ~W:Superoxide_dismutase M:D000072105
@@ -133,12 +133,12 @@
 @ Metastatic calcification
 1 The deposits can be seen on an x-ray ~W:Ectopic_calcification
 2 It can affect the heart and kidneys ~W:Vitamin_D_toxicity
-3 It can form a band across the cornea ~W:Band_keratopathy
+2 It can form a band across the cornea ~W:Band_keratopathy
 4 Too much parathyroid hormone can bring it about ~W:Ectopic_calcification
 4 Vitamin D poisoning causes it in soft tissues ~W:Vitamin_D_toxicity
 4 Milk-alkali syndrome can cause it ~W:Calcinosis
 4 In end-stage kidney disease, disturbed calcium and phosphate balance puts it in vessel walls ~W:Calciphylaxis
-5 By definition, it needs a high blood calcium ~W:Band_keratopathy
+5 It usually reflects a high level of calcium in the blood ~W:Band_keratopathy W:Calcinosis
 ! Dystrophic calcification, Myositis ossificans, Enzymatic fat necrosis, Tumoral calcinosis, Psammoma body
 > High blood calcium points to metastatic calcification. Dead tissue with a normal blood calcium points to the dystrophic kind. ~W:Band_keratopathy N:C35992
 
@@ -215,7 +215,7 @@
 
 @ Phospholipase A2
 1 This enzyme takes part in inflammation ~W:Phospholipase_A2
-2 It needs calcium to work ~W:Phospholipase_A2
+2 Depending on the type, it is calcium-dependent or calcium-independent ~N:C16979
 3 A form of it in snake venom breaks open red blood cells ~W:Snake_venom
 4 Glucocorticoids suppress it by raising annexin A1 ~W:Annexin_A1
 4 Trypsin activates its pancreatic form, which helps digest fat in the diet ~W:Phospholipase_A2
@@ -227,11 +227,11 @@
 
 @ Lipoxin
 1 It takes part in regulating the immune system ~M:D044045
-2 It reduced the severity of eczema in a clinical trial ~W:Specialized_pro-resolving_mediators
+2 Analogs of it reduced the severity of eczema in a trial of infants ~W:Specialized_pro-resolving_mediators
 2 Making it takes the enzyme that zileuton blocks ~W:Arachidonate_5-lipoxygenase
 3 It is a trihydroxy derivative of arachidonic acid ~M:D044045
 3 It shares a receptor with bacterial formyl peptides ~W:Formyl_peptide_receptor_2
-4 It forms later in inflammation than the chemotactic leukotrienes ~W:Arachidonate_5-lipoxygenase
+3 It forms later in inflammation than the chemotactic leukotrienes ~W:Arachidonate_5-lipoxygenase
 4 COX-2 that aspirin has changed can still help make a form of it ~W:Specialized_pro-resolving_mediators
 5 It helps end inflammation by keeping more leukocytes from entering the tissue ~W:Arachidonate_5-lipoxygenase
 ! Leukotriene B4, Prostaglandin E2, Thromboxane A2, Prostacyclin, Leukotriene C4
@@ -313,10 +313,10 @@
 1 It takes part in wound healing ~W:Growth_factor
 2 Alpha granules store it ~M:D010982
 2 It acts through a receptor tyrosine kinase ~N:C20448
-4 It makes fibroblasts and smooth muscle cells divide ~W:Platelet-derived_growth_factor
+3 Fibroblasts, smooth muscle cells and glial cells all divide in response to it ~W:Platelet-derived_growth_factor
 4 A recombinant form is put on diabetic foot ulcers ~W:Becaplermin
 4 Imatinib inhibits its receptor ~N:C62035
-4 Its beta receptor marks activated stellate cells as the liver scars ~W:Platelet-derived_growth_factor
+3 Its beta receptor marks activated stellate cells as the liver scars ~W:Platelet-derived_growth_factor
 5 The sis oncogene comes from the gene for its B chain ~W:Platelet-derived_growth_factor
 5 In dermatofibrosarcoma protuberans, t(17;22) joins its gene to a collagen gene ~N:C52453
 ! Vascular endothelial growth factor, Transforming growth factor beta, Erythropoietin, Thrombopoietin, Interleukin-1
@@ -337,13 +337,13 @@
 @ Epithelioid cell
 1 It is part of the immune system ~N:C12559
 2 It belongs to the mononuclear phagocytes ~N:C12559
-3 Prolonged stimulation by an antigen produces it ~M:D015622
+2 Prolonged stimulation by an antigen produces it ~M:D015622
 3 It surrounds a center of mucin in granuloma annulare ~W:Granuloma_annulare
 4 It is absent from lepromatous leprosy but present in the tuberculoid form ~W:Lepromatous_leprosy
 4 Several of them can fuse into a Langhans giant cell ~W:Langhans_giant_cell
 5 This macrophage has pink cytoplasm and a long nucleus shaped like the sole of a shoe ~W:Granuloma
 5 It is the activated macrophage packed into a granuloma ~W:Granuloma M:D015622
-! Foam cell, Plasma cell, Mast cell, Langerhans cell, Lymphocyte
+! Foam cell, Plasma cell, Mast cell, Langerhans cell, Eosinophil
 > When antigen cannot be cleared, macrophages turn into large pink cells with slipper-shaped nuclei and build a granuloma. ~W:Granuloma M:D015622
 
 @ Multinucleated giant cell

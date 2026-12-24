@@ -33,7 +33,7 @@ The snRNPs let go of the lariat and are used again
 The microRNA gene is transcribed into a long primary RNA
 Drosha trims the transcript to a short hairpin
 The hairpin is exported to the cytoplasm
-Dicer processes it into a mature microRNA
+Dicer processes the hairpin into a mature microRNA
 The microRNA is loaded into the RISC complex
 RISC pairs with the 3' UTR of a messenger RNA
 Less protein is made from that message
@@ -75,7 +75,7 @@ The target cell's DNA is chopped up and its membrane blebs
 @cw38_autophagy | biochem path | multi.cell | L | A starving cell digests its own worn-out mitochondria
 Falling nutrient levels quiet the kinase mTOR
 The ULK1 kinase is freed from inhibition
-A curved double membrane starts to grow around them
+A curved double membrane grows around the mitochondria
 The membrane closes into an autophagosome
 The autophagosome fuses with a lysosome
 Hydrolases break down the mitochondria
@@ -126,12 +126,12 @@ An early stop codon cuts the protein short
 ~ W:CRISPR_gene_editing W:Indel O:microbiology/11-5-mutations
 
 @cw38_imprint | gen | multi.genetics | H | One chromosome's imprint across three generations
-A sperm with a paternal imprint fertilizes an egg
-The embryo, a girl, copies the mark as its cells divide
+A sperm with a paternal imprint conceives a girl
+The embryo copies the mark as its cells divide
 The mark is erased in her germ cells
 A maternal imprint is set as her eggs develop
 Her egg passes the chromosome to a son
-The son's sperm carry a paternal imprint again
+The son's sperm carry a paternal imprint
 > The imprint shows the sex of the parent who passed the gene on, not of the grandparent. It is a methylation mark, so the DNA sequence never changes.
 ~ W:Genomic_imprinting W:Non-Mendelian_inheritance M:D018392
 
@@ -179,7 +179,7 @@ The child's bones break easily
 
 @cw38_gprotein_cycle | pharm biochem | multi.pharm | H | A G protein is switched on and off again
 An agonist binds the resting receptor
-The receptor changes shape inside the cell
+The inner face of the receptor changes shape
 The alpha subunit trades GDP for GTP
 The alpha subunit parts from the beta-gamma pair
 The alpha subunit acts on its target enzyme
@@ -196,8 +196,8 @@ Epinephrine binds the beta-2 receptors that are still free
 Cyclic AMP rises in the arteriolar smooth muscle
 The arterioles widen even more
 Blood pressure falls further
-> Epinephrine normally tightens vessels through alpha-1 and widens them through beta-2. Take alpha-1 away and only the widening is left. Any alpha-1 blocker can set up this reversal.
-~ W:Chlorpromazine W:Vasodilation W:Adrenergic_receptor W:Alpha-1_adrenergic_receptor W:Adrenaline
+> Epinephrine normally tightens vessels through alpha-1 and widens them through beta-2. Take alpha-1 away and only the widening is left. An alpha blocker such as phentolamine can set up the same reversal.
+~ W:Chlorpromazine W:Vasodilation W:Adrenergic_receptor W:Phentolamine W:Adrenaline
 
 @cw38_trial_phases | pharm stats | multi.pharm | H | A new drug goes from the lab to the drugstore and back
 The drug is tested in cell cultures and animals
@@ -219,13 +219,13 @@ Muscle fibers are damaged and break down
 Myoglobin leaks into the blood
 The urine turns dark
 > Grapefruit inhibits CYP3A4, so drugs that this enzyme clears rise in the blood. Lovastatin is affected like simvastatin. Rifampin does the opposite and lowers such drugs.
-~ W:Statin W:Simvastatin W:CYP3A4 W:Rhabdomyolysis
+~ W:Statin W:Simvastatin W:CYP3A4 W:Rhabdomyolysis W:Rifampicin
 
 @cw38_diazepam | pharm | multi.pharm | H | A diazepam tablet leaves the body by way of oxazepam
 The drug crosses the wall of the small intestine
 Portal blood carries it to the liver
-CYP enzymes remove a methyl group
-The product gains a hydroxyl group and becomes oxazepam
+CYP enzymes remove a methyl group and leave nordazepam
+Nordazepam gains a hydroxyl group and becomes oxazepam
 Oxazepam is joined to glucuronic acid
 The water-soluble conjugate leaves in the urine
 > Phase I oxidation often leaves an active drug and needs CYP enzymes. Lorazepam, oxazepam and temazepam need only glucuronidation, so they have few drug interactions.

@@ -1,0 +1,263 @@
+@ PRPP synthetase
+2 Requires magnesium and acts only on ATP coordinated with it ~W:Ribose-phosphate_diphosphokinase
+2 Its genes sit on the X chromosome ~W:Ribose-phosphate_diphosphokinase
+2 ADP shuts it down at a regulatory site, while inorganic phosphate turns it on ~W:Ribose-phosphate_diphosphokinase
+3 Its product is needed to build both purines and pyrimidines, and to salvage purine bases ~W:Ribose-phosphate_diphosphokinase
+3 Joins the pentose phosphate pathway to nucleotide building by using up ribose 5-phosphate ~W:Ribose-phosphate_diphosphokinase
+4 Loss-of-function variants cause X-linked nerve damage with deafness and failing vision ~H:OMIM:311070 D:0110210
+4 Overactive variants cause gout together with sensorineural deafness, ataxia and weak muscle tone ~W:Ribose-phosphate_diphosphokinase
+5 Moves a diphosphate group from ATP onto ribose 5-phosphate ~W:Ribose-phosphate_diphosphokinase
+! Glutamine-PRPP amidotransferase, HGPRT, Xanthine oxidase, Transketolase, Adenosine deaminase
+> Overactive PRPP synthetase floods purine synthesis, so uric acid rises and gout follows. ~W:Ribose-phosphate_diphosphokinase
+
+@ IMP dehydrogenase
+2 Uses NAD+ and works as a tetramer ~W:Inosine-5′-monophosphate_dehydrogenase
+2 One of its two isozymes is upregulated in proliferating cells and tumors ~W:Inosine-5′-monophosphate_dehydrogenase
+3 Defects in one of its two genes cause retinitis pigmentosa ~W:IMPDH1
+3 Blocking it hits lymphocytes hardest, because they rely on making purines from scratch ~W:Mycophenolic_acid
+4 Runs the rate-limiting step in the de novo synthesis of guanine nucleotides ~W:IMPDH2 N:C129395
+4 The monophosphate form of ribavirin inhibits it, which drains the cell of GTP ~W:Ribavirin
+5 Mycophenolate blocks this enzyme to prevent transplant rejection ~W:Inosine-5′-monophosphate_dehydrogenase
+5 Makes xanthosine monophosphate (XMP), which then becomes GMP ~W:Xanthosine_monophosphate W:Inosine-5′-monophosphate_dehydrogenase
+! Dihydroorotate dehydrogenase, HGPRT, Xanthine oxidase, Adenosine deaminase, Thymidylate synthase
+> Mycophenolate blocks it. T and B cells run short of guanine nucleotides, while most other cells get by on salvage. ~W:Mycophenolic_acid
+
+@ Dihydroorotate dehydrogenase
+2 Carries FMN as its cofactor ~W:Dihydroorotate_dehydrogenase
+2 Inhibiting it slows rapidly dividing cells, above all lymphocytes ~W:Leflunomide
+3 Hands the electrons it removes to ubiquinone ~W:Dihydroorotate_dehydrogenase
+3 Recessive mutations cause Miller syndrome, with abnormal face and limb development ~W:Miller_syndrome D:0111259
+4 Runs the one step of de novo pyrimidine synthesis that takes place in mitochondria ~W:Pyrimidine_metabolism W:Dihydroorotate_dehydrogenase
+4 Teriflunomide blocks it to cut relapses in multiple sclerosis ~O:pharmacology/11-4-drugs-used-in-the-treatment-of-multiple-sclerosis
+5 Target of leflunomide in rheumatoid arthritis ~M:D000077339 W:Leflunomide
+! Carbamoyl phosphate synthetase II, UMP synthase, IMP dehydrogenase, Thymidylate synthase, Dihydrofolate reductase
+> Leflunomide blocks it, so activated lymphocytes cannot make the pyrimidines they need to divide. ~N:C1128 W:Leflunomide
+
+@ UMP synthase
+1 Works in the cytosol ~W:Pyrimidine_metabolism
+2 Infants with a deficiency of it show failure to thrive and developmental delay ~W:Orotic_aciduria
+3 A single protein that carries two different enzyme activities ~W:Uridine_monophosphate_synthase
+3 Its inherited lack is treated with uridine compounds that bypass the missing enzyme ~W:Orotic_aciduria
+4 Its lack causes megaloblastic anemia that neither vitamin B12 nor folate corrects ~W:Orotic_aciduria
+4 Joins orotate to a ribose phosphate, then removes a carboxyl group ~W:Uridine_monophosphate_synthase
+5 Catalyzes the last two steps of the de novo pathway to the first uracil nucleotide ~W:Uridine_monophosphate_synthase W:Pyrimidine_metabolism
+5 Deficiency fills the urine with orotic acid while the urea cycle keeps working normally ~W:Orotic_aciduria
+! Dihydroorotate dehydrogenase, Ornithine transcarbamylase, Thymidylate synthase, Methionine synthase, Carbamoyl phosphate synthetase II
+> High orotic acid with megaloblastic anemia and normal ammonia points here. High ammonia without the anemia points to OTC deficiency. ~W:Orotic_aciduria
+
+@ Acetoacetate
+1 Made in liver mitochondria ~W:Acetoacetic_acid
+2 The brain burns it when glucose runs low ~W:Acetoacetic_acid
+2 Heart muscle and renal cortex prefer it to glucose ~W:Acetoacetic_acid
+3 Must receive a CoA group from succinyl-CoA before tissues can use it as fuel ~W:Acetoacetic_acid
+4 Loses carbon dioxide on its own to become acetone ~W:Acetoacetic_acid W:Ketone_bodies
+4 Reducing its ketone group to an alcohol gives beta-hydroxybutyrate ~W:Ketone_bodies
+5 The ketone body that turns a nitroprusside urine dipstick purple ~W:Acetoacetic_acid
+5 Left behind when HMG-CoA gives up an acetyl-CoA ~W:Acetoacetic_acid
+! Beta-hydroxybutyrate, Lactate, Pyruvate, Malonyl-CoA, Oxaloacetate
+> Urine dipsticks see acetoacetate but miss beta-hydroxybutyrate, so they can underestimate ketoacidosis. ~W:Acetoacetic_acid W:Ketonuria
+
+@ Thiophorase
+1 A mitochondrial enzyme ~W:Ketolysis N:C158470
+2 Its deficiency can start in the neonatal period with vomiting and tachypnea ~H:OMIM:245050
+2 Lets the heart, brain and skeletal muscle draw on a fasting fuel ~W:Ketolysis
+3 Inherited lack of it brings attacks of ketoacidosis during illness ~W:Succinyl-CoA:3-oxoacid_CoA_transferase_deficiency
+3 People who lack it may have ketones in blood and urine even when well ~W:Succinyl-CoA:3-oxoacid_CoA_transferase_deficiency
+4 Turns acetoacetate back into acetoacetyl-CoA ~W:Acetoacetic_acid
+5 The liver lacks it and so cannot burn the ketone bodies it makes ~W:Ketone_bodies
+! HMG-CoA synthase, HMG-CoA lyase, Carnitine palmitoyltransferase I, HMG-CoA reductase, Hormone-sensitive lipase
+> The liver makes ketone bodies but has no thiophorase, so it exports all of them to other tissues. ~W:Ketone_bodies W:Ketogenesis
+
+@ Allosteric regulation
+1 Can either raise or lower the activity of an enzyme ~W:Allosteric_regulation
+2 Often works by changing the shape of a protein ~W:Allosteric_regulation
+3 Used in feedback inhibition, when an end product slows an enzyme early in its pathway ~W:Allosteric_regulation O:microbiology/8-1-energy-matter-and-enzymes
+3 Shifts proteins between a tense, low-affinity state and a relaxed, high-affinity one ~W:Allosteric_enzyme W:Monod–Wyman–Changeux_model
+4 Explains how 2,3-BPG lowers the oxygen affinity of hemoglobin ~W:Allosteric_regulation
+4 Described by two models, one concerted and one sequential ~W:Allosteric_regulation
+4 Enzymes under this control tend to show a sigmoid velocity curve ~W:Allosteric_enzyme
+5 An effector binds away from the active site and changes how well the substrate binds ~W:Allosteric_regulation M:D000494
+! Competitive inhibition, Covalent modification, Zymogen activation, Irreversible inhibition, Enzyme induction
+> Allosteric effectors bind at their own site. ATP slows phosphofructokinase this way when energy is plentiful. ~W:Allosteric_regulation
+
+@ Rate-limiting step
+2 Real pathways tend to share this kind of control among several reactions ~W:Rate-limiting_step_(biochemistry)
+3 Gamma-glutamylcysteine formation holds this place in glutathione synthesis ~N:C2130
+3 Tyrosine hydroxylase holds this position in catecholamine synthesis ~W:Tyrosine_hydroxylase
+3 May or may not be the same reaction as the committed one ~W:Committed_step
+4 HMG-CoA reductase runs it in cholesterol synthesis, which is why statins work ~W:HMG-CoA_reductase M:D019821
+4 On an energy diagram, the reaction with the highest transition state ~O:organic-chemistry/11-4-the-sn1-reaction
+5 The slowest reaction of a sequence, which acts as its bottleneck ~O:organic-chemistry/11-4-the-sn1-reaction W:Committed_step
+! Substrate-level phosphorylation, Reaction equilibrium, Allosteric regulation, Feedback inhibition, Enzyme induction
+> No pathway runs faster than its bottleneck, so a drug aimed there has the most effect: statins hit it in cholesterol synthesis. ~O:organic-chemistry/11-4-the-sn1-reaction W:HMG-CoA_reductase
+
+@ Lineweaver-Burk plot
+2 Less accurate than nonlinear regression ~W:Lineweaver–Burk_plot
+2 Serves to estimate the kinetic parameters of an enzyme ~W:Lineweaver–Burk_plot
+3 Measurements at low substrate concentration sway its slope the most ~W:Lineweaver–Burk_plot
+3 Redraws the Michaelis-Menten equation as a straight line ~W:Lineweaver–Burk_plot
+4 Adding a competitive inhibitor leaves its y-intercept unchanged ~W:Lineweaver–Burk_plot
+4 Adding a pure noncompetitive inhibitor raises its y-intercept but leaves the x-intercept alone ~W:Lineweaver–Burk_plot
+5 An uncompetitive inhibitor gives it a second line parallel to the first ~W:Uncompetitive_inhibition W:Lineweaver–Burk_plot
+! Michaelis-Menten curve, Dose-response curve, Oxygen dissociation curve, Kaplan-Meier curve, Scatchard plot
+> Same y-intercept means competitive, same x-intercept means noncompetitive, parallel lines mean uncompetitive. ~W:Lineweaver–Burk_plot W:Uncompetitive_inhibition
+
+@ Very-long-chain fatty acid
+2 Reducing it in the diet does not lower blood levels, as the body can produce most of it ~W:Zellweger_syndrome
+2 Usually measured in plasma by gas chromatography and mass spectrometry ~W:Adrenoleukodystrophy
+3 Its buildup harms myelin, the adrenal cortex and Leydig cells ~W:Adrenoleukodystrophy
+3 Broken down to a medium length in one organelle, then shuttled to mitochondria ~W:Peroxisome
+4 Cerotic acid, with 26 carbons, is the usual example ~N:C68439 W:Adrenoleukodystrophy
+4 Raised in plasma in Zellweger syndrome ~W:Zellweger_syndrome
+5 Has an alkyl tail of more than 21 carbon atoms ~N:C68439
+5 A faulty ABCD1 transporter keeps it out of peroxisomes, so it piles up ~W:Adrenoleukodystrophy
+! Medium-chain fatty acid, Palmitate, Arachidonic acid, Triglyceride, Cholesterol
+> These chains are too long for mitochondria, so peroxisomes must shorten them. They pile up in adrenoleukodystrophy and Zellweger syndrome. ~W:Beta_oxidation W:Adrenoleukodystrophy W:Zellweger_syndrome
+
+@ Acetaldehyde
+2 Tobacco smoke contains it ~W:Acetaldehyde N:C44328
+2 Listed as a proven human carcinogen ~W:Acetaldehyde
+2 Binds covalently to proteins in the cell and forms toxic adducts ~W:Ethanol_metabolism
+3 Yeast make it by taking carbon dioxide off pyruvate ~O:biology-2e/7-5-metabolism-without-oxygen
+4 High blood levels bring facial flushing, palpitations and nausea after a drink ~W:Aldehyde_dehydrogenase
+4 Removed slowly in people with the mutant ALDH2 allele, who tolerate alcohol poorly ~W:Aldehyde_dehydrogenase
+5 Builds up when someone who takes disulfiram drinks alcohol ~W:Disulfiram O:pharmacology/15-3-alcohol-use-disorder-drugs
+5 Formed when alcohol dehydrogenase oxidizes ethanol ~W:Acetaldehyde W:Alcohol_dehydrogenase
+! Formaldehyde, Acetate, Acetone, Formic acid, Glycolic acid
+> Ethanol becomes acetaldehyde, then acetate. Disulfiram blocks the second step and makes drinking miserable. ~W:Ethanol_metabolism W:Disulfiram
+
+@ Glycogenin
+2 Takes its glucose units from UDP-glucose ~W:Glycogenin
+2 Muscle and liver make different forms from separate genes ~W:Glycogenin
+2 Faulty copies in muscle cause weakness and cardiomyopathy ~D:0050579 H:ORPHA:263297
+3 Works as a pair of identical subunits, each holding one growing sugar chain ~W:Glycogenesis W:Glycogen
+4 Lays down a starter chain of about eight glucose units, then a synthase takes over ~W:Glycogenin W:Glycogen
+4 Stays covalently bound to the reducing end of the finished polymer ~W:Glycogenin
+5 Attaches the first glucose to a tyrosine of its own ~W:Glycogenin
+! Glycogen synthase, Branching enzyme, Debranching enzyme, Phosphoglucomutase, UDP-glucose pyrophosphorylase
+> Glycogen synthase can only lengthen a chain. Glycogenin starts one on its own tyrosine. ~W:Glycogenin
+
+@ Phosphorylase kinase
+2 Adds phosphate to serine residues of its target ~W:Phosphorylase_kinase
+2 Glucagon and epinephrine both raise its activity through cAMP ~W:Phosphorylase_kinase M:D050261
+3 Its alpha and beta subunits hold back catalysis until a cAMP-dependent enzyme modifies them ~W:Phosphorylase_kinase
+3 Its liver deficiency is usually X-linked: enlarged liver, slowed growth, low blood sugar with ketosis ~W:Glycogen_storage_disease_type_IX N:C122662
+4 A giant complex of four alpha, four beta, four gamma and four delta subunits ~W:Phosphorylase_kinase
+5 Calcium activates it through a built-in calmodulin subunit ~W:Phosphorylase_kinase
+5 Converts the enzyme that cuts glycogen from its less active b form to its active a form ~W:Phosphorylase_kinase M:D010764
+! Protein kinase A, Glycogen synthase, Protein phosphatase 1, Debranching enzyme, Phosphoglucomutase
+> Two signals meet here: hormones act through protein kinase A, and muscle contraction acts through calcium and calmodulin. ~W:Phosphorylase_kinase
+
+@ Glyceraldehyde-3-phosphate dehydrogenase
+1 A cytosolic enzyme made of four identical subunits ~W:Glyceraldehyde_3-phosphate_dehydrogenase
+2 Also takes part in starting apoptosis under oxidative stress ~W:Glyceraldehyde_3-phosphate_dehydrogenase
+2 Holds its substrate on a cysteine as a high-energy thioester ~W:Glyceraldehyde_3-phosphate_dehydrogenase
+3 A housekeeping protein used as the loading control on Western blots ~W:Glyceraldehyde_3-phosphate_dehydrogenase
+4 Its glycolytic reaction turns NAD+ into NADH ~W:Glyceraldehyde_3-phosphate_dehydrogenase O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+4 Arsenate can enter its reaction and form an unstable product, so glycolysis loses an ATP ~W:Glycolysis W:Arsenic_poisoning
+5 Makes 1,3-bisphosphoglycerate in the sixth step of glycolysis ~W:Glyceraldehyde_3-phosphate_dehydrogenase
+! Phosphoglycerate kinase, Pyruvate kinase, Lactate dehydrogenase, Enolase, Triosephosphate isomerase
+> It earns the NADH of glycolysis. Arsenate lets the pathway run on but wipes out the ATP of the next step. ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism W:Glycolysis
+
+@ Citrate
+2 A molecule with six carbons and three carboxyl groups ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+3 A massive blood transfusion can lower serum calcium because of it ~W:Blood_transfusion
+3 Aconitase rearranges it into its isomer ~O:organic-chemistry/29-7-the-citric-acid-cycle
+4 Keeps blood in coagulation test tubes from clotting by binding calcium ~W:Anticoagulant W:Prothrombin_time
+4 A low urine level of it favors calcium kidney stones ~W:Kidney_stone_disease
+4 Slows phosphofructokinase-1 and switches on acetyl-CoA carboxylase ~W:Phosphofructokinase_1 W:Acetyl-CoA_carboxylase
+5 Carries acetyl groups out of the mitochondrion for fatty acid synthesis ~W:Fatty_acid_synthesis
+5 Formed when acetyl-CoA joins oxaloacetate ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle W:Fatty_acid_synthesis
+! Oxaloacetate, Malate, Succinyl-CoA, Alpha-ketoglutarate, Lactate
+> When it leaves the mitochondrion it signals plenty: glycolysis slows and fatty acid synthesis starts. ~W:Fatty_acid_synthesis W:Acetyl-CoA_carboxylase W:Phosphofructokinase_1
+
+@ Glutathione reductase
+1 An enzyme made of two identical subunits ~W:Glutathione_reductase
+2 Carries FAD as a prosthetic group ~W:Glutathione_reductase
+3 Inherited lack of it is tied to cataracts and hemolysis after eating fava beans ~H:OMIM:618660 W:Glutathione_reductase
+3 The malaria parasite has its own version, which makes it a drug target ~W:Glutathione_reductase
+4 Its activity in red cells is used to check riboflavin status ~W:Riboflavin
+4 Stalls in G6PD deficiency because NADPH runs short ~W:Glutathione_reductase
+5 Spends one NADPH to turn GSSG into two GSH ~W:Glutathione_reductase
+! Glutathione peroxidase, Catalase, Superoxide dismutase, Transketolase, Glutathione S-transferase
+> G6PD supplies the NADPH, this enzyme uses it to restore GSH, and peroxidase then spends GSH on hydrogen peroxide. ~W:Glutathione_reductase W:Glucose-6-phosphate_dehydrogenase_deficiency
+
+@ Substrate-level phosphorylation
+2 Takes place in the cytosol and also in the mitochondrial matrix ~W:Substrate-level_phosphorylation
+3 A quick but less efficient way to make ATP ~W:Substrate-level_phosphorylation
+3 Muscle leans on it when oxygen runs out ~W:Substrate-level_phosphorylation
+4 Makes ATP without any proton gradient or outside electron acceptor ~W:Substrate-level_phosphorylation
+4 Serves human erythrocytes, which have no mitochondria, as their source of ATP ~W:Substrate-level_phosphorylation
+5 Succinyl-CoA synthetase does it in the Krebs cycle and makes GTP or ATP ~W:Succinyl_coenzyme_A_synthetase
+5 The phosphoglycerate kinase and pyruvate kinase steps of glycolysis work this way ~O:biology-2e/7-2-glycolysis
+! Oxidative phosphorylation, Photophosphorylation, Beta-oxidation, Chemiosmosis, Electron transport chain
+> A reactive intermediate hands its phosphate straight to ADP, with no oxygen and no proton gradient. ~W:Substrate-level_phosphorylation O:biology-2e/7-1-energy-in-living-systems
+
+@ Glucose-6-phosphate
+2 Its charge traps it inside the cell ~W:Phosphorylation W:Gluconeogenesis
+3 Muscle lacks the enzyme that would free its sugar for release into the blood ~W:Phosphoglucomutase
+3 Hydrolyzed in the endoplasmic reticulum so that the liver can release free sugar ~W:Gluconeogenesis W:Glucose_6-phosphatase
+4 Turns on glycogen synthase by binding to a regulatory site ~W:Glycogen_synthase
+4 Builds up in the liver in von Gierke disease ~W:Glycogen_storage_disease_type_I
+4 Its oxidation is the rate-limiting step of the HMP shunt and yields NADPH ~W:Glucose-6-phosphate_dehydrogenase_deficiency W:Pentose_phosphate_pathway
+5 Strongly inhibits hexokinases I to III, which make it, but not hexokinase IV of the liver ~W:Hexokinase
+5 During glycogen breakdown, a mutase makes it by moving a group from carbon 1 to carbon 6 ~W:Phosphoglucomutase
+! Fructose 6-phosphate, Fructose 1,6-bisphosphate, Ribose 5-phosphate, UDP-glucose, Glyceraldehyde 3-phosphate
+> It stands at a crossroads: glycolysis, glycogen, the pentose phosphate pathway, or free glucose from the liver. ~W:Phosphoglucomutase
+
+@ Carnitine palmitoyltransferase II
+1 Sits on the inner mitochondrial membrane ~W:Carnitine_palmitoyltransferase_II
+2 Infants who lack it can have low glucose with low ketones during a fever ~W:Carnitine_palmitoyltransferase_II_deficiency
+2 A fatal newborn form of its deficiency affects liver, heart and brain ~W:Carnitine_palmitoyltransferase_II_deficiency N:C114766
+3 Prolonged exercise, fasting or cold sets off muscle pain in adults who lack it ~W:Carnitine_palmitoyltransferase_II_deficiency
+4 Its lack is the most frequent cause of inherited myoglobinuria ~W:Carnitine_palmitoyltransferase_II_deficiency
+4 People who lack it can be well between attacks of rhabdomyolysis and red-brown urine ~W:Carnitine_palmitoyltransferase_II_deficiency
+5 Puts long acyl chains back onto CoA on the matrix side, ready for beta-oxidation ~W:Beta_oxidation W:Carnitine_palmitoyltransferase_II_deficiency
+! Carnitine palmitoyltransferase I, Carnitine-acylcarnitine translocase, MCAD, Hormone-sensitive lipase, Acyl-CoA synthetase
+> CPT I loads long chains onto carnitine, CPT II unloads them in the matrix. Adults who lack CPT II get rhabdomyolysis with long exercise or fasting. ~W:Beta_oxidation W:Carnitine_palmitoyltransferase_II_deficiency
+
+@ Creatine
+2 Taken as a supplement by athletes who want more power ~O:anatomy-and-physiology-2e/10-6-exercise-and-muscle-performance
+2 Most of the body's store lies in skeletal muscle ~W:Creatine
+3 A guanidino compound that the kidney starts and the liver finishes ~W:Creatinine
+4 Boys with a faulty X-linked transporter cannot get it into the brain ~W:Creatine
+4 Its phosphorylated form remakes ATP in the first seconds of contraction ~O:anatomy-and-physiology-2e/10-5-types-of-muscle-fibers O:anatomy-and-physiology-2e/10-3-muscle-fiber-contraction-and-relaxation
+5 Built from glycine and arginine, with a methyl group from S-adenosylmethionine ~W:Creatine
+5 Its breakdown product in the blood is a routine marker of kidney function ~W:Creatinine M:D003401
+! Carnitine, Taurine, Choline, Glutamine, Urea
+> Phosphocreatine refills ATP in the first seconds of effort. Its waste product, creatinine, tracks kidney function. ~O:anatomy-and-physiology-2e/10-5-types-of-muscle-fibers W:Creatinine
+
+@ Ceramide
+2 A waxy lipid of cell membranes ~W:Ceramide
+2 Its synthesis starts by joining serine to palmitate ~W:Ceramide
+2 High levels of it can blunt insulin signaling ~W:Ceramide
+3 A lipid second messenger that pushes cells toward apoptosis ~W:Ceramide N:C359
+4 Fills the space between corneocytes with cholesterol and fatty acids to hold water in ~W:Ceramide
+4 Released when sphingomyelinase cuts its membrane substrate ~W:Ceramide W:Sphingomyelin_phosphodiesterase
+5 The shared core to which sugars are added to make cerebrosides and gangliosides ~W:Sphingolipid
+5 Piles up in Farber disease, with a hoarse cry, painful joints and skin nodules ~W:Farber_disease
+! Sphingosine-1-phosphate, Diacylglycerol, Phosphatidylcholine, Cholesterol, Ganglioside
+> Ceramide is sphingosine plus a fatty acid. Add phosphocholine for sphingomyelin, or sugars for cerebrosides and gangliosides. ~W:Sphingolipid W:Farber_disease
+
+@ Sphingomyelin
+2 Sits mainly in the outer leaflet of the plasma membrane ~W:Lysenin W:Phospholipid_scramblase
+2 Plentiful in the brain and in the sheath around nerve fibers ~M:D013109 O:organic-chemistry/27-3-phospholipids
+3 Beta toxin of Staphylococcus aureus breaks it down to lyse cells ~W:Staphylococcus_aureus_beta_toxin
+4 Its level in amniotic fluid stays flat late in pregnancy while lecithin climbs ~W:Lecithin–sphingomyelin_ratio
+4 A membrane phospholipid with no glycerol backbone ~O:organic-chemistry/27-3-phospholipids M:D013109
+5 Made by adding a phosphocholine head to ceramide ~W:Sphingolipid
+5 Fills lysosomes in Niemann-Pick disease types A and B ~W:Niemann–Pick_disease
+! Phosphatidylcholine, Phosphatidylserine, Galactocerebroside, Ganglioside, Sulfatide
+> An amniotic fluid sample with much more lecithin than sphingomyelin means mature fetal lungs. ~W:Lecithin–sphingomyelin_ratio
+
+@ Uncompetitive inhibition
+2 Adding more substrate cannot overcome it ~W:Uncompetitive_inhibition
+2 Lowers the maximum velocity of an enzyme ~W:Enzyme_inhibitor
+3 Rare in practice, and met mostly in reactions with two substrates ~W:Uncompetitive_inhibition
+3 Makes the enzyme look as if it binds its substrate more tightly ~W:Enzyme_inhibitor
+4 Grows stronger as the substrate concentration rises ~W:Enzyme_inhibitor W:Uncompetitive_inhibition
+4 Lowers Km and Vmax in the same proportion ~W:Uncompetitive_inhibition
+5 The blocker binds only the enzyme-substrate complex, never the free enzyme ~W:Uncompetitive_inhibition W:Enzyme_inhibitor
+5 Gives parallel lines on a double reciprocal plot ~W:Uncompetitive_inhibition W:Lineweaver–Burk_plot
+! Competitive inhibition, Noncompetitive inhibition, Irreversible inhibition, Feedback inhibition, Suicide inhibition
+> It locks onto the enzyme-substrate complex, so both Km and Vmax fall and the double reciprocal lines run parallel. ~W:Uncompetitive_inhibition W:Enzyme_inhibitor

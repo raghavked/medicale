@@ -1,0 +1,143 @@
+@tw33_01 | pharm biochem | multi.chemo | H
+Holds cells in G1 by blocking CDK4/6: Palbociclib | Ribociclib | Abemaciclib | Trilaciclib
+Stops DNA copying in S phase: Cytarabine | Gemcitabine | Hydroxyurea | Methotrexate
+Jams the mitotic spindle in M phase: Vinblastine | Vinorelbine | Docetaxel | Eribulin
+Alkylates DNA in any phase: Carmustine | Dacarbazine | Cyclophosphamide | Melphalan
+> Alkylators do not wait for a phase, so the dose matters most. S-phase and M-phase drugs only catch cells that are dividing. Trilaciclib rests the marrow in G1 while chemotherapy is given.
+~ N:C49176 W:Palbociclib N:C123281 W:Trilaciclib W:CDK_inhibitor N:C95701 W:Ribociclib W:Abemaciclib W:Antimetabolite W:Treatment_of_lung_cancer W:Hydroxycarbamide N:C560 W:Vinblastine W:Discovery_and_development_of_tubulin_inhibitors W:Docetaxel W:Eribulin N:C349 N:C411 W:Chemotherapy
+
+@tw33_02 | pharm | multi.chemo | H
+Vemurafenib: Melanoma with V600E | Hairy cell leukemia | Photosensitivity | Erdheim-Chester disease
+Trastuzumab: Reduced ejection fraction | HER2-positive stomach cancer | Antibody-dependent toxicity | Binds outside the cell
+Ibrutinib: Atrial fibrillation | Bruising and bleeding | Graft-versus-host disease | Waldenström macroglobulinemia
+Everolimus: Prevents transplant rejection | Tumors of tuberous sclerosis | Binds FKBP12 | Fasting hyperglycemia
+> Two of these reach the heart: trastuzumab weakens the pump, ibrutinib upsets the rhythm. Transplants are a trap too: everolimus protects the graft from the host, ibrutinib treats a host attacked by the graft.
+~ W:Vemurafenib N:C160140 W:Trastuzumab W:HER2 N:C60766 W:Trastuzumab_deruxtecan W:Ibrutinib W:Waldenström_macroglobulinemia W:Graft-versus-host_disease W:Everolimus
+
+@tw33_03 | pharm gen | multi.chemo | H
+Tumor change that points to imatinib: BCR-ABL fusion | FIP1L1-PDGFRA fusion | COL1A1-PDGFB fusion | KIT mutation in a gut tumor
+Points to a PARP inhibitor: BRCA1 lost | BRCA2 lost | PALB2 lost | Homologous recombination lost
+Points to pembrolizumab: Mismatch repair lost | Microsatellite instability | High tumor mutational burden | PD-L1 on tumor cells
+Points to crizotinib: EML4-ALK fusion | ROS1 rearrangement | MET exon 14 deletion | NPM1-ALK fusion
+> Both lost repair systems are useful, in different ways. Without homologous recombination, blocking PARP kills the cell. Without mismatch repair, many odd proteins appear for freed T cells to attack.
+~ W:Imatinib W:Hypereosinophilic_syndrome W:PDGFRA N:C99196 N:C36520 W:Dermatofibrosarcoma_protuberans W:Gastrointestinal_stromal_tumor W:PALB2 W:Homologous_recombination W:Niraparib W:Synthetic_lethality W:Pembrolizumab W:Tumor_mutational_burden W:Microsatellite_instability W:Crizotinib W:ROS1 N:C172995 W:Anaplastic_large-cell_lymphoma N:C160013
+
+@tw33_04 | pharm | multi.chemo | L
+Blocks Bruton tyrosine kinase: Ibrutinib | Acalabrutinib | Zanubrutinib | Pirtobrutinib
+Blocks a Janus kinase: Ruxolitinib | Baricitinib | Fedratinib | Tofacitinib
+Blocks the ALK kinase: Crizotinib | Alectinib | Lorlatinib | Ceritinib
+Blocks the VEGF receptor: Sunitinib | Axitinib | Pazopanib | Lenvatinib
+> The ending -tinib says tyrosine kinase, not which one. The letters before it can help: -brutinib for Bruton kinase, -citinib for many Janus kinase drugs.
+~ W:Ibrutinib W:Acalabrutinib W:Zanubrutinib W:Pirtobrutinib W:Bruton's_tyrosine_kinase W:Ruxolitinib W:Janus_kinase_inhibitor W:Baricitinib W:Fedratinib W:Tofacitinib W:ALK_inhibitor W:Crizotinib W:Alectinib W:Lorlatinib W:Ceritinib W:Sunitinib M:D000077784 N:C74547 N:C95124
+
+@tw33_05 | pharm | multi.chemo | H
+Bleomycin: Flagellate skin pigmentation | Broken down by a hydrolase | Iron complex that breaks DNA | Raynaud phenomenon
+Fluorouracil: Hand-foot syndrome | Cream for actinic keratosis | Coronary artery spasm | Blocks thymidylate synthase
+Irinotecan: Worked on by UGT1A1 | Atropine for acute diarrhea | Active form is SN-38 | Blocks topoisomerase I
+Busulfan: Hepatic veno-occlusive disease | Phenytoin to prevent seizures | Clears marrow for a transplant | Alkyl sulfonate
+> Two of these spasm arteries: fluorouracil in the heart, bleomycin in the fingers. Irinotecan is most toxic in people whose UGT1A1 is weak, the same enzyme that is weak in Gilbert syndrome.
+~ W:Bleomycin W:Bleomycin_hydrolase N:C313 W:List_of_skin_conditions W:Fluorouracil W:Irinotecan W:Atropine W:SN-38 N:C1381 W:Busulfan N:C126792 O:pharmacology/8-2-chemotherapeutic-drugs
+
+@tw33_06 | pharm | multi.chemo | H
+Rituximab: Reactivation of hepatitis B | Can bring on PML in the brain | Severe first infusion reaction | Chimeric antibody to CD20
+Lenalidomide: Used for deletion 5q | Works through cereblon | Deep vein thrombosis | Derivative of thalidomide
+Bortezomib: Contains a boron atom | Acyclovir to prevent shingles | Blocks the 26S proteasome | Painful peripheral neuropathy
+Venetoclax: Acts like a BH3-only protein | Blocks BCL-2 | Azacitidine partner in AML | Grapefruit raises its level
+> Both rituximab and bortezomib wake a sleeping virus, but not the same one: hepatitis B or JC virus with rituximab, varicella-zoster with bortezomib.
+~ W:Rituximab O:pharmacology/8-4-biologic-response-modifiers W:Lenalidomide W:Chromosome_5q_deletion_syndrome W:Immunomodulatory_imide_drug W:Thalidomide W:Multiple_myeloma W:Bortezomib N:C1851 W:Venetoclax N:C103147 N:C181219
+
+@tw33_07 | pharm immuno | multi.chemo | L
+Binds a brake that sits on T cells: Pembrolizumab | Ipilimumab | Cemiplimab | Relatlimab
+Binds PD-L1: Atezolizumab | Durvalumab | Avelumab | Cosibelimab
+Seeks a marker on myeloma cells: Daratumumab | Isatuximab | Elotuzumab | Teclistamab
+Seeks CD19 on B cells: Blinatumomab | Tafasitamab | Loncastuximab tesirine | Tisagenlecleucel
+> PD-1, CTLA-4 and LAG-3 are brakes on the T cell itself. PD-L1 is the partner that presses the brake from the other side. Teclistamab and blinatumomab grab CD3 too, but CD3 starts T cells.
+~ W:Pembrolizumab W:Ipilimumab N:C121540 W:Cemiplimab W:Relatlimab N:C111999 W:PD-1_and_PD-L1_inhibitors W:Atezolizumab W:Durvalumab W:Avelumab N:C116870 N:C151947 W:Daratumumab W:Isatuximab W:Elotuzumab W:Teclistamab W:Blinatumomab W:Tafasitamab N:C174770 W:Loncastuximab_tesirine W:Tisagenlecleucel
+
+@tw33_08 | path histo | multi.injury | H
+Injury that a cell can recover from: Cloudy swelling | Fatty change | Blunted microvilli | Loosened cell attachments
+Necrosis: Karyolysis | Ruptured plasma membrane | Contents leak out | Inflammation around dead cells
+Apoptosis: Phosphatidylserine on surface | DNA in a ladder pattern | Cell shrinks and condenses | Councilman body
+Autophagy: Double-membrane vesicle | Fuses with a lysosome | Starvation activates it | Held back by mTOR
+> Swelling can be undone until the membrane breaks. Apoptosis keeps everything wrapped, so neighbors are not harmed. In autophagy the cell digests its own parts, often to survive.
+~ W:Cell_damage W:Apoptosis W:DNA_laddering W:Councilman_body W:Autophagy W:Autophagosome W:Atg1 W:RPTOR W:MTOR N:C32167 M:D000071182
+
+@tw33_09 | path biochem | multi.injury | L
+Apoptosis through mitochondria: Cytochrome c | BAK | Caspase-9 | Smac/DIABLO
+Apoptosis through the Fas receptor: Fas ligand | FADD | Caspase-8 | Defective in ALPS
+Necroptosis: RIPK1 | RIPK3 | MLKL | Needs no caspase
+Pyroptosis: Gasdermin D | Caspase-1 | Inflammasome | Activates IL-18
+> Caspase numbers sort the paths: 9 for mitochondria, 8 for death receptors, 1 for pyroptosis. Necroptosis needs no caspase and kills by MLKL holes; gasdermin D makes the holes in pyroptosis.
+~ W:Adenovirus_E1B_protein W:Apoptosis W:Bcl-2_family W:Caspase-9 W:Apoptosome W:Diablo_homolog W:Fas_ligand W:FADD W:Fas_receptor N:C201052 M:D056735 W:Necroptosis M:D000079302 W:Caspase_1 W:Inflammasome
+
+@tw33_10 | path | multi.injury | H
+AL amyloidosis: Plasma cell clone | Enlarged tongue | Bruises around the eyes | Low factor X
+AA amyloidosis: Rheumatoid arthritis | Familial Mediterranean fever | Chronic osteomyelitis | Acute-phase protein deposits
+Transthyretin amyloidosis: V122I variant | Tafamidis | Patisiran | Normal protein in an old heart
+Beta-2 microglobulin amyloidosis: Many years of hemodialysis | Part of MHC class I | Shoulder pain and stiffness | Helped by high-flux membranes
+> Congo red cannot tell the types apart; the protein can. Light chains come from plasma cells, amyloid A and transthyretin from the liver, and beta-2 microglobulin piles up when the kidneys cannot clear it.
+~ W:Amyloidosis H:ORPHA:85443 W:Plasma_cell_dyscrasias H:ORPHA:85445 W:Serum_amyloid_A W:Familial_amyloid_cardiomyopathy W:Tafamidis N:C84194 W:Patisiran W:Wild-type_transthyretin_amyloid W:Beta-2_microglobulin W:Hemodialysis W:Haemodialysis-associated_amyloidosis
+
+@tw33_11 | path immuno | multi.injury | H
+Endogenous signal that brings fever: IL-1 | IL-6 | TNF | Prostaglandin E2
+Lets fluid leak from small vessels: Histamine | Bradykinin | Leukotriene D4 | C3a
+Coats microbes for phagocytes: IgG | C3b | Mannose-binding lectin | C-reactive protein
+Calms inflammation down: IL-10 | Lipoxin A4 | Resolvins | Annexin A1
+> C3 splits into two parts with different jobs: C3a opens vessels, C3b coats microbes. Arachidonic acid also goes both ways, to leukotrienes that inflame and to lipoxins that calm.
+~ W:Fever O:microbiology/17-5-inflammation-and-fever W:Tumor_necrosis_factor M:D017998 N:C180700 M:D001920 W:Histamine W:Anaphylatoxin W:Complement_system W:Opsonin O:microbiology/17-2-chemical-defenses W:Antibody_opsonization W:C-reactive_protein W:Proteins_produced_and_secreted_by_the_liver N:C1320 N:C175296 M:D044045 N:C175293 W:Annexin_A1
+
+@tw33_12 | histo path | multi.injury | H
+Shown by Prussian blue: Ring sideroblast | Heart failure cell | Pappenheimer body | Liver in hemochromatosis
+Shown by Congo red: Cardiac amyloid | Vessel wall in lobar bleeds | Medullary thyroid carcinoma | Islets in type 2 diabetes
+Shown by a fat stain such as Sudan: Fatty liver of pregnancy | Steatorrhea stool | Lipid-laden lung macrophage | Liver steatosis from alcohol
+Shown by PAS: Ewing sarcoma glycogen | Whipple disease macrophage | Alveolar proteinosis | Liver in A1AT deficiency
+> Three lung clues, three stains: iron in heart failure cells, fat in lipid-laden macrophages, and PAS-positive surfactant filling alveoli in alveolar proteinosis.
+~ W:Sideroblastic_anemia W:Perls_Prussian_blue W:Brown_induration W:Hemosiderin W:Pappenheimer_bodies W:Cardiac_amyloidosis W:Cerebral_amyloid_angiopathy W:Amyloid W:Amyloidosis W:Acute_fatty_liver_of_pregnancy W:Fecal_fat_test W:Steatosis W:Alcoholic_liver_disease W:Lipid-laden_alveolar_macrophage W:Ewing_sarcoma W:Whipple's_disease N:C85037 W:Alpha-1_antitrypsin_deficiency
+
+@tw33_13 | histo path | multi.injury | L
+Macrophages fused in a lesion: Langhans giant cell | Touton giant cell | Foreign-body giant cell | Giant cell in temporal artery
+Sign of a virus in the cell: Warthin-Finkeldey cell | Tzanck smear giant cell | RSV syncytium | Owl's eye cell of CMV
+Large malignant cell: Reed-Sternberg cell | Popcorn cell | Hallmark cell | Giant cell of glioblastoma
+Large cell of a healthy body: Osteoclast | Megakaryocyte | Syncytiotrophoblast | Skeletal muscle fiber
+> Many nuclei do not mean disease. Osteoclasts, muscle fibers and the outer placental layer form by fusion in health. A megakaryocyte copies its DNA without dividing and keeps one large nucleus.
+~ M:D015744 W:Touton_giant_cell W:Giant_cell W:Foreign-body_giant_cell W:Giant_cell_arteritis W:Warthin–Finkeldey_cell W:Tzanck_test W:Syncytium N:C3354 O:microbiology/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems W:Reed–Sternberg_cell W:Anaplastic_large-cell_lymphoma W:Giant-cell_glioblastoma W:Osteoclast N:C12553 M:D008533 W:Syncytiotrophoblast M:D018485
+
+@tw33_14 | path physio | multi.injury | H
+Wastes because its nerve is damaged: Thenar pad in carpal tunnel | Muscles after polio | Hand muscles in ALS | Spinal muscular atrophy
+Wastes because it is not used: Calf inside a cast | Astronaut's thigh | Legs after long bed rest | Diaphragm on a ventilator
+Shrinks as a hormone signal is lost: Adrenal cortex on prednisone | Testes on anabolic steroids | Vagina after menopause | Breasts in anorexia nervosa
+Grows because a hormone drives it: Uterus in pregnancy | Breasts at puberty | Male breast in cirrhosis | Thyroid with too little iodine
+> A gland that is fed from outside gets no signal from the pituitary and shrinks: prednisone lowers ACTH, anabolic steroids lower LH. With too little iodine the opposite happens, TSH climbs and a goiter grows.
+~ M:D002349 D:4952 M:D009133 W:Post-polio_syndrome H:OMIM:205100 W:Split_hand_syndrome H:OMIM:253550 W:Atrophy W:Muscle_atrophy W:Physiological_effects_in_space W:Continuous_mandatory_ventilation W:Mechanical_ventilation W:Glucocorticoid W:Testicular_atrophy W:Vaginal_epithelium W:Atrophic_vaginitis W:Breast_atrophy W:Hypertrophy W:Breast_development W:Gynecomastia W:Toxic_multinodular_goitre O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+
+@tw33_15 | nutr path | multi.nutrition | H
+Too little selenium: Keshan cardiomyopathy | Weak glutathione peroxidase | Slow change of T4 to T3 | Kashin-Beck joint disease
+Too little copper: Menkes kinky hair | Taking too much zinc | Anemia with neutropenia | Spastic gait and ataxia
+Too little iodine: Endemic goiter | Brain damage in the newborn | High TSH with low T4 | Prevented by fortified salt
+Too much iron: Bronze skin with diabetes | Vibrio vulnificus infection | HFE mutation | Regular phlebotomy
+> Two trace minerals serve the thyroid: iodine builds the hormone, selenium runs the enzyme that turns T4 into T3. Excess zinc blocks copper uptake, so a zinc pill can end in anemia and an unsteady gait.
+~ W:Keshan_disease D:0050083 M:D012643 W:Deiodinase W:Iodothyronine_deiodinase W:Kashin–Beck_disease W:Menkes_disease W:Copper_deficiency D:5112 W:Thyroid W:Congenital_iodine_deficiency_syndrome W:Goitre W:Iodised_salt O:anatomy-and-physiology-2e/17-4-the-thyroid-gland W:Iron_overload W:Hereditary_haemochromatosis N:C84764
+
+@tw33_16 | biochem nutr | multi.nutrition | H
+Handles vitamin B12: Haptocorrin | Intrinsic factor | Cubilin | Transcobalamin
+Handles iron: Ferroportin | Hepcidin | DMT1 | Duodenal cytochrome b
+Handles vitamin A: Hepatic stellate cell | Transthyretin | Beta-carotene cleavage | Retinol-binding protein
+Handles vitamin D: 7-Dehydrocholesterol in skin | CYP2R1 in the liver | Gc-globulin | 1-Alpha-hydroxylase
+> Transthyretin carries thyroxine and also holds on to retinol-binding protein, so vitamin A is not lost in the urine. Hepcidin shuts ferroportin and keeps iron locked inside gut cells and macrophages.
+~ W:Haptocorrin W:Digestion W:Intrinsic_factor W:Cubam N:C129396 D:0050818 M:D014155 W:Ferroportin W:Hepcidin W:Human_iron_metabolism W:Duodenal_cytochrome_B W:Hepatic_stellate_cell W:Transthyretin W:Retinol_binding_protein_4 M:D050559 W:Β-Carotene W:7-Dehydrocholesterol W:CYP2R1 M:D014809 N:C84254 W:Calcitriol
+
+@tw33_17 | nutr path | multi.nutrition | H
+Too little folate: Neural tube defect | Methotrexate as a cause | Normal methylmalonic acid | Large oval red cells
+Too little vitamin B6: Low GABA with seizures | Sideroblastic anemia | Isoniazid without a supplement | Glossitis with neuropathy
+Too little biotin: Diet of raw egg whites | Thinning hair and scaly rash | Biotinidase defect | Low propionyl-CoA carboxylase
+Too little vitamin D: Craniotabes | Looser zones | Bowed legs | High alkaline phosphatase
+> Two anemias to keep apart: folate lack gives large red cells because DNA is made too slowly, while vitamin B6 lack gives sideroblasts because heme cannot be built.
+~ W:Folate_deficiency W:Folate W:Megaloblastic_anemia W:Pyridoxal_phosphate W:Isoniazid N:C85221 W:Biotin_deficiency D:0050810 M:D028921 W:Propionyl-CoA_carboxylase W:Vitamin_D_deficiency W:Rickets W:Osteomalacia W:Pseudofracture
+
+@tw33_18 | nutr path | multi.nutrition | H
+Refeeding syndrome: Insulin secretion resumes | Cells demand more phosphate | Within days of the first meals | Thiamine is used up
+Anorexia nervosa: Lanugo | Slow heart rate | Menses stop with low LH | Yellow skin from carotene
+Risk raised by obesity: Endometrial cancer | Slipped femoral epiphysis | High CO2 while awake | Acanthosis nigricans
+After Roux-en-Y gastric bypass: Dumping syndrome | Marginal ulcer | Internal hernia | Iron and B12 run low
+> In a long fast, serum phosphate can look normal while the cells are empty. The first carbohydrate brings insulin, phosphate leaves the blood, and the heart may fail or lose its rhythm.
+~ W:Refeeding_syndrome W:Hypophosphatemia W:Anorexia_nervosa W:Sinus_bradycardia W:Functional_hypothalamic_amenorrhea W:Carotenosis W:Endometrial_cancer W:Slipped_capital_femoral_epiphysis W:Obesity_hypoventilation_syndrome W:Acanthosis_nigricans W:Gastric_bypass_surgery W:Bariatric_surgery W:Iron-deficiency_anemia

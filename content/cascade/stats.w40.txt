@@ -10,14 +10,14 @@ Look up the p value for that statistic
 ~ O:introductory-statistics-2e/11-3-test-of-independence W:Pearson's_chi-squared_test W:Analysis_of_variance
 
 @cw40_skew | stats | stats.infer | H | Nine hospital stays (days): 1, 2, 2, 2, 3, 4, 5, 8, 27. Go from low to high
-The smallest value
 The mode
 The median
 The mean
-One standard deviation above the mean
-The largest value
-> One very long stay pulls the mean (6) above the median (3) and the mode (2): a right, or positive, skew. The standard deviation is about 8. The median describes skewed data better because outliers barely move it.
-~ O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
+The standard deviation
+The mean plus one standard deviation
+The range
+> One very long stay pulls the mean (6) above the median (3) and the mode (2): a right, or positive, skew. The standard deviation is about 8 and the range is 26. The median describes skewed data better because outliers barely move it.
+~ O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data W:Range_(statistics)
 
 @cw40_corr | stats | stats.infer | H | Seven scatterplots, sorted by r from lowest to highest
 Every point sits exactly on a falling line
@@ -77,7 +77,7 @@ Trials show fewer multiple sclerosis relapses
 The FDA approves the drug for sale
 Cases of a rare JC virus brain disease are linked to it
 The maker withdraws the drug from the market
-Safety data are reviewed, and no further deaths are found
+Two years of safety data are reviewed
 The drug returns under a special prescribing program
 > Trials are too small to reveal rare harms, so phase IV surveillance goes on after approval. Natalizumab blocks alpha-4 integrin and keeps white cells out of the brain, which raises the risk of PML.
 ~ W:Natalizumab W:Postmarketing_surveillance

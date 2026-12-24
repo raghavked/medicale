@@ -1,10 +1,10 @@
 @tw29_01 | path physio | endo.calcium | H
 Primary hyperparathyroidism: Single benign tumor | Radiation exposure | Rarely due to a carcinoma | Linked to MEN syndromes
-Secondary hyperparathyroidism: Vitamin D deficiency | Low calcium drives the glands | PTH normal after treatment | Kidney failure, calcium low
+Secondary hyperparathyroidism: Vitamin D deficiency | Low calcium drives the glands | After gastric bypass surgery | Kidney failure, calcium low
 Tertiary hyperparathyroidism: Kidney failure, calcium high | High calcium, high phosphate | Persists after transplant | Irreversible gland hypertrophy
 Familial hypocalciuric hypercalcemia: Inactivating CASR mutation | Low urinary calcium | Usually asymptomatic | Autosomal dominant
 > Kidney failure alone does not name the type. Low or normal calcium means the glands are still answering a signal (secondary); high calcium means they no longer listen (tertiary).
-~ W:Hyperparathyroidism W:Tertiary_hyperparathyroidism W:Secondary_hyperparathyroidism M:D049950 M:D006962 N:C123262 D:0060699 H:ORPHA:405 W:Calcium-sensing_receptor W:Multiple_endocrine_neoplasia_type_2 W:RET_proto-oncogene
+~ W:Hyperparathyroidism W:Tertiary_hyperparathyroidism W:Secondary_hyperparathyroidism M:D049950 M:D006962 N:C123262 D:0060699 H:ORPHA:405 W:Calcium-sensing_receptor W:Multiple_endocrine_neoplasia_type_2 W:RET_proto-oncogene W:Gastric_bypass_surgery
 @tw29_02 | path gen | endo.calcium | H
 Low calcium from DiGeorge syndrome: Missing thymus | Truncus arteriosus | Loss of one TBX1 copy | Cleft palate
 Low calcium from autoimmune polyendocrine type 1: AIRE gene defect | Mucocutaneous candidiasis | Addison disease as well | Autosomal recessive
@@ -42,14 +42,14 @@ Hypopituitarism, lack of ADH: High blood sodium | Large volumes of clear urine |
 ~ W:Hypopituitarism W:Adrenal_insufficiency M:D007018 N:C62591 N:C62602 W:Diabetes_insipidus
 @tw29_07 | pharm path | endo.pituitary | H
 Raises prolactin by blocking D2 receptors: Haloperidol | Paliperidone | Domperidone | Chlorpromazine
-Lowers prolactin by turning on D2 receptors: Cabergoline | Bromocriptine | Pergolide | Aripiprazole
-Raises prolactin by squeezing the stalk: Craniopharyngioma | Meningioma | Null cell adenoma | Rathke's cyst
+Lowers prolactin by turning on D2 receptors: Cabergoline | Bromocriptine | Hypothalamic dopamine | Aripiprazole
+Raises prolactin by squeezing the stalk: Craniopharyngioma | Meningioma | Null cell adenoma | Rathke cleft cyst
 Normal reason for high prolactin: Pregnancy | Breastfeeding | Exercise | REM sleep
 > Aripiprazole is an antipsychotic but only a partial D2 agonist, so adding it can bring prolactin down. A pituitary tumor that makes no hormone can still raise prolactin by cutting off dopamine.
-~ W:Hyperprolactinaemia W:Prolactin W:Haloperidol W:Paliperidone W:Domperidone W:Cabergoline W:Bromocriptine W:Pergolide W:Aripiprazole W:Pituitary_adenoma W:Craniopharyngioma
+~ W:Hyperprolactinaemia W:Prolactin W:Haloperidol W:Paliperidone W:Domperidone W:Cabergoline W:Bromocriptine W:Aripiprazole W:Pituitary_adenoma W:Craniopharyngioma H:ORPHA:91350
 @tw29_08 | gen path | endo.family | L
-Gene GNAS: McCune-Albright syndrome | Pseudohypoparathyroidism 1A | Fibrous dysplasia of bone | Gene for a Gs alpha subunit
-Gene RET: Medullary thyroid cancer | Hirschsprung disease | Fusion in papillary cancer | Gene for a tyrosine kinase
+Gene GNAS: McCune-Albright syndrome | Pseudohypoparathyroidism 1A | Fibrous dysplasia of bone | Encodes the Gs alpha subunit
+Gene RET: Medullary thyroid cancer | Hirschsprung disease | Fusion in papillary cancer | Encodes a tyrosine kinase
 Gene CASR: Autosomal dominant low calcium | Type 5 Bartter syndrome | Benign familial hypercalcemia | Target of cinacalcet
 Gene PRKAR1A: Carney complex | Myxomas of heart and skin | Pigmented nodules in adrenals | Subunit of protein kinase A
 > The same gene can be stuck on or knocked out: RET gain gives cancer and RET loss gives Hirschsprung disease; CASR gain lowers calcium and CASR loss raises it; GNAS gain gives McCune-Albright syndrome.
@@ -78,7 +78,7 @@ Drug that can cause hypothyroidism: Lithium | Amiodarone | Interferon alpha | Su
 @tw29_12 | pharm | endo.drugs | H
 Propylthiouracil, not methimazole: Favored in early pregnancy | Blocks T4 to T3 conversion | FDA alert on liver failure | More bound to plasma protein
 Methimazole, not propylthiouracil: Favored in later pregnancy | Choanal atresia in the baby | Aplasia cutis in the baby | Made from carbimazole
-Radioactive iodine: Beta radiation damages thyroid | Can worsen Graves eye disease | High rate of hypothyroidism | Treats papillary cancer
+Radioactive iodine: Beta rays damage the gland | Can worsen Graves eye disease | High rate of hypothyroidism | Treats papillary cancer
 Potassium iodide, large dose: Wolff-Chaikoff effect | Shields thyroid after fallout | May trigger Jod-Basedow | Also treats sporotrichosis
 > Early in pregnancy the worry is birth defects from methimazole; later it is liver injury from propylthiouracil. Stable iodide protects because a full thyroid takes up little radioactive iodine.
 ~ W:Propylthiouracil W:Thiamazole W:Carbimazole W:Iodine-131 W:Graves'_disease W:Thyroid_cancer W:Potassium_iodide W:Wolff–Chaikoff_effect W:Jod-Basedow_phenomenon O:pharmacology/27-2-thyroid-and-antithyroid-drugs

@@ -64,8 +64,8 @@
 1 A value of 1 means that both groups are at equal risk ~O:population-health/12-5-epidemiologic-measures
 2 A value below 1 suggests that the exposure may protect against the disease ~O:population-health/12-5-epidemiologic-measures
 2 Is 2.4 when 129 flu deaths per 500,000 people one year become 310 per 502,000 the next ~O:population-health/12-5-epidemiologic-measures
-2 Can be estimated by the odds ratio in some newer types of case-control study ~W:Case–control_study
-4 The denominators on both sides are person-time, not a count of people ~W:Rate_ratio W:Incidence_(epidemiology)
+2 Can be estimated by the odds ratio in a nested case-control study, even for a common disease ~W:Case–control_study
+4 Its numerator and its denominator are each counted per person-time, not per person ~W:Rate_ratio W:Incidence_(epidemiology)
 5 New cases per person-year in the exposed divided by new cases per person-year in the unexposed ~W:Rate_ratio O:population-health/12-5-epidemiologic-measures
 ! Relative risk, Odds ratio, Hazard ratio, Prevalence ratio, Attributable risk
 > People as the denominator give a relative risk; person-years give a rate ratio. ~W:Rate_ratio W:Relative_risk
@@ -73,7 +73,7 @@
 @ Control event rate
 1 May count deaths, side effects or responses to a drug ~W:Experimental_event_rate
 2 One of two figures in a trial that are needed to work out the number needed to treat ~W:Experimental_event_rate W:Risk_difference
-2 If it differs from that of the trial, the number needed to treat should not be carried over ~W:Effect_Model_law
+2 If it differs from that of the trial, the number needed to treat should not be used uncorrected ~W:Effect_Model_law
 3 Goes on the x-axis when a meta-analysis plots each trial as one dot ~W:Effect_Model_law
 4 Is 4/25 when the outcome strikes 4 of 25 people on placebo and 12 of 25 people on the drug ~W:Experimental_event_rate
 4 Was 0.78 per 100 patient-years for clots on placebo, against 1.50 on rofecoxib ~W:Rofecoxib
@@ -84,11 +84,11 @@
 
 @ Area under the ROC curve
 1 A single number that sums up diagnostic ability ~W:Total_operating_characteristic
-2 The highest value marks the better of two diagnostic classifiers ~W:Partial_Area_Under_the_ROC_Curve
+2 The higher value marks the better of two diagnostic classifiers ~W:Partial_Area_Under_the_ROC_Curve
 2 Two tests can share a value of 0.75 although their graphs have different shapes ~W:Total_operating_characteristic
 3 Can mislead because it counts regions where false positives are too frequent for real use ~W:Partial_Area_Under_the_ROC_Curve
 4 Equivalent to the U statistic of the Mann-Whitney test ~W:Mann–Whitney_U_test
-5 Is 0.5 for a test that is no better than chance ~W:Receiver_operating_characteristic
+5 Judges a test over every threshold at once; 0.5 is no better than a random guess and 1 is perfect ~W:Receiver_operating_characteristic W:Partial_Area_Under_the_ROC_Curve
 5 Probability that a random sick person scores higher than a random healthy person ~W:Receiver_operating_characteristic W:Total_operating_characteristic
 ! Sensitivity, Positive predictive value, Likelihood ratio, Youden index, Accuracy
 > 0.5 is a coin flip and 1 is perfect; it judges a test over all cutoffs rather than one. ~W:Receiver_operating_characteristic W:Partial_Area_Under_the_ROC_Curve
@@ -122,8 +122,8 @@
 1 Cannot go above +1 or below −1 ~W:Inter-rater_reliability
 2 In its original form, ignores any natural order among the categories ~W:Inter-rater_reliability
 3 Gets very high only if the condition is present in close to 50% of cases ~W:Inter-rater_reliability
-4 Suits nominal yes-or-no ratings, such as whether two doctors both diagnose depression ~W:Inter-rater_reliability
-4 A negative value points to systematic disagreement between raters ~W:Inter-rater_reliability
+4 Works for two raters; the Fleiss version handles any fixed number of them ~W:Inter-rater_reliability
+4 Measures agreement, so a value below zero points to systematic disagreement between raters ~W:Inter-rater_reliability
 5 Agreement between two raters, corrected for the agreement expected by chance ~W:Inter-rater_reliability
 ! Cronbach alpha, Pearson correlation coefficient, Percent agreement, Chi-squared statistic, Likelihood ratio
 > Percent agreement counts lucky matches; kappa corrects for them. ~W:Inter-rater_reliability
@@ -153,7 +153,7 @@
 
 @ Content validity
 1 Considered when the items of a new index are selected ~W:Index_(statistics)
-2 Degree to which an outcome measure corresponds to how patients feel or function in everyday life ~N:C156632
+1 One of three main ways to judge whether a psychological test measures what it claims to measure ~W:Psychological_statistics
 2 Interviews with patients help show it when a questionnaire is translated ~W:Linguistic_validation
 3 A hiring test earns it when its items come from a job analysis ~W:Psychometrics
 3 Presumed high for a symptom scale whose items are based on the DSM-5 criteria ~W:Somatic_Symptom_Disorder_-_B_Criteria_Scale_(SSD-12)
@@ -188,7 +188,7 @@
 @ Decision tree
 1 May overfit the data from which it was built ~W:Recursive_partitioning
 2 Highly visual and easy to interpret ~W:Chi-square_automatic_interaction_detection
-2 Handles continuous variables poorly ~W:Recursive_partitioning
+2 Can prioritize some misclassifications over others to gain sensitivity or specificity ~W:Recursive_partitioning
 3 Can set out when to move from watchful waiting to another form of management ~W:Watchful_waiting
 4 Often pruned to control its variance ~W:Bias–variance_tradeoff
 4 Recursive partitioning creates one by splitting patients into ever smaller subgroups ~W:Recursive_partitioning

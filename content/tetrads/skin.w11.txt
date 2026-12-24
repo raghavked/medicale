@@ -11,7 +11,7 @@ Stratum corneum: Cells without nuclei | Thickened in a callus | Cells shed at th
 Stratum granulosum: Cells contain keratohyalin | Releases lamellar bodies | Thickened in lichen planus | Cells lose their nuclei here
 Stratum spinosum: Prickle cell layer | Most of the Langerhans cells | Polyhedral keratinocytes | Hypertrophy is acanthosis
 Papillary dermis: Meissner corpuscles | Networks of blood capillaries | Loose areolar tissue | Fingerlike projections
-> Granular cells make and release the lipid seal, but the seal does its work one layer up, between the dead cells of the corneum.
+> Granular cells release the lipid seal, but the seal does its work one layer up, between the dead cells of the corneum.
 ~ W:Stratum_corneum W:Stratum_granulosum W:Stratum_spinosum W:Callus W:Lichen_planus N:C35265 W:Langerhans_cell W:Dermis N:C94819 W:Tactile_corpuscle O:anatomy-and-physiology-2e/5-1-layers-of-the-skin
 
 @tw11_03 | path micro | skin.infect | H
@@ -51,14 +51,14 @@ Koebner phenomenon, new lesions in scratches: Psoriasis | Lichen planus | Vitili
 Nikolsky sign, skin slides off when rubbed: Pemphigus vulgaris | Pemphigus foliaceus | Staph scalded skin syndrome | Toxic epidermal necrolysis
 Typically marks the palms and soles: Secondary syphilis | Rocky Mountain spotted fever | Hand, foot, and mouth disease | Dyshidrotic eczema
 Typically marks the shins: Erythema nodosum | Necrobiosis lipoidica | Pretibial myxedema | Diabetic dermopathy
-> Psoriasis can reach the palms, but only four diseases here grow along a scratch, and psoriasis is one of them.
+> Psoriasis can reach the palms, but it is needed with lichen planus, vitiligo and flat warts: all four can bring up new lesions along a scratch.
 ~ W:Psoriasis W:Koebner_phenomenon W:Nikolsky's_sign W:Syphilis W:Rocky_Mountain_spotted_fever W:Hand,_foot,_and_mouth_disease W:Dyshidrosis W:Erythema_nodosum W:Necrobiosis_lipoidica W:Pretibial_myxedema W:Diabetic_dermopathy
 
 @tw11_08 | histo path | skin.inflame | H
 Blister roof is only the stratum corneum: Pemphigus foliaceus | Bullous impetigo | Miliaria crystallina | Staph scalded skin syndrome
 Blister floor is the bare dermis: Bullous pemphigoid | Linear IgA disease | Acquired epidermolysis bullosa | Toxic epidermal necrolysis
 Eczema, fluid between keratinocytes: Allergic contact dermatitis | Atopic dermatitis | Dyshidrosis | Nummular dermatitis
-Panniculitis, the fat is inflamed: Erythema nodosum | Erythema induratum | Lipodermatosclerosis | Pancreatic fat necrosis
+Panniculitis, an inflamed subcutis: Erythema nodosum | Erythema induratum | Lipodermatosclerosis | Pancreatic fat necrosis
 > Two diseases with sheets of peeling skin split at different levels: scalded skin syndrome near the surface, toxic epidermal necrolysis at the dermal junction.
 ~ W:Toxic_epidermal_necrolysis M:D016107 W:Pemphigus_foliaceus W:Bullous_impetigo D:0070321 D:9063 M:D010391 M:D062027 N:C84690 W:Staphylococcal_scalded_skin_syndrome W:Spongiosis W:Dermatitis W:Panniculitis W:Dyshidrosis
 
@@ -71,7 +71,7 @@ Urticaria: Wheals gone within a day | Histamine from mast cells | Swelling in th
 ~ W:Pityriasis_rosea W:Seborrhoeic_dermatitis W:Dermatitis W:Patch_test W:Hives M:D017449 D:0040046 D:743 W:Nickel_allergy M:D011040
 
 @tw11_10 | path | skin.inflame | H
-Venous ulcer: Better with the leg raised | Swollen ankle | Shallow, sloping edges | Improper vein valves
+Venous ulcer: Better with the leg raised | Swollen ankle | Shallow, sloping edges | Improper valve function
 Arterial ulcer: Worse with the leg raised | Punched-out look | No palpable pulses | Shiny skin without hair
 Neuropathic diabetic ulcer: Loss of protective feeling | Under the sole of the foot | Callus at pressure points | Total contact cast helps
 Pyoderma gangrenosum: Inflammatory bowel disease | Surgery makes it worse | Glucocorticoids heal it | Neutrophilic infiltrate
@@ -87,7 +87,7 @@ Kaposi sarcoma: Human herpesvirus 8 | Slits between spindle cells | Common tumor
 ~ W:Infantile_hemangioma W:Port-wine_stain W:Pyogenic_granuloma W:Kaposi's_sarcoma
 
 @tw11_12 | path | skin.tumor | L
-Merkel cell carcinoma: Polyomavirus | Synaptophysin positive | Cytokeratin 20 positive | Small cell cancer of the skin
+Merkel cell carcinoma: Polyomavirus | Synaptophysin positive | Cytokeratin 20 positive | Neuroendocrine features
 Keratoacanthoma: Crater with a central core | Can resolve spontaneously | Resembles squamous cell cancer | Grows large within weeks
 Epidermoid cyst: Contains lamellated keratin | Layer of squamous epithelium | Seen in Gardner syndrome | Also named an inclusion cyst
 Lipoma: Soft and movable | Composed of adipose tissue | Most common soft tissue tumor | Distinguished from liposarcoma
@@ -99,7 +99,7 @@ Raises the risk of getting melanoma: Inherited CDKN2A mutation | Red hair and fa
 Worsens the outlook of a melanoma: Greater Breslow depth | Ulcerated surface | Spread to lymph nodes | Distant metastasis
 Stains cells of the pigment line: S100 | HMB-45 | Melan-A | SOX10
 Oncogene mutated in melanoma: BRAF | NRAS | KIT | GNAQ
-> CDKN2A is a tumor suppressor, so the cell loses it; the four oncogenes gain activity instead. Once a melanoma exists, its depth matters more to the outlook than its cause.
+> CDKN2A is a tumor suppressor, so the cell loses it; the four oncogenes gain activity instead. GNAQ is typical of melanoma in the eye, not of the usual skin melanoma.
 ~ W:Melanoma N:C118893 W:Uveal_melanoma W:S100_protein W:Breslow's_depth N:C33992 W:Biphenotypic_sinonasal_sarcoma
 
 @tw11_14 | path | skin.gland | H
@@ -137,15 +137,15 @@ Maturation, weeks to months: Type I replaces type III | Collagen lines up with t
 @tw11_18 | path physio | skin.injury | H
 Frostbite: Ice crystals in the tissue | Clots after thawing | Rewarm in a water bath | Hard, pale, numb skin
 Erythema ab igne: Hot water bottle on the back | Laptop on the thighs | Net-like brown pattern | Infrared heat for a long time
-Sunburn: Ultraviolet light | Apoptotic keratinocytes | Pyrimidine dimers in DNA | Excessive sun exposure
+Sunburn: Ultraviolet light | Apoptotic keratinocytes | Pyrimidine dimers in DNA | Raises melanoma risk
 Pressure injury: Sacrum and heels | Patient who cannot move | Obstructed capillaries | Redness that does not blanch
 > Rays of two kinds hurt the skin differently: ultraviolet light damages DNA, while long, repeated infrared heat leaves a net-like brown stain.
 ~ W:Frostbite W:Erythema_ab_igne M:D013471 W:Keratinocyte W:Photoaging W:Pressure_ulcer W:Melanoma
 
 @tw11_19 | pharm path | skin.injury | H
-Fixed drug eruption: Recurs at the same site | Round, red-purple patch | Lips or genitals involved | Drug taken intermittently
-AGEP, an acute drug eruption: Many small, sterile pustules | High neutrophils in the blood | Usually within days of a drug | Clears in days off the drug
-Warfarin skin necrosis: Low protein C | Breasts, thighs, buttocks | Blood clots in the skin | Large loading dose
+Fixed drug eruption: Recurs at the same site | Round, red-purple patch | Lips or genitals involved | Medication used intermittently
+AGEP, an acute skin eruption: Many small, sterile pustules | High neutrophils in the blood | Usually within days of a drug | Clears in days off the drug
+Warfarin skin necrosis: Low protein C | Breasts, thighs, buttocks | Clots cut the blood supply | Large loading dose
 Stevens-Johnson syndrome: Mouth and eyes are raw | Under 10% of skin detaches | HLA-B*15:02 and carbamazepine | Milder end of the TEN spectrum
 > Warfarin blocks protein C before it blocks most clotting factors, so for a few days the patient clots more, not less.
 ~ W:Fixed_drug_reaction N:C111986 W:Acute_generalized_exanthematous_pustulosis W:Warfarin_necrosis W:Stevens–Johnson_syndrome W:Toxic_epidermal_necrolysis

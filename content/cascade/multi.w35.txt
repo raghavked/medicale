@@ -6,7 +6,7 @@ The collagen triple helix becomes unstable
 Capillary walls turn fragile
 Blood seeps into the gums and around hairs
 > Vitamin C keeps the iron of prolyl and lysyl hydroxylase in its working, reduced form. Without it, collagen is weak, so vessels leak, wounds heal poorly and teeth loosen.
-~ W:Scurvy W:Vitamin_C W:Collagen W:Hydroxyproline
+~ W:Scurvy W:Vitamin_C W:Collagen W:Hydroxyproline O:nutrition/9-1-assess-and-analyze-the-impact-of-nutrition-on-the-hematological-system
 
 @cw35_rickets | nutr path | multi.nutrition | H | A toddler who never sees the sun gets bowed legs
 Vitamin D stores run out
@@ -17,7 +17,7 @@ The kidneys spill phosphate into the urine
 Growth plate cartilage fails to mineralize
 Soft leg bones bend under the child's weight
 > Parathyroid hormone defends calcium at the cost of phosphate. Typical labs in rickets from vitamin D deficiency are low calcium, low phosphate and high alkaline phosphatase.
-~ W:Rickets W:Vitamin_D_deficiency W:Calcitriol N:C131073 N:C131074
+~ W:Rickets W:Vitamin_D_deficiency W:Calcitriol W:Parathyroid_hormone N:C131073 N:C131074
 
 @cw35_leptin | physio nutr | multi.nutrition | H | How extra body fat turns down appetite
 Weeks of large meals enlarge the fat stores
@@ -31,7 +31,7 @@ Fullness comes sooner and meals shrink
 
 @cw35_tpn | path physio | multi.nutrition | H | Months of feeding by vein end in belly pain
 The duodenum receives no food
-Its cells release little cholecystokinin
+Duodenal cells release little cholecystokinin
 The gallbladder loses its signal to contract
 Bile stands still
 Crystals and mucin settle out as sludge
@@ -53,7 +53,7 @@ Vision blurs like a snowstorm, then goes dark
 @cw35_widow | pharm physio | multi.toxin | H | A black widow bite sets off cramps
 Fangs inject venom into the skin
 The toxin docks on receptors of nerve endings
-It inserts into the membrane and forms a pore
+The toxin inserts into the membrane and forms a pore
 Calcium floods into the nerve ending
 Vesicles dump acetylcholine into the synapse
 Muscles lock in painful spasms
@@ -73,8 +73,8 @@ Blocked cord vessels cause infarcts and weak legs
 
 @cw35_deathcap | biochem path | multi.toxin | H | A supper of wild mushrooms destroys a liver
 Amatoxin is absorbed from the gut
-Portal blood brings it into liver cells
-It binds and stops RNA polymerase II
+Portal blood brings amatoxin into liver cells
+Amatoxin binds and stops RNA polymerase II
 Messenger RNA runs out
 Protein synthesis grinds to a halt
 Liver cells die
@@ -82,14 +82,13 @@ Jaundice and coma set in
 > Alpha-amanitin from the death cap blocks RNA polymerase II, the enzyme that makes mRNA. Cramps and diarrhea come hours after the meal and may ease before the liver fails.
 ~ W:Amanita_phalloides W:Α-Amanitin W:Amatoxin
 
-@cw35_cyanide | pharm biochem | multi.toxin | H | Two antidotes in turn clear cyanide from the body
+@cw35_cyanide | pharm biochem | multi.toxin | H | Nitrite, then thiosulfate, rid the body of cyanide
 Cyanide shuts down cytochrome c oxidase
 Injected nitrite turns heme iron ferric
 Methemoglobin draws cyanide off the enzyme
-Injected thiosulfate supplies sulfur
-Rhodanese turns cyanide into thiocyanate
+Rhodanese moves sulfur from thiosulfate onto cyanide
 Thiocyanate leaves in the urine
-> Cyanide binds ferric iron. Nitrite makes a large decoy pool of it in red cells, and thiosulfate then feeds the enzyme that detoxifies cyanide. Hydroxocobalamin is another antidote.
+> Cyanide binds ferric iron. Nitrite makes a large decoy pool of it in red cells, and thiosulfate then feeds rhodanese, the enzyme that turns cyanide into thiocyanate. Hydroxocobalamin is another antidote.
 ~ W:Cyanide W:Cyanide_poisoning W:Methemoglobin W:Rhodanese W:Sodium_thiosulfate_(medical_use)
 
 @cw35_hypothermia | physio path | multi.toxin | H | A lost hiker's body temperature keeps falling
@@ -112,14 +111,14 @@ A tap in front of the ear makes the lip twitch
 > When calcium stays low despite calcium pills, check magnesium. A severe lack of it both cuts parathyroid hormone release and makes tissues respond poorly to the hormone.
 ~ W:Magnesium_deficiency W:Omeprazole W:Tetany W:Chvostek_sign W:Hypomagnesemia_with_secondary_hypocalcemia
 
-@cw35_hyperk | physio path | multi.fluid | H | Missed dialysis, as seen on the heart tracing
+@cw35_hyperk | physio path | multi.fluid | H | Missed dialysis slows conduction through the heart
 Potassium builds up in the blood
-T waves turn tall and peaked
-The PR interval lengthens
-The QRS complex widens
-P waves vanish and the QRS blends into a sine wave
+Heart cell membranes slowly depolarize
+Many sodium channels lock in the inactivated state
+The electrical wave crawls through the heart
+The QRS complex widens into a sine wave
 Ventricular fibrillation stops the pump
-> High potassium speeds repolarization, which peaks the T wave, then inactivates sodium channels, which slows conduction. Real tracings can skip steps. Calcium steadies the membrane.
+> High potassium speeds repolarization, which peaks the T wave, and inactivates sodium channels, which widens the QRS. Calcium steadies the membrane but leaves the potassium level as it is.
 ~ W:Hyperkalemia W:Hs_and_Ts W:Electrocardiography
 
 @cw35_albuterol | pharm physio | multi.fluid | H | Repeated asthma nebulizers change the ECG
@@ -142,14 +141,14 @@ Cardiac output falls and organs go short of blood
 > Neurogenic shock is distributive: the skin is warm and the pulse slow, because the vagus acts unopposed. In shock from bleeding, the skin is cold and the pulse fast.
 ~ W:Neurogenic_shock W:Spinal_cord_injury W:Distributive_shock W:Shock_(circulatory)
 
-@cw35_citrate | physio path | multi.shock | H | Massive transfusion makes a trauma patient bleed more
+@cw35_citrate | physio path | multi.shock | H | Citrate in a massive transfusion weakens clotting
 Many units of stored blood run in within an hour
 Citrate from the bags builds up in the plasma
 Citrate binds free calcium
 Ionized calcium falls
 Clotting factors lack the calcium they need
-Wounds ooze faster
-> Citrate keeps stored blood liquid by binding calcium. The liver breaks it down to bicarbonate, so massive transfusion can cause low ionized calcium and, later, metabolic alkalosis.
+Clots form too slowly and wounds ooze
+> Citrate keeps stored blood liquid by binding calcium; the body turns it into bicarbonate, so alkalosis can follow. Dilution of platelets and clotting factors adds to the bleeding.
 ~ W:Blood_transfusion W:Anticoagulant W:Hypocalcemia W:Coagulation
 
 @cw35_bruise | path biochem | multi.shock | L | A bruise changes color
