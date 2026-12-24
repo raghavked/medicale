@@ -1,0 +1,142 @@
+@cw34_olaparib | pharm gen | multi.chemo | H | Olaparib turns a BRCA mutation against the cancer
+A woman inherits one faulty copy of BRCA1
+A cell loses its working copy of the gene too
+That cell grows into a cancer that leans on PARP for repair
+Olaparib leaves single-strand DNA breaks unrepaired
+Replication forks stall at the unrepaired breaks
+Breaks through both DNA strands pile up
+The cancer cells die
+> Double-strand breaks are normally mended by homologous recombination, which needs BRCA1 and BRCA2. The woman's other cells still have one good copy, so they can do this repair and mostly survive the drug.
+~ W:Olaparib W:PARP1 W:BRCA1 W:BRCA_mutation W:DNA_repair
+
+@cw34_tdm1 | pharm path | multi.chemo | H | Trastuzumab carries a poison into a breast cancer cell
+The antibody part of the drug binds HER2 on the cell surface
+The cell takes in the receptor with the drug still attached
+A lysosome digests the antibody
+The freed poison, DM1, binds tubulin
+The cell is arrested in mitosis
+The cancer cell dies
+> Trastuzumab emtansine is an antibody-drug conjugate: HER2 is the address, and a microtubule poison is the cargo. DM1 attacks tubulin, as the vinca alkaloids do.
+~ W:Trastuzumab_emtansine N:C82492 W:Vincristine
+
+@cw34_rituximab | pharm immuno | multi.chemo | H | Rituximab turns complement on a lymphoma cell
+The antibody binds CD20 on the malignant B cell
+C1q attaches to the Fc parts of the bound antibodies
+C1s cuts C4 and C2, which form a C3 convertase
+C3b joins that enzyme, which can now split C5
+C5b collects C6, C7 and C8 on the cell membrane
+C9 molecules line up into a pore
+The B cell bursts
+> Rituximab also flags B cells for natural killer cells, which bind its Fc part. Plasma cells and stem cells lack CD20 and are spared.
+~ W:Rituximab W:Complement-dependent_cytotoxicity W:Complement_system W:Complement_membrane_attack_complex
+
+@cw34_leucovorin | pharm biochem | multi.chemo | H | High-dose methotrexate, then a rescue for the marrow
+Methotrexate blocks dihydrofolate reductase
+The cell's supply of tetrahydrofolate runs low
+Thymidylate synthase lacks the folate it needs to make dTMP
+DNA synthesis stops in dividing cells
+Leucovorin is infused
+Leucovorin becomes active folate without the blocked enzyme
+Normal marrow cells copy their DNA again
+> Leucovorin (folinic acid) is already a reduced folate, so it enters the pathway past the block. Plain folic acid would still need dihydrofolate reductase.
+~ W:Methotrexate W:Folinic_acid W:Folate
+
+@cw34_doxorubicin | pharm path | multi.chemo | H | Doxorubicin cures a lymphoma but wears out the heart
+Infused doxorubicin reaches the heart muscle cells
+The drug forms complexes with iron inside the cells
+Superoxide radicals form
+Oxidative stress injures and kills heart muscle cells
+The weakened heart dilates in all four chambers
+Heart failure leads to pulmonary edema
+> The risk rises with the total lifetime dose. Dexrazoxane binds iron and so limits the radicals. The result is a dilated cardiomyopathy.
+~ W:Doxorubicin W:Dexrazoxane W:Epirubicin W:Dilated_cardiomyopathy
+
+@cw34_cisplatin | pharm biochem | multi.chemo | H | Cisplatin ties up the DNA of a tumor cell
+Cisplatin enters a cell, where chloride is scarce
+Water takes the place of one chloride on the platinum
+The platinum binds a guanine in the DNA
+A second guanine displaces the other chloride
+The crosslinked DNA cannot be copied or repaired
+The cell goes into apoptosis
+> Blood is rich in chloride, which keeps cisplatin unreactive until it is inside a cell. Its dose is limited by damage to the kidney's proximal tubules; hearing loss is another classic toxicity.
+~ W:Cisplatin
+
+@cw34_egfr | pharm gen | multi.chemo | L | A lung cancer outsmarts erlotinib
+An EGFR mutation switches on growth in a lung cell
+The cell grows into an adenocarcinoma
+Erlotinib blocks the ATP pocket, and the tumor shrinks
+A cell with a T790M mutation in the pocket survives
+Its offspring become a tumor with erlotinib resistance
+Osimertinib is started, and the tumor shrinks again
+> T790M puts a bulky methionine into the ATP pocket, a common way for EGFR-mutant lung cancer to escape erlotinib and gefitinib. Osimertinib still works against this mutant.
+~ W:Erlotinib W:Osimertinib W:Epidermal_growth_factor_receptor
+
+@cw34_fas | path immuno | multi.injury | H | A T cell tells its neighbor to die through Fas
+Fas ligand pulls three Fas receptors together
+FADD attaches to the receptors' death domains
+Procaspase-8 gathers on FADD
+Caspase-8 cuts itself into its active form
+Effector caspases such as caspase-3 are cleaved
+DNA is broken down and the membrane blebs
+> This is the extrinsic pathway: it starts at a death receptor and uses caspase-8, while the mitochondrial pathway uses caspase-9. Inherited Fas defects let lymphocytes pile up (autoimmune lymphoproliferative syndrome).
+~ W:Fas_ligand W:Activation-induced_cell_death W:Autoimmune_lymphoproliferative_syndrome W:Caspase
+
+@cw34_ccl4 | path | multi.injury | H | A cleaning solvent destroys the liver by free radicals
+Carbon tetrachloride enters a worker's body
+CYP2E1 in the liver turns it into a free radical
+The radical attacks fatty acids in the cell membranes
+Lipid peroxidation makes the membranes leaky
+Calcium control inside the cell is lost
+Calcium-dependent enzymes digest the hepatocyte
+> The liver activates its own poison here: the radical, not the solvent, starts the damage. Acetaminophen is similar, since its metabolite NAPQI does the harm.
+~ W:Toxicodynamics W:Carbon_tetrachloride W:Paracetamol_poisoning
+
+@cw34_implant | path immuno | multi.injury | H | The body walls off a breast implant
+Blood proteins coat the surface of the new implant
+Neutrophils are the main cells on the surface
+Macrophages take over and stick to the protein coat
+Macrophages fuse into foreign body giant cells
+Fibroblasts are called in and lay down collagen
+A fibrous capsule encloses the implant
+The capsule tightens and squeezes the implant
+> Macrophages fuse under the influence of IL-4 and IL-13. The giant cells stay on the implant for as long as it is in the body. A tight capsule makes the breast firm and painful.
+~ W:Foreign_body_reaction W:Foreign-body_giant_cell W:Capsular_contracture
+
+@cw34_attr | path gen | multi.injury | H | A transthyretin mutation leads to a stiff heart
+The liver makes transthyretin with one altered amino acid
+The unstable transthyretin tetramer falls apart
+The freed monomers misfold
+The misfolded monomers clump into amyloid fibrils
+Fibrils build up between heart muscle cells
+The stiff ventricles fill poorly
+> Tafamidis holds the tetramer together, which stops the chain near its start. The V122I variant is carried by 3% to 4% of African Americans. Normal transthyretin can do the same in old age.
+~ W:Transthyretin W:Tafamidis W:Cardiac_amyloidosis N:C84194
+
+@cw34_fracture | path anat | multi.injury | H | A broken shin bone heals in a cast
+A clot fills the gap between the bone ends
+Granulation tissue with new vessels grows into the clot
+Cartilage and woven bone bridge the gap
+Trabecular bone replaces the cartilage and woven bone
+Compact bone replaces the trabecular bone
+> The bridge of cartilage and woven bone is the callus. A rigid plate that leaves no gap lets bone heal directly, without a callus. Remodeling can go on for years, and bone heals without a scar.
+~ W:Bone_healing O:anatomy-and-physiology-2e/6-5-fractures-bone-repair
+
+@cw34_necrosis | path | multi.injury | H | A kidney cell dies when its artery is blocked
+ATP runs low for lack of oxygen
+The sodium-potassium pump slows down
+Sodium builds up in the cell, and water follows
+The nucleus shrinks into a dark clump
+The nucleus breaks into fragments
+The nuclear fragments dissolve and fade from view
+> Swelling can still be reversed if blood flow returns in time. The changes in the nucleus cannot: pyknosis (shrinking), karyorrhexis (breaking up), karyolysis (fading).
+~ W:Cell_damage W:Ischemic_cell_death W:Machine_perfusion
+
+@cw34_redfinger | path physio | multi.injury | H | How the vessels react in a freshly infected finger
+Macrophages and mast cells in the tissue detect bacteria
+Histamine and other mediators are released
+Vasodilation of arterioles brings redness and heat
+Plasma leaks into the tissue and the finger swells
+Blood thickened by the loss of plasma flows slowly
+Leukocytes drift out of the stream to the vessel wall
+> In normal flow, shearing force keeps white cells away from the wall. Slow flow, or stasis, lets them reach it (margination). After that they can roll, stick and crawl out.
+~ W:Inflammation

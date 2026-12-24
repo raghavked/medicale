@@ -1,0 +1,145 @@
+@cw37_purine_new | biochem | multi.biochem | H | Building AMP on a sugar, from scratch
+Ribose 5-phosphate is activated to PRPP
+Glutamine gives nitrogen to make 5-phosphoribosylamine
+Glycine is attached
+10-Formyltetrahydrofolate donates a carbon
+The purine ring closes to form IMP
+Adenylosuccinate forms
+A lyase releases AMP
+> The purine ring is built atom by atom on the sugar. The step from PRPP to phosphoribosylamine is the committed one, and AMP, GMP and IMP all slow it down.
+~ W:Purine_metabolism W:5-Aminoimidazole_ribotide W:Biosynthesis W:Inosinic_acid
+
+@cw37_palmitate | biochem | multi.biochem | H | Extra sugar becomes a fatty acid
+Pyruvate dehydrogenase makes acetyl-CoA
+Acetyl-CoA joins oxaloacetate to form citrate
+Citrate crosses into the cytosol
+ATP citrate lyase splits citrate
+Acetyl-CoA carboxylase makes malonyl-CoA
+Fatty acid synthase condenses two- and three-carbon units
+Palmitate is released
+> Acetyl-CoA cannot cross the inner mitochondrial membrane, so it leaves as citrate. Citrate also turns on acetyl-CoA carboxylase, the regulated enzyme, which needs biotin.
+~ W:Fatty_acid_synthesis W:Fatty_acid_synthase O:organic-chemistry/29-4-biosynthesis-of-fatty-acids
+
+@cw37_ketones | biochem | multi.biochem | H | A fasting liver sends ketone fuel to the brain
+Beta-oxidation makes more acetyl-CoA than the liver can burn
+Thiolase makes acetoacetyl-CoA
+HMG-CoA synthase adds another acetyl-CoA
+HMG-CoA lyase releases acetoacetate
+Acetoacetate is reduced to beta-hydroxybutyrate
+Beta-hydroxybutyrate crosses from blood into the brain
+The brain oxidizes it back to acetoacetate and gains NADH
+> The liver makes ketone bodies but cannot burn them, because it lacks the transferase that hands them coenzyme A from succinyl-CoA.
+~ W:Ketosis W:Ketogenesis W:3-Hydroxy-3-methylglutaryl-CoA_lyase
+
+@cw37_glycogen_new | biochem | multi.biochem | H | Glucose is stored as glycogen
+Glucose is phosphorylated to glucose 6-phosphate
+Phosphoglucomutase makes glucose 1-phosphate
+UTP reacts with it to form UDP-glucose
+Glycogenin attaches a few glucoses to its own tyrosine
+Glycogen synthase lengthens the chain
+Branching enzyme moves a chain end to an alpha-1,6 bond
+> Glycogen synthase cannot start a chain; it needs the primer that glycogenin builds. Lack of the branching enzyme causes glycogen storage disease type IV (Andersen disease).
+~ W:Glycogenesis W:Glycogenin W:Glycogen_branching_enzyme
+
+@cw37_pentose | biochem | multi.biochem | H | Glucose becomes the sugar of nucleotides, by the oxidative route
+Hexokinase makes glucose 6-phosphate
+A dehydrogenase makes 6-phosphogluconolactone
+Water opens the ring to give 6-phosphogluconate
+Loss of carbon dioxide gives ribulose 5-phosphate
+An isomerase makes ribose 5-phosphate
+> Glucose-6-phosphate dehydrogenase sets the pace. The oxidative steps yield two NADPH per glucose 6-phosphate, which red cells need to keep glutathione reduced.
+~ W:Pentose_phosphate_pathway W:6-phosphogluconolactonase W:Ribose-5-phosphate_isomerase W:Hexokinase
+
+@cw37_pdh | biochem nutr | multi.biochem | H | Pyruvate passes through the pyruvate dehydrogenase complex
+Pyruvate binds thiamine pyrophosphate
+Carbon dioxide leaves
+The two-carbon unit is passed to lipoamide
+Coenzyme A picks up the acetyl group
+FAD takes electrons from the reduced lipoamide
+NAD+ takes electrons from FADH2
+> Four of the five cofactors come from B vitamins: thiamine, pantothenic acid, riboflavin and niacin. Lipoic acid is the fifth. Without thiamine the reaction cannot start.
+~ O:organic-chemistry/29-6-conversion-of-pyruvate-to-acetyl-coa W:Pyruvate_dehydrogenase_complex W:Coenzyme_A W:Flavin_adenine_dinucleotide W:Nicotinamide_adenine_dinucleotide
+
+@cw37_propionyl | biochem nutr | multi.biochem | H | The odd end of a fatty acid reaches the TCA cycle
+Beta-oxidation shortens an odd-chain fatty acid
+Three carbons are left as propionyl-CoA
+A biotin enzyme makes D-methylmalonyl-CoA
+An epimerase turns it into the L form
+A vitamin B12 enzyme rearranges the carbon skeleton
+Succinyl-CoA enters the TCA cycle
+> Vitamin B12 deficiency blocks the mutase, so methylmalonic acid rises. In folate deficiency it stays normal, because this path does not need folate.
+~ W:Beta_oxidation W:Propionyl-CoA W:Methylmalonyl-CoA_mutase W:Vitamin_B12_deficiency W:Folate_deficiency
+
+@cw37_fructose | path biochem | multi.biochem | H | A baby without aldolase B tastes fruit juice
+Fructose from the juice reaches the liver
+Fructokinase spends ATP on it
+Fructose 1-phosphate piles up
+Glycogen breakdown and gluconeogenesis are inhibited
+Blood glucose falls
+The baby has a seizure
+> The harm comes from trapped fructose 1-phosphate. Lack of fructokinase, one step earlier, is harmless: fructose just spills into the urine.
+~ W:Hereditary_fructose_intolerance W:Fructolysis W:Essential_fructosuria W:Hypoglycemia
+
+@cw37_galactose | biochem | multi.biochem | H | Follow galactose from milk as its carbons become glucose
+Lactase splits lactose in the gut
+Galactokinase adds a phosphate
+A uridylyltransferase makes UDP-galactose
+An epimerase makes UDP-glucose
+A new uridylyltransferase round frees glucose 1-phosphate
+Phosphoglucomutase makes glucose 6-phosphate
+> Classic galactosemia is lack of the uridylyltransferase (GALT), so galactose 1-phosphate builds up and harms liver and brain.
+~ W:Leloir_pathway W:Galactosemia W:UDP-glucose_4-epimerase W:Galactose-1-phosphate_uridylyltransferase W:Galactose
+
+@cw37_dttp | biochem pharm | multi.biochem | H | UMP is remodeled into the T of DNA
+UMP
+UDP
+dUDP
+dUTP
+dUMP
+dTMP
+dTDP
+dTTP
+> Ribonucleotide reductase works on the diphosphate, and hydroxyurea blocks it. Thymidylate synthase methylates dUMP and is the target of fluorouracil.
+~ W:Deoxyuridine_monophosphate W:DUTP_diphosphatase W:Thymidylate_synthase W:Thymidylate_kinase W:Thymidine_triphosphate W:Hydroxycarbamide
+
+@cw37_f26bp | biochem physio | multi.biochem | H | After a meal, the liver speeds up glycolysis
+Blood glucose rises
+Beta cells release insulin
+Insulin activates a protein phosphatase in the liver
+Phosphofructokinase-2 loses its phosphate
+Fructose 2,6-bisphosphate rises
+Phosphofructokinase-1 speeds up
+> Fructose 2,6-bisphosphate pushes glycolysis forward and at the same time holds back fructose 1,6-bisphosphatase, so the liver does not make glucose while it burns it.
+~ W:Phosphofructokinase_2 W:Phosphofructokinase_1 W:Insulin
+
+@cw37_cori | biochem physio | multi.biochem | H | A sprinter's muscle borrows energy from the liver
+Muscle glycolysis makes pyruvate
+Pyruvate is reduced, which regenerates NAD+
+Lactate travels in the blood to the liver
+Liver lactate dehydrogenase remakes pyruvate
+Gluconeogenesis spends ATP to build glucose
+Glucose returns to the muscle
+> The Cori cycle costs energy overall: the liver spends six ATP to rebuild what gave the muscle two. In return, the muscle can keep working when oxygen is short.
+~ W:Cori_cycle W:Lactate_dehydrogenase
+
+@cw37_drinker | path biochem | multi.biochem | H | Vodka after two days without food drops the blood glucose
+Fasting empties the liver of glycogen
+Blood glucose comes to depend on gluconeogenesis
+Alcohol dehydrogenase oxidizes ethanol
+NADH builds up against NAD+
+Pyruvate is pushed toward lactate
+Gluconeogenesis runs short of its starting material
+Hypoglycemia sets in
+> Too much NADH explains both findings in this patient: low glucose and high lactate.
+~ W:Lactate_dehydrogenase W:Ethanol_metabolism W:Starvation_response W:Gluconeogenesis
+
+@cw37_methyl | biochem nutr | multi.biochem | H | Folate hands a methyl group to DNA
+Dihydrofolate reductase makes tetrahydrofolate
+Serine donates a carbon to form methylene-THF
+A reductase (MTHFR) makes 5-methyl-THF
+Vitamin B12 takes the methyl group
+Homocysteine becomes methionine
+ATP turns methionine into S-adenosylmethionine
+A methyltransferase marks cytosine in DNA
+> Without vitamin B12, folate is stuck as 5-methyl-THF (the methyl trap). DNA synthesis then slows as if folate were missing, and homocysteine rises.
+~ W:Methionine_synthase W:Methylenetetrahydrofolate_reductase W:Serine_hydroxymethyltransferase W:Dihydrofolate_reductase W:S-Adenosyl_methionine M:D019175 M:D004248 W:Folate

@@ -1,0 +1,145 @@
+@cw30_fhh | path physio gen | endo.calcium | H | One faulty sensor keeps a family's calcium high
+A child inherits an inactivating CASR mutation
+Parathyroid cells sense less calcium than is really there
+PTH release goes on although blood calcium is normal
+Prompted by PTH, kidney tubules reclaim more calcium
+Blood calcium settles above the normal range
+> In familial hypocalciuric hypercalcemia the kidney's own faulty sensor also saves calcium, so urine calcium is low. In primary hyperparathyroidism it is usually normal or high. Most people need no treatment.
+~ W:Calcium-sensing_receptor N:C123262 D:0060699 W:Parathyroid_hormone W:Hypercalcaemia
+
+@cw30_php | path physio gen | endo.calcium | H | Plenty of parathyroid hormone, yet low calcium
+A mutant GNAS allele is inherited from the mother
+Kidney cells are left short of working Gs alpha protein
+PTH docks on its receptor, but cAMP hardly rises
+The kidney turns out too little calcitriol
+The intestine absorbs less calcium
+Blood calcium falls
+The parathyroids secrete even more PTH
+> Pseudohypoparathyroidism type 1a is resistance to PTH: calcium is low and phosphate high although PTH is high. The same mutation from the father gives the short fourth and fifth metacarpals with normal calcium.
+~ W:Pseudohypoparathyroidism D:0080053 M:D011547 W:Parathyroid_hormone W:Pseudopseudohypoparathyroidism
+
+@cw30_ectopic_acth | path physio | endo.adrenal | H | A lung tumor drains the body of potassium
+Small cell cancer in the lung releases ACTH
+Both adrenal cortices pour out cortisol
+Cortisol outruns the kidney enzyme that makes cortisone
+Cortisol occupies the mineralocorticoid receptor
+Collecting ducts reabsorb sodium and secrete potassium
+Blood potassium falls
+Low potassium weakens the muscles
+> The enzyme 11 beta-hydroxysteroid dehydrogenase 2 normally keeps cortisol off the aldosterone receptor. Very high cortisol, as in ectopic ACTH secretion, overwhelms it: high blood pressure and low potassium with low aldosterone.
+~ W:Cushing's_syndrome W:Mineralocorticoid_receptor W:Apparent_mineralocorticoid_excess_syndrome M:D000182 W:Hypokalemia W:Aldosterone
+
+@cw30_waterhouse | path micro | endo.adrenal | H | Meningococci destroy both adrenal glands
+Meningococci attach to the lining of the nasopharynx
+The bacteria enter the blood and multiply there
+Endotoxin is shed into the plasma
+Monocytes and endothelium expose tissue factor
+Microthrombi use up platelets and clotting factors
+Blood floods the adrenal glands
+Cortisol output collapses
+> In Waterhouse-Friderichsen syndrome purpura and shock come with low sodium, low glucose and high potassium, the signs of acute adrenal failure on top of sepsis.
+~ W:Waterhouse–Friderichsen_syndrome W:Meningococcal_disease W:Neisseria_meningitidis W:Disseminated_intravascular_coagulation
+
+@cw30_metyrapone | pharm physio | endo.adrenal | L | An overnight metyrapone test in a healthy person
+Metyrapone is swallowed at midnight
+The enzyme 11 beta-hydroxylase is blocked
+Plasma cortisol drops
+The pituitary, freed from feedback, secretes more ACTH
+ACTH drives the cortex to overproduce 11-deoxycortisol
+A morning sample shows a clear rise in 11-deoxycortisol
+> If ACTH rises but 11-deoxycortisol does not, the adrenal cortex has failed. If neither rises, the fault lies in the pituitary or hypothalamus.
+~ W:Metyrapone N:C47619 N:C81114
+
+@cw30_transsphenoidal | anat | endo.pituitary | H | The surgeon's way from the nose to a pituitary adenoma
+The endoscope passes through a nostril
+The opening of the sphenoid sinus is found and widened
+The endoscope enters the sphenoid sinus
+The bony floor of the sella turcica is drilled open
+The dura mater is cut
+The tumor is scooped out of the gland
+> The pituitary sits just above the sphenoid sinus, so a surgeon can reach it without opening the skull vault. A leak of cerebrospinal fluid through the nose is a known complication.
+~ W:Endoscopic_endonasal_surgery W:Transsphenoidal_surgery W:Sella_turcica W:Acromegaly
+
+@cw30_acromegaly | path physio | endo.pituitary | H | A pituitary adenoma numbs a woman's fingers
+Growth hormone pours out of an adenoma
+The hormone binds its receptors on liver cells
+JAK-STAT signaling switches on the IGF-1 gene
+IGF-1 enters the blood
+Bone and soft tissue of the hands slowly thicken
+The median nerve is squeezed at the wrist
+> Most growth effects of growth hormone run through IGF-1, whose steady level makes it the best first blood test. If growth plates are still open, the same excess causes gigantism.
+~ W:Acromegaly W:Growth_hormone W:Insulin-like_growth_factor_1 W:Carpal_tunnel_syndrome W:Hyperpituitarism
+
+@cw30_cais | gen physio | endo.family | H | Complete androgen insensitivity, from fetus to teenager
+The Y chromosome steers the fetal gonads to become testes
+The testes begin to secrete testosterone
+Genital tissue cannot respond, as its receptor is faulty
+The external genitalia take a female form
+At puberty testosterone is turned into estrogen
+Breasts develop
+Menstrual periods fail to begin
+> The testes also make anti-Müllerian hormone, which still works, so there is usually no uterus to bleed. Pubic and armpit hair stay sparse because they depend on androgens.
+~ W:Complete_androgen_insensitivity_syndrome W:Androgen_insensitivity_syndrome H:OMIM:300068 W:Anti-Müllerian_hormone
+
+@cw30_men2_mtc | path gen | endo.family | H | An inherited RET mutation ends in diarrhea
+A child inherits one overactive RET allele
+A receptor tyrosine kinase in C cells stays switched on
+C cells multiply, which is called hyperplasia
+Medullary carcinoma arises among the crowded C cells
+Tumor cells settle in lymph nodes of the neck
+Liver metastases bring on diarrhea and flushing
+> In MEN 2, C-cell hyperplasia comes before medullary carcinoma. Removing the thyroid early in children who carry the mutation prevents the cancer. Calcitonin is the tumor marker.
+~ W:Medullary_thyroid_cancer N:C46101 W:RET_proto-oncogene W:Multiple_endocrine_neoplasia_type_2 W:Calcitonin
+
+@cw30_gliflozin | pharm physio | endo.drugs | H | Dapagliflozin takes load off a failing heart
+The drug blocks SGLT2 in the proximal tubule
+Filtered glucose stays behind in the tubular fluid
+Glucose holds water in the tubule
+Urine volume goes up
+Plasma volume shrinks
+Less blood returns to fill the heart
+> SGLT2 inhibitors make people lose glucose, sodium and water in the urine. The same sugar in the urine explains their genital yeast infections, and the water loss explains dehydration and low blood pressure.
+~ W:Dapagliflozin W:SGLT2_inhibitor N:C98083 W:Diuresis
+
+@cw30_pioglitazone | pharm biochem | endo.drugs | H | Pioglitazone makes the liver listen to insulin
+The drug slips into the nucleus of a fat cell
+It binds PPAR gamma, a partner of the RXR receptor
+Transcription of fat-storage and adiponectin genes changes
+The fat cell releases more adiponectin into the blood
+Liver cells respond better to insulin
+Gluconeogenesis slows
+Fasting blood glucose comes down
+> Glitazones work through gene transcription, so their full effect takes weeks to months. They lower insulin resistance rather than raise insulin. They also cause weight gain and fluid retention, which can bring on heart failure.
+~ W:Pioglitazone W:Peroxisome_proliferator-activated_receptor_gamma W:Adiponectin
+
+@cw30_radioiodine | pharm physio | endo.drugs | H | Iodine-131 ends Graves hyperthyroidism at a price
+A capsule of iodine-131 is swallowed
+The isotope passes from the gut into the blood
+The sodium-iodide symporter pulls it into follicular cells
+Thyroid peroxidase fixes it to thyroglobulin
+Beta particles kill the follicular cells over weeks
+Blood T4 sinks below normal
+The pituitary raises its output of TSH
+> The thyroid gathers iodide far above the plasma level, so beta radiation, which travels only a few millimeters, largely spares the rest of the body. Most patients then need lifelong levothyroxine.
+~ W:Iodine-131 W:Graves'_disease W:Sodium/iodide_cotransporter W:Hypothyroidism
+
+@cw30_semaglutide | pharm physio | endo.drugs | H | Semaglutide helps a beta cell release insulin
+The drug binds the GLP-1 receptor on a beta cell
+A stimulatory G protein is switched on
+Adenylate cyclase turns ATP into cAMP
+Protein kinase A becomes active
+Ion channels change and cytosolic calcium rises
+Granules release insulin into the blood
+> GLP-1 agonists boost insulin release only when glucose is up, so used alone they rarely cause hypoglycemia. They also lower glucagon, slow the stomach and curb appetite.
+~ W:Semaglutide W:Glucagon-like_peptide-1 W:Glucagon-like_peptide-1_receptor M:D000077270
+
+@cw30_cinacalcet | pharm physio | endo.drugs | H | Cinacalcet tricks the parathyroid gland
+The drug makes the calcium-sensing receptor more sensitive
+The receptor's G protein switches on phospholipase C
+Calcium climbs inside the parathyroid cell
+Hormone vesicles stop fusing with the cell membrane
+Blood PTH falls
+Bone gives up less calcium
+Blood calcium falls
+> In a beta cell a rise in intracellular calcium triggers secretion; in a parathyroid chief cell it stops it. Too much cinacalcet causes hypocalcemia with cramps and tingling.
+~ W:Cinacalcet W:Glucagon-like_peptide-1 W:Calcium-sensing_receptor M:D000069449 W:Parathyroid_hormone

@@ -1,0 +1,108 @@
+@cw36_galactose | biochem | multi.genetic | H | Follow the galactose in milk until it is glucose 6-phosphate
+Lactase cuts lactose into glucose and galactose
+Galactokinase puts a phosphate on galactose
+GALT links it to UDP
+An epimerase turns it into glucose while it sits on UDP
+Another GALT reaction frees it as glucose 1-phosphate
+Phosphoglucomutase moves its phosphate to carbon 6
+> Lack of GALT causes classic galactosemia, which is severe because galactose 1-phosphate builds up. Lack of galactokinase, one step earlier, mainly causes cataracts.
+~ W:Galactose W:Leloir_pathway W:UDP-glucose_4-epimerase W:Galactose-1-phosphate_uridylyltransferase W:Galactokinase_deficiency W:Galactosemia
+@cw36_galactokinase | biochem path | multi.genetic | H | Galactokinase deficiency clouds a baby's eyes
+A baby with no working galactokinase drinks milk
+Galactose rises in the blood
+Aldose reductase in the lens makes galactitol from it
+Trapped galactitol makes the lens fibers hypertonic
+Water flows into the lens fibers
+The fibers swell until they rupture
+Proteins precipitate in the gaps and the lens turns cloudy
+The baby does not follow moving objects with the eyes
+> The harm is osmotic: aldose reductase makes a sugar alcohol that the lens cannot clear. In galactokinase deficiency, cataract is the main finding, without the liver failure of classic galactosemia.
+~ W:Galactokinase_deficiency W:Galactosemic_cataract W:Galactokinase W:Aldose_reductase W:Galactosemia
+@cw36_fructose | biochem path | multi.genetic | H | A baby with hereditary fructose intolerance tries fruit
+Fructose from the fruit reaches the liver
+Fructokinase spends ATP to phosphorylate it
+Fructose 1-phosphate piles up for want of aldolase B
+The liver cell runs short of free phosphate
+Glycogen breakdown stops
+Blood glucose falls
+The baby sweats and trembles
+> Breaking down glycogen needs free phosphate, and fructose 1-phosphate has locked it up. Without fructokinase, by contrast, fructose just spills into the urine and does no harm.
+~ W:Hereditary_fructose_intolerance W:Fructolysis W:Aldolase_B
+@cw36_propionyl | biochem | multi.genetic | H | The tail end of an odd-chain fatty acid becomes glucose
+Beta-oxidation leaves a three-carbon piece, propionyl-CoA
+A biotin enzyme adds a carbon: D-methylmalonyl-CoA
+An epimerase flips it to L-methylmalonyl-CoA
+A vitamin B12 enzyme rearranges it to succinyl-CoA
+The citric acid cycle carries it on to oxaloacetate
+PEPCK makes phosphoenolpyruvate
+Gluconeogenesis ends with free glucose
+> Propionic acidemia blocks the biotin step. Methylmalonic acidemia blocks the B12 step, and so does lack of vitamin B12. Even-chain fatty acids give only acetyl-CoA, which cannot become glucose in humans.
+~ W:Beta_oxidation W:Methylmalonyl_CoA_epimerase W:Gluconeogenesis W:Citric_acid_cycle W:Propionic_acidemia W:Methylmalonic_acidemia
+@cw36_debranch | biochem | multi.genetic | H | Glycogen breakdown gets past a branch point
+Phosphorylase cuts single glucoses off a branch's outer end
+It stalls four glucoses short of the branch point
+A transferase moves three of the four to a nearby chain
+One glucose is left hanging on an alpha-1,6 bond
+Alpha-1,6-glucosidase cuts it off as free glucose
+Phosphorylase goes to work on the chain, now unbranched
+> One debranching enzyme does both middle jobs, and it is missing in glycogen storage disease type III (Cori disease). Phosphorylase cuts only alpha-1,4 bonds and yields glucose 1-phosphate, not free glucose.
+~ W:Glycogen_debranching_enzyme M:D006010 W:Glycogen_storage_disease_type_III W:Glycogenolysis W:Glycogen_phosphorylase
+@cw36_karyotype | gen | multi.genetic | H | From a blood sample to a karyotype
+White blood cells are taken from the blood
+The cells are stimulated to divide
+Colchicine stops them in metaphase
+A hypotonic solution swells them and spreads the chromosomes
+A fixative preserves the cells, which go onto a slide
+Giemsa stain brings out the bands
+Chromosomes in a photograph are paired and lined up by size
+> Colchicine disrupts microtubules, so cells stop when their chromosomes are most condensed. A karyotype shows a wrong chromosome number or a large rearrangement, not a change of a single base.
+~ O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders W:Karyotype W:Colchicine
+@cw36_translocation | gen | multi.genetic | H | A healthy mother carries a hidden risk of Down syndrome
+In one of her parents, the long arms of 14 and 21 fuse
+She inherits the fused chromosome and has 45 in all
+Her egg keeps the fused chromosome plus a normal 21
+A normal sperm adds one more chromosome 21
+The embryo has 46 chromosomes but three long arms of 21
+Her baby is born with Down syndrome
+> A Robertsonian translocation is harmless while it is balanced. Unlike ordinary trisomy 21, this form does not depend on the mother's age, and it can happen again in the same family.
+~ W:Genetics_of_Down_syndrome W:Down_syndrome N:C28447 N:C188150 W:Chromosomal_translocation
+@cw36_gierke | biochem path | multi.genetic | H | Von Gierke disease ends in a painful big toe
+The liver has no working glucose-6-phosphatase
+Glucose 6-phosphate builds up in the liver cell
+Its excess is pushed down glycolysis to pyruvate and lactate
+Lactate builds up in the blood
+Lactate competes with urate for transport in the kidney
+Less urate leaves in the urine, so its blood level climbs
+Urate crystals settle in a joint
+The joint turns red, hot and swollen
+> Lack of glucose-6-phosphatase explains the whole picture: fasting hypoglycemia, a big liver, and high lactate, triglycerides and uric acid.
+~ W:Glycogen_storage_disease_type_I M:D005953 W:Gout
+@cw36_sweat | physio gen | multi.genetic | H | A sweat test shows cystic fibrosis
+A mild current draws pilocarpine into the skin
+The drug stimulates the sweat glands
+Gland cells secrete salt and water into the sweat duct
+Faulty CFTR in the duct leaves chloride in the fluid
+Salty sweat soaks into filter paper on the skin
+The lab finds a chloride level of 60 mmol/L or more
+> In the sweat duct CFTR takes chloride back in, so a faulty channel makes sweat too salty. In the airways the same fault leaves mucus thick.
+~ W:Sweat_test W:Cystic_fibrosis
+@cw36_kartagener | gen path | multi.genetic | H | Kartagener syndrome, from embryo to grown man
+Cilia form without working dynein arms
+Cilia on the embryo's node fail to rotate
+No leftward flow tells left from right
+The heart and liver form on the wrong sides
+Within a day of birth, he needs extra oxygen
+Poor mucus clearance leads to bronchiectasis in childhood
+He and his partner cannot conceive: his sperm do not swim
+> Without the flow at the node, sides are set by chance, so only about half of people with primary ciliary dyskinesia have situs inversus.
+~ W:Primary_ciliary_dyskinesia W:Cilium W:Situs_inversus
+@cw36_gaucher | path biochem | multi.genetic | H | Gaucher disease makes a teenager bruise easily
+A macrophage swallows a worn-out blood cell
+Glucocerebroside from its membrane cannot be broken down
+The lipid piles up in the macrophage's lysosomes
+The macrophage comes to look like crumpled paper
+These cells crowd the spleen, which becomes enlarged
+The platelet count falls
+Bruises appear after small bumps
+> The missing enzyme is glucocerebrosidase. Type 1, the usual form, spares the brain and responds to enzyme replacement. Look also for bone pain, anemia and a big liver.
+~ W:Gaucher's_disease W:Splenomegaly

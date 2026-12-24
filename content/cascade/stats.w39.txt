@@ -1,0 +1,128 @@
+@cw39_agestd | stats | stats.epi | H | A town's death rate is adjusted for age by the direct method
+The town's deaths and residents are sorted into age bands
+Deaths over residents gives a death rate for each band
+Each band's rate is applied to a standard population
+The expected deaths from all the bands are added up
+Expected deaths over the standard population gives one rate
+This adjusted rate is compared with that of another town
+> Crude rates make a town of retirees look unhealthy. Applying each town's age-specific rates to one standard population removes the effect of age. The standardized mortality ratio is the indirect method: observed deaths over expected deaths.
+~ W:Age_adjustment W:Standardized_mortality_ratio
+
+@cw39_course | path stats | stats.epi | H | The course of a disease and the levels of prevention
+Vaccines or healthy habits protect a susceptible person
+That person is exposed to a cause of the disease
+Tissue changes begin that the person does not notice
+Screening could now find the disease before any symptom
+Symptoms appear and lead the patient to seek care
+Lasting disability is eased by rehabilitation
+> Primary prevention, such as a vaccine, keeps disease from starting. Secondary prevention finds it early, often while it is silent. Tertiary prevention limits the damage of disease that already causes symptoms.
+~ O:population-health/12-3-epidemiological-approaches W:Natural_history_of_disease W:Preventive_healthcare
+
+@cw39_infantdeath | stats path | stats.epi | H | From pregnancy to preschool: names for a death, by when it happens
+Miscarriage
+Stillbirth
+Early neonatal death
+Late neonatal death
+Postneonatal death
+Death that counts only toward under-5 mortality
+> Neonatal means the first 28 days, split at day 7. Postneonatal runs from there to the first birthday. Infant mortality is neonatal plus postneonatal deaths per 1,000 live births; perinatal mortality joins stillbirths with deaths in the first week.
+~ W:Perinatal_mortality M:D007226 N:C116772 N:C116773 N:C121303 W:Stillbirth W:Child_mortality O:population-health/12-5-epidemiologic-measures
+
+@cw39_presymptom | path micro | stats.epi | H | A respiratory virus spreads before its host feels ill
+A susceptible traveler breathes in the virus
+The virus multiplies but cannot yet be passed on
+The traveler infects others while still feeling well
+Fever marks the end of the incubation period
+The feverish traveler is told to isolate at home
+Immunity clears the virus and the traveler is not contagious
+> The latent period ends when a host becomes infectious; the incubation period ends when symptoms start. If the latent period is shorter, isolating only the sick comes too late, so contacts must be traced as well.
+~ W:Infectious_period W:Latent_period_(epidemiology) W:Incubation_period W:Transmission_of_COVID-19
+
+@cw39_cohort | stats | stats.design | H | A prospective cohort study asks if night work harms the heart
+Select participants who do not have heart disease
+Record at baseline who works nights and who works days
+Follow both groups for ten years
+Count the new cases of heart disease in each group
+Turn the counts into a ten-year risk for each group
+Divide the night workers' risk by the day workers' risk
+> A cohort study starts from exposure and looks for new disease, so it can measure incidence and relative risk. The investigators observe the exposure; they never assign it.
+~ W:Cohort_study W:Relative_risk O:population-health/12-5-epidemiologic-measures
+
+@cw39_casecontrol | stats | stats.design | H | A case-control study links a solvent to a rare cancer
+Identify patients who already have the cancer
+Match each one to a similar person without the cancer
+Ask both groups about past contact with the solvent
+Sort everyone into a table by disease and exposure
+Work out the odds of exposure in each group
+Divide the odds in patients by the odds in controls
+> A case-control study starts from disease and looks back for exposure. It cannot measure incidence, so it gives an odds ratio, which comes close to the relative risk when the disease is rare.
+~ W:Case–control_study M:D016022 W:Odds_ratio W:Rare_disease_assumption O:population-health/12-5-epidemiologic-measures
+
+@cw39_nested | stats | stats.design | L | A nested case-control study tests stored blood for a cancer marker
+Thousands of women without breast cancer join a cohort
+Blood drawn at entry is frozen and stored
+Over the years some of the women develop breast cancer
+Controls are picked from women still free of the cancer
+Stored samples of cases and controls are thawed and tested
+Marker levels in cases are compared with those in controls
+> Testing only cases and a few controls each saves money and scarce samples. Because the blood was drawn before anyone fell ill, the disease cannot have caused the marker level.
+~ W:Nested_case–control_study W:Cohort_study N:C48202
+
+@cw39_publication | stats | stats.design | H | Publication bias makes a weak drug look strong
+Twenty small trials test a drug that barely works
+By chance, a few of the trials show a large benefit
+Journals print those few while the others go unpublished
+A reviewer searches the journals and pools what is there
+The pooled benefit comes out larger than the truth
+To check this result, the reviewer draws a funnel plot
+The lopsided plot suggests that trials are missing
+> Trials with striking results are more likely to be published. In a funnel plot, small trials should scatter evenly on both sides of the average; a gap on one side points to missing studies, though other causes are possible.
+~ W:Funnel_plot W:Data_dredging W:Antidepressant
+
+@cw39_stratify | stats | stats.assoc | H | Coffee seems to cause lung cancer until smoking is accounted for
+Coffee drinkers show a crude odds ratio of 3 for lung cancer
+Smoking is suspected of distorting this odds ratio
+Subjects are grouped in strata: smokers and nonsmokers
+A new odds ratio is worked out inside each stratum
+The strata agree with each other, so they are pooled
+The pooled odds ratio of 1 shows smoking was a confounder
+> If strata agree with each other but differ from the crude result, suspect confounding. If the strata differ from each other, that is effect modification, and pooling would hide it. The Mantel-Haenszel method does the pooling.
+~ W:Cochran–Mantel–Haenszel_statistics W:Stratification_(clinical_trials) W:Odds_ratio W:Case–control_study
+
+@cw39_kaplan | stats | stats.assoc | H | From follow-up times to a Kaplan-Meier curve, one death at a time
+Line up patients by time of death or loss to follow-up
+At a time of death, count those still being followed
+Divide those who outlive that moment by this count
+Multiply the fraction by the survival estimate so far
+Draw a step down to this new survival estimate
+Find the median survival, where the finished curve meets 50%
+> Each step down is an event. Patients lost to follow-up are censored: they leave the number at risk without a step. The log-rank test compares two curves, and a hazard ratio sums up the difference.
+~ M:D053208 W:Survival_analysis W:Logrank_test
+
+@cw39_ppv | stats | stats.test | H | Why most positive tests are false when a disease is rare
+Take 1,000 people, 1% of whom have the disease
+That makes 10 people with the disease and 990 without it
+Apply a sensitivity and a specificity of 90%
+Get 9 true positives and 99 false positives
+Add these up to 108 positive tests
+Divide 9 by 108: a positive predictive value of 8%
+> Sensitivity and specificity stay the same, but predictive values move with prevalence. In a rarer disease the positive predictive value falls and the negative predictive value rises.
+~ W:Positive_and_negative_predictive_values N:C41389
+
+@cw39_roc | stats | stats.test | H | A blood test's cutoff is lowered along the ROC curve (high = sick)
+Nobody tests positive
+A positive result is convincing, but most cases are missed
+Sensitivity and specificity are both fairly good
+Hardly any case is missed, but false alarms are common
+Everybody tests positive
+> Lowering the cutoff moves up and to the right on the curve: sensitivity rises and specificity falls. The y-axis is sensitivity, the x-axis is 1 minus specificity, and the best tests hug the upper left corner.
+~ W:Receiver_operating_characteristic M:D012372 N:C19020
+
+@cw39_lengthbias | stats path | stats.test | H | Length bias makes a useless yearly scan look good
+Fast and slow tumors arise in equal numbers
+Fast tumors cause symptoms and are found between scans
+That leaves mostly slow tumors for the yearly scan to detect
+Patients found by scan outlive those found by symptoms
+The scan wrongly gets the credit for longer survival
+> Slow tumors stay silent and detectable for longer, so screening catches more of them. Lead-time bias is different: there the diagnosis moves earlier while the time of death stays the same.
+~ W:Length_time_bias W:Lead_time_bias W:Screening_(medicine)

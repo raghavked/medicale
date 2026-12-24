@@ -10,7 +10,7 @@ Branch of the popliteal artery: Anterior tibial | Posterior tibial | Middle geni
 Apical ectodermal ridge: FGF8 | Proximal to distal outgrowth | Rim of the limb bud | Induced by FGF10 from mesoderm
 Zone of polarizing activity: Sonic hedgehog | Anterior to posterior axis | Transplant gives mirror digits | Posterior limb mesenchyme
 Dorsal (back of the hand) signal: WNT7A | LMX1B | Forms nails and kneecaps | Competes with BMP
-HOX genes: Induced by retinoic acid | HOXD13 | Arranged in gene clusters | Set identity of body segments
+HOX genes: Induced by retinoic acid | Colinearity with body axis | Arranged in gene clusters | Set identity of body segments
 > Each axis has its own signal. FGF from the ridge gives length, sonic hedgehog orders the digits from thumb to little finger, and WNT7A sets back against palm. Loss of LMX1B causes nail-patella syndrome.
 ~ W:Apical_ectodermal_ridge W:Zone_of_polarizing_activity W:Limb_development W:Limb_bud W:Nail–patella_syndrome W:Hox_gene W:Homeosis D:0060242
 
@@ -23,9 +23,9 @@ Sesamoid bone inside a tendon: Patella | Pisiform | Fabella | Two at the big toe
 ~ W:Paranasal_sinuses W:Intramembranous_ossification W:Sesamoid_bone W:Endochondral_ossification W:Parietal_bone W:Mandible W:Zygomatic_bone W:Femur W:Tibia W:Humerus W:Radius_(bone) O:anatomy-and-physiology-2e/6-4-bone-formation-and-development W:Clavicle
 
 @tw12_bands | physio histo | msk.normal | H
-A band: Length does not change | Dark band | Whole length of thick filament | Contains thick and thin both
+A band: Length does not change | Dark stripe of a myofibril | Whole length of thick filament | Contains thick and thin both
 H zone: Thick filaments alone | Crossed by the M line | Lighter center of a dark band | Disappears once contracted
-I band: Thin filaments alone | Light band | A Z line runs down its middle | One half in each sarcomere
+I band: Thin filaments alone | Light stripe of a myofibril | A Z line runs down its middle | One half in each sarcomere
 Z line: Anchors thin filaments | Border of the sarcomere | Alpha-actinin | Desmin filaments attach here
 > In contraction the filaments keep their length and slide. The H zone and the I band narrow, the Z lines come closer, and the dark band stays the same.
 ~ W:Sarcomere O:anatomy-and-physiology-2e/10-2-skeletal-muscle O:anatomy-and-physiology-2e/10-3-muscle-fiber-contraction-and-relaxation O:biology-2e/38-4-muscle-contraction-and-locomotion W:Alpha-actinin-2 W:Diad
@@ -71,7 +71,7 @@ Tetanus of a muscle fiber: Twitches fuse into one | No relaxation phase | Very f
 ~ W:Muscle_contraction O:anatomy-and-physiology-2e/10-4-nervous-system-control-of-muscle-tension W:Delayed_onset_muscle_soreness W:Isotonic_contraction
 
 @tw12_bonetissue | histo | msk.normal | H
-Compact bone: Osteon | Haversian canal | Volkmann canal | 80 percent of bone mass
+Compact bone: Osteon | Haversian canal | Volkmann canal | 80 percent of skeletal mass
 Spongy bone: Trabeculae | Red marrow in its gaps | Higher turnover rate | Honeycomb-like structure
 Periosteum: Sharpey fibers | Very sensitive to pain | Inner layer of progenitors | Makes a long bone wider
 Articular cartilage: No nerves or blood vessels | Bathed in synovial fluid | Type II collagen | Breaks down in osteoarthritis
@@ -87,8 +87,8 @@ Branch of the common peroneal nerve: Deep fibular | Superficial fibular | Latera
 ~ W:Median_nerve W:Recurrent_branch_of_the_median_nerve W:Palmar_branch_of_the_median_nerve W:Radial_nerve W:Tibial_nerve W:Common_fibular_nerve W:Sural_nerve
 
 @tw12_fracture | path histo | msk.normal | H
-Fracture healing, hematoma stage: Clot from torn vessels | Macrophages release IL-1 | Peaks by 24 hours | Dead bone at the broken ends
-Fracture healing, soft callus stage: Fibrocartilage bridge | Chondrocytes | Internal and external collar | Stabilizes within days
+Fracture healing, hematoma stage: Clot from torn vessels | Macrophages release IL-1 | Inflammation peaks in a day | Dead bone at the broken ends
+Fracture healing, soft callus stage: Fibrocartilage bridge | Chondrocytes | Collar of hyaline cartilage | Stabilizes within days
 Fracture healing, hard callus stage: Trabeculae replace cartilage | Endochondral ossification | Osteoclasts resorb dead bone | Goes on for several weeks
 Fracture healing, remodeling stage: No external evidence remains | Can take years | Excess callus is removed | Compact replaces spongy bone
 > Cartilage first bridges the gap. Spongy bone takes its place over weeks. Compact bone at the outer edge and the old shape come last, by the joint work of osteoclasts and osteoblasts.
@@ -107,7 +107,7 @@ Neck muscle above the hyoid bone: Digastric | Mylohyoid | Geniohyoid | Stylohyoi
 Neck muscle below the hyoid bone: Sternohyoid | Omohyoid | Thyrohyoid | Sternothyroid
 Pelvic floor: Puborectalis | Pubococcygeus | Iliococcygeus | Coccygeus
 Deep muscle of the back: Iliocostalis | Longissimus | Spinalis | Multifidus
-> Muscle names give the two ends. The iliococcygeus goes to the coccyx in the pelvic floor, the iliocostalis to the ribs in the back. The strap muscles below the hyoid pull it down after a swallow.
+> Many of these names give the two ends. The iliococcygeus goes to the coccyx in the pelvic floor, the iliocostalis to the ribs in the back. The strap muscles below the hyoid pull it down after a swallow.
 ~ W:Suprahyoid_muscles W:Infrahyoid_muscles W:Levator_ani W:Pelvic_floor W:Erector_spinae_muscles M:D064170
 
 @tw12_bonebugs | micro path | msk.inflame | H
@@ -127,7 +127,7 @@ Pannus of rheumatoid arthritis: Granulation tissue | Fibroblast-like synoviocyte
 ~ W:Synovial_fluid W:Arthrocentesis W:Septic_arthritis W:Hemarthrosis W:Joint_effusion W:Pannus W:Rheumatoid_arthritis
 
 @tw12_gangrene | path micro | msk.inflame | H
-Dry gangrene: Shrunken, dry, dark limb | Coagulative necrosis | May fall off by itself | Bacteria fail to survive
+Dry gangrene: Shrunken, reddish-black limb | Coagulative necrosis | May fall off by itself | Bacteria fail to survive
 Wet gangrene: Foul odor and swelling | Blocked venous blood flow | Soft, putrid tissue | Bacteria thrive in dead tissue
 Necrotizing fasciitis: Pain worse than the skin looks | Fournier form in the perineum | Vibrio vulnificus in saltwater | Often group A streptococcus
 Pyomyositis: Abscess within the muscle | Quadriceps or gluteal muscles | S. aureus by the bloodstream | Most common in the tropics

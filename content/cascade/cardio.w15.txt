@@ -1,6 +1,6 @@
 @cw15_valsalva | physio | cardio.normal | H | A healthy person strains for 15 seconds, then lets go
 High chest pressure pushes lung blood into the left atrium
-Stroke volume falls because venous return is blocked
+Stroke volume falls because less venous blood gets back
 Vessels narrow and the pulse speeds up by reflex
 Chest pressure is released and the aorta re-expands
 Dammed-up venous blood pours back into the chest
@@ -57,7 +57,7 @@ The calcium concentration in the cytosol falls
 Calcium comes off troponin
 Tropomyosin covers the myosin-binding sites on actin
 Muscle tension fades and ventricular pressure drops
-Pressure falls below that in the left atrium
+Ventricular pressure falls below left atrial pressure
 The mitral valve opens and blood flows in
 > Relaxation is active work, because SERCA is a calcium pump that runs on ATP. Catecholamines lift the phospholamban brake off SERCA, so the heart relaxes faster.
 ~ W:Muscle_contraction W:Diastole W:SERCA W:Phospholamban W:Lusitropy
@@ -96,7 +96,7 @@ Left main coronary artery
 > The brachiocephalic trunk exists only on the right. From the left wrist, the catheter would pass from the left subclavian artery straight into the aortic arch.
 ~ O:anatomy-and-physiology-2e/20-5-circulatory-pathways W:Cardiac_catheterization W:Coronary_circulation
 
-@cw15_aorta_branches | anat | cardio.normal | H | Branches of the aorta, from the heart downward
+@cw15_aorta_branches | anat | cardio.normal | H | Branches of the aorta, in the order blood reaches them
 Coronary arteries
 Brachiocephalic trunk
 Left common carotid artery
@@ -106,7 +106,7 @@ Superior mesenteric artery
 Renal arteries
 Inferior mesenteric artery
 > Most abdominal aortic aneurysms sit below the renal arteries. The inferior mesenteric artery leaves the aorta at L3, just above the split into the common iliac arteries at L4.
-~ O:anatomy-and-physiology-2e/20-5-circulatory-pathways W:Aorta W:Inferior_mesenteric_artery W:Abdominal_aortic_aneurysm
+~ O:anatomy-and-physiology-2e/20-5-circulatory-pathways W:Aorta W:Inferior_mesenteric_artery W:Abdominal_aortic_aneurysm W:Aortic_bifurcation
 
 @cw15_crt_lead | anat | cardio.normal | L | A pacing lead travels to the left ventricle's outer wall
 Left subclavian vein
@@ -126,16 +126,16 @@ Sticky dextran fixes the bacteria to platelets and fibrin
 Bacteria multiply and build a large vegetation
 A piece of the vegetation breaks off
 The infected fragment blocks an artery in the brain
-> Viridans streptococci make dextran from sugar and so need a clot to hold on to. Valves have no blood supply of their own, which shields the vegetation from white cells and drugs.
+> Viridans streptococci make dextran from sugar, which lets them cling to the platelets and fibrin on a damaged valve. Valves have no blood supply of their own, which shields the vegetation from white cells and drugs.
 ~ W:Infective_endocarditis W:Viridans_streptococci
 
 @cw15_coxsackie | path micro | cardio.infect | H | Coxsackievirus B leaves a young adult with a weak heart
 The virus binds a receptor on the heart muscle cell
 Virus enters the cell and copies itself
-Infected myocytes die in the first days
-T cells and antibodies join in over the next weeks
-Over months the ventricle dilates and its wall thins
-Heart failure develops
+The virus kills heart muscle cells and stirs innate immunity
+T cells move in and antibodies are formed
+The ventricle dilates and its wall thins
+The enlarged ventricle fails as a pump
 > Virus harms the heart muscle cells early, the immune response adds damage later. Many people recover fully; some are left with dilated cardiomyopathy.
 ~ W:Myocarditis W:Coxsackievirus-induced_cardiomyopathy
 
@@ -149,9 +149,9 @@ A larger than normal stroke volume is ejected
 > The thump is the normal beat after the pause, not the early one. The sinus node usually is not reset by a premature ventricular beat, which is why the pause is fully compensatory.
 ~ W:Premature_ventricular_contraction W:Frank–Starling_law W:Palpitations W:Bigeminy
 
-@cw15_lbbb | physio | cardio.rhythm | H | One heartbeat in left bundle branch block
+@cw15_lbbb | physio | cardio.rhythm | H | Left bundle branch block: one heartbeat during expiration
 The impulse leaves the AV node through the bundle of His
-It travels on through the right bundle branch alone
+The impulse runs down the right bundle branch alone
 The right ventricle starts to contract
 The left ventricle starts to contract, later than normal
 The pulmonary valve closes
@@ -165,7 +165,7 @@ Beta receptors switch on protein kinase A
 Extra calcium is loaded into the sarcoplasmic reticulum
 Faulty channels spill calcium between heartbeats
 The sodium-calcium exchanger carries the calcium out
-Its current causes a delayed afterdepolarization
+A delayed afterdepolarization grows to threshold
 Bidirectional ventricular tachycardia starts
 Blood flow to the brain drops and the teen passes out
 > In catecholaminergic polymorphic ventricular tachycardia the heart looks normal and the resting ECG is normal. Beta blockers cut off the trigger.

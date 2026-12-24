@@ -1,9 +1,10 @@
 entrypoint = "README.md"
-modules = ["nodejs-20"]
-run = ["npm", "start"]
+modules = ["nodejs-20", "postgresql-16"]
+run = ["npm", "run", "replit"]
 
 [deployment]
 deploymentTarget = "autoscale"
+build = ["npm", "ci", "--omit=dev"]
 run = ["npm", "start"]
 
 [[ports]]

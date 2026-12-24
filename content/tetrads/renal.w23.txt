@@ -1,0 +1,95 @@
+@tw23_renal_01 | path gen | renal.tumor | H
+WAGR syndrome: Absence of the iris | PAX6 and WT1 both deleted | Gene deletions at 11p13 | Intellectual disability
+Denys-Drash syndrome: Diffuse mesangial sclerosis | Mutation of WT1 alone | Early nephrotic syndrome | XY with ambiguous genitalia
+Beckwith-Wiedemann syndrome: Large tongue | Low glucose in a newborn | Abnormal methylation at 11p15 | One side of the body larger
+Birt-Hogg-Dubé syndrome: Folliculin gene | Spontaneous pneumothorax | Hair follicle tumors on face | Adult with lung cysts
+> The first three raise the risk of Wilms tumor and map to the short arm of chromosome 11. WAGR loses neighboring genes, Denys-Drash has a fault in WT1 alone, and Beckwith-Wiedemann misreads imprinted genes. Birt-Hogg-Dubé brings adult kidney tumors.
+~ W:WAGR_syndrome M:D017624 W:Denys–Drash_syndrome N:C84668 D:3764 W:Beckwith–Wiedemann_syndrome N:C34415 W:Birt–Hogg–Dubé_syndrome
+
+@tw23_renal_02 | path physio | renal.tumor | H
+Kidney cancer makes erythropoietin: Hematocrit of 60% | Blood hyperviscosity | Raised red cell mass | Red cell precursors survive
+Kidney cancer makes PTHrP: Short QT interval | Constipation | Thirst and heavy urination | High calcium, low PTH
+Kidney cancer makes ACTH: Purple stretch marks | Round face | Thin, fragile skin | High urinary cortisol
+Kidney cancer grows into the veins: New left-sided varicocele | Swelling of both legs | Thrombus in the vena cava | Extension to the right atrium
+> Renal cell carcinoma can announce itself far from the kidney. The left testicular vein empties into the left renal vein, so a tumor there can leave a varicocele on that side.
+~ W:Renal_cell_carcinoma W:Kidney_cancer W:Kidney_tumour W:Polycythemia W:Erythropoietin W:Hypercalcaemia W:Parathyroid_hormone-related_protein W:Cushing's_syndrome N:C2969 H:ORPHA:99889 W:Inferior_vena_cava_syndrome W:Renal_vein
+
+@tw23_renal_03 | path biochem | renal.failure | H
+Puts more calcium in the urine: Primary hyperparathyroidism | Sarcoidosis | Long immobilization | Vitamin D excess
+Puts more oxalate in the urine: Crohn disease of the ileum | Excess vitamin C | Spinach and rhubarb | AGXT mutation
+Puts more uric acid in the urine: Probenecid | Overactive PRPP synthetase | Chemotherapy for leukemia | Meals of organ meat
+Makes the urine alkaline: Acetazolamide | Potassium citrate | Urease-making bacteria | Sodium bicarbonate
+> The urine decides which stone forms. Probenecid lowers uric acid in the blood by sending it into the urine, so it can cause the very stones that an alkaline urine helps to prevent.
+~ W:Hypercalciuria W:Sarcoidosis W:Hyperoxaluria W:Crohn's_disease O:nutrition/3-1-vitamins W:Calcium_oxalate W:Hyperuricemia D:0111260 W:Tumor_lysis_syndrome W:Gout W:Kidney_stone_disease W:Acetazolamide
+
+@tw23_renal_04 | physio pharm | renal.failure | H
+Creatinine up, filtration unchanged: Cimetidine | Trimethoprim | Dolutegravir | Cobicistat
+Urea up from extra production: Slow gastrointestinal bleeding | High-dose glucocorticoids | High fever | High-protein diet
+Urea down from less production: Severe liver disease | OTC deficiency | Citrullinemia | Low-protein diet
+Filtration rate truly falls: Hemorrhagic shock | Both ureters blocked | Ibuprofen in heart failure | Crescents in most glomeruli
+> Neither number is the filtration rate. Cimetidine and the other three drugs only stop tubules from secreting creatinine. Urea follows how much protein the liver breaks down.
+~ W:Creatinine W:Dolutegravir W:Elvitegravir/cobicistat/emtricitabine/tenofovir W:Uremia W:Urea-to-creatinine_ratio W:Blood_urea_nitrogen W:Citrullinemia_type_I W:Azotemia W:Nonsteroidal_anti-inflammatory_drug W:Rapidly_progressive_glomerulonephritis W:Hydronephrosis
+
+@tw23_renal_05 | path | renal.failure | H
+Hemolytic uremic syndrome: Shiga toxin | E. coli O157:H7 | Eculizumab for atypical form | Child with bloody diarrhea
+Scleroderma renal crisis: RNA polymerase antibody | Captopril is the treatment | Tight skin and Raynaud | Sudden malignant hypertension
+Hepatorenal syndrome: Splanchnic vessels dilate | Portal hypertension | Urine sodium below 10 | A new liver can reverse it
+Ethylene glycol poisoning: Fomepizole | High osmolal gap | Antifreeze ingestion | Oxalate crystals in the urine
+> Scleroderma renal crisis can also break up red cells, so hemolysis does not separate it from hemolytic uremic syndrome. The blood pressure and the skin do. An ACE inhibitor treats the crisis even when creatinine is high.
+~ W:Hemolytic–uremic_syndrome W:Atypical_hemolytic_uremic_syndrome W:Thrombotic_microangiopathy W:Systemic_scleroderma W:Hepatorenal_syndrome W:Ethylene_glycol_poisoning M:D000077604
+
+@tw23_renal_06 | anat physio | renal.flow | H
+Pelvic splanchnic nerves: Contract the detrusor | Parasympathetic outflow | Act through M3 receptors | Most active while voiding
+Hypogastric nerve: Relaxes the detrusor | Constricts internal sphincter | Uses alpha-1 receptors | Prevents reflux of semen
+Pudendal nerve: Contracts external sphincter | Somatic motor fibers | Fibers from Onuf's nucleus | Blocked at the ischial spine
+Pontine micturition center: Barrington nucleus | Input from periaqueductal gray | Quiets both sphincter pathways | Uses reticulospinal tracts
+> The pelvic and pudendal nerves both come from S2 to S4 but do opposite jobs: one empties the bladder, the other holds the urine in. The pons makes sure they take turns.
+~ W:Pelvic_splanchnic_nerves W:Detrusor_muscle W:Bladder W:Internal_urethral_sphincter W:Pudendal_nerve W:External_sphincter_muscle_of_male_urethra W:Vulva W:Urination M:D065835
+
+@tw23_renal_07 | anat | renal.flow | H
+Drains into the left renal vein: Left suprarenal vein | Left testicular vein | Left ovarian vein | Left inferior phrenic vein
+Drains straight into the vena cava: Left renal vein | Right suprarenal vein | Right ovarian vein | Hepatic veins
+Branches straight off the aorta: Right renal artery | Middle suprarenal artery | Accessory renal artery | Left ovarian artery
+Arises from the renal artery: Inferior suprarenal artery | Upper segmental artery | Posterior segmental artery | Branch to the ureter
+> Veins of the adrenal and gonad differ by side: left into the renal vein, right into the vena cava. Their arteries do not. The adrenal gets one artery from the aorta and another from the renal artery.
+~ W:Renal_vein W:Inferior_vena_cava W:Renal_artery W:Middle_suprarenal_arteries N:C116183 W:Ovarian_artery N:C52737 W:Adrenal_artery
+
+@tw23_renal_08 | path anat | renal.birth | H
+Ureteropelvic junction obstruction: Blockage at the renal pelvis | Overlying blood vessel | Pyeloplasty | Hydronephrosis found in utero
+Vesicoureteral reflux: Ureter enters bladder end-on | Shown while voiding contrast | Low grades often resolve | Scarring after infections
+Ectopic ureter: Continuous drip incontinence | Terminates in the vagina | Bud arises too cephalad | Not incorporated into bladder
+Ureterocele: Cobra head on imaging | Balloons at its opening | Bladder within a bladder | Thin cyst around the orifice
+> Ask where the ureter goes wrong: at its start, in its tunnel through the bladder wall, past the bladder altogether, or at its swollen tip. A girl who voids normally yet is always wet may have an ectopic ureter.
+~ D:0111145 W:Bladder_outlet_obstruction W:Hydronephrosis W:Pyeloplasty W:Vesicoureteral_reflux W:Ectopic_ureter W:Urinary_incontinence W:Ureterocele M:D014518 W:Voiding_cystourethrography
+
+@tw23_renal_09 | path anat | renal.birth | H
+Abnormal urachus: Urine leaks through umbilicus | Remnant of the allantois | Cyst in the umbilical region | Adenocarcinoma at the dome
+Bladder exstrophy: Separated pubic symphysis | Urethra opens dorsally | Inside out and exposed | Cloacal membrane defect
+Prune belly syndrome: Wrinkled abdominal skin | Undescended testes | Lack of abdominal muscles | Enlarged bladder and ureters
+Multicystic dysplastic kidney: Bunch of grapes appearance | Atretic ureter | Complete lack of function | Abdominal mass in an infant
+> Three of these show on the belly: urine at the navel, bladder lining on the outside, or loose skin over missing muscle. The urachus becomes the median umbilical ligament when it closes as it should.
+~ M:D014497 W:Urachus W:Urachal_cyst W:Urachal_cancer W:Bladder_exstrophy N:C123207 D:0080174 N:C98923 M:D011535 N:C85033 M:D021782 N:C123031 W:Multicystic_dysplastic_kidney
+
+@tw23_renal_10 | pharm physio | renal.drugs | H
+Narrows the afferent arteriole: Ibuprofen | Norepinephrine | Adenosine | Endothelin
+Mainly widens the afferent arteriole: Prostaglandin E2 | Nitric oxide | Atrial natriuretic peptide | B-type natriuretic peptide
+Mainly widens the efferent arteriole: Enalapril | Candesartan | Aliskiren | Benazepril
+Blocks sodium uptake by the tubule: Bumetanide | Metolazone | Triamterene | Amiloride
+> Ibuprofen narrows the way in and enalapril widens the way out, so both lower the pressure in the glomerulus. Add a diuretic, which shrinks plasma volume, and the filtration rate can collapse.
+~ W:Nonsteroidal_anti-inflammatory_drug O:anatomy-and-physiology-2e/25-7-regulation-of-renal-blood-flow O:anatomy-and-physiology-2e/25-8-endocrine-regulation-of-kidney-function W:Tubuloglomerular_feedback W:Macula_densa W:Afferent_arterioles W:Atrial_natriuretic_peptide W:Brain_natriuretic_peptide_32 W:Renin–angiotensin_system W:ACE_inhibitor W:Enalapril W:Candesartan W:Aliskiren W:Benazepril W:Bumetanide W:Metolazone W:Potassium-sparing_diuretic
+
+@tw23_renal_11 | pharm physio | renal.drugs | H
+Can raise serum calcium: Lithium | Teriparatide | Calcitriol | Milk plus alkali antacids
+Can lower serum magnesium: Amphotericin B | Foscarnet | Tobramycin | Omeprazole
+Can lower sodium through ADH action: Desmopressin | Oxytocin | Vincristine | Carbamazepine
+Can raise serum potassium: Heparin | Eplerenone | Valsartan | Succinylcholine
+> Lithium blocks ADH, so it does not lower sodium the way carbamazepine can. It raises calcium by overworking the parathyroid glands. Heparin raises potassium because it holds back aldosterone.
+~ W:Lithium_(medication) W:Recombinant_human_parathyroid_hormone W:Teriparatide W:Calcitriol W:Milk-alkali_syndrome W:Magnesium_deficiency W:Amphotericin_B W:Foscarnet W:Omeprazole W:Vasopressin W:Desmopressin W:Heparin W:Valsartan O:pharmacology/19-2-drugs-affecting-the-renin-angiotensin-aldosterone-system W:Hyperkalemia
+
+@tw23_renal_12 | pharm | renal.drugs | H
+Builds up when the kidneys fail: Digoxin | Metformin | Gabapentin | Enoxaparin
+Cleared mostly without the kidneys: Doxycycline | Warfarin | Lidocaine | Theophylline
+Poisons kidney tubules directly: Cidofovir | Amphotericin B | Cisplatin | Tobramycin
+Slows diabetic kidney disease: Losartan | Ramipril | Empagliflozin | Canagliflozin
+> A drug that needs a lower dose in kidney failure is not the same as one that harms the kidney. Metformin does not injure tubules, but when it builds up it can cause lactic acidosis.
+~ W:Digoxin W:Metformin W:Gabapentin W:Enoxaparin_sodium W:Doxycycline W:Warfarin W:Lidocaine W:Theophylline W:Cidofovir W:Nephrotoxicity W:Tobramycin W:Losartan W:Ramipril W:Empagliflozin W:Canagliflozin

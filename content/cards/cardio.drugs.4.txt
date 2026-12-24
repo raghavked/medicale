@@ -4,7 +4,6 @@
 3 Usually appears within 24 hours of repeated doses of a vasodilator ~W:Nitrovasodilator
 3 Avoided by leaving the skin patch off for 10 to 12 hours before the next one ~O:pharmacology/18-7-nitrates
 3 Vessels answer the drug by releasing angiotensin II and endothelin, which oppose it ~W:Nitrovasodilator W:Isosorbide_dinitrate
-4 A free interval of six to eight hours brings the vasodilation back ~W:Nitrovasodilator
 4 Oxygen radicals may cause it by turning nitric oxide into peroxynitrite ~W:Nitrovasodilator
 5 Explosives workers lose it over the weekend, then get a pounding head on the first day back ~W:Nitroglycerin
 ! Reflex tachycardia, First-dose hypotension, Rebound hypertension, Cyanide toxicity, Coronary steal
@@ -15,12 +14,12 @@
 1 Muscle pain, nausea and headache are common complaints ~W:Rosuvastatin
 1 Prevents cardiovascular disease in people at high risk ~W:Rosuvastatin
 2 May raise the risk of developing diabetes ~W:Rosuvastatin
-2 Contraindicated in pregnancy and in active liver disease ~W:Rosuvastatin
+2 Usually stopped in pregnancy, although the FDA no longer bans it outright ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
 2 Stops HMG-CoA from becoming mevalonate, so the liver takes up more LDL ~N:C66523
 3 One of only two drugs in its class that count as high intensity ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
 4 A half-life of 19 hours means it can be taken at any time of day ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors W:Rosuvastatin
 4 Its small share of metabolism is mainly by CYP2C9, and about 90% leaves in the feces ~W:Rosuvastatin
-5 Rated the most potent of all the HMG-CoA reductase inhibitors ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
+5 Lowers LDL cholesterol more than any other HMG-CoA reductase inhibitor ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
 ! Simvastatin, Pravastatin, Lovastatin, Ezetimibe, Fenofibrate
 > Rosuvastatin and atorvastatin are the two high-intensity statins, and both last long enough for any time of day. ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
 
@@ -33,7 +32,7 @@
 2 Makes the liver put out more LDL receptors ~M:D019821
 3 Grapefruit juice can raise its level enough to damage muscle ~W:Simvastatin
 3 Must be hydrolyzed to an active metabolite before it inhibits HMG-CoA reductase ~N:C29454
-4 High doses are contraindicated with the blood pressure drug amlodipine ~W:Simvastatin
+4 Its dose must be kept low in people who take amlodipine for high blood pressure ~W:Simvastatin
 5 Two risk alleles of the variant rs4149056 raise the risk of muscle injury about 16-fold ~W:Simvastatin
 ! Rosuvastatin, Pravastatin, Ezetimibe, Gemfibrozil, Niacin
 > Drugs that block its breakdown, from macrolides to azole antifungals, turn simvastatin into a cause of rhabdomyolysis. ~W:Simvastatin O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
@@ -42,7 +41,7 @@
 = Heart and vessels | Enzyme | Blocks | Mouth | Liver | Muscle
 1 Creatine kinase may rise, and gas and belly pain are common ~W:Lovastatin
 1 Added when diet, exercise and weight loss have not lowered cholesterol enough ~W:Lovastatin
-2 Contraindicated in pregnancy because it may cause skeletal deformities ~W:Lovastatin
+2 Relies heavily on cytochrome enzymes, so many other drugs can push its level up ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
 2 Stimulates the liver to make LDL receptors ~M:D008148
 3 Grapefruit juice slows its clearance by inhibiting CYP3A4 ~W:Lovastatin
 3 Given as a closed lactone ring that the body opens to form the active acid ~W:Lovastatin N:C620
@@ -52,14 +51,14 @@
 > Red yeast rice supplements contain this same molecule, so they carry the same muscle and liver risks. ~W:Red_yeast_rice W:Lovastatin
 
 @ Pravastatin
-= Heart and vessels | Enzyme | Blocks | Mouth | Kidney | Muscle
+= Heart and vessels | Enzyme | Blocks | Mouth | Kidney and liver | Muscle
 1 Joint pain, diarrhea and headache are common side effects ~W:Pravastatin
 1 Used with diet and exercise to treat abnormal lipids ~W:Pravastatin
 2 Reaches only moderate intensity even at its highest doses ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
 2 Occupies the active site of HMG-CoA reductase as a reversible competitor ~W:Pravastatin
 2 Not advised while breastfeeding because it could disturb the infant's lipid metabolism ~W:Pravastatin
 3 Water soluble, which may make muscle injury less likely than with other drugs of its class ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
-4 Cleared by the kidneys, an advantage when other drugs compete for liver enzymes ~W:Pravastatin
+4 The kidneys do much of its clearance, an advantage when other drugs compete for liver enzymes ~W:Pravastatin
 4 Often the cholesterol drug of choice for transplant recipients on interacting immunosuppressants ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
 5 An HMG-CoA reductase inhibitor isolated from cultures of Nocardia autotrophica ~M:D017035
 ! Simvastatin, Lovastatin, Atorvastatin, Ezetimibe, Fenofibrate
@@ -112,7 +111,7 @@
 2 May speed triglyceride clearance by raising lipoprotein lipase activity ~W:Ethyl_eicosapentaenoic_acid
 3 Makes bleeding more likely in people who take aspirin, clopidogrel or warfarin ~W:Ethyl_eicosapentaenoic_acid
 4 A lipid drug that raises the risk of atrial fibrillation or flutter ~W:Ethyl_eicosapentaenoic_acid
-4 Lowers triglycerides without the LDL rise that DHA can bring ~W:Ethyl_eicosapentaenoic_acid N:C72986
+4 Unlike its omega-3 cousin DHA, it lowers triglycerides without raising LDL ~W:Ethyl_eicosapentaenoic_acid N:C72986
 5 A highly purified omega-3 fatty acid taken with a statin to prevent heart attacks ~N:C72986 W:Ethyl_eicosapentaenoic_acid
 ! Fenofibrate, Gemfibrozil, Niacin, Colesevelam, Ezetimibe
 > It lowers triglycerides and cardiovascular risk. The price is more atrial fibrillation and more bleeding. ~W:Ethyl_eicosapentaenoic_acid
@@ -145,7 +144,7 @@
 > Without MTP, triglyceride cannot be loaded onto apoB. Less VLDL leaves the liver, and the fat stays behind. ~N:C83891 W:Lomitapide
 
 @ Enalapril
-= Heart and vessels | Enzyme | Blocks | Mouth or injection | Kidney | Fetus
+= Heart and vessels | Enzyme | Blocks | Mouth | Kidney | Fetus
 1 Headache, tiredness and lightheadedness on standing are common ~W:Enalapril
 2 Slows chronic kidney disease when there is protein in the urine ~W:Enalapril
 2 Can swell the face and lips, most often after the first few doses ~W:Enalapril
@@ -164,7 +163,7 @@
 2 Salt substitutes should be avoided because potassium may climb ~W:Ramipril
 2 Swelling of the bowel wall from this drug can present as belly pain ~W:Ramipril
 2 Creatinine can rise when both renal arteries are narrowed, then falls once it is stopped ~W:Ramipril
-3 Its active form lasts longer in heart, liver or kidney failure ~W:Ramipril
+2 Its active form lasts longer in heart, liver or kidney failure ~W:Ramipril
 4 Carboxylesterase 1 turns it into the form that blocks angiotensin II production ~W:Ramipril
 4 Given to people over 55 with vascular disease to prevent heart attack and stroke ~W:Ramipril
 5 In the AIRE trial it cut deaths by 27% in heart failure after a heart attack ~W:Ramipril
@@ -201,7 +200,7 @@
 @ Nebivolol
 = Heart and vessels | Receptor | Blocks | Mouth | Liver | Heart rhythm
 1 Dizziness, tiredness and headache are common side effects ~W:Nebivolol
-1 Used for high blood pressure and heart failure ~W:Nebivolol
+1 Taken by mouth for high blood pressure, alone or with other drugs ~W:Nebivolol
 2 Slows the heart and lowers its oxygen demand in angina ~W:Nebivolol
 2 Lowers peripheral resistance while cardiac output is preserved ~W:Nebivolol
 3 Stops being cardioselective in people who are poor CYP2D6 metabolizers ~W:Nebivolol
@@ -230,7 +229,7 @@
 1 A tablet that lowers blood pressure and heart rate ~W:Pindolol
 2 Blocks beta receptors in the heart and lungs without preferring either ~M:D010869 W:Pindolol
 2 May hide the signs of an overactive thyroid, and stopping it suddenly can set off thyroid storm ~W:Pindolol
-2 Its effect on blood flow lasts 24 hours despite a half-life of 3 to 4 hours ~W:Pindolol
+2 Its effect on the circulation lasts 24 hours despite a half-life of 3 to 4 hours ~W:Pindolol
 3 About one third leaves unchanged in urine and two thirds is metabolized in the liver ~W:Pindolol
 4 Used with caution in angina because it stimulates the receptors that it blocks ~W:Pindolol
 4 A nonselective beta blocker with intrinsic sympathomimetic activity ~M:D010869 W:Pindolol
@@ -245,7 +244,7 @@
 2 Discontinued gradually to avoid withdrawal angina or myocardial infarction ~W:Acebutolol
 2 Safer in COPD than nonselective drugs because it has little effect on bronchial receptors ~W:Acebutolol M:D000070
 3 The liver makes a metabolite that is just as active and lasts 8 to 13 hours ~W:Acebutolol
-3 Leaves cholesterol, triglycerides and HDL unchanged, unlike many drugs of its class ~W:Acebutolol
+2 Leaves cholesterol, triglycerides and HDL unchanged, unlike many drugs of its class ~W:Acebutolol
 4 Antinuclear antibodies appear in 10% to 30% of people who take it ~W:Acebutolol
 4 Given by day in Smith–Magenis syndrome to block mistimed melatonin release ~W:Smith–Magenis_syndrome
 5 A β1-selective blocker that gives slight beta stimulation at rest ~W:Acebutolol
@@ -268,13 +267,13 @@
 > Amines that cannot enter vesicles are destroyed by MAO in the cytosol, so nothing is left to release. ~W:Reserpine
 
 @ Disopyramide
-= Heart and vessels | Ion channel | Blocks | Mouth or injection | Kidney and liver | Heart failure
+= Heart and vessels | Ion channel | Blocks | Mouth | Kidney and liver | Heart failure
 1 Used to treat ventricular tachycardia ~W:Disopyramide
 2 Slows phase 0 in atrial and ventricular muscle ~N:C61730
 2 Prolongs the QT interval because it also blocks potassium channels ~N:C61730
 2 Should not be given when the ejection fraction is low ~W:Disopyramide
 2 May strengthen the glucose-lowering effect of insulin and metformin ~W:Disopyramide
-4 Weakens ventricular contraction far more than quinidine does ~W:Disopyramide
+4 A class IA drug that weakens ventricular contraction far more than quinidine does ~W:Disopyramide
 4 Vagal blockade brings dry mouth, and urinary retention in men with prostatism ~W:Disopyramide
 4 Pyridostigmine eases its side effects without weakening its effect on rhythm ~W:Disopyramide
 5 A sodium channel blocker that eases outflow obstruction in hypertrophic cardiomyopathy ~W:Disopyramide W:Hypertrophic_cardiomyopathy
@@ -289,7 +288,7 @@
 2 Makes Purkinje fibers less automatic ~N:C62047
 2 Metabolized by the liver, so moderate renal impairment barely alters its pharmacokinetics ~W:Mexiletine
 3 Used for chronic pain as well as for ventricular arrhythmias ~W:Mexiletine
-4 Relaxes stiff muscles in myotonic dystrophy and myotonia congenita ~W:Mexiletine
+2 Also eases muscle stiffness in myotonic dystrophy and myotonia congenita ~W:Mexiletine
 4 Suits long QT syndrome type 3, in which sodium channels do not fully inactivate ~W:Mexiletine
 5 An oral analog of lidocaine for long-term control of ventricular arrhythmias ~W:Mexiletine O:pharmacology/17-2-class-i-sodium-channel-blockers
 ! Flecainide, Procainamide, Quinidine, Amiodarone, Sotalol

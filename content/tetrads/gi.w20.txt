@@ -1,0 +1,111 @@
+@tw20_ibd_reach | path nutr | gi.inflame | H
+Follows disease or loss of the ileum: Vitamin B12 deficiency | Cholesterol gallstones | Calcium oxalate stones | Bile acid diarrhea
+Crohn inflammation of the full wall: Fistula to the bladder | Creeping fat | Bowel stricture | Abscess in the abdomen
+Points to ulcerative colitis over Crohn: Primary sclerosing cholangitis | Toxic megacolon | Pseudopolyps | Perinuclear ANCA
+Skin or eye partner of either disease: Erythema nodosum | Uveitis | Pyoderma gangrenosum | Episcleritis
+> A sick ileum loses bile acids, so cholesterol gallstones form. The unabsorbed fat binds calcium, which frees oxalate for the kidney. Bile duct strictures point the other way, to ulcerative colitis.
+~ W:Crohn's_disease W:Ulcerative_colitis W:Bile_acid_malabsorption W:Mesentery W:Megaloblastic_anemia W:Pseudopolyps
+
+@tw20_gluten | nutr immuno | gi.inflame | H
+Grain that harms in celiac disease: Barley | Rye | Triticale | Spelt
+Grain that is safe in celiac disease: Rice | Corn | Millet | Sorghum
+Nongrain cut by the six-food diet: Cow's milk | Eggs | Soy | Nuts
+Condition tied to celiac disease: Type 1 diabetes | IgA deficiency | Down syndrome | Hashimoto thyroiditis
+> Two gut diseases, two diets. Celiac disease reacts to gluten in wheat, barley and rye. Eosinophilic esophagitis is treated by dropping common allergens, and wheat is the food on both lists.
+~ W:Coeliac_disease W:Gluten W:Eosinophilic_esophagitis H:ORPHA:870
+
+@tw20_polyps | path behav | gi.tumor | H
+Colon polyp that is precancerous: Tubular adenoma | Villous adenoma | Sessile serrated lesion | Traditional serrated adenoma
+Benign growth, not a neoplasm: Hyperplastic polyp | Pseudopolyp | Juvenile polyp | Peutz-Jeghers polyp
+Raises colon cancer risk, not a polyp: Ulcerative colitis | Processed meat | Alcohol | Obesity
+Screens healthy people for colon cancer: Colonoscopy | Sigmoidoscopy | Fecal immunochemical test | Guaiac test for blood
+> Serrated does not mean harmless. A hyperplastic polyp in the rectum stays benign, but a sessile serrated lesion, often in the right colon, can turn into cancer without early loss of APC.
+~ W:Colorectal_adenoma W:Colorectal_polyp W:Sessile_serrated_lesion W:Traditional_serrated_adenoma W:Hyperplastic_polyp W:Pseudopolyps N:C5681 N:C4733 W:Colorectal_cancer
+
+@tw20_liver_mass | path | gi.tumor | H
+Focal nodular hyperplasia: Central stellate scar | Response to a malformed vessel | Kupffer cells in the mass | Bile ductules in the mass
+Hepatocellular adenoma: Oral contraceptive use | Anabolic steroid use | Glycogen storage disease | Risk of malignancy
+Hemangioma in the liver: Most common benign growth | Biopsy avoided for bleeding | Giant form uses up platelets | Cavernous vascular spaces
+Liver angiosarcoma: Vinyl chloride | Arsenic | Thorotrast | Malignant endothelial cells
+> Hemangioma and angiosarcoma both grow from vessel lining. One is common and harmless. The other is rare, fatal and tied to vinyl chloride, arsenic or thorium contrast.
+~ W:Focal_nodular_hyperplasia M:D020518 W:Hepatocellular_adenoma N:C3758 W:Cavernous_liver_hemangioma N:C96839 W:Angiosarcoma W:Liver_angiosarcoma N:C4438 N:C3088
+
+@tw20_gut_lymphoma | path gen | gi.tumor | H
+MALT lymphoma of the stomach: Marginal zone B cells | API2-MALT1 fusion | Helicobacter pylori | Lymphoepithelial lesions
+Enteropathy-associated lymphoma: Complicates celiac disease | Intraepithelial T cells | CD103 on the tumor cells | Mass in the jejunum
+Burkitt lymphoma: t(8;14) | Starry sky pattern | MYC overexpression | Epstein-Barr virus
+Mantle cell lymphoma: t(11;14) | Cyclin D1 overexpression | Lymphomatous polyposis | CD5-positive B cells
+> Both t(8;14) and t(11;14) involve the heavy chain gene on chromosome 14. The partner decides: MYC on 8 gives Burkitt lymphoma, cyclin D1 on 11 gives mantle cell lymphoma.
+~ W:MALT_lymphoma N:C5266 W:Enteropathy-associated_T-cell_lymphoma N:C4737 N:C2912 W:Burkitt_lymphoma N:C4337 W:Mantle_cell_lymphoma N:C27440
+
+@tw20_liver_cancers | path | gi.tumor | H
+Hepatocellular carcinoma: High alpha-fetoprotein | Aflatoxin exposure | Target of cirrhosis screening | Infiltrates the portal vein
+Cholangiocarcinoma: Klatskin tumor | Liver fluke infection | Cancer of the duct lining | Caroli disease
+Gallbladder cancer: Porcelain wall on imaging | Chronic typhoid carrier | Long-standing gallstones | Often found incidentally
+Hepatic metastasis: Most common liver malignancy | Usual spread of colon cancer | High carcinoembryonic antigen | Often many nodules at once
+> Klatskin tumor sits in the liver's hilum but is a bile duct cancer, not a hepatocyte cancer. Most malignant liver masses started somewhere else, often in the gut.
+~ W:Hepatocellular_carcinoma W:Klatskin_tumor N:C36077 W:Cholangiocarcinoma W:Gallbladder_cancer W:Porcelain_gallbladder W:Metastatic_liver_disease W:Ultrasonography_of_liver_tumors N:C3844
+
+@tw20_esophagus_tears | path anat | gi.upper | H
+Mallory-Weiss syndrome: Mucosal laceration | Bleeding stops spontaneously | Hematemesis after retching | Tear at the cardia
+Boerhaave syndrome: Tear through the full wall | Crunch with each heartbeat | Subcutaneous emphysema | Pleural effusion
+Zenker diverticulum: Halitosis | Killian triangle | Regurgitated food | Above cricopharyngeus muscle
+Esophageal varices: Dilated submucosal veins | Left gastric vein distended | Cirrhosis | Splenic vein thrombosis
+> Vomiting can cause both tears. Mallory-Weiss syndrome splits only the inner layers, so it bleeds but does not leak. In Boerhaave syndrome the wall is open, so air and fluid leak into the chest.
+~ W:Mallory–Weiss_syndrome W:Esophageal_rupture W:Hamman's_sign W:Zenker's_diverticulum W:Esophageal_varices
+
+@tw20_swallow | path physio | gi.upper | H
+Achalasia: Bird's beak on barium swallow | Lower sphincter tone too high | Loss of inhibitory neurons | Chagas disease can copy it
+Scleroderma of the esophagus: Lower sphincter cannot close | Smooth muscle wastes and scars | Raynaud phenomenon | Severe acid reflux
+Diffuse esophageal spasm: Corkscrew on barium swallow | Uncoordinated contractions | Attacks that mimic angina | Rosary bead look on X-ray
+Oropharyngeal dysphagia: Stroke | Myasthenia gravis | Food comes back out the nose | Choking as the swallow starts
+> Achalasia and scleroderma both lose peristalsis, but the sphincter tells them apart. It stays shut in achalasia and gapes in scleroderma, which brings reflux.
+~ W:Esophageal_achalasia W:Esophageal_dysphagia W:CREST_syndrome W:Systemic_scleroderma W:Diffuse_esophageal_spasm W:Oropharyngeal_dysphagia
+
+@tw20_salivary_swell | path micro | gi.upper | H
+Salivary stone: Pain peaks at mealtimes | Usually in the Wharton duct | Radiopaque on radiographs | Mainly made of calcium
+Acute bacterial sialadenitis: Staphylococcus aureus | Pus at the duct opening | Poor oral hygiene | Red skin over the gland
+Mumps: Swollen testis | Paramyxovirus | Both parotids swell in a child | MMR vaccine prevents it
+Sjögren syndrome: Dry eyes | Lymphocytes destroy the gland | Raised lymphoma risk | Linked to rheumatoid arthritis
+> Ask about timing. A stone hurts when food makes saliva flow, infection hurts all day and drains pus, and Sjögren syndrome swells the gland slowly with little pain.
+~ W:Sialolithiasis W:Sialadenitis W:Parotitis W:Mumps M:D022542 W:Sjögren_syndrome M:D012859
+
+@tw20_stomach_trouble | path pharm physio | gi.upper | L
+Ménétrier disease: Giant gastric folds | Hypoalbuminemia | Too much gastric mucus | Peripheral edema
+Slows stomach emptying, no blockage: Diabetic nerve damage | Opioids | Semaglutide | Cut vagal trunks
+Follows partial gastrectomy: Dumping syndrome | Afferent loop syndrome | Marginal ulcer | Vitamin B12 deficiency
+Complication of a peptic ulcer: Perforation | Gastric outlet obstruction | Bleeding | Penetration of the pancreas
+> Without a pylorus, food rushes out and causes dumping. A cut vagus nerve does the reverse and slows the stomach. An ulcer that scars the pylorus blocks it.
+~ M:D005758 N:C67277 H:ORPHA:2494 W:Gastroparesis W:Peripherally_acting_μ-opioid_receptor_antagonist N:C152328 W:Vagotomy W:Gastrectomy M:D000343 M:D010437 W:Peptic_ulcer_disease W:Dumping_syndrome
+
+@tw20_small_bowel | path micro biochem | gi.bowel | H
+Celiac disease: IgA to transglutaminase | HLA-DQ8 | Gliadin sets it off | Barley makes it worse
+Tropical sprue: Long stay near the equator | Starts after a gut infection | Low folate, no gluten link | Treated with tetracycline
+Whipple disease: PAS-positive macrophages | Joint pain that migrates | Gram-positive bacilli | Oculomasticatory myorhythmia
+Abetalipoproteinemia: Spiny red blood cells | Lipid vacuoles in enterocytes | MTTP mutation | Very low LDL cholesterol
+> Celiac disease and tropical sprue can both flatten the villi. Diet settles one, antibiotics and folate the other. In abetalipoproteinemia fat enters the cell but cannot leave as chylomicrons.
+~ W:Coeliac_disease W:Tropical_sprue W:Whipple's_disease W:Abetalipoproteinemia M:D000012 N:C45428
+
+@tw20_gut_vessels | path anat | gi.bowel | H
+Embolus in the mesenteric artery: Pain out of proportion to exam | Atrial fibrillation | Sudden severe pain | Infarct in the spleen as well
+Slow narrowing of the gut arteries: Abdominal pain after eating | Fear of eating | Gradual weight loss | Abdominal angina
+Ischemic colitis: Splenic flexure | Rectosigmoid junction | After aortic aneurysm repair | Left-sided pain, bloody stool
+Angiodysplasia: Aortic stenosis | Cecum or ascending colon | Tuft of dilated vessels | Loss of von Willebrand factor
+> Two heart problems, two gut problems. Atrial fibrillation throws a clot that kills bowel. A tight aortic valve shreds von Willebrand factor, so fragile vessels in the right colon bleed.
+~ W:Intestinal_ischemia W:Ischemic_colitis W:Angiodysplasia W:Vascular_surgery
+
+@tw20_diarrhea_type | physio path pharm | gi.bowel | H
+Pulls water in as an unabsorbed solute: Lactose, if lactase is lacking | Sorbitol in sugar-free gum | Magnesium salt | Lactulose
+Makes the gut secrete salt and water: Cholera toxin | VIPoma | Bile acids in the colon | Large villous adenoma
+Inflames the gut, blood in the stool: Shigella | Campylobacter jejuni | Ulcerative colitis | Entamoeba histolytica
+Speeds gut movement: Hyperthyroidism | Metoclopramide | Erythromycin | Neostigmine
+> Osmotic diarrhea stops when the person fasts, and the stool osmotic gap is high. Secretory diarrhea goes on through a fast, and the gap is low.
+~ W:Diarrhea W:Stool_osmotic_gap W:Laxative W:Lactulose W:Bile_acid_malabsorption W:Colorectal_adenoma W:Campylobacteriosis W:Intestinal_pseudo-obstruction W:Motilin W:Hyperthyroidism W:Ileus W:Neostigmine
+
+@tw20_colon_shape | path pharm | gi.bowel | H
+Diverticulosis: Painless bright red bleeding | Pouches that are not inflamed | No symptoms in most people | Incidental at colonoscopy
+Diverticulitis: Fever with left lower pain | High white cell count | Air bubbles in the urine | Abscess beside the colon
+Sigmoid volvulus: Loop twists on its mesentery | Extra-long, redundant colon | Closed-loop obstruction | Elderly, constipated person
+Acute colonic pseudo-obstruction: Cecum over 10 cm, no blockage | Neostigmine can relieve it | Days after joint replacement | Opioids contribute
+> Pouches that bleed are usually not inflamed, and pouches that are inflamed hurt more than they bleed. Air bubbles in the urine suggest that the colon has opened into the bladder.
+~ W:Diverticulosis W:Diverticulitis W:Pneumaturia W:Vesicointestinal_fistula W:Volvulus W:Ogilvie_syndrome W:Neostigmine M:D003112

@@ -3,15 +3,15 @@
    The page always works from a copy in this browser. If there is an account, that copy is merged with the account's
    copy and kept in step with it. Three homes, one interface:
      local     this browser only
-     server    the site's own server and database, signed in with an email address (server.mjs)
+     server    the site's own server and database, signed in with a name and a password (home-server.js)
      claude    a Claude artifact's own database, signed in as the Claude viewer */
 const Store = (() => {
 'use strict';
 
-const KEY = 'medicale.v2', KEEP_DAYS = 45;
+const KEY = 'medicale.v2';
 const S = {
   state: Core.emptyState(), prog: {}, device: '', owner: null, kind: 'local', user: null, canSave: false,
-  status: 'local',          // local | connecting | synced | saving | offline | viewonly
+  status: 'local',          // local | connecting | synced | saving | offline | viewonly | lost
 };
 const heard = new Set();
 const tell = what => heard.forEach(f => f(what));
@@ -33,25 +33,27 @@ function adopt(copy) {
 
 /* ---------- saving to the account, one write at a time ---------- */
 
-let running = false, dirty = false, retry = 0;
-async function push() {
-  if (!remote || !S.canSave) return;
-  if (running) { dirty = true; return; }
-  running = true; setStatus('saving');
+let going = null, dirty = false, retry = 0, soon = 0;
+function push() {
+  clearTimeout(soon); soon = 0;
+  if (!remote || !S.canSave) return null;
+  dirty = true;
+  return going = going || carry().finally(() => { going = null; });
+}
+async function carry() {
   const home = remote;
+  setStatus('saving');
   try {
-    do {
+    while (dirty && remote === home) {
       dirty = false;
       const theirs = usable(await home.save(S.state, card()));
-      if (remote !== home) break;   /* signed out meanwhile */
-      if (theirs) { S.state = Core.merge(theirs, S.state); write(); }
-    } while (dirty);
+      if (theirs && remote === home) receive(theirs);
+    }
     if (remote === home) setStatus('synced');
   } catch (e) {
     console.warn('Medicale: could not save to the account', e && (e.code || e.message));
     if (remote === home) { setStatus(e && e.viewonly ? 'viewonly' : 'offline'); if (!(e && e.viewonly)) later(); }
   }
-  running = false;
 }
 function later() { clearTimeout(retry); retry = setTimeout(push, 20000 + Math.random() * 10000); }
 function setStatus(s) { if (S.status !== s) { S.status = s; if (s === 'viewonly') S.canSave = false; tell('status'); } }
@@ -80,16 +82,13 @@ function finish(day, game, score, detail, marks) {
   return slot[game];
 }
 /* Something was answered in practice. Saved here at once, sent to the account a little later, so endless play stays cheap. */
-let soon = 0;
 function practiced(marks, points) {
   Core.addMarks(S.state, S.device, marks, Date.now(), points);
   write(); tell('practice');
   clearTimeout(soon); soon = setTimeout(push, 15000);
 }
-/* Old answers are dropped, old scores are kept. */
 function trim(today) {
-  const cut = Core.addDays(today, -KEEP_DAYS);
-  for (const [day, games] of Object.entries(S.state.days)) if (day < cut) for (const r of Object.values(games)) delete r.d;
+  Core.trim(S.state, today);
   for (const k of Object.keys(S.prog)) if (k.slice(0, 10) < Core.addDays(today, -1)) delete S.prog[k];
 }
 const progress = (day, game) => S.prog[`${day}:${game}`] || null;
@@ -101,7 +100,7 @@ const career = () => Core.career(Core.totals(S.state).pts);
 function card(today = Core.dayKey()) {
   const days = S.state.days, week = Core.weekOf(today), sum = keys => ({ s: keys.reduce((a, d) => a + Core.dayTotal(days[d]), 0), g: keys.reduce((a, d) => a + Object.keys(days[d] || {}).length, 0) });
   const boards = { ['d-' + today]: sum([today]), ['w-' + week]: sum(Array.from({ length: 7 }, (_, i) => Core.addDays(week, i))), all: { s: Core.totals(S.state).pts, g: sum(Object.keys(days)).g } };
-  for (const k of Object.keys(boards)) if (!boards[k].g) delete boards[k];
+  for (const k of Object.keys(boards)) if (!boards[k].g && !boards[k].s) delete boards[k];
   return { name: (S.user && S.user.name) || 'Player', rank: career().rank, look: S.state.prefs.look || {}, boards };
 }
 /* span: day | week | all. Rows come best first: {id, me, name, rank, look, total, games, place}. */
@@ -205,6 +204,13 @@ function signedOut() {
   write(); setStatus('local'); tell('user');
 }
 
+/* The server does not know this browser any more. The record stays here: signing in again as the same player brings the two together. */
+function lost() {
+  remote = null; S.user = null; S.canSave = false;
+  clearTimeout(retry); clearTimeout(soon);
+  write(); setStatus('lost'); tell('user');
+}
+
 async function init(hot) {
   adopt(read());
   if (hot && hot.device) adopt(hot);
@@ -212,8 +218,15 @@ async function init(hot) {
   write();
   if (window.claude && window.claude.hot) window.claude.hot.snapshot(snapshot);
   try {
-    const own = await claudeHome();
-    if (own) signedIn(own); else if (S.status === 'connecting') setStatus('local');
+    if (window.MEDICALE && window.MEDICALE.accounts) {
+      if (S.owner) setStatus('connecting');
+      const own = ServerHome.open({ signedIn, signedOut, lost, flush: push, tell: what => { if (what !== 'offline') tell(what); else if (S.owner) setStatus('offline'); }, receive: copy => { S.canSave = true; receive(copy); } });
+      auth = own.auth; tell('user');
+      own.ready.then(() => { if (!S.user && S.owner) { setStatus('lost'); tell('user'); } });
+    } else {
+      const own = await claudeHome();
+      if (own) signedIn(own); else if (S.status === 'connecting') setStatus('local');
+    }
   } catch (e) { console.warn('Medicale: running without an account', e && (e.code || e.message)); setStatus('local'); }
 }
 addEventListener('online', () => { if (S.status === 'offline') push(); });

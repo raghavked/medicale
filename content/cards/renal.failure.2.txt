@@ -1,0 +1,232 @@
+@ Azotemia
+1 Fatigue and a drop in urine output may come with it ~W:Azotemia
+1 Prompt treatment of its cause can restore kidney function ~W:Azotemia
+2 Hemorrhage or heart failure can cause it without any inherent kidney disease ~W:Azotemia
+2 An enlarged prostate or stones in the ureters can bring it on ~W:Azotemia
+3 It has three classes: poor blood flow to the kidney, damage within it, or blocked urine below it ~W:Azotemia
+4 The ratio of its two markers separates poor perfusion from tubular damage ~W:Azotemia
+4 Nitrogen waste in the blood is high, but not yet high enough to cause symptoms ~W:Uremia
+5 Both urea nitrogen and creatinine are raised in the blood ~M:D053099
+5 It becomes uremia once a cluster of signs and symptoms joins the lab finding ~M:D053099 W:Uremia
+! Hyperammonemia, Hyperuricemia, Hyperkalemia, Hyperphosphatemia, Lactic acidosis, Hyperbilirubinemia
+> Azotemia is a chemical finding in the blood; it is called uremia once clinical signs and symptoms join it. ~M:D053099 W:Uremia
+
+@ Oliguria
+1 Diarrhea or drinking too little can cause it ~W:Oliguria
+1 An enlarged prostate can cause it ~W:Oliguria
+2 Capillary leak or heavy blood loss brings it on by starving the kidney of flow ~W:Oliguria W:Capillary_leak_syndrome
+2 After major surgery it can be a normal response to more aldosterone and ADH ~W:Oliguria
+3 In septic shock it counts as a sign of poor perfusion, like lactic acidosis ~M:D012772 W:Shock_(circulatory)
+3 It joins hypertension, edema and red cell casts in nephritic syndrome ~N:C123199 W:Nephritic_syndrome
+4 In an infant it is defined as less than 1 mL of urine per kg per hour ~W:Oliguria
+5 An adult who passes only 300 mL of urine in a day has it ~W:Oliguria O:anatomy-and-physiology-2e/25-1-physical-characteristics-of-urine
+! Anuria, Polyuria, Nocturia, Dysuria, Urinary frequency, Urge incontinence
+> Adults need about 500 mL of urine a day to clear their wastes. Below 400 to 500 mL is oliguria; below 100 mL is anuria. ~O:anatomy-and-physiology-2e/25-1-physical-characteristics-of-urine W:Oliguria W:Anuria
+
+@ Anuria
+1 Nausea, weakness and poor appetite often come with it ~W:Anuria
+2 In men, an enlarged prostate is a common obstructive cause ~W:Anuria
+2 Antifreeze poisoning can lead to it ~W:Anuria
+2 When the outlet is blocked, a bladder catheter often solves it ~W:Anuria
+3 Mannitol should not be given when renal disease has caused it ~W:Anuria O:pharmacology/34-3-osmotic-diuretics
+4 Twelve hours of it puts acute kidney injury in the failure class ~W:Acute_kidney_injury
+4 Complete blockage of both ureters is a typical cause ~M:D001002
+4 One blocked ureter is enough to cause it when there is a solitary kidney ~M:D001002
+5 Less than 100 mL of urine is passed in a whole day ~W:Anuria
+! Oliguria, Polyuria, Nocturia, Dysuria, Urinary frequency
+> No urine at all should make you think of a complete block: both ureters, the bladder outlet, or the one ureter of a solitary kidney. ~M:D001002
+
+@ Calcium phosphate stone
+= Metabolic | Any age | Either | Comes and goes | Not single-gene
+1 Flank pain comes in waves and shoots to the groin ~W:Kidney_stone_disease
+1 Blood may turn up in the urine ~W:Kidney_stone_disease
+2 Drinking too little raises the risk ~W:Kidney_stone_disease
+2 The citrate in fruit juice helps prevent it ~O:nutrition/16-2-nutrition-and-chronic-renal-illness
+3 Pushing urine pH above 7 to dissolve uric acid may raise the risk of this ~W:Kidney_stone_disease
+4 Topiramate promotes it by blocking carbonic anhydrase ~W:Topiramate
+4 Hyperparathyroidism and renal tubular acidosis are its classic settings ~W:Kidney_stone_disease
+5 It has the greatest density of its group on a plain film, ahead of the oxalate kind ~W:Kidney_stone_disease
+! Calcium oxalate stone, Struvite stone, Uric acid stone, Cystine stone, Xanthine stone
+> Alkaline urine without infection, plus renal tubular acidosis or too much parathyroid hormone, favors calcium phosphate over calcium oxalate. ~W:Kidney_stone_disease W:Renal_stone_formation_in_space
++ A 38-year-old woman has crampy right flank pain that shoots to her groin.
++ It is her second attack since she began topiramate for migraine.
++ Serum bicarbonate is 17 mEq/L with a normal anion gap.
++ Urine pH is 7.5; nitrite is negative and the culture grows nothing.
++ CT shows a very dense ureteral deposit, and its analysis finds no oxalate, magnesium or ammonium.
+
+@ Hypocitraturia
+= Metabolic | Any age | Either | Months to years | Not single-gene
+1 It raises the risk of kidney stones ~W:Kidney_stone_disease
+2 A diet heavy in animal protein promotes it ~W:Kidney_stone_disease
+2 It is part of distal renal tubular acidosis ~H:ORPHA:18 W:Distal_renal_tubular_acidosis
+2 A 24-hour urine collection brings it to light ~W:Kidney_stone_disease
+3 It is a contributing cause in up to two thirds of stone cases ~W:Kidney_stone_disease
+3 A diet rich in potassium works against it ~W:Kidney_stone_disease
+4 Calcium crystals grow and clump because a natural inhibitor is scarce ~W:Kidney_stone_disease
+5 An alkaline potassium salt is given to replace what the urine lacks ~W:Kidney_stone_disease N:C29372
+5 Too little of an organic acid is left in urine to bind calcium in soluble form ~W:Kidney_stone_disease
+! Hypercalciuria, Hyperoxaluria, Hyperuricosuria, Cystinuria
+> Citrate holds calcium in solution. An acid load, from meat or renal tubular acidosis, lowers it in the urine; potassium citrate brings it back. ~W:Kidney_stone_disease W:Distal_renal_tubular_acidosis
++ A 45-year-old man has passed three calcium oxalate stones in two years.
++ He eats meat at every meal and hardly any fruit.
++ Serum calcium, uric acid and parathyroid hormone are normal.
++ A 24-hour urine has normal calcium, oxalate and uric acid.
++ The same sample lacks the organic acid that keeps calcium dissolved, so a potassium salt of it is started.
+
+@ Primary hyperoxaluria
+= Genetic | Child | Either | Months to years | Autosomal recessive
+1 Flank pain and blood in the urine are common complaints ~W:Primary_hyperoxaluria
+1 A higher water intake is advised as part of treatment ~W:Primary_hyperoxaluria
+2 A single kidney stone in a child is often the first warning ~W:Primary_hyperoxaluria
+3 Kidney damage often sets in between the teenage years and early adulthood ~W:Primary_hyperoxaluria
+4 Once the kidneys fail, crystals settle in bone, joints and marrow ~W:Primary_hyperoxaluria
+4 Vitamin B6 lowers the stone-forming acid in about one third of type 1 patients ~W:Primary_hyperoxaluria
+5 Transplanting a liver along with a kidney works best, since the fault lies in the liver ~W:Hyperoxaluria
+5 A liver enzyme that should reach peroxisomes is sent to mitochondria instead ~W:Hyperoxaluria
+5 Glyoxylate is not broken down normally, so its end product is overproduced ~W:Primary_hyperoxaluria D:2977
+! Enteric hyperoxaluria, Cystinuria, Idiopathic hypercalciuria, Dent disease, Hereditary xanthinuria
+> The liver lacks alanine-glyoxylate aminotransferase, which needs vitamin B6. Glyoxylate becomes oxalate, and stones wreck the kidneys. ~N:C123212 W:Primary_hyperoxaluria
++ A 7-year-old boy has belly pain and pink urine.
++ He has passed two stones already, and a cousin needed dialysis at 15.
++ His bowels are healthy, and he eats an ordinary diet.
++ Ultrasound shows bright, calcium-laden kidneys and several stones.
++ Urine oxalate is ten times normal, and it falls when he is given pyridoxine.
+
+@ Cyanide-nitroprusside test
+1 A urine sample is all it needs ~W:Sodium_nitroprusside
+2 The result is read as a change of color ~W:Sodium_nitroprusside
+2 It helps to work up a young person who keeps forming kidney stones ~W:Cystinuria
+3 The sample stands about 10 minutes between the first and second reagent ~W:Sodium_nitroprusside
+4 Hexagonal crystals in the urine or a stone call for this test ~W:Cystinuria
+4 It can expose a defect in the transport of dibasic amino acids ~W:Sodium_nitroprusside
+5 The first reagent breaks disulfide bonds, splitting a dimer into free amino acids ~W:Sodium_nitroprusside
+5 Free sulfhydryl groups turn the urine red to purple ~W:Sodium_nitroprusside
+! Ferric chloride test, Benedict test, Nitrite test, Leukocyte esterase test, Sulfosalicylic acid test
+> Cyanide splits cystine into cysteine; nitroprusside then turns the free sulfhydryl groups red-purple. Homocystine reacts too. ~W:Sodium_nitroprusside
+
+@ Calciphylaxis
+= Vascular | Older adult | More women | Months to years | Not single-gene
+1 The wounds heal poorly and often become infected ~W:Calciphylaxis
+2 Sepsis is the most common cause of death ~W:Calciphylaxis
+2 Obesity, diabetes and warfarin raise the risk ~W:Calciphylaxis
+3 Pain can be so severe that high-dose opioids fail ~W:Calciphylaxis
+3 Lesions tend to be multiple on the legs, belly and buttocks ~W:Calciphylaxis
+4 Net-like mottling hardens into plaques, then breaks down under a black, leathery crust ~W:Calciphylaxis
+4 Sodium thiosulfate is commonly given for it ~W:Calciphylaxis
+5 Biopsy shows calcium in the walls of small skin arteries, with clots but no vasculitis ~W:Calciphylaxis
+5 Skin dies in people on dialysis whose calcium and phosphate are out of balance ~W:Calciphylaxis N:C84607
+! Cholesterol embolism, Pyoderma gangrenosum, Necrotizing fasciitis, Nephrogenic systemic fibrosis, Venous ulcer
+> Dialysis patient with agonizing purple plaques that turn black: calcium lines the small arteries of the skin, they clot, and the skin dies. ~W:Calciphylaxis
++ A 61-year-old woman has had a burning sore on her thigh for five weeks.
++ She has diabetes and obesity, and takes warfarin for atrial fibrillation.
++ Hemodialysis three times a week keeps her alive.
++ Net-like purple mottling surrounds a hard plaque with a black, leathery crust; opioids barely help.
++ Phosphate is 8.4 mg/dL, and a punch biopsy shows calcium and clot in small arteries of the fat.
+
+@ Uremic frost
+1 Loss of alertness and fatigue often come with it ~W:Azotemia
+2 It looks like a white plaque on the skin ~W:Uremia
+3 It can also form in the mouth as saliva dries ~W:Uremia
+3 Long-term dialysis has made it rare ~W:Uremic_frost
+4 It points to advanced kidney failure that has gone untreated ~W:Uremic_frost
+4 Eccrine sweat carries the waste product that causes it ~W:Uremic_frost W:Chronic_kidney_disease
+5 It is associated with a serum BUN above 200 in severe, untreated kidney failure ~W:Uremic_frost
+5 Urea is left behind as crystals when sweat evaporates ~W:Uremic_frost W:Uremia
+! Tinea versicolor, Vitiligo, Seborrheic dermatitis, Psoriasis, Calcinosis cutis
+> With a very high BUN, sweat carries urea to the skin; the water evaporates and white crystals stay behind. ~W:Uremic_frost
+
+@ Uremic encephalopathy
+= Metabolic | Any age | Either | Days to weeks | Not single-gene
+1 Attention, orientation and the sleep-wake cycle go wrong ~W:Encephalopathy
+1 Untreated, it can pass from stupor to coma ~W:Uremia
+2 The hands flap when the arms are held out and the wrists bent back ~W:Asterixis W:Azotemia
+2 Muscles may jerk without warning ~W:Myoclonus W:Encephalopathy
+3 It is rare where dialysis is easy to get ~W:Encephalopathy
+4 The breath of a confused patient smells of urine or ammonia ~W:Uremia W:Uremic_fetor
+4 A confused patient breathes fast and shallow and has acidosis and a very low GFR ~W:Uremia
+5 Poisons that the kidneys normally clear reach the brain ~W:Encephalopathy W:Uremia
+! Hepatic encephalopathy, Dialysis disequilibrium syndrome, Wernicke encephalopathy, Hypertensive encephalopathy, Dialysis dementia
+> Flapping hands do not prove liver failure: failing kidneys do it too. Dialysis clears the retained toxins. ~W:Asterixis W:Uremia
++ A 66-year-old man is brought in because he sleeps all day and wanders at night.
++ He has long-standing diabetes and stopped seeing his doctor two years ago.
++ He cannot count backward, and his outstretched hands flap; his liver is normal in size.
++ Ammonia and glucose are normal, and he drinks no alcohol.
++ BUN is 174 mg/dL and creatinine is 13 mg/dL; his mind clears after several dialysis sessions.
+
+@ Peritoneal dialysis
+1 It removes waste and extra fluid when the kidneys have failed ~W:Peritoneal_dialysis
+2 It suits people with severe heart disease because fluid shifts are gentle ~W:Peritoneal_dialysis
+2 A good deal of albumin is lost, so nutrition must be watched ~W:Peritoneal_dialysis
+3 High pressure in the belly can cause a hernia or low back pain ~W:Peritoneal_dialysis
+3 Obesity and high triglycerides may follow from sugar absorbed out of the fluid ~W:Peritoneal_dialysis
+4 Cloudy fluid draining from the catheter warns of infection ~W:Peritoneal_dialysis
+4 Late scarring can wrap the bowel and obstruct it ~W:Peritoneal_dialysis
+5 Concentrated glucose pulls water out of the blood by osmosis ~W:Peritoneal_dialysis
+5 The lining of the abdomen acts as the exchange membrane ~W:Peritoneal_dialysis N:C15297
+! Hemodialysis, Continuous hemofiltration, Kidney transplantation, Plasmapheresis, Hemoperfusion
+> The membrane is the patient's own and glucose does the pulling. Expect weight gain, high sugar, and infection when the catheter is touched. ~W:Peritoneal_dialysis
+
+@ Kidney transplantation
+1 Drugs that hold back T cells are needed afterward ~W:Transplant_rejection W:Immunosuppressive_drug
+2 ABO and HLA types are matched before it is done ~W:Transplant_rejection
+2 Antibodies the patient already has can clot the graft within minutes to hours ~W:Transplant_rejection
+3 Overactive parathyroid glands usually improve after it, but not always ~W:Secondary_hyperparathyroidism
+3 BK virus often turns up in the urine of recipients ~M:D027601
+3 Too many red cells appear within two years in about 10% to 15% of patients ~W:Polycythemia
+4 Late failure shows tubular atrophy, interstitial fibrosis and thick arteries ~N:C38145
+4 The need for dialysis within a week of it is called delayed graft function ~N:C114853 M:D051799
+5 The donor organ's artery is usually joined to the external iliac artery ~W:External_iliac_artery
+! Liver transplantation, Heart transplantation, Lung transplantation, Hemodialysis, Peritoneal dialysis
+> Rejection within minutes to hours comes from pre-existing antibodies, within weeks to months from T cells or new antibodies, and over years with fibrosis. ~W:Transplant_rejection N:C38145
+
+@ Dialysis-related amyloidosis
+= Metabolic | Any age | Either | Months to years | Not single-gene
+1 Joint pain and stiffness are the main trouble ~W:Haemodialysis-associated_amyloidosis W:Hemodialysis
+2 The median nerve is often squeezed at the wrist ~W:Hemodialysis W:Amyloidosis
+2 Bone cysts can form ~W:Hemodialysis
+3 Deposits favor the synovium of the shoulder, hip, knee and finger joints ~W:Amyloidosis
+4 It rarely shows itself before 5 years of renal replacement ~W:Haemodialysis-associated_amyloidosis W:Hemodialysis
+4 High-flux membranes and an early kidney transplant help prevent it ~W:Haemodialysis-associated_amyloidosis
+5 A blood protein too large for a low-flux filter piles up in the joints ~W:Hemodialysis W:Beta-2_microglobulin
+5 The misfolded protein normally sits beside the alpha chain of MHC class I ~W:Beta-2_microglobulin D:0080928
+! AL amyloidosis, AA amyloidosis, Transthyretin amyloidosis, Rheumatoid arthritis, Osteitis fibrosa cystica
+> Years on hemodialysis plus carpal tunnel syndrome and shoulder pain: beta-2 microglobulin, part of MHC class I, was never filtered out. ~W:Hemodialysis W:Beta-2_microglobulin
++ A 58-year-old man wakes at night with numb thumbs and index fingers.
++ Both shoulders have been stiff and painful for a year.
++ Rheumatoid factor is negative, and serum and urine show no monoclonal light chains.
++ Films show cysts in the bones of both wrists.
++ He has had low-flux hemodialysis for 11 years, and wrist tissue stains with Congo red.
+
+@ Dialysis disequilibrium syndrome
+= Metabolic | Any age | Either | Sudden | Not single-gene
+1 Headache and nausea are typical first complaints ~W:Dialysis_disequilibrium_syndrome N:C114781
+2 Restlessness, blurred vision and muscle cramps may follow ~D:0070564
+2 The worst cases have seizures or coma ~D:0070564
+3 Papilledema may show that the brain is swelling ~W:Dialysis_disequilibrium_syndrome
+4 The classic patient has just started treatment for end-stage kidney disease ~W:Dialysis_disequilibrium_syndrome
+4 Keeping the first few sessions short and gentle prevents it ~W:Dialysis_disequilibrium_syndrome
+5 Blood urea falls faster than brain urea, so water moves into the brain ~W:Dialysis_disequilibrium_syndrome N:C114781
+! Uremic encephalopathy, Dialysis dementia, Subdural hematoma, Hypertensive encephalopathy, Osmotic demyelination syndrome
+> Clean the blood too fast and urea lags behind in the brain. Water follows it in, and the brain swells. Start slowly. ~W:Dialysis_disequilibrium_syndrome N:C114781
++ A 52-year-old woman has a headache, nausea and dizziness.
++ She has end-stage chronic kidney disease and felt well a few hours ago.
++ Blood urea has dropped rapidly, by two thirds in four hours; glucose and electrolytes are normal.
++ She grows confused and drowsy, and has papilledema.
++ Head CT shows no subdural hemorrhage; she has just had her first, aggressive hemodialysis.
+
+@ Adynamic bone disease
+= Metabolic | Any age | Either | Months to years | Not single-gene
+1 It may cause bone pain or no symptoms at all ~W:Renal_osteodystrophy
+1 The skeleton fractures more easily ~O:pharmacology/27-3-calcium-preparations-vitamin-d-bisphosphonates-calcimimetics-and-peptide-hormones W:Renal_osteodystrophy
+2 A biopsy is the surest way to identify it ~W:Renal_osteodystrophy
+3 Calcium salts and vitamin D given for kidney failure can contribute to it ~W:Renal_osteodystrophy
+4 A calcimimetic can cause it by driving parathyroid hormone below 100 pg/mL ~W:Calcimimetic W:Etelcalcetide
+4 In dialysis patients it is about as common as the fast-remodeling type ~W:Renal_osteodystrophy
+5 Biopsy in chronic kidney disease shows few cells and very slow remodeling ~W:Renal_osteodystrophy
+! Osteitis fibrosa cystica, Osteomalacia, Osteoporosis, Paget disease of bone, Osteopetrosis
+> Kidney failure usually speeds up bone turnover through high PTH. Suppress PTH too hard and bone falls silent instead. ~W:Renal_osteodystrophy W:Calcimimetic
++ A 64-year-old man on hemodialysis cracks a rib when he coughs.
++ His bones have ached for months.
++ He takes calcium carbonate, calcitriol and cinacalcet.
++ Parathyroid hormone was 900 pg/mL two years ago and is 40 pg/mL now.
++ Bone biopsy shows few osteoblasts and osteoclasts and almost no new bone being laid down.

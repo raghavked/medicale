@@ -1,48 +1,48 @@
 @tw11_01 | histo immuno | skin.normal | H
-Langerhans cell: Birbeck granules | Presents antigen to T cells | Blood-forming (marrow) origin | Travels to a lymph node
-Merkel cell: Senses light touch | Dense core granules | Abundant in the fingertips | Rests on the basal layer
-Keratinocyte: Makes vitamin D in sunlight | Takes in melanosomes | Ends as a corneocyte | Joined by desmosomes
-Dermal fibroblast: Secretes type I collagen | Makes elastin | Lies below the epidermis | Builds extracellular matrix
+Langerhans cell: Birbeck granules | Processes microbial antigens | Activates naive T cells | Migrates to lymph nodes
+Merkel cell: Light touch sensation | Dense core granules | Abundant in the fingertips | Expresses Piezo2
+Keratinocyte: Vitamin D production | Takes up melanosomes | Becomes a corneocyte | Migrates to the surface
+Dermal fibroblast: Produces type I collagen | Produces fibronectin | Mesenchymal origin | Can become a myofibroblast
 > Granules mislead here: Birbeck granules mark the immune cell, dense core granules the touch cell. Keratinocytes hold melanin, but they receive it from melanocytes.
-~ W:Langerhans_cell W:Merkel_cell W:Keratinocyte W:Dermal_fibroblast W:Fibroblast W:Dermis W:Desmosome
+~ W:Langerhans_cell W:Merkel_cell W:Keratinocyte W:Dermal_fibroblast W:Collagen
 
 @tw11_02 | histo path | skin.normal | H
-Stratum corneum: Cells without nuclei | Thickened in a callus | Flakes off at the surface | Cells sealed in lipid
-Stratum granulosum: Keratohyalin granules | Releases lamellar bodies | Thickened in lichen planus | Nuclei break down here
-Stratum spinosum: Prickle cell layer | Where Langerhans cells crowd | Rests on the basal layer | Its thickening is acanthosis
-Papillary dermis: Holds Meissner corpuscles | Capillary loops | Loose connective tissue | Pushes up into the epidermis
+Stratum corneum: Cells without nuclei | Thickened in a callus | Cells shed at the surface | Cells embedded in lipid
+Stratum granulosum: Cells contain keratohyalin | Releases lamellar bodies | Thickened in lichen planus | Cells lose their nuclei here
+Stratum spinosum: Prickle cell layer | Most of the Langerhans cells | Polyhedral keratinocytes | Hypertrophy is acanthosis
+Papillary dermis: Meissner corpuscles | Networks of blood capillaries | Loose areolar tissue | Fingerlike projections
 > Granular cells make and release the lipid seal, but the seal does its work one layer up, between the dead cells of the corneum.
-~ W:Stratum_corneum W:Stratum_granulosum W:Stratum_spinosum W:Callus W:Hypergranulosis W:Lichen_planus W:Acanthosis W:Langerhans_cell W:Dermis N:C94819 W:Dermal_papillae W:Tactile_corpuscle O:anatomy-and-physiology-2e/5-1-layers-of-the-skin
+~ W:Stratum_corneum W:Stratum_granulosum W:Stratum_spinosum W:Callus W:Lichen_planus N:C35265 W:Langerhans_cell W:Dermis N:C94819 W:Tactile_corpuscle O:anatomy-and-physiology-2e/5-1-layers-of-the-skin
 
 @tw11_03 | path micro | skin.infect | H
-Impetigo: Honey-colored crust | Sores near nose and mouth | School sores | Bullous form in toddlers
-Erysipelas: Raised, sharp border | Skin like orange peel | Upper dermis | Superficial lymph vessels
-Cellulitis: Flat, blurred border | Deep dermis and fat | Follows athlete's foot | Can mimic deep vein clot
-Necrotizing fasciitis: Gas in the tissue | Red skin turns black | Skin goes numb | Fournier gangrene
+Impetigo: Honey-colored crust | Sores near nose and mouth | School sores | Bullous type is painless
+Erysipelas: Raised, sharp border | St. Anthony's fire | Upper dermis | Superficial lymph vessels
+Cellulitis: Border is not sharp | Deep dermis and fat | Follows athlete's foot | Can mimic deep vein clot
+Necrotizing fasciitis: Gas in the tissue | Red skin turns black | Reduced or absent sensation | Fournier gangrene
 > Read the border: raised and sharp means the upper dermis, flat and blurred means deeper. Lost feeling over red skin means that the nerves are dying.
 ~ W:Impetigo W:Erysipelas W:Cellulitis W:Necrotizing_fasciitis
 
 @tw11_04 | micro immuno | skin.infect | H
-Tuberculoid leprosy: Positive lepromin test | Few or no bacilli in lesions | Few, sharp-edged patches | Epithelioid granulomas
-Lepromatous leprosy: Lion-like face | Outer eyebrows are lost | Th2 response dominates | Bacilli packed in lesions
+Tuberculoid leprosy: Rarely infects others | Few or no bacilli in lesions | Few, well demarcated lesions | Epithelioid granulomas
+Lepromatous leprosy: Lion-like face | Eyebrows disappear | Th2 response is turned on | Large numbers of bacilli
 Cutaneous leishmaniasis: Phlebotomine sand fly | Amastigotes in macrophages | Sore at the site of a bite | Protozoan disease
-Secondary syphilis: Condylomata lata | Rash on palms and soles | Follows a healed chancre | Spirochetes spread by blood
+Secondary syphilis: Condylomata lata | Rash on palms and soles | Follows the chancre stage | Spirochete
 > The immune response decides the form of leprosy: Th1 cells wall off the bacilli in granulomas, while a Th2 response lets them multiply.
-~ W:Tuberculoid_leprosy M:D015441 W:Lepromatous_leprosy D:10887 W:Leonine_facies W:Cutaneous_leishmaniasis W:Leishmaniasis W:Amastigote N:C128413 W:Condylomata_lata W:Syphilis W:Chancre O:microbiology/23-3-bacterial-infections-of-the-reproductive-system
+~ W:Tuberculoid_leprosy M:D015441 W:Lepromatous_leprosy D:10887 W:Leonine_facies W:Cutaneous_leishmaniasis W:Leishmaniasis N:C128413 W:Condylomata_lata W:Syphilis W:Chancre O:microbiology/23-3-bacterial-infections-of-the-reproductive-system
 
 @tw11_05 | micro | skin.infect | H
-Tinea versicolor: Malassezia | Glows copper-orange | Spaghetti and meatballs | Pale spots on the trunk
-Cutaneous candidiasis: Budding yeast, pseudohyphae | Diaper rash | Nystatin cream works | Red, raw skin under breasts
-Dermatophyte infection: Trichophyton | Itchy ring, clear center | Caught from cats and dogs | Jock itch
-Erythrasma: Corynebacterium | Glows coral red | Bacterium, not a fungus | Erythromycin cures it
+Tinea versicolor: Malassezia | Copper-orange fluorescence | Spaghetti and meatballs | Pale spots on the trunk
+Cutaneous candidiasis: Budding yeast, pseudohyphae | Diaper rash | Nystatin cream works | Risk after antibiotic therapy
+Dermatophyte infection: Trichophyton | Itchy ring, clear center | Acquired from cats and dogs | Jock itch
+Erythrasma: Corynebacterium | Coral red fluorescence | Bacterium, not a fungus | Erythromycin cures it
 > Two of these make yeast forms, but only Malassezia bleaches the skin. In a red groin, a coral glow under the Wood lamp points to bacteria, not to jock itch.
 ~ W:Tinea_versicolor W:Candidiasis W:Intertrigo W:Erythrasma W:Dermatophytosis W:Tinea_cruris W:Nystatin W:Tinea_corporis
 
 @tw11_06 | micro path | skin.infect | H
 Scarlet fever: Skin like sandpaper | White, then red tongue | Follows strep throat | Pale around the mouth
-Roseola: Rash after the fever ends | Human herpesvirus 6 | Febrile seizures | Spread by healthy saliva
-Staph scalded skin syndrome: Toxin cuts desmoglein 1 | Skin wipes off when rubbed | Worst form is in newborns | Mouth lining is spared
-Mpox: Orthopoxvirus | Blisters that crust over | Smallpox vaccine protects | Bite of an infected animal
+Roseola: Rash once the fever resolves | Human herpesvirus 6 | Febrile seizures | Spread by saliva
+Staph scalded skin syndrome: Toxins cleave desmoglein 1 | Nikolsky sign | Worst form is in newborns | Spares the mucous membranes
+Mpox: Orthopoxvirus | Blisters that crust over | Smallpox vaccine protects | Infected animal bites
 > Two rashes come from bacterial toxins. Scarlet fever reddens the tongue; scalded skin syndrome leaves the mouth alone.
 ~ W:Scarlet_fever W:Roseola W:Staphylococcal_scalded_skin_syndrome W:Nikolsky's_sign W:Mpox
 
@@ -51,78 +51,78 @@ Koebner phenomenon, new lesions in scratches: Psoriasis | Lichen planus | Vitili
 Nikolsky sign, skin slides off when rubbed: Pemphigus vulgaris | Pemphigus foliaceus | Staph scalded skin syndrome | Toxic epidermal necrolysis
 Typically marks the palms and soles: Secondary syphilis | Rocky Mountain spotted fever | Hand, foot, and mouth disease | Dyshidrotic eczema
 Typically marks the shins: Erythema nodosum | Necrobiosis lipoidica | Pretibial myxedema | Diabetic dermopathy
-> Psoriasis can reach palms and lichen planus can reach shins, but only four diseases here appear in a scratch, so both are needed there.
-~ W:Koebner_phenomenon W:Nikolsky's_sign W:Syphilis W:Rocky_Mountain_spotted_fever W:Hand,_foot,_and_mouth_disease W:Dyshidrosis W:Erythema_nodosum W:Necrobiosis_lipoidica W:Pretibial_myxedema W:Diabetic_dermopathy
+> Psoriasis can reach the palms, but only four diseases here grow along a scratch, and psoriasis is one of them.
+~ W:Psoriasis W:Koebner_phenomenon W:Nikolsky's_sign W:Syphilis W:Rocky_Mountain_spotted_fever W:Hand,_foot,_and_mouth_disease W:Dyshidrosis W:Erythema_nodosum W:Necrobiosis_lipoidica W:Pretibial_myxedema W:Diabetic_dermopathy
 
 @tw11_08 | histo path | skin.inflame | H
-Blister just under the stratum corneum: Pemphigus foliaceus | Bullous impetigo | Miliaria crystallina | Staph scalded skin syndrome
-Blister beneath the whole epidermis: Bullous pemphigoid | Linear IgA disease | Epidermolysis bullosa acquisita | Toxic epidermal necrolysis
+Blister roof is only the stratum corneum: Pemphigus foliaceus | Bullous impetigo | Miliaria crystallina | Staph scalded skin syndrome
+Blister floor is the bare dermis: Bullous pemphigoid | Linear IgA disease | Acquired epidermolysis bullosa | Toxic epidermal necrolysis
 Eczema, fluid between keratinocytes: Allergic contact dermatitis | Atopic dermatitis | Dyshidrosis | Nummular dermatitis
 Panniculitis, the fat is inflamed: Erythema nodosum | Erythema induratum | Lipodermatosclerosis | Pancreatic fat necrosis
 > Two diseases with sheets of peeling skin split at different levels: scalded skin syndrome near the surface, toxic epidermal necrolysis at the dermal junction.
-~ W:Pemphigus_foliaceus W:Bullous_impetigo D:0070321 D:9063 M:D010391 M:D062027 N:C84690 W:Staphylococcal_scalded_skin_syndrome W:Spongiosis W:Dermatitis W:Panniculitis W:Dyshidrosis
+~ W:Toxic_epidermal_necrolysis M:D016107 W:Pemphigus_foliaceus W:Bullous_impetigo D:0070321 D:9063 M:D010391 M:D062027 N:C84690 W:Staphylococcal_scalded_skin_syndrome W:Spongiosis W:Dermatitis W:Panniculitis W:Dyshidrosis
 
 @tw11_09 | path immuno | skin.inflame | H
-Pityriasis rosea: Herald patch | Christmas tree pattern | Tied to herpesvirus 6 or 7 | Clears without treatment
+Pityriasis rosea: Herald patch | Christmas tree pattern | Human herpesvirus 6 or 7 | Clears without treatment
 Seborrheic dermatitis: Cradle cap | Worse in Parkinson disease | Dandruff is a mild form | Malassezia plays a role
-Allergic contact dermatitis: Poison ivy | Patch test finds the cause | Nickel in jewelry | Hours to days after touching
+Allergic contact dermatitis: Poison ivy | Diagnosed by patch test | Nickel in jewelry | Prior sensitization is needed
 Urticaria: Wheals gone within a day | Histamine from mast cells | Swelling in the dermis | Stroking the skin can cause it
 > Time sorts them: a wheal lasts hours, contact dermatitis starts a day or more after exposure, and pityriasis rosea takes weeks to fade.
-~ W:Pityriasis_rosea W:Seborrhoeic_dermatitis W:Dermatitis W:Patch_test W:Hives M:D017449 D:0040046 W:Dermatographic_urticaria W:Nickel_allergy M:D011040
+~ W:Pityriasis_rosea W:Seborrhoeic_dermatitis W:Dermatitis W:Patch_test W:Hives M:D017449 D:0040046 D:743 W:Nickel_allergy M:D011040
 
 @tw11_10 | path | skin.inflame | H
-Venous ulcer: Better with the leg raised | Swollen ankle | Shallow, sloping edges | Leaky valves
-Arterial ulcer: Worse with the leg raised | Punched-out edge | Pulses cannot be felt | Shiny skin without hair
+Venous ulcer: Better with the leg raised | Swollen ankle | Shallow, sloping edges | Improper vein valves
+Arterial ulcer: Worse with the leg raised | Punched-out look | No palpable pulses | Shiny skin without hair
 Neuropathic diabetic ulcer: Loss of protective feeling | Under the sole of the foot | Callus at pressure points | Total contact cast helps
-Pyoderma gangrenosum: Linked to bowel inflammation | Surgery makes it worse | Glucocorticoids heal it | Full of neutrophils, no germ
+Pyoderma gangrenosum: Inflammatory bowel disease | Surgery makes it worse | Glucocorticoids heal it | Neutrophilic infiltrate
 > Raising the leg drains a venous ulcer but starves an arterial one. Pyoderma gangrenosum looks infected, yet cutting it away makes it grow (pathergy).
 ~ W:Venous_ulcer W:Arterial_insufficiency_ulcer W:Diabetic_foot_ulcer W:Pyoderma_gangrenosum M:D017511
 
 @tw11_11 | path | skin.tumor | H
-Infantile hemangioma: GLUT-1 positive | Shrinks over the years | Shrinks with propranolol | Fastest growth by 3 months
-Port-wine stain: Present for life | GNAQ mutation | Pulsed dye laser fades it | Grows in step with the child
-Pyogenic granuloma: Gum lump in pregnancy | Lobular capillary hemangioma | Bleeds at a slight touch | Follows minor trauma
+Infantile hemangioma: GLUT-1 positive | Shrinks over the years | Shrinks with propranolol | Grows fast in early weeks
+Port-wine stain: Present for life | GNAQ mutation | Treated by pulsed dye laser | Grows in proportion to body
+Pyogenic granuloma: Common on gums in pregnancy | Lobular capillary hemangioma | Bleeds profusely | Follows minor trauma
 Kaposi sarcoma: Human herpesvirus 8 | Slits between spindle cells | Common tumor in AIDS | Lymphatic endothelium
 > Ask a baby's parents what happens over time. A hemangioma appears after birth, grows and then fades; a port-wine stain is there at birth and stays.
 ~ W:Infantile_hemangioma W:Port-wine_stain W:Pyogenic_granuloma W:Kaposi's_sarcoma
 
 @tw11_12 | path | skin.tumor | L
 Merkel cell carcinoma: Polyomavirus | Synaptophysin positive | Cytokeratin 20 positive | Small cell cancer of the skin
-Keratoacanthoma: Crater with a keratin core | May vanish on its own | Copies squamous cell cancer | From the hair follicle
-Epidermoid cyst: Sac of layered keratin | Lined by squamous cells | Seen in Gardner syndrome | Lump that is not solid
-Lipoma: Soft and movable | Made of mature fat | Most common soft tissue tumor | Lump just under the skin
+Keratoacanthoma: Crater with a central core | Can resolve spontaneously | Resembles squamous cell cancer | Grows large within weeks
+Epidermoid cyst: Contains lamellated keratin | Layer of squamous epithelium | Seen in Gardner syndrome | Also named an inclusion cyst
+Lipoma: Soft and movable | Composed of adipose tissue | Most common soft tissue tumor | Distinguished from liposarcoma
 > Keratin fills two of these lumps: a keratoacanthoma is an open crater that grows in weeks, an epidermoid cyst is a closed sac that sits for years.
 ~ W:Merkel-cell_carcinoma W:Keratoacanthoma W:Epidermoid_cyst W:Gardner's_syndrome W:Lipoma M:D008067 N:C3192
 
 @tw11_13 | path gen | skin.tumor | H
 Raises the risk of getting melanoma: Inherited CDKN2A mutation | Red hair and fair skin | Many atypical moles | Severe childhood sunburns
-Worsens the outlook of a melanoma: Greater Breslow depth | Ulcerated surface | Spread to lymph nodes | High LDH in the blood
-Stain that marks melanoma cells: S100 | HMB-45 | Melan-A | Tyrosinase
-Oncogene switched on in melanoma: BRAF | NRAS | KIT | GNAQ
-> CDKN2A is a tumor suppressor, so the cell loses it rather than switching it on. What makes a melanoma likely is not what makes it deadly: depth counts most.
-~ W:Melanoma N:C118893 W:Uveal_melanoma W:S100_protein W:Breslow's_depth W:MLANA W:Tyrosinase W:P16
+Worsens the outlook of a melanoma: Greater Breslow depth | Ulcerated surface | Spread to lymph nodes | Distant metastasis
+Stains cells of the pigment line: S100 | HMB-45 | Melan-A | SOX10
+Oncogene mutated in melanoma: BRAF | NRAS | KIT | GNAQ
+> CDKN2A is a tumor suppressor, so the cell loses it; the four oncogenes gain activity instead. Once a melanoma exists, its depth matters more to the outlook than its cause.
+~ W:Melanoma N:C118893 W:Uveal_melanoma W:S100_protein W:Breslow's_depth N:C33992 W:Biphenotypic_sinonasal_sarcoma
 
 @tw11_14 | path | skin.gland | H
-Acne vulgaris: Whiteheads and blackheads | Rising androgens at puberty | Isotretinoin if severe | Too much sebum
+Acne vulgaris: Whiteheads and blackheads | Androgens rise at puberty | Isotretinoin if severe | Too much sebum
 Rosacea: Flushing with hot drinks | Bulbous red nose | Demodex mites | Visible facial vessels
-Hidradenitis suppurativa: Armpits and groin | Obesity and smoking | Adalimumab | Painful lumps that leak pus
-Miliaria: Blocked sweat ducts | Humid weather brings it on | Prickly heat | Common in newborns
-> Three of these can put bumps on a red face. Comedones settle it for acne; flushing without comedones means rosacea.
+Hidradenitis suppurativa: Lumps in underarms and groin | Obesity and smoking | Adalimumab | Axillary contractures
+Miliaria: Blocked sweat ducts | Hot and humid conditions | Prickly heat | Underdeveloped sweat glands
+> Acne and rosacea both put bumps on the face. Comedones (whiteheads and blackheads) point to acne, flushing and visible vessels to rosacea.
 ~ W:Acne W:Rosacea W:Rhinophyma W:Hidradenitis_suppurativa W:Miliaria
 
 @tw11_15 | path micro | skin.gland | H
-Oral hairy leukoplakia: Epstein-Barr virus | Side of the tongue | White, ridged patch | Hints at untreated HIV
-Oral candidiasis: White coat that wipes off | Inhaled glucocorticoids | Red mucosa under dentures | Treated with nystatin
+Oral hairy leukoplakia: Epstein-Barr virus | Side of the tongue | Corrugated white patch | Sign of HIV infection
+Oral candidiasis: White slough wiped away | Inhaled glucocorticoids | Red mucosa under dentures | Treated with nystatin
 Leukoplakia: Tobacco | May turn cancerous | Diagnosis of exclusion | Dysplasia on biopsy
-Aphthous ulcer: Heals, then comes back | Gray base with a red halo | Not contagious | Resembles Behçet disease sores
+Aphthous ulcer: Recurrent in healthy people | Gray base with a red halo | Not contagious | Seen in Behçet disease
 > The white patch that wipes off is Candida. Of the two that stay, the hairy one comes from a virus and stays benign, while plain leukoplakia can become squamous cell carcinoma.
 ~ W:Hairy_leukoplakia W:Oral_candidiasis W:Leukoplakia W:Aphthous_stomatitis W:Nystatin
 
 @tw11_16 | path nutr | skin.gland | H
 Iron deficiency: Spoon nails | Smooth, sore tongue | Cracked corners of the mouth | Brittle nails, pica
 Chronic kidney disease: Half-and-half nails | Urea crystals on the skin | Calciphylaxis | Gadolinium skin fibrosis
-Graves disease: Nail lifts off its bed | Clubbing with acropachy | Waxy plaques on the shins | Warm, moist skin
-Scurvy: Corkscrew hairs | Swollen, bleeding gums | Loose teeth | Old scars may reopen
+Graves disease: Onycholysis | Acropachy, a kind of clubbing | Waxy skin on the lower legs | Warm, moist skin
+Scurvy: Corkscrew hairs | Swollen, bleeding gums | Loose teeth | Cured by citrus fruit
 > Look past the nail plate: pica, itching with a high creatinine, or a fast pulse names the disease that shaped the nail.
 ~ W:Koilonychia W:Plummer–Vinson_syndrome W:Glossitis W:Angular_cheilitis W:Nail_disease W:Pica_(disorder) W:Half_and_half_nail W:Uremic_frost W:Calciphylaxis N:C115158 W:Onycholysis W:Acropachy W:Pretibial_myxedema W:Signs_and_symptoms_of_Graves'_disease D:13724 W:Vitamin_C W:Scurvy
 
@@ -136,16 +136,16 @@ Maturation, weeks to months: Type I replaces type III | Collagen lines up with t
 
 @tw11_18 | path physio | skin.injury | H
 Frostbite: Ice crystals in the tissue | Clots after thawing | Rewarm in a water bath | Hard, pale, numb skin
-Erythema ab igne: Heating pad for back pain | Laptop on the thighs | Net-like brown pattern | Infrared heat for a long time
-Sunburn: Ultraviolet light | Apoptotic keratinocytes | Pyrimidine dimers in DNA | Red skin after a beach day
-Pressure injury: Sacrum and heels | Patient who cannot move | Capillaries squeezed shut | Redness that does not blanch
-> Rays of two kinds hurt the skin differently: ultraviolet light breaks DNA within hours, while infrared heat stains the skin in a net after weeks.
+Erythema ab igne: Hot water bottle on the back | Laptop on the thighs | Net-like brown pattern | Infrared heat for a long time
+Sunburn: Ultraviolet light | Apoptotic keratinocytes | Pyrimidine dimers in DNA | Excessive sun exposure
+Pressure injury: Sacrum and heels | Patient who cannot move | Obstructed capillaries | Redness that does not blanch
+> Rays of two kinds hurt the skin differently: ultraviolet light damages DNA, while long, repeated infrared heat leaves a net-like brown stain.
 ~ W:Frostbite W:Erythema_ab_igne M:D013471 W:Keratinocyte W:Photoaging W:Pressure_ulcer W:Melanoma
 
 @tw11_19 | pharm path | skin.injury | H
-Fixed drug eruption: Same spot each time | Round, red-purple patch | Often on lips or genitals | Follows a drug taken on and off
-Acute generalized pustulosis: Sterile pustules | High blood neutrophils | Tiny pus bumps on red skin | Clears days after stopping it
-Warfarin skin necrosis: Low protein C | Breasts, thighs, buttocks | Clots in skin vessels | Large loading dose
-Stevens-Johnson syndrome: Mouth and eyes are raw | Under 10% of skin detaches | Dying keratinocytes | Fever, then target-like spots
+Fixed drug eruption: Recurs at the same site | Round, red-purple patch | Lips or genitals involved | Drug taken intermittently
+AGEP, an acute drug eruption: Many small, sterile pustules | High neutrophils in the blood | Usually within days of a drug | Clears in days off the drug
+Warfarin skin necrosis: Low protein C | Breasts, thighs, buttocks | Blood clots in the skin | Large loading dose
+Stevens-Johnson syndrome: Mouth and eyes are raw | Under 10% of skin detaches | HLA-B*15:02 and carbamazepine | Milder end of the TEN spectrum
 > Warfarin blocks protein C before it blocks most clotting factors, so for a few days the patient clots more, not less.
-~ W:Fixed_drug_reaction N:C111986 W:Acute_generalized_exanthematous_pustulosis W:Warfarin_necrosis W:Stevens–Johnson_syndrome M:D013262
+~ W:Fixed_drug_reaction N:C111986 W:Acute_generalized_exanthematous_pustulosis W:Warfarin_necrosis W:Stevens–Johnson_syndrome W:Toxic_epidermal_necrolysis

@@ -8,8 +8,12 @@
   },
   "scripts": {
     "start": "node server.mjs",
+    "replit": "npm install --omit=dev --no-audit --no-fund --loglevel=error && node server.mjs",
     "build": "python3 tools/build.py",
     "daily": "node tools/schedule.mjs",
-    "test": "node tests/bank.mjs && node tests/play.mjs desktop && node tests/play.mjs phone"
+    "test": "node tests/bank.mjs && node tests/accounts.mjs && node tests/play.mjs desktop && node tests/play.mjs phone"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
   }
 }

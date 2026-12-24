@@ -58,7 +58,7 @@
 3 Gentle rubbing makes the top layer of skin slide off, a positive Nikolsky sign ~W:Nikolsky's_sign
 3 One form is encoded on the bacterial chromosome, the other on a plasmid ~W:Staphylococcal_scalded_skin_syndrome
 4 A serine protease that cuts next to glutamic acid ~W:Exfoliatin W:Bullous_impetigo
-4 Splits the epidermis high up, above the basal cells ~W:Exfoliatin
+4 Splits the epidermis high up, in the granular layer ~W:Exfoliatin W:Staphylococcal_scalded_skin_syndrome
 4 Raises the flaccid blisters of bullous impetigo ~W:Bullous_impetigo
 5 Cleaves desmoglein 1 in the desmosomes that hold keratinocytes together ~W:Exfoliatin W:Bullous_impetigo
 5 Makes an infant's skin blister and peel as if burned, yet spares the mucous membranes ~W:Staphylococcal_scalded_skin_syndrome
@@ -73,7 +73,7 @@
 4 Most community-associated MRSA isolates carry it ~W:Panton–Valentine_leukocidin
 4 Two proteins, S and F, join in the target membrane to form a ring ~W:Panton–Valentine_leukocidin O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
 5 Destroys white blood cells and causes necrotizing pneumonia in healthy young people ~W:Panton–Valentine_leukocidin W:Necrotizing_pneumonia
-! Exfoliative toxin, Toxic shock syndrome toxin-1, Protein A, Coagulase, Streptolysin O
+! Exfoliative toxin, Toxic shock syndrome toxin-1, Staphylococcal enterotoxin B, Streptococcal pyrogenic exotoxin, Streptolysin O
 > Think of it when community MRSA causes necrotizing pneumonia in a young, healthy person: its pores kill white cells. ~W:Panton–Valentine_leukocidin W:Necrotizing_pneumonia
 
 @ Streptococcal pyrogenic exotoxin
@@ -152,7 +152,7 @@
 3 A toxic glycolipid that disturbs the cells of animals ~M:D003311
 2 Used in adjuvants as an immune stimulant ~W:Polyclonal_antibodies
 4 Keeps the phagosome from joining the lysosome, so the bacterium lives on in macrophages ~W:Mycobacterium_tuberculosis W:Nocardia
-5 Goes with tubercle bacilli that stick together like the strands of a rope ~W:Mycobacterium_tuberculosis
+5 Named for the rope-like strands that tubercle bacilli form under the microscope ~W:Mycobacterium_tuberculosis M:D009169 M:D003311
 ! Mycolic acid, Teichoic acid, Peptidoglycan, Arabinogalactan, Protein A
 > This glycolipid blocks phagosome-lysosome fusion, so tubercle bacilli survive inside macrophages. ~W:Mycobacterium_tuberculosis
 
@@ -161,7 +161,7 @@
 3 A long fatty acid found in the walls of some gram-positive rods ~M:D009171 O:microbiology/3-3-unique-characteristics-of-prokaryotic-cells
 3 Auramine, a fluorescent dye, binds to it ~N:C102599
 4 Its waxy coat keeps Gram stain out of M. tuberculosis ~W:Mycobacterium_tuberculosis
-4 Ethambutol keeps it from being added to the cell wall ~M:D004977
+4 Attaches to the arabinose of a wall sugar polymer whose synthesis ethambutol disrupts ~W:Ethambutol
 4 An intermediate-length form makes Nocardia only partly acid-fast ~W:Nocardia
 5 Lets cells hold on to carbolfuchsin despite a wash with acid and alcohol ~O:microbiology/2-4-staining-microscopic-specimens
 5 Isoniazid stops its synthesis by blocking the reductase InhA ~W:Isoniazid
@@ -196,7 +196,7 @@
 3 Its drug harms the kidneys, so it is mostly used on the skin ~W:Bacitracin O:microbiology/14-3-mechanisms-of-antibacterial-drugs
 4 Its drug is also found in ointments together with neomycin and polymyxin B ~W:Bacitracin
 4 Its drug stops peptidoglycan building blocks from crossing the cell membrane ~O:microbiology/14-3-mechanisms-of-antibacterial-drugs
-4 Applied to β-hemolytic chains of cocci from a throat swab ~W:Group_A_streptococcal_infection
+4 Its disk is laid among β-hemolytic colonies grown from a sore throat ~W:Group_A_streptococcal_infection
 5 Sensitivity points to Streptococcus pyogenes ~W:Group_A_streptococcal_infection O:microbiology/21-2-bacterial-infections-of-the-skin-and-eyes
 ! Optochin test, Novobiocin test, CAMP test, Catalase test, Coagulase test
 > For β-hemolytic streptococci, a clear zone around bacitracin suggests group A. The CAMP test finds group B. ~W:Group_A_streptococcal_infection W:CAMP_test
@@ -253,7 +253,7 @@
 2 Plates are kept in air enriched with 3 to 7% carbon dioxide ~W:Neisseria_gonorrhoeae
 2 Colonies on it are checked with an oxidase test, which should be positive ~W:Neisseria_gonorrhoeae
 3 Nystatin in the mix keeps fungi from overgrowing the plate ~W:Neisseria_gonorrhoeae
-4 Neisseria bacilliformis grows on chocolate agar but not on this medium ~W:Neisseria_bacilliformis
+4 New York City agar is a similar selective chocolate agar that does the same job ~W:Neisseria_gonorrhoeae
 5 Contains vancomycin, colistin, nystatin and trimethoprim ~W:Neisseria_gonorrhoeae
 5 Grows gonococci while it holds back contaminating bacteria and fungi ~W:Neisseria_gonorrhoeae
 ! Chocolate agar, Blood agar, MacConkey agar, Lowenstein-Jensen medium, Sabouraud agar
@@ -265,7 +265,7 @@
 3 Glycerol, asparagine and mineral salts are among its ingredients ~N:C85507
 3 Newer automated tuberculosis cultures give results faster than it does ~W:Tuberculosis_diagnosis
 4 The green dye malachite green is one of its ingredients ~N:C85507 W:Mycobacterium_fortuitum
-4 Rapid growers such as Mycobacterium fortuitum show up on it within 2 to 4 days ~W:Mycobacterium_fortuitum
+3 Rapid growers such as Mycobacterium fortuitum show up on it within 2 to 4 days ~W:Mycobacterium_fortuitum
 5 A solid culture surface made with coagulated egg ~N:C85507 W:Mycobacterium_tuberculosis
 5 Grows tubercle bacilli from sputum ~W:Mycobacterium_tuberculosis W:Tuberculosis_diagnosis
 ! Chocolate agar, Thayer-Martin agar, MacConkey agar, Mannitol salt agar, Buffered charcoal yeast extract agar

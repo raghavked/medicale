@@ -7,12 +7,12 @@ Drains toward the celiac nodes: Stomach | Gallbladder | Spleen | Lower esophagus
 ~ W:Inguinal_lymph_nodes W:Scrotum W:Vulva W:Large_intestine W:Testicle W:Ovarian_germ_cell_tumors O:pharmacology/33-1-introduction-to-the-renal-system W:Ureter N:C142320 W:Gallbladder W:Esophagus
 
 @tw1_imm_02 | immuno | imm.normal | H
-Marker of T cells: CD2 | CD3 | CD5 | CD7
+Pan-T cell marker: CD2 | CD3 | CD5 | CD7
 Marker of B cells: CD19 | CD20 | CD22 | CD79a
 Marker of natural killer cells: CD16 | CD56 | CD94 | NKG2D
 Marker of monocytes and macrophages: CD14 | CD64 | CD68 | CD163
 > CD16 sits on macrophages too, but with CD56 and no CD3 it points to a natural killer cell. CD5 marks T cells, yet a few B cells and chronic lymphocytic leukemia carry it.
-~ W:Cluster_of_differentiation W:Intraepithelial_lymphocyte N:C38934 M:D017252 W:X-linked_agammaglobulinemia W:Rituximab N:C17279 N:C114991 N:C201191 N:C26478 W:NKG2D W:Monocyte W:CD64_(biology) W:CD68 N:C104064 W:Natural_killer_cell
+~ W:Cluster_of_differentiation W:Intraepithelial_lymphocyte N:C38934 M:D017252 W:X-linked_agammaglobulinemia W:Rituximab N:C17279 N:C114991 N:C201191 N:C26478 W:NKG2D W:Monocyte W:CD64_(biology) W:CD68 N:C104064 W:Natural_killer_cell W:T-cell_prolymphocytic_leukemia
 
 @tw1_imm_03 | immuno gen | imm.normal | H
 Linked to HLA-B27: Ankylosing spondylitis | Reactive arthritis | Psoriatic arthritis | Acute anterior uveitis
@@ -40,14 +40,14 @@ Passive immunity, given as medicine: HBIG after a needlestick | Botulism antitox
 
 @tw1_imm_06 | immuno | imm.normal | H
 Stirs B cells without T cell help: Lipopolysaccharide | Pneumococcal capsule | Vi capsule of Salmonella Typhi | Unmethylated CpG DNA
-Hapten, inert until it binds protein: Penicillin | Urushiol from poison ivy | Nickel | Hydralazine
+Hapten, inert until it binds protein: Penicillin | Urushiol from poison ivy | Nickel | Halothane
 Vaccine protein that recruits T cells: Tetanus toxoid | Diphtheria toxoid | Hepatitis B surface antigen | Influenza hemagglutinin
 Differs between people's blood cells: Rh factor D | Kell | Duffy | HPA-1a on platelets
 > Sugars and lipids cannot sit on MHC class II, so no helper T cell joins in and memory is poor. Fixing a capsule sugar to a toxoid protein brings the T cells back.
 ~ W:T_independent_antigen_(TI) W:B_cell W:Vi_capsular_polysaccharide_vaccine W:Asplenia W:Hapten W:Penicilloic_acid W:Nickel_allergy W:Conjugate_vaccine O:microbiology/18-5-vaccines W:Hepatitis_B_vaccine W:Influenza_vaccine W:Tetanus_vaccine W:Diphtheria_vaccine O:microbiology/19-1-hypersensitivities W:Kell_antigen_system W:Duffy_antigen_system W:Post-transfusion_purpura
 
 @tw1_imm_07 | immuno | imm.normal | H
-MHC class I: On all nucleated cells | HLA-A, HLA-B and HLA-C | Recognized by CD8 | Peptides of 8-13 amino acids
+MHC class I: On all nucleated cells | HLA-A, HLA-B and HLA-C | Recognized by CD8 | Carries beta-2 microglobulin
 MHC class II: HLA-DP, HLA-DQ and HLA-DR | Recognized by CD4 | Groove open at both ends | Mainly on professional APCs
 T cell receptor: Needs CD3 to pass its signal | Recognizes peptide on MHC | Selected in the thymus | Alpha-beta or gamma-delta pair
 Antibody: Flexible hinge region | Can switch its class | Binds free, intact antigen | Somatic hypermutation
@@ -112,7 +112,7 @@ Classic when CD4 cells run low: Pneumocystis jirovecii | Cryptococcus neoformans
 
 @tw1_imm_15 | micro | imm.hiv | H
 Cut from Gag: p24 | p17 | p7 | p6
-Cut from Pol: Reverse transcriptase | Integrase | Protease | RNase H
+Enzyme activity encoded by pol: Reverse transcriptase | Integrase | Protease | RNase H
 Regulatory or accessory gene product: Tat | Rev | Nef | Vif
 Human molecule that HIV uses: CD4 | CCR5 | CXCR4 | Furin
 > Two proteases shape HIV. The virus's own protease cuts Gag and Pol, and drugs block it; the human enzyme furin cuts gp160 into gp120 and gp41.
@@ -122,6 +122,6 @@ Human molecule that HIV uses: CD4 | CCR5 | CXCR4 | Furin
 Due to human herpesvirus 8: Kaposi sarcoma | Primary effusion lymphoma | Multicentric Castleman disease | Tumor nuclei positive for LANA
 Due to Epstein-Barr virus: Oral hairy leukoplakia | Plasmablastic lymphoma | Primary lymphoma of the brain | Monospot turns positive
 Due to human papillomavirus: Cervical cancer | Anal cancer | Condylomata acuminata | Cancer of the tonsil
-Due to cytomegalovirus: Retinitis like pizza pie | Linear ulcers in the esophagus | Colitis with low CD4 cells | Owl's eye nuclei
+Due to cytomegalovirus: Retinitis like pizza pie | Linear ulcers in the esophagus | Colitis with low CD4 cells | Owl's eye inclusions
 > White patches on the side of the tongue that do not scrape off are Epstein-Barr virus, not Candida. Effusion lymphoma cells often carry that virus as well, but human herpesvirus 8 defines the tumor.
 ~ N:C14327 W:Kaposi's_sarcoma-associated_herpesvirus W:LANA W:Primary_effusion_lymphoma N:C3952 W:Hairy_leukoplakia W:Plasmablastic_lymphoma W:AIDS-related_lymphoma W:Heterophile_antibody_test W:Cervical_cancer W:Anal_cancer W:Wart W:Human_papillomavirus_infection W:HPV-positive_oropharyngeal_cancer W:Human_betaherpesvirus_5 W:Cytomegalovirus_esophagitis W:Owl's_eye_appearance W:Cytomegalovirus_colitis

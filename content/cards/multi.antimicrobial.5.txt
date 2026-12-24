@@ -68,7 +68,7 @@
 2 Can make a urine glucose test falsely positive ~W:Cefoxitin
 2 Inactive against most strains of Pseudomonas aeruginosa ~W:Cefoxitin
 2 Treats pelvic inflammatory disease together with doxycycline ~W:Pelvic_inflammatory_disease
-2 Has been linked to a higher risk of coagulopathy ~W:Cefoxitin
+2 Enterococci and Listeria are resistant to it ~W:Cefoxitin
 4 Covers gram-positives, gram-negatives and anaerobes in peritonitis ~W:Peritonitis
 4 A 7-alpha-methoxy group shields it from many beta-lactamases ~W:Cefoxitin
 5 A cephamycin often grouped with the second-generation cephalosporins ~W:Cefoxitin
@@ -87,7 +87,7 @@
 4 The standard pill for cellulitis, but no use in Lyme disease ~W:Cellulitis
 5 A first-generation cephalosporin that is swallowed, not injected ~W:Cefalexin
 ! Cefazolin, Ceftriaxone, Amoxicillin, Cefoxitin, Clindamycin
-> Cephalexin by mouth and cefazolin by vein: same generation, same gram-positive strength. ~W:Cefalexin
+> Cephalexin by mouth and cefazolin by vein: same generation, mostly gram-positive cover for both. ~W:Cefalexin
 
 @ Meropenem
 = Infection | Cell wall or membrane | Blocks | Injection | Kidney | Brain and mind
@@ -108,7 +108,7 @@
 2 Protects its partner antibiotic from degradation by beta-lactamases ~N:C127836
 2 Part of a mix used for hospital-acquired and ventilator-associated pneumonia ~W:Ceftazidime/avibactam
 2 Not active against the metallo-enzyme NDM-1 ~W:Ceftazidime/avibactam
-3 Metronidazole is often added to its combination to cover anaerobes in the abdomen ~W:Ceftazidime/avibactam
+2 Metronidazole is often added to its combination to cover anaerobes in the abdomen ~W:Ceftazidime/avibactam
 4 Not a beta-lactam itself, yet it blocks class A, class C and some class D enzymes ~W:Avibactam
 4 Given with aztreonam to guard it from the ESBLs and AmpC of metallo-enzyme strains ~W:Avibactam
 5 Combined with a third-generation cephalosporin to inhibit KPC and AmpC ~N:C127836 W:Ceftazidime/avibactam
@@ -132,7 +132,7 @@
 = Infection | Ribosome | Blocks | On skin or eye | Not absorbed | Allergy
 1 Comes in creams, ointments and eyedrops ~W:Neomycin
 2 Can cause ringing in the ears and hearing loss ~W:Neomycin
-2 Binds the 30S ribosomal subunit for good ~N:C683
+2 Binds the 30S ribosomal subunit irreversibly ~N:C683
 2 Not absorbed from the gastrointestinal tract ~W:Neomycin
 3 Such a frequent cause of allergy that some doctors advise ointments without it ~W:Neomycin
 4 Its resistance gene is a common selection marker in lab plasmids ~W:Neomycin
@@ -162,7 +162,7 @@
 2 Needs no dose change in kidney failure ~W:Tigecycline
 2 Bacteria resist it by making more efflux pumps ~W:Tigecycline
 4 A boxed warning tells of higher death rates than with other treatments ~W:Tigecycline
-4 Kills MRSA and almost all ESBL makers, yet does poorly against Pseudomonas ~W:Tigecycline W:Carbapenem-resistant_enterobacteriaceae
+4 Works against MRSA and almost all ESBL makers, yet does poorly against Pseudomonas ~W:Tigecycline W:Carbapenem-resistant_enterobacteriaceae
 4 Grips the ribosome over 100 times more tightly than tetracycline does ~W:Tigecycline
 5 A glycylcycline given into a vein ~W:Tigecycline
 ! Minocycline, Doxycycline, Linezolid, Colistin, Meropenem
@@ -175,7 +175,7 @@
 2 May prolong the QT interval, especially in the elderly ~W:Levofloxacin
 2 Muscle weakness may worsen in people with myasthenia gravis ~W:Levofloxacin
 2 Tendons may rupture even months after the last dose ~W:Levofloxacin
-4 Considered first line for Legionella pneumonia as azithromycin resistance rises ~W:Legionella_pneumophila
+4 Along with azithromycin, a standard first choice for Legionella pneumonia ~W:Legionella_pneumophila
 4 Blocks DNA gyrase but is weaker than ciprofloxacin against Pseudomonas ~W:Levofloxacin N:C1586
 4 Called a respiratory quinolone because it covers the pneumococcus well ~W:Levofloxacin
 5 The left-handed isomer of ofloxacin ~W:Levofloxacin M:D064704
@@ -297,7 +297,7 @@
 2 Weakens the fungal membrane until the cell contents leak out ~N:C381
 4 One cream that treats both athlete's foot and vaginal yeast infection ~W:Clotrimazole
 4 As a lozenge for thrush it can raise levels of drugs that CYP3A4 breaks down ~W:Clotrimazole
-4 A topical drug that stops ergosterol synthesis in Candida and ringworm fungi ~M:D003022 W:Clotrimazole
+5 An imidazole used on the skin for ringworm and in the vagina for Candida ~M:D003022 W:Clotrimazole
 ! Nystatin, Terbinafine, Fluconazole, Griseofulvin, Amphotericin B
 > An azole for surfaces: skin, vagina and mouth. Nails and scalp need something else. ~W:Clotrimazole
 
@@ -342,7 +342,7 @@
 > Same target as oseltamivir, but inhaled, so it can tighten the airways in asthma. ~W:Zanamivir O:microbiology/22-3-viral-infections-of-the-respiratory-tract
 
 @ Remdesivir
-= Infection | Enzyme | Blocks | Injection | Liver | Liver
+= Infection | Enzyme | Blocks | Injection | Kidney and liver | Liver
 1 Can raise the liver enzymes ~W:Remdesivir
 2 A prodrug that cells must convert to its active triphosphate ~W:Remdesivir
 2 Was studied against Ebola and Marburg viruses ~W:Remdesivir

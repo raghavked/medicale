@@ -1,0 +1,294 @@
+@ Hemizygote
+1 The word describes a genotype at a single locus of a diploid organism ~W:Zygosity
+2 A transgenic mouse made by injecting DNA into a pronucleus starts out with this genotype ~W:Zygosity
+3 Losing one allele through a chromosome deletion can produce this state ~M:D057898
+3 Rett syndrome may be lethal in utero to males, because they have this state of the X-linked gene ~M:D015518
+4 A boy with hemophilia B has this genotype, as his only X chromosome carries the altered gene ~W:Hereditary_carrier
+4 Dominant and recessive lose their meaning in this person, since no second allele exists to compare ~O:biology-2e/12-2-characteristics-and-traits
+4 State of the elastin gene in Williams syndrome, leading to supravalvular aortic stenosis ~W:Haploinsufficiency
+5 A man with a 46,XY karyotype is this for almost all genes on his X chromosome ~W:Zygosity
+! Homozygote, Heterozygote, Compound heterozygote, Carrier
+> One allele and no partner: normal for X genes in men, abnormal when a deletion removes the other copy. ~W:Zygosity M:D057898
+
+@ Genetic drift
+1 Makes the frequency of an allele differ from one generation to the next ~M:D040961
+2 Can wipe out an allele completely or make it the only one left ~W:Genetic_drift
+3 The founder effect is a special case of it ~W:Founder_effect W:Population_size
+3 Causes most of the changes that spread through a population, according to Kimura's neutral theory ~W:Genetic_drift
+4 Has a strong effect on small populations, while large ones are buffered against it ~O:biology-2e/19-2-population-genetics
+4 Breaks the Hardy-Weinberg condition of an infinitely large population ~W:Population_size
+4 Drawing marbles at random from a jar to fill the next jar is a model of it ~W:Genetic_drift
+5 Pure chance, not fitness or migration, changes how common an allele is ~W:Genetic_drift O:biology-2e/19-2-population-genetics
+! Natural selection, Gene flow, Heterozygote advantage, Assortative mating
+> Chance moves allele frequencies, and the smaller the population, the bigger the jumps. ~W:Genetic_drift O:biology-2e/19-2-population-genetics
+
+@ Population bottleneck
+1 Leaves a gene pool with less variety ~W:Population_bottleneck
+2 Inbreeding becomes more likely in the generations that follow ~W:Population_bottleneck
+2 The lost variety comes back only slowly, through new mutations or gene flow ~W:Population_bottleneck
+3 Cheetahs and northern elephant seals have gone through it ~W:Population_bottleneck
+4 The genes of the few survivors become the genes of the whole group ~O:biology-2e/19-2-population-genetics
+4 Made achromatopsia common on Pingelap after a typhoon and famine spared about 20 islanders ~W:Achromatopsia
+4 An earthquake, flood, famine or drought can set it off ~W:Population_bottleneck
+5 A disaster sharply shrinks a group at random, and genetic drift then acts strongly on those left ~O:biology-2e/19-2-population-genetics W:Population_bottleneck
+! Founder effect, Gene flow, Natural selection, Heterozygote advantage, Consanguinity
+> Most of the group dies and the survivors stay. In a founder effect, a few people leave and settle elsewhere. ~W:Population_bottleneck W:Founder_effect
+
+@ Natural selection
+1 Shifts the frequency of alleles in a population over time ~O:biology-2e/19-1-population-evolution
+2 Acts only on traits that can be inherited ~O:biology-2e/19-3-adaptive-evolution
+3 Works on the whole organism rather than on one allele inside it ~O:biology-2e/19-3-adaptive-evolution
+3 Cannot quickly clear a rare recessive disease allele, because few people carry two copies ~O:biology-2e/19-2-population-genetics
+4 Keeps the hemoglobin S allele common in regions with falciparum malaria ~W:Sickle_cell_trait
+4 In its stabilizing form, average phenotypes do best and extremes are lost ~O:biology-2e/19-3-adaptive-evolution
+4 Dark moths became more frequent as soot blackened the trees they rest on ~O:biology-2e/19-3-adaptive-evolution
+5 Alleles spread because their carriers survive better or have more offspring ~O:biology-2e/19-1-population-evolution O:biology-2e/19-3-adaptive-evolution
+! Genetic drift, Gene flow, Founder effect, Population bottleneck, Consanguinity
+> Fitness decides which alleles spread, as with hemoglobin S where malaria is common. In genetic drift, chance decides. ~W:Sickle_cell_trait W:Genetic_drift
+
+@ XIST
+2 Its product is a long RNA that is never translated ~W:X-inactivation N:C97492
+2 The gene lies in the region of Xq13.2 ~N:C75595
+2 Takes part in dosage compensation, so that women do not make double amounts of X gene products ~N:C75595 W:X-inactivation
+4 Its RNA spreads over the very chromosome it was transcribed from ~W:X-inactivation
+4 Brings in Polycomb complex PRC2, which methylates histone H3 at lysine 27 ~W:Barr_body W:X-inactivation
+4 Put on an autosome in an experiment, this gene silences that autosome ~W:X-inactivation
+4 TSIX, transcribed from the opposite DNA strand, holds it in check ~W:X-inactivation
+5 Active on the silenced X of a female cell but switched off on the working X ~W:X-inactivation
+5 Without this gene, an X chromosome cannot become a Barr body ~W:X-inactivation W:Barr_body
+! TSIX, SRY, SHOX, MECP2, FMR1
+> The silent X is the one that makes XIST RNA: the RNA coats it, PRC2 follows, and a Barr body forms. ~W:X-inactivation W:Barr_body
+
+@ Skewed X-inactivation
+2 Can come about purely by chance ~W:X-inactivation
+2 Its extent decides whether symptoms are minor or severe ~W:X-inactivation
+3 Found in about 5 to 20% of women ~W:X-inactivation
+3 Its presence in the blood of healthy women was early evidence of clonal hematopoiesis ~W:Clonal_hematopoiesis
+4 Lets a woman with one mutant allele show signs of an X-linked recessive disease ~W:Sex_linkage W:X-inactivation
+4 One of two identical female twins died of Menkes disease, while the other was asymptomatic ~W:X-inactivation
+4 Extreme in girls with incontinentia pigmenti, because cells that use the mutant NEMO gene die ~W:Incontinentia_pigmenti
+5 More than 75% of the cells in a sample have silenced the same one of the two X chromosomes ~N:C158134
+! Genomic imprinting, Germline mosaicism, Uniparental disomy, Heteroplasmy, Haploinsufficiency
+> The usual split is about half and half. If most cells silence the healthy X, a female carrier can become ill. ~W:X-inactivation W:Sex_linkage
+
+@ Chimerism
+1 Often gives no signs and is found by accident ~W:Human_chimera
+2 Two eyes of different color can be a hint ~W:Human_chimera
+2 Can lead to intersex traits if one cell line is genetically male and the other female ~W:Chimera_(genetics)
+4 Bone marrow recipients acquire it, and their blood type may become that of the donor ~W:Chimera_(genetics)
+4 Fetal cells that live on in the mother for decades are a small-scale form of it ~W:Microchimerism
+4 Nonidentical twins can develop it when their blood vessels connect before birth ~W:Chimera_(genetics)
+4 DNA testing can wrongly suggest that a woman is not the mother of children she gave birth to ~W:Human_chimera
+5 Two nonidentical embryos fuse and grow into one person ~W:Chimera_(genetics)
+5 One person has cell lines that descend from different zygotes ~M:D002678
+! Mosaicism, Heteroplasmy, Skewed X-inactivation, Uniparental disomy, Loss of heterozygosity
+> Different zygotes make a chimera; one zygote with a later change makes a mosaic. ~N:C62582 W:Chimera_(genetics)
+
+@ Phenocopy
+1 The term generally refers to a single trait ~W:Phenocopy
+3 Is not heritable and does not count as a mutation ~W:Phenocopy W:Genocopy
+3 Heat, radiation or chemicals acting on fruit fly larvae can bring it about ~W:Phenocopy
+3 Butterflies of one genus change with the local temperature and mimic the butterflies of that area ~W:Phenocopy
+4 Normal fly larvae fed silver salts grow into yellow adults, just like a known yellow mutant ~W:Phenocopy
+4 A Himalayan rabbit raised in the cold turns black, like a rabbit with genes for black fur ~W:Phenocopy
+5 The environment produces the same trait that a certain genotype would cause ~N:C18225
+! Incomplete penetrance, Variable expressivity, Locus heterogeneity, Pleiotropy, Genetic anticipation
+> It looks like the genetic condition, but the environment caused it, so it is not passed on. ~W:Phenocopy W:Genocopy
+
+@ Epistasis
+2 May arise when two proteins are parts of the same complex or one modifies the other ~W:Epistasis
+2 Modifier genes are responsible for it ~W:Epistasis
+3 Two mutations together have a different effect from the sum of their single effects ~W:Epistasis
+4 A mouse without the pigment gene is albino, whatever its alleles for coat color pattern ~O:biology-2e/12-3-laws-of-inheritance
+4 Labradors of genotype ee are yellow whether they carry the black or the brown allele ~W:Labrador_Retriever_coat_colour_genetics
+4 People without H antigen type as group O whatever A and B alleles they carry ~W:Hh_blood_group W:Epistasis
+4 A gene for baldness hides which hair color gene a person has ~W:Genotype
+5 An allele at one locus masks the expression of a gene at another locus ~O:biology-2e/12-3-laws-of-inheritance W:Epistasis
+! Pleiotropy, Codominance, Incomplete dominance, Genetic linkage, Locus heterogeneity
+> One gene hides another gene. In dominance, one allele hides another allele of the same gene. ~O:biology-2e/12-3-laws-of-inheritance W:Dominance_(genetics)
+
+@ Y-linked inheritance
+2 The chromosome concerned carries only about 200 genes ~W:Y_linkage
+2 Hairy ears were once a favorite example, but this was disproven ~W:Y_linkage
+3 Every affected person is male ~W:Y_linkage
+4 Seen in some men with azoospermia from USP9Y mutations ~H:OMIM:415000
+4 Traits cannot be called dominant or recessive, as no normal cell has two copies of the chromosome ~W:Dominance_(genetics)
+4 A Chinese family had progressive hearing loss in all male members over seven generations ~W:Y-linked_deafness,_type_1
+4 Daughters cannot even be carriers, because they lack the chromosome that holds the gene ~W:Male_infertility
+5 An affected father passes the trait to all of his sons and none of his daughters ~W:Y_linkage W:Y-linked_deafness,_type_1
+! X-linked recessive inheritance, X-linked dominant inheritance, Mitochondrial inheritance, Autosomal dominant inheritance
+> Father to all sons, never to daughters. X-linked traits are the reverse: a father never gives them to a son. ~W:Y_linkage W:Sex_linkage
+
+@ Incomplete dominance
+1 An exception to the pattern that Mendel described ~O:biology-2e/12-2-characteristics-and-traits
+2 Crossing two heterozygotes gives a phenotypic ratio of 1:2:1 instead of 3:1 ~O:biology-2e/12-2-characteristics-and-traits
+2 Neither allele completely hides the other ~O:biology-2e/12-2-characteristics-and-traits
+2 Fits the HbA and HbS alleles as far as anemia is concerned, as sickle cell trait is milder than the disease ~W:Dominance_(genetics)
+4 Red and white snapdragons have pink offspring ~O:biology-2e/12-2-characteristics-and-traits
+4 One allele for curly and one for straight hair give wavy hair ~O:anatomy-and-physiology-2e/28-7-patterns-of-inheritance
+4 The two parental traits look blended in the child instead of appearing side by side ~O:anatomy-and-physiology-2e/28-7-patterns-of-inheritance
+5 The heterozygote has a phenotype in between those of the two homozygotes ~W:Dominance_(genetics) O:anatomy-and-physiology-2e/28-7-patterns-of-inheritance
+! Codominance, Epistasis, Incomplete penetrance, Variable expressivity, Pleiotropy
+> A blend (pink flowers) is incomplete dominance; both traits in full (blood type AB) is codominance. ~O:anatomy-and-physiology-2e/28-7-patterns-of-inheritance
+
+@ Independent assortment
+1 Worked out from crosses of pea plants ~O:anatomy-and-physiology-2e/28-7-patterns-of-inheritance
+2 Adds to the genetic diversity of gametes ~W:Mendelian_inheritance
+2 Has its physical basis in meiosis I ~O:biology-2e/12-3-laws-of-inheritance
+3 Lets you multiply the odds of separate traits, as in 3/4 × 3/4 for two dominant ones ~O:biology-2e/12-3-laws-of-inheritance
+4 A cross between two double heterozygotes gives a 9:3:3:1 ratio ~O:biology-2e/12-3-laws-of-inheritance W:Mendelian_inheritance
+4 Fails for genes that lie close together on one chromosome ~O:biology-2e/12-3-laws-of-inheritance
+4 Results from the random orientation of each homologous pair on the metaphase I plate ~W:Mendelian_inheritance O:biology-2e/12-3-laws-of-inheritance
+4 By itself lets 23 chromosome pairs form over eight million different gametes ~O:biology-2e/11-1-the-process-of-meiosis
+5 Which allele of one gene enters a gamete has no bearing on which allele of another gene does ~O:biology-2e/12-3-laws-of-inheritance W:Mendelian_inheritance
+! Law of segregation, Genetic linkage, Chromosomal crossover, Linkage disequilibrium, Nondisjunction
+> One gene, two alleles part ways: segregation. Two genes ignore each other: independent assortment, unless they are linked. ~O:biology-2e/12-3-laws-of-inheritance
+
+@ Law of segregation
+1 Derived from breeding experiments with true-breeding peas ~O:biology-2e/12-3-laws-of-inheritance
+2 The reason that a Punnett square can predict offspring ~O:biology-2e/12-3-laws-of-inheritance
+2 Accounts for a grandparent's trait that is absent in the F1 and returns in the F2 generation ~W:Mendelian_inheritance
+3 Predicts genotypes in a 1:2:1 ratio among the children of two heterozygotes ~W:Mendelian_inheritance
+4 Explains the 3:1 ratio of phenotypes in a cross that follows one trait ~O:biology-2e/12-3-laws-of-inheritance
+4 Its physical basis is the parting of homologous chromosomes in the first meiotic division ~O:biology-2e/12-3-laws-of-inheritance
+4 A child is equally likely to receive either of the two alleles that a parent has ~O:biology-2e/12-3-laws-of-inheritance
+5 The two alleles of one gene separate, so that each gamete gets just one of them ~W:Mendelian_inheritance
+! Independent assortment, Genetic linkage, Chromosomal crossover, Genomic imprinting, Linkage disequilibrium
+> It is about the two alleles of one gene, with a 3:1 ratio. Independent assortment is about two genes, with a 9:3:3:1 ratio. ~O:biology-2e/12-3-laws-of-inheritance W:Mendelian_inheritance
+
+@ LOD score
+2 Helps to map genes of Mendelian traits ~W:Genetic_linkage
+2 Can take positive or negative values ~W:Genetic_linkage
+3 Worked out from the pedigrees of families with a disease ~W:Genetic_linkage W:Neurogenetics
+3 Is given on a logarithmic scale ~M:D008126
+4 Values from several families can simply be added together ~W:Genetic_linkage
+4 A value below -2 is taken as evidence that two loci are not linked ~W:Genetic_linkage
+4 At a value of 3, the family data are 1000 times as likely with linkage as without it ~W:Genetic_linkage
+5 Weighs the likelihood of the family data if two loci are linked against the likelihood by chance alone ~W:Genetic_linkage
+! Odds ratio, Recombination frequency, Heritability, Concordance rate, Relative risk
+> Above 3 supports linkage, below -2 speaks against it, and results from several families are summed. ~W:Genetic_linkage
+
+@ Haplotype
+1 Useful in the search for genes behind common diseases ~W:Haplotype
+2 For the HLA region, a person has one from the mother and one from the father ~W:Human_leukocyte_antigen
+3 Sharing a long one suggests that two people have a common ancestor ~W:HLA_A1-B8-DR3-DQ2
+3 The genotype at two loci on a chromosome may not define it uniquely ~W:Haplotype
+4 A tag SNP is chosen to represent one ~W:Tag_SNP
+4 Chromosomal recombination breaks it into smaller pieces over the generations ~W:HLA_A1-B8-DR3-DQ2
+4 HLA-A1, B8, DR3 and DQ2 together on one chromosome 6 are an example ~W:HLA_A1-B8-DR3-DQ2
+4 The chance that a sibling has received the same two at the HLA region is 25% ~W:Histocompatibility
+5 A set of alleles at linked loci on one chromosome, inherited together from one parent ~W:Haplotype N:C63547
+! Genotype, Karyotype, Single-nucleotide polymorphism, Phenotype, Copy number variation
+> Linked alleles travel as a block, which is why a sibling has a 1 in 4 chance of being a full HLA match. ~W:Haplotype W:Histocompatibility
+
+@ Proband
+1 May well have affected ancestors, known or unknown ~W:Proband
+2 Appears as a shaded square or circle in a pedigree ~W:Proband
+2 If the disorder is recessive, each brother or sister has a 25% chance of having it ~W:Bilateral_frontoparietal_polymicrogyria
+3 Some criteria for Li-Fraumeni syndrome start with this person's tumor and then look at relatives ~W:Li–Fraumeni_syndrome
+3 Twin studies pick such people for an extreme trait and then examine the co-twin ~W:DeFries–Fulker_regression
+3 Is marked so that the relationship of the other relatives to this person can be seen ~W:Proband
+4 An arrow points to this member of the family in a pedigree ~W:Pedigree_chart
+5 The affected relative who sees a doctor first and so brings the family under study ~N:C64435 W:Proband
+! Carrier, Homozygote, Hemizygote, Compound heterozygote, Blood relative
+> The family is studied because of this person, who is marked with an arrow in the pedigree. ~N:C64435 W:Pedigree_chart
+
+@ Pedigree
+2 May be incomplete for earlier generations, because memories fade ~W:Pedigree_chart
+2 Can be used to find the probability that a child will have a disorder ~W:Pedigree_chart
+3 Helps to tell whether a trait is dominant or recessive ~W:Pedigree_chart
+3 If mostly males are affected in it, an X-linked trait is likely ~W:Pedigree_chart
+3 Geneticists rely on it because a test cross cannot be done in people ~O:biology-2e/12-2-characteristics-and-traits
+4 Roman numerals number its generations ~W:Pedigree_chart
+4 A half-filled symbol in it marks a known heterozygote ~W:Pedigree_chart
+4 Squares stand for males and circles for females ~W:Pedigree_chart
+5 A drawing of relatives over several generations that shows who has a given trait ~M:D010375 W:Pedigree_chart
+! Karyotype, Punnett square, Phylogenetic tree, Manhattan plot, Linkage map
+> Squares are men, circles are women, filled means affected, and the arrow marks the proband. ~W:Pedigree_chart
+
+@ Allele frequency
+1 Is given as a fraction or a percentage ~W:Allele_frequency
+2 May differ a lot between ethnic groups ~W:Single-nucleotide_polymorphism
+3 Stays the same from generation to generation in Hardy-Weinberg equilibrium ~W:Hardy–Weinberg_principle
+4 Evolution is defined as a change in it ~O:biology-2e/19-1-population-evolution
+4 Written as p and q for a gene with two variants, and p plus q equals 1 ~W:Allele_frequency
+4 Equals the share of people homozygous for a variant plus half the share of heterozygotes ~W:Allele_frequency
+4 Genome-wide studies look for markers at which it differs between patients and controls ~M:D055106
+5 Copies of one variant divided by all copies of that gene in the population ~O:biology-2e/19-1-population-evolution W:Allele_frequency
+! Penetrance, Heritability, Prevalence, Recombination frequency, Concordance rate
+> Count chromosomes, not people: homozygotes count fully and heterozygotes count half. ~W:Allele_frequency
+
+@ Single-nucleotide polymorphism
+1 May help to explain why some people are more prone to a disease or respond differently to a drug ~W:Single-nucleotide_polymorphism
+2 More common in noncoding than in coding DNA ~W:Single-nucleotide_polymorphism
+2 Detectable with restriction enzymes when it changes one of their cutting sites ~W:SNP_genotyping
+3 One in the CFH gene raises the risk of age-related macular degeneration ~W:Single-nucleotide_polymorphism
+4 Two of them determine which of the three major APOE alleles a person has ~W:Single-nucleotide_polymorphism
+4 In a coding region, it may leave the protein unchanged because the genetic code is degenerate ~W:Single-nucleotide_polymorphism
+4 The marker that is usually tested in genome-wide association studies ~W:Genome-wide_association_study
+5 One base is swapped for another, and at least 1% of the population has the change ~W:Single-nucleotide_polymorphism
+! Copy number variation, Frameshift mutation, Chromosomal inversion, Microsatellite, Trinucleotide repeat expansion
+> A single swapped base that is common, by convention in 1% of people or more, makes an ideal marker for association studies. ~W:Single-nucleotide_polymorphism W:Genome-wide_association_study
+
+@ Genome-wide association study
+1 Is observational, without any intervention ~W:Genome-wide_association_study
+2 Marks regions of DNA linked to a disease but does not prove which gene is the cause ~W:Genome-wide_association_study
+3 Usually gives the size of an effect as an odds ratio ~W:Genome-wide_association_study
+3 An early one compared people with age-related macular degeneration with healthy controls ~W:Genome-wide_association_study
+4 Better than linkage analysis in families at finding weak effects in common, complex diseases ~W:Genome-wide_association_study
+4 Demands a p value below 5 × 10⁻⁸, because so many tests are done at once ~W:Genome-wide_significance
+4 Its results are often shown in a Manhattan plot ~W:Manhattan_plot
+5 Compares SNPs across all chromosomes between unrelated patients and healthy controls ~M:D055106 W:Genome-wide_association_study
+! Linkage analysis, Twin study, Karyotyping, Adoption study, Comparative genomic hybridization
+> It covers the entire genome with no candidate gene, so the p value must be below 5 × 10⁻⁸. ~W:Genome-wide_association_study W:Genome-wide_significance
+
+@ Copy number variation
+1 Contributes to normal differences between people as well as to disease ~W:Copy_number_variation
+2 A structural change of the genome, like inversions and translocations ~W:Structural_variation
+2 Often results from recombination between similar sequences at the wrong places ~W:Haploinsufficiency W:Non-allelic_homologous_recombination
+3 Estimated to involve about 5 to 10% of the human genome ~W:Copy_number_variation
+4 Shown by comparative genomic hybridization ~M:D055028 W:Copy_number_variation
+4 Of the salivary amylase gene, it goes along with how much starch a population eats ~W:Copy_number_variation
+4 The more SMN2 genes a child has because of it, the milder the spinal muscular atrophy ~W:Spinal_muscular_atrophy
+4 Can leave a person with too many or too few dosage-sensitive genes ~W:Haploinsufficiency
+5 A stretch of DNA is deleted or duplicated, so people have it in different multiples ~M:D056915 W:Copy_number_variation
+! Single-nucleotide polymorphism, Chromosomal inversion, Balanced translocation, Missense mutation, Genomic imprinting
+> The sequence stays the same but the dose changes: more SMN2 copies, for example, mean milder spinal muscular atrophy. ~W:Spinal_muscular_atrophy M:D056915
+
+@ Isochromosome
+1 An error of either meiosis or mitosis ~M:D018404
+2 As an extra chromosome, it gives the cell four copies of the material it carries ~W:Small_supernumerary_marker_chromosome
+3 Women with this form of Turner syndrome are especially prone to autoimmune thyroid disease ~W:Turner_syndrome
+4 One made of two short arms of chromosome 12 is found in about 80% of testicular cancers ~W:Testicular_cancer
+4 In blood cancers, one made of the long arms of chromosome 17 means a poor prognosis ~N:C36477
+4 Causes Turner syndrome when an X has two long arms and no short arm ~W:Turner_syndrome
+4 Combines a duplication of one arm with a deletion of the other ~M:D018404
+5 The centromere splits crosswise instead of lengthwise, which leaves two identical arms ~M:D018404 N:C3897
+! Ring chromosome, Robertsonian translocation, Chromosomal inversion, Reciprocal translocation, Philadelphia chromosome
+> Two mirror-image arms: i(Xq) in Turner syndrome, i(12p) in testicular cancer. ~W:Turner_syndrome W:Testicular_cancer
+
+@ Chromosomal inversion
+1 Carriers usually have no abnormalities ~W:Chromosomal_inversion
+2 Can lower fertility, because some gametes are unbalanced ~W:Chromosomal_inversion
+2 Involves no loss or gain of genetic information ~W:Chromosomal_inversion
+4 Within a single copy of number 16, it joins CBFB to MYH11 in myeloid leukemia with abnormal eosinophils ~N:C9018 N:C101051
+4 Within the short arm of number 2, it creates the EML4-ALK fusion of non-small cell lung cancer ~N:C99724
+4 One homolog forms a loop and the other molds around it when the two pair up in meiosis ~O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+4 It has two types, one that includes the centromere and one that does not ~W:Chromosomal_inversion
+4 If crossing over takes place inside the loop, a chromatid with two centromeres can result ~W:Chromosomal_inversion
+5 A segment breaks out, turns by 180 degrees and goes back into the same place ~N:C6827 M:D007446
+! Reciprocal translocation, Ring chromosome, Isochromosome, Chromosomal deletion, Robertsonian translocation
+> Pericentric includes the centromere, paracentric does not. Carriers are usually well, but their gametes may be unbalanced. ~W:Chromosomal_inversion
+
+@ Ring chromosome
+1 How ill a person is depends on how much genetic material was lost ~W:Ring_chromosome_15
+2 Developmental delay, small head and unusual facial features are typical results ~N:C175705
+2 Mosaicism is common and adds to the variability between patients ~W:Ring_chromosome_18
+2 Among the abnormalities of the X that can cause Turner syndrome ~W:Turner_syndrome
+4 If number 20 is affected, it leads to epilepsy with a typical EEG pattern ~D:0070622
+4 If number 18 is affected, it can combine features of an 18p deletion and a distal 18q deletion ~W:Ring_chromosome_18
+4 If number 22 is affected, it causes speech delay and hypotonia, much like Phelan-McDermid syndrome ~W:Ring_chromosome_22
+4 Forms when material is lost from both tips and the two arms are then fused ~W:Ring_chromosome_22 N:C175705
+5 Circular, so it has no ends ~M:D012303
+! Isochromosome, Chromosomal inversion, Robertsonian translocation, Reciprocal translocation, Philadelphia chromosome
+> Both ends are lost and the arms join, so the picture often resembles a deletion of both tips. ~W:Ring_chromosome_22 W:Ring_chromosome_18

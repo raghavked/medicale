@@ -1,0 +1,127 @@
+@tw18_01 | path | pulm.tumor | H
+Pulmonary hamartoma: Popcorn calcification | Cartilage and fat | Entrapped lung epithelium | Peripheral and asymptomatic
+Vocal cord nodules: Symmetric, on both sides | Singers and teachers | Midpoint of the folds | Voice training helps
+Laryngeal cancer: Tobacco and heavy alcohol | Often starts in the glottis | Lump in the neck | Fixed vocal cord
+Bronchial carcinoid: MEN1 gene | Salt-and-pepper chromatin | Flushing and diarrhea | Neuroendocrine airway cell
+> Two of these are not cancer. Voice nodules come as a matching pair from overuse; a cord that no longer moves points to cancer.
+~ N:C3497 W:Hamartoma W:Lung_nodule W:Vocal_cord_nodule N:C3370 W:Laryngeal_cancer W:Multiple_endocrine_neoplasia_type_1 W:Diffuse_idiopathic_pulmonary_neuroendocrine_cell_hyperplasia W:Carcinoid_syndrome W:Neuroendocrine_cell
+
+@tw18_02 | pharm path | pulm.tumor | L
+Small molecule that blocks EGFR kinase: Erlotinib | Gefitinib | Osimertinib | Afatinib
+Small molecule that blocks ALK kinase: Crizotinib | Alectinib | Ceritinib | Lorlatinib
+Antibody that frees T cells from PD-1: Pembrolizumab | Nivolumab | Atezolizumab | Durvalumab
+Antibody against growth factor signals: Bevacizumab | Ramucirumab | Necitumumab | Trastuzumab
+> Necitumumab also hits EGFR, but from outside the cell, as an antibody. The -tinib drugs enter the cell and block the kinase.
+~ W:Erlotinib W:Gefitinib W:Osimertinib W:Afatinib W:Crizotinib W:Alectinib W:Ceritinib W:Lorlatinib W:Pembrolizumab W:Nivolumab W:Atezolizumab W:Durvalumab W:Bevacizumab W:Ramucirumab W:Necitumumab W:Trastuzumab
+
+@tw18_03 | immuno path | pulm.obstruct | H
+Stored in mast cell granules: Histamine | Tryptase | Chymase | Heparin
+Stored in eosinophil granules: Major basic protein | Peroxidase that uses bromide | Cationic protein | Ribonuclease neurotoxin
+Stored in neutrophil granules: Myeloperoxidase | Elastase | Lactoferrin | Proteinase 3
+Cytokine of type 2 airway inflammation: IL-4 | IL-5 | IL-13 | TSLP
+> IL-5 makes and calls eosinophils but is not one of their weapons. Major basic protein, which harms the airway lining, is.
+~ W:Mast_cell W:Tryptase W:Chymase W:Eosinophil M:D047208 M:D047150 W:Eosinophil_peroxidase W:Azurophilic_granule W:Specific_granule W:Type_2_inflammation W:Thymic_stromal_lymphopoietin
+
+@tw18_04 | path | pulm.obstruct | H
+Chronic bronchitis: High Reid index | Three months, two years | More goblet cells | Enlarged submucosal glands
+Centriacinar emphysema: Upper lobes usually affected | Perilobular region preserved | First respiratory bronchiole | Main type in smokers
+Panacinar emphysema: Mainly the lower lobes | All alveoli in the lobule | Alpha-1 antitrypsin deficiency | Injected methylphenidate
+Paraseptal emphysema: Blebs next to a fissure | Just one layer of bullae | Directly beneath the pleura | No airflow obstruction
+> Smoke damages the upper lobes from the center of the lobule outward. Lack of alpha-1 antitrypsin destroys the whole lobule, mostly at the bases.
+~ W:Reid_index W:Bronchitis W:Emphysema W:Chronic_obstructive_pulmonary_disease
+
+@tw18_05 | path immuno | pulm.restrict | H
+Pulmonary alveolar proteinosis: Antibodies to GM-CSF | PAS stains the filled airspace | Whole-lung lavage | Surfactant is not cleared
+Lymphangioleiomyomatosis: Women of childbearing age | TSC2 mutation | Thin-walled lung cysts | Renal angiomyolipoma
+Anti-GBM disease: Type IV collagen attacked | HLA-DR15 | Plasma exchange | Bleeding lungs, kidney failure
+Eosinophilic granulomatosis with polyangiitis: Long-standing asthma | Necrotizing vasculitis | Allergic rhinitis comes first | Peripheral neuropathy
+> Two of these are caused by an antibody. One blocks GM-CSF, so macrophages cannot clear surfactant; the other attacks collagen in alveoli and glomeruli.
+~ M:D011649 N:C85037 W:Pulmonary_alveolar_proteinosis W:Lymphangioleiomyomatosis W:Goodpasture_syndrome N:C34481 W:Eosinophilic_granulomatosis_with_polyangiitis H:ORPHA:183
+
+@tw18_06 | path physio | pulm.restrict | H
+Sarcoidosis in the heart: Complete heart block | Ventricular tachycardia | Sudden death | Dilated left ventricle
+Sarcoidosis in the nervous system: Facial palsy, often bilateral | Central diabetes insipidus | Chronic meningitis | Spinal cord disease
+Sarcoidosis in the eye: Uveitis | Blurry vision | Nodule on the sclera | Retinal inflammation
+Sarcoidosis through extra vitamin D: High serum calcium | High urine calcium | Kidney stones | Nephrocalcinosis
+> The dilute urine of central diabetes insipidus comes from granulomas in the hypothalamus or pituitary, not from calcium. The calcium rises because granulomas activate vitamin D.
+~ W:Sarcoidosis W:Neurosarcoidosis D:13403 W:Hypercalcaemia H:ORPHA:797 W:Nephrocalcinosis
+
+@tw18_07 | path physio | pulm.vascular | H
+Crowds the throat during sleep: Enlarged tonsils | Small lower jaw | Macroglossia | Fat around the neck
+Takes away the drive to breathe: Opioids | PHOX2B mutation | Arnold–Chiari malformation | Barbiturate overdose
+Weakens the breathing muscles: Botulism | Myasthenic crisis | Poliomyelitis | Amyotrophic lateral sclerosis
+Drives arterial PCO2 below normal: Panic attack | Salicylate overdose | Sepsis | High fever
+> Watch the chest during an apnea. If it strains, the throat is blocked; if it stays still, no signal is reaching the muscles.
+~ W:Obstructive_sleep_apnea M:D020181 W:Macroglossia W:Central_sleep_apnea N:C27169 H:OMIM:209880 W:Barbiturate_overdose W:Botulism W:Myasthenia_gravis W:Polio M:D000690 W:Panic_attack W:Hyperventilation_syndrome W:Salicylate_poisoning W:Hypophosphatemia
+
+@tw18_08 | path physio | pulm.vascular | H
+Slows the venous blood in the leg: Orthopedic cast | Prolonged bed rest | Paralysis after a stroke | May–Thurner syndrome
+Inherited reason to clot: Factor V Leiden | Prothrombin G20210A | Protein C deficiency | Protein S deficiency
+Acquired hypercoagulable blood: Lupus anticoagulant | Antithrombin lost in urine | Estrogen pill | Pancreatic cancer
+Sign of a strained right ventricle: Loud P2 | McConnell sign | S1Q3T3 | Left parasternal heave
+> Low antithrombin can be inherited, but when it leaks into the urine in nephrotic syndrome it is acquired. Lupus anticoagulant prolongs the PTT in the tube, yet it causes clots in the patient.
+~ W:Deep_vein_thrombosis W:Pulmonary_embolism W:Venous_thrombosis W:Factor_V_Leiden N:C70620 W:Antiphospholipid_syndrome W:Nephrotic_syndrome W:Combined_hormonal_contraception W:Trousseau_sign_of_malignancy W:Right_heart_strain N:C168069
+
+@tw18_09 | path anat | pulm.chest | H
+Esophageal rupture from vomiting: Full-thickness tear | Air crackles under the skin | Pain right after retching | Tear low on the left side
+Flail chest: Ribs broken in many places | Pulled in on inspiration | Paradoxical motion | Bruised lung underneath
+Costochondritis: Pain on pressing the cartilage | 2nd to 5th ribs | Cartilage does not swell | Self-limited pain
+Inhaled foreign body: Child with sudden choking | Wheeze on one side only | Same lobe infected again | Stuck in right main bronchus
+> Pain that you can reproduce with a fingertip points to the chest wall. Air crackling under the skin after vomiting means a hole in the esophagus.
+~ W:Esophageal_rupture M:D005409 W:Rib_fracture W:Pulmonary_contusion W:Costochondritis W:Foreign_body_aspiration W:Bronchopulmonary_segment
+
+@tw18_10 | anat physio | pulm.chest | H
+Phrenic nerve: Roots C3 to C5 | Passes in front of lung root | Pain felt at the shoulder | Motor supply of the diaphragm
+Intercostal nerve: Runs below the rib's vessels | The tenth ends at the navel | Between two rib muscles | T1 to T11 anterior rami
+Vagus nerve: Passes behind the lung root | Tightens airway muscle | Lowers the heart rate | Exits by the jugular foramen
+Long thoracic nerve: Roots C5 to C7 | Winged scapula | Supplies serratus anterior | At risk in axillary surgery
+> At the root of the lung the phrenic nerve passes in front and the vagus behind. The phrenic brings pain of the diaphragm to the shoulder, because both share C3 to C5.
+~ W:Phrenic_nerve W:Intercostal_nerves W:Vagus_nerve N:C12812 W:Lung W:Root_of_the_lung W:Long_thoracic_nerve W:Winged_scapula W:Serratus_anterior_muscle
+
+@tw18_11 | path anat | pulm.birth | H
+Pulmonary sequestration: Artery from the aorta | No airway communication | Pneumonias in adolescence | May have its own pleura
+Congenital diaphragmatic hernia: Bochdalek type | Scaphoid abdomen | Posterolateral hole | Pulmonary hypoplasia
+Choanal atresia: Nasal catheter will not pass | CHARGE syndrome | Rhinorrhea from one nostril | Bone or membrane blocks it
+Laryngomalacia: Stridor worse on the back | Omega-shaped epiglottis | Floppy tissue above the cords | Remits by age two
+> A tube that stops in the nose means choanal atresia. A noisy infant who is worse on the back has a soft larynx, and most outgrow it.
+~ W:Pulmonary_sequestration W:Congenital_diaphragmatic_hernia W:Abdomen W:Choanal_atresia M:D002754 N:C75100 W:Laryngomalacia D:0080833
+
+@tw18_12 | path physio | pulm.birth | H
+Newborn respiratory distress syndrome: Hyaline membranes | Low L/S ratio | Ground-glass lungs | Betamethasone for the mother
+Transient tachypnea of the newborn: Fluid in the fissure | Retained fetal lung fluid | Clears in one to three days | Delayed lymphatic absorption
+Meconium aspiration syndrome: Baby born after term | Stained amniotic fluid | Inhaled intestinal discharge | Fetal distress before birth
+Bronchopulmonary dysplasia: Oxygen at 28 days of life | Long ventilator treatment | Decreased alveolar number | Chronic lung disease
+> The same rapid breathing has three timings: fluid clears within days, lack of surfactant hits preterm babies at birth, and dysplasia is what oxygen and the ventilator leave behind.
+~ W:Infant_respiratory_distress_syndrome W:Lecithin–sphingomyelin_ratio W:Betamethasone W:Transient_tachypnea_of_the_newborn W:Meconium_aspiration_syndrome M:D008471 N:C87093 H:ORPHA:70588 M:D001997 N:C90599 W:Bronchopulmonary_dysplasia
+
+@tw18_13 | pharm | pulm.drugs | H
+Works on the CFTR protein: Ivacaftor | Lumacaftor | Tezacaftor | Elexacaftor
+Thins the mucus itself: Dornase alfa | Acetylcysteine | Hypertonic saline | Guaifenesin
+Calms the cough reflex: Benzonatate | Codeine | Dextromethorphan | Hydrocodone
+Kills Pseudomonas in the airway: Tobramycin | Aztreonam | Colistin | Ceftazidime
+> Dornase alfa and ivacaftor both help in cystic fibrosis. One cuts the DNA left in sputum; the other holds the faulty chloride channel open.
+~ W:Ivacaftor W:Lumacaftor W:Tezacaftor W:Elexacaftor W:Dornase_alfa W:Acetylcysteine M:D012462 W:Cystic_fibrosis W:Guaifenesin W:Benzonatate W:Codeine W:Dextromethorphan W:Hydrocodone W:Tobramycin W:Aztreonam W:Colistin W:Ceftazidime
+
+@tw18_14 | pharm | pulm.drugs | H
+Inhibits an enzyme: Zileuton | Roflumilast | Sildenafil | Acetazolamide
+Blocks a receptor: Montelukast | Bosentan | Fexofenadine | Glycopyrrolate
+Turns on a receptor: Treprostinil | Formoterol | Fluticasone | Oxymetazoline
+Antibody that catches a free molecule: Omalizumab | Mepolizumab | Tezepelumab | Reslizumab
+> Zileuton and montelukast treat the same pathway at two places: zileuton stops 5-lipoxygenase from making leukotrienes, montelukast blocks their receptor.
+~ W:Zileuton W:Roflumilast W:Sildenafil W:Acetazolamide W:Montelukast W:Bosentan W:Fexofenadine W:Glycopyrronium_bromide W:Treprostinil W:Formoterol N:C61767 W:Oxymetazoline W:Omalizumab W:Mepolizumab W:Tezepelumab W:Reslizumab
+
+@tw18_15 | pharm | pulm.drugs | H
+Sildenafil: Blue-tinted vision | Dangerous with nitrates | Priapism | Sudden hearing loss
+Bosentan: Elevated transaminases | Birth defects | Anemia and edema | Contraceptives ineffective
+Roflumilast: Blocks PDE4 | Weight loss | Reduces COPD exacerbations | Increases levels of cAMP
+Pseudoephedrine: Raised blood pressure | Shrinks nasal blood vessels | Source of methamphetamine | Displaces norepinephrine
+> Sildenafil and roflumilast both block a phosphodiesterase. Type 5 breaks down cGMP in vessels; type 4 breaks down cAMP in inflammatory cells.
+~ W:Sildenafil W:Bosentan W:Roflumilast N:C76890 N:C61914 O:pharmacology/24-1-antihistamines-and-decongestants W:Naproxen/pseudoephedrine
+
+@tw18_16 | pharm physio | pulm.drugs | H
+Can set off bronchospasm in asthma: Propranolol | Timolol eye drops | Ibuprofen | Methacholine
+Slows the respiratory center: Fentanyl | Phenobarbital | Diazepam | Oxycodone
+Paralyzes the diaphragm: Succinylcholine | Rocuronium | Botulinum toxin | Vecuronium
+Makes a person breathe harder: Doxapram | Acetazolamide | Caffeine | Salicylate overdose
+> Eye drops reach the blood: timolol for glaucoma can tighten the airways of a person with asthma just as a propranolol tablet does.
+~ W:Propranolol W:Timolol W:Ibuprofen W:Methacholine W:Fentanyl W:Phenobarbital W:Diazepam W:Oxycodone N:C61955 M:D013390 W:Rocuronium_bromide W:Botulinum_toxin W:Vecuronium_bromide W:Doxapram W:Acetazolamide W:Caffeine W:Salicylate_poisoning

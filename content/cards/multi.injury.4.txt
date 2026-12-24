@@ -1,0 +1,360 @@
+@ Necroptosis
+1 It has been linked to atherosclerosis and neurodegeneration ~W:Necroptosis
+2 The dying cell swells and its chromatin condenses ~M:D000079302
+2 TNF-α acting on its receptor TNFR1 can start it ~W:Necroptosis
+2 It is a programmed death that does not involve caspases ~W:Necroptosis
+4 It kills infected cells when a virus has blocked their caspases ~W:Necroptosis
+4 Active caspase 8 stops it by cutting RIPK1 ~W:Necroptosis
+5 RIPK1 and RIPK3 join into the complex that drives it ~W:Necroptosis
+5 Phosphorylated MLKL inserts into the plasma membrane and makes it leak ~W:Necroptosis
+! Apoptosis, Pyroptosis, Autophagy, Ferroptosis, Phagocytosis
+> A cell with blocked caspases can still die on purpose: RIPK1 and RIPK3 activate MLKL, and the membrane bursts. ~W:Necroptosis
+
+@ Pyroptosis
+1 The cell swells, ruptures and releases what is inside ~W:Caspase
+2 HIV destroys some CD4 T cells in this way ~O:microbiology/19-4-immunodeficiency
+2 Too much of it may lead to sepsis and shock ~W:Caspase_11
+3 Infection with Salmonella or Legionella often induces it ~W:Immunogenic_cell_death
+4 Caspases 4 and 5 start it when lipopolysaccharide gets into the cytoplasm ~W:Caspase
+4 Inflammasome assembly sets it in motion ~M:D000069292 W:Caspase_1
+5 The caspase that carries it out also activates IL-1β and IL-18 ~W:Caspase_1
+5 Cleaved gasdermin D opens pores in the plasma membrane ~W:Caspase_1 W:Cytotoxin_K
+! Apoptosis, Necroptosis, Autophagy, Ferroptosis, Phagocytosis
+> Inflammasome, then caspase 1, then gasdermin D pores: the infected cell bursts and spills IL-1β. ~W:Caspase_1
+
+@ Autophagy
+1 It declines with age ~W:Autophagy
+2 Its failure is linked to neurodegeneration such as Parkinson disease ~W:Autophagy
+2 It can help starved tumor cells survive ~W:Autophagy
+3 Starvation raises it, so that amino acids can be reused ~W:Autophagy
+4 mTORC1 holds it back while it promotes cell growth ~W:RPTOR
+4 Chloroquine blocks its late stages by building up in lysosomes ~W:Bafilomycin W:Autophagy
+5 A double membrane closes around worn-out organelles and then joins a lysosome ~M:D000071182 W:Autophagosome
+5 A cell digests its own organelles in lysosomes ~O:anatomy-and-physiology-2e/3-2-the-cytoplasm-and-cellular-organelles
+! Apoptosis, Necroptosis, Pyroptosis, Phagocytosis, Ferroptosis
+> A starving cell wraps its spare parts in a double membrane and lets the lysosome recycle them. ~W:Autophagy M:D000071182
+
+@ Cytochrome c
+1 This small protein is much the same in humans, animals and plants ~W:Cytochrome_c
+2 It holds iron in a heme group ~W:Cytochrome_c
+2 It works in the mitochondrion and dissolves well in water ~W:Cytochrome_c
+3 Its iron switches between ferrous and ferric but does not bind oxygen ~W:Cytochrome_c
+4 Bcl-xL protects a cell by keeping it inside the mitochondria ~W:Cytochrome_c
+4 Cyanide blocks the enzyme that takes electrons from it ~W:Cyanide_poisoning O:biology-2e/7-4-oxidative-phosphorylation
+5 It carries electrons from complex III to complex IV ~N:C129851
+5 Once in the cytosol, it joins Apaf-1 to build the apoptosome ~W:Apoptosome M:D053477
+! Coenzyme Q, Hemoglobin, Catalase, Myoglobin, NADH dehydrogenase
+> One protein, two jobs: inside the mitochondrion it carries electrons, and outside it starts the caspases. ~W:Cytochrome_c W:Apoptosome
+
+@ BAX
+1 Alternative splicing gives it several isoforms ~M:D051028
+2 Once it acts, caspases become active ~W:Apoptosis_regulator_BAX
+2 Heat, hydrogen peroxide and extreme pH can activate it ~W:Apoptosis_regulator_BAX
+3 p53 raises the transcription of its gene ~W:Apoptosis_regulator_BAX
+3 Its gene is a target of microsatellite instability ~W:Microsatellite_instability
+4 It waits in the cytosol of a healthy cell and moves to mitochondria when death is signaled ~W:Apoptosis_regulator_BAX
+4 Bcl-2 protects cells by inhibiting it ~W:Bcl-2
+5 It forms the pores in the outer mitochondrial membrane that let cytochrome c out ~W:Apoptosis_regulator_BAX
+! Bcl-2, Bcl-xL, Caspase 8, FADD, Cytochrome c
+> Bcl-2 keeps the mitochondrion shut and BAX opens it. p53 tips the balance toward BAX. ~W:Bcl-2 W:Apoptosis_regulator_BAX
+
+@ Fas ligand
+2 Natural killer cells carry it on their surface ~W:Fas_ligand
+2 It is a transmembrane protein of the tumor necrosis factor family ~W:Fas_ligand
+3 Tumors may overexpress it and so cause apoptosis of infiltrating lymphocytes ~W:Fas_ligand
+3 Its receptor recruits FADD, which then activates caspase 8 ~W:Fas_ligand
+4 Cells of the cornea and testis use it to kill lymphocytes that get in ~W:Fas_ligand
+4 A few cases of autoimmune lymphoproliferative syndrome come from mutations in its gene ~W:Autoimmune_lymphoproliferative_syndrome
+4 It clusters its death receptor in threes on the target cell ~W:Fas_ligand
+5 Cytotoxic T cells kill with this surface signal or, as the other main way, with perforin ~W:Fas_ligand
+! Perforin, Granzyme B, CD40 ligand, PD-L1, Interferon gamma
+> Cytotoxic T cells have two weapons: perforin with granzymes, and Fas ligand, which starts the extrinsic path to caspase 8. ~W:Fas_ligand
+
+@ Karyorrhexis
+1 Injured heart muscle shows it 4 to 24 hours after ischemia starts ~W:Myocardial_infarction_complications
+2 It occurs in apoptosis as well as in necrosis ~W:Apoptosis W:Cell_damage
+3 In the decidua, it goes with the tissue injury of placental abruption ~N:C118160
+4 It is counted together with mitoses to help predict the outcome of neuroblastoma ~N:C106317 W:Neuroblastoma
+4 It follows pyknosis in a dying cell ~W:Ischemic_cell_death
+4 Endonucleases leave short DNA pieces of regular size while it happens ~W:Apoptosis
+5 The nucleus breaks up and its chromatin scatters as loose granules ~W:Cell_damage
+! Pyknosis, Chromatolysis, Cellular swelling, Steatosis, Metaplasia
+> A dying nucleus shrinks in pyknosis, breaks up in karyorrhexis and dissolves in karyolysis. ~W:Cell_damage
+
+@ Pale infarct
+1 Fibrosis of the affected area follows, starting at its margins ~W:Anemic_infarct
+2 In the spleen, it can cause sharp pain in the left upper abdomen ~W:Splenic_infarction
+2 It is often a wedge with its base at the edge of the organ ~W:Anemic_infarct
+2 A blocked artery is the usual cause ~W:Anemic_infarct
+4 The heart, kidney and spleen are its usual sites ~W:Anemic_infarct
+4 Reperfusion can turn it hemorrhagic ~W:Hemorrhagic_infarct
+4 It strikes organs with a single arterial supply and no anastomoses ~W:Anemic_infarct
+5 Little blood seeps into the dead area because the tissue is solid ~W:Anemic_infarct W:Infarction
+! Red infarct, Intracerebral hemorrhage, Contusion, Abscess, Hematoma
+> Solid organ, single artery, no blood seeping in: the infarct stays pale. Lung and bowel have a second supply and turn red. ~W:Anemic_infarct W:Infarction
+
+@ Fenton reaction
+1 It can lead to DNA damage ~W:Free_radical_damage_to_DNA
+2 Phagocytes may use it to kill the bacteria they have swallowed ~W:Respiratory_burst
+3 Vitamin C can promote it by reducing metal ions ~W:Pro-oxidant
+3 Repeated blood transfusions feed it by loading tissues with metal ~W:Transfusion_hemosiderosis W:Ferritin
+3 Copper can drive it when iron does not ~W:Antioxidant
+4 Ferritin limits it by storing iron in the ferric form ~W:Ferritin
+5 Ferrous iron is its catalyst ~W:Free_radical_damage_to_DNA W:Respiratory_burst
+5 It turns hydrogen peroxide into the hydroxyl radical ~W:Free_radical_damage_to_DNA
+! Lipid peroxidation, Glycation, Superoxide dismutation, Transamination, Oxidative phosphorylation
+> Free ferrous iron plus hydrogen peroxide gives the hydroxyl radical. This is why cells lock iron away in ferritin. ~W:Ferritin
+
+@ Lipid peroxidation
+1 It damages cells ~W:Lipid_peroxidation
+2 It can be started by the hydroxyl radical ~W:Lipid_peroxidation
+3 Vitamin C and vitamin E may inhibit it ~M:D008054 W:Lipid_peroxidation
+3 Phototherapy can rupture red blood cells by causing it ~W:Lipid_peroxidation
+4 The enzyme GPX4 guards membranes against it ~W:GPX4
+4 Carbon tetrachloride causes it once CYP2E1 has turned the solvent into radicals ~W:Toxicodynamics
+4 It mostly strikes polyunsaturated fatty acids ~W:Lipid_peroxidation
+5 Malondialdehyde is one of its end products ~W:Lipid_peroxidation
+5 It spreads through a membrane as each fatty acid radical attacks the next fatty acid ~W:Lipid_peroxidation
+! Fenton reaction, Glycation, Saponification, Protein misfolding, Beta-oxidation
+> A radical steals from one membrane fatty acid, which steals from the next. Vitamin E breaks the chain. ~W:Lipid_peroxidation M:D008054
+
+@ Superoxide dismutase
+1 It protects cells that live with oxygen ~W:Superoxide_dismutase
+2 Some bacteria make it to survive attack by white blood cells ~W:Superoxide_dismutase
+2 Humans have three forms: in the cytoplasm, in mitochondria and outside cells ~W:Superoxide_dismutase
+3 Its product is still harmful and must be broken down by catalase ~W:Superoxide_dismutase
+4 The form in the cytoplasm needs copper and zinc ~M:D000072105
+4 Making too much of it has been linked to the neural disorders of Down syndrome ~W:Superoxide_dismutase
+5 Mutations in it can cause familial amyotrophic lateral sclerosis ~W:Superoxide_dismutase M:D000072105
+5 It turns a radical made from oxygen into ordinary oxygen and hydrogen peroxide ~W:Superoxide_dismutase
+! Catalase, Glutathione peroxidase, NADPH oxidase, Myeloperoxidase, Glutathione reductase
+> It turns superoxide into hydrogen peroxide, and catalase finishes the job. A mutant SOD1 can cause familial ALS. ~W:Superoxide_dismutase
+
+@ Metastatic calcification
+1 The deposits can be seen on an x-ray ~W:Ectopic_calcification
+2 It can affect the heart and kidneys ~W:Vitamin_D_toxicity
+3 It can form a band across the cornea ~W:Band_keratopathy
+4 Too much parathyroid hormone can bring it about ~W:Ectopic_calcification
+4 Vitamin D poisoning causes it in soft tissues ~W:Vitamin_D_toxicity
+4 Milk-alkali syndrome can cause it ~W:Calcinosis
+4 In end-stage kidney disease, disturbed calcium and phosphate balance puts it in vessel walls ~W:Calciphylaxis
+5 By definition, it needs a high blood calcium ~W:Band_keratopathy
+! Dystrophic calcification, Myositis ossificans, Enzymatic fat necrosis, Tumoral calcinosis, Psammoma body
+> High blood calcium points to metastatic calcification. Dead tissue with a normal blood calcium points to the dystrophic kind. ~W:Band_keratopathy N:C35992
+
+@ Ubiquitin
+1 It is found in most tissues of the body ~W:Ubiquitin
+2 This small protein has 76 amino acids ~M:D025801
+3 It is bound to a lysine of the protein it changes ~M:D025801 W:Ubiquitin
+3 Viral proteins that carry it are cut into peptides for MHC class I ~W:MHC_class_I
+4 The E6 protein of human papillomavirus makes the cell attach it to p53 ~W:Ubiquitin
+4 The von Hippel-Lindau protein helps attach it to HIF-α when oxygen is normal ~W:Ubiquitin_ligase
+5 The enzymes E1, E2 and E3 attach it, one after the other ~W:Ubiquitin
+5 This tag marks a protein to be degraded ~O:biology-2e/16-6-eukaryotic-translational-and-post-translational-gene-regulation
+! Heat shock protein, Cyclin, Mannose 6-phosphate, Calnexin, Signal peptide
+> E1, E2 and E3 put the tag on, and the proteasome shreds the tagged protein. HPV uses this trick to remove p53. ~W:Ubiquitin
+
+@ Heat shock protein
+1 Bacteria and humans both make it ~M:D006360
+2 Hypoxia makes a cell synthesize it ~N:C16672
+2 Heavy metals such as arsenic and mercury raise its level ~W:Hsp70
+3 The 90 kDa type keeps proteins stable that tumors need to grow ~W:Hsp90
+3 Some types grip hydrophobic peptides and use ATP to do it ~M:D050883
+4 It holds the glucocorticoid receptor inactive in the cytosol until the hormone binds ~W:Selective_glucocorticoid_receptor_modulator
+5 It helps misfolded proteins fold again ~O:biology-2e/37-2-how-hormones-work
+5 Hyperthermia makes a cell synthesize it, and tolerance to high temperature improves ~N:C16672 M:D006360
+! Ubiquitin, Caspase, Superoxide dismutase, Lysozyme, Metallothionein
+> Stress unfolds proteins, and heat shock proteins fold them again. They also hold steroid receptors until the hormone comes. ~O:biology-2e/37-2-how-hormones-work
+
+@ Margination
+1 It is part of acute inflammation ~W:Inflammation
+2 White blood cells do it on their way out of the blood ~W:Inflammation
+3 When there is less of it, the white blood cell count rises ~W:Leukocytosis
+4 Prednisone and epinephrine undo it and send neutrophils back into the blood stream ~W:Neutrophilia
+4 It comes before rolling on selectins ~W:Inflammation
+5 Slow blood flow allows it, because normal flow pushes cells to the middle of the vessel ~W:Inflammation
+5 White blood cells leave the center of the stream and line up along the vessel wall ~W:Inflammation
+! Diapedesis, Chemotaxis, Phagocytosis, Opsonization, Degranulation
+> Stasis lets white cells drift to the wall. Steroids and epinephrine bring them back, so the count rises without infection. ~W:Inflammation W:Neutrophilia
+
+@ ICAM-1
+1 Neutrophils need it to migrate into inflamed tissue ~M:D018799
+2 It belongs to the immunoglobulin superfamily ~W:Intercellular_adhesion_molecule
+2 Interferon gamma induces it ~M:D018799
+2 Red blood cells infected with Plasmodium falciparum can stick to it ~W:CD36
+4 Lifitegrast eye drops treat dry eye by keeping an integrin away from it ~W:Lifitegrast N:C175726
+4 Neutrophils that lack CD18 cannot hold on to this endothelial protein ~W:Leukocyte_adhesion_deficiency
+5 LFA-1 and Mac-1 on white blood cells bind it on the endothelium ~W:Leukocyte_extravasation
+5 Most human rhinoviruses use it as their receptor ~W:Rhinovirus
+! VCAM-1, E-selectin, P-selectin, PECAM-1, E-cadherin
+> Integrins with CD18 grip ICAM-1 for firm adhesion. The common cold virus grips it too. ~W:Leukocyte_extravasation W:Rhinovirus
+
+@ PECAM-1
+1 It is an adhesion molecule on the cell surface ~M:D019408
+2 Monocytes, granulocytes and platelets all carry it ~M:D019408
+2 It is built from a series of immunoglobulin-like domains ~M:D019408
+3 Phagocytes need it to clear apoptotic cells ~M:D019408
+4 It sits on both the leukocyte and the endothelium, and the two copies interact ~W:Leukocyte_extravasation
+4 A stain for it is often called the gold standard for diagnosing angiosarcoma ~W:Angiosarcoma
+5 It is concentrated at the junctions between endothelial cells ~M:D019408
+5 It pulls the leukocyte through the endothelium during diapedesis ~W:Leukocyte_extravasation
+! ICAM-1, VCAM-1, E-selectin, P-selectin, LFA-1
+> Selectins for rolling, ICAM-1 for holding tight, PECAM-1 for squeezing through. ~W:Leukocyte_extravasation
+
+@ Sialyl Lewis X
+2 Neutrophils and monocytes always carry it ~W:Sialyl-Lewis_X
+2 It is a carbohydrate, not a protein ~W:Sialyl-Lewis_X
+2 It is composed partly of fucose ~W:Sialyl-Lewis_X
+3 It coats the zona pellucida and helps sperm bind ~W:Sialyl-Lewis_X
+4 Its absence causes recurrent bacterial infections, severe growth delay and intellectual deficit ~D:0080492
+4 It lets white blood cells tether and roll along the vessel wall ~W:Sialyl-Lewis_X
+5 E-selectin and P-selectin on the endothelium bind it ~N:C4690 W:Sialyl-Lewis_X
+5 It is missing in leukocyte adhesion deficiency type 2 ~W:Sialyl-Lewis_X N:C4690
+! ICAM-1, LFA-1, PECAM-1, VCAM-1, CD18
+> Selectins grab this sugar to make leukocytes roll. Without it, the result is leukocyte adhesion deficiency type 2. ~W:Sialyl-Lewis_X
+
+@ Phospholipase A2
+1 This enzyme takes part in inflammation ~W:Phospholipase_A2
+2 It needs calcium to work ~W:Phospholipase_A2
+3 A form of it in snake venom breaks open red blood cells ~W:Snake_venom
+4 Glucocorticoids suppress it by raising annexin A1 ~W:Annexin_A1
+4 Trypsin activates its pancreatic form, which helps digest fat in the diet ~W:Phospholipase_A2
+4 Antibodies against its receptor are found in primary membranous nephropathy ~H:ORPHA:97560
+5 It frees arachidonic acid from the cell membrane ~W:Phospholipase_A2
+5 It cleaves the fatty acid at position 2 from the glycerol backbone ~W:Phospholipase_A2
+! Cyclooxygenase, 5-Lipoxygenase, Phospholipase C, Lipoprotein lipase, Thromboxane synthase
+> No arachidonic acid, no prostaglandins or leukotrienes. Steroids block this first step through annexin A1. ~W:Phospholipase_A2 W:Annexin_A1
+
+@ Lipoxin
+1 It takes part in regulating the immune system ~M:D044045
+2 It reduced the severity of eczema in a clinical trial ~W:Specialized_pro-resolving_mediators
+2 Making it takes the enzyme that zileuton blocks ~W:Arachidonate_5-lipoxygenase
+3 It is a trihydroxy derivative of arachidonic acid ~M:D044045
+3 It shares a receptor with bacterial formyl peptides ~W:Formyl_peptide_receptor_2
+4 It forms later in inflammation than the chemotactic leukotrienes ~W:Arachidonate_5-lipoxygenase
+4 COX-2 that aspirin has changed can still help make a form of it ~W:Specialized_pro-resolving_mediators
+5 It helps end inflammation by keeping more leukocytes from entering the tissue ~W:Arachidonate_5-lipoxygenase
+! Leukotriene B4, Prostaglandin E2, Thromboxane A2, Prostacyclin, Leukotriene C4
+> Leukotriene B4 calls neutrophils in, and lipoxins later tell them to stop. ~W:Arachidonate_5-lipoxygenase
+
+@ Platelet-activating factor
+1 It takes part in inflammation ~N:C16998
+2 It can narrow the bronchi ~M:D010972
+2 Basophils, neutrophils and macrophages make it ~M:D010972
+3 In phagocytes, it increases the oxidative burst and arachidonic acid metabolism ~W:Platelet-activating_factor
+4 It can bring on anaphylaxis with hypotension, thrombocytopenia and neutropenia ~M:D010972
+4 The enzyme that breaks it down is a phospholipase A2 bound to lipoproteins ~W:Phospholipase_A2
+5 This mediator is a phospholipid with an acetyl group ~W:Platelet-activating_factor M:D010972
+5 A 16-carbon chain is joined to its glycerol backbone by an ether bond ~W:Platelet-activating_factor
+! Histamine, Bradykinin, Thromboxane A2, Leukotriene C4, Serotonin
+> A phospholipid that acts as a mediator: it clumps platelets, tightens the bronchi and opens the vessels. ~M:D010972 W:Platelet-activating_factor
+
+@ Acute-phase reactant
+1 It can be used to follow the course of a disease ~M:D000209
+2 Its blood level shifts with trauma or inflammation ~M:D000209
+3 Hepcidin is one, which ties inflammation to iron ~W:Hepcidin
+3 Cortisol increases its production ~W:Acute-phase_protein
+4 The negative kind, which decreases in inflammation, includes albumin and transferrin ~W:Acute-phase_protein
+4 Fibrinogen is one, and it speeds up red cell sedimentation ~W:Acute-phase_protein W:Erythrocyte_sedimentation_rate
+5 IL-6 is the main signal that makes liver cells secrete it ~W:Acute-phase_protein
+5 Ferritin, serum amyloid A and haptoglobin are positive examples ~W:Acute-phase_protein
+! Immunoglobulin, Cytokine, Tumor marker, Autoantibody, Lysosomal enzyme
+> IL-6 tells the liver to make more CRP, ferritin and fibrinogen, and less albumin and transferrin. ~W:Acute-phase_protein
+
+@ Procalcitonin
+1 Higher blood levels go with more severe illness ~W:Procalcitonin
+2 In healthy people, the blood level is too low to detect ~W:Procalcitonin
+2 Neuroendocrine cells of the lung and intestine can release it ~M:D000077740
+2 It can guide how long antibiotics are given in pneumonia ~W:Procalcitonin
+3 Interferon gamma keeps it from forming ~W:Procalcitonin
+4 It can be used to look for recurrence of medullary thyroid cancer ~W:Procalcitonin
+4 It rises in bacterial infection but hardly at all in viral infection ~W:Procalcitonin
+5 In sepsis it rises, but the thyroid hormone made from it does not ~W:Procalcitonin
+! C-reactive protein, Lactate, Ferritin, Interleukin-6, Erythrocyte sedimentation rate
+> High in bacterial sepsis and low in viral infection, because interferon gamma holds it down. ~W:Procalcitonin
+
+@ Exudate
+1 It can collect in the pleural space ~W:Pleural_effusion
+3 In the throat, it can harden into the gray pseudomembrane of diphtheria ~O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract
+3 Lung cancer, pneumonia or pulmonary embolism can bring it into the pleural space ~W:Pleural_effusion
+3 Its specific gravity is high because it holds much protein ~W:Exudate
+4 Pus is one type of it ~W:Exudate
+4 A fibrin-rich type is typical of rheumatic carditis ~W:Exudate
+5 In pleural fluid, an LDH above 0.6 of the serum LDH points to it ~W:Pleural_effusion W:Lactate_dehydrogenase
+5 Inflamed vessels leak this protein-rich fluid between their cells ~N:C13233 W:Pleural_effusion
+! Transudate, Lymph, Cerebrospinal fluid, Aqueous humor, Urine
+> Inflammation opens the vessel wall, so protein, LDH and cells get out: pleural to serum protein is above 0.5. ~W:Pleural_effusion
+
+@ Transudate
+1 It can fill the pleural space ~W:Pleural_effusion
+2 It is watery and clear ~M:D005122 W:Transudate
+3 Its few cells are mostly mononuclear ~W:Transudate
+3 Severe malnutrition can lead to it ~W:Transudate
+4 Cirrhosis and nephrotic syndrome cause it by lowering blood albumin ~W:Transudate
+4 Left heart failure causes it by raising the pressure inside vessels ~W:Transudate
+4 Its specific gravity is below 1.012 ~W:Transudate
+5 Pressure pushes this low-protein fluid through capillaries that are not injured ~N:C78744 W:Pleural_effusion
+! Exudate, Pus, Chyle, Blood, Bile
+> The vessel wall is intact and only the pressures are wrong: heart failure pushes fluid out, low albumin fails to hold it. ~W:Transudate W:Pleural_effusion
+
+@ Matrix metalloproteinase
+1 This enzyme helps wounds heal ~N:C18164
+2 It is made as an inactive form that must first lose a piece ~W:Matrix_metalloproteinase
+3 Too much of it may weaken the aortic wall and lead to an aneurysm ~W:Matrix_metalloproteinase
+4 Low-dose doxycycline inhibits it, which helps in gum disease ~W:Matrix_metalloproteinase
+4 Macrophages release it and so break down the fibrous cap of a plaque ~W:Infarction
+4 Tumor cells use it to cut type IV collagen in the basement membrane ~W:MMP9 W:MMP2
+5 It holds zinc in its active site, and the TIMP proteins inhibit it ~W:Matrix_metalloproteinase
+5 It cuts triple-helix collagen into a 3/4 and a 1/4 piece ~W:Matrix_metalloproteinase
+! Lysyl oxidase, Prolyl hydroxylase, Hyaluronidase, Transglutaminase, Plasmin
+> Zinc enzyme that takes the matrix apart: useful in remodeling a scar, harmful in tumor spread and plaque rupture. ~N:C18164 W:Infarction
+
+@ Platelet-derived growth factor
+1 It takes part in wound healing ~W:Growth_factor
+2 Alpha granules store it ~M:D010982
+2 It acts through a receptor tyrosine kinase ~N:C20448
+4 It makes fibroblasts and smooth muscle cells divide ~W:Platelet-derived_growth_factor
+4 A recombinant form is put on diabetic foot ulcers ~W:Becaplermin
+4 Imatinib inhibits its receptor ~N:C62035
+4 Its beta receptor marks activated stellate cells as the liver scars ~W:Platelet-derived_growth_factor
+5 The sis oncogene comes from the gene for its B chain ~W:Platelet-derived_growth_factor
+5 In dermatofibrosarcoma protuberans, t(17;22) joins its gene to a collagen gene ~N:C52453
+! Vascular endothelial growth factor, Transforming growth factor beta, Erythropoietin, Thrombopoietin, Interleukin-1
+> Released where platelets stick, it calls in fibroblasts and smooth muscle cells and makes them divide. ~M:D010982 W:Platelet-derived_growth_factor
+
+@ Angiogenesis
+1 It takes place in healing tissue ~O:anatomy-and-physiology-2e/4-6-tissue-injury-and-aging
+2 VEGF stimulates it ~W:Vascular_endothelial_growth_factor
+3 Endurance training brings it about in muscle ~O:anatomy-and-physiology-2e/10-6-exercise-and-muscle-performance
+3 Endostatin, a piece of collagen XVIII, inhibits it ~N:C61492
+4 Thalidomide inhibits it by blocking VEGF and basic fibroblast growth factor ~N:C870
+4 In the diabetic eye, retinal ischemia sets it off ~W:Neovascularization
+5 A tumor needs it to grow beyond 1 to 2 mm ~W:VEGFR-2_inhibitor
+5 New blood vessels grow out of existing ones ~O:anatomy-and-physiology-2e/20-6-development-of-blood-vessels-and-fetal-circulation
+! Vasculogenesis, Epithelialization, Wound contraction, Hematopoiesis, Diapedesis
+> New vessels from old ones. Healing wounds and ischemic retina call for them with VEGF, and so do tumors past 1 to 2 mm. ~W:Vascular_endothelial_growth_factor W:VEGFR-2_inhibitor
+
+@ Epithelioid cell
+1 It is part of the immune system ~N:C12559
+2 It belongs to the mononuclear phagocytes ~N:C12559
+3 Prolonged stimulation by an antigen produces it ~M:D015622
+3 It surrounds a center of mucin in granuloma annulare ~W:Granuloma_annulare
+4 It is absent from lepromatous leprosy but present in the tuberculoid form ~W:Lepromatous_leprosy
+4 Several of them can fuse into a Langhans giant cell ~W:Langhans_giant_cell
+5 This macrophage has pink cytoplasm and a long nucleus shaped like the sole of a shoe ~W:Granuloma
+5 It is the activated macrophage packed into a granuloma ~W:Granuloma M:D015622
+! Foam cell, Plasma cell, Mast cell, Langerhans cell, Lymphocyte
+> When antigen cannot be cleared, macrophages turn into large pink cells with slipper-shaped nuclei and build a granuloma. ~W:Granuloma M:D015622
+
+@ Multinucleated giant cell
+2 It appears in both tuberculosis and sarcoidosis ~M:D015744
+2 It can clear away large particles ~W:Giant_cell
+3 Respiratory syncytial virus produces it in the airways ~O:microbiology/22-3-viral-infections-of-the-respiratory-tract
+4 A Tzanck smear of a herpes blister shows it ~W:Tzanck_test
+4 One type forms around talc or sutures ~W:Giant_cell
+4 The type in xanthomas has a ring of nuclei with foamy cytoplasm around it ~W:Touton_giant_cell
+4 The osteoclast is a normal example ~W:Giant_cell
+5 Several macrophages fuse to form it ~W:Giant_cell
+5 In one type, the nuclei lie at the edge in the shape of a horseshoe ~M:D015744
+! Epithelioid cell, Foam cell, Plasma cell, Megakaryocyte, Mast cell
+> Fused macrophages: nuclei in a horseshoe suggest a granuloma, scattered nuclei a foreign body, a ring with foam a xanthoma. ~M:D015744 M:D015743 W:Touton_giant_cell

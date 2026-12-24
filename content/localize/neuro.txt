@@ -1,8 +1,8 @@
 %map neuro | Nervous system | Level | Position | Main signs show in | Main artery
 %levels Cerebral cortex | Deep forebrain | Midbrain | Pons | Cerebellum | Medulla | Spinal cord | Root or plexus | Nerve or its route | Junction with muscle
 %site fef | Frontal eye field {frontal eye fields, fef} | 1 | Frontal | Opposite side | Middle cerebral
-%site broca | Broca area {brocas area, broca's area, inferior frontal gyrus} | 1 | Frontal | Mind or language | Middle cerebral
-%site wern | Wernicke area {wernickes area, wernicke's area, superior temporal gyrus} | 1 | Temporal | Mind or language | Middle cerebral
+%site broca | Broca area {brocas area, broca's area, left inferior frontal gyrus} | 1 | Frontal | Mind or language | Middle cerebral
+%site wern | Wernicke area {wernickes area, wernicke's area, posterior superior temporal gyrus} | 1 | Temporal | Mind or language | Middle cerebral
 %site arcuate | Supramarginal gyrus and arcuate fasciculus {arcuate fasciculus, supramarginal gyrus} | 1 | Parietal | Mind or language | Middle cerebral
 %site gerst | Dominant angular gyrus {angular gyrus, dominant parietal lobe, left parietal lobe} | 1 | Parietal | Mind or language | Middle cerebral
 %site neglect | Nondominant parietal lobe {nondominant parietal cortex, right parietal lobe, right parietal cortex} | 1 | Parietal | Opposite side | Middle cerebral
@@ -38,7 +38,7 @@
 %site hemicord | Half of the cord {hemicord, spinal cord hemisection, hemisection} | 7 | Lateral | Crossed | No single one
 %site scd | Dorsal columns and lateral corticospinal tracts {dorsal and lateral columns, posterior and lateral columns} | 7 | Dorsal | Both sides | No single one
 %site ahorn | Anterior horn {anterior horn cells, ventral horn} | 7 | Ventral | Same side | Anterior spinal
-%site als | Upper and lower motor neurons {motor neurons, corticospinal tract and anterior horn} | 7 | Ventral | Both sides | No single one
+%site als | Upper and lower motor neurons {motor neurons, corticospinal tract and anterior horn} | 7 | Throughout | Both sides | No single one
 %site conus | Conus medullaris {conus} | 7 | Central | Both sides | No single one
 %site cauda | Cauda equina | 8 | Leg | Both sides | No single one
 %site erb | Upper trunk, C5 and C6 {upper trunk, c5 c6, c5 and c6, upper brachial plexus} | 8 | Arm | Same side | No single one
@@ -117,7 +117,7 @@ A man shaves only one side of his face after a stroke.
 He leaves the food on the left half of his plate, although he says he is hungry.
 He says that his left arm belongs to someone else.
 He draws a clock with all twelve numbers crowded on the right.
-> The right hemisphere attends to both sides of space, the left mostly to the right side. So lasting neglect nearly always means a right-sided lesion.
+> The right hemisphere attends to both sides of space, the left mostly to the right side. So lasting neglect usually means a right-sided lesion.
 ~ W:Hemispatial_neglect W:Somatoparaphrenia W:Middle_cerebral_artery
 
 @l_neuro_leg | anat | neuro.stroke | H | legmotor
@@ -295,8 +295,8 @@ A 52-year-old man has slowly lost the hearing in one ear.
 That ear also rings, and he feels unsteady.
 The cornea on that side has lost some of its feeling.
 Biopsy shows a Schwann cell tumor with dense areas and nuclei lined up in rows.
-> Vestibular schwannoma. If there is one on each side, think of neurofibromatosis type 2.
-~ W:Vestibular_schwannoma W:Cerebellopontine_angle_syndrome W:Verocay_body N:C3276
+> Vestibular schwannoma. One on each side points to NF2-related schwannomatosis, formerly called neurofibromatosis type 2.
+~ W:Vestibular_schwannoma W:Cerebellopontine_angle_syndrome W:Verocay_body N:C3276 H:ORPHA:637
 
 @l_neuro_hemisphere | anat | neuro.normal | H | hemi
 A man reaches for a cup and overshoots it with his right hand.
@@ -399,7 +399,7 @@ CT shows a burst fracture of the L1 vertebra.
 @l_neuro_cauda | anat | neuro.cord | H | cauda
 A woman has severe back pain that shoots down both legs.
 The saddle area is numb, more on one side.
-Her knee and ankle reflexes are lost, and her toes do not go up.
+Her ankle jerks are gone, and her toes do not go up.
 Her bladder no longer empties.
 MRI shows a large disc herniation at L4-L5.
 > This is a surgical emergency. Nerve roots are hit, not the cord, so there are only lower motor neuron signs.
@@ -426,7 +426,7 @@ A man has neck pain that runs down one arm.
 His middle finger is numb.
 He is weak when he straightens the elbow.
 His triceps reflex is absent.
-> The usual cause is a herniated disc between C6 and C7. In the neck, a disc hits the root with the number of the vertebra below it.
+> The C7 root leaves between C6 and C7, so a disc herniated there hits it. In the neck, a disc hits the root with the number of the vertebra below it.
 ~ W:Nerve_root W:Dermatome_(anatomy) W:Myotome W:Triceps W:Spinal_disc_herniation W:Radiculopathy
 
 @l_neuro_l4 | anat | neuro.cord | H | l4
@@ -602,7 +602,7 @@ Her thyroid gland was removed.
 A man has one small pupil that is slow to widen in the dark.
 That eyelid droops slightly.
 Half of his face does not sweat.
-He smokes, and he has pain in the arm on that side.
+He smokes, and a scan shows a tumor at the tip of his lung. His arm and hand are strong.
 > Horner syndrome from a Pancoast tumor at the tip of the lung.
 ~ W:Horner's_syndrome W:Pancoast_tumor M:D006732 M:D010178
 

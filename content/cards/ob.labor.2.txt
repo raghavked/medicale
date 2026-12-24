@@ -1,0 +1,203 @@
+@ Cardiotocography
+1 Its aim is to pick out babies at risk of low oxygen ~W:Cardiotocography
+1 It serves mainly during labor ~W:Cardiotocography
+2 It sometimes leads to interventions that were not really needed ~W:Cardiotocography
+2 Doppler ultrasound supplies part of the signal, and a paper strip records it ~W:Cardiotocography
+3 Its internal version gauges contraction strength with a pressure catheter in the uterus ~W:Cardiotocography
+3 A wire on the fetal scalp gives a steadier signal than sensors on the belly ~W:Cardiotocography N:C114083
+4 The outside sensor shows how often contractions come but not how strong they are ~W:Cardiotocography
+4 Results fall into category I (normal), II (indeterminate) or III (abnormal) ~N:C111771 N:C111772 N:C111773
+5 Two belly transducers sit over the fetal heart and over the uterine fundus ~W:Cardiotocography
+! Biophysical profile, Fetal scalp blood sampling, Umbilical artery Doppler, Amniocentesis, Fetal echocardiography
+> One strip, two curves: fetal heart rate and contractions. Read each deceleration by its timing against the contraction. ~W:Cardiotocography
+
+@ Fetal heart rate variability
+1 A sleeping fetus can make it drop without any danger ~W:Cardiotocography
+2 Extreme prematurity or an old neurologic injury can lower it ~W:Cardiotocography
+2 Medications can lower it even when no acidemia or hypoxia is present ~W:Cardiotocography
+3 A moderate amount reflects oxygen delivery to the baby's central nervous system ~W:Cardiotocography
+3 It is measured over a 10-minute window with accelerations and decelerations left out ~N:C92790
+4 A loss of it plus recurrent late decelerations makes a category III tracing ~N:C111773
+4 Swings wider than 25 beats per minute are called marked ~N:C111765
+5 Moderate means a swing of 6 to 25 beats per minute around the baseline ~N:C111777
+5 It is the peak-to-trough size of the irregular jitter in the baseline ~N:C92790
+! Early decelerations, Late decelerations, Variable decelerations, Fetal heart accelerations, Sinusoidal pattern
+> Moderate variability (6 to 25 beats per minute) argues against fetal acidemia. Low variability alone may just be sleep. ~W:Cardiotocography N:C111777
+
+@ Sinusoidal fetal heart rate pattern
+1 It is found on a cardiotocography tracing ~N:C127995
+2 It goes with an abnormal acid-base status of the fetus ~N:C111773
+2 It is one of the criteria for a non-reassuring status during labor monitoring ~N:C127995
+2 It is kept out of the count when baseline variability is measured ~N:C92790
+4 It makes a tracing category III by itself, with no decelerations needed ~N:C111773
+4 Vasa previa can end in this rhythm when the membranes rupture, with a pale, anemic infant ~N:C128747
+5 The tracing undulates smoothly at 3 to 5 cycles per minute for 20 minutes or more ~N:C111768
+! Early decelerations, Late decelerations, Variable decelerations, Fetal heart accelerations, Marked variability, Fetal tachycardia
+> The smooth, sine wave-like pattern does not count as variability. It is an abnormal, category III tracing. ~N:C111768 N:C92790 N:C111773
+
+@ Nuchal cord
+= Unknown or mixed | Newborn | Either | Sudden | Not single-gene
+1 Outcomes are generally good, and birth can usually go ahead as normal ~W:Nuchal_cord
+2 A drop in the baby's heart rate during delivery may raise suspicion ~W:Nuchal_cord
+2 Variable decelerations can show up when blood flow to the fetus is squeezed off ~W:Umbilical_cord_compression
+3 Shortly after birth the baby may show facial petechiae and bleeding in the whites of the eyes ~W:Nuchal_cord
+4 It is present in about a quarter of deliveries ~W:Nuchal_cord
+4 A tight one that cannot be freed is clamped and cut before the body is born ~W:Nuchal_cord
+5 As soon as the head is out, a finger is run over the baby's neck to feel for it ~W:Nuchal_cord
+5 If loose, the loop is slipped over the infant's head ~W:Nuchal_cord
+! Umbilical cord prolapse, Vasa previa, Velamentous cord insertion, Single umbilical artery, Placental abruption
+> Common and mostly harmless. If tight, it squeezes the umbilical vessels and gives variable decelerations. ~W:Nuchal_cord W:Umbilical_cord_compression
++ A 27-year-old woman at 39 weeks is pushing in the second stage of labor.
++ The fetal heart rate falls abruptly from 140 to 90/min and recovers within a minute, at varying points of the contractions.
++ The head delivers without trouble, and it does not pull back.
++ The baby's face looks dusky, with a few petechiae on the cheeks.
++ A finger passed over the baby's neck meets a pulsating loop, which slips over the head.
+
+@ Cervical dilation
+1 It takes place in miscarriage and induced abortion as well as in birth ~W:Cervical_dilation
+2 Prostaglandin E2 helps it along ~W:Cervical_dilation
+2 The mucus plug loosens and may pass as pink-tinged discharge ~W:Cervical_dilation
+2 Contractions and the pressure of the presenting part drive it forward ~W:Cervical_dilation
+3 It triggers release of oxytocin from the pituitary, which strengthens contractions ~O:anatomy-and-physiology-2e/28-4-changes-during-pregnancy-labor-and-birth
+4 The active phase of labor typically starts when it reaches 6 cm and speeds up ~N:C92943
+4 Gain of less than 0.5 cm per hour for 4 hours marks a dysfunctional first stage ~N:C128717
+5 The diameter of the os is what is measured, and 10 cm counts as complete ~N:C92750 W:Cervical_dilation
+! Cervical effacement, Fetal station, Lightening, Bloody show, Braxton Hicks contractions, Rupture of membranes
+> Effacement is thinning, in percent. Dilation is opening, in centimeters: active from about 6 cm, complete at 10 cm. ~W:Cervical_effacement N:C92943 W:Cervical_dilation
+
+@ Bishop score
+1 A trained professional works it out from a manual vaginal examination ~W:Bishop_score
+2 It has also been used to judge the chance of preterm delivery ~W:Bishop_score
+2 Each part earns 0 to 2 or 0 to 3 points ~W:Bishop_score
+3 One modification adds a point for each previous delivery and subtracts one for nulliparity ~W:Bishop_score
+3 A value of 4 or less marks an unfavorable cervix that may need ripening ~W:Bishop_score
+4 Its lowest total is 0 and its highest is 13 ~W:Bishop_score
+4 At 8 or more, induction of labor is likely to succeed ~W:Bishop_score
+5 It adds dilation, effacement, consistency and position of the cervix to fetal station ~W:Bishop_score
+! Apgar score, Biophysical profile, Ballard score, Nonstress test, Transvaginal cervical length
+> Is the cervix ready? High score: induce. Low score: ripen the cervix first, for example with prostaglandin E2. ~W:Bishop_score
+
+@ Fern test
+1 It needs only a glass slide and a low-power microscope ~W:Fern_test
+2 It helps confirm that amniotic fluid is leaking ~W:Fern_test
+2 Blood or meconium in the sample can make it falsely negative ~W:Fern_test
+3 Fingerprints on the glass can make it falsely positive ~W:Fern_test
+3 It is far more accurate in women in labor than before labor ~W:Fern_test
+4 High estrogen turns it positive in cervical mucus, and progesterone turns it negative ~W:Fern_test
+4 A positive result all through the menstrual cycle suggests anovulation ~W:Fern_test
+5 Sodium chloride crystallizes into a branching, leaf-like pattern as the fluid dries ~W:Fern_test W:Prelabor_rupture_of_membranes
+! Nitrazine test, Whiff test, Wet mount, Pap smear, Kleihauer-Betke test, Fetal fibronectin test
+> Dry it, then look: salt in amniotic fluid crystallizes like a leaf. Nitrazine paper instead turns blue from the alkaline pH. ~W:Fern_test W:Prelabor_rupture_of_membranes
+
+@ Fetal fibronectin
+1 It is sampled with a painless vaginal swab ~W:Fetal_fibronectin
+2 Its presence in cervicovaginal secretions is used to predict preterm birth ~N:C92786
+2 A recent digital exam or intercourse can give a false positive result ~W:Fetal_fibronectin
+3 Alternative splicing gives it an oncofetal domain that the adult form lacks ~W:Fetal_fibronectin
+4 A positive result predicts poorly, but a negative one makes birth within 7 days very unlikely ~W:Fetal_fibronectin
+4 It is normal in vaginal fluid before 22 weeks and after 36 weeks, but not in between ~W:Fetal_fibronectin
+5 It is the glue between chorion and decidua that binds the sac to the uterine lining ~W:Fetal_fibronectin
+! Alpha-fetoprotein, Human chorionic gonadotropin, Human placental lactogen, Inhibin A, Laminin
+> Glue that leaks: between 22 and 36 weeks it should not be in the vagina. The strength of the test is a negative result. ~W:Fetal_fibronectin
+
+@ McRoberts maneuver
+1 It is a hands-on aid in an obstetric emergency ~W:Shoulder_dystocia W:McRoberts_maneuver
+2 It is called for when the head is out but the anterior shoulder is stuck ~W:Shoulder_dystocia
+2 Pulling on the baby's head meanwhile could injure the brachial plexus ~W:McRoberts_maneuver
+3 If it does not succeed, an assistant applies suprapubic pressure as the next step ~W:McRoberts_maneuver
+4 Used alone it works in about 42% of cases ~W:McRoberts_maneuver
+4 It makes use of the looser sacroiliac joint of pregnancy to rotate the mother's pelvis ~W:McRoberts_maneuver
+5 The mother's legs are hyperflexed tightly against her abdomen ~W:McRoberts_maneuver
+! Rubin maneuver, Wood's screw maneuver, Zavanelli maneuver, Ritgen maneuver, Leopold maneuvers
+> For shoulder dystocia: flex the mother's hips hard, then add suprapubic pressure. The pair resolves about 90% of cases. ~W:McRoberts_maneuver
+
+@ External cephalic version
+1 Ultrasound and a check of the fetal heart come before it ~W:External_cephalic_version
+2 It is usually done after 36 weeks ~W:External_cephalic_version
+2 An Rh-negative mother is offered Rho(D) immune globulin afterward ~W:Rho(D)_immune_globulin
+3 Placenta previa, ruptured membranes and a twin pregnancy all speak against it ~W:External_cephalic_version
+3 It can tangle the umbilical cord or set off placental abruption ~W:External_cephalic_version
+4 Women who have given birth before have better odds than first-time mothers, about 60% against 40% ~W:External_cephalic_version
+4 After it succeeds, the baby turns back to breech by itself in less than 5% of cases ~W:External_cephalic_version
+5 Hands on the mother's abdomen turn a breech baby head down ~W:External_cephalic_version
+! Cesarean section, Leopold maneuvers, Vacuum extraction, Forceps delivery, Amniotomy
+> Breech after 36 weeks: turn the baby from outside. Not with placenta previa, ruptured membranes or twins. ~W:External_cephalic_version
+
+@ Cephalopelvic disproportion
+= Unknown or mixed | Young adult | More women | Sudden | Not single-gene
+1 It makes labor longer ~W:Postterm_pregnancy
+2 Postterm babies run into it more, because they may be larger than average ~W:Postterm_pregnancy
+2 Vitamin D deficiency or a pelvis still growing in adolescence sets the stage ~W:Obstructed_labour
+2 Cesarean delivery is encouraged when it happens ~W:Postterm_pregnancy
+3 Face presentation of the fetus is more likely with it ~W:Cephalic_presentation
+4 After complete dilatation, the presenting part still fails to descend through the pelvis ~N:C92749
+4 Pelvimetry can identify it in theory, but a trial of labor is allowed regardless of the results ~W:Pelvimetry
+5 The baby's head is too big for the birth canal of this mother ~M:D052178 W:Postterm_pregnancy
+! Shoulder dystocia, Umbilical cord prolapse, Cervical insufficiency, Uterine atony, Uterine rupture
+> Good contractions, full dilation, no descent: the head does not fit, and the way out is a cesarean. ~N:C92749 W:Postterm_pregnancy
++ A 17-year-old woman, 148 cm tall, is in labor with her first baby at 41 weeks.
++ Strong contractions have come every 2 to 3 minutes for hours.
++ The fetal heart rate is 145/min with moderate variability, and the head is the presenting part.
++ The cervix has been open to 10 cm for three hours, and she is pushing well.
++ The head has not moved down at all, and the pelvis feels narrow on examination.
+
+@ Cesarean section
+1 A spinal block or general anesthesia can be used ~W:Caesarean_section
+1 Preventive antibiotics are given into a vein before it starts ~W:Caesarean_section
+2 Adhesions may follow and later cause pelvic pain or small bowel obstruction ~W:Caesarean_section
+2 Genital herpes outbreak or a high HIV viral load late in pregnancy are reasons for it ~W:Caesarean_section
+3 Babies born this way are prone to transient tachypnea from excess lung fluid ~N:C101037
+3 With every repeat, the risk of placenta accreta in a later pregnancy climbs ~W:Caesarean_section
+4 A low transverse cut just above the edge of the bladder bleeds less than the classical type ~W:Caesarean_section
+4 The scar of a classical vertical cut is much more likely to rupture in a later labor ~W:Caesarean_section
+5 The fetus is taken out through a cut in the abdominal wall and the uterus ~M:D002585 W:Caesarean_section
+! Vacuum extraction, Forceps delivery, Episiotomy, Symphysiotomy, Amniotomy
+> The uterine cut matters later: low transverse allows a trial of labor, classical vertical may rupture. ~W:Caesarean_section
+
+@ Episiotomy
+1 It needs stitches afterward ~W:Episiotomy
+2 Pain with intercourse can follow for months ~W:Episiotomy
+2 Routine use is no longer recommended ~W:Episiotomy
+3 The usual moment for it is the second stage of labor, under pudendal anesthesia ~W:Episiotomy
+3 Done as a routine, it raised the rate of severe tears instead of lowering it ~W:Perineal_tear
+4 The midline type splits the perineal body, which the pelvic floor depends on ~W:Episiotomy
+4 The mediolateral type runs diagonally down and outward to miss the anus ~W:Episiotomy
+5 A deliberate cut from the fourchette through the posterior vaginal wall widens the way out ~W:Episiotomy M:D004841
+! Amniotomy, Cesarean section, Symphysiotomy, Cervical cerclage, Perineal massage
+> Midline runs straight at the anus and splits the perineal body. Mediolateral slants away from it. ~W:Episiotomy
+
+@ Perineal tear
+= Injury | Young adult | More women | Sudden | Not single-gene
+1 Most are superficial and may heal without any treatment ~W:Perineal_tear
+2 A first birth or a large baby raises the risk of a severe one ~W:Perineal_tear
+2 Severe cases can leave lasting pain with sex or a fistula ~W:Perineal_tear
+3 A head that comes out face forward (occiput posterior) makes a severe one far more likely ~W:Perineal_tear
+3 It heals more quickly and is less painful than an episiotomy, though its edges are jagged ~O:anatomy-and-physiology-2e/28-4-changes-during-pregnancy-labor-and-birth
+4 It is the most common obstetric injury ~W:Perineal_tear
+4 Second degree reaches muscle and fascia but spares the anal sphincter ~W:Perineal_tear
+5 The worst degree runs from the fourchette through the anal sphincter into the rectal mucosa ~W:Perineal_tear
+! Episiotomy, Cervical laceration, Uterine rupture, Vulvar hematoma, Uterine inversion
+> First: skin and mucosa. Second: muscle. Third: anal sphincter. Fourth: rectal mucosa. ~W:Perineal_tear
++ A 25-year-old woman bleeds steadily just after the birth of her first child.
++ The baby weighed 4,300 g and came out quickly, facing forward.
++ Pulse is 96/min and blood pressure is 114/70 mm Hg.
++ The uterus is firm, and the placenta is complete.
++ Below the vaginal opening, the skin, muscles and external anal sphincter are ripped, but the rectal mucosa is intact.
+
+@ Septic pelvic thrombophlebitis
+= Infection | Young adult | More women | Days to weeks | Not single-gene
+1 It can complicate an infected abortion ~W:Septic_abortion
+2 Prolonged labor and prolonged rupture of membranes raise the risk ~W:Postpartum_infections
+2 Emergency cesarean is a risk factor, more so with chorioamnionitis ~W:Postpartum_infections W:Chorioamnionitis
+2 Infection with a mix of anaerobes can be behind it ~W:Anaerobic_infection
+3 Fever typically shows up on day 5 or 6 after delivery ~W:Postpartum_infections
+4 Wide swings of fever persist on antibiotics, yet the abdominal exam is usually normal ~W:Postpartum_infections
+4 Intravenous heparin is part of the treatment, along with antibiotics ~W:Postpartum_infections W:Septic_thrombophlebitis
+5 Venous thrombosis and inflammation with bacteremia follow a pregnancy ~W:Septic_thrombophlebitis
+! Postpartum endometritis, Mastitis, Atelectasis, Urinary tract infection, Breast engorgement
+> Postpartum fever that ignores antibiotics, with a normal exam: think of infected clot in the pelvic veins and add heparin. ~W:Postpartum_infections W:Septic_thrombophlebitis
++ A 30-year-old woman has chills and fever six days after an emergency cesarean.
++ Labor had been long, and her membranes were ruptured for 22 hours.
++ Temperature swings between 37.0 and 39.8 C, although she has had broad antibiotics for three days.
++ The breasts, the wound and the urine are normal, and the uterus is not tender.
++ CT shows a clot in the right ovarian vein, and the fever settles after heparin is added.

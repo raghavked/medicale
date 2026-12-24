@@ -1,0 +1,135 @@
+@tv0_antidotes | pharm | multi.toxin | H
+Grabs a metal so it can be excreted: Deferoxamine | Succimer | Penicillamine | Dimercaprol
+Binds a drug or poison that is no metal: Protamine | Idarucizumab | Hydroxocobalamin | Digoxin immune Fab
+Blocks a receptor: Naloxone | Nalmefene | Flumazenil | Atropine
+Refills what the drug used up or shut off: Vitamin K | Clotting factor concentrate | Leucovorin | Pyridoxine
+> Four tiles undo a blood thinner, in two ways. Protamine sticks to heparin and idarucizumab to dabigatran, while vitamin K and clotting factors replace what warfarin took away. Hydroxocobalamin has cobalt in it, but what it traps is cyanide.
+~ W:Deferoxamine W:Succimer W:Penicillamine W:Dimercaprol W:Protamine_sulfate N:C128646 W:Hydroxocobalamin W:Digoxin_toxicity W:Naloxone W:Nalmefene W:Flumazenil W:Atropine W:Warfarin W:Prothrombin_complex_concentrate M:D002955 W:Folinic_acid W:Isoniazid W:Pyridoxine
+
+@tv0_bacteria | micro | multi.bacteria | H
+Grows best with no oxygen: Actinomyces israelii | Clostridioides difficile | Bacteroides fragilis | Fusobacterium
+Bacterium that lives only inside cells: Rickettsia | Chlamydia trachomatis | Coxiella burnetii | Ehrlichia
+At least partly acid-fast: Nocardia | Mycobacterium tuberculosis | Cryptosporidium | Cyclospora
+Oxidase-positive gram-negative rod: Vibrio cholerae | Campylobacter jejuni | Helicobacter pylori | Pseudomonas aeruginosa
+> Actinomyces and Nocardia are both branching gram-positive filaments. One is an anaerobe; the other is weakly acid-fast and needs air. Cryptosporidium lives inside cells too, but it is a protozoan.
+~ N:C86108 W:Actinomyces W:Clostridioides_difficile N:C86172 W:Fusobacterium W:Rickettsia W:Chlamydia_trachomatis W:Coxiella_burnetii W:Ehrlichia W:Nocardia W:Acid-fastness W:Mycobacterium_tuberculosis W:Oxidase_test W:Campylobacter W:Helicobacter_pylori W:Pseudomonas_aeruginosa W:Intracellular_parasite
+
+@tv0_tumor_virus | path micro | multi.cancer | H
+Linked to Epstein-Barr virus: Burkitt lymphoma | Nasopharyngeal carcinoma | Oral hairy leukoplakia | Post-transplant lymphoma
+Linked to human papillomavirus: Cervical cancer | Anal cancer | Oropharyngeal cancer | Condylomata acuminata
+Linked to a different virus: Kaposi sarcoma | Adult T-cell leukemia | Merkel cell carcinoma | Hepatocellular carcinoma
+Can hold psammoma bodies: Papillary thyroid cancer | Meningioma | Ovarian serous carcinoma | Endometrial serous carcinoma
+> Two throat cancers part ways: the nasopharynx goes with Epstein-Barr virus, the oropharynx with papillomavirus. Kaposi sarcoma needs HHV-8, adult T-cell leukemia HTLV-1, and Merkel cell carcinoma usually a polyomavirus.
+~ W:Burkitt_lymphoma W:Nasopharyngeal_carcinoma D:0060315 N:C3722 W:Post-transplant_lymphoproliferative_disorder W:Cervical_cancer W:Anal_cancer W:HPV-positive_oropharyngeal_cancer W:Human_papillomavirus_infection W:Genital_wart W:Kaposi's_sarcoma W:Adult_T-cell_leukemia/lymphoma W:Merkel-cell_carcinoma W:Hepatocellular_carcinoma W:Papillary_thyroid_cancer W:Meningioma N:C7978 W:Endometrial_cancer
+
+@tv0_signals | physio biochem | endo.normal | H
+Acts mainly by raising cAMP: Glucagon | ACTH | TSH | CRH
+Acts mainly through IP3 and calcium: Oxytocin | GnRH | TRH | Angiotensin II
+Its receptor must borrow JAK2: Growth hormone | Prolactin | Erythropoietin | Leptin
+Its receptor is itself a tyrosine kinase: Insulin | IGF-1 | EGF | PDGF
+> Growth hormone and the IGF-1 it calls up use different receptors: the growth hormone receptor has no kinase and borrows JAK2, while the IGF-1 receptor is a kinase. Three hypothalamic hormones also split: CRH uses cAMP, TRH and GnRH use IP3.
+~ W:Glucagon W:Adrenocorticotropic_hormone W:ACTH_receptor W:Thyrotropin_receptor W:Corticotropin-releasing_hormone_receptor_1 W:Oxytocin_receptor W:Vesicle_fusion W:G_protein-coupled_receptor W:Thyrotropin-releasing_hormone_receptor W:Angiotensin_II_receptor_type_1 M:D053614 W:Erythropoietin_receptor W:Leptin W:Teleost_leptins W:Insulin_receptor W:Insulin-like_growth_factor_1_receptor W:Epidermal_growth_factor_receptor W:Platelet-derived_growth_factor_receptor W:Receptor_tyrosine_kinase
+
+@tv0_heart | path physio | cardio.muscle | H
+Cyanotic heart defect: Tetralogy of Fallot | Transposed great arteries | Truncus arteriosus | Tricuspid atresia
+Murmur in diastole: Aortic regurgitation | Mitral stenosis | Tricuspid stenosis | Pulmonary regurgitation
+Mainly dilates the heart: Alcohol use disorder | Coxsackie B virus | Chagas disease | Wet beriberi
+Mainly stiffens the heart: Amyloidosis | Endomyocardial fibrosis | Chest radiation | Loeffler endocarditis
+> The tricuspid valve appears twice: with no opening at all the baby is blue, with a narrow one there is a diastolic murmur. Loeffler endocarditis scars the heart lining through eosinophils, so the ventricle cannot fill.
+~ W:Cyanotic_heart_defect W:Transposition_of_the_great_vessels W:Tricuspid_atresia W:Persistent_truncus_arteriosus W:Diastolic_heart_murmur W:Mitral_stenosis W:Dilated_cardiomyopathy W:Thiamine_deficiency W:Alcoholic_cardiomyopathy W:Restrictive_cardiomyopathy M:D004719 W:Loeffler_endocarditis
+
+@tv0_metabolites | biochem nutr | multi.biochem | H
+Citric acid cycle intermediate: Citrate | α-Ketoglutarate | Succinyl-CoA | Malate
+Urea cycle intermediate: Ornithine | Citrulline | Argininosuccinate | Arginine
+Purine breakdown product: Inosine | Hypoxanthine | Xanthine | Uric acid
+Working form of a B vitamin: NAD+ | FAD | Coenzyme A | Pyridoxal phosphate
+> Names mislead here: citrulline is in the urea cycle, not with citrate, and argininosuccinate is not succinate. Splitting argininosuccinate gives arginine plus fumarate, which ties the urea cycle to the citric acid cycle.
+~ W:Citric_acid_cycle O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle W:Argininosuccinic_acid M:D001123 M:D001125 W:Citrulline W:Ornithine W:Arginine W:Purine_metabolism W:Hyperuricemia W:Nicotinamide_adenine_dinucleotide W:Flavin_adenine_dinucleotide W:Coenzyme_A W:Pyridoxal_phosphate
+
+@tv0_rhythm_drugs | pharm | cardio.drugs | H
+Prolongs the QT, can cause torsades: Sotalol | Dofetilide | Quinidine | Procainamide
+Class IB or IC sodium channel blocker: Lidocaine | Mexiletine | Flecainide | Propafenone
+Class II only: Metoprolol | Esmolol | Propranolol | Atenolol
+Slows AV node, not class I or II: Verapamil | Diltiazem | Adenosine | Digoxin
+> Sotalol blocks beta receptors, yet it also blocks potassium channels and stretches the QT. Quinidine and procainamide are class I, but class IA, the part of the class that lengthens the action potential.
+~ W:Sotalol W:Torsades_de_pointes W:Dofetilide W:Quinidine W:Procainamide W:Lidocaine W:Mexiletine W:Flecainide W:Propafenone W:Antiarrhythmic_agent W:Metoprolol W:Esmolol W:Propranolol W:Atenolol W:Verapamil W:Diltiazem W:Adenosine W:Digoxin
+
+@tv0_mood_drugs | pharm | psych.drugs | H
+Selective for the serotonin pump: Fluoxetine | Sertraline | Paroxetine | Escitalopram
+Blocks serotonin and norepinephrine pumps: Venlafaxine | Duloxetine | Amitriptyline | Imipramine
+Inhibits monoamine oxidase: Phenelzine | Tranylcypromine | Rasagiline | Linezolid
+Works mainly at a receptor: Mirtazapine | Buspirone | Esketamine | Aripiprazole
+> Tricyclics such as amitriptyline block the same two pumps as venlafaxine, though they also block several receptors. Linezolid is an antibiotic, but it weakly inhibits monoamine oxidase, so adding an SSRI risks serotonin syndrome.
+~ W:Selective_serotonin_reuptake_inhibitor W:Fluoxetine W:Sertraline W:Paroxetine W:Escitalopram W:Venlafaxine W:Duloxetine W:Amitriptyline W:Imipramine W:Phenelzine W:Tranylcypromine W:Rasagiline W:Linezolid W:Mirtazapine W:Buspirone W:Esketamine W:Aripiprazole
+
+@tv0_arm_nerves | anat | msk.normal | H
+Median nerve: Opponens pollicis | Flexor carpi radialis | Pronator teres | Palmaris longus
+Nerve behind the medial epicondyle: Adductor pollicis | Flexor carpi ulnaris | Dorsal interossei | Abductor digiti minimi
+Radial nerve: Abductor pollicis longus | Extensor carpi ulnaris | Brachioradialis | Supinator
+Musculocutaneous or axillary nerve: Biceps brachii | Coracobrachialis | Deltoid | Teres minor
+> In a forearm muscle, "radialis" or "ulnaris" names the side of the wrist, not the nerve. Flexor carpi radialis is median and extensor carpi ulnaris is radial. The thumb needs three nerves: median to oppose, ulnar to adduct, radial for the long abductor.
+~ W:Ulnar_nerve W:Opponens_pollicis_muscle W:Flexor_carpi_radialis_muscle W:Pronator_teres_muscle W:Palmaris_longus_muscle W:Adductor_pollicis_muscle W:Flexor_carpi_ulnaris_muscle W:Dorsal_interossei_of_the_hand W:Abductor_digiti_minimi_muscle_of_hand W:Abductor_pollicis_longus_muscle W:Extensor_carpi_ulnaris_muscle W:Brachioradialis W:Supinator_muscle W:Musculocutaneous_nerve W:Axillary_nerve
+
+@tv0_head_muscles | anat | neuro.normal | H
+Trigeminal nerve (V): Tensor tympani | Tensor veli palatini | Mylohyoid | Masseter
+Facial nerve (VII): Stapedius | Stylohyoid | Buccinator | Platysma
+Vagus nerve (X): Palatoglossus | Levator veli palatini | Cricothyroid | Palatopharyngeus
+Hypoglossal nerve (XII): Genioglossus | Hyoglossus | Styloglossus | Intrinsic tongue muscles
+> Palate and tongue each have one rebel. In the palate, the tensor is trigeminal while the rest are vagal. In the tongue, palatoglossus is vagal while the rest are hypoglossal. The two ear muscles split: tensor trigeminal, stapedius facial.
+~ W:Tensor_tympani_muscle W:Tensor_veli_palatini_muscle W:Mylohyoid_muscle W:Mandibular_nerve W:Stapedius_muscle W:Stylohyoid_muscle W:Buccinator_muscle W:Platysma_muscle W:Vagus_nerve W:Palatoglossus_muscle W:Levator_veli_palatini W:Cricothyroid_muscle W:Hypoglossal_nerve W:Genioglossus W:Tongue
+
+@tv0_genetic | gen | multi.genetic | H
+A trinucleotide repeat expands: Huntington disease | Friedreich ataxia | Fragile X syndrome | Myotonic dystrophy type 1
+Wrong number of whole chromosomes: Down syndrome | Edwards syndrome | Turner syndrome | Klinefelter syndrome
+Usually a piece of an autosome is lost: DiGeorge syndrome | Williams syndrome | Cri du chat syndrome | Prader-Willi syndrome
+X-linked recessive: Duchenne muscular dystrophy | Hemophilia A | Lesch-Nyhan syndrome | Hunter syndrome
+> Of these four repeat diseases, only Friedreich ataxia is autosomal recessive. Its expanded GAA sits in an intron and lowers frataxin, while the CAG of Huntington disease is in an exon.
+~ W:Trinucleotide_repeat_disorder W:Friedreich's_ataxia W:Huntington's_disease W:Down_syndrome W:Turner_syndrome W:Klinefelter_syndrome M:D000073842 W:Trisomy_18 W:DiGeorge_syndrome W:Williams_syndrome W:Cri_du_chat_syndrome W:Prader–Willi_syndrome W:Duchenne_muscular_dystrophy W:Haemophilia_A W:Lesch–Nyhan_syndrome W:Hunter_syndrome
+
+@tv0_kidney | path | renal.glom | H
+Immune complexes in the glomerulus: Poststreptococcal nephritis | Lupus nephritis | IgA nephropathy | Membranous nephropathy
+Glomerular disease, no immune complexes: Minimal change disease | Diabetic nephropathy | Alport syndrome | AL amyloidosis
+Tissue damage outside the glomerulus: Acute tubular necrosis | Interstitial nephritis | Renal papillary necrosis | Acute pyelonephritis
+Inherited fault in tubule transport: Bartter syndrome | Gitelman syndrome | Liddle syndrome | Cystinuria
+> "Nephritis" and "nephropathy" do not tell you the site or the cause. Alport syndrome is inherited, but its fault is in type IV collagen of the basement membrane, not in a transporter. AL amyloid is misfolded light chain, not an immune complex.
+~ W:Acute_proliferative_glomerulonephritis W:Lupus_nephritis W:IgA_nephropathy W:Membranous_glomerulonephritis W:Minimal_change_disease W:Diabetic_nephropathy W:Alport_syndrome W:Amyloidosis D:12556 W:Interstitial_nephritis W:Renal_papillary_necrosis W:Pyelonephritis W:Bartter_syndrome W:Gitelman_syndrome W:Liddle's_syndrome W:Cystinuria
+
+@tv0_antibiotics | pharm micro | multi.antimicrobial | H
+Acts on the 30S subunit: Streptomycin | Tobramycin | Tigecycline | Doxycycline
+Acts on the 50S subunit: Clindamycin | Erythromycin | Linezolid | Chloramphenicol
+Blocks cell wall synthesis: Vancomycin | Fosfomycin | Aztreonam | Bacitracin
+Attacks DNA or RNA synthesis: Ciprofloxacin | Metronidazole | Rifampin | Fidaxomicin
+> The ending "-mycin" or "-micin" says nothing about the target. It turns up in all four groups here: streptomycin on 30S, clindamycin on 50S, vancomycin at the cell wall and fidaxomicin on RNA polymerase.
+~ W:Streptomycin W:Tobramycin W:Tigecycline W:Doxycycline W:Clindamycin W:Erythromycin W:Linezolid W:Chloramphenicol W:Vancomycin W:Fosfomycin W:Aztreonam W:Bacitracin W:Ciprofloxacin W:Metronidazole W:Rifampicin W:Fidaxomicin
+
+@tv0_immune_genes | immuno gen | imm.deficiency | H
+Usually from a gene on the X chromosome: Bruton agammaglobulinemia | Wiskott-Aldrich syndrome | Hyper-IgM syndrome | Chronic granulomatous disease
+Phagocytes fail, gene on an autosome: Leukocyte adhesion deficiency | Chédiak-Higashi syndrome | Myeloperoxidase deficiency | Severe congenital neutropenia
+Lymphocytes fail, gene on an autosome: DiGeorge syndrome | Ataxia-telangiectasia | Adenosine deaminase deficiency | ZAP70 deficiency
+Complement or its brake is missing: C2 deficiency | C3 deficiency | C5 to C9 deficiency | Hereditary angioedema
+> Chronic granulomatous disease is a phagocyte defect, but most cases come from a gene on the X chromosome. Hereditary angioedema usually lacks working C1 inhibitor, and its swelling comes from bradykinin.
+~ W:X-linked_agammaglobulinemia W:Primary_immunodeficiency W:Wiskott–Aldrich_syndrome W:Hyper_IgM_syndrome W:Chronic_granulomatous_disease W:Leukocyte_adhesion_deficiency W:Chédiak–Higashi_syndrome W:Myeloperoxidase_deficiency W:Severe_congenital_neutropenia W:DiGeorge_syndrome W:Ataxia–telangiectasia W:Adenosine_deaminase_deficiency W:ZAP70_deficiency W:Complement_deficiency W:Complement_membrane_attack_complex N:C9468 W:Hereditary_angioedema
+
+@tv0_liver | path | gi.liver | H
+Raises unconjugated bilirubin: Gilbert syndrome | Crigler-Najjar syndrome | Hereditary spherocytosis | Breast milk jaundice
+Blocks the bile ducts: Biliary atresia | Clonorchis infection | Sclerosing cholangitis | Cancer of the pancreas head
+Blocks blood flow through the liver: Budd-Chiari syndrome | Portal vein thrombosis | Sinusoidal obstruction | Schistosomiasis
+Inherited disease that scars the liver: Wilson disease | Hemochromatosis | α1-Antitrypsin deficiency | Andersen disease
+> Two flukes, two sites: Clonorchis lives in the bile ducts, while schistosome eggs lodge in the liver, scar the portal tracts and raise portal pressure. Spherocytosis is inherited too, but it breaks red cells rather than scarring the liver.
+~ W:Gilbert's_syndrome W:Crigler–Najjar_syndrome W:Neonatal_jaundice W:Hereditary_spherocytosis W:Biliary_atresia W:Clonorchis_sinensis W:Clonorchiasis W:Primary_sclerosing_cholangitis W:Pancreatic_cancer W:Budd–Chiari_syndrome W:Portal_vein_thrombosis N:C26793 W:Hepatic_veno-occlusive_disease W:Schistosomiasis W:Wilson's_disease W:Hereditary_haemochromatosis W:Alpha-1_antitrypsin_deficiency W:Glycogen_storage_disease_type_IV
+
+@tv0_defenses | behav | psych.mind | H
+Mature defense: Suppression | Sublimation | Altruism | Humor
+Neurotic defense: Repression | Reaction formation | Displacement | Intellectualization
+Immature defense: Splitting | Acting out | Passive aggression | Schizoid fantasy
+Cluster B personality disorder: Borderline | Antisocial | Histrionic | Narcissistic
+> Suppression is a conscious choice to set a feeling aside, so it is mature. Repression pushes it out of awareness without a choice. Splitting is a defense, seen often in borderline personality disorder, not a disorder itself.
+~ W:Defence_mechanism W:Theories_of_humor W:Splitting_(psychology) W:Personality_disorder
+
+@tv0_numbers | stats | stats.test | H
+Test measure, same at any prevalence: Sensitivity | Specificity | Positive likelihood ratio | False positive rate
+Test measure, shifts with prevalence: Positive predictive value | Negative predictive value | Post-test probability | Accuracy
+Compares risk with and without exposure: Relative risk | Odds ratio | Attributable risk | Number needed to treat
+One far outlier pulls it strongly: Mean | Range | Variance | Standard deviation
+> The false positive rate is 1 minus specificity, so it stays put. The share of positive results that are wrong is 1 minus the positive predictive value, so it climbs as a disease gets rarer.
+~ W:Sensitivity_and_specificity W:Likelihood_ratios_in_diagnostic_testing W:False_positive_rate W:False_positives_and_false_negatives W:Positive_and_negative_predictive_values W:Pre-_and_post-test_probability W:Evaluation_of_binary_classifiers W:Relative_risk W:Odds_ratio W:Risk_difference W:Number_needed_to_treat W:Outlier W:Robust_measures_of_scale W:Range_(statistics)

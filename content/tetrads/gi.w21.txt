@@ -1,0 +1,111 @@
+@tw21_01 | path physio | gi.liver | H
+Hepatorenal syndrome: Kidney vessels constrict | Splanchnic vessels dilate | No intrinsic kidney disease | Low urine sodium
+Hepatopulmonary syndrome: Dilated lung capillaries | Worse breathing when upright | Increased A-a gradient | Contrast echocardiography
+Hepatic encephalopathy: Swollen astrocytes | Triphasic waves on EEG | Constipation sets it off | Lactulose
+Esophageal variceal bleeding: Band ligation | Nadolol as prevention | Vomiting of red blood | Left gastric vein
+> In cirrhosis, vessels widen in the gut and in the lungs but clamp down in the kidneys. Bubbles that slip through wide lung capillaries show up on the echocardiogram even though the heart is sound.
+~ W:Hepatorenal_syndrome M:D006530 W:Hepatopulmonary_syndrome M:D020065 W:Hepatic_encephalopathy M:D006501 W:Esophageal_varices W:Hematemesis W:Gastric_varices
+
+@tw21_02 | path anat | gi.liver | H
+Biliary colic: Pain lasts up to a few hours | Pain follows a fatty meal | Normal blood tests | Temporary cystic duct block
+Acute cholecystitis: Murphy sign | Thick gallbladder wall | Gallbladder not seen on HIDA | Pericholecystic fluid
+Choledocholithiasis: Clay-colored stool | High conjugated bilirubin | ERCP removes the stone | Common bile duct blocked
+Gallstone ileus: Air in the biliary tree | Gallbladder-to-bowel fistula | Stone near ileocecal valve | Small-bowel obstruction
+> Ask where the stone sits. In the cystic duct it causes pain without deep jaundice; in the common duct, jaundice. Air in the bile ducts suggests that a fistula has joined them to the gut.
+~ W:Biliary_colic W:Cholecystitis W:Cholescintigraphy W:Common_bile_duct_stone M:D042883 W:Gallstone_ileus
+
+@tw21_03 | histo path | gi.liver | H
+Hepatic stellate cell: Stores vitamin A | Found in the space of Disse | Secretes collagen | Also called an Ito cell
+Kupffer cell: Resident macrophage | Recycles old red blood cells | Yolk sac origin | Clears gut bacteria
+Hepatocyte: Makes albumin | Makes bile salts | Turns ammonia into urea | Abundant smooth ER
+Cholangiocyte: Bicarbonate secretion | Responds to secretin | Diseased in biliary atresia | Cuboidal lining of small ducts
+> Two cells build bile: hepatocytes supply the bile salts and duct cells add water and bicarbonate. After injury the vitamin A cell gives up its store and makes collagen, which leads to cirrhosis.
+~ W:Hepatic_stellate_cell N:C32734 W:Kupffer_cell N:C12564 W:Hepatocyte W:Cholangiocyte
+
+@tw21_04 | path pharm | gi.liver | H
+Acetaminophen poisoning: NAPQI | Glutathione runs out | Acetylcysteine | Rumack-Matthew nomogram
+Reye syndrome: Follows chickenpox | Recovering from influenza | Salicylate taken for fever | MCADD is mistaken for it
+Acute fatty liver of pregnancy: Fetus with LCHAD deficiency | Third trimester | Early delivery helps | Must exclude HELLP syndrome
+Alcoholic hepatitis: AST more than twice ALT | Mallory bodies | Neutrophils in the lobules | Prednisolone if severe
+> Two fat-burning enzymes are traps here. MCAD deficiency (MCADD) in a child can pass for Reye syndrome, while LCHAD deficiency in a fetus poisons the mother's liver.
+~ W:Paracetamol_poisoning W:Reye_syndrome W:Acute_fatty_liver_of_pregnancy W:Alcoholic_hepatitis W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency W:Alcoholic_liver_disease
+
+@tw21_05 | path | gi.liver | H
+Budd-Chiari syndrome: Hepatic vein thrombosis | Enlarged caudate lobe | Spider-web collaterals | Pain, ascites, enlarged liver
+Portal vein thrombosis: Pylephlebitis | Cavernous transformation | Liver tests typically normal | Follows perforated appendix
+Congestive hepatopathy: Right heart failure | Cardiac cirrhosis | Pulsatile liver | Hepatojugular reflux
+Sinusoidal obstruction syndrome: Bone marrow transplant | Busulfan | Pyrrolizidine in herbal teas | Defibrotide
+> Follow the blood: portal vein, sinusoids, hepatic veins, right heart. Infection in the gut seeds the portal vein, while high-dose chemotherapy injures the smallest vessels inside the liver.
+~ W:Budd–Chiari_syndrome W:Portal_vein_thrombosis H:OMIM:601004 W:Pylephlebitis W:Congestive_hepatopathy W:Tricuspid_regurgitation W:Internal_jugular_vein W:Hepatic_veno-occlusive_disease W:Busulfan
+
+@tw21_06 | anat path | gi.pancreas | H
+Direct inguinal hernia: Bulges in Hesselbach triangle | Transversalis fascia defect | Medial to epigastric vessels | Weak back wall of the canal
+Indirect inguinal hernia: Open processus vaginalis | Enters by the deep ring | Lateral to epigastric vessels | Cause shared with hydrocele
+Femoral hernia: Just medial to a thigh vein | Below the inguinal ligament | Most repairs are in women | Tight ring, strangles easily
+Umbilical hernia: Often closes by age four | Congenital hypothyroidism | Beckwith-Wiedemann syndrome | Newborn needs no treatment
+> Two hernias are medial to a vessel, but not the same one: direct inguinal is medial to the inferior epigastric vessels, femoral is medial to the femoral vein.
+~ M:D006552 W:Inguinal_triangle W:Inferior_epigastric_artery W:Hernia N:C34692 W:Vaginal_process W:Lateral_inguinal_fossa W:Hydrocele M:D006550 W:Femoral_canal W:Inguinal_hernia_surgery W:Beckwith–Wiedemann_syndrome M:D001506 H:ORPHA:95717
+
+@tw21_07 | path immuno | gi.pancreas | H
+Acute pancreatitis: Sudden zymogen activation | Gallstone is the top cause | Fat necrosis lowers calcium | Flank bruising
+Chronic pancreatitis: Calcified gland on CT | Greasy, foul stool | Low stool elastase | Diabetes from islet damage
+Autoimmune pancreatitis: IgG4-related disease | Sausage-shaped gland | Responds to prednisone | May affect salivary glands
+Pancreatic pseudocyst: No epithelial lining | Takes weeks to form | Fluid rich in amylase | Fibrous wall around fluid
+> Calcium is a trap: it falls in the blood in acute disease and settles in the gland in chronic disease. A pseudocyst has a fibrous wall but no epithelium, which is why it is called false.
+~ W:Acute_pancreatitis W:Chronic_pancreatitis W:Exocrine_pancreatic_insufficiency W:Autoimmune_pancreatitis W:Pancreatic_pseudocyst
+
+@tw21_08 | path anat | gi.birth | H
+Pyloric stenosis: Olive-shaped mass | Vomit does not contain bile | Low chloride, high bicarbonate | Early erythromycin exposure
+Duodenal atresia: Down syndrome | Cardiac anomaly is common | Double bubble | Annular pancreas mimics it
+Malrotation: Ladd bands | Cecum high on the right | Narrow mesentery | Midgut volvulus
+Jejunal atresia: Apple-peel bowel | Vascular accident in utero | Goes with cystic fibrosis | Blind end past the duodenum
+> The level tells the story. A block above the bile duct opening gives vomit without bile. In the jejunum, a fetal vascular accident is the usual cause, whereas duodenal atresia goes with Down syndrome.
+~ W:Pyloric_stenosis W:Duodenal_atresia W:Double_bubble_(radiology) W:Annular_pancreas W:Intestinal_malrotation W:Intestinal_atresia W:Neonatal_bowel_obstruction
+
+@tw21_09 | anat path | gi.birth | H
+Esophageal atresia: Coiled feeding tube | Drooling and choking | Blind upper pouch | VACTERL association
+Annular pancreas: Ring around the duodenum | Bifid ventral bud | Constricts the duodenum | Bud fails to fully rotate
+Pancreas divisum: Two ducts fail to fuse | Dorsal duct drains most of it | Usually no symptoms | Flow through the minor papilla
+Biliary atresia: Pale stool and dark urine | Kasai procedure | Conjugated jaundice | Bile cannot reach the gut
+> Two of these are faults of the pancreatic buds. If a bud turns wrongly, tissue rings the duodenum; if the buds meet but their ducts do not, the duodenum is free and most people never know.
+~ W:Esophageal_atresia W:VACTERL_association W:Annular_pancreas W:Pancreas_divisum W:Biliary_atresia
+
+@tw21_10 | pharm | gi.drugs | H
+Blocks a receptor: Famotidine | Ondansetron | Aprepitant | Methylnaltrexone
+Activates a receptor: Misoprostol | Octreotide | Loperamide | Linaclotide
+Inhibits an enzyme: Omeprazole | Orlistat | Tofacitinib | Methotrexate
+Works without a receptor or enzyme: Cholestyramine | Polyethylene glycol | Psyllium | Sucralfate
+> Acid can be cut in three ways: famotidine blocks a receptor, misoprostol activates one, and omeprazole inhibits the proton pump, an enzyme. Loperamide and methylnaltrexone share the mu receptor but pull it in opposite directions.
+~ W:Famotidine W:Ondansetron W:Aprepitant W:Methylnaltrexone W:Misoprostol W:Octreotide W:Loperamide W:Linaclotide W:Omeprazole N:C29303 W:Tofacitinib W:Methotrexate W:Colestyramine N:C28929 N:C29080 M:D011620 W:Sucralfate
+
+@tw21_11 | pharm micro | gi.drugs | H
+Clarithromycin: Binds the 50S subunit | Prolongs the QT interval | Inhibits CYP3A4 | Macrolide
+Metronidazole: Radicals disrupt DNA | Metallic taste | Flushing with alcohol | Also treats trichomoniasis
+Tetracycline: Binds the 30S subunit | Discolors teeth | Skin photosensitivity | Milk blocks its absorption
+Bismuth subsalicylate: Black tongue | Black stool | Risk of Reye syndrome | Pink stomach remedy
+> All four can be part of treatment for H. pylori. Tetracycline marks teeth for good, while bismuth blackens the tongue only for a while and carries the Reye syndrome warning of every salicylate.
+~ W:Clarithromycin W:Metronidazole W:Tetracycline W:Bismuth_subsalicylate
+
+@tw21_12 | pharm immuno | gi.drugs | H
+Natalizumab: Binds alpha-4 integrin | JC virus brain infection | Also for multiple sclerosis | Humanized antibody
+Tofacitinib: Janus kinase inhibitor | Blocks cytokine signaling | Boxed warning for blood clots | Interferes with STAT signaling
+Cyclosporine: Binds cyclophilin | Blocks NFAT activation | Gum enlargement | Constricts renal vessels
+Prednisone: Raises lipocortin-1 | Moon face | Osteoporosis | Adrenal crisis if stopped fast
+> STAT and NFAT both carry a signal to the nucleus of a T cell. Janus kinase inhibitors silence STAT; cyclosporine blocks calcineurin, so NFAT keeps its phosphate and stays outside.
+~ W:Natalizumab W:Tofacitinib W:Janus_kinase_inhibitor W:Upadacitinib W:Ciclosporin W:Graft-versus-host_disease W:Prednisone W:Glucocorticoid
+
+@tw21_13 | pharm path | gi.drugs | H
+Best-known gut effect is constipation: Verapamil | Oxybutynin | Morphine | Cholestyramine
+Best-known gut effect is loose stool: Misoprostol | Colchicine | Orlistat | Metformin
+Causes ulcers by blocking COX: Ketorolac | Indomethacin | Naproxen | Aspirin
+Best known for liver injury: Isoniazid | Halothane | Oral ketoconazole | Acetaminophen
+> Misoprostol replaces the prostaglandins that NSAIDs take away, so it protects against ulcers but loosens the stool. Acetaminophen relieves pain like an NSAID, yet the organ at risk is the liver.
+~ W:Verapamil W:Oxybutynin W:Morphine W:Colestyramine W:Misoprostol W:Colchicine W:Orlistat W:Metformin W:Ketorolac W:Indometacin W:Naproxen W:Aspirin W:Isoniazid W:Halothane W:Ketoconazole W:Paracetamol_poisoning
+
+@tw21_14 | pharm | gi.drugs | H
+Octreotide: Mimics somatostatin | May cause gallstones | Treats carcinoid syndrome | Lowers growth hormone
+Cholestyramine: Binds bile acids | Lowers vitamin K absorption | Can raise triglycerides | Relieves itch of cholestasis
+Ursodiol: Dissolves cholesterol stones | First-line treatment for PBC | Secondary bile acid | Given after bariatric surgery
+Rifaximin: Rifamycin antibiotic | Blocks RNA polymerase | For travelers' diarrhea | Lowers gut ammonia production
+> Gallstones separate two of these drugs: octreotide can cause them and ursodiol can dissolve them. Cholestyramine and ursodiol both serve cholestasis, one by trapping bile acids and the other by being a gentler one.
+~ W:Octreotide M:D015282 W:Colestyramine W:Bile_acid_sequestrant W:Ursodeoxycholic_acid W:Primary_biliary_cholangitis W:Rifaximin W:Hepatic_encephalopathy

@@ -1,0 +1,130 @@
+@cw33_benzopyrene | biochem path | multi.cancer | H | Tobacco smoke rewrites a gene in a lung cell
+Benzo[a]pyrene from tobacco smoke enters a lung cell
+CYP1A1 adds oxygen, making a 7,8-epoxide
+Epoxide hydrolase opens the ring with water, leaving a diol
+Cytochrome P450 oxidizes the diol to a diol epoxide
+The diol epoxide binds a guanine in DNA
+Guanine is replaced by thymine in the p53 gene
+The cell loses p53 as a tumor suppressor
+> Benzo[a]pyrene is a procarcinogen: it becomes a carcinogen only after the body's own enzymes activate it. Aflatoxin is also turned into an epoxide that binds guanine.
+~ W:(+)-Benzo(a)pyrene-7,8-dihydrodiol-9,10-epoxide
+
+@cw33_radon | path | multi.cancer | H | From bedrock to lung cancer in a person who never smoked
+Uranium in the rock decays to radium
+Radium decays to radon gas
+Radon seeps into a house through cracks in the basement
+Radon in the indoor air decays to polonium
+Inhaled polonium gives off alpha particles inside the lung
+Both strands of DNA break in cells close by
+Lung cancer develops
+> Skin stops alpha particles, so they do harm only when the source is inhaled or swallowed. Radon is the leading cause of lung cancer in people who do not smoke, and underground miners get the most exposure.
+~ W:Polonium O:chemistry-2e/21-6-biological-effects-of-radiation W:Targeted_alpha-particle_therapy W:Lung_cancer
+
+@cw33_colon_depth | path anat | multi.cancer | H | A colon cancer grows straight out through the bowel wall
+Cancer cells are found only in the epithelium
+The lamina propria is invaded
+Tumor breaks through the muscularis mucosae
+Tumor grows in the submucosa
+Tumor invades the muscularis propria
+Tumor reaches the subserosa
+Tumor comes through the visceral peritoneum
+Tumor invades a neighboring organ
+> Depth sets the T stage: submucosa T1, muscularis propria T2, beyond the muscle T3, peritoneum or other organs T4. Until the muscularis mucosae is crossed, it is still in situ (Tis).
+~ W:Colon_cancer_staging N:C134271 N:C134273 N:C134274
+
+@cw33_ectopic_acth | path physio | multi.cancer | H | A small cell lung cancer drains the body of potassium
+The tumor secretes ACTH
+The adrenal cortex makes far too much cortisol
+Cortisol outruns the kidney enzyme that makes it cortisone
+Cortisol activates the mineralocorticoid receptor
+The collecting duct excretes more potassium
+Serum potassium falls
+Muscles become weak
+> Normally 11β-hydroxysteroid dehydrogenase 2 shields the receptor from cortisol. Very high cortisol, typical of ectopic ACTH, gets past it and mimics aldosterone: hypertension with hypokalemia.
+~ W:Small-cell_carcinoma W:Cushing's_syndrome W:Mineralocorticoid_receptor W:Apparent_mineralocorticoid_excess_syndrome W:Aldosterone W:Hypokalemia
+
+@cw33_retinoblastoma | gen path | multi.cancer | H | Two hits put a tumor in a toddler's eye
+A child inherits one mutated copy of the RB1 gene
+One retinal cell loses its remaining normal RB1 copy
+That cell has no Rb protein to bind E2F
+E2F switches on the genes needed for S phase
+The cell multiplies into a tumor
+The pupil looks white in a photograph
+> The risk is inherited as a dominant trait, but at the cell level both copies must be lost. Inherited cases tend to affect both eyes and carry a later risk of osteosarcoma.
+~ W:Retinoblastoma W:Retinoblastoma_protein N:C8495
+
+@cw33_g1_s | biochem path | multi.cancer | H | A cell in G1 commits to copying its DNA
+A growth signal raises the level of cyclin D
+Cyclin D binds and activates CDK4
+CDK4 phosphorylates the Rb protein
+Rb lets go of E2F
+E2F turns on the cyclin E gene
+Cyclin E binds and activates CDK2
+The cell enters S phase
+> Cancers break this gate at many points: extra cyclin D or CDK4, lost Rb, or lost p16, the natural CDK4 inhibitor. Palbociclib and ribociclib block CDK4 and CDK6.
+~ M:D056741 W:Cyclin_D W:Cyclin-dependent_kinase_4 W:Cyclin_E N:C49176
+
+@cw33_parp | pharm gen | multi.cancer | H | Olaparib kills a tumor cell that lacks BRCA1
+Olaparib blocks the enzyme PARP
+Single-strand DNA breaks are left unrepaired
+Replication forks reach the breaks and stall
+Double-strand DNA breaks pile up
+Homologous recombination fails to repair them
+The tumor cell dies by apoptosis
+> This is synthetic lethality: losing PARP or BRCA alone is survivable, losing both is not. Healthy cells still have a working BRCA copy, so they repair the breaks and live.
+~ W:PARP1 N:C71721 W:Olaparib W:BRCA1
+
+@cw33_marantic | path | multi.cancer | H | Pancreatic cancer causes a stroke without any infection
+An adenocarcinoma of the pancreas secretes mucin
+Mucin interacts with selectin on platelets
+Platelets and fibrin form vegetations on the mitral valve
+A piece of vegetation breaks off as an embolus
+The embolus blocks an artery in the brain
+Brain tissue dies for lack of blood
+> Nonbacterial thrombotic endocarditis comes with cancer and other states of easy clotting. Its vegetations are small and sterile, with little inflammation, and an embolic stroke may be the first clue.
+~ W:Nonbacterial_thrombotic_endocarditis W:Trousseau_sign_of_malignancy W:Endocarditis W:Stroke
+
+@cw33_lupus_nephritis | immuno path | multi.immune | H | Lupus scars the kidney
+B cells make antibodies against double-stranded DNA
+DNA and antibody join into immune complexes
+Complexes lodge beneath the glomerular endothelium
+C1q binds the lodged complexes
+C3 is split into C3a and C3b
+Polymorphonuclear cells are recruited to the glomerulus
+Red cells and protein leak into the urine
+Glomeruli scar over
+> Light microscopy shows wire loops, immunofluorescence is granular, and electron microscopy shows subendothelial deposits. Serum C3 and C4 are low.
+~ W:Diffuse_proliferative_nephritis W:Lupus_nephritis W:Complement_deficiency
+
+@cw33_anca | immuno path | multi.immune | H | How c-ANCA makes a small lung vessel bleed
+Cytokines prime a neutrophil
+Proteinase 3 appears on the neutrophil's surface
+ANCA binds proteinase 3 and activates the cell
+The activated neutrophil sticks to endothelium
+Its granules release enzymes and oxygen radicals
+Endothelial cells die and the vessel wall is damaged
+Blood leaks into the lung and is coughed up
+> c-ANCA targets proteinase 3 (granulomatosis with polyangiitis); p-ANCA usually targets myeloperoxidase. In the kidney the stain shows few immunoglobulins, so the lesion is called pauci-immune.
+~ W:Anti-neutrophil_cytoplasmic_antibody W:Granulomatosis_with_polyangiitis N:C123111 N:C123108
+
+@cw33_renal_crisis | path pharm | multi.immune | H | Scleroderma renal crisis, and the drug that halts it
+Collagen builds up and narrows the kidney's small arteries
+Kidney tissue becomes ischemic
+The kidney releases renin
+Angiotensin II rises
+Blood pressure soars and the patient becomes confused
+Captopril is given and blocks angiotensin-converting enzyme
+Blood pressure comes down
+> The narrowed kidney drives its own hypertension, which harms it further. Creatinine rises and microangiopathic hemolytic anemia may appear. A high creatinine is no reason to hold back the ACE inhibitor here.
+~ W:Systemic_scleroderma W:ACE_inhibitor W:Captopril W:Renin–angiotensin_system
+
+@cw33_ana_test | immuno | multi.immune | H | Testing serum for antinuclear antibodies by fluorescence
+HEp-2 cells are fixed to a glass slide
+Diluted patient serum is put on the cells
+Antinuclear antibodies bind the cell nuclei
+A wash removes unbound serum antibodies
+Fluorescent anti-human antibody is added
+The labeled antibody binds the patient's antibodies
+The nuclei glow under the microscope
+> The pattern hints at the target: homogeneous with anti-dsDNA or anti-histone, speckled with anti-Ro, anti-La, anti-Sm or anti-U1-RNP, centromere with limited scleroderma.
+~ W:Antinuclear_antibody O:microbiology/20-5-fluorescent-antibody-techniques

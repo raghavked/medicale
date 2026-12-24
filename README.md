@@ -13,15 +13,44 @@ Eight short USMLE Step 1 puzzles a day in a pixel-art hospital. Everyone gets th
 | Localize | Put the lesion where the findings point |
 | Cascade | Put the steps in order |
 
-## Run it
+## Put it online with Replit
+
+1. Open https://replit.com/github.com/raghavked/medicale and import the repository.
+2. Press **Run**. The site opens in the preview, and the log says `Accounts: made the tables` and then `Accounts are on`. This step matters: Replit copies the tables of this development database to the live one when you publish.
+3. Press **Publish** and keep the type **Autoscale**. If Replit shows database changes, approve them.
+
+There is nothing to configure and no key to paste. The site reads the address of Replit's Postgres database from `DATABASE_URL`, which Replit sets by itself. If the log says `There is no DATABASE_URL`, open the Database tool once and press Run again.
+
+After changes on GitHub, pull them in Replit's Git tool and publish again. The development database and the live one hold separate players.
+
+## Accounts
+
+A player signs in with a name and a password. The site sends no mail and asks for no address, so everyone gets a recovery code when they join, which sets a new password if the old one is forgotten.
+
+| Table | What it holds |
+| --- | --- |
+| `players` | name, password hash, rank, the look of the doctor and the whole record |
+| `sessions` | who is signed in, for up to half a year |
+| `scores` | one row per player for every day and week, and one for all time |
+| `votes` | which answers players gave in Grand Rounds |
+| `reports` | answers that players think should count. Read them in Replit's Database tool |
+| `tries` | failed sign-ins of the last quarter of an hour |
+
+Scores are counted in the browser. The server checks that they are possible, not that they were earned.
+
+Without a database everything still works, and each record stays in the player's own browser.
+
+## Run it on your own computer
+
+```bash
+npm install
+```
 
 ```bash
 npm start
 ```
 
-The site is then on http://localhost:5000.
-
-On Replit, open https://replit.com/github.com/raghavked/medicale to import the repository, then press Run.
+The site is then on http://localhost:5000. Set `DATABASE_URL` to a Postgres database to have accounts.
 
 ## Change the questions
 
@@ -45,7 +74,7 @@ fills the calendar of shared puzzles (`site/daily/`) for a year. Weeks that exis
 npm test
 ```
 
-plays every game in a browser at desktop and phone size, and checks that no question comes back within the calendar. It needs Playwright.
+checks that no question comes back within the calendar, tries every part of the accounts against a throwaway Postgres, and plays every game in a browser at desktop and phone size. It needs Playwright and the Postgres programs.
 
 ## Sources
 

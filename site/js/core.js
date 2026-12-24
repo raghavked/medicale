@@ -502,6 +502,22 @@ function merge(a, b) {
   }
   return out;
 }
+/* What state holds that base lacks, as a small state of its own: merged into base it gives what merging all of state would. Null if there is nothing. */
+function newsIn(state, base) {
+  const out = emptyState(), known = { ...emptyState(), ...base }, same = (a, b) => a === b || JSON.stringify(a) === JSON.stringify(b);
+  let n = 0;
+  for (const k of ['days', 'seen']) for (const [a, list] of Object.entries(state[k])) for (const [b, x] of Object.entries(list)) if (!same(x, (known[k][a] || {})[b])) { (out[k][a] || (out[k][a] = {}))[b] = x; n++; }
+  for (const k of ['topic', 'stat']) for (const [id, x] of Object.entries(state[k])) if (!same(x, known[k][id])) { out[k][id] = x; n++; }
+  if (!same(state.prefs, known.prefs)) { out.prefs = state.prefs; n++; }
+  return n ? out : null;
+}
+/* The answers of long ago are dropped, the scores stay. */
+const KEEP_DAYS = 45;
+function trim(state, today) {
+  const cut = addDays(today, -KEEP_DAYS);
+  for (const [day, games] of Object.entries(state.days)) if (day < cut) for (const r of Object.values(games)) delete r.d;
+  return state;
+}
 const dayTotal = games => Object.values(games || {}).reduce((a, r) => a + r.s, 0);
 const played = (days, k) => days[k] && Object.keys(days[k]).length > 0;
 function streak(days, today) {
@@ -543,6 +559,6 @@ function shareOne(game, day, r, { site = '' } = {}) {
 return {
   GAMES, SUBJECTS, DECKS, RANKS, TIERS, LAUNCH, TRAIT, CASE, rankOf, career, dayKey, dayNumber, addDays, weekOf, tickOf, hash, rng, shuffle,
   norm, full, distance, matcher, lexiconOf, lexiconFrom, thesaurus, suggest, shareOf, points, average, layout, packGrid, unpackGrid,
-  passes, systemsOf, draw, drawParts, freshIn, emptyState, addMarks, totals, merge, dayTotal, streak, bestStreak, squares, shareText, shareOne,
+  passes, systemsOf, draw, drawParts, freshIn, emptyState, addMarks, totals, merge, newsIn, trim, dayTotal, streak, bestStreak, squares, shareText, shareOne,
 };
 });

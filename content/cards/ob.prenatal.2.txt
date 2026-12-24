@@ -1,0 +1,111 @@
+@ Pregnancy-associated plasma protein A
+1 Drawn from the mother as part of screening for Down syndrome ~W:Pappalysin-1
+2 Secreted by placenta and decidua into the maternal circulation ~M:D011266
+2 Its maternal serum level is generally low when the fetus has trisomy 18 ~W:Trisomy_18
+2 A low level may warn of growth restriction, preeclampsia, or placental abruption ~W:Pappalysin-1
+2 Fibroblasts and granulosa cells contain it too ~M:D011266
+3 Binding to collagen switches on its enzyme activity ~W:Pappalysin-1
+4 Paired with free beta-hCG in first-trimester blood screening for trisomies ~W:Prenatal_testing
+5 Of the two blood markers read with a nuchal scan, the one that tends to be low in trisomy 21 ~W:Nuchal_scan
+5 This placental protease cuts IGFBP-4 and so frees more IGF ~M:D011266
+! Human chorionic gonadotropin, Inhibin A, Estriol, Alpha-fetoprotein, Human placental lactogen
+> With a nuchal scan, the trisomy 21 pattern is PAPP-A down and hCG up. ~W:Nuchal_scan
+
+@ Fundal height
+1 Most caregivers write it down at every prenatal visit ~W:Fundal_height
+2 Recording it becomes standard practice from about 20 weeks of gestation ~W:Fundal_height
+2 Gets less accurate as the pregnancy nears its end ~W:Fundal_height
+3 Without a tape, an examiner can estimate it in finger widths from a body landmark ~W:Fundal_height
+3 Comes out small when the fetus does not lie longitudinally ~W:Fundal_height
+4 Twins, a hydatidiform mole, or polyhydramnios can make it larger than expected ~W:Fundal_height
+4 Drops two to four weeks before delivery as the fetus descends into the pelvis ~W:Fundal_height
+5 In centimeters, it roughly equals the weeks of gestation between weeks 16 and 36 ~W:Fundal_height
+5 Distance from the pubic symphysis to the top of the uterus that can be felt ~N:C154876
+! Amniotic fluid index, Crown-rump length, Biparietal diameter, Bishop score, Femur length
+> From 16 to 36 weeks, centimeters above the symphysis roughly match weeks; a mismatch means wrong dates, wrong size, wrong fluid, or more than one fetus. ~W:Fundal_height
+
+@ Nonstress test
+1 Screens how the fetus is doing during pregnancy ~W:Nonstress_test
+2 A cardiotocograph records the fetal heart rate and any uterine contractions ~W:Nonstress_test
+2 After a reassuring result, about 1.9 per 1,000 fetuses die in the following week ~W:Nonstress_test
+3 Fetal sleep or a sedating drug can make a healthy fetus look abnormal on it ~W:Nonstress_test
+3 A vibrating sound source on the mother's abdomen can wake the fetus and shorten the test ~W:Nonstress_test W:Vibroacoustic_stimulation
+3 Its false positive rate of 75% to 90% means that an abnormal heart rate tracing needs a second test ~W:Nonstress_test
+4 Rests on the idea that a well-oxygenated fetus speeds up its heart now and then on its own ~W:Nonstress_test
+4 Before 32 weeks, a heart rate rise of 10 beats for 10 seconds counts; after that it takes 15 for 15 ~W:Cardiotocography W:Nonstress_test
+5 Called reactive when 20 minutes contain at least two fetal heart rate accelerations ~W:Nonstress_test
+! Contraction stress test, Amniotic fluid index, Nuchal scan, Cordocentesis, Anomaly scan
+> Reactive means two or more accelerations in 20 minutes; a nonreactive tracing is often just a sleeping fetus. ~W:Nonstress_test
+
+@ Biophysical profile
+1 A test of fetal well-being ~N:C92925
+2 Not normally done before the second half of pregnancy ~W:Biophysical_profile
+2 Often ordered when the fetal heart rate tracing is nonreactive ~W:Biophysical_profile
+3 A total of 6 with normal fluid is equivocal and may be repeated within 24 hours ~W:Postterm_pregnancy
+4 Each of its five items earns 0 or 2 points, never 1 ~W:Postterm_pregnancy
+4 A total of 8 out of 10 is not reassuring if the missing 2 points are for amniotic fluid ~W:Postterm_pregnancy
+4 Its modified version keeps only the nonstress test and the amniotic fluid index ~W:Biophysical_profile
+5 Four ultrasound items are fetal breathing, movement, tone, and fluid volume; the fifth is a heart rate tracing ~N:C92925 W:Biophysical_profile
+! Nonstress test, Contraction stress test, Amniotic fluid index, Apgar score, Bishop score, Anomaly scan
+> Four ultrasound items plus a nonstress test, 2 points each: 8 or 10 usually reassures, 4 or less is abnormal. ~W:Postterm_pregnancy W:Biophysical_profile
+
+@ Contraction stress test
+1 Checks fetal well-being near the end of pregnancy ~W:Contraction_stress_test
+2 External monitors record the fetal heart rate and the activity of the uterus ~W:Contraction_stress_test
+2 After a good result, the fetus is assumed to be healthy for another week ~W:Contraction_stress_test
+3 A negative result is highly predictive, but up to 30% of positive results are false ~W:Contraction_stress_test
+4 Not done with placenta previa or any other condition that rules out labor ~W:Contraction_stress_test
+4 Works because fetal oxygenation worsens each time the uterus tightens ~W:Contraction_stress_test
+4 Late decelerations with uterine activity are the abnormal finding, pointing to fetal hypoxia ~W:Contraction_stress_test
+5 Nipple stimulation or intravenous oxytocin is used to set the uterus to work ~W:Contraction_stress_test N:C92908
+! Nonstress test, Biophysical profile, Amniotic fluid index, Cordocentesis, Bishop score
+> Contractions worsen fetal oxygenation, so late decelerations during them warn that the fetus may not tolerate labor. ~W:Contraction_stress_test
+
+@ Anomaly scan
+1 A routine part of prenatal care ~W:Anomaly_scan
+2 How well it detects fetal abnormalities depends partly on maternal obesity ~W:Anomaly_scan
+2 Often shows the sex of the fetus, but should not be done for that reason alone ~W:Anomaly_scan
+3 May detect only about 40% of fetal malformations ~W:Anomaly_scan
+3 Rarely done before 18 weeks of gestation, when the size of the fetal organs may be insufficient ~W:Anomaly_scan
+4 A placenta seen covering the cervix here changes the plan for delivery ~W:Anomaly_scan
+4 Second-trimester search for soft markers, variants that are more common in aneuploid fetuses ~W:Anomaly_scan
+4 Can reveal bilateral renal agenesis, gastroschisis, or a diaphragmatic hernia ~W:Prenatal_testing
+5 Ultrasound survey of fetal organs, placenta, and fluid at 18 to 22 weeks ~W:Anomaly_scan
+! Nuchal scan, Biophysical profile, Amniocentesis, Chorionic villus sampling, Nonstress test
+> The ultrasound at 18 to 22 weeks looks at structure; a normal result does not rule out every malformation. ~W:Anomaly_scan
+
+@ Cordocentesis
+1 Usually kept for pregnancies at high risk, because complications are a real concern ~W:Percutaneous_umbilical_cord_blood_sampling
+2 Done near an operating room in case an emergency cesarean section is needed ~W:Percutaneous_umbilical_cord_blood_sampling
+2 The fetus may be given a paralytic drug first so that it does not move ~W:Percutaneous_umbilical_cord_blood_sampling
+3 Offers rapid chromosome analysis when amniocentesis or villus sampling was inconclusive ~W:Percutaneous_umbilical_cord_blood_sampling
+3 A posterior placenta makes it harder, since the fetus can block the way to the target vessel ~W:Percutaneous_umbilical_cord_blood_sampling
+4 Next step when fast middle cerebral artery flow suggests marked fetal anemia ~W:Intrauterine_transfusion
+4 Gives the fetal hematocrit directly in a pregnancy with Rh sensitization ~W:Obstetrics W:Intrauterine_transfusion
+5 An ultrasound-guided needle takes a fetal sample from the umbilical vein ~M:D017218
+! Amniocentesis, Chorionic villus sampling, Fetoscopy, Nuchal scan, Cell-free fetal DNA test
+> Fast flow on middle cerebral artery Doppler raises suspicion of fetal anemia; blood from the umbilical vein proves it and guides a transfusion. ~W:Intrauterine_transfusion
+
+@ Amniotic fluid index
+1 Read from an ultrasound of the pregnant uterus ~W:Amniotic_fluid_index
+2 Placental problems, maternal dehydration, or preeclampsia can lower it ~W:Amniotic_fluid_index
+3 Falls after the fetal membranes rupture ~W:Amniotic_fluid_index
+3 Its median stays near 14 cm from week 20 to week 35 ~W:Amniotic_fluid_index
+4 Low when the fetus makes little urine, as in renal agenesis ~W:Oligohydramnios W:Amniotic_fluid_index
+4 High when esophageal or duodenal atresia keeps the fetus from swallowing ~W:Polyhydramnios
+5 The deepest vertical pocket in each of four quadrants, added together ~W:Amniotic_fluid_index
+5 Less than 5 cm points to oligohydramnios ~N:C92839
+! Crown-rump length, Biparietal diameter, Nuchal translucency, Femur length, Nonstress test
+> The fetus makes the fluid by urinating and clears it by swallowing: poor urine output lowers the index, blocked swallowing raises it. ~W:Oligohydramnios W:Polyhydramnios
+
+@ Teenage pregnancy
+1 Raises the risk of preterm labor and delivery ~O:population-health/26-1-maternal-health
+2 Linked to maternal anemia and high blood pressure ~O:population-health/26-1-maternal-health
+2 These patients are less likely to seek prenatal care ~O:population-health/26-1-maternal-health
+3 About 75% are unplanned ~O:lifespan-development/9-2-puberty-sexual-behavior-and-sexual-health-in-adolescence
+4 The risk rises with the number of adverse childhood experiences ~W:Teenage_pregnancy
+4 Only about half of these mothers have finished high school by age 22 ~O:lifespan-development/9-2-puberty-sexual-behavior-and-sexual-health-in-adolescence
+4 In the youngest patients, an underdeveloped pelvis can obstruct labor ~W:Teenage_pregnancy
+5 Past age 15, poor outcomes come more from socioeconomic factors than from biology ~W:Teenage_pregnancy
+! Advanced maternal age, Multiple gestation, Grand multiparity, Postterm pregnancy, Molar pregnancy
+> Under 15 the immature pelvis is a danger of its own; above 15, poverty and poor access to care explain most of the risk. ~W:Teenage_pregnancy

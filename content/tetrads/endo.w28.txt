@@ -1,0 +1,119 @@
+@tw28_endo_01 | biochem histo | endo.normal | H
+Enzyme inside the mitochondria: Side-chain cleavage enzyme | 11β-hydroxylase | Aldosterone synthase | 1α-hydroxylase of the kidney
+Enzyme in the smooth ER membrane: 21-hydroxylase | 17α-hydroxylase | Aromatase | HMG-CoA reductase
+Found in the cytosol: PNMT | Tyrosine hydroxylase | DOPA decarboxylase | Cortisol receptor with Hsp90
+Inside a hormone storage granule: Dopamine β-hydroxylase | C-peptide | Neurophysin | Chromogranin A
+> A steroid being made shuttles between mitochondria and smooth ER. Epinephrine also travels: dopamine becomes norepinephrine inside the granule, then leaves it to meet PNMT in the cytosol.
+~ W:Cholesterol_side-chain_cleavage_enzyme W:Steroid_11β-hydroxylase N:C40064 W:Calcitriol W:21-Hydroxylase W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency M:D001141 W:HMG-CoA_reductase W:Adrenaline W:Tyrosine_hydroxylase W:Catecholamine W:Hsp90 W:Dopamine_beta-hydroxylase W:C-peptide W:Neurophysin_I W:Chromogranin_A
+
+@tw28_endo_02 | biochem | endo.normal | H
+27 carbons, like the parent sterol: Cholesterol | 7-dehydrocholesterol | Calcidiol | Calcitriol
+21 carbons: Pregnenolone | Progesterone | Cortisol | Aldosterone
+19 carbons: DHEA | Androstenedione | Testosterone | Dihydrotestosterone
+18 carbons: Estrone | Estradiol | Estriol | Estetrol
+> Steroid making only trims. Side-chain cleavage takes 27 carbons to 21, the 17,20-lyase step takes 21 to 19, and aromatase takes 19 to 18. Progesterone is a sex hormone, yet it still has 21.
+~ W:Cholesterol W:Cholesterol_side-chain_cleavage_enzyme W:7-Dehydrocholesterol W:Calcifediol W:Calcitriol W:Steroid W:Pregnenolone W:Progesterone M:D002786 W:Aldosterone W:Lipid M:D003687 M:D000735 W:Dihydrotestosterone W:Testosterone M:D004958 M:D004970 W:Estriol W:Estetrol
+
+@tw28_endo_03 | path biochem | endo.normal | L
+Receptor cannot respond: Laron syndrome | X-linked nephrogenic DI | Androgen insensitivity | Hypocalciuric hypercalcemia
+Receptor stuck on: Male-limited early puberty | Dominant hypocalcemia | Familial hyperthyroidism | Inappropriate antidiuresis
+Fault in the Gs alpha gene (GNAS): McCune-Albright syndrome | Albright osteodystrophy | Pseudopseudohypoparathyroidism | Some growth hormone adenomas
+Enzyme is missing or weak: Congenital adrenal hyperplasia | Mineralocorticoid excess | Vitamin D-dependent rickets 1 | MODY 2
+> One receptor can fail both ways. A calcium sensor that is lost raises calcium and one stuck on lowers it. A V2 receptor that is lost gives diabetes insipidus and one stuck on mimics SIADH.
+~ M:D046150 W:Laron_syndrome W:Nephrogenic_diabetes_insipidus W:Complete_androgen_insensitivity_syndrome D:0060699 W:Calcium-sensing_receptor D:0111545 W:Familial_male-limited_precocious_puberty D:0090109 H:ORPHA:424 D:0112121 W:McCune–Albright_syndrome D:0080053 N:C118434 W:Pseudopseudohypoparathyroidism W:Acromegaly W:Congenital_adrenal_hyperplasia N:C123231 D:0080886 W:MODY_2
+
+@tw28_endo_04 | physio | endo.normal | H
+Trigger for ADH release: Rise in plasma osmolality | Nausea | Large blood loss | Severe pain
+Trigger for growth hormone release: Ghrelin | Deep sleep | Low blood glucose | Arginine infusion
+Trigger for prolactin release: Suckling | TRH | Estrogen | Domperidone
+Trigger for renin release: Low salt at the macula densa | Low afferent arteriole stretch | Beta-1 stimulation | Prostaglandins
+> Blood loss calls on renin too, but the salt sensor and the stretched arteriole belong to renin alone. TRH drives prolactin as well as TSH, which is why untreated hypothyroidism can cause milky discharge.
+~ W:Vasopressin W:Hyponatremia W:Syndrome_of_inappropriate_antidiuretic_hormone_secretion W:Growth_hormone W:Laron_syndrome W:Arginine W:Ghrelin W:Prolactin M:D013973 W:Prolactin-releasing_hormone W:Domperidone W:Renin W:Macula_densa W:Juxtaglomerular_cell W:Hyperprolactinaemia
+
+@tw28_endo_05 | anat | endo.normal | H
+Left along the path from tongue to neck: Foramen cecum | Pyramidal lobe | Lingual thyroid | Thyroglossal duct cyst
+From the third or fourth pouch: Thymus | Inferior parathyroids | Superior parathyroids | C cells of the thyroid
+From the ventral gut bud: Uncinate process | Head of the pancreas | Annular pancreas | Bud that must rotate
+From the dorsal gut bud: Tail of the pancreas | Body of the pancreas | Accessory pancreatic duct | Drains at the minor papilla
+> The C cells sit in the thyroid but never made its trip from the tongue; they came from the pouches. The lower parathyroids come from the higher pouch because the thymus pulls them down.
+~ W:Thyroglossal_duct N:C33784 N:C34312 M:D046151 W:Thyroid_dysgenesis W:Thyroglossal_cyst N:C34311 N:C34181 W:Ultimopharyngeal_body M:D014460 W:Face_and_neck_development_of_the_human_embryo W:Pancreatic_bud W:Uncinate_process_of_pancreas W:Annular_pancreas W:Minor_duodenal_papilla
+
+@tw28_endo_06 | physio path | endo.normal | H
+Test that should push a hormone up: Cosyntropin test | Metyrapone test | Insulin tolerance test | Arginine stimulation test
+Test that should hold a hormone down: Dexamethasone test | Oral glucose load | Saline loading | Supervised 72-hour fast
+Breakdown or spillover sought in urine: Metanephrines | Vanillylmandelic acid | 5-HIAA | Free cortisol
+Radioactive tracer for a gland or tumor: Sestamibi | MIBG | Gallium-68 DOTATATE | Iodine-123
+> Suspect too little and try to push it up. Suspect too much and try to hold it down. Insulin tests growth hormone and cortisol reserve, while the long fast tests whether insulin itself falls.
+~ W:ACTH_stimulation_test W:Metyrapone W:Insulin_tolerance_test W:Arginine W:Growth_hormone_deficiency W:Dexamethasone_suppression_test W:Acromegaly W:Primary_aldosteronism W:Insulinoma W:Vanillylmandelic_acid W:Pheochromocytoma W:5-Hydroxyindoleacetic_acid W:Cushing's_syndrome W:Sestamibi_parathyroid_scan W:Iobenguane N:C97661 W:Iodine-123
+
+@tw28_endo_07 | biochem physio | endo.normal | H
+Enzyme that insulin turns up: Glycogen synthase | Pyruvate dehydrogenase | Acetyl-CoA carboxylase | Lipoprotein lipase
+Enzyme that insulin turns down: Glycogen phosphorylase | Hormone-sensitive lipase | PEPCK | Phosphorylase kinase
+Relays the signal from insulin's receptor: IRS-1 | PI3K | PIP3 | Akt
+Helps the beta cell sense glucose: GLUT2 | Glucokinase | KATP channel | Voltage-gated calcium channel
+> Two lipases, opposite orders: lipoprotein lipase loads fat into fat cells after a meal, hormone-sensitive lipase lets it out in a fast. Glucokinase rises with insulin in the liver but is the sensor in the beta cell.
+~ W:Insulin W:Lipogenesis W:Pyruvate_dehydrogenase W:Glycogen_phosphorylase W:Ketogenesis W:Hormone-sensitive_lipase W:Adipose_tissue W:Lipoprotein_lipase W:Gluconeogenesis W:Protein_phosphatase W:Insulin_receptor W:Insulin_signal_transduction_pathway W:Beta_cell W:MODY_2 W:Acetyl-CoA_carboxylase
+
+@tw28_endo_08 | path physio | endo.normal | H
+Shrinks because its hormone drive is gone: Adrenal cortex on prednisone | Testes on anabolic steroids | Prostate on finasteride | Vaginal lining after menopause
+Grows because pituitary drive is high: Adrenals in Cushing disease | Adrenals, no 21-hydroxylase | Thyroid in iodine deficiency | Thyroid on propylthiouracil
+Grows, driver is not a pituitary hormone: Thyroid in Graves disease | Parathyroids in kidney failure | Lactotrophs in pregnancy | Fetal beta cells, high glucose
+Destroyed by immunity or lost blood flow: Adrenals in Addison disease | Thyroid in late Hashimoto | Beta cells in type 1 diabetes | Pituitary in Sheehan syndrome
+> A gland's size tells you who is driving it. The same thyroid swells from TSH when iodine is short and from an antibody in Graves disease, when TSH is almost absent.
+~ W:Glucocorticoid W:Prednisone W:Testicular_atrophy O:pharmacology/36-8-alpha-blockers-and-5-alpha-reductase-inhibitors W:Atrophic_vaginitis W:Cushing's_disease N:C113210 N:C3506 W:Congenital_adrenal_hyperplasia W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency W:Goitrogen W:Goitre W:Graves'_disease W:Secondary_hyperparathyroidism W:Sheehan's_syndrome W:Hyperinsulinemia W:Addison's_disease W:Hashimoto's_thyroiditis W:Type_1_diabetes W:Androgen_deprivation_therapy
+
+@tw28_endo_09 | physio pharm | endo.normal | H
+Lowers growth hormone release: Somatostatin | IGF-1 | Oral glucose | Free fatty acids
+Lowers TSH release: Triiodothyronine | Excess levothyroxine | Bexarotene | High hCG in early pregnancy
+Lowers parathyroid hormone release: Calcitriol | Cinacalcet | High serum calcium | Severe magnesium loss
+Lowers prolactin release: Hypothalamic dopamine | Cabergoline | Bromocriptine | Aripiprazole
+> Aripiprazole is an antipsychotic, yet as a partial dopamine agonist it lowers prolactin while haloperidol raises it. Somatostatin also brakes TSH, but TSH has four other brakes here.
+~ W:Growth_hormone W:Somatostatin W:Acromegaly W:Thyroid-stimulating_hormone W:Triiodothyronine W:Levothyroxine W:Hypothyroidism W:Bexarotene W:Thyroid_disease_in_pregnancy W:Calcitriol W:Parathyroid_hormone W:Cinacalcet W:Magnesium_deficiency W:Prolactin W:Cabergoline W:Bromocriptine W:Hyperprolactinaemia W:Olanzapine W:Aripiprazole
+
+@tw28_endo_10 | path micro | endo.sugar | H
+Infection that diabetes invites: Mucormycosis | Malignant otitis externa | Fournier gangrene | Emphysematous cystitis
+Skin change of diabetes, not infected: Acanthosis nigricans | Necrobiosis lipoidica | Atrophic lesions on the shins | Sudden painless blisters
+Somatic nerve damage from diabetes: Charcot joint | Stocking-glove numbness | Third nerve palsy | Thigh pain and weakness
+Large-artery disease from diabetes: Intermittent claudication | Dry gangrene of a toe | Heart attack | Ischemic stroke
+> Two gangrenes, two causes: a dry black toe has lost its artery, while Fournier gangrene is a fast bacterial infection of the perineum. Charcot foot starts with lost feeling, not with infection.
+~ W:Mucormycosis D:10516 W:Otitis_externa W:Fournier_gangrene W:Emphysematous_cystitis W:Acanthosis_nigricans M:D009335 W:Diabetic_dermopathy W:Diabetic_bulla W:Diabetic_neuropathy W:Oculomotor_nerve_palsy W:Neuropathic_arthropathy W:Proximal_diabetic_neuropathy W:Claudication W:Intermittent_claudication W:Gangrene W:Peripheral_artery_disease W:Diabetes W:Complications_of_diabetes
+
+@tw28_endo_11 | path | endo.sugar | H
+Lowest value that means diabetes: Fasting glucose 126 mg/dL | A1c 6.5% | 200 mg/dL at 2 hours | Thirst with random glucose 200
+In the prediabetes range: Fasting glucose 100 mg/dL | A1c 5.7% | 140 mg/dL at 2 hours | A1c 6.4%
+Points to hyperosmolar state over DKA: Glucose above 600 mg/dL | Blood pH above 7.3 | Serum osmolality above 320 | Little or no ketones
+Metabolic syndrome sign, not glucose: Triglycerides above 150 mg/dL | Man with HDL below 40 mg/dL | Large waist | Blood pressure 130/85
+> Diabetes starts at 126 fasting, 6.5% and 200; prediabetes starts at 100, 5.7% and 140. A fasting glucose of 100 also counts toward metabolic syndrome, which has four other signs.
+~ W:Diabetes W:Prediabetes W:Glucose_tolerance_test W:Type_2_diabetes W:Glycated_hemoglobin W:Hyperosmolar_hyperglycemic_state W:Metabolic_syndrome W:Epidemiology_of_metabolic_syndrome
+
+@tw28_endo_12 | biochem path | endo.sugar | H
+Low glucose, ketones high: Missed supper in a thin child | Cortisol deficiency | Growth hormone deficiency | Glycogen storage disease IX
+Low glucose, body cannot make ketones: MCAD deficiency | Primary carnitine deficiency | CPT I deficiency | HMG-CoA lyase deficiency
+Low glucose, storage signal too strong: Insulinoma | Secret insulin injections | Late dumping syndrome | Tumor that secretes IGF-2
+High glucose, ketones low or absent: Hyperosmolar state | Glucagonoma | MODY 2 | Cushing syndrome
+> Ketones in a fast are healthy. When glucose is low and ketones are missing, either insulin is holding fat in its cells or the liver cannot burn fat into ketones. C-peptide and acylcarnitines split the two.
+~ W:Ketotic_hypoglycemia N:C131854 N:C131855 W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency W:Systemic_primary_carnitine_deficiency W:Carnitine_palmitoyltransferase_I_deficiency W:3-Hydroxy-3-methylglutaryl-CoA_lyase_deficiency W:3-Hydroxy-3-methylglutaryl-CoA_lyase W:Insulinoma W:C-peptide W:Hypoglycemia W:Dumping_syndrome W:Oxyhyperglycemia W:Doege–Potter_syndrome W:Hyperosmolar_hyperglycemic_state W:Diabetic_ketoacidosis W:Glucagonoma W:MODY_2 W:Diabetes W:Cushing's_syndrome
+
+@tw28_endo_13 | pharm physio | endo.thyroid | H
+Raises thyroxine-binding globulin: Estrogen | Tamoxifen | Methadone | Pregnancy
+Lowers thyroxine-binding globulin: Testosterone | Prednisone | Nicotinic acid | Nephrotic syndrome
+Makes the liver clear T4 faster: Rifampin | Phenobarbital | Phenytoin | Carbamazepine
+Can set off thyroiditis: Lithium | Amiodarone | Interferon alpha | Immune checkpoint inhibitors
+> When only the carrier protein changes, total T4 moves but free T4 and TSH stay normal in a healthy gland. Drugs that speed T4 breakdown show up in people on levothyroxine: the TSH climbs on the old dose.
+~ W:Hashimoto's_thyroiditis W:Thyroxine-binding_globulin W:Thyroid_disease_in_pregnancy W:Maternal_physiological_changes_in_pregnancy W:Transferrin W:Testosterone W:Prednisone W:Thyroiditis
+
+@tw28_endo_14 | path | endo.thyroid | H
+Gland never formed or settled normally: Athyreosis | Lingual thyroid | PAX8 mutation | Thyroid hypoplasia at birth
+Inborn block in making the hormone: Pendred syndrome | Thyroid peroxidase defect | Thyroglobulin gene defect | Dual oxidase 2 deficiency
+Healthy gland damaged later in life: Hashimoto thyroiditis | Radioiodine treatment | Radiation to the neck | Riedel thyroiditis
+Signal from above is lacking: TRH deficiency | Postpartum pituitary infarct | Pit-1 mutation | Craniopharyngioma
+> Look for a goiter in a newborn with low T4. If the enzymes fail, TSH enlarges a gland that is there. If the gland never formed there is nothing to feel, and if TSH is lacking there is nothing to drive it.
+~ W:Congenital_hypothyroidism W:Thyroid_dysgenesis M:D046151 H:ORPHA:95713 H:ORPHA:95720 N:C121745 W:Pendred_syndrome W:Thyroid_dyshormonogenesis N:C121748 D:0112187 D:0112186 W:Hypothyroidism W:Riedel's_thyroiditis W:Hypopituitarism W:Sheehan's_syndrome W:Craniopharyngioma W:Hypothalamic_disease
+
+@tw28_endo_15 | immuno path | endo.thyroid | H
+Antibody target in Graves or Hashimoto: Thyroid peroxidase | Thyroglobulin | TSH receptor | Sodium-iodide symporter
+Antibody target in type 1 diabetes: GAD65 | IA-2 | Zinc transporter 8 | Insulin
+Antibody target in celiac disease: Tissue transglutaminase | Endomysium | Gliadin | Reticulin
+Target in Addison or pernicious anemia: 21-hydroxylase | 17α-hydroxylase | Side-chain cleavage enzyme | Intrinsic factor
+> These diseases travel together, so one patient can carry several of these antibodies. An enzyme as target does not tell you the gland: peroxidase is thyroid, 21-hydroxylase is adrenal, and GAD is islet.
+~ W:Antithyroid_autoantibodies W:Sodium/iodide_cotransporter W:Type_1_diabetes W:Ketosis-prone_diabetes N:C175416 M:D000075703 W:Tissue_transglutaminase W:Coeliac_disease O:microbiology/19-2-autoimmune-disorders W:Pernicious_anemia W:Adrenal_insufficiency

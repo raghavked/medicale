@@ -16,7 +16,7 @@ Paroxysmal nocturnal hemoglobinuria: PIGA mutation | Loss of GPI anchors | Clot 
 
 @tw4_globin | gen path | heme.anemia | H
 Sickle cell trait: Hematuria without anemia | Hyposthenuria | Renal medullary carcinoma | Splenic infarct at altitude
-Beta-thalassemia minor: High hemoglobin A2 | Reduced beta chain synthesis | Hemoglobin F may rise slightly | Borderline microcytic anemia
+Beta-thalassemia minor: High hemoglobin A2 | Heterozygous HBB mutation | Hemoglobin F may rise slightly | Borderline microcytic anemia
 Hemoglobin H disease: Three alpha genes affected | Tetramers of beta chains | Cresyl blue inclusions | Chronic hemolytic anemia
 Hemoglobin Barts disease: Four alpha genes deleted | Tetramers of gamma chains | Hydrops fetalis | Preeclampsia in pregnancy
 > Without alpha chains, leftover chains pair with themselves: gamma tetramers (Barts) before birth, beta tetramers (H) later.
@@ -47,8 +47,8 @@ Shwachman-Diamond syndrome: Cannot digest fat | SBDS mutation | Lack of acinar c
 ~ W:Fanconi_anemia W:Diamond–Blackfan_anemia H:ORPHA:124 W:Dyskeratosis_congenita W:Shwachman–Diamond_syndrome H:ORPHA:811
 
 @tw4_plateletloss | path | heme.count | H
-Antibody binds the platelets themselves: Quinine reaction | Post-transfusion purpura | Maternal antibody in a fetus | Immune thrombocytopenia
-Platelets are used up in clots: Severe ADAMTS13 deficiency | Shiga toxin and kidney failure | Giant hemangioma of infancy | DIC from sepsis
+Antibody binds the platelets themselves: Quinine reaction | Post-transfusion purpura | Mother immune to fetal antigen | Immune thrombocytopenia
+Platelets are used up in small-vessel clots: Severe ADAMTS13 deficiency | Shiga toxin and kidney failure | Kasabach-Merritt syndrome | DIC from sepsis
 Marrow makes too few platelets: Aplastic anemia | Chemotherapy | Acute leukemia | Vitamin B12 deficiency
 Swollen spleen holds platelets back: Alcoholic cirrhosis | Portal vein thrombosis | Gaucher disease | Liver schistosomiasis
 > TTP often starts with an antibody, but its target is the enzyme ADAMTS13. The platelets are lost in small clots.
@@ -71,8 +71,8 @@ Embolus that is not a blood clot: Marrow fat from a broken femur | Nitrogen in a
 ~ W:Virchow's_triad W:Thrombosis W:Deep_vein_thrombosis W:May–Thurner_syndrome O:pharmacology/20-1-introduction-to-clotting-and-coagulation W:Thromboangiitis_obliterans W:Pulmonary_embolism W:Nephrotic_syndrome W:Factor_V_Leiden W:Trousseau_sign_of_malignancy W:Fat_embolism_syndrome W:Decompression_sickness W:Amniotic_fluid_embolism W:Cholesterol_embolism W:Platelet
 
 @tw4_thrombophilia | path gen | heme.clot | H
-Factor V Leiden: Resists activated protein C | Arginine to glutamine | Prevents factor V cleavage | Most common type in Europeans
-Protein S deficiency: PROS1 mutation | Decreased protein C cofactor | Skin necrosis with warfarin | Neonatal purpura
+Factor V Leiden: Resists activated protein C | Arginine to glutamine | Loses a cleavage site | Most common type in Europeans
+Protein S deficiency: PROS1 mutation | Decreased APC cofactor | Skin necrosis with warfarin | Neonatal purpura
 High homocysteine: Ectopia lentis | Low folate, B6 or B12 | MTHFR mutation | Cystathionine synthase lack
 Trousseau syndrome: Migratory thrombophlebitis | Tender nodules under the skin | Early sign of cancer | Pancreatic adenocarcinoma
 > Protein C needs protein S beside it and a cleavage site on factor V. Losing either one lets factor Va run on.
@@ -82,22 +82,22 @@ Trousseau syndrome: Migratory thrombophlebitis | Tender nodules under the skin |
 Delayed hemolytic transfusion reaction: Jaundice one week later | Anti-Kidd antibody | Coombs test turns positive | Memory of an earlier exposure
 Febrile nonhemolytic transfusion reaction: Cytokines from white cells | Benign and most common | Leukoreduction prevents it | Treated with acetaminophen
 Transfusion-associated GVHD: Donor T cells attack | Rash with pancytopenia | Prevented by irradiation | Blood from a close relative
-Bacteria in the blood bag: Room-temperature platelets | Skin flora from the donor arm | Same organism in donor blood | Product stored over five days
+Bacteria in the blood bag: Room-temperature platelets | Skin flora from the donor arm | Same organism in the donor | Product stored over five days
 > White cells cause two of these. Leukoreduction limits the fever, but only irradiation reliably stops donor T cells.
 ~ W:Delayed_hemolytic_transfusion_reaction W:Kidd_antigen_system M:D000082 W:Febrile_non-hemolytic_transfusion_reaction W:Transfusion-associated_graft-versus-host_disease W:Blood_transfusion W:Platelet
 
 @tw4_newbornblood | immuno path | heme.transfuse | H
-Hemolytic disease from anti-D: No effect in first pregnancy | Mother lacks the D antigen | Immune globulin prevents it | Can cause hydrops fetalis
-Hemolytic disease from anti-A or anti-B: Mother is type O | Weakly positive Coombs test | Usually mild and short-lived | A antigen on many cell types
+Hemolytic disease from anti-D: No effect in first pregnancy | Mother is Rh negative | Immune globulin prevents it | Can cause hydrops fetalis
+Hemolytic disease from anti-A or anti-B: Mother is type O | Weakly positive Coombs test | Usually mild and short-lived | Antigen found on many tissues
 Neonatal alloimmune thrombocytopenia: HPA-1a from the father | Petechiae at birth | IgG against fetal platelets | Very low platelet count
 Vitamin K deficiency bleeding: Exclusive breast feeding | Elevated PT | Mother took phenytoin | Low factors II, VII, IX and X
 > Most anti-A and anti-B is IgM and stays with the mother. Type O mothers make more of it as IgG, which crosses the placenta.
 ~ W:Rh_disease W:Hemolytic_disease_of_the_newborn W:Hemolytic_disease_of_the_newborn_(ABO) W:Neonatal_alloimmune_thrombocytopenia W:Human_platelet_antigen W:Post-transfusion_purpura H:ORPHA:853 W:Vitamin_K_deficiency_bleeding
 
 @tw4_antiplatelet | pharm | heme.drugs | H
-Fits ticagrelor: Reversible P2Y12 block | Causes dyspnea | Works without liver activation | Raises uric acid
+Fits ticagrelor: Reversible P2Y12 block | Causes dyspnea | Same target as clopidogrel | Raises uric acid
 Fits cilostazol: Treats claudication | Dangerous in heart failure | Selective PDE3 inhibitor | Omeprazole raises its level
-Fits dipyridamole: Blocks adenosine reuptake | Myocardial stress testing | Coronary steal | With aspirin to prevent stroke
+Fits dipyridamole: Blocks adenosine reuptake | Myocardial stress testing | Coronary steal | Aspirin combination for stroke
 Fits eptifibatide: Blocks glycoprotein IIb/IIIa | Modeled on rattlesnake venom | Keeps fibrinogen off platelets | Used during angioplasty
 > Cilostazol and dipyridamole both raise cAMP and widen vessels. One is for claudication, the other for stroke prevention and stress tests.
 ~ W:Ticagrelor N:C76404 W:Cilostazol N:C1051 W:Dipyridamole W:Eptifibatide M:D000077542
@@ -112,9 +112,9 @@ Adds bleeding risk by weakening platelets: Aspirin | Clopidogrel | Ibuprofen | S
 
 @tw4_anticoagfit | pharm | heme.drugs | H
 Fits dabigatran: Reversed by idarucizumab | Oral direct thrombin inhibitor | Given as a prodrug | Tartaric acid and dyspepsia
-Fits argatroban: Approved for HIT | Metabolized in the liver | Monitored by PTT | Small arginine derivative
+Fits argatroban: Approved for HIT | Liver clears it, not kidneys | Monitored by PTT | Small arginine derivative
 Fits enoxaparin: Protamine works only in part | Does not cross the placenta | More anti-Xa than anti-IIa | Adjusted by anti-Xa units
-Fits warfarin: Blocks epoxide reductase | Crosses the placenta | Dose varies with VKORC1 | Reversed by phytonadione
+Fits warfarin: Blocks epoxide reductase | Can deform the fetal skeleton | Dose varies with VKORC1 | Reversed by phytonadione
 > Two of these block thrombin directly. The liver clears argatroban, so it suits a patient in kidney failure. Dabigatran needs a lower dose when the kidneys are weak.
 ~ W:Dabigatran W:Argatroban N:C28833 W:Enoxaparin_sodium N:C1452 W:Warfarin W:Phytomenadione W:Warfarin_necrosis
 

@@ -1,0 +1,207 @@
+@cv0_glycolysis | biochem | multi.biochem | H | Glucose becomes pyruvate, compound by compound
+Glucose
+Glucose-6-phosphate
+Fructose-6-phosphate
+Fructose-1,6-bisphosphate
+Glyceraldehyde-3-phosphate
+1,3-Bisphosphoglycerate
+Phosphoenolpyruvate
+Pyruvate
+> Phosphofructokinase-1 makes fructose-1,6-bisphosphate and sets the pace. Fructose-2,6-bisphosphate speeds it up; plenty of ATP slows it down.
+~ O:biology-2e/7-2-glycolysis W:Glycolysis W:Phosphofructokinase_1
+
+@cv0_tca | biochem | multi.biochem | H | One turn of the citric acid cycle, from citrate
+Citrate
+Isocitrate
+Alpha-ketoglutarate
+Succinyl-CoA
+Succinate
+Fumarate
+Malate
+Oxaloacetate
+> Succinyl-CoA can also leave the cycle to join glycine and start heme. Succinate dehydrogenase, which makes fumarate, doubles as complex II of the electron transport chain.
+~ O:organic-chemistry/29-7-the-citric-acid-cycle O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle W:Succinate_dehydrogenase M:D000624
+
+@cv0_urea | biochem | multi.biochem | H | A nitrogen atom's way through the urea cycle
+Ammonia
+Carbamoyl phosphate
+Citrulline
+Argininosuccinate
+Arginine
+Urea
+> The first two reactions run in the mitochondrion, the rest in the cytosol. In X-linked ornithine transcarbamylase deficiency, carbamoyl phosphate piles up: ammonia and orotic acid rise, citrulline falls.
+~ W:Mitochondrial_matrix W:Arginine_and_proline_metabolism W:Arginine W:Arginase W:Ornithine_transcarbamylase_deficiency
+
+@cv0_etc | biochem | multi.biochem | H | An electron from NADH runs down the respiratory chain
+NADH
+Complex I
+Coenzyme Q
+Complex III
+Cytochrome c
+Complex IV
+Oxygen
+> Cyanide and carbon monoxide block complex IV. Electrons from succinate skip complex I: they come in through complex II and join the path at coenzyme Q.
+~ W:Electron_transport_chain W:Cytochrome_c_oxidase
+
+@cv0_heme_enzymes | biochem | multi.biochem | H | The enzymes that build heme, in order of use
+Aminolevulinic acid synthase
+Aminolevulinic acid dehydratase
+Porphobilinogen deaminase
+Uroporphyrinogen III synthase
+Uroporphyrinogen decarboxylase
+Coproporphyrinogen oxidase
+Protoporphyrinogen oxidase
+Ferrochelatase
+> Lead blocks aminolevulinic acid dehydratase and ferrochelatase. Porphobilinogen deaminase fails in acute intermittent porphyria, uroporphyrinogen decarboxylase in porphyria cutanea tarda.
+~ M:D000624 M:D000623 M:D011163 M:D014576 M:D014575 M:D003304 M:D050768 M:D005294 W:Porphobilinogen_deaminase W:Lead_poisoning
+
+@cv0_catechol_enzymes | biochem | endo.normal | H | Enzymes on the road from phenylalanine to epinephrine
+Phenylalanine hydroxylase
+Tyrosine hydroxylase
+Aromatic L-amino acid decarboxylase
+Dopamine beta-hydroxylase
+Phenylethanolamine N-methyltransferase
+> Both amino acid hydroxylases need tetrahydrobiopterin. The decarboxylase needs vitamin B6, dopamine beta-hydroxylase needs vitamin C and copper, and the methyltransferase needs SAM and is boosted by cortisol.
+~ M:D010651 M:D014446 W:Catecholamine W:Tetrahydrobiopterin W:Aromatic_L-amino_acid_decarboxylase W:Dopamine_beta-hydroxylase W:Phenylethanolamine_N-methyltransferase W:Adrenaline
+
+@cv0_aldosterone | biochem physio | endo.normal | H | Cholesterol becomes aldosterone
+Cholesterol
+Pregnenolone
+Progesterone
+11-Deoxycorticosterone
+Corticosterone
+18-Hydroxycorticosterone
+Aldosterone
+> 21-Hydroxylase turns progesterone into 11-deoxycorticosterone. Only the zona glomerulosa has aldosterone synthase, and the renin-angiotensin system controls it.
+~ W:Aldosterone_synthase W:Corticosterone W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency
+
+@cv0_gfr_rescue | physio | renal.normal | H | The kidney keeps filtering when its blood flow drops
+Blood flow to the kidney falls
+Juxtaglomerular cells release renin
+Angiotensinogen is cut to angiotensin I
+Angiotensin-converting enzyme makes angiotensin II
+Efferent arterioles constrict
+Pressure in the glomerulus rises
+Glomerular filtration rate is maintained
+> Angiotensin II narrows the efferent arteriole more than the afferent. With renal artery stenosis, an ACE inhibitor removes this support and the filtration rate can drop markedly.
+~ W:Renin–angiotensin_system W:ACE_inhibitor
+
+@cv0_pth_vitd | physio nutr | endo.calcium | H | Low calcium calls on vitamin D for help
+Blood calcium falls
+Parathyroid chief cells secrete PTH
+The kidney turns more 25-hydroxyvitamin D into calcitriol
+Calcitriol binds its receptor in the nucleus of gut cells
+Gut cells make more calcium-binding protein
+More dietary calcium is absorbed
+> The step that PTH speeds up is 1-alpha-hydroxylase in the proximal tubule. Rising blood calcium then shuts PTH secretion off.
+~ O:anatomy-and-physiology-2e/17-5-the-parathyroid-glands W:Parathyroid_hormone W:Calcitriol W:Calbindin W:25-Hydroxyvitamin_D_1-alpha-hydroxylase
+
+@cv0_heart_ec | physio | cardio.normal | H | A heart muscle cell contracts and relaxes
+An action potential travels down the T-tubule
+L-type calcium channels open
+Ryanodine receptors release stored calcium
+Calcium binds troponin
+Binding sites on actin are exposed
+Myosin heads pull the actin filament
+SERCA pumps calcium back into its store
+> A small calcium entry sets off a large release: calcium-induced calcium release. Phospholamban slows SERCA until protein kinase A phosphorylates it, so beta agonists also speed relaxation.
+~ W:Cardiac_excitation-contraction_coupling W:Muscle_contraction W:Phospholamban
+
+@cv0_crossbridge | physio | msk.normal | H | One cross-bridge cycle in skeletal muscle, from calcium
+Calcium binds troponin
+Tropomyosin slides off the binding sites on actin
+A cocked myosin head attaches to actin
+Phosphate is released and the head pulls
+ADP leaves the bent myosin head
+A new ATP binds and the head lets go
+ATP is split and the head is cocked again
+> Letting go needs a new ATP. After death ATP runs out, the heads stay locked to actin, and the muscles stiffen: rigor mortis.
+~ O:anatomy-and-physiology-2e/10-3-muscle-fiber-contraction-and-relaxation W:Rigor_mortis
+
+@cv0_conduction | physio anat | cardio.normal | H | The electrical path of a normal heartbeat
+SA node
+Atrial muscle
+AV node
+Bundle of His
+Bundle branches
+Purkinje fibers
+Inner layer of the ventricular wall
+Outer layer of the ventricular wall
+> The AV node holds the signal for about 0.1 second, so the atria can finish emptying before the ventricles contract.
+~ W:Cardiac_conduction_system O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity
+
+@cv0_ventricle_ap | physio | cardio.normal | H | Ion flow in a ventricular cell, from the upstroke on
+Sodium rushes in
+A brief potassium outflow makes a notch
+Calcium entry nearly balances potassium outflow
+Calcium channels close while potassium keeps leaving
+Voltage rests near the potassium equilibrium potential
+> These are phases 0, 1, 2, 3 and 4. Class I antiarrhythmics act on the sodium channels of phase 0, class III drugs on the potassium outflow that repolarizes the cell.
+~ W:Cardiac_action_potential W:Antiarrhythmic_agent
+
+@cv0_cardiac_cycle | physio | cardio.normal | H | The left heart through one cycle, from late filling
+The left atrium contracts
+The mitral valve closes
+Ventricular pressure climbs with both valves shut
+The aortic valve opens
+The aortic valve closes
+Ventricular pressure drops with both valves shut
+The mitral valve opens
+> Closure of the mitral and tricuspid valves makes S1; closure of the aortic and pulmonary valves makes S2. Ejection lies between the opening and the closing of the aortic valve.
+~ O:anatomy-and-physiology-2e/19-3-cardiac-cycle W:Cardiac_cycle W:Isovolumetric_contraction
+
+@cv0_infarct | path | cardio.ischemia | H | Heart muscle from blocked artery to scar
+Heart muscle cells run short of oxygen
+ATP production falls
+The Na/K-ATPase fails and electrolyte balance is lost
+Muscle cells die by coagulative necrosis
+Neutrophils enter from the margin
+Macrophages eat the debris
+Granulation tissue grows into the dead area
+A collagen scar replaces the muscle
+> The dead wall typically ruptures, if it does, 3 to 5 days after the infarct, long before the scar matures at about 2 months. Wavy fibers are one of the first signs under a light microscope.
+~ W:Myocardial_infarction W:Myocardial_infarction_diagnosis W:Histopathology W:Myocardial_rupture
+
+@cv0_plaque | path | cardio.ischemia | H | From injured endothelium to a blocked coronary artery
+Endothelium is injured and becomes more permeable
+LDL enters the intima and is oxidized
+Monocytes squeeze into the wall and become macrophages
+Macrophages full of oxidized LDL turn into foam cells
+Smooth muscle cells migrate in and multiply
+A fibrous cap forms over the fatty core
+The cap ruptures
+A thrombus fills the lumen
+> A plaque with a thin cap, a large lipid core and many macrophages is the kind that ruptures. Plaques rich in smooth muscle and matrix are more stable.
+~ W:Vulnerable_plaque W:Atherosclerosis W:Atheroma
+
+@cv0_platelet_plug | physio path | heme.normal | H | Platelets plug a cut vessel
+Collagen under the endothelium is laid bare
+Von Willebrand factor sticks to the collagen
+Platelets hold on through glycoprotein Ib
+Platelet granules release ADP
+ADP acts on P2Y12 receptors
+Glycoprotein IIb/IIIa changes to its binding shape
+Fibrinogen bridges link platelets together
+> Glycoprotein Ib is missing in Bernard-Soulier syndrome, IIb/IIIa in Glanzmann thrombasthenia. Clopidogrel blocks the P2Y12 receptor.
+~ W:Platelet W:Von_Willebrand_factor W:Hemostasis W:P2Y12 W:Bernard–Soulier_syndrome W:Glanzmann's_thrombasthenia W:Clopidogrel
+
+@cv0_extrinsic | physio path | heme.normal | H | The extrinsic pathway makes a firm clot
+Damage exposes tissue factor to the blood
+Tissue factor joins with factor VIIa
+Factor X is activated
+Prothrombin becomes thrombin
+Fibrinogen becomes fibrin
+Factor XIIIa crosslinks the fibrin
+> The prothrombin time tests this path. Factor VII has the shortest half-life of the vitamin K-dependent clotting factors, so the PT is the first to rise when vitamin K runs out.
+~ W:Coagulation W:Factor_XIII W:Vitamin_K_deficiency W:Prothrombin_time
+
+@cv0_neutrophil_hunt | immuno path | imm.normal | H | A neutrophil hunts down a bacterium in the tissue
+The neutrophil rolls along the endothelium on selectins
+Integrins hold it firmly in place
+It squeezes between endothelial cells
+It follows C5a and interleukin-8 through the tissue
+Its receptors bind the opsonized bacterium
+The bacterium is enclosed in a phagosome
+Lysosomes fuse with the phagosome
+> Without CD18, part of the beta-2 integrins, the second step fails: leukocyte adhesion deficiency type 1, with no pus, a high neutrophil count and late separation of the umbilical cord.
+~ W:Leukocyte_extravasation W:Neutrophil W:Opsonin W:Phagosome W:Phagolysosome W:Leukocyte_adhesion_deficiency O:microbiology/17-4-pathogen-recognition-and-phagocytosis

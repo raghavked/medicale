@@ -1,0 +1,84 @@
+@tw32_scleroderma | path immuno | multi.immune | L
+Limited systemic sclerosis: Anticentromere antibody | CREST pattern | High lung artery pressure | Skin spared above the elbows
+Diffuse systemic sclerosis: Anti-topoisomerase I antibody | Hard skin from hands to torso | Renal crisis | Interstitial lung disease
+Morphea: Isolated hard patches of skin | No organ disease at all | Plaque a few centimeters wide | Localized form of scleroderma
+Nephrogenic systemic fibrosis: Gadolinium contrast | Dialysis patient after an MRI | Yellow plaques on the sclera | Absence of facial involvement
+> Both forms of systemic sclerosis can harm the lungs. In the limited form the pressure in the lung arteries rises; in the diffuse form the lung tissue scars and the kidneys can fail in a sudden crisis.
+~ W:Systemic_scleroderma W:CREST_syndrome N:C70646 N:C116791 M:D045743 W:Scleroderma W:Morphea W:Nephrogenic_systemic_fibrosis
+@tw32_drugs | pharm immuno | multi.immune | H
+Well-known cause of drug-induced lupus: Hydralazine | Procainamide | Isoniazid | Quinidine
+Treats lupus: Belimumab | Anifrolumab | Voclosporin | Mycophenolate
+Can harden the skin like scleroderma: Bleomycin | Vinyl chloride | Silica | Trichloroethylene
+Can damage skeletal muscle: Atorvastatin | Colchicine | Zidovudine | Alcohol
+> Hydralazine and procainamide bring on lupus most in slow acetylators, and the antibody to look for is against histones. Belimumab does the opposite: it takes a survival signal away from B cells.
+~ W:Drug-induced_lupus_erythematosus W:Lupus W:Lupus_nephritis W:Anifrolumab W:Voclosporin W:Systemic_scleroderma W:Scleroderma N:C936 W:Myopathy W:Atorvastatin W:Colchicine W:Zidovudine
+@tw32_tolerance | immuno gen | multi.immune | L
+Autoimmune polyendocrine type 1: AIRE mutation | Mucocutaneous candidiasis | Hypoparathyroidism | Autosomal recessive
+Autoimmune polyendocrine type 2: Addison disease plus Hashimoto | Not linked to a single gene | More women than men | Risk with HLA-DR4 or HLA-DQ8
+IPEX syndrome: FOXP3 mutation | Eczema plus severe diarrhea | Treg dysfunction | X-linked recessive
+Autoimmune lymphoproliferative: FAS mutation | Defective apoptosis | Double-negative T cells | Splenomegaly, large nodes
+> Three single genes, three checkpoints: AIRE shows body proteins to T cells in the thymus, FOXP3 builds regulatory T cells, and FAS lets used lymphocytes die. Type 1 diabetes can occur in IPEX syndrome and in both polyendocrine types.
+~ W:Autoimmune_polyendocrine_syndrome_type_1 W:Autoimmune_polyendocrine_syndrome_type_2 W:IPEX_syndrome W:Autoimmune_lymphoproliferative_syndrome N:C39574
+@tw32_feverrash | path immuno | multi.immune | L
+Langerhans cell histiocytosis: Birbeck granules | Lytic lesion of the skull | Central diabetes insipidus | CD1a on the cells
+Hemophagocytic lymphohistiocytosis: Perforin gene mutation | Set off by Epstein-Barr virus | NK cells with little activity | Low fibrinogen
+Adult-onset Still disease: Salmon-colored rash | Interleukin-1 block helps | Has a juvenile form | High neutrophil count
+Löfgren syndrome: Erythema nodosum | Bilateral hilar lymph nodes | Ankle arthritis | Mostly gone within two years
+> A very high ferritin fits both Still disease and hemophagocytic lymphohistiocytosis. Falling blood counts and low fibrinogen point to the second one; high neutrophils point to Still disease.
+~ W:Langerhans_cell_histiocytosis W:Hemophagocytic_lymphohistiocytosis W:Adult-onset_Still's_disease W:Löfgren_syndrome
+@tw32_oma | path | multi.cancer | H
+Benign mesenchymal tumor: Lipoma | Leiomyoma | Chondroma | Hemangioma
+Benign epithelial tumor: Adenoma | Papilloma | Cystadenoma | Syringoma
+Malignant, yet its name ends in -oma: Melanoma | Lymphoma | Mesothelioma | Seminoma
+Mass that is not a neoplasm: Granuloma | Hematoma | Choristoma | Atheroma
+> The ending -oma means a lump, not a verdict. A choristoma is normal tissue in the wrong place, and a granuloma is a cluster of macrophages.
+~ W:Lipoma W:Leiomyoma W:Chondroma W:Hemangioma W:Adenoma W:Papilloma N:C2972 W:Syringoma W:Melanoma W:Lymphoma W:Mesothelioma N:C9309 W:Granuloma W:Hematoma W:Choristoma W:Atheroma
+@tw32_precursor | path histo | multi.cancer | H
+Can turn into adenocarcinoma: Barrett esophagus | Dysplastic colon polyp | Atypical uterine hyperplasia | Pancreatic duct dysplasia
+Can turn into squamous cell carcinoma: Actinic keratosis | Bowen disease | Erythroplakia of the mouth | High-grade cervical dysplasia
+Can turn into leukemia or myeloma: MGUS | Polycythemia vera | Myelodysplastic syndrome | Clonal B-cell lymphocytosis
+Benign, not a step toward cancer: Seborrheic keratosis | Nabothian cyst | Skin tag | Lipoma
+> Two keratoses, two fates. Actinic keratosis comes from sun damage and can become squamous cell carcinoma; seborrheic keratosis looks stuck on and stays benign.
+~ W:Barrett's_esophagus W:Precancerous_condition W:Endometrial_hyperplasia N:C95432 W:Pancreatic_cancer W:Actinic_keratosis N:C62571 W:Erythroplakia W:Cervical_intraepithelial_neoplasia W:Monoclonal_gammopathy_of_undetermined_significance W:Polycythemia_vera W:Myelodysplastic_syndrome W:Monoclonal_B-cell_lymphocytosis W:Seborrheic_keratosis N:C34835 N:C3374 W:Lipoma
+@tw32_setting | path | multi.cancer | H
+Known for raising the lymphoma risk: Sjögren syndrome | Hashimoto thyroiditis | Celiac disease | Ataxia-telangiectasia
+Raises the risk of squamous skin cancer: Old burn scar | Draining bone infection | Albinism | PUVA light treatment
+Raises the risk of endometrial cancer: Polycystic ovary syndrome | Tamoxifen | Granulosa cell tumor | Estrogen without a progestin
+Raises the risk of colorectal cancer: Ulcerative colitis | Acromegaly | Primary sclerosing cholangitis | MUTYH mutations
+> Three drivers of cancer are at work here: tissue that never stops being inflamed or healing, DNA damage that is not shielded or repaired, and a growth signal that is never switched off, such as estrogen or growth hormone.
+~ W:Sjögren_syndrome W:Hashimoto's_thyroiditis W:Coeliac_disease W:Ataxia–telangiectasia W:Marjolin's_ulcer H:ORPHA:79431 W:Psoriasis W:Endometrial_cancer W:Colorectal_cancer W:Acromegaly W:Primary_sclerosing_cholangitis W:MUTYH-associated_polyposis
+@tw32_activation | gen path | multi.cancer | H
+Too many copies of the gene: HER2 in breast cancer | MYCN in neuroblastoma | MDM2 in liposarcoma | EGFR in glioblastoma
+Translocation moves the gene: MYC in Burkitt lymphoma | BCL2 in follicular lymphoma | ABL1 in CML | RET in papillary thyroid tumor
+Point mutation keeps the protein on: KRAS in pancreatic cancer | BRAF in melanoma | JAK2 in polycythemia vera | RET in medullary thyroid tumor
+Both copies must be lost: RB1 in retinoblastoma | VHL in kidney cancer | APC in colon polyps | NF2 in vestibular schwannoma
+> One gene, two routes: RET is broken and rejoined to a new partner in papillary thyroid cancer, but carries a point mutation in medullary thyroid cancer. MYC is moved in Burkitt lymphoma, while MYCN is copied many times in neuroblastoma.
+~ W:HER2 W:N-Myc W:Liposarcoma W:Glioblastoma W:Burkitt_lymphoma W:Follicular_lymphoma W:Chronic_myelogenous_leukemia W:Papillary_thyroid_cancer W:RET_proto-oncogene W:Pancreatic_cancer W:BRAF_(gene) W:Polycythemia_vera W:Retinoblastoma W:Von_Hippel–Lindau_tumor_suppressor W:Familial_adenomatous_polyposis W:Vestibular_schwannoma
+@tw32_exposure | path biochem | multi.cancer | H
+Ionizing radiation: Breaks both strands of DNA | Radon in the basement | Thorotrast given long ago | Chernobyl thyroid cancers
+Ultraviolet light: Pyrimidine dimers | CC changed to TT | Actinic keratosis | Melanin shields against it
+Aflatoxin: Contaminated peanuts and corn | Made by Aspergillus flavus | p53 hit at codon 249 | Liver cell cancer
+Tobacco smoke: Benzo[a]pyrene | Half of bladder cancer in men | Cancer of the larynx | Small cell lung cancer
+> A carcinogen can sign its work: ultraviolet light changes CC to TT, and aflatoxin turns a G into a T at codon 249 of p53. Thorotrast, an old X-ray contrast agent, was radioactive and led to liver angiosarcoma.
+~ W:Radiobiology_evidence_for_protons_and_HZE_nuclei M:D011886 O:chemistry-2e/21-6-biological-effects-of-radiation W:Thorotrast W:Papillary_thyroid_cancer W:Pyrimidine_dimer W:Mutational_signatures W:Melanoma W:Actinic_keratosis W:Melanin W:Aflatoxin_B1 W:Aspergillus_flavus N:C213 N:C29800 W:Bladder_cancer W:Laryngeal_cancer W:Limited-stage_small_cell_lung_carcinoma W:Lung_cancer
+@tw32_spread | path | multi.cancer | L
+Tends to enter veins and spread by blood: Follicular thyroid cancer | Choriocarcinoma | Renal cell carcinoma | Hepatocellular carcinoma
+Usually reaches lymph nodes first: Papillary thyroid cancer | Seminoma | Squamous cancer of the tongue | Breast carcinoma
+Known for seeding the spinal fluid: Medulloblastoma | Choroid plexus carcinoma | Pineoblastoma | Atypical teratoid tumor
+Invades locally, rarely spreads far: Basal cell carcinoma | Ameloblastoma | Desmoid tumor | Dermatofibrosarcoma
+> Carcinomas usually go to lymph nodes and sarcomas to the blood, but four carcinomas break the rule: follicular thyroid, renal cell, hepatocellular and choriocarcinoma.
+~ W:Thyroid_cancer N:C2948 W:Renal_cell_carcinoma W:Hepatocellular_carcinoma W:Papillary_thyroid_cancer W:Scrotal_ultrasound W:Neck_dissection W:Axilla W:Medulloblastoma W:Choroid_plexus_carcinoma W:Pineoblastoma W:Atypical_teratoid_rhabdoid_tumor W:Basal-cell_carcinoma W:Ameloblastoma N:C9182 N:C4683
+@tw32_germline | gen path | multi.cancer | H
+Inherited RB1 mutation: Leukocoria | High risk of osteosarcoma | E2F is set free | Eye tumor plus pineal tumor
+Inherited NF2 mutation: Tumors on both hearing nerves | Meningioma | Early cataract | Loss of merlin
+Inherited CDH1 mutation: Lobular breast cancer | Signet ring stomach cancer | Loss of E-cadherin | Stomach removed as prevention
+Inherited BRCA2 mutation: Breast cancer in a man | Fallopian tube cancer | Sensitive to olaparib | Fanconi anemia if both are hit
+> Breast cancer alone does not name the gene. The lobular type with diffuse stomach cancer points to CDH1; breast cancer in a man, or with ovarian or pancreatic cancer, points to BRCA2.
+~ W:Retinoblastoma M:D012175 W:Osteosarcoma W:Neurofibromatosis_type_II H:OMIM:101000 N:C41424 W:Hereditary_diffuse_gastric_cancer D:0080764 N:C36101 N:C19636 W:BRCA_mutation W:Olaparib
+@tw32_celltype | histo path | multi.cancer | H
+Small round blue cell tumor: Neuroblastoma | Ewing sarcoma | Retinoblastoma | Wilms tumor
+Spindle cell tumor of soft tissue: Leiomyosarcoma | Kaposi sarcoma | Gastrointestinal stromal tumor | Fibrosarcoma
+Germ cell tumor: Embryonal carcinoma | Choriocarcinoma | Yolk sac tumor | Seminoma
+Glial tumor: Glioblastoma | Ependymoma | Oligodendroglioma | Pilocytic astrocytoma
+> Names mislead. Glioblastoma grows from glia, but neuroblastoma and retinoblastoma are small round blue cell tumors of children. Ewing is a sarcoma, yet its cells are round, not spindle-shaped.
+~ W:Germ_cell_tumor N:C3011 W:Desmoplastic_small-round-cell_tumor W:Ewing_sarcoma M:D012175 W:Retinoblastoma W:Leiomyosarcoma W:Kaposi's_sarcoma W:Gastrointestinal_stromal_tumor W:Fibrosarcoma N:C3752 W:Germ_cell_tumor N:C9309 W:Choriocarcinoma W:Endodermal_sinus_tumor W:Glioma W:Ependymoma W:Glioblastoma W:Pilocytic_astrocytoma W:Oligodendroglioma

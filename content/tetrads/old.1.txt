@@ -1,0 +1,135 @@
+@tv1_bias | stats | stats.design | H
+Wrong mix of people, no screening involved: Berkson bias | Healthy worker effect | Participants drop out | Participants decline
+Distorts what gets reported or measured: Recall bias | Observer bias | Social desirability bias | Hawthorne effect
+Flatters an early-detection program: Lead time bias | Length time bias | Overdiagnosis | Healthy screenee effect
+Built into a trial to keep it fair: Randomization | Blinding | Allocation concealment | Crossover to own control
+> Lead time only starts the clock sooner. Length time picks out slow tumors. The healthy screenee effect is a selection bias too, but only screening brings it in.
+~ W:Berkson's_paradox M:D015989 O:population-health/12-5-epidemiologic-measures W:Observational_methods_in_psychology W:Social-desirability_bias W:Hawthorne_effect W:Lead_time_bias W:Length_time_bias W:Overdiagnosis W:Screening_(medicine) W:Randomized_controlled_trial W:Blinded_experiment W:Crossover_study
+
+@tv1_anemia | path | heme.anemia | H
+Small, pale red cells: Iron deficiency | Beta thalassemia trait | Lead poisoning | X-linked sideroblastic anemia
+Large red cells: Folate deficiency | Pernicious anemia | Orotic aciduria | Hydroxyurea
+Hemolysis from an inherited defect: Hereditary spherocytosis | G6PD deficiency | Pyruvate kinase deficiency | Sickle cell disease
+Hemolysis acquired during life: Mechanical heart valve | TTP | Malaria | PNH
+> PNH is a defect of the red cell itself, yet it is acquired. Orotic aciduria is inherited and megaloblastic, and folate does not correct it.
+~ M:D018798 W:Beta_thalassemia W:Microcytic_anemia D:0060063 W:Sideroblastic_anemia W:Folate_deficiency N:C13112 W:Pernicious_anemia W:Orotic_aciduria H:OMIM:258900 W:Hydroxycarbamide D:12971 N:C97074 N:C98933 M:D005955 N:C99037 H:OMIM:603903 W:Artificial_heart_valve W:Schistocyte N:C143874 M:D000743 W:Hemolysis W:Paroxysmal_nocturnal_hemoglobinuria
+
+@tv1_smear | histo path | heme.normal | H
+Inclusion inside a red cell: Howell-Jolly body | Heinz body | Basophilic stippling | Pappenheimer body
+Red cell with an odd outline or pattern: Bite cell | Spur cell | Target cell | Teardrop cell
+Abnormal cell of the lymphocyte line: Reed-Sternberg cell | Hairy cell | Smudge cell | Sézary cell
+Seen in myeloblasts or neutrophils: Auer rod | Döhle body | Toxic granulation | Pseudo-Pelger-Huët nucleus
+> A Heinz body is clumped hemoglobin. A bite cell is what is left after a splenic macrophage removes that clump. Teardrop cells point to a scarred marrow.
+~ W:Howell–Jolly_body W:Heinz_body W:Basophilic_stippling W:Pappenheimer_bodies W:Degmacyte W:Glucose-6-phosphate_dehydrogenase_deficiency N:C12523 W:Codocyte W:Dacrocyte W:Reed–Sternberg_cell W:Hairy_cell_leukemia W:Chronic_lymphocytic_leukemia N:C36722 N:C25287 W:Döhle_bodies W:Toxic_granulation M:D010381 N:C187823
+
+@tv1_glucose_drugs | pharm | endo.drugs | H
+Shuts a potassium channel on beta cells: Glyburide | Glipizide | Repaglinide | Nateglinide
+Works through the incretin system: Liraglutide | Sitagliptin | Exenatide | Tirzepatide
+Blocks a gut enzyme or kidney transporter: Acarbose | Miglitol | Dapagliflozin | Ertugliflozin
+Makes tissues respond better to insulin: Metformin | Pioglitazone | Rosiglitazone | Exercise
+> The letters "gli" say nothing about the target: glipizide, repaglinide, sitagliptin, miglitol, dapagliflozin and pioglitazone all have them.
+~ N:C29076 W:Sulfonylurea W:Glipizide W:Repaglinide W:Nateglinide W:Liraglutide W:Sitagliptin W:Exenatide W:Incretin W:Tirzepatide N:C983 N:C61847 N:C78126 W:Ertugliflozin M:D008687 N:C129316 W:Rosiglitazone W:Diabetes_medication W:Hyperinsulinemia
+
+@tv1_gut_origin | anat | gi.normal | H
+Grows from the foregut: Stomach | Liver | Pancreas | Proximal duodenum
+Grows from the midgut: Distal duodenum | Cecum | Appendix | Proximal transverse colon
+Grows from the hindgut: Distal transverse colon | Descending colon | Sigmoid colon | Upper anal canal
+Grows from mesoderm, not gut tube: Spleen | Kidney | Ureter | Adrenal cortex
+> The spleen gets its blood from the celiac trunk like a foregut organ, but it forms in the mesoderm of the dorsal mesentery.
+~ W:Foregut W:Midgut W:Development_of_the_digestive_system W:Hindgut N:C34188 W:Spleen W:Intermediate_mesoderm W:Kidney_development W:Mesoderm M:D000302
+
+@tv1_genomes | micro | multi.virus | H
+DNA genome: Adenovirus | Parvovirus B19 | Hepatitis B | Molluscum contagiosum
+Plus-sense RNA genome in one piece: Poliovirus | Hepatitis C | Rubella | Dengue
+Negative-sense RNA genome in one piece: Measles | Rabies | Ebola | Parainfluenza
+RNA genome split into segments: Influenza A | Rotavirus | Hantavirus | Lassa
+> Segments let two strains of influenza A swap pieces when they infect the same cell. That swap is reassortment, and it needs a segmented genome.
+~ W:Adenoviridae N:C89772 W:Parvovirus_B19 M:D015613 N:C112357 N:C14259 N:C14312 N:C77198 N:C112266 W:Positive-strand_RNA_virus W:Measles N:C112405 W:Zaire_ebolavirus N:C14254 W:Orthomyxoviridae W:Reassortment W:Virus W:Double-stranded_RNA_viruses W:Orthohantavirus W:Lassa_fever
+
+@tv1_fungi | micro | multi.fungi | H
+Thermally dimorphic: Histoplasma | Blastomyces | Coccidioides | Sporothrix
+Invasive mold when immunity is weak: Aspergillus | Mucor | Rhizopus | Fusarium
+Lives on keratin of skin, hair or nail: Trichophyton rubrum | Trichophyton tonsurans | Microsporum canis | Epidermophyton floccosum
+Yeast that is not thermally dimorphic: Malassezia | Cryptococcus neoformans | Candida glabrata | Candida auris
+> Two skin organisms mislead here. Malassezia is a yeast that needs lipid, not a dermatophyte, and Sporothrix is a mold outside and a yeast in tissue.
+~ W:Dimorphic_fungus W:Histoplasma_capsulatum N:C117352 W:Blastomycosis W:Coccidioidomycosis N:C127301 N:C127749 W:Aspergillosis W:Zygomycosis O:microbiology/22-4-respiratory-mycoses W:Fusarium W:Dermatophyte N:C127754 W:Tinea_capitis N:C127685 W:Epidermophyton_floccosum N:C127292 W:Malassezia W:Cryptococcus_neoformans W:Candida_glabrata W:Candida_auris
+
+@tv1_nephron_drugs | pharm | renal.drugs | H
+Blocks Na-K-2Cl in the thick ascending limb: Furosemide | Bumetanide | Torsemide | Ethacrynic acid
+Blocks Na-Cl in the distal tubule: Hydrochlorothiazide | Chlorthalidone | Metolazone | Indapamide
+Blocks sodium entry in the collecting duct: Amiloride | Triamterene | Trimethoprim | Pentamidine
+Blocks the aldosterone receptor: Spironolactone | Eplerenone | Finerenone | Drospirenone
+> Ethacrynic acid is a loop drug with no sulfonamide group. Trimethoprim is an antibiotic and drospirenone a progestin, yet both can raise potassium.
+~ M:D064466 W:Furosemide M:D000077786 N:C485 M:D004976 O:pharmacology/34-2-loop-diuretics O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics N:C47449 N:C650 W:Indapamide W:Potassium-sparing_diuretic W:Epithelial_sodium_channel W:Trimethoprim W:Hyperkalemia W:Mineralocorticoid_receptor W:Drospirenone
+
+@tv1_antigen | immuno path | multi.immune | H
+Autoantibody hits an enzyme: Diffuse scleroderma | Microscopic polyangiitis | Hashimoto thyroiditis | Dermatitis herpetiformis
+Autoantibody hits a cell-surface receptor: Graves disease | Myasthenia gravis | Membranous nephropathy | Encephalitis with teratoma
+Autoantibody hits an adhesion or matrix part: Pemphigus vulgaris | Pemphigus foliaceus | Bullous pemphigoid | Goodpasture syndrome
+Hits a nuclear target that is no enzyme: Lupus | Drug-induced lupus | Limited scleroderma | MCTD
+> Diffuse scleroderma goes with antibody to topoisomerase I, a nuclear enzyme. The limited form goes with antibody to the centromere.
+~ W:Scleroderma W:Antinuclear_antibody W:Microscopic_polyangiitis W:Myeloperoxidase W:Thyroid_peroxidase W:Dermatitis_herpetiformis M:D006111 M:D020720 D:437 W:Membranous_glomerulonephritis N:C94853 M:D051184 W:Pemphigus_foliaceus W:Pemphigoid W:Goodpasture_syndrome N:C114565 W:Drug-induced_lupus_erythematosus W:CREST_syndrome N:C121325 W:Mixed_connective_tissue_disease
+
+@tv1_arches | anat | dev.embryo | H
+First pharyngeal arch: Incus | Tensor tympani | Mylohyoid | Anterior digastric
+Second pharyngeal arch: Stapes | Stapedius | Stylohyoid | Posterior digastric
+Pharyngeal pouch: Middle ear cavity | Palatine tonsil | Thymus | Inferior parathyroid
+Neural crest, outside the arches: Melanocyte | Schwann cell | Adrenal medulla | Dorsal root ganglion
+> The nerve settles it. The anterior digastric and tensor tympani use the trigeminal nerve (first arch); the posterior digastric and stapedius use the facial nerve (second arch).
+~ W:Pharyngeal_arch W:Malleus N:C34175 W:Tensor_tympani_muscle W:Trigeminal_motor_nucleus W:Facial_nerve W:Digastric_muscle N:C34176 W:Pharyngeal_pouch_(embryology) W:Neural_crest W:Dorsal_root_ganglion W:Ectoderm
+
+@tv1_sugar_enzymes | biochem | multi.biochem | H
+One-way step of glycolysis: Hexokinase | Glucokinase | Phosphofructokinase-1 | Pyruvate kinase
+Used to make new sugar, not to burn it: Pyruvate carboxylase | PEP carboxykinase | Glucose-6-phosphatase | Fructose-1,6-bisphosphatase
+Citric acid cycle: Citrate synthase | Isocitrate dehydrogenase | Succinate dehydrogenase | Fumarase
+Pentose phosphate pathway: G6PD | Transketolase | Transaldolase | Phosphogluconate dehydrogenase
+> G6PD and glucose-6-phosphatase share a substrate, not a job. Muscle lacks glucose-6-phosphatase, so its glycogen cannot feed the blood.
+~ W:Glycolysis W:Pyruvate_kinase W:Glucokinase W:Gluconeogenesis W:Pyruvate_carboxylase O:organic-chemistry/29-8-carbohydrate-biosynthesis-gluconeogenesis W:Mitochondrial_matrix O:organic-chemistry/29-7-the-citric-acid-cycle W:Pentose_phosphate_pathway W:Phosphogluconate_dehydrogenase_(decarboxylating) W:Inborn_errors_of_carbohydrate_metabolism
+
+@tv1_storage | biochem gen | multi.genetic | H
+Sphingolipid builds up: Gaucher disease | Fabry disease | Tay-Sachs disease | Metachromatic leukodystrophy
+Glycosaminoglycan builds up: Hurler syndrome | Hunter syndrome | Sanfilippo syndrome | Morquio syndrome
+Glycogen builds up: Pompe disease | Cori disease | Hers disease | McArdle disease
+Peroxisome fault: Zellweger syndrome | Refsum disease | Adrenoleukodystrophy | Rhizomelic chondrodysplasia
+> Pompe disease is lysosomal like the first two groups, but what fills the lysosome is glycogen. The two leukodystrophies here differ: one is lysosomal, one peroxisomal.
+~ D:1926 D:14499 M:D000795 M:D005678 D:10581 W:Hurler_syndrome W:Hunter_syndrome D:12801 M:D009085 M:D006009 M:D006010 M:D006013 M:D006012 W:Peroxisomal_disorder M:D012035 D:0050444 M:D000074063 D:10588 N:C85047
+
+@tv1_eicosanoid | pharm | multi.pharm | H
+Stands in for a prostaglandin: Misoprostol | Latanoprost | Alprostadil | Epoprostenol
+Blocks cyclooxygenase: Ketorolac | Indomethacin | Celecoxib | Aspirin
+Oral drug for long-term asthma or COPD: Zileuton | Montelukast | Roflumilast | Theophylline
+Blocks a histamine receptor: Famotidine | Cetirizine | Hydroxyzine | Promethazine
+> Zileuton blocks 5-lipoxygenase, not cyclooxygenase. Misoprostol and famotidine both cut stomach acid, but only misoprostol acts as a prostaglandin.
+~ M:D016595 N:C29151 W:Prostaglandin_E1 N:C61748 N:C1219 W:Indometacin W:Ibuprofen N:C1728 W:Aspirin W:Zileuton W:Montelukast W:Roflumilast W:Theophylline O:pharmacology/25-3-xanthines-leukotriene-modifiers-and-mast-cell-stabilizers N:C29045 N:C1042 N:C29103 W:Promethazine
+
+@tv1_vessel_tone | physio pharm | cardio.drugs | H
+Relaxes vessels by raising cGMP: Nitric oxide | Nitroglycerin | Sildenafil | Nesiritide
+Relaxes vessels by raising cAMP: Prostacyclin | Milrinone | Fenoldopam | Adenosine at A2A
+Relaxes vessels by blocking calcium entry: Nifedipine | Nicardipine | Amlodipine | Diltiazem
+Tightens vessels: Endothelin-1 | Angiotensin II | Thromboxane A2 | Vasopressin
+> Sildenafil and milrinone both block a phosphodiesterase. Sildenafil blocks type 5 and saves cGMP; milrinone blocks type 3 and saves cAMP, so it also strengthens the heartbeat.
+~ N:C29294 N:C61940 N:C47636 W:Prostacyclin_receptor N:C61848 W:Fenoldopam W:Adenosine_A2A_receptor W:Nifedipine W:Nicardipine N:C61635 W:Vasospasm W:Diltiazem W:Endothelin W:Angiotensin_II_receptor W:Thromboxane_receptor W:Vasopressin_receptor W:Vasopressin_receptor_1A
+
+@tv1_lung_tests | physio path | pulm.restrict | H
+Obstructive disease: Asthma | Emphysema | Bronchiectasis | Chronic bronchitis
+Restriction, disease in the lung tissue: Idiopathic pulmonary fibrosis | Asbestosis | Sarcoidosis | Radiation fibrosis
+Restriction from outside the lung tissue: Scoliosis | Obesity | Ascites | Pleural thickening
+Raises CO uptake on the DLCO test: Polycythemia | Exercise | Left-to-right shunt | Alveolar hemorrhage
+> Both kinds of restriction shrink the lung volumes, but only scarred tissue thickens the wall that gas must cross. More red cells or more blood in the lung raise CO uptake.
+~ W:Obstructive_lung_disease N:C84475 W:Restrictive_lung_disease N:C91762 W:Pulmonary_fibrosis W:Interstitial_lung_disease W:Diffusing_capacity_for_carbon_monoxide
+
+@tv1_lung_zones | path | pulm.chest | H
+Damage mostly in the upper lung: Silicosis | Chronic tuberculosis | Ankylosing spondylitis | Centrilobular emphysema
+Damage mostly in the lower lung: Asbestosis | Idiopathic pulmonary fibrosis | Aspiration while upright | Panlobular emphysema
+Causes a transudate: Heart failure | Cirrhosis | Nephrotic syndrome | Peritoneal dialysis
+Causes an exudate: Empyema | Rheumatoid pleuritis | Pulmonary embolism | Pleural metastases
+> Two splits to keep: silica scars high and asbestos scars low; smoking emphysema sits high and alpha-1 antitrypsin emphysema low. A lung clot leaks an exudate, not a transudate.
+~ D:10325 W:Tuberculosis W:Ankylosing_spondylitis W:Emphysema W:Asbestosis W:Idiopathic_pulmonary_fibrosis W:High-resolution_computed_tomography W:Pulmonary_aspiration W:Pleural_effusion W:Thoracentesis
+
+@tv1_ovary_mass | path | female.tumor | H
+Germ cell tumor: Dermoid cyst | Dysgerminoma | Struma ovarii | Yolk sac tumor
+Surface epithelial tumor: Serous cystadenoma | Brenner tumor | Endometrioid carcinoma | Clear cell carcinoma
+Sex cord-stromal tumor: Thecoma | Fibroma | Granulosa cell tumor | Sertoli-Leydig cell tumor
+Not a neoplasm at all: Endometrioma | Theca lutein cyst | Corpus luteum cyst | Follicular cyst
+> Names mislead. A dermoid cyst is a teratoma, so a true tumor. An endometrioma is endometriosis, while an endometrioid carcinoma is a cancer of the surface epithelium.
+~ W:Teratoma W:Germ_cell_tumor N:C8106 N:C7468 N:C8107 N:C4511 N:C4381 N:C6257 N:C40076 N:C39950 N:C4862 N:C7288 D:2997 N:C4069 W:Theca_lutein_cyst W:Corpus_luteum_cyst W:Follicular_cyst_of_ovary W:Ovarian_cyst

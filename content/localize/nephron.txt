@@ -3,7 +3,7 @@
 %site glom | Glomerulus {glomeruli, glomerular capillaries, glomerular tuft} | 1 | Cortex | Flat cells | Yes
 %site pct | Proximal convoluted tubule {proximal tubule, pct} | 2 | Cortex | Cuboidal or columnar cells | Yes
 %site tdl | Thin descending limb {descending limb of henle, thin descending loop of henle, descending limb, descending limb of the loop of henle} | 3 | Medulla | Flat cells | Yes
-%site tal | Thick ascending limb {thick ascending loop of henle, ascending limb, tal, thick ascending limb of the loop of henle} | 4 | Cortex and medulla | Cuboidal or columnar cells | No
+%site tal | Thick ascending limb {thick ascending loop of henle, tal, thick limb, thick ascending limb of the loop of henle} | 4 | Cortex and medulla | Cuboidal or columnar cells | No
 %site mac | Macula densa | 5 | Cortex | Cuboidal or columnar cells | No
 %site dct | Distal convoluted tubule {dct, distal tubule} | 6 | Cortex | Cuboidal or columnar cells | No
 %site cdp | Collecting duct, principal cell {principal cell, principal cells} | 7 | Cortex and medulla | Cuboidal or columnar cells | No
@@ -96,7 +96,7 @@ Potassium is low, with metabolic alkalosis.
 Blood pressure is normal although renin and aldosterone are high.
 The mother had excess amniotic fluid in the pregnancy.
 Urine calcium is high, as if the child took furosemide.
-> Bartter syndrome copies a loop diuretic. High urine calcium helps separate it from Gitelman syndrome, where urine calcium is low.
+> Bartter syndrome copies a loop diuretic. Normal or high urine calcium helps separate it from Gitelman syndrome, where urine calcium is low.
 ~ W:Bartter_syndrome W:Gitelman_syndrome
 
 @l_neph_diluting | physio | renal.normal | H | tal
@@ -158,7 +158,7 @@ Potassium is low, with metabolic alkalosis.
 Renin and aldosterone are both low.
 Amiloride works, but spironolactone does not.
 A sodium channel escapes breakdown and stays on the cell surface.
-> Liddle syndrome looks like high aldosterone with none present: ENaC stays on the surface, so sodium is kept and potassium is lost.
+> Liddle syndrome looks like high aldosterone, yet aldosterone is low: ENaC stays on the surface, so sodium is kept and potassium is lost.
 ~ W:Liddle's_syndrome W:Collecting_duct_system
 
 @l_neph_siadh | physio path | endo.pituitary | H | cdp
@@ -176,7 +176,7 @@ She has a metabolic acidosis with a normal anion gap.
 Her potassium is low.
 Her urine pH stays at 6.5 despite the acidosis.
 The faulty cell should pump hydrogen ions into the lumen.
-> Distal (type 1) renal tubular acidosis: hydrogen cannot be secreted, so urine stays alkaline and stones form.
+> Distal (type 1) renal tubular acidosis: hydrogen cannot be secreted, so the urine cannot be made acid and calcium phosphate stones form.
 ~ W:Distal_renal_tubular_acidosis W:Renal_tubular_acidosis N:C13146
 
 @l_neph_papnecrosis | path | renal.tubule | H | papilla
@@ -210,7 +210,7 @@ He has smoked for 40 years.
 He also worked in a dye factory.
 Cystoscopy shows a papillary growth near the trigone.
 > Urothelial (transitional cell) carcinoma. Smoking is the main risk; aromatic amines in dyes and past cyclophosphamide add to it.
-~ W:Bladder_cancer W:Transitional_cell_carcinoma W:Bladder
+~ W:Bladder_cancer W:Cyclophosphamide W:Transitional_cell_carcinoma W:Bladder
 
 @l_neph_acrolein | pharm path | renal.drugs | H | blad
 A woman on chemotherapy has bloody, painful urine.

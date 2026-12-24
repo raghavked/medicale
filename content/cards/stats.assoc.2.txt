@@ -1,0 +1,221 @@
+@ Attributable risk percent
+1 Shows an association but does not prove that the exposure caused the disease ~O:population-health/12-5-epidemiologic-measures
+2 Used when an exposure raises the risk rather than lowers it ~W:Attributable_fraction_among_the_exposed
+2 Suits a single exposure but works poorly when several exposures act together ~O:population-health/12-5-epidemiologic-measures
+2 Takes the incidence in unexposed people as the expected background level ~O:population-health/12-5-epidemiologic-measures
+3 Its mirror image for a helpful exposure is the relative risk reduction ~W:Preventable_fraction_among_the_unexposed
+4 Divides the excess incidence in exposed people by their total incidence ~O:population-health/12-5-epidemiologic-measures W:Attributable_fraction_among_the_exposed
+5 Is 64% when incidence is 41.67 in the exposed and 15 in the unexposed ~O:population-health/12-5-epidemiologic-measures
+5 Proportion of cases in the exposed group that is due to the exposure ~W:Attributable_fraction_among_the_exposed
+! Risk difference, Population attributable risk, Relative risk, Relative risk reduction, Odds ratio, Number needed to harm
+> Excess incidence over total incidence in the exposed: from 41.67 and 15, (41.67 − 15) / 41.67 = 64%. ~O:population-health/12-5-epidemiologic-measures
+
+@ Rare disease assumption
+1 Usually reasonable in medical research, but misleading when it does not apply ~W:Odds_ratio
+2 Leaned on in studies that pick sick and healthy people first and then compare past exposure ~W:Rare_disease_assumption W:Case–control_study
+3 Nested case-control studies can do without it ~W:Case–control_study
+3 Can fail at an overall prevalence of 9% if 40% of the exposed people are ill ~W:Rare_disease_assumption
+3 Badly violated by deaths on the Titanic, where more than half of the passengers died ~W:Odds_ratio
+4 Commonly accepted when prevalence is 10% or less ~W:Rare_disease_assumption
+4 When it does not hold, the odds ratio can overestimate the relative risk ~W:Odds_ratio
+5 Lets the odds ratio stand in for the relative risk ~W:Odds_ratio W:Rare_disease_assumption
+! Proportional hazards assumption, Hardy-Weinberg equilibrium, Null hypothesis, Base rate fallacy, Central limit theorem
+> Few cases: odds ratio is close to relative risk. Many cases: the odds ratio exaggerates the effect. ~W:Odds_ratio
+
+@ Absolute risk
+1 A probability that can be given for almost any health event ~W:Absolute_risk
+2 One of the easiest ways to explain a health danger to the general public ~W:Absolute_risk
+2 Should be reported next to the relative measures of a randomized trial ~W:Relative_risk
+2 If it is low to begin with, a striking relative effect may mean little for public health ~W:Relative_risk
+2 A hazard ratio by itself tells nothing about it ~W:Hazard_ratio
+4 Was 154 out of 462 for death among women on the Titanic ~W:Odds_ratio
+4 Is 2.8% when 28 of 1,000 people develop a condition within two years ~W:Incidence_(epidemiology) W:Absolute_risk
+5 Number of people in a group who had the event divided by everyone in that group ~W:Absolute_risk
+! Relative risk, Odds ratio, Hazard ratio, Absolute risk reduction, Number needed to treat
+> A relative risk says how many times; the absolute risk says how many people. Report both. ~W:Relative_risk W:Absolute_risk
+
+@ Protective factor
+1 Can be a habit, an environmental exposure or an inherited trait ~M:D065840
+1 Identified on the basis of epidemiologic evidence ~M:D065840
+3 Caregivers can boost it by teaching a child to regulate emotions ~O:lifespan-development/8-5-atypical-development-and-interventions-in-middle-childhood
+3 Community programs and access to treatment play this role against addiction ~O:introduction-behavioral-neuroscience/14-4-neurobiology-of-addiction
+4 Acts as a buffer against major stressors in the diathesis-stress model ~W:Diathesis–stress_model
+4 Social support and access to therapy play this role against suicide ~W:Suicide
+4 A strong peer network is one for a child with a family history of depression ~W:Diathesis–stress_model
+5 An exposure of this kind has a rate ratio below 1 for the disease ~O:population-health/12-5-epidemiologic-measures
+5 Lowers the chance of a bad health outcome ~W:Protective_factor
+! Risk factor, Confounder, Diathesis, Stressor, Perpetuating factor
+> Risk factors push the relative risk above 1; protective factors pull it below 1. ~O:population-health/12-5-epidemiologic-measures W:Protective_factor
+
+@ Cox regression
+1 Accepts categorical predictors coded as 0 or 1 ~W:Survival_analysis
+2 Can include additional covariates such as tumor thickness ~W:Survival_analysis
+2 Generally more reliable when its variables are normally distributed ~W:Survival_analysis
+3 Unsuitable if an operation carries high early danger but an excellent long-term outcome ~W:Hazard_ratio
+4 The log-rank test is a special case of it ~W:Survival_analysis
+4 Links a quantitative predictor such as age or white blood count to survival time ~W:Survival_analysis
+4 Assumes that the effect of each factor on the event rate does not change over time ~M:D016016
+5 A survival model that yields a hazard ratio, such as 1.94 for men versus women with melanoma ~W:Survival_analysis
+! Logistic regression, Linear regression, Kaplan-Meier curve, Chi-squared test, Analysis of variance
+> Kaplan-Meier draws survival, log-rank compares groups, and Cox adds covariates and gives a hazard ratio. ~W:Survival_analysis
+
+@ Incidence rate ratio
+1 Helps search for a causal link between a risk factor and an outcome ~W:Rate_ratio
+1 A value of 1 means that both groups are at equal risk ~O:population-health/12-5-epidemiologic-measures
+2 A value below 1 suggests that the exposure may protect against the disease ~O:population-health/12-5-epidemiologic-measures
+2 Is 2.4 when 129 flu deaths per 500,000 people one year become 310 per 502,000 the next ~O:population-health/12-5-epidemiologic-measures
+2 Can be estimated by the odds ratio in some newer types of case-control study ~W:Case–control_study
+4 The denominators on both sides are person-time, not a count of people ~W:Rate_ratio W:Incidence_(epidemiology)
+5 New cases per person-year in the exposed divided by new cases per person-year in the unexposed ~W:Rate_ratio O:population-health/12-5-epidemiologic-measures
+! Relative risk, Odds ratio, Hazard ratio, Prevalence ratio, Attributable risk
+> People as the denominator give a relative risk; person-years give a rate ratio. ~W:Rate_ratio W:Relative_risk
+
+@ Control event rate
+1 May count deaths, side effects or responses to a drug ~W:Experimental_event_rate
+2 One of two figures in a trial that are needed to work out the number needed to treat ~W:Experimental_event_rate W:Risk_difference
+2 If it differs from that of the trial, the number needed to treat should not be carried over ~W:Effect_Model_law
+3 Goes on the x-axis when a meta-analysis plots each trial as one dot ~W:Effect_Model_law
+4 Is 4/25 when the outcome strikes 4 of 25 people on placebo and 12 of 25 people on the drug ~W:Experimental_event_rate
+4 Was 0.78 per 100 patient-years for clots on placebo, against 1.50 on rofecoxib ~W:Rofecoxib
+4 Multiply it by the relative risk reduction and take 1 over the result to get the NNT ~W:Population_impact_measure
+5 How often the outcome occurs in trial patients on placebo or traditional treatment ~W:Experimental_event_rate
+! Experimental event rate, Absolute risk reduction, Relative risk reduction, Relative risk, Number needed to harm
+> Control event rate minus experimental event rate is the absolute risk reduction when a treatment helps. ~W:Experimental_event_rate W:Risk_difference
+
+@ Area under the ROC curve
+1 A single number that sums up diagnostic ability ~W:Total_operating_characteristic
+2 The highest value marks the better of two diagnostic classifiers ~W:Partial_Area_Under_the_ROC_Curve
+2 Two tests can share a value of 0.75 although their graphs have different shapes ~W:Total_operating_characteristic
+3 Can mislead because it counts regions where false positives are too frequent for real use ~W:Partial_Area_Under_the_ROC_Curve
+4 Equivalent to the U statistic of the Mann-Whitney test ~W:Mann–Whitney_U_test
+5 Is 0.5 for a test that is no better than chance ~W:Receiver_operating_characteristic
+5 Probability that a random sick person scores higher than a random healthy person ~W:Receiver_operating_characteristic W:Total_operating_characteristic
+! Sensitivity, Positive predictive value, Likelihood ratio, Youden index, Accuracy
+> 0.5 is a coin flip and 1 is perfect; it judges a test over all cutoffs rather than one. ~W:Receiver_operating_characteristic W:Partial_Area_Under_the_ROC_Curve
+
+@ Confirmatory test
+1 Checks whether a substance, organism or condition is really present ~N:C181549
+3 Often costs more and takes longer than the test done before it ~O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+3 For a flagged newborn, it may be an enzyme study or a search for the mutation ~W:Newborn_screening
+3 Until it comes back positive, the diagnosis is not definitive ~O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+4 VDRL is sensitive enough to screen with; a more specific assay takes this role ~W:Venereal_Disease_Research_Laboratory_test
+4 The hepatitis C RNA assay serves as this after antibodies are found ~O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+4 FTA-ABS serves as this after a reactive RPR ~W:Fluorescent_treponemal_antibody_absorption_test
+5 Done after a positive screen to rule out a false positive ~O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+! Screening test, Point-of-care test, Provocation test, Home self-test, Pooled testing
+> Screen with a sensitive test, then confirm positives with a specific one. ~W:Venereal_Disease_Research_Laboratory_test O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+
+@ Inter-rater reliability
+1 A rating scale that lacks it is not a valid test ~W:Inter-rater_reliability
+2 Rarely a concern for simple counting tasks ~W:Inter-rater_reliability
+3 Most useful when the responses being scored are subjective ~W:Psychological_statistics
+3 Rises on the modified Rankin Scale with a structured questionnaire and multimedia training ~W:Modified_Rankin_Scale
+3 Simple percent agreement flatters it when there are only two or three categories ~W:Inter-rater_reliability
+4 Cohen kappa and Fleiss kappa are used to measure it ~W:Inter-rater_reliability
+4 Two clinicians agree on the depression scores of the same patient ~W:Inter-rater_reliability
+5 Degree to which different observers agree on what they saw ~O:psychology-2e/2-3-analyzing-findings
+! Test-retest reliability, Internal consistency, Parallel forms reliability, Construct validity, Criterion validity
+> Different observers, same subject: inter-rater. Same instrument, different days: test-retest. ~N:C78688 N:C78689
+
+@ Cohen kappa
+1 Used to judge the reliability of ratings ~W:Inter-rater_reliability
+1 Cannot go above +1 or below −1 ~W:Inter-rater_reliability
+2 In its original form, ignores any natural order among the categories ~W:Inter-rater_reliability
+3 Gets very high only if the condition is present in close to 50% of cases ~W:Inter-rater_reliability
+4 Suits nominal yes-or-no ratings, such as whether two doctors both diagnose depression ~W:Inter-rater_reliability
+4 A negative value points to systematic disagreement between raters ~W:Inter-rater_reliability
+5 Agreement between two raters, corrected for the agreement expected by chance ~W:Inter-rater_reliability
+! Cronbach alpha, Pearson correlation coefficient, Percent agreement, Chi-squared statistic, Likelihood ratio
+> Percent agreement counts lucky matches; kappa corrects for them. ~W:Inter-rater_reliability
+
+@ Test-retest reliability
+1 An instrument can have it and still give wrong results every time ~O:psychology-2e/2-3-analyzing-findings
+2 Often assessed with a Pearson correlation coefficient ~W:Psychometrics
+2 A correlation of about 0.7 or higher counts as good ~W:Repeatability
+3 Requires the same instrument, observer, location and conditions ~W:Repeatability
+4 Affected if people remember their original answers at the second administration ~W:Repeatability
+4 Looks low when children's reading truly improves between September and June ~W:Repeatability
+5 The same people get similar scores when they are given the same questionnaire twice ~W:Psychological_statistics O:psychology-2e/2-3-analyzing-findings
+! Inter-rater reliability, Internal consistency, Parallel forms reliability, Split-half reliability, Content validity
+> A low correlation between two sessions can mean a poor test or a real change in the attribute itself. ~W:Repeatability
+
+@ Construct validity
+1 Needs consistent measurement, though consistency alone does not guarantee it ~W:Psychometrics
+2 Factor analysis helps to estimate it ~W:Psychological_statistics
+2 Doubted for the n-back task, which correlates weakly with accepted working memory tests ~W:N-back
+3 Depends on having a detailed theory of the trait being measured ~W:Connor-Davidson_Resilience_Scale
+4 An animal model has it if its mechanism reflects the cause of the human disease ~O:introduction-behavioral-neuroscience/12-1-what-is-stress
+4 Estimated through convergent and discriminant correlations ~W:Psychological_statistics
+4 Scores relate to other psychological measures in the way that theory requires ~W:Psychometrics
+5 The method accurately represents an abstract idea and gives results distinct from measures of other ideas ~N:C78691
+! Content validity, Criterion validity, Face validity, Ecological validity, Test-retest reliability
+> Convergent: agrees with measures of similar traits. Discriminant: differs from measures of other traits. ~W:Psychological_statistics N:C78691
+
+@ Content validity
+1 Considered when the items of a new index are selected ~W:Index_(statistics)
+2 Degree to which an outcome measure corresponds to how patients feel or function in everyday life ~N:C156632
+2 Interviews with patients help show it when a questionnaire is translated ~W:Linguistic_validation
+3 A hiring test earns it when its items come from a job analysis ~W:Psychometrics
+3 Presumed high for a symptom scale whose items are based on the DSM-5 criteria ~W:Somatic_Symptom_Disorder_-_B_Criteria_Scale_(SSD-12)
+4 Subject matter experts evaluate it ~W:Psychological_statistics
+5 The items of a test adequately cover the whole domain being measured ~W:Psychometrics N:C78690
+! Construct validity, Criterion validity, Predictive validity, Test-retest reliability, Internal consistency
+> Ask experts whether the questions cover the whole subject: that is content validity. ~W:Psychological_statistics W:Psychometrics
+
+@ Criterion validity
+1 Used to show that a hiring test is relevant to the job ~W:Personnel_selection
+3 Regression analysis serves to estimate it ~W:Psychological_statistics
+3 A psychopathy inventory shows it by correlating with the gold standard checklist ~W:Psychopathic_Personality_Inventory
+3 Can look backward, as when present symptoms point to past victimization ~W:Psychometrics
+4 High school SAT scores that predict performance in college support it ~W:Psychometrics
+4 Compares a new instrument with a known gold standard for the same concept ~N:C156634
+5 Has a concurrent and a predictive form, depending on when the outside standard is measured ~W:Psychometrics
+! Construct validity, Content validity, Face validity, Test-retest reliability, Internal consistency
+> Standard measured at the same time: concurrent. Standard measured later: predictive. ~W:Psychometrics
+
+@ Reference range
+1 Helps a physician to interpret the test results of a patient ~W:Reference_range
+2 Should come from the laboratory that performed the blood test ~W:Reference_ranges_for_blood_tests
+2 Ideally set separately for each sex and age group ~W:Reference_range
+3 Can differ from the optimal level, most notably for vitamins and blood lipids ~W:Reference_ranges_for_blood_tests
+3 For most hormones, a log-normal distribution gives more accurate limits ~W:Reference_range
+4 A person with a disease may still fall within it, and not everyone outside it is abnormal ~W:Reference_range
+4 Often estimated as the mean ± 1.96 standard deviations of the healthy population ~W:Reference_range
+5 Contains 95% of the values found in healthy people ~W:Reference_range W:Reference_ranges_for_blood_tests
+! Confidence interval, Interquartile range, Therapeutic window, Standard error, Critical value
+> By definition 2.5% of healthy people lie above it and 2.5% below it, so 1 in 20 is flagged without being ill. ~W:Reference_range
+
+@ Decision tree
+1 May overfit the data from which it was built ~W:Recursive_partitioning
+2 Highly visual and easy to interpret ~W:Chi-square_automatic_interaction_detection
+2 Handles continuous variables poorly ~W:Recursive_partitioning
+3 Can set out when to move from watchful waiting to another form of management ~W:Watchful_waiting
+4 Often pruned to control its variance ~W:Bias–variance_tradeoff
+4 Recursive partitioning creates one by splitting patients into ever smaller subgroups ~W:Recursive_partitioning
+4 START triage uses one to tag disaster victims red, yellow, green or black ~O:population-health/32-5-the-nurses-role-in-emergency-preparedness-and-disaster-response
+5 Graphic that shows a series of options as branches ~M:D003663
+! Logistic regression, Forest plot, ROC curve, Funnel plot, Kaplan-Meier curve
+> Regression gives a formula to calculate; a decision tree gives a rule to follow: if finding x, then disease q. ~W:Recursive_partitioning
+
+@ Independent events
+1 Should not be assumed until it has been shown ~O:introductory-statistics-2e/3-2-independent-and-mutually-exclusive-events
+2 Tested in a contingency table with the chi-squared distribution ~O:introductory-statistics-2e/11-3-test-of-independence
+3 Look related if you study only cases in which at least one of them occurred ~W:Berkson's_paradox
+3 Sampling with replacement gives them, but sampling without replacement does not ~O:introductory-statistics-2e/3-2-independent-and-mutually-exclusive-events
+4 Seed color and seed texture qualify, so 3/4 × 3/4 = 9/16 show both dominant traits ~O:biology-2e/12-3-laws-of-inheritance
+5 The probability that both happen is P(A) × P(B) ~O:introductory-statistics-2e/3-2-independent-and-mutually-exclusive-events
+5 Knowing that one occurred does not change the chance of the other ~O:introductory-statistics-2e/3-2-independent-and-mutually-exclusive-events
+! Mutually exclusive events, Dependent events, Complementary events, Linked genes
+> "And" with independent events: multiply. "Or" with mutually exclusive events: add. ~O:biology-2e/12-1-mendels-experiments-and-the-laws-of-probability
+
+@ Youden index
+1 Captures the performance of a yes-or-no test in a single statistic ~W:Youden's_J_statistic
+2 Reaches 1 when there are no false positives and no false negatives ~W:Youden's_J_statistic
+2 Gives equal weight to false positives and false negatives ~W:Youden's_J_statistic
+3 A value below zero suggests that the positive and negative labels were switched ~W:Youden's_J_statistic
+4 Is zero if a test is positive equally often in people with and without the disease ~W:Youden's_J_statistic
+4 Height of a point on the ROC curve above the chance line ~W:Youden's_J_statistic
+5 Its maximum can pick the optimum cutoff on an ROC curve ~W:Youden's_J_statistic
+5 Sensitivity + specificity − 1 ~W:Youden's_J_statistic W:Partial_Area_Under_the_ROC_Curve
+! Area under the ROC curve, Likelihood ratio, Diagnostic odds ratio, Accuracy, Positive predictive value
+> The maximum value picks the optimum cut-off point, giving equal weight to false positives and false negatives. ~W:Youden's_J_statistic

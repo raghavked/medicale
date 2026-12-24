@@ -1,0 +1,119 @@
+@tw22_renal_01 | physio | renal.normal | H
+Glomerular filtration rate: Clearance of inulin | Kf × net pressure | About 125 mL a minute | Creatinine clearance is close
+Renal plasma flow: Clearance of PAH | Blood flow × (1 − hematocrit) | Volume from the Fick principle | About 578 mL/min
+Filtration fraction: Normally about 20% | Inulin over PAH clearance | Increased in severe hemorrhage | Has no units
+Free water clearance: Urine flow minus osmolar part | Positive with dilute urine | Negative if urine concentrated | Zero when urine equals plasma
+> Inulin is only filtered, so its clearance is the GFR. PAH is filtered and secreted until almost none is left, so its clearance is the plasma flow. Divide the first by the second and you get the filtration fraction.
+~ W:Glomerular_filtration_rate W:Filtration_coefficient W:Inulin W:Effective_renal_plasma_flow W:Renal_blood_flow W:Filtration_fraction W:Free_water_clearance O:anatomy-and-physiology-2e/25-5-physiology-of-urine-formation
+
+@tw22_renal_02 | physio anat | renal.normal | H
+Pelvic splanchnic nerves: Parasympathetic | Contract the detrusor | Work through M3 receptors | Opposed by oxybutynin
+Hypogastric nerves: Sympathetic | Relax the detrusor | Close the internal sphincter | Alpha-1 and beta-3 receptors
+Pudendal nerve: Somatic | Closes the external sphincter | Fibers from Onuf's nucleus | Sensation from the perineum
+Pontine micturition center: Barrington nucleus | Lies in the brainstem | Neurons fire to begin voiding | Signals down spinal tracts
+> Storing urine is sympathetic, emptying is parasympathetic, and holding on by will is somatic. The pudendal and pelvic splanchnic nerves both come from S2 to S4, so the level alone does not tell them apart.
+~ W:Urination W:Detrusor_muscle W:Pelvic_splanchnic_nerves W:Internal_urethral_sphincter W:Bladder W:Pudendal_nerve W:Paruresis W:Neurogenic_bladder_dysfunction W:Mirabegron O:anatomy-and-physiology-2e/25-2-gross-anatomy-of-urine-transport
+
+@tw22_renal_03 | path physio | renal.normal | H
+Whole red cells in the urine: Kidney stone | Bladder cancer | IgA nephropathy | Schistosoma haematobium
+Heme pigment without red cells: Crush injury of muscle | Loss of CD59 and DAF | ABO-incompatible transfusion | Fava beans in G6PD deficiency
+Bilirubin in the urine: Stone in the common bile duct | Cancer of the pancreatic head | Dubin-Johnson syndrome | Viral hepatitis
+Dye from a food or a drug: Beets | Rifampin | Phenazopyridine | Doxorubicin
+> A dipstick that reads positive for blood while the microscope shows no red cells means free hemoglobin or myoglobin. Only conjugated bilirubin gets into urine, so hemolysis alone does not put bilirubin there.
+~ W:Hematuria W:Kidney_stone_disease W:Bladder_cancer W:IgA_nephropathy W:Schistosomiasis W:Rhabdomyolysis W:Myoglobinuria W:Hemoglobinuria W:Decay-accelerating_factor W:Acute_hemolytic_transfusion_reaction W:Glucose-6-phosphate_dehydrogenase_deficiency W:Choluria W:Jaundice W:Gallstone W:Pancreatic_cancer W:Dubin–Johnson_syndrome W:Bilirubin_glucuronide W:Beeturia W:Rifampicin W:Phenazopyridine W:Doxorubicin
+
+@tw22_renal_04 | physio | renal.normal | H
+Lumen side, brings sodium in: SGLT2 | NHE-3 | NKCC2 | ENaC
+Lumen side, secretes into the urine: ROMK | Proton ATPase | MATE1 | P-glycoprotein (MDR1)
+Lumen side, reabsorbs without sodium: URAT1 | TRPV5 | Aquaporin-2 | Cubilin
+Blood side of the tubule cell: Sodium-potassium ATPase | Aquaporin-3 | Organic anion transporter 1 | Band 3 (AE1)
+> The pump on the blood side keeps cell sodium low, and that pulls sodium in from the lumen. NHE-3 does two jobs at once, but its hydrogen leaves only because sodium comes in, so it sits with the sodium carriers.
+~ M:D000074083 W:Renal_glucose_reabsorption W:Tubuloglomerular_feedback W:Primary_aldosteronism W:Epithelial_sodium_channel N:C113565 W:Efflux_(microbiology) W:Organic_anion_transporter_1 W:Losartan W:Gout W:Distal_convoluted_tubule W:Aquaporin-2 W:Aquaporin-3 W:Sickle_cell_nephropathy W:Band_3_anion_transport_protein
+
+@tw22_renal_05 | physio path | renal.normal | H
+Low sodium, body short of fluid: Addison disease | Cerebral salt wasting | Salt-wasting kidney disease | Congenital adrenal hyperplasia
+Low sodium, normal body fluid: Inappropriate ADH secretion | Primary polydipsia | Hypothyroidism | Beer potomania
+Low sodium, edema: Heart failure | Cirrhosis | Nephrotic syndrome | Kidney failure
+High sodium: Diabetes insipidus | Drinking seawater | Concentrated bicarbonate | Cannot get to a drink
+> Plasma sodium tells you about water, not about total body salt. A person with heart failure holds extra salt and still has a low sodium, because even more water is held.
+~ W:Hyponatremia W:Hypernatremia W:Primary_polydipsia
+
+@tw22_renal_06 | physio | renal.normal | H
+GFR falls, capillary pressure drops: ACE inhibitor | Ibuprofen | Severe hemorrhage | Renal artery stenosis
+GFR falls, Bowman pressure rises: Stones in both ureters | Enlarged prostate | Posterior urethral valves | Cervical cancer
+GFR falls, less filtering surface: Loss of one kidney | Nodular glomerulosclerosis | Loss of nephrons with age | Focal segmental scarring
+GFR rises: Pregnancy | Early diabetes | High-protein meal | Atrial natriuretic peptide
+> Diabetes sits on both sides: GFR is high at the start, then falls as matrix closes the capillaries. ACE inhibitors open the efferent arteriole, NSAIDs let the afferent one close, and both lower the pressure between them.
+~ W:ACE_inhibitor W:Nonsteroidal_anti-inflammatory_drug W:Azotemia O:pharmacology/33-2-renal-associated-fluid-volume-excess W:Hydronephrosis W:Ureteric_stricture W:Glomerular_filtration_rate W:Filtration_coefficient W:Nephron W:Diabetic_nephropathy W:Focal_segmental_glomerulosclerosis W:Maternal_physiological_changes_in_pregnancy O:pharmacology/34-1-introduction-to-diuretics W:Augmented_renal_clearance W:Protein_toxicity W:Atrial_natriuretic_peptide O:pharmacology/33-1-introduction-to-the-renal-system
+
+@tw22_renal_07 | physio | renal.normal | H
+Made mainly in the kidney: Renin | Erythropoietin | Calcitriol | Uromodulin
+Made mainly in the liver: Angiotensinogen | Urea | Calcifediol | Hepcidin
+Made in the adrenal gland: Aldosterone | Cortisol | DHEA sulfate | Epinephrine
+Made in the hypothalamus: Vasopressin | Oxytocin | CRH | TRH
+> Vitamin D gets its first hydroxyl group in the liver (calcifediol) and its second in the kidney (calcitriol). Renin comes from the kidney, but the protein it cuts comes from the liver.
+~ W:Renin W:Erythropoietin W:Calcitriol M:D058949 W:Angiotensin O:anatomy-and-physiology-2e/24-4-protein-metabolism W:Calcifediol W:Hepcidin W:Dehydroepiandrosterone_sulfate M:D004837 W:Hypothalamus W:Corticotropin-releasing_hormone W:Thyrotropin-releasing_hormone
+
+@tw22_renal_08 | micro path | renal.infect | H
+Acute pyelonephritis: Neutrophil casts | High fever and flank pain | Nitrite and white cells | Pus-filled tubules
+Renal tuberculosis: Needs an acid-fast stain | Caseating granulomas | Spreads by blood from the lung | Sterile pyuria
+Xanthogranulomatous pyelonephritis: Lipid-laden macrophages | Infected obstructing stone | Mistaken for renal carcinoma | Enlarged nonfunctioning kidney
+Interstitial cystitis: Hunner lesions | Pain improves with urination | Mast cells in the bladder wall | No infection can be found
+> White cells in the urine with no growth has two readings here. Tuberculosis needs an acid-fast stain and special culture, while interstitial cystitis is named only after infection has been ruled out.
+~ W:Pyelonephritis W:Urogenital_tuberculosis W:Pyuria W:Tuberculosis W:Mycobacterium_tuberculosis N:C123038 M:D011705 W:Interstitial_cystitis W:Hunner's_ulcer W:Urinary_tract_infection
+
+@tw22_renal_09 | pharm | renal.infect | H
+Nitrofurantoin: Pulmonary fibrosis | Not used in kidney problems | Reduced form damages DNA | Stocking-glove numbness
+Trimethoprim-sulfamethoxazole: Raises serum potassium | Blocks folate in two steps | Displaces newborn's bilirubin | Stevens-Johnson syndrome
+Ciprofloxacin: Inhibits DNA gyrase | Achilles tendon rupture | Not to be taken with antacids | Prolongs the QT interval
+Fosfomycin: Inactivates MurA | Usually one oral dose | Blocks cell wall synthesis | Competes with PEP
+> Two of these drugs injure bacterial DNA in different ways: nitrofurantoin turns into a reactive form inside the cell, while ciprofloxacin locks up gyrase. Only fosfomycin aims at the cell wall.
+~ W:Nitrofurantoin W:Trimethoprim/sulfamethoxazole N:C909 W:Trimethoprim W:Kernicterus O:pharmacology/35-1-urinary-anti-infectives W:Ciprofloxacin W:Fosfomycin
+
+@tw22_renal_10 | path immuno | renal.glom | H
+Deposits mainly subepithelial: PLA2R antibody disease | Class V lupus nephritis | Heymann nephritis | Gold salt nephropathy
+Deposits mainly subendothelial: Class III lupus nephritis | Class IV lupus nephritis | Type I MPGN | Mixed cryoglobulinemia
+Deposits mainly in the mesangium: Class II lupus nephritis | IgA nephropathy | IgA vasculitis | IgM nephropathy
+No immune complex deposits: Minimal change disease | Alport syndrome | ANCA-associated crescents | Diabetic nephropathy
+> Lupus can appear in three of these groups. The class tells you where the complexes sit: class II in the mesangium, III and IV under the endothelium, V under the podocytes.
+~ W:Membranous_glomerulonephritis W:Nephrotoxicity M:D015433 N:C123121 N:C123117 N:C123118 N:C123116 W:Membranoproliferative_glomerulonephritis W:Cryoglobulinemia W:IgA_nephropathy W:Henoch–Schönlein_purpura N:C123022 W:Mesangial_proliferative_glomerulonephritis W:Minimal_change_disease W:Alport_syndrome W:Rapidly_progressive_glomerulonephritis W:Diabetic_nephropathy
+
+@tw22_renal_11 | path | renal.glom | H
+Biopsy, light microscopy: Crescents | Wire loops | Kimmelstiel-Wilson nodules | Spiked basement membrane
+Biopsy, needs electron microscope: Effaced foot processes | Basketweave membrane | Tubuloreticular inclusions | Abnormally thin membrane
+Biopsy, immunofluorescence: Linear IgG | IgA in the mesangium | Granular IgG along the wall | C3 with little immunoglobulin
+Found in the urine: Red cell casts | Dysmorphic red cells | Oval fat bodies | Fatty casts
+> Minimal change disease earns its name on light microscopy. The injury, flattened foot processes, is too small to see without the electron microscope.
+~ W:Glomerulonephritis W:Diffuse_proliferative_nephritis W:Diabetic_nephropathy W:Membranous_glomerulonephritis W:Minimal_change_disease W:Alport_syndrome W:Lupus_nephritis W:Thin_basement_membrane_disease W:IgA_nephropathy W:Membranoproliferative_glomerulonephritis W:Lipiduria W:Focal_segmental_glomerulosclerosis
+
+@tw22_renal_12 | path | renal.glom | H
+Lupus nephritis: Anti-dsDNA antibody | Classified into six classes | Malar rash | Hydroxychloroquine
+Membranoproliferative GN: Mesangiocapillary pattern | C3 nephritic factor | Tram-track basement membrane | Main hepatitis C nephropathy
+Renal amyloidosis: Apple-green after Congo red | Free light chains | Rheumatoid arthritis for years | Non-branching fibrils
+Thin basement membrane disease: Heterozygous COL4A3 mutation | Benign familial hematuria | Kidney function usually normal | Isolated microscopic hematuria
+> A thin membrane and Alport syndrome can share the same collagen genes. No deafness, no eye change and steady kidney function point to the benign one.
+~ W:Lupus_nephritis M:D008181 W:Lupus W:Nephritis W:Membranoproliferative_glomerulonephritis H:ORPHA:329903 W:Amyloidosis W:Monoclonal_gammopathy_of_renal_significance D:0111365 W:Thin_basement_membrane_disease
+
+@tw22_renal_13 | gen path | renal.tubule | H
+Cystinosis: CTNS mutation | Crystals in the cornea | Cysteamine | Lysosomal storage disease
+Hartnup disease: Pellagra-like rash | Too little tryptophan absorbed | SLC6A19 mutation | Attacks of ataxia after sun
+X-linked hypophosphatemia: PHEX mutation | High FGF23 | Burosumab | Vitamin D does not cure it
+Nephrogenic DI, inherited: AVPR2 mutation | Aquaporin-2 mutation | Dilute urine, high ADH | Hydrochlorothiazide helps
+> Cystinosis is a lysosome disease that ruins the proximal tubule. Cystinuria is another disease: a lost membrane transporter that leaves cystine in urine and makes stones.
+~ W:Cystinosis W:Hartnup_disease W:X-linked_hypophosphatemia W:Nephrogenic_diabetes_insipidus D:0081060 D:0081061 H:OMIM:125800
+
+@tw22_renal_14 | path physio | renal.tubule | H
+Alkalosis, blood pressure goes up: Conn adenoma | Liddle syndrome | Licorice habit | Cushing syndrome
+Alkalosis, tubule loses salt: Bartter syndrome | Gitelman syndrome | Bumetanide | Chlorthalidone
+Alkalosis from gut or sweat losses: Pyloric stenosis | Vomiting in bulimia | Congenital chloridorrhea | Cystic fibrosis
+Acidosis with low potassium: Toluene toxicity | Acetazolamide | VIPoma | Distal RTA
+> Most diarrhea wastes bicarbonate and causes acidosis. Congenital chloride diarrhea does the reverse, because the stool carries away chloride. Of the diuretics on this board, only acetazolamide ends in acidosis.
+~ W:Hyperaldosteronism W:Primary_aldosteronism W:Liddle's_syndrome W:Apparent_mineralocorticoid_excess_syndrome W:11β-Hydroxysteroid_dehydrogenase W:Base_excess W:Hypokalemia W:Bartter_syndrome W:Gitelman_syndrome O:pharmacology/34-2-loop-diuretics W:Chlortalidone W:Pyloric_stenosis W:Bulimia_nervosa W:Congenital_chloride_diarrhea D:0060296 W:Distal_renal_tubular_acidosis W:Acetazolamide W:VIPoma
+
+@tw22_renal_15 | path pharm | renal.tubule | L
+Lead nephropathy: Saturnine gout | Basophilic stippling | Wrist drop | Illegal moonshine
+Analgesic nephropathy: Papillary necrosis | Phenacetin | Aspirin with acetaminophen | Rapid antioxidant consumption
+Aristolochic acid nephropathy: Villages along the Danube | Herbal weight-loss supplement | TP53 mutation in the tumor | Birthwort plants
+Lithium nephropathy: Enters through sodium channels | Poor response to ADH | Low thyroid function | Fine tremor of the hands
+> Lead, lithium and painkillers harm the kidney over years, but herbal pills with aristolochic acid can ruin it much faster. Both phenacetin and aristolochic acid add a risk of urothelial cancer, so that tumor does not separate them.
+~ W:Lead_poisoning M:D020265 W:Moonshine W:Basophilic_stippling W:Analgesic_nephropathy W:Aristolochic_acid W:Balkan_endemic_nephropathy N:C123025 W:Lithium_(medication) W:Nephrogenic_diabetes_insipidus

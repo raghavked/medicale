@@ -19,7 +19,7 @@
 2 Renal phosphate wasting and generalized aminoaciduria may be found ~H:OMIM:264700
 2 Seizures follow from hypocalcemia, since intestinal calcium absorption is reduced ~N:C131073
 4 The faulty protein is a cytochrome P450 enzyme that works in the proximal tubule ~W:25-Hydroxyvitamin_D_1-alpha-hydroxylase
-4 Calcidiol, the storage form, is normal, but the active form, calcitriol, is low ~N:C131073
+4 Calcidiol, the storage form, is normal, but calcitriol and calcium are both low ~N:C131073
 5 A CYP27B1 mutation stops the renal enzyme that converts 25-hydroxyvitamin D to calcitriol ~N:C131073 D:0080886
 ! Vitamin D-dependent rickets type 2, Nutritional rickets, X-linked hypophosphatemia, Hypophosphatasia, Fanconi syndrome
 > Type 1 lacks the activating enzyme, so calcitriol is low. Type 2 lacks a working receptor, so calcitriol is high. ~D:0080886 D:0080884
@@ -71,7 +71,7 @@
 2 A gamma camera takes the pictures ~W:Sestamibi_parathyroid_scan
 2 A nodular goiter can make the pictures confusing ~W:Sestamibi_parathyroid_scan
 3 The same tracer is used for myocardial perfusion imaging ~N:C38091
-3 It is less reliable when several glands are diseased than when one is ~W:Sestamibi_parathyroid_scan
+2 It is less reliable when several glands are diseased than when one is ~W:Sestamibi_parathyroid_scan
 4 Uptake follows the number and activity of mitochondria in the gland cells ~W:Sestamibi_parathyroid_scan
 4 Tumors of oxyphil cells shine brightly, while tumors of chief cells may barely show ~W:Sestamibi_parathyroid_scan
 5 Three or four hours later the thyroid has faded, but the abnormal gland behind a high calcium is still bright ~W:Sestamibi_parathyroid_scan
@@ -85,7 +85,7 @@
 2 Paresthesia and writer's cramp are typical ~H:ORPHA:428
 2 Hyperphosphatemia and hypomagnesemia are frequent ~H:ORPHA:428
 2 Parathyroid hormone is low to normal, and blood calcium is low ~D:0090109
-4 Low calcium with hypercalciuria and nephrocalcinosis is the frequent pattern ~H:ORPHA:428
+4 Low calcium with hypercalciuria and nephrocalcinosis is the frequent pattern of this inherited disorder ~H:ORPHA:428 D:0090109
 4 The same kind of mutation can also cause type 5 Bartter syndrome ~W:Calcium-sensing_receptor
 5 An overactive CASR gene makes parathyroid and kidney act as if blood calcium were high ~W:Calcium-sensing_receptor D:0090107
 5 It is the mirror image of familial hypocalciuric hypercalcemia: same receptor, opposite fault ~W:Calcium-sensing_receptor
@@ -155,14 +155,14 @@
 @ Paraganglioma
 = Tumor | Middle age | More women | Months to years | Not single-gene
 1 Some patients have headache, a racing heart and high blood pressure ~W:Paraganglioma
-2 About 25% of cases are hereditary ~W:Paraganglioma
+2 At least a quarter of cases are hereditary, and these are more often multiple and start earlier ~W:Paraganglioma
 2 Its cells descend from the neural crest ~M:D010235 W:Paraganglioma
 2 Under the microscope, cells lie in round nests called Zellballen ~N:C3308 W:Paraganglioma
-3 Only 1 to 3% of these tumors release enough catecholamines to matter ~W:Paraganglioma
+3 In the neck it rarely releases much catecholamine, but beside the aorta it may do so and raise blood pressure ~W:Paraganglioma N:C48317 N:C4216
 4 A painless mass sits where the common carotid artery divides ~M:D002345 W:Paraganglioma
 4 One in the ear causes tinnitus and a reddish bulge behind an intact eardrum ~W:Paraganglioma
 4 Mutated succinate dehydrogenase genes cause family clusters of it in the head and neck ~W:Paraganglioma
-5 It arises from chromaffin cells outside the adrenal gland, as in the organ of Zuckerkandl ~W:Chromaffin_cell W:Paraganglioma
+5 It can arise from chromaffin cells outside the adrenal gland, as in the organ of Zuckerkandl ~W:Chromaffin_cell W:Paraganglioma N:C4216
 ! Pheochromocytoma, Neuroblastoma, Carcinoid tumor, Vestibular schwannoma, Medullary thyroid carcinoma
 > Same tumor, different address: in the adrenal medulla it is a pheochromocytoma, elsewhere a paraganglioma. ~W:Paraganglioma
 + A 46-year-old woman hears a pulsing noise in her left ear and hears poorly on that side.
@@ -191,7 +191,7 @@
 2 Some cases follow a viral infection ~M:D053578 N:C4686
 2 Steroids, ACTH or immune globulin can ease it ~W:Opsoclonus_myoclonus_syndrome
 3 The average patient is about 19 months old when it appears ~W:Opsoclonus_myoclonus_syndrome
-4 In adults, most cases are tied to breast carcinoma or small cell lung carcinoma ~W:Opsoclonus_myoclonus_syndrome
+4 In adults, the tumor behind it is usually breast carcinoma or small cell lung carcinoma ~W:Opsoclonus_myoclonus_syndrome W:Opsoclonus
 4 About half of the affected toddlers turn out to have a neuroblastoma ~W:Opsoclonus_myoclonus_syndrome
 5 Eyes dart fast in all directions while muscles jerk ~M:D053578 W:Opsoclonus_myoclonus_syndrome
 ! Acute cerebellar ataxia, Ataxia-telangiectasia, Infantile spasms, Lambert-Eaton myasthenic syndrome, Friedreich ataxia
@@ -203,7 +203,7 @@
 + Imaging finds an abdominal mass, which proves to be a neuroblastoma.
 
 @ Autoimmune adrenalitis
-= Autoimmune | Middle age | Either | Months to years | Not single-gene
+= Autoimmune | Middle age | More women | Months to years | Not single-gene
 1 Fatigue and weight loss creep up slowly ~W:Addison's_disease
 2 The creases of the hands and the inside of the cheeks darken ~W:Addison's_disease
 2 The patient craves salty food and is lightheaded on standing ~W:Addison's_disease
@@ -248,9 +248,9 @@
 1 The patient feels well ~W:Adrenal_tumor
 2 Most of these are benign, and many are simply watched ~W:Incidental_imaging_finding
 2 On CT, a density of 10 Hounsfield units or less points to a benign, fat-rich adenoma ~W:Incidental_imaging_finding
-3 About 1 in 100 abdominal CT scans shows one ~W:Incidental_imaging_finding
+3 About 1% or more of abdominal CT scans show one ~W:Incidental_imaging_finding
 2 A size of 4 cm or more is a reason to remove it, even when no hormone is made ~W:Incidental_imaging_finding
-4 Every one calls for cortisol and metanephrine tests, even in a person without symptoms ~W:Incidental_imaging_finding W:Adrenal_tumor
+4 Even in a person without symptoms, it calls for tests of cortisol and metanephrines ~W:Incidental_imaging_finding W:Adrenal_tumor
 5 A tumor of the gland is found by coincidence on CT or MRI done for an unrelated question ~W:Adrenal_tumor W:Incidental_imaging_finding
 ! Pheochromocytoma, Adrenocortical carcinoma, Aldosterone-producing adenoma, Adrenal metastasis, Adrenal Cushing syndrome
 > Ask two questions about it: does it make hormone, and could it be cancer? ~W:Incidental_imaging_finding
@@ -266,7 +266,7 @@
 2 Blood pressure is high and hard to control ~W:Primary_aldosteronism
 2 Potassium may be low, but it is often normal ~W:Primary_aldosteronism
 2 Aldosterone is high while renin is low ~W:Primary_aldosteronism W:Hyperaldosteronism
-4 Spironolactone or eplerenone is the usual treatment, not surgery ~W:Primary_aldosteronism W:Hyperaldosteronism
+4 Aldosterone is high, yet spironolactone or eplerenone is the usual treatment, not surgery ~W:Primary_aldosteronism W:Hyperaldosteronism
 4 Small nodules of aldosterone-making cells develop in the cortex on both sides ~W:Hyperaldosteronism W:Primary_aldosteronism
 4 It outnumbers the single adenoma as a cause of Conn syndrome, with about two thirds of cases ~W:Primary_aldosteronism
 5 Venous samples show that the left and the right gland both release too much aldosterone ~W:Primary_aldosteronism
