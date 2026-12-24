@@ -6,12 +6,12 @@ Indomethacin {indometacin, indocin} | drug | pharm | H | cardio.birth ob.drugs |
 Celecoxib {celebrex} | drug | pharm | H | - | -
 Alendronate {fosamax, alendronic acid, alendronate sodium} | drug | pharm | H | endo.drugs | -
 Febuxostat {uloric} | drug | pharm biochem | H | - | -
-Probenecid {benemid, probenecid acid} | drug | pharm | H | renal.drugs | -
+Probenecid {benemid} | drug | pharm | H | renal.drugs | -
 Denosumab {prolia, xgeva, anti-rankl antibody} | drug | pharm | H | endo.drugs | -
 Teriparatide {forteo, recombinant pth 1-34, recombinant human parathyroid hormone (1-34)} | drug | pharm | H | endo.drugs | -
 Etanercept {enbrel} | drug | pharm immuno | H | imm.drugs | -
 Hydroxychloroquine {plaquenil, hcq} | drug | pharm immuno | H | multi.antimicrobial neuro.eye | -
-Leflunomide {arava, teriflunomide prodrug} | drug | pharm immuno | H | imm.drugs | -
+Leflunomide {arava} | drug | pharm immuno | H | imm.drugs | -
 Sulfasalazine {azulfidine, salicylazosulfapyridine, sulphasalazine} | drug | pharm immuno | H | gi.drugs | -
 Tofacitinib {xeljanz} | drug | pharm immuno | H | imm.drugs gi.drugs | -
 Naproxen {aleve, naprosyn} | drug | pharm | H | - | -
@@ -22,7 +22,7 @@ Rasburicase {elitek, recombinant uricase, recombinant urate oxidase} | drug | ph
 Statin myopathy {statin-induced myopathy, statin-associated myopathy, statin-associated muscle symptoms, statin myotoxicity} | dx | pharm path | H | cardio.drugs | W:Statin W:Myopathy
 Steroid myopathy {glucocorticoid myopathy, corticosteroid myopathy, glucocorticoid-induced myopathy, steroid-induced myopathy} | dx | pharm path | H | endo.drugs endo.adrenal | -
 Glucocorticoid-induced osteoporosis {steroid-induced osteoporosis, corticosteroid-induced osteoporosis} | dx | pharm path | H | msk.wear endo.drugs | -
-Osteonecrosis of the jaw {medication-related osteonecrosis of the jaw, onj, mronj, bisphosphonate-related osteonecrosis of the jaw, bisphosphonate-associated osteonecrosis of the jaw} | dx | pharm path | H | multi.chemo | -
+Osteonecrosis of the jaw {bronj, medication-related osteonecrosis of the jaw, onj, mronj, bisphosphonate-related osteonecrosis of the jaw, bisphosphonate-associated osteonecrosis of the jaw} | dx | pharm path | H | multi.chemo | -
 Abatacept {orencia, ctla4-ig, ctla-4-ig} | drug | pharm immuno | L | imm.drugs | -
 Anakinra {kineret, recombinant il-1 receptor antagonist} | drug | pharm immuno | L | imm.drugs | -
 Diclofenac {voltaren} | drug | pharm | L | - | -
@@ -34,6 +34,6 @@ Golimumab {simponi} | drug | pharm immuno | L | gi.drugs imm.drugs | -
 Certolizumab {certolizumab pegol, cimzia} | drug | pharm immuno | L | gi.drugs imm.drugs | -
 Apremilast {otezla} | drug | pharm immuno | L | skin.inflame | -
 Baricitinib {olumiant} | drug | pharm immuno | L | imm.drugs | -
-Zidovudine myopathy {azt myopathy, zidovudine-induced myopathy, antiretroviral myopathy} | dx | pharm path | L | imm.hiv | W:Zidovudine W:Mitochondrial_myopathy
+Zidovudine myopathy {azt myopathy, zidovudine-induced myopathy} | dx | pharm path | L | imm.hiv | W:Zidovudine W:Mitochondrial_myopathy
 Allopurinol hypersensitivity syndrome {allopurinol hypersensitivity, allopurinol dress} | dx | pharm immuno | L | imm.react skin.injury | -
 NAPQI {n-acetyl-p-benzoquinone imine, n-acetyl-p-benzoquinoneimine} | mol | biochem pharm | L | multi.toxin multi.pharm | -

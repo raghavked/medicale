@@ -1,21 +1,21 @@
 Acetaminophen poisoning {acetaminophen overdose, paracetamol poisoning, paracetamol overdose, tylenol overdose, acetaminophen toxicity} | dx | path pharm | H | gi.liver multi.pharm | W:Paracetamol_poisoning
 Carbon monoxide poisoning {co poisoning, carbon monoxide, carbon monoxide toxicity} | dx | path physio | H | heme.normal | -
-Cyanide poisoning {cyanide, cyanide toxicity, hydrogen cyanide} | dx | path biochem | H | multi.biochem | -
+Cyanide poisoning {cyanide, cyanide toxicity} | dx | path biochem | H | multi.biochem | -
 Salicylate poisoning {aspirin overdose, aspirin poisoning, salicylism, aspirin toxicity, salicylate toxicity} | dx | pharm path | H | multi.fluid msk.drugs | -
-Organophosphate poisoning {organophosphate toxicity, organophosphates, insecticide poisoning, pesticide poisoning, parathion poisoning} | dx | pharm path | H | multi.pharm neuro.drugs | -
+Organophosphate poisoning {organophosphate toxicity, organophosphates} | dx | pharm path | H | multi.pharm neuro.drugs | -
 Methanol poisoning {methanol, methanol toxicity, wood alcohol, methyl alcohol, wood alcohol poisoning} | dx | path biochem | H | multi.fluid neuro.eye | W:Methanol_toxicity
 Ethylene glycol poisoning {ethylene glycol, antifreeze poisoning, antifreeze, ethylene glycol toxicity} | dx | path biochem | H | multi.fluid renal.tubule | -
 Arsenic poisoning {arsenic, arsenicosis, arsenic toxicity} | dx | path | H | multi.cancer | -
 Mercury poisoning {mercury, mercurialism, mercury toxicity, hydrargyria} | dx | path | H | neuro.degen | -
 Iron poisoning {iron overdose, iron toxicity, acute iron poisoning, iron pill overdose} | dx | path | H | gi.upper heme.drugs | W:Iron_supplement W:Metal_toxicity W:Deferoxamine
 Fomepizole {4-methylpyrazole, antizol} | drug | pharm | H | - | -
-Pralidoxime {2-pam, 2-pyridine aldoxime methyl chloride} | drug | pharm | H | neuro.drugs multi.pharm | -
+Pralidoxime {2-pam, 2-pyridine aldoxime methyl chloride, protopam} | drug | pharm | H | neuro.drugs multi.pharm | -
 Dimercaprol {bal, british anti-lewisite} | drug | pharm | H | heme.drugs | -
 Succimer {dmsa, dimercaptosuccinic acid, chemet} | drug | pharm | H | heme.drugs | -
 Calcium disodium edetate {edta, calcium edta, edetate calcium disodium, caedta, edetate} | drug | pharm | H | heme.drugs | N:C334 W:Lead_poisoning
 Activated charcoal {charcoal} | drug | pharm | H | multi.pharm | W:Activated_charcoal_(medication)
 Sodium bicarbonate {bicarb, sodium bicarb, baking soda} | drug | pharm | H | multi.fluid psych.drugs | -
-Sodium nitrite {nitrite} | drug | pharm | H | heme.normal | W:Cyanide_poisoning
+Sodium nitrite | drug | pharm | H | heme.normal | W:Cyanide_poisoning
 Sodium thiosulfate {thiosulfate, sodium hyposulfite} | drug | pharm | H | - | -
 Heat stroke {heatstroke, heat-stroke, sunstroke} | dx | path physio | H | multi.shock | -
 Heat exhaustion {heat prostration} | dx | path physio | H | multi.fluid | -
@@ -23,48 +23,48 @@ Hypothermia {accidental hypothermia, low body temperature} | dx | path physio | 
 Decompression sickness {the bends, bends, caisson disease, divers disease, dcs} | dx | path physio | H | msk.inflame pulm.vascular | -
 Black widow spider bite {latrodectism, black widow, latrodectus, black widow bite} | dx | path physio | H | skin.injury | W:Latrodectism M:D001740
 Brown recluse spider bite {loxoscelism, brown recluse, loxosceles, brown recluse bite} | dx | path | H | skin.injury | W:Loxoscelism M:D063287
-Snakebite {snake bite, snake bites, snake envenomation, rattlesnake bite, pit viper bite} | dx | path | H | heme.clot skin.injury | -
-Hymenoptera sting {bee sting, wasp sting, hymenoptera venom allergy, hornet sting, fire ant sting} | dx | immuno path | H | imm.react | N:C172308 N:C172307 W:Apitoxin
-Scorpion sting {scorpionism, scorpion envenomation, bark scorpion sting} | dx | path physio | H | gi.pancreas | -
+Snakebite {snake bite, snake bites, snake envenomation} | dx | path | H | heme.clot skin.injury | -
+Hymenoptera sting {bee sting} | dx | immuno path | H | imm.react | N:C172308 N:C172307 W:Apitoxin
+Scorpion sting {scorpionism, scorpion envenomation} | dx | path physio | H | gi.pancreas | -
 Tetrodotoxin {ttx, pufferfish toxin, fugu toxin, puffer fish poisoning, pufferfish} | mol | physio pharm | H | neuro.normal | -
 Scombroid poisoning {scombroid, scombroid food poisoning, histamine fish poisoning} | dx | path immuno | H | imm.react gi.infect | W:Scombroid_food_poisoning
 Ciguatera {ciguatera fish poisoning, ciguatera poisoning, ciguatoxin} | dx | path physio | H | neuro.normal | W:Ciguatera_fish_poisoning
 Amatoxin poisoning {amatoxin, alpha-amanitin, amanita phalloides, death cap, death cap poisoning, amanitin} | dx | path biochem | H | gi.liver multi.cell | W:Amatoxin W:Amanita_phalloides
-Smoke inhalation {smoke inhalation injury, inhalation injury, airway burn} | dx | path | H | pulm.lower | -
+Smoke inhalation {smoke inhalation injury, inhalation injury} | dx | path | H | pulm.lower | -
 Acute radiation syndrome {radiation sickness, acute radiation sickness, radiation poisoning} | dx | path | H | multi.cancer heme.count | -
 Hyperbaric oxygen therapy {hyperbaric oxygen, hbot, hyperbaric oxygenation, hyperbaric chamber} | idea | physio pharm | H | - | -
 Carbon tetrachloride {ccl4} | mol | path | H | multi.injury gi.liver | -
-Calcium channel blocker overdose {calcium channel blocker toxicity, ccb overdose, verapamil overdose, ccb toxicity} | dx | pharm | H | cardio.drugs | W:Calcium_channel_blocker_toxicity
-Beta blocker overdose {beta blocker toxicity, beta-blocker overdose, propranolol overdose, beta blocker poisoning} | dx | pharm | H | cardio.drugs | W:Glucagon_(medication) W:Calcium_channel_blocker_toxicity
+Calcium channel blocker overdose {calcium channel blocker toxicity, ccb overdose, ccb toxicity} | dx | pharm | H | cardio.drugs | W:Calcium_channel_blocker_toxicity
+Beta blocker overdose {beta blocker toxicity, beta-blocker overdose, beta blocker poisoning} | dx | pharm | H | cardio.drugs | W:Glucagon_(medication) W:Calcium_channel_blocker_toxicity
 High-altitude cerebral edema {hace, high altitude cerebral oedema} | dx | path physio | H | neuro.trauma pulm.normal | W:Altitude_sickness W:Effects_of_high_altitude_on_humans
-Sarin {nerve agent, nerve gas} | mol | pharm path | H | multi.pharm | W:Nerve_agent
+Sarin | mol | pharm path | H | multi.pharm | W:Nerve_agent
 Cadmium poisoning {cadmium, itai-itai disease, cadmium toxicity} | dx | path | L | renal.tubule multi.cancer | M:D002105 W:Cadmium
 Isopropyl alcohol poisoning {isopropanol, isopropyl alcohol, rubbing alcohol, isopropanol poisoning, isopropanol toxicity} | dx | path biochem | L | multi.fluid | W:Isopropyl_alcohol
 Rumack-Matthew nomogram {acetaminophen nomogram, rumack nomogram, rumack-matthew} | sign | pharm | L | gi.liver | W:Rumack–Matthew_nomogram
 Thallium poisoning {thallium, thallium toxicity, thallotoxicosis} | dx | path | L | neuro.nerve | N:C47532 W:Metal_toxicity
 Prussian blue {ferric hexacyanoferrate, radiogardase, ferric ferrocyanide} | drug | pharm | L | - | N:C47532 W:Prussian_blue_(medical_use)
 Manganism {manganese poisoning, manganese toxicity, manganese} | dx | path | L | neuro.degen | -
-Hydrogen sulfide {hydrogen sulfide poisoning, h2s, sewer gas, sour gas} | mol | path biochem | L | multi.biochem | -
+Hydrogen sulfide {hydrogen sulfide poisoning, h2s, sewer gas} | mol | path biochem | L | multi.biochem | -
 Chlorine gas poisoning {chlorine gas, chlorine, chlorine exposure} | dx | path | L | pulm.lower | W:Chlorine_gas_poisoning
-Mustard gas {sulfur mustard, blister agent} | mol | path | L | multi.chemo skin.injury | -
+Mustard gas {sulfur mustard} | mol | path | L | multi.chemo skin.injury | -
 Hydrofluoric acid burn {hydrofluoric acid, hydrogen fluoride burn} | dx | path | L | endo.calcium skin.injury | W:Hydrofluoric_acid_burn
-Hydrocarbon poisoning {hydrocarbon ingestion, hydrocarbon aspiration, kerosene ingestion, gasoline ingestion} | dx | path | L | pulm.lower | -
-Paraquat {paraquat poisoning, paraquat lung} | mol | path | L | pulm.restrict | -
-Strychnine {strychnine poisoning, nux vomica} | mol | physio pharm | L | neuro.normal | -
+Hydrocarbon poisoning {hydrocarbon ingestion, hydrocarbon aspiration} | dx | path | L | pulm.lower | -
+Paraquat {paraquat poisoning} | mol | path | L | pulm.restrict | -
+Strychnine {strychnine poisoning} | mol | physio pharm | L | neuro.normal | -
 Ricin {castor bean toxin} | mol | biochem | L | multi.cell | -
 Ergotism {ergot poisoning, st anthony's fire, ergot, saint anthony's fire} | dx | pharm path | L | cardio.vessel neuro.drugs | -
 Muscarine {muscarine poisoning, muscarinic mushroom poisoning} | mol | pharm | L | multi.pharm | -
-Paralytic shellfish poisoning {saxitoxin, red tide poisoning, shellfish poisoning} | dx | path physio | L | neuro.normal | -
-Brodifacoum {superwarfarin, rat poison, long-acting anticoagulant rodenticide, rodenticide poisoning} | mol | pharm | L | heme.clot | -
-Nicotine poisoning {green tobacco sickness, nicotine toxicity, nicotine overdose} | dx | pharm path | L | psych.substance multi.pharm | W:Nicotine
+Paralytic shellfish poisoning {saxitoxin} | dx | path physio | L | neuro.normal | -
+Brodifacoum {superwarfarin, long-acting anticoagulant rodenticide} | mol | pharm | L | heme.clot | -
+Nicotine poisoning {nicotine toxicity, nicotine overdose} | dx | pharm path | L | psych.substance multi.pharm | W:Nicotine
 Agent Orange {agent orange exposure} | mol | path | L | multi.cancer | -
 Dioxin {tcdd, dioxins, tetrachlorodibenzodioxin} | mol | path | L | multi.cancer skin.gland | W:Dioxins_and_dioxin-like_compounds W:Chloracne
 Gulf War syndrome {gulf war illness} | dx | path | L | - | -
 Bisphenol A {bpa} | mol | path | L | endo.normal | -
 Nitrogen narcosis {rapture of the deep, inert gas narcosis} | dx | physio | L | - | -
-Barotrauma {pulmonary barotrauma, squeeze} | dx | path physio | L | neuro.ear pulm.chest | -
+Barotrauma | dx | path physio | L | neuro.ear pulm.chest | -
 Osborn wave {j wave, osborn waves, camel-hump sign, hypothermic wave} | sign | physio | L | cardio.rhythm | W:J_wave
 Trench foot {immersion foot, nonfreezing cold injury} | dx | path | L | skin.injury | -
-Lightning injury {lightning strike, lichtenberg figures, struck by lightning} | dx | path | L | cardio.rhythm skin.injury | -
+Lightning injury {lightning strike, struck by lightning} | dx | path | L | cardio.rhythm skin.injury | -
 Tick paralysis {tick toxin paralysis} | dx | path | L | neuro.nerve multi.parasite | -
-Antivenom {antivenin, crotalidae fab, crofab, antivenene} | drug | pharm immuno | L | imm.drugs | -
+Antivenom {antivenin, antivenene} | drug | pharm immuno | L | imm.drugs | -

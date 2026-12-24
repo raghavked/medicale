@@ -1,6 +1,6 @@
 @ CDK4
 1 It belongs to a family of Ser/Thr protein kinases ~W:Cyclin-dependent_kinase_4
-2 Its activity is confined to the G1 and S part of the cell cycle ~W:Cyclin-dependent_kinase_4
+2 Its activity is restricted to the G1-S part of the cell cycle ~W:Cyclin-dependent_kinase_4
 2 Its gene lies on the long arm of chromosome 12 ~W:Liposarcoma
 3 The tumor suppressor p16 keeps it from working ~M:D051358 W:P16
 3 It must pair with a D-type cyclin to act on the retinoblastoma protein ~M:D051358
@@ -37,7 +37,7 @@
 > Clear cell kidney cancer points to VHL. Hereditary type 1 papillary kidney cancer points to MET. ~W:Papillary_renal_cell_carcinoma W:Von_Hippel–Lindau_disease
 
 @ Hypoxia-inducible factor
-1 Deletion of its gene in mammals leads to perinatal death ~W:Hypoxia-inducible_factor
+1 Oxygen-breathing species share it, and evolution has conserved it well ~W:Hypoxia-inducible_factor
 2 It binds DNA as a pair of two different subunits ~W:Hypoxia-inducible_factor N:C17690
 3 It switches on the genes for VEGF and for enzymes of glycolysis ~W:Hypoxia-inducible_factor
 3 Its beta subunit, ARNT, is made all the time ~W:Hypoxia-inducible_factor
@@ -80,7 +80,7 @@
 2 The chest film may show Kerley B lines ~W:Lymphangitis_carcinomatosa W:Kerley_lines
 3 Distended vessels compress the blood vessels that travel alongside them in the lung ~W:Carcinosis
 4 Breast, lung, stomach, pancreas and prostate are its most common sources ~W:Lymphangitis_carcinomatosa
-4 In about a fifth of cases a mass near the hilum blocks drainage and causes it ~W:Lymphangitis_carcinomatosa
+4 In about a fifth of cases a tumor blocks lymph drainage, often as a mass near the hilum ~W:Lymphangitis_carcinomatosa
 5 About 7% of tumors that reach the lung spread this way instead of forming nodules ~W:Carcinosis
 5 Vessels infiltrated by cancer cells can become palpable cords in the skin over the tumor ~N:C3870
 ! Heart failure, Miliary tuberculosis, Idiopathic pulmonary fibrosis, Sarcoidosis, Silicosis, Hypersensitivity pneumonitis
@@ -94,7 +94,7 @@
 @ Field cancerization
 1 Epigenetic changes can play a part in it as well as mutations ~W:Neoplasm W:Colorectal_cancer
 2 In the colon it may start with one altered stem cell whose offspring replace the neighbors ~W:Neoplasm
-3 Long exposure to tobacco and alcohol causes it in the lining of the throat ~W:Laryngeal_cancer
+3 With long tobacco and alcohol use, it leaves the throat lining diffusely dysplastic ~W:Laryngeal_cancer
 3 HPV-positive throat cancers do not show it, since they arise at a single spot ~W:HPV-positive_oropharyngeal_cancer
 4 It explains why a cured laryngeal cancer may be followed by a separate one in the lung ~W:Laryngeal_cancer
 4 Tissue that looks normal around a tumor already carries many of its alterations ~W:Neoplasm
@@ -109,8 +109,8 @@
 2 It is among the genes mutated in chronic myelomonocytic leukemia ~W:Chronic_myelomonocytic_leukemia
 2 About half of follicular thyroid carcinomas have a mutation in it or in a sister gene ~W:Follicular_thyroid_cancer
 3 It is located at 1p13 ~D:0111530
-4 A somatic mutation in it causes the giant mole that covers skin at birth ~D:0111359
-4 Melanomas that lack the common BRAF change may have a codon 61 mutation in this gene ~W:Melanoma W:Binimetinib
+4 A somatic mutation in it causes a giant pigmented mole, over 20 cm wide, that is present at birth ~D:0111359
+4 Its Q61 mutation marks a group of melanomas in which binimetinib was tested ~W:Binimetinib
 5 The third human member of its GTPase family, it was first found in neuroblastoma cells ~W:Ras_GTPase
 ! KRAS, HRAS, BRAF, MYCN, KIT, EGFR
 > Do not mix up two N names: MYCN is amplified in neuroblastoma, NRAS was only first found there. ~W:Ras_GTPase N:C18405
@@ -186,7 +186,7 @@
 > Hepatic angiosarcoma has three classic exposures: vinyl chloride, arsenic and Thorotrast. ~W:Angiosarcoma W:Sarcoma
 
 @ Subacute sensory neuronopathy
-= Autoimmune | Older adult | Either | Days to weeks | Not single-gene
+= Autoimmune | Older adult | Varies | Days to weeks | Not single-gene
 1 It causes lancinating pain and paresthesia ~N:C5420 H:ORPHA:208999
 2 Reflexes fade, and the Romberg sign is positive ~H:ORPHA:208999
 2 The hidden cause is usually a small cell carcinoma ~N:C5420
@@ -208,7 +208,7 @@
 2 Blood tests show a pattern of poor bile flow ~W:Stauffer_syndrome
 2 It is a paraneoplastic syndrome ~W:Stauffer_syndrome
 3 Malignant tumors other than renal cell carcinoma are a rarer cause ~W:Stauffer_syndrome
-4 Liver tests are abnormal, yet no tumor has invaded the liver ~W:Stauffer_syndrome
+4 A cancer that has not spread to the liver makes the liver tests abnormal ~W:Stauffer_syndrome
 4 Interleukin-6 released by a distant tumor brings it about ~W:Stauffer_syndrome
 5 The liver recovers once a renal cell carcinoma is removed ~W:Stauffer_syndrome
 ! Liver metastasis, Primary biliary cholangitis, Primary sclerosing cholangitis, Budd-Chiari syndrome, Drug-induced cholestasis
@@ -252,6 +252,6 @@
 4 CD133 is the marker most often used to isolate it ~W:CD133
 4 It resists chemotherapy and radiation, so it is blamed for relapse ~W:Recurrent_cancer W:Glioblastoma N:C68706
 5 It divides into one copy of itself and one differentiated tumor cell ~W:Recurrent_cancer
-5 Only this subset of tumor cells can start a new tumor ~W:Tumour_heterogeneity
+5 One model holds that these cells alone are able to form new tumors ~W:Tumour_heterogeneity
 ! Circulating tumor cell, Cancer-associated fibroblast, Tumor-associated macrophage, Myeloid-derived suppressor cell, Endothelial progenitor cell
 > A small population of tumor cells resists drugs and causes recurrence, so new therapies aim at these stem cells. ~W:Recurrent_cancer N:C68706

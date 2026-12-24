@@ -37,7 +37,13 @@ TRAITS['multi.fungi'] = TRAITS['multi.parasite'] = [('Kind', 'Protozoan|Roundwor
     ('Treatment', 'Azole or amphotericin|Albendazole or mebendazole|Metronidazole or tinidazole|Albendazole or praziquantel|Praziquantel|Other antiparasitic|Antimalarial|Ivermectin|Diethylcarbamazine|Permethrin|Trimethoprim-sulfamethoxazole|Terbinafine|Nitazoxanide|Sulfadiazine and pyrimethamine|Atovaquone and azithromycin')]
 
 
+# Filed as organisms, but no value of the parasite or virus columns is true of them.
+PLAIN = {'Kissing bug', 'Tsetse fly', 'Anopheles', 'Sandfly', 'Bacteriophage'}
+
+
 def traits_for(t):
+    if t.get('n') in PLAIN:
+        return None
     return TRAITS.get(t['k']) if t['k'] != 'bug' else TRAITS.get(t.get('u', [''])[0])
 
 
@@ -124,7 +130,13 @@ NAME = re.compile(r'^(.*?)(?:\s*\{(.*)\})?$')
 
 def names_of(cell):
     n, al = NAME.match(cell.strip()).groups()
-    return n.strip(), [a.strip() for a in re.split(r',(?!\d)', al or '') if a.strip()]   # 1,25-dihydroxyvitamin D is one name
+    return n.strip(), [a.strip() for a in re.split(r',(?=\s|$)', al or '') if a.strip()]   # 45,X and 1,25-dihydroxyvitamin D are one name each
+
+
+def tight(where, al):
+    for a in al:
+        if re.search(r'[^\W\d_]{3},[^\W\d_]{3}', a):
+            bad(where, f'put a space after the comma: {a}')
 
 
 def leaks(text, name, aliases):
@@ -169,6 +181,7 @@ def topics(path):
             bad(w, f'{len(p)} fields, need 6')
             continue
         name, al = names_of(p[0])
+        tight(w, al)
         if p[1] not in KINDS:
             bad(w, f'kind must be one of {sorted(KINDS)}')
         ds = tags(w, p[2], unit, p[3])
@@ -215,8 +228,8 @@ def cards(path, known=None):
                 bad(w, f'{len(cur["v"])} traits, need {len(cols)}: {", ".join(c for c, _ in cols)}')
             else:
                 for (c, vals), v in zip(cols, cur['v']):
-                    if v not in vals.split('|'):
-                        bad(w, f'{c} cannot be "{v}": {vals}')
+                    if v not in vals.split('|') and v != 'Varies':
+                        bad(w, f'{c} cannot be "{v}": {vals}|Varies')
         elif line.startswith('! '):
             cur['x'] = [x.strip() for x in line[2:].split(',') if x.strip()]
             mine = {norm(n) for n in [cur['t']['n']] + cur['t']['al']}
@@ -328,6 +341,9 @@ def rounds(path):
                 continue
             for cell in m[2].split(' | '):
                 name, al = names_of(cell)
+                tight(w, al)
+                # {=wording} is how the source puts it. It proves the answer but is not one itself: "No pacifier {=pacifier}".
+                proof, al = [a[1:].strip() for a in al if a[0] == '='], [a for a in al if a[0] != '=']
                 if '{' in name or '}' in name or not name:
                     bad(w, f'bad answer: {cell[:50]}')
                     continue
@@ -335,7 +351,7 @@ def rounds(path):
                     if owner.get(norm(n), name) != name:
                         bad(w, f'"{n}" belongs to both {owner[norm(n)]} and {name}')
                     owner[norm(n)] = name
-                if not says([name] + al, r['src']):
+                if not says([name] + al + proof, r['src']):
                     lost.append(name)
                 tiers.append(int(m[1]))
                 r['a'].append([int(m[1]), name, al])
@@ -419,6 +435,7 @@ def localize(path):
                 bad(w, f'{len(p)} fields in site, need {3 + len(attrs)}')
                 continue
             name, al = names_of(p[1])
+            tight(w, al)
             if not p[2].isdigit() or not 1 <= int(p[2]) <= len(levels):
                 bad(w, f'level {p[2]} is off the map')
             sites[p[0]] = (name, al)
@@ -537,6 +554,7 @@ if __name__ == '__main__':
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     if sys.argv[1] == '--traits':
+        print('Varies is allowed everywhere: when it truly varies, or when no source settles it. A topic with two of them is never the sample itself.')
         for k, cols in TRAITS.items():
             print(k)
             for c, v in cols:

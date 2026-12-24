@@ -1,0 +1,135 @@
+@tw19_hormones | physio | gi.normal | H
+Cholecystokinin: Contracts the gallbladder | Relaxes the sphincter of Oddi | Enzyme-rich pancreatic juice | Released by I cells
+Secretin: Bicarbonate from the bile duct | Triggered by duodenal acid | Stimulates the ductal cells | Released by S cells
+Gastrin: Histamine from the ECL cells | Released by antral distension | Stimulates fundal growth | Released by G cells
+Ghrelin: Highest just before meals | Raises growth hormone | Made mainly in the fundus | Reduced by sleeve gastrectomy
+> Two duodenal hormones split the work on the pancreas. Cholecystokinin calls for enzymes from acinar cells, and secretin calls for fluid and bicarbonate from duct cells.
+~ W:Cholecystokinin W:Secretin W:Gastrin W:Ghrelin O:anatomy-and-physiology-2e/23-4-the-stomach W:Sleeve_gastrectomy
+
+@tw19_stomachcells | histo physio | gi.normal | H
+Parietal cell: Makes intrinsic factor | Blocked by omeprazole | Target in pernicious anemia | Secretes hydrochloric acid
+Chief cell: Makes pepsinogen | Basophilic cytoplasm | Makes gastric lipase | Called the zymogenic cell
+D cell: Inhibited by the vagus | Its hormone inhibits gastrin | Its tumor causes gallstones | Also in the pancreatic islets
+G cell: Found in the pyloric antrum | Stimulated by bombesin | Stimulates ECL cells | Stimulated by amino acids
+> The vagus raises acid in two ways: it excites G cells through gastrin-releasing peptide, and it holds back the D cells whose somatostatin would restrain them.
+~ N:C12594 W:Omeprazole W:Pernicious_anemia W:Gastric_chief_cell W:Delta_cell W:Phases_of_digestion W:Somatostatinoma W:G_cell
+
+@tw19_villuscells | histo physio | gi.normal | H
+Paneth cell: Lysozyme | Defensins | Large eosinophilic granules | Protects nearby stem cells
+Goblet cell: Mucin | Found in Barrett esophagus | Also in the respiratory tract | Many in colonic glands
+M cell: Covers Peyer patches | Transcytosis of antigen | Shigella invades through it | Pocket on its underside
+Enterocyte: Lactase | Makes chylomicra | Activates trypsinogen | Takes up glucose with sodium
+> Enterocytes absorb nutrients, but M cells carry whole antigens and microbes to the lymphoid tissue below. Paneth cells sit at the crypt base in the small bowel; the normal colon lacks them.
+~ W:Paneth_cell N:C12586 M:D020397 W:Barrett's_esophagus O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines W:Microfold_cell W:Shigella W:Enterocyte W:Lactase W:Intestinal_gland
+
+@tw19_uptake | physio nutr | gi.normal | H
+Vitamin B12 uptake: Starts bound to haptocorrin | Needs parietal cells | Uses the cubilin receptor | Taken up in the ileum
+Iron uptake: Helped by vitamin C | Must be in the 2+ state | Repressed by hepcidin | Enters through DMT1
+Calcium uptake: Bound by calbindin in the cell | Regulated by calcitriol | Bound by dietary oxalates | Rises with parathyroid hormone
+Long-chain fat uptake: Needs colipase | Carried up in micelles | Leaves by the lacteals | Depends on apolipoprotein B-48
+> Losing the terminal ileum costs both vitamin B12 and bile salts. Iron and calcium are taken up best in the duodenum, and each has its own hormone: hepcidin for iron, calcitriol for calcium.
+~ W:Vitamin_B12 W:Haptocorrin W:Cubam W:Human_iron_metabolism W:Calcium_metabolism W:Colipase O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look W:Lipoprotein
+
+@tw19_glands | anat histo | gi.normal | H
+Parotid gland: Purely serous saliva | Stensen duct | Facial nerve runs through it | Supplied by the otic ganglion
+Submandibular gland: Wharton duct | Most salivary stones | Opens by the lingual frenulum | Between the digastric bellies
+Sublingual gland: Usual source of a ranula | Drains by several small ducts | Bartholin duct | Located under the tongue
+Brunner glands: Alkaline mucus | Distinguish the duodenum | Found in the submucosa | Make epidermal growth factor
+> The facial nerve passes through the parotid without supplying it. Its secretory fibers go to the submandibular and sublingual glands; the glossopharyngeal nerve drives the parotid.
+~ W:Serous_fluid N:C33277 W:Facial_nerve W:Glossopharyngeal_nerve N:C33649 W:Sialolithiasis M:D013363 W:Ranula W:Sublingual_space W:Brunner's_glands
+
+@tw19_peritoneum | anat | gi.normal | H
+Hangs free inside the peritoneum: Transverse colon | Sigmoid colon | Tail of the pancreas | First part of the duodenum
+Lost its mesentery in the embryo: Ascending colon | Descending colon | Body of the pancreas | Second part of the duodenum
+Behind the peritoneum from the start: Kidney | Ureter | Adrenal gland | Aorta
+Space lined by peritoneum: Morison pouch | Pouch of Douglas | Omental bursa | Paracolic gutter
+> The duodenum, pancreas and colon each have parts on both sides of the line. The middle of the pancreas is fixed, but its tail reaches the spleen inside a fold of peritoneum.
+~ W:Retroperitoneal_space W:Peritoneum W:Hepatorenal_recess M:D004312 W:Lesser_sac W:Paracolic_gutters
+
+@tw19_phases | physio | gi.normal | H
+Cephalic phase: Smell of food | Conditioned reflex | Inhibited by loss of appetite | Insulin-induced low glucose
+Gastric phase: Stretch of the stomach wall | Peptides reach antral G cells | Half or more of acid secretion | Caffeine in the stomach
+Intestinal phase: Enterogastric reflex | S cells release secretin | Pylorus contracts tightly | Peptones in the duodenum
+Between meals: Migrating motor complex | Motilin released periodically | Rumbling when hungry | Housekeeper of the small bowel
+> Food in the stomach raises acid; acid and fat in the duodenum turn it down. Low glucose belongs to the cephalic phase because the signal travels down the vagus.
+~ W:Phases_of_digestion O:anatomy-and-physiology-2e/23-4-the-stomach W:Migrating_motor_complex W:Motilin W:Enterogastric_reflex
+
+@tw19_swallow | physio anat | gi.normal | H
+Oral phase of swallowing: Teeth grind the food | Lips form a tight seal | Bolus takes shape | Tongue contacts hard palate
+Pharyngeal phase of swallowing: Soft palate rises | Epiglottis folds down | Larynx is pulled up | Brief reflex apnea
+Esophageal phase of swallowing: Fails in achalasia | Striated, then smooth muscle | Opens the sphincter below | Moves the bolus at 3 to 5 cm/s
+Defecation: Rectal wall is stretched | Puborectalis relaxes | Valsalva maneuver helps | Internal sphincter relaxes
+> Only the oral phase is voluntary. Once the bolus reaches the palatoglossal arch, a brainstem reflex closes the nose and the airway and stops the breath for a moment.
+~ W:Swallowing O:anatomy-and-physiology-2e/23-3-the-mouth-pharynx-and-esophagus W:Defecation W:Rectoanal_inhibitory_reflex W:Anismus
+
+@tw19_duodenum | anat | gi.normal | H
+First part of the duodenum: Most common site of ulcers | Begins at the pylorus | Has a ligament to the liver | Gastroduodenal artery behind
+Second part of the duodenum: Bile duct opens here | Site of annular pancreas | Foregut meets midgut | Contains the minor papilla
+Third part of the duodenum: Compressed after weight loss | Horizontal segment | Passes in front of the aorta | SMA lies in front of it
+Jejunum: Begins at the Treitz ligament | Long, few vasa recta | Suspended by mesentery | Middle of the small bowel
+> The gastroduodenal artery lies behind the first part, so an ulcer on the back wall can erode it and bleed. The superior mesenteric artery lies in front of the third part and can pinch it against the aorta.
+~ W:Duodenum W:Duodenal_bulb W:Annular_pancreas W:Superior_mesenteric_artery_syndrome W:Duodenojejunal_flexure W:Vasa_recta_(intestines) W:Small_intestine M:D007583 W:Suspensory_muscle_of_duodenum
+
+@tw19_gutnerves | anat physio | gi.normal | H
+Myenteric plexus: Sets the force of peristalsis | Between the two muscle layers | Loss of cells in achalasia | Destroyed in Chagas disease
+Submucosal plexus: Regulates digestive secretions | Beside the Brunner glands | Supplies the epithelium | Acts on muscularis mucosae
+Vagus nerve: Cell bodies in the medulla | Enters by esophageal hiatus | Serves the ascending colon | Drives the cephalic phase
+Pelvic splanchnic nerves: Arise from S2 to S4 | Enter the hypogastric plexus | Sacral parasympathetic outflow | Called the nervi erigentes
+> Two parasympathetic supplies meet in the transverse colon: the vagus above, the pelvic splanchnic nerves below. Inside the wall, one plexus moves the gut and the other wets it.
+~ W:Myenteric_plexus O:anatomy-and-physiology-2e/23-1-overview-of-the-digestive-system W:Submucosal_plexus W:Brunner's_glands W:Vagus_nerve W:Phases_of_digestion W:Pelvic_splanchnic_nerves W:Megaesophagus
+
+@tw19_pancreascells | histo physio | gi.normal | H
+Acinar cell of the pancreas: Stimulated by cholecystokinin | Makes trypsinogen | Makes ribonuclease | Releases amylase
+Duct cell of the pancreas: Stimulated by secretin | Produces bicarbonate | Where most cancers start | Uses carbonic anhydrase II
+Beta cell of the pancreas: Releases amylin | Stores C-peptide | Takes in glucose by GLUT2 | Lost in type 1 diabetes
+Alpha cell of the pancreas: Responds to hypoglycemia | Tumor with migratory erythema | Signals gluconeogenesis | Stimulated by epinephrine
+> Amylase comes from acinar cells and amylin from beta cells. Acinar cells make up most of the gland, yet most pancreatic cancers start in the ducts.
+~ N:C33254 M:D046790 W:Digestive_enzyme W:Ductal_cells W:Pancreatic_cancer W:Beta_cell W:Alpha_cell W:Glucagonoma
+
+@tw19_toxins | micro biochem | gi.infect | H
+Cholera toxin: Binds GM1 ganglioside | Activates Gs | Raises cAMP | Rice-water stool
+Heat-stable toxin of E. coli: Raises cGMP | Uses the guanylin receptor | Model for linaclotide | Active at 100 °C
+Shiga toxin: Binds Gb3 | Cleaves adenine from 28S RNA | Hemolytic uremic syndrome | Halting of protein synthesis
+C. difficile toxins A and B: Attach glucose to Rho | Collapse of the cytoskeleton | Make cultured cells round up | Pseudomembranous colitis
+> Cholera toxin and the heat-stable toxin both make healthy-looking cells pour out fluid, one through cAMP and one through cGMP. Shiga toxin and the C. difficile toxins damage the cells.
+~ W:Cholera_toxin W:Heat-stable_enterotoxin W:Guanylin W:Linaclotide W:Shiga_toxin W:Clostridium_difficile_toxin_A W:Clostridioides_difficile W:Clostridioides_difficile_infection
+
+@tw19_hpylori | micro pharm | gi.infect | H
+Shows a current H. pylori infection: Urea breath test | Stool antigen | Rapid urease test on biopsy | Silver stain of biopsy
+Can be part of H. pylori treatment: Bismuth | Tetracycline | Clarithromycin | Vonoprazan
+Disease that H. pylori promotes: Gastric MALT lymphoma | Duodenal ulcer | Gastric adenocarcinoma | Atrophic gastritis
+Built-in trait of H. pylori: Urease | Catalase | Sheathed flagella | Microaerophilic growth
+> Urease is the enzyme itself; two of the tests look for its product. An antibody test is not on the list because IgG stays positive after the infection is gone.
+~ W:Helicobacter_pylori W:Urea_breath_test W:Rapid_urease_test W:Helicobacter_pylori_eradication_protocols
+
+@tw19_foodbugs | micro path | gi.infect | H
+Yersinia enterocolitica: Undercooked pork | Confused with appendicitis | Can cause erythema nodosum | Proliferates in a refrigerator
+Shigella: 10 cells can cause infection | Never motile | Enters through M cells | Daycare outbreak of dysentery
+Vibrio vulnificus: Raw oysters | Open wound in seawater | Blistering skin and shock | Curved, motile rod
+Staphylococcus aureus: Vomiting within 1 to 6 hours | Cream-filled baked goods | Superantigen | Grape-like clusters
+> Staphylococcal food poisoning is quick because the toxin is already in the food. Shigella needs so few organisms that it passes easily from child to child.
+~ W:Yersinia_enterocolitica W:Yersiniosis W:Yersinia W:Shigellosis W:Shigella W:Vibrio_vulnificus O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract W:Staphylococcal_enteritis N:C163701
+
+@tw19_hbvmarkers | micro immuno | gi.infect | H
+HBsAg: First marker to turn positive | Past 6 months means chronic | Protein in the vaccine | Envelope of hepatitis D virus
+Anti-HBs: Only marker after vaccination | Given as immune globulin | Rises as the window closes | Sign of lasting immunity
+HBeAg: Signals high infectivity | Absent in precore mutants | Produced from pre-core protein | Marker of active replication
+Anti-HBc: IgM in the window period | First antibody to appear | IgG shows natural infection | Its antigen is not secreted
+> The vaccine holds only surface protein, so it cannot produce antibody to core. A person with both surface and core antibody had the infection itself and cleared it.
+~ W:Hepatitis_B W:HBsAg W:HBeAg W:HBcAg W:Seroconversion W:Hepatitis_B_vaccine W:Hepatitis_B_immune_globulin W:Hepatitis_D W:Hepatitis_B_virus_precore_mutant
+
+@tw19_fecaloral | micro path | gi.infect | H
+Rotavirus: Eleven RNA segments | Live oral vaccine | NSP4 enterotoxin | Looks like a wheel
+Norovirus: Calicivirus | Outbreaks on cruise ships | Winter vomiting disease | Spreads in vomit droplets
+Hepatitis A virus: Killed-virus vaccine | Symptoms mostly in adults | IgM in serum confirms it | Raw shellfish, then jaundice
+Coxsackie B virus: Myocarditis | Devil's grip chest pain | Suspected in type 1 diabetes | Aseptic meningitis
+> All four spread by the fecal-oral route and lack an envelope, but only rotavirus and norovirus mainly cause diarrhea. Rotavirus is the only one of them with a double-stranded genome.
+~ W:Rotavirus W:Rotavirus_vaccine W:Norovirus O:microbiology/24-4-viral-infections-of-the-gastrointestinal-tract W:Hepatitis_A W:Hepatitis_A_vaccine W:Coxsackie_B_virus W:Bornholm_disease
+
+@tw19_cdiff | micro pharm | gi.infect | H
+Drug that invites C. difficile: Clindamycin | Ciprofloxacin | Ceftriaxone | Omeprazole
+Treats C. difficile colitis: Oral vancomycin | Fidaxomicin | Metronidazole | Fecal transplant
+Complication of C. difficile colitis: Toxic megacolon | Colon perforation | Sepsis | Frequent relapse
+Trait of the C. difficile organism: Survives alcohol hand gel | Subterminal spores | Strict anaerobe | Gram-positive rod
+> Some antibiotics start this colitis and others cure it. Oral vancomycin and fidaxomicin come first now; metronidazole is a fallback, and fecal transplant is for relapses. Soap and water removes spores better than alcohol gel does.
+~ W:Clostridioides_difficile_infection W:Clostridioides_difficile W:Clindamycin W:Ciprofloxacin W:Ceftriaxone W:Omeprazole W:Fidaxomicin W:Hand_sanitizer

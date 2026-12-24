@@ -6,21 +6,21 @@ Justice {distributive justice, fairness} | idea | behav | H | stats.ethics | W:D
 Decision-making capacity {capacity, medical decision-making capacity, decisional capacity, mental capacity} | idea | behav | H | neuro.degen | W:Informed_consent W:Surrogate_decision-maker M:D016743
 Confidentiality {patient confidentiality, doctor-patient confidentiality} | idea | behav | H | - | O:pharmacology/3-1-legal-considerations
 Duty to warn {tarasoff duty, tarasoff, duty to protect, tarasoff rule} | idea | behav | H | psych.psychosis | M:D017007
-HIPAA {health insurance portability and accountability act, hipaa privacy rule, privacy rule} | idea | behav | H | - | M:D020408 O:pharmacology/3-1-legal-considerations
-Surrogate decision-maker {surrogate, health care surrogate, surrogate decision maker, next of kin} | idea | behav | H | - | W:Surrogate_decision-maker
-Health care power of attorney {health care proxy, durable power of attorney, medical power of attorney, healthcare proxy, durable power of attorney for health care} | idea | behav | H | dev.old | M:D016223 W:Surrogate_decision-maker W:Power_of_attorney
+HIPAA {health insurance portability and accountability act} | idea | behav | H | - | M:D020408 O:pharmacology/3-1-legal-considerations
+Surrogate decision-maker {surrogate, health care surrogate, surrogate decision maker} | idea | behav | H | - | W:Surrogate_decision-maker
+Health care power of attorney {health care proxy, durable power of attorney, medical power of attorney, healthcare proxy, durable power of attorney for health care, dpoa} | idea | behav | H | dev.old | M:D016223 W:Surrogate_decision-maker W:Power_of_attorney
 Living will | idea | behav | H | dev.old | M:D016224
-Advance directive {advance directives, advance care directive, advance care planning} | idea | behav | H | dev.old | M:D016223
+Advance directive {advance directives, advance care directive} | idea | behav | H | dev.old | M:D016223
 Do not resuscitate order {dnr, dnr order, do not resuscitate, allow natural death, no code, dnar} | idea | behav | H | - | W:Do_not_resuscitate M:D016414 W:Allow_natural_death
 Substituted judgment {substituted judgement} | idea | behav | H | - | W:Surrogate_decision-maker W:Consent
 Best interest standard {best interests standard, best interests, best interest} | idea | behav | H | - | W:Surrogate_decision-maker
-Implied consent {emergency exception, presumed consent, emergency doctrine} | idea | behav | H | - | W:Medical_emergency W:Good_Samaritan_law W:Informed_consent
+Implied consent {emergency exception, emergency doctrine} | idea | behav | H | - | W:Medical_emergency W:Good_Samaritan_law W:Informed_consent
 Informed refusal {treatment refusal, refusal of treatment, right to refuse treatment} | idea | behav | H | - | W:Informed_refusal M:D016312
 Parental consent {parental permission} | idea | behav | H | dev.child dev.teen | W:Informed_consent
 Emancipated minor {emancipation, legally emancipated minor} | idea | behav | H | dev.teen | N:C111081 W:Mature_minor_doctrine W:Informed_consent
 Mature minor doctrine {mature minor} | idea | behav | L | dev.teen | -
 Therapeutic privilege {therapeutic exception} | idea | behav | H | - | -
-Truth-telling {truth disclosure, veracity, truth telling, disclosure of diagnosis} | idea | behav | H | social.talk | M:D014342 O:pharmacology/3-2-drug-errors-and-prevention
+Truth-telling {truth disclosure, veracity, truth telling} | idea | behav | H | social.talk | M:D014342 O:pharmacology/3-2-drug-errors-and-prevention
 Medical malpractice {malpractice, medical negligence, negligence} | idea | behav | H | - | M:D008318 W:Medical_malpractice_in_the_United_States
 Standard of care | idea | behav | H | - | W:Medical_malpractice_in_the_United_States
 Breach of duty {dereliction, dereliction of duty, breach} | idea | behav | H | - | W:Medical_malpractice_in_the_United_States W:Birth_injury
@@ -28,15 +28,15 @@ Proximate cause {direct cause, legal causation} | idea | behav | L | - | W:Medic
 Mandatory reporting {duty to report, mandated reporting, mandated reporter} | idea | behav | H | multi.shock stats.epi | M:D019221 O:psychology-2e/9-3-stages-of-development
 Child protective services {cps} | idea | behav | H | multi.shock dev.child | O:psychology-2e/9-3-stages-of-development
 Involuntary commitment {involuntary hospitalization, psychiatric hold, civil commitment, involuntary admission, involuntary hold} | idea | behav | H | psych.psychosis psych.mood | W:Involuntary_treatment W:Baker_Act
-Palliative care {comfort care, palliative medicine} | idea | behav | H | dev.old multi.cancer | O:lifespan-development/17-2-end-of-life-care
+Palliative care {palliative medicine} | idea | behav | H | dev.old multi.cancer | O:lifespan-development/17-2-end-of-life-care
 Hospice {hospice care} | idea | behav | H | dev.old multi.cancer | O:lifespan-development/17-2-end-of-life-care
 Principle of double effect {double effect, doctrine of double effect, rule of double effect} | idea | behav | H | - | M:D034723
 Physician-assisted suicide {assisted suicide, physician-assisted death, medical aid in dying, physician assisted suicide} | idea | behav | H | - | M:D017236 O:lifespan-development/17-2-end-of-life-care
-Euthanasia {active euthanasia, mercy killing} | idea | behav | H | - | M:D028601 O:lifespan-development/17-2-end-of-life-care
-Withdrawal of life support {withdrawal of care, terminal extubation, withdrawing treatment, withdrawal of life-sustaining treatment, withholding treatment} | idea | behav | H | - | M:D028761 W:Life_support M:D005066
+Euthanasia {mercy killing} | idea | behav | H | - | M:D028601 O:lifespan-development/17-2-end-of-life-care
+Withdrawal of life support {withdrawal of care, withdrawing treatment, withdrawal of life-sustaining treatment} | idea | behav | H | - | M:D028761 W:Life_support M:D005066
 Medical futility {futile care, futile treatment, futility} | idea | behav | H | - | W:Futile_medical_care
-Organ procurement organization {opo, organ procurement} | idea | behav | H | - | N:C204066 N:C133324 M:D009927 W:Brain_death
-Professional boundaries {boundary violation, boundary crossing, sexual relationship with a patient} | idea | behav | H | social.talk | -
+Organ procurement organization {opo} | idea | behav | H | - | N:C204066 N:C133324 M:D009927 W:Brain_death
+Professional boundaries | idea | behav | H | social.talk | -
 Impaired physician {physician impairment, impaired colleague} | idea | behav | H | psych.substance social.safety | M:D010815
 Paternalism {medical paternalism} | idea | behav | H | social.talk | O:pharmacology/3-2-drug-errors-and-prevention
 Emergency Medical Treatment and Active Labor Act {emtala, patient dumping law, anti-dumping law} | idea | behav | H | social.safety ob.labor | -
@@ -44,7 +44,7 @@ Good Samaritan law {good samaritan, good samaritan laws} | idea | behav | L | - 
 Conscience clause {conscientious objection, conscientious refusal, conscience objection} | idea | behav | L | female.fertile | W:Conscience_clause_in_medicine_in_the_United_States
 Patient abandonment {abandonment} | idea | behav | L | - | M:D016079 W:Emergency_medicine W:Medical_emergency
 POLST {molst, physician orders for life-sustaining treatment, medical orders for life-sustaining treatment} | idea | behav | L | dev.old | N:C176984 W:Do_not_resuscitate
-Jehovah's Witnesses {jehovah's witness, blood transfusion refusal} | idea | behav | H | heme.transfuse | W:Jehovah's_Witnesses_and_blood_transfusions
+Jehovah's Witnesses {jehovah's witness} | idea | behav | H | heme.transfuse | W:Jehovah's_Witnesses_and_blood_transfusions
 Vaccine hesitancy {vaccine refusal, vaccination refusal} | idea | behav | L | dev.child stats.epi | M:D000072758
 Donation after circulatory death {dcd, donation after cardiac death, non-heart-beating donation} | idea | behav | L | - | W:Non-heart-beating_donation W:Do_not_resuscitate
 Legal guardian {guardian, guardianship, conservator, court-appointed guardian} | idea | behav | L | - | M:D007872 W:Surrogate_decision-maker
@@ -52,12 +52,12 @@ Parens patriae | idea | behav | L | dev.child | W:Involuntary_treatment W:Gillic
 Legal competence {competence, competency, legal competency, mental competency} | idea | behav | L | - | M:D016743 W:Competence_(law)
 Genetic Information Nondiscrimination Act {gina, genetic discrimination law} | idea | behav gen | L | multi.genetics | -
 Physician self-referral {stark law, self-referral} | idea | behav | L | - | M:D018584
-Kickback {kickbacks, anti-kickback, fee splitting} | idea | behav | L | - | M:D005607 W:Health_care_fraud
+Kickback {kickbacks, anti-kickback} | idea | behav | L | - | M:D005607 W:Health_care_fraud
 Defensive medicine | idea | behav | L | social.safety | -
 Whistleblowing {whistleblower} | idea | behav | L | social.safety | -
 National Practitioner Data Bank {npdb} | idea | behav | L | social.safety | -
 Patient Self-Determination Act {psda} | idea | behav | L | - | W:Surrogate_decision-maker W:Cruzan_v._Director,_Missouri_Department_of_Health M:D019726
-Autopsy {post-mortem examination, postmortem examination, necropsy} | idea | path behav | L | - | -
-Medical examiner {coroner, forensic pathologist} | idea | path behav | L | - | M:D003334
-Death certificate {cause of death statement} | idea | stats behav | L | stats.epi | N:C163970 M:D003644
-Health care rationing {rationing, resource allocation} | idea | behav | L | social.safety | M:D015276
+Autopsy {post-mortem examination, postmortem examination, necropsy, postmortem} | idea | path behav | L | - | -
+Medical examiner | idea | path behav | L | - | M:D003334
+Death certificate | idea | stats behav | L | stats.epi | N:C163970 M:D003644
+Health care rationing {rationing} | idea | behav | L | social.safety | M:D015276

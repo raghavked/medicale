@@ -1,17 +1,17 @@
-Essential hypertension {primary hypertension, high blood pressure, idiopathic hypertension} | dx | path physio | H | - | -
+Essential hypertension {primary hypertension, high blood pressure, hypertension, htn, idiopathic hypertension} | dx | path physio | H | - | -
 Secondary hypertension | dx | path physio | H | endo.adrenal renal.flow | -
-Hypertensive emergency {hypertensive crisis} | dx | path | H | - | -
+Hypertensive emergency | dx | path | H | - | -
 Malignant hypertension {accelerated hypertension} | dx | path | H | renal.failure | -
 Hyaline arteriolosclerosis {hyaline arteriosclerosis, arteriolar hyalinosis} | dx | path histo | H | endo.sugar renal.failure | -
 Hyperplastic arteriolosclerosis {onion-skin arteriolosclerosis, hyperplastic arteriosclerosis} | dx | path histo | H | renal.failure | W:Arteriolosclerosis
 Monckeberg sclerosis {monckeberg arteriosclerosis, mönckeberg sclerosis, medial calcific sclerosis, monckeberg medial calcific sclerosis, mönckeberg's arteriosclerosis} | dx | path histo | H | cardio.vessel | N:C35770 M:D050380
 Hypertensive nephrosclerosis {benign nephrosclerosis, hypertensive nephropathy, arteriolar nephrosclerosis, hypertensive kidney disease} | dx | path | H | renal.failure | -
 Renovascular hypertension {renal artery hypertension, goldblatt hypertension} | dx | path physio | H | renal.flow | -
-Orthostatic hypotension {postural hypotension} | dx | physio path | H | dev.old cardio.drugs | -
-Vasovagal syncope {neurocardiogenic syncope, reflex syncope, common faint, fainting, vasovagal reaction} | dx | physio | H | cardio.rhythm | -
+Orthostatic hypotension {postural hypotension, orthostasis} | dx | physio path | H | dev.old cardio.drugs | -
+Vasovagal syncope {neurocardiogenic syncope, common faint, vasovagal reaction} | dx | physio | H | cardio.rhythm | -
 Isolated systolic hypertension {systolic hypertension} | dx | physio path | H | dev.old | W:Essential_hypertension W:Afterload
 White coat hypertension {white coat effect, white-coat hypertension, white coat syndrome} | dx | physio stats | H | - | -
-Familial hypercholesterolemia {fh, type ii hyperlipoproteinemia, type iia hyperlipoproteinemia, type ii familial dyslipidemia, type iia familial dyslipidemia, ldl receptor deficiency} | dx | gen biochem | H | multi.genetic multi.biochem cardio.ischemia | -
+Familial hypercholesterolemia {fh, type ii hyperlipoproteinemia, type iia hyperlipoproteinemia, type ii familial dyslipidemia, type iia familial dyslipidemia} | dx | gen biochem | H | multi.genetic multi.biochem cardio.ischemia | -
 Familial chylomicronemia syndrome {hyperchylomicronemia, lipoprotein lipase deficiency, lpl deficiency, type i hyperlipoproteinemia, type i familial dyslipidemia, familial hyperchylomicronemia, type 1 hyperlipoproteinemia} | dx | gen biochem | H | multi.biochem gi.pancreas | -
 Familial dysbetalipoproteinemia {dysbetalipoproteinemia, type iii hyperlipoproteinemia, type iii familial dyslipidemia, broad beta disease, remnant removal disease} | dx | gen biochem | H | multi.biochem | -
 Familial hypertriglyceridemia {type iv hyperlipoproteinemia, type iv familial dyslipidemia} | dx | gen biochem | H | multi.biochem gi.pancreas | -
@@ -19,13 +19,13 @@ Abetalipoproteinemia {bassen-kornzweig syndrome, mtp deficiency, microsomal trig
 Hypertriglyceridemia {high triglycerides} | dx | biochem path | H | gi.pancreas | -
 Hypercholesterolemia {high cholesterol} | dx | biochem path | H | cardio.ischemia | -
 Palmar xanthoma {xanthoma striatum palmare, palmar xanthomas, palmar crease xanthoma} | sign | path biochem | H | skin.tumor | W:Xanthoma
-Hypertensive urgency {severe asymptomatic hypertension} | dx | path | L | - | -
+Hypertensive urgency {severe asymptomatic hypertension, severe hypertension} | dx | path | L | - | -
 Arteriosclerosis {hardening of the arteries} | dx | path | L | cardio.vessel | -
 Masked hypertension | dx | physio | L | - | -
 Elevated blood pressure {prehypertension, elevated blood pressure reading} | dx | physio | L | - | M:D058246 W:Prehypertension
 Postural orthostatic tachycardia syndrome {pots, postural tachycardia syndrome} | dx | physio | L | cardio.rhythm | -
 Pure autonomic failure {bradbury-eggleston syndrome, primary autonomic failure} | dx | physio path | L | neuro.degen | -
-Situational syncope {micturition syncope, cough syncope} | dx | physio | L | - | -
+Situational syncope | dx | physio | L | - | -
 Tilt table test {head-up tilt test, tilt test} | sign | physio | L | cardio.rhythm | -
 Familial combined hyperlipidemia {combined hyperlipidemia, type iib hyperlipoproteinemia, mixed hyperlipidemia} | dx | gen biochem | L | multi.biochem | M:D006950
 Lipoprotein(a) {lp(a), lipoprotein a, lpa} | mol | biochem path | L | cardio.ischemia multi.biochem | -

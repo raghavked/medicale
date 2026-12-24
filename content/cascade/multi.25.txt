@@ -17,7 +17,7 @@ Thymidylate synthase is blocked
 dTMP becomes scarce
 DNA replication fails and the dividing cell dies
 > Leucovorin steadies the bond between FdUMP and thymidylate synthase, so it makes fluorouracil stronger. With methotrexate it does the opposite and rescues normal cells.
-~ N:C99629 W:Fluorouracil W:Folinic_acid W:Chemotherapy
+~ N:C99629 W:Fluorouracil W:Folinic_acid N:C71631 W:Chemotherapy
 
 @c25_tumorlysis | path pharm | multi.chemo | H | Chemotherapy for Burkitt lymphoma shuts down the kidneys
 Cytotoxic drugs kill a large mass of tumor cells
@@ -26,7 +26,7 @@ Purines from the nucleic acids break down to xanthine
 Xanthine oxidase makes a flood of uric acid
 Uric acid crystals precipitate in the kidney
 Acute kidney injury develops
-> Allopurinol blocks xanthine oxidase before uric acid forms; rasburicase breaks down uric acid that is already there. Potassium and phosphate also rise, and phosphate pulls calcium down.
+> Allopurinol keeps uric acid from forming; rasburicase breaks down uric acid that is already there. Potassium and phosphate rise too. Phosphate binds calcium, so blood calcium falls and calcium phosphate crystals can also harm the kidney.
 ~ W:Tumor_lysis_syndrome W:Urate_oxidase W:Purine_metabolism W:Hyperuricemia
 
 @c25_irinotecan | pharm micro | multi.chemo | L | Irinotecan is switched off, then on again in the gut
@@ -108,10 +108,10 @@ Previtamin D3
 Cholecalciferol
 The liver adds a hydroxyl group at carbon 25
 The kidney adds a hydroxyl group at carbon 1
-Calcitriol binds its receptor in the nucleus
+Calcitriol binds and activates the vitamin D receptor
 Intestinal cells make more calcium-binding protein
 > Serum 25-hydroxyvitamin D shows the body's vitamin D supply. In kidney failure the last activation step is lost, so calcitriol falls even when stores are full.
-~ W:Cholecalciferol W:7-Dehydrocholesterol W:Calcitriol W:Calbindin W:Calcifediol
+~ W:Cholecalciferol W:7-Dehydrocholesterol W:Calcitriol W:Calbindin W:Calcifediol W:Vitamin_D_receptor
 
 @c25_vitamin_a | nutr biochem | multi.nutrition | H | A carrot's beta-carotene reaches a cell that needs it
 An enzyme in the gut wall cleaves beta-carotene to retinal
@@ -165,7 +165,7 @@ Glands pour out fluid and muscles twitch
 Overstimulated muscles stop responding to acetylcholine
 Respiratory muscles are paralyzed and breathing fails
 > Atropine dries secretions but does nothing for weak muscle. Pralidoxime frees the enzyme, but only if given before the phosphorylated enzyme ages.
-~ W:Organophosphate_poisoning W:Cholinergic_crisis W:Triazofos W:Chlorethoxyfos
+~ W:Organophosphate_poisoning W:Cholinergic_crisis W:Pralidoxime W:Triazofos W:Chlorethoxyfos
 
 @c25_hape | physio path | multi.toxin | H | A fast climb fills a hiker's lungs with fluid
 Air pressure falls as the hiker gains height

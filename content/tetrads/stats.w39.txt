@@ -1,0 +1,63 @@
+@tw39_ci_01 | stats | stats.infer | H
+Drug raises deaths, P under 0.05: RR 1.2 to 1.9 | OR 1.1 to 4.0 | HR 1.1 to 1.3 | Risk difference 0.5% to 1.6%
+Drug lowers deaths, P under 0.05: RR 0.4 to 0.9 | OR 0.2 to 0.7 | HR 0.60 to 0.98 | Risk difference −4% to −1%
+No significant effect on deaths: RR 0.5 to 1.6 | OR 0.9 to 5.0 | HR 0.3 to 1.1 | Risk difference −1% to 3%
+Cannot be a real 95% interval: RR −0.3 to 0.7 | OR −2 to 3 | HR −1.5 to −0.2 | RR −0.6 to 1.8
+> Every tile is a 95% confidence interval, drug against placebo. A ratio has no effect at 1 and never falls below 0; a difference has no effect at 0 and may be negative. So 0.5 to 1.6 is significant for a difference but not for a ratio.
+~ W:Confidence_interval W:Relative_risk W:Odds_ratio W:Hazard_ratio W:Risk_difference
+
+@tw39_normal_02 | stats | stats.infer | H
+About 2.5% of a normal curve: More than 2 SD above the mean | IQ below 70 | z above 1.96 | Mean 50, SD 6, over 62
+About 16% of a normal curve: More than 1 SD below the mean | IQ above 115 | z above 1 | Mean 50, SD 6, below 44
+About 34% of a normal curve: From the mean to 1 SD above | IQ from 85 to 100 | z from −1 to 0 | Mean 50, SD 6, 44 to 50
+About 50% of a normal curve: Everyone below the median | IQ above 100 | z below 0 | Mean 50, SD 6, above 50
+> Split the middle and the tails in two. Within 1 SD lie 68%, so 34% sit on each side of the mean and 16% in each tail. Within 2 SD lie 95%, which leaves 2.5% in each tail. IQ has a mean of 100 and an SD of 15.
+~ W:Standard_deviation W:68–95–99.7_rule O:introductory-statistics-2e/6-1-the-standard-normal-distribution W:Standard_score W:Z-test W:High-functioning_autism O:psychology-2e/7-5-measures-of-intelligence
+
+@tw39_center_03 | stats | stats.infer | H
+The mean is 5: 1, 4, 4, 11 | 2, 2, 3, 4, 14 | 3, 3, 9 | 0, 6, 6, 8
+The median is 5: 3, 3, 5, 7, 14 | 0, 0, 5, 6, 9 | 2, 4, 6, 6 | 1, 1, 4, 6, 8, 16
+The mode is 5: 5, 5, 6, 8, 11 | 1, 2, 3, 5, 5 | 5, 5, 8, 14 | 3, 4, 5, 5
+The range is 5: 1, 1, 3, 6 | 6, 6, 7, 11 | 3, 3, 4, 5, 8 | 5, 6, 6, 10
+> Mean is the sum over the count, median the middle value, mode the most frequent value, and range the highest minus the lowest. With an even count, the median is halfway between the two middle values, so it need not be in the set.
+~ O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data O:introductory-statistics-2e/2-4-box-plots W:Range_(statistics) N:C28007 N:C53320
+
+@tw39_tests_04 | stats | stats.infer | L
+Compares means: Paired t test | One-way ANOVA | Repeated-measures ANOVA | Welch t test
+Uses the order of values, not size: Mann-Whitney U test | Wilcoxon signed-rank test | Kruskal-Wallis test | Spearman correlation
+Compares counts in categories: Chi-square test | Fisher exact test | McNemar test | Mantel-Haenszel test
+Models an outcome from predictors: Logistic regression | Multiple linear regression | Cox proportional hazards | Simple linear regression
+> Rank tests are stand-ins when data are far from normal: Mann-Whitney for the unpaired t test, Wilcoxon signed-rank for the paired t test, Kruskal-Wallis for one-way ANOVA. McNemar is the paired partner of chi-square.
+~ W:Paired_difference_test W:One-way_analysis_of_variance W:Repeated_measures_design W:Welch's_t-test W:Mann–Whitney_U_test W:Wilcoxon_signed-rank_test N:C53248 W:Spearman's_rank_correlation_coefficient W:Chi-squared_test W:Fisher's_exact_test W:McNemar's_test W:Cochran–Mantel–Haenszel_statistics M:D016015 M:D012044 M:D016014 M:D016016
+
+@tw39_third_05 | stats | stats.infer | H
+Confounder: Shared cause of both | A lurking variable | Tobacco use by cannabis users | Coffee drinkers smoke more
+Effect modifier: Drug helps smokers only | Found by subgroup analysis | Also called an interaction | Result varies by subgroup
+Mediator: Step between cause and effect | Explains the mechanism | Exposure acts through it | Also an intervening variable
+Reverse causation: Imminent death lowers the BMI | Illness lowers cholesterol | Outcome drives the exposure | Disease came before exposure
+> Smoking can play more than one part. If it explains away a link, it is a confounder, to be adjusted for. If the drug truly works better in smokers, it is an effect modifier, and each group gets its own result.
+~ M:D015986 M:D015987 W:Subgroup_analysis W:Mediation_(statistics) W:Obesity_paradox W:Cholesterol W:Cannabis_(drug) W:Alcohol_and_cancer W:Simpson's_paradox W:Bradford_Hill_criteria
+
+@tw39_bias_06 | stats behav | stats.infer | H
+Publication bias: Negative trial not reported | Asymmetric funnel plot | Checked for in meta-analyses | The file drawer problem
+Social desirability bias: Drug use not reported | Doses taken are inflated | Charity is inflated | Answers others will favor
+Data dredging: Number of tests not reported | Searching many subgroups | Hypothesis made after results | Countered by Bonferroni
+Loss to follow-up: Missing patients not reported | Patients moved away | Withdrew without informing | Patients become unreachable
+> Four things can go unreported: a whole study, a habit, the number of tests that were run, or the fate of a participant. Ask who stayed silent, and at which stage of the research.
+~ W:Funnel_plot W:Data_dredging W:Social-desirability_bias W:Lost_to_follow-up W:Antidepressant W:Bonferroni_correction
+
+@tw39_fda_07 | pharm behav | stats.ethics | L
+Off-label use: Approved drug, new disease | Adult-only drug given to child | Legal for an unapproved use | Makers may not market this use
+Expanded access: Unapproved drug, outside trial | Does not meet trial criteria | Also called compassionate use | Company must agree to supply
+Accelerated approval: Relies on surrogate endpoints | Judged by smaller tumor size | Needs a phase 4 confirmation | Can be withdrawn if no benefit
+Generic drug: Same active ingredient | Bioequivalent to the brand | Equal in strength and safety | Name has no trademark
+> Ask what the FDA has approved. Off-label: the drug, but not this use. Expanded access: nothing yet. Accelerated approval: the drug, on early evidence that must be confirmed. Generic: a copy of a drug already proven.
+~ M:D056687 W:Prescription_drug W:Pediatric_Trials_Network W:Expanded_access W:Accelerated_approval_(FDA) N:C1312 M:D016568 W:Bioequivalence
+
+@tw39_sched_08 | pharm | stats.ethics | L
+US Schedule I: Heroin | LSD | MDMA | Mescaline
+US Schedule III: Buprenorphine | Codeine with acetaminophen | Ketamine | Testosterone
+US Schedule IV: Tramadol | Diazepam | Zolpidem | Modafinil
+US Schedule V: Low-dose codeine cough syrup | Diphenoxylate with atropine | Pregabalin | Lacosamide
+> An opioid sits in every group here, so class alone does not decide. Schedule I has no accepted medical use; from II down to V the potential for abuse falls. Codeine moves with its dose and its partner drug.
+~ W:Controlled_Substances_Act O:pharmacology/1-3-drug-classifications-and-prototypes W:Heroin W:LSD W:MDMA W:Mescaline W:Buprenorphine W:Codeine W:Ketamine W:Zolpidem W:Modafinil W:Tramadol W:Atropine/diphenoxylate O:introduction-behavioral-neuroscience/14-3-neural-circuitry-of-drug-reward W:Pregabalin

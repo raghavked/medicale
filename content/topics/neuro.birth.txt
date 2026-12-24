@@ -2,7 +2,7 @@ Anencephaly | dx | path | H | dev.embryo ob.prenatal | -
 Spina bifida occulta {closed spina bifida} | dx | path | H | dev.embryo | W:Spina_bifida
 Meningocele {spinal meningocele} | dx | path | H | dev.embryo | W:Spina_bifida
 Myelomeningocele {meningomyelocele, open spina bifida} | dx | path | H | dev.embryo ob.prenatal | W:Spina_bifida
-Holoprosencephaly {hpe, alobar holoprosencephaly} | dx | path gen | H | dev.embryo multi.genetic | -
+Holoprosencephaly {hpe} | dx | path gen | H | dev.embryo multi.genetic | -
 Chiari I malformation {chiari type i, chiari 1, chiari i, arnold-chiari type i, chiari malformation type 1} | dx | path anat | H | neuro.cord | H:OMIM:118420 H:ORPHA:268882 W:Chiari_malformation
 Chiari II malformation {arnold-chiari malformation, chiari type ii, chiari 2, chiari ii, chiari malformation type 2} | dx | path anat | H | - | H:OMIM:207950 W:Chiari_malformation
 Dandy-Walker malformation {dandy-walker syndrome, dandy walker, dandy-walker} | dx | path anat | H | - | W:Dandy–Walker_malformation
@@ -14,11 +14,11 @@ Sturge-Weber syndrome {sturge weber, encephalotrigeminal angiomatosis, sws} | dx
 Von Hippel-Lindau disease {vhl, von hippel-lindau syndrome, von hippel lindau} | dx | path gen | H | renal.tumor neuro.tumor | W:Von_Hippel–Lindau_disease
 Friedreich ataxia {friedreich's ataxia, frda} | dx | path gen | H | neuro.cord cardio.muscle | -
 Microcephaly | sign | path | H | ob.prenatal | -
-Encephalocele {cranium bifidum, meningoencephalocele} | dx | path | L | dev.embryo | -
+Encephalocele {cranium bifidum} | dx | path | L | dev.embryo | -
 Lissencephaly {smooth brain, agyria} | dx | path | L | - | -
 Agenesis of the corpus callosum {callosal agenesis, corpus callosum agenesis} | dx | path anat | L | - | -
 Craniosynostosis {premature suture fusion} | dx | path anat | L | msk.birth | -
-Cerebral palsy {spastic diplegia, cp} | dx | path | L | ob.newborn | -
+Cerebral palsy {cp} | dx | path | L | ob.newborn | -
 Tethered cord syndrome {tethered cord, tethered spinal cord} | dx | path anat | L | neuro.cord | N:C99080 W:Tethered_spinal_cord_syndrome
 Lisch nodule {lisch nodules, iris hamartoma, iris hamartomas} | sign | path | L | neuro.eye | -
 Frataxin {fxn} | mol | biochem gen | L | - | -

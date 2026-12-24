@@ -146,7 +146,7 @@ for kind, items in bank.items():
     for x in items:
         k = (tuple(sorted(unit_no[u] for u in x['u'])), sum(1 << subj.index(d) for d in x['d']), x['y'])
         n = rows.setdefault(k, [0, 0, 0, 0, 0])
-        for j, v in enumerate([1, len(x['f']), len(x.get('c', [])), len(x['f']) if 'z' in x else 0, int('v' in x)] if kind == 'cards' else [1, 0, 0, 0, 0]):
+        for j, v in enumerate([1, len(x['f']), len(x.get('c', [])), len(x['f']) if 'z' in x else 0, int(x.get('v', ['Varies'] * 2).count('Varies') < 2)] if kind == 'cards' else [1, 0, 0, 0, 0]):
             n[j] += v
     # [units, subjects as bits, yield, entries, facts, cases, crossword clues, trait lines]
     count[kind] = [[list(k[0]), k[1], k[2], *(n if kind == 'cards' else n[:1])] for k, n in rows.items()]
@@ -154,13 +154,22 @@ for kind, items in bank.items():
 names = [[c['i'], c['n'], c['a'], c['k'], [unit_no[u] for u in c['u']]] for c in bank['cards']]
 have = {norm(c['n']) for c in bank['cards']}
 names += [[tag(t['u'], t['n']), t['n'], t['al'], t['k'], [unit_no[u] for u in t['u']]] for t in topics.values() if norm(t['n']) not in have]
+# Words that are no name of a topic but lead to it in the list of suggestions: content/see.txt.
+known, see = {norm(n): i for i, (_, n, *_) in enumerate(names)}, collections.defaultdict(list)
+for line in open(f'{ROOT}/content/see.txt', encoding='utf8'):
+    if line.strip() and not line.startswith('#'):
+        word, tops = line.strip().split(' > ')
+        for t in tops.split(' | '):
+            see[known[norm(t)]].append(word)
+for i, words in see.items():
+    names[i].append(words)
 write('names', names, True)
 decks = collections.OrderedDict([('bacteria', ('Bacterium', 'multi.bacteria')), ('virus', ('Virus', 'multi.virus')), ('eukaryote', ('Fungus or parasite', 'multi.fungi')), ('drug', ('Drug', 'drug')), ('dx', ('Disease', 'dx'))])
 traits = {}
 for key, (label, kind) in decks.items():
     cols = check.TRAITS[kind]
     rows = [c for c in bank['cards'] if 'v' in c and (c['k'] == kind if key in ('drug', 'dx') else c['k'] == 'bug' and (c['u'][0] == kind or key == 'eukaryote' and c['u'][0] == 'multi.parasite'))]
-    vals = [v.split('|') for _, v in cols]
+    vals = [[*v.split('|'), 'Varies'] for _, v in cols]
     traits[key] = {'label': label, 'cols': [c for c, _ in cols], 'vals': vals, 'rows': [[c['i'], *[vals[j].index(v) for j, v in enumerate(c['v'])]] for c in rows]}
 write('traits', traits)
 write('maps', MAPS)

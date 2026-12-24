@@ -1,0 +1,111 @@
+@tv3_embryo_ducts | anat | dev.embryo | H
+Wolffian (mesonephric) duct: Epididymis | Vas deferens | Seminal vesicle | Gartner's duct
+Müllerian (paramesonephric) duct: Uterus | Fallopian tube | Upper vagina | Appendix of testis
+Urogenital sinus: Prostate gland | Bulbourethral gland | Bartholin's gland | Lower vagina
+Genital tubercle, folds or swellings: Clitoris | Scrotum | Labia majora | Labia minora
+> Each sex keeps a scrap of the other duct. A Gartner's duct in a woman is wolffian, and the appendix of testis in a man is müllerian.
+~ W:Mesonephric_duct W:Gartner's_duct W:Development_of_the_reproductive_system W:Mullerian_anomalies W:Urogenital_sinus W:Bartholin's_gland W:Genital_tubercle W:Labioscrotal_swelling W:Vulva W:Scrotum
+
+@tv3_female_hormones | physio | female.normal | H
+Estrogen: Closes the growth plates | Proliferates the endometrium | Raises SHBG | Makes cervical mucus thin
+Progesterone: Raises basal temperature | Makes the endometrium secrete | Makes cervical mucus thick | Lowers uterine contractility
+Prolactin: Dopamine inhibits it | Rises with TRH | Drives milk production | Comes from lactotrophs
+Oxytocin: Ejects milk | Contracts the uterus | Close relative of vasopressin | Neurohypophysis releases it
+> Prolactin makes milk and oxytocin moves it out. The fall in progesterone after the placenta leaves lets full milk production begin.
+~ W:Estrogen W:Cervix W:Spinnbarkeit W:Luteal_phase N:C777 W:Progesterone W:Prolactin M:D052682 M:D010121 W:Lactation
+
+@tv3_joint_clues | path | msk.inflame | H
+Osteoarthritis: Osteophytes | Heberden's nodes | Ivory-like bone surface | Subchondral cysts
+Rheumatoid arthritis: Pannus | Swan neck deformity | Anti-citrulline antibodies | Morning stiffness over an hour
+Gout: Tophi | Podagra | Needle-shaped crystals | Hyperuricemia
+Calcium pyrophosphate disease: Chondrocalcinosis | Rhomboid crystals | Weak positive birefringence | Hemochromatosis association
+> Rheumatoid arthritis usually spares the distal finger joints. Arthritis there points to osteoarthritis or psoriatic arthritis.
+~ W:Osteoarthritis W:Eburnation W:Heberden's_node W:Rheumatoid_arthritis W:Pannus W:Swan_neck_deformity N:C121326 W:Gout W:Calcium_pyrophosphate_dihydrate_crystal_deposition_disease W:Chondrocalcinosis W:Interphalangeal_joints_of_the_hand W:Cirrhosis
+
+@tv3_skin_kinds | path | skin.inflame | H
+Autoimmune blistering disease: Pemphigus vulgaris | Bullous pemphigoid | Dermatitis herpetiformis | Linear IgA disease
+Bacterial infection of the skin: Bullous impetigo | Scalded skin syndrome | Erysipelas | Erythrasma
+Cancer or precancer in the epidermis: Actinic keratosis | Bowen disease | Lentigo maligna | Extramammary Paget disease
+Scaly rash, not infection or cancer: Psoriasis | Lichen planus | Pityriasis rosea | Seborrheic dermatitis
+> Blisters do not prove autoimmunity, and scale does not prove a harmless rash. Staphylococcal toxin cuts desmoglein 1, and actinic keratosis is scaly but precancerous.
+~ W:Pemphigus_vulgaris N:C84389 W:Dermatitis_herpetiformis W:Linear_IgA_bullous_dermatosis W:Bullous_impetigo W:Staphylococcal_scalded_skin_syndrome W:Erysipelas D:4131 N:C3148 N:C62571 N:C43372 W:Extramammary_Paget's_disease N:C3302 W:Papulosquamous_disorder W:Psoriasis W:Seborrhoeic_dermatitis N:C111888
+
+@tv3_drug_acidbase | physio pharm | multi.fluid | H
+Metabolic acidosis with a high gap: Methanol | Ethylene glycol | Isoniazid overdose | Metformin
+Metabolic acidosis with a normal gap: Acetazolamide | Topiramate | Normal saline | Spironolactone
+Metabolic alkalosis: Furosemide | Hydrochlorothiazide | Calcium carbonate | Licorice
+Respiratory acidosis from an overdose: Heroin | Fentanyl | Midazolam | Phenobarbital
+> Diuretics split three ways here. Loop and thiazide drugs cause alkalosis. Acetazolamide makes the kidney lose bicarbonate, and spironolactone acts like type 4 renal tubular acidosis; both cause acidosis.
+~ W:High_anion_gap_metabolic_acidosis W:Anion_gap W:Acetazolamide W:Topiramate W:Hypovolemic_shock W:Renal_tubular_acidosis O:pharmacology/34-4-potassium-sparing-diuretics W:Furosemide O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics W:Milk-alkali_syndrome W:Hyperaldosteronism W:11β-Hydroxysteroid_dehydrogenase W:Hypercapnia W:Opioid_overdose W:Heroin W:Fentanyl W:Midazolam W:Phenobarbital
+
+@tv3_heart_drugs | pharm | cardio.drugs | H
+Mainly lowers LDL cholesterol: Atorvastatin | Rosuvastatin | Ezetimibe | Evolocumab
+Mainly lowers triglycerides: Fenofibrate | Gemfibrozil | Icosapent ethyl | Omega-3 acid ethyl esters
+Used for high pressure in pregnancy: Labetalol | Methyldopa | Nifedipine | Hydralazine
+Harms the fetal kidneys: Enalapril | Losartan | Aliskiren | Sacubitril/valsartan
+> The fetus needs angiotensin to build and run its kidneys. Any drug that blocks that chain can leave too little amniotic fluid.
+~ N:C28837 M:D000068718 W:Ezetimibe/rosuvastatin N:C174672 W:Evolocumab W:Peroxisome_proliferator-activated_receptor_alpha W:Fenofibrate M:D015248 N:C72986 W:Omega-3_acid_ethyl_esters W:Pre-eclampsia W:Gestational_hypertension W:ACE_inhibitor N:C111908 O:pharmacology/18-2-angiotensin-converting-enzyme-ace-inhibitors W:Losartan W:Aliskiren O:pharmacology/19-2-drugs-affecting-the-renin-angiotensin-aldosterone-system W:Oligohydramnios
+
+@tv3_gut_bugs | micro path | gi.infect | H
+Toxin is in the food before the meal: Staphylococcus aureus | Bacillus cereus on rice | Foodborne botulism | Scombroid fish
+Invades the gut wall, stool can be bloody: Shigella | Campylobacter jejuni | Entamoeba histolytica | Yersinia enterocolitica
+Toxin made in the gut, watery stool: Vibrio cholerae | Enterotoxigenic E. coli | Clostridioides difficile | Rotavirus
+Fatty stool from malabsorption: Giardia | Whipple's disease | Celiac disease | Chronic pancreatitis
+> Two protozoa, two kinds of stool. Entamoeba histolytica ulcerates the colon, so stool can be bloody. Giardia causes malabsorption, so stool is fatty.
+~ D:96 W:Staphylococcal_enteritis W:Bacillus_cereus D:0050352 W:Scombroid_food_poisoning W:Shigella W:Campylobacteriosis W:Campylobacter_jejuni W:Dysentery W:Amoebiasis W:Yersinia_enterocolitica W:Vibrio_cholerae W:Cholera_toxin O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract W:Clostridioides_difficile_infection W:NSP4_(rotavirus) W:Enterotoxin W:Giardiasis W:Steatorrhea W:Whipple's_disease D:10608 M:D050500
+
+@tv3_mind_signs | behav | psych.psychosis | H
+Positive symptom of schizophrenia: Hallucinations | Thought withdrawal | Thought broadcasting | Delusions of control
+Negative symptom of schizophrenia: Alogia | Avolition | Asociality | Flat affect
+Sign of mania: Flight of ideas | Pressured speech | Grandiosity | Less need for sleep
+Symptom of post-traumatic stress: Flashbacks | Nightmares | Avoidance of reminders | Exaggerated startle
+> Thought withdrawal sounds like something missing, but it is a delusion, so it counts as a positive symptom.
+~ N:C35007 W:Thought_withdrawal W:Thought_broadcasting W:Kandinsky–Clérambault_syndrome W:Childhood_schizophrenia W:Alogia W:Avolition W:Reduced_affect_display W:Hypomania W:Bipolar_II_disorder W:Mania W:Post-traumatic_stress_disorder W:Memory_and_trauma W:Veterans_benefits_for_post-traumatic_stress_disorder_in_the_United_States
+
+@tv3_consent_words | behav | social.ethics | H
+One of the four ethical principles: Autonomy | Beneficence | Nonmaleficence | Justice
+Told to the patient before consent: Risks of treatment | Benefits of treatment | Other treatments | Right to refuse
+Element that makes consent valid: Disclosure | Capacity | Voluntariness | Comprehension
+May leave a patient unable to consent: Dementia | Coma | Intoxication | Severe sleep deprivation
+> Beneficence is the duty to do good. Benefits are facts the patient must hear. Consent also has to be free of pressure, which is what voluntariness means.
+~ M:D028662 W:Allow_natural_death O:pharmacology/3-2-drug-errors-and-prevention W:Informed_consent W:Belmont_Report
+
+@tv3_genital_clues | micro path | female.infect | H
+Painful genital sores: Chancroid | Herpes simplex | Behçet's disease | Fixed drug eruption
+Painless genital sores: Primary syphilis | Lymphogranuloma venereum | Donovanosis | Condylomata lata
+Vaginal discharge without sores: Trichomoniasis | Bacterial vaginosis | Yeast infection | Gonorrhea
+Tertiary syphilis: Tabes dorsalis | Argyll Robertson pupil | General paresis | Aortitis
+> Syphilis changes with its stage. The chancre and the flat, moist lesions of the second stage are painless and infectious; the late stage hits the cord, brain and aorta.
+~ D:13778 W:Chancroid W:Genital_herpes W:Behçet's_disease W:Fixed_drug_reaction N:C111986 W:Chancre W:Lymphogranuloma_venereum D:9113 W:Condylomata_lata W:Trichomonas_vaginalis W:Bacterial_vaginosis D:2272 N:C92950 M:D009494 M:D013606 W:Argyll_Robertson_pupil W:General_paresis_of_the_insane W:Syphilitic_aortitis W:Syphilis W:Genital_ulcer
+
+@tv3_deep_nuclei | anat physio | neuro.normal | H
+Part of the basal ganglia: Caudate | Putamen | Globus pallidus | Subthalamic nucleus
+Dopamine pathway: Mesolimbic | Mesocortical | Nigrostriatal | Tuberoinfundibular
+Nucleus of the hypothalamus: Suprachiasmatic | Supraoptic | Arcuate | Medial preoptic
+Nucleus of the thalamus: Ventral posterolateral | Ventral posteromedial | Lateral geniculate | Medial geniculate
+> The subthalamic nucleus works with the basal ganglia, not the thalamus. The tuberoinfundibular pathway starts in the arcuate nucleus, and its dopamine holds prolactin down.
+~ N:C12447 W:Basal_ganglia W:Antipsychotic W:Dopamine N:C74537 M:D013495 M:D001111 M:D007032 M:D020651 M:D005829 W:Prolactin
+
+@tv3_brain_proteins | path | neuro.degen | H
+Tau: Neurofibrillary tangles | Pick bodies | Progressive supranuclear palsy | Traumatic encephalopathy (CTE)
+Amyloid beta: Senile plaques | Target of lecanemab antibody | Released by beta secretase | Vessel wall deposits, bleeding
+Alpha-synuclein: Lewy bodies | Multiple system atrophy | REM sleep behavior disorder | Parkinson disease
+Prion protein: Creutzfeldt-Jakob disease | Kuru | Fatal familial insomnia | Gerstmann-Sträussler-Scheinker
+> Parkinson-like disease does not always mean alpha-synuclein. Progressive supranuclear palsy is a tau disease.
+~ W:Neurodegenerative_disease W:Neurofibrillary_tangle W:Chronic_traumatic_encephalopathy M:D024801 W:Tauopathy D:0081291 W:Frontotemporal_dementia M:D016229 W:Amyloid_beta W:Lecanemab W:Cerebral_amyloid_angiopathy M:D051844 M:D000080874 W:Synucleinopathy W:Dementia_with_Lewy_bodies W:Kuru_(disease) M:D034062 D:4249 M:D000072002
+
+@tv3_womb_drugs | pharm | female.drugs | H
+Makes the uterus contract: Misoprostol | Dinoprostone | Carboprost | Methylergonovine
+Has been used to slow preterm labor: Terbutaline | Nifedipine | Indomethacin | Magnesium sulfate
+Binds the estrogen receptor: Tamoxifen | Raloxifene | Clomiphene | Ospemifene
+Cuts sex hormone production: Anastrozole | Letrozole | Leuprolide | Degarelix
+> Clomiphene and letrozole can both bring on ovulation. Clomiphene blocks the hypothalamic estrogen receptor, and letrozole stops estrogen from being made.
+~ W:Misoprostol W:Prostaglandin_E2 W:Carboprost W:Uterotonic N:C47618 O:pharmacology/36-3-uterine-motility-drugs-and-lactation-considerations N:C61965 W:Tocolytic M:D015149 N:C47999 M:D013629 M:D020849 W:Clomifene N:C61745 W:Selective_estrogen_receptor_modulator N:C1607 W:Letrozole W:Non_steroidal_aromatase_inhibitors N:C62042 W:Degarelix
+
+@tv3_dna_words | gen biochem | multi.genetics | H
+DNA damage removed by excision repair: Thymine dimer | Bulky adduct | Uracil in DNA | 8-Oxoguanine
+Step of translation: Initiator tRNA binding | Peptide bond formation | Ribosome translocation | Release at a stop codon
+Type of point mutation: Missense | Nonsense | Silent | Transversion
+Rearrangement seen on a karyotype: Robertsonian fusion | Pericentric inversion | Ring chromosome | Isochromosome
+> A stop codon in its normal place ends translation. A nonsense mutation puts one too early.
+~ W:DNA_repair W:DNA_damage_(naturally_occurring) W:Molecular_lesion W:DNA_glycosylase W:Oxoguanine_glycosylase M:D012358 W:Release_factor W:Translation_(biology) W:Bacterial_translation W:Point_mutation W:Mutant_protein N:C18135 N:C28447 N:C28446 M:D012303 N:C3897 W:Chromosome_abnormality

@@ -1,0 +1,393 @@
+@ COPI
+1 Protein complex that helps carry cargo between membranes ~W:COPI
+2 Needs the small GTPase ARF to settle on a membrane ~W:COPI
+2 Coats vesicles that bud from Golgi membranes ~W:COPI M:D022181
+3 Has seven different subunits, named with Greek letters ~W:COPI
+4 Picks up membrane proteins whose tail carries the KKXX motif ~W:COPI W:KKXX_(amino_acid_sequence)
+4 Returns escaped KDEL proteins to the lumen where they belong ~W:COPI W:Coatomer
+5 Coats vesicles that travel backward, from the cis-Golgi to the rough ER ~M:D022181 W:COPI
+! COPII, Clathrin, Dynamin, Signal recognition particle, Caveolin, SNARE protein
+> COPI coated vesicles transport backward, from Golgi to rough ER; COPII coated vesicles transport forward, from rough ER to Golgi. ~M:D022181
+
+@ Nuclear lamina
+1 Takes part in DNA replication and in the repair of DNA breaks ~W:Nuclear_lamina
+2 Gives mechanical support to an organelle ~W:Nuclear_lamina
+2 Caspases cut it early in apoptosis ~W:Nuclear_lamina
+3 Anchors the pore complexes of the surrounding envelope ~W:Nuclear_lamina
+4 Built from type V intermediate filaments ~W:Nuclear_lamina
+4 Depolymerizes when cyclin B/Cdk1 phosphorylates it as mitosis begins ~W:Nuclear_lamina
+4 One of its proteins is shortened to progerin in Hutchinson–Gilford progeria ~W:Progerin W:Progeria
+5 Faults in the gene for its A-type proteins cause some Emery–Dreifuss muscular dystrophy ~N:C126745 W:Lamin W:Nuclear_lamina
+5 Fibrous mesh that lines the inner face of the envelope around the chromosomes ~W:Nuclear_lamina M:D034881
+! Nuclear pore, Nucleolus, Basal lamina, Centrosome, Rough endoplasmic reticulum, Microtubule
+> Its filaments let go when cyclin B/Cdk1 phosphorylates them, so the nuclear envelope can open for mitosis. ~W:Nuclear_lamina W:Maturation_promoting_factor
+
+@ Caveolae
+1 Take part in signaling at the cell surface ~M:D021941
+2 The GTPase dynamin pinches them off the plasma membrane ~W:Caveolae
+3 Rich in cholesterol and sphingolipids ~W:Caveolae
+3 Especially plentiful in endothelial cells and adipocytes ~W:Caveolae
+4 Carry albumin across endothelial cells ~W:Caveolae
+4 SV40 enters cells through them and so escapes the lysosome ~W:Caveolae
+4 Endothelial nitric oxide synthase is anchored here by its fatty acid tails ~W:Endothelial_NOS
+4 Flask-shaped dips in the plasma membrane, 50 to 100 nm wide ~W:Caveolae
+5 Small lipid-raft pockets that take up cargo without clathrin ~W:Caveolae
+! Clathrin-coated pit, Lysosome, Desmosome, Gap junction, Microvilli, Early endosome
+> Caveolae are cholesterol-rich pockets that work without clathrin, yet dynamin still cuts them free. ~W:Caveolae
+
+@ Phospholipid bilayer
+1 Present in both bacteria and human cells ~O:biology-2e/4-3-eukaryotic-cells
+2 Very small polar molecules such as water can slip across it ~O:anatomy-and-physiology-2e/3-1-the-cell-membrane
+3 Cholesterol steadies its fluidity ~O:biology-2e/5-1-components-and-structure M:D008560
+3 Kinks at the double bonds of unsaturated fatty acids keep it fluid ~O:biology-2e/5-1-components-and-structure
+4 Ions of any size cannot cross it unaided, because its oily core repels charge ~O:anatomy-and-physiology-2e/3-1-the-cell-membrane
+4 Integral proteins lie embedded in it and drift within it ~W:Fluid_mosaic_model
+4 Steroid hormones diffuse straight through it to reach receptors inside the cell ~O:biology-2e/37-2-how-hormones-work O:anatomy-and-physiology-2e/17-2-hormones
+5 Two sheets of molecules, tail to tail, with polar heads facing fluid on both sides ~O:anatomy-and-physiology-2e/3-1-the-cell-membrane
+! Micelle, Glycocalyx, Lipoprotein, Nuclear lamina, Extracellular matrix, Cell wall
+> Size matters less than charge: water gets through, but even a small ion needs a protein. ~O:anatomy-and-physiology-2e/3-1-the-cell-membrane
+
+@ Phosphatidylserine
+1 Lipid found in plasma membranes ~O:biology-2e/3-3-lipids
+2 About 96% of it normally faces the cytosol ~W:Phospholipid_scramblase
+2 Can be moved from one membrane leaflet to the other by scramblase ~W:Phospholipid_scramblase
+3 Decarboxylation in mitochondria turns it into phosphatidylethanolamine ~W:Mitochondria_associated_membranes
+4 On the outside of a dying red cell, it tells macrophages to engulf the cell ~M:D000072817
+4 Gives clotting factor complexes a place to bind on activated platelets ~W:Scott_syndrome
+4 Fails to reach the platelet surface in Scott syndrome, a bleeding disorder ~W:Scott_syndrome
+5 Annexin V marks apoptotic cells by binding to it ~W:Annexin_A5
+5 The best known eat-me signal, flipped to the outer leaflet in apoptosis ~W:Eat-me_signals W:Phospholipid_scramblase
+! Phosphatidylcholine, Sphingomyelin, Phosphatidylinositol, Cardiolipin, Cholesterol, Ganglioside
+> Its exposure on an apoptotic cell calls macrophages; its exposure on an activated platelet promotes coagulation. ~W:Phospholipid_scramblase
+
+@ Unfolded protein response
+1 Regulatory cascades that guard a cell against environmental insults ~M:D056811
+2 Persistent activation leads to apoptosis ~M:D056811
+2 Can be set off by a change in calcium or redox state inside an organelle ~M:D056811
+3 Triggered in beta cells when mutant insulin builds up, as in some neonatal diabetes ~W:Neonatal_diabetes M:D059865
+4 IRE1, a kinase that also cuts RNA, is a key regulator of it ~N:C126105 N:C113614
+4 Its kinase PERK switches off eIF2 and so slows protein synthesis in general ~W:EIF2AK3 W:Proteostasis
+5 ATF6 moves to the Golgi, is cut there, then enters the nucleus to turn on its genes ~M:D051702
+5 Starts when misfolded proteins build up in the endoplasmic reticulum ~M:D056811
+! Heat shock response, Autophagy, Apoptosis, Necroptosis, DNA damage response, Respiratory burst
+> Three sensors in the ER membrane feel misfolded protein: IRE1, PERK and ATF6. ~W:Proteostasis
+
+@ Centrosome
+1 Animal cells have one, but most plant cells do not ~O:biology-2e/4-3-eukaryotic-cells
+2 Lies in the cytoplasm next to the nucleus ~N:C32285
+2 Is copied during S phase ~O:biology-2e/10-2-the-cell-cycle
+2 Extra copies can lead to unequal division of chromosomes ~W:PLK1
+4 Its two copies move toward opposite ends of the cell in prophase ~O:biology-2e/10-2-the-cell-cycle
+4 During interphase, microtubules grow outward from it ~M:D018385
+5 Its two copies become the poles of the mitotic spindle ~M:D018385
+5 Pair of centrioles in a cloud of amorphous material ~M:D018385
+! Centromere, Kinetochore, Basal body, Nucleolus, Golgi apparatus, Nuclear pore
+> The centrosome sits at a pole of the spindle; the centromere sits on the chromosome. ~M:D018385 M:D002503
+
+@ Intermediate filament
+1 Helps to hold the nucleus and other organelles in place ~O:biology-2e/4-5-the-cytoskeleton
+2 Can be stretched to several times its length ~W:Intermediate_filament
+3 The more permanent part of the cytoskeleton, which bears tension ~O:microbiology/3-4-unique-characteristics-of-eukaryotic-cells O:biology-2e/4-5-the-cytoskeleton
+4 Clumps of it in astrocytes form Rosenthal fibers ~W:Rosenthal_fiber
+4 Ties to desmosomes, which join neighboring epithelial cells ~W:Intermediate_filament N:C13368
+4 About 10 nm thick, between actin and microtubules ~O:microbiology/3-4-unique-characteristics-of-eukaryotic-cells
+5 Keratin, vimentin, desmin and GFAP all belong to this family ~W:Neurofilament_light_polypeptide N:C13248
+5 Defects in its keratin 5 or 14 members cause epidermolysis bullosa simplex ~M:D016110 W:Intermediate_filament
+! Microtubule, Actin filament, Collagen fibril, Axoneme, Elastic fiber, Myosin thick filament
+> The type tells the cell of origin: keratin in epithelium, desmin in muscle, GFAP in astrocytes. ~W:Intermediate_filament W:Desmin N:C13368
+
+@ Neurofilament
+1 Fibrous protein of the cytoskeleton ~M:D016900
+2 Assembles into 10 nm filaments ~N:C13263 N:C13248 W:Neurofilament_light_polypeptide
+2 Can be found in Lewy bodies next to alpha-synuclein ~W:Lewy_body
+3 Stains positive in the chief cells of a paraganglioma ~W:Paraganglioma
+4 Built from light, medium and heavy chains ~W:NEFM
+4 Belongs to type IV of its family, apart from desmin and vimentin ~W:NEFM W:Neurofilament_light_polypeptide
+4 Fills the swollen axons of giant axonal neuropathy ~D:0090068
+4 Its light chain in blood or spinal fluid is a marker of axonal damage ~W:Neurofilament_light_polypeptide
+5 Keeps up the caliber of axons ~W:NEFM
+! Glial fibrillary acidic protein, Vimentin, Desmin, Keratin, Tubulin, Actin
+> Neurofilaments mark neurons, while GFAP marks astrocytes. ~N:C13263 W:Intermediate_filament
+
+@ Stereocilia
+1 Finger-like projections at the top of a cell ~W:Stereocilia
+2 Fixed, non-motile cell structures ~W:Stereocilia
+2 Have no microtubules and no basal body ~W:Stereocilia
+3 Hair cell structures affected in Usher syndrome type I ~W:Usher_syndrome
+4 Found on the lining cells of the epididymis and vas deferens ~W:Stereocilia
+4 Calcium carbonate crystals shift their gelatin layer and bend them when the head tilts ~O:biology-2e/36-4-hearing-and-vestibular-sensation
+5 Tip links between them pull ion channels open ~O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain W:Organ_of_Corti
+5 Actin-based like microvilli, but much longer and thicker ~W:Stereocilia
+! Motile cilia, Microvilli, Primary cilium, Flagellum, Lamellipodium, Basal body
+> Stereocilia are not true cilia: they contain actin, lack an axoneme and are non-motile. ~W:Stereocilia
+
+@ Connexin
+1 Protein that spans the cell membrane ~W:Connexin
+2 Crosses the membrane four times ~W:Connexin
+2 Lasts only a few hours before it is replaced ~W:Connexin
+3 The uterine muscle makes more of it just before labor ~W:Gap_junction
+4 Lets heart muscle cells depolarize together ~W:Connexin
+4 Its Schwann cell form is mutated in X-linked Charcot–Marie–Tooth disease ~W:Charcot–Marie–Tooth_disease D:0050542
+4 Mutation of its gene GJB2 is a common cause of deafness at birth ~W:Causes_of_hearing_loss N:C84650
+5 Six of them form half of a gap junction channel ~W:Connexin
+! Claudin, E-cadherin, Occludin, Desmoglein, Integrin, Aquaporin
+> Six connexins make a connexon, and two connexons from neighboring cells dock to make a gap junction. ~W:Connexin
+
+@ Laminin
+1 Large glycoprotein outside the cell ~M:D007797
+2 Integrins bind to it ~O:introduction-behavioral-neuroscience/5-3-synapse-formation-and-maturation
+2 Plays a part in the invasion of tumors ~M:D007797
+3 Its beta-2 chain is missing in Pierson syndrome, with nephrotic syndrome from birth ~N:C128145
+4 Attaches epithelial cells to the pale upper layer of the basement membrane ~M:D007797 W:Basement_membrane
+4 Lack of its muscle form, merosin, causes a congenital muscular dystrophy ~N:C118783 D:0110636
+5 Mutated in junctional epidermolysis bullosa, which blisters within the basement membrane ~D:3209
+5 Cross-shaped molecule of the basement membrane with three different chains ~N:C16778
+! Fibronectin, Type IV collagen, Elastin, Vitronectin, Fibrillin, Desmoglein
+> Integrin α6β4 in the hemidesmosome holds on to laminin, and so the epithelium stays on its basement membrane. ~W:Hemidesmosome M:D039161
+
+@ Fibronectin
+1 Glycoprotein of the extracellular matrix ~W:Fibronectin
+2 Fibroblasts secrete it ~W:Fibronectin
+2 Staphylococcus aureus has a surface protein that clings to it ~W:MSCRAMM
+3 Present in cryoprecipitate along with fibrinogen and factor VIII ~N:C180873
+4 Hepatocytes release a soluble form of it into plasma ~W:Fibronectin
+4 Laid down with fibrin in the first clot of a wound ~W:Fibronectin
+4 Dimer of two nearly identical chains joined by disulfide bonds ~W:Fibronectin
+2 Cells grip its Arg–Gly–Asp sequence with α5β1 integrin ~W:Fibronectin
+5 Its fetal form in vaginal fluid at 22 to 34 weeks points to a risk of preterm birth ~W:Fetal_fibronectin
+! Laminin, Type IV collagen, Elastin, Fibrillin, Hyaluronic acid, Keratin
+> One gene gives both the plasma form and the tissue form, through alternative splicing. ~W:Fibronectin
+
+@ Facilitated diffusion
+1 Moves substances across cell membranes ~N:C82345
+2 Uses no energy ~M:D055459
+2 Its rate is saturable when the concentration difference is large ~W:Facilitated_diffusion
+3 Channel proteins let ions flow down their gradient in this way ~O:biology-2e/5-2-passive-transport W:Facilitated_diffusion
+4 Lets glucose leave a kidney tubule cell through its basal membrane ~O:anatomy-and-physiology-2e/25-6-tubular-reabsorption
+4 GLUT4 brings glucose into cells this way after insulin acts ~M:D051275 W:Glucose_uptake
+5 Downhill movement through a carrier or channel, without ATP ~W:Facilitated_diffusion
+! Simple diffusion, Primary active transport, Secondary active transport, Receptor-mediated endocytosis, Pinocytosis, Exocytosis
+> SGLT lifts glucose into the tubule cell with sodium; it then leaves on the other side by facilitated diffusion. ~O:anatomy-and-physiology-2e/25-6-tubular-reabsorption
+
+@ Primary active transport
+1 Moves ions and small molecules across membranes ~O:biology-2e/5-3-active-transport
+2 Moves solutes against their concentration gradient ~O:biology-2e/5-3-active-transport
+2 Metabolic poisons that cut the ATP supply disturb it ~O:biology-2e/5-3-active-transport
+3 Refills the sarcoplasmic reticulum with calcium ~W:Calcium_ATPase W:Lusitropy
+4 P-glycoprotein works this way as an ATP-dependent efflux pump for antineoplastic agents ~M:D020168 M:D017136
+4 Digoxin blocks a heart muscle pump that works this way ~W:Digoxin O:biology-2e/5-3-active-transport
+4 Creates the sodium gradient that cotransporters then use ~O:biology-2e/5-3-active-transport
+5 The pump itself splits ATP to push solutes uphill ~M:D017136 O:biology-2e/5-3-active-transport
+5 The exchange of three sodium ions for two potassium ions is an example ~W:Sodium–potassium_pump O:biology-2e/5-3-active-transport
+! Facilitated diffusion, Secondary active transport, Simple diffusion, Osmosis, Pinocytosis, Receptor-mediated endocytosis
+> If the protein splits ATP itself it is primary; if it lives off a gradient that a pump made, it is secondary. ~M:D017136
+
+@ Metaphase
+1 Stage of both mitosis and meiosis ~N:C13326 O:biology-2e/11-1-the-process-of-meiosis
+2 Chromosomes are highly condensed and visible under a light microscope ~N:C19828
+2 Cohesin still holds the sister chromatids together ~M:D064247
+3 The mitotic spindle reaches its full development here ~O:biology-2e/10-2-the-cell-cycle
+4 Colchicine stops cells here so that a karyotype can be made ~O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+4 Vincristine arrests tumor cells at this point ~N:C933
+4 A secondary oocyte waits here until it is fertilized ~O:anatomy-and-physiology-2e/28-1-fertilization
+5 Chromosomes line up along the equator of the spindle ~M:D008677
+! Prophase, Anaphase, Telophase, Interphase, Cytokinesis, G2 phase
+> Chromosomes are most condensed and neatly lined up here, which is why karyotypes come from arrested cells. ~N:C19828 W:Karyotype
+
+@ Anaphase
+1 Stage of both mitosis and meiosis ~M:D000705 O:biology-2e/11-1-the-process-of-meiosis
+3 From this step on, each chromatid counts as a chromosome ~O:biology-2e/10-2-the-cell-cycle
+3 A checkpoint delays it until every chromatid is attached to the spindle ~N:C21492
+3 Broken or lagging chromosome pieces are left behind here as micronuclei ~W:Micronucleus
+4 Homologous chromosomes part here in the first meiotic division ~O:biology-2e/11-1-the-process-of-meiosis
+4 Failure to part at this step can make a sperm with an extra Y ~W:XYY_syndrome
+4 Begins once securin is destroyed ~W:Anaphase-promoting_complex W:Cohesin
+5 Separase cuts cohesin to start it ~M:D064247
+5 Sister chromatids are pulled to opposite poles ~M:D000705
+! Prophase, Prometaphase, Metaphase, Telophase, Interphase, Cytokinesis
+> Securin is destroyed, separase goes free, cohesin is cut, and the sister chromatids fly apart. ~W:Anaphase-promoting_complex W:Cohesin
+
+@ Mitotic spindle
+1 Needed for the nucleus of a eukaryotic cell to divide ~O:biology-2e/10-5-prokaryotic-cell-division
+2 Microtubules are its main component ~W:Spindle_apparatus
+2 Starts to appear in prophase ~O:biology-2e/10-2-the-cell-cycle
+2 Breaks down in telophase ~O:biology-2e/10-2-the-cell-cycle
+2 Bacteria divide without one ~O:biology-2e/10-5-prokaryotic-cell-division
+4 Vincristine keeps it from forming ~N:C933
+4 Has a centrosome at each end in most animal cells ~W:Spindle_apparatus
+4 Holds on to chromosomes at their kinetochores ~W:Spindle_apparatus O:anatomy-and-physiology-2e/3-5-cell-growth-and-division
+5 Pulls sister chromatids to opposite poles ~O:biology-2e/10-2-the-cell-cycle W:Spindle_apparatus
+! Kinetochore, Centriole, Contractile ring, Nuclear lamina, Cohesin, Axoneme
+> Microtubules move the chromosomes, but a ring of actin pinches the cell in two. ~W:Spindle_apparatus O:biology-2e/10-2-the-cell-cycle
+
+@ Centromere
+1 Region of a chromosome ~M:D002503
+2 Highly repeated DNA packed as heterochromatin surrounds it ~M:D004276 W:Heterochromatin
+3 Its position helps to tell one chromosome from another in a karyotype ~O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+4 Lies close to one end in an acrocentric chromosome ~N:C13198
+4 The kinetochore is built on it ~O:anatomy-and-physiology-2e/3-5-cell-growth-and-division
+2 Antibodies against it are linked to limited cutaneous systemic sclerosis ~W:Antinuclear_antibody W:CREST_syndrome
+5 Site where chromosomes break and fuse in a Robertsonian translocation ~N:C28447
+5 Constriction that divides a chromosome into a short and a long arm ~N:C13198 O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+! Telomere, Kinetochore, Centrosome, Centriole, Nucleolus, Origin of replication
+> The centromere is DNA; the kinetochore is the protein plate on it that the spindle grabs. ~O:anatomy-and-physiology-2e/3-5-cell-growth-and-division O:biology-2e/11-1-the-process-of-meiosis
+
+@ E2F
+1 Takes part in control of the cell cycle ~M:D050684
+2 Family of transcription factors ~N:C129647
+2 Drives cells from G1 into S phase ~W:Cyclin_E W:Retinoblastoma_protein
+2 Can mediate either activation or repression of transcription ~M:D050684 M:D050704
+4 Pairs with a DP protein to bind DNA ~M:D050684 W:Transcription_factor_DP
+4 Turns on the genes for cyclin E and cyclin A ~W:Cyclin_D/Cdk4
+4 Let loose when HPV protein E7 binds Rb ~W:Human_papillomavirus_infection
+5 Released when cyclin D/CDK4 phosphorylates Rb ~W:Cyclin_D/Cdk4
+5 Kept idle by dephosphorylated Rb ~O:biology-2e/10-3-control-of-the-cell-cycle
+! p53, Retinoblastoma protein, Cyclin D, MYC, p21, NF-κB
+> Rb without phosphate holds E2F; Rb with phosphate lets it go, and the cell enters S phase. ~W:Cyclin_D/Cdk4 W:Cyclin_E
+
+@ Labile cell
+1 One of three types classified by regenerative capacity ~W:Labile_cell
+2 Replaces neighbors lost to injury or apoptosis ~W:Labile_cell
+2 More likely than muscle to give rise to cancer ~W:Labile_cell
+4 Has a very short G1 phase ~W:Labile_cell
+4 Suffers during chemotherapy, hence low blood counts and hair loss ~W:Labile_cell W:Chemotherapy
+4 Divides without pause throughout life ~W:Labile_cell
+5 Never rests in G0 ~W:Labile_cell
+5 Examples lie in the skin, the gut lining and the bone marrow ~W:Labile_cell
+! Stable cell, Permanent cell, Hepatocyte, Cardiac myocyte, Neuron, Senescent cell
+> Labile cells always cycle, stable cells such as liver wait in G0, permanent cells such as neurons never return. ~W:Labile_cell W:Stable_cell O:biology-2e/10-2-the-cell-cycle
+
+@ Euchromatin
+1 Found inside the nucleus ~W:Euchromatin
+2 DNA here is wound around histones, like beads on a string ~W:Euchromatin
+2 Seen in interphase as thin, dispersed threads ~N:C13289
+3 A very active cell has more of it in its nucleus ~W:Euchromatin
+4 Looks pale under light and electron microscopes ~W:Euchromatin N:C13201
+4 Holds about 92% of the human genome ~W:Euchromatin
+4 Adding acetyl groups to histones favors this state ~W:Histone_acetylation_and_deacetylation
+5 Loosely packed DNA that RNA polymerase can reach ~M:D022041
+! Heterochromatin, Barr body, Telomere, Centromere, Metaphase chromosome, Pyknotic nucleus
+> Euchromatin is lightly stained and active; heterochromatin is darkly stained, tightly packed and less open to transcription. ~W:Euchromatin N:C13289
+
+@ Barr body
+2 Dense clump of chromatin in an interphase nucleus ~M:D012728
+2 Heterochromatin that is replicated late in the cell cycle ~W:X-inactivation
+3 Generally located on the periphery of the nucleus ~W:X-inactivation
+3 Once looked for in cheek smears to screen for abnormal sex chromosome numbers ~W:XYY_syndrome
+4 Not found in the cells of a 46,XY male ~W:Barr_body
+4 One is present in each cell in Klinefelter syndrome ~W:Barr_body
+5 XIST RNA is part of it ~W:X-inactivation
+5 Two are present in each cell with a 47,XXX karyotype ~W:Barr_body
+5 Condensed, silenced X chromosome ~N:C32182
+! Nucleolus, Howell–Jolly body, Micronucleus, Euchromatin, Centrosome, Apoptotic body
+> Count the X chromosomes and subtract one: that is the number of Barr bodies. ~M:D012728 W:Barr_body
+
+@ Histone acetylation
+1 Epigenetic change that affects gene expression ~O:biology-2e/16-7-cancer-and-gene-regulation
+2 Modifies lysine residues ~W:Histone_acetyltransferase
+2 In general, genes in the marked region become more active ~W:Histone_acetyltransferase
+3 Proteins with a bromodomain recognize this mark ~W:Histone_acetyltransferase
+4 Valproic acid can increase it by blocking the enzyme that undoes it ~N:C29536 M:D056572
+4 Vorinostat, a drug for cutaneous T-cell lymphoma, increases it ~W:Histone_deacetylase M:D056572
+5 Takes away the positive charge of lysine, so nucleosomes hold DNA less tightly ~W:Histone W:Histone_acetylation_and_deacetylation
+5 The donor is the same coenzyme A compound that enters the citric acid cycle ~M:D051548 O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+! DNA methylation, Histone methylation, Ubiquitination, X-inactivation, RNA interference, Histone phosphorylation
+> Acetylated histones let go of DNA, so genes turn on; histone deacetylases tighten the grip again. ~W:Histone_acetylation_and_deacetylation
+
+@ DNA replication
+1 Copies a sequence from a template strand ~N:C16514
+2 The new chain grows in the 5' to 3' direction ~W:DNA_replication
+2 Topoisomerase eases the strain ahead of the moving machinery ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+3 About ten times faster in bacteria than in human cells ~O:microbiology/11-2-dna-replication O:biology-2e/14-5-dna-replication-in-eukaryotes
+4 In the nucleus, it is confined to the S phase of the cell cycle ~O:biology-2e/10-2-the-cell-cycle O:biology-2e/14-5-dna-replication-in-eukaryotes
+4 Needs short RNA primers laid down by primase ~O:microbiology/11-2-dna-replication W:DNA_replication
+5 One strand is made in one piece, the other in Okazaki fragments ~O:microbiology/11-2-dna-replication
+5 Each daughter helix keeps one old strand and gains one new strand ~O:biology-2e/14-3-basics-of-dna-replication
+5 Begins at one origin in E. coli but at many on each human chromosome ~O:biology-2e/14-5-dna-replication-in-eukaryotes O:biology-2e/14-4-dna-replication-in-prokaryotes
+! Transcription, Translation, Reverse transcription, RNA splicing, Polyadenylation, RNA editing
+> Helicase opens, primase starts, polymerase copies, ligase seals. ~O:microbiology/11-2-dna-replication
+
+@ Helicase
+1 Enzyme thought to be vital to every organism ~W:Helicase
+2 Runs on the energy of ATP ~N:C20423
+3 One group of these enzymes works on RNA during splicing and translation ~N:C20423
+4 Its action causes supercoils ahead of the replication fork ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+4 A RecQ type of this enzyme is faulty in Bloom syndrome ~M:D001816
+4 Loss of the WRN type leads to Werner syndrome ~M:D000071657 W:Homologous_recombination
+4 The XPD type opens DNA for nucleotide excision repair ~M:D051759
+5 Unwinds the double helix by breaking hydrogen bonds between bases ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+! Topoisomerase, Primase, DNA ligase, Single-strand binding protein, DNA polymerase III, Telomerase
+> Helicase breaks the hydrogen bonds between bases; topoisomerase cuts the backbone to undo the coils this causes. ~O:microbiology/11-2-dna-replication
+
+@ Single-strand binding protein
+1 Found in viruses, bacteria and humans alike ~W:Single-stranded_binding_protein
+2 Needed for repair and recombination as well as replication ~W:Single-stranded_binding_protein
+3 Herpes simplex virus makes its own version, ICP8 ~W:Single-stranded_binding_protein
+3 Its human mitochondrial form works as a tetramer ~W:Single-stranded_binding_protein
+4 Guards exposed DNA from attack by endonucleases ~W:Replication_protein_A
+4 Keeps opened DNA from folding on itself ~W:Replication_protein_A
+4 Replication protein A does its job in human nuclei ~W:Single-stranded_binding_protein W:Replication_protein_A
+5 Coats unwound DNA near the replication fork so that it cannot wind back into a double helix ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+! Helicase, Primase, Topoisomerase, DNA ligase, Sliding clamp, DNA polymerase III
+> Helicase pulls the strands apart, and these proteins keep them apart until the polymerase arrives. ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+
+@ Primase
+1 Enzyme of DNA replication ~W:Primase
+2 In bacteria it binds to helicase ~W:Primase
+2 Its product is complementary to a DNA template ~W:Primase
+3 Pairs with DNA polymerase alpha in human cells ~N:C17291 W:DNA_polymerase_alpha
+4 Can start a chain without a free 3'-OH end ~O:microbiology/11-2-dna-replication
+4 A kind of RNA polymerase that serves DNA synthesis ~W:Primase M:D019915
+4 Acts once for the leading strand but anew for each Okazaki fragment ~O:microbiology/11-2-dna-replication N:C26562
+5 Lays down 5 to 10 RNA nucleotides from which DNA polymerase can go on ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+! Helicase, DNA polymerase III, DNA polymerase I, DNA ligase, Telomerase, Topoisomerase
+> DNA polymerase can only extend a chain, so primase has to make the first few nucleotides out of RNA. ~W:DNA_replication O:microbiology/11-2-dna-replication
+
+@ DNA polymerase I
+1 Takes part in DNA replication ~W:DNA_polymerase_I
+2 Proofreads its own work with 3' to 5' exonuclease activity ~W:DNA_polymerase_I
+2 Found in E. coli and other bacteria ~W:DNA_polymerase_I
+3 Its main work in the cell is to support repair of damaged DNA ~W:DNA_polymerase_I
+4 RNase H takes over its primer-removing role in human cells ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+4 Used in nick translation to put labeled nucleotides into DNA ~W:Nick_translation
+4 Fills the gaps between Okazaki fragments with DNA ~W:DNA_polymerase_I
+5 Cuts out RNA primers with its 5' to 3' exonuclease ~W:DNA_polymerase_I O:microbiology/11-2-dna-replication
+5 Without its 5' to 3' exonuclease it is called the Klenow fragment ~W:DNA_polymerase_I
+! DNA polymerase III, Primase, DNA ligase, Topoisomerase, Telomerase, Helicase
+> In bacteria, polymerase III does most of the copying, and polymerase I swaps the RNA primers for DNA. ~O:microbiology/11-2-dna-replication O:biology-2e/14-5-dna-replication-in-eukaryotes
+
+@ DNA ligase
+1 Works in both DNA replication and DNA repair ~W:DNA_ligase
+2 The human enzyme needs ATP ~M:D000072481
+3 Lack of its type I causes immunodeficiency and sensitivity to DNA damage ~N:C122658
+4 Uses NAD instead of ATP in E. coli ~W:DNA_ligase
+4 Its type IV mends breaks that run through both DNA strands ~W:DNA_ligase
+4 Joins cut DNA pieces into recombinant DNA in gene cloning ~W:DNA_ligase O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering
+5 Seals nicks by linking a 3'-OH end to a 5' phosphate end ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+5 Joins Okazaki fragments ~O:microbiology/11-2-dna-replication
+! DNA polymerase I, Helicase, Primase, DNA polymerase III, Telomerase, Restriction endonuclease
+> Polymerase I fills the gap, but only ligase makes the last phosphodiester bond. ~O:microbiology/11-2-dna-replication
+
+@ Homologous recombination
+1 Helps to keep DNA intact ~W:Homologous_recombination
+2 Mends double-strand breaks ~W:Homologous_recombination
+2 Repairs damage done by ionizing radiation ~W:Homologous_recombination
+3 More accurate than nonhomologous end joining at the same task ~W:Interphase
+4 Active only during the S and G2 phases of interphase ~W:Interphase
+4 RAD51 directs the strand invasion step ~W:PALB2 N:C104711
+4 Crossing over in meiosis depends on it ~O:biology-2e/13-1-chromosomal-theory-and-genetic-linkage W:Homologous_recombination
+5 Tumors that lack it respond to PARP inhibitors ~W:Homologous_recombination W:Poly_(ADP-ribose)_polymerase
+5 Fails when BRCA1 or BRCA2 is lost ~W:Homologous_recombination
+! Nonhomologous end joining, Mismatch repair, Nucleotide excision repair, Base excision repair, Translesion synthesis, DNA proofreading
+> It needs a matching DNA copy as a guide, so it works after replication, when a sister chromatid is at hand. ~W:Homologous_recombination W:Sister_chromatid_exchange
+
+@ Silent mutation
+1 Change in the DNA sequence of a gene ~M:D000069456
+2 Usually swaps one base within the coding region of a gene ~N:C20629
+2 Can still affect splicing or the speed of translation ~W:Silent_mutation
+4 Often involves the wobble position of a codon ~O:microbiology/11-4-protein-synthesis-translation W:Codon_degeneracy
+4 Possible because the genetic code is degenerate ~O:microbiology/11-5-mutations W:Codon_degeneracy
+5 A change from GAA to GAG, both read as glutamic acid, is an example ~W:Codon_degeneracy
+5 Leaves the amino acid sequence of the protein as it was ~M:D000069456
+! Missense mutation, Nonsense mutation, Frameshift mutation, Splice site mutation, Gene deletion, Trinucleotide repeat expansion
+> Not always harmless: in progeria, GGC becomes GGT, both glycine, yet the lamin A protein ends up shortened. ~W:Progerin

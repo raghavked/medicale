@@ -1,6 +1,6 @@
 Graves disease {graves' disease, basedow disease, diffuse toxic goiter, graves} | dx | path immuno | H | multi.immune imm.react | -
 Hashimoto thyroiditis {hashimoto's thyroiditis, hashimoto disease, chronic lymphocytic thyroiditis, autoimmune thyroiditis, hashimoto} | dx | path immuno | H | multi.immune | -
-Hypothyroidism {underactive thyroid, primary hypothyroidism, myxedema} | dx | path physio | H | - | -
+Hypothyroidism {underactive thyroid} | dx | path physio | H | - | -
 Hyperthyroidism {thyrotoxicosis, overactive thyroid} | dx | path physio | H | cardio.rhythm | -
 Subacute granulomatous thyroiditis {de quervain thyroiditis, de quervain's thyroiditis, subacute thyroiditis, granulomatous thyroiditis, giant cell thyroiditis} | dx | path histo | H | - | -
 Riedel thyroiditis {riedel's thyroiditis, riedel struma, fibrous thyroiditis, invasive fibrous thyroiditis, riedel} | dx | path | H | multi.immune | -
@@ -13,22 +13,22 @@ Anaplastic thyroid carcinoma {anaplastic thyroid cancer, atc, undifferentiated t
 Goiter {goitre, struma, enlarged thyroid} | sign | path physio | H | - | -
 Toxic multinodular goiter {plummer disease, plummer's disease, toxic nodular goiter, toxic multinodular goitre} | dx | path | H | - | -
 Toxic adenoma {toxic thyroid adenoma, hot nodule, autonomous thyroid nodule} | dx | path physio | H | - | N:C46122 W:Thyroid_adenoma W:Thyroid_nodule
-Graves ophthalmopathy {exophthalmos, thyroid eye disease, graves orbitopathy, thyroid ophthalmopathy, proptosis} | dx | path immuno | H | neuro.eye | -
+Graves ophthalmopathy {thyroid eye disease, graves eye disease, graves orbitopathy, thyroid ophthalmopathy} | dx | path immuno | H | neuro.eye | -
 Pretibial myxedema {thyroid dermopathy, graves dermopathy, localized myxedema} | sign | path | H | skin.inflame | -
 Postpartum thyroiditis | dx | path immuno | H | ob.complicate | -
 Follicular adenoma {thyroid adenoma, follicular thyroid adenoma, thyroid follicular adenoma} | dx | path histo | H | - | -
-Thyroid nodule {thyroid lump, cold nodule, solitary thyroid nodule} | sign | path | H | - | -
+Thyroid nodule {thyroid lump, solitary thyroid nodule} | sign | path | H | - | -
 Thyroglossal duct cyst {thyroglossal cyst, tgdc} | dx | anat path | H | dev.embryo | -
-Lingual thyroid {ectopic thyroid} | dx | anat | L | dev.embryo | W:Thyroglossal_duct W:Thyroid
+Lingual thyroid | dx | anat | L | dev.embryo | W:Thyroglossal_duct W:Thyroid
 Orphan Annie eye nuclei {orphan annie nuclei, ground glass nuclei, optically clear nuclei, orphan annie eyes} | sign | histo path | H | - | W:Papillary_thyroid_cancer
-Hurthle cell {hurthle cells, askanazy cell, oncocyte, oxyphil cell of thyroid} | sign | histo path | L | - | W:Hashimoto's_thyroiditis
-TSH receptor antibody {thyroid-stimulating immunoglobulin, tsi, thyrotropin receptor antibody, tsh-r antibody, thyroid stimulating immunoglobulins} | mol | immuno path | H | imm.react multi.immune | W:Antithyroid_autoantibodies W:Thyrotropin_receptor W:Graves'_disease
+Hurthle cell {hurthle cells, askanazy cell, thyroid oncocyte, oxyphil cell of thyroid} | sign | histo path | L | - | W:Hashimoto's_thyroiditis
+TSH receptor antibody {thyroid-stimulating immunoglobulin, tsi, thyrotropin receptor antibody, tsh-r antibody, trab, thyroid stimulating immunoglobulins} | mol | immuno path | H | imm.react multi.immune | W:Antithyroid_autoantibodies W:Thyrotropin_receptor W:Graves'_disease
 Antithyroid peroxidase antibody {anti-tpo, anti-tpo antibody, antimicrosomal antibody, tpo antibody, anti-thyroid peroxidase} | mol | immuno path | H | multi.immune | N:C96638 W:Antithyroid_autoantibodies
 Radioactive iodine uptake {raiu, radioiodine uptake test, thyroid uptake scan, thyroid scan, thyroid scintigraphy} | sign | physio path | H | - | W:Radioactive_iodine_uptake_test
 Euthyroid sick syndrome {nonthyroidal illness syndrome, sick euthyroid syndrome, low t3 syndrome} | dx | physio path | H | - | -
 Jod-Basedow phenomenon {jod-basedow effect, iodine-induced hyperthyroidism, jod-basedow syndrome, jod-basedow} | idea | physio path | H | endo.drugs | -
 Subclinical hypothyroidism {mild thyroid failure} | dx | physio path | L | - | W:Hypothyroidism W:Thyroid_disease_in_pregnancy
-Central hypothyroidism {secondary hypothyroidism, tertiary hypothyroidism, pituitary hypothyroidism} | dx | physio path | L | endo.pituitary | W:Hypothyroidism
+Central hypothyroidism {secondary hypothyroidism} | dx | physio path | L | endo.pituitary | W:Hypothyroidism
 Painless thyroiditis {silent thyroiditis, subacute lymphocytic thyroiditis} | dx | path immuno | L | - | -
 Thyrotoxicosis factitia {factitious thyrotoxicosis, exogenous thyrotoxicosis, factitious hyperthyroidism} | dx | path behav | L | psych.soma | -
 Fine-needle aspiration {fna, fine needle aspiration, fine-needle aspiration biopsy, needle aspiration biopsy} | sign | path | L | female.breast | -

@@ -1,0 +1,232 @@
+@ Root cause analysis
+1 Its findings are shared with managers and supervisors ~O:population-health/29-1-occupational-health
+2 Should begin right after the incident occurs ~O:population-health/29-1-occupational-health
+2 Reviews what changed in the organization shortly before the event ~O:population-health/29-1-occupational-health
+3 Lays out a detailed timeline of the event ~O:population-health/29-1-occupational-health
+3 Should not stop at a single explanation for the incident ~O:population-health/29-1-occupational-health
+3 Studies flaws in the system behind a harmful event, not the individuals involved ~O:pharmacology/3-2-drug-errors-and-prevention
+4 Sorts possible contributors on a fishbone (Ishikawa) diagram ~O:population-health/29-1-occupational-health
+4 Asks "why" again and again, up to five times, after each explanation ~O:population-health/29-1-occupational-health
+4 The Joint Commission expects a hospital to complete one after a sentinel event ~W:Patient_safety_organization O:pharmacology/3-2-drug-errors-and-prevention
+5 Retrospective, stepwise look at an incident: what happened, why, and how to prevent a repeat ~M:D060891
+! Failure mode and effects analysis, Plan-do-study-act, Incident report, Medication reconciliation, SBAR
+> It looks back at an event that already happened; failure mode and effects analysis looks ahead for failures. ~M:D060891 M:D000067495
+
+@ Swiss cheese model
+1 Helps explain why errors reach patients in complex hospitals ~W:Healthcare_error_proliferation_model
+2 Turns attention from the individual to failures of the health care system ~O:pharmacology/3-2-drug-errors-and-prevention
+2 Was adapted to show how errors spread through complex health care organizations ~W:Healthcare_error_proliferation_model
+3 In a health care version, organizational leadership and risky supervision are two of its four layers ~W:Healthcare_error_proliferation_model
+3 Treats each safeguard as a layer able to intercept and deflect hazards ~W:Healthcare_error_proliferation_model
+4 Every barrier against harm is assumed to have a weak spot ~O:pharmacology/3-2-drug-errors-and-prevention
+4 Shows a wrong drug passing one flawed checkpoint after another until the patient receives it ~O:pharmacology/3-2-drug-errors-and-prevention
+5 Harm occurs when the holes in successive defenses line up ~O:pharmacology/3-2-drug-errors-and-prevention
+! Root cause analysis, Failure mode and effects analysis, Plan-do-study-act, Just culture, Donabedian model
+> No single safeguard is perfect; harm gets through when the gaps in all of them line up. ~O:pharmacology/3-2-drug-errors-and-prevention
+
+@ Near miss
+1 Crowded, noisy emergency departments are prone to it ~W:Emergency_medicine
+2 Staff report it more freely when they do not fear punishment ~O:pharmacology/3-3-documentation-and-informatics
+2 Often goes untold to patients where a blame-and-shame culture rules ~W:Emergency_medicine
+2 Reviewing these may cut later errors in a hospital that can learn from them ~W:Medical_error
+2 A British transfusion safety scheme gathers confidential reports of these ~W:Serious_Hazards_of_Transfusion
+4 A pharmacist spots a wrong dose on a prescription and stops it before dispensing ~O:pharmacology/3-2-drug-errors-and-prevention M:D000067491
+4 A wristband scan warns of the wrong drug, so the nurse does not give it ~O:pharmacology/3-3-documentation-and-informatics M:D000067491
+4 A pre-incision pause reveals that the wrong knee is about to be operated on ~W:WHO_Surgical_Safety_Checklist M:D000067491
+5 An event that put a patient at risk but caused no harm ~M:D000067491
+! Adverse event, Sentinel event, Never event, Adverse drug reaction, Hospital-acquired infection
+> Risk without harm. It is still worth reporting, because review can prevent the next error. ~M:D000067491 W:Medical_error
+
+@ Never event
+2 The hospital is advised to apologize, report it and waive the related costs ~W:Never_event
+2 Some US states require health facilities to report it ~W:Never_event
+3 Medicare moved to cut payment for complications of this kind ~W:Pay_for_performance_(healthcare)
+3 In England, giving mis-selected concentrated potassium chloride by vein was on the core list ~W:Never_event
+4 The National Quality Forum compiled the US list of these ~W:Never_event W:Pay_for_performance_(healthcare)
+4 A newborn is discharged to the wrong family ~W:Never_event
+4 A sponge is left in the abdomen after an operation ~W:Never_event W:Retained_surgical_instruments
+4 A surgeon operates on the wrong leg ~W:Never_event
+4 A stage 3 or 4 pressure ulcer develops after hospital admission ~W:Never_event
+4 A patient dies of hemolysis after an ABO-incompatible transfusion ~W:Never_event
+5 Serious, largely preventable mishap, such as wrong-patient surgery, that has no place in medical care ~W:Never_event
+! Near miss, Latent error, Adverse drug reaction, Anchoring bias, Drug tolerance
+> Wrong site, wrong patient, wrong procedure and retained foreign object are the surgical classics. ~W:Never_event
+
+@ Sentinel event
+1 Can be reported through the FDA's MedWatch program ~W:MedWatch
+2 The harm may be psychological as well as physical ~O:pharmacology/3-2-drug-errors-and-prevention
+2 Most cases stem from human error, yet changing the system makes a repeat less likely ~W:Patient_safety_organization
+3 Poor communication is its most frequently cited root cause ~W:Critical_Test_Results_Management
+3 Maternal death counts as one when the quality of a health system is judged ~W:Maternal_near_miss
+3 Alerts about these have covered restraint deaths and patient abductions ~W:Patient_safety_organization
+4 A patient dies after being given a drug meant for someone else ~O:pharmacology/3-2-drug-errors-and-prevention
+4 Hospitals accredited by the Joint Commission need a policy to investigate and respond to it ~O:pharmacology/3-2-drug-errors-and-prevention
+4 Calls for a prompt root cause analysis and then monitoring of the fixes ~W:Patient_safety_organization O:pharmacology/3-2-drug-errors-and-prevention
+5 Unexpected occurrence in care that ends in death, permanent harm or severe harm, even if temporary ~O:pharmacology/3-2-drug-errors-and-prevention
+! Near miss, Latent error, Diagnostic error, Anchoring bias, Incident report
+> Death, permanent harm or severe harm, even if temporary, should set off an immediate root cause analysis. ~O:pharmacology/3-2-drug-errors-and-prevention
+
+@ Active error
+1 Can occur when two patients deteriorate at the same time as a new admission comes in ~O:pharmacology/3-3-documentation-and-informatics
+2 The person may believe that the shortcut taken was a safe choice ~O:pharmacology/3-3-documentation-and-informatics
+2 A blame culture looks for this in frontline staff instead of studying the organization ~W:Blame_in_organizations O:pharmacology/3-3-documentation-and-informatics
+3 A clinician's slip during a practiced task, when attention is diverted, is an example ~W:Slips_and_capture O:pharmacology/3-3-documentation-and-informatics
+4 A nurse miscalculates a drug dose at the bedside ~O:pharmacology/3-2-drug-errors-and-prevention O:pharmacology/3-3-documentation-and-informatics
+4 To save time, a nurse programs an infusion pump outside its drug library ~O:pharmacology/3-3-documentation-and-informatics
+4 A nurse knowingly skips checking a patient's identity before giving a drug ~O:pharmacology/3-3-documentation-and-informatics
+5 A mistake made by an individual clinician rather than by the design of the system ~O:pharmacology/3-3-documentation-and-informatics
+! Latent error, Adverse drug reaction, Sentinel event, Root cause analysis, Swiss cheese model
+> The person at the bedside makes the active error; the flawed system behind that person is the latent error. ~O:pharmacology/3-3-documentation-and-informatics
+
+@ Latent error
+2 Hard to trace on death certificates, since ICD codes leave out system factors ~W:Medical_error
+2 Goes unnoticed when an inquiry hunts only for the frontline employee to blame ~W:Blame_in_organizations
+3 Lies in the system problems that a root cause analysis is meant to uncover ~O:pharmacology/3-2-drug-errors-and-prevention O:pharmacology/3-3-documentation-and-informatics
+3 Disconnected reporting systems within a hospital are an example ~W:Medical_error O:pharmacology/3-3-documentation-and-informatics
+4 Inadequate staff training or a poorly designed hospital unit is an example ~O:pharmacology/3-2-drug-errors-and-prevention O:pharmacology/3-3-documentation-and-informatics
+4 Firing the nurse leaves it in place, so a colleague can make the same mistake ~O:pharmacology/3-2-drug-errors-and-prevention O:pharmacology/3-3-documentation-and-informatics
+4 The kind behind the saying that good people are working in bad systems ~W:Medical_error O:pharmacology/3-3-documentation-and-informatics
+5 A failure built into the design of the system rather than made by one clinician ~O:pharmacology/3-3-documentation-and-informatics
+! Active error, Near miss, Adverse drug reaction, Medical malpractice, Anchoring bias
+> Bad design, training or policy sets the trap; the clinician who falls into it makes the active error. ~O:pharmacology/3-2-drug-errors-and-prevention O:pharmacology/3-3-documentation-and-informatics
+
+@ Failure mode and effects analysis
+1 Can be applied to products as well as processes ~W:Futures_techniques W:Problem_solving
+2 Was first developed for systems engineering ~W:Futures_techniques
+2 Recommended for use alongside a Pareto chart of the main causes ~W:Pareto_analysis
+3 Helps decide which known risks deserve priority ~W:Futures_techniques
+3 Guides the choice of fixes that limit the impact of a system fault ~W:Futures_techniques
+4 Predicts a possible problem in a process so it can be fixed before any actual failure ~W:Problem_solving
+4 Prospective tool for assessing potential risks and their impact in a hospital ~M:D000067495
+5 Before a new process goes live, a team lists the ways it could break down and the impact of each ~M:D000067495 W:Futures_techniques W:Problem_solving
+! Root cause analysis, Incident report, Swiss cheese model, Plan-do-study-act, Surgical time-out
+> Prospective: it hunts for possible failures and their impact before a patient is hurt. ~M:D000067495 W:Problem_solving
+
+@ Patient handoff
+1 Different note formats and unclear roles make it less reliable ~O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
+2 Diagnoses, drug changes or care plans may be left out along the way ~O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
+2 Many of these within a fragmented hospital lead to poor coordination and errors ~W:Medical_error
+3 Limits on resident duty hours make it more frequent ~W:Medical_resident_work_hours
+3 An ICU study gave interns an hour of overlap between shifts to improve it ~W:Medical_resident_work_hours
+3 Leaving an unstable emergency case without one counts as abandonment ~W:Emergency_medicine
+4 SBAR gives it a standard structure ~O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes W:SBAR
+4 Occurs whenever a cross-covering resident or attending takes over within the same discipline ~M:D062209
+4 Occurs when someone is transferred from the ICU to the step-down unit ~M:D062209
+5 One clinician or unit passes responsibility for ongoing care to another ~M:D062209 O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
+! Informed consent, Surgical time-out, Incident report, Teach-back, Error disclosure
+> Use a standard format and leave time for the receiver to ask questions. ~W:Critical_Test_Results_Management
+
+@ SBAR
+1 The chart, latest vital signs and drug list should be at hand before it starts ~W:SBAR
+2 Can expose confidential details when used at the bedside in a shared room ~W:SBAR
+2 Rapid response teams in Colorado were early users in health care ~W:SBAR
+3 Was first developed by the military for nuclear submarines ~W:SBAR
+3 Its opening part should take no more than about 10 seconds ~W:SBAR
+3 Counters the loss of clinical details during a handover ~W:SBAR
+4 Its final step, telling a physician what to do, intimidates some nurses ~W:SBAR
+4 In its third part, the speaker states what they believe the problem is ~W:SBAR
+5 A nurse phones the doctor with the problem, the history, her impression and what she needs ~W:SBAR
+! Teach-back, Order read-back, Surgical time-out, SPIKES protocol, Motivational interviewing
+> Situation, background, assessment, recommendation: finish by saying exactly what you need and how urgently. ~W:SBAR
+
+@ Medication reconciliation
+1 Was long one of the Joint Commission's National Patient Safety Goals ~O:pharmacology/3-3-documentation-and-informatics
+2 Patients can help by carrying an up-to-date list ~O:pharmacology/3-3-documentation-and-informatics
+2 Combined with phone follow-up, it helps keep older adults from being readmitted ~O:population-health/30-3-role-of-the-community-health-nurse
+3 Belongs at admission, transfer and discharge ~O:pharmacology/3-3-documentation-and-informatics M:D059065
+3 Its quality at admission largely decides how accurate the discharge list will be ~O:population-health/30-3-role-of-the-community-health-nurse
+3 Differences found are settled with the patient or family, the prescriber and the pharmacist ~O:pharmacology/3-3-documentation-and-informatics
+4 Comparing lists uncovers the same drug twice, once under its generic and once under its brand name ~O:pharmacology/3-3-documentation-and-informatics
+4 Reveals that a drug taken at home was left out of the new hospital orders ~O:pharmacology/3-3-documentation-and-informatics M:D059065
+5 Compares a full list of the drugs a patient takes at home with the new orders ~M:D059065 O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
+! Computerized physician order entry, Order read-back, Barcode scanning, Surgical time-out, Drug monitoring
+> At each transition of care, compare the home list with the new orders and settle every difference. ~M:D059065 O:pharmacology/3-3-documentation-and-informatics
+
+@ Surgical time-out
+1 Is meant to cut avoidable complications ~W:Operating_room_management
+2 Some hospitals lack training in how to do it ~W:WHO_Surgical_Safety_Checklist
+2 The Joint Commission made it part of a set of perioperative checks in 2004 ~W:WHO_Surgical_Safety_Checklist W:Operating_room_management
+3 The surgeon must be present for it ~W:WHO_Surgical_Safety_Checklist
+3 Normal workflow stops while key procedural details are reviewed ~M:D000067494
+4 Third step, after preoperative verification and marking of the operative site ~W:Operating_room_management
+4 Middle phase of the WHO safety check, after anesthesia begins and before the skin is cut ~W:WHO_Surgical_Safety_Checklist
+4 Last chance to catch a wrong person, wrong procedure or wrong site before the first cut ~W:WHO_Surgical_Safety_Checklist W:Operating_room_management
+5 Just before incision, the team confirms aloud who the patient is and what will be done ~W:Operating_room_management W:WHO_Surgical_Safety_Checklist
+! Informed consent, Patient handoff, Order read-back, Medication reconciliation, Instrument count
+> Verify, mark the site, then pause: patient and procedure are confirmed aloud before the incision. ~W:Operating_room_management
+
+@ Surgical safety checklist
+1 May be edited to suit local conditions ~W:WHO_Surgical_Safety_Checklist
+2 Works poorly when it simply appears one day without staff training ~W:WHO_Surgical_Safety_Checklist
+2 Studies of its use report better team cohesion and sharing of critical information ~W:WHO_Surgical_Safety_Checklist
+2 One clinician, usually the circulating nurse, should mark the items ~W:WHO_Surgical_Safety_Checklist
+3 Was inspired by the routine that pilots follow before takeoff ~W:WHO_Surgical_Safety_Checklist
+3 Meant to reduce adverse events such as operative site infections and retained instruments ~W:WHO_Surgical_Safety_Checklist
+4 Complications fell from 11% to 7% after it was introduced at eight hospitals worldwide ~W:WHO_Surgical_Safety_Checklist
+4 Its phases fall before anesthesia, before incision and at the end of the case ~W:WHO_Surgical_Safety_Checklist
+5 WHO tool of 19 items for the operating room team ~W:WHO_Surgical_Safety_Checklist
+! Informed consent, Operative report, Root cause analysis, Incident report, SBAR
+> Sign-in before anesthesia, time-out before incision, sign-out at the end. ~W:WHO_Surgical_Safety_Checklist
+
+@ Computerized physician order entry
+1 Can take years to install and set up ~W:Computerized_physician_order_entry
+2 Frequent warnings lead to alert fatigue, so real ones get overridden ~W:Computerized_physician_order_entry
+2 Creates a false sense of security in those who trust the technology ~W:Computerized_physician_order_entry
+3 Default doses can be toxic for underweight or elderly patients ~W:Computerized_physician_order_entry
+3 Its launch in a pediatric ICU was followed by higher mortality ~W:Computerized_physician_order_entry
+4 Does away with illegible handwriting on prescriptions, though a wrong dose can still be picked ~O:pharmacology/3-2-drug-errors-and-prevention W:Computerized_physician_order_entry
+4 Warns the prescriber of a drug interaction before the request reaches the pharmacy ~W:Computerized_physician_order_entry O:pharmacology/3-3-documentation-and-informatics
+4 Cuts transcription errors, since no clerk has to copy the doctor's instructions ~W:Computerized_physician_order_entry
+5 The prescriber types drug, lab and imaging requests directly into the electronic record ~W:Computerized_physician_order_entry O:pharmacology/3-3-documentation-and-informatics
+! Medication reconciliation, Barcode scanning, Order read-back, Smart infusion pump, SBAR
+> It prevents handwriting and transcription errors but adds new ones: wrong picks, defaults and alert fatigue. ~W:Computerized_physician_order_entry O:pharmacology/3-3-documentation-and-informatics
+
+@ Medication error
+2 May be an act of omission or of commission ~O:pharmacology/3-2-drug-errors-and-prevention
+2 Rose when new residents started at teaching hospitals, in the so-called July effect ~W:Medical_error
+2 The nurse is often the last person able to stop it ~O:pharmacology/3-2-drug-errors-and-prevention
+3 Almost three quarters of cases have been blamed on distraction ~O:pharmacology/3-2-drug-errors-and-prevention
+3 Up to half of cases arise when the prescription is written ~O:pharmacology/3-2-drug-errors-and-prevention
+3 Insulin is linked to more of these than any other drug ~O:pharmacology/2-3-drug-administration-routes-preparation-and-administration
+4 Dopamine is given instead of dobutamine because the names look alike ~O:pharmacology/3-2-drug-errors-and-prevention
+4 Counts as one even if the pharmacist catches the wrong dose before dispensing ~O:pharmacology/3-2-drug-errors-and-prevention
+5 Preventable event that may lead to inappropriate drug use or patient harm ~O:pharmacology/3-2-drug-errors-and-prevention
+! Diagnostic error, Drug allergy, Drug tolerance, Wrong-site surgery, Idiosyncratic drug reaction
+> It can happen at any step from prescribing to taking the drug, and it counts even if nobody is harmed. ~O:pharmacology/3-2-drug-errors-and-prevention
+
+@ Adverse event
+2 Open questions and long symptom questionnaires may pick it up at different rates ~W:Adverse_event
+2 About 1% of hospital admissions lead to one caused by negligence ~W:Medical_error
+3 In a clinical trial, it must be reported to the sponsor ~W:Adverse_event
+3 Skin irritation from a blood pressure cuff in a device study is a mild example ~W:Adverse_event
+4 Labeled serious if it leads to hospitalization, disability, a birth defect or death ~W:Adverse_event W:Serious_adverse_event
+4 In trials, graded from 1 (mild) to 5 (death) ~W:Adverse_event
+4 Includes an abnormal laboratory finding during drug use, even if unrelated to the drug ~N:C41331 W:Adverse_event
+5 Any untoward occurrence during treatment, whether or not the treatment caused it ~W:Adverse_event N:C41331
+! Near miss, Latent error, Placebo effect, Protocol deviation, Drug tolerance
+> It is linked to the treatment in time, not necessarily by cause. ~W:Adverse_event N:C41331
+
+@ Just culture
+1 Encourages openness and teamwork ~O:pharmacology/3-3-documentation-and-informatics
+2 Patients are welcome to question a clinician who did not wash their hands ~O:pharmacology/3-3-documentation-and-informatics
+2 Grows more easily where employees take part in decisions than under strict hierarchy ~W:Blame_in_organizations
+3 European rules urge the aviation industry to adopt it ~W:Blame_in_organizations
+3 Staff can report their own mistakes without fear of punishment ~O:pharmacology/3-3-documentation-and-informatics W:Complication_(medicine)
+4 Accountability is shared between the organization and its staff ~O:pharmacology/3-2-drug-errors-and-prevention
+4 Treats human error, at-risk behavior and reckless behavior differently ~O:pharmacology/3-3-documentation-and-informatics
+5 After a nurse reports a dosing mistake, the hospital fixes the process instead of firing the nurse ~O:pharmacology/3-2-drug-errors-and-prevention O:pharmacology/3-3-documentation-and-informatics
+! Strict liability, Medical malpractice, Clinical peer review, Informed consent, Pay for performance
+> Not free of accountability: staff and organization share it. The aim is to fix systems and reduce at-risk and reckless behavior, not to punish. ~O:pharmacology/3-2-drug-errors-and-prevention
+
+@ Error disclosure
+1 Openness of this kind helps keep public trust ~W:Emergency_medicine
+2 Fear of a malpractice suit is a common reason to avoid it ~W:Medical_error
+2 Physicians with more training were more willing to do it ~W:Medical_error
+3 May lower malpractice payments rather than raise them ~W:Medical_error
+3 Many US states keep a doctor's apology from being used in malpractice court ~W:Medical_error
+3 Surgeons in one study apologized in fewer than half of these talks ~W:Medical_error
+4 Calls for honesty, explanation, empathy, an apology and a plan to avoid a repeat ~W:Emergency_medicine
+4 Owed to a patient who was harmed by the clinician's mistake ~W:Emergency_medicine W:Medical_error
+5 Telling the patient that a mistake was made, what happened and why ~W:Medical_error
+! Informed consent, Incident report, Therapeutic privilege, Root cause analysis, Patient handoff
+> Tell the patient the facts, apologize, and explain how a repeat will be prevented. Fear of a lawsuit is no excuse. ~W:Medical_error W:Emergency_medicine

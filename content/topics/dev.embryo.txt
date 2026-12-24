@@ -2,7 +2,7 @@ Neural crest {neural crest cells, neural crest cell, crest cells} | body | anat 
 Gastrulation {gastrula formation} | idea | anat | H | - | -
 Neurulation {neural tube closure, neural tube formation} | idea | anat | H | neuro.normal | -
 Mesoderm {mesodermal layer, middle germ layer} | body | anat | H | - | -
-Surface ectoderm {ectoderm, outer ectoderm, external ectoderm} | body | anat | H | skin.normal | -
+Surface ectoderm {outer ectoderm, external ectoderm} | body | anat | H | skin.normal | -
 Endoderm {entoderm, inner germ layer} | body | anat | H | - | -
 Notochord {chorda dorsalis} | body | anat | H | neuro.normal msk.normal | -
 Neural tube | body | anat | H | neuro.normal | -
@@ -26,24 +26,24 @@ SRY gene {sry, sex-determining region y, testis-determining factor, tdf} | mol |
 Monozygotic twins {identical twins, monozygotic twinning, monozygotic, monozygous twins} | idea | anat | H | ob.normal | N:C73429 M:D014430 W:Zygosity W:Chorion W:Choriogenesis
 Dizygotic twins {fraternal twins, dizygotic twinning, dizygotic, dizygous twins} | idea | anat | H | ob.normal | M:D014429 N:C73428 W:Zygosity
 Dichorionic diamniotic twins {dichorionic twins, dichorionic diamniotic, di-di twins, dcda twins} | idea | anat | H | ob.normal | N:C112855 W:Choriogenesis W:Chorion W:Placentation
-Monochorionic twins {monochorionic diamniotic twins, monochorionic diamniotic, mono-di twins, mcda twins} | idea | anat | H | ob.complicate | N:C112854 W:Choriogenesis W:Chorion W:Twin-to-twin_transfusion_syndrome
+Monochorionic twins {monochorionic} | idea | anat | H | ob.complicate | N:C112854 W:Choriogenesis W:Chorion W:Twin-to-twin_transfusion_syndrome
 Twin-twin transfusion syndrome {twin-to-twin transfusion syndrome, ttts, twin oligohydramnios-polyhydramnios sequence, fetofetal transfusion} | dx | path physio | H | ob.complicate | -
 Zone of polarizing activity {zpa, polarizing zone} | body | anat | H | - | -
 Apical ectodermal ridge {aer} | body | anat | H | - | -
 Implantation {embryo implantation, nidation, blastocyst implantation} | idea | anat physio | H | ob.normal | W:Implantation_(embryology) O:anatomy-and-physiology-2e/28-2-embryonic-development
 Blastocyst | body | anat | H | ob.normal | -
 Fertilization {conception, fecundation, syngamy} | idea | physio anat | H | female.normal | O:anatomy-and-physiology-2e/28-1-fertilization W:Zygote
-Truncus arteriosus {embryonic truncus arteriosus, conotruncus} | body | anat | H | cardio.normal | -
-Bulbus cordis {conus cordis} | body | anat | H | cardio.normal | -
+Truncus arteriosus {embryonic truncus arteriosus} | body | anat | H | cardio.normal | -
+Bulbus cordis | body | anat | H | cardio.normal | -
 Endocardial cushion {endocardial cushions, atrioventricular cushion} | body | anat | H | cardio.normal | -
 Sinus venosus | body | anat | H | cardio.normal | -
 Foregut {primitive foregut} | body | anat | H | gi.normal | -
-Midgut {primitive midgut, midgut loop} | body | anat | H | gi.normal | -
+Midgut {primitive midgut} | body | anat | H | gi.normal | -
 Hindgut {primitive hindgut} | body | anat | H | gi.normal | -
 Vitelline duct {omphalomesenteric duct, yolk stalk} | body | anat | H | gi.normal | -
 Allantois {allantoic sac} | body | anat | H | renal.normal | -
 Malformation {intrinsic malformation, primary malformation} | idea | path anat | H | - | W:Teratology N:C2849 M:D000013 W:Birth_defect
-Deformation {fetal deformation, congenital deformation, deformity} | idea | path anat | H | - | W:Teratology W:Potter_sequence W:Birth_defect
+Deformation {fetal deformation, congenital deformation} | idea | path anat | H | - | W:Teratology W:Potter_sequence W:Birth_defect
 Disruption {developmental disruption, fetal disruption} | idea | path anat | H | - | N:C114960 W:Teratology W:Constriction_ring_syndrome W:Birth_defect
 Sequence {malformation sequence, developmental sequence} | idea | path anat | H | - | W:Sequence_(medicine) W:Birth_defect
 Treacher Collins syndrome {mandibulofacial dysostosis, treacher-collins syndrome, franceschetti syndrome} | dx | gen anat | H | - | -
@@ -54,7 +54,7 @@ VACTERL association {vacterl, vater association, vater syndrome, vacterl syndrom
 WNT7A {wnt-7a, wnt-7, wnt7, wnt7 gene} | mol | anat gen | L | - | N:C20099 N:C17919 W:Limb_development W:Zone_of_polarizing_activity
 Acrosome reaction {acrosomal reaction} | idea | physio | L | male.normal | -
 Monoamniotic twins {monochorionic monoamniotic twins, monochorionic monoamniotic, mono-mono twins, mcma twins} | idea | anat | L | ob.complicate | N:C112853 W:Choriogenesis W:Conjoined_twins W:Nuchal_cord
-Conjoined twins {conjoined twinning} | dx | anat | L | ob.complicate | -
+Conjoined twins {conjoined twinning, siamese twins} | dx | anat | L | ob.complicate | -
 Urogenital sinus {ug sinus, primitive urogenital sinus} | body | anat | L | male.normal female.normal | -
 Primitive streak | body | anat | L | - | -
 Epiblast {primitive ectoderm} | body | anat | L | - | -
@@ -64,7 +64,7 @@ Capacitation {sperm capacitation} | idea | physio | L | male.normal | -
 Somite {somites} | body | anat | L | msk.normal | -
 Intermediate mesoderm {nephrotome} | body | anat | L | renal.normal | -
 Lateral plate mesoderm {lateral plate, lateral mesoderm} | body | anat | L | - | -
-Neuropore {neuropores, rostral neuropore, caudal neuropore, anterior neuropore, posterior neuropore} | body | anat | L | neuro.normal | W:Rostral_neuropore W:Neurulation W:Neural_fold
+Neuropore {neuropores} | body | anat | L | neuro.normal | W:Rostral_neuropore W:Neurulation W:Neural_fold
 Telencephalon | body | anat | L | neuro.normal | W:Forebrain O:anatomy-and-physiology-2e/13-1-the-embryologic-perspective
 Diencephalon | body | anat | L | neuro.normal | -
 Metencephalon | body | anat | L | neuro.normal | -
@@ -79,10 +79,10 @@ Septum transversum | body | anat | L | pulm.normal | -
 Pleuroperitoneal membrane {pleuroperitoneal fold, pleuroperitoneal folds} | body | anat | L | pulm.normal | N:C34256 W:Thoracic_diaphragm
 Cloaca {embryonic cloaca} | body | anat | L | gi.normal renal.normal | W:Cloaca_(embryology)
 Ventral pancreatic bud {ventral pancreas, ventral bud} | body | anat | L | gi.normal | W:Pancreatic_bud N:C34242
-Lung bud {respiratory bud, respiratory diverticulum, laryngotracheal groove} | body | anat | L | pulm.normal | -
-Cardinal veins {cardinal vein, common cardinal vein} | body | anat | L | cardio.normal | W:Common_cardinal_veins W:Anterior_cardinal_vein W:Posterior_cardinal_vein
+Lung bud {respiratory bud, respiratory diverticulum} | body | anat | L | pulm.normal | -
+Cardinal veins {cardinal vein} | body | anat | L | cardio.normal | W:Common_cardinal_veins W:Anterior_cardinal_vein W:Posterior_cardinal_vein
 Genital tubercle {phallic tubercle} | body | anat | L | male.normal female.normal | -
 Labioscrotal swelling {labioscrotal swellings, labioscrotal fold, genital swelling} | body | anat | L | male.normal female.normal | -
-Primordial germ cell {primordial germ cells, gonocyte, pgc} | body | anat | L | male.normal female.normal | -
+Primordial germ cell {primordial germ cells, pgc} | body | anat | L | male.normal female.normal | -
 Caudal regression syndrome {sacral agenesis, caudal regression, caudal dysplasia} | dx | anat path | L | neuro.birth | -
 Amniotic band syndrome {amniotic band sequence, amniotic bands, constriction ring syndrome} | dx | anat path | L | ob.complicate | -

@@ -1,0 +1,103 @@
+@tw38_01 | stats nutr | stats.epi | H
+Raises what the buyer pays: Cigarette tax | Levy on sugary drinks | Minimum price for alcohol | Fat tax
+Bans or restricts by law: No smoking in restaurants | Legal drinking age | No lead in house paint | No partially hydrogenated oil
+Adds something to a staple: Folic acid in flour | Iodine in table salt | Fluoride in public water | Vitamin D in milk
+Tells buyers what they are getting: Calories shown on menus | Warnings on cigarette packs | Trans fat amount on labels | Alcohol warning labels
+> All four act on a whole community. Taxes, bans and fortification work even on people who never think about their health; labels work only if people read them.
+~ W:Sugary_drink_tax W:Fat_tax W:Alcohol_law W:Smoking W:Trans_fat W:Lead_paint W:Folate W:Iodised_salt W:Water_fluoridation W:Vitamin_D_deficiency W:Nutrition_analysis W:Regulation_of_tobacco_by_the_U.S._Food_and_Drug_Administration W:Northern_Territories_Alcohol_Labels_Study
+
+@tw38_02 | stats | stats.epi | H
+Proportion, from 0 to 100%: Point prevalence | Case fatality rate | Attack rate | Five-year survival rate
+Has time below the line: Cases per 1,000 person-years | Incidence density | Events per patient-day | Hazard rate
+Compares two separate counts: Maternal mortality ratio | Sex ratio at birth | Dependency ratio | Odds of disease
+Answer is a duration: Life expectancy | Median survival | Incubation period | Doubling time
+> A name can mislead. Attack rate, case fatality rate and five-year survival rate are all proportions, because the people on top are counted again in the bottom. A true rate has time below the line.
+~ W:Prevalence W:Case_fatality_rate W:Attack_rate W:Survival_rate W:Incidence_(epidemiology) W:Survival_analysis W:Maternal_death W:Population_pyramid W:Odds M:D008017 W:Incubation_period
+
+@tw38_03 | stats micro | stats.epi | H
+Reportable, spread by sex: Chlamydia | Gonorrhea | Syphilis | Chancroid
+Reportable, spread by ticks: Lyme disease | Babesiosis | Ehrlichiosis | Rocky Mountain spotted fever
+Reportable, has a routine vaccine: Measles | Pertussis | Mumps | Varicella
+Not on the national report list: Genital herpes | HPV infection | Infectious mononucleosis | Strep throat
+> Common does not mean reportable. HPV spreads by sex and has a vaccine, yet HPV infection is not nationally notifiable; chlamydia, gonorrhea and syphilis are.
+~ W:Notifiable_diseases_in_the_United_States W:Rocky_Mountain_spotted_fever W:Genital_herpes W:Human_papillomavirus_infection W:Infectious_mononucleosis W:Streptococcal_pharyngitis W:Babesiosis
+
+@tw38_04 | stats micro | stats.epi | H
+Endemic: Valley fever in Arizona | Chagas disease in Bolivia | Chickenpox in the UK | Histoplasmosis in Ohio valley
+Epidemic: Ebola in West Africa, 2014 | Zika in Brazil, 2015 | Cholera in Haiti, 2010 | Measles in Samoa, 2019
+Pandemic: Influenza in 1918 | COVID-19 in 2020 | H1N1 influenza in 2009 | Seventh wave of cholera
+Sporadic in the United States: Tetanus | Plague | Human rabies | Trichinosis
+> Endemic means steady and expected, not harmless. An epidemic is a jump above that baseline in one region, and a pandemic crosses countries and continents.
+~ W:Endemic_(epidemiology) W:Coccidioidomycosis W:Chagas_disease W:Histoplasmosis W:2015–16_Zika_virus_epidemic W:2010s_Haiti_cholera_outbreak W:2019_Samoa_measles_outbreak W:West_African_Ebola_virus_epidemic_timeline_of_reported_cases_and_deaths W:Seventh_cholera_pandemic W:COVID-19_pandemic W:2009_swine_flu_pandemic W:Sporadic_disease W:Trichinosis
+
+@tw38_05 | stats | stats.design | H
+Simple random sample: Names drawn from a hat | Any 20 people equally likely | Chance draw from the full list | Numbers drawn, no groups made
+Stratified sample: Some people of each age | Every department represented | Chance draw within each gender | Proportions match population
+Cluster sample: Everyone in four departments | All members, but of few groups | All people in a few clinics | Departments chosen by number
+Convenience sample: Customers who happen by | People readily available | First 20 names on the list | Interviewing people browsing
+> Stratified sampling takes some people from every group. Cluster sampling takes everyone from some groups. A convenience sample is not random at all, so it is often biased.
+~ O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling W:Stratification_(clinical_trials)
+
+@tw38_06 | stats | stats.design | H
+Surrogate endpoint: Cholesterol level | Bone mineral density | HIV viral load | Blood pressure
+Hard clinical endpoint: Hip fracture | Stroke | Death from any cause | Myocardial infarction
+Patient-reported outcome: Pain score | Quality-of-life questionnaire | Fatigue diary | Satisfaction with care
+Composite endpoint: Death, infarction, or stroke | Death or hospital admission | Recurrence or death | Any major cardiac event
+> A drug can improve the number without helping the patient. A better cholesterol level or bone density matters only if fewer infarctions or fractures follow.
+~ W:Surrogate_endpoint W:Clinical_endpoint W:Patient-reported_outcome N:C95401 W:Major_adverse_cardiovascular_events N:C170561 W:Osteoporosis W:Dronedarone W:Prasugrel
+
+@tw38_07 | stats | stats.design | H
+Confounder: Evenly split by randomization | Tied to both, not intermediate | Limited by matching controls | Smoking, for cough and cancer
+Mediator: Intermediate in a causal chain | The underlying mechanism | LDL, between diet and infarct | Influenced by X, influences Y
+Effect modifier: Drug works in smokers alone | Shown by subgroup analysis | Makes strata results differ | Called an interaction
+Dependent variable: What the researcher measures | Goes on the y-axis of a graph | Changes after manipulation | Learning, in a teaching study
+> Remove a confounder, but report an effect modifier. If both strata share one relative risk that differs from the crude one, suspect confounding; if the strata differ, suspect effect modification.
+~ M:D015986 M:D015987 W:Subgroup_analysis W:Mediation_(statistics) N:C142509 O:psychology-2e/2-3-analyzing-findings O:population-health/12-5-epidemiologic-measures O:introductory-statistics-2e/12-1-linear-equations W:Hyperlipidemia W:Stratification_(clinical_trials) W:Relative_risk
+
+@tw38_08 | stats | stats.design | L
+Qualitative study: Focus group | In-depth interviews | Motives in people's own words | No numbers in the findings
+Systematic review: Appraises all eligible studies | Funnel plot | Synthesizes primary literature | Explicit methods to limit bias
+Case report: One patient in full detail | Early thalidomide signal | Low in the evidence hierarchy | Unique features of a disease
+Natural experiment: Cholera by water company | Smoking ban and heart attacks | Radiation near Hiroshima | Exposure from outside factors
+> In a natural experiment no investigator assigns the exposure, yet there is still a comparison group. A case report has none, so it can raise a hypothesis but not test it.
+~ M:D036301 M:D017144 W:Qualitative_research M:D000078202 W:Funnel_plot W:Case_report W:Natural_experiment
+
+@tw38_09 | stats | stats.assoc | H
+Number needed to treat of 5: 28% on placebo, 8% on drug | 70% on placebo, 50% on drug | 62% on placebo, 42% on drug | 95% on placebo, 75% on drug
+Number needed to treat of 10: 20% on placebo, 10% on drug | 60% on placebo, 50% on drug | 15% on placebo, 5% on drug | 12% on placebo, 2% on drug
+Number needed to treat of 20: 10% on placebo, 5% on drug | 20% on placebo, 15% on drug | 8% on placebo, 3% on drug | 75% on placebo, 70% on drug
+Number needed to treat of 50: 4% on placebo, 2% on drug | 10% on placebo, 8% on drug | 20% on placebo, 18% on drug | 3% on placebo, 1% on drug
+> Subtract, then invert. Drugs that cut a risk from 20 to 10, 10 to 5 and 4 to 2 percent all halve it, yet they need 10, 20 and 50 people treated, because the number follows the absolute fall.
+~ W:Number_needed_to_treat W:Risk_difference W:Relative_risk O:population-health/12-5-epidemiologic-measures
+
+@tw38_10 | stats | stats.assoc | H
+95% CI shows an increase: RR 1.8 (1.2 to 2.7) | OR 3.0 (1.1 to 8.2) | HR 1.2 (1.1 to 1.3) | Risk difference 5% (1 to 9)
+95% CI shows a decrease: RR 0.6 (0.4 to 0.9) | OR 0.2 (0.1 to 0.4) | HR 0.90 (0.83 to 0.98) | Risk difference −4% (−7 to −1)
+95% CI includes no effect: RR 2.5 (0.9 to 7.0) | OR 1.0 (0.8 to 1.3) | HR 0.7 (0.4 to 1.2) | Risk difference 3% (−1 to 7)
+95% CI cannot be right: RR 1.6 (1.8 to 2.9) | OR 2.0 (−1.0 to 5.0) | HR 0.8 (0.3 to 0.7) | Risk difference 2% (3 to 8)
+> No effect is 1 for a ratio and 0 for a difference. Size does not decide significance: 1.2 can be significant while 2.5 is not. A ratio is never negative, and its interval must contain the estimate.
+~ W:Relative_risk W:Odds_ratio W:Hazard_ratio W:Risk_difference W:Confidence_interval W:Survival_analysis
+
+@tw38_11 | stats path | stats.test | H
+On the newborn blood spot: Phenylketonuria | Cystic fibrosis | Congenital hypothyroidism | MCAD deficiency
+Checked in every pregnancy: Syphilis | Gestational diabetes | Asymptomatic bacteriuria | Rh antibodies
+Imaging screen for some adults: Breast cancer | Aortic aneurysm | Lung cancer | Osteoporosis
+Routine screening advised against: Ovarian cancer | Pancreatic cancer | Thyroid cancer | Testicular cancer
+> A scan that can find a tumor is not enough. Ultrasound can show thyroid and ovarian tumors, but screening people at average risk for them is not advised.
+~ W:Newborn_screening W:Syphilis W:Gestational_diabetes W:Group_B_streptococcal_infection W:Rh_disease W:United_States_Preventive_Services_Task_Force W:Abdominal_aortic_aneurysm W:Ovarian_cancer W:Pancreatic_cancer W:Thyroid_cancer W:Testicular_cancer W:Cancer W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+
+@tw38_12 | stats path | stats.test | H
+False positive: VDRL reactive from lupus | Skin test reactive from BCG | Stool guaiac after red meat | D-dimer raised by pregnancy
+False negative: Flat skin test in miliary TB | No HIV antibody, window period | No heterophile, child with EBV | Occult bleed missed, vitamin C
+True positive: FTA-ABS reactive in syphilis | p24 antigen found, early HIV | Heterophile found, EBV fever | D-dimer up, clot on CT
+True negative: Heterophile absent in strep | D-dimer normal, no clot | Skin test flat, never exposed | No VDRL reaction in herpes
+> Judge the result against the disease the test looks for. A flat tuberculin test is good news in someone never exposed, and a miss in someone too ill to react.
+~ W:Venereal_Disease_Research_Laboratory_test W:Mantoux_test W:Stool_guaiac_test W:D-dimer W:Miliary_tuberculosis W:Diagnosis_of_HIV/AIDS W:Heterophile_antibody_test W:Pulmonary_embolism W:Syphilis W:Genital_ulcer W:Streptococcal_pharyngitis
+
+@tw38_13 | stats | stats.test | H
+Positive likelihood ratio of 1: Sensitivity 50, specificity 50 | Sensitivity 90, specificity 10 | Sensitivity 20, specificity 80 | Sensitivity 45, specificity 55
+Positive likelihood ratio of 2: Sensitivity 90, specificity 55 | Sensitivity 40, specificity 80 | Sensitivity 20, specificity 90 | Sensitivity 10, specificity 95
+Positive likelihood ratio of 5: Sensitivity 50, specificity 90 | Sensitivity 45, specificity 91 | Sensitivity 90, specificity 82 | Sensitivity 20, specificity 96
+Positive likelihood ratio of 10: Sensitivity 90, specificity 91 | Sensitivity 50, specificity 95 | Sensitivity 40, specificity 96 | Sensitivity 10, specificity 99
+> Divide sensitivity by 100 minus specificity (all in percent). A sensitivity of 90 gives a ratio of 1, 2, 5 or 10 here, so specificity decides how much a positive result says.
+~ W:Likelihood_ratios_in_diagnostic_testing W:Sensitivity_and_specificity W:Evaluation_of_binary_classifiers

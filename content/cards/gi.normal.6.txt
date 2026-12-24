@@ -100,7 +100,7 @@
 4 Dilated on biopsy in a cause of protein loss, edema and low blood lymphocytes ~W:Lymphangiectasia
 4 Fills with milky chyle after a fatty meal ~W:Chyle M:D002913
 5 Lymphatic capillary that takes up chylomicrons from enterocytes ~W:Lacteal O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look
-! Villus blood capillary, Crypt of Lieberkühn, Peyer patch, Brunner gland, Microfold cell, Hepatic sinusoid
+! Villus blood capillary, Crypt of Lieberkühn, Peyer patch, Brunner gland, Microfold cell
 > Sugars and amino acids go to the portal vein; chylomicrons go into lacteals and reach the blood through the thoracic duct. ~O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look W:Lacteal
 
 @ Peristalsis
@@ -120,7 +120,7 @@
 3 Blocking calcium-activated chloride channels (ANO1) stops them ~W:Interstitial_cell_of_Cajal
 4 Set the highest rate at which gut muscle can contract ~W:Electrogastrogram
 4 Rhythmic depolarization from about -65 to -45 mV; without an action potential, no contraction occurs ~W:Basal_electrical_rhythm
-4 About 3 per minute in the stomach but 11 to 12 in the duodenum ~W:Interstitial_cell_of_Cajal
+4 Electrical cycle of about 3 per minute in the stomach but 11 to 12 in the duodenum ~W:Interstitial_cell_of_Cajal W:Basal_electrical_rhythm
 5 The interstitial cells of Cajal generate them as pacemakers ~W:Interstitial_cell_of_Cajal W:Electrogastrogram
 ! Spike potentials, Migrating motor complex, Peristalsis, Segmentation contractions, Mass movements, Tonic contraction
 > Slow waves set how often gut muscle may contract; action potentials riding on them decide whether it does. ~W:Basal_electrical_rhythm W:Electrogastrogram
@@ -152,7 +152,7 @@
 2 Appears at about day 26 of development ~W:Uncinate_process_of_pancreas
 3 Its agenesis is known as partial agenesis of the gland ~D:0050877
 3 Its duct drains most of the gland before birth but not in the adult ~W:Pancreas_divisum
-4 The minor duodenal papilla marks where its duct once opened ~W:Minor_duodenal_papilla
+4 Its duct opens at the minor duodenal papilla ~W:Pancreas_divisum W:Minor_duodenal_papilla
 4 The proximal part of its duct persists as the accessory duct of Santorini ~W:Pancreatic_bud M:D010183
 4 When the two embryonic ducts fail to fuse, its duct does the major drainage of the gland ~W:Pancreas_divisum
 5 Becomes the body, tail and isthmus of its gland ~W:Uncinate_process_of_pancreas
@@ -162,13 +162,13 @@
 @ Hepatic diverticulum
 1 An endodermal outgrowth of the embryonic gut ~W:Hepatic_diverticulum W:Liver
 2 Appears in the third to fourth week from the foregut ~W:Hepatic_diverticulum N:C34187
-3 Growth factor from the developing heart helps to induce it ~W:Liver
+3 Growth factors from the developing heart and the septum transversum induce it ~W:Septum_transversum W:Liver
 3 Blood-forming cells settle in it as it expands ~W:Liver
 4 Its cephalic part invades the septum transversum ~N:C34277 W:Septum_transversum
 4 A branch of its duct near the gut produces the gallbladder ~W:Liver
 5 Source of hepatocytes and the biliary tree ~N:C34187 W:Hepatic_diverticulum
 ! Cystic diverticulum, Dorsal pancreatic bud, Ventral pancreatic bud, Respiratory diverticulum, Allantois
-> Endoderm of this bud makes hepatocytes and bile ducts; Kupffer cells and connective tissue come from mesoderm of the septum transversum. ~N:C34277 W:Development_of_the_digestive_system
+> Endoderm of this bud makes hepatocytes and bile ducts; the connective tissue of the liver comes from mesenchyme of the septum transversum. ~N:C34277 N:C34187
 
 @ Deep inguinal ring
 1 Much larger in men than in women ~W:Inguinal_canal
@@ -224,7 +224,7 @@
 3 The facial artery grooves its posterior surface ~W:Facial_artery
 4 Wraps around the edge of the mylohyoid, with a lobe on each side of it ~W:Mylohyoid_muscle
 4 Mostly serous units with a few mucous ones, some capped by serous demilunes ~M:D013363
-4 Makes about 70 percent of the fluid in the mouth ~W:Human_digestive_system
+4 At rest, makes most of the fluid in the mouth ~W:Human_digestive_system
 5 Most salivary stones form in it, in Wharton's duct ~W:Sialolithiasis N:C33649
 ! Parotid gland, Sublingual gland, Lacrimal gland, Minor salivary glands, Thyroid gland
 > Stones favor this gland: its saliva is thick, alkaline and rich in calcium, and it has to climb a long duct. ~W:Sialolithiasis
@@ -263,13 +263,13 @@
 > Bile salts inhibit pancreatic lipase; colipase, activated by trypsin, prevents this so that dietary triglycerides can be hydrolyzed. ~W:Colipase M:D003089
 
 @ Peptide transporter 1
-1 Belongs to the major facilitator superfamily, with twelve membrane-spanning helices ~W:Proton-dependent_oligopeptide_transporter
+1 Belongs to the major facilitator superfamily of carriers ~W:Proton-dependent_oligopeptide_transporter
 2 Takes part in renal reabsorption as well as in intestinal uptake ~W:Peptide_transporter_1
 2 Sits in the brush border membrane of enterocytes ~W:Peptide_transporter_1 M:D000074011
 3 Facilitates the absorption of numerous drugs as well as dietary protein products ~W:Peptide_transporter_1
 4 Its cargo is split into amino acids inside the enterocyte before it reaches the blood ~O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look
-4 Uses a proton gradient to bring products of protein digestion into the enterocyte ~M:D000074011 W:Peptide_transporter_1
-5 Carries dipeptides and tripeptides together with hydrogen ions ~W:Peptide_transporter_1 M:D000074011
+2 Symporter that is coupled to protons, not to sodium ~M:D000074011 W:Peptide_transporter_1
+5 Carries dipeptides and tripeptides from the gut lumen into the enterocyte ~W:Peptide_transporter_1 M:D000074011
 ! SGLT1, GLUT5, GLUT2, Neutral amino acid transporter B0AT1, NPC1L1, Divalent metal transporter 1
 > Single amino acids mostly enter with sodium; dipeptides and tripeptides enter with protons through PEPT1. ~O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look M:D000074011
 

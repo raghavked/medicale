@@ -1,22 +1,22 @@
 Appendicitis {acute appendicitis} | dx | path anat | H | gi.normal | -
-Diverticulitis {acute diverticulitis, colonic diverticulitis, sigmoid diverticulitis} | dx | path | H | - | -
-Diverticulosis {colonic diverticulosis, diverticular disease, colonic diverticula, diverticula} | dx | path anat | H | dev.old | W:Diverticulosis
-Bowel obstruction {intestinal obstruction, small bowel obstruction, sbo, large bowel obstruction} | dx | path physio | H | gi.pancreas | -
-Acute mesenteric ischemia {mesenteric ischemia, bowel ischemia, intestinal ischemia, mesenteric infarction, bowel infarction} | dx | path anat | H | cardio.vessel cardio.rhythm | W:Intestinal_ischemia M:D065666
+Diverticulitis {acute diverticulitis, colonic diverticulitis} | dx | path | H | - | -
+Diverticulosis {colonic diverticulosis, colonic diverticula} | dx | path anat | H | dev.old | W:Diverticulosis
+Bowel obstruction {intestinal obstruction} | dx | path physio | H | gi.pancreas | -
+Acute mesenteric ischemia {mesenteric ischemia} | dx | path anat | H | cardio.vessel cardio.rhythm | W:Intestinal_ischemia M:D065666
 Ischemic colitis {colonic ischemia, colon ischemia, ischaemic colitis} | dx | path anat | H | cardio.vessel multi.shock | -
-Intussusception {bowel intussusception, ileocolic intussusception, telescoping bowel} | dx | path anat | H | dev.child gi.birth | -
+Intussusception {bowel intussusception, telescoping bowel} | dx | path anat | H | dev.child gi.birth | -
 Irritable bowel syndrome {ibs, irritable colon, spastic colon} | dx | path physio | H | psych.soma | -
 Lactose intolerance {lactase deficiency, lactose malabsorption, hypolactasia, lactase nonpersistence} | dx | physio biochem | H | multi.nutrition | -
-Hemorrhoids {hemorrhoid, piles, haemorrhoids, internal hemorrhoids, external hemorrhoids} | dx | anat path | H | gi.liver ob.normal | -
+Hemorrhoids {hemorrhoid, piles, haemorrhoids} | dx | anat path | H | gi.liver ob.normal | -
 Anal fissure {fissure, anal tear, fissure in ano} | dx | anat path | H | - | -
 Sigmoid volvulus {volvulus of the sigmoid colon} | dx | path anat | H | dev.old | W:Sigmoid_colon_volvulus W:Volvulus
 Angiodysplasia {bowel angiodysplasia, colonic angiodysplasia, vascular ectasia of the colon, colonic arteriovenous malformation} | dx | path | H | cardio.valve renal.failure | -
 Necrotizing enterocolitis {nec} | dx | path micro | H | ob.newborn gi.birth | -
 Small intestinal bacterial overgrowth {sibo, blind loop syndrome, bacterial overgrowth, bacterial overgrowth syndrome} | dx | path micro | H | multi.nutrition | -
-Steatorrhea {fatty stool, fatty stools, fat malabsorption, steatorrhoea} | sign | path physio | H | gi.pancreas | -
-Paralytic ileus {ileus, adynamic ileus, postoperative ileus} | dx | path physio | H | multi.fluid | -
+Steatorrhea {fatty stool, fatty stools, steatorrhoea} | sign | path physio | H | gi.pancreas | -
+Paralytic ileus {ileus, adynamic ileus} | dx | path physio | H | multi.fluid | -
 Short bowel syndrome {short gut syndrome, short gut, short bowel} | dx | path nutr | L | multi.nutrition renal.flow | -
-Hematochezia {bright red blood per rectum, brbpr, rectal bleeding, blood in stool} | sign | path | H | gi.tumor | -
+Hematochezia {bright red blood per rectum, brbpr, rectal bleeding} | sign | path | H | gi.tumor | -
 Chronic mesenteric ischemia {intestinal angina, abdominal angina, mesenteric angina} | dx | path anat | H | cardio.vessel | W:Intestinal_ischemia W:Vascular_surgery
 McBurney point {mcburney's point, mcburney, mcburney point tenderness, mcburney's sign} | sign | anat | H | gi.normal | -
 D-xylose test {d-xylose absorption test, xylose absorption test, xylose test, d-xylose} | sign | physio path | H | gi.normal | -
@@ -24,22 +24,22 @@ Secretory diarrhea {secretory diarrhoea} | dx | physio path | H | gi.infect gi.t
 Osmotic diarrhea {osmotic diarrhoea} | dx | physio path | H | gi.drugs | W:Diarrhea
 Ogilvie syndrome {ogilvie's syndrome, ogilvie, acute colonic pseudo-obstruction, colonic pseudo-obstruction, colonic pseudoobstruction} | dx | path physio | H | - | -
 Postoperative adhesions {adhesions, abdominal adhesions, peritoneal adhesions, intra-abdominal adhesions} | dx | path | H | gi.pancreas | W:Adhesion_(medicine) W:Bowel_obstruction
-Constipation {functional constipation} | dx | physio path | H | gi.drugs | -
-Hydrogen breath test {lactose breath test, lactulose breath test} | sign | physio | L | - | W:Lactose_intolerance W:Malabsorption M:D001944
-Pneumatosis intestinalis {pneumatosis, gas in the bowel wall, pneumatosis coli, intramural gas} | sign | path | H | ob.newborn | -
-Fecal occult blood test {fobt, stool guaiac test, guaiac test, fecal immunochemical test, stool occult blood} | sign | path | L | gi.tumor heme.anemia | -
+Constipation | dx | physio path | H | gi.drugs | -
+Hydrogen breath test | sign | physio | L | - | W:Lactose_intolerance W:Malabsorption M:D001944
+Pneumatosis intestinalis {pneumatosis, gas in the bowel wall, intramural gas} | sign | path | H | ob.newborn | -
+Fecal occult blood test {fobt, stool guaiac test, guaiac test, stool occult blood, hemoccult} | sign | path | L | gi.tumor heme.anemia | -
 Rovsing sign {rovsing's sign, rovsing} | sign | anat | L | - | -
 Psoas sign {iliopsoas sign, obraztsova's sign} | sign | anat | L | - | -
 Obturator sign {cope's obturator test, obturator test} | sign | anat | L | - | -
 Cecal volvulus {caecal volvulus, volvulus of the cecum} | dx | path anat | L | - | W:Volvulus W:Cecal_bascule
 Superior mesenteric artery syndrome {sma syndrome, wilkie syndrome, cast syndrome, wilkie's syndrome} | dx | anat path | L | gi.normal psych.eating | -
 Fecalith {appendicolith, faecalith, coprolith, stercolith} | sign | path | L | - | -
-Colovesical fistula {vesicocolic fistula, enterovesical fistula, colovesicular fistula} | dx | path anat | L | renal.infect | W:Vesicointestinal_fistula
+Colovesical fistula {vesicocolic fistula, colovesicular fistula} | dx | path anat | L | renal.infect | W:Vesicointestinal_fistula
 Protein-losing enteropathy {ple, protein losing gastroenteropathy, protein-losing gastroenteropathy} | dx | path physio | L | multi.fluid | W:Protein_losing_enteropathy M:D011504
 Intestinal lymphangiectasia {waldmann disease, primary intestinal lymphangiectasia, waldmann's disease} | dx | path histo | L | imm.deficiency | -
 Bile acid malabsorption {bile acid diarrhea, bile salt malabsorption, bile salt diarrhea, cholerheic diarrhea} | dx | physio path | L | gi.inflame | -
-Radiation proctitis {radiation colitis, radiation proctopathy} | dx | path | L | multi.injury male.tumor | -
-Perianal abscess {anorectal abscess, anal abscess, perirectal abscess, ischiorectal abscess} | dx | path anat | L | gi.inflame | -
+Radiation proctitis {radiation proctopathy} | dx | path | L | multi.injury male.tumor | -
+Perianal abscess {anorectal abscess, anal abscess, perirectal abscess} | dx | path anat | L | gi.inflame | -
 Anal fistula {fistula in ano, anorectal fistula, perianal fistula, fistula-in-ano} | dx | path anat | L | gi.inflame | -
 Rectal prolapse {rectal procidentia, prolapsed rectum} | dx | anat path | L | pulm.birth multi.parasite | -
 Fecal incontinence {bowel incontinence, faecal incontinence, stool incontinence, anal incontinence} | dx | physio anat | L | neuro.cord | -

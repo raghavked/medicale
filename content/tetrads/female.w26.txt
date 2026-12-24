@@ -1,0 +1,55 @@
+@tw26_fertile_01 | physio path | female.fertile | H
+Shows whether she ovulates: Mid-luteal progesterone | Urine LH kit | Basal temperature chart | Cervical mucus stretch test
+Estimates how many eggs remain: Day 3 FSH | Anti-Müllerian hormone | Antral follicle count | Clomiphene challenge test
+Checks the tubes or the cavity: Hysterosalpingogram | Laparoscopy with blue dye | Saline sonogram | Hysteroscopy
+Looks for a male cause: Sperm motility | Y microdeletion test | Urine after ejaculation | CFTR gene test
+> Timing tells you what a hormone test asks. FSH on day 3 asks how many follicles are left; progesterone a week after ovulation asks whether a corpus luteum formed.
+~ W:Fertility_testing W:Ovarian_reserve N:C97213 W:Ovulation W:Luteinizing_hormone W:Chromopertubation N:C38066 W:Male_infertility W:Retrograde_ejaculation W:Congenital_absence_of_the_vas_deferens
+
+@tw26_fertile_02 | path pharm | female.fertile | H
+Pain with sex, mostly at the entrance: Vaginismus | Localized vulvodynia | Vaginal yeast infection | Genital herpes
+Pain with sex, mostly deep: Endometriosis | Uterine fibroid | Large ovarian cyst | Pelvic inflammatory disease
+Drug that can dull desire or orgasm: Fluoxetine | Risperidone | Clomipramine | Spironolactone
+Drug that can improve sexual function: Flibanserin | Bremelanotide | Bupropion | Sildenafil
+> Not every serotonin drug or antidepressant dulls desire. Flibanserin acts on serotonin receptors and raises desire in women; bupropion spares sexual function, while SSRIs often harm it.
+~ W:Dyspareunia W:Vaginismus M:D056650 W:Vulvar_vestibulitis W:Vaginal_yeast_infection W:Endometriosis W:Fluoxetine W:Risperidone W:Clomipramine W:Spironolactone W:Flibanserin W:Bremelanotide W:Bupropion W:Sildenafil
+
+@tw26_struct_01 | path anat | female.structure | L
+Fact about a nabothian cyst: Firm bumps on the cervix | Squamous cells cover glands | Mucus-filled crypt | Follows chronic cervicitis
+Fact about a Bartholin cyst: Swelling at one labium | Word catheter drains it | Treated by marsupialization | Blocked vestibular gland duct
+Fact about a Gartner duct cyst: Mesonephric remnant in vagina | Lies lateral in vaginal wall | May cause urinary incontinence | Site where a ureter may open
+Fact about a paratubal cyst: Hydatid of Morgagni | Can cause adnexal torsion | Adjacent to fallopian tube | Mimics an ovarian cyst
+> Two of these are plugged glands and two are leftovers of embryonic ducts. The site tells them apart: cervix, labium, vaginal wall or adnexa.
+~ N:C34835 W:Nabothian_cyst W:Bartholin's_cyst W:Bartholin's_gland W:Vaginal_cysts W:Gartner's_duct W:Mesonephric_duct W:Ectopic_ureter N:C97063 W:Paraovarian_cyst W:Cyst
+
+@tw26_struct_02 | gen path | female.structure | L
+Fact about Swyer syndrome: 46,XY with streak gonads | Gonadoblastoma risk | SRY gene mutation | 46,XY girl, no puberty
+Fact about 5-alpha-reductase deficiency: Low dihydrotestosterone | Hypospadias, small prostate | SRD5A2 mutation | Female at birth, male puberty
+Fact about persistent Müllerian ducts: Uterus in an inguinal hernia | Defective AMH or its receptor | Typical male with a uterus | Uterus and testes together
+Fact about aromatase deficiency: Mother virilized in pregnancy | CYP19A1 mutation | No estrogen from androgens | 46,XX with atypical genitals
+> In a 46,XY person, a uterus means that AMH was missing or ignored. Without testes there is no AMH, as in Swyer syndrome; with testes, suspect the AMH gene or its receptor.
+~ W:XY_gonadal_dysgenesis M:D006061 H:ORPHA:242 W:5α-Reductase_2_deficiency W:Persistent_Müllerian_duct_syndrome H:ORPHA:2856 W:Aromatase_deficiency H:OMIM:613546
+
+@tw26_drugs_01 | pharm | female.drugs | H
+Raises prolactin by blocking D2: Haloperidol | Metoclopramide | Risperidone | Prochlorperazine
+Speeds breakdown of the pill: Rifampin | Phenytoin | Carbamazepine | St. John's wort
+Cools hot flashes without hormones: Gabapentin | Paroxetine | Fezolinetant | Clonidine
+Blocks the androgen receptor: Spironolactone | Flutamide | Bicalutamide | Drospirenone
+> Seizure drugs split here: phenytoin and carbamazepine induce liver enzymes and can make the pill fail. Gabapentin does not, and it eases hot flashes.
+~ W:Haloperidol W:Metoclopramide W:Risperidone W:Prochlorperazine W:Rifampicin O:pharmacology/36-2-hormonal-contraception-and-infertility-drugs W:Dasabuvir W:Contraceptive_patch W:Gabapentin W:Paroxetine W:Fezolinetant W:Menopause W:Spironolactone W:Flutamide W:Bicalutamide W:Drospirenone
+
+@tw26_drugs_02 | pharm | female.drugs | H
+Fact about raloxifene: Acts in bone, blocks in breast | Selective receptor modulator | Lowers breast cancer risk | For bone loss after menopause
+Fact about fulvestrant: Degrades the estrogen receptor | Full estrogen antagonist | Monthly intramuscular dose | Combined with palbociclib
+Fact about diethylstilbestrol: T-shaped uterus in daughters | Clear cell vaginal cancer | Strong nonsteroidal estrogen | Past use against miscarriage
+Fact about drospirenone: Can raise potassium | Relative of spironolactone | Blocks aldosterone's receptor | For premenstrual dysphoria
+> Raloxifene, fulvestrant and diethylstilbestrol all bind the estrogen receptor: one is mixed, one only blocks, one only activates. Drospirenone is a progestin that also blocks aldosterone.
+~ W:Raloxifene N:C1518 W:Fulvestrant N:C1379 O:pharmacology/8-3-hormonal-therapy W:Diethylstilbestrol W:T-shaped_uterus W:Drospirenone
+
+@tw26_drugs_03 | pharm physio | female.drugs | H
+Fact about injected hCG: Stands in for the LH surge | Trigger shot before retrieval | From pregnant women's urine | Maintains the corpus luteum
+Fact about menotropins: From urine after menopause | Contains both FSH and LH | Matures several follicles | Replaces pituitary FSH
+Fact about cetrorelix: Blocks the GnRH receptor | Prevents an early LH surge | Rapidly suppresses LH and FSH | Man-made decapeptide
+Fact about progesterone: Vaginal insert after transfer | Less uterine contractility | Raises basal temperature | Protects lining from estrogen
+> The order in an IVF cycle explains the drugs: menotropins grow follicles, cetrorelix holds back the body's own LH surge, hCG replaces it on schedule, and progesterone readies the lining.
+~ W:Human_chorionic_gonadotropin N:C2275 W:In_vitro_fertilisation W:Menotropin N:C634 W:Cetrorelix N:C2481 W:Progesterone_(medication) W:Luteal_support N:C84874 W:Progesterone W:Ovulation

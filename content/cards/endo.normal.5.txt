@@ -5,7 +5,7 @@
 3 One of its subtypes multiplies during pregnancy and enlarges the anterior lobe ~W:Sheehan's_syndrome W:Lactotropic_cell
 4 Dopamine inhibits its prolactin type, and somatostatin inhibits its growth hormone type ~W:Lactotropic_cell W:Somatotropic_cell
 4 A tumor of this cell type can cause gigantism or acromegaly ~M:D000239
-4 An adenoma of these cells may cause galactorrhea outside the postpartum period ~M:D000239
+2 An adenoma of these cells may cause galactorrhea outside the postpartum period ~M:D000239
 5 Its two subtypes release growth hormone and prolactin ~W:Acidophil_cell
 ! Basophil of the pituitary, Chromophobe cell, Pituicyte, Melanotroph, Corticotroph
 > Acidophils make growth hormone and prolactin; the other anterior pituitary hormones come from basophils. ~W:Acidophil_cell W:Corticotropic_cell W:Thyrotropic_cell W:Gonadotropic_cell
@@ -53,8 +53,8 @@
 3 Its function is not known, although a main hormone maker lies beside it ~O:biology-2e/37-5-endocrine-glands O:anatomy-and-physiology-2e/17-5-the-parathyroid-glands
 3 It is absent at birth, appears around puberty and grows in number with age ~W:Oxyphil_cell_(parathyroid)
 4 Tightly packed mitochondria make its cytoplasm pink ~N:C33269 N:C12654
-4 It takes up technetium sestamibi on a nuclear scan of the neck ~W:Oxyphil_cell_(parathyroid)
-5 It is larger and paler than the chief cell next to it ~W:Oxyphil_cell_(parathyroid)
+3 It takes up technetium sestamibi on a nuclear scan of the neck ~W:Oxyphil_cell_(parathyroid)
+5 Its width of 12 to 20 μm is about twice that of the chief cell next to it ~W:Oxyphil_cell_(parathyroid)
 5 The same kind of cell in the thyroid is called a Hürthle cell ~N:C12654 M:D024862
 ! Parathyroid chief cell, Parafollicular cell, Thyroid follicular cell, Adipocyte, Chromaffin cell
 > Oxyphil cells are pink because of mitochondria; the chief cells beside them make the parathyroid hormone. ~N:C33269 O:anatomy-and-physiology-2e/17-5-the-parathyroid-glands
@@ -78,7 +78,7 @@
 3 It resembles the band 3 protein of red blood cells ~W:Pendrin
 4 It trades chloride for iodide or bicarbonate ~W:Pendrin
 4 Its loss widens the vestibular aqueduct ~W:Pendred_syndrome W:Pendrin
-5 Recessive loss of it causes deafness from birth and a goiter ~W:Pendred_syndrome W:Pendrin
+5 Recessive loss of it causes hearing loss at birth or in childhood, and often a goiter ~W:Pendred_syndrome W:Pendrin
 5 It moves iodide out of the follicular cell across the apical membrane ~W:Pendrin W:Thyroid_hormones
 ! Sodium-iodide symporter, Thyroid peroxidase, Thyroglobulin, Prestin, Connexin 26
 > The sodium-iodide symporter brings iodide in at the base; pendrin lets it out into the colloid at the apex. ~W:Thyroid_follicular_cell W:Thyroid_peroxidase
@@ -123,7 +123,7 @@
 2 It is a weak androgen ~W:Androstenedione
 2 Its release rises at about 6 to 8 years of age, at adrenarche ~W:Androstenedione
 2 Its level is high in 21-hydroxylase deficiency ~H:ORPHA:90794
-3 It is the main steroid that the ovary makes after menopause ~W:Androstenedione
+2 The ovary goes on making it after menopause ~W:Androstenedione
 2 ACTH drives its output from the adrenal, and gonadotropins drive it in the gonads ~W:Androstenedione
 4 3β-hydroxysteroid dehydrogenase makes it from DHEA ~W:3β-Hydroxysteroid_dehydrogenase W:Androstenedione
 4 Aromatase in fat tissue turns it into estrone ~W:Polycystic_ovary_syndrome W:Estrone
@@ -135,7 +135,7 @@
 @ 11-Deoxycorticosterone
 2 In excess it causes high blood pressure and low potassium ~W:Secondary_hypertension
 2 It retains sodium but has almost no glucocorticoid effect ~W:11-Deoxycorticosterone
-3 It has about one twentieth of the sodium-retaining power of aldosterone ~W:11-Deoxycorticosterone
+2 It retains sodium far less strongly than aldosterone does ~W:11-Deoxycorticosterone
 2 5α-reductase starts its change into a sedative steroid that acts on the GABA-A receptor ~W:Tetrahydrodeoxycorticosterone
 4 Most of it comes from the zona fasciculata, although it acts like aldosterone ~W:11-Deoxycorticosterone
 5 21-hydroxylase makes it from progesterone ~W:11-Deoxycorticosterone
@@ -175,7 +175,7 @@
 3 Its entry into the mitochondria ends its function ~W:Steroidogenic_acute_regulatory_protein
 4 The human placenta makes its hormones without it ~W:Steroidogenic_acute_regulatory_protein
 4 It is thought to hold a single cholesterol molecule in a pocket for delivery to P450scc ~W:Steroidogenic_acute_regulatory_protein
-5 It controls the rate-limiting step in making cortisol, aldosterone and sex hormones ~W:Steroidogenic_acute_regulatory_protein W:Cholesterol_side-chain_cleavage_enzyme
+5 It is a transport protein, not an enzyme, that sets the pace of all steroid hormone synthesis ~W:Steroidogenic_acute_regulatory_protein W:Cholesterol_side-chain_cleavage_enzyme
 5 It moves cholesterol from the outer to the inner mitochondrial membrane ~W:Steroidogenic_acute_regulatory_protein N:C131081
 ! Cholesterol side-chain cleavage enzyme, LDL receptor, HMG-CoA reductase, Aromatase, Carnitine palmitoyltransferase I
 > The slow step in steroid synthesis is not an enzyme reaction but the transport of cholesterol into the mitochondrion by StAR. ~W:Cholesterol_side-chain_cleavage_enzyme W:Steroidogenic_acute_regulatory_protein
@@ -207,10 +207,10 @@
 1 It is a nuclear receptor whose ligand diffuses into the cell ~W:Mineralocorticoid_receptor
 2 It is active in the kidney, colon and sweat glands ~W:Mineralocorticoid_receptor
 3 Progesterone is a potent endogenous antagonist of it ~W:Mineralocorticoid_receptor
-4 Fludrocortisone is a synthetic drug that activates it ~W:Mineralocorticoid_receptor
+4 Fludrocortisone activates it to stand in for missing aldosterone ~W:Mineralocorticoid_receptor W:Fludrocortisone
 4 Loss-of-function mutations in it cause low sodium and high potassium ~N:C126810
 4 An activating mutation in it causes early hypertension that pregnancy makes worse ~W:Mineralocorticoid_receptor
-5 11β-HSD2 protects it from cortisol, which binds it as well as aldosterone does ~W:Mineralocorticoid_receptor
+5 11β-HSD2 protects it from cortisol, which it binds as strongly as aldosterone ~W:Mineralocorticoid_receptor
 5 Spironolactone and eplerenone block it ~W:Mineralocorticoid_receptor
 5 Its activation raises ENaC and the Na+/K+ pump in epithelial cells ~W:Mineralocorticoid_receptor
 ! Glucocorticoid receptor, Androgen receptor, Estrogen receptor, Thyroid hormone receptor, Vitamin D receptor
@@ -218,7 +218,7 @@
 
 @ Fetal adrenal cortex
 2 It comes from intermediate mesoderm ~W:Development_of_the_endocrine_system
-2 It can be recognized within four weeks of pregnancy ~W:Development_of_the_endocrine_system
+3 Its cells are abnormally large in Beckwith-Wiedemann syndrome ~W:Beckwith–Wiedemann_syndrome
 3 It is absent in an inherited hypoplasia that is associated with anencephaly ~N:C131867
 3 Too much androgen from it before birth virilizes an XX infant ~W:Virilization
 4 CRH acts on it directly to raise DHEA before labor ~W:Corticotropin-releasing_hormone
@@ -236,7 +236,7 @@
 4 The calcitonin receptor forms the core of its receptor complexes ~W:Amylin
 4 Beta cells release about 1 molecule of it for every 100 of insulin ~W:Amylin
 5 It is the peptide of the amyloid that collects in the islets in type 2 diabetes ~W:Amylin M:D058228
-5 Pramlintide is a synthetic copy of it that is injected before meals ~W:Amylin W:Pramlintide O:pharmacology/28-2-insulin-and-non-insulin-injectable-diabetes-drugs
+5 Pramlintide is a synthetic analog of it made for injection before meals ~W:Amylin W:Pramlintide O:pharmacology/28-2-insulin-and-non-insulin-injectable-diabetes-drugs
 ! C-peptide, Glucagon-like peptide 1, Glucagon, Somatostatin, Peptide YY, Insulin
 > Amylin leaves the beta cell with insulin; in type 2 diabetes it can fold into amyloid that harms the islets. ~W:Amylin
 

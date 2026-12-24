@@ -1,11 +1,3 @@
-@t47_01 | biochem nutr | multi.biochem | H
-Needs biotin: Acetyl-CoA carboxylase | Pyruvate carboxylase | Propionyl-CoA carboxylase | Methylcrotonyl-CoA carboxylase
-Needs thiamine: Pyruvate dehydrogenase | α-Ketoglutarate dehydrogenase | Transketolase | BCKA dehydrogenase
-Needs vitamin B6: Glutamate decarboxylase | Alanine aminotransferase | ALA synthase | Cystathionine β-synthase
-Needs tetrahydrobiopterin: Phenylalanine hydroxylase | Tyrosine hydroxylase | Tryptophan hydroxylase | Nitric oxide synthase
-> The carboxylases here add a carbon with biotin. Amino acid decarboxylases that take one off use vitamin B6, and ketoacid dehydrogenases use thiamine.
-~ M:D009100 W:Acetyl-CoA_carboxylase W:Propionyl-CoA_carboxylase W:Thiamine W:Transketolase W:Wernicke–Korsakoff_syndrome M:D042942 W:Maple_syrup_urine_disease W:Oxoglutarate_dehydrogenase_complex M:D005968 N:C25293 W:Aminolevulinic_acid_synthase M:D003541 W:Tetrahydrobiopterin W:Alkylglycerol_monooxygenase
-
 @t47_02 | biochem | multi.biochem | H
 Works in the mitochondrial matrix: Carbamoyl phosphate synth. I | ALA synthase | HMG-CoA lyase | Pyruvate carboxylase
 Works free in the cytosol: Carbamoyl phosphate synth. II | ALA dehydratase | Fatty acid synthase | G6PD
@@ -51,7 +43,7 @@ Collagen step inside the fibroblast: Signal peptide is removed | Proline gets a 
 Collagen step outside the fibroblast: Procollagen peptidase acts | Lysine turns into allysine | Tropocollagen forms fibrils | Fibrils are cross-linked
 Disease of collagen: Osteogenesis imperfecta | Scurvy | Alport syndrome | Ehlers-Danlos syndrome
 Disease of the stretchy fibers: Marfan syndrome | Williams syndrome | Cutis laxa | Pseudoxanthoma elasticum
-> Two cuts, two places. The signal peptide goes inside the cell, but the end propeptides go only after secretion, so fibrils do not form too soon.
+> Two cuts, two places. The signal peptide goes inside the cell, but the end propeptides go only after secretion, and then fibrils assemble.
 ~ W:Collagen W:Lysyl_oxidase W:Hydroxylysine W:Scurvy W:Alport_syndrome W:Osteogenesis_imperfecta W:Ehlers–Danlos_syndromes W:Marfan_syndrome W:Elastin M:D003483 N:C85036 W:Tendon
 
 @t47_08 | biochem | multi.biochem | H

@@ -1,0 +1,135 @@
+@tv2_thyroid_source | path physio | endo.thyroid | H
+The gland itself overproduces hormone: Graves disease | Toxic adenoma | Toxic multinodular goiter | TSH-making pituitary adenoma
+Excess hormone leaks or comes from elsewhere: Struma ovarii | De Quervain thyroiditis | Postpartum thyroiditis | Too much levothyroxine
+Hormone output falls short: Iodine deficiency | Radioiodine treatment | Thyroid dysgenesis | Thyroidectomy
+Cancer arising in the neck gland: Papillary carcinoma | Parafollicular cell tumor | Anaplastic carcinoma | Lymphoma after Hashimoto
+> Iodine uptake helps when hormone is high: in Graves disease the gland takes up more, but an inflamed gland that spills its stored hormone takes up less than normal.
+~ W:Hyperthyroidism W:Graves'_disease W:Thyroid_adenoma W:Toxic_multinodular_goitre W:De_Quervain's_thyroiditis W:Postpartum_thyroiditis W:Subacute_lymphocytic_thyroiditis M:D013330 W:Hypothyroidism W:Thyroid W:Thyroid_dysgenesis W:Thyroid_cancer W:Medullary_thyroid_cancer W:Thyroid_lymphoma W:Hashimoto's_thyroiditis W:Pituitary_adenoma
+
+@tv2_brainstem_strokes | anat path | neuro.stroke | H
+Medial medulla: Tongue deviation | Impaired proprioception | Anterior spinal artery | Dejerine syndrome
+Lateral medulla: Hoarseness | Nucleus ambiguus | PICA | Wallenberg syndrome
+Lateral pons: Sudden hearing loss | Facial nucleus | AICA | Loss of all facial sensation
+Basal pons, both sides: Basilar artery | Quadriplegia | Aware but unable to speak | Vertical eye movement is kept
+> Two nuclei settle most of these cases. The nucleus ambiguus, fed by PICA, works the voice and the swallow; the facial nucleus, fed by AICA, works the whole side of the face.
+~ W:Medial_medullary_syndrome W:Alternating_hemiplegia W:Lateral_medullary_syndrome M:D014854 N:C84807 W:Nucleus_ambiguus W:Anterior_inferior_cerebellar_artery W:Locked-in_syndrome W:Basilar_artery
+
+@tv2_immune_blockers | pharm immuno | imm.drugs | H
+Blocks calcineurin: Cyclosporine | Tacrolimus | Pimecrolimus | Voclosporin
+Blocks mTOR: Sirolimus | Everolimus | Temsirolimus | Ridaforolimus
+Blocks TNF-α: Infliximab | Etanercept | Certolizumab | Adalimumab
+Blocks an interleukin or its receptor: Basiliximab | Tocilizumab | Ustekinumab | Anakinra
+> The ending -limus does not name the target. Sirolimus shares its binding protein (FKBP) with tacrolimus, but the pair then blocks mTOR instead of calcineurin, and sirolimus is much easier on the kidney.
+~ W:Ciclosporin N:C406 W:Tacrolimus W:Pimecrolimus N:C47671 W:Voclosporin W:Calcineurin W:Sirolimus N:C1212 W:Everolimus W:Temsirolimus N:C49061 W:Ridaforolimus W:MTOR_inhibitors W:Infliximab W:Etanercept W:Certolizumab_pegol W:Adalimumab W:Basiliximab W:Tocilizumab W:Ustekinumab W:Anakinra
+
+@tv2_chemo_targets | pharm | multi.chemo | H
+Keeps microtubules from forming: Vincristine | Vinblastine | Vinorelbine | Colchicine
+Keeps microtubules from coming apart: Paclitaxel | Docetaxel | Cabazitaxel | Ixabepilone
+Blocks topoisomerase II: Etoposide | Teniposide | Doxorubicin | Epirubicin
+Crosslinks DNA: Cisplatin | Busulfan | Cyclophosphamide | Mitomycin
+> Origin misleads. Vincristine, paclitaxel and etoposide all trace back to plants but do three different things, and mitomycin is an antitumor antibiotic like doxorubicin but ties DNA strands together.
+~ W:Vincristine W:Vinblastine W:Vinorelbine W:Microtubule W:Colchicine W:Paclitaxel W:Docetaxel W:Cabazitaxel W:Ixabepilone W:Etoposide W:Teniposide M:D013713 W:Doxorubicin W:Epirubicin W:Cisplatin W:Busulfan W:Cyclophosphamide W:Mitomycin_C
+
+@tv2_who_bites | micro | multi.parasite | H
+Bite of a tick: Lyme disease | Babesiosis | Anaplasmosis | Rocky Mountain spotted fever
+Bite of a mosquito: Malaria | Dengue | West Nile fever | Lymphatic filariasis
+Bite of a fly: Leishmaniasis | River blindness | African sleeping sickness | Loiasis
+Lice or fleas: Epidemic typhus | Murine typhus | Trench fever | Plague
+> Relatives can use different carriers. Three filarial diseases split between mosquitoes and flies, and rickettsial diseases split between ticks, lice and fleas.
+~ W:Lyme_disease W:Ixodes_scapularis W:Rocky_Mountain_spotted_fever W:Malaria W:Dengue_fever W:West_Nile_fever W:Lymphatic_filariasis W:Leishmaniasis W:Onchocerciasis W:African_trypanosomiasis D:13523 W:Epidemic_typhus W:Murine_typhus W:Trench_fever W:Plague_(disease) W:Body_louse M:D058260
+
+@tv2_acid_and_enzymes | physio | gi.normal | H
+Raises stomach acid: Gastrin | Histamine | Acetylcholine | Gastrin-releasing peptide
+Lowers stomach acid: Somatostatin | Secretin | Enterogastric reflex | Misoprostol
+Enzyme or proenzyme in pancreatic juice: Trypsinogen | Amylase | Lipase | Elastase
+Fixed to the intestinal brush border: Enteropeptidase | Lactase | Sucrase | Maltase
+> Enterochromaffin-like cells are the relay for acid: gastrin tells them to release histamine. Enteropeptidase is the relay for digestion: it sits on the gut wall and turns pancreatic trypsinogen into trypsin.
+~ O:anatomy-and-physiology-2e/23-4-the-stomach W:G_cell M:D019886 W:Enterochromaffin-like_cell W:Somatostatin W:Secretin W:Misoprostol M:D016595 W:Phases_of_digestion W:Enterogastrone W:Pancreatic_juice W:Enteropeptidase W:Disaccharidase W:Lactase O:pharmacology/29-2-introduction-to-the-esophagus-and-stomach
+
+@tv2_shoulder_and_thigh | anat | msk.normal | H
+Rotator cuff: Supraspinatus | Infraspinatus | Teres minor | Subscapularis
+Moves the shoulder from outside the cuff: Teres major | Deltoid | Latissimus dorsi | Coracobrachialis
+Obturator nerve: Gracilis | Adductor longus | Adductor brevis | Adductor magnus
+Femoral nerve: Sartorius | Vastus medialis | Vastus lateralis | Vastus intermedius
+> Teres major runs beside teres minor but does not join the shoulder capsule, so it is not a cuff muscle. Gracilis and sartorius meet at the inner knee, yet different nerves drive them.
+~ W:Rotator_cuff W:Teres_major_muscle W:Deltoid_muscle W:Latissimus_dorsi_muscle W:Coracobrachialis_muscle W:Obturator_nerve W:Femoral_nerve W:Sartorius_muscle W:Gracilis_muscle
+
+@tv2_vitamin_gaps | nutr path | multi.nutrition | H
+Too little thiamine: Wernicke encephalopathy | Dry beriberi | High-output heart failure | Low transketolase activity
+Too little vitamin C: Corkscrew hairs | Loose teeth | Weak collagen | Perifollicular petechiae
+Too little vitamin A: Night blindness | Bitot spots | Keratomalacia | Severe measles
+Too little vitamin K: Long prothrombin time | Newborn brain hemorrhage | PIVKA-II in the blood | Long-term antibiotic use
+> Both C and K deficiency bleed, for different reasons. Without C, collagen is defective. Without K, clotting factors II, VII, IX and X are made but do not work.
+~ W:Thiamine_deficiency W:Heart_failure W:Transketolase D:13724 W:Scurvy O:nutrition/9-1-assess-and-analyze-the-impact-of-nutrition-on-the-hematological-system W:Vitamin_A_deficiency W:Measles W:Vitamin_K_deficiency W:Vitamin_K_deficiency_bleeding W:Des-gamma_carboxyprothrombin
+
+@tv2_iron_b12_niacin_zinc | nutr path | multi.nutrition | H
+Too little iron: Spoon nails | Craving for ice | Hookworm | Low ferritin
+Too little vitamin B12: Fish tapeworm | High methylmalonic acid | Hypersegmented neutrophils | Lost vibration sense
+Too little niacin: Casal collar rash | Hartnup disease | Carcinoid syndrome | Isoniazid
+Too little zinc: Acrodermatitis enteropathica | Perioral and perianal erythema | Hypogonadism | Impaired wound healing
+> Two worms, two anemias: hookworms drink blood and use up iron, while the fish tapeworm costs its host vitamin B12. A tumor that turns tryptophan into serotonin leaves little for niacin.
+~ W:Iron-deficiency_anemia W:Koilonychia W:Pagophagia W:Hookworm_infection D:10075 N:C128391 W:Vitamin_B12_deficiency W:Pellagra W:Hartnup_disease W:Carcinoid_syndrome M:D015032 H:OMIM:201100 D:0050605
+
+@tv2_cell_fates | path | multi.injury | H
+Adaptation of living cells: Barrett esophagus | Muscle atrophy from casting | Uterus in pregnancy | Athlete's heart
+Coagulative necrosis: Kidney infarct | Heart infarct | Spleen infarct | Dry gangrene
+Liquefactive necrosis: Brain infarct | Lung abscess | Creamy yellow pus | Fluid-filled space is left
+Apoptosis: Fingers of an embryo separate | Councilman body | Loss of self-reactive T cells | Caspase activation
+> Most solid organs keep a ghost of their shape after an infarct. The brain is the exception: its lysosomal enzymes melt the dead tissue, and a cyst is left.
+~ W:Cellular_adaptation W:Barrett's_esophagus W:Muscle_atrophy W:Hypertrophy W:Athletic_heart_syndrome W:Anemic_infarct N:C39608 W:Gangrene W:Liquefactive_necrosis W:Apoptosis W:Councilman_body W:Clonal_deletion
+
+@tv2_hypersensitivity | immuno path | imm.react | H
+Type I: Anaphylaxis | Hay fever | Hives | Allergic asthma
+Type II: Goodpasture syndrome | Rheumatic fever | Hemolytic disease of newborn | Hemolytic transfusion reaction
+Type III: Serum sickness | Arthus reaction | Poststreptococcal nephritis | Systemic lupus erythematosus
+Type IV: Poison ivy | Tuberculin skin test | Stevens-Johnson syndrome | Nickel contact sensitivity
+> Streptococci cause both kinds of antibody disease. In rheumatic fever antibodies cross-react with the heart itself (type II); in the kidney disease, antigen-antibody complexes settle out (type III).
+~ O:microbiology/19-1-hypersensitivities W:Goodpasture_syndrome W:Rheumatic_fever M:D007105 W:Group_A_streptococcal_infection W:Acute_proliferative_glomerulonephritis O:microbiology/19-2-autoimmune-disorders W:Mantoux_test W:Stevens–Johnson_syndrome O:anatomy-and-physiology-2e/21-6-diseases-associated-with-depressed-or-overactive-immune-responses W:Patch_test
+
+@tv2_t_cell_families | immuno | imm.normal | H
+Th1: T-bet | IL-12 drives it | Interferon-γ | Tuberculous granulomas
+Th2: GATA3 | IL-5 activates eosinophils | Switches B cells to IgE | Fights helminths
+Th17: RORγt | Recruits neutrophils | Fights Candida | Needs STAT3
+Regulatory T cell: FOXP3 | High CD25 | Suppresses self-reactive cells | Lost in IPEX syndrome
+> Each family has a master switch: T-bet, GATA3, RORγt or FOXP3. A broken FOXP3 gene removes the calming family, and the gut, skin and glands come under attack.
+~ W:T_helper_cell W:NFAT W:Interferon_gamma W:Type_2_inflammation W:RAR-related_orphan_receptor_gamma N:C113815 W:Interleukin-17_receptor W:STAT3 N:C78829 W:IPEX_syndrome W:T_cell
+
+@tv2_cancer_genes | gen path | multi.cancer | H
+Overactivity drives cell division: MYC | KRAS | HER2 | BRAF
+Loss takes a brake off cell division: RB1 | APC | VHL | NF1
+Loss leaves DNA damage unrepaired: MSH2 | XPA | BRCA1 | ATM
+Acts in the mitochondrial path of cell death: BCL2 | BAX | BAK | Cytochrome c
+> NF1 is the brake on RAS, so losing NF1 acts much like switching KRAS on. BCL2 also promotes cancer, but by keeping cells alive, not by making them divide.
+~ W:Myc N:C25785 W:HER2 W:BRAF_(gene) W:Retinoblastoma_protein N:C185884 W:Adenomatous_polyposis_coli N:C17814 W:Tumor_suppressor_gene W:Neurofibromin_1 N:C18481 M:D051760 W:BRCA1 W:ATM_serine/threonine_kinase W:Bcl-2 W:Apoptosis W:Apoptosis_regulator_BAX
+
+@tv2_epithelia | histo | multi.cell | H
+Simple columnar: Stomach | Small intestine | Gallbladder | Endocervix
+Stratified squamous: Esophagus | Vagina | Ectocervix | True vocal cord
+Transitional: Renal pelvis | Ureter | Bladder | Proximal urethra
+Pseudostratified columnar: Trachea | Main bronchus | Vas deferens | False vocal cord
+> Watch the borders. The lining changes from columnar to squamous within the cervix, and from respiratory to squamous between the false and the true vocal cord. The cervical border is where cancer usually begins.
+~ N:C33552 O:anatomy-and-physiology-2e/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder N:C54414 N:C32538 W:Vagina N:C12310 W:Cervix W:Larynx N:C12884 O:anatomy-and-physiology-2e/25-2-gross-anatomy-of-urine-transport N:C33797 W:Bronchus W:Vas_deferens O:anatomy-and-physiology-2e/4-2-epithelial-tissue
+
+@tv2_collagen_places | histo path | multi.cell | H
+Type I collagen: Bone | Tendon | Corneal stroma | Osteogenesis imperfecta
+Type II collagen: Hyaline cartilage | Vitreous humor | Elastic cartilage | Stickler syndrome
+Type III collagen: Granulation tissue | Reticular fibers | Vascular Ehlers-Danlos | Replaced as a scar matures
+Type IV collagen: Lens capsule | Goodpasture antigen | Alport syndrome | Glomerular basement membrane
+> The eye alone holds three of them: type I in the cornea, type II in the vitreous, type IV in the lens capsule. A wound starts with quick, weak type III and trades it for strong type I.
+~ W:Bone W:Tendon W:Cornea D:12347 W:Hyaline_cartilage M:D024043 N:C74984 D:0080676 W:Granulation_tissue W:Healing W:Reticular_fiber W:Sack–Barabas_syndrome H:ORPHA:286 W:Lens_(vertebrate_anatomy) W:Goodpasture_syndrome W:Alport_syndrome N:C26002 N:C71434
+
+@tv2_dopamine_and_choline | pharm | neuro.drugs | H
+Stimulates dopamine receptors: Pramipexole | Ropinirole | Rotigotine | Bromocriptine
+Blocks dopamine receptors: Haloperidol | Risperidone | Metoclopramide | Prochlorperazine
+Blocks an enzyme that breaks down dopamine: Rasagiline | Selegiline | Entacapone | Tolcapone
+Blocks the breakdown of acetylcholine: Rivastigmine | Donepezil | Galantamine | Pyridostigmine
+> Nausea drugs can worsen Parkinson disease: metoclopramide and prochlorperazine block the same D2 receptors as haloperidol. Do not mix up ropinirole, an agonist, with risperidone, a blocker.
+~ W:Pramipexole W:Ropinirole W:Rotigotine W:Bromocriptine O:pharmacology/11-2-anti-parkinsonian-drugs W:Haloperidol W:Risperidone W:Metoclopramide W:Prochlorperazine W:Rasagiline W:Selegiline W:Entacapone W:Tolcapone W:Management_of_Parkinson's_disease W:Rivastigmine W:Donepezil W:Galantamine W:Pyridostigmine
+
+@tv2_brain_channels | pharm | neuro.drugs | H
+Boosts the GABA-A receptor: Diazepam | Zolpidem | Propofol | Etomidate
+Blocks sodium channels: Phenytoin | Carbamazepine | Lamotrigine | Lacosamide
+Blocks calcium channels: Ethosuximide | Gabapentin | Pregabalin | Ziconotide
+Blocks a glutamate receptor: Ketamine | Memantine | Perampanel | Dextromethorphan
+> Names mislead here. Gabapentin acts on calcium channels, not on GABA receptors, and ketamine puts people to sleep by blocking NMDA receptors, unlike propofol and etomidate.
+~ W:Diazepam W:Zolpidem W:Propofol W:Etomidate N:C47527 W:Phenytoin W:Carbamazepine W:Lamotrigine W:Lacosamide W:Ethosuximide W:Gabapentin W:Pregabalin W:Ziconotide W:Ketamine W:Memantine W:Perampanel N:C75029 W:Dextromethorphan

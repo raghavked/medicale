@@ -1,16 +1,16 @@
-Gastrin {gastrin-17, gastrin 17} | mol | physio | H | gi.upper gi.tumor | -
+Gastrin | mol | physio | H | gi.upper gi.tumor | -
 Cholecystokinin {cck, pancreozymin} | mol | physio | H | gi.pancreas | -
 Secretin | mol | physio | H | gi.pancreas | -
 Parietal cell {parietal cells, oxyntic cell, oxyntic cells} | body | histo physio | H | gi.upper | -
-Superior mesenteric artery {sma artery} | body | anat | H | gi.bowel | -
+Superior mesenteric artery {sma} | body | anat | H | gi.bowel | -
 Celiac trunk {celiac artery, coeliac trunk, celiac axis} | body | anat | H | - | -
 Inferior mesenteric artery {ima} | body | anat | H | gi.bowel | -
 Myenteric plexus {auerbach plexus, auerbach's plexus} | body | histo physio | H | gi.upper gi.birth | -
-Pectinate line {dentate line, anorectal line} | body | anat | H | gi.bowel gi.tumor | -
+Pectinate line {dentate line} | body | anat | H | gi.bowel gi.tumor | -
 Portal vein {hepatic portal vein} | body | anat | H | gi.liver | -
 Intrinsic factor {gastric intrinsic factor, gif, castle factor} | mol | physio | H | heme.anemia gi.upper | -
 Somatostatin {growth hormone-inhibiting hormone, srif, ghih} | mol | physio | H | endo.normal gi.pancreas | -
-Gastric acid {hydrochloric acid, stomach acid} | mol | physio | H | gi.upper | -
+Gastric acid {hydrochloric acid, stomach acid, hcl} | mol | physio | H | gi.upper | -
 Retroperitoneum {retroperitoneal space} | body | anat | H | renal.normal | -
 Bilirubin | mol | biochem physio | H | gi.liver heme.anemia ob.newborn | -
 Bile acid {bile acids, bile salt, bile salts} | mol | biochem physio | H | gi.pancreas multi.biochem | -
@@ -18,7 +18,7 @@ Portacaval anastomosis {portosystemic anastomosis, portosystemic anastomoses} | 
 Zone 3 of liver {centrilobular zone, zone 3, zone iii, pericentral zone, centrilobular region} | body | histo path | H | gi.liver cardio.failure | N:C32995
 Brunner glands {brunner gland, brunner's glands, duodenal glands} | body | histo | H | gi.upper | -
 Lower esophageal sphincter {les, cardiac sphincter, gastroesophageal sphincter} | body | physio anat | H | gi.upper | -
-Peyer patches {peyer patch, peyer's patches, peyer's patch, gut-associated lymphoid tissue, galt} | body | histo immuno | H | imm.normal gi.bowel | -
+Peyer patches {peyer patch, peyer's patches, peyer's patch} | body | histo immuno | H | imm.normal gi.bowel | -
 Gastric chief cell {chief cell, chief cells, zymogenic cell, peptic cell} | body | histo physio | H | gi.upper | -
 Vasoactive intestinal peptide {vip, vasoactive intestinal polypeptide} | mol | physio | H | gi.tumor | -
 Glucose-dependent insulinotropic peptide {gip, gastric inhibitory polypeptide, gastric inhibitory peptide} | mol | physio | H | endo.sugar | -
@@ -34,11 +34,11 @@ Trypsin | mol | biochem physio | H | gi.pancreas | -
 Enterokinase {enteropeptidase} | mol | biochem physio | H | gi.pancreas | -
 Physiologic midgut herniation {physiological herniation, physiologic umbilical herniation, physiological gut herniation} | idea | anat | H | gi.birth | W:Midgut W:Development_of_the_digestive_system W:Umbilical_ring
 Submucosal plexus {meissner plexus, meissner's plexus, submucous plexus} | body | histo physio | H | gi.birth | -
-Ampulla of Vater {hepatopancreatic ampulla, major duodenal papilla} | body | anat | H | gi.pancreas gi.tumor | -
+Ampulla of Vater {hepatopancreatic ampulla} | body | anat | H | gi.pancreas gi.tumor | -
 Kupffer cell {kupffer cells, stellate macrophage} | body | histo immuno | H | gi.liver imm.normal | -
 Hepatic stellate cell {ito cell, ito cells, perisinusoidal cell} | body | histo path | H | gi.liver | -
 Paneth cell {paneth cells} | body | histo immuno | H | gi.inflame | -
-Common bile duct {choledochus} | body | anat | H | gi.pancreas | -
+Common bile duct {choledochus, cbd} | body | anat | H | gi.pancreas | -
 Gastroduodenal artery {gda} | body | anat | H | gi.upper | -
 Splenic artery {lienal artery} | body | anat | H | heme.normal gi.upper | -
 Left gastric artery | body | anat | H | gi.upper | -
@@ -50,8 +50,8 @@ Hepatoduodenal ligament | body | anat | H | - | -
 Crypts of Lieberkuhn {crypt of lieberkuhn, crypts of lieberkühn, intestinal crypts, intestinal glands} | body | histo | H | gi.inflame | -
 Glucagon-like peptide 1 {glp-1, glp1, glucagon-like peptide-1} | mol | physio | H | endo.sugar | -
 Pepsin | mol | physio biochem | H | gi.upper | -
-Pancreatic lipase {lipase, triacylglycerol lipase} | mol | biochem physio | H | gi.pancreas | -
-Amylase {alpha-amylase, salivary amylase, pancreatic amylase, ptyalin} | mol | biochem physio | H | gi.pancreas | -
+Pancreatic lipase {lipase} | mol | biochem physio | H | gi.pancreas | -
+Amylase {alpha-amylase} | mol | biochem physio | H | gi.pancreas | -
 Villus {villi, intestinal villi, intestinal villus} | body | histo | H | gi.inflame | -
 Taenia coli {teniae coli, taeniae coli, tenia coli} | body | anat | H | gi.bowel | W:Large_intestine W:Gastrointestinal_wall W:Rectum
 Splenic vein {lienal vein} | body | anat | H | gi.pancreas | -
@@ -84,7 +84,7 @@ Hepatocyte {hepatocytes, liver cell, liver cells} | body | histo | L | gi.liver 
 Submucosa | body | histo anat | L | - | -
 Serosa {serous membrane} | body | histo anat | L | - | -
 Proper hepatic artery {hepatic artery proper, hepatic artery} | body | anat | L | gi.liver | -
-Left gastric vein {left coronary vein of stomach} | body | anat | L | gi.liver | -
+Left gastric vein {left coronary vein of stomach, coronary vein} | body | anat | L | gi.liver | -
 Cystic artery | body | anat | L | - | -
 Internal anal sphincter | body | anat physio | L | gi.birth gi.bowel | -
 Esophagus {oesophagus, gullet} | body | anat histo | L | gi.upper | -

@@ -6,21 +6,21 @@ Chronic kidney disease {ckd, chronic renal failure, chronic kidney failure, chro
 End-stage renal disease {esrd, end stage kidney disease, eskd, kidney failure} | dx | path | H | - | -
 Uremia {uremic syndrome} | dx | path physio | H | - | -
 Kidney stones {nephrolithiasis, renal calculi, kidney stone, urolithiasis, renal stones} | dx | path | H | - | -
-Calcium oxalate stone {calcium oxalate stones, oxalate stones, calcium oxalate crystals} | dx | path biochem | H | gi.bowel multi.toxin | N:C123242 D:0080652 W:Calcium_oxalate
-Struvite stone {struvite stones, magnesium ammonium phosphate stone, triple phosphate stone, infection stone, struvite, staghorn calculus, staghorn calculi, staghorn} | dx | path micro | H | renal.infect | -
+Calcium oxalate stone {calcium oxalate stones, oxalate stones} | dx | path biochem | H | gi.bowel multi.toxin | N:C123242 D:0080652 W:Calcium_oxalate
+Struvite stone {struvite stones, magnesium ammonium phosphate stone, triple phosphate stone, infection stone, struvite} | dx | path micro | H | renal.infect | -
 Uric acid stone {uric acid stones, urate stones, uric acid nephrolithiasis} | dx | path biochem | H | msk.inflame | -
 Cystine stone {cystine stones, cystine calculi} | dx | path biochem | H | - | N:C123244 W:Cystinuria
 Cystinuria | dx | gen biochem | H | multi.genetic | -
-Hypercalciuria {idiopathic hypercalciuria, high urine calcium} | dx | physio path | H | endo.calcium | -
-Enteric hyperoxaluria {secondary hyperoxaluria, hyperoxaluria} | dx | path nutr | H | gi.bowel | -
+Hypercalciuria {high urine calcium} | dx | physio path | H | endo.calcium | -
+Enteric hyperoxaluria | dx | path nutr | H | gi.bowel | -
 Renal colic {ureteral colic, kidney stone pain} | sign | anat path | H | renal.normal | -
 Hemodialysis {dialysis, haemodialysis} | idea | physio | H | multi.toxin | -
 Azotemia {high bun} | sign | physio | L | - | -
 Oliguria {low urine output} | sign | physio | L | multi.shock | -
 Anuria {no urine output} | sign | physio | L | renal.flow | -
-Calcium phosphate stone {calcium phosphate stones, apatite stones, brushite stones} | dx | path | L | renal.tubule endo.calcium | N:C123243 W:Kidney_stone_disease
+Calcium phosphate stone {calcium phosphate stones} | dx | path | L | renal.tubule endo.calcium | N:C123243 W:Kidney_stone_disease
 Hypocitraturia {low urine citrate} | dx | physio biochem | L | renal.tubule | -
-Primary hyperoxaluria {oxalosis type 1, agxt deficiency} | dx | gen biochem | L | multi.genetic | -
+Primary hyperoxaluria | dx | gen biochem | L | multi.genetic | -
 Cyanide-nitroprusside test {nitroprusside test, sodium cyanide-nitroprusside test, sodium nitroprusside test} | sign | biochem | L | - | W:Cystinuria W:Sodium_nitroprusside
 Calciphylaxis {calcific uremic arteriolopathy} | dx | path | L | skin.inflame | -
 Uremic frost | sign | path | L | skin.inflame | -
@@ -29,4 +29,4 @@ Peritoneal dialysis | idea | physio | L | - | -
 Kidney transplantation {renal transplant, kidney transplant, renal transplantation} | idea | immuno anat | L | imm.react | -
 Dialysis-related amyloidosis {beta-2 microglobulin amyloidosis, dialysis amyloidosis} | dx | path | L | multi.injury neuro.nerve | -
 Dialysis disequilibrium syndrome {dialysis disequilibrium, dds} | dx | path physio | L | - | -
-Adynamic bone disease {adynamic bone, low-turnover bone disease} | dx | path | L | msk.wear endo.calcium | W:Renal_osteodystrophy W:Calcimimetic
+Adynamic bone disease {adynamic bone} | dx | path | L | msk.wear endo.calcium | W:Renal_osteodystrophy W:Calcimimetic

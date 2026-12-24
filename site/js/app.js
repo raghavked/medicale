@@ -12,7 +12,7 @@ const results = day => Store.state.days[day] || {};
 const nextUp = () => G.find(g => !results(today)[g.key]);
 const underWay = key => Store.progress(today, key);
 const go = (to, label, cls = 'big', id) => h('a.' + cls, { href: '#' + to, id: id || 'go-' + to }, label);
-const me = (pose = 'idle') => ({ rank: Store.career().rank, look: Store.state.prefs.look || {}, pose });
+const me = (pose = 'idle') => ({ rank: Store.career().rank, look: Store.pref('look') || {}, pose });
 const top = (title, sub, extra) => h('section.top', h('div.wide', h('h1', title), sub ? h('p', sub) : null, extra));
 const sheet = (...kids) => h('section.sheet', h('div.wide', kids));
 const share = text => [h('button.quiet#share', { onclick: e => copy(text, e.currentTarget) }, 'Copy my result'),
@@ -68,13 +68,13 @@ async function equip(r) {
   if (r.game === 'rounds') {
     const w = await Bank.load('bank/words');
     lexicon = lexicon || Core.lexiconFrom(w);
-    Object.assign(r, { lexicon, code, clock: !!r.day || !Store.state.prefs.noclock, counts: {}, report: Store.canSave ? Store.report : null });
+    Object.assign(r, { lexicon, code, clock: !!r.day || !Store.pref('noclock'), counts: {}, report: Store.canSave ? Store.report : null });
     if (r.items.length) r.counts = await Promise.race([Store.counts(r.items.map(x => x.i)), new Promise(ok => setTimeout(ok, 2500, {}))]);
   }
   if (r.game === 'workup' || r.game === 'assay') {
     if (!names) {
       const [rows, ix] = await Promise.all([Bank.load('bank/names'), Bank.index()]);
-      names = rows.map(([id, n, al, k, u]) => ({ id, k, names: [n, ...al], u: u.map(i => ix.unit[i]) }));
+      names = rows.map(([id, n, al, k, u, see]) => ({ id, k, names: [n, ...al], see, u: u.map(i => ix.unit[i]) }));
       names.by = new Map(names.map(x => [x.id, x]));
     }
     r.options = (kind, rows) => names.filter(x => rows ? rows.has(x.id) : x.k === kind);
@@ -125,8 +125,8 @@ function score(r, s, d, stage, f, just) {
 
 /* ---------- practice ---------- */
 
-const saved = key => ({ deck: [], u: [], d: [], y: [], miss: false, ...((Store.state.prefs.f || {})[key] || {}) });
-const keep = (key, f) => Store.setPrefs({ f: { ...Store.state.prefs.f, [key]: f } });
+const saved = key => ({ deck: [], u: [], d: [], y: [], miss: false, ...Store.pref('f.' + key) });
+const keep = (key, f) => Store.setPref('f.' + key, f || null);
 function practice() {
   mount(main, top('Practice', 'Free and endless. Each game remembers its own choice of deck, system and unit.'),
     sheet(h('ol.lobby-list', G.map(g => { const f = saved(g.key); return h('li', h('a', { href: '#practice-' + g.key, id: 'practice-' + g.key }, pic('room-' + g.key), h('span', h('b', g.name), h('span', g.line), h('span.chosen', h('span', { 'data-chosen': g.key }, chosen(f)))))); }))));
@@ -157,7 +157,7 @@ async function practiceGame(key, mine) {
     const flip = (list, val) => list.includes(val) ? list.filter(v => v !== val) : [...list, val];
     const chip = (k, val, label, sub) => h('button.chip', { id: `f-${k}-${val}`, 'aria-pressed': String(f[k].includes(val)), onclick: e => { f[k] = flip(f[k], val); e.currentTarget.setAttribute('aria-pressed', String(f[k].includes(val))); set(); } }, label, sub ? h('small', sub) : null);
     const clear = h('button.quiet#f-clear', { onclick: () => { keep(key, undefined); setup(); } }, 'Clear the choices');
-    const toggles = key === 'rounds' ? h('fieldset', h('legend', 'Clock'), h('div.chips', h('button.chip#clock', { 'aria-pressed': String(!Store.state.prefs.noclock), onclick: e => { Store.setPrefs({ noclock: !Store.state.prefs.noclock }); e.currentTarget.setAttribute('aria-pressed', String(!Store.state.prefs.noclock)); } }, '25 seconds for each prompt'))) : null;
+    const toggles = key === 'rounds' ? h('fieldset', h('legend', 'Clock'), h('div.chips', h('button.chip#clock', { 'aria-pressed': String(!Store.pref('noclock')), onclick: e => { Store.setPref('noclock', !Store.pref('noclock')); e.currentTarget.setAttribute('aria-pressed', String(!Store.pref('noclock'))); } }, '25 seconds for each prompt'))) : null;
     mount(stage, h('div.go-line', line, h('div.row', start, clear)),
       h('fieldset', h('legend', 'Deck'), h('div.chips', Object.entries(Core.DECKS).map(([k, d]) => chip('deck', k, d.name, d.line)))),
       h('fieldset', h('legend', 'Organ system and unit'), h('div.systems', ix.systems.map(s => system(s, f, set, flip)))),
@@ -251,7 +251,7 @@ async function board(mine) {
   if (!all.length) mount(list, h('li.empty', h('p', span === 'day' ? 'Nobody has finished a puzzle today. Yours could be first.' : 'No scores here yet.'), go((nextUp() || G[0]).key, 'Play now')));
   else mount(list, all.map(r => h('li', { class: r.me ? 'me' : '' }, h('span.rank', String(r.place)), pic('face', { rank: r.rank, look: r.look }, 'face'),
     h('span.who', h('b', r.me && Store.user ? `${r.name} (you)` : r.name), h('span', Core.RANKS[r.rank] ? Core.RANKS[r.rank].name : ''), h('span.barline', h('i', { style: { '--w': r.total / (all[0].total || 1) } }))), h('span.mark', h('b', r.total.toLocaleString('en-US')), h('span', plural(r.games, 'puzzle'))))));
-  if (!Store.user) list.append(h('li.empty', h('p', Store.auth ? 'Sign in to post your score and see everyone else’s.' : 'Only your own scores show here until accounts are switched on.'), Store.auth ? go('account', 'Sign in or join') : null));
+  if (!Store.user) list.append(h('li.empty', h('p', Store.auth ? 'Sign in and your score goes up here too.' : 'Only your own scores show here until accounts are switched on.'), Store.auth ? go('account', 'Sign in or join') : null));
 }
 
 /* ---------- progress ---------- */
@@ -280,17 +280,18 @@ function progress() {
 /* ---------- account ---------- */
 
 let mode = 'in';
-const STATUS = { connecting: 'Connecting to your account…', synced: 'Saved to your account.', saving: 'Saving…', offline: 'You are offline. Everything is kept in this browser and will be saved when you reconnect.', viewonly: 'This copy is view only for you, so your record stays in this browser.', local: 'Your record is kept in this browser.' };
+const STATUS = { connecting: 'Connecting to your account…', synced: 'Saved to your account.', saving: 'Saving…', offline: 'You are offline. Everything is kept in this browser and will be saved when you reconnect.', viewonly: 'This copy is view only for you, so your record stays in this browser.', local: 'Your record is kept in this browser.', lost: 'You were signed out. Sign in again, and whatever you played here since goes with you.' };
 const reach = () => !Store.user ? 'Clearing this browser’s data erases it.' : Store.status === 'viewonly' ? 'Your scores do not go to the leaderboard. Clearing this browser’s data erases your record.' : 'The leaderboard shows your name, rank, doctor and scores. Everything else in your record is only visible to you.';
 function account() {
   const a = Store.auth, u = Store.user, title = u || !a ? 'Your doctor' : mode === 'up' ? 'Join' : 'Sign in';
-  mount(main, top(title, a && !u ? 'An account keeps your rank and streak on every device and puts you on the leaderboard.' : null),
-    sheet(h('div.two', a && !u ? signIn() : wardrobe(), a && !u ? wardrobe() : a ? mineAccount() : h('div.narrow', h('p.lead', u ? `Signed in through Claude as ${u.name}.` : 'No account is needed to play.'), h('p#status', STATUS[Store.status]), h('p#reach', reach())))));
+  if (a && !u && Store.status === 'connecting') return mount(main, top('Your doctor'), sheet(h('p.wait', STATUS.connecting)));
+  mount(main, top(title, a && !u ? Store.status === 'lost' ? STATUS.lost : 'An account keeps your rank and streak on every device and puts you on the leaderboard.' : null),
+    sheet(u && fresh ? codeCard() : null, h('div.two', a && !u ? signIn() : wardrobe(), a && !u ? wardrobe() : a ? mineAccount() : h('div.narrow', h('p.lead', u ? `Signed in through Claude as ${u.name}.` : 'No account is needed to play.'), h('p#status', STATUS[Store.status]), h('p#reach', reach())))));
 }
 /* Dress the doctor. */
 function wardrobe() {
-  const L = Art.LOOKS || {}, look = { ...L.start, ...Store.state.prefs.look }, big = pic('doctor', me('idle'), 'model');
-  const set = (k, v) => { look[k] = v; Store.setPrefs({ look: { ...look } }); Art.draw(big, me('cheer')); setTimeout(() => Art.draw(big, me()), 1200); };
+  const L = Art.LOOKS || {}, look = { ...L.start, ...Store.pref('look') }, big = pic('doctor', me('idle'), 'model');
+  const set = (k, v) => { look[k] = v; Store.setPref('look', { ...look }); Art.draw(big, me('cheer')); setTimeout(() => Art.draw(big, me()), 1200); };
   const row = (k, label, list) => list && list.length ? h('fieldset', h('legend', label), h('div.swatches', { role: 'group', 'aria-label': label }, list.map((x, i) => h('button.swatch', { id: `look-${k}-${i}`, 'aria-label': x.name || `${label} ${i + 1}`, 'aria-pressed': String((look[k] || 0) === i), onclick: e => { for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); set(k, i); } }, x.colour ? h('i', { style: { background: x.colour } }) : pic('face', { ...me(), look: { ...look, [k]: i } }))))) : null;
   const flag = (k, label) => h('button.chip', { id: 'look-' + k, 'aria-pressed': String(!!look[k]), onclick: e => { e.currentTarget.setAttribute('aria-pressed', String(!look[k])); set(k, !look[k]); } }, label);
   return h('div.wardrobe', h('div.stand', big, h('p', Core.RANKS[Store.career().rank].name)), h('div', row('skin', 'Skin', L.skin), row('hair', 'Hair color', L.hair), row('style', 'Hair style', L.style), h('div.chips', flag('glasses', 'Glasses'), flag('beard', 'Beard'))));
@@ -305,40 +306,38 @@ function form(id, fields, button, act) {
     send.disabled = false;
   } }, fields.map(([name, label, attrs]) => h('label', label, h('input', { id: `${id}-${name}`, name, required: true, ...attrs }))), send, note);
 }
-const EMAIL = ['email', 'Email', { type: 'email', autocomplete: 'email', maxlength: 254 }], NICK = ['name', 'Name on the leaderboard', { type: 'text', autocomplete: 'nickname', minlength: 2, maxlength: 24 }];
-const PASS = kind => ['password', kind === 'new' ? 'Password, at least 8 characters' : 'Password', { type: 'password', autocomplete: kind === 'new' ? 'new-password' : 'current-password', minlength: kind === 'new' ? 8 : 1, maxlength: 72 }];
-function plain(e) {
-  const m = String((e && (e.code || e.message)) || '');
-  if (/invalid-credential|wrong-password|user-not-found|invalid-login/i.test(m)) return 'That email and password do not match.';
-  if (/email-already-in-use/i.test(m)) return 'That email already has an account. Sign in instead.';
-  if (/account-exists-with-different-credential/i.test(m)) return 'That email signs in with a password. Use the form instead.';
-  if (/weak-password/i.test(m)) return 'Choose a longer or less common password.';
-  if (/invalid-email/i.test(m)) return 'That does not look like an email address.';
-  if (/popup-closed|cancelled-popup|user-cancelled/i.test(m)) return 'The Google window was closed before you signed in.';
-  if (/popup-blocked/i.test(m)) return 'Your browser blocked the Google window. Allow pop-ups for this site, then try again.';
-  if (/unauthorized-domain|operation-not-allowed/i.test(m)) return 'This way of signing in is not switched on for this site yet.';
-  if (/too-many|quota|429/i.test(m)) return 'Too many tries. Wait a few minutes, then try again.';
-  if (/network|fetch|unavailable/i.test(m)) return 'Could not reach the server. Check your connection and try again.';
-  return 'That did not work. Check what you typed and try again.';
-}
+const NAME = label => ['name', label, { type: 'text', autocomplete: 'username', autocapitalize: 'off', spellcheck: 'false', minlength: 2, maxlength: 24 }];
+const PASS = (label, chosen, name = 'password') => [name, label, { type: 'password', autocomplete: chosen ? 'new-password' : 'current-password', minlength: chosen ? 8 : 1, maxlength: 200 }];
+const WRONG = {
+  'no-match': 'That name and password do not match.', 'wrong-password': 'That is not your password.', 'no-code': 'That name and recovery code do not match.',
+  'name-taken': 'Someone already has that name, or one that looks just like it. Choose another.', 'bad-name': 'A name needs 2 to 24 letters or digits, all from one alphabet. Spaces and . _ \' - may go between them.',
+  'weak-password': 'That password is too easy to guess. Choose a longer or less common one.', 'too-many': 'Too many tries. Wait a quarter of an hour, then try again.',
+  'signed-out': 'You were signed out. Sign in again.', unsaved: 'Your last results are not saved yet, and signing out would delete them. Check your connection and try again.', unavailable: 'The server cannot be reached. Check your connection and try again.',
+};
+const plain = e => WRONG[e && e.code] || 'That did not work. Check what you typed and try again.';
+let fresh = '';   /* a new recovery code, until the player has put it away */
 function signIn() {
-  const a = Store.auth, swap = to => () => { mode = to; account(); }, note = h('p.note', { role: 'status' });
-  const google = a.google ? [h('button.google#google', { onclick: async () => { note.textContent = ''; try { await a.signInGoogle(); } catch (e) { note.textContent = plain(e); } } }, 'Continue with Google'), note] : null;
-  if (mode === 'up') return h('div.narrow', google, form('join', [EMAIL, NICK, PASS('new')], 'Create my account', async v => { await a.signUp(v.email.trim(), v.password, v.name.trim()); }), h('button.quiet#to-in', { onclick: swap('in') }, 'I already have an account'));
-  if (mode === 'forgot') return h('div.narrow', form('forgot', [EMAIL], 'Send me a link', async (v, el) => { await a.forgot(v.email.trim()); el.reset(); return 'If that email has an account, a link is on its way.'; }), h('button.quiet#to-in', { onclick: swap('in') }, 'Back to sign in'));
-  return h('div.narrow', google, form('signin', [EMAIL, PASS('old')], 'Sign in', async v => { await a.signIn(v.email.trim(), v.password); }), h('div.row', h('button.quiet#to-up', { onclick: swap('up') }, 'Create an account'), h('button.quiet#to-forgot', { onclick: swap('forgot') }, 'I forgot my password')),
+  const a = Store.auth, swap = to => () => { mode = to; account(); }, back = h('button.quiet#to-in', { onclick: swap('in') }, mode === 'up' ? 'I already have an account' : 'Back to sign in');
+  if (mode === 'up') return h('div.narrow', form('join', [NAME('Name on the leaderboard'), PASS('Password, at least 8 characters', true)], 'Create my account', async v => { fresh = await a.join(v.name, v.password); account(); scrollTo({ top: 0 }); }),
+    h('p.fine', 'No email address needed. Anything you have played in this browser comes with you.'), back);
+  if (mode === 'forgot') return h('div.narrow', h('p', 'Use the recovery code you were given when you joined.'),
+    form('forgot', [NAME('Name'), ['code', 'Recovery code', { type: 'text', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: 40 }], PASS('New password, at least 8 characters', true)], 'Set the new password', async v => { fresh = await a.recover(v.name, v.code, v.password); account(); scrollTo({ top: 0 }); }), back);
+  return h('div.narrow', form('signin', [NAME('Name'), PASS('Password')], 'Sign in', v => a.enter(v.name, v.password)), h('div.row', h('button.quiet#to-up', { onclick: swap('up') }, 'Create an account'), h('button.quiet#to-forgot', { onclick: swap('forgot') }, 'I forgot my password')),
     h('p.fine', 'Anything you have played in this browser comes with you.'));
 }
+function codeCard() {
+  const note = h('p.note', { role: 'status' });
+  return h('div.codecard', h('h2', 'Keep your recovery code'), h('p.code#recovery-code', fresh), h('p', 'It is the only way back in if you forget your password, because this site never sends email. It is shown only once.'),
+    h('div.row', h('button.big#copy-code', { onclick: async () => { try { await navigator.clipboard.writeText(fresh); note.textContent = 'Copied. Paste it somewhere safe.'; } catch { note.textContent = 'Copying did not work. Write it down instead.'; } } }, 'Copy it'), h('button.quiet#code-done', { onclick: () => { fresh = ''; account(); } }, 'I have saved it')), note);
+}
 function mineAccount() {
-  const a = Store.auth, u = Store.user, status = h('p#status', STATUS[Store.status]);
-  let sure = false;
-  const erase = h('button.quiet.danger#erase', { onclick: async () => {
-    if (!sure) { sure = true; erase.textContent = 'Delete my account and every score?'; setTimeout(() => { sure = false; erase.textContent = 'Delete my account'; }, 6000); return; }
-    erase.disabled = true;
-    try { await a.remove(); } catch (err) { erase.disabled = false; if (/needs-password/.test((err && err.code) || '')) erase.replaceWith(form('erase-form', [PASS('old')], 'Delete my account', v => a.remove(v.password))); else status.textContent = plain(err); }
-  } }, 'Delete my account');
-  return h('div.narrow', h('p.lead#whoami', `Signed in as ${u.name || 'Player'}, ${u.email}.`), status, h('p#reach', reach()),
-    form('rename', [[...NICK.slice(0, 2), { ...NICK[2], value: u.name || '' }]], 'Save this name', async v => { await a.rename(v.name.trim()); document.getElementById('whoami').textContent = `Signed in as ${u.name}, ${u.email}.`; return 'Saved.'; }),
+  const a = Store.auth, u = Store.user, status = h('p#status', STATUS[Store.status]), says = () => `Signed in as ${u.name}.`;
+  const erase = h('button.quiet.danger#erase', { onclick: () => { erase.replaceWith(form('erase-form', [PASS('Your password, to delete your account and every score')], 'Delete my account', v => a.remove(v.password))); document.getElementById('erase-form-password').focus(); } }, 'Delete my account');
+  return h('div.narrow', h('p.lead#whoami', says()), status, h('p#reach', reach()),
+    form('rename', [[...NAME('Name on the leaderboard').slice(0, 2), { ...NAME()[2], value: u.name }]], 'Save this name', async v => { await a.rename(v.name); document.getElementById('whoami').textContent = says(); return 'Saved.'; }),
+    h('details.keys', h('summary', 'Password and recovery code'),
+      form('newpass', [PASS('Current password'), PASS('New password, at least 8 characters', true, 'next')], 'Change my password', async (v, el) => { await a.password(v.password, v.next); el.reset(); return 'Changed. Other devices have to sign in again.'; }),
+      form('newcode', [PASS('Current password')], 'Get a new recovery code', async v => { fresh = await a.code(v.password); account(); scrollTo({ top: 0 }); })),
     h('div.row', h('button.quiet#signout', { onclick: async e => { const b = e.currentTarget; b.disabled = true; try { await a.signOut(); } catch (err) { status.textContent = plain(err); b.disabled = false; } } }, 'Sign out'), erase));
 }
 
@@ -386,15 +385,17 @@ function show() {
   else { page = ''; document.body.dataset.page = 'home'; home(); }
   for (const a of document.querySelectorAll('header nav a')) { const to = a.hash.slice(1); if (to === first || (!to && GAME[page])) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
 }
+/* "Dr. Rao" is Rao, "Ann Lee" is Ann. */
+const short = name => { const [a, b] = name.split(' '); return b && /^(dr|prof)\.?$/i.test(a) ? b : a; };
 function who() {
-  mount(document.getElementById('who'), pic('face', me(), 'face'), h('span', Store.user ? (Store.user.name || 'Account').split(' ')[0] : Store.auth ? 'Sign in' : 'Doctor'));
+  mount(document.getElementById('who'), pic('face', me(), 'face'), h('span', Store.user ? short(Store.user.name) : Store.auth && Store.status !== 'connecting' ? 'Sign in' : 'Doctor'));
 }
 Store.on(what => {
   if (what !== 'status' && what !== 'players') who();
   if (live) { if (what === 'state' && results(live.day)[live.key]) show(); return; }
   if (playing) return;
   if (what === 'status') { const s = document.getElementById('status'); if (s) s.textContent = STATUS[Store.status]; const r = document.getElementById('reach'); if (r) r.textContent = reach(); if (page === 'board' && Store.status === 'synced') board(++turn); return; }
-  if (what === 'user' && page === 'account') return account();
+  if (what === 'user' && page === 'account') { mode = 'in'; return account(); }
   if (what === 'user' && (page === 'board' || page === '')) return show();
   if (what === 'state' && page === '') home();
   if (what === 'state' && page === 'progress') progress();

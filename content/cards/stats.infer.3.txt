@@ -1,0 +1,331 @@
+@ Berkson bias
+1 Conclusions drawn from the sample do not hold in the general population ~W:Berkson's_paradox
+2 Arises from an ascertainment bias built into the study design ~W:Berkson's_paradox
+2 Can introduce associations where there are none ~W:Collider_(statistics)
+3 Two unrelated traits look negatively correlated in the chosen sample ~W:Berkson's_paradox
+4 Diners who avoid places where both are bad conclude that good burgers come with bad fries ~W:Berkson's_paradox
+4 Comes from conditioning on a collider, a variable that two others both influence ~W:Collider_(statistics)
+4 Arises because people who have neither of the two conditions are left out ~W:Berkson's_paradox
+5 Studying only hospital inpatients makes two diseases look falsely linked ~W:Berkson's_paradox
+! Recall bias, Observer bias, Lead-time bias, Length-time bias, Ecological fallacy, Hawthorne effect
+> Hospital patients all had some reason to enter the hospital, so an association seen among them may be spurious in the general population. ~W:Berkson's_paradox
+
+@ Internal validity
+1 One of the things checked when evidence is critically appraised ~W:Evidence-based_medicine
+2 Selection bias and information bias both damage it ~W:Evidence-based_medicine
+2 A US task force considers it, along with study design, when it judges the quality of evidence ~W:Randomized_controlled_trial
+3 A trial without assay sensitivity does not have it ~W:Assay_sensitivity
+3 Field experiments may lose it through confounding even as their results generalize better ~W:Observational_methods_in_psychology
+4 Usually very low in a case series, because there is no comparison group ~W:Case_series
+4 The top design in the evidence hierarchy has the most of it: the most freedom from systematic bias ~W:Hierarchy_of_evidence
+! External validity, Inter-rater reliability, Test-retest reliability, Content validity, Criterion validity
+> Ask first whether bias or confounding spoils the result inside the study; only then ask to whom it applies. ~W:Evidence-based_medicine W:Observational_study
+
+@ Outlier
+1 A typing or transmission error can produce one ~W:Outlier
+1 Some occur by chance alone in any distribution ~W:Outlier
+2 Heavy-tailed distributions produce more of them than the normal distribution does ~W:Outlier
+3 Can change the mean a lot, while the median barely moves ~W:Outlier O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+3 Should be examined for its cause before it is dropped from the analysis ~O:introductory-statistics-2e/12-6-outliers
+4 Shown as a single dot beyond the whiskers of a box plot ~W:Box_plot
+4 Suspected when a value lies more than 1.5 interquartile ranges beyond a quartile ~O:introductory-statistics-2e/2-3-measures-of-the-location-of-the-data
+5 A data point that sits far away from all the other observations ~W:Outlier N:C79083
+! Mode, Residual, Median, Confounder, Quartile, Percentile
+> One wild value drags the mean; report the median instead, and look for the cause before deleting the point. ~W:Outlier O:introductory-statistics-2e/12-6-outliers
+
+@ Spearman correlation
+1 Its sign shows the direction of an association ~W:Spearman's_rank_correlation_coefficient
+2 A value of zero means that Y shows no tendency to rise or fall as X rises ~W:Spearman's_rank_correlation_coefficient
+2 Written with a Greek letter ~W:Spearman's_rank_correlation_coefficient
+3 A nonparametric method, so no particular distribution is assumed ~W:Spearman's_rank_correlation_coefficient N:C65171
+3 Suits two variables that are both ordinal ~W:Ordinal_data
+4 Is a perfect +1 for any monotone increasing relationship, whether linear or not ~W:Spearman's_rank_correlation_coefficient
+4 Tied values each receive the average of the positions they occupy ~W:Spearman's_rank_correlation_coefficient
+5 The Pearson coefficient computed on ranks instead of raw values ~W:Spearman's_rank_correlation_coefficient
+! Pearson correlation coefficient, Linear regression, Coefficient of determination, ANOVA, Paired t-test
+> Pearson asks for a straight line; Spearman only asks that both variables keep moving in one direction. ~W:Spearman's_rank_correlation_coefficient
+
+@ Z-score
+1 Can be positive, negative or zero ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+2 Lets you compare measurements made on different scales ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+2 Cannot be worked out without both the mean and the standard deviation ~N:C68741
+3 Using it turns any normal distribution into the standard normal one ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+4 Falls between -2 and +2 for about 95% of normally distributed values ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+4 Equals zero when an observation is exactly at the mean ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+4 Over a whole normal population, these average 0 with a standard deviation of 1 ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+5 Number of standard deviations by which a value lies above or below the mean ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution N:C68741
+! Standard error, Percentile, P value, Variance, Interquartile range, Confidence interval
+> With a mean of 5 and a standard deviation of 2, the value 11 has a z-score of 3. ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+
+@ Linear regression
+1 Uses one variable to predict another ~O:introductory-statistics-2e/12-2-scatter-plots O:introductory-statistics-2e/12-5-prediction
+2 Gives rough predictions, because real data rarely fit perfectly ~O:introductory-statistics-2e/12-3-the-regression-equation
+2 Estimates a slope and an intercept ~O:introductory-statistics-2e/12-3-the-regression-equation
+3 Each residual is the vertical distance from a data point to the prediction ~O:introductory-statistics-2e/12-3-the-regression-equation
+4 Coefficients are chosen to make the sum of squared errors as small as possible ~O:introductory-statistics-2e/12-3-the-regression-equation
+4 Its result can be drawn as the best-fit line through a scatter plot ~O:introductory-statistics-2e/12-3-the-regression-equation O:introductory-statistics-2e/12-2-scatter-plots
+5 Models an outcome as y = a + bx ~M:D016014 O:introductory-statistics-2e/12-3-the-regression-equation
+! Logistic regression, Cox regression, Spearman correlation, Chi-square test, ANOVA, Kaplan-Meier curve
+> A straight line for a continuous outcome; for a yes-or-no outcome, switch to logistic regression. ~M:D012044 W:Randomized_controlled_trial
+
+@ Logistic regression
+1 Estimates a person's risk of disease from a given risk factor ~M:D016015
+2 Can include several predictors at once ~W:Odds_ratio
+2 Fitted with likelihood functions ~M:D012044
+3 The Hosmer-Lemeshow test checks how well this model fits ~W:Hosmer–Lemeshow_test
+3 Underlies EuroSCORE, which predicts death after heart surgery ~W:EuroSCORE
+4 Its results have to be read as odds ratios, not as relative risks ~W:Relative_risk W:Odds_ratio
+4 Works with the log of the odds ~W:Relative_risk
+5 The model to choose when the outcome is yes or no, such as disease present or absent ~M:D016015 W:Randomized_controlled_trial
+! Linear regression, Cox regression, ANOVA, Pearson correlation coefficient, Kaplan-Meier curve, t-test
+> Yes-or-no outcome in, adjusted odds ratio out. ~W:Randomized_controlled_trial W:Odds_ratio
+
+@ Coefficient of determination
+1 Often reported as a percentage ~O:introductory-statistics-2e/12-3-the-regression-equation
+2 A high value does not prove that one variable causes the other ~W:Coefficient_of_determination
+2 Usually lies between 0 and 1 ~W:Coefficient_of_determination
+2 A value of 1 means the predictions fit the data perfectly ~W:Coefficient_of_determination
+3 Measures the goodness of fit of a model ~W:Coefficient_of_determination
+3 Increases with the number of predictors, so it cannot fairly compare models of different sizes ~W:Coefficient_of_determination
+4 A value of 0.49 means that 49% of the variability in the outcome is accounted for ~W:Coefficient_of_determination
+5 Obtained by squaring the Pearson correlation ~O:introductory-statistics-2e/12-3-the-regression-equation W:Effect_size
+! Pearson correlation coefficient, Spearman correlation, Variance, P value, Odds ratio, Standard error
+> If r is 0.7, then r squared is 0.49: the predictor accounts for 49% of the variability in the outcome. ~W:Coefficient_of_determination O:introductory-statistics-2e/12-3-the-regression-equation
+
+@ Variance
+1 Never negative ~W:Variance
+2 Greatly influenced by outliers ~W:Robust_measures_of_scale
+2 Small when the data are tightly clustered ~W:Statistical_dispersion
+3 Equals zero only when every value is the same ~W:Variance
+4 A squared measure, so its units are not the same as those of the data ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
+4 Average of the squared deviations from the mean ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data N:C48918
+4 In a sample, the sum of squared deviations is divided by n - 1 to get this ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data N:C48918
+5 Its square root is the standard deviation ~W:Variance O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
+! Interquartile range, Median, Mean, Mode, Confidence interval
+> Variance is in squared units; its square root, the standard deviation, is in the same units as the data. ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
+
+@ Interquartile range
+1 Describes how spread out the data are ~N:C53245 W:Statistical_dispersion
+2 Resists the pull of extreme values ~W:Robust_measures_of_scale
+2 Helps to decide which values are potential outliers ~O:introductory-statistics-2e/2-3-measures-of-the-location-of-the-data
+3 Ignores the lowest and highest quarters of the data ~O:introductory-statistics-2e/2-3-measures-of-the-location-of-the-data W:Robust_measures_of_scale
+4 Can be read off a box plot as the length of the box ~W:Box_plot
+4 Multiplied by 1.5 to set the reach of the whiskers in many box plots ~W:Box_plot
+5 The 75th percentile minus the 25th percentile ~W:Robust_measures_of_scale O:introductory-statistics-2e/2-3-measures-of-the-location-of-the-data
+! Standard deviation, Variance, Standard error, Range, Confidence interval, Mode
+> It spans the middle half of the data, from the first to the third quartile. ~O:introductory-statistics-2e/2-3-measures-of-the-location-of-the-data
+
+@ Bimodal distribution
+1 One of the shapes a histogram can take ~W:Histogram
+2 Can appear when two different groups of people are measured as if they were one ~W:Statistical_population
+3 Adrenocortical carcinoma shows it by age: cases cluster in children under 5 and again in adults ~W:Adrenocortical_carcinoma
+3 Femoral shaft fractures show it: young men in high-energy trauma, then older women with osteoporosis ~W:Femoral_fracture
+4 Age at onset of Hodgkin lymphoma shows it: often in young adulthood, and again after 55 ~W:Hodgkin_lymphoma
+4 Even when it is symmetrical, its peaks do not sit at the mean and median ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+5 The scores 430, 430, 480, 480 and 495 form one, since two values tie as the most frequent ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+! Normal distribution, Positive skew, Negative skew, Uniform distribution, Standard normal distribution
+> Two humps often mean two populations: Hodgkin lymphoma peaks in young adults and again after 55. ~W:Hodgkin_lymphoma W:Statistical_population
+
+@ Ordinal variable
+1 Common in questionnaires ~W:Ordinal_data
+2 Best summarized by the median rather than the mean ~W:Ordinal_data
+2 Groups of these values are compared with nonparametric tests such as Mann-Whitney ~W:Ordinal_data
+3 Income becomes one when it is grouped into brackets from low to high ~W:Ordinal_data
+4 A Likert scale produces this kind of data ~W:Ordinal_data
+4 Self-rated health as poor, reasonable, good or excellent is an example ~W:Ordinal_data
+5 Its categories have a natural order, but the distances between them are unknown ~W:Ordinal_data
+! Nominal variable, Continuous variable, Binary variable, Ratio variable
+> Order without equal steps: 'excellent' beats 'good', but nobody can say by how much. ~O:introductory-statistics-2e/1-3-frequency-frequency-tables-and-levels-of-measurement
+
+@ Continuous variable
+1 Weight is one example ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+2 Often displayed with a histogram ~W:Histogram
+2 Temperature and time are of this kind, so a bar chart suits them poorly ~W:Bar_chart
+3 The change in blood lipid levels after atorvastatin is an outcome of this type ~W:Randomized_controlled_trial
+2 Each axis of a typical scatter plot shows one of these ~W:Scatter_plot
+4 The result of measuring rather than counting or naming ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+5 Its values may include fractions and decimals, as in a phone call of 7.5 minutes ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+! Nominal variable, Ordinal variable, Binary variable, Discrete variable
+> Count it and it is discrete; measure it and it is continuous. ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+
+@ Mann-Whitney U test
+1 Its null hypothesis is that two groups come from the same population ~N:C53247
+2 For large samples its statistic is close to normally distributed ~W:Mann–Whitney_U_test
+2 Outliers are less likely to mislead it than to mislead the t-test ~W:Mann–Whitney_U_test
+2 Reports usually give medians, not means, alongside its result ~W:Mann–Whitney_U_test
+4 Preferred to the t-test for comparing two separate groups on an ordinal scale ~W:Mann–Whitney_U_test
+4 Its statistic is equivalent to the area under a ROC curve ~W:Mann–Whitney_U_test
+5 Ranks all the data to compare two independent samples, with no assumption of normality ~W:Mann–Whitney_U_test N:C53247
+! Paired t-test, Unpaired t-test, Chi-square test, ANOVA, Fisher exact test, Wilcoxon signed-rank test
+> Two independent groups with ordinal data: use this rank test in place of the t-test. ~W:Mann–Whitney_U_test
+
+@ Central limit theorem
+1 Concerns repeated random samples from one population ~O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
+2 Not to be used for the probability of a single individual's value ~O:introductory-statistics-2e/7-3-using-the-central-limit-theorem
+2 Works for the sums of samples too, not only for their means ~O:introductory-statistics-2e/7-2-the-central-limit-theorem-for-sums
+3 Makes many test statistics approximately normal in large samples, so Z-tests can be used ~W:Z-test
+4 Lets you use a normal curve for large samples even if the original population is not normal ~O:introductory-statistics-2e/7-2-the-central-limit-theorem-for-sums
+4 Gives the sampling distribution of the mean a spread equal to the standard deviation over the square root of n ~O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
+5 As samples get larger, the distribution of their means approaches a bell curve ~O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
+! Bayes theorem, Law of large numbers, Regression to the mean, Hardy-Weinberg principle, Null hypothesis
+> The raw data may be skewed; the means of large samples still follow a normal distribution. ~O:introductory-statistics-2e/7-2-the-central-limit-theorem-for-sums O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
+
+@ Bonferroni correction
+2 Makes false negatives more likely, so power falls ~W:Bonferroni_correction
+2 Can be too conservative when there are a great many tests ~W:Bonferroni_correction
+3 Counteracts the multiple comparisons problem ~W:Bonferroni_correction
+3 The Holm method was built as a more powerful alternative ~W:Holm–Bonferroni_method W:Bonferroni_correction
+4 Keeps the family-wise rate of type I errors at or below the chosen level ~N:C61594 W:Bonferroni_correction
+4 Can also be used to adjust several simultaneous confidence intervals ~W:Bonferroni_correction W:False_coverage_rate
+5 Alpha is divided by the number of hypotheses tested ~W:Bonferroni_correction W:False_coverage_rate
+! Intention-to-treat analysis, Stratification, Age adjustment, Blinding, Matching, Meta-analysis
+> More tests mean more false alarms, so each single test has to clear a stricter bar. ~W:Bonferroni_correction W:Multiple_comparisons_problem
+
+@ Subgroup analysis
+1 Should be justified in the study protocol ~N:C71468
+2 Often discouraged, because its positive findings may be false and fail to be confirmed ~W:Randomized_controlled_trial
+2 Equal numbers of patients in each arm help its statistical power ~W:Randomized_controlled_trial
+3 Looks for effect modification, also called interaction ~W:Subgroup_analysis
+4 A trial of a heart drug is reanalyzed separately in smokers and nonsmokers ~W:Subgroup_analysis
+4 An antibody failed overall in Alzheimer disease but seemed to help when only mild cases were examined ~W:Solanezumab
+5 Repeats the study's main comparison within sets of participants who share a feature ~W:Subgroup_analysis
+! Intention-to-treat analysis, Per-protocol analysis, Interim analysis, Meta-analysis, Survival analysis
+> A benefit that appears only in one slice of a negative trial may be chance; it needs confirmation in another study. ~W:Randomized_controlled_trial
+
+@ Post hoc analysis
+1 Often finds associations that turn out to be spurious ~W:Post_hoc_analysis
+2 Wishing for a positive result can tempt researchers to do it ~W:Post_hoc_analysis
+2 Creates a multiple testing problem ~W:Post_hoc_analysis
+3 Its name comes from the Latin for 'after this' ~W:Post_hoc_analysis
+4 Tukey's test and Scheffe's method are used for it ~W:Post_hoc_analysis
+4 Shows which group means differ once an ANOVA is significant ~W:Post_hoc_analysis
+5 Decided on only after the researchers had seen the data ~W:Post_hoc_analysis
+! Interim analysis, Intention-to-treat analysis, Per-protocol analysis, Survival analysis, Meta-analysis
+> A significant ANOVA says that some group differs; Tukey's test then finds which one. ~W:Post_hoc_analysis
+
+@ Data dredging
+1 Raises the risk of false positive results ~W:Data_dredging
+2 Guards against it include testing the idea on a separate set of data ~W:Data_dredging
+2 Ignores the problem of multiple comparisons ~W:Data_dredging
+3 Can be conscious or unconscious, with the P value creeping below .05 ~W:Design_of_experiments
+4 Exhaustively searches one dataset for any combination of variables that might correlate ~W:Data_dredging
+4 Results are peeked at and methods are altered until something becomes significant ~W:Crowdsourced_psychological_science W:Design_of_experiments
+5 Many statistical tests are performed on the same data, but only the significant ones are reported ~W:Data_dredging
+! Selection bias, Recall bias, Meta-analysis, Confounding, Observer bias, Plagiarism
+> Test 100 true null hypotheses at the 5% level and about 5 will look significant by chance alone. ~W:Data_dredging
+
+@ Effect size
+1 Needed when planning how many participants to enroll ~W:Effect_size
+2 Should be reported together with the P value ~W:Statistical_significance
+2 Tends to be exaggerated in published studies with low power ~W:Effect_size
+3 Pooled across studies in a meta-analysis ~W:Effect_size
+3 Even a weak one can be statistically significant ~W:Statistical_significance
+4 Values of 0.2, 0.5 and 0.8 are labeled small, medium and large ~O:introductory-statistics-2e/10-1-two-population-means-with-unknown-standard-deviations W:Effect_size
+4 Speaks to practical rather than statistical significance ~W:Statistical_significance
+5 Tells how strong a relationship is, not whether chance could explain it ~W:Effect_size
+! P value, Power, Alpha, Type II error, Standard error, Confidence level
+> With a huge sample, even a trivial difference becomes significant, so ask how big the difference is. ~W:Effect_size W:Statistical_significance
+
+@ Healthy worker effect
+1 Can damage the validity of an epidemiologic study ~W:Healthy_user_bias
+2 A form of selection bias ~W:Healthy_user_bias
+2 People have to meet a condition of fitness before they can even become study subjects ~W:Healthy_user_bias
+3 A person too ill for manual labor never enters a study of manual laborers ~W:Healthy_user_bias
+4 Why staff exposed to radiation can have less cancer than the average for their country ~W:Linear_no-threshold_model
+4 Employees show lower overall death rates than the general population ~M:D015989
+5 Severely ill and disabled people are usually missing from the employed group ~M:D015989
+! Hawthorne effect, Recall bias, Lead-time bias, Observer bias, Social desirability bias, Placebo effect
+> Low death rates among employees may only mean that severely ill people are excluded from employment. ~M:D015989 W:Linear_no-threshold_model
+
+@ Social desirability bias
+1 Among the most common biases in survey research ~W:Marlowe–Crowne_Social_Desirability_Scale
+2 A serious problem for studies that rely on self-report ~W:Social-desirability_bias
+2 Distorts both averages and differences between individuals ~W:Social-desirability_bias
+2 Inflates what patients report about compliance with their medicines ~W:Social-desirability_bias
+3 The Marlowe-Crowne questionnaire was designed to measure it ~W:Marlowe–Crowne_Social_Desirability_Scale
+4 Illicit drug use is denied or played down when an interviewer asks ~W:Social-desirability_bias
+4 The reported number of sexual partners tends to be too high in men and too low in women ~W:Social-desirability_bias
+5 Respondents give the answers that will make others view them favorably ~W:Social-desirability_bias
+! Recall bias, Selection bias, Lead-time bias, Hawthorne effect, Observer bias, Berkson bias
+> Good habits get over-reported and bad ones under-reported. ~W:Social-desirability_bias
+
+@ Bradford Hill criteria
+1 Published in 1965 ~W:Bradford_Hill_criteria
+2 Applied once chance, bias and confounding seem unlikely ~O:population-health/12-5-epidemiologic-measures
+2 Guide judgment without giving a definitive answer ~W:Bradford_Hill_criteria O:population-health/12-5-epidemiologic-measures
+3 Tied to the work linking cigarette smoking to lung cancer ~W:Environmental_epidemiology W:Bradford_Hill_criteria
+4 One of them says risk should rise with greater exposure ~O:population-health/12-5-epidemiologic-measures W:Bradford_Hill_criteria
+4 The one that must be present is temporality: exposure comes before disease ~W:Forensic_epidemiology O:population-health/12-5-epidemiologic-measures
+4 Include consistency, specificity, plausibility and coherence ~W:Bradford_Hill_criteria
+5 Nine principles for deciding whether an epidemiologic association is causal ~W:Bradford_Hill_criteria O:population-health/12-5-epidemiologic-measures
+! Koch postulates, Wilson-Jungner criteria, Jones criteria, Belmont report, Nuremberg code
+> Strength, consistency and dose-response help the case, but without temporality there is no cause. ~W:Bradford_Hill_criteria W:Forensic_epidemiology
+
+@ Simpson's paradox
+1 Shows how statistics can mislead ~W:Simpson's_paradox
+2 A lurking confounder can bring it about ~W:Simpson's_paradox
+2 Causal conclusions from raw frequency data become unsafe ~W:Simpson's_paradox
+3 Seen in baseball: the better batting average every year, yet the worse one overall ~W:Simpson's_paradox
+4 A comparison of two kidney stone treatments, with small and large stones, is a famous example ~W:Simpson's_paradox
+4 University admissions figures at Berkeley in 1973 are a famous example ~W:Simpson's_paradox
+5 A trend present in every subgroup disappears or reverses when the groups are combined ~W:Simpson's_paradox
+! Regression to the mean, Ecological fallacy, Berkson bias, Lead-time bias, Hawthorne effect, Type I error
+> Keep both the parts and the whole in mind: a trend in each group can reverse when the groups are combined. ~W:Simpson's_paradox
+
+@ Healthy user bias
+1 Can damage studies of the efficacy of a therapy ~W:Healthy_user_bias
+2 A type of selection bias ~W:Healthy_user_bias
+3 Twin registries that people join by choice end up with too many identical and female twins ~W:Twin_registry
+4 Study participants are more likely than nonparticipants to follow medical advice ~W:Healthy_user_bias
+4 Women using hormone therapy were younger and more active, so it seemed to protect the heart ~O:population-health/12-5-epidemiologic-measures
+4 In screening, those who attend tend to be more affluent and physically fit than those who do not ~W:Screening_(medicine)
+5 Volunteers for a study are, on average, in better condition than people who don't volunteer ~W:Healthy_user_bias
+! Recall bias, Observer bias, Lead-time bias, Length-time bias, Hawthorne effect, Placebo effect
+> Women on hormone therapy looked protected in observational studies; randomized trials found the opposite. ~O:population-health/12-5-epidemiologic-measures W:Healthy_user_bias
+
+@ Two-tailed test
+1 A way to compute statistical significance ~W:One-_and_two-tailed_tests
+2 Can be run with a t statistic or a Z statistic ~W:One-_and_two-tailed_tests
+2 Splits the P value evenly between two areas of a curve ~O:introductory-statistics-2e/9-5-additional-information-and-full-hypothesis-test-examples
+3 Suits a normal distribution but not a chi-squared distribution ~W:One-_and_two-tailed_tests
+4 The alternative hypothesis says 'not equal' rather than 'greater' or 'less' ~W:Z-test
+4 The critical value of Z is 1.96 at the 5% level ~W:Z-test
+4 For a coin, both all heads and all tails would count as significant ~W:One-_and_two-tailed_tests
+5 Rejects the null hypothesis for a difference in either direction ~W:One-_and_two-tailed_tests
+! One-tailed test, Left-tailed test, Right-tailed test, Non-inferiority trial
+> Use it when a drug could turn out either better or worse than the comparison. ~W:One-_and_two-tailed_tests
+
+@ Nonparametric test
+1 Can be applied even when little is known about the data ~W:Nonparametric_statistics
+2 More robust, because it rests on fewer assumptions ~W:Nonparametric_statistics
+3 May need a larger sample to reach the same confidence ~W:Nonparametric_statistics
+3 Often replaces the original scores with something that carries less information ~M:D018709
+4 The right family of methods when data have a ranking but no clear numerical meaning ~W:Nonparametric_statistics W:Ordinal_data
+4 Mann-Whitney and Wilcoxon signed-rank are examples ~W:Mann–Whitney_U_test
+5 Used when the assumptions of a t-test or ANOVA, such as normality, are violated ~W:Nonparametric_statistics W:Student's_t-test
+! Unpaired t-test, Paired t-test, ANOVA, Z-test, Pearson correlation coefficient, Linear regression
+> Fewer assumptions, less power: the price paid when a parametric test would have been fine. ~W:Nonparametric_statistics
+
+@ Scatter plot
+1 Illustrates correlation, not causation ~W:Scatter_plot
+2 The dependent variable usually goes on the vertical axis ~W:Scatter_plot
+2 A good first step before calculating a correlation ~O:introductory-statistics-2e/12-2-scatter-plots
+3 Useful for seeing a nonlinear relationship between two variables ~W:Scatter_plot
+4 A drift from lower left to upper right means a positive correlation ~W:Scatter_plot
+4 A line of best fit can be drawn through its points ~W:Scatter_plot
+4 One dot stands for one person's lung capacity and breath-holding time ~W:Scatter_plot
+5 Displays paired values of two numerical variables as a cloud of points ~W:Scatter_plot
+! Box plot, Histogram, Bar chart, Pie chart, Forest plot, Kaplan-Meier curve
+> The tighter the points hug a sloping line, the stronger the linear relationship. ~O:introductory-statistics-2e/12-2-scatter-plots
+
+@ Box plot
+1 Can be drawn horizontally or vertically ~W:Box_plot
+2 Shows both the spread and the skewness of data ~W:Box_plot
+2 Makes no assumption about the underlying distribution ~W:Box_plot
+2 Outliers may be plotted on it as individual points ~W:Box_plot
+3 Built on five numbers, from the minimum to the maximum ~W:Box_plot
+4 A line inside it marks the median ~W:Box_plot
+4 Its central part holds the middle 50% of the values ~O:introductory-statistics-2e/2-4-box-plots N:C53326
+5 Whiskers extend beyond the first and third quartiles ~W:Box_plot O:introductory-statistics-2e/2-4-box-plots
+! Histogram, Scatter plot, Bar chart, Pie chart, Forest plot, Funnel plot
+> Box: first to third quartile. Line: median. Whiskers: the reach of the remaining data. ~W:Box_plot O:introductory-statistics-2e/2-4-box-plots

@@ -1,14 +1,3 @@
-@cw22_gallstone_ileus | path anat | gi.liver | H | A gallstone blocks the small bowel
-A large gallstone keeps the gallbladder wall inflamed
-The gallbladder sticks to the duodenum
-The stone erodes a fistula between the two organs
-The stone drops into the lumen of the duodenum
-It travels on through the jejunum
-It wedges in the narrow distal ileum
-Bowel above the stone fills and swells
-> The stone enters through a fistula between gallbladder and bowel, not through the bile duct. Despite the word ileus, this is a mechanical blockage.
-~ W:Gallstone_ileus W:Gallstone W:Bowel_obstruction M:D007583
-
 @cw22_cholangitis | path micro | gi.liver | H | A stone in the bile duct leads to shock
 A stone slips out of the gallbladder
 It lodges in the common bile duct
@@ -33,16 +22,15 @@ Cystic artery
 A stone closes the common bile duct
 Bile salts no longer reach the gut
 Vitamin K passes through the gut unabsorbed
-Liver stores of vitamin K run low
 Clotting factors leave the liver without carboxylation
 Prothrombin time becomes longer
-Partial thromboplastin time becomes longer too
+Partial thromboplastin time becomes longer
 > Factor VII has the shortest half-life of the vitamin K factors, so the prothrombin time changes before the partial thromboplastin time.
 ~ W:Vitamin_K_deficiency W:Cholestasis N:C29365
 
 @cw22_stellate | path histo | gi.liver | H | An inflamed liver scars and chokes its own blood flow
 Chronic hepatitis injures liver cells
-Stellate cells beside them turn into myofibroblasts
+Stellate cells turn into myofibroblasts
 Collagen fills the space of Disse
 Blood meets more resistance on its way through the liver
 Pressure rises in the portal vein
@@ -52,17 +40,17 @@ Veins of the lower esophagus swell
 
 @cw22_splenic_vein | path anat | gi.pancreas | H | Pancreatitis ends in vomited blood
 The pancreas becomes inflamed
-A clot forms in the vein that runs along the pancreas
-Blood leaving the spleen can no longer use that vein
+A clot forms in the splenic vein
+Blood from the spleen cannot drain by its usual route
 Pressure rises in the short gastric veins
 Varices form in the fundus of the stomach
 A varix bursts and the patient vomits blood
-> Varices in the gastric fundus with a healthy liver suggest a clot in the splenic vein. Removing the spleen treats them, because it takes away the blood that feeds them.
+> Varices in the gastric fundus after pancreatitis suggest a clot in the splenic vein. Removing the spleen treats them, because it takes away the blood that feeds them.
 ~ W:Gastric_varices W:Splenic_vein
 
 @cw22_cf_pancreas | path gen | gi.pancreas | H | A faulty CFTR gene leads to greasy stools
 Duct cells of the pancreas lack a working CFTR channel
-Less chloride and bicarbonate enters the duct
+Less chloride and bicarbonate enter the duct
 Less water flows into the duct
 Protein in the duct juice becomes concentrated
 Plugs block the ducts
@@ -113,24 +101,23 @@ The RNA strand cannot grow any longer
 ~ W:Sofosbuvir W:Ledipasvir
 
 @cw22_sulfasalazine | pharm | gi.drugs | H | Sulfasalazine calms ulcerative colitis
-The small bowel absorbs little of the swallowed drug
-Most of the dose reaches the colon
+Most of the swallowed dose reaches the colon intact
 Colon bacteria split the drug in two
 Free 5-aminosalicylic acid bathes the colon lining
 The lining makes less prostaglandin
 Inflammation of the colon eases
-> The other half, sulfapyridine, is mostly absorbed. The 5-aminosalicylic acid half (mesalamine) mostly stays in the colon.
+> The other half, sulfapyridine, is mostly absorbed. The 5-aminosalicylic acid half (mesalamine) mostly stays in the colon. Less prostaglandin is the proposed mechanism, not a proven one.
 ~ W:Sulfasalazine N:C29469 N:C29249
 
 @cw22_loperamide | pharm physio | gi.drugs | H | Loperamide helps a person with watery stools
 Loperamide binds mu receptors in the myenteric plexus
 The plexus becomes less active
-Muscle tone in the bowel wall falls
+Peristalsis slows
 Material stays in the intestine longer
 More water is absorbed from the feces
 Diarrhea becomes less frequent
 > At normal doses it hardly crosses the blood-brain barrier, so it slows the gut without the brain effects of other opioids. It can set off toxic megacolon.
-~ W:Loperamide W:Toxic_megacolon
+~ W:Loperamide W:Toxic_megacolon N:C618 O:pharmacology/30-2-antidiarrheals
 
 @cw22_misoprostol | pharm physio | gi.drugs | H | Misoprostol protects the stomach of an NSAID user
 Misoprostol binds its receptor on a parietal cell

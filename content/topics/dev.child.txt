@@ -1,6 +1,6 @@
 Moro reflex {startle reflex, moro, embrace reflex} | sign | physio anat | H | ob.newborn neuro.normal | W:Primitive_reflexes
 Rooting reflex {rooting} | sign | physio anat | H | ob.newborn neuro.normal | W:Primitive_reflexes
-Palmar grasp reflex {palmar grasp, grasp reflex, grasp} | sign | physio anat | H | ob.newborn neuro.normal | W:Primitive_reflexes
+Palmar grasp reflex {palmar grasp, grasp reflex} | sign | physio anat | H | ob.newborn neuro.normal | W:Primitive_reflexes
 Stranger anxiety {fear of strangers, stranger fear, stranger wariness} | idea | behav | H | psych.child | O:lifespan-development/4-4-social-development-in-infants-and-toddlers W:Stranger O:psychology-2e/9-2-lifespan-theories
 Separation anxiety {separation distress} | idea | behav | H | psych.child | W:Separation_anxiety_disorder O:lifespan-development/4-3-emotional-development-in-infants-and-toddlers
 Object permanence | idea | behav | H | psych.mind | W:Piaget's_theory_of_cognitive_development
@@ -12,21 +12,21 @@ Babbling {babble} | sign | behav | H | - | O:lifespan-development/3-5-language-i
 Telegraphic speech {two-word phrases, two-word sentences, two-word stage} | sign | behav | H | - | O:lifespan-development/3-5-language-in-infants-and-toddlers W:Vocabulary_development W:Child_development_stages
 Parallel play | idea | behav | H | - | O:lifespan-development/5-5-play-in-early-childhood O:lifespan-development/6-4-social-contexts-peers-play-and-friendship-in-early-childhood
 Toilet training {potty training, toilet teaching} | idea | behav physio | H | psych.child | -
-MMR vaccine {mmr, measles vaccine, mumps vaccine, rubella vaccine} | drug | pharm immuno | H | multi.virus | -
-DTaP vaccine {dtap, dpt vaccine, dtp vaccine} | drug | pharm immuno | H | multi.bacteria | -
+MMR vaccine {mmr, measles vaccine, mumps vaccine, rubella vaccine, measles-mumps-rubella vaccine} | drug | pharm immuno | H | multi.virus | -
+DTaP vaccine {dtap, diphtheria-tetanus-acellular pertussis vaccines, infanrix, daptacel} | drug | pharm immuno | H | multi.bacteria | -
 Rotavirus vaccine {rotarix, rotateq} | drug | pharm immuno | H | multi.virus gi.bowel | -
 Hib vaccine {haemophilus influenzae type b vaccine, haemophilus vaccine} | drug | pharm immuno | H | multi.bacteria neuro.infect | -
 Pneumococcal conjugate vaccine {pcv, prevnar} | drug | pharm immuno | H | multi.bacteria pulm.lower | -
 Varicella vaccine {chickenpox vaccine, varivax} | drug | pharm immuno | H | multi.virus skin.infect | -
-Hepatitis B vaccine {hep b vaccine, hepb vaccine} | drug | pharm immuno | H | multi.virus gi.liver | -
+Hepatitis B vaccine {hep b vaccine, hepb vaccine, engerix-b} | drug | pharm immuno | H | multi.virus gi.liver | -
 Influenza vaccine {flu shot, flu vaccine} | drug | pharm immuno | H | multi.virus pulm.lower dev.old | -
-Hepatitis A vaccine {hep a vaccine, hepa vaccine} | drug | pharm immuno | L | multi.virus gi.liver dev.adult | -
-Growth chart {growth curve, growth percentiles} | sign | physio | H | - | -
+Hepatitis A vaccine {hep a vaccine, hepa vaccine, havrix} | drug | pharm immuno | L | multi.virus gi.liver dev.adult | -
+Growth chart {growth curve} | sign | physio | H | - | -
 Head circumference {occipitofrontal circumference, ofc} | sign | physio | H | neuro.birth | W:Macrocephaly W:Microcephaly
 Failure to thrive {ftt, faltering growth, weight faltering, growth faltering} | dx | path nutr | H | multi.nutrition | -
 Familial short stature {genetic short stature} | dx | gen physio | H | endo.pituitary | W:Short_stature W:Growth_chart
-Newborn screening {neonatal screening, heel prick test, guthrie test, heel stick} | sign | gen biochem | H | ob.newborn multi.genetic | -
-Fontanelle {fontanel, soft spot, anterior fontanelle} | body | anat physio | H | neuro.birth ob.newborn | -
+Newborn screening {neonatal screening, heel prick test, heel stick} | sign | gen biochem | H | ob.newborn multi.genetic | -
+Fontanelle {fontanel, soft spot} | body | anat physio | H | neuro.birth ob.newborn | -
 Teething {tooth eruption, eruption of primary teeth} | sign | physio | L | - | N:C35063
 Trust vs mistrust {trust versus mistrust, basic trust} | idea | behav | L | psych.mind | O:lifespan-development/4-2-temperament-and-personality-in-infants-and-toddlers O:psychology-2e/9-2-lifespan-theories
 Autonomy vs shame and doubt {autonomy versus shame and doubt, autonomy vs shame} | idea | behav | L | psych.mind | O:psychology-2e/9-2-lifespan-theories O:lifespan-development/4-2-temperament-and-personality-in-infants-and-toddlers
@@ -38,5 +38,5 @@ Tantrum {temper tantrum, tantrums, meltdown} | sign | behav | L | psych.child | 
 Asymmetric tonic neck reflex {fencing reflex, atnr, tonic neck reflex} | sign | physio anat | L | ob.newborn | W:Asymmetrical_tonic_neck_reflex W:Primitive_reflexes
 Galant reflex {trunk incurvation reflex, truncal incurvation} | sign | physio anat | L | ob.newborn | W:Primitive_reflexes
 Colic {infantile colic, baby colic, infant colic} | dx | path behav | L | gi.bowel | W:Baby_colic
-Car seat {child safety seat, child seat, booster seat} | idea | behav | L | social.safety | W:Newborn_care_and_safety W:Infant_and_toddler_safety O:population-health/26-2-newborn-infant-and-toddler-health
+Car seat {child safety seat, child seat} | idea | behav | L | social.safety | W:Newborn_care_and_safety W:Infant_and_toddler_safety O:population-health/26-2-newborn-infant-and-toddler-health
 Drowning {near-drowning, submersion injury} | dx | path | L | multi.injury pulm.vascular | -

@@ -6,7 +6,7 @@ Trypanosoma cruzi {t. cruzi} | bug | micro | H | cardio.infect gi.upper | -
 Chagas disease {american trypanosomiasis} | dx | micro path | H | cardio.infect gi.upper | -
 Plasmodium vivax {p. vivax} | bug | micro | H | heme.infect | -
 Toxoplasmosis {toxoplasma infection, toxoplasma gondii infection} | dx | micro path | H | imm.hiv heme.infect | -
-Cryptosporidium {cryptosporidium parvum, cryptosporidium hominis, c. parvum} | bug | micro | H | gi.infect imm.hiv | -
+Cryptosporidium {cryptosporidium parvum, c. parvum} | bug | micro | H | gi.infect imm.hiv | -
 Trichomonas vaginalis {trichomonas, t. vaginalis} | bug | micro | H | female.infect male.infect | -
 Naegleria fowleri {naegleria, n. fowleri, brain-eating amoeba, brain-eating ameba} | bug | micro | H | neuro.infect | -
 Strongyloides stercoralis {strongyloides, s. stercoralis} | bug | micro | H | gi.infect | -
@@ -15,11 +15,11 @@ Enterobius vermicularis {enterobius, e. vermicularis} | bug | micro | H | gi.inf
 Necator americanus {necator, new world hookworm, n. americanus} | bug | micro | H | gi.infect heme.anemia | -
 Taenia solium {pork tapeworm, t. solium} | bug | micro | H | gi.infect neuro.infect | -
 Echinococcus granulosus {echinococcus, dog tapeworm, e. granulosus} | bug | micro | H | gi.infect | -
-Schistosoma mansoni {s. mansoni, schistosoma} | bug | micro | H | gi.infect gi.liver | -
+Schistosoma mansoni {s. mansoni} | bug | micro | H | gi.infect gi.liver | -
 Schistosoma haematobium {s. haematobium} | bug | micro path | H | renal.tumor renal.infect | -
 Diphyllobothrium latum {fish tapeworm, broad tapeworm, dibothriocephalus latus, diphyllobothrium, d. latum} | bug | micro nutr | H | gi.infect heme.anemia | -
 Babesia microti {babesia, b. microti} | bug | micro | H | heme.infect | -
-Trypanosoma brucei {t. brucei, trypanosoma brucei gambiense, trypanosoma brucei rhodesiense} | bug | micro | H | neuro.infect | -
+Trypanosoma brucei {t. brucei} | bug | micro | H | neuro.infect | -
 African trypanosomiasis {african sleeping sickness, sleeping sickness, human african trypanosomiasis} | dx | micro | H | neuro.infect | -
 Onchocerciasis {river blindness, onchocerca volvulus infection} | dx | micro | H | neuro.eye skin.infect | -
 Trichinella spiralis {trichinella, t. spiralis, pork worm} | bug | micro | H | msk.inflame gi.infect | -
@@ -30,7 +30,7 @@ Leishmania donovani {leishmania, l. donovani} | bug | micro | H | heme.infect | 
 Amastigote {amastigotes, leishman-donovan bodies, leishman-donovan body} | body | micro histo | H | heme.infect | W:Leishmania_major W:Leishmania_mexicana
 Toxocara canis {toxocara, dog roundworm, t. canis} | bug | micro | L | gi.infect neuro.eye | -
 Loa loa {african eye worm, eye worm} | bug | micro | L | neuro.eye | -
-Acanthamoeba {acanthamoeba castellanii, acanthamoeba species} | bug | micro | L | neuro.eye neuro.infect | -
+Acanthamoeba {acanthamoeba species} | bug | micro | L | neuro.eye neuro.infect | -
 Plasmodium malariae {p. malariae, quartan malaria parasite} | bug | micro | L | heme.infect | -
 Trichuris trichiura {trichuris, human whipworm, t. trichiura} | bug | micro | L | gi.infect | -
 Ancylostoma duodenale {ancylostoma, old world hookworm, a. duodenale} | bug | micro | L | gi.infect heme.anemia | -
@@ -41,13 +41,13 @@ Fasciola hepatica {fasciola, sheep liver fluke, common liver fluke, f. hepatica}
 Taenia saginata {beef tapeworm, t. saginata} | bug | micro | L | gi.infect | -
 Hymenolepis nana {dwarf tapeworm, h. nana} | bug | micro | L | gi.infect | -
 Plasmodium knowlesi {p. knowlesi} | bug | micro | L | heme.infect | -
-Pediculus humanus {body louse, human louse, pediculus humanus corporis, head louse} | bug | micro | L | skin.infect | -
-Cysticercosis {taenia solium larval infection, cysticerci} | dx | micro | L | neuro.infect | -
+Pediculus humanus {p. humanus, human louse, body louse} | bug | micro | L | skin.infect | -
+Cysticercosis {taenia solium larval infection} | dx | micro | L | neuro.infect | -
 Cercarial dermatitis {swimmer's itch, swimmers itch} | dx | micro | L | skin.infect | -
 Mucocutaneous leishmaniasis {espundia} | dx | micro | L | skin.infect | -
 Romaña sign {romana sign, romana's sign, romaña's sign} | sign | micro | L | - | W:Chagas_disease
 Winterbottom sign {winterbottom's sign} | sign | micro | L | neuro.infect | -
-Kissing bug {triatomine bug, triatominae, reduviid bug, triatomine, assassin bug} | bug | micro | L | - | -
+Kissing bug {triatomine bug, triatominae, reduviid bug, triatomine} | bug | micro | L | - | -
 Tsetse fly {tsetse, glossina} | bug | micro | L | - | M:D014370
 Anopheles {anopheles mosquito} | bug | micro | L | heme.infect | -
 Plasmodium ovale {p. ovale} | bug | micro | L | heme.infect | -

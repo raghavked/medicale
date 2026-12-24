@@ -1,0 +1,366 @@
+@ Stop codon
+1 It is a nucleotide triplet within messenger RNA ~W:Stop_codon
+2 The 3' untranslated region begins just after it ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+2 Certain laboratory strains of bacteria can suppress mutations that create a new one ~W:Stop_codon
+3 A premature one marks an mRNA for rapid degradation ~M:D059365
+4 One version of it can code for selenocysteine when a stem-loop lies in the 3' untranslated region ~O:microbiology/11-4-protein-synthesis-translation
+4 In the A site it is read by a protein release factor ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+5 UAA, UAG and UGA ~W:Stop_codon
+5 It makes peptidyl transferase add water to the last amino acid, which frees the chain ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+! Start codon, Anticodon, Kozak sequence, Shine-Dalgarno sequence, Polyadenylation signal
+> Three of the 64 codons code for no amino acid. Release factors, not tRNAs, read them. ~O:microbiology/11-4-protein-synthesis-translation O:biology-2e/15-5-ribosomes-and-protein-synthesis
+
+@ RNA polymerase I
+1 It is a complex of 14 protein subunits ~W:RNA_polymerase_I
+2 Its workload rises and falls with the rate of cell growth ~W:RNA_polymerase_I
+2 The transcripts it makes account for over half of all RNA made in a cell ~W:RNA_polymerase_I
+3 It needs no TATA box and relies on an upstream control element bound by UBF ~W:RNA_polymerase_I
+4 Its long 45S transcript is cut into the 18S, 5.8S and 28S pieces ~W:Nucleolus W:RNR5
+5 Among the three nuclear transcribing enzymes, this one is completely insensitive to α-amanitin ~O:biology-2e/15-3-eukaryotic-transcription
+5 It works in the nucleolus and makes all ribosomal RNA except 5S ~M:D012318 W:RNA_polymerase_I
+! RNA polymerase II, RNA polymerase III, DNA polymerase alpha, Primase, Telomerase, Reverse transcriptase
+> I makes rRNA (except 5S), II makes mRNA, III makes tRNA and 5S rRNA. ~O:biology-2e/15-3-eukaryotic-transcription W:RNA_polymerase_I
+
+@ RNA polymerase III
+1 Most genes it reads are housekeeping genes, needed in every cell type ~W:RNA_polymerase_III
+2 The protein Maf1 holds it back when the cell is under stress ~W:RNA_polymerase_III
+2 Rapamycin inhibits it by acting on TOR ~W:RNA_polymerase_III
+3 It terminates transcription at a small stretch of U's ~W:RNA_polymerase_III
+4 Its sensitivity to α-amanitin is moderate: more than one sister enzyme, less than the other ~O:biology-2e/15-3-eukaryotic-transcription M:D012320
+4 Its control sequences usually lie inside the transcribed part of the gene ~W:RNA_polymerase_III
+4 It makes 7SL, the RNA part of the signal recognition particle ~W:RNA_polymerase_III
+5 It transcribes the genes for transfer RNA and 5S ribosomal RNA ~W:RNA_polymerase_III O:biology-2e/15-3-eukaryotic-transcription
+! RNA polymerase I, RNA polymerase II, Primase, Aminoacyl-tRNA synthetase, Telomerase
+> It makes the RNA of a tRNA only. An aminoacyl tRNA synthetase adds the amino acid later. ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+
+@ Enhancer
+1 It is a stretch of DNA that specific transcription factors bind ~O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+2 A library built from cDNA holds no information about it ~W:CDNA_library
+3 It can sit thousands of nucleotides away from the gene it controls ~O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+2 On its own it is not enough to cause expression of a gene ~N:C13296
+4 The DNA must bend so that proteins bound here can touch those at a distant promoter ~O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+4 In Burkitt lymphoma, MYC comes under the control of one that belongs to an immunoglobulin gene ~W:Burkitt_lymphoma
+4 A mutation in the one that drives SHH in the limb can cause an extra digit ~W:Chromosome_conformation_capture W:Polydactyl_cat
+5 It boosts transcription from upstream, downstream or within a gene, and in either orientation ~N:C13296
+! Promoter, TATA box, Operator, Exon, Splice site
+> A promoter can start transcription by itself. An enhancer only raises it, but from almost any distance and direction. ~N:C13296
+
+@ Zinc finger
+1 It is a small structural motif found in many proteins ~W:Zinc_finger
+2 Besides DNA, some versions of it bind RNA or other proteins ~W:Zinc_finger
+2 It was first described in a transcription factor of the African clawed frog ~W:Zinc_finger
+3 The nucleocapsid protein of HIV carries a short version of it ~W:Zinc_finger
+4 GATA transcription factors carry two of them ~M:D050980
+4 WT1, the Wilms tumor suppressor, holds DNA with this motif ~M:D025721 N:C99214
+4 Receptors for steroids, thyroid hormone, calcitriol and retinoids belong to this protein class ~W:Hormone_receptor
+5 Cysteine and histidine side chains hold a metal ion that keeps its fold stable ~W:Zinc_finger
+! Leucine zipper, Helix-loop-helix, EF hand, Helix-turn-helix, SH2 domain
+> Cysteine and histidine hold the zinc, and tandem fingers read the DNA. ~W:Zinc_finger
+
+@ Exon
+1 Eukaryotic genes contain it, usually several times over ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+2 Most are shorter than 200 base pairs ~W:Exome
+3 Humans have about 180,000 of these, which make up only about 1% of the genome ~W:Exome_sequencing
+3 Deleting one or more of these from the dystrophin gene causes Duchenne or Becker dystrophy ~W:Dystrophin
+4 Separate ones often encode separate domains of a protein ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+4 An antisense oligonucleotide can make splicing jump over a faulty one and restore the reading frame ~W:Exon_skipping
+5 The part of a gene that is kept and joined up when the transcript is spliced ~N:C13231 M:D005091
+! Intron, Promoter, Enhancer, Transposon, Telomere
+> Exons are expressed. Introns stay in the nucleus and are degraded there. ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+
+@ Alternative splicing
+1 It is a way for eukaryotic cells to regulate their genes ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
+2 It partly explains why humans have many more proteins than protein-coding genes ~W:Human_genome
+2 Its outcome can differ between tissues and between stages of development ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
+3 Most human genes make several different proteins through it ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
+4 The soluble decoy form of VEGF receptor 1 arises through it ~W:VEGF_receptor
+4 It lets a naive B cell make IgM and IgD from the same transcript ~W:Isotype_(immunology)
+5 It turns one gene into either calcitonin or calcitonin gene-related peptide ~W:Calcitonin_gene-related_peptide W:Calcitonin
+5 Different sets of exons from one transcript are joined into different mRNAs ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation O:microbiology/11-3-rna-transcription
+! RNA editing, RNA interference, V(D)J recombination, Class switching, Somatic hypermutation, Gene duplication
+> IgM and IgD together come from splicing the RNA. IgG, IgA and IgE need class switching. ~W:Isotype_(immunology)
+
+@ P-body
+1 It is found in the cytoplasm of eukaryotic cells ~W:P-bodies
+2 It is highly conserved, from yeast and plants to vertebrates ~W:P-bodies
+2 Motor proteins move it within neurons that are stimulated ~W:P-bodies
+2 It forms by phase separation ~W:P-bodies
+2 Nonsense-mediated decay and microRNA silencing have both been linked to this structure ~W:P-bodies
+4 Holds some mRNAs that are not destroyed and can later return to translation ~W:P-bodies
+5 This cytoplasmic focus is packed with decapping enzymes and other proteins of mRNA turnover ~W:P-bodies
+! Ribosome, Proteasome, Spliceosome, Nucleolus, Lysosome, Peroxisome
+> Not every mRNA that enters is destroyed. Some leave again and return to translation. ~W:P-bodies
+
+@ RNA editing
+1 It takes place after a gene has been transcribed ~M:D017393 O:biology-2e/15-4-rna-processing-in-eukaryotes
+2 In the mitochondria of some plants it affects almost every transcript ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+2 It adds to the variety of glutamate receptor subunits in the brain ~W:GRIK2 W:GRIA3
+4 In trypanosomes, guide RNAs direct it to insert missing uracils ~M:D017393 O:biology-2e/15-4-rna-processing-in-eukaryotes
+4 ADAR carries it out by turning adenosine into inosine, which is read as guanosine ~W:GRIK1
+5 It changes a CAA codon to the stop codon UAA in the apolipoprotein B message ~M:D000071479
+5 It changes bases within an mRNA, so the sequence no longer matches the DNA template ~M:D017393
+! Alternative splicing, RNA interference, Polyadenylation, 5' capping, DNA mismatch repair, Nonsense-mediated decay
+> APOBEC-1 changes C to U in the apoB message and creates a stop codon, so a shorter protein is made. ~M:D000071479 W:APOBEC1
+
+@ RNA interference
+1 It lowers the output of a gene ~W:RNA_interference
+2 Plants use it as a defense against viruses ~W:RNA_interference
+2 The roundworm C. elegans was the animal in which it was worked out ~W:RNA_interference
+3 It silences a gene after transcription and depends on a matching sequence ~N:C20153
+4 Patisiran uses it to lower transthyretin in hereditary amyloidosis ~N:C116792 W:Familial_amyloid_polyneuropathy
+4 Givosiran uses it to cut ALA synthase 1 in acute hepatic porphyria ~W:RNA_interference
+5 Dicer cuts double-stranded RNA into pieces of about 21 to 23 nucleotides ~W:RNA_interference
+5 A guide strand in RISC leads Argonaute to cleave the matching mRNA ~W:RNA_interference
+! RNA editing, Alternative splicing, Nonsense-mediated decay, DNA methylation, CRISPR-Cas9, X-inactivation
+> Dicer dices the double strand, RISC keeps the guide strand, and Argonaute slices the target. ~W:RNA_interference
+
+@ Shine-Dalgarno sequence
+1 Mutations here can raise or lower the amount of protein made ~W:Shine–Dalgarno_sequence
+2 It is rich in purines ~W:Shine–Dalgarno_sequence
+2 Some chloroplast and mitochondrial transcripts have it too ~W:Shine–Dalgarno_sequence
+3 Each of the three genes in the lac message has its own copy ~W:Lac_operon
+4 Eukaryotic ribosomes have no use for it and find the 5' cap instead ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+4 Its consensus is AGGAGG ~W:Shine–Dalgarno_sequence
+5 It pairs with the 3' end of 16S ribosomal RNA ~W:Shine–Dalgarno_sequence
+5 The bacterial ribosome binds to it, about 8 bases before the AUG ~W:Shine–Dalgarno_sequence
+! Kozak sequence, TATA box, Pribnow box, Polyadenylation signal, Operator
+> Bacterial mRNA is usually polycistronic, so it carries several ribosome binding sites. ~W:Ribosome-binding_site
+
+@ Glycosylation
+1 It changes a protein during or after translation ~W:Glycosylation
+2 Many proteins cannot fold properly without it ~W:Glycosylation
+3 The ABO blood group system rests on it ~W:Glycosylation
+3 Congenital disorders of it can show as abnormal serum transferrin on isoelectric focusing ~D:0111839
+4 Its donor is often an activated nucleotide sugar ~W:Glycosylation
+4 Tunicamycin blocks the form that acts on nitrogen atoms ~W:Tunicamycin
+5 A 14-sugar chain is moved from dolichol to asparagine in the protein ~W:Oligosaccharyltransferase W:Dolichol
+5 The nitrogen-linked type starts in the endoplasmic reticulum, the oxygen-linked type mostly in the Golgi ~W:Glycosylation
+! Glycation, Phosphorylation, Ubiquitination, Prenylation, Acetylation, Hydroxylation
+> Glycosylation needs enzymes. Glycation does not. ~W:Glycosylation
+
+@ Prenylation
+1 It is the attachment of a hydrophobic group, usually to a protein ~W:Prenylation
+2 Statins can reduce it because its lipid donors come from the HMG-CoA reductase pathway ~W:Prenylation
+3 Rab proteins usually receive two lipid tails by this process ~W:Prenylation
+4 Nitrogen-containing bisphosphonates harm osteoclasts by blocking it on small GTPases ~N:C61625
+4 Lonafarnib blocks it to limit progerin buildup in Hutchinson-Gilford progeria ~W:Lonafarnib W:Farnesyltransferase_inhibitor
+4 Choroideremia results from loss of an escort protein needed for it ~W:Choroideremia W:Prenylation
+5 Ras undergoes it at a CaaX motif at its carboxyl end ~W:Prenylation
+5 A lipid with 15 or 20 carbons is put on a cysteine near the C-terminus ~W:Prenylation
+! Palmitoylation, Myristoylation, Glycosylation, Ubiquitination, Phosphorylation, Acetylation
+> Farnesyl has 15 carbons, geranylgeranyl 20. Both come from mevalonate. ~W:Prenylation
+
+@ Calmodulin
+1 Every eukaryotic cell contains it ~W:Calmodulin
+2 It has four EF-hand sites ~W:Calmodulin
+2 A flexible linker lets it recognize many different target proteins ~W:Calmodulin
+3 It helps activate a kinase that phosphorylates AMPA receptors in long-term potentiation ~W:Calmodulin
+4 In T cells it activates calcineurin, the phosphatase that cyclosporine blocks ~W:Ciclosporin
+4 It helps turn on phosphorylase kinase, so glycogen is broken down ~W:Calmodulin N:C16375
+5 In smooth muscle it takes the place of troponin ~O:anatomy-and-physiology-2e/10-8-smooth-muscle
+5 It binds calcium, then switches on myosin light chain kinase ~W:Calmodulin O:anatomy-and-physiology-2e/10-8-smooth-muscle
+! Troponin C, Calsequestrin, Protein kinase C, Parvalbumin, Calcineurin, Tropomyosin
+> Smooth muscle has no troponin: calcium binds calmodulin, which leads to phosphorylation of the myosin head. ~O:anatomy-and-physiology-2e/10-8-smooth-muscle W:Calmodulin
+
+@ Phosphodiesterase
+1 It is always present in the cytoplasm ~O:biology-2e/37-2-how-hormones-work
+2 It keeps a hormone signal short ~O:anatomy-and-physiology-2e/17-2-hormones
+3 Mammals have 11 families of it, with different tissue distribution ~W:Phosphodiesterase
+4 In rod cells, transducin switches it on when light arrives ~W:Rod_cell M:D015293
+4 Theophylline and milrinone both raise cAMP by inhibiting it ~M:D013806 N:C61848
+4 Sildenafil blocks the type found in the corpus cavernosum ~W:Phosphodiesterase
+4 In fat cells, insulin uses it to lower cAMP and stop lipolysis ~W:Lipolysis W:Phosphodiesterase_3
+5 It breaks down cAMP and cGMP ~W:Phosphodiesterase
+! Adenylyl cyclase, Guanylyl cyclase, Protein kinase A, Protein kinase G, Protein phosphatase 1
+> Type 3 and 4 inhibitors raise cAMP. Type 5 inhibitors raise cGMP. ~N:C61848 N:C76890 W:Phosphodiesterase
+
+@ AKT
+1 It is a serine/threonine kinase ~W:Protein_kinase_B
+2 It was first found as the oncogene of a mouse retrovirus ~W:Protein_kinase_B
+3 It has three isoforms, and loss of the second gives mice insulin resistance ~W:Protein_kinase_B
+3 It promotes glycogen synthesis by inhibiting GSK-3 ~W:Protein_kinase_B
+4 It phosphorylates BAD, which then can no longer promote apoptosis ~W:Protein_kinase_B
+4 PTEN keeps this kinase in check by removing the lipid that draws it to the membrane ~W:Protein_kinase_B
+5 Its pleckstrin homology domain binds PIP3, then PDK1 and mTORC2 phosphorylate it ~W:Phosphoinositide_3-kinase W:Protein_kinase_B
+5 Once PDK1 has activated this kinase, it sends GLUT4 to the cell membrane ~W:Insulin_receptor W:Protein_kinase_B
+! PI3K, PTEN, GSK-3, mTOR, AMPK, JAK2
+> PI3K makes PIP3, PIP3 recruits AKT, and PTEN takes PIP3 away. ~W:Protein_kinase_B
+
+@ Hedgehog pathway
+1 It is vital in the embryo and later helps maintain adult tissues ~W:Smoothened
+2 Abnormal activation is found in medulloblastoma ~W:Hedgehog_signaling_pathway
+3 In vertebrates its signaling receptor moves into the primary cilium ~W:Smoothened
+3 It ends at GLI, a family of transcription factors ~W:Smoothened M:D000072086
+4 Its overactivity drives basal cell carcinoma, and vismodegib blocks it ~W:Smoothened N:C74038
+4 Mutations in it can keep the forebrain from splitting into two hemispheres ~W:Hedgehog_signaling_pathway W:Sonic_hedgehog_protein
+4 A plant toxin that blocks it can cause cyclopia ~W:Hedgehog_signaling_pathway W:Cyclopamine
+5 Patched, a tumor suppressor, keeps it off until the ligand binds ~W:Smoothened
+5 Its ligand from the zone of polarizing activity patterns the digits ~W:Sonic_hedgehog_protein
+! Wnt pathway, Notch pathway, MAPK pathway, JAK-STAT pathway, mTOR pathway
+> No ligand: Patched blocks Smoothened. Ligand bound: Smoothened is freed and GLI turns genes on. ~W:Smoothened M:D000072086
+
+@ Paracrine signaling
+1 A secreted ligand binds a receptor on another cell ~O:biology-2e/9-1-signaling-molecules-and-cellular-receptors
+2 Its responses are usually quick and brief ~O:biology-2e/9-1-signaling-molecules-and-cellular-receptors
+2 The message diffuses through the extracellular matrix and is soon degraded ~O:biology-2e/9-1-signaling-molecules-and-cellular-receptors
+4 Histamine from ECL cells acts this way on parietal cells ~M:D019861 W:Gastrin
+4 Nitric oxide from endothelium relaxes the muscle beside it in this way ~M:D045462 W:Nitric_oxide
+4 Tubuloglomerular feedback uses it, with ATP, adenosine and nitric oxide ~O:anatomy-and-physiology-2e/25-7-regulation-of-renal-blood-flow
+5 One cell secretes a factor that acts on its neighbors, not on itself or on distant organs ~M:D019899 O:biology-2e/9-1-signaling-molecules-and-cellular-receptors
+! Endocrine signaling, Autocrine signaling, Gap junction signaling, Juxtacrine signaling, Intracrine signaling
+> Self is autocrine, neighbor is paracrine, distant through the blood is endocrine. ~O:biology-2e/9-1-signaling-molecules-and-cellular-receptors
+
+@ Real-time PCR
+1 The test runs in a thermal cycler ~W:Real-time_polymerase_chain_reaction
+2 Laboratories use it to compare how strongly a gene is expressed ~W:Real-time_polymerase_chain_reaction
+3 It can follow the viral load of a person treated for HIV ~W:Laboratory_diagnosis_of_viral_infections
+2 A housekeeping gene from the same sample serves to normalize its result ~W:Real-time_polymerase_chain_reaction
+4 During amplification it reads fluorescence from a dye on double-stranded DNA or from a probe ~W:Real-time_polymerase_chain_reaction
+5 Its result is a threshold cycle, the point where fluorescence rises above background ~W:Real-time_polymerase_chain_reaction
+5 It measures the DNA product as it builds up, not after the last cycle ~M:D060888 W:Real-time_polymerase_chain_reaction
+! Conventional PCR, Northern blot, Southern blot, Sanger sequencing, Microarray, ELISA
+> Endpoint product levels off and says little about the starting amount. That is why it is read cycle by cycle. ~W:Real-time_polymerase_chain_reaction
+
+@ Gel electrophoresis
+1 It separates the molecules in a mixture ~N:C18091
+2 It is often the next step after DNA has been cut or amplified ~O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein
+3 It can sort proteins as well as DNA and RNA, and it needs an electric field ~W:Gel_electrophoresis
+4 A ladder of known fragments in the outer lanes serves as the size standard ~O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein
+4 Ethidium bromide makes its DNA bands visible under ultraviolet light ~O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein W:Ethidium_bromide
+5 DNA moves toward the positive electrode, and short fragments travel farthest ~O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein
+5 Agarose or polyacrylamide acts as a molecular sieve ~W:Gel_electrophoresis O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein
+! Flow cytometry, PCR, ELISA, Microarray, Centrifugation, Karyotyping
+> SDS gives proteins the same charge-to-mass ratio, so only size decides how far they run. ~N:C18150
+
+@ Southwestern blot
+1 A nitrocellulose membrane is used in it ~W:Southwestern_blot
+2 Its first step is SDS-PAGE ~W:Southwestern_blot
+2 It gives the molecular weight of the protein it detects ~W:Southwestern_blot
+2 The proteins must fold again on the membrane before they are probed ~O:microbiology/20-2-detecting-antigen-antibody-complexes
+4 It can reveal which transcription factors grip a given stretch of DNA ~W:Southwestern_blot
+5 Proteins on the membrane are probed with labeled DNA instead of antibodies ~M:D026501
+5 It is the member of its family that finds DNA-binding proteins ~W:Southwestern_blot M:D026501
+! Southern blot, Northern blot, Western blot, Northwestern blot, Eastern blot, ELISA
+> Southern probes DNA with DNA, western probes protein with antibody. This mix probes protein with DNA. ~W:Southwestern_blot M:D026501
+
+@ Chromatin immunoprecipitation
+1 It needs an antibody against a protein of interest ~M:D047369 N:C106048
+2 Researchers in epigenetics rely on it ~W:Chromatin_immunoprecipitation
+3 Formaldehyde fixes the sample, which is then sheared into small fragments ~M:D047369
+4 The DNA it recovers is identified by PCR or sequencing ~M:D047369
+4 It can map where in the genome a given histone modification lies ~W:Chromatin_immunoprecipitation
+5 It shows where a transcription factor sits on DNA in living cells ~M:D047369 W:Chromatin_immunoprecipitation
+5 An antibody pulls down a protein with its bound DNA still attached ~M:D047369 N:C106048
+! Southwestern blot, Western blot, Microarray, Northern blot, Flow cytometry, ELISA
+> A southwestern blot tests DNA binding on a membrane. This method catches the binding inside the cell. ~M:D047369 M:D026501
+
+@ Microarray
+1 Fluorescent labels are read as the result ~W:DNA_microarray
+2 It works by hybridization between complementary strands ~W:DNA_microarray
+2 It needs mRNA to be turned into cDNA before gene expression can be measured ~O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein
+3 It can find small gains and losses of genetic material but misses balanced translocations ~W:Virtual_karyotype
+4 One version detects uniparental disomy with probes for common single-base variants ~W:SNP_array
+4 Red, green and yellow spots compare two samples, such as cancer and healthy cells ~O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein
+5 Thousands of probes are fixed in known places on one small glass or silicon surface ~W:DNA_microarray
+! Karyotyping, FISH, Northern blot, Sanger sequencing, Real-time PCR, Western blot
+> It measures thousands of genes at once, but only those with a probe on the slide. ~W:DNA_microarray
+
+@ Next-generation sequencing
+1 It has made reading genes fast ~O:biology-2e/17-3-whole-genome-sequencing
+2 It can give the whole genome of a bacterium in as little as a day ~O:microbiology/11-1-the-functions-of-genetic-material
+2 RNA as well as DNA can be read with it ~N:C101293
+3 The Sanger method is still used to confirm its findings ~W:Sanger_sequencing
+4 A common form ligates adapters to both ends of DNA fragments and uses reversible terminators ~N:C146817
+4 Prenatal testing uses it to find trisomy 21 in fetal DNA from the mother's blood ~W:Noninvasive_prenatal_testing W:Cell-free_fetal_DNA
+5 Millions of short fragments are read in parallel in about a day ~O:biology-2e/17-3-whole-genome-sequencing
+! Sanger sequencing, Microarray, Karyotyping, FISH, Southern blot, Real-time PCR
+> Sanger reads one stretch at a time. This method reads millions of short pieces side by side. ~O:biology-2e/17-3-whole-genome-sequencing
+
+@ Immunofluorescence
+1 It combines an antibody with microscopy ~W:Immunofluorescence
+2 It shows where in a tissue or cell a given molecule lies ~W:Immunofluorescence
+2 Photobleaching limits how long its signal lasts ~W:Immunofluorescence
+4 In Goodpasture syndrome it shows a linear pattern along the glomerulus ~W:Pauci-immune
+4 In pemphigus it shows IgG between epidermal cells in a chicken wire pattern ~W:Pemphigus
+4 The most widely used search for antinuclear antibodies relies on it ~W:Lupus O:microbiology/20-5-fluorescent-antibody-techniques
+5 A dye on an antibody lights up the target under a special microscope ~W:Immunofluorescence
+5 In the syphilis version, treponemes on a slide glow if patient antibodies have bound to them ~O:microbiology/20-5-fluorescent-antibody-techniques
+! Electron microscopy, ELISA, Flow cytometry, Western blot, FISH, PAS stain
+> In the kidney: linear means Goodpasture, granular means immune complexes, negative means pauci-immune. ~W:Pauci-immune W:Glomerulonephritis
+
+@ Restriction enzyme
+1 Bacteria make it, and laboratories use it every day ~W:Restriction_enzyme O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering
+2 It defends its host against viruses ~W:Restriction_enzyme
+3 Methylation protects the host's own DNA from it ~M:D004262 M:D015254
+4 The target site usually reads the same on both strands and has 4 to 8 bases ~W:Restriction_enzyme
+4 EcoRI and BamHI are examples ~W:Restriction_site O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering
+4 It often leaves sticky ends that a ligase can join to another fragment ~O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering W:Restriction_site
+5 This bacterial protein cuts both DNA strands at a specific palindrome ~W:Restriction_enzyme
+! DNA ligase, Topoisomerase, DNase I, Reverse transcriptase, Helicase, Taq polymerase
+> Same enzyme, same sticky ends: that is how a gene and a vector are made to fit. ~W:Subcloning W:Restriction_site
+
+@ Complementary DNA
+1 It is used in cloning and as a hybridization probe ~M:D018076
+2 Its makeup depends on which cell type the starting material came from ~O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering
+3 An oligo-dT primer, bound to the poly-A tail, can start its synthesis ~W:CDNA_library
+3 HIV makes it from its genome before it integrates into the host ~W:Reverse_transcriptase
+4 This DNA holds no introns, so bacteria can express a human gene from it ~W:CDNA_library
+4 A library of it holds only the genes that the cell was expressing ~W:CDNA_library
+5 Reverse transcriptase makes it from an mRNA template ~M:D018076 N:C324
+! Genomic DNA, Messenger RNA, Plasmid, Okazaki fragment, Small interfering RNA, Mitochondrial DNA
+> A genomic library has introns and regulatory regions. A cDNA library lacks both. ~W:CDNA_library
+
+@ Plasmid
+1 It replicates on its own schedule ~W:Plasmid
+2 It holds few genes, none of them essential for normal growth ~O:microbiology/10-4-structure-and-function-of-cellular-genomes
+3 The anthrax and tetanus toxins are both encoded on one ~W:Bacillus_anthracis W:Clostridium_tetani
+4 The F factor is one, and it passes to other cells by conjugation ~O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering W:Fertility_factor_(bacteria)
+4 As a vector it usually carries an antibiotic resistance gene and a multiple cloning site ~O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering W:Plasmid
+5 A loop of bacterial DNA, separate from the chromosome, that often carries resistance genes ~W:Plasmid O:microbiology/10-4-structure-and-function-of-cellular-genomes
+5 It is a small ring of extrachromosomal DNA with its own origin of replication ~W:Plasmid N:C754
+! Transposon, Bacteriophage, Nucleoid, Integron, Pathogenicity island, Lysogenic prophage
+> R plasmids carry genes for antibiotic resistance and move between bacteria by conjugation. ~O:microbiology/11-6-how-asexual-prokaryotes-achieve-genetic-diversity W:Plasmid-mediated_resistance
+
+@ Molecular cloning
+1 It makes many copies of a chosen stretch of DNA ~W:Molecular_cloning W:Recombinant_DNA
+2 It usually brings together DNA from two different species ~W:Molecular_cloning
+3 E. coli is its usual host ~W:Molecular_cloning
+4 A blue-white screen picks out the colonies in which it worked ~W:Blue–white_screen
+4 It copies DNA inside living cells, whereas PCR does so in a test tube ~W:Recombinant_DNA
+4 The human insulin made by bacteria is a product of this method ~O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering
+5 A fragment is ligated into a vector, and a host cell then replicates it ~W:Molecular_cloning
+! PCR, Reproductive cloning, Southern blot, DNA sequencing, CRISPR-Cas9, Bacterial transduction
+> Cut, ligate, transform, select: the living host does the copying. ~W:Molecular_cloning
+
+@ Knockout mouse
+1 It serves as a model for human disease ~W:Knockout_mouse
+2 It is bred to learn the function of a known gene ~W:Knockout_mouse
+3 Its first generation is a chimera with patches of two coat colors ~W:Knockout_mouse
+3 Its making starts with embryonic stem cells that are put back into a blastocyst ~W:Knockout_mouse
+4 Lack of p53 in one of these gives a model related to Li-Fraumeni syndrome ~W:Knockout_mouse
+4 Homologous recombination swaps in a disrupted copy of a gene to create it ~N:C22491 W:Knockout_mouse
+5 A genetically modified animal in which researchers have inactivated one existing gene ~W:Knockout_mouse N:C14339
+! Nude mouse, Cloned animal, Humanized mouse, Xenograft model, Inbred mouse strain
+> Remove the gene and see what goes wrong: that points to what the gene normally does. ~W:Knockout_mouse
+
+@ Cre-lox recombination
+1 It is a laboratory tool to change genes in mice ~W:Floxing W:Cre-Lox_recombination
+2 It can delete, invert or move a stretch of DNA ~W:Cre-Lox_recombination
+2 It helps to circumvent embryonic lethality from systemic inactivation of a gene ~W:Cre-Lox_recombination
+4 Tamoxifen can serve as the switch that starts it at a chosen time ~W:Cre-Lox_recombination
+4 Its parts come from bacteriophage P1 ~W:Cre-Lox_recombination W:Cre_recombinase
+4 It removes a gene in one cell type only, thanks to a cell-specific promoter ~W:Cre-Lox_recombination W:Floxing
+5 A recombinase cuts out the DNA between two 34-base-pair sites ~W:Cre-Lox_recombination W:Floxing
+! CRISPR-Cas9, RNA interference, Zinc finger nuclease, Homologous recombination, Transposon mutagenesis
+> Sites in the same direction: the DNA between them is cut out. Opposite directions: it is flipped. ~W:Cre-Lox_recombination
+
+@ Electron microscopy
+1 It provides information about the structure of a specimen ~N:C16854
+2 It showed viruses for the first time ~W:Virology
+3 In its transmission form the specimen must be very thin, dehydrated and in a vacuum ~O:microbiology/2-3-instruments-of-microscopy
+4 It is stained with heavy metals such as lead or uranium for contrast ~W:Electron_microscope
+4 It reveals the loss of foot processes in minimal change disease ~W:Minimal_change_disease
+4 It separates the lamina lucida from the lamina densa of a basement membrane ~W:Basement_membrane
+5 Its resolution is about 0.1 nm, against about 200 nm for light ~W:Electron_microscope
+! Light microscopy, Immunofluorescence, Phase-contrast microscopy, Confocal microscopy, Darkfield microscopy
+> Transmission looks through a thin slice. Scanning shows the surface in three dimensions. ~N:C78813 O:microbiology/2-3-instruments-of-microscopy

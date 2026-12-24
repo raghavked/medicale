@@ -1,0 +1,273 @@
+@ Citrate synthase
+1 A nuclear gene encodes it, but it works in the mitochondrial matrix ~W:Citrate_synthase
+1 A high NADH to NAD ratio slows it ~W:Citrate_synthase W:Citric_acid_cycle
+2 Its activity in skeletal muscle climbs with endurance training ~W:Citrate_synthase
+3 Lab marker for how many intact mitochondria a tissue holds ~W:Citrate_synthase
+3 Succinyl-CoA resembles its substrate acetyl-CoA and competes with it ~W:Citrate_synthase
+4 Turns fluoroacetyl-CoA into the poison that then jams aconitase ~W:Sodium_fluoroacetate W:Fluorocitric_acid
+5 Joins acetyl-CoA to oxaloacetate to open the Krebs cycle ~W:Citrate_synthase O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+! Aconitase, Isocitrate dehydrogenase, ATP citrate lyase, Pyruvate carboxylase, Alpha-ketoglutarate dehydrogenase
+> Citrate synthase starts the Krebs cycle: acetyl-CoA plus oxaloacetate gives citrate, and NADH, ATP and succinyl-CoA hold it back. ~W:Citrate_synthase
+
+@ Fatty acid synthase
+1 Works in the cytosol rather than the mitochondria ~W:Fatty_acid_synthesis
+2 Feeding and insulin raise its transcription through SREBP-1c ~W:Fatty_acid_synthase
+2 Overproduced in breast and gastric cancers, where it signals a worse outlook ~W:Fatty_acid_synthase
+3 One long polypeptide carries seven domains, and two copies pair up ~W:Fatty_acid_synthase
+3 A phosphopantetheine arm on its carrier domain holds the growing chain ~W:Phosphopantetheine W:Fatty_acid_synthase
+4 Uses NADPH to strip the beta-keto group after each round of lengthening ~W:Fatty_acid_synthase
+4 Malonyl-CoA supplies the carbon units that it adds to its chain ~W:Fatty_acid_synthase
+5 Its main product is palmitate, a saturated 16-carbon chain ~W:Fatty_acid_synthase
+! Acetyl-CoA carboxylase, ATP citrate lyase, HMG-CoA reductase, Carnitine palmitoyltransferase I, Hormone-sensitive lipase
+> Fatty acid synthase builds palmitate (C16:0) from acetyl-CoA and malonyl-CoA, and NADPH pays for the reductions. ~W:Fatty_acid_synthase
+
+@ Citrate shuttle
+1 Plays a large part in fat production by the liver ~W:Citrate_malate_shuttle
+2 Carriers of the SLC25 family move its intermediates across the inner membrane ~W:Citrate_malate_shuttle
+2 Leaves oxaloacetate in the cytosol, which the liver can turn into glucose ~W:Fatty_acid_synthesis
+3 Brings the cytosol NADPH as well as carbon for building lipid ~W:Citrate_malate_shuttle
+4 Needed because the inner mitochondrial membrane does not let acetyl-CoA through ~W:Citrate_malate_shuttle
+4 The compound it exports also switches on acetyl-CoA carboxylase ~W:Citrate_malate_shuttle
+4 An ATP-using lyase in the cytosol splits its cargo into acetyl-CoA and oxaloacetate ~W:Fatty_acid_synthesis
+5 Moves acetyl-CoA carbon out of the mitochondria for fatty acid synthesis ~W:Citrate_malate_shuttle W:Fatty_acid_synthesis
+! Carnitine shuttle, Malate-aspartate shuttle, Glycerol-3-phosphate shuttle, Cori cycle, Alanine cycle
+> Acetyl-CoA cannot cross the inner mitochondrial membrane, so it leaves as citrate and is freed again in the cytosol to make fat. ~W:Citrate_malate_shuttle W:Fatty_acid_synthesis
+
+@ Hepatic lipase
+1 Splits triglyceride and releases free fatty acids ~W:Hepatic_lipase
+2 Heparan sulfate proteoglycans hold it on endothelial cells ~W:Hepatic_lipase
+3 Androgens raise its activity and estrogens lower it ~W:Reverse_cholesterol_transport
+3 HDL binds it in the bloodstream and keeps it inactive ~W:Hepatic_lipase
+3 Recessive loss leaves both triglycerides and HDL cholesterol high ~H:OMIM:614025 W:Hepatic_lipase
+4 Mediates the uptake of HDL2 particles ~W:Reverse_cholesterol_transport
+5 One of its principal jobs is turning IDL into LDL ~W:Hepatic_lipase
+! Pancreatic lipase, Hormone-sensitive lipase, Lecithin-cholesterol acyltransferase, Lysosomal acid lipase, Cholesteryl ester transfer protein
+> Hepatic lipase takes triglyceride out of IDL, and what remains is LDL. ~W:Hepatic_lipase
+
+@ Cholesteryl ester transfer protein
+1 Does its work in the plasma ~W:Cholesteryl_ester_transfer_protein
+1 Its gene lies on chromosome 16 ~W:Cholesteryl_ester_transfer_protein
+2 Helps lipid from the peripheral tissues get back to the liver ~W:Reverse_cholesterol_transport
+3 Elaidic acid from the diet raises its activity ~W:Cholesteryl_ester_transfer_protein W:Oleic_acid
+3 Mutations in its gene raise HDL levels and pass on as a dominant trait ~H:OMIM:143470 D:0111369
+4 Drugs that block it raise HDL and lower LDL ~W:CETP_inhibitor N:C75251
+4 Torcetrapib blocked it and raised HDL, but the trial saw more deaths ~W:CETP_inhibitor W:Cholesteryl_ester_transfer_protein
+5 Exchanges triglyceride from VLDL for another neutral lipid from HDL ~W:Cholesteryl_ester_transfer_protein
+! Lecithin-cholesterol acyltransferase, Hepatic lipase, Lipoprotein lipase, ABCA1 transporter, Microsomal triglyceride transfer protein
+> CETP trades HDL's cholesteryl esters for triglyceride from VLDL. Blocking it raises HDL, but trials mostly disappointed. ~W:Cholesteryl_ester_transfer_protein W:CETP_inhibitor
+
+@ Apolipoprotein A-I
+1 Tends to be low in atherosclerotic patients ~M:D001054
+2 Mutations in its gene can cause a hereditary systemic amyloidosis ~H:OMIM:620657 N:C116418
+3 A rare variant called Milano gives strong protection against atherosclerosis ~W:High-density_lipoprotein
+3 Undetectable serum levels go with xanthomas, corneal opacities and premature coronary atherosclerosis ~D:0080958 H:ORPHA:425
+3 Modulates the activity of lecithin cholesterol acyltransferase ~M:D001054
+4 Absent or barely present in the plasma in Tangier disease ~M:D001054 H:OMIM:205400
+5 On HDL, it takes up the cholesterol that ABCA1 moves out of cells ~W:Reverse_cholesterol_transport W:Tangier_disease
+5 The major protein of HDL particles ~W:Reverse_cholesterol_transport
+! Apolipoprotein B-100, Apolipoprotein B-48, Apolipoprotein C-II, Apolipoprotein E, Lipoprotein(a)
+> ApoA-I is the main HDL protein: it accepts cholesterol from ABCA1 so that HDL can carry it back to the liver. ~W:Reverse_cholesterol_transport
+
+@ Galactose
+1 A six-carbon sugar with an aldehyde group ~M:D005690 W:Galactose
+1 About 65% as sweet as table sugar ~W:Galactose
+2 SGLT1 takes it up from the gut along with sodium ~N:C77168 W:Glucose-galactose_malabsorption
+3 The usual sugar in animal cerebrosides ~M:D002554
+4 In excess it is reduced to dulcitol, which swells the lens ~W:Galactosemic_cataract
+4 Differs from glucose only in its layout at carbon 4 ~W:Galactose
+4 The Leloir pathway converts it to a form of glucose ~W:Galactose W:Leloir_pathway
+5 With glucose, it makes up milk sugar ~W:Galactose
+! Fructose, Glucose, Mannose, Sorbitol, Xylose
+> Galactose is the C-4 epimer of glucose. When its breakdown fails, aldose reductase makes galactitol, which swells the lens. ~W:Galactose W:Galactosemic_cataract
+
+@ Galactokinase
+1 Its gene lies on chromosome 17 ~W:Galactokinase_deficiency
+2 Spends one ATP on each sugar molecule that it handles ~W:Galactokinase
+2 Without it, a sugar alcohol builds up in the lens and pulls in water ~W:Galactokinase
+2 Belongs to the same enzyme superfamily as mevalonate kinase ~W:Galactokinase
+3 Carriers of one faulty copy may be prone to cataracts before old age ~W:Galactokinase_deficiency
+4 Its deficiency gives infants cataracts with few other problems ~W:Galactokinase_deficiency
+4 Its phosphorylated product goes next to a uridylyltransferase ~W:Leloir_pathway W:Galactokinase_deficiency
+5 Runs the first committed step of the Leloir pathway ~W:Galactokinase
+! Fructokinase, Hexokinase, Glucokinase, Galactose-1-phosphate uridylyltransferase, Aldolase B
+> Galactokinase deficiency is the mild one: cataracts, but none of the severe early illness of classic galactosemia. ~W:Galactokinase_deficiency
+
+@ Glycogen debranching enzyme
+1 Helps draw on the glucose stores of muscle and liver ~W:Glycogen_debranching_enzyme
+2 Its deficiency brings high triglycerides and short stature ~H:ORPHA:366
+3 One protein holds two active sites that work independently ~W:Glycogen_debranching_enzyme
+3 Infants who lack it have low blood sugar, and muscle disease follows later ~W:Glycogen_storage_disease_type_III
+4 Steps in when phosphorylase stalls four glucose units from a side chain ~W:Glycogen_debranching_enzyme
+4 Encoded by the AGL gene ~W:Glycogen_debranching_enzyme H:ORPHA:366
+5 Shifts three glucose units to a nearby chain, then cuts the alpha-1,6 bond ~W:Glycogen_debranching_enzyme
+5 Limit dextrins pile up in the cytosol when it is missing ~W:Glycogen_storage_disease_type_III M:D006010
+! Glycogen branching enzyme, Glycogen phosphorylase, Glycogen synthase, Glucose-6-phosphatase, Lysosomal acid maltase
+> Phosphorylase stops four glucose units short of a branch. The debranching enzyme clears the stub, and Cori disease is its loss. ~W:Glycogen_debranching_enzyme W:Glycogen_storage_disease_type_III
+
+@ Glycogen branching enzyme
+1 Its gene lies on the short arm of chromosome 3 ~W:Glycogen_branching_enzyme
+2 Deficiency can cause hypotonia, failure to thrive and dilated cardiomyopathy ~H:ORPHA:367
+3 Gives phosphorylase many terminal residues, so glucose can be released fast ~W:Glycogen_branching_enzyme
+3 Its classic deficiency ends in cirrhosis and death within five years ~W:Glycogen_storage_disease_type_IV
+3 Makes its product more soluble and lowers its osmotic strength ~W:Glycogen_branching_enzyme
+4 Without it, very long straight glucose chains precipitate in the liver ~W:Glycogen_storage_disease_type_IV
+4 Its gene is also mutated in adult polyglucosan body disease ~W:Glycogen_branching_enzyme
+5 Deficient in Andersen disease ~W:Glycogen_branching_enzyme W:Glycogen_storage_disease_type_IV
+5 Makes the alpha-1,6 links during glucose storage, which the synthase cannot do ~W:Glycogen_branching_enzyme
+! Glycogen debranching enzyme, Glycogen synthase, Glycogen phosphorylase, Lysosomal acid maltase, Glucose-6-phosphatase
+> Synthase makes the alpha-1,4 links and the branching enzyme the alpha-1,6 links. Lose the second and long chains scar the liver. ~W:Glycogen_branching_enzyme W:Glycogen_storage_disease_type_IV
+
+@ Ribose-5-phosphate
+1 Glucose is the sugar that cells start from to make it ~W:Ribose-phosphate_diphosphokinase
+1 Arises in the cytosol of human cells ~W:Pentose_phosphate_pathway
+2 Comes from the pathway that also gives red cells their NADPH ~W:Pentose_phosphate_pathway
+3 A five-carbon aldose that an isomerase makes from its ketose twin ~W:Ribose-5-phosphate_isomerase W:Transketolase
+4 Transketolase adds two carbons to it, giving a seven-carbon sugar ~W:Transketolase
+4 Its activated form supplies purines, pyrimidines, NAD and histidine ~W:Ribose-phosphate_diphosphokinase
+5 PRPP synthetase transfers pyrophosphate from ATP onto it ~W:Ribose-phosphate_diphosphokinase M:D012268
+! Ribulose-5-phosphate, Xylulose-5-phosphate, Erythrose-4-phosphate, Glucose-6-phosphate, Sedoheptulose-7-phosphate
+> The pentose phosphate pathway yields NADPH for reductions and ribose-5-phosphate for nucleotides. ~W:Pentose_phosphate_pathway
+
+@ Malate-aspartate shuttle
+1 Blocking it slowed the growth of breast cancer cells ~W:GOT2
+2 Exists because the inner mitochondrial membrane keeps NADH out ~W:GOT2 W:Glycolysis
+2 Helps to renew the cytosolic NAD that glycolysis needs ~W:Glycolysis
+2 One of its enzymes needs pyridoxal phosphate ~W:GOT2
+3 A calcium-activated carrier that swaps two amino acids takes part in it ~W:Citrin
+4 Yields 2.5 ATP for each cytosolic NADH ~W:Cellular_respiration
+4 The carrier lost in type II citrullinemia belongs to it ~W:Citrin N:C190628
+5 Reduced oxaloacetate carries electrons into the matrix and passes them to NAD there ~W:Glycolysis
+! Glycerol-3-phosphate shuttle, Carnitine shuttle, Citrate shuttle, Cori cycle, Alanine cycle
+> The malate-aspartate shuttle hands its electrons to NAD in the matrix (2.5 ATP). The glycerol phosphate shuttle uses FAD (1.5 ATP). ~W:Cellular_respiration
+
+@ Glycerol-3-phosphate shuttle
+1 Passes on electrons from the NADH made in glycolysis ~W:Glycolysis
+2 Relies on two forms of one enzyme, one cytosolic and one mitochondrial ~W:Glycerol-3-phosphate_dehydrogenase
+2 Its enzyme also links carbohydrate metabolism with lipid metabolism ~W:Glycerol-3-phosphate_dehydrogenase
+3 The compound that carries its electrons does not enter the matrix ~W:Glycerol-3-phosphate_dehydrogenase
+4 Metformin is thought to block its mitochondrial enzyme ~W:Glycerol-3-phosphate_dehydrogenase
+4 Yields only 1.5 ATP for each cytosolic NADH ~W:Cellular_respiration
+5 Donates its electrons to FAD at the inner mitochondrial membrane ~W:Glycolysis W:Cellular_respiration
+5 Its cytosolic step oxidizes NADH and reduces a form of dihydroxyacetone ~W:Glycerol-3-phosphate_dehydrogenase
+! Malate-aspartate shuttle, Carnitine shuttle, Citrate shuttle, Cori cycle, Alanine cycle
+> Cytosolic NADH reduces dihydroxyacetone phosphate, and the electrons end up on FAD: 1.5 ATP instead of 2.5. ~W:Glycolysis W:Cellular_respiration
+
+@ Alanine cycle
+1 Runs between skeletal muscle and the liver ~W:Cahill_cycle
+2 Supplies energy-starved muscle with sugar during long fasts ~W:Cahill_cycle
+3 Breakdown of branched-chain amino acids in muscle feeds it ~W:Cahill_cycle
+3 Spares NADH, because no lactate is formed ~W:Cahill_cycle
+4 Nets less ATP than shuttling lactate would, since removal of urea costs energy ~W:Cahill_cycle
+4 Carries toxic ammonium out of muscle in a harmless form ~W:Cahill_cycle
+5 The transaminase ALT runs it in muscle and again, in reverse, in the liver ~W:Cahill_cycle W:Alanine_transaminase
+5 Pyruvate takes on an amino group in muscle and gives it up in the liver ~W:Cahill_cycle W:Alanine
+! Cori cycle, Urea cycle, Malate-aspartate shuttle, Glutamate-glutamine cycle, Purine nucleotide cycle
+> The Cori cycle ships lactate. The alanine cycle ships pyruvate plus nitrogen, so the liver has to make urea as well as glucose. ~W:Cahill_cycle
+
+@ Complex I
+1 Sits in the inner mitochondrial membrane ~W:Oxidative_phosphorylation W:NDUFV2
+2 Nuclear and mitochondrial genes both encode its subunits ~W:Oxidative_phosphorylation D:0060536
+2 One of the main places where stray electrons turn oxygen into superoxide ~W:Electron_transport_chain
+2 Its defects can show up as Leigh syndrome or Leber optic neuropathy ~D:0060536
+3 Metformin inhibits it, which raises the ratio of AMP to ATP ~N:C29251
+4 Passes electrons through FMN and then iron-sulfur clusters ~W:Respiratory_complex_I
+4 Rotenone stops its electrons from reaching ubiquinone ~W:Rotenone M:D042967
+4 MPP+ blocks it and kills dopamine neurons of the substantia nigra ~W:MPTP
+5 Pumps four protons for each NADH that it oxidizes ~W:Respiratory_complex_I
+! Complex II, Complex III, Complex IV, ATP synthase, Cytochrome c
+> Complex I takes electrons from NADH by way of FMN. Rotenone and MPP+ block it, and both can cause parkinsonism. ~W:Respiratory_complex_I W:MPTP
+
+@ Coenzyme Q
+1 Active in the inner mitochondrial membrane ~W:Oxidative_phosphorylation
+2 Also functions as an endogenous antioxidant ~N:C916
+2 Holds two electrons at once, while cytochrome c holds one ~W:Oxidative_phosphorylation
+3 Inherited lack of it is a cause of recessive ataxia ~H:ORPHA:139485
+4 Statins lower its level because the mevalonate pathway makes it ~W:Statin W:Mevalonate_pathway
+4 Atovaquone imitates it and competes with it for electrons ~O:microbiology/14-4-mechanisms-of-other-antimicrobial-drugs
+4 Fat-soluble electron carrier that drifts freely within its membrane ~W:Oxidative_phosphorylation M:D014451
+5 Collects electrons from complexes I and II and hands them to complex III ~W:Electron_transport_chain
+! Cytochrome c, NAD, FAD, Vitamin E, Lipoic acid
+> Coenzyme Q ferries electrons from complexes I and II to complex III. Statins cut its supply along with cholesterol. ~W:Electron_transport_chain W:Statin
+
+@ Oligomycin
+1 A natural product of Streptomyces ~W:Oligomycin M:D009840
+1 Has a large lactone ring, which makes it a macrolide ~M:D009840
+2 Lactate climbs in the blood of rats that are given it ~W:Oligomycin
+3 A little electron flow persists despite it, because protons leak back ~W:Oligomycin
+4 Stalls respiration by letting the proton gradient grow too steep to pump against ~W:Oxidative_phosphorylation
+4 The "o" in the FO part of an enzyme stands for its binding ~W:ATP_synthase
+5 Plugs the proton channel of ATP synthase ~W:Oligomycin
+! Rotenone, Antimycin A, Cyanide, 2,4-Dinitrophenol, Carbon monoxide
+> Oligomycin blocks the FO proton channel, so the gradient backs up and electron flow slows. Uncouplers do the reverse. ~W:Oligomycin W:Oxidative_phosphorylation
+
+@ AMP-activated protein kinase
+1 Built from three different subunits ~W:AMP-activated_protein_kinase
+2 Its activity rises in working muscle ~W:AMP-activated_protein_kinase
+3 Lowers malonyl-CoA, so more fatty acid is burned ~W:AMP-activated_protein_kinase
+3 Mutation of its gamma-2 subunit thickens the heart and causes Wolff-Parkinson-White syndrome ~W:PRKAG2
+4 The tumor suppressor LKB1 phosphorylates it and turns it on ~W:AMP-activated_protein_kinase W:STK11
+4 Brings GLUT4 to the surface of muscle cells during exercise ~W:AMP-activated_protein_kinase
+4 Metformin turns it on, and the liver then makes less glucose ~W:Metformin N:C29251
+5 Shuts off acetyl-CoA carboxylase and HMG-CoA reductase when cell energy is low ~W:PRKAG3 W:PRKAG2
+! Protein kinase A, mTOR, Akt, Protein kinase C, Phosphoinositide 3-kinase
+> AMPK answers low cellular energy: it inhibits synthesis of fatty acids and cholesterol and activates uptake and oxidation of glucose and fatty acids. ~W:AMP-activated_protein_kinase W:PRKAG2
+
+@ Lipoic acid
+1 The human body makes it in small amounts ~N:C61595
+2 One of five cofactors that the pyruvate and alpha-ketoglutarate dehydrogenase complexes share ~W:Oxoglutarate_dehydrogenase_complex
+2 Rides on a lysine of its enzyme through a covalent bond ~W:Biotin_attachment_domain
+3 Regenerates vitamins C and E and glutathione ~N:C61595
+4 An eight-carbon acid bridged by two sulfurs ~M:D008063
+4 Its disulfide opens to take a two-carbon unit from thiamine pyrophosphate ~O:organic-chemistry/29-6-conversion-of-pyruvate-to-acetyl-coa W:Dihydrolipoyl_transacetylase
+5 Arsenic knocks out this cofactor, so pyruvate dehydrogenase fails ~W:Arsenic
+! Thiamine pyrophosphate, Biotin, Coenzyme A, FAD, NAD
+> Lipoic acid passes the acetyl group from thiamine pyrophosphate to CoA in pyruvate dehydrogenase, and arsenic blocks it. ~O:organic-chemistry/29-6-conversion-of-pyruvate-to-acetyl-coa W:Arsenic
+
+@ Coenzyme A
+1 Around 4% of cellular enzymes use it ~W:Coenzyme_A
+1 Serves both building and breakdown pathways ~W:Coenzyme_A
+2 Contains adenosine, like NAD and FAD ~N:C384 O:organic-chemistry/28-0-why-this-chapter
+2 One of the cofactors of the pyruvate dehydrogenase complex ~W:Oxoglutarate_dehydrogenase_complex
+3 Arsenic binds to its thiol ~W:Arsenic
+4 Its sulfhydryl end carries acyl groups as thioesters ~W:Coenzyme_A
+4 Set free when citrate forms from oxaloacetate ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism W:Citrate_synthase
+4 Must be joined to a fatty acid before carnitine palmitoyltransferase can act on it ~W:Coenzyme_A
+5 Made from vitamin B5, cysteine and ATP ~W:Coenzyme_A
+! Biotin, Thiamine pyrophosphate, NAD, FAD, Tetrahydrofolate
+> Vitamin B5 (pantothenate) becomes coenzyme A, whose thiol carries acetyl and other acyl groups. ~W:Coenzyme_A
+
+@ Glutamate dehydrogenase
+1 Found inside the mitochondria ~W:Glutamate_dehydrogenase
+2 Its serum level rises when the liver is damaged ~W:Glutamate_dehydrogenase
+2 Releases ammonia that goes on to the urea cycle ~W:Glutamate_dehydrogenase
+3 Works with either NAD or NADP ~W:Glutamate_dehydrogenase
+3 Weak affinity for ammonia keeps it from running backward in the body ~W:Glutamate_dehydrogenase
+4 Activating mutations cause protein-induced hypoglycemia with hyperammonemia ~N:C131832 H:ORPHA:35878
+4 Leucine activates it and GTP inhibits it ~W:Glutamate_dehydrogenase
+5 Strips the nitrogen from an amino acid, leaving alpha-ketoglutarate and free ammonia ~W:Glutamate_dehydrogenase M:D005969
+! Glutaminase, Glutamine synthetase, Alanine aminotransferase, Aspartate aminotransferase, Carbamoyl phosphate synthetase I
+> Transaminases only move nitrogen around. Glutamate dehydrogenase sets it free as ammonia for the urea cycle. ~W:Glutamate_dehydrogenase W:Cahill_cycle
+
+@ Glutamine
+1 Has a polar side chain without a charge ~W:Glutamine
+2 Dispensable in health, but needed from food in severe illness ~W:Glutamine
+3 Muscle accounts for about 90% of its synthesis ~W:Glutamine
+3 Intestinal cells and activated immune cells consume it eagerly ~W:Glutamine
+4 The most abundant free amino acid in human blood ~W:Glutamine
+4 Taken by mouth, it reduces severe complications of sickle cell disease ~W:Glutamine
+4 Astrocytes make it out of ammonia, and in liver failure the excess makes them swell ~W:Hepatic_encephalopathy
+5 The kidney draws ammonium from it to excrete acid in chronic acidosis ~W:Glutaminase W:Glutamine
+! Glutamate, Asparagine, Alanine, Aspartate, Glycine
+> Glutamine is the body's nitrogen carrier: astrocytes load ammonia onto it, and the acidotic kidney takes ammonium off it. ~M:D005973 W:Hepatic_encephalopathy W:Glutaminase
+
+@ Arginase
+1 Most active in liver cells ~W:Arginase W:Argininemia
+2 Needs two manganese ions at its active site ~W:Arginase
+2 Its inherited deficiency can be shown by reduced activity in erythrocytes ~H:OMIM:207800
+3 When the liver isoform is deficient, a kidney isoform compensates somewhat ~W:Arginase
+3 People who lack it tend to outlive those with other urea cycle defects ~W:Arginase
+4 Children who lack it develop progressive spasticity and developmental delay ~H:ORPHA:90 N:C84568
+4 M2 macrophages express it, which starves nitric oxide synthase ~W:Macrophage W:Adipose_tissue_macrophages W:Arginase
+5 Releases urea and regenerates ornithine ~W:Arginase M:D001119
+! Argininosuccinate lyase, Argininosuccinate synthetase, Ornithine transcarbamylase, Carbamoyl phosphate synthetase I, N-Acetylglutamate synthase
+> Arginase ends the urea cycle: arginine becomes urea and ornithine. Its loss causes spasticity with a high arginine level. ~W:Arginase N:C84568

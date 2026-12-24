@@ -1,5 +1,5 @@
 @tw8_tumor_company | path | neuro.tumor | H
-Primary CNS lymphoma: Epstein-Barr virus | Mostly in people with AIDS | Large B cells | Vitreous biopsy can show it
+Primary CNS lymphoma: Epstein-Barr virus | CD4 count near 50 in AIDS | Large B cells | Vitreous biopsy can show it
 Hemangioblastoma: Von Hippel-Lindau disease | Erythropoietin secretion | Enhancing nodule on a wall | Found in the retina as well
 Germinoma: Pineal region | Same histology as seminoma | Suprasellar midline mass | Large cells, clear cytoplasm
 Brain metastasis: Most common brain cancer | Lung is a leading source | Spread of a melanoma | Seen years after breast cancer
@@ -9,25 +9,25 @@ Brain metastasis: Most common brain cancer | Lung is a leading source | Spread o
 @tw8_tumor_midline | path | neuro.tumor | L
 Colloid cyst: Roof of the third ventricle | Blocks the foramen of Monro | Gelatinous material | Intermittent symptoms
 Choroid plexus papilloma: Makes too much CSF | Lateral ventricle of a child | Fourth ventricle of an adult | Fibrovascular fronds
-Neurofibromatosis type 2: Merlin is lost | Bilateral hearing loss | Juvenile cataracts | Several meningiomas
+NF2-related schwannomatosis: Merlin is lost | Bilateral hearing loss | Juvenile cataracts | Several meningiomas
 Chordoma: Notochord remnant | Sacrococcygeal mass | Physaliphorous cells | Malignant bone tumor
 > Both ventricular masses cause hydrocephalus. The cyst plugs the way out of the lateral ventricles; the papilloma also overproduces the fluid.
-~ W:Colloid_cyst N:C3947 W:Choroid_plexus_papilloma N:C3698 W:Neurofibromatosis_type_II H:OMIM:101000 N:C2947 M:D002817 N:C178563
+~ W:Colloid_cyst N:C3947 W:Choroid_plexus_papilloma N:C3698 W:Neurofibromatosis_type_II H:OMIM:101000 H:ORPHA:637 N:C2947 M:D002817 N:C178563
 
 @tw8_stroke_headache | path | neuro.stroke | H
 Subarachnoid hemorrhage: Thunderclap headache | Yellow cerebrospinal fluid | Nimodipine | Vasospasm days later
 Lacunar infarct: Small penetrating artery | Lipohyalinosis | Small cavity in deep brain | Microatheroma
 Cerebral venous sinus thrombosis: Empty delta sign | Birth control pills | Untreated mastoiditis | Weeks after childbirth
-Transient ischemic attack: Brief blindness in one eye | Gone within 24 hours | Warning sign of a stroke | No persistent deficit
+Transient ischemic attack: Brief blindness in one eye | Usually over within an hour | Warning sign of a stroke | No persistent deficit
 > A sudden headache can be an aneurysm or a clotted sinus. The pill, the weeks after a birth and an empty delta sign point to the vein.
-~ W:Subarachnoid_hemorrhage W:Xanthochromia W:Nimodipine W:Vasospasm M:D059409 W:Lipohyalinosis W:Stroke W:Empty_delta_sign W:Combined_oral_contraceptive_pill M:D020227 W:Great_cerebral_vein W:Amaurosis_fugax N:C50781 W:Carotid_artery_stenosis
+~ W:Subarachnoid_hemorrhage W:Xanthochromia W:Nimodipine W:Vasospasm M:D059409 W:Lipohyalinosis W:Stroke W:Empty_delta_sign W:Combined_oral_contraceptive_pill M:D020227 W:Great_cerebral_vein W:Amaurosis_fugax N:C50781 W:Carotid_artery_stenosis M:D002546
 
 @tw8_stroke_young | path gen | neuro.stroke | L
 Moyamoya disease: Puff of smoke on angiography | Netlike collateral arteries | RNF213 variant | Surgical bypass
 CADASIL: NOTCH3 mutation | Adult-onset migraine with aura | Granular osmiophilic deposits | Autosomal dominant
 MELAS: Ragged-red fibers | Passed on only by the mother | MT-TL1 gene mutation | Lactic acidosis
 Sickle cell disease: Transcranial Doppler screening | Prophylactic transfusion | Dactylitis in infancy | Autosomal recessive
-> All four can cause a stroke before old age. In MELAS the lesions do not follow an artery, because the fault is in the mitochondria and not in the vessels.
+> All four can cause a stroke before old age. In MELAS the lesions do not follow an artery's territory: the fault is in the mitochondria, and no vessel is blocked.
 ~ M:D009072 W:Moyamoya_disease W:CADASIL M:D046589 W:MELAS_syndrome M:D017241 W:Sickle_cell_disease W:Transfusion_therapy_(Sickle-cell_disease)
 
 @tw8_stroke_deep | anat path | neuro.stroke | H
@@ -36,7 +36,7 @@ Infarct of the thalamus: Dejerine-Roussy syndrome | Numbness turns into burning 
 Infarct of the midbrain: Weber syndrome | Benedikt syndrome | Upward gaze palsy | Eyelid retraction
 Infarct of the subthalamic nucleus: Flinging of one arm | Excites the globus pallidus | Contralateral hemiballismus | Part of the indirect pathway
 > Weakness alone fits the internal capsule. Weakness with a third nerve palsy on the other side moves the lesion to the midbrain.
-~ M:D020772 M:D020531 W:Lenticulostriate_arteries W:Anterior_choroidal_artery W:Hemiparesis W:Dejerine–Roussy_syndrome W:Weber's_syndrome W:Benedikt_syndrome W:Parinaud's_syndrome W:Hemiballismus W:Basal_ganglia
+~ M:D020772 M:D020531 W:Lenticulostriate_arteries W:Anterior_choroidal_artery W:Hemiparesis W:Dejerine–Roussy_syndrome W:Weber's_syndrome W:Benedikt_syndrome W:Parinaud's_syndrome W:Hemiballismus W:Basal_ganglia O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system
 
 @tw8_stroke_cells | path histo | neuro.stroke | H
 Event in the first minutes of ischemia: ATP levels drop | Ion pumps fail | Massive glutamate release | Calcium enters the neuron
@@ -57,13 +57,13 @@ C8 root: Numb little finger | Weak finger flexion | Exits below C7 vertebra | Lo
 @tw8_cord_acute | path | neuro.cord | H
 Spinal epidural abscess: Pus outside the dura | Intravenous drug use | Staphylococcus aureus | Spread from vertebral bone
 Transverse myelitis: Band-like trunk sensation | Neuromyelitis optica | Herpes zoster infection | Demyelination after infection
-Central cord syndrome: Weakness in arms, not legs | Neck hyperextension | Cervical spondylosis | Suspended sensory loss
+Central cord syndrome: Greater motor loss in arms | Neck hyperextension | Cervical spondylosis | Suspended sensory loss
 Neurogenic shock: Hypotension with bradycardia | Warm, flushed skin | Loss of sympathetic tone | Blood pooling in the limbs
 > Bleeding gives a fast pulse and cold skin. A slow pulse and warm skin say the sympathetic outflow has been cut.
 ~ W:Epidural_abscess M:D020802 W:Vertebral_osteomyelitis W:Transverse_myelitis D:0080743 M:D009188 W:Central_cord_syndrome W:Neurogenic_shock
 
 @tw8_nerve_cranial | anat | neuro.nerve | H
-Olfactory nerve (I) lesion: Ethmoid fracture | Kallmann syndrome | Danger from gas leaks | Frontal lobe tumor
+Loss of smell (nerve I): Ethmoid fracture | Kallmann syndrome | Danger from gas leaks | Frontal lobe tumor
 Trochlear nerve (IV) lesion: Double vision on the stairs | Compensatory head tilt | Superior oblique weakness | Images separated vertically
 Glossopharyngeal nerve (IX) lesion: Less saliva from the parotid | Stylopharyngeus paralysis | No carotid sinus signal | Posterior tongue taste loss
 Hypoglossal nerve (XII) lesion: Tongue deviates when stuck out | "Bag of worms" at rest | Genioglossus paralysis | Wasting of half the tongue
@@ -88,7 +88,7 @@ Carpal tunnel syndrome: Phalen maneuver | Acromegaly | Untreated hypothyroidism 
 
 @tw8_nerve_poly | path | neuro.nerve | H
 Miller Fisher syndrome: Anti-GQ1b antibody | Ataxia with ophthalmoplegia | Paralysis that descends | Limb strength mostly kept
-Chronic demyelinating (CIDP): Worsens for more than 8 weeks | Prednisone can help | Antibody to neurofascin-155 | Can relapse
+Chronic demyelinating (CIDP): Worsens for more than 8 weeks | Prednisone can help | Proximal and distal weakness | Can relapse
 Charcot-Marie-Tooth disease: PMP22 duplication | High arches and hammertoes | "Stork leg" wasting | Connexin 32 mutation
 Diabetic neuropathy: Damaged vasa nervorum | Gastroparesis | Sorbitol pathway | Foot ulcers and Charcot joint
 > Tempo sorts these out: Miller Fisher takes days, CIDP months, Charcot-Marie-Tooth decades. Foot deformity from childhood says inherited.
@@ -106,14 +106,14 @@ Drug-induced parkinsonism: Haloperidol | Metoclopramide | Tends not to worsen | 
 Amyotrophic lateral sclerosis: Riluzole | SOD1 mutation | C9orf72 repeat | Atrophy with hyperreflexia
 Spinal muscular atrophy: Nusinersen | Limpness in an infant | SMN1 deletion | Frog-leg position
 Duchenne muscular dystrophy: Gowers sign | Pseudohypertrophy of calves | High creatine kinase | X-linked inheritance
-Myotonic dystrophy: Cataracts and early balding | CTG repeat | Muscles are slow to relax | DMPK gene
+Myotonic dystrophy type 1: Cataracts and early balding | CTG repeat | Muscles are slow to relax | DMPK gene
 > Two of these come from repeat expansions: C9orf72 in amyotrophic lateral sclerosis and CTG in myotonic dystrophy. Only the first gives upper motor neuron signs.
 ~ W:ALS M:D000690 W:Spinal_muscular_atrophy W:Duchenne_muscular_dystrophy N:C75482 W:Myotonic_dystrophy M:D009223
 
 @tw8_degen_moves | path | neuro.degen | H
 Is a dystonia: Writer's cramp | Torticollis | Oculogyric crisis | Blepharospasm
 Is a form of myoclonus: Hiccup | Hypnic jerk | Post-hypoxic action jerks | Creutzfeldt-Jakob jerks
-Is a common tic: Throat clearing | Sniffing | Repeated blinking | Echolalia
+Is a tic in Tourette syndrome: Throat clearing | Sniffing | Repeated blinking | Echolalia
 Can cause chorea: Streptococcal infection | Levodopa | Pregnancy | Thyrotoxicosis
 > Blinking can be either: a tic comes after an urge and can be held back for a while, while blepharospasm is a sustained contraction that forces the lids shut.
 ~ W:Dystonia W:Spasmodic_torticollis W:Blepharospasm W:Hiccup W:Hypnic_jerk W:Myoclonus W:Creutzfeldt–Jakob_disease W:Tourette_syndrome W:Chorea

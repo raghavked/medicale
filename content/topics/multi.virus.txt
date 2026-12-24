@@ -3,10 +3,10 @@ Epstein-Barr virus {ebv, hhv-4, human herpesvirus 4, epstein barr virus} | bug |
 Cytomegalovirus {cmv, hhv-5, human herpesvirus 5} | bug | micro | H | imm.hiv ob.newborn | -
 Herpes simplex virus 1 {hsv-1, hsv1, herpes simplex virus type 1, hhv-1, human herpesvirus 1} | bug | micro | H | neuro.infect skin.infect | -
 Herpes simplex virus 2 {hsv-2, hsv2, herpes simplex virus type 2, hhv-2, human herpesvirus 2} | bug | micro | H | female.infect male.infect ob.newborn | -
-Varicella-zoster virus {vzv, varicella zoster virus, hhv-3, human herpesvirus 3} | bug | micro | H | skin.infect neuro.infect | -
+Varicella-zoster virus {vzv, chickenpox virus, varicella zoster virus, hhv-3, human herpesvirus 3} | bug | micro | H | skin.infect neuro.infect | -
 Hepatitis B virus {hbv} | bug | micro | H | gi.infect | -
 Hepatitis C virus {hcv} | bug | micro | H | gi.infect | -
-Influenza virus {influenza a virus, influenza a, flu virus, influenzavirus} | bug | micro | H | pulm.lower pulm.upper | -
+Influenza virus {influenza, flu, flu virus, influenzavirus} | bug | micro | H | pulm.lower pulm.upper | -
 Human papillomavirus {hpv, papillomavirus, human papilloma virus} | bug | micro path | H | female.infect female.tumor skin.infect | -
 Rabies virus {rabies lyssavirus, lyssavirus} | bug | micro | H | neuro.infect | -
 SARS-CoV-2 {severe acute respiratory syndrome coronavirus 2, covid-19 virus, novel coronavirus} | bug | micro | H | pulm.lower | -
@@ -25,7 +25,7 @@ Hepatitis E virus {hev} | bug | micro | H | gi.infect | -
 JC virus {john cunningham virus, jc polyomavirus, jcv} | bug | micro | H | neuro.infect imm.hiv | -
 Adenovirus {human adenovirus, adenoviruses} | bug | micro | H | pulm.upper renal.infect neuro.eye | M:D000256 W:Adenoviridae
 Parainfluenza virus {parainfluenza, human parainfluenza virus, parainfluenza viruses} | bug | micro | H | pulm.upper | -
-Coxsackievirus {coxsackie, coxsackie virus, coxsackievirus b, coxsackievirus a} | bug | micro | H | cardio.infect skin.infect neuro.infect | -
+Coxsackievirus {coxsackie, coxsackie virus} | bug | micro | H | cardio.infect skin.infect neuro.infect | -
 Dengue virus {denv} | bug | micro | H | heme.infect heme.count | -
 Zika virus {zikv} | bug | micro | H | ob.newborn | -
 West Nile virus {wnv} | bug | micro | H | neuro.infect | -
@@ -43,9 +43,9 @@ Retrovirus {retroviridae, retroviruses} | bug | micro | H | imm.hiv | -
 BK virus {bk polyomavirus, bkv} | bug | micro | L | renal.infect | -
 Rhinovirus {human rhinovirus, rhinoviruses} | bug | micro | L | pulm.upper | -
 Yellow fever virus {yfv} | bug | micro | L | heme.infect gi.infect | -
-Ebolavirus {ebola virus, zaire ebolavirus, ebov} | bug | micro | L | heme.infect | -
+Ebolavirus {ebola virus, ebov} | bug | micro | L | heme.infect | -
 Molluscum contagiosum virus {mcv, molluscipoxvirus} | bug | micro | L | skin.infect | -
-Hantavirus {sin nombre virus, orthohantavirus, hantaviruses} | bug | micro | L | pulm.lower renal.failure | -
+Hantavirus {orthohantavirus, hantaviruses} | bug | micro | L | pulm.lower renal.failure | -
 Human metapneumovirus {hmpv, metapneumovirus} | bug | micro | L | pulm.lower | -
 Chikungunya virus {chikv} | bug | micro | L | heme.infect msk.inflame | -
 Eastern equine encephalitis {eee, triple e, eastern equine encephalitis virus} | dx | micro | L | neuro.infect | -
@@ -64,7 +64,7 @@ Syncytium {syncytia, viral syncytium} | body | micro path | L | - | -
 Viral recombination {genetic recombination in viruses, recombination of viruses} | idea | micro gen | L | - | W:Coinfection W:Genetic_recombination
 Bacteriophage {phage, phages, bacterial virus} | bug | micro gen | L | multi.bacteria | -
 Provirus {proviral dna, integrated viral dna} | idea | micro gen | L | imm.hiv | M:D011533 M:D016662
-F protein {fusion protein of paramyxoviruses, viral fusion protein, fusion protein} | mol | micro | L | pulm.lower | -
+F protein {fusion protein of paramyxoviruses, viral fusion proteins} | mol | micro | L | pulm.lower | -
 Spike protein {s protein, coronavirus spike glycoprotein, spike glycoprotein} | mol | micro | L | pulm.lower | M:D064370 N:C178209
 Flavivirus {flaviviridae, flaviviruses} | bug | micro | L | - | -
 Paramyxovirus {paramyxoviridae, paramyxoviruses} | bug | micro | L | - | -

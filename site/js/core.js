@@ -275,31 +275,36 @@ function lexiconOf(lists, texts = [], synonyms) {
 /* The same, worked out beforehand by tools/words.mjs. */
 function lexiconFrom({ keys, words, same, kinds }) { const set = new Set(keys); set.words = new Set(words); set.more = thesaurus({ same, kinds }); return set; }
 
-/* Suggestions while typing. options: [{id, names:[...]}]. Each name is read once, not on every key press. */
+/* Suggestions while typing. options: [{id, names:[...], see:[...]}]. Each name is read once, not on every key press. A hit in the name itself
+   comes before a hit in another name for it; then the suggestion says which one in `by`. The words under `see` are only related ("rpr" for
+   VDRL). They lead to the option, marked `near`, but are never taken for its name. */
 const forms = new WeakMap();
 function suggest(options, text, limit = 6) {
   const q = norm(text);
   if (!q) return [];
   const qf = full(text), out = [];
   for (const o of options) {
-    let best = 0;
-    if (!forms.has(o)) forms.set(o, o.names.map(n => [norm(n), full(n)]));
+    let best = 0, by = 0;
+    if (!forms.has(o)) forms.set(o, [...o.names, ...o.see || []].map(n => [norm(n), full(n)]));
     for (const [i, [n, nf]] of forms.get(o).entries()) {
       let s = 0;
-      if (n === q || nf === qf) s = 100;
-      else if (n.startsWith(q)) s = 80;
-      else if (` ${n}`.includes(` ${q}`)) s = 60;
+      const same = n === q || nf === qf, starts = n.startsWith(q), inside = ` ${n}`.includes(` ${q}`);
+      if (i >= o.names.length) s = same ? 75 : q.length > 2 && starts ? 35 : q.length > 3 && inside ? 30 : 0;
+      else if (same) s = 100;
+      else if (starts) s = i ? 65 : 80;
+      else if (inside) s = i ? 60 : 70;
       else if (q.length > 2 && n.includes(q)) s = 40;
       else if (q.length > 4) {
         const c = closeEnough(qf, nf.slice(0, qf.length + 1)) || closeEnough(qf, nf.slice(0, qf.length));
         if (c) s = 20 + c;
       }
       if (s && i) s -= 1;
-      if (s > best) best = s;
+      if (s > best) [best, by] = [s, i];
     }
-    if (best) out.push([best, o]);
+    if (best) out.push([best, o, by]);
   }
-  return out.sort((a, b) => b[0] - a[0] || a[1].names[0].localeCompare(b[1].names[0])).slice(0, limit).map(x => x[1]);
+  return out.sort((a, b) => b[0] - a[0] || a[1].names[0].localeCompare(b[1].names[0])).slice(0, limit)
+    .map(([, o, i]) => ({ ...o, by: i ? [...o.names, ...o.see || []][i] : '', near: i >= o.names.length }));
 }
 
 /* ---------- rarity: what an answer in Grand Rounds is worth ---------- */
@@ -455,7 +460,8 @@ function freshIn(topics, known = {}, parts) {
    seen[game][id] = when it was last played, below zero if it was missed
    topic[id] = [met, missed, when]
    stat[device] = {pts, n, sys: {k: [right, all]}, d: {k: [right, all]}}: every device keeps its own tally, so tallies never clash
-   prefs = {at, look, f: {game: filters}, name} */
+   prefs[key] = [when, value]: 'look', 'noclock' and, for the filters of each game, 'f.' and its name. Each is kept by itself, so that a
+   change on one device never undoes another change on a second one */
 const emptyState = () => ({ v: 2, days: {}, seen: {}, topic: {}, stat: {}, prefs: {} });
 
 /* marks: [{game, i: id, bits?: which parts of a topic, u: units, d: subjects, ok: 0 to 1}] */
@@ -497,11 +503,26 @@ function merge(a, b) {
       out.topic[id] = !o ? [met, miss, tick] : [o[0] | met, tick > o[2] ? miss : tick < o[2] ? o[1] : o[1] | miss, Math.max(o[2], tick)];
     }
     for (const [dev, st] of Object.entries(s.stat || {})) if (!out.stat[dev] || st.n > out.stat[dev].n || (st.n === out.stat[dev].n && st.pts > out.stat[dev].pts)) out.stat[dev] = JSON.parse(JSON.stringify(st));
-    const p = s.prefs || {};
-    if ((p.at || 0) > (out.prefs.at || 0) || ((p.at || 0) === (out.prefs.at || 0) && JSON.stringify(p) > JSON.stringify(out.prefs))) out.prefs = p;
+    for (const [k, p] of Object.entries(s.prefs || {})) if (Array.isArray(p)) { const had = out.prefs[k]; if (!had || p[0] > had[0] || (p[0] === had[0] && JSON.stringify(p) > JSON.stringify(had))) out.prefs[k] = p; }
   }
   return out;
 }
+/* What state holds that base lacks, as a small state of its own: merged into base it gives what merging all of state would. Null if there is nothing. */
+function newsIn(state, base) {
+  const out = emptyState(), known = { ...emptyState(), ...base }, same = (a, b) => a === b || JSON.stringify(a) === JSON.stringify(b);
+  let n = 0;
+  for (const k of ['days', 'seen']) for (const [a, list] of Object.entries(state[k])) for (const [b, x] of Object.entries(list)) if (!same(x, (known[k][a] || {})[b])) { (out[k][a] || (out[k][a] = {}))[b] = x; n++; }
+  for (const k of ['topic', 'stat', 'prefs']) for (const [id, x] of Object.entries(state[k])) if (!same(x, known[k][id])) { out[k][id] = x; n++; }
+  return n ? out : null;
+}
+/* The answers of long ago are dropped, the scores stay. */
+const KEEP_DAYS = 45;
+function trim(state, today) {
+  const cut = addDays(today, -KEEP_DAYS);
+  for (const [day, games] of Object.entries(state.days)) if (day < cut) for (const r of Object.values(games)) delete r.d;
+  return state;
+}
+const pref = (state, key) => (state.prefs[key] || [])[1];
 const dayTotal = games => Object.values(games || {}).reduce((a, r) => a + r.s, 0);
 const played = (days, k) => days[k] && Object.keys(days[k]).length > 0;
 function streak(days, today) {
@@ -543,6 +564,6 @@ function shareOne(game, day, r, { site = '' } = {}) {
 return {
   GAMES, SUBJECTS, DECKS, RANKS, TIERS, LAUNCH, TRAIT, CASE, rankOf, career, dayKey, dayNumber, addDays, weekOf, tickOf, hash, rng, shuffle,
   norm, full, distance, matcher, lexiconOf, lexiconFrom, thesaurus, suggest, shareOf, points, average, layout, packGrid, unpackGrid,
-  passes, systemsOf, draw, drawParts, freshIn, emptyState, addMarks, totals, merge, dayTotal, streak, bestStreak, squares, shareText, shareOne,
+  passes, systemsOf, draw, drawParts, freshIn, emptyState, addMarks, totals, merge, newsIn, trim, pref, dayTotal, streak, bestStreak, squares, shareText, shareOne,
 };
 });

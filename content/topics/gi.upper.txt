@@ -1,46 +1,46 @@
 Achalasia {esophageal achalasia, cardiospasm, achalasia cardia} | dx | path physio | H | multi.parasite | -
-GERD {gastroesophageal reflux disease, gastroesophageal reflux, acid reflux, reflux esophagitis, reflux, gord} | dx | path physio | H | pulm.obstruct | -
-Esophageal varices {esophageal varix, oesophageal varices, varices, bleeding varices} | dx | path anat | H | gi.liver multi.shock | -
+GERD {gastroesophageal reflux disease, gastroesophageal reflux, acid reflux, reflux, gord} | dx | path physio | H | pulm.obstruct | -
+Esophageal varices {esophageal varix, oesophageal varices, varices} | dx | path anat | H | gi.liver multi.shock | -
 Duodenal ulcer {duodenal peptic ulcer, ulcer of the duodenum} | dx | path micro | H | gi.infect gi.bowel | W:Peptic_ulcer_disease
 Gastric ulcer {stomach ulcer, gastric peptic ulcer} | dx | path micro | H | gi.infect gi.tumor | W:Peptic_ulcer_disease
 Mallory-Weiss syndrome {mallory-weiss tear, mallory weiss, mallory-weiss, gastroesophageal laceration} | dx | path | H | psych.eating psych.substance | W:Mallory–Weiss_syndrome
-Boerhaave syndrome {boerhaave, boerhaave's syndrome, esophageal rupture, esophageal perforation, effort rupture of the esophagus} | dx | path anat | H | pulm.chest | -
+Boerhaave syndrome {boerhaave, boerhaave's syndrome, esophageal rupture, spontaneous esophageal rupture, effort rupture of the esophagus} | dx | path anat | H | pulm.chest | -
 Zenker diverticulum {zenker's diverticulum, zenker, pharyngoesophageal diverticulum, pharyngeal pouch, hypopharyngeal diverticulum} | dx | path anat | H | dev.old | -
 Autoimmune gastritis {type a gastritis, autoimmune atrophic gastritis, autoimmune metaplastic atrophic gastritis} | dx | path immuno | H | heme.anemia multi.immune | -
-Erosive gastritis {acute gastritis, hemorrhagic gastritis, acute hemorrhagic gastritis, acute erosive gastritis, nsaid gastritis} | dx | path pharm | H | gi.drugs | -
-Hiatal hernia {hiatus hernia, sliding hiatal hernia, sliding hernia} | dx | anat path | H | gi.pancreas | -
+Erosive gastritis {acute gastritis, hemorrhagic gastritis, acute hemorrhagic gastritis, acute erosive gastritis} | dx | path pharm | H | gi.drugs | -
+Hiatal hernia {hiatus hernia} | dx | anat path | H | gi.pancreas | -
 Plummer-Vinson syndrome {plummer vinson, plummer-vinson, paterson-kelly syndrome, paterson-brown-kelly syndrome, sideropenic dysphagia} | dx | path nutr | H | heme.anemia gi.tumor | W:Plummer–Vinson_syndrome
 Diffuse esophageal spasm {des, distal esophageal spasm, esophageal spasm, corkscrew esophagus} | dx | path physio | H | cardio.ischemia | -
 Menetrier disease {ménétrier disease, ménétrier's disease, menetrier's disease, menetrier, hyperplastic hypersecretory gastropathy, giant hypertrophic gastritis} | dx | path histo | H | multi.fluid | M:D005758
 Curling ulcer {curling's ulcer, curling's ulcers, burn stress ulcer} | dx | path physio | H | skin.injury multi.shock | -
 Cushing ulcer {cushing's ulcer, cushing's ulcers} | dx | path physio | H | neuro.trauma | -
-Gastroparesis {delayed gastric emptying, diabetic gastroparesis} | dx | path physio | H | endo.sugar | -
+Gastroparesis {delayed gastric emptying} | dx | path physio | H | endo.sugar | -
 Sialolithiasis {salivary stone, salivary stones, salivary gland stone, sialolith, salivary duct stone, salivary calculi} | dx | path anat | H | - | -
 Pill esophagitis {pill-induced esophagitis, drug-induced esophagitis, medication-induced esophagitis} | dx | path pharm | H | msk.drugs | W:Esophagitis W:Doxycycline
 Dysphagia {difficulty swallowing, trouble swallowing} | sign | path physio | H | neuro.stroke | -
 Perforated ulcer {perforated peptic ulcer, peptic ulcer perforation, ulcer perforation} | dx | path anat | H | gi.pancreas | -
 Pneumoperitoneum {free air under the diaphragm, subdiaphragmatic free air, free air} | sign | path anat | H | gi.pancreas gi.bowel | -
 Dumping syndrome {rapid gastric emptying, dumping} | dx | physio path | H | endo.sugar | -
-Hematemesis {vomiting blood, coffee-ground emesis, blood in vomit} | sign | path | H | gi.liver | -
+Hematemesis {vomiting blood, blood in vomit} | sign | path | H | gi.liver | -
 Melena {black tarry stool, tarry stool, black stool, melaena} | sign | path | H | gi.bowel | -
-Peptic stricture {esophageal stricture, esophageal stenosis, benign esophageal stricture} | dx | path | L | - | -
-Achlorhydria {hypochlorhydria, lack of stomach acid} | sign | physio path | L | gi.normal heme.anemia | -
+Peptic stricture {esophageal stricture, benign esophageal stricture} | dx | path | L | - | -
+Achlorhydria {lack of stomach acid} | sign | physio path | L | gi.normal heme.anemia | -
 Bird beak sign {bird's beak sign, bird beak, bird's beak, rat-tail sign, bird-beak appearance} | sign | path anat | H | - | W:Esophageal_achalasia
 Esophageal manometry {manometry, high-resolution manometry, oesophageal manometry} | sign | physio | H | - | -
-Glossitis {smooth tongue, atrophic glossitis, hunter glossitis, bald tongue, inflamed tongue} | sign | nutr path | H | multi.nutrition heme.anemia | -
+Glossitis {smooth tongue, atrophic glossitis, bald tongue, inflamed tongue} | sign | nutr path | H | multi.nutrition heme.anemia | -
 Gingival hyperplasia {gingival enlargement, gingival overgrowth, gum hypertrophy, gum overgrowth, gingival hypertrophy} | sign | path pharm | H | neuro.drugs cardio.drugs heme.tumor | -
-Sialadenitis {salivary gland infection, bacterial sialadenitis, suppurative parotitis, sialoadenitis} | dx | path micro | L | multi.bacteria | -
-Parotitis {parotid swelling, parotid gland inflammation} | dx | path micro | L | multi.virus psych.eating | -
+Sialadenitis {salivary gland infection, salivary gland inflammation, sialoadenitis} | dx | path micro | L | multi.bacteria | -
+Parotitis {parotid gland inflammation} | dx | path micro | L | multi.virus psych.eating | -
 Xerostomia {dry mouth} | sign | path pharm | L | multi.immune | -
-Schatzki ring {schatzki's ring, lower esophageal ring, esophageal ring, steakhouse syndrome} | dx | path anat | L | - | -
+Schatzki ring {schatzki's ring, lower esophageal ring} | dx | path anat | L | - | -
 Esophageal web {esophageal webs, oesophageal web} | dx | path anat | L | heme.anemia | -
 Nutcracker esophagus {hypertensive peristalsis, jackhammer esophagus, hypercontractile esophagus} | dx | path physio | L | - | -
-Corrosive esophagitis {caustic ingestion, lye ingestion, caustic esophagitis, caustic esophageal injury} | dx | path | L | multi.toxin | -
+Corrosive esophagitis {caustic ingestion, caustic esophagitis, caustic esophageal injury} | dx | path | L | multi.toxin | -
 Gastric outlet obstruction {goo, pyloric obstruction, pyloric outlet obstruction} | dx | path physio | L | gi.birth multi.fluid | -
-Dyspepsia {functional dyspepsia, indigestion, nonulcer dyspepsia, non-ulcer dyspepsia, upset stomach} | dx | path physio | L | - | -
+Dyspepsia {indigestion, upset stomach} | dx | path physio | L | - | -
 Dieulafoy lesion {dieulafoy's lesion, dieulafoy, exulceratio simplex} | dx | path anat | L | - | -
 Watermelon stomach {gave, gastric antral vascular ectasia} | dx | path | L | multi.immune | -
-Bezoar {trichobezoar, phytobezoar, hairball, rapunzel syndrome} | dx | path behav | L | psych.anxiety | -
+Bezoar | dx | path behav | L | psych.anxiety | -
 Dental caries {tooth decay, cavities, cavity, caries} | dx | micro path | L | multi.bacteria multi.nutrition | -
 Ranula {sublingual mucocele} | dx | path anat | L | - | -
 Odynophagia {painful swallowing} | sign | path | L | gi.infect | -

@@ -17,9 +17,9 @@ Germinal center {germinal centre, germinal centers, germinal center of lymph nod
 Paracortex {paracortex of lymph node, deep cortex, thymus-dependent zone} | body | immuno histo | L | - | W:Lymph_node W:Lymphatic_system N:C38336
 MHC class I {mhc 1, mhc i, class i mhc, hla class i, mhc class 1} | mol | immuno | H | - | -
 MHC class II {mhc 2, mhc ii, class ii mhc, hla class ii, mhc class 2} | mol | immuno | H | - | -
-IgG {immunoglobulin g, gamma globulin} | mol | immuno | H | ob.newborn | -
+IgG {immunoglobulin g} | mol | immuno | H | ob.newborn | -
 IgM {immunoglobulin m} | mol | immuno | H | - | -
-IgA {immunoglobulin a, secretory iga} | mol | immuno | H | gi.normal | -
+IgA {immunoglobulin a} | mol | immuno | H | gi.normal | -
 IgE {immunoglobulin e} | mol | immuno | H | imm.react | -
 IgD {immunoglobulin d} | mol | immuno | L | - | -
 Fab region {fab, fab fragment, antigen-binding fragment, fragment antigen-binding} | mol | immuno | L | - | -
@@ -53,7 +53,7 @@ CD59 {protectin, mac-inhibitory protein, membrane inhibitor of reactive lysis} |
 CD95 {fas, fas receptor, apo-1, fasr} | mol | immuno | H | multi.cell | -
 FOXP3 {forkhead box p3, scurfin, foxp3 gene} | mol | immuno gen | H | imm.deficiency | -
 AIRE {autoimmune regulator, aire gene} | mol | immuno gen | H | endo.family | -
-Interleukin-1 {il-1, il1, interleukin 1, il-1 beta, endogenous pyrogen} | mol | immuno | H | - | -
+Interleukin-1 {il-1, il1, interleukin 1, il-1 beta} | mol | immuno | H | - | -
 Interleukin-2 {il-2, il2, interleukin 2, t cell growth factor} | mol | immuno | H | - | -
 Interleukin-3 {il-3, il3, interleukin 3, multi-csf} | mol | immuno | L | heme.normal | -
 Interleukin-4 {il-4, il4, interleukin 4} | mol | immuno | H | - | -
@@ -78,7 +78,7 @@ C5a {complement c5a, complement component 5a} | mol | immuno | H | - | -
 C3a {complement c3a, complement component 3a} | mol | immuno | L | - | -
 C1q {complement c1q, complement component 1q} | mol | immuno | L | imm.deficiency | -
 C1 esterase inhibitor {c1 inhibitor, c1-inh, c1inh, c1-inhibitor, serping1} | mol | immuno | H | imm.deficiency | -
-C3 convertase {c3-convertase, c4b2a, c4b2b, c3bbb} | mol | immuno | L | renal.glom | -
+C3 convertase {c3-convertase} | mol | immuno | L | renal.glom | -
 Membrane attack complex {mac, c5b-9, c5b-c9, terminal complement complex} | mol | immuno | H | imm.deficiency | -
 Opsonization {opsonisation, opsonin} | idea | immuno | H | - | -
 Phagocytosis {phagocytose} | idea | immuno | H | - | -
@@ -91,9 +91,9 @@ Lactoferrin {lactotransferrin} | mol | immuno | L | - | -
 Neutrophil extracellular trap {net, nets, neutrophil extracellular traps, netosis} | idea | immuno | L | - | -
 Perforin {perforins, perforin-1, prf1} | mol | immuno | H | - | -
 Granzyme {granzymes, granzyme b} | mol | immuno | L | multi.cell | -
-Toll-like receptor {tlr, tlrs, toll-like receptors, tlr4} | mol | immuno | H | - | -
+Toll-like receptor {tlr, tlrs, toll-like receptors} | mol | immuno | H | - | -
 Pathogen-associated molecular pattern {pamp, pamps, pathogen-associated molecular patterns} | idea | immuno | L | - | -
-Inflammasome {nlrp3, nlrp3 inflammasome, inflammasomes} | mol | immuno | L | msk.inflame | -
+Inflammasome {nlrp3 inflammasome, inflammasomes} | mol | immuno | L | msk.inflame | -
 NF-kB {nf-kappa b, nf-kappab, nuclear factor kappa b, nf kappa b, nf-κb} | mol | immuno biochem | L | - | -
 Superantigen {superantigens} | idea | immuno micro | H | multi.bacteria multi.shock | -
 Hapten {haptens} | idea | immuno | L | imm.react | -
@@ -109,13 +109,13 @@ HLA-DR4 {hla dr4, dr4} | mol | immuno | L | msk.inflame endo.sugar | M:D015804
 HLA-DQ2 {hla dq2, dq2} | mol | immuno | L | gi.inflame | -
 Beta-2 microglobulin {b2 microglobulin, beta2 microglobulin, b2m, beta 2-microglobulin, β2 microglobulin} | mol | immuno | H | renal.failure | -
 Invariant chain {cd74, ii chain} | mol | immuno | L | - | -
-Antigen processing transporter {tap, transporter associated with antigen processing, tap1, tap transporter} | mol | immuno | L | - | -
+Antigen processing transporter {tap, transporter associated with antigen processing, tap transporter} | mol | immuno | L | - | -
 Memory cell {memory b cell, memory t cell, memory cells} | body | immuno | L | - | -
 Follicular helper T cell {tfh, tfh cell, t follicular helper cell} | body | immuno | L | - | -
 Gamma delta T cell {gamma-delta t cell, γδ t cell, gammadelta t cell} | body | immuno | L | - | N:C39585
 Follicular dendritic cell {fdc, follicular dendritic cells} | body | immuno histo | L | imm.hiv | -
 White pulp {splenic white pulp} | body | immuno histo | L | heme.normal | -
-Red pulp {splenic red pulp, cords of billroth, splenic cords} | body | immuno histo | L | heme.normal | -
+Red pulp {splenic red pulp} | body | immuno histo | L | heme.normal | -
 Marginal zone {splenic marginal zone, marginal zone of spleen} | body | immuno histo | L | - | -
 Hassall corpuscle {hassall corpuscles, hassall's corpuscle, hassall's corpuscles, thymic corpuscle} | body | histo immuno | L | - | -
 High endothelial venule {high endothelial venules, hev} | body | immuno histo | L | - | -

@@ -5,7 +5,7 @@ Purkinje fibers {purkinje fiber, purkinje fibres, subendocardial conducting netw
 Left anterior descending artery {lad, left anterior descending, anterior interventricular artery, anterior interventricular branch, widow maker} | body | anat | H | cardio.ischemia | -
 Right coronary artery {rca, right main coronary artery} | body | anat | H | cardio.ischemia | -
 Left circumflex artery {lcx, circumflex artery, circumflex branch, left circumflex} | body | anat | H | cardio.ischemia | N:C102326 N:C116176 N:C102290
-Posterior descending artery {posterior interventricular artery, posterior interventricular branch} | body | anat | H | cardio.ischemia | -
+Posterior descending artery {pda, posterior interventricular artery, posterior interventricular branch} | body | anat | H | cardio.ischemia | -
 Coronary sinus | body | anat | H | - | -
 Left atrium | body | anat | H | - | -
 Left ventricle {lv} | body | anat physio | H | - | -
@@ -21,7 +21,7 @@ Foramen ovale {oval foramen of the heart, foramen ovale cordis} | body | anat ph
 Ductus arteriosus {arterial duct, ductus botalli} | body | anat physio | H | cardio.birth dev.embryo | -
 Ductus venosus {arantius duct} | body | anat physio | H | dev.embryo | -
 Aorta | body | anat | H | cardio.vessel | -
-Cardiac output {minute volume of the heart} | idea | physio | H | - | -
+Cardiac output {co, minute volume of the heart} | idea | physio | H | - | -
 Stroke volume {sv} | idea | physio | H | - | -
 Ejection fraction {ef, left ventricular ejection fraction, lvef} | idea | physio | H | cardio.failure | -
 Preload {cardiac preload, end-diastolic volume, edv} | idea | physio | H | cardio.failure | -
@@ -35,15 +35,15 @@ Pulse pressure | idea | physio | H | cardio.valve cardio.pressure | -
 Mean arterial pressure {map, mean arterial blood pressure} | idea | physio | H | cardio.pressure multi.shock | -
 Total peripheral resistance {tpr, svr, systemic vascular resistance, peripheral vascular resistance} | idea | physio | H | cardio.pressure multi.shock | W:Vascular_resistance M:D014655
 Poiseuille law {hagen-poiseuille equation, poiseuille's law, poiseuille equation, hagen-poiseuille law} | idea | physio | H | pulm.normal | W:Hagen–Poiseuille_equation
-Laplace law {law of laplace, young-laplace equation, laplace's law, wall tension, wall stress} | idea | physio | H | pulm.normal cardio.muscle cardio.vessel | W:Young–Laplace_equation
+Laplace law {law of laplace, young-laplace equation, laplace's law} | idea | physio | H | pulm.normal cardio.muscle cardio.vessel | W:Young–Laplace_equation
 Fick principle {fick method, fick's principle} | idea | physio | H | - | -
-Venous return {venous return curve, vascular function curve} | idea | physio | H | cardio.failure | -
+Venous return | idea | physio | H | cardio.failure | -
 Pulmonary capillary wedge pressure {pcwp, wedge pressure, pulmonary wedge pressure, pulmonary artery occlusion pressure} | sign | physio path | H | cardio.failure multi.shock | -
-Ventricular action potential {fast response action potential, cardiac action potential, myocardial action potential} | idea | physio | H | cardio.rhythm | -
+Ventricular action potential {fast response action potential, myocardial action potential} | idea | physio | H | cardio.rhythm | -
 Pacemaker potential {pacemaker action potential, slow response action potential, slow diastolic depolarization, phase 4 depolarization} | idea | physio | H | cardio.rhythm | -
 Funny current {if current, funny channel, pacemaker current, hcn channel, hcn4} | mol | physio | H | cardio.rhythm cardio.drugs | -
 L-type calcium channel {dihydropyridine channel, l-type channel, cav1.2} | mol | physio pharm | H | cardio.drugs | -
-Effective refractory period {absolute refractory period, refractory period} | idea | physio | H | cardio.rhythm cardio.drugs | -
+Effective refractory period {erp, absolute refractory period, refractory period} | idea | physio | H | cardio.rhythm cardio.drugs | -
 Calcium-induced calcium release {cicr} | idea | physio | H | - | W:Cardiac_excitation-contraction_coupling W:Ryanodine_receptor_2
 Phospholamban {pln} | mol | physio | H | cardio.failure | -
 S1 heart sound {s1, first heart sound} | sign | physio | H | cardio.valve | W:Heart_sounds
@@ -56,41 +56,41 @@ Paradoxical splitting {reversed splitting, paradoxical split s2, reversed split 
 Valsalva maneuver {valsalva, valsalva manoeuvre} | sign | physio | H | cardio.muscle cardio.valve | -
 Handgrip maneuver {handgrip, hand grip, isometric handgrip, sustained handgrip} | sign | physio | H | cardio.valve | W:Heart_murmur
 Squatting {squat, rapid squatting, squatting maneuver} | sign | physio | H | cardio.valve cardio.birth | W:Heart_murmur
-Jugular venous pressure {jvp, jugular venous pulse, jugular venous distension, jvd} | sign | physio | H | cardio.failure | -
+Jugular venous pressure {jvp, jugular venous pulse} | sign | physio | H | cardio.failure | -
 Jugular a wave {a wave, jvp a wave} | sign | physio | H | cardio.valve cardio.rhythm | W:Jugular_venous_pressure
 Jugular v wave {v wave, jvp v wave} | sign | physio | H | cardio.valve | W:Jugular_venous_pressure
 Baroreceptor {baroreceptors, baroreflex, baroreceptor reflex, pressoreceptor} | body | physio | H | cardio.pressure | -
 Carotid sinus {carotid bulb} | body | anat physio | H | cardio.rhythm | -
 Carotid body {carotid bodies, glomus caroticum} | body | anat physio | H | pulm.normal | -
-P wave {p-wave, atrial depolarization} | sign | physio | H | cardio.rhythm | -
+P wave {p-wave} | sign | physio | H | cardio.rhythm | -
 PR interval {p-r interval} | sign | physio | H | cardio.rhythm | -
-QRS complex {qrs, ventricular depolarization} | sign | physio | H | cardio.rhythm | -
-T wave {t-wave, ventricular repolarization} | sign | physio | H | cardio.ischemia | -
+QRS complex {qrs} | sign | physio | H | cardio.rhythm | -
+T wave {t-wave} | sign | physio | H | cardio.ischemia | -
 QT interval {q-t interval, qtc} | sign | physio | H | cardio.rhythm | -
 U wave {u-wave, u waves} | sign | physio path | H | cardio.rhythm multi.fluid | -
 Starling forces {starling equation, starling principle, starling hypothesis} | idea | physio | H | multi.fluid renal.normal | -
 Oncotic pressure {colloid osmotic pressure, colloid oncotic pressure} | idea | physio | H | multi.fluid | -
 Hydrostatic pressure {capillary hydrostatic pressure} | idea | physio | H | multi.fluid | W:Starling_equation
 Edema {oedema, interstitial edema, dropsy} | sign | physio path | H | cardio.failure multi.fluid | -
-Autoregulation {blood flow autoregulation, coronary autoregulation} | idea | physio | H | renal.normal neuro.normal | -
+Autoregulation {blood flow autoregulation} | idea | physio | H | renal.normal neuro.normal | -
 Nitric oxide {no, endothelium-derived relaxing factor, edrf} | mol | physio biochem | H | cardio.drugs multi.cell | -
 Endothelin-1 {endothelin, endothelin 1, et-1} | mol | physio | H | pulm.vascular | -
 Prostacyclin {pgi2, prostaglandin i2} | mol | physio | H | heme.normal pulm.vascular | M:D011464
-Adenosine | mol | physio pharm | H | cardio.drugs | -
+Adenosine {adenocard} | mol | physio pharm | H | cardio.drugs | -
 Atrial natriuretic peptide {anp, atrial natriuretic factor, anf} | mol | physio | H | renal.normal cardio.failure | -
-Brain natriuretic peptide {bnp, b-type natriuretic peptide, nt-probnp} | mol | physio path | H | cardio.failure | M:D020097
+Brain natriuretic peptide {bnp, b-type natriuretic peptide} | mol | physio path | H | cardio.failure | M:D020097
 Arteriole {arterioles} | body | histo physio | H | - | -
-Capillary {capillaries, continuous capillary} | body | histo physio | H | - | -
+Capillary {capillaries} | body | histo physio | H | - | -
 Endothelium {endothelial cells, vascular endothelium, endothelial cell} | body | histo physio | H | cardio.vessel | -
 Left main coronary artery {left coronary artery, lmca, lca, left main} | body | anat | L | cardio.ischemia | -
-Coronary dominance {right dominant circulation, left dominant circulation, coronary artery dominance, right dominance, left dominance} | idea | anat | L | cardio.ischemia | -
+Coronary dominance {coronary artery dominance} | idea | anat | L | cardio.ischemia | -
 Pulmonary valve {pulmonic valve, pulmonary semilunar valve} | body | anat physio | L | cardio.valve | -
 Chordae tendineae {chorda tendinea, heart strings, tendinous cords} | body | anat | L | cardio.valve cardio.failure | -
 Endocardium | body | histo anat | L | cardio.infect | -
 Cardiomyocyte {cardiac myocyte, cardiac muscle cell, heart muscle cell} | body | histo physio | L | - | -
-Interventricular septum {ventricular septum, membranous septum} | body | anat | L | cardio.birth | -
+Interventricular septum {ventricular septum} | body | anat | L | cardio.birth | -
 Moderator band {septomarginal trabecula} | body | anat | L | - | W:Moderator_band_(heart)
-Atrial appendage {left atrial appendage, auricle, laa, right atrial appendage} | body | anat | L | cardio.rhythm | -
+Atrial appendage {left atrial appendage, auricle, laa} | body | anat | L | cardio.rhythm | -
 Fossa ovalis {oval fossa} | body | anat | L | cardio.birth | W:Fossa_ovalis_(heart)
 Ligamentum arteriosum {arterial ligament} | body | anat | L | cardio.birth | -
 Cardiac looping {heart looping, looping of the heart tube, heart tube looping} | idea | anat | L | dev.embryo cardio.birth | W:Heart_development
@@ -102,7 +102,7 @@ Great saphenous vein {long saphenous vein, greater saphenous vein, saphenous vei
 Lusitropy {lusitropic effect, myocardial relaxation} | idea | physio | L | cardio.failure | -
 End-systolic volume {esv} | idea | physio | L | - | -
 Reynolds number | idea | physio | L | - | W:Airway_resistance W:Hemodynamics
-Vascular compliance {arterial compliance, venous compliance, vessel compliance} | idea | physio | L | cardio.pressure | W:Compliance_(physiology)
+Vascular compliance {vessel compliance, vascular capacitance} | idea | physio | L | cardio.pressure | W:Compliance_(physiology)
 Mean systemic filling pressure {mean systemic pressure, msfp, mean circulatory filling pressure} | idea | physio | L | - | -
 hERG {kcnh2, kv11.1, rapid delayed rectifier, ikr} | mol | physio gen | L | cardio.rhythm | -
 Overdrive suppression | idea | physio | L | cardio.rhythm | W:Cardiac_action_potential W:Pacemaker_potential
@@ -110,7 +110,7 @@ Sodium-calcium exchanger {na/ca exchanger, ncx, ncx1, sodium calcium exchanger} 
 Wide splitting {widened splitting, wide split s2, persistent splitting} | sign | physio path | L | cardio.rhythm | W:Split_S2
 Opening snap {mitral opening snap} | sign | physio path | L | cardio.valve | W:Heart_sounds W:Mitral_stenosis
 Ejection click {aortic ejection click, ejection sound, systolic ejection click} | sign | physio path | L | cardio.valve | W:Heart_sounds
-Innocent murmur {functional murmur, still murmur, still's murmur, physiologic murmur, flow murmur} | sign | physio | L | cardio.valve | -
+Innocent murmur {functional murmur, physiologic murmur, flow murmur} | sign | physio | L | cardio.valve | -
 Carvallo sign {carvallo's sign, rivero-carvallo sign} | sign | physio path | L | cardio.valve | -
 Hepatojugular reflux {abdominojugular reflux, abdominojugular test, hepatojugular reflex, abdominojugular reflux test} | sign | physio path | L | cardio.failure | -
 Cannon a wave {cannon a waves, cannon wave, cannon waves} | sign | physio path | L | cardio.rhythm | -
@@ -126,8 +126,8 @@ Myogenic response {myogenic mechanism, bayliss effect} | idea | physio | L | ren
 Reactive hyperemia {reactive hyperaemia, post-occlusive hyperemia} | idea | physio | L | - | M:D006940
 Sinusoid {sinusoidal capillary, sinusoids, discontinuous capillary} | body | histo | L | gi.normal imm.normal | -
 Fenestrated capillary {fenestrated capillaries, fenestrated endothelium} | body | histo | L | renal.normal endo.normal | N:C12685 M:D002196
-Pericyte {pericytes, rouget cell, mural cell} | body | histo | L | - | -
+Pericyte {pericytes, rouget cell} | body | histo | L | - | -
 Vasa vasorum {vasa vasora} | body | histo anat | L | cardio.vessel cardio.infect | -
 Tunica media {media of a vessel, medial layer} | body | histo | L | cardio.vessel | -
 Transesophageal echocardiography {tee, transesophageal echocardiogram, transoesophageal echocardiogram} | sign | anat | L | cardio.infect | -
-Mixed venous oxygen saturation {svo2, mixed venous saturation, mixed venous oxygen content} | sign | physio | L | multi.shock | W:Pulmonary_artery_catheter N:C191583
+Mixed venous oxygen saturation {svo2, mixed venous saturation} | sign | physio | L | multi.shock | W:Pulmonary_artery_catheter N:C191583

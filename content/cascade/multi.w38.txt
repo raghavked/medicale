@@ -1,0 +1,221 @@
+@cw38_sanger | biochem gen | multi.cell | H | Sanger sequencing reads a stretch of DNA
+Heat parts the two strands of the DNA sample
+A primer pairs with the template strand
+DNA polymerase lengthens the primer with normal nucleotides
+A dideoxynucleotide is added and stops the chain
+Electrophoresis sorts the stopped chains by length
+A laser reads the colored label at the end of each chain
+> A dideoxynucleotide has no 3' hydroxyl group, so the next nucleotide has nothing to attach to. The order of the end labels, from shortest chain to longest, spells the sequence.
+~ O:biology-2e/14-2-dna-structure-and-sequencing W:Sanger_sequencing W:Dideoxynucleotide
+
+@cw38_southern | biochem gen | multi.cell | H | Southern blot, from genomic DNA to one visible band
+Restriction enzymes cut the DNA into fragments
+An agarose gel sorts the fragments by size
+An alkaline bath splits the fragments into single strands
+The strands move from the gel onto a nylon membrane
+A labeled DNA probe pairs with its matching strand
+The label shows where the matching fragment lies
+> Southern blots look for DNA, northern blots for RNA and western blots for protein. A mutation that removes a cutting site changes the size of the band.
+~ W:Southern_blot O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein W:Northern_blot W:Blot_(biology)
+
+@cw38_splicing | biochem gen | multi.cell | H | An intron is cut out of a pre-mRNA
+U1 snRNP binds the 5' splice site
+U2 snRNP binds the branch point
+The U4/U6-U5 tri-snRNP joins the complex
+U1 snRNP is pushed off the 5' splice site
+The branch adenosine attacks the 5' end of the intron
+The two exons are joined
+The snRNPs let go of the lariat and are used again
+> The attack by the branch adenosine bends the intron into a lariat. Introns usually start with GU and end with AG. Anti-Smith antibodies in lupus bind snRNPs.
+~ W:Spliceosome W:Small_nuclear_RNA W:Prp8 W:Nucleoprotein
+
+@cw38_mirna | biochem gen | multi.cell | H | A microRNA silences a gene without touching its DNA
+The microRNA gene is transcribed into a long primary RNA
+Drosha trims the transcript to a short hairpin
+The hairpin is exported to the cytoplasm
+Dicer processes the hairpin into a mature microRNA
+The microRNA is loaded into the RISC complex
+RISC pairs with the 3' UTR of a messenger RNA
+Less protein is made from that message
+> Drosha works in the nucleus, Dicer in the cytoplasm. A microRNA either blocks translation of its target or has the message broken down.
+~ W:MIR187 W:Gene_expression W:Drosha
+
+@cw38_hr | biochem gen | multi.cell | H | A cell mends a double-strand break accurately
+Ionizing radiation breaks both strands of a chromosome
+The 5' ends at the break are cut back
+RPA coats the bare 3' overhangs
+A RAD51 filament forms on the overhangs
+An overhang invades the sister chromatid
+DNA polymerase copies the missing stretch
+> The sister chromatid serves as the template, so the lost bases can be copied back. Cells without BRCA1 or BRCA2 do this poorly, which makes them sensitive to PARP inhibitors such as olaparib.
+~ W:Homologous_recombination W:MRX_complex W:PALB2 W:DNA_repair
+
+@cw38_mismatch | biochem gen | multi.cell | H | A copying error that proofreading missed is repaired
+DNA polymerase leaves a wrong base in the new strand
+An MSH protein detects the mismatch
+An MLH protein is recruited
+An endonuclease nicks the new strand near the error
+An exonuclease removes the stretch with the wrong base
+DNA polymerase fills the gap
+DNA ligase seals the last nick
+> The repair must cut the new strand, not the old one, or it would lock the error in. Inherited faults in MSH2 or MLH1 cause Lynch syndrome.
+~ W:DNA_repair O:biology-2e/14-6-dna-repair W:Hereditary_nonpolyposis_colorectal_cancer
+
+@cw38_fas | biochem immuno | multi.cell | H | A lymphocyte orders another cell to die through Fas
+Fas ligand on a T cell meets Fas on the target cell
+Fas receptors draw together in threes
+The adaptor FADD docks on the receptor tails
+Procaspase-8 binds to FADD
+Caspase-8 cuts itself into its active form
+Caspase-8 cleaves the effector caspases
+The target cell's DNA is chopped up and its membrane blebs
+> This is the extrinsic pathway of apoptosis: a signal from outside, with no need for cytochrome c to start it. Inherited FAS mutations cause autoimmune lymphoproliferative syndrome.
+~ W:Fas_ligand W:Activation-induced_cell_death W:Apoptosis N:C201052
+
+@cw38_autophagy | biochem path | multi.cell | L | A starving cell digests its own worn-out mitochondria
+Falling nutrient levels quiet the kinase mTOR
+The ULK1 kinase is freed from inhibition
+A curved double membrane grows around the mitochondria
+The membrane closes into an autophagosome
+The autophagosome fuses with a lysosome
+Hydrolases break down the mitochondria
+The building blocks are used again
+> mTOR is the brake on autophagy. The finished vesicle has two membranes, which sets it apart from an ordinary endosome. LC3 is a common marker for it.
+~ W:Autophagy W:Autophagosome W:Mitophagy
+
+@cw38_paraffin | histo path | multi.cell | L | From a fresh biopsy to a pink and blue slide
+The tissue is fixed in formalin
+Stronger and stronger ethanol baths draw out the water
+Xylene replaces the ethanol
+Melted paraffin replaces the xylene
+A microtome cuts the hardened block into thin sections
+The paraffin is removed from the mounted section
+Hematoxylin and eosin are applied
+> Wax does not mix with water, so alcohol and then xylene must bridge the two. Hematoxylin turns nuclei blue, and eosin turns cytoplasm and collagen pink.
+~ W:Histology W:Microtome W:Histopathology W:Automated_tissue_image_analysis
+
+@cw38_elongation | biochem | multi.cell | H | A human ribosome adds one amino acid
+An elongation factor with GTP picks up a charged tRNA
+The tRNA's anticodon pairs with the codon in the A site
+The growing chain is joined to the amino acid in the A site
+Elongation factor 2 moves the ribosome by one codon
+The empty tRNA leaves from the E site
+> The ribosome's own RNA forges the peptide bond. Diphtheria toxin and Pseudomonas exotoxin A inactivate elongation factor 2, so the ribosome cannot move on.
+~ O:biology-2e/15-5-ribosomes-and-protein-synthesis O:microbiology/11-4-protein-synthesis-translation W:EF-Tu W:EF-G W:Diphtheria_toxin W:Pseudomonas_exotoxin
+
+@cw38_cloning | biochem micro | multi.cell | H | E. coli is taught to make human insulin
+Reverse transcriptase copies insulin mRNA into cDNA
+One restriction enzyme cuts both the cDNA and a plasmid
+The matching sticky ends pair up
+DNA ligase seals the insert into the plasmid
+Bacteria take up the plasmid
+An antibiotic kills the bacteria without the plasmid
+The surviving bacteria make insulin
+> Bacteria cannot splice, so the insert is made from mRNA, which has no introns. The plasmid also carries a resistance gene, which makes the selection step possible.
+~ O:microbiology/12-1-microbes-and-the-tools-of-genetic-engineering O:biology-2e/17-1-biotechnology O:biology-2e/15-4-rna-processing-in-eukaryotes
+
+@cw38_crispr | biochem gen | multi.cell | H | CRISPR-Cas9 knocks out a gene
+A guide RNA is designed to match the target gene
+Cas9 enters the cell together with the guide RNA
+The guide RNA pairs with the target next to a PAM sequence
+Cas9 cuts both strands of the DNA
+End joining reseals the break with a few bases lost or added
+The gene's reading frame shifts
+An early stop codon cuts the protein short
+> End joining is sloppy, and that is what knocks a gene out. To write in a new sequence, a repair template is supplied and the cell uses homology-directed repair.
+~ W:CRISPR_gene_editing W:Indel O:microbiology/11-5-mutations
+
+@cw38_imprint | gen | multi.genetics | H | One chromosome's imprint across three generations
+A sperm with a paternal imprint conceives a girl
+The embryo copies the mark as its cells divide
+The mark is erased in her germ cells
+A maternal imprint is set as her eggs develop
+Her egg passes the chromosome to a son
+The son's sperm carry a paternal imprint
+> The imprint shows the sex of the parent who passed the gene on, not of the grandparent. It is a methylation mark, so the DNA sequence never changes.
+~ W:Genomic_imprinting W:Non-Mendelian_inheritance M:D018392
+
+@cw38_mito | gen path | multi.genetics | H | How a healthy mother can have a child with MELAS
+Few of the mother's mitochondrial genomes are mutant
+By chance, one of her eggs gets a large mutant share
+A sperm fertilizes that egg and adds no lasting mitochondria
+Mutant copies are dealt out unevenly as embryo cells divide
+Some brain and muscle cells pass the threshold for disease
+Lactic acid builds up and stroke-like episodes begin
+> Mutant and normal copies side by side are called heteroplasmy. It explains why the children of one mother can differ so much. An affected father does not pass the disease on.
+~ W:Mitochondrial_DNA W:Heteroplasmy W:Mitochondrial_disease W:MELAS_syndrome
+
+@cw38_rb_twohit | gen path | multi.genetics | H | One faulty RB1 gene passes from father to child
+A sperm brings a mutant RB1 allele into the egg
+Every cell of the embryo is left with one working RB1 copy
+A single retinal cell loses its working copy
+E2F in that cell escapes control
+The cell keeps entering S phase and a tumor grows
+The pupil looks white in a photograph
+> The trait looks dominant in a family tree, yet the cell needs two hits. With the first hit inherited, tumors come early and often in both eyes, and osteosarcoma may follow.
+~ W:Retinoblastoma W:Retinoblastoma_protein W:Tumor_suppressor_gene W:Osteosarcoma
+
+@cw38_germline_mosaic | gen | multi.genetics | H | A healthy father has a child with brittle bones
+A boy is conceived with two normal COL1A1 genes
+One cell of the early embryo gains a COL1A1 mutation
+That cell gives rise to some of his germ cells
+As an adult he makes a mix of normal and mutant sperm
+A mutant sperm fertilizes an egg
+Every cell of the child carries the mutation
+The child's bones break easily
+> This is germline mosaicism. Suspect it when healthy parents have more than one child with a dominant disease. A new mutation in a single sperm would strike only once.
+~ W:Germline_mosaicism W:Mosaic_(genetics) W:Osteogenesis_imperfecta
+
+@cw38_gprotein_cycle | pharm biochem | multi.pharm | H | A G protein is switched on and off again
+An agonist binds the resting receptor
+The inner face of the receptor changes shape
+The alpha subunit trades GDP for GTP
+The alpha subunit parts from the beta-gamma pair
+The alpha subunit acts on its target enzyme
+The alpha subunit splits its GTP into GDP
+The alpha subunit rejoins the beta-gamma pair
+> The alpha subunit is its own timer: the signal lasts until it splits GTP. Cholera toxin blocks that step in Gs, so cAMP stays high.
+~ W:G_protein-coupled_receptor W:G_protein W:Protein–ligand_complex W:GoLoco_motif W:Cholera_toxin
+
+@cw38_epi_reversal | pharm physio | multi.pharm | H | Epinephrine lowers the pressure of a patient on chlorpromazine
+Chlorpromazine blocks alpha-1 receptors on the arterioles
+The arterioles widen and blood pressure drops
+Epinephrine is injected to raise the pressure
+Epinephrine binds the beta-2 receptors that are still free
+Cyclic AMP rises in the arteriolar smooth muscle
+The arterioles widen even more
+Blood pressure falls further
+> Epinephrine normally tightens vessels through alpha-1 and widens them through beta-2. Take alpha-1 away and only the widening is left. An alpha blocker such as phentolamine can set up the same reversal.
+~ W:Chlorpromazine W:Vasodilation W:Adrenergic_receptor W:Phentolamine W:Adrenaline
+
+@cw38_trial_phases | pharm stats | multi.pharm | H | A new drug goes from the lab to the drugstore and back
+The drug is tested in cell cultures and animals
+About 50 healthy volunteers take rising doses
+About 200 patients take it to see whether it works at all
+Thousands of patients are randomized to it or to usual care
+A national agency approves the drug for sale
+A rare harm shows up in the general public
+The drug is taken off the market
+> Phase I asks if it is safe, phase II if it works, phase III if it beats what we have, and phase IV what we missed. Rare harms need far more people than a trial can enroll.
+~ W:Phases_of_clinical_research
+
+@cw38_grapefruit | pharm | multi.pharm | H | Grapefruit juice turns a simvastatin dose toxic
+Furanocoumarins from the juice reach the gut
+CYP3A4 loses its activity
+Less of each simvastatin dose is broken down
+Simvastatin builds up in the blood
+Muscle fibers are damaged and break down
+Myoglobin leaks into the blood
+The urine turns dark
+> Grapefruit inhibits CYP3A4, so drugs that this enzyme clears rise in the blood. Lovastatin is affected like simvastatin. Rifampin does the opposite and lowers such drugs.
+~ W:Statin W:Simvastatin W:CYP3A4 W:Rhabdomyolysis W:Rifampicin
+
+@cw38_diazepam | pharm | multi.pharm | H | A diazepam tablet leaves the body by way of oxazepam
+The drug crosses the wall of the small intestine
+Portal blood carries it to the liver
+CYP enzymes remove a methyl group and leave nordazepam
+Nordazepam gains a hydroxyl group and becomes oxazepam
+Oxazepam is joined to glucuronic acid
+The water-soluble conjugate leaves in the urine
+> Phase I oxidation often leaves an active drug and needs CYP enzymes. Lorazepam, oxazepam and temazepam need only glucuronidation, so they have few drug interactions.
+~ W:Diazepam W:Nordazepam W:Drug_metabolism W:Benzodiazepine O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics

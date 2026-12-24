@@ -33,7 +33,7 @@
 1 Fever follows in five to ten percent of children ~W:Influenza_vaccine
 2 Takes about two weeks to bring protective antibodies ~W:Influenza_vaccine
 2 Works less well in older adults, yet still lowers deaths and hospital stays ~W:Influenza_vaccine
-2 Advised for nearly everyone from six months of age ~W:Influenza_vaccine
+2 Can be given every year from six months of age ~W:Influenza_vaccine
 3 Its killed form is safe in pregnancy, but its live form is not advised then ~W:Influenza_vaccine
 4 Most of it is made from virus grown in hens' eggs ~W:Influenza_vaccine O:microbiology/22-3-viral-infections-of-the-respiratory-tract
 4 One form is withheld from children on salicylates because of the risk of Reye syndrome ~W:Influenza_vaccine
@@ -101,7 +101,7 @@
 4 Gives partial protection against leprosy ~W:BCG_vaccine
 5 Can turn a tuberculin skin test falsely positive for years ~W:Mantoux_test
 5 Put into the bladder through a catheter to keep superficial cancer from returning ~W:BCG_vaccine
-5 Protects about 80% of children from the miliary and meningeal forms of its target disease ~W:Mantoux_test
+5 Protects best against the miliary and meningeal forms of its target disease ~W:BCG_vaccine W:Mantoux_test
 ! Hib vaccine, Pneumococcal conjugate vaccine, Meningococcal vaccine, Tdap vaccine, Hepatitis B vaccine
 > A live strain of Mycobacterium bovis. After it, use an interferon-gamma release assay to look for tuberculosis, since the skin test may mislead. ~N:C298 O:population-health/13-2-types-of-infectious-disease-outbreaks
 
@@ -123,7 +123,6 @@
 @ Pneumococcal polysaccharide vaccine
 = Infection | Receptor | Activates | Injection | Breakdown in blood or tissue | Few
 4 In US adults, given as a follow-up dose after the 15-serotype conjugate form ~W:Pneumococcal_conjugate_vaccine
-2 Smokers are among the adults advised to have it ~W:Pneumococcal_polysaccharide_vaccine
 2 Offered before a planned splenectomy ~W:Asplenia
 2 Its antibodies enhance opsonization and phagocytosis by immune cells ~W:Pneumococcal_polysaccharide_vaccine
 4 Makes B cells release IgM without any help from T cells ~W:Pneumococcal_vaccine
@@ -140,7 +139,7 @@
 = Infection | Receptor | Activates | Injection | Breakdown in blood or tissue | Few
 1 Lowers the rate of sepsis in populations that use it widely ~W:Meningococcal_vaccine
 2 Given to people who have lost their spleen ~W:Splenectomy
-3 Advised for all teenagers, with a later booster ~W:Neisseria_meningitidis
+3 Often given in the teenage years, with a later booster ~W:Neisseria_meningitidis
 4 Used to stop outbreaks on college campuses ~O:microbiology/26-2-bacterial-diseases-of-the-nervous-system W:Meningococcal_vaccine
 4 Cuts the risk of a repeat infection in people who lack properdin ~W:Properdin_deficiency
 4 Advised before a trip to the epidemic belt of sub-Saharan Africa ~W:Neisseria_meningitidis O:microbiology/26-2-bacterial-diseases-of-the-nervous-system
@@ -186,10 +185,10 @@
 2 Can bring on depression or even psychosis ~W:Peginterferon_alfa-2a
 2 Attached polyethylene glycol makes it last longer in the body ~N:C2491 W:Pegylated_interferon
 2 Switches on genes for antiviral proteins after binding a cell-surface receptor ~N:C225
-3 Used after surgery for high-risk melanoma ~W:Peginterferon_alfa-2b
+3 Was used after surgery for high-risk melanoma ~W:Peginterferon_alfa-2b
 2 Can make the thyroid overactive or underactive ~O:pharmacology/11-4-drugs-used-in-the-treatment-of-multiple-sclerosis
 4 An established treatment for chronic hepatitis D ~W:Hepatitis_D
-4 Used for widespread Kaposi sarcoma ~W:Kaposi's_sarcoma
+4 Has been used for widespread Kaposi sarcoma ~W:Kaposi's_sarcoma
 5 Injected partner of ribavirin in the older treatment of hepatitis C ~W:Peginterferon_alfa-2a
 5 A cytokine drug that can slow hairy cell leukemia ~W:Hairy_cell_leukemia W:Interferon_alfa-2b
 5 Its natural form is taken from human blood leukocytes exposed to a virus ~W:Interferon_alfa
@@ -248,13 +247,13 @@
 2 A humanized monoclonal antibody given into muscle ~W:Passive_antibody_therapy
 2 Gives passive protection and does not help once the infection has started ~W:Passive_antibody_therapy
 2 Does not interfere with other immunizations ~N:C2625
-3 Reserved for infants born very early or with chronic lung or congenital heart disease ~W:Respiratory_syncytial_virus
-4 Repeated every month through the winter season ~W:Bronchiolitis W:Respiratory_syncytial_virus
+3 Was reserved for infants born very early or with chronic lung or congenital heart disease ~W:Respiratory_syncytial_virus
+4 Had to be repeated every month through the winter season ~W:Bronchiolitis W:Respiratory_syncytial_virus
 4 Prevents syncytia by blocking cell-to-cell fusion ~N:C2625
 5 Binds the fusion protein of respiratory syncytial virus ~N:C2625
 5 Prevents bronchiolitis in high-risk infants ~W:Bronchiolitis
 ! Ribavirin, Oseltamivir, Omalizumab, Infliximab, Bezlotoxumab
-> An antibody against the RSV F protein that prevents but does not treat. No F protein, no fusion, no syncytia. A newer antibody, nirsevimab, needs only one dose a season. ~N:C2625 W:Passive_antibody_therapy W:Respiratory_syncytial_virus
+> It binds the RSV F protein, so it prevents but does not treat. No fusion, no syncytia. In the US, nirsevimab, one dose a season, has taken its place. ~N:C2625 W:Passive_antibody_therapy W:Respiratory_syncytial_virus W:Nirsevimab
 
 @ Tocilizumab
 = Immune and joints | Receptor | Blocks | Injection | Breakdown in blood or tissue | Infection
@@ -324,7 +323,7 @@
 2 A slow infusion with antihistamines or steroids beforehand helps to prevent it ~W:Cytokine_release_syndrome
 4 Struck healthy volunteers who were given an antibody that activates CD28 ~W:Theralizumab
 4 Blood levels of IL-6 and interferon gamma rise after an infusion of engineered T cells ~H:ORPHA:542323 W:Cytokine_release_syndrome
-5 Most people treated with CAR T cells develop it to some degree ~W:CAR_T_cell
+5 The most common problem after treatment with CAR T cells ~W:CAR_T_cell
 5 Tocilizumab is the antibody used to calm it ~W:Cytokine_release_syndrome W:CAR_T_cell
 4 After CAR T cells, its fever and low blood pressure are worse when more tumor is present ~W:CAR_T_cell
 ! Sepsis, Anaphylaxis, Tumor lysis syndrome, Serum sickness, Neuroleptic malignant syndrome

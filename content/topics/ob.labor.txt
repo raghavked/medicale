@@ -8,19 +8,19 @@ Shoulder dystocia | dx | anat | H | ob.newborn | -
 Umbilical cord prolapse {cord prolapse, prolapsed cord} | dx | path anat | H | - | -
 Breech presentation {breech, breech birth} | dx | anat | H | - | -
 Uterine rupture {ruptured uterus} | dx | path anat | H | ob.complicate | -
-Retained placenta {retained products of conception, retained placental tissue} | dx | path | H | ob.complicate | -
-Postpartum endometritis {puerperal endometritis, puerperal sepsis, puerperal fever, childbed fever, puerperal infection} | dx | path micro | H | female.infect | M:D011645 W:Postpartum_infections W:Endometritis
-Lochia {lochia rubra, lochia serosa, lochia alba} | sign | physio | H | - | -
+Retained placenta {retained placental tissue} | dx | path | H | ob.complicate | -
+Postpartum endometritis {puerperal endometritis} | dx | path micro | H | female.infect | M:D011645 W:Postpartum_infections W:Endometritis
+Lochia | sign | physio | H | - | -
 First stage of labor {first stage, labor first stage} | idea | physio | H | - | -
 Second stage of labor {second stage, labor second stage} | idea | physio | H | - | -
 Third stage of labor {third stage, placental expulsion, labor third stage} | idea | physio | H | - | -
 Cervical effacement {effacement, cervical thinning} | idea | physio histo | H | - | -
 Ferguson reflex {fetal ejection reflex} | idea | physio | H | endo.normal | -
 Uterine involution {involution of the uterus, involution} | idea | physio | H | multi.injury | N:C92909
-Preterm labor {premature labor, preterm delivery} | dx | path physio | H | ob.newborn | -
-Prelabor rupture of membranes {premature rupture of membranes, prom, pprom, preterm premature rupture of membranes} | dx | path | H | ob.complicate | -
+Preterm labor {premature labor} | dx | path physio | H | ob.newborn | -
+Prelabor rupture of membranes {premature rupture of membranes, prom} | dx | path | H | ob.complicate | -
 Cardiotocography {fetal heart rate monitoring, electronic fetal monitoring, ctg, fetal heart tracing} | sign | physio | L | ob.prenatal | -
-Fetal heart rate variability {baseline variability, heart rate variability, moderate variability, beat-to-beat variability} | sign | physio | L | - | N:C92790
+Fetal heart rate variability {baseline variability, beat-to-beat variability} | sign | physio | L | - | N:C92790
 Sinusoidal fetal heart rate pattern {sinusoidal pattern, sinusoidal fetal heart tracing} | sign | physio path | L | - | N:C111768
 Umbilical cord compression {umbilical compression} | dx | path physio | H | - | -
 Nuchal cord {cord around the neck} | dx | anat | L | - | -
@@ -32,6 +32,6 @@ McRoberts maneuver {mcroberts} | idea | anat | L | - | -
 External cephalic version {ecv, cephalic version} | idea | anat | L | - | -
 Cephalopelvic disproportion {cpd, fetopelvic disproportion} | dx | anat | L | - | -
 Cesarean section {cesarean, c-section, cesarean delivery, caesarean section} | idea | anat | L | - | -
-Episiotomy {perineotomy, mediolateral episiotomy} | idea | anat | L | female.normal | -
-Perineal tear {perineal laceration, obstetric tear, fourth-degree laceration, obstetric laceration} | dx | anat | L | female.structure | -
-Septic pelvic thrombophlebitis {septic pelvic vein thrombophlebitis, ovarian vein thrombophlebitis, puerperal ovarian vein thrombosis} | dx | path | L | heme.clot | W:Septic_thrombophlebitis W:Postpartum_infections
+Episiotomy {perineotomy} | idea | anat | L | female.normal | -
+Perineal tear {perineal laceration, obstetric tear, obstetric laceration} | dx | anat | L | female.structure | -
+Septic pelvic thrombophlebitis {septic pelvic vein thrombophlebitis} | dx | path | L | heme.clot | W:Septic_thrombophlebitis W:Postpartum_infections

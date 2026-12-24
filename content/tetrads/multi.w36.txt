@@ -1,0 +1,111 @@
+@tw36_01 | biochem | multi.biochem | H
+Can come in as pyruvate: Alanine | Serine | Cysteine | Glycine
+Comes in as α-ketoglutarate: Glutamine | Proline | Arginine | Histidine
+Comes in as succinyl-CoA: Valine | Isoleucine | Methionine | Odd-chain fatty acid
+Gives no net new glucose: Leucine | Lysine | Palmitate | Acetoacetate
+> Valine, isoleucine and leucine all have branched chains, but only leucine is purely ketogenic. Odd-chain fat leaves a three-carbon piece that can become glucose; palmitate leaves only acetyl-CoA.
+~ W:Hyperprolinemia W:Arginine_and_proline_metabolism W:Citric_acid_cycle W:Pyruvic_acid W:Amino_acid_synthesis W:Glucogenic_amino_acid W:Ketogenic_amino_acid W:Histidine W:Propionyl-CoA W:Gluconeogenesis W:Beta_oxidation W:Ketone_bodies
+
+@tw36_02 | biochem | multi.biochem | H
+Malate-aspartate shuttle: Makes NADH again in the matrix | Citrin is one of its carriers | Uses a B6 transaminase | About 2.5 ATP per NADH
+Glycerol 3-P shuttle: Donates its electrons to FAD | Dihydroxyacetone phosphate | Bypasses complex I | About 1.5 ATP per NADH
+Carnitine shuttle: Inhibited by malonyl-CoA | Begins with CPT I | Imports long-chain fatty acids | Its loss blocks ketone making
+Citrate shuttle: Carries acetyl groups out | Enzyme activated by insulin | Supplies fatty acid synthesis | Supplies cholesterol synthesis
+> Malonyl-CoA links two of these. Citrate carries acetyl units out, they become malonyl-CoA, and malonyl-CoA then shuts the carnitine gate so new fat is not burned.
+~ W:Citrin W:GOT2 W:Adenosine_triphosphate W:Aminooxyacetic_acid W:Aspartate_transaminase W:Malate_dehydrogenase W:Glycerol-3-phosphate_dehydrogenase W:Glycolysis W:Cellular_respiration W:Carnitine W:Carnitine_palmitoyltransferase_II_deficiency W:Fatty_acid_degradation W:Citrate_malate_shuttle W:ATP_citrate_synthase W:Carnitine_palmitoyltransferase_I_deficiency
+
+@tw36_03 | biochem | multi.biochem | H
+Building a purine from scratch: Glycine is incorporated | Ring grows on ribose phosphate | Inosine monophosphate | PRPP amidotransferase
+Building a pyrimidine from scratch: Ring made before ribose joins | Orotate | Aspartate transcarbamoylase | Dihydroorotate dehydrogenase
+Salvage, spare part to nucleotide: HGPRT | APRT | Thymidine kinase | Deoxycytidine kinase
+Breaking nucleotide parts down: Xanthine oxidase | Uricase, which humans lack | Nucleoside phosphorylase | DPD, which clears uracil
+> Purines are built on the sugar. Pyrimidines are built as a free ring, and PRPP adds the sugar at orotate.
+~ W:Nucleotide W:Biosynthesis W:Purine_metabolism W:Amidophosphoribosyltransferase W:Dihydroorotate_dehydrogenase W:Aspartate_carbamoyltransferase W:Nucleotide_salvage W:Purine_nucleoside_phosphorylase W:Xanthine_oxidase W:Urate_oxidase W:Dihydropyrimidine_dehydrogenase_(NADP+)
+
+@tw36_04 | biochem gen | multi.biochem | H
+Lesch-Nyhan syndrome: Self-injury by biting | Sand-like crystals in diaper | Purine bases are not recycled | Gouty joints and kidney stones
+Adenosine deaminase deficiency: dATP builds up in all cells | Small, underdeveloped thymus | T, B and NK cells are all low | Lymphocytes cannot divide
+Orotic aciduria: UMP synthase does not work | Uridine triacetate treats it | Megaloblastic despite B12 | Orotate up, ammonia normal
+Ornithine transcarbamylase deficiency: Orotate up and ammonia high | Low citrulline | Blood urea nitrogen is low | Low-protein diet helps
+> Orotate in the urine has two causes. If ammonia is high, carbamoyl phosphate is spilling from the urea cycle. If ammonia is normal and red cells are large, UMP synthase is at fault.
+~ W:Lesch–Nyhan_syndrome D:1919 W:Adenosine_deaminase_deficiency D:5810 H:OMIM:102700 H:ORPHA:277 W:Orotic_aciduria D:0050833 W:Ornithine_transcarbamylase_deficiency W:Hyperammonemia N:C2379 W:Uridine_monophosphate_synthase
+
+@tw36_05 | biochem | multi.biochem | H
+Making palmitate: NADPH supplies the electrons | Acyl carrier protein | Citrate turns it on | Malonyl-CoA is the donor
+Usual fat burning in mitochondria: MCAD | First step makes FADH2 | Carnitine brings its fuel | Trifunctional protein
+Extra steps for an odd-chain fat: Methylmalonyl-CoA mutase | Needs vitamin B12 | Three carbons are left over | Yields succinyl-CoA
+Fat breakdown in the peroxisome: Handles very long chains | Handles phytanic acid | First step makes H2O2 | Lost in Zellweger syndrome
+> Making fat and burning it use different electron carriers and different rooms: NADPH in the cytosol to build, NAD+ and FAD in mitochondria to burn.
+~ W:Fatty_acid_synthesis W:Fatty_acid_synthase W:Acyl_carrier_protein W:Acetyl-CoA_carboxylase W:Beta_oxidation W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency W:Mitochondrial_trifunctional_protein W:Methylmalonyl-CoA_mutase W:Propionyl-CoA W:Propionyl-CoA_carboxylase W:Alpha_oxidation W:Peroxisome W:Zellweger_syndrome W:Acyl-CoA_oxidase W:Carnitine W:Acyl-CoA_dehydrogenase
+
+@tw36_06 | biochem pharm | multi.biochem | H
+Competes with the substrate: Methotrexate on DHFR | Statin on HMG-CoA reductase | Malonate on complex II | Captopril on ACE
+Ties itself to the enzyme for good: Aspirin on cyclooxygenase | Selegiline on MAO-B | Penicillin on transpeptidase | Sarin on acetylcholinesterase
+End product slows its own pathway: Heme on ALA synthase | Sterols on HMG-CoA reductase | AMP on PRPP amidotransferase | Fatty acyl-CoA on ACC
+Takes a vitamin away, but not folate: Avidin in raw egg white | Isoniazid | Nitrous oxide | Warfarin
+> More substrate can beat a competitive blocker. It cannot rescue an enzyme that is covalently blocked; the cell has to make new enzyme.
+~ W:Competitive_inhibition W:Methotrexate N:C61527 W:Statin N:C340 W:Succinate_dehydrogenase W:Aspirin W:Selegiline W:Penicillin W:Penicillin-binding_proteins W:Targeted_covalent_inhibitors W:Sarin W:Aminolevulinic_acid_synthase W:HMG-CoA_reductase_family W:Amidophosphoribosyltransferase W:Acetyl-CoA_carboxylase W:Avidin W:Isoniazid W:Pyridoxine W:Nitrous_oxide W:Warfarin
+
+@tw36_07 | biochem | multi.biochem | H
+Sets carbon dioxide free: Isocitrate dehydrogenase | PEP carboxykinase | DOPA decarboxylase | α-Ketoglutarate dehydrogenase
+Takes up CO2 or bicarbonate: Pyruvate carboxylase | Acetyl-CoA carboxylase | Carbamoyl phosphate synth. I | Propionyl-CoA carboxylase
+Sets ammonia free: Glutaminase | Glutamate dehydrogenase | Adenosine deaminase | Porphobilinogen deaminase
+Uses up O2: Phenylalanine hydroxylase | Heme oxygenase | Cyclooxygenase | Cytochrome c oxidase
+> PEP carboxykinase sounds as if it adds carbon dioxide, but in the liver it removes the carbon that pyruvate carboxylase has just put on. That loss helps drive gluconeogenesis.
+~ W:Isocitrate_dehydrogenase W:Phosphoenolpyruvate_carboxykinase W:Aromatic_L-amino_acid_decarboxylase W:Oxoglutarate_dehydrogenase_complex W:Citric_acid_cycle W:Pyruvate_carboxylase W:Acetyl-CoA_carboxylase W:Carbamoyl_phosphate_synthetase_I W:Propionyl-CoA_carboxylase W:Glutaminase W:Glutamate_dehydrogenase W:Adenosine_deaminase W:Porphobilinogen_deaminase W:Phenylalanine_hydroxylase W:Heme_oxygenase W:Cyclooxygenase W:PTGS1 W:Cytochrome_c_oxidase
+
+@tw36_08 | biochem | multi.biochem | H
+Complex I: Has FMN and iron-sulfur | Stopped by rotenone | Mutated in Leber neuropathy | Most NADH is oxidized here
+Complex II: Also a citric acid cycle step | Does not transport protons | Takes electrons from succinate | Lost in some paragangliomas
+Complex IV: Turns oxygen into water | Stopped by cyanide | Accepts from cytochrome c | Holds both heme and copper
+Complex V: Stopped by oligomycin | Rotates as protons flow | Joins phosphate to ADP | Bypassed by thermogenin
+> FADH2 from succinate enters at complex II and misses the first proton pump, so it yields less ATP than NADH does.
+~ W:Electron_transport_chain W:Oxidative_phosphorylation W:Respiratory_complex_I W:MT-ND4L W:MT-ND4 W:Rotenone W:Leber's_hereditary_optic_neuropathy W:Succinate_dehydrogenase W:Cytochrome_c_oxidase W:Cyanide W:ATP_synthase W:Thermogenesis W:Oligomycin
+
+@tw36_09 | biochem | multi.biochem | H
+Hexokinase I: Bound to outer mitochondria | Blocked by glucose 6-phosphate | Also called the brain form | Low Km for glucose
+Glucokinase: Held in the nucleus in a fast | Mutated in MODY type 2 | Sets off insulin release | S-shaped curve, low affinity
+Phosphofructokinase-1: Fructose 2,6-BP activates it | Citrate slows it | Deficient in Tarui disease | Commits sugar to glycolysis
+Pyruvate kinase: Fructose 1,6-BP activates it | Alanine slows it | Its lack causes hemolysis | Makes ATP
+> Two fructose bisphosphates, two enzymes. The 2,6 form switches on phosphofructokinase-1; the 1,6 form is that enzyme's product and pushes pyruvate kinase further down the path.
+~ W:Hexokinase N:C201739 W:Glucokinase W:Glucokinase_regulatory_protein W:Phosphofructokinase_1 M:D006014 W:Glycolysis W:Pyruvate_kinase W:Pyruvate_kinase_deficiency
+
+@tw36_10 | biochem | multi.biochem | H
+Pyruvate: One step from lactate | One step from alanine | Where aerobic glycolysis ends | Takes CO2, gives oxaloacetate
+Acetyl-CoA: Turned into ketone bodies | Activates pyruvate carboxylase | Joins choline at synapses | Carbon source of cholesterol
+Oxaloacetate: One step from aspartate | GTP turns it into PEP | Joins a 2-carbon unit: citrate | Regenerated by each TCA turn
+Glucose 6-phosphate: Start of glycogen making | Start of the pentose pathway | Trapped in cells by its charge | Builds up in von Gierke
+> Two transaminases link sugar to protein: ALT swaps pyruvate with alanine, and AST swaps oxaloacetate with aspartate.
+~ W:Pyruvic_acid W:Glycolysis W:Lactate_dehydrogenase W:Pyruvate_carboxylase W:Acetyl-CoA W:Ketone_bodies W:Choline_acetyltransferase W:Citric_acid_cycle W:Transamination W:Citrate_synthase W:Phosphoenolpyruvate_carboxykinase W:Phosphorylation W:Glycogen_storage_disease_type_I W:Mevalonate_pathway
+
+@tw36_11 | biochem path | multi.biochem | H
+Its loss bursts red cells: G6PD | Glucose phosphate isomerase | Pyruvate kinase | Glutathione synthetase
+Its loss makes sunlight harm the skin: UROD | Ferrochelatase | Protoporphyrinogen oxidase | Coproporphyrinogen oxidase
+Its loss makes exercise painful: Muscle glycogen phosphorylase | Phosphoglycerate mutase | Muscle CPT II | Myoadenylate deaminase
+Its loss starves the blood of sugar: Glucose 6-phosphatase | Fructose 1,6-bisphosphatase | MCAD | Liver glycogen phosphorylase
+> G6PD protects red cells from oxidants. Glucose 6-phosphatase lets the liver release sugar. They act on the same molecule, but losing them causes very different diseases.
+~ W:Glucose-6-phosphate_dehydrogenase_deficiency N:C131643 W:Pyruvate_kinase_deficiency W:Glutathione_synthetase_deficiency W:Porphyria W:Porphyria_cutanea_tarda W:Erythropoietic_protoporphyria W:Variegate_porphyria W:Hereditary_coproporphyria H:ORPHA:97234 W:Glycogen_storage_disease_type_V H:ORPHA:228302 N:C157504 H:OMIM:615511 W:Glycogen_storage_disease_type_I W:Fructose_bisphosphatase_deficiency W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency W:Glycogen_storage_disease_type_VI
+
+@tw36_12 | biochem | multi.biochem | H
+Primary structure: Held by peptide bonds only | Survives denaturation | Linear amino acid sequence | Valine for glutamate in HbS
+Secondary structure: α-Helix | β-Pleated sheet | Backbone hydrogen bonds | 3.6 residues per turn
+Tertiary structure: Nonpolar side chains inside | Final fold of a single chain | Myoglobin's full shape | Disulfide bridge in one chain
+Quaternary structure: Two α and two β globins | Five IgM units on a J chain | How subunits are arranged | Three strands make collagen
+> Myoglobin is one chain, so it stops at the third level. Hemoglobin has four chains that talk to each other, which is why only hemoglobin has an S-shaped oxygen curve.
+~ O:organic-chemistry/26-9-protein-structure O:biology-2e/3-4-proteins O:microbiology/7-4-proteins W:Myoglobin W:Hemoglobin W:Sickle_cell_disease W:J_chain W:Keratin W:Collagen W:Alpha_helix
+
+@tw36_13 | biochem | multi.biochem | L
+Single sugar: Mannose | Galactose | Fructose | Ribose
+Two sugars joined: Trehalose | Maltose | Lactose | Sucrose
+Sugar alcohol: Mannitol | Galactitol | Sorbitol | Xylitol
+Long chain of glucose only: Amylose | Amylopectin | Cellulose | Glycogen
+> Aldose reductase turns glucose into sorbitol and galactose into galactitol. Either one trapped in the lens draws in water and clouds it.
+~ O:organic-chemistry/25-8-disaccharides O:organic-chemistry/25-4-configurations-of-the-aldoses O:organic-chemistry/25-9-polysaccharides-and-their-synthesis W:Carbohydrate W:Trehalose W:Mannitol W:Aldose_reductase W:Galactosemia W:Glycogen
+
+@tw36_14 | biochem nutr | multi.biochem | H
+NAD+: Cholera toxin uses it | Can be made from tryptophan | Low in pellagra | Made when lactate forms
+FAD: Made from riboflavin | Used by acyl-CoA dehydrogenase | Glutathione reductase needs it | Accepts electrons of succinate
+Coenzyme A: Contains pantothenic acid | Has a thiol for acyl groups | Released when citrate forms | Picks up acetyl from pyruvate
+S-Adenosylmethionine: Needed to make epinephrine | Methyl donor for DNA | Gives homocysteine after use | Made from methionine and ATP
+> A lack of tryptophan can cause pellagra too: the body makes part of its niacin, and so its NAD+, from that amino acid.
+~ W:Cholera_toxin W:Nicotinamide_adenine_dinucleotide W:Pellagra W:Vitamin_B3 W:Lactate_dehydrogenase W:Flavin_adenine_dinucleotide W:Riboflavin W:Succinate_dehydrogenase W:SDHA W:Glutathione_reductase W:Coenzyme_A W:Citrate_synthase W:Citric_acid_cycle W:S-Adenosyl_methionine M:D010625 N:C103149 W:Oxoglutarate_dehydrogenase_complex

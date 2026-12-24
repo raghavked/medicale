@@ -2,15 +2,15 @@ Acne vulgaris {acne, pimples} | dx | path micro | H | dev.teen | W:Acne
 Rosacea {acne rosacea} | dx | path | H | - | -
 Hidradenitis suppurativa {acne inversa, hidradenitis} | dx | path | H | - | -
 Seborrheic dermatitis {seborrhea, seborrheic eczema, dandruff, cradle cap, seborrhoeic dermatitis} | dx | path micro | H | skin.inflame | -
-Alopecia areata {spot baldness, alopecia totalis, alopecia universalis} | dx | path immuno | H | multi.immune | -
+Alopecia areata {spot baldness} | dx | path immuno | H | multi.immune | -
 Androgenetic alopecia {male pattern baldness, pattern hair loss, male-pattern baldness, androgenic alopecia, female pattern hair loss} | dx | path physio | H | - | W:Pattern_hair_loss
-Telogen effluvium {} | dx | path physio | H | - | -
-Anagen effluvium {} | dx | path pharm | L | multi.chemo | -
+Telogen effluvium | dx | path physio | H | - | -
+Anagen effluvium | dx | path pharm | L | multi.chemo | -
 Oculocutaneous albinism {albinism, oca} | dx | gen biochem | H | multi.genetic neuro.eye | -
-Tyrosinase {} | mol | biochem gen | H | multi.biochem | -
+Tyrosinase | mol | biochem gen | H | multi.biochem | -
 Melasma {chloasma, mask of pregnancy} | dx | path | H | ob.normal | -
 Freckle {ephelis, freckles, ephelides} | dx | path histo | H | skin.tumor | -
-Acanthosis nigricans {} | sign | path | H | endo.sugar gi.tumor | -
+Acanthosis nigricans | sign | path | H | endo.sugar gi.tumor | -
 Ichthyosis vulgaris {ichthyosis, fish scale disease} | dx | gen path | H | - | -
 Hyperhidrosis {excessive sweating} | dx | physio | L | - | -
 Miliaria {heat rash, prickly heat, sweat rash} | dx | path | L | ob.newborn | -
@@ -18,8 +18,8 @@ Aphthous ulcer {canker sore, aphthous stomatitis, recurrent aphthous stomatitis,
 Oral leukoplakia {leukoplakia} | dx | path | H | gi.upper | W:Leukoplakia
 Erythroplakia {erythroplasia} | dx | path | H | gi.upper | -
 Digital clubbing {nail clubbing, clubbing, hippocratic fingers, clubbed fingers} | sign | path | H | pulm.restrict pulm.tumor | W:Nail_clubbing
-Nail pitting {pitted nails, pitting of nails, pitting, nail pits} | sign | path | L | skin.inflame msk.inflame | N:C78496 W:Nail_disease
-Onycholysis {} | sign | path | H | skin.inflame endo.thyroid | -
+Nail pitting {pitted nails, pitting of nails, nail pits} | sign | path | L | skin.inflame msk.inflame | N:C78496 W:Nail_disease
+Onycholysis | sign | path | H | skin.inflame endo.thyroid | -
 Beau lines {beau's lines, beau line} | sign | path | L | - | W:Beau's_lines
 Mees lines {mees' lines, mees line, aldrich-mees lines, transverse leukonychia} | sign | path | L | multi.toxin | W:Mees'_lines
 Muehrcke lines {muehrcke's lines, muehrcke nails} | sign | path | L | renal.glom | W:Muehrcke's_nails
@@ -27,7 +27,7 @@ Terry nails {terry's nails} | sign | path | L | gi.liver | W:Terry's_nails
 Ingrown nail {ingrown toenail, onychocryptosis, ingrowing nail} | dx | path | L | - | -
 Cafe-au-lait spot {cafe au lait spot, cafe-au-lait macule, café au lait spot, cafe au lait macules, cafe au lait} | sign | path gen | H | neuro.birth multi.genetic | W:Café_au_lait_spot M:D019080
 Lentigo {lentigines, lentigo simplex, simple lentigo} | dx | path histo | L | skin.tumor | -
-Piebaldism {} | dx | gen | L | - | -
+Piebaldism | dx | gen | L | - | -
 Waardenburg syndrome {waardenburg} | dx | gen | L | neuro.ear multi.genetic | -
 Geographic tongue {benign migratory glossitis, migratory glossitis} | dx | path | L | gi.upper | -
 Angular cheilitis {angular stomatitis, perleche, cheilosis} | sign | path nutr | H | multi.nutrition gi.upper | -

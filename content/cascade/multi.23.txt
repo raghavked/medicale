@@ -20,18 +20,6 @@ Water follows the salt, causing profuse watery diarrhea
 > Cholera toxin blocks the GTPase of Gs, so cAMP stays high and CFTR keeps secreting chloride.
 ~ W:Cholera_toxin O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract
 
-@c23_tetanus | micro physio | multi.bacteria | H | From a nail puncture to tetanus
-Spores are carried deep into the wound
-Low oxygen in dead tissue lets the spores germinate
-Growing bacteria release tetanospasmin
-The toxin binds the endings of peripheral motor nerves
-Retrograde axonal transport brings it to the spinal cord
-It crosses into inhibitory interneurons
-It cleaves synaptobrevin, so GABA and glycine stay inside
-Unchecked motor neurons drive muscle spasms
-> Tetanus and botulinum toxins both cut SNARE proteins. Tetanus toxin does it in inhibitory interneurons, so muscles go rigid instead of limp.
-~ W:Clostridium_tetani W:Tetanospasmin W:Tetanus W:Synaptic_vesicle
-
 @c23_chlamydia_cycle | micro | multi.bacteria | H | Chlamydia, from entering a cell to leaving it
 An elementary body attaches to an epithelial cell
 The host cell takes it up inside a vacuole
@@ -49,8 +37,8 @@ Listeriolysin O breaks the vacuole membrane
 ActA on the freed bacterium builds a tail of host actin
 The moving bacterium pushes the cell membrane outward
 The neighboring cell engulfs the bulge with its passenger
-> By passing straight from cell to cell on actin tails, Listeria never has to go back outside. Protection rests on activated macrophages, not on antibodies.
-~ W:Listeria_monocytogenes W:Listeria W:George_Mackaness
+> By passing straight from cell to cell on actin tails, Listeria never has to go back outside. Protection rests on T cells and the macrophages they activate, not on antibodies.
+~ W:Listeria_monocytogenes W:Listeria W:George_Mackaness W:T_cell
 
 @c23_sporulation | micro | multi.bacteria | L | A Bacillus cell makes an endospore
 Nutrients run low around the vegetative cell
@@ -128,18 +116,6 @@ A painful rash appears on one side of the trunk
 Nerve pain may linger long after the skin has healed
 > Shingles is reactivation, not a new infection. A person with shingles can give a nonimmune contact chickenpox, but not shingles.
 ~ O:microbiology/22-3-viral-infections-of-the-respiratory-tract W:Shingles W:Chickenpox
-
-@c23_coccidioides_cycle | micro | multi.fungi | H | Coccidioides, from desert soil to lung
-Rain makes the mold grow long hyphae in the soil
-Drought turns the hyphae into barrel-shaped arthroconidia
-Digging or wind lifts the arthroconidia into the air
-A person breathes them into the alveoli
-They swell into large round spherules
-The inside of each spherule divides into endospores
-The spherule ruptures
-Released endospores seed nearby tissue
-> Arthroconidia infect, spherules cause disease. In tissue, look for a large spherule packed with endospores, not a budding yeast.
-~ W:Coccidioidomycosis O:microbiology/22-4-respiratory-mycoses
 
 @c23_histoplasma_course | micro path | multi.fungi | H | Histoplasma in a healthy cave explorer
 Disturbed bat droppings release microconidia into the air

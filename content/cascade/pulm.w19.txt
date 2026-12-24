@@ -8,7 +8,7 @@ Thigh muscles contract weakly and climbing stairs is hard
 > This is Lambert-Eaton myasthenic syndrome. Repeated use lets calcium build up in the nerve ending, so strength improves for a while. In myasthenia gravis, repeated use makes weakness worse.
 ~ W:Lambert–Eaton_myasthenic_syndrome W:Neuromuscular_junction
 
-@cw19_svc_detour | anat path | pulm.tumor | H | Tumor blocks the superior vena cava just above the heart
+@cw19_svc_detour | anat path | pulm.tumor | H | Neck blood detours around a blocked superior vena cava
 Right internal jugular vein
 Right brachiocephalic vein
 Superior vena cava, above the block
@@ -43,13 +43,13 @@ Progressive bronchiectasis widens the central airways
 ~ W:Allergic_bronchopulmonary_aspergillosis N:C84547
 
 @cw19_farmer | immuno path | pulm.restrict | H | Moldy hay scars a farmer's lungs
-Hay stored damp grows thermophilic actinomycetes
+Poorly dried hay turns moldy
 The farmer breathes in dust from this hay
-The immune system makes IgG against the microbe
+He makes IgG against thermophilic actinomycetes in the hay
 The same antigen is inhaled again after more hay work
 Immune complexes form in the alveolar walls
 Fever, cough and breathlessness start hours later
-Years of repeated attacks leave the lungs fibrotic
+Years of repeated exposure leave the lungs fibrotic
 > Hypersensitivity pneumonitis in short: immune complexes explain the attack hours after exposure, and T cells with loose granulomas explain the slow form. Avoiding the antigen is the key treatment.
 ~ W:Farmer's_lung W:Hypersensitivity_pneumonitis D:14453
 
@@ -66,8 +66,7 @@ Vital capacity falls
 
 @cw19_ards | path | pulm.vascular | H | Sepsis fills the lungs with fluid, then scar
 Sepsis sets off a flood of inflammatory signals
-Neutrophils move into the lungs and add to the injury
-The capillary and alveolar lining becomes leaky
+Neutrophils migrate into lung tissue as capillaries leak
 Protein-rich fluid floods the alveoli
 Hyaline membranes coat the alveolar walls
 Type II cells multiply while the septa fill with scar
@@ -87,13 +86,13 @@ The sleeper gasps and oxygen recovers
 
 @cw19_empyema | path micro | pulm.chest | H | Bacterial pneumonia ends with a trapped lung
 Bacteria cause pneumonia near the lung surface
-Clear, sterile fluid seeps into the pleural space
+Sterile fluid seeps into the pleural space
 Bacteria invade the fluid and it turns to pus
 Fibrin walls split the pus into pockets
 Scar thickens the pleura
 The lung underneath can no longer expand
 > Empyema passes through exudative, fibrinopurulent and organizing stages. Once fibrin walls form, one chest tube may not drain every pocket.
-~ W:Pleural_empyema W:Pleural_effusion W:Fibrothorax
+~ W:Pleural_empyema W:Pleural_effusion W:Fibrothorax W:Pneumonia
 
 @cw19_boerhaave | path anat | pulm.chest | H | Violent vomiting leads to septic shock
 A person retches and vomits hard
@@ -102,7 +101,7 @@ All layers of the lower esophagus tear
 Stomach contents spill into the mediastinum
 Bacteria set off mediastinitis
 Infection reaches the blood and blood pressure collapses
-> Boerhaave syndrome is a tear through the whole wall, and air under the skin of the neck or chest is a clue. A Mallory-Weiss tear stops at the mucosa and bleeds instead.
+> Boerhaave syndrome is a tear through the whole wall, and air under the skin of the neck or chest is a clue. A Mallory-Weiss tear spares the muscle layer and shows itself by vomited blood.
 ~ W:Esophageal_rupture W:Mediastinitis W:Mallory–Weiss_syndrome W:Septic_shock
 
 @cw19_cdh | path anat | pulm.birth | H | A hole in the diaphragm turns a newborn blue
@@ -113,12 +112,12 @@ Pulmonary vascular resistance stays high after birth
 Blood crosses the ductus arteriosus from right to left
 Oxygen-poor blood reaches the aorta and the legs turn blue
 > Most of these hernias are Bochdalek hernias, at the back and on the left. The baby is in danger from both small lungs and persistent pulmonary hypertension.
-~ W:Congenital_diaphragmatic_hernia W:Bochdalek_hernia W:Persistent_fetal_circulation M:D010547
+~ W:Congenital_diaphragmatic_hernia W:Bochdalek_hernia W:Persistent_fetal_circulation M:D010547 W:Cyanosis
 
 @cw19_tef | path anat | pulm.birth | H | From a four-week embryo to a choking first feed
 The trachea and esophagus fail to separate properly
 The upper esophagus is left as a blind pouch
-The fetus cannot swallow amniotic fluid
+The fetus cannot swallow enough amniotic fluid
 Amniotic fluid builds up in the uterus
 Milk from a feeding collects in the pouch
 Milk spills over into the trachea
@@ -134,8 +133,8 @@ Gq protein switches on phospholipase C
 Inositol trisphosphate is made
 Intracellular calcium in the muscle rises
 The muscle contracts and the airway narrows
-> Tiotropium and ipratropium block the muscarinic receptor, so every later step is quiet. Little drug is needed elsewhere, but dry mouth and urinary retention can still occur.
-~ W:Muscarinic_acetylcholine_receptor_M3 W:Lung W:Tiotropium_bromide W:Ipratropium_bromide
+> Tiotropium and ipratropium block the muscarinic receptor, so none of the later steps happen. Both are charged molecules that barely enter the brain, but dry mouth and urinary retention can still occur.
+~ W:Muscarinic_acetylcholine_receptor_M3 W:Lung W:Tiotropium_bromide W:Ipratropium_bromide N:C61974
 
 @cw19_endothelin | pharm physio | pulm.drugs | H | Endothelin tightens a lung artery, a path bosentan blocks
 Endothelial cells make preproendothelin
@@ -162,8 +161,8 @@ The overstimulated brain has a seizure
 Oxymetazoline activates alpha receptors in the nasal lining
 Swollen nasal vessels constrict
 The nose opens and breathing through it is easy
-With extended use, the number of receptors decreases
+With days of use, the vessels respond less to the drug
 The nasal lining swells again, even without a cold
 The person sprays more often, and the blockage gets worse
-> This is rhinitis medicamentosa, or rebound congestion. Limit decongestant sprays to about three days. The cure is to stop the spray.
+> This is rhinitis medicamentosa, or rebound congestion. A drop in the number of alpha receptors is one proposed reason. Limit decongestant sprays to about three days. The cure is to stop the spray.
 ~ W:Oxymetazoline W:Rhinitis_medicamentosa W:Xylometazoline

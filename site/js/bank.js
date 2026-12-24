@@ -106,7 +106,7 @@ async function practice(game, f) {
       return [];
     },
     async assay(k, deck) {
-      const traits = await load('bank/traits'), rows = new Map(Object.entries(traits).flatMap(([d, t]) => t.rows.map(r => [r[0], d]))), parts = c => rows.has(c.i) && (!deck || rows.get(c.i) === deck) ? [Core.TRAIT] : [];
+      const traits = await load('bank/traits'), rows = new Map(Object.entries(traits).flatMap(([d, t]) => Deal.settled(t).map(r => [r[0], d]))), parts = c => rows.has(c.i) && (!deck || rows.get(c.i) === deck) ? [Core.TRAIT] : [];
       const own = slips(parts), list = await cards(own, 1);
       const [got] = Core.drawParts(list, 1, known(), own);
       return got ? [Deal.sample(got[0], rows.get(got[0].i), rand)] : [];

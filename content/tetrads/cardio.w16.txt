@@ -1,0 +1,87 @@
+@tw16_shunt_signs | path physio | cardio.birth | H
+Atrial septal defect: Widely split S2 that is fixed | Shunt enters the right atrium | Ostium secundum type | Systolic ejection murmur
+Ventricular septal defect: Holosystolic murmur | Loudest when the hole is small | Most often membranous | Can be muscular
+Patent ductus arteriosus: Continuous machine-like murmur | Shunt enters a lung artery | Wide pulse pressure | Cyanosis of the legs only
+Coarctation of the aorta: Notched ribs | High pressure in the arms only | Weak femoral pulses | Bicuspid aortic valve
+> Follow where the blood lands: right atrium, right ventricle or pulmonary artery. A small ventricular hole is loud because the pressure gap stays wide. Late reversal of flow through a ductus turns only the lower body blue.
+~ W:Atrial_septal_defect W:Heart_sounds W:Heart_murmur W:Ventricular_septal_defect W:Patent_ductus_arteriosus W:Coarctation_of_the_aorta
+
+@tw16_heart_syndromes | gen path | cardio.birth | L
+Noonan syndrome: Pulmonary valve stenosis | Webbed neck | RAS/MAPK pathway mutation | Hypertrophic cardiomyopathy
+Holt–Oram syndrome: TBX5 mutation | Missing thumb | Heart block | Abnormal wrist bones in all
+Alagille syndrome: JAG1 mutation | Too few bile ducts | Butterfly vertebrae | Cholesterol deposits in skin
+VACTERL association: Imperforate anus | Tracheoesophageal fistula | More often if mother diabetic | No single gene explains it
+> Look beyond the heart: hand bones suggest Holt–Oram, a jaundiced infant with odd vertebrae suggests Alagille, and a webbed neck occurs in Noonan syndrome as well as in Turner syndrome.
+~ W:Noonan_syndrome W:Holt–Oram_syndrome W:Alagille_syndrome W:VACTERL_association
+
+@tw16_vasodilators | pharm | cardio.drugs | H
+Nitroprusside: Releases cyanide | Give thiosulfate if toxic | Dilates arterioles and venules | Used only as an infusion
+Nitroglycerin: Tolerance with all-day patches | Dilates mainly the veins | Headache on Mondays at work | Dissolves under the tongue
+Minoxidil: Potassium channel opener | Makes new hair grow | Fluid around the heart | Active once sulfate is added
+Nifedipine: Gingival hyperplasia | Delays premature labor | Treats Raynaud phenomenon | Calcium channel blocker
+> Hair growth goes with minoxidil and gum growth with nifedipine. Sulfate switches minoxidil on, while thiosulfate helps the body clear the cyanide that nitroprusside sets free.
+~ W:Sodium_nitroprusside W:Nitroglycerin_(medication) W:Nitroglycerin N:C47623 W:Minoxidil_sulfate W:Hypertrichosis W:Pericardial_effusion O:biology-2e/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks W:Nifedipine N:C29290
+
+@tw16_sympatholytics | pharm | cardio.drugs | H
+Clonidine: Pressure surges if stopped | Used in opioid withdrawal | Treats ADHD | Comes as a skin patch
+Methyldopa: Warm hemolytic anemia | Long used during pregnancy | Converted by L-DOPA's enzyme | Can cause hepatitis
+Reserpine: Irreversibly blocks VMAT | Comes from Rauvolfia | Reduces serotonin stores | Can cause parkinsonism
+Prazosin: First dose hypotension | Treats nightmares of PTSD | Treats urinary hesitancy | Blocks receptors on vessels
+> Clonidine and methyldopa both end at alpha-2 receptors in the brain, but methyldopa must first be converted by the enzymes that handle L-DOPA. Prazosin instead blocks alpha-1 receptors out on the vessels.
+~ W:Clonidine W:Methyldopa W:Warm_antibody_autoimmune_hemolytic_anemia W:Reserpine W:Prazosin
+
+@tw16_antiarrhythmics | pharm | cardio.drugs | H
+Quinidine: Ringing in the ears | Comes from cinchona bark | Active against malaria | Raises digoxin levels
+Procainamide: Drug-induced lupus | Broken down by acetylation | Active metabolite called NAPA | Can cause agranulocytosis
+Flecainide: More deaths after infarction | Class IC | Inhibits ryanodine receptor 2 | Avoid in structural disease
+Sotalol: Class III effect | Also blocks beta receptors | Can cause bronchospasm | Removed through the kidneys
+> Quinidine and procainamide are both class IA, so the side effects tell them apart: ringing ears for quinidine, a lupus-like illness for procainamide. Sotalol joins two classes in one drug.
+~ W:Quinidine W:Procainamide W:Acecainide O:pharmacology/17-2-class-i-sodium-channel-blockers W:Flecainide W:Sotalol N:C61949 W:Digoxin
+
+@tw16_new_heart_drugs | pharm | cardio.drugs | H
+Ivabradine: Blocks the funny current | Slows rate, not contractility | Halos around lights | Works in the sinoatrial node
+Ranolazine: Blocks the late sodium current | Lowers intracellular calcium | Can cause QT prolongation | Avoid in liver cirrhosis
+Sacubitril: Raises natriuretic peptides | Not within 36 h of an ACE drug | Swelling of the face and lips | Combined with valsartan
+Empagliflozin: Sugar in the urine | Ketoacidosis, normal glucose | Vaginal yeast infection | Fournier gangrene
+> Neprilysin breaks down bradykinin as well as natriuretic peptides. Blocking it together with ACE lets bradykinin build up, and the face and airway can swell.
+~ N:C65995 M:D000077550 O:pharmacology/19-6-adjunct-medications-used-in-heart-failure W:Ranolazine N:C152281 W:Sacubitril/valsartan W:Empagliflozin
+
+@tw16_catecholamines | pharm physio | cardio.drugs | H
+Epinephrine: Drug of choice in anaphylaxis | Product of PNMT | Prolongs local anesthesia | Mostly from the adrenal gland
+Norepinephrine: Preferred in septic shock | Baroreceptors slow the heart | Main sympathetic transmitter | Made by the locus coeruleus
+Dopamine: Inhibits prolactin secretion | Made directly from L-DOPA | Low in Parkinson disease | Raises renal sodium excretion
+Isoproterenol: Almost no alpha activity | Lowers mean arterial pressure | Used for heart block | Prevents torsades in long QT
+> Norepinephrine raises pressure so much that the baroreflex slows the heart. Isoproterenol does the reverse: beta-2 receptors relax the vessels, pressure falls and the heart races.
+~ W:Epinephrine_(medication) W:Adrenaline W:Phenylethanolamine_N-methyltransferase M:D004837 W:Septic_shock W:Norepinephrine_(medication) M:D009638 W:Norepinephrine W:Dopamine W:Isoprenaline M:D007545
+
+@tw16_lipid_targets | pharm biochem | cardio.drugs | H
+Fenofibrate: Activates PPARα | Turns up lipoprotein lipase | Can cause gallstones | Lowers apoprotein C-III
+Ezetimibe: Blocks the NPC1L1 protein | Keeps cholesterol in the gut | Treats sitosterolemia | Works in the small intestine
+Lomitapide: Blocks VLDL assembly | Fat accumulation in the liver | Copies abetalipoproteinemia | Blocks MTP
+Bempedoic acid: Blocks ATP citrate lyase | Liver ACSVL1 activates it | Upstream of HMG-CoA reductase | Raises uric acid
+> Bempedoic acid works on the same pathway as statins but earlier, at ATP citrate lyase. Lomitapide blocks the very protein that is missing in abetalipoproteinemia, so fat is trapped in the liver.
+~ W:Fenofibrate W:Ezetimibe W:Lomitapide W:Abetalipoproteinemia N:C166494 W:ATP_citrate_synthase W:Bempedoic_acid/ezetimibe
+
+@tw16_drug_harms | pharm path | cardio.drugs | H
+Thickens the heart valves: Fenfluramine | Pergolide | Methysergide | High-dose cabergoline
+Can put a coronary artery in spasm: Cocaine | Sumatriptan | Fluorouracil | Ergonovine
+Weakens the heart muscle directly: Doxorubicin | Trastuzumab | Alcohol use disorder | Cobalt
+Promotes clots in the veins: Tamoxifen | Thalidomide | Raloxifene | Combined contraceptive pill
+> Cancer drugs harm the heart and vessels in different ways: doxorubicin and trastuzumab weaken the ventricle, fluorouracil can trigger coronary spasm, and tamoxifen favors clots. Drugs that stimulate serotonin receptors on valves thicken them.
+~ W:Fenfluramine W:Pergolide W:Methysergide W:Cabergoline W:Coronary_vasospasm W:Sumatriptan W:Fluorouracil W:Ergometrine W:Dilated_cardiomyopathy W:Trastuzumab W:Tamoxifen W:Thalidomide W:Raloxifene W:Combined_oral_contraceptive_pill
+
+@tw16_second_jobs | pharm | cardio.drugs | H
+Lowers pressure inside the eye: Betaxolol | Brimonidine | Acetazolamide | Apraclonidine
+Helps prevent migraine: Metoprolol | Candesartan | Verapamil | Propranolol
+Eases flow past a large prostate: Doxazosin | Terazosin | Tamsulosin | Alfuzosin
+Infused in hypertensive emergency: Nicardipine | Labetalol | Esmolol | Nitroprusside
+> The same family can serve very different jobs. Beta blockers appear in three of these groups, and calcium channel blockers in two, so sort by the use and not by the ending of the name.
+~ W:Glaucoma W:Betaxolol W:Migraine W:Benign_prostatic_hyperplasia W:Hypertensive_emergency
+
+@tw16_beta_blockers | pharm | cardio.drugs | H
+Propranolol: Slows T4 to T3 conversion | Treats essential tremor | Treats performance anxiety | Crosses into the brain
+Esmolol: Red blood cell esterases | Very short action | Controls rate during surgery | Selective for beta1 receptors
+Labetalol: Also blocks alpha-1 receptors | For pregnancy hypertension | Four stereoisomers in one drug | Lowers resistance, same output
+Timolol: Given as eye drops | Reduces aqueous humor | Acts on the ciliary body | Treats open-angle glaucoma
+> Kinetics and extra receptors explain the uses. Fat-soluble propranolol enters the brain, red cell esterases end the action of esmolol within minutes, and alpha-1 block lets labetalol relax the vessels.
+~ W:Propranolol W:Esmolol W:Labetalol W:Timolol W:Thyroid_storm

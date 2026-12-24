@@ -1,0 +1,179 @@
+@cv1_cd4prime | immuno | imm.normal | H | A dendritic cell shows a bacterium to a helper T cell
+A dendritic cell engulfs the bacterium
+The phagosome fuses with a lysosome
+Digestion breaks the bacterium into peptides
+HLA-DM helps swap CLIP for a bacterial peptide
+MHC class II carries the peptide to the cell surface
+A T cell receptor binds the peptide and MHC class II
+With CD28 bound to B7, the T cell starts to divide
+> Peptide and MHC class II give signal 1; CD28 with B7 gives signal 2. Without signal 2 the T cell becomes anergic. Abatacept blocks B7.
+~ W:Phagosome W:MHC_class_II W:Antigen_presentation W:Antigen_processing W:T_helper_cell W:Co-stimulation W:Abatacept
+
+@cv1_classical | immuno | imm.normal | H | Classical complement pathway, from antibody to pore
+IgG or IgM binds its antigen
+C1q attaches to the antibody
+Activated C1s splits C4, then C2
+C4b and the C2 fragment form C3 convertase
+C3 is split and C3b appears
+C3b joins the enzyme and makes it a C5 convertase
+C5 is split
+C5b gathers C6, C7, C8 and C9 into a pore
+> C1 inhibitor holds back the start, and lack of it causes hereditary angioedema. Lack of C5 to C9 invites Neisseria infections.
+~ W:Complement_system M:D003171 W:Complement_membrane_attack_complex D:0060002
+
+@cv1_scar | path | multi.injury | H | A deep cut closes and becomes a scar
+Platelets clump and release growth factors
+Neutrophils become the main cells in the wound
+Macrophages clear away the dying neutrophils
+Fibroblasts turn into myofibroblasts
+Myofibroblasts pull the wound edges inward
+Type I collagen replaces type III collagen
+> Macrophages do more than clean up: their growth factors call in the fibroblasts. Contraction starts about a week after the injury.
+~ W:Wound_healing
+
+@cv1_lobar | path micro | pulm.lower | H | Pneumococcus turns a lobe solid
+Pneumococcus settles in the throat
+A small aspiration carries it into the lung
+Bacteria in the air sacs set off inflammation
+Red cells, neutrophils and fibrin pack the alveoli
+The red cells in the alveoli break down
+A gray exudate of fibrin and pus is left
+> Red hepatization comes before gray hepatization. The lobe feels like liver because exudate has replaced the air.
+~ W:Hepatization_of_lungs W:Pneumonia W:Streptococcus_pneumoniae O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract
+
+@cv1_lungstages | anat | dev.embryo | H | Stages of lung development
+Embryonic stage
+Pseudoglandular stage
+Canalicular stage
+Saccular stage
+Alveolar stage
+> The pseudoglandular stage is named for early air spaces that look like gland tissue. The alveolar stage starts near week 36 and goes on after birth.
+~ W:Pulmonary_alveolus W:Lung_bud W:Lung
+
+@cv1_airway | anat histo | pulm.normal | H | A breath travels from the windpipe to the air sacs
+Trachea
+Main bronchus
+Lobar bronchus
+Segmental bronchus
+Terminal bronchiole
+Respiratory bronchiole
+Alveolar duct
+Alveolar sac
+> Cartilage ends with the bronchi. The terminal bronchiole is the end of the conducting zone; gas exchange starts in the respiratory bronchiole.
+~ W:Bronchus W:Bronchiole W:Respiratory_tract N:C33754 N:C33465
+
+@cv1_nephron | anat physio | renal.normal | H | Filtrate becomes urine and leaves the kidney
+Bowman capsule
+Proximal convoluted tubule
+Thin descending limb of Henle
+Thick ascending limb of Henle
+Distal convoluted tubule
+Collecting duct
+Renal pelvis
+Ureter
+> The descending limb loses water; the thick ascending limb loses salt but not water, so dilute fluid reaches the distal tubule. ADH then lets the collecting duct take water back.
+~ W:Nephron W:Loop_of_Henle W:Collecting_duct_system W:Kidney O:anatomy-and-physiology-2e/25-3-gross-anatomy-of-the-kidney W:Renal_medulla
+
+@cv1_renalflow | anat | renal.normal | H | Arterial blood finds its way to and from a glomerulus
+Renal artery
+Segmental artery
+Interlobar artery
+Arcuate artery
+Interlobular (cortical radiate) artery
+Afferent arteriole
+Glomerulus
+Efferent arteriole
+> Interlobar arteries run between the pyramids; interlobular arteries branch off the arcuate arteries. Efferent arterioles of juxtamedullary nephrons feed the vasa recta.
+~ W:Renal_circulation O:anatomy-and-physiology-2e/25-3-gross-anatomy-of-the-kidney W:Vasa_recta_(kidney)
+
+@cv1_kidneydev | anat | renal.normal | H | The embryo builds its lasting kidney
+The pronephros appears in the neck region
+Mesonephric tubules form and join the mesonephric duct
+The ureteric bud grows from the mesonephric duct
+The bud pushes into the metanephric blastema
+Signals from the bud turn the blastema into renal tubules
+The renal tubules join the collecting ducts
+The full number of nephrons is reached
+> The ureteric bud makes the ureter, pelvis, calyces and collecting ducts; the blastema makes the nephrons. No new nephrons form after about week 36.
+~ W:Kidney_development W:Mammalian_kidney
+
+@cv1_crcgenes | gen path | gi.tumor | H | Gene by gene, a colon cell becomes a cancer
+A colon cell loses the APC tumor suppressor
+Beta-catenin builds up and moves into the nucleus
+A small benign polyp forms
+An activating KRAS mutation speeds the polyp's growth
+The benign tumor loses p53
+The tumor becomes an invasive adenocarcinoma
+> APC goes at the start, p53 near the end. In Lynch syndrome the route is different: faulty mismatch repair causes microsatellite instability.
+~ W:Adenocarcinoma W:Colorectal_cancer N:C8494 W:Microsatellite_instability
+
+@cv1_urobilin | biochem physio | gi.normal | H | An old red cell gives urine its yellow color
+A macrophage eats a worn-out red cell
+Heme becomes green biliverdin
+Biliverdin becomes yellow bilirubin
+Albumin carries the bilirubin to the liver
+UDP-glucuronyl transferase conjugates the bilirubin
+Bile takes the conjugated bilirubin to the intestine
+Gut bacteria turn it into urobilinogen
+The kidneys receive some and urine turns yellow
+> Gilbert and Crigler-Najjar syndromes fail at conjugation; Dubin-Johnson syndrome fails at moving conjugated bilirubin into bile. With a fully blocked bile duct, no urobilinogen forms.
+~ W:Jaundice W:Urobilin O:anatomy-and-physiology-2e/18-3-erythrocytes W:Gilbert's_syndrome W:Dubin–Johnson_syndrome W:Crigler–Najjar_syndrome
+
+@cv1_fatmuscle | biochem physio | gi.normal | H | Fat from a meal feeds a muscle
+Bile salts emulsify the fat
+Pancreatic lipase splits the triglycerides
+Micelles carry fatty acids to the enterocytes
+Enterocytes put triglycerides back together
+Chylomicrons enter the lacteals
+The thoracic duct empties into the subclavian vein
+Lipoprotein lipase splits chylomicron triglycerides
+Muscle takes up the fatty acids
+> Apolipoprotein B-48 gets the chylomicron out of the gut cell, C-II turns on lipoprotein lipase, and E brings the remnant to the liver.
+~ O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look W:Lipoprotein
+
+@cv1_hivcycle | micro | imm.hiv | H | HIV enters a helper T cell and makes new virus
+gp120 binds CD4
+gp120 binds a chemokine co-receptor
+gp41 fuses the viral envelope with the cell membrane
+Viral RNA is copied into DNA
+Viral DNA is integrated into a host chromosome
+The host cell makes viral RNA and proteins
+Immature particles bud from the cell
+Protease cuts the Gag polyproteins
+> Maraviroc blocks CCR5 and enfuvirtide blocks gp41. Protease inhibitors do not stop budding; the virus that leaves is immature and cannot infect.
+~ W:HIV W:Maraviroc W:Enfuvirtide
+
+@cv1_vivax | micro pharm | heme.infect | H | Vivax malaria comes back months after chloroquine treatment
+A mosquito injects sporozoites
+Sporozoites invade liver cells
+Some parasites go dormant as hypnozoites
+Chloroquine clears the parasites from the blood
+The dormant liver forms reactivate
+The woken parasites send merozoites into the blood
+Red cells burst in waves and fever returns
+> Chloroquine clears the blood but leaves hypnozoites in the liver. Primaquine or tafenoquine kills them; both can cause hemolysis in G6PD deficiency.
+~ W:Malaria W:Primaquine W:Plasmodium_vivax W:Tafenoquine
+
+@cv1_oogenesis | anat physio | female.normal | H | From germ cell to fertilized egg
+Primordial germ cells reach the genital ridge
+Oogonia multiply in the fetal ovary
+Primary oocytes pause in prophase I
+Luteinizing hormone restarts meiosis
+Meiosis I yields a secondary oocyte and a polar body
+The secondary oocyte pauses in metaphase II
+A sperm fertilizes the oocyte
+A polar body forms as meiosis II ends
+> The first pause lasts from before birth until just before ovulation. The second lasts until fertilization, so an unfertilized egg never completes meiosis.
+~ W:Oogenesis O:biology-2e/43-3-human-reproductive-anatomy-and-gametogenesis N:C33401 M:D009867 W:Meiosis
+
+@cv1_spermpath | anat | male.normal | H | The route a sperm takes out of the body
+Seminiferous tubule
+Rete testis
+Efferent ductule
+Epididymis
+Vas deferens
+Ejaculatory duct
+Prostatic urethra
+Spongy urethra
+> Sperm become able to swim in the epididymis. The ejaculatory duct forms where the vas deferens meets the duct of the seminal vesicle.
+~ M:D012152 W:Testicle W:Spermatogenesis N:C32493 W:Ejaculatory_duct O:anatomy-and-physiology-2e/25-2-gross-anatomy-of-urine-transport

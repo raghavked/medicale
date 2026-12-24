@@ -8,14 +8,14 @@ Helicobacter pylori gastritis {h pylori gastritis, h. pylori gastritis, h pylori
 HBsAg {hepatitis b surface antigen, surface antigen, australia antigen} | sign | micro immuno | H | multi.virus | -
 Anti-HBs {hepatitis b surface antibody, hbsab, anti-hbs antibody} | sign | micro immuno | H | multi.virus | N:C62796 W:Seroconversion
 HBeAg {hepatitis b e antigen, e antigen} | sign | micro immuno | H | multi.virus | -
-Anti-HBc {hepatitis b core antibody, hbcab, anti-hbc igm, core antibody, anti-hbc antibody} | sign | micro immuno | H | multi.virus | N:C62797 W:Seroconversion
+Anti-HBc {hepatitis b core antibody, hbcab, core antibody, anti-hbc antibody} | sign | micro immuno | H | multi.virus | N:C62797 W:Seroconversion
 Window period {hepatitis b window period, serologic window, window phase, core window} | idea | micro immuno | H | multi.virus imm.hiv | W:Seroconversion W:Diagnosis_of_HIV/AIDS
 Cholera {vibrio cholerae infection, asiatic cholera} | dx | micro path | H | multi.bacteria | -
 Typhoid fever {enteric fever, typhoid} | dx | micro path | H | multi.bacteria | -
 Shigellosis {bacillary dysentery, shigella infection, shigella dysentery} | dx | micro path | H | multi.bacteria | -
 Salmonellosis {nontyphoidal salmonella infection, salmonella gastroenteritis, salmonella food poisoning, salmonella enteritis} | dx | micro path | H | multi.bacteria | -
 Campylobacteriosis {campylobacter enteritis, campylobacter gastroenteritis, campylobacter infection} | dx | micro path | H | multi.bacteria neuro.nerve | -
-Traveler's diarrhea {travelers diarrhea, traveller's diarrhea, montezuma's revenge, etec diarrhea} | dx | micro | H | multi.bacteria | W:Travelers'_diarrhea
+Traveler's diarrhea {travelers diarrhea, traveller's diarrhea, montezuma's revenge} | dx | micro | H | multi.bacteria | W:Travelers'_diarrhea
 Staphylococcal food poisoning {staph food poisoning, staphylococcus aureus food poisoning, staphylococcal gastroenteritis} | dx | micro | H | multi.bacteria | -
 Fried rice syndrome {bacillus cereus food poisoning, reheated rice syndrome} | dx | micro | L | multi.bacteria | W:Bacillus_cereus M:D001409
 Hemorrhagic colitis {ehec colitis, stec infection, ehec infection, o157:h7 colitis} | dx | micro path | H | multi.bacteria heme.count | M:D054324 W:Shiga_toxin W:Bacillary_dysentery
@@ -31,23 +31,23 @@ Giardiasis {giardia infection, beaver fever} | dx | micro path | H | multi.paras
 Amebiasis {amoebiasis, amebic dysentery, amebic colitis, entamoeba histolytica infection} | dx | micro path | H | multi.parasite | -
 Amebic liver abscess {amoebic liver abscess, hepatic amebiasis} | dx | micro path | H | multi.parasite gi.liver | -
 Flask-shaped ulcer {flask shaped ulcers, flask ulcer, flask-shaped ulcers} | sign | path micro | L | - | W:Amoebiasis W:Entamoeba_histolytica
-Pyogenic liver abscess {bacterial liver abscess, hepatic abscess, liver abscess} | dx | micro path | L | gi.liver | -
+Pyogenic liver abscess {bacterial liver abscess} | dx | micro path | L | gi.liver | -
 Subphrenic abscess {subdiaphragmatic abscess} | dx | path anat | L | gi.pancreas | -
-Cryptosporidiosis {cryptosporidium infection, crypto} | dx | micro path | H | imm.hiv multi.parasite | -
+Cryptosporidiosis {cryptosporidium infection} | dx | micro path | H | imm.hiv multi.parasite | -
 Cyclosporiasis {cyclospora infection} | dx | micro | L | multi.parasite | -
 Cystoisosporiasis {isosporiasis, cystoisospora infection, isospora infection} | dx | micro | L | imm.hiv multi.parasite | -
 Strongyloidiasis {strongyloides infection, threadworm infection} | dx | micro path | H | multi.parasite | -
 Ascariasis {ascaris infection, roundworm infection, giant roundworm infection} | dx | micro path | H | multi.parasite | -
 Enterobiasis {pinworm infection, pinworm, pinworms, oxyuriasis} | dx | micro | H | multi.parasite dev.child | -
 Scotch tape test {tape test, cellophane tape test, pinworm tape test, adhesive tape test} | sign | micro | L | multi.parasite | O:microbiology/24-6-helminthic-infections-of-the-gastrointestinal-tract W:Pinworm_infection
-Hookworm infection {ancylostomiasis, necatoriasis, hookworm, hookworm disease} | dx | micro path | H | heme.anemia multi.parasite | -
+Hookworm infection {ancylostomiasis, hookworm, hookworm disease} | dx | micro path | H | heme.anemia multi.parasite | -
 Trichuriasis {whipworm infection, whipworm} | dx | micro | L | multi.parasite | -
 Trichinosis {trichinellosis, trichinella infection} | dx | micro path | L | msk.inflame multi.parasite | -
-Taeniasis {tapeworm infection, intestinal tapeworm, taenia infection} | dx | micro | L | multi.parasite | -
+Taeniasis {taenia infection} | dx | micro | L | multi.parasite | -
 Diphyllobothriasis {fish tapeworm infection, dibothriocephalus infection} | dx | micro nutr | H | multi.parasite heme.anemia | -
 Echinococcosis {hydatid disease, hydatid cyst, cystic echinococcosis, hydatidosis} | dx | micro path | H | gi.liver multi.parasite | -
 Schistosomiasis {bilharzia, bilharziasis, snail fever, schistosome infection} | dx | micro path | H | multi.parasite renal.infect gi.liver | -
-Clonorchiasis {chinese liver fluke infection, clonorchis infection, liver fluke infection} | dx | micro path | H | gi.tumor multi.parasite | -
+Clonorchiasis {chinese liver fluke infection, clonorchis infection} | dx | micro path | H | gi.tumor multi.parasite | -
 Fascioliasis {sheep liver fluke infection, fasciola infection} | dx | micro | L | multi.parasite | -
 Anisakiasis {herring worm disease, anisakis infection} | dx | micro | L | multi.parasite | -
 Visceral larva migrans {toxocariasis, visceral toxocariasis} | dx | micro path | L | multi.parasite | -
@@ -59,7 +59,7 @@ CMV colitis {cytomegalovirus colitis} | dx | micro path | L | imm.hiv | -
 Herpetic gingivostomatitis {primary herpetic gingivostomatitis, gingivostomatitis} | dx | micro path | L | gi.upper dev.child | -
 Mumps {epidemic parotitis, mumps parotitis} | dx | micro path | H | male.infect multi.virus dev.child | -
 Spontaneous bacterial peritonitis {sbp, primary peritonitis, primary bacterial peritonitis} | dx | micro path | H | gi.liver gi.pancreas | -
-Secondary peritonitis {perforation peritonitis, secondary bacterial peritonitis} | dx | path micro | L | gi.pancreas | M:D010538 W:Intra-abdominal_infection W:Anaerobic_infection
+Secondary peritonitis {secondary bacterial peritonitis} | dx | path micro | L | gi.pancreas | M:D010538 W:Intra-abdominal_infection W:Anaerobic_infection
 Urea breath test {ubt, c-13 urea breath test, carbon urea breath test} | sign | micro | H | gi.upper | -
 Rapid urease test {clo test, campylobacter-like organism test} | sign | micro | L | gi.upper | -
 Councilman body {councilman bodies, acidophil body, acidophilic body} | sign | histo path | L | gi.liver | -

@@ -49,6 +49,11 @@ const plural = (n, one, many = one + 's') => `${n.toLocaleString('en-US')} ${n =
 const pct = x => Math.round(x * 100) + '%';
 const longDate = key => { const [y, m, d] = key.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const glide = () => calm() ? 'auto' : 'smooth';
+/* On a phone the puzzle sits below its room: bring it to the top of the window. */
+const toStage = el => scrollTo({ top: innerWidth < 900 ? Math.max(0, el.getBoundingClientRect().top + scrollY - 10) : 0, behavior: glide() });
+/* The least scrolling that shows all of it. */
+const intoView = el => el && el.scrollIntoView({ block: 'nearest', behavior: glide() });
 
 /* ---------- where a fact comes from ---------- */
 
@@ -67,7 +72,7 @@ function sources(codes) {
 }
 
 /* A text box that suggests names as you type. Picking fills the box; the button sends it.
-   options: [{id, names: [shown, other spellings...]}]. onguess(option) */
+   options: [{id, names: [shown, other spellings...], see: [words that only lead to it]}]. onguess(option) */
 function picker({ id, label, options, onguess, placeholder, used = new Set(), action = 'Guess' }) {
   let shown = [], at = -1;
   const list = h('ul.suggest', { id: id + '-list', role: 'listbox', 'aria-label': label, hidden: true });
@@ -86,8 +91,9 @@ function picker({ id, label, options, onguess, placeholder, used = new Set(), ac
     at = Math.min(at, shown.length - 1);
     mount(list, shown.map((o, i) => h('li', {
       id: `${id}-o${i}`, role: 'option', 'aria-selected': String(i === at), class: used.has(o.id) ? 'used' : '',
-      onpointerdown: e => { e.preventDefault(); choose(i); },
-    }, o.names[0])));
+      /* A tap picks, a finger that scrolls the list does not. The box keeps the focus. */
+      onmousedown: e => e.preventDefault(), onclick: () => choose(i),
+    }, o.names[0], o.by ? h('small', o.near ? 'closest to ' + o.by : o.by) : null)));
     list.hidden = false;
     input.setAttribute('aria-expanded', 'true');
     if (at >= 0) { input.setAttribute('aria-activedescendant', `${id}-o${at}`); list.children[at].scrollIntoView({ block: 'nearest' }); }
@@ -109,7 +115,7 @@ function picker({ id, label, options, onguess, placeholder, used = new Set(), ac
     let hit = options.filter(o => Core.norm(o.names[0]) === key);
     if (hit.length !== 1) hit = options.filter(o => o.names.some(n => Core.norm(n) === key));
     if (!hit.length) hit = options.filter(o => o.names.some(n => Core.full(n) === wide));
-    if (!hit.length) { const s = Core.suggest(options, text, 3); if (s.length === 1) hit = s; }
+    if (!hit.length) { const s = Core.suggest(options, text, 3); if (s.length === 1 && !s[0].near) hit = s; }
     if (hit.length !== 1) { draw(); note.textContent = shown.length ? 'Pick one from the list.' : 'That is not one of the choices. Try another name for it.'; return; }
     if (used.has(hit[0].id)) { note.textContent = 'You already tried that.'; return; }
     input.value = ''; close();
@@ -142,5 +148,5 @@ async function copy(text, button) {
   setTimeout(() => { button.textContent = was; }, 1800);
 }
 
-return { h, mount, pic, icon, confetti, say, sources, plural, pct, longDate, calm, picker, countdown, copy };
+return { h, mount, pic, icon, confetti, say, sources, plural, pct, longDate, calm, glide, toStage, intoView, picker, countdown, copy };
 })();

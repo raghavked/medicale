@@ -10,7 +10,7 @@ High pressure expels the crumb from the throat
 > Cough needs a closed glottis to build pressure. Opioids such as codeine quiet the center in the medulla; benzonatate numbs the receptors in the airways instead.
 ~ W:Larynx W:Chronic_cough W:Vagus_nerve W:Cough_center W:Reflexogenous_zone N:C28863 N:C29082 W:Abdomen
 
-@cw18_hpv | physio | pulm.normal | H | A mucus plug makes one part of the lung lose its blood flow
+@cw18_hpv | physio | pulm.normal | H | A mucus plug sends blood to other parts of the lung
 Mucus blocks a small bronchus
 Oxygen falls in the alveoli beyond the block
 Potassium channels close in arterial smooth muscle
@@ -25,7 +25,7 @@ Blood shifts toward well-ventilated alveoli
 A type II cell takes up lipid building blocks from the blood
 Lipids and proteins are packed into lamellar bodies
 Lamellar bodies fuse with the cell membrane
-Their contents form tubular myelin in the alveolar fluid
+Secreted surfactant forms tubular myelin in alveolar fluid
 A phospholipid film spreads where fluid meets air
 Used phospholipid is taken back into a type II cell
 > Type II cells both make surfactant and recycle most of it; macrophages digest the rest. The film lowers surface tension and so keeps alveoli from collapsing.
@@ -67,7 +67,7 @@ Water is breathed in
 A quiet breath out ends at functional residual capacity
 A full breath in reaches total lung capacity
 Blowing hard brings airflow to its peak
-The mark for the volume blown out in one second is passed
+The volume forced out in one second (FEV1) is reached
 Only the residual volume is left in the lungs
 A fast, full breath in closes the loop
 > FEV1 is the volume out in the first second and FVC the whole forced breath. Obstruction lowers their ratio. Residual volume cannot be blown out, so spirometry cannot measure it.
@@ -75,7 +75,7 @@ A fast, full breath in closes the loop
 
 @cw18_diphtheria | micro biochem | pulm.upper | H | Diphtheria builds a gray membrane in an unvaccinated throat
 Bacteria that carry a phage gene settle in the throat
-They secrete an A-B toxin
+The bacteria secrete an A-B toxin
 The B part binds a receptor on a throat cell
 The cell takes the toxin in by endocytosis
 Acid in the endosome lets the A part reach the cytosol
@@ -91,9 +91,9 @@ Infection spreads into the parapharyngeal space
 Bacteria reach the internal jugular vein
 A clot full of bacteria forms in the vein
 Pieces of the clot break loose
-They pass through the right side of the heart
-They stick in the pulmonary capillaries
-Abscesses and cavities form there
+Clot pieces pass through the right side of the heart
+Infected clot pieces stick in the pulmonary capillaries
+Abscesses and cavities form in the lungs
 > Lemierre syndrome: a sore throat, then a tender neck, then lung nodules or cavities. The usual cause is Fusobacterium necrophorum, a gram-negative anaerobe.
 ~ W:Lemierre's_syndrome M:D057831 W:Fusobacterium_necrophorum
 
@@ -121,12 +121,11 @@ Upright chest film shows an air-fluid level
 @cw18_anthrax | micro path | pulm.lower | H | Spores from animal hides cause a deadly chest infection
 Spores are breathed into the alveoli
 Alveolar macrophages swallow the spores
-Lymphatic vessels carry them to mediastinal nodes
-Spores germinate into dividing bacilli
+Lymphatic vessels carry spores to the mediastinal nodes
+In the nodes, spores germinate into dividing bacilli
 Bacilli burst the macrophages
-Bacilli flood the bloodstream
-Three toxin proteins are released into the blood
-Toxins destroy tissue and cause bleeding
+Bacilli and their toxin pour into the bloodstream
+Toxin causes bleeding and tissue death throughout the body
 > Inhalation anthrax is a disease of the mediastinum more than of the lung, so look for a widened mediastinum on the chest film. Protective antigen carries edema factor and lethal factor into cells.
 ~ W:Anthrax W:Mediastinitis W:Anthrax_toxin
 
@@ -138,7 +137,7 @@ Hyphae pierce the alveolar epithelium
 Hyphae grow through the wall of a blood vessel
 A clot forms inside the vessel
 Lung tissue supplied by the vessel dies
-> Invasive aspergillosis is a disease of neutropenia. Because the hyphae invade vessels, expect infarcts, with a halo sign on early CT. Hyphae are septate and branch at acute angles.
+> Prolonged neutropenia is a leading risk for invasive aspergillosis. Because the hyphae invade vessels, expect infarcts, with a halo sign on early CT. Hyphae are septate and branch at acute angles.
 ~ W:Aspergillus_fumigatus W:Aspergillosis N:C162141 M:D055744 W:Halo_sign
 
 @cw18_pcp | micro path | pulm.lower | H | Untreated HIV ends in a dry cough and breathlessness
@@ -154,12 +153,12 @@ Hyperventilation and breathlessness follow
 
 @cw18_covid | micro | pulm.lower | H | SARS-CoV-2 makes copies of itself in a lung cell
 Spike protein binds ACE2 on the cell surface
-A host protease cuts the spike
+A host protease cuts the receptor-bound spike
 The viral envelope fuses with a host membrane
 Host ribosomes turn viral RNA into long polyproteins
 Viral proteases cut the polyproteins into working parts
 RNA-dependent RNA polymerase copies the genome
 New virions are assembled near the Golgi
-Vesicles release them by exocytosis
+Secretory vesicles release new virions by exocytosis
 > The genome is positive-sense RNA, so host ribosomes can read it at once. Nirmatrelvir blocks the main viral protease; remdesivir blocks the RNA polymerase.
 ~ N:C182119 N:C152185 W:Coronavirus W:SARS-CoV-2 W:COVID-19

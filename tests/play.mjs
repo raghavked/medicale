@@ -34,6 +34,7 @@ async function open(name, opts = {}) {
     await p.waitForSelector('.score');
     const r = (await p.saved()).state.days[day][game];
     assert.equal(r.s, want, `${name}: score`);
+    assert.ok(JSON.stringify(r.d).length < 2000, `${name}: the server refuses details of 4000 letters`);
     assert.equal(await p.textContent('.figure b'), String(want));
     assert.equal(await p.textContent('.earned'), C.RANKS[C.rankOf(want)].name);
     await p.wide('result');
@@ -93,6 +94,23 @@ const tests = {
     const p = await open('workup win'), it = plan.workup; await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', it.a.slice(0, 5)); await p.waitForSelector('.suggest li'); await p.wide('typing'); await p.shot('workup-typing');
     await p.fill('#dx', it.a); await p.press('#dx', 'Enter'); await p.result('workup', 100); await p.shot('workup-result');
   },
+  async 'workup, a finger scrolls the suggestions and a tap picks one'() {
+    if (kind !== 'phone') return;
+    const p = await open('workup touch'); await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', 'a'); await p.waitForSelector('.suggest li');
+    const cdp = await p.context().newCDPSession(p), b = await p.locator('.suggest').boundingBox(), x = Math.round(b.x + 60), y = Math.round(b.y + b.height - 24), at = n => ({ touchPoints: n === null ? [] : [{ x, y: y - n }] });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', ...at(0) }); for (const n of [20, 50, 80, 110]) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', ...at(n) }); await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', ...at(null) });
+    await p.waitForFunction(() => document.querySelector('.suggest').scrollTop > 20); assert.equal(await p.inputValue('#dx'), 'a'); assert.ok(await p.isVisible('.suggest'));
+    const last = p.locator('.suggest li').last(), name = await last.evaluate(li => li.firstChild.textContent); await last.tap(); assert.equal(await p.inputValue('#dx'), name); assert.ok(!await p.isVisible('.suggest'));
+    /* A hit in another name says which one. */
+    const n = names.find(n => n[3] === plan.workup.k && n[2].some(a => a.length > 8 && names.filter(m => m[3] === n[3] && C.norm([m[1], ...m[2]].join(' ')).includes(C.norm(a))).length === 1 && !C.norm(n[1]).includes(C.norm(a)))), other = n[2].find(a => a.length > 8 && names.filter(m => m[3] === n[3] && C.norm([m[1], ...m[2]].join(' ')).includes(C.norm(a))).length === 1 && !C.norm(n[1]).includes(C.norm(a)));
+    await p.fill('#dx', other); await p.waitForSelector('.suggest li'); assert.equal(await p.locator('.suggest li').first().evaluate(li => li.firstChild.textContent), n[1]); assert.equal(await p.textContent('.suggest li small'), other); await p.shot('workup-other-name');
+  },
+  async 'workup, a related word only points to the name'() {
+    const p = await open('workup see'), all = new Set(names.flatMap(n => [n[1], ...n[2]]).map(C.norm)), n = names.find(n => n[3] === plan.workup.k && n[0] !== plan.workup.i && (n[5] || []).some(w => w.length > 8 && ![...all].some(x => x.includes(C.norm(w))))), word = n[5].find(w => w.length > 8 && ![...all].some(x => x.includes(C.norm(w))));
+    await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', word); await p.waitForSelector('.suggest li'); assert.equal(await p.locator('.suggest li').first().evaluate(li => li.firstChild.textContent), n[1]); assert.equal(await p.locator('.suggest li small').first().textContent(), 'closest to ' + word); await p.shot('workup-related');
+    /* It is not taken for the player's answer until they choose it. */
+    await p.press('#dx', 'Enter'); assert.match(await p.textContent('#dx-note'), /Pick one from the list/); assert.equal(await p.locator('.tried li').count(), 0); await p.locator('.suggest li').first().click(); assert.equal(await p.inputValue('#dx'), n[1]); await p.press('#dx', 'Enter'); await p.waitForSelector('.tried li');
+  },
   async 'workup, wrong guesses then right'() {
     const p = await open('workup late'), it = plan.workup, sys = it.u.map(u => u.split('.')[0]), of = n => n[4].map(i => ix.unit[i]), same = names.filter(n => n[3] === it.k && n[0] !== it.i);
     const kin = same.find(n => of(n).some(u => sys.includes(u.split('.')[0]))), far = same.find(n => !of(n).some(u => sys.includes(u.split('.')[0])));
@@ -123,6 +141,13 @@ const tests = {
       if (i === 1) { await p.wide('grid'); await p.shot('cross-half'); await p.click('#grid-check'); assert.match(await p.textContent('.xword .note'), /is right/); await p.reload(); await p.waitForSelector('.cell'); }
     }
     const r = await p.result('crossmatch', 95); assert.ok(r.d[0].every(Boolean)); await p.shot('cross-result');
+  },
+  async 'crossmatch, the word stays in view on a low screen'() {
+    const p = await open('cross view'); await p.setViewportSize({ width: kind === 'phone' ? 390 : 1100, height: 440 }); await p.goto(base + '#crossmatch'); await p.waitForSelector('#grid-on');
+    const seen = where => p.evaluate(where => { const c = document.querySelector('.cell.at').getBoundingClientRect(), b = document.querySelector('.cluebar').getBoundingClientRect(); return c.top >= 0 && c.bottom <= innerHeight && (c.top >= b.bottom || c.bottom <= b.top) ? '' : `${where}: square ${c.top} to ${c.bottom}, clue ${b.top} to ${b.bottom}`; }, where);
+    for (let i = 0, n = await p.locator('.lists button').count(); i <= n; i++) { await p.evaluate(() => document.getElementById('grid-on').click()); assert.equal(await seen('clue ' + i), ''); }
+    for (const k of 'QWERTY') { await p.keyboard.press(k); assert.equal(await seen('letter ' + k), ''); }
+    await p.evaluate(() => { scrollTo(0, 1e5); document.getElementById('clue-0').click(); }); assert.equal(await seen('from the list'), '');
   },
   async 'crossmatch, reveal, wrong letters and finish'() {
     const p = await open('cross lose'), e = C.unpackGrid(plan.crossmatch.grid, plan.crossmatch.words); await p.goto(base + '#crossmatch'); await p.waitForSelector('.cell'); await p.click('#clue-0'); await p.keyboard.type('QQ'); await p.keyboard.press('Backspace'); await p.click('#grid-check'); assert.equal(await p.locator('.cell.wrong').count(), 1); await p.shot('cross-wrong');
@@ -171,13 +196,21 @@ const tests = {
     await start('tetrads'); await p.waitForSelector('.tile'); await start('rounds'); await p.click('#rounds-start'); for (let i = 0; i < 6; i++) { await p.click('#rounds-pass'); await p.click('#rounds-next'); } assert.match(await p.textContent('.tally'), /^6 answered, 0% right/); await p.shot('practice-rounds');
     await p.click('#mode-practice'); await p.waitForSelector('#clock'); await p.click('#clock'); await p.click('#start-practice'); await p.click('#rounds-start'); assert.equal(await p.locator('.meter').count(), 0, 'the clock can be switched off');
   },
+  async 'the sky reaches both edges of the window'() {
+    if (kind !== 'desktop') return;
+    const p = await open('sky'); await p.goto(base); await p.waitForSelector('.room');
+    for (const w of [320, 390, 559, 560, 640, 641, 700, 719, 720, 960, 961, 1040, 1280, 1500, 1920, 2560]) {
+      await p.setViewportSize({ width: w, height: 800 }); const gap = await p.evaluate(() => { const b = [...document.querySelectorAll('.outside>.sky')].map(e => e.getBoundingClientRect()).find(b => b.width); return Math.max(b.left, document.documentElement.clientWidth - b.right); });
+      assert.ok(gap <= 0, `${gap}px of the sky are missing at a width of ${w}`);
+    }
+  },
   async 'the hospital, a full day, scores, career and doctor'() {
     const p = await open('home', { dark: true }); await p.goto(base); await p.waitForSelector('.room'); assert.equal(await p.locator('.rooms li').count(), 8); await p.shot('home-dark');
     await p.evaluate(({ day, prev, keys }) => { const s = JSON.parse(localStorage.getItem('medicale.v2')) || { state: { v: 2, days: {}, seen: {}, topic: {}, stat: {}, prefs: {} }, prog: {}, device: 'x' }; keys.forEach((k, i) => { (s.state.days[day] ||= {})[k] = { s: 30 + i * 10, at: 1, d: null }; (s.state.days[prev] ||= {})[k] = { s: 50, at: 1 }; }); s.state.stat = { x: { pts: 5200, n: 20, sys: { cardio: [6, 9], neuro: [2, 8] }, d: { path: [5, 8] } } }; localStorage.setItem('medicale.v2', JSON.stringify(s)); }, { day, prev: C.addDays(day, -1), keys: C.GAMES.map(g => g.key).slice(1) });
     await p.reload(); await p.waitForSelector('.streak'); assert.match(await p.textContent('.hello'), /1 puzzle to go/); assert.match(await p.textContent('.streak'), /2 days/); assert.match(await p.textContent('#start'), /On Call/); await p.wide('home'); await p.shot('home-played');
     await p.goto(base + '#board'); await p.waitForSelector('.table .me'); await p.wide('scores'); await p.shot('board'); await p.click('#span-week'); assert.match(await p.textContent('.table .me'), /14 puzzles/);
     await p.goto(base + '#progress'); await p.waitForSelector('.bars li'); assert.equal(await p.locator('.career li').count(), 11); assert.match(await p.textContent('.career .now'), new RegExp(C.RANKS[C.career(5200).rank].name)); await p.wide('career'); await p.shot('career'); await p.click('#weak'); await p.waitForSelector('#f-u-neuro'); assert.equal(await p.getAttribute('#f-u-neuro', 'aria-pressed'), 'true');
-    await p.goto(base + '#account'); await p.waitForSelector('#look-skin-3'); await p.click('#look-skin-3'); await p.click('#look-glasses'); assert.match(await p.textContent('#status'), /this browser/); await p.wide('doctor'); await p.shot('doctor'); const look = (await p.saved()).state.prefs.look; assert.equal(look.skin, 3); assert.equal(look.glasses, false);
+    await p.goto(base + '#account'); await p.waitForSelector('#look-skin-3'); await p.click('#look-skin-3'); await p.click('#look-glasses'); assert.match(await p.textContent('#status'), /this browser/); await p.wide('doctor'); await p.shot('doctor'); const [, look] = (await p.saved()).state.prefs.look; assert.equal(look.skin, 3); assert.equal(look.glasses, false);
     await p.goto(base + '#sources'); await p.waitForSelector('.licences li'); await p.wide('sources'); await p.shot('sources');
   },
 };

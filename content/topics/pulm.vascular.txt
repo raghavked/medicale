@@ -1,26 +1,26 @@
 Pulmonary embolism {pe, pulmonary thromboembolism, pulmonary embolus, lung clot} | dx | path physio | H | cardio.vessel heme.clot | -
 Acute respiratory distress syndrome {ards, adult respiratory distress syndrome, shock lung} | dx | path physio | H | multi.shock | -
-Pulmonary hypertension {pulmonary arterial hypertension, pah, idiopathic pulmonary arterial hypertension, primary pulmonary hypertension} | dx | path physio | H | cardio.failure | -
+Pulmonary hypertension {pulmonary arterial hypertension, pah} | dx | path physio | H | cardio.failure | -
 Obstructive sleep apnea {osa, sleep apnea, obstructive sleep apnoea, obstructive sleep apnea syndrome} | dx | path physio | H | cardio.pressure neuro.normal | -
-Hypoxemia {low pao2, hypoxaemia, arterial hypoxemia} | sign | physio path | H | pulm.normal | -
+Hypoxemia {low pao2, hypoxaemia, arterial hypoxemia, low blood oxygen} | sign | physio path | H | pulm.normal | -
 Ventilation-perfusion mismatch {v/q mismatch, vq mismatch, ventilation/perfusion mismatch, v/q imbalance, ventilation-perfusion imbalance} | idea | physio path | H | pulm.normal pulm.obstruct | W:Ventilation_perfusion_mismatch
 Hypoventilation {respiratory depression, alveolar hypoventilation, underventilation} | idea | physio path | H | pulm.normal multi.fluid | -
 Diffuse alveolar damage | dx | path histo | H | - | -
-Acute respiratory failure {respiratory failure, hypoxemic respiratory failure, hypercapnic respiratory failure, ventilatory failure} | dx | path physio | H | pulm.obstruct | -
+Acute respiratory failure {respiratory failure} | dx | path physio | H | pulm.obstruct | -
 Fat embolism {fat embolism syndrome, fat embolus, fat emboli} | dx | path | H | msk.trauma skin.injury | -
 Obesity hypoventilation syndrome {ohs, pickwickian syndrome} | dx | path physio | H | - | -
 Central sleep apnea {central sleep apnoea, central apnea} | dx | path physio | H | cardio.failure neuro.normal | -
 BMPR2 {bone morphogenetic protein receptor type 2, bmpr2 mutation, bone morphogenetic protein receptor 2} | mol | gen path | H | - | -
 Pulmonary infarction {lung infarct, pulmonary infarct, hemorrhagic lung infarct} | dx | path | H | multi.injury | -
-CT pulmonary angiography {ctpa, ct angiography, ct pulmonary angiogram, cta chest} | sign | path anat | H | - | W:CT_pulmonary_angiogram
+CT pulmonary angiography {ctpa, ct pulmonary angiogram, cta chest} | sign | path anat | H | - | W:CT_pulmonary_angiogram
 Positive end-expiratory pressure {peep} | idea | physio | H | - | -
-Oxygen toxicity {hyperoxic lung injury, oxygen poisoning, pulmonary oxygen toxicity} | dx | path biochem | L | pulm.restrict multi.toxin | -
+Oxygen toxicity {oxygen poisoning} | dx | path biochem | L | pulm.restrict multi.toxin | -
 Hyaline membranes {hyaline membrane} | sign | path histo | H | pulm.birth | N:C189012 W:Infant_respiratory_distress_syndrome W:Pathophysiology_of_acute_respiratory_distress_syndrome
 Ventilation-perfusion scan {v/q scan, vq scan, ventilation/perfusion scan, lung scintigraphy} | sign | path physio | L | - | -
-Air embolism {gas embolism, venous air embolism, air embolus, arterial gas embolism} | dx | path | L | multi.toxin | -
+Air embolism {gas embolism, air embolus} | dx | path | L | multi.toxin | -
 Saddle embolus {saddle pulmonary embolus, saddle embolism, saddle pulmonary embolism} | dx | path anat | L | cardio.vessel | W:Pulmonary_artery W:Pulmonary_embolism
 Pulmonary arteriovenous malformation {pavm, pulmonary avm, pulmonary arteriovenous fistula, pulmonary av fistula} | dx | path physio | L | cardio.vessel neuro.stroke | -
 Chronic thromboembolic pulmonary hypertension {cteph} | dx | path | L | cardio.failure | -
 Hepatopulmonary syndrome | dx | path physio | L | gi.liver | -
 Noncardiogenic pulmonary edema {permeability pulmonary edema, non-cardiogenic pulmonary edema} | dx | path physio | L | multi.toxin | -
-Right heart strain {s1q3t3, s1q3t3 pattern, mcginn-white sign, right ventricular strain} | sign | path physio | L | cardio.rhythm cardio.failure | -
+Right heart strain {right ventricular strain, rv strain} | sign | path physio | L | cardio.rhythm cardio.failure | -

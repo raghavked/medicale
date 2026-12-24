@@ -11,23 +11,23 @@ Doxycycline {vibramycin, doxy} | drug | pharm micro | H | multi.bacteria female.
 Clindamycin {cleocin, clinda} | drug | pharm micro | H | multi.bacteria | -
 Ciprofloxacin {cipro} | drug | pharm micro | H | renal.infect | -
 Metronidazole {flagyl, metro} | drug | pharm micro | H | gi.infect female.infect | -
-Trimethoprim-sulfamethoxazole {tmp-smx, bactrim, co-trimoxazole, cotrimoxazole, septra, tmp/smx} | drug | pharm micro | H | renal.infect imm.hiv | W:Trimethoprim/sulfamethoxazole
+Trimethoprim-sulfamethoxazole {tmp-smx, bactrim, co-trimoxazole, cotrimoxazole, septra, tmp/smx, tmp-smz} | drug | pharm micro | H | renal.infect imm.hiv | W:Trimethoprim/sulfamethoxazole
 Linezolid {zyvox} | drug | pharm micro | H | multi.bacteria | -
 Amoxicillin {amoxil} | drug | pharm micro | H | pulm.upper multi.bacteria | -
 Nafcillin {unipen} | drug | pharm micro | H | skin.infect cardio.infect | -
-Piperacillin-tazobactam {zosyn, piperacillin, pip-tazo, piperacillin/tazobactam} | drug | pharm micro | H | multi.bacteria | W:Piperacillin/tazobactam
+Piperacillin-tazobactam {zosyn, pip-tazo, piperacillin/tazobactam} | drug | pharm micro | H | multi.bacteria | W:Piperacillin/tazobactam
 Imipenem {imipenem-cilastatin, imipenem/cilastatin, primaxin} | drug | pharm micro | H | multi.bacteria | -
 Aztreonam {azactam} | drug | pharm micro | H | multi.bacteria | -
 Clavulanic acid {clavulanate} | drug | pharm micro | H | multi.bacteria | -
 Daptomycin {cubicin} | drug | pharm micro | H | cardio.infect | -
 Chloramphenicol {chloromycetin} | drug | pharm micro | H | ob.newborn heme.anemia | -
 Dapsone {diaminodiphenyl sulfone, dds} | drug | pharm micro | H | skin.infect heme.anemia | -
-Amphotericin B {amphotericin, ampho b, fungizone, liposomal amphotericin b} | drug | pharm micro | H | multi.fungi | -
+Amphotericin B {amphotericin, ampho b, fungizone, ampho} | drug | pharm micro | H | multi.fungi | -
 Fluconazole {diflucan} | drug | pharm micro | H | multi.fungi female.infect | -
 Terbinafine {lamisil} | drug | pharm micro | H | skin.infect multi.fungi | -
 Caspofungin {cancidas} | drug | pharm micro | H | multi.fungi | -
 Griseofulvin {grifulvin} | drug | pharm micro | H | skin.infect multi.fungi | -
-Flucytosine {5-fc, 5-flucytosine, 5-fluorocytosine} | drug | pharm micro | H | multi.fungi neuro.infect | -
+Flucytosine {5-fc, 5-flucytosine, 5-fluorocytosine, ancobon} | drug | pharm micro | H | multi.fungi neuro.infect | -
 Voriconazole {vfend} | drug | pharm micro | H | multi.fungi pulm.lower | -
 Acyclovir {zovirax, aciclovir, acycloguanosine} | drug | pharm micro | H | multi.virus neuro.infect | -
 Ganciclovir {cytovene} | drug | pharm micro | H | multi.virus imm.hiv | -
@@ -48,14 +48,14 @@ Ivermectin {stromectol} | drug | pharm micro | H | multi.parasite | -
 Praziquantel {biltricide} | drug | pharm micro | H | multi.parasite | -
 Albendazole {albenza} | drug | pharm micro | H | multi.parasite | -
 Artesunate {artesunic acid} | drug | pharm micro | H | multi.parasite heme.infect | -
-Beta-lactamase {penicillinase, beta lactamase, b-lactamase} | mol | micro pharm | H | multi.bacteria | -
+Beta-lactamase {beta lactamase, b-lactamase} | mol | micro pharm | H | multi.bacteria | -
 Extended-spectrum beta-lactamase {esbl, extended spectrum beta lactamase} | mol | micro pharm | H | multi.bacteria | N:C139101 W:Beta-lactamase
-Carbapenemase {kpc, ndm-1} | mol | micro pharm | L | multi.bacteria | M:D000073182 W:Beta-lactamase W:Carbapenem-resistant_enterobacteriaceae
+Carbapenemase | mol | micro pharm | L | multi.bacteria | M:D000073182 W:Beta-lactamase W:Carbapenem-resistant_enterobacteriaceae
 Penicillin-binding protein {pbp, penicillin binding protein, transpeptidase, dd-transpeptidase} | mol | micro pharm | H | multi.bacteria | -
 PBP2a {meca, penicillin-binding protein 2a, mec a} | mol | micro pharm | H | multi.bacteria | -
 Efflux pump {drug efflux, multidrug efflux pump} | mol | micro pharm | H | multi.bacteria | -
 KatG {catalase-peroxidase, mycobacterial catalase-peroxidase} | mol | micro pharm | H | pulm.lower multi.bacteria | -
-D-Ala-D-Lac {d-alanyl-d-lactate, vana, d-ala d-lac} | mol | micro pharm | H | multi.bacteria | W:Vancomycin-resistant_Enterococcus W:Vancomycin
+D-Ala-D-Lac {d-alanyl-d-lactate, d-ala d-lac} | mol | micro pharm | H | multi.bacteria | W:Vancomycin-resistant_Enterococcus W:Vancomycin
 DNA gyrase {gyrase, bacterial topoisomerase ii} | mol | biochem micro | H | multi.biochem | -
 Dihydropteroate synthase {dhps, dihydropteroate synthetase} | mol | biochem pharm | L | multi.biochem | -
 Ergosterol | mol | micro pharm | H | multi.fungi | -
@@ -69,7 +69,7 @@ Ceftaroline {teflaro, ceftaroline fosamil} | drug | pharm micro | L | multi.bact
 Cefoxitin {mefoxin} | drug | pharm micro | L | multi.bacteria | -
 Cephalexin {keflex} | drug | pharm micro | L | skin.infect | -
 Meropenem {merrem} | drug | pharm micro | L | multi.bacteria neuro.infect | -
-Avibactam {ceftazidime-avibactam} | drug | pharm micro | L | multi.bacteria | -
+Avibactam | drug | pharm micro | L | multi.bacteria | -
 Amikacin {amikin} | drug | pharm micro | L | multi.bacteria | -
 Streptomycin | drug | pharm micro | H | pulm.lower multi.bacteria | -
 Neomycin | drug | pharm micro | L | gi.liver | -
@@ -110,7 +110,7 @@ Raltegravir {isentress} | drug | pharm micro | L | imm.hiv | -
 Cobicistat {tybost} | drug | pharm micro | L | imm.hiv multi.pharm | -
 Mefloquine {lariam} | drug | pharm micro | H | multi.parasite | -
 Quinine {quinine sulfate} | drug | pharm micro | L | multi.parasite neuro.ear | -
-Atovaquone {mepron, malarone, atovaquone-proguanil} | drug | pharm micro | L | multi.parasite imm.hiv | -
+Atovaquone {mepron} | drug | pharm micro | L | multi.parasite imm.hiv | -
 Pyrimethamine {daraprim} | drug | pharm micro | H | multi.parasite imm.hiv | -
 Nifurtimox {lampit} | drug | pharm micro | L | multi.parasite | -
 Benznidazole | drug | pharm micro | L | multi.parasite | -
@@ -129,4 +129,4 @@ Concentration-dependent killing {concentration dependent killing} | idea | pharm
 Disk diffusion test {kirby-bauer, kirby bauer test, disc diffusion test} | sign | micro | L | multi.bacteria | N:C85595 M:D052978
 RNA polymerase beta subunit {rpob} | mol | micro pharm | L | multi.bacteria | W:RpoB W:Rifampicin
 1,3-beta-glucan synthase {beta-glucan synthase, glucan synthase} | mol | micro pharm | L | multi.fungi | -
-Aminoglycoside-modifying enzyme {aminoglycoside acetyltransferase, aminoglycoside acetylase} | mol | micro pharm | L | multi.bacteria | W:Staphylococcus_aureus W:Plasmid-mediated_resistance
+Aminoglycoside-modifying enzyme | mol | micro pharm | L | multi.bacteria | W:Staphylococcus_aureus W:Plasmid-mediated_resistance

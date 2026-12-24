@@ -65,7 +65,7 @@ For a structure: position, supply, function, origin in the embryo, what its inju
 interaction. No two facts may say the same thing. Every fact is also shown as one of four statements to choose from, so it must read well alone and
 must not be true "of nearly everything". The `!` line names four to six look-alikes: real things of the same kind that a student could mix
 up with this one. They are the wrong choices when a fact at 3 to 5 is asked, so none of those facts may be true of any of them. `>` is one line worth remembering, at most 200 letters; it may use the name.
-The `=` line is needed for dx, drug and bug topics only. Take each value from the list the checker prints when one is wrong:
+The `=` line is needed for dx, drug and bug topics only. Write `Varies` where no source settles a value or where it truly varies. Take each other value from the list the checker prints when one is wrong:
 - dx: Cause | Usual age | Sex | Pace | Inheritance
 - drug: Used for | Acts on | Effect | Given by | Leaves by | Harm to know
 - bacteria: Gram stain | Shape | Oxygen | Lives | Spread        - virus: Genome | Strand | Envelope | Capsid | Spread | US vaccine
@@ -90,6 +90,8 @@ Two cases of one topic show different patients and different clues. For concepts
 The digit is how many students would say it: 1 the answer everyone gives, 5 the one almost nobody thinks of. At least 8 answers
 in three or more tiers, at least one in tier 1. **Completeness matters most**: list every answer a knowledgeable player could fairly
 give, because a right answer that is missing gets marked wrong. Aliases are lower case. Each answer must be named in a cited entry.
+Where the entry words it differently, quote its words behind a `=`: `No pacifier {=pacifier}`. They prove the answer to the checker and are never accepted
+as one. A bare word that could mean the opposite ("calcium" for "Low calcium intake") is no alias.
 Pick prompts with 10 to 40 fair answers. Avoid vague ones ("a symptom of flu"). When a fair answer that you know is not in your entries,
 look for one that says it (grep) before you leave it out; if several fair answers cannot be sourced, choose another prompt.
 

@@ -10,13 +10,13 @@ Plan-do-study-act {pdsa, pdsa cycle, plan-do-check-act, pdca, deming cycle} | id
 Patient handoff {handoff, handover, sign-out, hand-off} | idea | behav | H | - | M:D062209 W:Critical_Test_Results_Management
 SBAR {situation background assessment recommendation} | idea | behav | H | social.talk | -
 Medication reconciliation {med rec} | idea | pharm behav | H | multi.pharm dev.old | O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
-Surgical time-out {time-out, timeout, universal protocol, surgical timeout} | idea | behav | H | - | M:D000067494 W:WHO_Surgical_Safety_Checklist
-Surgical safety checklist {checklist, who surgical safety checklist, preoperative checklist} | idea | behav | H | - | W:WHO_Surgical_Safety_Checklist M:D057189
-Computerized physician order entry {cpoe, electronic prescribing, computerized provider order entry} | idea | behav pharm | L | - | -
-Medication error {drug error, prescribing error} | idea | pharm behav | H | multi.pharm | O:pharmacology/3-2-drug-errors-and-prevention
-Adverse event {preventable adverse event} | idea | behav | L | stats.ethics | -
+Surgical time-out {time-out, timeout, surgical timeout} | idea | behav | H | - | M:D000067494 W:WHO_Surgical_Safety_Checklist
+Surgical safety checklist {who surgical safety checklist, preoperative checklist} | idea | behav | H | - | W:WHO_Surgical_Safety_Checklist M:D057189
+Computerized physician order entry {cpoe, computerized provider order entry} | idea | behav pharm | L | - | -
+Medication error {drug error} | idea | pharm behav | H | multi.pharm | O:pharmacology/3-2-drug-errors-and-prevention
+Adverse event | idea | behav | L | stats.ethics | -
 High reliability organization {hro, high-reliability organization, high reliability} | idea | behav | L | - | W:Healthcare_error_proliferation_model W:Blame_in_organizations W:Training_and_development
-Just culture {culture of safety, safety culture, blame-free culture, no-blame culture} | idea | behav | H | - | O:pharmacology/3-3-documentation-and-informatics W:Blame_in_organizations
+Just culture | idea | behav | H | - | O:pharmacology/3-3-documentation-and-informatics W:Blame_in_organizations
 Error disclosure {disclosure of medical error, disclosing an error, medical error disclosure} | idea | behav | H | social.ethics social.talk | W:Medical_error W:Emergency_medicine
 Incident report {event report, event reporting system, incident reporting, safety report} | idea | behav | H | - | M:D012308 W:Patient_safety_organization W:Confidential_incident_reporting O:pharmacology/3-3-documentation-and-informatics
 Process measure {process measures} | idea | stats behav | H | - | M:D017064 M:D010043 W:Rapid_response_system
@@ -51,8 +51,8 @@ Central line-associated bloodstream infection {clabsi, central line infection, c
 Catheter-associated urinary tract infection {cauti, catheter-associated uti} | dx | micro | H | renal.infect multi.bacteria | -
 Surgical site infection {ssi, surgical wound infection, postoperative wound infection} | dx | micro path | H | multi.bacteria skin.infect | M:D013530
 Hand hygiene {hand washing, handwashing} | idea | micro behav | L | gi.infect | -
-Retained surgical item {retained foreign body, gossypiboma, retained sponge, retained surgical instrument} | dx | path | H | - | W:Retained_surgical_instruments W:Gossypiboma M:D005547
-Wrong-site surgery {wrong site surgery, wrong-patient surgery, wrong-site procedure} | idea | behav | H | - | M:D019300 W:Never_event
+Retained surgical item {retained foreign body, retained surgical instrument} | dx | path | H | - | W:Retained_surgical_instruments W:Gossypiboma M:D005547
+Wrong-site surgery {wrong site surgery, wrong-site procedure} | idea | behav | H | - | M:D019300 W:Never_event
 Alert fatigue {alarm fatigue} | idea | behav | L | - | M:D000071064 W:Computerized_physician_order_entry
 Run chart | sign | stats | L | - | -
 Control chart {shewhart chart, statistical process control chart} | sign | stats | L | - | -

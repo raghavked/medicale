@@ -1,9 +1,9 @@
-Type 1 diabetes mellitus {type 1 diabetes, t1dm, insulin-dependent diabetes mellitus, juvenile diabetes, iddm} | dx | path immuno | H | imm.react | -
-Type 2 diabetes mellitus {type 2 diabetes, t2dm, non-insulin-dependent diabetes mellitus, adult-onset diabetes, niddm} | dx | path physio | H | multi.nutrition | -
+Type 1 diabetes mellitus {type 1 diabetes, t1dm, t1d, insulin-dependent diabetes mellitus, juvenile diabetes, iddm} | dx | path immuno | H | imm.react | -
+Type 2 diabetes mellitus {type 2 diabetes, t2dm, t2d, non-insulin-dependent diabetes mellitus, adult-onset diabetes, niddm} | dx | path physio | H | multi.nutrition | -
 Diabetic ketoacidosis {dka} | dx | physio biochem | H | multi.fluid | -
-Hyperosmolar hyperglycemic state {hhs, hyperosmolar coma, hyperosmolar hyperglycemic nonketotic syndrome, hhns, honk} | dx | physio path | H | multi.fluid | -
+Hyperosmolar hyperglycemic state {hhs, hyperosmolar hyperglycemic syndrome, hyperosmolar coma, hyperosmolar hyperglycemic nonketotic syndrome, hhns, honk} | dx | physio path | H | multi.fluid | -
 Insulinoma {insulin-secreting tumor, beta cell tumor} | dx | path physio | H | endo.family gi.tumor | -
-Hypoglycemia {low blood sugar, low blood glucose, insulin shock, hypoglycemic shock} | dx | physio | H | endo.drugs | -
+Hypoglycemia {low blood sugar, low blood glucose} | dx | physio | H | endo.drugs | -
 Glucagonoma {alpha cell tumor, glucagonoma syndrome} | dx | path physio | H | skin.gland gi.tumor | -
 Hemoglobin A1c {hba1c, a1c, glycated hemoglobin, glycosylated hemoglobin, glycohemoglobin} | sign | biochem physio | H | heme.normal | -
 Insulin resistance | idea | physio path | H | female.cycle multi.nutrition | -
@@ -12,14 +12,14 @@ Factitious hypoglycemia {surreptitious insulin use, factitious hyperinsulinism, 
 Whipple triad {whipple's triad} | sign | path physio | H | - | -
 Necrolytic migratory erythema {nme} | sign | path | H | skin.inflame | -
 Somatostatinoma {delta cell tumor} | dx | path physio | H | gi.tumor | -
-Advanced glycation end products {ages, advanced glycation end-product, advanced glycation endproducts, nonenzymatic glycation} | mol | biochem path | H | neuro.eye renal.glom | M:D017127 N:C106312
+Advanced glycation end products {ages, advanced glycation end-product, advanced glycation endproducts} | mol | biochem path | H | neuro.eye renal.glom | M:D017127 N:C106312
 Sorbitol {glucitol} | mol | biochem | H | neuro.eye multi.biochem | -
-Beta-hydroxybutyrate {beta-hydroxybutyric acid, 3-hydroxybutyric acid, b-hydroxybutyrate, 3-hydroxybutyrate} | mol | biochem | H | multi.biochem multi.fluid | -
-Maturity-onset diabetes of the young {mody, monogenic diabetes, maturity onset diabetes of the young} | dx | gen path | H | multi.genetic | -
+Beta-hydroxybutyrate {bhb, beta-hydroxybutyric acid, 3-hydroxybutyric acid, b-hydroxybutyrate, 3-hydroxybutyrate} | mol | biochem | H | multi.biochem multi.fluid | -
+Maturity-onset diabetes of the young {mody, maturity onset diabetes of the young} | dx | gen path | H | multi.genetic | -
 Glutamic acid decarboxylase antibody {anti-gad, anti-gad antibody, gad antibody, gad65 antibody, anti-gad65} | sign | immuno | H | - | N:C96653 N:C82017 W:Glutamate_decarboxylase
 Oral glucose tolerance test {ogtt, glucose tolerance test, gtt} | sign | physio | H | endo.pituitary ob.prenatal | -
 Pancreatic neuroendocrine tumor {islet cell tumor, pnet, pancreatic endocrine tumor, pancreatic net, pannet} | dx | path histo | H | gi.tumor endo.family | -
-Diabetic foot ulcer {diabetic foot, neuropathic foot ulcer} | dx | path | H | cardio.vessel skin.infect | -
+Diabetic foot ulcer {diabetic foot} | dx | path | H | cardio.vessel skin.infect | -
 Glycosuria {glucosuria, glucose in urine} | sign | physio | H | renal.normal | -
 Osmotic diuresis | idea | physio | H | renal.normal multi.fluid | W:Diuresis W:Polyuria
 Incretin effect {incretin, incretins} | idea | physio | H | endo.drugs gi.normal | -
@@ -32,5 +32,5 @@ Dawn phenomenon {dawn effect} | idea | physio | L | endo.drugs | -
 Somogyi effect {somogyi phenomenon, chronic somogyi rebound, posthypoglycemic hyperglycemia, rebound hyperglycemia} | idea | physio | L | endo.drugs | -
 Reactive hypoglycemia {postprandial hypoglycemia} | dx | physio | L | gi.upper | -
 Congenital hyperinsulinism {nesidioblastosis, persistent hyperinsulinemic hypoglycemia of infancy} | dx | gen physio | L | ob.newborn | -
-Neonatal diabetes {neonatal diabetes mellitus, permanent neonatal diabetes} | dx | gen physio | L | ob.newborn | -
+Neonatal diabetes {neonatal diabetes mellitus} | dx | gen physio | L | ob.newborn | -
 Neuroglycopenia {neuroglycopenic symptoms} | sign | physio | L | - | -

@@ -1,26 +1,26 @@
 Acute tubular necrosis {atn, acute tubular injury} | dx | path physio | H | renal.failure | -
-Acute interstitial nephritis {acute tubulointerstitial nephritis, drug-induced interstitial nephritis, allergic interstitial nephritis} | dx | path immuno | H | renal.drugs | N:C26834 W:Interstitial_nephritis M:D009395
+Acute interstitial nephritis {acute tubulointerstitial nephritis, allergic interstitial nephritis, ain} | dx | path immuno | H | renal.drugs | N:C26834 W:Interstitial_nephritis M:D009395
 Renal papillary necrosis {papillary necrosis, necrotizing papillitis} | dx | path | H | - | -
 Distal renal tubular acidosis {type 1 renal tubular acidosis, type 1 rta, distal rta, type i rta} | dx | physio path | H | multi.fluid renal.failure | -
 Proximal renal tubular acidosis {type 2 renal tubular acidosis, type 2 rta, proximal rta, type ii rta} | dx | physio path | H | multi.fluid | -
-Hyperkalemic renal tubular acidosis {type 4 renal tubular acidosis, type 4 rta, type iv rta, hyporeninemic hypoaldosteronism} | dx | physio path | H | multi.fluid endo.adrenal | W:Renal_tubular_acidosis W:Hypoaldosteronism
+Hyperkalemic renal tubular acidosis {type 4 renal tubular acidosis, type 4 rta, type iv rta} | dx | physio path | H | multi.fluid endo.adrenal | W:Renal_tubular_acidosis W:Hypoaldosteronism
 Fanconi syndrome {de toni-fanconi syndrome, renal fanconi syndrome} | dx | physio path | H | - | -
 Bartter syndrome {bartter's syndrome, bartter} | dx | physio gen | H | multi.fluid | -
 Gitelman syndrome {gitelman's syndrome, gitelman} | dx | physio gen | H | multi.fluid | -
-Liddle syndrome {liddle's syndrome, liddle, pseudoaldosteronism, pseudohyperaldosteronism} | dx | physio gen | H | multi.fluid cardio.pressure | -
+Liddle syndrome {liddle's syndrome, liddle, pseudoaldosteronism} | dx | physio gen | H | multi.fluid cardio.pressure | -
 Apparent mineralocorticoid excess {ame, syndrome of apparent mineralocorticoid excess, 11-beta-hydroxysteroid dehydrogenase 2 deficiency} | dx | physio biochem | H | endo.adrenal cardio.pressure | -
 Myeloma cast nephropathy {myeloma kidney, light chain cast nephropathy, cast nephropathy} | dx | path | H | heme.tumor renal.failure | W:Serum_free_light-chain_measurement W:Multiple_myeloma
-Acute uric acid nephropathy {acute urate nephropathy, uric acid nephropathy, urate nephropathy} | dx | path biochem | H | heme.tumor renal.failure | -
-Pigment nephropathy {heme pigment nephropathy, myoglobinuric nephropathy, pigment-induced nephropathy, myoglobinuric acute kidney injury} | dx | path physio | H | msk.wear renal.failure | W:Rhabdomyolysis W:Myoglobinuria W:Crush_syndrome
-Oxalate nephropathy {ethylene glycol nephropathy} | dx | path biochem | H | multi.toxin renal.failure | W:Ethylene_glycol_poisoning W:Hyperoxaluria W:Bariatric_surgery
+Acute uric acid nephropathy {acute urate nephropathy, uric acid nephropathy} | dx | path biochem | H | heme.tumor renal.failure | -
+Pigment nephropathy {heme pigment nephropathy, pigment-induced nephropathy} | dx | path physio | H | msk.wear renal.failure | W:Rhabdomyolysis W:Myoglobinuria W:Crush_syndrome
+Oxalate nephropathy | dx | path biochem | H | multi.toxin renal.failure | W:Ethylene_glycol_poisoning W:Hyperoxaluria W:Bariatric_surgery
 Sickle cell nephropathy {sickle nephropathy} | dx | path | H | heme.anemia renal.glom | -
 Urine anion gap {uag, urinary anion gap} | sign | physio | H | multi.fluid | -
-Aminoglycoside nephrotoxicity {gentamicin nephrotoxicity} | dx | pharm path | H | renal.drugs multi.antimicrobial | N:C123132 W:Nephrotoxicity
+Aminoglycoside nephrotoxicity | dx | pharm path | H | renal.drugs multi.antimicrobial | N:C123132 W:Nephrotoxicity
 Chronic tubulointerstitial nephritis {chronic interstitial nephritis} | dx | path | L | renal.failure | W:Interstitial_nephritis M:D009395
-Cystinosis {nephropathic cystinosis} | dx | gen biochem | L | multi.genetic | -
+Cystinosis | dx | gen biochem | L | multi.genetic | -
 Nephrocalcinosis {renal calcification} | dx | path | L | renal.failure endo.calcium | -
 Lithium nephropathy {lithium-induced nephropathy} | dx | pharm path | L | renal.drugs psych.drugs | N:C123130
-Gordon syndrome {pseudohypoaldosteronism type 2, pseudohypoaldosteronism type ii, familial hyperkalemic hypertension, gordon's syndrome} | dx | physio gen | L | multi.fluid cardio.pressure | -
+Gordon syndrome {pseudohypoaldosteronism type 2, pseudohypoaldosteronism type ii, familial hyperkalemic hypertension, gordon's syndrome, pha2} | dx | physio gen | L | multi.fluid cardio.pressure | -
 Pseudohypoaldosteronism type 1 {pseudohypoaldosteronism type i, pha1} | dx | physio gen | L | multi.fluid endo.adrenal | -
 Dent disease {dent's disease} | dx | gen physio | L | renal.failure | -
 BK virus nephropathy {polyomavirus nephropathy, polyomavirus-associated nephropathy, bk nephropathy} | dx | micro path | L | renal.infect multi.virus | -

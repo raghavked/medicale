@@ -6,10 +6,10 @@ CCR5 {cd195, c-c chemokine receptor type 5, ccr5 receptor, ccr5 coreceptor} | mo
 CXCR4 {fusin, cd184, cxcr4 receptor, cxcr4 coreceptor} | mol | immuno micro | H | imm.normal | -
 Reverse transcriptase {rna-dependent dna polymerase, hiv reverse transcriptase, rt} | mol | micro biochem | H | multi.virus multi.cell | -
 Integrase {hiv integrase, viral integrase} | mol | micro biochem | L | multi.virus | M:D019427
-HIV protease {hiv-1 protease, viral protease, aspartyl protease} | mol | micro biochem | L | multi.virus | -
+HIV protease {hiv-1 protease} | mol | micro biochem | L | multi.virus | -
 p24 antigen {p24, hiv p24 antigen, p24 capsid protein, hiv capsid protein} | mol | micro immuno | H | multi.virus | -
-Gag gene {gag, gag polyprotein} | mol | micro gen | H | multi.virus | N:C16614 M:D015750
-Env gene {env, gp160} | mol | micro gen | H | multi.virus | M:D015752 W:Env_(gene)
+Gag gene {gag} | mol | micro gen | H | multi.virus | N:C16614 M:D015750
+Env gene {env} | mol | micro gen | H | multi.virus | M:D015752 W:Env_(gene)
 Pol gene {pol} | mol | micro gen | L | multi.virus | N:C16618 M:D015751
 CD4 count {cd4 cell count, cd4 lymphocyte count, cd4+ count, cd4 t cell count} | sign | immuno | H | - | -
 HIV viral load {viral load, hiv rna level, hiv rna, hiv pcr} | sign | immuno micro | L | - | -
@@ -24,4 +24,4 @@ HIV-associated nephropathy {hivan, aids-associated nephropathy, hiv nephropathy}
 Oral hairy leukoplakia {hairy leukoplakia, ohl} | dx | micro path | L | gi.upper multi.virus | -
 Mycobacterium avium complex infection {mac infection, disseminated mac, mai infection, mycobacterium avium-intracellulare infection} | dx | micro path | L | multi.bacteria pulm.lower | M:D015270
 HIV lipodystrophy {hiv-associated lipodystrophy, antiretroviral lipodystrophy} | dx | pharm path | L | - | M:D039682 N:C48899
-Long-term nonprogressor {elite controller, long-term nonprogressors, elite controllers, hiv controller} | idea | immuno gen | L | - | M:D020276
+Long-term nonprogressor {long-term nonprogressors} | idea | immuno gen | L | - | M:D020276

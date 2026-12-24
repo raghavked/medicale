@@ -3,9 +3,9 @@ Anterior cerebral artery {aca} | body | anat | H | neuro.stroke | -
 Posterior cerebral artery {pca} | body | anat | H | neuro.stroke | -
 Facial nerve {cranial nerve vii, cn vii, cn 7, seventh cranial nerve} | body | anat | H | neuro.nerve neuro.ear | -
 Oculomotor nerve {cranial nerve iii, cn iii, cn 3, third cranial nerve} | body | anat | H | neuro.eye neuro.nerve | -
-Corticospinal tract {pyramidal tract, lateral corticospinal tract} | body | anat physio | H | neuro.cord | M:D011712 O:anatomy-and-physiology-2e/14-3-motor-responses
-Spinothalamic tract {lateral spinothalamic tract, anterolateral system, anterolateral tract} | body | anat physio | H | neuro.cord | M:D013133 W:Dissociated_sensory_loss O:anatomy-and-physiology-2e/14-2-central-processing
-Dorsal column {posterior column, dorsal columns, dorsal column-medial lemniscus pathway, posterior columns} | body | anat physio | H | neuro.cord | N:C33355 O:anatomy-and-physiology-2e/14-2-central-processing
+Corticospinal tract {pyramidal tract} | body | anat physio | H | neuro.cord | M:D011712 O:anatomy-and-physiology-2e/14-3-motor-responses
+Spinothalamic tract {anterolateral system, anterolateral tract} | body | anat physio | H | neuro.cord | M:D013133 W:Dissociated_sensory_loss O:anatomy-and-physiology-2e/14-2-central-processing
+Dorsal column {posterior column, dorsal columns, dorsal column-medial lemniscus pathway, posterior columns, dcml} | body | anat physio | H | neuro.cord | N:C33355 O:anatomy-and-physiology-2e/14-2-central-processing
 Dopamine {3-hydroxytyramine} | mol | physio biochem | H | psych.psychosis neuro.degen | -
 Acetylcholine {ach} | mol | physio biochem | H | msk.normal neuro.degen | -
 GABA {gamma-aminobutyric acid, gaba neurotransmitter} | mol | physio biochem | H | neuro.fits psych.anxiety | -
@@ -15,7 +15,7 @@ Oligodendrocyte {oligodendrocytes, oligodendroglia} | body | histo physio | H | 
 Schwann cell {schwann cells, neurolemmocyte} | body | histo physio | H | neuro.tumor neuro.nerve | -
 Astrocyte {astrocytes, astroglia, astroglial cell} | body | histo physio | H | - | -
 Microglia {microglial cell, microglial cells, brain macrophage} | body | histo immuno | H | imm.normal | -
-Substantia nigra {pars compacta, substantia nigra pars compacta} | body | anat physio | H | neuro.degen | -
+Substantia nigra | body | anat physio | H | neuro.degen | -
 Hippocampus {hippocampal formation} | body | anat physio | H | neuro.degen psych.mind | -
 Cerebellum | body | anat physio | H | neuro.stroke | -
 Hypothalamus | body | anat physio | H | endo.normal | -
@@ -23,9 +23,9 @@ Trigeminal nerve {cranial nerve v, cn v, cn 5, fifth cranial nerve} | body | ana
 Vagus nerve {cranial nerve x, cn x, cn 10, tenth cranial nerve, vagus} | body | anat physio | H | cardio.normal gi.normal | -
 Abducens nerve {cranial nerve vi, cn vi, cn 6, sixth cranial nerve, abducent nerve} | body | anat | H | neuro.eye neuro.nerve | -
 Circle of Willis {cerebral arterial circle, willis circle} | body | anat | H | neuro.stroke | -
-Internal capsule {posterior limb of the internal capsule} | body | anat | H | neuro.stroke | -
-Upper motor neuron {umn, upper motor neurons, upper motor neuron lesion} | body | anat physio | H | neuro.degen neuro.cord | -
-Lower motor neuron {lmn, lower motor neurons, alpha motor neuron, lower motor neuron lesion} | body | anat physio | H | neuro.degen neuro.cord | -
+Internal capsule | body | anat | H | neuro.stroke | -
+Upper motor neuron {umn, upper motor neurons} | body | anat physio | H | neuro.degen neuro.cord | -
+Lower motor neuron {lmn, lower motor neurons, alpha motor neuron} | body | anat physio | H | neuro.degen neuro.cord | -
 Glutamate {glutamic acid} | mol | physio biochem | H | - | -
 NMDA receptor {n-methyl-d-aspartate receptor, nmdar} | mol | physio pharm | H | psych.substance neuro.infect | -
 GABA-A receptor {gabaa receptor, gaba a receptor, gaba(a) receptor} | mol | physio pharm | H | neuro.drugs psych.drugs | W:GABAA_receptor
@@ -42,18 +42,18 @@ Blood-brain barrier {bbb, blood brain barrier} | body | physio histo | H | - | -
 Myelin {myelin sheath} | body | histo physio | H | neuro.infect neuro.nerve | -
 Action potential {nerve impulse, spike potential} | idea | physio | H | cardio.normal msk.normal | -
 Voltage-gated sodium channel {voltage gated sodium channel, sodium channel, nav channel, na channel} | mol | physio | H | neuro.fits | W:Sodium_channel
-Orexin {hypocretin, orexin a, hypocretin-1} | mol | physio | H | neuro.fits | -
+Orexin {hypocretin} | mol | physio | H | neuro.fits | -
 Dopamine receptor D2 {d2 receptor, d2, dopamine d2 receptor} | mol | physio pharm | H | psych.drugs | -
 Mu opioid receptor {mu receptor, μ-opioid receptor, mor} | mol | physio pharm | H | neuro.drugs psych.substance | M:D017450 N:C118985
-Monoamine oxidase {mao, mao-a, mao-b, monoamine oxidase a, monoamine oxidase b} | mol | biochem pharm | H | psych.drugs | -
-Acetylcholinesterase {ache, cholinesterase} | mol | biochem pharm | H | msk.normal multi.toxin | -
+Monoamine oxidase {mao} | mol | biochem pharm | H | psych.drugs | -
+Acetylcholinesterase {ache} | mol | biochem pharm | H | msk.normal multi.toxin | -
 Locus coeruleus {locus ceruleus, nucleus coeruleus} | body | anat physio | H | psych.anxiety | -
-Raphe nuclei {raphe nucleus, dorsal raphe, dorsal raphe nucleus} | body | anat physio | H | psych.mood | -
+Raphe nuclei {raphe nucleus} | body | anat physio | H | psych.mood | -
 Nucleus basalis of Meynert {basal nucleus of meynert, nucleus basalis, basal nucleus} | body | anat physio | H | neuro.degen | -
 Mesolimbic pathway {mesolimbic tract, reward pathway, mesolimbic dopamine pathway} | body | physio anat | H | psych.psychosis psych.drugs | M:D017557 W:Medial_forebrain_bundle
 Nigrostriatal pathway {nigrostriatal tract} | body | physio anat | H | neuro.degen psych.drugs | W:Medial_forebrain_bundle N:C12453 W:Extrapyramidal_symptoms
 Tuberoinfundibular pathway {tuberoinfundibular tract, tuberoinfundibular dopamine pathway} | body | physio anat | H | endo.normal psych.drugs | W:Arcuate_nucleus W:Prolactin
-Subthalamic nucleus {subthalamus, stn, nucleus of luys} | body | anat physio | H | neuro.stroke | -
+Subthalamic nucleus {stn, nucleus of luys} | body | anat physio | H | neuro.stroke | -
 Direct pathway {direct pathway of movement, direct basal ganglia pathway} | idea | physio | H | neuro.degen | W:Basal_ganglia W:Medium_spiny_neuron W:Basal_ganglia_disease
 Indirect pathway {indirect pathway of movement, indirect basal ganglia pathway} | idea | physio | H | neuro.degen | W:Basal_ganglia W:Medium_spiny_neuron W:Basal_ganglia_disease
 Ventral posterolateral nucleus {vpl, vpl nucleus} | body | anat | H | neuro.stroke | M:D020651 O:anatomy-and-physiology-2e/14-2-central-processing
@@ -76,11 +76,11 @@ Frontal eye field {frontal eye fields, fef} | body | anat physio | H | neuro.eye
 Primary visual cortex {visual cortex, v1, striate cortex, calcarine cortex} | body | anat physio | H | neuro.eye neuro.stroke | N:C97340 M:D014793
 Cauda equina | body | anat | H | neuro.cord | -
 Dermatome {dermatomes} | idea | anat | H | neuro.cord neuro.infect | -
-Babinski sign {babinski reflex, plantar reflex, extensor plantar response, babinski} | sign | physio path | H | neuro.cord dev.child | -
+Babinski sign {babinski reflex, extensor plantar response, babinski, upgoing toe} | sign | physio path | H | neuro.cord dev.child | -
 Patellar reflex {knee-jerk reflex, knee jerk, knee jerk reflex} | sign | physio anat | H | neuro.cord | W:Reflex W:Westphal's_sign
 Corneal reflex {blink reflex} | sign | physio anat | H | neuro.nerve neuro.eye | M:D001767 W:Nasociliary_nerve O:anatomy-and-physiology-2e/14-3-motor-responses
 Romberg test {romberg sign, romberg's test} | sign | physio | H | neuro.cord | W:Romberg's_test
-Muscle spindle {muscle spindles, intrafusal fibers, neuromuscular spindle} | body | physio histo | H | msk.normal | -
+Muscle spindle {muscle spindles, neuromuscular spindle} | body | physio histo | H | msk.normal | -
 Meissner corpuscle {tactile corpuscle, meissner's corpuscle, meissner corpuscles} | body | histo physio | H | skin.normal | W:Tactile_corpuscle
 Pacinian corpuscle {lamellar corpuscle, pacinian corpuscles, vater-pacini corpuscle} | body | histo physio | H | skin.normal | -
 Wallerian degeneration {anterograde degeneration} | idea | path | H | neuro.nerve | -
@@ -112,7 +112,7 @@ Resting membrane potential {resting potential} | idea | physio | L | cardio.norm
 Glycine {aminoacetic acid} | mol | physio biochem | L | multi.biochem | -
 Substance P {neurokinin-1 ligand} | mol | physio | L | - | -
 Tyrosine hydroxylase {tyrosine 3-monooxygenase} | mol | biochem physio | L | endo.normal | -
-Glutamate decarboxylase {gad, glutamic acid decarboxylase, gad65} | mol | biochem | L | endo.sugar | -
+Glutamate decarboxylase {gad, glutamic acid decarboxylase} | mol | biochem | L | endo.sugar | -
 Catechol-O-methyltransferase {comt, catechol o-methyltransferase} | mol | biochem pharm | L | neuro.drugs | -
 SNARE protein {snare proteins, snare complex, snares} | mol | physio micro | L | neuro.infect multi.cell | -
 Nucleus accumbens {accumbens} | body | anat physio | L | psych.substance | -
@@ -120,7 +120,7 @@ Ventral tegmental area {vta} | body | anat physio | L | psych.substance | -
 Mesocortical pathway {mesocortical tract} | body | physio anat | L | psych.psychosis | M:D017557
 Caudate nucleus {caudate} | body | anat | L | neuro.degen | -
 Putamen | body | anat | L | neuro.stroke neuro.degen | -
-Globus pallidus {pallidum, globus pallidus internus, globus pallidus externus} | body | anat physio | L | - | -
+Globus pallidus {pallidum} | body | anat physio | L | - | -
 Thalamus | body | anat physio | L | neuro.stroke | -
 Supraoptic nucleus {son} | body | anat physio | L | endo.normal | -
 Paraventricular nucleus {pvn, paraventricular nucleus of hypothalamus} | body | anat physio | L | endo.normal | W:Paraventricular_nucleus_of_hypothalamus
@@ -140,15 +140,15 @@ Corticobulbar tract {corticonuclear tract} | body | anat | L | neuro.nerve | M:D
 Fasciculus gracilis {gracile fasciculus, gracile tract} | body | anat | L | neuro.cord | N:C33799 O:anatomy-and-physiology-2e/14-2-central-processing
 Fasciculus cuneatus {cuneate fasciculus, cuneate tract} | body | anat | L | neuro.cord | N:C33798 O:anatomy-and-physiology-2e/14-2-central-processing
 Medial lemniscus {reil's ribbon} | body | anat | L | neuro.stroke | N:C52716 W:Medial_medullary_syndrome O:anatomy-and-physiology-2e/14-2-central-processing
-Spinocerebellar tract {spinocerebellar tracts, dorsal spinocerebellar tract} | body | anat | L | neuro.cord | -
-Lateral horn {intermediolateral cell column, intermediolateral nucleus, lateral grey column} | body | anat | L | neuro.cord | M:D066152 N:C32938
+Spinocerebellar tract {spinocerebellar tracts} | body | anat | L | neuro.cord | -
+Lateral horn {intermediolateral cell column, intermediolateral nucleus, lateral grey column, iml} | body | anat | L | neuro.cord | M:D066152 N:C32938
 Dorsal root ganglion {posterior root ganglion, spinal ganglion, drg} | body | anat histo | L | neuro.infect | -
 Conus medullaris | body | anat | L | neuro.cord | -
 Lumbar puncture {spinal tap, lp} | sign | anat | L | neuro.infect | -
 Stretch reflex {deep tendon reflex, myotatic reflex, tendon reflex, dtr} | sign | physio | L | msk.normal neuro.cord | -
 Gag reflex {pharyngeal reflex} | sign | physio anat | L | neuro.nerve | W:Glossopharyngeal_nerve W:Bulbar_palsy O:anatomy-and-physiology-2e/16-3-the-cranial-nerve-exam
 Golgi tendon organ {gto, golgi organ} | body | physio histo | L | msk.normal | -
-Merkel disc {merkel cell, merkel disk, merkel nerve ending, tactile disc} | body | histo physio | L | skin.normal | W:Merkel_nerve_ending
+Merkel disc {merkel disk, merkel nerve ending, tactile disc} | body | histo physio | L | skin.normal | W:Merkel_nerve_ending
 Ruffini corpuscle {ruffini ending, bulbous corpuscle, ruffini endings} | body | histo physio | L | skin.normal | W:Bulbous_corpuscle
 C fiber {c fibers, group c nerve fiber, c fibre} | body | physio histo | L | - | W:Group_C_nerve_fiber
 Perineurium | body | histo | L | - | -
