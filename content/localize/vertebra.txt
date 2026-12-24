@@ -1,0 +1,239 @@
+%map vertebra | What lies at which vertebra | Vertebral level | Kind | Where to the spine | Felt from outside
+%levels C1 | C2 | C3 to C4 | C6 | C7 | T2 to T3 | T4 to T5 | T8 to T9 | T10 | T12 | L1 to L2 | L3 to L4 | L5 | Sacrum and coccyx
+%site atlas | Atlas {c1, first cervical vertebra, c1 vertebra} | 1 | Bone or cartilage | Part of it | No
+%site axis | Axis {c2, dens, odontoid process, odontoid, second cervical vertebra, c2 vertebra} | 2 | Bone or cartilage | Part of it | Yes
+%site hyoid | Hyoid bone {hyoid} | 3 | Bone or cartilage | In front of it | Yes
+%site carbif | Carotid bifurcation {common carotid bifurcation, carotid sinus, carotid body} | 3 | Vessel | In front of it | Yes
+%site cricoid | Cricoid cartilage {cricoid, cricoid ring} | 4 | Bone or cartilage | In front of it | Yes
+%site esoph | Pharyngoesophageal junction {start of the esophagus, upper esophageal sphincter, cricopharyngeus, esophageal inlet} | 4 | Airway or gut | In front of it | No
+%site c7 | C7 vertebra {c7, vertebra prominens, seventh cervical vertebra, c7 spinous process} | 5 | Bone or cartilage | Part of it | Yes
+%site notch | Suprasternal notch {jugular notch, sternal notch} | 6 | Bone or cartilage | In front of it | Yes
+%site angle | Sternal angle {angle of louis, manubriosternal joint, manubriosternal junction} | 7 | Bone or cartilage | In front of it | Yes
+%site carina | Tracheal bifurcation {carina} | 7 | Airway or gut | In front of it | No
+%site caval | Caval opening {caval hiatus, vena caval foramen, vena cava hiatus, ivc opening in the diaphragm} | 8 | Opening in the diaphragm | In front of it | No
+%site xiph | Xiphoid process {xiphoid, xiphisternum} | 8 | Bone or cartilage | In front of it | Yes
+%site esh | Esophageal hiatus {esophageal opening of the diaphragm} | 9 | Opening in the diaphragm | In front of it | No
+%site aoh | Aortic hiatus {aortic opening of the diaphragm} | 10 | Opening in the diaphragm | In front of it | No
+%site celiac | Celiac trunk {celiac artery, celiac axis, coeliac trunk, celiac plexus} | 10 | Vessel | In front of it | No
+%site sma | Origin of the superior mesenteric artery {superior mesenteric artery, sma} | 11 | Vessel | In front of it | No
+%site pylorus | Pylorus {pyloric sphincter, gastric outlet} | 11 | Airway or gut | In front of it | No
+%site conus | Conus medullaris {end of the spinal cord, tip of the spinal cord, spinal cord tip} | 11 | Nerve or its cover | Inside its canal | No
+%site ima | Origin of the inferior mesenteric artery {inferior mesenteric artery, ima} | 12 | Vessel | In front of it | No
+%site aobif | Aortic bifurcation {bifurcation of the aorta, aortoiliac bifurcation} | 12 | Vessel | In front of it | No
+%site crest | Iliac crest {top of the iliac crest, iliac crests} | 12 | Bone or cartilage | Beside it | Yes
+%site l5 | L5 vertebra {l5, fifth lumbar vertebra, l5 pars interarticularis} | 13 | Bone or cartilage | Part of it | Yes
+%site ivc | Start of the inferior vena cava {confluence of the common iliac veins, inferior vena cava, iliac vein confluence, ivc} | 13 | Vessel | In front of it | No
+%site dura | End of the dural sac {dural sac, thecal sac, end of the thecal sac} | 14 | Nerve or its cover | Inside its canal | No
+%site sachi | Sacral hiatus | 14 | Bone or cartilage | Part of it | Yes
+%site coccyx | Coccyx {tailbone} | 14 | Bone or cartilage | Part of it | Yes
+
+@l_vert_jefferson | anat path | msk.trauma | H | atlas
+A 19-year-old man dives into the shallow end of a pool.
+He has pain high in the neck but normal strength and feeling in all limbs.
+The blow to the top of his head drove the skull straight down.
+CT shows breaks in both the front and the back arch of one bone.
+The broken bone is a ring that carries the skull.
+> A Jefferson fracture is a C1 burst from axial load; the cord is often spared, but the vertebral arteries can be hurt.
+~ W:Jefferson_fracture W:Atlas_(anatomy)
+
+@l_vert_hangman | anat path | msk.trauma | H | axis
+A 70-year-old woman falls and strikes her chin on a table edge.
+Her head snaps back hard, and her upper neck hurts at once.
+CT shows a break through the pars interarticularis on both sides.
+The injured bone lies just below the ring that holds up the skull.
+> A hangman's fracture breaks both pars of C2 when the neck is forced into extension.
+~ W:Hangman's_fracture W:Axis_(anatomy)
+
+@l_vert_ra | path anat | msk.inflame | H | axis
+A 61-year-old woman has had swollen knuckles and wrists for 20 years.
+She has grown clumsy with buttons, and her legs feel stiff.
+Her upper neck films show one vertebra slipping on another.
+Inflamed joint tissue has eaten away a bony peg and the ligament that holds it.
+Name the bone that owns the peg, not the ring that turns around it.
+> Rheumatoid arthritis can erode the dens and its ligament, so C1 slides on C2 and presses on the cord.
+~ W:Rheumatoid_arthritis W:Atlanto-axial_joint W:Axis_(anatomy)
+
+@l_vert_hyoid | anat path | msk.trauma | L | hyoid
+A 33-year-old woman is brought in after her partner grabbed her by the throat.
+Swallowing hurts, and so does turning her neck.
+Her voice is hoarse, and the front of the neck is tender above the larynx.
+CT shows a break in a small horseshoe-shaped bone.
+This bone touches no other bone; muscles and ligaments hold it up.
+> A broken hyoid suggests strangulation. The bone sits at about C3, above the thyroid cartilage.
+~ W:Hyoid_bone_fracture W:Hyoid_bone W:Cervical_vertebrae
+
+@l_vert_paragang | path anat | endo.adrenal | L | carbif
+A 48-year-old woman notices a painless lump in the side of her neck.
+Her tongue has begun to weaken on that side.
+The lump comes from cells that normally sense oxygen in the blood.
+Those cells sit where one large artery of the neck splits in two.
+> A carotid body tumor is the most common paraganglioma of the head and neck. The common carotid splits at about C4.
+~ W:Paraganglioma W:Glossopharyngeal_nerve W:Common_carotid_artery
+
+@l_vert_syncope | physio anat | cardio.rhythm | H | carbif
+A 72-year-old man faints twice while buttoning a tight collar.
+Pressure on one spot in his neck slows his pulse sharply.
+The spot is packed with stretch sensors that report to cranial nerve IX.
+Doctors rub the same place to stop a supraventricular tachycardia.
+It lies at the upper border of the thyroid cartilage.
+> The carotid sinus is a baroreceptor just above the split of the common carotid, near C4. Pressing it raises vagal tone.
+~ W:Carotid_sinus W:Common_carotid_artery
+
+@l_vert_sellick | anat | pulm.upper | L | cricoid
+A 28-year-old man needs an emergency operation just after a large meal.
+The team fears that stomach contents will come up while a tube is placed.
+A helper presses backward on the front of his neck.
+The push is meant to squeeze the esophagus shut against the spine.
+The trachea begins at the lower edge of the part being pressed.
+> Cricoid pressure aims to close the esophagus behind it, though how well it works is disputed. This cartilage lies at C6, where larynx turns into trachea.
+~ W:Cricoid_pressure W:Trachea
+
+@l_vert_zenker | path anat | gi.upper | H | esoph
+A 76-year-old man brings up bits of food that he ate yesterday.
+His breath smells foul, and he coughs at night.
+A barium swallow shows a pouch behind the lower throat.
+Mucosa has pushed out through a weak spot just above a tight ring of muscle.
+Find the spot where one swallowing tube turns into the next.
+> Zenker diverticulum forms above the cricopharyngeus, near C6, where pharynx becomes esophagus. It lacks a full muscle wall.
+~ W:Zenker's_diverticulum W:Cervical_vertebrae
+
+@l_vert_clay | anat path | msk.trauma | L | c7
+A 40-year-old laborer flings heavy wet soil over his head with a long shovel.
+He hears a pop and feels sudden pain between his shoulder blades.
+His arms and legs work normally.
+A neck film shows that the tip of a spinous process has been pulled off.
+It is the most prominent bump at the base of the back of the neck.
+> Clay-shoveler's fracture is a stable avulsion of a spinous process, classically C6 or C7. C7 is the easiest one to feel.
+~ W:Clay-shoveler_fracture W:Cervical_vertebrae
+
+@l_vert_cervrib | anat path | msk.birth | H | c7
+A 26-year-old violinist has numbness along the ring and little fingers.
+Her hand tires and turns pale when she plays with her arm raised.
+The lower trunk of her brachial plexus is being squeezed.
+An x-ray shows an extra bone above the first rib.
+Find the bone of the spine from which this extra piece grows.
+> A cervical rib grows from C7 and can press on the lower trunk or the subclavian artery: thoracic outlet syndrome.
+~ W:Cervical_rib W:Thoracic_outlet_syndrome
+
+@l_vert_mediast | anat | pulm.tumor | L | notch
+A 64-year-old man with lung cancer needs staging of the nodes in his mediastinum.
+The surgeon takes a biopsy through an incision low in the neck.
+A scope passes down in front of the trachea, as far as the carina.
+The incision sits just above a visible dip between the two clavicles.
+The trachea lies just behind this dip.
+> Mediastinoscopy enters just above the suprasternal notch, which lies at T2 to T3, with the trachea right behind it.
+~ W:Mediastinoscopy W:Suprasternal_notch
+
+@l_vert_angle | anat | cardio.normal | H | angle
+During a physical examination a student needs to count the ribs.
+She feels down the front of the breastbone until she meets a raised ridge.
+The costal cartilages of the second ribs attach here.
+The joint at this ridge is a secondary cartilaginous joint, a symphysis.
+Deep to it the trachea splits and the aortic arch begins and ends.
+> The sternal angle marks rib 2 and the disc between T4 and T5: carina, aortic arch and ligamentum arteriosum.
+~ W:Sternal_angle W:Transverse_plane
+
+@l_vert_caval | anat physio | pulm.normal | H | caval
+A surgeon frees a liver tumor that has grown up against the diaphragm.
+She must spare a gap that lies in tendon, not in muscle.
+Each deep breath stretches this gap wider, which helps blood reach the heart.
+The right phrenic nerve slips through it as well.
+> The caval opening lies in the central tendon at T8, so breathing in opens it and speeds venous return.
+~ W:Thoracic_diaphragm W:Phrenic_nerve W:Inferior_vena_cava
+
+@l_vert_xiph | anat path | multi.injury | L | xiph
+A man survives cardiac arrest after chest compressions by a stranger.
+He then goes into shock from internal bleeding in the abdomen.
+CT shows a punctured liver and a laceration of the diaphragm.
+The stranger's hands pressed too low on the sternum.
+A small tip, cartilage in youth and bone in adults, broke and detached.
+> Pressing on the xiphoid process, at about T9, can snap it and tear the diaphragm or liver.
+~ W:Xiphoid_process
+
+@l_vert_hiatal | path anat | gi.upper | H | esh
+A 58-year-old man with obesity has burning behind the breastbone after meals.
+It is worst when he lies flat, and he tastes acid.
+Endoscopy shows that the top of his stomach has moved up into the chest.
+It slid through the gap that also carries both vagal trunks.
+> In a sliding hiatal hernia the stomach rises through the esophageal hiatus at T10 and reflux follows.
+~ W:Hiatal_hernia W:Vagus_nerve W:Human_digestive_system
+
+@l_vert_chyle | anat path | pulm.chest | L | aoh
+Two days after chest surgery, a 60-year-old woman is short of breath.
+Fluid drained from the pleural space is milky white.
+The surgeon has cut a vessel that brings fat from the gut to the veins of the neck.
+Trace that vessel down to the arch where it passes from belly to chest.
+The azygos vein and one large artery share the passage.
+> A torn thoracic duct causes chylothorax. The duct, the azygos vein and the aorta pass behind the diaphragm at T12.
+~ W:Chylothorax W:Median_arcuate_ligament W:Abdominal_aorta
+
+@l_vert_celiacblock | anat pharm | gi.pancreas | L | celiac
+A 67-year-old man has advanced pancreatic cancer.
+Deep upper belly pain persists although he takes strong opioids.
+A needle is guided to a web of nerves in front of the crura of the diaphragm.
+Alcohol destroys the nerves, and his pain eases.
+The web surrounds the first large branch of the abdominal aorta, which feeds the foregut.
+> Celiac plexus neurolysis treats pain from the pancreas. The celiac trunk leaves the aorta at about T12.
+~ W:Neurolysis W:Celiac_plexus W:Celiac_artery
+
+@l_vert_nutcracker | anat path | renal.flow | L | sma
+A 24-year-old thin man has blood in his urine and an ache in his left flank.
+He also has a varicocele on the left.
+Imaging shows a left renal vein that is flat in the middle and wide near the kidney.
+The aorta presses from behind; a branch that feeds the midgut presses from the front.
+Find where that front vessel arises.
+> Nutcracker syndrome traps the left renal vein between the aorta and the SMA, which arises at L1.
+~ W:Nutcracker_syndrome W:Superior_mesenteric_artery W:Midgut
+
+@l_vert_tether | anat path | neuro.birth | H | conus
+A 7-year-old boy has new weakness in his legs and has begun to wet himself.
+A tuft of hair grows over his lower back, which was operated on at birth.
+MRI shows nervous tissue held down much lower than it should be.
+As he grows, the bony spine lengthens and the tissue is stretched.
+Find the part that should have risen and given way to a loose bundle of roots.
+> In tethered cord the conus is held low. It should end at L1 to L2, with the cauda equina below.
+~ W:Tethered_spinal_cord_syndrome W:Cauda_equina_syndrome W:Spinal_cord
+
+@l_vert_horseshoe | anat path | renal.birth | H | ima
+A 15-year-old girl with Turner syndrome has repeated urinary infections.
+Ultrasound shows that her two kidneys are joined in front of the spine.
+They lie lower in the belly than normal kidneys do.
+On their way up from the pelvis they caught on a vessel.
+That vessel feeds the hindgut.
+> A horseshoe kidney gets stuck under the inferior mesenteric artery, which leaves the aorta at L3.
+~ W:Horseshoe_kidney W:Inferior_mesenteric_artery W:Turner_syndrome W:Mesentery
+
+@l_vert_crest | anat | neuro.infect | H | crest
+A 20-year-old student has fever, headache and a stiff neck.
+The doctor needs spinal fluid and must stay well below the end of the cord.
+She lays both hands on the patient's hips and points her thumbs to the midline.
+The bony ridges under her fingers are also where marrow is taken for transplant.
+> The tops of the iliac crests mark L4, so a needle just above or below enters the lumbar cistern, not the cord.
+~ W:Iliac_crest W:Lumbar_puncture W:Meningitis
+
+@l_vert_spondylo | path anat | msk.wear | H | l5
+A 16-year-old gymnast has low back pain that is worse when she arches backward.
+Standing on one leg and leaning back brings on the pain.
+Reflexes and strength are normal.
+An oblique film shows a break in the neck of the "Scottie dog."
+The bone with the break may slip forward on the sacrum.
+> Spondylolysis is a stress fracture of the pars, most often at L5. If the bone slips forward, it is spondylolisthesis.
+~ W:Spondylolysis W:Spondylolisthesis
+
+@l_vert_maythurner | anat path | heme.clot | L | ivc
+A 31-year-old woman has a swollen, painful left leg from groin to foot.
+Her right leg is normal, and she has no clotting disorder.
+A clot fills the large vein on the left side of the pelvis.
+The artery to the right leg crosses this vein and squeezes it on the spine.
+Follow the blood upward to where the vein meets its partner from the right.
+> In May-Thurner syndrome the right common iliac artery presses on the left common iliac vein. The veins join at L5.
+~ W:May–Thurner_syndrome W:Inferior_vena_cava
+
+@l_vert_sct | path anat | ob.newborn | L | coccyx
+A routine scan at 20 weeks shows a mass on the lower end of a fetus.
+It bulges into the amniotic fluid and is part solid, part cyst.
+After birth, tissue from all three germ layers is found in it.
+It grew from leftovers of the primitive streak.
+Find the bone at whose base this tumor sits.
+> Sacrococcygeal teratoma, the most common tumor of newborns, starts at the coccyx from primitive streak remnants.
+~ W:Sacrococcygeal_teratoma W:Teratoma

@@ -1,0 +1,47 @@
+@t15_acne_drugs | pharm path | skin.gland | H
+Binds retinoic acid receptors: Tretinoin | Adapalene | Tazarotene | Acitretin
+Antibiotic used to treat acne: Doxycycline | Minocycline | Clindamycin | Erythromycin
+Blocks androgen action or DHT: Spironolactone | Flutamide | Finasteride | Dutasteride
+Classic cause of drug-induced acne: Testosterone | Prednisone | Lithium | Isoniazid
+> Testosterone is a hormone and isoniazid an antibiotic, yet both bring acne on. The androgen blockers act on the same axis in the other direction, by blocking the receptor or 5-alpha-reductase.
+~ W:Acne W:Tretinoin W:Acitretin N:C29487 M:D000068816 W:Doxycycline W:Minocycline W:Clindamycin W:Benzoyl_peroxide W:Spironolactone W:Flutamide W:Finasteride W:Dutasteride W:Prednisone W:Lithium_(medication)
+
+@t15_skin_color | path biochem | skin.gland | H
+Melanocytes absent or destroyed: Vitiligo | Piebaldism | Waardenburg syndrome | Vogt-Koyanagi-Harada disease
+Melanocytes present, too little melanin: Oculocutaneous albinism | Phenylketonuria | Hermansky-Pudlak syndrome | Chediak-Higashi syndrome
+Too much melanin in the skin: Melasma | Addison disease | Peutz-Jeghers syndrome | Freckles
+Color from a pigment not melanin: Alkaptonuria | Carotenemia | Jaundice | Methemoglobinemia
+> Phenylketonuria blocks the step that makes tyrosine, so skin is light. Alkaptonuria blocks tyrosine breakdown, so homogentisic acid polymer is deposited. Piebaldism looks like albinism, yet its patches lack mature melanocytes.
+~ W:Vitiligo W:Piebaldism W:Waardenburg_syndrome W:Vogt–Koyanagi–Harada_disease W:Oculocutaneous_albinism M:D010661 W:Hermansky–Pudlak_syndrome W:Albinism_in_humans W:Chédiak–Higashi_syndrome W:Melasma W:Addison's_disease W:Peutz–Jeghers_syndrome W:Freckle W:Alkaptonuria W:Carotenosis W:Jaundice W:Methemoglobinemia
+
+@t15_hair_nail | path micro | skin.gland | H
+Hair loss without scar or infection: Alopecia areata | Telogen effluvium | Trichotillomania | Androgenetic alopecia
+Follicular occlusion tetrad: Hidradenitis suppurativa | Acne conglobata | Pilonidal sinus | Dissecting scalp cellulitis
+Microbe invades hair or nail unit: Tinea capitis | Hot tub folliculitis | Acute paronychia | Onychomycosis
+Nail change seen in psoriasis: Pinpoint pits | Oil drop spot | Onycholysis | Subungual hyperkeratosis
+> Hidradenitis and dissecting cellulitis look infected, but the primary event is a plugged follicle. A thick, lifting nail may be psoriasis or fungus, so prove the fungus in the lab.
+~ W:Pattern_hair_loss W:Anagen_effluvium W:Non_scarring_hair_loss W:Hidradenitis_suppurativa W:Cellulitis W:Tinea_capitis W:Hot_tub_folliculitis W:Paronychia W:Onychomycosis W:Psoriasis W:Onycholysis
+
+@t15_skin_depth | path anat | skin.injury | H
+Epidermis is the deepest layer hit: First-degree burn | Bowen disease | Staph scalded skin syndrome | Pemphigus foliaceus
+Dermis is the deepest layer hit: Second-degree burn | Stage 2 pressure injury | Erysipelas | Keloid
+Fat is the deepest layer hit: Third-degree burn | Stage 3 pressure injury | Cellulitis | Erythema nodosum
+Fascia, muscle, or bone is hit: Fourth-degree burn | Stage 4 pressure injury | Necrotizing fasciitis | Gas gangrene
+> Sort by depth, not by cause. Burns and pressure injuries spread over several layers, and erysipelas stays in the upper dermis while cellulitis reaches the fat.
+~ O:anatomy-and-physiology-2e/5-4-diseases-disorders-and-injuries-of-the-integumentary-system N:C76130 N:C76131 N:C76132 W:Pressure_ulcer W:Burn W:Staphylococcal_scalded_skin_syndrome W:Desmosome W:Carcinoma_in_situ W:Erysipelas W:Skin_infection M:D007627 W:Cellulitis W:Erythema_nodosum W:Necrotizing_fasciitis W:Gas_gangrene
+
+@t15_drug_reactions | pharm immuno | skin.injury | H
+HLA-B allele predicts severe reaction: Carbamazepine | Phenytoin | Allopurinol | Abacavir
+Mast cell release without IgE: Vancomycin | Morphine | Atracurium | X-ray contrast
+Sunburn-like rash after sun exposure: Doxycycline | Demeclocycline | Hydrochlorothiazide | Methoxsalen
+Anagen hair loss within weeks: Doxorubicin | Cyclophosphamide | Vincristine | Dactinomycin
+> Look-alike names hide different reactions: vancomycin flushes by direct histamine release, vincristine stops dividing hair matrix cells, and doxycycline, unlike doxorubicin, sensitizes skin to light.
+~ W:Carbamazepine W:Phenytoin W:Allopurinol W:Abacavir W:Anaphylaxis W:Vancomycin W:Histamine W:Atracurium_besilate W:Doxycycline W:Tetracycline_antibiotics W:Hydrochlorothiazide O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics M:D000078223 W:Phototoxicity W:Anagen_effluvium W:Vincristine W:Dactinomycin
+
+@t15_sun_cold_burn | path gen | skin.injury | H
+Inherited defect in DNA repair: Xeroderma pigmentosum | Bloom syndrome | Cockayne syndrome | Ataxia-telangiectasia
+Sun brings a rash, no DNA repair flaw: Porphyria cutanea tarda | Pellagra | Hartnup disease | Systemic lupus erythematosus
+Cold exposure sets it off: Chilblains | Frostbite | Trench foot | Raynaud phenomenon
+Complication of a severe burn: Curling ulcer | Marjolin ulcer | Hypovolemic shock | Hypermetabolic state
+> Xeroderma pigmentosum, Bloom, and Cockayne syndromes are also sun sensitive, but the fault is in genome repair. Marjolin ulcer is a squamous cell carcinoma of an old scar, not of sun damage.
+~ W:Xeroderma_pigmentosum W:Bloom_syndrome W:Cockayne_syndrome W:Ataxia–telangiectasia W:Porphyria_cutanea_tarda W:Pellagra W:Hartnup_disease W:Photosensitivity W:Chilblains W:Frostbite W:Trench_foot W:Raynaud_syndrome W:Curling's_ulcer W:Marjolin's_ulcer W:Burn

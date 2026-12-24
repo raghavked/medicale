@@ -1,0 +1,143 @@
+@t3_whitecell | histo path | heme.normal | H
+Neutrophil: Three to five nuclear lobes | Toxic granulation | Most abundant granulocyte | First in acute inflammation
+Eosinophil: Major basic protein | Driven by interleukin-5 | Charcot-Leyden crystals | Rises with worm infections
+Basophil: Heparin and histamine granules | Rarest granulocyte in blood | Granules obscure the nucleus | Granules take up basic dyes
+Monocyte: Kidney-shaped nucleus | Largest white cell in blood | Becomes a macrophage in tissue | Classed as an agranulocyte
+> Major basic protein belongs to eosinophils, not basophils. There, basic means a protein with positive charge.
+~ W:Neutrophil N:C12533 W:Eosinophil W:Basophil W:Monocyte W:White_blood_cell W:Toxic_granulation W:Charcot–Leyden_crystals W:Eosinophilia M:D015848
+
+@t3_factors | physio biochem | heme.normal | H
+Drives clotting and needs vitamin K: Prothrombin | Factor VII | Factor IX | Factor X
+Cofactor that speeds clotting, not an enzyme: Factor V | Factor VIII | Tissue factor | High-MW kininogen
+Natural brake on clot formation: Protein C | Protein S | Antithrombin | Heparin cofactor II
+Dissolves a clot or activates what does: Plasmin | Urokinase | Alteplase | Streptokinase
+> Proteins C and S also need vitamin K, but they brake clotting instead of driving it.
+~ W:Coagulation W:Protein_C M:D015844 W:Urokinase W:Alteplase W:Streptokinase W:Antithrombin M:D019679 W:Carboxyglutamic_acid M:D005169 W:Plasmin
+
+@t3_platelet | physio histo | heme.normal | H
+Stored in alpha granules: von Willebrand factor | Fibrinogen | Platelet factor 4 | P-selectin
+Stored in dense granules: Serotonin | ADP | ATP | Calcium
+Surface receptor that switches platelets on: P2Y12 | GPVI | PAR1 | Thromboxane receptor
+Made by calm endothelium to prevent clots: Prostacyclin | Nitric oxide | CD39 | Thrombomodulin
+> Endothelium also makes von Willebrand factor, but that one helps platelets stick instead of keeping them away.
+~ W:Platelet W:Hemostasis W:Dense_granule W:Biochemical_cascade W:Granule_(cell_biology)
+
+@t3_bloodgroup | immuno physio | heme.normal | H
+Type O blood: Only H antigen, no A or B | Anti-A and anti-B in plasma | Red cells to any ABO type | Plasma only for own type
+Type AB blood: Plasma to any ABO type | Red cells only for own type | No anti-A or anti-B in plasma | Red cells carry both A and B
+RhD antigen: Plus sign in A-positive blood | Mothers given immune globulin | Erythroblastosis fetalis cause | Lacking in 15% of Europeans
+Duffy antigen: Receptor for P. vivax | Binds chemokines | Encoded by the ACKR1 gene | Often absent in West Africa
+> Red cells and plasma run opposite ways: type O gives red cells to all ABO types, type AB gives plasma to all.
+~ W:Blood_type W:Hh_blood_group W:Blood_plasma W:Duffy_antigen_system N:C78153 W:Rho(D)_immune_globulin W:Human_genetic_resistance_to_malaria W:ABO_blood_group_system W:Rh_blood_group_system O:anatomy-and-physiology-2e/18-6-blood-typing W:Plasmodium_vivax
+
+@t3_hemoglobin | physio biochem | heme.normal | H
+Makes oxygen unload more easily: Fever | Low blood pH | Carbon dioxide | 2,3-BPG
+Shifts the oxygen curve to the left: Carbon monoxide | Methemoglobin | Fetal hemoglobin | Low body temperature
+Enzyme that builds heme: ALA synthase | Ferrochelatase | Porphobilinogen deaminase | ALA dehydratase
+Pigment or enzyme of heme breakdown: Heme oxygenase | Biliverdin | Bilirubin | Urobilinogen
+> Breaking down heme also gives off carbon monoxide, but that is a gas, neither pigment nor enzyme, and it shifts the curve left.
+~ W:Oxygen–hemoglobin_dissociation_curve W:Porphyria W:Heme_oxygenase W:Urobilinogen W:Porphobilinogen_deaminase W:Ferrochelatase W:Aminolevulinic_acid_synthase W:Methemoglobinemia W:Fever
+
+@t3_lineage | histo physio | heme.normal | H
+Red cell precursor: Basophilic erythroblast | Reticulocyte | Orthochromatic erythroblast | Proerythroblast
+Granulocyte precursor: Myeloblast | Promyelocyte | Metamyelocyte | Band cell
+Descends from the lymphoid progenitor: Plasma cell | Natural killer cell | T cell | B cell
+Cytokine that makes blood cells grow: Erythropoietin | Thrombopoietin | Interleukin-7 | G-CSF
+> Basophilic erythroblasts are not on the road to basophils. They are young red cells that take up basic dye.
+~ W:Haematopoiesis W:Nucleated_red_blood_cell N:C13132 N:C13130 W:Reticulocyte W:Myeloblast W:Promyelocyte W:Metamyelocyte W:Band_cell W:Lymphopoiesis W:Interleukin_7 W:Plasma_cell W:Granulocyte_colony-stimulating_factor W:Thrombopoietin W:Natural_killer_cell
+
+@t3_madeof | path histo | heme.normal | H
+Made of leftover DNA, RNA or rough ER: Howell-Jolly body | Basophilic stippling | Reticulocyte mesh | Döhle body
+Holds stored iron: Pappenheimer body | Ring in a ring sideroblast | Hemosiderin | Ferritin
+Made of faulty oxygen-carrying protein: Heinz body | Hemoglobin H inclusion | Hemoglobin C crystal | Sickle cell fiber
+Made of antibody or its light chains: Russell body | Dutcher body | Bence Jones protein | AL amyloid
+> Pappenheimer bodies and basophilic stippling are both blue dots in red cells. Only Pappenheimer bodies stain for iron.
+~ W:Howell–Jolly_body W:Basophilic_stippling W:Reticulocyte W:Döhle_bodies W:Pappenheimer_bodies W:Hemosiderin W:Sideroblastic_anemia N:C34672 W:Inclusion_bodies W:Hemoglobin_C N:C112288 O:biology-2e/3-4-proteins N:C37000 W:Bence_Jones_protein N:C158963
+
+@t3_redcell | biochem physio | heme.normal | H
+Part of the red cell membrane or its skeleton: Spectrin | Ankyrin | Band 3 | Glycophorin A
+Enzyme of the pathway that gives red cells ATP: Pyruvate kinase | Hexokinase | Glucose-6-phosphate isomerase | Aldolase
+Shields red cells from oxidants: G6PD | Glutathione | NADPH | Catalase
+Handles hemoglobin or heme from burst red cells: Haptoglobin | Hemopexin | CD163 | Heme oxygenase
+> Glucose-6-phosphate can go two ways: the isomerase sends it on to make ATP, the dehydrogenase uses it to make NADPH.
+~ W:Red_blood_cell W:Glycophorin W:Ankyrin W:Glycolysis N:C17428 W:Glucose-6-phosphate_dehydrogenase W:Glucose-6-phosphate_dehydrogenase_deficiency W:Catalase W:Haptoglobin W:Hemopexin W:Heme_oxygenase
+
+@t3_malaria | micro path | heme.infect | H
+Plasmodium falciparum: Crescent-shaped gametocyte | Infected cells plug the brain | Maurer clefts | Most lethal malaria species
+Plasmodium vivax or ovale: Dormant forms in the liver | Schüffner dots | Prefers young red cells | Primaquine prevents relapse
+Babesia microti: Maltese cross form | Ixodes tick bite | Nantucket fever | Travels with Lyme disease
+Trypanosoma brucei: Tsetse fly bite | Variant surface glycoprotein | Swollen nodes behind the neck | Sleeping sickness
+> Plasmodium and Babesia both live inside red cells. Trypanosomes stay outside, so they hide by switching their surface coat.
+~ W:Plasmodium_falciparum W:Plasmodium_vivax W:Babesiosis W:Malaria W:Primaquine W:Babesia W:Maurer's_cleft N:C128373 W:Recrudescence W:African_trypanosomiasis W:Variant_surface_glycoprotein W:Trypanosoma_brucei
+
+@t3_bubo | micro immuno | heme.infect | H
+Yersinia pestis: Safety-pin staining | Rat flea bite | F1 capsule | Gangrene of fingers and toes
+Bartonella henselae: Kitten scratch | Bacillary angiomatosis | Swollen armpit node in a child | Warthin-Starry silver stain
+Francisella tularensis: Rabbit skinned by a hunter | Deer fly bite | Needs cysteine to grow | Tick bite, ulcer, swollen node
+Chlamydia trachomatis L1 to L3: Painless genital ulcer | Rectal strictures | Reticulate bodies in cells | Swollen groin nodes after sex
+> Swollen nodes alone settle nothing. Ask about the entry point: rat flea, kitten, rabbit or tick, or sexual contact.
+~ W:Yersinia_pestis W:Bartonella_henselae W:Cat-scratch_disease W:Francisella_tularensis W:Tularemia W:Lymphogranuloma_venereum W:Chlamydia_trachomatis W:Plague_(disease) W:Bubonic_plague W:Bacillary_angiomatosis W:Proctitis
+
+@t3_hemorrhagic | micro | heme.infect | H
+Carried to people mainly by Aedes mosquitoes: Dengue | Yellow fever | Zika | Chikungunya
+Carried to people mainly by ticks: Crimean-Congo fever | Powassan encephalitis | Babesiosis | Ehrlichiosis
+Caught from rodent urine or droppings: Lassa fever | Hantavirus disease | Bolivian hemorrhagic fever | Lymphocytic choriomeningitis
+Fruit bats are the known or likely natural host: Ebola | Marburg | Nipah | Hendra
+> Hemorrhagic fever names a picture, not a route. Every group here holds at least one virus that can cause it.
+~ W:Viral_hemorrhagic_fever W:2015–16_Zika_virus_epidemic N:C34682 W:Powassan_encephalitis W:Babesiosis D:10242 W:Robovirus W:Lassa_fever W:Bolivian_hemorrhagic_fever W:Lymphocytic_choriomeningitis W:Ebolavirus W:Marburg_virus_disease M:D045405 M:D045404
+
+@t3_translocation | path gen | heme.tumor | H
+Burkitt lymphoma: t(8;14) | Starry sky pattern | MYC beside an antibody gene | Jaw tumor in African children
+Follicular lymphoma: t(14;18) | BCL2 overexpression | Centrocytes and centroblasts | Nodes that waxed and waned
+Acute promyelocytic leukemia: t(15;17) | PML-RARA | Cells with many Auer rods | Matures with retinoic acid
+Chronic myeloid leukemia: t(9;22) | BCR-ABL1 | Low leukocyte phosphatase | Basophils and eosinophils up
+> Chromosome 14 holds the heavy chain gene. Its partner tells the tumor: 8 brings MYC, 18 brings BCL2.
+~ W:Burkitt_lymphoma W:Follicular_lymphoma W:Acute_promyelocytic_leukemia W:Chronic_myelogenous_leukemia W:Leukemoid_reaction W:Myc N:C94600
+
+@t3_smallb | path immuno | heme.tumor | H
+Chronic lymphocytic leukemia: Smudge cells | CD5 and CD23 both positive | Richter transformation | Same disease as SLL
+Mantle cell lymphoma: t(11;14) | Cyclin D1 | CD5 positive, CD23 negative | Many polyps in the bowel
+Hairy cell leukemia: BRAF V600E | Annexin A1 | Reticulin fibrosis of marrow | Tartrate-resistant phosphatase
+Extranodal marginal zone (MALT) lymphoma: Helicobacter pylori | t(11;18) | Associated with Sjögren's | Can regress with antibiotics
+> CD5 marks both CLL and mantle cell lymphoma. CD23 favors CLL; cyclin D1 favors mantle cell lymphoma.
+~ W:Chronic_lymphocytic_leukemia W:Mantle_cell_lymphoma W:Hairy_cell_leukemia W:MALT_lymphoma W:Richter's_transformation W:Annexin_A1 W:V600E N:C4339 W:Gastric_lymphoma W:Monoclonal_B-cell_lymphocytosis
+
+@t3_mprotein | path immuno | heme.tumor | H
+Multiple myeloma: Punched-out skull lesions | High serum calcium | Cast nephropathy | Spine compression fractures
+Waldenström macroglobulinemia: IgM paraprotein | MYD88 mutation | Thick blood, blurred vision | Lymphoplasmacytic cells
+MGUS: No end-organ damage | About 1% progress per year | Usually found by chance | About 3% of people over 50
+AL amyloidosis: Macroglossia | Periorbital purpura | Apple-green birefringence | Restrictive cardiomyopathy
+> All four can show an M protein. Bone lesions point to myeloma, thick blood with IgM to Waldenström macroglobulinemia.
+~ W:Multiple_myeloma W:Waldenström_macroglobulinemia W:Monoclonal_gammopathy_of_undetermined_significance N:C150588 H:ORPHA:85443 W:Amyloid W:Cardiac_amyloidosis W:Plasma_cell_dyscrasias
+
+@t3_marrow | path gen | heme.tumor | H
+Polycythemia vera: Too many red cells | JAK2 V617F in 95% | Very low erythropoietin | Treated by phlebotomy
+Primary myelofibrosis: CALR mutation | Teardrop-shaped red cells | Collagen in the marrow | Blood formed in the spleen
+Myelodysplastic syndrome: Pseudo-Pelger-Huët neutrophil | Isolated loss of 5q | SF3B1 mutation | Ring sideroblasts
+Systemic mastocytosis: KIT D816V mutation | High serum tryptase | Darier sign | Urticaria pigmentosa
+> JAK2 V617F turns up in myelofibrosis too, but only polycythemia vera has it in nearly every patient.
+~ W:Polycythemia_vera W:Primary_myelofibrosis W:Myelodysplastic_syndrome W:Mastocytosis N:C198587 N:C27712
+
+@t3_lymphoma | path histo | heme.tumor | H
+Nodular sclerosis Hodgkin lymphoma: Lacunar cells | Bands of collagen | CD15 and CD30 both positive | More women than men
+Nodular lymphocyte-predominant Hodgkin lymphoma: Popcorn cells | CD20 positive | CD15 and CD30 both negative | BCL6 gene rearrangement
+Anaplastic large cell lymphoma: t(2;5) | ALK fusion protein | Horseshoe-shaped nuclei | Forms around breast implants
+Mycosis fungoides: Pautrier microabscess | Cerebriform nuclei | Related to Sézary syndrome | Scaly patches on the trunk
+> Popcorn cells keep the B-cell marker CD20. Classic Reed-Sternberg cells show CD15 and CD30 instead.
+~ W:Hodgkin_lymphoma W:Nodular_sclerosis N:C67171 W:Reed–Sternberg_cell W:Nodular_lymphocyte_predominant_Hodgkin_lymphoma W:Anaplastic_large-cell_lymphoma N:C99361 W:Mycosis_fungoides N:C27800 N:C9265 D:0070333
+
+@t3_blasts | path gen | heme.tumor | H
+Acute myeloid leukemia: Auer rods | t(8;21) | Myeloperoxidase | Can spread to the gums
+B-cell acute lymphoblastic leukemia: t(12;21) | CD19 on the blasts | Peaks in children 2 to 5 | More than 50 chromosomes
+T-cell acute lymphoblastic leukemia: NOTCH1 mutation | Mass in the mediastinum | TdT with CD7 | Favors adolescent males
+Adult T-cell leukemia/lymphoma: HTLV-1 | Lytic bone lesions | High serum calcium | Endemic in southern Japan
+> RUNX1 on chromosome 21 takes part in two leukemias: t(8;21) makes a myeloid leukemia, t(12;21) a B-lymphoblastic one.
+~ W:Acute_myeloid_leukemia N:C9288 W:Auer_rod W:Myeloperoxidase N:C80343 N:C80344 W:Blinatumomab W:Precursor_B-cell_lymphoblastic_leukemia W:T-cell_acute_lymphoblastic_leukemia W:Lymphoid_leukemia W:Adult_T-cell_leukemia/lymphoma
+
+@t3_driver | gen pharm | heme.tumor | H
+Kinase stuck on in a blood cancer: ABL1 | JAK2 | CD117 | FLT3
+Gene transcription regulator altered in a blood cancer: MYC | RARA | NOTCH1 | BCL6
+Surface target of an approved blood cancer antibody: CD20 | CD30 | CD38 | CD52
+Infection that can cause a lymphoma: Epstein-Barr virus | HTLV-1 | Helicobacter pylori | HHV-8
+> CD117 is the KIT receptor kinase, so its CD number hides an enzyme.
+~ N:C94600 W:Polycythemia_vera W:Mastocytosis N:C120063 W:Myc W:Acute_promyelocytic_leukemia W:T-cell_acute_lymphoblastic_leukemia N:C202418 W:Nodular_lymphocyte_predominant_Hodgkin_lymphoma W:Rituximab M:D000079963 N:C74007 M:D000074323 W:Burkitt_lymphoma W:Adult_T-cell_leukemia/lymphoma W:MALT_lymphoma W:LANA

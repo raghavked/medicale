@@ -1,0 +1,135 @@
+@tw4_sicklecrisis | path | heme.anemia | H
+Sickle cell patient, aplastic crisis: Parvovirus B19 infection | Reticulocyte count drops | Red cell precursors destroyed | No red cell production
+Sickle cell patient, splenic sequestration: Red cells trapped in one organ | Hypovolemic shock in a child | Rarely seen in adults | Needs a functioning spleen
+Sickle cell patient, acute chest syndrome: New opacity on x-ray | Similar to pneumonia | Fever, cough and hypoxemia | Follows a lung infection
+Sickle cell patient, spleen already lost: Howell-Jolly bodies | Pneumococcal sepsis | Small, scarred organ | Meningococcal sepsis
+> Sequestration needs a working spleen, so it fades with age as repeated infarcts scar the organ. What follows is lifelong risk from encapsulated bacteria.
+~ W:Sickle_cell_disease W:Splenic_sequestration_crisis W:Acute_chest_syndrome W:Asplenia W:Parvovirus_B19
+
+@tw4_autohemolysis | immuno path | heme.anemia | H
+Warm autoimmune hemolytic anemia: IgG that binds at 37 °C | Methyldopa | Macrophages bite the red cells | Spherocytes on the smear
+Cold agglutinin disease: IgM clumps red cells | Waldenström macroglobulinemia | Bluish hands and feet | Livedo reticularis
+Paroxysmal cold hemoglobinuria: Donath-Landsteiner antibody | Usually IgG against P antigen | Binds cold, lysis when warm | Child after a viral infection
+Paroxysmal nocturnal hemoglobinuria: PIGA mutation | Loss of GPI anchors | Clot in the hepatic vein | Treated with eculizumab
+> Two of these need cold. Cold agglutinins are IgM and clump cells, while the Donath-Landsteiner antibody is mostly IgG and lyses cells once blood warms up.
+~ W:Warm_antibody_autoimmune_hemolytic_anemia W:Cold_agglutinin_disease W:Donath–Landsteiner_hemolytic_anemia W:Cold_autoimmune_hemolytic_anemia W:Paroxysmal_nocturnal_hemoglobinuria M:D006457
+
+@tw4_globin | gen path | heme.anemia | H
+Sickle cell trait: Hematuria without anemia | Hyposthenuria | Renal medullary carcinoma | Splenic infarct at altitude
+Beta-thalassemia minor: High hemoglobin A2 | Reduced beta chain synthesis | Hemoglobin F may rise slightly | Borderline microcytic anemia
+Hemoglobin H disease: Three alpha genes affected | Tetramers of beta chains | Cresyl blue inclusions | Chronic hemolytic anemia
+Hemoglobin Barts disease: Four alpha genes deleted | Tetramers of gamma chains | Hydrops fetalis | Preeclampsia in pregnancy
+> Without alpha chains, leftover chains pair with themselves: gamma tetramers (Barts) before birth, beta tetramers (H) later.
+~ W:Sickle_cell_trait W:Beta_thalassemia W:Hemoglobin_electrophoresis W:Alpha-thalassemia N:C95504 H:OMIM:613978 N:C103920 H:ORPHA:163596
+
+@tw4_ironroute | path physio | heme.anemia | H
+Iron leaves the body with blood: Hookworm infection | Colon cancer | Meckel diverticulum | Uterine fibroids
+Too little iron gets absorbed: Celiac disease | Roux-en-Y gastric bypass | Proton pump inhibitor | Autoimmune atrophic gastritis
+High hepcidin locks iron away: Rheumatoid arthritis | Interleukin-6 surge | Loss of TMPRSS6 function | Anemia of kidney failure
+Iron builds up in the organs: HFE mutation | Many red cell transfusions | Beta-thalassemia major | Hemojuvelin mutation
+> TMPRSS6 holds hepcidin down, so losing it starves the body of iron. Losing HFE or hemojuvelin lowers hepcidin and floods the body.
+~ W:Iron-deficiency_anemia W:Meckel's_diverticulum W:Atrophic_gastritis W:Hepcidin W:Rheumatoid_arthritis H:OMIM:206200 W:Hereditary_haemochromatosis W:Iron_overload W:Beta_thalassemia
+
+@tw4_triggers | path pharm | heme.anemia | H
+Can set off an acute porphyria attack: Fasting | Phenobarbital | Drinking alcohol | Hormone changes
+Turns hemoglobin into methemoglobin: Benzocaine spray | Nitrates in well water | Dapsone | Aniline dyes
+Can shut down red cell making alone: Thymoma | Epoetin | Parvovirus B19 | RPS19 mutation
+Over time, runs the body short of vitamin B12: Fish tapeworm | Removal of the ileum | Strict vegan diet | Long-term metformin
+> Fasting and drugs that induce liver enzymes drive heme synthesis in the liver, which brings on attacks. A vegan diet harms slowly, by lack of B12.
+~ W:Porphyria W:Acute_intermittent_porphyria W:Methemoglobinemia D:3282 W:Research_on_Adverse_Drug_Events_and_Reports W:Aplastic_anemia W:Diamond–Blackfan_anemia N:C128391 W:Crohn's_disease W:Vitamin_B12 W:Vitamin_B12_deficiency
+
+@tw4_marrowfail | path gen | heme.count | L
+Fanconi anemia: Chromosomal breaks | Absent radii | Café-au-lait spots | Sensitive to mitomycin C
+Diamond-Blackfan anemia: Only red cells run low | RPS19 mutation | High adenosine deaminase | Triphalangeal thumb
+Dyskeratosis congenita: Short telomeres | Leukoplakia of oral mucosa | Dystrophic nails | Premature graying
+Shwachman-Diamond syndrome: Cannot digest fat | SBDS mutation | Lack of acinar cells | Flared rib ends
+> Ask which line fails and what else is wrong: red cells alone, neutrophils with a failing pancreas, or all lines with a repair or telomere defect.
+~ W:Fanconi_anemia W:Diamond–Blackfan_anemia H:ORPHA:124 W:Dyskeratosis_congenita W:Shwachman–Diamond_syndrome H:ORPHA:811
+
+@tw4_plateletloss | path | heme.count | H
+Antibody binds the platelets themselves: Quinine reaction | Post-transfusion purpura | Maternal antibody in a fetus | Immune thrombocytopenia
+Platelets are used up in clots: Severe ADAMTS13 deficiency | Shiga toxin and kidney failure | Giant hemangioma of infancy | DIC from sepsis
+Marrow makes too few platelets: Aplastic anemia | Chemotherapy | Acute leukemia | Vitamin B12 deficiency
+Swollen spleen holds platelets back: Alcoholic cirrhosis | Portal vein thrombosis | Gaucher disease | Liver schistosomiasis
+> TTP often starts with an antibody, but its target is the enzyme ADAMTS13. The platelets are lost in small clots.
+~ W:Thrombocytopenia W:Gestational_thrombocytopenia W:Post-transfusion_purpura W:Human_platelet_antigen W:Immune_thrombocytopenic_purpura W:Thrombotic_thrombocytopenic_purpura W:Hemolytic–uremic_syndrome W:Kasabach–Merritt_syndrome W:Disseminated_intravascular_coagulation W:Cirrhosis W:Portal_hypertension W:Gaucher's_disease W:Schistosomiasis W:Portal_vein_thrombosis
+
+@tw4_factorlack | biochem path | heme.clot | H
+Factor XIII: Clot dissolves in urea | Bleeding umbilical stump | Crosslinks fibrin | Abnormal scar formation
+Factor XII: Long PTT but no bleeding | Activated by glass or kaolin | Activates prekallikrein | Also called Hageman factor
+Factor VII: Binds tissue factor | Shortest half-life | Its lack prolongs only the PT | Given for VIII antibodies
+Factor XI: Its lack is hemophilia C | Ashkenazi Jews often lack it | Prolonged PTT and epistaxis | Activated by factor XIIa
+> A long PTT does not always mean bleeding: lack of factor XII is silent, while lack of factor XI can bleed. Lack of factor XIII bleeds with a normal PTT.
+~ W:Factor_XIII H:ORPHA:331 H:ORPHA:329 D:2211 W:Factor_XII M:D005175 H:OMIM:234000 M:D005167 W:Vitamin_K_deficiency W:Prothrombin_time W:Haemophilia_A W:Factor_XI M:D005173 W:Partial_thromboplastin_time
+
+@tw4_virchow | path | heme.clot | H
+Clot risk mainly because blood sits still: Long-haul flight | Atrial fibrillation | Orthopedic cast | Compressed left iliac vein
+Clot risk mainly from a hurt vessel wall: Ruptured coronary plaque | Central venous catheter | Buerger disease in a smoker | Venous damage in surgery
+Clot risk mainly from altered blood: Oral contraceptives | Nephrotic syndrome | Factor V Leiden | Pancreatic cancer
+Embolus that is not a blood clot: Marrow fat from a broken femur | Nitrogen in a fast ascent | Amniotic fluid in labor | Crystals from an aortic plaque
+> A plaque can do harm in two ways: a rupture triggers a clot on the spot, or cholesterol crystals break off and lodge downstream.
+~ W:Virchow's_triad W:Thrombosis W:Deep_vein_thrombosis W:May–Thurner_syndrome O:pharmacology/20-1-introduction-to-clotting-and-coagulation W:Thromboangiitis_obliterans W:Pulmonary_embolism W:Nephrotic_syndrome W:Factor_V_Leiden W:Trousseau_sign_of_malignancy W:Fat_embolism_syndrome W:Decompression_sickness W:Amniotic_fluid_embolism W:Cholesterol_embolism W:Platelet
+
+@tw4_thrombophilia | path gen | heme.clot | H
+Factor V Leiden: Resists activated protein C | Arginine to glutamine | Prevents factor V cleavage | Most common type in Europeans
+Protein S deficiency: PROS1 mutation | Decreased protein C cofactor | Skin necrosis with warfarin | Neonatal purpura
+High homocysteine: Ectopia lentis | Low folate, B6 or B12 | MTHFR mutation | Cystathionine synthase lack
+Trousseau syndrome: Migratory thrombophlebitis | Tender nodules under the skin | Early sign of cancer | Pancreatic adenocarcinoma
+> Protein C needs protein S beside it and a cleavage site on factor V. Losing either one lets factor Va run on.
+~ W:Factor_V_Leiden M:D020016 M:D018455 H:OMIM:612336 H:OMIM:614514 W:Hyperhomocysteinemia W:Homocystinuria W:Methylenetetrahydrofolate_reductase W:Homocysteine W:Trousseau_sign_of_malignancy
+
+@tw4_afterblood | immuno path | heme.transfuse | H
+Delayed hemolytic transfusion reaction: Jaundice one week later | Anti-Kidd antibody | Coombs test turns positive | Memory of an earlier exposure
+Febrile nonhemolytic transfusion reaction: Cytokines from white cells | Benign and most common | Leukoreduction prevents it | Treated with acetaminophen
+Transfusion-associated GVHD: Donor T cells attack | Rash with pancytopenia | Prevented by irradiation | Blood from a close relative
+Bacteria in the blood bag: Room-temperature platelets | Skin flora from the donor arm | Same organism in donor blood | Product stored over five days
+> White cells cause two of these. Leukoreduction limits the fever, but only irradiation reliably stops donor T cells.
+~ W:Delayed_hemolytic_transfusion_reaction W:Kidd_antigen_system M:D000082 W:Febrile_non-hemolytic_transfusion_reaction W:Transfusion-associated_graft-versus-host_disease W:Blood_transfusion W:Platelet
+
+@tw4_newbornblood | immuno path | heme.transfuse | H
+Hemolytic disease from anti-D: No effect in first pregnancy | Mother lacks the D antigen | Immune globulin prevents it | Can cause hydrops fetalis
+Hemolytic disease from anti-A or anti-B: Mother is type O | Weakly positive Coombs test | Usually mild and short-lived | A antigen on many cell types
+Neonatal alloimmune thrombocytopenia: HPA-1a from the father | Petechiae at birth | IgG against fetal platelets | Very low platelet count
+Vitamin K deficiency bleeding: Exclusive breast feeding | Elevated PT | Mother took phenytoin | Low factors II, VII, IX and X
+> Most anti-A and anti-B is IgM and stays with the mother. Type O mothers make more of it as IgG, which crosses the placenta.
+~ W:Rh_disease W:Hemolytic_disease_of_the_newborn W:Hemolytic_disease_of_the_newborn_(ABO) W:Neonatal_alloimmune_thrombocytopenia W:Human_platelet_antigen W:Post-transfusion_purpura H:ORPHA:853 W:Vitamin_K_deficiency_bleeding
+
+@tw4_antiplatelet | pharm | heme.drugs | H
+Fits ticagrelor: Reversible P2Y12 block | Causes dyspnea | Works without liver activation | Raises uric acid
+Fits cilostazol: Treats claudication | Dangerous in heart failure | Selective PDE3 inhibitor | Omeprazole raises its level
+Fits dipyridamole: Blocks adenosine reuptake | Myocardial stress testing | Coronary steal | With aspirin to prevent stroke
+Fits eptifibatide: Blocks glycoprotein IIb/IIIa | Modeled on rattlesnake venom | Keeps fibrinogen off platelets | Used during angioplasty
+> Cilostazol and dipyridamole both raise cAMP and widen vessels. One is for claudication, the other for stroke prevention and stress tests.
+~ W:Ticagrelor N:C76404 W:Cilostazol N:C1051 W:Dipyridamole W:Eptifibatide M:D000077542
+
+@tw4_inrshift | pharm | heme.drugs | H
+Slows the breakdown of warfarin: Amiodarone | Metronidazole | Fluconazole | Erythromycin
+Speeds up the breakdown of warfarin: Rifampin | Carbamazepine | St. John's wort | Phenobarbital
+Supplies vitamin K and offsets warfarin: Phytonadione | Kale | Spinach | Collard greens
+Adds bleeding risk by weakening platelets: Aspirin | Clopidogrel | Ibuprofen | Sertraline
+> A patient on warfarin can bleed with an unchanged INR: aspirin, NSAIDs and SSRIs weaken platelets, which the INR does not measure.
+~ W:Warfarin W:Amiodarone W:Metronidazole W:Fluconazole W:Erythromycin W:Rifampicin W:Carbamazepine W:Phenobarbital W:Primidone O:pharmacology/12-1-epilepsy-and-anticonvulsant-drugs W:Phytomenadione O:nutrition/18-3-treatments-and-nutrition W:Bleeding W:Clopidogrel W:Sertraline W:Ibuprofen
+
+@tw4_anticoagfit | pharm | heme.drugs | H
+Fits dabigatran: Reversed by idarucizumab | Oral direct thrombin inhibitor | Given as a prodrug | Tartaric acid and dyspepsia
+Fits argatroban: Approved for HIT | Metabolized in the liver | Monitored by PTT | Small arginine derivative
+Fits enoxaparin: Protamine works only in part | Does not cross the placenta | More anti-Xa than anti-IIa | Adjusted by anti-Xa units
+Fits warfarin: Blocks epoxide reductase | Crosses the placenta | Dose varies with VKORC1 | Reversed by phytonadione
+> Two of these block thrombin directly. The liver clears argatroban, so it suits a patient in kidney failure. Dabigatran needs a lower dose when the kidneys are weak.
+~ W:Dabigatran W:Argatroban N:C28833 W:Enoxaparin_sodium N:C1452 W:Warfarin W:Phytomenadione W:Warfarin_necrosis
+
+@tw4_antibodydrugs | pharm immuno | heme.drugs | L
+Fits eculizumab: Blocks cleavage of C5 | Meningococcal infection risk | Treats PNH | Treats aHUS
+Fits caplacizumab: Binds von Willebrand A1 domain | Approved for acquired TTP | Single-domain antibody | Blocks VWF-platelet adhesion
+Fits emicizumab: Bridges factors IXa and X | Mimics missing factor VIII | Treats hemophilia A | Bispecific antibody
+Fits rituximab: Targets CD20 | Depletes B cells | Can reactivate hepatitis B | Treats CD20-positive lymphoma
+> Match the drug to the broken step: complement in PNH and atypical HUS, von Willebrand factor in TTP, missing factor VIII in hemophilia A.
+~ W:Eculizumab N:C48386 W:Caplacizumab N:C128625 N:C159541 W:Bispecific_monoclonal_antibody W:Rituximab N:C1702
+
+@tw4_hematinics | pharm nutr | heme.drugs | H
+Fits ferrous sulfate: Dark stools and constipation | Better absorbed with vitamin C | Antacids lower its absorption | Overdose death in children
+Fits folic acid: Lowers neural tube defect risk | Can hide a lack of B12 | Needs dihydrofolate reductase | Synthetic form of vitamin B9
+Fits leucovorin: Does not need the reductase | Rescues after methotrexate | Potentiates fluorouracil | Limits pyrimethamine toxicity
+Fits hydroxocobalamin: Given for cyanide poisoning | Turns the urine red | Injected in pernicious anemia | Treats a lack of B12
+> Folic acid can mend the anemia of B12 deficiency while the nerve damage goes on. Leucovorin helps after methotrexate because it needs no reductase.
+~ W:Iron_supplement W:Folate W:Folate_deficiency W:Nutrition_and_cognition W:Folinic_acid N:C607 W:Hydroxocobalamin

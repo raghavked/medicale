@@ -1,0 +1,30 @@
+Tension pneumothorax | dx | path physio | H | multi.shock | W:Pneumothorax D:1672 W:Obstructive_shock W:Mediastinal_shift
+Spontaneous pneumothorax {pneumothorax, primary spontaneous pneumothorax, collapsed lung, ruptured bleb} | dx | path | H | pulm.obstruct | -
+Pleural effusion {fluid around the lung, hydrothorax, pleural fluid collection} | dx | path physio | H | cardio.failure | -
+Exudative pleural effusion {exudative effusion, pleural exudate} | dx | path | H | pulm.lower pulm.tumor | W:Pleural_effusion W:Thoracentesis W:Exudate
+Transudative pleural effusion {transudative effusion, pleural transudate} | dx | path physio | H | cardio.failure gi.liver renal.glom | W:Pleural_effusion W:Thoracentesis W:Transudate
+Light criteria {light's criteria} | sign | path | H | - | W:Pleural_effusion W:Lactate_dehydrogenase
+Atelectasis {lung collapse, atelectases, postoperative atelectasis} | dx | path | H | pulm.birth | -
+Resorption atelectasis {obstructive atelectasis, absorption atelectasis} | dx | path physio | H | pulm.tumor | W:Atelectasis M:D001261
+Chylothorax {chylous effusion, chylous pleural effusion} | dx | path anat | H | heme.tumor | -
+Hemothorax {haemothorax, blood in the pleural space} | dx | path | H | multi.shock | -
+Empyema {pleural empyema, empyema thoracis, pyothorax, purulent pleuritis} | dx | path micro | H | pulm.lower | -
+Flail chest {flail segment} | dx | path physio | H | msk.trauma | -
+Foreign body aspiration {aspirated foreign body, airway foreign body, inhaled foreign body, choking} | dx | path anat | H | pulm.obstruct dev.child | -
+Mediastinitis {acute mediastinitis} | dx | path micro | H | gi.upper | -
+Pleurisy {pleuritis, pleuritic chest pain} | dx | path | H | multi.immune | -
+Thoracentesis {pleural tap, thoracocentesis, pleurocentesis} | sign | anat | H | - | -
+Rib fracture {broken rib, fractured rib, rib fractures} | dx | anat path | H | msk.trauma | -
+Phrenic nerve palsy {diaphragm paralysis, diaphragmatic paralysis, phrenic nerve injury, phrenic nerve paralysis} | dx | anat path | H | neuro.nerve pulm.tumor | -
+Pneumomediastinum {mediastinal emphysema} | dx | path | L | gi.upper | -
+Subcutaneous emphysema {surgical emphysema, tissue emphysema} | sign | path | L | - | -
+Pulmonary contusion {lung contusion, bruised lung} | dx | path | L | - | -
+Tracheal deviation {deviated trachea, tracheal shift, mediastinal shift} | sign | anat path | H | - | -
+Compression atelectasis {compressive atelectasis, passive atelectasis, relaxation atelectasis} | dx | path physio | L | - | W:Atelectasis M:D001261
+Contraction atelectasis {cicatrization atelectasis, cicatricial atelectasis} | dx | path | L | pulm.restrict | W:Atelectasis M:D001261
+Open pneumothorax {sucking chest wound, communicating pneumothorax} | dx | path physio | L | - | W:Pneumothorax W:Occlusive_dressing
+Diaphragmatic rupture {traumatic diaphragmatic hernia, ruptured diaphragm, diaphragm injury, diaphragmatic injury} | dx | anat path | L | - | -
+Tracheal stenosis {subglottic stenosis, postintubation stenosis} | dx | path | L | pulm.upper | -
+Hamman sign {hamman's sign, mediastinal crunch, hamman's crunch, hamman crunch} | sign | path | L | - | -
+Chest tube {tube thoracostomy, thoracostomy tube, intercostal drain, chest drain} | idea | anat | L | - | -
+Pectus excavatum {funnel chest, sunken chest} | dx | anat path | L | msk.birth multi.genetic | -

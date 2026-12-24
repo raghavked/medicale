@@ -1,0 +1,135 @@
+@t12_head_injury | path anat | neuro.trauma | H
+Epidural hematoma: Middle meningeal artery | Lucid interval | Stops at skull sutures | Broken temporal bone
+Subdural hematoma: Torn bridging veins | Crescent shape on CT | Expands past the sutures | Brain atrophy as a risk
+Uncal herniation: Midbrain under pressure | Kernohan notch | Third nerve squeezed | Posterior cerebral artery
+Diffuse axonal injury: Retraction balls | CT may appear normal | Shearing of white matter | Corpus callosum lesions
+> Sutures stop blood that lies outside the dura but not blood beneath it. Two named arteries appear: the meningeal one bleeds, the posterior cerebral one is crushed against the tentorium.
+~ W:Epidural_hematoma W:Subdural_hematoma W:Brain_herniation W:Diffuse_axonal_injury
+
+@t12_big_ventricles | path physio | neuro.trauma | H
+Blocks CSF inside the ventricular system: Colloid cyst | Aqueductal stenosis | Medulloblastoma | Pineal tumor
+Blocks CSF uptake outside the ventricles: Subarachnoid hemorrhage | Meningitis | Absent arachnoid villi | Scarred subarachnoid space
+Shrinks the brain, so ventricles look big: Alzheimer disease | Frontotemporal dementia | Alcohol use disorder | Repeated head trauma (CTE)
+Raises CSF pressure when taken: Isotretinoin | Tetracycline | High-dose vitamin A | Minocycline
+> Ask where the fluid is stuck. Trouble at the villi enlarges all ventricles, brain loss enlarges them without raised pressure, and drug-induced intracranial hypertension leaves them normal or small.
+~ W:Hydrocephalus W:Colloid_cyst W:Aqueductal_stenosis W:Medulloblastoma W:Pineal_gland W:Cerebral_atrophy W:Frontotemporal_dementia W:Chronic_traumatic_encephalopathy W:Idiopathic_intracranial_hypertension W:Minocycline
+
+@t12_neurocutaneous | path gen | neuro.birth | H
+Tuberous sclerosis: Ash leaf spots | Cardiac rhabdomyoma | Renal angiomyolipoma | Retinal astrocytic hamartoma
+Von Hippel-Lindau disease: Retinal angioma | Clear-cell renal carcinoma | Endolymphatic sac tumor | Pancreatic cysts
+Sturge-Weber syndrome: Port-wine stain | Leptomeningeal angioma | Tram track calcifications | Somatic GNAQ mutation
+Neurofibromatosis type 1: Lisch nodules | Axillary freckling | Optic nerve glioma | Sphenoid dysplasia
+> All four diseases can harm the eye, and two put tumors in the kidney: tuberous sclerosis gives angiomyolipoma, built of vessels, muscle and fat, while von Hippel-Lindau gives clear-cell carcinoma.
+~ W:Tuberous_sclerosis N:C174539 W:Von_Hippel–Lindau_disease W:Sturge–Weber_syndrome W:Neurofibromatosis_type_I
+
+@t12_midline_defects | path anat | neuro.birth | H
+Arnold-Chiari (type II) malformation: Myelomeningocele | Low cerebellar tonsils | Medulla in the spinal canal | Inspiratory stridor
+Dandy-Walker malformation: Missing cerebellar vermis | Dilated fourth ventricle | Large posterior fossa | Raised tentorium
+Holoprosencephaly: Single forebrain ventricle | Cyclopia | SHH mutation | Trisomy 13
+Spina bifida occulta: Patch of hair over the spine | Dimple on the lower back | Usually no symptoms | Unfused arch at L5 or S1
+> In Arnold-Chiari the hindbrain is squeezed down through the foramen magnum; in Dandy-Walker the posterior fossa is too big and pushes the tentorium up. The open spinal defect belongs to Chiari II.
+~ M:D001139 H:OMIM:207950 W:Chiari_malformation W:Dandy–Walker_malformation M:D003616 W:Holoprosencephaly M:D016136 W:Spina_bifida
+
+@t12_before_birth | path gen | neuro.birth | H
+Is itself a neural tube defect: Anencephaly | Encephalocele | Meningocele | Spina bifida occulta
+Raises the risk of a neural tube defect: Low folate | Valproate | Maternal obesity | An affected sibling
+Known for giving the fetus a small head: Zika virus | Congenital cytomegalovirus | Maternal phenylketonuria | Alcohol during pregnancy
+Feature of Friedreich ataxia: GAA repeat expansion | Hypertrophic cardiomyopathy | Pes cavus | Loss of vibratory sensation
+> Low folate and valproate act early, before the tube closes. Viruses, alcohol and maternal phenylketonuria are known for stunting brain growth, which leaves the tube closed but the head small.
+~ W:Neural_tube_defect W:Spina_bifida W:Valproate W:Microcephaly W:Friedreich's_ataxia
+
+@t12_refraction | physio path | neuro.eye | H
+Myopia: Eyeball too long | Focus in front of the retina | Needs a divergent lens | Risk of retinal detachment
+Hyperopia: Eyeball too short | Focus behind the retina | Risk of angle closure | Usual in newborns
+Presbyopia: Starts after age 40 | Increased lens hardness | Arms seem too short | Decreased ciliary strength
+Astigmatism: Irregular corneal curvature | No single point of focus | Needs a toric lens | Blur at any distance
+> A long eye stretches the retina and can tear it; a short eye crowds the drainage angle. Presbyopia is a stiff lens in an eye of any length.
+~ W:Near-sightedness W:Far-sightedness W:Presbyopia W:Astigmatism M:D001251
+
+@t12_slow_or_sudden | path | neuro.eye | H
+Primary open-angle glaucoma: Painless side vision loss | Cupping of the optic nerve | Slow meshwork outflow | More in African Americans
+Acute angle closure: Severe eye pain | Fixed, mid-dilated pupil | Iris blocks the meshwork | Nausea and vomiting
+Cataract: Cloudy lens | Faded colors | Long-term corticosteroid use | Glare at night
+Macular degeneration: Drusen | Straight lines look wavy | Loss of central vision | Vessels leak into the retina
+> Open-angle glaucoma takes the edges of sight and macular degeneration takes the center. In open-angle disease the meshwork itself drains slowly; in angle closure the iris covers it.
+~ W:Glaucoma W:Cataract W:Macular_degeneration
+
+@t12_retina_signs | path | neuro.eye | H
+Central retinal artery occlusion: Cherry-red spot | Carotid plaque embolus | Giant cell arteritis | Pale, swollen fundus
+Retinal detachment: Flashes of light | Sudden floaters | Dark curtain across vision | Severe myopia as a risk
+Retinitis pigmentosa: Poor night vision | Bone spicule pattern | Tunnel vision | Rhodopsin gene mutation
+Diabetic retinopathy: Loss of pericytes | Microaneurysms | Hard exudates | Thick basement membranes
+> The curtain of a detachment comes with flashes and floaters; retinitis pigmentosa narrows the field over years. A clot or plaque in the artery leaves the retina pale with a red fovea.
+~ W:Central_retinal_artery_occlusion W:Central_retinal_artery W:Retinal_detachment W:Retinitis_pigmentosa W:Diabetic_retinopathy
+
+@t12_visual_path | anat path | neuro.eye | H
+Points to the optic nerve: Afferent pupillary defect | Multiple sclerosis | Ethambutol toxicity | Loss of vision in one eye
+Points to the optic chiasm: Bitemporal hemianopia | Pituitary adenoma | Craniopharyngioma | Crossing nasal fibers
+Points to the optic radiation: Meyer loop | Upper quadrant field loss | Temporal lobe surgery | Fibers leaving the geniculate
+Points to the primary visual cortex: Macular sparing | Denial of blindness | Calcarine sulcus | Cuneus and lingual gyrus
+> In front of the chiasm one eye is affected; behind it, the same side of both fields. Temporal lobe damage catches the looping fibers that carry the upper field, while the cortex may spare the macula.
+~ W:Visual_pathway_lesions W:Relative_afferent_pupillary_defect W:Optic_neuritis W:Ethambutol W:Visual_field W:Optic_nerve W:Optic_chiasm W:Hemianopsia W:Macular_sparing M:D019575 N:C118707 W:Calcarine_sulcus
+
+@t12_pink_eye | path micro | neuro.eye | H
+Adenoviral conjunctivitis: Swimming pool outbreak | Fever and sore throat | Lymphadenopathy by the ear | Types 8 and 37
+Allergic conjunctivitis: Itching as the main symptom | IgE and mast cells | Cobblestone papillae | Comes with rhinitis
+Trachoma: Scarred inner eyelid | Lashes rub on the eye | Spread by flies | Blood vessels invade cornea
+Gonococcal eye disease of the newborn: Starts by day 5 of life | Gram-negative diplococci | Bacteria from the birth canal | Ointment at birth prevents it
+> Several of these can blind by scarring the cornea, but by different routes: trachoma turns the lashes inward over years, while gonococcus ulcerates the newborn cornea within days.
+~ W:Adenoviral_keratoconjunctivitis W:Adenovirus_infection W:Allergic_conjunctivitis W:Trachoma W:Neonatal_conjunctivitis W:Neisseria_gonorrhoeae
+
+@t12_inflamed_eye | path micro | neuro.eye | H
+HLA-B27 disease that brings iritis: Ankylosing spondylitis | Reactive arthritis | Psoriatic arthritis | Crohn disease
+Infection that inflames the retina: Toxoplasmosis | Cytomegalovirus | West Nile virus | Syphilis
+Germ known for infecting the cornea: Acanthamoeba | Pseudomonas aeruginosa | Fusarium | Staphylococcus aureus
+Eye change of vitamin A deficiency: Bitot spots | Keratomalacia | Night blindness | Xerophthalmia
+> Keratomalacia melts the cornea with no germ at all, because the epithelium lacks vitamin A. Pseudomonas and Acanthamoeba are the corneal infections to fear in contact lens wearers.
+~ W:HLA-B27 W:Uveitis W:Chorioretinitis W:Keratitis W:Vitamin_A_deficiency
+
+@t12_eye_wiring | anat physio | neuro.eye | H
+Motor path that constricts the pupil: Edinger-Westphal nucleus | Oculomotor nerve | Ciliary ganglion | Short ciliary nerves
+Path that dilates the pupil: Upper thoracic spinal cord | Superior cervical ganglion | Long ciliary nerves | Radial fibers of the iris
+Drives horizontal gaze: Pontine reticular formation | Abducens nucleus | Medial longitudinal fascicle | Frontal eye fields
+Carries sight behind the chiasm: Optic tract | Lateral geniculate nucleus | Optic radiation | Primary visual cortex
+> The nerve names are the trap: short ciliary nerves leave the ciliary ganglion and constrict, long ciliary nerves carry sympathetic fibers from the neck and dilate.
+~ W:Pupillary_light_reflex W:Ciliary_ganglion W:Roots_of_the_ciliary_ganglion W:Long_ciliary_nerves O:anatomy-and-physiology-2e/15-2-autonomic-reflexes-and-homeostasis W:Conjugate_gaze_palsy W:Internuclear_ophthalmoplegia W:Eye_movement W:Saccade W:Visual_pathway_lesions W:Optic_nerve
+
+@t12_lens_and_toxins | pharm path | neuro.eye | H
+Drug or poison that harms the optic nerve: Ethambutol | Methanol | Linezolid | Isoniazid
+Drug that mainly harms the retina: Hydroxychloroquine | Chloroquine | Thioridazine | Vigabatrin
+Clouds the lens: Prednisone | Galactosemia | Myotonic dystrophy | Diabetes mellitus
+Known for a lens that slips out of place: Marfan syndrome | Homocystinuria | Weill–Marchesani syndrome | Sulfite oxidase deficiency
+> The lens slips upward in Marfan syndrome and downward in homocystinuria. Ethambutol harms the optic nerve, but hydroxychloroquine harms the retina, so a drug list alone does not sort these.
+~ W:Toxic_and_nutritional_optic_neuropathy W:Ethambutol W:Hydroxychloroquine W:Chloroquine_retinopathy W:Thioridazine W:Vigabatrin W:Cataract W:Prednisone W:Galactosemia W:Myotonic_dystrophy W:Ectopia_lentis
+
+@t12_ear_parts | anat physio | neuro.ear | H
+From the first pharyngeal arch: Malleus | Incus | Tensor tympani | Anterior belly of digastric
+From the second pharyngeal arch: Stapes | Stapedius | Styloid process | Posterior belly of digastric
+Holds endolymph: Utricle | Saccule | Cochlear duct | Semicircular ducts
+Hearing relay in the brain: Cochlear nucleus | Superior olive | Inferior colliculus | Medial geniculate body
+> Nerves settle the ossicle muscles: the tensor tympani is trigeminal, so first arch; the stapedius is facial, so second arch. The cochlear duct holds fluid, but the cochlear nucleus is brainstem.
+~ W:Pharyngeal_arch W:Endolymph W:Membranous_labyrinth W:Semicircular_canals W:Auditory_system W:Cochlear_nucleus M:D065832 M:D005829
+
+@t12_deafness | path pharm | neuro.ear | H
+Stops sound before the inner ear: Impacted earwax | Perforated eardrum | Otosclerosis | Serous otitis media
+Drug that harms the inner ear: Gentamicin | Cisplatin | Loop diuretic | High-dose aspirin
+Gene syndrome with sensorineural deafness: Alport syndrome | Usher syndrome | Pendred syndrome | Jervell and Lange-Nielsen
+Acquired inner ear or nerve loss, no drug: Loud noise | Presbycusis | Ménière disease | Vestibular schwannoma
+> Otosclerosis runs in families, yet it fixes the stapes, so its usual loss is conductive. The gene syndromes come with a second clue: kidney, retina, thyroid or QT interval.
+~ W:Earwax W:Perforated_eardrum W:Otosclerosis W:Otitis_media W:Ototoxic_medication W:Hearing_loss W:Alport_syndrome W:Usher_syndrome W:Pendred_syndrome W:Jervell_and_Lange-Nielsen_syndrome W:Ménière's_disease
+
+@t12_spinning | path physio | neuro.ear | H
+Benign paroxysmal positional vertigo: Dislodged otoconia | Rolling over in bed | Dix–Hallpike test | Epley maneuver
+Ménière disease: Endolymphatic hydrops | Low-frequency hearing loss | Fullness in the ear | Attacks of 20 minutes to hours
+Vestibular neuritis: After a respiratory infection | Cochlear nerve is spared | Resolves over days to weeks | Herpes simplex 1 suspected
+Points to the brainstem or cerebellum: Purely vertical nystagmus | Slurred speech | Skew deviation | Unable to stand or walk
+> Time sorts the inner ear causes: under a minute for loose crystals, up to hours for Ménière disease, days for neuritis. Vertical nystagmus or a brainstem sign moves the lesion into the brain.
+~ W:Benign_paroxysmal_positional_vertigo W:Ménière's_disease M:D020338 D:12683 W:Vertigo W:Labyrinthitis W:Nystagmus W:Skew_deviation
+
+@t12_sore_ear | path micro | neuro.ear | H
+Acute otitis media: Streptococcus pneumoniae | Haemophilus influenzae | Moraxella catarrhalis | Bulging eardrum
+Otitis externa: Pseudomonas aeruginosa | Pain on moving the pinna | Swimming | Severe form in diabetes
+Cholesteatoma: Keratin in the middle ear | Eroded ossicles | Chronic draining ear | Retraction pocket
+Otosclerosis: Carhart notch | Fixation of the stapes | Autosomal dominant | Normal tympanic membrane
+> The site picks the germ: the wet ear canal grows Pseudomonas, the middle ear grows nose and throat bacteria. Cholesteatoma destroys the ossicles, while otosclerosis freezes one of them.
+~ W:Otitis_media W:Otitis_externa W:Cholesteatoma W:Otosclerosis W:Hearing_loss

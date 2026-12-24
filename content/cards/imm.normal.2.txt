@@ -1,0 +1,261 @@
+@ IgM
+2 Naive B cells wear it on their surface as an antigen receptor ~O:biology-2e/42-3-antibodies
+2 It binds C1q, so it can start the classical complement pathway ~W:Antibody M:D007075
+3 Low affinity but high avidity, because one molecule has many binding sites ~N:C569
+3 Its serum level peaks about 14 days after a first exposure and then declines ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+3 Isohemagglutinins, the plasma antibodies against missing ABO antigens, are mainly of this class ~O:microbiology/19-1-hypersensitivities
+3 Rheumatoid factor is most often an antibody of this class ~W:Rheumatoid_factor
+4 Cold agglutinin disease usually comes from an antibody of this class against the I or i red cell antigens ~W:Cold_autoimmune_hemolytic_anemia
+4 Finding a pathogen-specific one in serum points to a current or recent infection ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+4 B cells that never receive the CD40 ligand signal keep making this class and hardly any other ~W:Hyper_IgM_syndrome
+5 A monoclonal excess of it thickens the blood in Waldenström macroglobulinemia ~W:Waldenström_macroglobulinemia N:C80307
+5 Five units held by a J chain give it ten antigen-binding sites ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+5 Plasma cells secrete this class first in a primary immune response ~O:biology-2e/42-3-antibodies
+! IgG, IgA, IgE, IgD
+> IgM comes first and comes in fives: a positive specific IgM suggests a new infection. ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+
+@ IgA
+2 It cannot bind C1q, so it does not start the classical complement pathway ~W:Antibody
+2 A receptor on gut epithelium carries it from the basolateral to the apical surface ~W:Polymeric_immunoglobulin_receptor
+2 It is a monomer in serum ~W:Isotype_(immunology)
+2 Its serum level tends to be high in Wiskott-Aldrich syndrome, while IgM is low ~W:Wiskott–Aldrich_syndrome
+3 It has two subclasses, and the one with the longer hinge is more easily cut by bacterial proteases ~W:Isotype_(immunology)
+4 Neisseria, pneumococcus and Haemophilus influenzae secrete a protease that cuts the hinge of its subclass 1 ~W:IgA_specific_serine_endopeptidase
+4 Granular deposits of it sit in the dermal papillae in dermatitis herpetiformis ~W:Dermatitis_herpetiformis
+4 Its immune complexes cause a childhood vasculitis with purpura, arthritis and gut bleeding ~M:D011695
+4 People who lack this class alone can, in rare cases, react with anaphylaxis to transfused blood ~W:Selective_immunoglobulin_A_deficiency
+4 A selective lack of it is the most common primary antibody deficiency ~W:Selective_immunoglobulin_A_deficiency
+5 Mesangial deposits made up mainly of this class define a glomerulonephritis with hematuria ~M:D005922
+5 Two units joined by a J chain plus a secretory component guard the mucosa ~W:Isotype_(immunology)
+5 It is the main antibody in tears, saliva, breast milk and gut mucus ~O:biology-2e/42-3-antibodies O:microbiology/18-1-overview-of-specific-adaptive-immunity
+! IgM, IgG, IgE, IgD
+> The mucosal antibody: a dimer in secretions, cut by the proteases of Neisseria, pneumococcus and Haemophilus. ~W:IgA_specific_serine_endopeptidase W:Isotype_(immunology)
+
+@ IgE
+2 IL-4 and IL-13 from Th2 cells push B cells to make it ~N:C3116 W:STAT6
+2 Its Fc tail holds three heavy chain constant domains instead of two ~W:Fragment_crystallizable_region
+3 In Omenn syndrome its level is elevated while the other immunoglobulin levels are low ~W:Omenn_syndrome
+3 Skin prick testing for penicillin allergy looks for reactions caused by this class ~W:Side_effects_of_penicillin
+4 Serum levels are high in a STAT3 disorder with eczema and recurrent staphylococcal infections ~D:3261
+4 Eosinophils degranulate onto worms that are coated with it ~W:Antibody-dependent_cellular_cytotoxicity
+4 It has the lowest blood concentration of all antibody classes ~W:Isotype_(immunology) O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies
+4 Its grip on the mast cell receptor is so tight that binding is practically irreversible ~W:Mast_cell
+5 Omalizumab binds the free form and keeps it off mast cells and basophils ~M:D000069444 W:Omalizumab
+5 Allergen that cross-links it on mast cells and basophils triggers histamine and tryptase release ~N:C3116
+! IgG, IgM, IgA, IgD
+> First contact with an allergen arms mast cells with IgE; the next contact cross-links it and sets off type I hypersensitivity. ~N:C3116
+
+@ Fc region
+2 Disulfide bonds hold its two chains together ~M:D007141
+3 Sugars attached here are needed for effector cells to recognize the antibody ~W:Fragment_crystallizable_region W:Antibody
+2 It stays the same in all antibodies of one class, whatever antigen they bind ~W:Fragment_crystallizable_region
+2 The T cell receptor resembles half an antibody that lacks this part ~W:T-cell_receptor
+4 Rheumatoid factor is an autoantibody aimed at this part of IgG ~W:Rheumatoid_factor
+4 Staphylococcal protein A grabs IgG here and so disrupts opsonization ~W:SpAB_protein_domain W:Staphylococcus_aureus
+4 Etanercept fuses a TNF receptor to this piece of IgG1 ~W:Etanercept
+4 C1q docks here when the classical complement pathway starts ~W:Antibody W:Complement_system
+5 Papain digestion frees it as the piece made of the carboxy-terminal halves of both heavy chains ~M:D007141
+5 Natural killer cells hold this end of an IgG that has coated a target, then kill it ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+5 The placenta captures maternal IgG by this part to carry it to the fetus ~W:Antibody
+! Fab region, Hinge region, Light chain, J chain, Complementarity-determining region
+> The Fab end chooses the target; the Fc end decides what happens to it: complement, phagocytosis, killing or placental transport. ~W:Antibody M:D007141
+
+@ Class switching
+2 It happens in germinal centers with the help of T cells ~W:B_cell
+2 It needs the enzyme activation-induced cytidine deaminase ~W:Activation-induced_cytidine_deaminase
+2 B cells need a CD40 signal and cytokines from T helper cells to do it ~W:Immunoglobulin_class_switching
+2 Nonhomologous end joining seals the DNA breaks it makes ~W:Immunoglobulin_class_switching
+3 The delta heavy chain gene lacks the DNA region that this process needs ~W:Immunoglobulin_class_switching
+2 During a primary response it lets other antibody classes take over while serum IgM begins to fall ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+4 IL-4 steers this process toward IgE ~W:Interleukin_4
+4 When it fails, serum IgM is normal or high while IgG, IgA and IgE are low ~W:Hyper_IgM_syndrome
+4 It cuts out the DNA between two conserved regions that lie upstream of heavy chain constant region genes ~W:Immunoglobulin_class_switching
+5 The heavy chain constant region changes while the antigen-binding variable region stays the same ~M:D017578 N:C26279
+5 An antibody keeps its target but gains a new set of effector functions ~M:D017578 W:Immunoglobulin_class_switching
+! Affinity maturation, Somatic hypermutation, V(D)J recombination, Allelic exclusion, Junctional diversity
+> Same target, new tail: the constant region changes and the variable region does not. Without it, IgM piles up. ~M:D017578 W:Hyper_IgM_syndrome
+
+@ Affinity maturation
+2 It takes place in germinal centers and is guided by follicular helper T cells ~W:Affinity_maturation
+2 It depends on activation-induced cytidine deaminase, which turns cytosine into uracil ~W:Somatic_hypermutation
+2 T cells never put their antigen receptors through this process ~W:T-cell_receptor
+3 Phage display copies this process in the laboratory to improve antibody fragments ~W:Affinity_maturation
+3 Error-prone DNA polymerases supply the changes that it selects from ~W:Somatic_hypermutation
+4 Mostly single-base substitutions, clustered in the antigen-contacting loops of the antibody genes ~W:Somatic_hypermutation
+4 Variable region genes in dividing B cells mutate up to a million times faster than usual ~W:Affinity_maturation W:Somatic_hypermutation
+5 B cells whose mutated receptors bind antigen best are chosen to become plasma and memory cells ~W:Somatic_hypermutation
+5 It makes antibodies of a secondary response bind several times more tightly than those of the first ~W:Affinity_maturation
+! Class switching, V(D)J recombination, Allelic exclusion, Junctional diversity, Alternative splicing
+> Mutate, then compete: point mutations in the variable region plus selection give tighter antibodies with every exposure. ~W:Affinity_maturation
+
+@ V(D)J recombination
+2 It relies on nonhomologous end joining to seal broken DNA ~M:D060152
+3 It runs in developing lymphocytes, in the bone marrow for B cells and the thymus for T cells ~W:V(D)J_recombination
+3 It shapes both antibody genes and T cell receptor genes ~N:C20971
+4 TdT adds random nucleotides to the DNA ends during this process ~W:V(D)J_recombination W:Junctional_diversity
+4 Partial loss of its enzyme gives infants red skin, eosinophilia, high IgE and no B cells ~W:Omenn_syndrome
+4 Artemis defects block it and cause severe combined immunodeficiency with sensitivity to radiation ~W:Artemis_complex W:V(D)J_recombination
+4 Light chain genes go through it with two kinds of segment, heavy chain genes with three ~W:V(D)J_recombination
+5 RAG1 and RAG2 start it by cutting DNA next to antigen receptor gene segments ~W:V(D)J_recombination
+5 Shuffling of germline gene segments that builds a new antigen-binding site before any antigen is met ~W:V(D)J_recombination W:Immunoglobulin_class_switching
+! Class switching, Somatic hypermutation, Affinity maturation, Alternative splicing, Gene conversion
+> RAG builds the receptor in marrow or thymus; AID edits it later in the germinal center, and only in B cells. ~W:V(D)J_recombination W:Activation-induced_cytidine_deaminase W:T-cell_receptor
+
+@ T cell receptor
+2 It belongs to the immunoglobulin superfamily ~W:T-cell_receptor
+2 Its cytoplasmic tail is too short to pass on a signal by itself ~W:T-cell_receptor
+2 RAG1 and RAG2 build its variable region from gene segments ~W:T-cell_receptor
+3 It binds its ligand with rather low affinity, and one receptor can fit many peptides ~W:T-cell_receptor
+4 Its genes are rearranged but never somatically hypermutated ~W:T-cell_receptor
+4 Superantigens grab the variable part of its beta chain and turn on many clones at once ~W:Superantigen
+4 It provides the antigen-specific signal 1, which must be joined by signal 2 from CD28 ~W:Co-stimulation
+4 Clonal rearrangement of its gamma gene marks hepatosplenic lymphoma ~W:Hepatosplenic_T-cell_lymphoma
+5 It recognizes peptide fragments only when an MHC molecule displays them ~W:T-cell_receptor
+5 An alpha and a beta chain form it in about 95% of cells, a gamma and a delta chain in the rest ~W:T-cell_receptor
+! B-cell receptor, CD3, CD28, CD4, MHC class II, Fc receptor
+> It sees peptide plus MHC but cannot signal alone; the CD3 complex and zeta chains do that. ~W:T-cell_receptor
+
+@ CD3
+2 Classic Reed-Sternberg cells lack it ~N:C9357
+2 Antibodies that bind it can set off a cytokine storm ~W:Muromonab-CD3
+3 It passes the activation signal into the cell after antigen has bound next door ~M:D017252
+3 Early thymocytes keep it in the cytoplasm before it reaches the membrane ~W:CD3_(immunology)
+4 Its phosphorylated tails become a dock for the kinase ZAP70 ~W:CD3_(immunology)
+4 Deficiency of its delta chain is a combined immunodeficiency: T cell-negative, B and NK cell-positive ~D:0111972
+4 Blinatumomab links this molecule to CD19 on leukemic B cells ~W:Blinatumomab
+5 Muromonab, a mouse antibody once given for acute transplant rejection, bound it ~W:Muromonab-CD3
+5 Its gamma, delta and epsilon chains carry ITAMs and sit beside the T cell receptor ~W:CD3_(immunology) N:C38897
+5 It is on the membrane of all mature T cells and practically no other cell type ~W:CD3_(immunology)
+! CD4, CD8, CD28, CD19, CD20, CD40 ligand
+> The T cell receptor recognizes, CD3 signals: its ITAMs are phosphorylated and recruit ZAP70. ~W:CD3_(immunology)
+
+@ CD4
+2 The kinase Lck sits on its cytoplasmic tail ~W:CD4 M:D019860
+2 Immature thymocytes that are "double positive" carry it ~O:anatomy-and-physiology-2e/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+3 Monocytes, macrophages and dendritic cells carry it too, not only T cells ~W:CD4
+3 Four immunoglobulin domains in a row make up its extracellular part ~W:CD4
+4 Cells bearing it are depleted when MHC class II is missing in bare lymphocyte syndrome ~W:MHC_class_II
+4 A count of T cells bearing it below 300 without HIV is a rare idiopathic lymphocytopenia ~M:D018344
+4 Pneumocystis prophylaxis is given once the count of cells bearing it falls below 200 per microliter ~W:Pneumocystis_pneumonia
+5 It marks T helper cells ~M:D015704 W:CD4
+5 It grips the beta-2 region of MHC class II, away from the peptide ~W:CD4
+5 HIV gp120 binds it first and then a chemokine receptor ~W:CD4
+! CD8, CD3, CD28, CD20, CD56, CD19
+> CD4 pairs with MHC class II, CD8 with MHC class I. HIV enters through CD4 plus CCR5 or CXCR4. ~W:CD4 W:CD8
+
+@ CD8
+2 The kinase Lck sits on its cytoplasmic tail ~W:Lck M:D019860
+2 Some natural killer cells and dendritic cells carry it as well ~W:CD8
+3 It works as a pair of chains, usually one alpha and one beta ~W:CD8
+4 T cells with this co-receptor are missing in ZAP70 deficiency ~W:ZAP70_deficiency D:0111943
+4 Cross-presentation by dendritic cells wakes up naive T cells that have this co-receptor ~W:Cross-presentation
+4 Atypical lymphocytes in infectious mononucleosis are activated T cells with this co-receptor ~W:Infectious_mononucleosis W:Reactive_lymphocyte
+4 T cells with this co-receptor use perforin and granzyme B to kill cells of a transplanted organ ~W:Granzyme_B
+5 It is the usual marker of cytotoxic T cells ~W:CD8
+5 It holds the alpha-3 domain of MHC class I ~W:CD8
+! CD4, CD3, CD28, CD25, CD40 ligand
+> A T cell with CD8 answers MHC class I, which nearly every nucleated cell has, so it can kill almost any infected cell. ~W:CD8 W:CTL-mediated_cytotoxicity
+
+@ CD28
+2 It belongs to the immunoglobulin superfamily ~W:CD28_family_receptor
+2 It activates PI3K and Akt inside the T cell ~W:Co-stimulation
+3 About 80% of CD4 T cells but only half of CD8 T cells have it, and fewer with age ~W:CD28_family_receptor
+3 Its signal raises Bcl-xL, which keeps T cells from dying ~W:CD28_family_receptor
+4 Naive T cells carry it all the time, whereas other costimulators appear only after activation ~W:T_cell
+4 CTLA-4 competes with it for the same ligands and wins ~W:T_cell
+4 A T cell that sees antigen without its signal makes no IL-2 and becomes anergic ~W:CD28_family_receptor
+5 A superagonist antibody against it, TGN1412, caused severe inflammation in its first human trial ~W:Theralizumab
+5 It delivers the T cell's second signal when it meets CD80 or CD86 ~W:T_helper_cell M:D018106
+! CTLA-4, PD-1, CD3, CD4, CD40, B7
+> Signal one is the T cell receptor on peptide-MHC, signal two is CD28 on B7. Signal one alone ends in anergy. ~W:Abatacept W:T_cell
+
+@ B7
+2 Antigen-presenting cells show it on their surface ~M:D060887
+2 Macrophages raise it once their pattern recognition receptors sense a pathogen ~W:Macrophage
+2 It provides an activating signal that does not depend on which antigen is shown ~W:Co-stimulation
+3 If a presenting cell lacks it, the T cell learns to treat the antigen as self ~W:Abatacept
+4 It can stimulate or inhibit a T cell, depending on which of two receptors it meets there ~M:D060887 M:D018122
+4 Belatacept protects a transplanted organ by covering it ~W:Belatacept W:Abatacept
+3 Tumor cells can escape cytotoxic T cells by no longer showing it ~W:Cancer_immunology
+5 Abatacept covers it, so the T cell never gets its second signal ~W:Abatacept
+5 CD28 and CTLA-4 compete to bind it ~W:T_cell
+! CD28, CTLA-4, CD40, MHC class II, CD40 ligand
+> B7 on the presenting cell is the gas pedal through CD28 and the brake through CTLA-4. ~M:D018122 M:D051940
+
+@ CTLA-4
+2 It is an inhibitory receptor that supports peripheral tolerance ~M:D060908
+2 Blocking it can cause colitis ~W:Ipilimumab
+2 Activated T cells put more of it on their surface ~W:T_cell
+3 Variants of its gene raise the risk of Hashimoto thyroiditis ~W:Hashimoto's_thyroiditis
+4 Regulatory T cells use it to hold back T cell proliferation ~W:Immune_checkpoint
+4 Haploinsufficiency for it causes enteropathy, hypogammaglobulinemia and autoimmune cytopenias ~W:CHAI_disease H:ORPHA:436159
+5 Abatacept is its extracellular part joined to the Fc piece of IgG1 ~W:Abatacept
+5 Ipilimumab blocks it to unleash T cells against melanoma ~M:D000074324 W:Ipilimumab
+5 It outcompetes CD28 for CD80 and CD86, which stops the second signal ~W:T_cell
+! PD-1, CD28, PD-L1, CD40 ligand, CD3
+> It takes B7 away from CD28. Block it (ipilimumab) to fight tumors, copy it (abatacept) to calm autoimmunity. ~W:T_cell W:Ipilimumab W:Abatacept
+
+@ PD-1
+2 Drugs that block it can cause thyroiditis, colitis and pneumonitis ~W:PD-1_and_PD-L1_inhibitors
+2 Its signal lowers T cell proliferation and interferon gamma output ~M:D061026
+3 Unlike CTLA-4, this brake also sits on activated B cells and macrophages ~W:Programmed_cell_death_protein_1
+2 Binding of its ligand draws the phosphatases SHP-1 and SHP-2 to its tail ~W:Programmed_cell_death_protein_1
+4 Mice without it get a lupus-like glomerulonephritis or dilated cardiomyopathy ~W:Programmed_cell_death_protein_1
+4 High levels mark exhausted CD8 T cells in chronic infection and cancer ~W:Programmed_cell_death_protein_1
+4 Reed-Sternberg cells often have extra copies of the genes for both of its ligands on 9p24.1 ~W:Nivolumab
+5 Nivolumab and pembrolizumab block this receptor on T cells ~W:Dostarlimab W:Treatment_of_lung_cancer
+5 Many tumor cells show its ligand, which shuts down the T cells that would attack them ~W:Programmed_cell_death_protein_1
+! CTLA-4, CD28, CD40, CD3, B7
+> Tumors show PD-L1 to switch off T cells through PD-1; blocking either side lets the T cells attack again. ~W:Programmed_cell_death_protein_1
+
+@ CD40 ligand
+2 Activated T cells put it on their surface ~W:Hypergammaglobulinemia
+2 Without it, lymph nodes form poor germinal centers ~W:Hyper-IgM_syndrome_type_1
+2 Without it, vaccines fail to raise a proper antibody response ~W:Hyper-IgM_syndrome_type_1
+3 Structurally it is a member of the tumor necrosis factor family ~N:C20528
+4 The gene for it lies on the X chromosome at Xq26 ~W:Hyper-IgM_syndrome_type_1
+4 Along with interferon gamma it gives macrophages the signals they need from Th1 cells ~W:Macrophage
+4 Boys who lack it often present with Pneumocystis pneumonia in the first year of life ~W:Hyper_IgM_syndrome
+5 This T cell protein binds B cells and makes them switch from producing IgM to IgG or IgA ~W:Hyper-IgM_syndrome_type_1 W:Hypergammaglobulinemia
+5 Its mutation causes the X-linked disease with high or normal IgM and low IgG, IgA and IgE ~W:Hyper_IgM_syndrome M:D023201
+! CD28, CD40, CTLA-4, B7, CD3
+> T cells show the ligand, B cells and macrophages the receptor. Without the ligand boys have hyper-IgM syndrome. ~W:Macrophage W:Hyper-IgM_syndrome_type_1
+
+@ CD20
+2 Classic Reed-Sternberg cells usually lack it ~N:C9357
+4 Ibritumomab carries radioactive yttrium-90 to tumor cells that express it ~W:Ibritumomab_tiuxetan
+3 Antibodies against it are used to treat pemphigus vulgaris ~W:Pemphigus_vulgaris
+3 An unglycosylated phosphoprotein that regulates calcium conductance across the B cell membrane ~M:D018951
+4 Popcorn cells of nodular lymphocyte predominant Hodgkin lymphoma carry it ~W:Nodular_lymphocyte_predominant_Hodgkin_lymphoma
+4 Present from the pre-B stage onward but gone from plasma cells ~W:Rituximab
+4 Drugs that target it carry a risk of hepatitis B reactivation ~W:Rituximab W:Obinutuzumab
+5 Ocrelizumab binds it to deplete B cells ~N:C38896 W:Rituximab
+5 Rituximab binds it to kill B cells in lymphoma ~W:Rituximab M:D018951
+! CD3, CD5, CD15, CD30, CD138, CD21
+> Rituximab spares plasma cells because they have lost CD20, and it spares stem cells because they never had it. ~W:Rituximab
+
+@ CD21
+2 Follicular dendritic cells carry it as well as B cells ~M:D017464
+2 It lowers the activation threshold of the B cell ~W:B_cell
+3 Its sister receptors for C3 fragments stimulate phagocytosis, but this one does not ~W:Complement_receptor
+2 Compound heterozygous mutations in its gene are one cause of common variable immunodeficiency ~D:0081150
+4 With CD19 and CD81 it forms the B cell coreceptor complex ~W:B_cell
+4 Once it holds complement, B cells become 100 to 10,000 times more sensitive to antigen ~W:Co-stimulation
+5 It binds C3d on tagged antigen and so links complement to B cell activation ~M:D017464 W:Co-stimulation
+5 Epstein-Barr virus enters B cells after its gp350 binds here ~W:Epstein–Barr_virus
+! CD20, CD19, CD4, CD40, CD55, CD3
+> One B cell receptor, two ligands: C3d from complement and gp350 from Epstein-Barr virus. ~M:D017464
+
+@ CD55
+2 It protects blood cells from destruction by complement ~W:Paroxysmal_nocturnal_hemoglobinuria
+2 A GPI anchor holds it in the cell membrane ~W:Decay-accelerating_factor M:D018958
+2 PIGA mutations in a marrow stem cell take it off the surface of the daughter cells ~W:Paroxysmal_nocturnal_hemoglobinuria
+3 It holds on to C3b and C4b, which keeps factor B and C2 from being converted ~W:Decay-accelerating_factor
+2 HIV picks it up while budding from infected cells and is protected from complement lysis ~W:Decay-accelerating_factor
+4 It carries the antigens of the Cromer blood group ~W:Decay-accelerating_factor
+4 Some coxsackieviruses and echoviruses use it as a receptor ~W:Decay-accelerating_factor
+4 Flow cytometry for this protein and CD59 shows up nocturnal hemoglobinuria ~W:Paroxysmal_nocturnal_hemoglobinuria
+5 Inherited lack causes gut protein loss, overactive complement and thrombosis ~W:CD55_deficiency
+5 It prevents or breaks up C3 convertase on the body's own cells ~M:D018958
+! CD59, C1 esterase inhibitor, CD21, CD20, Factor I
+> CD55 stops complement at the C3 convertase; CD59 stops it at the end by keeping C9 out of the pore. ~W:Paroxysmal_nocturnal_hemoglobinuria

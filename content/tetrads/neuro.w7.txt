@@ -1,0 +1,135 @@
+@tw7_ganglia | anat physio | neuro.normal | H
+Holds sensory nerve cell bodies: Dorsal root ganglion | Geniculate ganglion | Nodose ganglion | Spiral ganglion
+Holds postsynaptic sympathetic cells: Superior cervical ganglion | Stellate ganglion | Celiac ganglion | Inferior mesenteric ganglion
+Holds postsynaptic parasympathetic cells: Pterygopalatine ganglion | Otic ganglion | Ciliary ganglion | Auerbach plexus
+Sends out preganglionic fibers: Edinger-Westphal nucleus | Superior salivatory nucleus | Dorsal motor nucleus of vagus | Spinal cord lateral horn
+> Parasympathetic fibers of the facial nerve run through the geniculate ganglion but do not synapse there. They end in the pterygopalatine and submandibular ganglia.
+~ N:C12462 M:D005727 M:D005830 M:D009620 M:D013136 M:D017783 M:D013233 N:C52830 W:Lumbar_splanchnic_nerves W:Pterygopalatine_ganglion W:Otic_ganglion W:Ciliary_ganglion W:Myenteric_plexus W:Edinger–Westphal_nucleus W:Intermediate_nerve W:Dorsal_nucleus_of_vagus_nerve M:D066152 M:D001339 M:D005728
+
+@tw7_loops | anat physio | neuro.normal | L
+On the Papez circuit for memory: Fornix | Mammillary body | Anterior thalamic nucleus | Cingulate gyrus
+On the direct pathway for movement: D1 neuron of the striatum | Internal globus pallidus | Substantia nigra reticulata | Putamen
+On the loop that prevents limb ataxia: Pontine nuclei | Middle cerebellar peduncle | Dentate nucleus | Superior cerebellar peduncle
+On the arc that steadies the gaze: Semicircular canal | Vestibular nuclei | Abducens nucleus | Medial longitudinal fasciculus
+> The middle peduncle only brings signals into the cerebellum, from the pons. The superior peduncle is the main way out, from the dentate nucleus toward the thalamus.
+~ W:Head_direction_cell O:introduction-behavioral-neuroscience/13-3-what-is-the-contribution-of-brain-structures-in-emotional-states M:D020712 W:Limbic_system W:Medium_spiny_neuron W:Basal_ganglia W:Cortico-basal_ganglia-thalamo-cortical_loop W:Cerebellar_cognitive_affective_syndrome M:D065837 W:Intention_tremor M:D002529 O:anatomy-and-physiology-2e/16-3-the-cranial-nerve-exam W:Lateral_vestibular_nucleus W:One_and_a_half_syndrome M:D012027
+
+@tw7_signals | physio | neuro.normal | H
+Action potential: Size independent of stimulus | All-or-none | Followed by refractory period | Jumps between nodes of Ranvier
+Graded potential: Gets smaller as it spreads | Grows with the stimulus | Summates at initial segment | Starts at a sensory ending
+Electrical synapse: Current can pass both ways | Connexin channels | Almost no delay | Membranes physically connected
+Chemical synapse: Needs calcium to enter | Blocked by botulinum toxin | Delay of about 1 ms | Transmitter crosses a cleft
+> Size separates the two potentials: a graded potential shrinks as it spreads and grows with the stimulus, while an action potential is all or nothing and is made afresh at each node.
+~ O:biology-2e/35-2-how-neurons-communicate O:introduction-behavioral-neuroscience/2-4-mechanisms-of-neural-signaling O:anatomy-and-physiology-2e/12-5-communication-between-neurons W:Receptor_potential W:Electrotonic_potential W:Gap_junction O:psychology-2e/3-2-cells-of-the-nervous-system W:Refractory_period_(physiology) W:Saltatory_conduction W:Node_of_Ranvier W:Synaptic_vesicle W:Action_potential
+
+@tw7_fibers | physio anat | neuro.normal | H
+A-alpha fiber: Fastest conduction | Tendon organ (Ib) input | Muscle spindle (Ia) input | Extrafusal muscle supply
+A-beta fiber: Vibration sense | Meissner corpuscle | Merkel disk | Closes the gate on pain
+A-delta fiber: Sharp first pain | Thinly myelinated | Starts the withdrawal reflex | Fast nociceptor
+C fiber: Slow burning pain | Itch | No myelin at all | Postganglionic autonomic
+> Stub a toe and two pains arrive: a sharp one on thinly myelinated A-delta fibers, then a burning one on bare C fibers. Rubbing the toe helps because A-beta touch input closes the gate.
+~ W:Group_A_nerve_fiber W:Group_C_nerve_fiber W:Nociceptor W:Pulpitis W:Thermoreceptor O:introduction-behavioral-neuroscience/9-1-somatosensory-receptors O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system W:Alpha_motor_neuron
+
+@tw7_meninges | anat path | neuro.normal | H
+Dura mater: Falx cerebri | Walls of venous sinuses | Middle meningeal artery supply | Pachymeninx
+Arachnoid mater: Cells that form meningiomas | Villi that take up CSF | Spider-web strands | Roof of subarachnoid space
+Pia mater: Follows gyri and sulci | Denticulate ligaments | Filum terminale | Adheres to the spinal cord
+Epidural space of the spine: Fat and a vein plexus | Pain relief during labor | Lies outside the dural sac | Pus along vertebral column
+> A meningioma is stuck to the dura but grows from arachnoid cap cells. In the skull the dura is attached to bone; along the spine a real epidural space separates them.
+~ W:Meninges M:D004388 W:Dural_venous_sinuses W:Middle_meningeal_artery D:3565 W:Meningioma M:D001099 W:Denticulate_ligaments W:Neuromere W:Internal_vertebral_venous_plexuses W:Epidural_administration W:Epidural_abscess O:anatomy-and-physiology-2e/13-3-circulation-and-the-central-nervous-system
+
+@tw7_wiring | anat | neuro.normal | H
+Links the left and right brain: Corpus callosum | Anterior commissure | Hippocampal commissure | Habenular commissure
+Joins cortex to cortex on one side: Arcuate fasciculus | Cingulum | Short association fibers | Uncinate fasciculus
+Carries fibers to or from the cortex: Internal capsule | Corona radiata | Corticospinal tract | Optic radiation
+Climbs up from the spinal cord: Fasciculus gracilis | Fasciculus cuneatus | Spinothalamic tract | Dorsal spinocerebellar tract
+> Fasciculus just means bundle. The arcuate fasciculus stays in one hemisphere and links the language areas, so cutting it causes conduction aphasia; the gracile fasciculus climbs the cord.
+~ W:Commissure W:Nerve_tract M:D018886 W:Wernicke's_area W:Upper_motor_neuron_lesion W:Motor_system W:Disconnection_syndrome W:Visual_pathway_lesions O:anatomy-and-physiology-2e/14-2-central-processing W:Spinal_cord W:Brainstem
+
+@tw7_vesicle | biochem physio | neuro.normal | H
+Loads transmitter into vesicles: VMAT2 | VGLUT1 | VAChT | VGAT
+Helps the vesicle fuse and empty: Synaptobrevin | Syntaxin | SNAP-25 | Synaptotagmin
+Carries transmitter back into cells: SERT | DAT | NET | GAT1
+Breaks transmitter down: Acetylcholinesterase | Monoamine oxidase | COMT | GABA transaminase
+> In these short names a V stands for vesicular: VMAT2 fills the vesicle, and tetrabenazine blocks it. Cocaine blocks DAT, NET and SERT on the cell membrane instead.
+~ W:Neurotransmitter_transporter W:Vesicular_monoamine_transporter_2 W:Vesicular_monoamine_transporter M:D050598 W:SNARE_(protein) W:SNAP25 M:D050863 W:Acetylcholinesterase W:Monoamine_oxidase W:Catechol-O-methyltransferase M:D000612 W:Tetrabenazine N:C80153
+
+@tw7_face | anat | neuro.normal | H
+Ophthalmic nerve (V1): Tip of the nose | Cornea | Forehead | Upper eyelid
+Maxillary nerve (V2): Upper lip | Upper teeth | Lower eyelid | Hard palate
+Mandibular nerve (V3): Chin | Lower teeth | Lower lip | Touch on front of tongue
+Nerves from C2 and C3: Back of the scalp | Skin over the parotid gland | Skin behind the ear | Front of the neck
+> The eyelids are split: upper lid V1, lower lid V2. The tip of the nose is also V1, so shingles there warns of trouble in the eye. The skin over the parotid gets its feeling from the neck, not the trigeminal nerve.
+~ W:Ophthalmic_nerve W:Trigeminal_nerve W:Hutchinson's_sign W:Eyelid W:Greater_palatine_nerve W:Mandibular_nerve W:Inferior_alveolar_nerve W:Lingual_nerve W:Great_auricular_nerve W:Greater_occipital_nerve W:Lesser_occipital_nerve W:Transverse_cervical_nerve
+
+@tw7_medulla | anat physio | neuro.normal | H
+Nucleus ambiguus: Levator veli palatini | Stylopharyngeus | Dysphonia if damaged | Cardioinhibitory neurons
+Solitary nucleus: Taste | Baroreceptor signals | Carotid body signals | Stretch of the lungs
+Spinal trigeminal nucleus: Facial pain | Facial temperature | Reaches into cervical cord | Dental pain
+Dorsal motor nucleus of vagus: Cephalic phase stomach acid | Smooth muscle of esophagus | Early Lewy pathology | Gut gland secretion
+> All four of these nuclei handle vagal fibers. Ambiguus moves the throat and slows the heart, the dorsal motor nucleus runs the gut, and the solitary nucleus only listens.
+~ W:Nucleus_ambiguus N:C12835 W:Levator_veli_palatini W:Solitary_nucleus W:Spinal_trigeminal_nucleus W:Trigeminal_nerve_nuclei W:Dorsal_nucleus_of_vagus_nerve W:Esophagus W:Braak_staging W:Phases_of_digestion
+
+@tw7_barrier | physio pharm | neuro.normal | H
+Diffuses freely into the brain: Oxygen | Carbon dioxide | Ethanol | Heroin
+Needs a carrier to enter the brain: Glucose | Levodopa | Ketone bodies | Phenylalanine
+Is kept out of the brain: Carbidopa | Neostigmine | Glycopyrrolate | Dopamine in the blood
+Part of the barrier itself: Claudin-5 | Pericyte | Astrocyte end-feet | Capillary basement membrane
+> Levodopa rides an amino acid carrier into the brain, but dopamine cannot enter. Carbidopa stays outside too, so it spares levodopa without blocking its use in the brain.
+~ W:Blood–brain_barrier W:Alcohol_(drug) W:Heroin M:D051272 O:pharmacology/11-2-anti-parkinsonian-drugs W:Ketogenesis W:Phenylalanine N:C611 W:Carbidopa W:Neostigmine W:Glycopyrronium_bromide
+
+@tw7_hypothal | physio | neuro.normal | H
+Keeps you awake: Orexin | Histamine | Locus coeruleus firing | Block of adenosine receptors
+Brings on sleep: Adenosine | Ventrolateral preoptic nucleus | Block of orexin receptors | Block of brain H1 receptors
+Makes or holds on to body heat: Shivering | Prostaglandin E2 | Brown fat | Skin vasoconstriction
+Brings body temperature down: Sweating | Skin vasodilation | Block of cyclooxygenase | Warm-sensitive neurons
+> Orexin and histamine keep the brain awake, so blocking either one brings sleep. Caffeine works the other way: it blocks adenosine, the signal of tiredness.
+~ W:Orexin W:Histamine W:Sleep_onset W:Caffeine_dependence W:Suvorexant W:Hydroxyzine W:Thermoregulation W:Fever W:Hyperthermia W:Skin_temperature W:Sudomotor W:Prostaglandin_antagonist O:anatomy-and-physiology-2e/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages
+
+@tw7_stages | physio | neuro.normal | H
+Stage N1: Theta waves replace alpha | Hypnic jerks | Sleeper believes he was awake | Slow eye movements
+Stage N2: Sleep spindles | K-complexes | Largest share of the night | Thalamic reticular bursts
+Stage N3: Delta waves | Sleepwalking | Peak growth hormone | Bedwetting
+REM sleep: Muscle atonia | Penile erection | Vivid dreams | Longest at end of the night
+> Sleepwalkers walk in N3, when muscles still have tone. In REM the muscles are limp, so a person who acts out a dream has lost that brake.
+~ W:Non-rapid_eye_movement_sleep W:Neuroscience_of_sleep W:K-complex W:Sleep_spindle W:Slow-wave_sleep W:Rapid_eye_movement_sleep W:Sleepwalking O:introduction-behavioral-neuroscience/15-3-regulation-of-sleep O:psychology-2e/4-3-stages-of-sleep
+
+@tw7_levels | anat physio | neuro.normal | H
+Depends on C3, C4 and C5: Phrenic nerve | Contraction of the diaphragm | Spontaneous breathing | Subphrenic abscess pain
+Depends on T1 to L2: White rami communicantes | Sympathetic outflow | Adrenal medulla supply | Intermediolateral column
+Depends on L2, L3 and L4: Knee jerk | Adductors of the thigh | Extension of the knee | Femoral nerve
+Depends on S2, S3 and S4: Pudendal nerve | Emptying of the bladder | Pelvic splanchnic nerves | External anal sphincter
+> Not every splanchnic nerve is sympathetic. The pelvic splanchnic nerves carry parasympathetic fibers from S2 to S4 that empty the bladder.
+~ W:Phrenic_nerve W:Peripheral_nervous_system W:White_ramus_communicans W:Ramus_communicans W:Autonomic_dysreflexia W:Reflex M:D009776 W:Femoral_nerve W:Pelvic_splanchnic_nerves W:Pudendal_nerve M:D060525
+
+@tw7_brainbugs | micro path | neuro.infect | H
+Naegleria meningoencephalitis: Warm fresh water | Crosses the cribriform plate | Amphotericin B | Death within two weeks
+Neurocysticercosis: Pork tapeworm eggs | Common cause of seizures | Scolex within a cyst | Albendazole
+Brain abscess: Spread from a sinus infection | Dental infection as a source | Congenital heart disease | Anaerobes and streptococci
+Tuberculous meningitis: Rupture of a Rich focus | Ziehl-Neelsen stain | Subacute cranial neuropathies | Isoniazid for months
+> Eating undercooked pork gives an intestinal tapeworm. Cysts in the brain come from swallowing the eggs, which leave a tapeworm carrier in the feces.
+~ W:Naegleriasis W:Naegleria_fowleri W:Neurocysticercosis W:Taeniasis W:Taenia_solium W:Cysticercus W:Brain_abscess M:D001922 W:Rich_focus W:Meningitis M:D014390 W:Tuberculosis_management
+
+@tw7_paralysis | micro path | neuro.infect | H
+Botulism: Honey given to an infant | Weakness moves downward | Home-canned food | Dry mouth, blurred vision
+Tetanus: Lockjaw | Arched back in spasm | Unhealed umbilical stump | Loss of glycine release
+Polio: Anterior horn cell infection | Fecal-oral spread | Weakness decades later | Inactivated virus vaccine
+Tick paralysis: Starts in the legs and ascends | Toxin from salivary glands | Resolves after a removal | Begins days after a blood meal
+> Follow the direction of the weakness: botulism starts at the cranial nerves and moves down, tick paralysis starts in the legs and climbs. Tetanus gives the opposite picture, stiffness and spasm.
+~ W:Botulism W:Clostridium_botulinum W:Tetanus W:Tetanospasmin W:Neonatal_tetanus W:Polio W:Post-polio_syndrome W:Polio_vaccine W:Tick_paralysis
+
+@tw7_immune | immuno path | neuro.infect | H
+Anti-NMDA receptor encephalitis: Ovarian teratoma | Woman under 45 with psychosis | Antibody to GluN1 subunit | Catatonia
+Neuromyelitis optica: Water channel antibody | Blindness and paralysis | Vomiting and hiccups | Long lesion in the cord
+Acute disseminated encephalomyelitis: Child with fever, then coma | Usually a single attack | May follow a vaccination | Many white matter lesions
+Sydenham chorea: Weeks after strep throat | Jerking of the face and hands | Major Jones criterion | Milkmaid sign
+> Two of these follow a childhood infection. Strep and restless, jerky movements suggest Sydenham chorea; fever, drowsiness and scattered loss of myelin suggest acute disseminated encephalomyelitis.
+~ W:Anti-NMDA_receptor_encephalitis N:C94853 W:Neuromyelitis_optica_spectrum_disorder M:D009471 W:Acute_disseminated_encephalomyelitis W:Sydenham's_chorea W:Rheumatic_fever
+
+@tw7_cnsvirus | micro path | neuro.infect | H
+Subacute sclerosing panencephalitis: Begins years after a rash | Periodic complexes on EEG | Myoclonic seizures | Measles antibodies in the CSF
+Mumps: Painful testis | Swollen parotid glands | High amylase | Deafness in one ear
+West Nile virus: Infected birds | Mosquito bite | Flaccid paralysis | Older age raises the risk
+HIV-associated dementia: Low CD4 count | Infected microglia | Slowness of hand movements | Delayed by HAART
+> West Nile virus can injure motor neurons and look just like polio: a limp, weak limb with normal feeling. Measles can hide in the brain and kill years after the rash has gone.
+~ W:Subacute_sclerosing_panencephalitis W:Mumps W:West_Nile_fever W:HIV-associated_neurocognitive_disorder M:D015526

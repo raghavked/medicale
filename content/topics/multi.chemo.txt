@@ -1,0 +1,90 @@
+Methotrexate {mtx, amethopterin, trexall} | drug | pharm biochem | H | msk.drugs imm.drugs ob.drugs | -
+Cyclophosphamide {cytoxan} | drug | pharm | H | imm.drugs | -
+Doxorubicin {adriamycin, hydroxydaunorubicin} | drug | pharm | H | - | -
+Cisplatin {cis-platinum, platinol, cddp} | drug | pharm | H | - | -
+Vincristine {oncovin, leurocristine} | drug | pharm | H | - | -
+Fluorouracil {5-fu, 5-fluorouracil, adrucil} | drug | pharm biochem | H | skin.tumor gi.tumor | -
+Paclitaxel {taxol} | drug | pharm | H | - | -
+Bleomycin {blenoxane} | drug | pharm | H | - | -
+Imatinib {gleevec, imatinib mesylate} | drug | pharm | H | heme.tumor gi.tumor | -
+Mercaptopurine {6-mp, 6-mercaptopurine, purinethol} | drug | pharm biochem | H | imm.drugs gi.drugs | -
+Trastuzumab {herceptin, anti-her2 antibody} | drug | pharm immuno | H | female.breast | -
+Leucovorin {folinic acid, calcium folinate, leucovorin calcium} | drug | pharm biochem | H | - | -
+Mesna {mesnex} | drug | pharm | H | renal.drugs | -
+Etoposide {vp-16, vepesid} | drug | pharm | H | male.tumor | -
+Cytarabine {ara-c, cytosine arabinoside, arabinofuranosyl cytidine} | drug | pharm biochem | H | heme.tumor | -
+All-trans retinoic acid {tretinoin, atra, retin-a} | drug | pharm | H | heme.tumor skin.gland | -
+Bevacizumab {avastin, anti-vegf antibody} | drug | pharm immuno | H | neuro.eye | -
+Pembrolizumab {keytruda} | drug | pharm immuno | H | - | -
+Ipilimumab {yervoy, anti-ctla-4 antibody} | drug | pharm immuno | H | skin.tumor | -
+Dexrazoxane {zinecard} | drug | pharm | H | cardio.muscle | -
+Irinotecan {cpt-11, camptosar} | drug | pharm | H | gi.tumor | -
+Vinblastine {velban, vincaleukoblastine} | drug | pharm | H | - | -
+Cetuximab {erbitux, anti-egfr antibody} | drug | pharm immuno | H | gi.tumor | -
+Erlotinib {tarceva} | drug | pharm | H | pulm.tumor | -
+Busulfan {myleran} | drug | pharm | H | - | -
+Vemurafenib {zelboraf} | drug | pharm | H | skin.tumor | -
+Bortezomib {velcade} | drug | pharm | H | heme.tumor | -
+Nivolumab {opdivo} | drug | pharm immuno | H | - | -
+Carmustine {bcnu, gliadel, bicnu} | drug | pharm | H | neuro.tumor | -
+Temozolomide {temodar} | drug | pharm | H | neuro.tumor | -
+Gemcitabine {gemzar} | drug | pharm biochem | H | gi.tumor | -
+Ifosfamide {ifex} | drug | pharm | H | - | -
+Oxaliplatin {eloxatin} | drug | pharm | H | gi.tumor | -
+Carboplatin {paraplatin} | drug | pharm | H | - | -
+Dactinomycin {actinomycin d, cosmegen} | drug | pharm | H | - | -
+Daunorubicin {daunomycin, rubidomycin, cerubidine} | drug | pharm | H | heme.tumor | -
+Asparaginase {l-asparaginase, elspar, pegaspargase} | drug | pharm biochem | H | heme.tumor | -
+Cladribine {2-cda, 2-chlorodeoxyadenosine, leustatin} | drug | pharm biochem | H | heme.tumor | -
+Topotecan {hycamtin} | drug | pharm | H | - | -
+Docetaxel {taxotere} | drug | pharm | H | - | -
+Capecitabine {xeloda} | drug | pharm biochem | H | gi.tumor | -
+Lenalidomide {revlimid} | drug | pharm immuno | H | heme.tumor | -
+Ibrutinib {imbruvica} | drug | pharm | H | heme.tumor | -
+Ruxolitinib {jakafi} | drug | pharm | H | heme.tumor | -
+Venetoclax {venclexta} | drug | pharm | H | heme.tumor | -
+Olaparib {lynparza} | drug | pharm gen | H | female.breast female.tumor | -
+Palbociclib {ibrance} | drug | pharm | H | female.breast | -
+Sunitinib {sutent} | drug | pharm | H | renal.tumor | -
+Arsenic trioxide {trisenox} | drug | pharm | H | heme.tumor | -
+Amifostine {ethyol} | drug | pharm | H | - | -
+Procarbazine {matulane, natulan} | drug | pharm | H | - | -
+CAR T-cell therapy {car t, car t cells, car-t, chimeric antigen receptor t cells, chimeric antigen receptor t-cell therapy} | drug | immuno pharm | H | heme.tumor | W:CAR_T_cell N:C137999
+Anthracycline cardiotoxicity {doxorubicin cardiomyopathy, anthracycline cardiomyopathy, doxorubicin cardiotoxicity} | dx | pharm path | H | cardio.muscle | W:Doxorubicin M:D018943 W:Cardiotoxicity W:Dexrazoxane
+Everolimus {afinitor, zortress} | drug | pharm | L | imm.drugs | -
+Fludarabine {fludara} | drug | pharm | L | heme.tumor | -
+Pemetrexed {alimta} | drug | pharm biochem | L | pulm.tumor | -
+Melphalan {alkeran, phenylalanine mustard} | drug | pharm | L | heme.tumor | -
+Mitomycin {mitomycin c, mutamycin} | drug | pharm | L | - | -
+Azacitidine {5-azacytidine, vidaza, azacytidine} | drug | pharm gen | L | heme.tumor | -
+Decitabine {dacogen, 5-aza-2'-deoxycytidine} | drug | pharm gen | L | heme.tumor heme.anemia | -
+Sorafenib {nexavar} | drug | pharm | L | renal.tumor gi.tumor | -
+Dasatinib {sprycel} | drug | pharm | L | heme.tumor | -
+Osimertinib {tagrisso} | drug | pharm | L | pulm.tumor | -
+Crizotinib {xalkori} | drug | pharm | L | pulm.tumor | -
+Alectinib {alecensa} | drug | pharm | L | pulm.tumor | -
+Lapatinib {tykerb} | drug | pharm | L | female.breast | -
+Dabrafenib {tafinlar} | drug | pharm | L | skin.tumor | -
+Trametinib {mekinist} | drug | pharm | L | skin.tumor | -
+Atezolizumab {tecentriq, anti-pd-l1 antibody} | drug | pharm immuno | L | pulm.tumor | -
+Daratumumab {darzalex, anti-cd38 antibody} | drug | pharm immuno | L | heme.tumor | -
+Brentuximab vedotin {adcetris, brentuximab} | drug | pharm immuno | L | heme.tumor | -
+Trastuzumab emtansine {t-dm1, ado-trastuzumab emtansine, kadcyla} | drug | pharm immuno | L | female.breast | -
+Blinatumomab {blincyto} | drug | pharm immuno | L | heme.tumor | -
+Gemtuzumab ozogamicin {mylotarg, gemtuzumab} | drug | pharm immuno | L | heme.tumor | -
+Dinutuximab {unituxin, anti-gd2 antibody} | drug | pharm immuno | L | endo.adrenal | -
+Vismodegib {erivedge} | drug | pharm | L | skin.tumor | -
+Mitotane {lysodren, o,p'-ddd} | drug | pharm | L | endo.adrenal | -
+Lomustine {ccnu, gleostine} | drug | pharm | L | neuro.tumor | -
+Streptozocin {streptozotocin, zanosar} | drug | pharm | L | gi.tumor endo.sugar | -
+Chlorambucil {leukeran} | drug | pharm | L | - | -
+Mechlorethamine {nitrogen mustard, mustine, chlormethine, mustargen} | drug | pharm | L | - | -
+Dacarbazine {dtic} | drug | pharm | L | - | -
+Mitoxantrone {novantrone} | drug | pharm | L | neuro.drugs | -
+Vorinostat {zolinza, saha, suberoylanilide hydroxamic acid} | drug | pharm gen | L | skin.tumor | -
+Thioguanine {6-thioguanine, 6-tg, tioguanine} | drug | pharm biochem | L | heme.tumor | -
+Differentiation syndrome {retinoic acid syndrome} | dx | path pharm | L | heme.tumor | N:C78597
+P-glycoprotein {mdr1, abcb1, multidrug resistance protein 1, p-gp} | mol | pharm biochem | L | multi.pharm multi.cancer | M:D020168 N:C17967 W:Antineoplastic_resistance W:Laniquidar
+Acrolein {2-propenal, acrylaldehyde} | mol | pharm biochem | L | renal.infect | -
+Fractional kill {log-kill hypothesis, log kill, log-kill, fractional cell kill} | idea | pharm | L | multi.pharm multi.cancer | W:Chemotherapy
+DPD deficiency {dihydropyrimidine dehydrogenase deficiency, dpyd deficiency} | dx | pharm gen | L | multi.pharm multi.genetic | -

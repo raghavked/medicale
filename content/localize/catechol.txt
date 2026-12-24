@@ -1,0 +1,242 @@
+%map catechol | Phenylalanine to epinephrine and its breakdown | Step on the path | What it is | Helper it needs | Works mostly in
+%levels Phenylalanine becomes tyrosine | Tyrosine | Tyrosine leaves the path | Tyrosine becomes DOPA | DOPA becomes dopamine | Dopamine | Packed into vesicles | Dopamine becomes norepinephrine | Norepinephrine | Norepinephrine becomes epinephrine | Epinephrine | Taken back into the nerve | Broken down by MAO or COMT | Breakdown products
+%site phe | Phenylalanine {l-phenylalanine, phe} | 1 | Amino acid or amine | Not a listed one | Liver
+%site pah | Phenylalanine hydroxylase {pah} | 1 | Enzyme | Tetrahydrobiopterin | Liver
+%site bh4 | Tetrahydrobiopterin {bh4, sapropterin} | 1 | Cofactor | Not a listed one | Several tissues
+%site dhpr | Dihydropteridine reductase {dhpr, qdpr, dihydrobiopterin reductase} | 1 | Enzyme | Not a listed one | Several tissues
+%site tyr | Tyrosine {l-tyrosine} | 2 | Amino acid or amine | Not a listed one | Several tissues
+%site tyrase | Tyrosinase | 3 | Enzyme | Not a listed one | Skin and eye
+%site hgd | Homogentisate oxidase {homogentisate 1,2-dioxygenase, homogentisic acid oxidase, homogentisate dioxygenase, homogentisic acid dioxygenase, hgd} | 3 | Enzyme | Not a listed one | Liver
+%site th | Tyrosine hydroxylase {tyrosine 3-monooxygenase} | 4 | Enzyme | Tetrahydrobiopterin | Nerves and adrenal medulla
+%site dopa | DOPA {l-dopa, levodopa, dihydroxyphenylalanine} | 5 | Amino acid or amine | Not a listed one | Nerves and adrenal medulla
+%site aadc | DOPA decarboxylase {aromatic l-amino acid decarboxylase, aadc, ddc, aromatic amino acid decarboxylase, l-dopa decarboxylase} | 5 | Enzyme | Vitamin B6 | Several tissues
+%site da | Dopamine | 6 | Amino acid or amine | Not a listed one | Nerves and adrenal medulla
+%site vmat | VMAT {vesicular monoamine transporter, vmat2, vmat1, vesicular monoamine transporter 2} | 7 | Transporter | Not a listed one | Nerves and adrenal medulla
+%site dbh | Dopamine beta-hydroxylase {dbh, dopamine β-hydroxylase, dopamine hydroxylase} | 8 | Enzyme | Vitamin C | Nerves and adrenal medulla
+%site ne | Norepinephrine {noradrenaline} | 9 | Amino acid or amine | Not a listed one | Nerves and adrenal medulla
+%site pnmt | PNMT {phenylethanolamine n-methyltransferase, phenylethanolamine-n-methyltransferase} | 10 | Enzyme | S-adenosylmethionine | Adrenal medulla
+%site epi | Epinephrine {adrenaline} | 11 | Amino acid or amine | Not a listed one | Adrenal medulla
+%site net | Norepinephrine transporter {net, noradrenaline transporter, slc6a2, norepinephrine reuptake transporter} | 12 | Transporter | Not a listed one | Nerves and adrenal medulla
+%site dat | Dopamine transporter {dat, slc6a3, dopamine reuptake transporter} | 12 | Transporter | Not a listed one | Nerves
+%site maoa | MAO-A {monoamine oxidase a, maoa, mao a} | 13 | Enzyme | Not a listed one | Several tissues
+%site maob | MAO-B {monoamine oxidase b, maob, mao b} | 13 | Enzyme | Not a listed one | Several tissues
+%site comt | COMT {catechol-o-methyltransferase, catechol o-methyltransferase} | 13 | Enzyme | S-adenosylmethionine | Several tissues
+%site mn | Metanephrines {metanephrine, normetanephrine, free metanephrines} | 14 | Breakdown product | Not a listed one | Blood and urine
+%site hva | Homovanillic acid {hva} | 14 | Breakdown product | Not a listed one | Blood and urine
+%site vma | Vanillylmandelic acid {vma} | 14 | Breakdown product | Not a listed one | Blood and urine
+
+@l_cat_matpku | gen path | ob.prenatal | H | phe
+A newborn has a small head, low birth weight and a heart defect.
+His mother drank no alcohol and had no infection while pregnant.
+She followed a special diet as a child but gave it up at 18.
+All through pregnancy she drank soda sweetened with aspartame.
+Find the amino acid that crossed the placenta in toxic amounts.
+> Maternal PKU harms a fetus that does not have PKU itself. The mother needs a strict diet before she conceives.
+~ M:D017042 W:Phenylketonuria M:D001218 W:Phenylalanine
+
+@l_cat_pku | gen biochem | multi.biochem | H | pah
+A 2-year-old boy, never screened at birth, does not speak and has seizures.
+His hair and skin are much lighter than those of his parents.
+His mother says that his clothes and urine have a musty smell.
+Prolactin is normal, so his brain still makes dopamine.
+Find the liver enzyme that is missing; the cofactor it works with is fine.
+> Classic PKU spares the cofactor, so dopamine and prolactin stay normal. Early diet prevents the brain damage.
+~ W:Phenylketonuria W:Phenylalanine_hydroxylase
+
+@l_cat_drd | gen biochem | neuro.degen | L | bh4
+A 7-year-old girl walks well in the morning but on tiptoe by evening.
+Her legs grow stiff through the day and loosen after sleep.
+She was thought to have cerebral palsy until a little levodopa made her walk normally.
+The gene at fault makes GTP cyclohydrolase 1.
+Find the cofactor that her brain is short of; three amino acid hydroxylases depend on it.
+> The faulty enzyme starts the making of BH4. Without BH4, tyrosine hydroxylase stalls and dopamine falls as the day goes on.
+~ W:Dopamine-responsive_dystonia N:C201641 N:C141442 W:Tetrahydrobiopterin
+
+@l_cat_dhpr | gen biochem | multi.biochem | H | dhpr
+A baby fails the heel-prick test for PKU and starts the special diet at once.
+Blood levels come down, yet at 8 months he is floppy and has seizures.
+Prolactin is high, and spinal fluid shows too little dopamine and serotonin.
+The enzyme that turns phenylalanine into tyrosine is intact, and so is the making of its cofactor.
+Find the enzyme that should restore the used cofactor with NADH.
+> When BH4 is not recycled, diet alone fails, because the brain also needs BH4 to make dopamine and serotonin.
+~ W:Dihydropteridine_reductase_deficiency N:C138173 W:Phenylketonuria W:6,7-dihydropteridine_reductase W:Tetrahydrobiopterin
+
+@l_cat_tyr | nutr biochem | multi.nutrition | H | tyr
+Healthy adults can leave this amino acid out of their food without harm.
+A 5-year-old girl with PKU cannot, so her formula has extra of it.
+Her body needs it for thyroid hormone, for melanin and for the catecholamines.
+It comes from the diet or from one step that her liver lacks.
+Find the amino acid that has become essential for her.
+> In PKU, tyrosine becomes essential, because the only way to make it is blocked.
+~ N:C915 W:Phenylketonuria W:Tyrosine W:Aromatic_amino_acid
+
+@l_cat_albino | gen path | skin.normal | H | tyrase
+A 3-month-old girl has white hair, very pale skin and light eyes.
+Her eyes swing from side to side, and bright light bothers her.
+Both parents have dark hair and brown eyes.
+A skin sample shows a normal number of melanocytes.
+Find the copper enzyme that those cells lack, so that they make no melanin.
+> Albinism type 1: the pigment cells are there, but the first step from tyrosine to melanin fails. In vitiligo the cells are gone.
+~ W:Oculocutaneous_albinism_type_I W:Tyrosinase W:Albinism_in_humans W:Vitiligo
+
+@l_cat_alkap | gen path | multi.biochem | H | hgd
+A 46-year-old man has worn-out hips, knees and spine for his age.
+He has a murmur from a stiff aortic valve.
+The whites of his eyes and the cartilage of his ears look blue-black.
+His urine turns black when it stands in the open air.
+Find the enzyme that should open the ring of the acid that stains his cartilage.
+> Alkaptonuria: homogentisic acid builds up, darkens in air and settles in cartilage and heart valves.
+~ W:Alkaptonuria N:C84547 W:Homogentisate_1,2-dioxygenase W:Ochronosis
+
+@l_cat_metyr | pharm | endo.adrenal | H | th
+A 41-year-old woman has spells of headache, sweating and a pounding heart.
+A tumor in her adrenal gland cannot be removed safely yet.
+Besides an alpha blocker, she takes a drug that cuts the making of all three catecholamines.
+Too much dopamine, norepinephrine or epinephrine puts a natural brake on the same enzyme.
+Metyrosine blocks it: find the rate-limiting enzyme of the path.
+> Tyrosine hydroxylase sets the pace, so blocking it lowers dopamine, norepinephrine and epinephrine together.
+~ W:Metirosine N:C998 W:Tyrosine_hydroxylase W:Pheochromocytoma
+
+@l_cat_ldopa | pharm physio | neuro.drugs | H | dopa
+A 67-year-old man moves slowly, shuffles and has a tremor at rest.
+What his brain lacks is not given to him directly, because it cannot get in from the blood.
+He takes the step before it, which can cross the blood-brain barrier.
+This molecule also skips the rate-limiting step of the path.
+After some years he moves too much at his peak level and freezes as it wears off.
+> Levodopa crosses the blood-brain barrier and is turned into dopamine inside the brain.
+~ W:L-DOPA N:C611 W:Carbidopa W:Parkinson's_disease W:Carbidopa/levodopa
+
+@l_cat_carbi | pharm biochem | neuro.drugs | H | aadc
+A 70-year-old woman with Parkinson disease vomits after each dose of her first drug.
+Most of the dose is changed in the gut and blood before it reaches the brain.
+A second drug is added, one that cannot enter the brain.
+The nausea stops, and a smaller dose of the first drug is enough.
+Find the vitamin B6-dependent enzyme that carbidopa blocks.
+> Carbidopa blocks the enzyme only outside the brain: less nausea from dopamine in the blood, more levodopa for the brain.
+~ W:Carbidopa W:Carbidopa/levodopa W:Aromatic_L-amino_acid_decarboxylase W:L-DOPA
+
+@l_cat_prl | physio pharm | endo.pituitary | H | da
+A 29-year-old woman has had no period for five months, and milk leaks from her breasts.
+Her pregnancy test is negative.
+A month before this began, she started metoclopramide for a slow stomach.
+Prolactin is high, but her pituitary looks normal on MRI.
+Find the messenger from the hypothalamus that the drug keeps from its D2 receptor.
+> Dopamine holds prolactin back all the time. D2 blockers or a cut pituitary stalk take the brake off.
+~ W:Hyperprolactinaemia W:Dopamine W:Galactagogue W:Metoclopramide
+
+@l_cat_hunt | pharm | neuro.degen | H | vmat
+A 43-year-old man has quick, dance-like movements that he cannot stop.
+His father had the same illness and died at 55.
+A drug calms the movements, but he must be watched for depression.
+Reserpine, an old drug for high blood pressure, hits the same target for good.
+Under the drug, monoamines stay in the cytoplasm and are broken down there. Find the target.
+> Tetrabenazine and reserpine keep monoamines out of vesicles, so nerves release less. Tetrabenazine carries a warning for depression and suicidal thoughts.
+~ W:Tetrabenazine W:Reserpine W:Vesicular_monoamine_transporter W:Huntington's_disease
+
+@l_cat_dbh | gen physio | multi.biochem | L | dbh
+A 20-year-old woman has fainted on standing up for as long as she can remember.
+Her eyelids droop and her nose is always stuffy.
+When she stands, her blood pressure falls to 70/40 mm Hg.
+Norepinephrine and epinephrine cannot be found in her blood, but their parent amine is very high.
+Find the missing enzyme, which sits inside vesicles and needs vitamin C and copper.
+> Without this step the nerves release dopamine instead of norepinephrine, and vessels do not tighten on standing.
+~ H:ORPHA:230 D:0090145 W:Dopamine_beta_hydroxylase_deficiency W:Dopamine_beta-hydroxylase W:Catecholamine
+
+@l_cat_sepsis | pharm physio | multi.shock | H | ne
+A 73-year-old man with pneumonia is confused, and his skin is warm and flushed.
+His blood pressure is 74/38 mm Hg, and 3 liters of fluid have not helped.
+The first-choice infusion raises his pressure mostly by squeezing vessels.
+Dopamine was once a common choice here, but now only a few patients get it.
+The chosen molecule is also the main messenger of the sympathetic nerves. Find it.
+> Norepinephrine is the first vasopressor in septic shock when fluid is not enough. It tightens the widened vessels.
+~ W:Norepinephrine W:Septic_shock
+
+@l_cat_pnmt | physio biochem | endo.adrenal | H | pnmt
+A rat without a pituitary gland has a normal-looking adrenal medulla.
+Its medulla still makes norepinephrine.
+Yet it makes far less epinephrine than normal.
+Cortisol-like hormone, given in the high amounts that normally drain from the cortex, repairs this.
+Find the enzyme that the hormone turns on; it adds a methyl group from SAM.
+> Blood from the cortex carries cortisol to the medulla and induces the last enzyme of the path.
+~ W:Adrenaline W:Phenylethanolamine_N-methyltransferase W:Catecholamine
+
+@l_cat_anaph | immuno pharm | imm.react | H | epi
+A 26-year-old man eats a cookie with peanuts at a party.
+Within ten minutes he has hives, a hoarse voice and a wheeze.
+His blood pressure is 78/40 mm Hg.
+A friend presses a pen-like injector into his thigh.
+Find the hormone inside; it opens the airways and tightens the vessels.
+> Epinephrine acts on both alpha and beta receptors, which is why it helps pressure and airway at once.
+~ W:Anaphylaxis W:Adrenaline W:Epinephrine_autoinjector
+
+@l_cat_horner | pharm physio | neuro.eye | L | net
+A 59-year-old smoker has a small left pupil and a drooping left eyelid.
+The left side of his face stays dry when he sweats.
+A drop of cocaine goes into each eye.
+The right pupil widens, but the left one does not.
+Find the protein that the drug blocked in the healthy eye, so that the released signal stayed in the gap.
+> Cocaine widens a pupil only if nerves release norepinephrine for it to trap. In Horner syndrome there is little to trap.
+~ W:Horner's_syndrome W:Norepinephrine_transporter N:C80153
+
+@l_cat_mptp | pharm path | psych.substance | L | dat
+A 28-year-old man injects a home-made opioid sold as a kind of meperidine.
+Within days he is stiff, slow and hardly able to speak.
+Levodopa helps, but the damage does not go away.
+A by-product in the drug was turned into a poison by glial cells in his brain.
+The poison enters only certain nerve cells, through the carrier that normally takes back their signal.
+> MPTP becomes MPP+, which rides the dopamine transporter into neurons of the substantia nigra and kills them.
+~ W:MPTP W:MPP+ W:Dopamine_transporter
+
+@l_cat_cheese | pharm | psych.drugs | H | maoa
+A 52-year-old man takes phenelzine because other antidepressants did not help.
+At a party he eats aged cheese and salami.
+Half an hour later he has a pounding headache, and his blood pressure is 220/125 mm Hg.
+Tyramine from the food was not broken down in his gut and liver.
+Find the form of the blocked enzyme that prefers serotonin and norepinephrine.
+> With this enzyme blocked, tyramine reaches the nerves and pushes out norepinephrine: a hypertensive crisis.
+~ W:Tyramine W:Phenelzine W:Monoamine_oxidase W:Monoamine_oxidase_A
+
+@l_cat_seleg | pharm | neuro.drugs | H | maob
+A 62-year-old woman has early Parkinson disease with a mild tremor in one hand.
+She starts selegiline, which makes the dopamine in her brain last longer.
+At this dose she can eat cheese without trouble.
+At a high dose the drug would lose its choosiness, and that would change.
+Find the enzyme it blocks, which sits on the outer membrane of mitochondria.
+> Selegiline and rasagiline spare the gut form of the enzyme at usual doses, so tyramine is still broken down.
+~ W:Selegiline W:Rasagiline W:Monoamine_oxidase W:Tyramine
+
+@l_cat_entac | pharm | neuro.drugs | H | comt
+A 71-year-old man has taken levodopa with carbidopa for eight years.
+Each dose now wears off an hour before the next one is due.
+A third drug makes every dose last longer.
+A close relative of this drug is used less, because it can destroy the liver.
+Find the enzyme that both block; it puts a methyl group on levodopa.
+> Entacapone works outside the brain. Tolcapone also works inside it but is toxic to the liver.
+~ W:Entacapone W:Tolcapone W:Catechol-O-methyltransferase
+
+@l_cat_pheo | path | endo.adrenal | H | mn
+A 36-year-old woman has bursts of headache, sweating and palpitations.
+Between the bursts her blood pressure is almost normal.
+A cousin had a thyroid cancer that makes calcitonin.
+Her doctor orders the blood test that best detects an adrenal medulla tumor.
+Find what it measures: the methylated products of epinephrine and norepinephrine.
+> The tumor methylates its own hormones all the time, so these products stay high even between attacks.
+~ W:Pheochromocytoma W:Metanephrines M:D008676 W:Catecholamine W:Multiple_endocrine_neoplasia_type_2
+
+@l_cat_neurob | path | multi.cancer | H | hva
+A 2-year-old boy has a firm belly mass that crosses the midline.
+He has dark rings around both eyes, limps and cries at night from bone pain.
+A biopsy shows small round blue cells, some of them in rosettes.
+The tumor makes catecholamines, and their breakdown products fill his urine.
+Find the acid that comes from dopamine without passing through norepinephrine.
+> Neuroblastoma raises HVA, from dopamine, and VMA, from norepinephrine and epinephrine, in the urine.
+~ W:Neuroblastoma W:Homovanillic_acid W:Dopamine W:Vanillylmandelic_acid
+
+@l_cat_vma | biochem path | multi.biochem | L | vma
+A volunteer gets a small dose of labeled norepinephrine into a vein.
+Within minutes most of it has been taken up and changed by enzymes.
+One enzyme adds a methyl group; another takes off the amine group.
+The next day much of the label is in his urine, and one acid is the main end product.
+Labeled epinephrine ends as the same acid, but labeled dopamine mostly does not.
+> VMA is the shared end product of norepinephrine and epinephrine; HVA is that of dopamine.
+~ W:Vanillylmandelic_acid W:Catecholamine W:Norepinephrine W:Homovanillic_acid

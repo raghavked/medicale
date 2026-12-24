@@ -1,0 +1,123 @@
+Macrophage {macrophages, histiocyte} | body | immuno histo | H | multi.immune | -
+Dendritic cell {dendritic cells, dc} | body | immuno histo | H | - | -
+Natural killer cell {nk cell, nk cells, natural killer cells} | body | immuno | H | - | -
+Helper T cell {t helper cell, helper t cells, cd4 t cell, cd4 cell, th cell} | body | immuno | H | imm.hiv | -
+Cytotoxic T cell {cytotoxic t cells, cd8 t cell, cd8 cell, killer t cell, ctl, cytotoxic t lymphocyte} | body | immuno | H | - | -
+Regulatory T cell {treg, tregs, regulatory t cells, suppressor t cell} | body | immuno | H | - | M:D050378
+Th1 cell {th1, th1 cells, type 1 helper t cell} | body | immuno | H | - | -
+Th2 cell {th2, th2 cells, type 2 helper t cell} | body | immuno | H | - | -
+Th17 cell {th17, th17 cells} | body | immuno | H | - | -
+B cell {b cells, b lymphocyte, b lymphocytes} | body | immuno | H | heme.normal | -
+Plasma cell {plasma cells, plasmacyte} | body | immuno histo | H | heme.normal | -
+Mast cell {mast cells, mastocyte} | body | immuno histo | H | imm.react | -
+Thymus {thymus gland, thymic gland} | body | immuno anat | H | dev.embryo | -
+Spleen {lien} | body | immuno anat | H | heme.normal | -
+Lymph node {lymph nodes, lymph gland} | body | immuno histo | H | heme.normal | -
+Germinal center {germinal centre, germinal centers, germinal center of lymph node} | body | immuno histo | H | - | -
+Paracortex {paracortex of lymph node, deep cortex, thymus-dependent zone} | body | immuno histo | L | - | W:Lymph_node W:Lymphatic_system N:C38336
+MHC class I {mhc 1, mhc i, class i mhc, hla class i, mhc class 1} | mol | immuno | H | - | -
+MHC class II {mhc 2, mhc ii, class ii mhc, hla class ii, mhc class 2} | mol | immuno | H | - | -
+IgG {immunoglobulin g, gamma globulin} | mol | immuno | H | ob.newborn | -
+IgM {immunoglobulin m} | mol | immuno | H | - | -
+IgA {immunoglobulin a, secretory iga} | mol | immuno | H | gi.normal | -
+IgE {immunoglobulin e} | mol | immuno | H | imm.react | -
+IgD {immunoglobulin d} | mol | immuno | L | - | -
+Fab region {fab, fab fragment, antigen-binding fragment, fragment antigen-binding} | mol | immuno | L | - | -
+Fc region {fc, fc fragment, fragment crystallizable, crystallizable fragment} | mol | immuno | H | - | M:D007141 N:C13247
+J chain {joining chain, immunoglobulin j chain, j chains} | mol | immuno | L | - | -
+Class switching {isotype switching, class switch recombination, class-switch recombination, immunoglobulin class switching, isotype switch} | idea | immuno | H | imm.deficiency | -
+Affinity maturation {antibody affinity maturation} | idea | immuno | H | - | -
+Somatic hypermutation {shm, hypermutation} | idea | immuno gen | L | - | -
+V(D)J recombination {vdj recombination, vdj rearrangement, v(d)j rearrangement, somatic recombination} | idea | immuno gen | H | imm.deficiency | -
+RAG recombinase {rag1, rag2, rag, recombination activating gene, rag-1, rag-2, recombination-activating gene} | mol | immuno gen | L | imm.deficiency | -
+Activation-induced deaminase {aid, activation-induced cytidine deaminase, aicda} | mol | immuno gen | L | imm.deficiency | -
+T cell receptor {tcr, t-cell receptor, t cell antigen receptor} | mol | immuno | H | - | -
+CD3 {cd3 complex, cd3 antigen, t3 complex} | mol | immuno | H | - | -
+CD4 {cd4 receptor, cd4 antigen} | mol | immuno | H | imm.hiv | -
+CD8 {cd8 receptor, cd8 antigen} | mol | immuno | H | - | -
+CD28 {cd28 antigen, cd28 receptor} | mol | immuno | H | - | M:D018106
+B7 {b7 protein, cd80, cd86, cd80/86, b7-1, b7-2} | mol | immuno | H | - | M:D060887 M:D018122 M:D051940
+CTLA-4 {ctla4, cd152, cytotoxic t-lymphocyte antigen 4} | mol | immuno | H | multi.chemo | M:D060908
+PD-1 {pd1, cd279, programmed cell death protein 1, programmed death 1} | mol | immuno | H | multi.chemo | -
+CD40 ligand {cd40l, cd154} | mol | immuno | H | imm.deficiency | -
+CD19 {cd19 antigen} | mol | immuno | L | heme.tumor | M:D018941 N:C38886
+CD20 {cd20 antigen, ms4a1} | mol | immuno | H | heme.tumor imm.drugs | M:D018951 N:C38896
+CD21 {complement receptor 2, cr2, cd21 receptor} | mol | immuno | H | multi.virus | M:D017464 N:C104979
+CD14 {cd14 antigen, lps coreceptor} | mol | immuno | L | - | N:C17488 N:C21290
+CD16 {fc gamma receptor iii, fcgriii, cd16 antigen} | mol | immuno | L | - | -
+CD56 {ncam, neural cell adhesion molecule, ncam1} | mol | immuno | L | - | -
+CD25 {il-2 receptor alpha, il2ra, interleukin-2 receptor alpha} | mol | immuno | L | - | M:D053645 N:C17073
+CD34 {cd34 antigen} | mol | immuno | L | heme.normal | M:D018952 N:C21003
+CD55 {decay-accelerating factor, daf, decay accelerating factor} | mol | immuno | H | heme.anemia | -
+CD59 {protectin, mac-inhibitory protein, membrane inhibitor of reactive lysis} | mol | immuno | L | heme.anemia | -
+CD95 {fas, fas receptor, apo-1, fasr} | mol | immuno | H | multi.cell | -
+FOXP3 {forkhead box p3, scurfin, foxp3 gene} | mol | immuno gen | H | imm.deficiency | -
+AIRE {autoimmune regulator, aire gene} | mol | immuno gen | H | endo.family | -
+Interleukin-1 {il-1, il1, interleukin 1, il-1 beta, endogenous pyrogen} | mol | immuno | H | - | -
+Interleukin-2 {il-2, il2, interleukin 2, t cell growth factor} | mol | immuno | H | - | -
+Interleukin-3 {il-3, il3, interleukin 3, multi-csf} | mol | immuno | L | heme.normal | -
+Interleukin-4 {il-4, il4, interleukin 4} | mol | immuno | H | - | -
+Interleukin-5 {il-5, il5, interleukin 5} | mol | immuno | H | - | -
+Interleukin-6 {il-6, il6, interleukin 6} | mol | immuno | H | - | -
+Interleukin-8 {il-8, il8, interleukin 8, cxcl8} | mol | immuno | H | - | -
+Interleukin-10 {il-10, il10, interleukin 10} | mol | immuno | H | - | -
+Interleukin-12 {il-12, il12, interleukin 12} | mol | immuno | H | imm.deficiency | -
+Interleukin-13 {il-13, il13, interleukin 13} | mol | immuno | L | pulm.obstruct | -
+Interleukin-17 {il-17, il17, interleukin 17, il-17a} | mol | immuno | L | skin.inflame | -
+Interleukin-23 {il-23, il23, interleukin 23} | mol | immuno | L | skin.inflame | -
+Tumor necrosis factor {tnf, tnf-alpha, tnf alpha, cachectin, tnf-a} | mol | immuno | H | multi.shock | -
+Interferon-gamma {ifn-gamma, interferon gamma, ifn gamma, type ii interferon, ifn-g} | mol | immuno | H | - | -
+Type I interferon {type 1 interferon, interferon type i, type i interferons, ifn-i} | mol | immuno | H | multi.virus | -
+TGF-beta {transforming growth factor beta, transforming growth factor-beta, tgf-b, tgf beta} | mol | immuno path | H | multi.injury | -
+Complement system {complement, complement cascade} | idea | immuno | H | imm.deficiency | -
+Classical pathway {classical complement pathway, classical pathway of complement} | idea | immuno | H | imm.deficiency | M:D003171
+Alternative pathway {alternative complement pathway, alternate pathway, properdin pathway} | idea | immuno | H | imm.deficiency | M:D003170
+Lectin pathway {mannose-binding lectin pathway, mbl pathway, lectin complement pathway} | idea | immuno | L | imm.deficiency | M:D037582
+C3b {complement c3b, complement component 3b} | mol | immuno | H | - | -
+C5a {complement c5a, complement component 5a} | mol | immuno | H | - | -
+C3a {complement c3a, complement component 3a} | mol | immuno | L | - | -
+C1q {complement c1q, complement component 1q} | mol | immuno | L | imm.deficiency | -
+C1 esterase inhibitor {c1 inhibitor, c1-inh, c1inh, c1-inhibitor, serping1} | mol | immuno | H | imm.deficiency | -
+C3 convertase {c3-convertase, c4b2a, c4b2b, c3bbb} | mol | immuno | L | renal.glom | -
+Membrane attack complex {mac, c5b-9, c5b-c9, terminal complement complex} | mol | immuno | H | imm.deficiency | -
+Opsonization {opsonisation, opsonin} | idea | immuno | H | - | -
+Phagocytosis {phagocytose} | idea | immuno | H | - | -
+Antibody-dependent cytotoxicity {adcc, antibody-dependent cellular cytotoxicity, antibody-dependent cell-mediated cytotoxicity} | idea | immuno | L | imm.react | -
+Respiratory burst {oxidative burst} | idea | immuno biochem | H | imm.deficiency | -
+NADPH oxidase {phagocyte oxidase, phox, nicotinamide adenine dinucleotide phosphate oxidase} | mol | immuno biochem | H | imm.deficiency | -
+Myeloperoxidase {mpo} | mol | immuno biochem | H | - | -
+Lysozyme {muramidase} | mol | immuno | L | multi.bacteria | -
+Lactoferrin {lactotransferrin} | mol | immuno | L | - | -
+Neutrophil extracellular trap {net, nets, neutrophil extracellular traps, netosis} | idea | immuno | L | - | -
+Perforin {perforins, perforin-1, prf1} | mol | immuno | H | - | -
+Granzyme {granzymes, granzyme b} | mol | immuno | L | multi.cell | -
+Toll-like receptor {tlr, tlrs, toll-like receptors, tlr4} | mol | immuno | H | - | -
+Pathogen-associated molecular pattern {pamp, pamps, pathogen-associated molecular patterns} | idea | immuno | L | - | -
+Inflammasome {nlrp3, nlrp3 inflammasome, inflammasomes} | mol | immuno | L | msk.inflame | -
+NF-kB {nf-kappa b, nf-kappab, nuclear factor kappa b, nf kappa b, nf-κb} | mol | immuno biochem | L | - | -
+Superantigen {superantigens} | idea | immuno micro | H | multi.bacteria multi.shock | -
+Hapten {haptens} | idea | immuno | L | imm.react | -
+Epitope {antigenic determinant, epitopes} | idea | immuno | L | - | -
+Positive selection {positive thymic selection, thymic positive selection} | idea | immuno | H | - | -
+Negative selection {negative thymic selection, thymic negative selection, clonal deletion} | idea | immuno | H | - | -
+Anergy {clonal anergy, t cell anergy, immune anergy} | idea | immuno | H | - | -
+Immune tolerance {tolerance, self-tolerance, self tolerance, immunological tolerance, immunologic tolerance} | idea | immuno | H | multi.immune | -
+Active immunity {active immunization, active immunisation} | idea | immuno | L | - | -
+Antigenic variation {antigen variation} | idea | immuno micro | L | multi.bacteria multi.parasite | -
+HLA-B27 {hla b27, b27} | mol | immuno | H | msk.inflame | -
+HLA-DR4 {hla dr4, dr4} | mol | immuno | L | msk.inflame endo.sugar | M:D015804
+HLA-DQ2 {hla dq2, dq2} | mol | immuno | L | gi.inflame | -
+Beta-2 microglobulin {b2 microglobulin, beta2 microglobulin, b2m, beta 2-microglobulin, β2 microglobulin} | mol | immuno | H | renal.failure | -
+Invariant chain {cd74, ii chain} | mol | immuno | L | - | -
+Antigen processing transporter {tap, transporter associated with antigen processing, tap1, tap transporter} | mol | immuno | L | - | -
+Memory cell {memory b cell, memory t cell, memory cells} | body | immuno | L | - | -
+Follicular helper T cell {tfh, tfh cell, t follicular helper cell} | body | immuno | L | - | -
+Gamma delta T cell {gamma-delta t cell, γδ t cell, gammadelta t cell} | body | immuno | L | - | N:C39585
+Follicular dendritic cell {fdc, follicular dendritic cells} | body | immuno histo | L | imm.hiv | -
+White pulp {splenic white pulp} | body | immuno histo | L | heme.normal | -
+Red pulp {splenic red pulp, cords of billroth, splenic cords} | body | immuno histo | L | heme.normal | -
+Marginal zone {splenic marginal zone, marginal zone of spleen} | body | immuno histo | L | - | -
+Hassall corpuscle {hassall corpuscles, hassall's corpuscle, hassall's corpuscles, thymic corpuscle} | body | histo immuno | L | - | -
+High endothelial venule {high endothelial venules, hev} | body | immuno histo | L | - | -
+Mucosa-associated lymphoid tissue {malt} | body | immuno histo | L | gi.normal | -
+Thoracic duct {left lymphatic duct} | body | anat | H | heme.normal | -

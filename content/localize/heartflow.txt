@@ -1,0 +1,244 @@
+%map heartflow | Blood from body veins to aorta | Stop along the flow | Side of the heart | Kind of place | Normal peak pressure it faces
+%levels Body veins | Venae cavae | Right atrium | Tricuspid valve | Right ventricle | Pulmonary valve | Pulmonary arteries | Lung capillaries | Pulmonary veins | Left atrium | Mitral valve | Left ventricle | Aortic valve | Aorta
+%site iliac | Left common iliac vein {left iliac vein} | 1 | Right | Vein | Under 15 mmHg
+%site jugular | Internal jugular vein {jugular vein, right internal jugular vein} | 1 | Right | Vein | Under 15 mmHg
+%site azygos | Azygos vein {azygous vein, azygos} | 1 | Right | Vein | Under 15 mmHg
+%site svc | Superior vena cava {svc} | 2 | Right | Vein | Under 15 mmHg
+%site ivc | Inferior vena cava {ivc} | 2 | Right | Vein | Under 15 mmHg
+%site ra | Right atrium {right atrial wall, cavotricuspid isthmus} | 3 | Right | Chamber | Under 15 mmHg
+%site sanode | Sinoatrial node {sa node, sinus node, sinuatrial node} | 3 | Right | Node | Under 15 mmHg
+%site avnode | Atrioventricular node {av node} | 3 | Right | Node | Under 15 mmHg
+%site fossa | Foramen ovale {fossa ovalis, patent foramen ovale, pfo, interatrial septum, atrial septum} | 3 | Between | Septum | Under 15 mmHg
+%site corsinus | Coronary sinus | 3 | Right | Vein | Under 15 mmHg
+%site tv | Tricuspid valve {right atrioventricular valve} | 4 | Right | Valve | 15 to 30 mmHg
+%site rv | Right ventricle {rv, right ventricular free wall} | 5 | Right | Chamber | 15 to 30 mmHg
+%site modband | Moderator band {septomarginal trabecula} | 5 | Right | Muscle | 15 to 30 mmHg
+%site rvot | Right ventricular outflow tract {infundibulum, rvot, conus arteriosus} | 5 | Right | Chamber | 15 to 30 mmHg
+%site pv | Pulmonary valve {pulmonic valve} | 6 | Right | Valve | 15 to 30 mmHg
+%site pa | Pulmonary trunk {pulmonary artery, main pulmonary artery, pulmonary arteries, pulmonary trunk bifurcation} | 7 | Right | Artery | 15 to 30 mmHg
+%site cap | Pulmonary capillaries {lung capillaries, pulmonary capillary, alveolar capillaries, pulmonary capillary bed} | 8 | Between | Capillary | Under 15 mmHg
+%site pulv | Pulmonary veins {pulmonary vein, pulmonary vein ostia} | 9 | Left | Vein | Under 15 mmHg
+%site la | Left atrium {la, left atrial cavity} | 10 | Left | Chamber | Under 15 mmHg
+%site laa | Left atrial appendage {left auricle, laa} | 10 | Left | Chamber | Under 15 mmHg
+%site mv | Mitral valve {bicuspid valve, left atrioventricular valve} | 11 | Left | Valve | Over 100 mmHg
+%site pap | Posteromedial papillary muscle {posterior papillary muscle} | 12 | Left | Muscle | Over 100 mmHg
+%site apex | Left ventricular apex {apex, apex of the left ventricle, cardiac apex} | 12 | Left | Chamber | Over 100 mmHg
+%site lvot | Left ventricular outflow tract {lvot, subaortic septum, basal septum} | 12 | Left | Chamber | Over 100 mmHg
+%site av | Aortic valve | 13 | Left | Valve | Over 100 mmHg
+%site aorta | Ascending aorta {aortic root, aorta, proximal aorta} | 14 | Left | Artery | Over 100 mmHg
+
+@l_hf_maythurner | anat path | heme.clot | H | iliac
+A 29-year-old woman has pain and swelling of the whole left leg.
+She has had two clots in that leg and none in the right one.
+Tests for an inherited clotting tendency are normal.
+Imaging finds a vessel pinched by the artery that crosses over it to reach the other leg.
+Flow slows there, just before two matching vessels join at the fifth lumbar vertebra.
+> May-Thurner syndrome: the right common iliac artery presses on the left common iliac vein, so clots favor the left leg.
+~ W:May–Thurner_syndrome M:D062108 W:Inferior_vena_cava
+
+@l_hf_svcsyn | path anat | cardio.vessel | H | svc
+A 63-year-old man with a long smoking history is short of breath.
+His face looks puffy, most of all when he bends down or lies flat.
+Both arms are swollen, but the legs are not.
+Swollen collateral veins run across the front of his chest.
+CT shows small cell lung cancer squeezing a short, wide vessel in the mediastinum.
+> Lung cancer is the leading cause of superior vena cava syndrome. Lymphoma, catheters and pacemaker leads can do it too.
+~ W:Superior_vena_cava_syndrome M:D013479
+
+@l_hf_supine | physio path | ob.complicate | H | ivc
+A woman in late pregnancy feels faint a few minutes after she lies on her back.
+Her blood pressure drops and her heart speeds up.
+Both legs are swollen from high venous pressure.
+The uterus presses on a vessel to the right of the spine, so less blood returns to the heart.
+She feels well again once she is turned onto her left side.
+> The pregnant uterus squeezes the inferior vena cava in the supine position. Preload falls first, and cardiac output follows.
+~ W:Inferior_vena_cava_syndrome W:Inferior_vena_cava W:Supine_position
+
+@l_hf_flutter | physio path | cardio.rhythm | H | ra
+A 58-year-old man has had a racing heartbeat since the morning.
+The pulse is regular at 150 a minute.
+The ECG shows sawtooth waves at about 300 a minute.
+One wave of current keeps chasing itself around a single chamber.
+Burning a line of tissue between the inferior vena cava and a nearby valve ring breaks the loop.
+> Typical atrial flutter is one large reentry loop in the right atrium. Ablation targets its cavotricuspid isthmus.
+~ W:Atrial_flutter W:Catheter_ablation
+
+@l_hf_sicksinus | physio path | cardio.rhythm | H | sanode
+A 78-year-old woman has nearly fainted three times this month.
+Her monitor shows spells of slow heartbeat that alternate with fast atrial rhythms.
+Some pauses have no P wave at all.
+Age-related scarring has replaced much of a tiny strip of special muscle.
+The strip lies in the atrial wall, just beside the opening of the superior vena cava.
+> Sick sinus syndrome: the heart's own pacemaker scars with age. Slow and fast rhythms can alternate (tachycardia-bradycardia syndrome).
+~ W:Sinus_node_dysfunction W:Sinoatrial_node M:D012804
+
+@l_hf_adenosine | pharm physio | cardio.drugs | H | avnode
+A 24-year-old woman has a sudden, regular, narrow-complex tachycardia.
+A drug with a half-life of a few seconds is pushed quickly into a vein.
+It briefly stops impulses from passing between the atria and the ventricles, and the rhythm resets.
+The tissue it blocks usually gets its blood from a branch of the right coronary artery.
+It lies low in the interatrial septum, close to the opening of the coronary sinus.
+> Adenosine briefly blocks the AV node. That ends a tachycardia whose loop runs through the node.
+~ W:Adenosine W:Atrioventricular_node W:Supraventricular_tachycardia
+
+@l_hf_paradox | path | cardio.birth | H | fossa
+A 38-year-old man has a sudden stroke four days after a very long flight.
+The heart rhythm is normal and the neck arteries are clean.
+Ultrasound finds a clot in a deep vein of the calf.
+The clot reached the brain without passing through the lungs.
+It slipped through a flap between the upper chambers that should shut soon after birth.
+> Paradoxical embolism: a venous clot crosses a patent foramen ovale and lands in an artery.
+~ N:C34619 M:D054092 W:Paradoxical_embolism W:Deep_vein_thrombosis
+
+@l_hf_leftsvc | anat | cardio.birth | L | corsinus
+An echocardiogram is done in a healthy 20-year-old before surgery.
+One vein on the back of the heart is much wider than normal.
+It runs in the groove between the left atrium and the left ventricle.
+Most of the blood that leaves the heart muscle normally returns through it.
+Here it also carries blood from the left arm, because a second, left-sided vena cava never vanished.
+> A persistent left superior vena cava usually drains into the coronary sinus and stretches it. High right atrial pressure widens it too.
+~ W:Coronary_sinus W:Persistent_left_superior_vena_cava M:D054326
+
+@l_hf_ivdu | micro path | cardio.infect | H | tv
+A 27-year-old man has had fever and chills for a week.
+He injects heroin into veins in his forearm.
+Blood cultures grow Staphylococcus aureus.
+A chest film shows several small round shadows in both lungs from septic emboli.
+A new holosystolic murmur at the lower left sternal border gets louder when he breathes in.
+> Injection drug use seeds the tricuspid valve, most often with S. aureus. Pieces break off to the lungs, not the brain.
+~ W:Infective_endocarditis W:Tricuspid_regurgitation W:Septic_embolism W:Heart_murmur
+
+@l_hf_ebstein | path | cardio.birth | H | tv
+A newborn is blue and has a very large heart shadow on the chest film.
+His mother took lithium during the first trimester.
+He has bouts of supraventricular tachycardia from an accessory pathway.
+The right atrium is huge, and the working part of the ventricle below it is small.
+Two leaflets are attached far too low, down toward the apex.
+> Ebstein anomaly: tricuspid leaflets sit too low, so part of the right ventricle works as atrium. Wolff-Parkinson-White syndrome often comes with it.
+~ W:Ebstein's_anomaly M:D004437 D:14289
+
+@l_hf_arvc | path gen | cardio.muscle | H | rv
+A 19-year-old runner collapses and dies during a race.
+He had blacked out once before, also while running, and an uncle died young.
+An old ECG shows a small notch at the end of the QRS complex in V1 to V3.
+The gene at fault codes for a protein of the desmosome.
+At autopsy, fat and scar have replaced the muscle of one thin free wall.
+> Arrhythmogenic cardiomyopathy: weak desmosomes let muscle die, and fat and fibrous tissue fill in, mostly in the right ventricle.
+~ W:Arrhythmogenic_cardiomyopathy M:D019571
+
+@l_hf_modband | anat | cardio.normal | L | modband
+A sonographer wants to tell the two ventricles of a fetus apart.
+She looks for a strip of heart muscle that crosses only one of the chambers.
+It runs from the septum to the base of the anterior papillary muscle.
+That papillary muscle belongs to the tricuspid valve.
+The strip carries part of the right bundle branch as a shortcut.
+> The moderator band marks the right ventricle and carries right bundle branch fibers to the anterior papillary muscle.
+~ W:Moderator_band_(heart)
+
+@l_hf_tetspell | path | cardio.birth | H | rvot
+A 2-year-old turns blue when he cries hard.
+He squats, and his color slowly gets better.
+Squatting raises the resistance of the body's arteries, so less blood shunts from right to left.
+He has a hole between the two pumping chambers and an aorta that sits above it.
+How blue he gets depends on how narrow the path is that leads up to the lung arteries.
+> In tetralogy of Fallot, the degree of right ventricular outflow obstruction decides how blue the child is.
+~ W:Tetralogy_of_Fallot
+
+@l_hf_noonan | gen path | cardio.valve | H | pv
+A 6-year-old boy is short and has widely spaced eyes and low-set ears.
+His breastbone is sunken, and his karyotype is normal.
+A crescendo-decrescendo systolic murmur is loudest at the left upper sternal border.
+The right ventricle is thick because it pushes against a tight opening.
+Stiff, thick leaflets do not open well there, so less blood flows on to the lungs.
+> Noonan syndrome goes with pulmonary valve stenosis. Turner syndrome goes with a bicuspid aortic valve and coarctation.
+~ W:Noonan_syndrome W:Pulmonary_valve_stenosis W:Heart_murmur W:Turner_syndrome
+
+@l_hf_saddle | path | pulm.vascular | H | pa
+A 70-year-old woman collapses nine days after a hip fracture.
+Her neck veins bulge, the lungs are clear, and the blood pressure is very low.
+Echocardiography shows a stretched right ventricle that hardly squeezes.
+The clot broke loose from a deep vein in her thigh.
+CT shows it straddling a fork, with one arm toward each lung.
+> A saddle embolus sits on the bifurcation of the pulmonary trunk. Sudden right ventricular failure is what kills.
+~ W:Pulmonary_artery W:Pulmonary_embolism M:D011655
+
+@l_hf_afablation | physio | cardio.rhythm | H | pulv
+A 52-year-old man has spells of an irregularly irregular pulse.
+The ECG during a spell shows no P waves.
+Drugs have failed, so a catheter is passed across the atrial septum.
+Most of his spells start with stray impulses from sleeves of muscle outside the heart chambers.
+A ring of scar is burned around the openings of four vessels that carry bright red blood.
+> Triggers of atrial fibrillation mostly come from the pulmonary veins. Ablation cuts them off from the left atrium.
+~ W:Michel_Haïssaguerre W:Atrial_fibrillation W:Catheter_ablation W:Pulmonary_vein
+
+@l_hf_myxoma | path | cardio.muscle | H | la
+A 45-year-old woman has fever, weight loss and joint pain, but her blood cultures are negative.
+She gets breathless when she sits up and feels better lying down.
+An extra low sound follows S2, and the murmur sounds like mitral stenosis.
+Echocardiography shows a ball on a stalk that swings with each beat.
+The stalk is fixed to the septum near the fossa ovalis, and the wedge pressure is high.
+> Most cardiac myxomas grow in the left atrium. They can block the mitral valve like a ball and send emboli to the body.
+~ W:Cardiac_myxoma W:Myxoma N:C4791
+
+@l_hf_laa | path anat | cardio.rhythm | H | laa
+A 74-year-old woman suddenly cannot speak or move her right arm.
+Her pulse is irregularly irregular, and she takes no blood thinner.
+The heart valves look normal.
+Blood had been standing still in a small pouch that no longer squeezes.
+Transthoracic echo misses the clot there, but a probe in the esophagus shows it.
+> In atrial fibrillation without valve disease, about nine in ten heart clots form in the left atrial appendage.
+~ W:Atrial_fibrillation W:Left_atrial_appendage_occlusion
+
+@l_hf_rheumatic | path immuno | cardio.valve | H | mv
+A 36-year-old woman becomes breathless and coughs up blood in her second trimester.
+She had weeks of fever and sore joints as a child, after an untreated sore throat.
+A snap follows S2, and then comes a low rumble at the apex.
+Pressure is high in the left atrium but normal in the left ventricle.
+Two leaflets have fused into a narrow slit.
+> Mitral stenosis is almost always rheumatic. The shorter the gap from S2 to the opening snap, the worse the stenosis.
+~ W:Mitral_stenosis W:Rheumatic_fever M:D008946
+
+@l_hf_paprupture | path anat | cardio.ischemia | H | pap
+A 66-year-old man had an inferior wall myocardial infarction four days ago.
+Now he suddenly cannot breathe, and his lungs fill with fluid.
+There is a new, soft holosystolic murmur at the apex.
+A leaflet flails back into the left atrium, although the leaflet itself is healthy.
+The torn part had a single blood supply, from the right coronary artery.
+> The posteromedial papillary muscle has one supplier, so it ruptures more often than the anterolateral one, which has two.
+~ W:Papillary_muscle W:Mitral_valve W:Mitral_regurgitation W:Myocardial_infarction_complications
+
+@l_hf_takotsubo | path physio | cardio.muscle | H | apex
+A 67-year-old woman has crushing chest pain an hour after her husband dies.
+The ECG looks like an anterior wall infarction.
+Her coronary arteries have no blockage.
+A surge of catecholamines has stunned part of the heart muscle.
+That part balloons out in systole while the base squeezes hard, giving the shape of an octopus trap.
+> Takotsubo cardiomyopathy: stress hormones stun the apex of the left ventricle for a while, with open coronary arteries.
+~ W:Takotsubo_cardiomyopathy M:D054549
+
+@l_hf_hocm | path gen | cardio.muscle | H | lvot
+A 17-year-old basketball player faints during a game.
+His father has the same autosomal dominant disease.
+A systolic murmur gets louder when he stands up and softer when he grips hard.
+Diuretics would make him worse, because a smaller ventricle narrows the tight spot further.
+A thick septum and a mitral leaflet pulled toward it block the way out, just below a normal valve.
+> Obstructive hypertrophic cardiomyopathy narrows the path below the aortic valve. Less blood in the ventricle means more obstruction and a louder murmur.
+~ W:Hypertrophic_cardiomyopathy W:Heart_murmur W:Mitral_valve_prolapse
+
+@l_hf_bicuspid | path | cardio.valve | H | av
+A 54-year-old man faints while he shovels snow.
+His carotid pulse is weak and rises late.
+A harsh crescendo-decrescendo murmur at the right upper sternal border spreads to the neck.
+The wall of his left ventricle is thick.
+Two of three leaflets were fused from birth, and calcium has built up early.
+> A bicuspid aortic valve calcifies and narrows earlier than a normal one. Effort causes fainting, angina or shortness of breath.
+~ W:Aortic_stenosis W:Bicuspid_aortic_valve
+
+@l_hf_marfan | path gen | cardio.vessel | H | aorta
+A tall 31-year-old man with long fingers has sudden tearing pain in the front of the chest.
+A soft diastolic murmur is new.
+His blood pressure drops as blood fills the sac around the heart.
+The middle coat of the vessel shows cystic degeneration.
+CT shows a flap in the wall of the first few centimeters beyond the heart.
+> Marfan syndrome weakens the media. A tear in the ascending aorta can cause aortic regurgitation and fatal tamponade.
+~ W:Aortic_dissection W:Marfan_syndrome H:ORPHA:229

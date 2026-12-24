@@ -1,0 +1,228 @@
+%map actionpot | Heart action potential and its drugs | Phase | Kind | Ion it moves | Works mostly in
+%levels Phase 0: upstroke | Phase 1: notch | Phase 2: plateau | Phase 2: calcium release | Phase 3: repolarization | Phase 4: ions put back | Phase 4: steady rest | Phase 4: pacemaker drift
+%site nav | Fast sodium channel {voltage-gated sodium channel, nav1.5, scn5a, sodium channel, ina} | 1 | Channel | Sodium | Working muscle
+%site cavnode | Nodal L-type calcium channel {l-type calcium channel of the av node, l-type calcium channel of the sa node, nodal calcium channel} | 1 | Channel | Calcium | Pacemaker cells
+%site gap | Gap junction {connexin 43, connexin, gap junctions, connexon} | 1 | Channel | More than one | Both
+%site ito | Transient outward potassium channel {ito, ito1, transient outward current, transient outward potassium current} | 2 | Channel | Potassium | Working muscle
+%site cavmus | Ventricular L-type calcium channel {cav1.2, cacna1c, dihydropyridine receptor} | 3 | Channel | Calcium | Working muscle
+%site latena | Late sodium current {late sodium channel, late ina, persistent sodium current} | 3 | Channel | Sodium | Working muscle
+%site ryr | Ryanodine receptor {ryr2, ryanodine receptor 2, calcium release channel} | 4 | Channel | Calcium | Both
+%site herg | Rapid delayed rectifier potassium channel {herg, ikr, kcnh2, kv11.1, herg channel} | 5 | Channel | Potassium | Both
+%site iks | Slow delayed rectifier potassium channel {iks, kcnq1, kvlqt1} | 5 | Channel | Potassium | Both
+%site atpase | Sodium-potassium pump {na/k atpase, na+/k+-atpase, na-k atpase, sodium potassium atpase, sodium-potassium atpase} | 6 | Pump or exchanger | More than one | Both
+%site ncx | Sodium-calcium exchanger {ncx, na/ca exchanger, ncx1} | 6 | Pump or exchanger | More than one | Both
+%site serca | SERCA {serca2, serca2a, sarcoplasmic reticulum calcium atpase, sr calcium atpase, sr calcium pump} | 6 | Pump or exchanger | Calcium | Both
+%site ik1 | Inward rectifier potassium channel {ik1, kir2.1, kcnj2, inwardly rectifying potassium channel} | 7 | Channel | Potassium | Working muscle
+%site hcn | Funny channel {hcn channel, funny current, if channel, pacemaker channel, hcn4, pacemaker current} | 8 | Channel | More than one | Pacemaker cells
+%site ttype | T-type calcium channel {transient calcium channel, t-type channel} | 8 | Channel | Calcium | Pacemaker cells
+%site girk | Acetylcholine-gated potassium channel {girk, girk channel, ikach, kach channel, girk4} | 8 | Channel | Potassium | Pacemaker cells
+%site b1 | Beta-1 adrenergic receptor {beta-1 receptor, beta 1 receptor, beta1 receptor, beta-1 adrenoceptor} | 8 | Receptor | None by itself | Both
+%site m2 | M2 muscarinic receptor {m2 receptor, muscarinic receptor, m2, muscarinic acetylcholine receptor m2} | 8 | Receptor | None by itself | Pacemaker cells
+%site a1 | Adenosine A1 receptor {a1 receptor, adenosine receptor, a1 adenosine receptor} | 8 | Receptor | None by itself | Pacemaker cells
+
+@l_ap_brugada | path gen | cardio.rhythm | H | nav
+A 33-year-old man from Thailand gasps in his sleep and cannot be woken.
+He had a fever that evening; a brother died in his sleep at 28.
+His ECG shows ST elevation in V1 and V2, and his coronary arteries are open.
+Ajmaline or flecainide would make this pattern stand out.
+Too little inward current flows in the first instant of each ventricular beat.
+> Brugada syndrome: loss of function in SCN5A weakens the upstroke, and class I drugs make it worse.
+~ W:Brugada_syndrome W:Cardiac_action_potential
+
+@l_ap_tca | pharm path | psych.drugs | H | nav
+A 21-year-old woman is found drowsy next to an empty pill bottle.
+Her pupils are wide, her mouth is dry, and her pulse is 130.
+She has a seizure, and her blood pressure drops.
+The QRS widens to 140 ms.
+Bicarbonate into a vein narrows it again, because it helps to overcome the block.
+> A tricyclic overdose blocks the channel of the ventricular upstroke; a wide QRS is the clue to give bicarbonate.
+~ W:Tricyclic_antidepressant_overdose W:Cardiac_action_potential
+
+@l_ap_flecainide | pharm | cardio.drugs | H | nav
+A 45-year-old man takes a pill for bouts of atrial fibrillation.
+His doctor first made sure that he has no scar from an old heart attack.
+The drug grips its target harder as the heart beats faster.
+In a lab dish it slows the upstroke of a ventricular cell.
+On a treadmill his QRS widens while his heart rate climbs.
+> Class IC drugs show use dependence and slow the upstroke. After a heart attack they can cause deadly rhythms.
+~ W:Flecainide W:Antiarrhythmic_agent
+
+@l_ap_diltiazem | pharm physio | cardio.drugs | H | cavnode
+A 71-year-old woman has atrial fibrillation with a pulse of 145.
+Her heart pumps well, but she wheezes, so a beta blocker is a poor choice.
+Intravenous diltiazem brings her pulse to 80, though the rhythm stays irregular.
+Fewer impulses cross from atria to ventricles.
+Find the pore that makes the upstroke in cells that lack a fast inward sodium current.
+> In nodal cells calcium, not sodium, carries phase 0. Blocking it slows conduction from atria to ventricles.
+~ W:Cardiac_pacemaker W:Cardiac_action_potential O:pharmacology/17-5-class-iv-calcium-channel-blockers W:Verapamil W:Diltiazem W:Propranolol
+
+@l_ap_gap | physio histo | cardio.normal | L | gap
+Skeletal muscle needs a nerve for each fiber, but a strip of heart muscle does not.
+Shock one end of the strip, and the whole strip contracts in unison.
+Ions pass straight from cell to cell, with no transmitter in between.
+The pores that they use are built from a 43-kDa protein.
+These pores sit in the intercalated discs.
+> These pores join heart cells end to end, so a whole chamber fires as one.
+~ W:Gap_junction M:D018031 W:Cardiac_muscle W:Intercalated_disc W:Action_potential
+
+@l_ap_ito | physio | cardio.normal | L | ito
+Two cells are taken from one ventricle, one from the outer and one from the inner layer.
+Both fire a sharp upstroke of the same height.
+Only the outer cell then dips a little before it levels off.
+A blocker of positive charge leaving the cell removes the dip.
+The current turns on and off within milliseconds, right after the upstroke.
+> A short burst of potassium leaving the cell makes the notch of phase 1, deepest in outer-layer cells.
+~ W:Cardiac_transient_outward_potassium_current W:Brugada_syndrome W:Cardiac_action_potential
+
+@l_ap_timothy | gen path | cardio.rhythm | L | cavmus
+A newborn boy has webbed fingers and toes.
+His QT interval is very long, and his heart rhythm is unstable.
+Later he has small, decayed teeth and signs of autism.
+A pore in his heart muscle cells opens on time but closes too late.
+Extra positive charge keeps leaking in and stretches the plateau.
+> Timothy syndrome: CACNA1C mutations keep the plateau channel from inactivating, so QT is long.
+~ W:Timothy_syndrome W:Cardiac_action_potential W:Long_QT_syndrome
+
+@l_ap_verapamil | pharm physio | cardio.drugs | H | cavmus
+A 64-year-old man with a weak left ventricle starts a pill for chest pain.
+He becomes constipated in the first week.
+In the second week his legs swell, and he is breathless lying flat.
+The drug has cut the force of each beat, on top of slowing his pulse.
+His muscle cells now have a short plateau, with too little trigger for contraction.
+> Verapamil shortens phase 2 and weakens the squeeze, so avoid it when the ejection fraction is low.
+~ W:Verapamil W:Antiarrhythmic_agent W:Cardiac_action_potential W:Heart_failure
+
+@l_ap_ranolazine | pharm | cardio.drugs | H | latena
+A 67-year-old man still has angina on a beta blocker and a nitrate.
+A third drug eases it without changing his pulse or blood pressure.
+His doctor checks the QT interval and his liver before he starts.
+The drug is not to be mixed with ketoconazole or clarithromycin.
+It stops a small inward leak that lasts into the plateau, so less calcium builds up.
+> Ranolazine: less sodium in the ischemic cell means less calcium inside and easier relaxation.
+~ N:C66507 W:Ranolazine M:D000069458
+
+@l_ap_lqt3 | gen path | cardio.rhythm | L | latena
+A 15-year-old girl has fainted twice, both times while asleep.
+Exercise and loud noise have never set off a spell.
+Her QT interval is long; her hearing and potassium level are normal.
+The upstroke is normal; the fault is a small flow of ions that fails to stop afterward.
+A trickle of positive charge flows in all through the plateau.
+> Long QT type 3 is a gain of function in SCN5A; Brugada syndrome is a loss of function in the same gene.
+~ W:Long_QT_syndrome W:Romano–Ward_syndrome N:C137959
+
+@l_ap_cpvt | gen path | cardio.rhythm | H | ryr
+A 12-year-old boy passes out while sprinting.
+His heart looks normal on ultrasound, and so does his ECG at rest.
+On a treadmill he has ventricular beats whose direction flips from beat to beat.
+Adrenaline makes calcium leak out of the store inside his heart cells.
+The mutant channel sits in the wall of the sarcoplasmic reticulum.
+> CPVT: calcium leaks from the store under stress and sets off extra beats after repolarization.
+~ W:Catecholaminergic_polymorphic_ventricular_tachycardia W:Cardiac_action_potential W:Afterdepolarization
+
+@l_ap_dofetilide | pharm | cardio.drugs | H | herg
+A 70-year-old man is kept in the hospital while he starts a rhythm pill.
+It should hold his atrial fibrillation in check, and it does not harm the lungs.
+His QT interval is measured after every dose.
+On day two he faints; the QRS complexes twist around the baseline.
+The drug keeps one outward current from ending the ventricular beat on time.
+> Class III drugs such as dofetilide block IKr. Long repolarization risks torsades de pointes.
+~ W:Dofetilide W:HERG W:Torsades_de_pointes W:Drug-induced_QT_prolongation W:Antiarrhythmic_agent
+
+@l_ap_lqt2 | gen path | cardio.rhythm | H | herg
+A 26-year-old woman faints when her alarm clock rings.
+Her mother once collapsed when a telephone rang at night.
+Her QT interval is 510 ms, and her hearing is normal.
+Haloperidol or clarithromycin could make her QT even longer.
+The faulty outward current is the one that most QT-prolonging drugs also block.
+> Long QT type 2: a sudden noise is the trigger, and KCNH2 is the gene.
+~ W:Long_QT_syndrome W:HERG W:Torsades_de_pointes N:C137957 W:Drug-induced_QT_prolongation
+
+@l_ap_jln | gen path | cardio.rhythm | H | iks
+A 3-year-old girl who was born deaf in both ears faints while she is chasing her brother.
+Her parents are first cousins, and both hear well.
+Her QT interval is 530 ms.
+The same outward current is needed in the inner ear and the heart.
+She has two bad copies of the gene for a current that is slow to turn on.
+> Jervell and Lange-Nielsen syndrome: recessive KCNQ1 or KCNE1 mutations cause deafness and long QT.
+~ W:Jervell_and_Lange-Nielsen_syndrome W:Long_QT_syndrome H:ORPHA:90647
+
+@l_ap_digoxin | pharm | cardio.drugs | H | atpase
+A 79-year-old woman with heart failure loses her appetite and vomits.
+Her vision is blurred, and colors look wrong.
+Her diuretic has left her with a low serum K+.
+The drug she took squeezes the heart harder but also brings on extra beats.
+Antibody fragments that bind the drug let its target swap ions with ATP again.
+> Digoxin blocks this pump. Sodium rises, less calcium leaves the cell, and the squeeze grows. Low potassium adds to the harm.
+~ W:Digoxin W:Digoxin_toxicity W:Cardiac_glycoside W:Sodium–potassium_pump
+
+@l_ap_ncx | physio | cardio.normal | L | ncx
+A heart cell sits in salt water while a dye tracks the ion that drives contraction.
+After each beat, some of that ion leaves through the outer membrane without using ATP.
+Swap the main positive ion of the bath for another one, and this exit stops.
+When the cell is overloaded, the same route lets in net positive charge.
+Three ions come in for each one that goes out, which can trigger an extra beat.
+> Three sodium in for one calcium out is a net inward current, the cause of delayed afterdepolarizations.
+~ W:Afterdepolarization W:Digoxin W:Cardiac_glycoside M:D019831 W:Cerberin
+
+@l_ap_serca | physio biochem | cardio.normal | L | serca
+Epinephrine is dripped on a beating strip of heart muscle.
+Each beat gets stronger, and the muscle also relaxes faster.
+In the cell, protein kinase A has put phosphate on phospholamban.
+Calcium now leaves the cytosol faster, at the cost of ATP.
+It goes back into the internal store, so more is ready for the next beat.
+> Phospholamban is the brake. Phosphate lifts it, so the store refills faster and the heart relaxes sooner.
+~ W:Phospholamban W:SERCA W:Beta-1_adrenergic_receptor
+
+@l_ap_andersen | gen path | cardio.rhythm | L | ik1
+A 14-year-old boy has spells of limp arms and legs that last for hours.
+He has low-set ears and a small lower jaw.
+His ECG shows a long QT interval and many ventricular beats.
+Flecainide calms his rhythm, and acetazolamide cuts down the weak spells.
+The faulty protein normally holds a resting ventricular cell near -90 mV.
+> Andersen-Tawil syndrome: periodic paralysis, unusual features and arrhythmia from KCNJ2 mutations.
+~ W:Andersen–Tawil_syndrome W:Inward-rectifier_potassium_channel W:Cardiac_action_potential
+
+@l_ap_ivabradine | pharm physio | cardio.drugs | H | hcn
+A 59-year-old man with heart failure has a resting pulse of 88 on full therapy.
+A new drug lowers his pulse to 65.
+His blood pressure and the force of his heartbeat do not change.
+In sinus node cells the slow climb before each beat gets flatter.
+The target opens when the cell becomes more negative, and lets both sodium and potassium through.
+> Ivabradine slows the heart without weakening the squeeze: it flattens phase 4 in the sinus node.
+~ N:C65995 W:Pacemaker_current W:HCN_channel M:D000077550
+
+@l_ap_metoprolol | pharm | cardio.drugs | H | b1
+A 50-year-old man swallows a whole bottle of his blood pressure pills.
+His pulse is 36, and his blood pressure is 70/40.
+Atropine barely helps.
+Glucagon helps, because it raises cAMP in heart cells by another door.
+The blocked door is where norepinephrine speeds the pulse and strengthens the squeeze.
+> A beta blocker overdose keeps cAMP low. Glucagon raises cAMP without the blocked receptor.
+~ W:Glucagon_(medication) W:Metoprolol W:Beta-1_adrenergic_receptor M:D000319 W:Third-degree_atrioventricular_block
+
+@l_ap_atropine | pharm physio | cardio.rhythm | H | m2
+A 20-year-old man turns pale and sweaty when his blood is drawn.
+His pulse falls to 38, and he faints.
+The slow pulse comes from a surge of vagus nerve activity.
+A drug that also dries the mouth and widens the pupils brings his pulse back up.
+Its target in the heart lowers cAMP and slows the climb to threshold.
+> The vagus slows the sinus node through a Gi-linked receptor; atropine blocks it.
+~ W:Atropine W:Muscarinic_acetylcholine_receptor_M2 W:Reflex_syncope W:Cardiac_action_potential
+
+@l_ap_adenosine | pharm | cardio.drugs | H | a1
+A 31-year-old woman has a regular narrow rhythm at 200 a minute.
+A drug is pushed fast into an arm vein and flushed with saline.
+Her chest feels tight, the monitor goes flat for seconds, then a normal rhythm returns.
+A man who takes theophylline would need more of this drug.
+It is a purine that the body makes itself, and it acts here to quiet the AV node.
+> The drug lasts only seconds. Theophylline and caffeine compete with it for the same receptor.
+~ W:Adenosine W:Theophylline W:Supraventricular_tachycardia
+
+@l_ap_girk | physio | cardio.normal | L | girk
+A researcher stimulates the vagus nerve and records from a sinus node cell.
+The voltage gets more negative, and the next beat comes late.
+This happens even when the cell's cAMP is held steady.
+The beta-gamma part of a G protein has moved from a receptor to a pore close by.
+The open pore lets positive charge leave the resting cell.
+> Vagal slowing has two arms: less cAMP, and a potassium channel opened directly by G protein beta-gamma.
+~ W:G_protein-gated_ion_channel W:Muscarinic_acetylcholine_receptor_M2 W:Atropine O:anatomy-and-physiology-2e/19-4-cardiac-physiology

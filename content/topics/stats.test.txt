@@ -1,0 +1,32 @@
+Sensitivity {true positive rate} | idea | stats | H | - | W:Sensitivity_and_specificity M:D012680
+Specificity {true negative rate, tnr} | idea | stats | H | - | W:Sensitivity_and_specificity M:D012680
+Positive predictive value {ppv} | idea | stats | H | - | W:Positive_and_negative_predictive_values N:C41389 M:D011237
+Negative predictive value {npv} | idea | stats | H | - | W:Positive_and_negative_predictive_values N:C41390 M:D011237
+Likelihood ratio {positive likelihood ratio, negative likelihood ratio, lr+, lr-, lr} | idea | stats | H | - | W:Likelihood_ratios_in_diagnostic_testing
+ROC curve {receiver operating characteristic curve, roc, receiver operating characteristic} | idea | stats | H | - | W:Receiver_operating_characteristic
+Lead-time bias {lead time bias, lead time} | idea | stats | H | stats.infer | W:Lead_time_bias
+Length-time bias {length time bias, length bias} | idea | stats | H | stats.infer | W:Length_time_bias
+False positive {false-positive result, false positive result} | idea | stats | H | - | W:False_positives_and_false_negatives
+False negative {false-negative result, false negative result} | idea | stats | H | - | N:C63149 W:False_positives_and_false_negatives
+Pretest probability {pre-test probability, prior probability} | idea | stats | H | - | W:Pre-_and_post-test_probability W:Likelihood_ratios_in_diagnostic_testing
+Posttest probability {post-test probability, posterior probability} | idea | stats | H | - | W:Pre-_and_post-test_probability W:Likelihood_ratios_in_diagnostic_testing
+Reliability {precision, reproducibility, consistency, repeatability} | idea | stats | H | stats.infer | W:Accuracy_and_precision M:D015203
+Accuracy {trueness, diagnostic accuracy} | idea | stats | H | - | W:Accuracy_and_precision M:D000068598
+Validity {test validity} | idea | stats | H | stats.infer | M:D015203 W:Psychological_statistics
+Screening {mass screening, screening test} | idea | stats | H | stats.epi | W:Screening_(medicine) M:D008403
+Gold standard {reference standard, criterion standard} | idea | stats | H | - | W:Gold_standard_(test)
+Overdiagnosis | idea | stats | H | stats.infer | -
+Bayes theorem {bayes' theorem, bayes rule, bayes' rule} | idea | stats | H | multi.genetics | -
+Cutoff value {cut-off value, cutoff point, cutoff, test threshold} | idea | stats | H | - | W:Receiver_operating_characteristic W:Sensitivity_and_specificity
+Area under the ROC curve {auc, auroc, c-statistic, area under the curve} | idea | stats | L | - | W:Receiver_operating_characteristic
+Confirmatory test {confirmatory testing, follow-up test} | idea | stats | L | - | -
+Inter-rater reliability {interrater reliability, interobserver agreement, inter-observer reliability} | idea | stats | L | - | -
+Cohen kappa {cohen's kappa, kappa statistic, kappa} | idea | stats | L | - | W:Inter-rater_reliability
+Test-retest reliability {test-retest, retest reliability} | idea | stats behav | L | - | -
+Construct validity | idea | stats behav | L | - | -
+Content validity | idea | stats behav | L | - | -
+Criterion validity | idea | stats behav | L | - | -
+Reference range {normal range, reference interval, normal values} | idea | stats | L | stats.infer | -
+Decision tree {decision analysis, decision trees} | idea | stats | L | - | M:D003663
+Independent events {independence, statistical independence, product rule, multiplication rule} | idea | stats | L | multi.genetics | O:introductory-statistics-2e/3-2-independent-and-mutually-exclusive-events O:introductory-statistics-2e/3-3-two-basic-rules-of-probability
+Youden index {youden's j statistic, youden's j, youden's index} | idea | stats | L | - | W:Youden's_J_statistic

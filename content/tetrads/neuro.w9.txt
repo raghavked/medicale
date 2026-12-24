@@ -1,0 +1,135 @@
+@tw9_headaches | path | neuro.fits | H
+Giant cell arteritis: Jaw pain when chewing | Polymyalgia rheumatica | High sedimentation rate | Halo sign on ultrasound
+Subarachnoid hemorrhage: Develops over seconds | Ruptured aneurysm | Vasospasm days later | Bleeding seen on CT
+Idiopathic intracranial hypertension: Young woman with obesity | Long-term tetracycline use | Acetazolamide helps | Papilledema
+Headache caused by a lumbar puncture: Better when lying flat | Leak through the dura | Treated with a blood patch | Low CSF pressure
+> A lumbar puncture finds high pressure in idiopathic intracranial hypertension, but the hole it leaves can cause the opposite: a low-pressure headache that eases when you lie flat.
+~ W:Giant_cell_arteritis M:D013700 W:Subarachnoid_hemorrhage M:D013345 W:Idiopathic_intracranial_hypertension W:Epidural_blood_patch M:D051299 W:Cerebrospinal_fluid_leak
+
+@tw9_blackouts | path behav | neuro.fits | H
+Generalized tonic-clonic seizure: Bite on side of the tongue | Confused for minutes afterward | Cry, then shaking limbs | Breathing stopped, turns blue
+Vasovagal syncope: Sight of blood sets it off | Nauseated, pale and sweaty | Slow heart rate | Peripheral vasodilation
+Functional (nonepileptic) seizure: Bite on tip of the tongue | Eyes closed during the attack | Side-to-side head movements | Treated with psychotherapy
+Transient global amnesia: Repeats the same questions | Cannot form new memories | Memory returns within a day | Full knowledge of identity
+> The bite tells: the side of the tongue suggests an epileptic seizure, the tip a functional one. Confusion after waking also favors epilepsy over a faint.
+~ W:Seizure W:Epilepsy N:C50574 W:Reflex_syncope M:D019462 W:Psychogenic_non-epileptic_seizure W:Transient_global_amnesia M:D020236
+
+@tw9_child_epilepsy | path gen | neuro.fits | L
+Simple febrile seizure: Common around 18 months | Lasts less than 15 minutes | Low risk of later epilepsy | Viral illness sets it off
+Dravet syndrome: SCN1A mutation | Prolonged seizures in infancy | Triggered by hot temperatures | Treated with stiripentol
+Lennox-Gastaut syndrome: Slow spike waves on EEG | Drop attacks | Can follow infantile spasms | Tonic seizures during sleep
+Rolandic epilepsy: Centrotemporal spikes | Twitching, numbness of face | Drooling and dysarthria | Starts at 3 to 13 years
+> Dravet syndrome can look like febrile seizures at first. Long attacks in the first year of life, set off by heat as well as fever, point to a sodium channel defect.
+~ W:Febrile_seizure W:Dravet_syndrome W:Lennox–Gastaut_syndrome D:3329 M:D019305 N:C116538
+
+@tw9_chronic_pain | path pharm | neuro.fits | H
+Fibromyalgia: Widespread pain | Waking unrefreshed | 18 possible tender points | Cognitive dysfunction
+Complex regional pain syndrome: Once called causalgia | Patchy osteoporosis | Swelling, sweating changes | Uneven skin temperature
+Postherpetic neuralgia: Pain within one dermatome | Capsaicin on the skin | Prevented by a vaccine | Cutaneous scarring
+Phantom limb pain: Mirror box therapy | Follows an amputation | Can follow removal of a breast | Reorganization of the cortex
+> In complex regional pain syndrome the limb itself changes: color, sweat, temperature and bone. In fibromyalgia the pain is everywhere, but the tissue looks normal.
+~ W:Fibromyalgia W:Complex_regional_pain_syndrome W:Postherpetic_neuralgia W:Phantom_limb M:D010591 O:psychology-2e/3-4-the-brain-and-spinal-cord
+
+@tw9_unresponsive | path | neuro.trauma | H
+Locked-in syndrome: Aware but paralyzed | Blinks to answer questions | Damage to the pons | Rapid hyponatremia correction
+Persistent vegetative state: Awake but unaware | Eyes open during feeding | Intact brainstem, lost cortex | Occasional crying, laughing
+Brain death: No breath without a ventilator | No blood flow to the brain | Movements from the cord only | Hypothermia must be excluded
+Delirium: Changes through the day | Cannot hold attention | Day and night reversed | Anticholinergic drugs cause it
+> Locked-in and vegetative states are near opposites: in one the mind works and the body cannot answer, in the other the eyes open but nobody is aware.
+~ W:Locked-in_syndrome M:D000080422 W:Persistent_vegetative_state M:D018458 W:Brain_death M:D001926 W:Delirium
+
+@tw9_head_injury | path anat | neuro.trauma | H
+Concussion: Called a mild brain injury | Brief loss of function | Second blow can be fatal | Return to play protocol
+Chronic traumatic encephalopathy: Tau around small vessels | Proved only at autopsy | Dementia in boxers | Starts years after the blows
+Basilar skull fracture: Bruise behind the ear | Bruising around the eyes | Clear fluid from the nose | Blood behind the ear drum
+Tonsillar herniation: Cerebellum in foramen magnum | Medulla gets compressed | Also called coning | Head tilt and stiff neck
+> Concussion is a short-lived problem of function, while chronic traumatic encephalopathy is a tau disease that appears years after many blows.
+~ W:Concussion N:C50502 W:Second-impact_syndrome W:Chronic_traumatic_encephalopathy D:0081291 W:Basilar_skull_fracture W:Brain_herniation
+
+@tw9_germ_layers | anat | neuro.birth | H
+Comes from the neural crest: Schwann cell | Dorsal root ganglion | Adrenal medulla | Melanocyte
+Comes from the neural tube: Oligodendrocyte | Posterior pituitary | Retina | Motor neuron
+Comes from the surface ectoderm: Anterior pituitary | Lens | Corneal epithelium | Inner ear hair cell
+Comes from the mesoderm: Microglia | Notochord | Vessel endothelium | Skeletal muscle
+> Pairs get split: Schwann cells are crest but oligodendrocytes are tube, and the posterior pituitary is tube but the anterior lobe grows from the roof of the mouth.
+~ W:Neural_crest W:Neuroectoderm W:Neural_tube W:Schwann_cell W:Oligodendrocyte W:Pituitary_gland W:Surface_ectoderm W:Eye_development W:Otic_placode W:Mesoderm
+
+@tw9_open_tube | path anat | neuro.birth | H
+Anencephaly: Open anterior neuropore | Skull vault missing | Death within about two weeks | Too much amniotic fluid
+Encephalocele: Protrusion of the brain | Most often occipital | Feature of Meckel syndrome | Between forehead and nose
+Meningocele: Sac without nerve tissue | Least common spina bifida | Nervous system undamaged | Few or no symptoms
+Myelomeningocele: Spinal cord inside the sac | Poor bladder control | Latex allergy | Seen with Chiari II
+> Ask what is in the sac: fluid and meninges only (meningocele), spinal cord too (myelomeningocele), or brain (encephalocele).
+~ M:D000757 W:Anencephaly W:Polyhydramnios W:Encephalocele M:D004677 D:0050778 M:D008588 W:Spina_bifida O:anatomy-and-physiology-2e/13-1-the-embryologic-perspective D:0060326
+
+@tw9_eyelid | path micro | neuro.eye | H
+Stye (hordeolum): Tender bump at the lid edge | Infected gland of Zeis | Sudden onset | Yellow spot of pus
+Chalazion: Blocked meibomian gland | Not painful, middle of eyelid | Gradual over a few weeks | Lipogranuloma
+Blepharitis: Crusts along the lashes | Demodex mites | Rosacea | Eyelash loss
+Dacryocystitis: Swelling at medial canthus | Blocked nasolacrimal duct | Pus from the punctum | Can be caused by stones
+> Two are blocked outlets: a blocked meibomian gland gives a painless chalazion, and a blocked nasolacrimal duct lets the tear sac get infected.
+~ W:Stye N:C118722 O:pharmacology/38-1-introduction-to-the-eyes W:Chalazion D:9903 W:Blepharitis W:Dacryocystitis
+
+@tw9_fundus | path gen | neuro.eye | H
+Papilledema: Enlarged blind spot | Brain tumor | No venous pulsation | Raised intracranial pressure
+Optic neuritis: Pain on eye movement | Multiple sclerosis | Strong female predominance | Improves over 2-3 months
+Leber hereditary optic neuropathy: Predominantly young males | Transmitted only by the mother | Mitochondrial DNA mutation | First one eye, then the other
+Hypertensive retinopathy: Arteriovenous nicking | Copper wiring | Narrowed arterioles | Cotton wool spots
+> A swollen disc from high brain pressure usually keeps its sharp vision at first. An inflamed optic nerve loses vision early and hurts when the eye moves.
+~ W:Papilledema M:D010211 W:Optic_neuritis M:D009902 W:Leber's_hereditary_optic_neuropathy W:Hypertensive_retinopathy
+
+@tw9_retina_cells | anat physio | neuro.eye | H
+Rod: Contains rhodopsin | Absent from the fovea | Night vision | Lost in retinitis pigmentosa
+Cone: Packed into the fovea | Contains photopsin | Functions best in bright light | Color vision
+Retinal ganglion cell: Axons form the optic nerve | Some contain melanopsin | Able to fire action potentials | Lost in glaucoma
+Retinal pigment epithelium: Phagocytosis of shed membranes | Drusen collect beneath it | Tight junctions form a barrier | Absorbs scattered light
+> Three cells hold a light-sensing pigment: rhodopsin in rods, photopsin in cones and melanopsin in a few ganglion cells that set the body clock.
+~ W:Rod_cell W:Cone_cell W:Retinitis_pigmentosa W:Color_blindness W:Retinal_ganglion_cell W:Glaucoma W:Retinal_pigment_epithelium M:D055213 W:Drusen
+
+@tw9_pupils | path anat | neuro.eye | H
+Adie syndrome: Dilute pilocarpine constricts | Absent ankle jerks | Damaged ciliary ganglion | Affects younger women
+Argyll Robertson pupils: Small on both sides | Neurosyphilis | Treated with penicillin | Can come from diabetes
+Relative afferent pupillary defect: Swinging-flashlight test | Optic nerve lesion | Severe retinal disease | Named after Marcus Gunn
+Dorsal midbrain (Parinaud) syndrome: Pineal tumor | Limited upward gaze | Retracted eyelids | Eyes pull in on upgaze
+> In Adie, Argyll Robertson and dorsal midbrain pupils the near response beats the light response. In an afferent defect the fault is in the nerve that senses light.
+~ W:Adie_syndrome M:D000270 W:Argyll_Robertson_pupil D:14523 W:Relative_afferent_pupillary_defect W:Swinging_light_test N:C54102 W:Parinaud's_syndrome
+
+@tw9_eye_injury | path anat | neuro.eye | H
+Orbital blowout fracture: Inferior rectus entrapment | Double vision looking up | Loss of V2 sensation | Sunken eye
+Hyphema: Blood in front of the iris | High intraocular pressure | Blood-stained cornea | Sickle cell disease is a risk
+Corneal abrasion: Fluorescein fills the defect | Foreign-body sensation | Contact lens wear | Scratch from a fingernail
+Subconjunctival hemorrhage: Red spot on white of the eye | Vision normal, little pain | Coughing or heavy lifting | Turns green or yellow
+> Blood under the conjunctiva looks alarming but is harmless. Blood in the anterior chamber can raise the pressure and stain the cornea.
+~ W:Orbital_blowout_fracture W:Hyphema W:Intraocular_hemorrhage W:Corneal_abrasion W:Subconjunctival_bleeding N:C35045
+
+@tw9_eye_growth | path gen | neuro.eye | H
+Retinoblastoma: Flexner-Wintersteiner rosettes | Loss of RB1 | Later risk of osteosarcoma | White pupil in a photograph
+Retinopathy of prematurity: High exposure to oxygen | Very low birth weight | Disorganized vessel growth | Membrane behind the lens
+Amblyopia: Patch over the good eye | Unequal refractive error | Eye itself looks normal | Atropine in the stronger eye
+Uveal melanoma: Spreads first to the liver | GNAQ mutation | Loss of chromosome 3 | Arises in the choroid
+> The common eye cancer depends on age: retinoblastoma in small children, uveal melanoma in adults. Amblyopia is a fault of the developing visual cortex, not of the eye.
+~ W:Retinoblastoma M:D012175 N:C8495 W:Retinopathy_of_prematurity M:D012178 W:Amblyopia W:Uveal_melanoma N:C7712
+
+@tw9_ear_blocked | path physio | neuro.ear | H
+Noise-induced hearing loss: Notch near 4000 Hz | Years of factory work | Damaged outer hair cells | High-pitched tinnitus
+Otitis media with effusion: Thick, glue-like fluid | Fluid without infection | Tympanostomy tube | Remains after an ear infection
+Middle ear barotrauma: Descent of an underwater diver | Pressure not equalized | Rapid change of altitude | Gas follows Boyle's law
+Impacted earwax: Carbamide peroxide drops | Pushed in by cotton swabs | Removed with a curette | Blocks the ear canal
+> Only noise damages the inner ear here, so it causes sensorineural loss. Wax, fluid and a stretched eardrum all block sound on its way in, which is conductive loss.
+~ W:Noise-induced_hearing_loss O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain W:Otitis_media D:11181 O:pharmacology/39-1-introduction-to-the-ears W:Barotrauma W:Middle_ear_barotrauma W:Earwax O:pharmacology/39-3-otic-antihistamines-decongestants-and-cerumenolytics W:Tympanostomy_tube
+
+@tw9_hair_cells | anat physio | neuro.ear | H
+Semicircular canals: Gelatinous cupula | Crista ampullaris | Sense turning of the head | Set at right angles
+Utricle and saccule: Calcium carbonate crystals | Macula with hair cells | Sense gravity | Linear acceleration
+Inner hair cells: Lie in a single row | Main receptors for sound | 95% of hearing nerve fibers | Need otoferlin to signal
+Outer hair cells: Lie in three rows | Motor protein prestin | Amplify the sound wave | Make otoacoustic emissions
+> The newborn hearing screen listens for echoes made by outer hair cells, but the inner hair cells send nearly all the sound signal to the brain.
+~ W:Semicircular_canals M:D054777 O:introduction-behavioral-neuroscience/7-4-balance-a-sense-of-where-you-are W:Otolithic_membrane W:Otolith W:Saccule W:Utricle_(ear) O:biology-2e/36-4-hearing-and-vestibular-sensation W:Inner_ear_regeneration W:Ribbon_synapse W:Organ_of_Corti W:Otoacoustic_emission
+
+@tw9_ear_infection | path micro | neuro.ear | H
+Malignant otitis externa: Older person with diabetes | Pseudomonas in the skull base | Granulation in the ear canal | Chronic and indolent course
+Acute mastoiditis: Untreated acute otitis media | Swelling behind the ear | Infection of bony air cells | Streptococcus pneumoniae
+Ramsay Hunt syndrome: Vesicles in the ear canal | Facial paralysis on one side | Geniculate ganglion | Loss of taste in front tongue
+Perichondritis of the ear: Infected cartilage piercing | Earlobe not involved | Deformed, shrunken pinna | Pus against the cartilage
+> Two of these spread into bone: malignant otitis externa starts in the ear canal, mastoiditis in the middle ear. Perichondritis usually spares the earlobe, which cellulitis of the ear does not.
+~ D:10516 W:Otitis_externa W:Mastoiditis M:D008417 W:Ramsay_Hunt_syndrome_type_2 W:Perichondritis

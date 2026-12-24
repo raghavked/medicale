@@ -1,0 +1,119 @@
+@t11_neuro_01 | anat path | neuro.nerve | H
+Radial nerve injury: Wrist drop | Saturday night palsy | Mid-shaft humeral fracture | Numbness, back of thumb web
+Ulnar nerve injury: Froment sign | Little finger numbness | Guyon canal syndrome | Weak finger abduction
+Median nerve injury: Ape hand | Lost thumb opposition | Carpal tunnel syndrome | Cannot make the OK sign
+Axillary nerve injury: Weak deltoid | Shoulder dislocation | Surgical neck fracture | Weak teres minor
+> The humerus threatens a different nerve at each level: surgical neck the axillary, shaft the radial. In Froment sign the thumb bends because ulnar-supplied adductor pollicis fails, while lost opposition is median.
+~ W:Radial_nerve W:Radial_nerve_dysfunction W:Froment's_sign W:Ulnar_nerve W:Ulnar_neuropathy W:Ulnar_nerve_entrapment W:Ape_hand_deformity W:Median_nerve_palsy W:Axillary_nerve W:Axillary_nerve_palsy
+
+@t11_neuro_02 | anat path | neuro.nerve | H
+Common fibular nerve injury: Foot drop | Habitual leg crossing | Sensory loss, dorsal foot | Inability to evert the foot
+Tibial nerve injury: Tarsal tunnel | Loss of plantar flexion | Numbness, bottom of the foot | Loss of toe flexion
+Femoral nerve injury: Quadriceps wasting | Weak knee extension | Numb front of the thigh | Weak hip flexion
+Superior gluteal nerve injury: Pelvis sags on the swing side | Weak hip abduction | Trendelenburg gait | Weak tensor fasciae latae
+> Fibular nerve lifts the foot and feels its top; tibial nerve points the foot and feels its sole. A sagging pelvis comes from weak hip abductors on the standing side, opposite the side that drops.
+~ W:Common_fibular_nerve W:Superficial_fibular_nerve W:Tibial_nerve W:Tarsal_tunnel_syndrome W:Femoral_nerve_dysfunction W:Superior_gluteal_nerve
+
+@t11_neuro_03 | anat physio | neuro.nerve | H
+Trigeminal (V) lesion: Jaw deviates when it opens | Loss of cheek sensation | Masseter paralysis | Loss of touch on the tongue
+Facial (VII) lesion: Loss of taste, anterior tongue | Unable to close the eye | Sounds perceived as very loud | Loss of lacrimation
+Vagus (X) lesion: Hoarse voice | Uvula deviates | Paralyzed vocal cord | Loss of the gag reflex
+Spinal accessory (XI) lesion: Drooping shoulder | Sternocleidomastoid paralysis | Trapezius atrophy | Injury at neck node biopsy
+> The front of the tongue has two nerves: touch runs in V, taste in VII. The jaw swings toward the weak side, but the uvula swings away from it.
+~ W:Trigeminal_nerve M:D020433 W:Facial_nerve W:Bell's_palsy W:Vagus_nerve W:Nucleus_ambiguus W:Accessory_nerve_disorder
+
+@t11_neuro_04 | anat path | neuro.nerve | H
+Complete third nerve palsy: Dilated pupil | Eye downward and outward | Weak levator palpebrae | Posterior communicating artery
+Horner syndrome: Constricted pupil | Weak superior tarsal muscle | Pancoast tumor | Decreased facial sweating
+Internuclear ophthalmoplegia: MLF lesion | Abducting eye has nystagmus | Weak adduction, no ptosis | Adducts only to converge
+Sixth nerve palsy: Esotropia | Weak lateral rectus | Diplopia worse at a distance | Early sign of raised ICP
+> Two lids droop for two reasons: levator palpebrae (III) gives a heavy ptosis with a big pupil, the superior tarsal muscle (sympathetic) a slight one with a small pupil. In INO the medial rectus still works for convergence.
+~ W:Oculomotor_nerve_palsy W:Horner's_syndrome W:Internuclear_ophthalmoplegia W:Sixth_nerve_palsy
+
+@t11_neuro_05 | path pharm | neuro.nerve | H
+Medicine that can cause neuropathy: Vincristine | Isoniazid | Dapsone | Nitrous oxide
+Nutrient whose lack causes neuropathy: Thiamine | Cobalamin | Copper | Vitamin E
+Inherited disease with neuropathy: Charcot–Marie–Tooth disease | Refsum disease | Abetalipoproteinemia | Acute intermittent porphyria
+Infection that can harm nerves: Leprosy | Lyme disease | HIV | Diphtheria
+> Three tiles act through a vitamin: isoniazid depletes B6, nitrous oxide disables B12, and abetalipoproteinemia blocks uptake of vitamin E. Dapsone treats leprosy but can harm nerves itself.
+~ W:Vincristine W:Isoniazid W:Dapsone W:Nitrous_oxide W:Subacute_combined_degeneration_of_spinal_cord W:Thiamine_deficiency W:Vitamin_B12_deficiency W:Copper_deficiency M:D014811 H:ORPHA:96 W:Charcot–Marie–Tooth_disease W:Refsum_disease W:Abetalipoproteinemia W:Porphyria H:ORPHA:79276 W:Leprosy W:Lyme_disease W:HIV/AIDS W:Diphtheria
+
+@t11_neuro_06 | path anat | neuro.nerve | H
+Erb palsy: Waiter's tip posture | C5–C6 torn | Weak biceps and deltoid | Excessive lateral neck flexion
+Klumpke palsy: Clawing of the hand | C8–T1 torn | Arm suddenly pulled upward | Can include Horner syndrome
+Bell palsy: One side of the face droops | Forehead will not wrinkle | Linked to herpes simplex virus | Corticosteroids help
+Guillain–Barré syndrome: High CSF protein, few cells | Reduced tendon reflexes | Follows Campylobacter diarrhea | Plasmapheresis helps
+> Upper roots move the shoulder and elbow, lower roots the hand; T1 also carries sympathetic fibers to the eye. Steroids help Bell palsy; Guillain–Barré syndrome calls for plasmapheresis or IV immunoglobulin.
+~ W:Erb's_palsy W:Brachial_plexus_injury W:Ulnar_claw N:C116724 W:Horner's_syndrome W:Bell's_palsy M:D020330 W:Guillain–Barré_syndrome
+
+@t11_neuro_07 | path anat | neuro.degen | H
+Disease of the anterior horn cell: Spinal muscular atrophy | Amyotrophic lateral sclerosis | Paralytic polio | West Nile flaccid paralysis
+Disease of the peripheral nerve: Guillain–Barré syndrome | Charcot–Marie–Tooth disease | Leprosy | Bell palsy
+Fault at the neuromuscular junction: Myasthenia gravis | Lambert–Eaton syndrome | Botulism | Hypermagnesemia
+Disease of the muscle itself: Duchenne dystrophy | Dermatomyositis | Myotonic dystrophy | Inclusion body myositis
+> Spinal muscular atrophy has "muscular" in its name, yet the fault is in the motor neuron; the muscle only wastes. Botulism and West Nile virus both give flaccid weakness, one at the junction, one in the cord.
+~ W:Spinal_muscular_atrophy H:OMIM:105400 W:Polio W:Myelitis W:West_Nile_fever W:Guillain–Barré_syndrome W:Charcot–Marie–Tooth_disease W:Leprosy W:Bell's_palsy W:Myasthenia_gravis W:Lambert–Eaton_myasthenic_syndrome W:Botulism W:Electromyography W:Duchenne_muscular_dystrophy W:Dermatomyositis W:Myotonic_dystrophy W:Inclusion_body_myositis
+
+@t11_neuro_08 | path gen | neuro.degen | H
+Parkinson disease: Pill-rolling tremor | Small handwriting | Substantia nigra cell death | Levodopa is the main drug
+Huntington disease: Atrophy of the caudate | Gene on chromosome 4 | CAG repeats | Paternal gene tends to expand
+Essential tremor: Responsive to alcohol | Worse while writing or eating | Propranolol helps | Can spread to head and voice
+Wilson disease: Low ceruloplasmin | Copper ring in the cornea | Gene on chromosome 13 | Penicillamine
+> Watch when the tremor comes: at rest in Parkinson disease, on using the hand in essential tremor. Wilson disease can look like either, so the copper clues decide.
+~ W:Parkinson's_disease W:Huntington's_disease W:Essential_tremor W:Wilson's_disease W:Penicillamine
+
+@t11_neuro_09 | path behav | neuro.degen | H
+Alzheimer disease: Down syndrome raises the risk | Presenilin mutation | Early loss of recent memory | Amyloid in brain vessels
+Dementia with Lewy bodies: Visual hallucinations | Alertness that fluctuates | Severe antipsychotic reaction | Acts out dreams
+Frontotemporal dementia: Early disinhibition | Cravings for sweets | Can come with ALS | TDP-43 inclusions
+Normal pressure hydrocephalus: Magnetic gait | Better after lumbar puncture | A shunt can reverse it | Excess CSF in the ventricles
+> Ask what went first: memory in Alzheimer disease, manners in frontotemporal dementia, gait in normal pressure hydrocephalus. Lewy body dementia brings visions and wide swings in alertness.
+~ W:Alzheimer's_disease M:D016657 W:Cerebral_amyloid_angiopathy W:Dementia_with_Lewy_bodies W:Frontotemporal_dementia M:D057180 M:D057177 W:Normal_pressure_hydrocephalus
+
+@t11_neuro_10 | anat path | neuro.degen | H
+Broca aphasia: Halting, effortful speech | Inferior frontal gyrus | Aware of speech errors | Right-sided hemiparesis
+Wernicke aphasia: Superior temporal gyrus | Fluent but empty speech | Made-up words | Trouble understanding speech
+Gerstmann syndrome: Finger agnosia | Left-right disorientation | Acalculia | Angular gyrus
+Hemispatial neglect: Right parietal lobe | Food left on half the plate | Shaves one side of the face | Clock numbers on one half
+> Both parietal lobes appear here: the left angular gyrus handles fingers, sums and left versus right, while the right parietal lobe attends to the left side of space. Mixing up sides is not the same as ignoring one.
+~ W:Expressive_aphasia W:Aphasia W:Broca's_area M:D001039 W:Receptive_aphasia W:Wernicke's_area M:D001041 W:Gerstmann_syndrome W:Hemispatial_neglect
+
+@t11_neuro_11 | physio anat | neuro.degen | H
+Upper motor neuron sign: Babinski sign | Clonus | Clasp-knife response | Pronator drift
+Lower motor neuron sign: Fasciculations | Fibrillations | Marked muscle wasting | Decreased tendon reflexes
+Cerebellar sign: Intention tremor | Past-pointing | Scanning speech | Drunken sailor gait
+Basal ganglia sign: Tremor at rest | Cogwheel rigidity | Hemiballismus | Chorea
+> Stiffness splits two ways: clasp-knife resistance gives way and depends on speed (upper motor neuron), cogwheel resistance is jerky throughout (basal ganglia). Tremor splits the same way: aiming versus resting.
+~ W:Upper_motor_neuron_lesion W:Upper_motor_neuron_syndrome W:Lower_motor_neuron_lesion W:Intention_tremor W:Focal_neurologic_signs W:Scanning_speech W:Ataxia W:Basal_ganglia_disease W:Hemiballismus W:Parkinsonism
+
+@t11_neuro_12 | path physio | neuro.fits | H
+Migraine: Zigzag lines in the vision | Throbbing pain with nausea | Worse with physical activity | Sensitive to light and sound
+Cluster headache: Same time every day | Pacing or rocking in pain | Tearing, red eye | Stopped by oxygen
+Tension-type headache: Bandlike pressure | Pain on both sides, no nausea | Dull, non-pulsing ache | Linked to muscle contraction
+Trigeminal neuralgia: Set off by shaving | Shock-like pain for seconds | Carbamazepine is first choice | Artery presses on a nerve
+> Behavior helps: people with migraine seek a dark, quiet room, those with a cluster attack pace. Seconds of shock-like pain from a light touch point to the trigeminal nerve.
+~ W:Migraine W:Cluster_headache W:Headache M:D018781 W:Trigeminal_neuralgia
+
+@t11_neuro_13 | path physio | neuro.fits | H
+Childhood absence epilepsy: Ethosuximide | Brief staring spells | Triggered by hyperventilation | 3 Hz spike-and-wave
+Juvenile myoclonic epilepsy: Jerks after awakening | Starts at 12 to 18 years | Sleep loss brings it on | 4–6 Hz polyspike and wave
+West syndrome: Hypsarrhythmia | ACTH | Starts at 3 to 12 months | Developmental regression
+Temporal lobe epilepsy: Déjà vu | Hippocampal sclerosis | Sudden unprovoked fear | Olfactory hallucinations
+> The EEG names three of these: a steady 3 Hz pattern in absence epilepsy, faster polyspikes in juvenile myoclonic epilepsy, and chaos (hypsarrhythmia) in West syndrome.
+~ W:Epilepsy_syndromes W:Ethosuximide N:C47772 M:D013036 W:Juvenile_myoclonic_epilepsy W:Epileptic_spasms W:Temporal_lobe_epilepsy
+
+@t11_neuro_14 | physio path | neuro.fits | H
+Narcolepsy: Loss of orexin neurons | Laughter brings on weakness | REM right at sleep onset | HLA-DQB1 link
+REM sleep behavior disorder: Punches during a dream | Muscle tone kept in REM | Predicts Parkinson disease | Melatonin helps
+Restless legs syndrome: Low iron | Gabapentin | Worse in the evening | Kidney failure raises risk
+Sleep terror: Screams early in the night | Forgotten by morning | Arousal from delta waves | Inconsolable during episodes
+> REM sleep should paralyze muscles. In narcolepsy that paralysis leaks into waking (cataplexy); in REM sleep behavior disorder it is missing. Sleep terrors arise outside REM, so little is recalled.
+~ W:Narcolepsy W:Rapid_eye_movement_sleep_behavior_disorder M:D020187 W:Restless_legs_syndrome W:Night_terror N:C95077
+
+@t11_neuro_15 | pharm | neuro.fits | L
+Stops a migraine attack: Sumatriptan | Ergotamine | Ubrogepant | Lasmiditan
+Taken daily or monthly to prevent migraine: Propranolol | Topiramate | Valproate | Erenumab
+Treats narcolepsy: Modafinil | Sodium oxybate | Pitolisant | Methylphenidate
+Treats insomnia: Zolpidem | Suvorexant | Ramelteon | Eszopiclone
+> Suvorexant blocks orexin, the signal that narcolepsy lacks, so it brings sleep. Sodium oxybate is a sedative, yet it treats narcolepsy. Two drugs aim at CGRP: ubrogepant for an attack, erenumab for prevention.
+~ W:Sumatriptan W:Ergotamine W:Ubrogepant W:Lasmiditan W:Propranolol W:Topiramate W:Valproate W:Erenumab W:Modafinil W:Sodium_oxybate W:Pitolisant W:Methylphenidate W:Zolpidem W:Suvorexant W:Ramelteon W:Eszopiclone

@@ -1,0 +1,44 @@
+Hyponatremia {low sodium, low serum sodium, hyponatraemia} | dx | physio path | H | endo.pituitary neuro.fits | -
+Hypernatremia {high sodium, high serum sodium, hypernatraemia} | dx | physio path | H | endo.pituitary | -
+Hypokalemia {low potassium, low serum potassium, hypokalaemia} | dx | physio path | H | renal.tubule cardio.rhythm | -
+Hyperkalemia {high potassium, high serum potassium, hyperkalaemia} | dx | physio path | H | renal.failure cardio.rhythm | -
+Hypocalcemia {low calcium, low serum calcium, hypocalcaemia} | dx | physio path | H | endo.calcium | -
+Hypercalcemia {high calcium, high serum calcium, hypercalcaemia} | dx | physio path | H | endo.calcium multi.cancer | -
+Hypomagnesemia {low magnesium, magnesium deficiency, low serum magnesium} | dx | physio path | H | endo.calcium cardio.rhythm | -
+Hypophosphatemia {low phosphate, low serum phosphate, low phosphorus} | dx | physio path | H | endo.calcium multi.nutrition | -
+Hyperphosphatemia {high phosphate, high serum phosphate, high phosphorus} | dx | physio path | H | endo.calcium renal.failure | -
+High anion gap metabolic acidosis {hagma, anion gap metabolic acidosis, anion gap acidosis, high anion gap acidosis} | dx | physio path | H | multi.toxin | -
+Hyperchloremic metabolic acidosis {normal anion gap metabolic acidosis, nagma, non-anion gap metabolic acidosis, hyperchloremic acidosis, non-gap acidosis} | dx | physio path | H | renal.tubule | N:C28228 D:0050758 W:Anion_gap
+Metabolic alkalosis {contraction alkalosis} | dx | physio path | H | renal.tubule gi.upper | -
+Respiratory acidosis {hypercapnic acidosis} | dx | physio path | H | pulm.normal pulm.obstruct | -
+Respiratory alkalosis {hyperventilation alkalosis} | dx | physio path | H | pulm.normal | -
+Lactic acidosis {lactic acid buildup, lactate acidosis} | dx | biochem path | H | multi.shock multi.biochem | -
+Anion gap {serum anion gap} | sign | physio | H | multi.toxin | -
+Winters formula {winter's formula, winters' formula, winter formula, winters} | idea | physio | H | pulm.normal | W:Winters'_formula
+Osmolar gap {osmolal gap, serum osmolal gap, osmol gap} | sign | physio | H | multi.toxin | W:Plasma_osmolality W:Ethylene_glycol_poisoning
+Osmotic demyelination syndrome {central pontine myelinolysis, ods, cpm, pontine myelinolysis} | dx | path | H | neuro.degen | W:Central_pontine_myelinolysis
+Hypovolemia {volume depletion, low blood volume, hypovolaemia, intravascular depletion} | dx | physio path | H | multi.shock | -
+Dehydration {water loss, total body water deficit} | dx | physio path | H | dev.child gi.infect | -
+Hypervolemia {volume overload, fluid overload, hypervolaemia} | dx | physio path | H | cardio.failure renal.failure | -
+Bicarbonate buffer {bicarbonate buffer system, carbonic acid-bicarbonate buffer, bicarbonate, hco3} | mol | physio biochem | H | renal.normal pulm.normal | W:Acid–base_homeostasis O:anatomy-and-physiology-2e/26-4-acid-base-balance
+Extracellular fluid {ecf, extracellular fluid volume, extracellular compartment} | body | physio | H | renal.normal | -
+Intracellular fluid {icf, intracellular compartment} | body | physio | H | - | W:Fluid_compartments
+Tonicity {effective osmolality} | idea | physio | H | renal.normal | -
+Normal saline {0.9% saline, isotonic saline, ns, 0.9% sodium chloride} | drug | pharm physio | H | multi.shock | N:C821 M:D000077330 W:Saline_(medicine)
+Respiratory compensation {compensatory hyperventilation, ventilatory compensation} | idea | physio | H | pulm.normal | O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance W:Winters'_formula W:Homeostasis
+Total body water {tbw, 60-40-20 rule} | idea | physio | L | renal.normal | N:C104622 W:Fluid_compartments W:Tissue_hydration
+Henderson-Hasselbalch equation {henderson-hasselbalch, henderson hasselbalch} | idea | biochem physio | L | multi.pharm | W:Henderson–Hasselbalch_equation
+Hypermagnesemia {high magnesium, magnesium toxicity, high serum magnesium, magnesium overdose} | dx | physio path | L | ob.drugs | -
+Mixed acid-base disorder {mixed disorder, mixed acid-base disturbance, mixed acid-base disturbances} | dx | physio | L | multi.toxin | W:Acid–base_disorder W:High_anion_gap_metabolic_acidosis W:Alcoholic_ketoacidosis
+Delta ratio {delta-delta, delta gap, delta-delta ratio, delta delta gap} | sign | physio | L | - | W:Anion_gap
+Alcoholic ketoacidosis {aka, alcoholic acidosis} | dx | path biochem | L | psych.substance multi.biochem | -
+Peaked T waves {tented t waves, peaked t wave, tall t waves} | sign | physio path | L | cardio.rhythm | N:C71086 W:Hyperkalemia
+Pseudohyperkalemia {spurious hyperkalemia, factitious hyperkalemia, hemolyzed sample} | sign | path physio | L | heme.count | H:ORPHA:90044 W:Hyperkalemia
+Base excess {base deficit} | sign | physio | L | multi.shock | -
+Arterial blood gas {abg, arterial blood gas test, blood gas} | sign | physio | L | pulm.normal | N:C71252 W:Arterial_blood_gas_test
+Third spacing {third space, third-spacing, third space fluid loss} | idea | physio path | L | gi.pancreas multi.shock | W:Fluid_compartments W:Hypovolemic_shock
+Skin turgor {skin tenting, tenting, decreased skin turgor, poor skin turgor} | sign | path | L | dev.child | N:C57169 W:Intravascular_volume_status
+Water intoxication {water poisoning, hyperhydration, overhydration} | dx | physio path | L | psych.psychosis | -
+Lactated Ringer solution {ringer's lactate, lactated ringer's, hartmann's solution, ringer lactate} | drug | pharm | L | multi.shock | M:D000077325 W:Ringer's_lactate_solution
+Oral rehydration therapy {oral rehydration solution, ors, ort, oral rehydration salts} | drug | pharm physio | L | gi.infect dev.child | -
+Fractional excretion of sodium {fena} | sign | physio path | L | renal.failure | -

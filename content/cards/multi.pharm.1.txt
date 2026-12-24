@@ -1,0 +1,260 @@
+@ Bioavailability
+1 Stomach acidity, food and blood flow to the gut all change it ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+2 Liver disease can raise it for propranolol ~W:Propranolol
+2 Grapefruit juice raises it for drugs that CYP3A4 breaks down ~W:CYP3A4
+2 Usually rises when more of the drug in the intestine is non-ionized, since that form is easier to absorb ~W:Drug_interaction
+3 Calcium in dairy products lowers it for tetracycline by binding the drug in the gut ~W:Drug_interaction
+3 Low for swallowed naloxone, because the liver breaks down most of the dose ~W:Naloxone
+4 When it is low, a tablet must hold far more drug than an injection to give the same blood level ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+4 Gentamicin scores 0% on it by mouth, since the small intestine does not absorb the drug ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+5 For a drug given by vein it is 100% by definition ~W:Intravenous_therapy
+5 The fraction of a dose that enters the systemic circulation unchanged ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+! Volume of distribution, Clearance, Half-life, Therapeutic index, Steady state, Drug potency
+> Bioavailability is 100% by vein. By mouth, poor absorption and first-pass metabolism in the liver take their share before the drug reaches the systemic circulation. ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics W:Intravenous_therapy
+
+@ Volume of distribution
+2 Lipid-soluble drugs tend to have a larger one than water-soluble drugs ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics W:Moxidectin
+2 Very high for chloroquine, which spreads widely into body tissues ~W:Chloroquine
+2 It shifts when the unbound share of a drug in plasma changes ~W:Plasma_protein_binding
+2 In cirrhosis or nephrotic syndrome it may be higher for furosemide ~W:Furosemide
+3 Together with clearance it determines the half-life of a drug ~W:Biological_half-life
+4 When it is large, as with tricyclic antidepressants, hemodialysis removes little of an overdose ~W:Tricyclic_antidepressant_overdose
+4 Only 0.1 to 0.2 L/kg for salicylate, but acidosis makes it larger ~W:Aspirin
+4 For ampicillin it is close to the amount of extracellular water ~W:Ampicillin/sulbactam
+5 For urea it roughly equals total body water ~W:Kt/V
+5 Assumes that a drug lies uniformly throughout the body at the concentration found in its plasma ~N:C70917
+! Bioavailability, Clearance, Half-life, Therapeutic index, Area under the curve, Glomerular filtration rate
+> A large volume of distribution means that most of the drug sits in tissue, out of reach of the dialysis machine. Salicylate has a small one, so dialysis works. ~W:Tricyclic_antidepressant_overdose W:Salicylate_poisoning
+
+@ Half-life
+1 Age, genes and organ function all change it ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+2 Drugs with a long one tend to build up and carry more risk of toxicity ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+2 It helps determine the dosing frequency of a drug ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+2 For isoniazid it falls into two peaks, one for fast and one for slow metabolizers ~W:Isoniazid
+3 Long for fluoxetine, so a discontinuation syndrome is less likely than with other antidepressants ~W:Fluoxetine
+3 Clearance and volume of distribution together determine it ~W:Biological_half-life
+4 Less than 10 seconds for adenosine, but many weeks for amiodarone ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+4 In a zero-order process it gets longer as the starting concentration rises ~O:chemistry-2e/12-4-integrated-rate-laws
+5 After five of these, about 97% of a drug is gone ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+5 If 500 mg falls to 250 mg in 4 hours and to 125 mg in 8 hours, this value is 4 hours ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+! Clearance, Volume of distribution, Steady state, Bioavailability, Therapeutic index, Peak concentration
+> It takes 4 to 5 half-lives to reach steady state, and about five to clear the drug again. ~W:Biological_half-life O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+
+@ First-order elimination
+2 Ethanol at ordinary drinking levels does not follow this pattern ~W:Alcohol_(drug)
+2 Drug levels fall along an exponential curve ~W:Biological_half-life
+3 Radioactive decay obeys the same mathematics ~O:chemistry-2e/21-3-radioactive-decay
+3 A plot of the natural log of drug concentration against time gives a straight line ~O:chemistry-2e/12-4-integrated-rate-laws
+4 Low phenytoin levels are cleared this way, but high levels are not ~W:Phenytoin
+4 Describes small aspirin doses, with a salicylate half-life of about 2 to 4.5 hours ~W:Aspirin
+4 Expected when drug concentration is low and most enzyme sites are still free ~W:Michaelis–Menten_kinetics
+4 Half-life equals 0.693 divided by the rate constant ~O:chemistry-2e/12-4-integrated-rate-laws
+5 The amount of drug removed per hour is proportional to its concentration ~W:Biological_half-life W:Custirsen
+5 Half-life is independent of the drug concentration ~O:chemistry-2e/12-4-integrated-rate-laws
+! Zero-order elimination, First-pass effect, Enterohepatic circulation, Enzyme induction, Ion trapping
+> First-order: the rate follows the concentration and the half-life is constant. Phenytoin and salicylate leave this pattern once their enzymes are saturated. ~W:Phenytoin W:Aspirin O:chemistry-2e/12-4-integrated-rate-laws
+
+@ Zero-order elimination
+2 Blood level stops rising in step with the dose ~W:Phenytoin
+2 One reason patients wake slowly after a long thiopental infusion ~W:Sodium_thiopental
+3 Salicylate kinetics switch to this pattern only at large doses ~W:Aspirin
+3 The metabolizing enzyme already works close to its Vmax ~W:Michaelis–Menten_kinetics
+4 A small increase in phenytoin dose can cause a large jump in its blood level ~W:Phenytoin
+4 Large aspirin doses reach it when the liver's capacity to form conjugates is used up ~W:Aspirin
+4 Ethanol follows it because even low blood levels fill alcohol dehydrogenase ~W:Alcohol_(drug)
+4 Half-life is not fixed: it lengthens as the starting concentration rises ~O:chemistry-2e/12-4-integrated-rate-laws
+5 Drug leaves the blood at a constant rate, however high its concentration ~W:Alcohol_(drug)
+5 Blood ethanol drops by about 15 to 18 mg/dL every hour, not by a fixed fraction ~W:Alcohol_(drug)
+! First-order elimination, First-pass effect, Enterohepatic circulation, Enzyme induction, Ion trapping
+> Phenytoin, ethanol and aspirin in overdose fill their enzymes. From then on a constant amount leaves per hour, so a little more drug can push the level up a lot. ~W:Phenytoin W:Alcohol_(drug) W:Aspirin
+
+@ Steady state
+2 In prolonged treatment it is calculated to decide the amount of each dose and the time between doses ~W:Elimination_(pharmacology)
+3 Arrives later with drugs that have a long half-life ~W:Biological_half-life W:Phenprocoumon
+3 With donepezil it takes about 15 days ~O:pharmacology/10-4-alzheimers-drugs
+3 Often takes more than 2 weeks with phenytoin, whose elimination can saturate ~W:Phenytoin
+3 With fluoxetine, blood levels keep growing for about four weeks before it is achieved ~W:Fluoxetine
+4 With digoxin and constant dosing it takes most of a week ~W:Biological_half-life
+4 Each time the dose is changed, it has to be reached all over again ~W:Biological_half-life
+4 A loading dose is given to get there sooner ~N:C38275
+5 Drug enters the plasma exactly as fast as it is eliminated ~W:Elimination_(pharmacology)
+5 Reached after 4 to 5 half-lives of regular dosing ~W:Biological_half-life
+! Half-life, Loading dose, Bioavailability, Therapeutic index, Volume of distribution, First-pass effect
+> Allow 4 to 5 half-lives to reach steady state after dosing starts or changes. A loading dose gets there faster. ~W:Biological_half-life N:C38275
+
+@ Loading dose
+2 With dexmedetomidine, changes in blood pressure and heart rate tend to appear shortly after it ~W:Dexmedetomidine
+2 Aminophylline treatment may open with one, followed by a slow infusion ~O:pharmacology/25-3-xanthines-leukotriene-modifiers-and-mast-cell-stabilizers
+2 The oral form is avoided with phenytoin in liver or kidney disease ~W:Phenytoin
+3 Used with clopidogrel in acute myocardial infarction, when platelets must be blocked quickly ~O:pharmacology/20-3-antiplatelets
+3 Vancomycin treatment may begin with one so that the blood level climbs faster ~W:Intravenous_therapy
+4 Often given with digoxin before the maintenance dose ~O:pharmacology/19-6-adjunct-medications-used-in-heart-failure
+4 Amiodarone usually needs one, because its half-life runs to weeks or months ~W:Biological_half-life
+5 It spares the patient the usual wait of 4 to 5 half-lives for the full effect ~W:Biological_half-life
+5 Starting amount given to reach steady state quickly ~N:C38275
+! Maintenance dose, Bioavailability, Therapeutic index, Half-life, Median effective dose, Drug potency
+> The longer the half-life, the longer the wait for steady state, and the more a loading dose helps. Amiodarone is the usual example. ~W:Biological_half-life
+
+@ First-pass effect
+1 Its size differs from one patient to the next ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+2 A skin patch is one way around it ~W:Topical_medication W:Selegiline
+3 Extensive for oral budesonide, so little of the steroid acts outside the gut ~W:Budesonide
+3 Propranolol is fully absorbed, yet much of an oral dose is lost to it ~W:Propranolol
+3 Destroys roughly two-thirds of a swallowed morphine dose ~W:Drug_injection
+3 It keeps the naloxone in buprenorphine tablets inactive when they are used as prescribed ~W:Buprenorphine/naloxone
+4 The deeper a suppository sits in the rectum, the stronger it becomes ~N:C38295
+4 A sublingual drug bypasses it, because it enters the bloodstream without passing through the liver ~N:C38300
+4 Explains why a drug may need a much larger dose by mouth than by vein ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+5 Portal blood carries a swallowed drug to the liver, which breaks down part of it before it reaches other tissues ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+! Enterohepatic circulation, Zero-order elimination, Enzyme induction, Ion trapping, Drug tolerance, Renal excretion
+> Routes that skip the portal vein skip the first-pass effect: under the tongue, through the skin, into a vein, and in part the lower rectum. ~N:C38300 W:Topical_medication O:pharmacology/2-3-drug-administration-routes-preparation-and-administration
+
+@ Ion trapping
+2 Potassium has to be watched while it is used, since the urine carries potassium away ~W:Diuresis
+2 In the kidney it matters only for drugs that reach the urine in active form ~W:Diuresis
+3 Makes indomethacin collect inside cells of the stomach lining and irritate the stomach ~W:Indometacin
+3 Raising blood pH uses it to draw salicylate out of the brain ~W:Salicylate_poisoning
+4 Acid urine speeds up the loss of amphetamine by this principle ~W:Lisdexamfetamine W:Elimination_(pharmacology)
+4 Chloroquine, a weak base, gathers in acidic lysosomes this way ~W:Bafilomycin
+4 Lactulose uses it: ammonia becomes ammonium in the acidified colon and cannot return to the blood ~W:Lactulose
+5 Bicarbonate treats aspirin overdose by it: salicylate stays charged in the tubule and leaves in urine ~W:Salicylate_poisoning
+5 A drug crosses a membrane uncharged, then gains a charge from the new pH and cannot cross back ~W:Indometacin W:Bafilomycin W:Elimination_(pharmacology)
+! First-pass effect, Enterohepatic circulation, Tubular secretion, Osmotic diuresis, Enzyme induction, Zero-order elimination
+> Weak acids leave in alkaline urine, weak bases in acid urine. The charged form cannot pass back through the membrane. ~W:Elimination_(pharmacology) W:Diuresis
+
+@ Phase I metabolism
+2 Takes place largely in the smooth endoplasmic reticulum of liver cells ~W:Drug_metabolism
+3 Its oxidations commonly use NADPH and oxygen ~W:Drug_metabolism
+2 Can turn an inactive prodrug into the active drug, or a harmless molecule into a poison ~W:Drug_metabolism
+3 If it is induced more than the step that follows, free radicals rise ~M:D050216
+3 Its products often keep their drug activity ~W:Drug_metabolism
+4 Adds or exposes a small polar group such as hydroxyl ~W:Drug_metabolism
+4 Monoamine oxidase and alcohol dehydrogenase work in this step ~W:Drug_metabolism
+4 Prepares a drug for conjugation, though a product that is polar enough may leave at once ~M:D050216 W:Drug_metabolism
+5 Cytochrome P450 enzymes carry out many of its reactions ~M:D050216 W:Drug_metabolism
+5 Oxidation, reduction and hydrolysis ~W:Drug_metabolism
+! Phase II metabolism, Glucuronidation, Sulfation, Glutathione conjugation, Enterohepatic circulation, Methylation
+> Phase I makes a molecule slightly polar and often leaves it active. Phase II attaches something large and charged and usually switches it off. ~W:Drug_metabolism
+
+@ Phase II metabolism
+1 Happens mainly in the liver, but also in the intestine and kidneys ~W:Glucuronidation
+2 Its products dissolve well in water and leave in the urine ~M:D050217
+3 Works on carboxyl, hydroxyl, amino and thiol groups ~W:Drug_metabolism
+3 Morphine-6-glucuronide, one of its products, is still active and can build up in kidney failure ~W:Morphine-6-glucuronide W:Morphine
+3 Handles most of a normal acetaminophen dose and also makes NAPQI harmless ~W:NAPQI
+4 Too immature in newborns to handle chloramphenicol, which leads to gray baby syndrome ~W:Gray_baby_syndrome
+4 One of its enzymes is weak in Gilbert syndrome, so irinotecan causes severe diarrhea and neutropenia ~W:Gilbert's_syndrome W:Glucuronidation
+4 Products are heavier than the drug and usually less active ~W:Drug_metabolism
+5 Attaches glucuronic acid, sulfate, glycine or glutathione to a drug ~W:Drug_metabolism
+5 Step that is slow in people who acetylate isoniazid slowly ~W:N-acetyltransferase W:Isoniazid
+! Phase I metabolism, Hydroxylation, Hydrolysis, Enterohepatic circulation, Ion trapping, Oxidative deamination
+> Phase II joins a drug to a large polar partner. Newborns do it poorly, which is why chloramphenicol can poison them. ~W:Drug_metabolism W:Gray_baby_syndrome
+
+@ Cytochrome P450
+1 Its activity varies between people because of inherited variants ~W:Drug_metabolism
+2 Members lie in the endoplasmic reticulum or in the inner mitochondrial membrane ~W:Cytochrome_P450
+2 Takes part in vitamin D metabolism and cholesterol synthesis ~W:Cytochrome_P450
+3 Heme with an iron center forms its active site ~W:Cytochrome_P450
+3 Activates codeine and clopidogrel, although it inactivates most drugs ~W:Cytochrome_P450
+4 Aromatase and 21-hydroxylase are members of this family ~W:Cytochrome_P450 W:21-Hydroxylase
+4 Azoles block a fungal member of the family, so lanosterol cannot become ergosterol ~W:Cytochrome_P450
+4 Monooxygenase that receives electrons from NADPH through a partner reductase ~W:Cytochrome_P450
+5 Responsible for about 75% of all drug metabolism ~W:Cytochrome_P450
+5 Named for the wavelength of light it absorbs when reduced and bound to carbon monoxide ~W:Cytochrome_P450
+! Monoamine oxidase, UDP-glucuronosyltransferase, Glutathione S-transferase, Alcohol dehydrogenase, N-acetyltransferase, Xanthine oxidase
+> One heme enzyme family does most phase I drug oxidation and also builds steroid hormones. Many drug interactions come from blocking or inducing it. ~W:Cytochrome_P450 W:Drug_metabolism
+
+@ CYP3A4
+2 Found mainly in the liver and the intestine ~W:CYP3A4
+2 Rifampin and carbamazepine raise its activity ~O:pharmacology/7-5-introduction-to-tuberculosis-and-antitubercular-drugs W:Nisoldipine
+3 Absent from fetal liver, it reaches 72% of the adult level at 12 months ~W:CYP3A4
+3 Colchicine can become fatal when clarithromycin blocks this enzyme ~W:Clarithromycin W:Colchicine
+3 Cyclosporine, erythromycin and diazepam are among its substrates ~W:CYP3A4
+4 St. John's wort raises it by activating the pregnane X receptor ~W:Hyperforin W:CYP3A4
+4 If erythromycin blocks it, simvastatin builds up and muscle may break down ~W:Erythromycin W:CYP3A4
+4 Low-dose ritonavir is given to block it, which keeps other protease inhibitors in the blood longer ~W:Ritonavir
+5 The most common and most versatile oxidizing enzyme for drugs in the body ~W:CYP3A4
+5 Grapefruit juice blocks this enzyme ~W:CYP3A4
+! CYP2D6, CYP2E1, CYP1A2, N-acetyltransferase 2, Monoamine oxidase, Xanthine oxidase
+> Blockers such as grapefruit, macrolides, ketoconazole and ritonavir push drug levels up. Inducers such as rifampin and St. John's wort bring them down. ~W:CYP3A4 W:Ritonavir W:Lorlatinib W:Trazodone W:Atorvastatin
+
+@ CYP2D6
+2 Its gene is on chromosome 22 ~W:CYP2D6
+2 Present in the substantia nigra as well as in the liver ~W:CYP2D6
+3 Metabolizes about 25% of the drugs in clinical use ~W:CYP2D6
+3 Missing in about 7% to 10% of white people ~W:CYP2D6
+3 Metoprolol levels run almost five times higher in people who lack it ~W:Landiolol
+4 Quinidine blocks it, so dextromethorphan stays in the blood longer ~W:Dextromethorphan
+4 Tamoxifen may work less well in women with a slow variant or on paroxetine ~W:Tamoxifen
+4 Extra copies of its gene in a nursing mother who takes codeine can be fatal for the newborn ~W:Codeine
+5 Turns codeine into morphine ~O:pharmacology/14-3-opioid-agonists-and-antagonists W:Codeine
+4 Paroxetine, fluoxetine, bupropion and diphenhydramine all inhibit it ~W:Codeine
+! CYP3A4, CYP2E1, CYP1A2, CYP2C9, N-acetyltransferase 2, Aldehyde dehydrogenase
+> Too little CYP2D6 and codeine relieves pain poorly. With extra gene copies, codeine makes so much morphine that breathing can fail. ~O:pharmacology/14-3-opioid-agonists-and-antagonists W:Codeine
+
+@ CYP2E1
+1 Can turn some chemicals into carcinogens or liver toxins ~W:CYP2E1
+2 Carries out only about 4% of known drug oxidations of its enzyme family ~W:CYP2E1
+3 Isoniazid, acetone and ethanol all induce it ~W:CYP2E1
+3 Prefers small molecules such as benzene and halogenated hydrocarbons ~W:CYP2E1
+3 Disulfiram and watercress both inhibit it ~W:CYP2E1 W:Cytochrome_P450
+3 Already present in fetal liver, where it may contribute to harm from alcohol ~W:CYP2E1
+4 Oxidizes halothane to a toxic acid chloride that injures the liver ~W:CYP2E1
+4 Zone III hepatocytes hold the most of it, so they are most sensitive to NAPQI from acetaminophen ~W:Lobules_of_liver
+5 Chronic alcohol use induces it, so acetaminophen yields more toxic NAPQI ~W:Paracetamol_poisoning W:CYP2E1
+5 Oxidizes ethanol to acetaldehyde alongside alcohol dehydrogenase ~W:CYP2E1
+! CYP3A4, CYP2D6, CYP1A2, N-acetyltransferase 2, UDP-glucuronosyltransferase, Monoamine oxidase
+> Ethanol induces the same enzyme that makes NAPQI. A heavy drinker can therefore harm the liver more easily with acetaminophen. ~W:CYP2E1 W:Paracetamol_poisoning
+
+@ Enzyme induction
+2 Usually decreases the intensity and duration of a drug's action ~W:Drug_metabolism
+3 May raise the active drug level, even to toxicity, if the drug given is a prodrug ~W:Drug_metabolism
+3 One reason why long-term phenytoin lowers vitamin D and weakens bone ~W:Phenytoin
+3 A patient on warfarin may need a higher dose after starting rifampin because of it ~W:Rifampicin
+4 Why smokers may need up to twice the clozapine dose of nonsmokers ~W:Clozapine
+4 Rifampin can cause unplanned pregnancy in women on birth control pills by this mechanism ~W:Rifampicin
+4 St. John's wort does this to CYP3A4 through the pregnane X receptor ~W:Hyperforin
+5 Phenobarbital causes it by turning on transcription of cytochrome P450 genes ~W:Phenobarbital
+5 A drug makes the liver build more of a metabolizing protein, so other drugs disappear faster ~M:D004790 W:Drug_interaction W:Phenobarbital
+! Enzyme inhibition, First-pass effect, Drug tolerance, Zero-order elimination, Ion trapping, Competitive antagonism
+> Rifampin, phenytoin, carbamazepine, phenobarbital, smoking and St. John's wort speed up drug breakdown. Think of a pill, warfarin or clozapine that stops working. ~W:Rifampicin W:Phenytoin W:Phenobarbital W:Clozapine W:Lorlatinib
+
+@ Enzyme inhibitor
+2 Can keep another drug in the plasma longer and make its effect stronger ~W:Drug_interaction
+3 Cimetidine acts as one on several cytochrome P450 types ~W:Cimetidine
+3 Methotrexate acts as one because it looks like folate ~W:Enzyme_inhibitor
+3 Allopurinol is one, which makes a usual azathioprine dose toxic ~W:Allopurinol
+4 Nerve agents act as one at the cholinergic synapse, where they bind their target irreversibly ~W:Acetylcholinesterase W:Suicide_inhibition
+4 Clavulanic acid is one: it protects amoxicillin from bacterial breakdown ~M:D019818 W:Combination_antibiotic
+4 Aspirin is an irreversible one, since it acetylates a serine in cyclooxygenase ~W:Aspirin
+5 The noncompetitive type lowers Vmax and leaves Km unchanged ~W:Enzyme_inhibitor
+5 The competitive type raises Km and is overcome by more substrate ~W:Enzyme_inhibitor
+! Enzyme inducer, Receptor agonist, Prodrug, Coenzyme, Partial agonist, Ion channel blocker
+> Competitive: Km up, Vmax the same. Noncompetitive: Vmax down, Km the same. Irreversible: a covalent bond that is not easily undone. ~W:Enzyme_inhibitor
+
+@ N-acetyltransferase 2
+2 Lies on chromosome 8 ~W:N-acetyltransferase
+2 Both activates and inactivates carcinogens ~W:N-acetyltransferase_2
+2 Slow drug metabolism from variants of its gene shows autosomal recessive inheritance ~H:OMIM:243400
+3 In Canada about half of the population has a slow form and half a fast one ~W:Drug_metabolism
+3 A weak variant raises the risk of bladder cancer, especially in smokers ~W:N-acetyltransferase
+3 Dapsone and sulfasalazine cause more harm when this enzyme is weak ~W:N-acetyltransferase
+4 Transfers a group from acetyl-CoA to arylamine and hydrazine drugs ~W:N-acetyltransferase
+4 A weak variant favors drug-induced lupus from hydralazine ~W:Drug-induced_lupus_erythematosus W:N-acetyltransferase
+5 Variants give isoniazid two typical half-lives, about one and three hours ~W:Isoniazid W:N-acetyltransferase
+5 People with a slow form risk peripheral neuropathy from isoniazid ~W:N-acetyltransferase
+! CYP2D6, CYP3A4, CYP2E1, Thiopurine methyltransferase, Pseudocholinesterase, UGT1A1
+> Slow acetylators keep isoniazid, hydralazine, procainamide and dapsone longer. Look for neuropathy or drug-induced lupus. ~W:N-acetyltransferase W:Drug-induced_lupus_erythematosus
+
+@ Prodrug
+2 May solve the problem of poor oral absorption, as an ester often does ~W:Enalaprilat W:Valaciclovir
+2 Its effect can vary with a patient's genes for drug metabolism ~O:pharmacology/20-3-antiplatelets
+3 Cyclophosphamide is one, since the liver has to oxidize it before it can damage DNA ~W:Cyclophosphamide
+3 Isoniazid is one: a mycobacterial catalase-peroxidase must activate it ~W:Isoniazid
+3 Azathioprine is one, because it has to become 6-mercaptopurine ~N:C290
+4 Levodopa is one: it crosses into the brain and becomes dopamine there ~N:C611
+4 Enalapril is one, because esterases must turn it into enalaprilat ~W:Enalaprilat
+4 Blocking its metabolism weakens it, as when CYP2C19 inhibition weakens clopidogrel ~W:Clopidogrel
+5 Has little or no action until the body changes it chemically ~M:D011355 O:introduction-behavioral-neuroscience/14-1-basic-principles-of-pharmacology
+! Active metabolite, Partial agonist, Placebo, Inverse agonist, Enzyme inducer, Chelating agent
+> With an ordinary drug, blocking its enzyme means too much effect. With a prodrug such as clopidogrel, it means too little. ~O:pharmacology/20-3-antiplatelets W:Clopidogrel W:Drug_interaction

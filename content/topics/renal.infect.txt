@@ -1,0 +1,17 @@
+Acute cystitis {cystitis, bladder infection, lower urinary tract infection, lower uti, bacterial cystitis} | dx | micro path | H | female.infect | -
+Acute pyelonephritis {pyelonephritis, kidney infection, upper urinary tract infection, upper uti} | dx | micro path | H | - | -
+Chronic pyelonephritis | dx | path | H | renal.birth renal.failure | W:Pyelonephritis W:Excretory_system
+Urethritis {infectious urethritis} | dx | micro | H | male.infect | -
+Hemorrhagic cystitis {haemorrhagic cystitis} | dx | path pharm | H | multi.chemo | -
+Interstitial cystitis {bladder pain syndrome, painful bladder syndrome} | dx | path | H | renal.flow | -
+Asymptomatic bacteriuria {bacteriuria} | dx | micro | H | ob.complicate | -
+Nitrite test {urine nitrite, nitrite dipstick, urinary nitrites, nitrites} | sign | micro biochem | H | - | W:Bacteriuria W:Leukocyte_esterase O:microbiology/23-2-bacterial-infections-of-the-urinary-system
+Leukocyte esterase {leukocyte esterase test, le test} | sign | path | H | - | -
+P fimbriae {p fimbria, p pili, pap pili, pyelonephritis-associated pili, p fimbrial adhesin} | mol | micro | H | multi.bacteria | W:Pathogenic_Escherichia_coli W:Pilus M:D018830
+Xanthogranulomatous pyelonephritis {xgp, granulomatous pyelonephritis} | dx | path | L | - | M:D011705 W:Pyelonephritis W:Excretory_system
+Perinephric abscess {perirenal abscess} | dx | path | L | - | N:C174186 M:D010501
+Renal abscess {kidney abscess, renal carbuncle, renal cortical abscess} | dx | path micro | L | - | N:C174186
+Pyonephrosis {infected hydronephrosis} | dx | path | L | renal.flow | -
+Renal tuberculosis {genitourinary tuberculosis, kidney tuberculosis, urogenital tuberculosis} | dx | path micro | L | pulm.lower | -
+Sterile pyuria | sign | path micro | L | - | W:Pyuria
+Malakoplakia {malacoplakia, michaelis-gutmann bodies} | dx | path histo | L | - | -

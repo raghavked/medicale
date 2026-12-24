@@ -1,0 +1,95 @@
+@t49_genetics_01 | gen | multi.genetics | H
+Carried in mitochondrial DNA: Leber optic neuropathy | MELAS | MERRF | Kearns-Sayre syndrome
+Parent of origin matters (imprinting): Prader-Willi syndrome | Angelman syndrome | Beckwith-Wiedemann syndrome | Silver-Russell syndrome
+Expanded trinucleotide repeat: Friedreich ataxia | Huntington disease | Myotonic dystrophy type 1 | Fragile X syndrome
+X-linked dominant, no repeat expansion: Rett syndrome | Incontinentia pigmenti | Hypophosphatemic rickets | Focal dermal hypoplasia
+> Frataxin works inside mitochondria, but its gene sits in the nucleus. So Friedreich ataxia is a repeat disorder that both parents pass on, not a maternal one.
+~ W:Leber's_hereditary_optic_neuropathy W:MELAS_syndrome W:MERRF_syndrome W:Kearns–Sayre_syndrome W:Genomic_imprinting M:D056730 W:Trinucleotide_repeat_disorder W:Friedreich's_ataxia H:OMIM:312750 W:Incontinentia_pigmenti N:C85234 M:D005489
+
+@t49_genetics_02 | gen path | multi.genetics | H
+Most typical of trisomy 21: Brushfield spots | Duodenal atresia | Atrioventricular canal defect | Sandal gap toes
+Most typical of trisomy 18: Overlapping fingers | Prominent occiput | Short sternum | Choroid plexus cyst
+Most typical of trisomy 13: Polydactyly | Holoprosencephaly | Aplasia cutis of the scalp | Median cleft lip
+Most typical of 45,X: Short 4th metacarpal | Bicuspid aortic valve | Streak gonads | Broad chest
+> Look at the hands: clenched with overlapping fingers in trisomy 18, extra fingers in trisomy 13, a short fourth metacarpal in 45,X.
+~ W:Down_syndrome H:ORPHA:870 W:Atrioventricular_septal_defect M:D000073842 H:ORPHA:3380 W:Trisomy_18 M:D000073839 H:ORPHA:3378 W:Aplasia_cutis_congenita W:Ethmocephaly W:Patau_syndrome W:Turner_syndrome H:ORPHA:881
+
+@t49_genetics_03 | gen stats | multi.genetics | H
+Expected chance is zero: Hemophilia from father to son | mtDNA from father to child | CF child, only one carrier | Type O child, one AB parent
+One chance in four: CF child, two carrier parents | Sibling is a full HLA match | Type O child, AO x BO parents | No CF allele, two carriers
+One chance in two: Carrier child, two carriers | Huntington, one parent has it | Hemophilia in a carrier's son | Sibling is a half HLA match
+Expected every time: Father's X to his daughter | mtDNA from mother to child | Father's Y to his son | CF child, both parents have CF
+> A father gives each son his Y and each daughter his X. So he never passes an X-linked gene to a son and always passes it to a daughter.
+~ W:X-linked_recessive_inheritance W:Haemophilia W:Sex_linkage W:MELAS_syndrome O:anatomy-and-physiology-2e/28-7-patterns-of-inheritance W:Multiple_sulfatase_deficiency W:Histocompatibility W:ABO_blood_group_system W:Huntington's_disease W:Mitochondrial_DNA W:Genotype O:biology-2e/12-2-characteristics-and-traits W:Cystic_fibrosis
+
+@t49_genetics_04 | gen | multi.genetics | L
+Gene on chromosome 11: Beta globin | WT1 | ATM | MEN1
+Gene on chromosome 13: BRCA2 | RB1 | ATP7B | GJB2
+Gene on chromosome 16: Alpha globin | PKD1 | TSC2 | CDH1
+Gene on chromosome 17: BRCA1 | NF1 | TP53 | COL1A1
+> Paired names split up: alpha globin is on 16 but beta globin on 11, and BRCA1 is on 17 but BRCA2 on 13.
+~ M:D055544 M:D016162 W:Denys–Drash_syndrome M:D001260 M:D018761 M:D024522 W:Retinoblastoma W:Wilson's_disease W:Palmoplantar_keratoderma_with_deafness M:D055542 M:D016891 W:Tuberous_sclerosis W:Hereditary_diffuse_gastric_cancer M:D019398 W:Neurofibromatosis M:D016158 D:0110334
+
+@t49_genetics_05 | gen | multi.genetics | H
+Reduced penetrance: BRCA1 mutation, never cancer | Disease in 80% with the allele | Has the allele, not the trait | Mutation but no symptoms
+Variable expressivity: NF1 family: few or many tumors | Marfan family: mild to severe | All affected, not equally | Van der Woude: pits or a cleft
+Pleiotropy: PAH defect: brain, skin, hair | FBN1 defect: eye, aorta, bone | Sickle gene: spleen and brain | One gene, many body systems
+Locus heterogeneity: PKD1 or PKD2, same cysts | COL1A1 or COL1A2, fragile bone | TSC1 or TSC2, same tubers | BRCA1 or BRCA2, same cancer
+> Penetrance asks whether a carrier shows the trait at all. Expressivity asks how badly. Someone with no sign of it counts against penetrance, not expressivity.
+~ W:Penetrance W:Van_der_Woude_syndrome W:Expressivity_(genetics) W:Pleiotropy W:Marfan_syndrome W:Sickle_cell_disease W:Genetic_heterogeneity W:Polycystic_kidney_disease D:0110334 W:Tuberous_sclerosis W:BRCA_mutation
+
+@t49_genetics_06 | gen path | multi.genetics | H
+Half the gene product is too little: Cleidocranial dysostosis | Elastin loss in Williams | 22q11.2 deletion syndrome | GLUT1 deficiency
+Gain of function in one gene copy: Achondroplasia | MEN type 2 | Huntington disease | McCune-Albright syndrome
+Tumor starts once the 2nd copy is lost: MEN type 1 | Retinoblastoma | Von Hippel-Lindau disease | Familial adenomatous polyposis
+Recessive, one good copy keeps you well: Phenylketonuria | Cystic fibrosis | Wilson disease | Tay-Sachs disease
+> MEN type 1 comes from losing a tumor suppressor, menin. MEN type 2 comes from an overactive RET receptor, so one altered copy is enough.
+~ W:Haploinsufficiency W:Cleidocranial_dysostosis W:Williams_syndrome W:Achondroplasia W:Multiple_endocrine_neoplasia_type_2 W:Anticipation_(genetics) W:McCune–Albright_syndrome W:Multiple_endocrine_neoplasia W:Retinoblastoma W:Von_Hippel–Lindau_disease W:Cancer_syndrome W:Adenomatous_polyposis_coli W:Tumor_suppressor_gene W:Phenylketonuria W:Cystic_fibrosis W:Wilson's_disease W:Tay–Sachs_disease
+
+@t49_pharm_01 | pharm physio | multi.pharm | H
+Gs, raises cAMP: Histamine H2 | Vasopressin V2 | Dopamine D1 | Beta-1 adrenergic
+Gi, lowers cAMP: Dopamine D2 | Muscarinic M2 | GABA-B | Alpha-2 adrenergic
+Gq, turns on phospholipase C: Histamine H1 | Vasopressin V1A | Muscarinic M3 | Serotonin 5-HT2A
+Opens its own ion channel: Serotonin 5-HT3 | GABA-A | NMDA glutamate | Nicotinic acetylcholine
+> The transmitter does not tell you the pathway. Serotonin, GABA and acetylcholine each have both G protein receptors and receptors that are channels.
+~ W:Histamine_H2_receptor W:Vasopressin_receptor W:Gs_alpha_subunit W:D1-like_receptor W:Beta-1_adrenergic_receptor W:Dopamine_receptor_D2 W:Muscarinic_acetylcholine_receptor W:Gi_alpha_subunit W:GABAB_receptor W:Alpha-2_adrenergic_receptor W:Histamine_H1_receptor W:Gq_alpha_subunit W:5-HT2_receptor W:5-HT3_receptor W:Ligand-gated_ion_channel W:Ionotropic_GABA_receptor
+
+@t49_pharm_02 | pharm | multi.pharm | H
+Speeds CYP3A4 up: Rifampin | Carbamazepine | St. John's wort | Phenytoin
+Blocks CYP3A4: Clarithromycin | Grapefruit juice | Ketoconazole | Itraconazole
+Potent blocker of CYP2D6: Fluoxetine | Paroxetine | Quinidine | Bupropion
+Prodrug that liver CYP enzymes switch on: Codeine | Clopidogrel | Tamoxifen | Cyclophosphamide
+> Two of these groups clash. A CYP2D6 blocker such as paroxetine keeps codeine from becoming morphine and tamoxifen from becoming endoxifen.
+~ O:pharmacology/7-5-introduction-to-tuberculosis-and-antitubercular-drugs W:Nisoldipine W:Elbasvir W:Phenytoin W:Daridorexant W:Clarithromycin M:D032083 W:Cilostazol W:Fluoxetine W:Vortioxetine W:Dextromethorphan/bupropion W:Codeine W:Clopidogrel W:Endoxifen W:Cyclophosphamide
+
+@t49_pharm_03 | pharm biochem | multi.pharm | H
+Zero-order elimination: Constant amount lost per hour | Enzymes already saturated | Ethanol at usual levels | Very large aspirin dose
+First-order elimination: Constant share lost per hour | Rate proportional to amount | Half-life stays the same | Phenytoin at low levels
+Phase I reaction: Oxidation by cytochrome P450 | Hydrolysis | Reduction | Acetaminophen into NAPQI
+Phase II reaction: Glucuronidation | Glutathione conjugates NAPQI | Acetylation of isoniazid | Sulfation
+> Phenytoin and aspirin can change order: first-order while enzymes have room, zero-order once they are full. Then a small dose increase can raise the level a lot.
+~ W:Alcohol_(drug) W:Biological_half-life W:Phenytoin W:Aspirin W:Drug_metabolism N:C54630 W:NAPQI W:Adverse_drug_reaction N:C26633 O:chemistry-2e/12-4-integrated-rate-laws W:Elimination_(pharmacology)
+
+@t49_pharm_04 | pharm path | multi.pharm | H
+Can add up to serotonin syndrome: Linezolid | Tramadol | Sumatriptan | Dextromethorphan
+Too little dopamine signal (NMS): Haloperidol | Risperidone | Prochlorperazine | Sudden drop in levodopa
+Sets off malignant hyperthermia: Succinylcholine | Sevoflurane | Halothane | Desflurane
+Hot, dry skin from muscarinic blockade: Diphenhydramine | Scopolamine | Benztropine | Jimson weed
+> All four groups can raise body temperature. Linezolid is an antibiotic that also blocks monoamine oxidase, so the danger comes when it meets an SSRI.
+~ W:Linezolid W:Serotonin_syndrome W:Sumatriptan W:Dextromethorphan W:Neuroleptic_malignant_syndrome W:Haloperidol W:Risperidone W:Prochlorperazine W:Malignant_hyperthermia N:C84869 M:D064807 W:Anticholinergic W:Scopolamine W:Benzatropine W:Substance-induced_psychosis
+
+@t49_pharm_05 | pharm physio | multi.pharm | H
+Mainly alpha-1: Pupil dilator contracts | Skin vessels constrict | Urethral sphincter tightens | Ejaculation
+Mainly beta-1: Kidney releases renin | Heart rate rises | Cardiac contractility rises | AV node conducts faster
+Mainly beta-2: Bronchi open | Uterus relaxes | Potassium moves into cells | Ciliary muscle relaxes
+Mainly M3: Pupil sphincter contracts | Bladder wall contracts | Ciliary muscle contracts | Salivary glands secrete
+> Two muscles set pupil size. Alpha-1 widens it by contracting the dilator, and M3 narrows it by contracting the sphincter.
+~ W:Alpha-1_adrenergic_receptor W:Adrenergic_blocking_agent W:Juxtaglomerular_apparatus O:pharmacology/17-3-class-ii-beta-adrenergic-blockers O:pharmacology/17-introduction W:Beta-2_adrenergic_receptor W:Hyperkalemia W:Pilocarpine W:Ciliary_muscle W:Neurogenic_bladder_dysfunction W:Muscarinic_acetylcholine_receptor_M3 N:C66083
+
+@t49_pharm_06 | pharm | multi.pharm | H
+Partial agonist: Buprenorphine | Varenicline | Aripiprazole | Pindolol
+Competitive blocker, no agonist effect: Naloxone | Atropine | Losartan | Rocuronium
+Irreversible blocker: Phenoxybenzamine | Aspirin | Omeprazole | Clopidogrel
+Allosteric modulator of a receptor: Diazepam | Cinacalcet | Maraviroc | Phenobarbital
+> More agonist can overcome a competitive blocker such as naloxone. It cannot free a target that phenoxybenzamine or aspirin has bound for good.
+~ M:D002047 M:D000068580 M:D000068180 W:Pindolol M:D009270 N:C28840 N:C66869 W:Rocuronium_bromide W:Phenoxybenzamine W:Irreversible_antagonist N:C716 W:Clopidogrel W:Allosteric_modulator W:Phenobarbital

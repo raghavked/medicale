@@ -1,0 +1,286 @@
+@ Macrophage
+1 Present in nearly every tissue, where it creeps about on pseudopods ~W:Macrophage O:anatomy-and-physiology-2e/21-2-barrier-defenses-and-the-innate-immune-response
+2 Shows peptides from what it has eaten to helper T cells on MHC class II ~W:Macrophage
+2 Can develop from a monocyte that has left the bloodstream ~O:microbiology/17-3-cellular-defenses M:D008264
+3 Eats aging neutrophils at a site of inflammation and may live for months ~W:Macrophage
+4 Expresses CD14 and CD68 on immunostaining ~W:Macrophage
+4 Interferon gamma plus CD40 ligand from Th1 cells boosts its nitric oxide output ~W:Macrophage
+4 The repair form uses arginase to make ornithine, which supports collagen synthesis ~W:Macrophage
+4 Contains tingible bodies after swallowing dying B cells ~W:White_pulp
+5 Lines the hepatic sinusoids under the name Kupffer cell ~M:D007728 M:D008264
+5 Fuses into Langhans giant cells within a granuloma ~W:Granuloma M:D008264
+5 Turns into a "heart failure cell" when it takes up hemosiderin in the alveoli ~W:Brown_induration
+! Neutrophil, Dendritic cell, Mast cell, Eosinophil, Natural killer cell, Plasma cell
+> Th1 cells wake it with interferon gamma to kill microbes; Th2 cells turn it toward repair with IL-4 and IL-13. ~W:Macrophage
+
+@ Dendritic cell
+1 Present in skin and in the inner lining of the nose, lungs and intestines ~W:Dendritic_cell
+2 Its B7 proteins supply the second signal by binding CD28 ~W:Dendritic_cell W:T_helper_cell
+2 Releases IL-12 after meeting microbes, which steers naive CD4 cells toward Th1 ~W:Dendritic_cell
+3 When immature it takes up much antigen but activates T cells poorly ~W:Dendritic_cell
+2 HIV can ride on it from the tissue to CD4 cells in a lymph node ~W:Dendritic_cell
+4 Picks up antigen in the tissues, then migrates to a node and meets T cells in the paracortex ~W:Dendritic_cell W:Lymph_node
+4 GM-CSF plus IL-4 turns cultured monocytes into its immature form ~W:Dendritic_cell
+4 Its epidermal form carries racket-shaped Birbeck granules ~M:D007801 W:Langerhans_cell
+5 The plasmacytoid type pours out large amounts of type I interferon ~W:Dendritic_cell
+5 Most potent antigen presenter for starting a primary T cell response ~N:C12583 W:Dendritic_cell
+5 Main cell for cross-presentation, showing outside antigen on MHC class I ~O:microbiology/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells
+! Macrophage, B cell, Neutrophil, Mast cell, Natural killer cell, Plasma cell
+> It captures antigen while immature, then matures, moves to a lymph node and primes naive T cells there. ~W:Dendritic_cell
+
+@ Natural killer cell
+1 Helps hold back viruses and some cancers ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems W:Natural_killer_cell
+2 Punches pores with perforin so that granzymes can enter the target ~W:Natural_killer_cell
+2 Secretes interferon gamma, which spurs macrophages to phagocytose ~W:Natural_killer_cell
+2 IL-12, IL-15 and IL-2 are among the cytokines that activate it ~W:Natural_killer_cell
+3 Destroys abnormal cells without having been sensitized beforehand ~N:C12536 W:Natural_killer_cell
+2 A person who lacks it is prone to early herpesvirus infection ~W:Natural_killer_cell
+4 Belongs to innate immunity although it is a lymphocyte ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems W:Natural_killer_cell
+4 Looks like a large lymphocyte with granules in ample cytoplasm ~N:C12536 O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+4 Its CD16 grips IgG on a coated target and triggers cell death ~W:Natural_killer_cell N:C12536
+5 Carries CD16 and CD56 but no marker of the T or B lineage ~N:C12536
+5 Attacks cells that have dropped MHC class I from their surface ~W:Natural_killer_cell O:anatomy-and-physiology-2e/21-5-the-immune-response-against-pathogens
+5 KIR receptors hold it back when they meet normal MHC class I ~W:Natural_killer_cell
+! Cytotoxic T cell, Helper T cell, B cell, Plasma cell, Dendritic cell, Regulatory T cell
+> Missing MHC class I blinds cytotoxic T cells but unleashes natural killer cells. ~O:anatomy-and-physiology-2e/21-5-the-immune-response-against-pathogens
+
+@ Helper T cell
+1 Completes its development in the thymus before moving to the spleen and nodes ~W:T_helper_cell
+2 In its naive state it needs CD28 to bind B7 as a second signal ~W:T_helper_cell
+2 Superantigens bridge its receptor to MHC class II and set off a cytokine storm ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+2 Raises the killing power of macrophages and neutrophils ~W:T_helper_cell
+2 Works mainly by releasing cytokines that direct other immune cells ~W:T_helper_cell
+4 Recognizes peptide only when it sits on MHC class II ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+4 Its CD40 ligand tells B cells to switch antibody class ~W:Hyper-IgM_syndrome_type_1 W:T_helper_cell
+4 Depleted in bare lymphocyte syndrome that affects MHC class II ~W:MHC_class_II
+4 "Licenses" dendritic cells so that they can prime naive killer cells ~W:Cytotoxic_T_cell
+5 HIV mainly targets this lymphocyte ~W:T_helper_cell
+5 Below 200/µL in AIDS, its loss opens the door to opportunistic infection ~W:T_helper_cell
+! Cytotoxic T cell, Natural killer cell, B cell, Macrophage, Plasma cell, Dendritic cell
+> CD4 pairs with MHC class II; CD8 pairs with MHC class I. ~O:anatomy-and-physiology-2e/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+
+@ Cytotoxic T cell
+1 Can arise during a graft-versus-host reaction ~M:D013602
+2 Delivers perforin and granzymes that start apoptosis in the target ~W:Cytotoxic_T_cell
+2 Fas ligand on its surface can switch on caspases in the target ~W:Cytotoxic_T_cell
+3 Help from Th1 cells makes its killing stronger and promotes its memory form ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+2 In its naive state it needs priming by a mature dendritic cell ~W:Cytotoxic_T_cell
+4 Contributes to nearly all of the liver injury in hepatitis B ~W:Cytotoxic_T_cell
+4 A virus escapes it by taking MHC class I off the infected cell ~O:anatomy-and-physiology-2e/21-5-the-immune-response-against-pathogens W:MHC_class_I
+4 Fails to develop properly in the thymus when beta-2 microglobulin is absent ~W:Beta-2_microglobulin
+5 Its receptor reads viral peptides held by MHC class I ~W:Cytotoxic_T_cell O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+5 Its coreceptor binds the constant part of MHC class I ~W:Cytotoxic_T_cell
+! Natural killer cell, Helper T cell, Regulatory T cell, B cell, Macrophage, Th2 cell
+> Both killers use perforin and granzymes, but this one needs its own peptide on MHC class I. ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+
+@ Regulatory T cell
+2 IL-2 is needed for it to form from naive CD4 cells outside the thymus ~W:Peripheral_tolerance N:C102789
+2 Cancers can exploit it to hide from immune attack ~W:T_cell O:microbiology/19-5-cancer-immunobiology-and-immunotherapy
+3 Enriched in the gut, where it keeps peace with food antigens and commensals ~W:Peripheral_tolerance
+3 Uses up IL-2 in its surroundings, leaving less for effector cells ~W:Peripheral_tolerance
+3 Can arise in the thymus from CD4 cells that bind self-peptide ~W:Thymus W:Peripheral_tolerance
+4 Restrains self-reactive T cells that slipped past negative selection ~W:T_cell O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+4 Secretes TGF-beta and IL-35 to calm inflammation ~W:Peripheral_tolerance W:Infectious_tolerance
+2 CTLA-4 on its surface blocks costimulation through CD28 ~W:Peripheral_tolerance
+5 CD4 cell with high CD25, the alpha chain of the IL-2 receptor ~N:C78829 N:C102789
+5 FOXP3 is the transcription factor that defines its lineage ~W:IPEX_syndrome W:Peripheral_tolerance
+5 When it fails, baby boys get intractable diarrhea, type 1 diabetes and eczema ~W:IPEX_syndrome
+! Th1 cell, Th2 cell, Th17 cell, Cytotoxic T cell, Natural killer cell, Follicular helper T cell
+> CD4, CD25 and FOXP3 mark the cell that keeps self-reactive T cells quiet; FOXP3 mutation causes IPEX. ~N:C176961 W:IPEX_syndrome
+
+@ Th1 cell
+1 An effector cell of adaptive immunity that lives a fairly short time ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+2 Secretes IL-2 and favors a cell-mediated response ~M:D018417 N:C12539 W:T_helper_cell
+2 Ustekinumab hinders its formation by binding the p40 subunit of IL-12 and IL-23 ~N:C84237
+3 Helps CD8 cells kill infected cells and become memory cells ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+3 Drives delayed-type hypersensitivity such as the tuberculin reaction ~W:T_helper_cell M:D018417
+4 Protects mainly against bacteria that live inside cells ~W:T_helper_cell O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+4 When it fails to activate, leprosy takes the lepromatous form ~W:Lepromatous_leprosy
+4 IL-12 acting through STAT4 drives a naive CD4 cell to become this type ~W:STAT4 W:T_helper_cell
+5 T-bet is the signature transcription factor of this CD4 subset ~W:Cell-mediated_immunity W:T_helper_cell
+5 CD4 subset whose interferon gamma arms macrophages to kill what they swallowed ~W:T_helper_cell W:Macrophage
+! Th2 cell, Th17 cell, Regulatory T cell, Follicular helper T cell, B cell
+> IL-12 makes it, T-bet marks it, and interferon gamma is its message to macrophages. ~W:Cell-mediated_immunity W:T_helper_cell
+
+@ Th2 cell
+1 One of the subtypes that an activated CD4 cell can become ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+2 Its cytokines stimulate B cells to become antibody secretors ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity N:C12540
+2 Can make IL-10, which holds back cell-mediated immunity ~W:T_helper_cell M:D018418
+3 Its response lies behind asthma, hay fever and hives ~W:T_helper_cell
+3 Pushes macrophages toward the wound-repair type ~W:Macrophage
+4 Coordinates the defense against helminths ~W:T_helper_cell W:Type_2_inflammation
+4 Its response dominates in lepromatous leprosy ~W:Lepromatous_leprosy
+4 Alarmins such as IL-33 and TSLP from damaged epithelium activate it ~W:Type_2_inflammation
+4 IL-4 both creates this CD4 subset and is made by it, a positive feedback loop ~W:Interleukin_4 W:T_helper_cell
+5 GATA3 and STAT6 are its key transcription factors ~W:T_helper_cell
+5 CD4 subset whose IL-5 calls up eosinophils ~W:T_helper_cell W:Type_2_inflammation
+! Th1 cell, Th17 cell, Regulatory T cell, Cytotoxic T cell, Natural killer cell
+> IL-4 brings IgE, IL-5 brings eosinophils: good against worms, bad in asthma. ~W:T_helper_cell W:Type_2_inflammation
+
+@ Th17 cell
+2 Linked to tissue injury in autoimmune disease ~N:C113815 M:D058504
+2 Follows the chemokine CCL20 to inflamed tissue by way of CCR6 ~W:C-C_chemokine_receptor_type_6
+3 Too few in the gut mucosa, as in HIV, favors bacteremia ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+3 The CD4 subset tied to defense against chronic mucocutaneous infection ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+4 Protects against fungi and bacteria that stay outside cells ~N:C113815 W:T_helper_cell
+4 Its cytokines raise chemokine output and so draw in neutrophils ~N:C113815 W:Interleukin_17F
+4 IL-23 stimulates it during chronic inflammation ~W:Interleukin_17F W:STAT4
+4 STAT3 is essential for a CD4 cell to become this type ~W:STAT3
+5 CD4 subset that makes IL-22 along with the cytokine it is named after ~M:D058504 N:C113815
+5 RORγt guides CD4 cells into this neutrophil-recruiting subset ~W:RAR-related_orphan_receptor_gamma N:C113815
+5 Secukinumab neutralizes its signature cytokine ~N:C152315 W:Interleukin-17_receptor
+! Th1 cell, Th2 cell, Regulatory T cell, Cytotoxic T cell, Natural killer cell
+> RORγt and STAT3 make it; it calls neutrophils against fungi and extracellular bacteria. ~W:RAR-related_orphan_receptor_gamma W:STAT3 N:C113815
+
+@ B cell
+2 Takes in antigen and presents it to T cells on MHC class II ~W:B_cell O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+2 Can become a memory cell after it meets antigen ~W:B_cell
+2 Matures in the bone marrow ~W:B_cell
+3 Clusters in follicles in the outer cortex of a lymph node ~W:Lymph_node
+4 Responds to polysaccharide antigens even without T cell help ~W:B_cell
+4 Needs a signal through its CD40 to go from IgM to IgG or IgA ~W:Hyper-IgM_syndrome_type_1
+4 Antigen tagged with a C3 fragment binds its CD21 and lowers its threshold ~W:B_cell
+5 Naive form wears IgM and IgD as its antigen receptor ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+5 Bruton tyrosine kinase mutation halts its maturation in the marrow, so boys lack antibodies ~W:X-linked_agammaglobulinemia
+5 Rituximab depletes it by binding CD20 ~W:Rituximab
+! Plasma cell, Natural killer cell, Helper T cell, Dendritic cell, Macrophage, Cytotoxic T cell
+> CD20 is on this cell but not on the plasma cell it becomes, so rituximab leaves plasma cells alone. ~W:Rituximab
+
+@ Plasma cell
+2 Found in the medullary cords of a lymph node ~W:Lymph_node
+2 Has abundant, basophilic cytoplasm ~W:Plasma_cell
+3 Packed with rough endoplasmic reticulum for making protein to export ~W:Plasma_cell
+3 The long-lived type settles in bone marrow and keeps secreting antibody for a long time ~W:Plasma_cell W:B_cell
+4 Of the B lineage, yet can no longer present antigen on MHC class II ~W:Plasma_cell
+4 The transcription factor BLIMP-1 is needed for a B cell to become one ~W:Plasma_cell
+4 Rituximab spares this antibody secretor because it lacks CD20 ~W:Rituximab
+4 May hold Russell bodies, which are inclusions of immunoglobulin ~W:Inclusion_bodies
+5 Eccentric nucleus with chromatin arranged like a clock face ~W:Plasma_cell
+5 High CD138, also called syndecan-1, picks it out on flow cytometry ~W:Plasma_cell
+5 Its cancer, multiple myeloma, puts a paraprotein into the blood ~W:Plasma_cell
+! B cell, Mast cell, Macrophage, Eosinophil, Helper T cell, Natural killer cell
+> Clock-face nucleus, pale Golgi zone and rough ER: a cell built to export antibody. ~W:Plasma_cell
+
+@ Mast cell
+1 Sits around vessels and nerves in skin, airway and gut ~W:Mast_cell
+2 Its granules hold histamine and heparin ~N:C12747 W:Mast_cell
+2 Complement fragments C3a and C5a can make it degranulate ~O:microbiology/17-2-chemical-defenses W:Complement_system
+2 Releases leukotrienes and prostaglandin D2 when activated ~W:Mast_cell
+2 Leaves the bone marrow immature and matures only once in a tissue ~W:Mast_cell
+4 Vancomycin and morphine can trigger it directly, without IgE ~W:Anaphylaxis
+4 Round nucleus, unlike the lobed one of its look-alike in blood ~W:Mast_cell
+4 Tissue cell that fires when an allergen links two IgE molecules on its surface ~W:Mast_cell
+4 Cromolyn keeps it from degranulating, probably by interfering with calcium influx ~N:C61691
+5 Releases the proteases tryptase and chymase from its granules ~W:Mast_cell
+5 Too many of these in skin lesions make stroking raise a wheal, Darier sign ~W:Mastocytosis
+5 KIT mutations are linked to its clonal overgrowth ~W:Mast_cell
+! Basophil, Eosinophil, Neutrophil, Plasma cell, Macrophage, Dendritic cell
+> IgE is already waiting on its surface, so the next contact with the allergen acts at once. ~W:Mast_cell
+
+@ Thymus
+2 Has efferent lymph vessels but no afferent ones ~W:Spleen
+2 Branches of the internal thoracic and inferior thyroid arteries supply it ~W:Thymus
+3 Its removal in infancy often leads to fatal immunodeficiency for want of T cells ~W:Thymus
+4 Lies behind the sternum and in front of the heart ~W:Thymus
+4 Largest around puberty, then slowly replaced by fat ~W:Thymus
+4 Its epithelium grows from the third pharyngeal pouch ~W:Thymus
+4 Its sail-shaped shadow is missing on an infant's chest film in X-linked SCID ~W:X-linked_severe_combined_immunodeficiency
+4 Absent or small in 22q11 deletion, so T cell counts are low ~W:Thymus W:DiGeorge_syndrome
+5 Hassall corpuscles lie in its medulla ~W:Thymus
+5 AIRE makes its medullary cells display proteins from the rest of the body ~W:Thymus
+5 Lymphocytes that can bind self MHC are chosen in its cortex ~O:anatomy-and-physiology-2e/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+5 Hyperplasia or a tumor of this gland often accompanies myasthenia gravis ~W:Thymus
+! Spleen, Lymph node, Bone marrow, Tonsil, Thyroid gland
+> Cortex: keep T cells that can read self MHC. Medulla: delete those that attack self, with the help of AIRE. ~W:Thymus O:anatomy-and-physiology-2e/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+
+@ Spleen
+2 Makes blood cells until about the fifth month of gestation ~W:Spleen
+2 Filters blood and catches antigens that pass through it ~O:microbiology/25-1-anatomy-of-the-circulatory-and-lymphatic-systems M:D013154
+3 Lies under the left ninth to eleventh ribs ~W:Spleen
+3 Often enlarged in infectious mononucleosis and may then rupture ~W:Infectious_mononucleosis W:Splenic_injury
+4 Comes from mesenchyme of the dorsal mesentery, yet the celiac trunk feeds it ~W:Spleen
+4 Blunt trauma to it can cause sharp pain in the left shoulder ~W:Splenic_injury W:Kehr's_sign
+4 Repeated infarcts in sickle cell disease leave it useless ~W:Splenic_infarction W:Asplenia
+4 IgM memory B cells of its marginal zone make natural antibody against capsules ~W:Spleen
+5 Old red cells that cannot squeeze through the slits of its sinusoids are eaten by macrophages ~W:Red_pulp
+5 T cells form a sheath around its central arterioles ~W:White_pulp W:Periarteriolar_lymphoid_sheaths
+5 Howell-Jolly bodies in red cells suggest that it is missing ~W:Asplenia
+5 Without it, sepsis from pneumococcus and other encapsulated bacteria is a threat ~W:Asplenia W:Spleen
+! Lymph node, Thymus, Liver, Bone marrow, Tonsil
+> White pulp fights infection, red pulp clears old red cells. Lose both and capsules and Howell-Jolly bodies become the clues. ~W:Asplenia W:White_pulp W:Red_pulp
+
+@ Lymph node
+1 Has a fibrous capsule that sends trabeculae inward ~W:Lymph_node
+2 Kidney-shaped, with an outer cortex and an inner medulla ~W:Lymph_node
+2 B and T cells enter from the blood through high endothelial venules ~W:Lymph_node N:C32739
+2 CCR7 draws naive T cells and dendritic cells to the same zone here ~W:Lymph_node
+3 An adult has hundreds of them; enlarged ones may be felt in the neck, armpit or groin ~W:Lymph_node
+2 Often checked for tumor when a cancer is staged ~W:Lymph_node
+4 Removal during breast cancer surgery can leave a swollen arm ~W:Lymph_node
+4 Plasma cells sit in its medullary cords ~W:Lymph_node
+5 T cells fill its paracortex and B cells its cortical follicles ~W:Lymph_node
+5 Afferent vessels empty into its subcapsular sinus ~W:Lymph_node
+5 Fluid enters on the convex side and leaves at the hilum ~W:Lymph_node
+! Spleen, Thymus, Bone marrow, Liver, Parotid gland
+> Cortex holds B cell follicles, paracortex T cells, and medulla plasma cells and macrophages. ~W:Lymph_node
+
+@ Germinal center
+1 A site within secondary lymphoid tissue ~M:D018858 N:C13337
+2 Crowded with rapidly dividing B cells ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+3 Shows up in a follicle only after antigen has stimulated it ~N:C33040 W:Lymph_node
+3 High-affinity memory B cells and long-lived plasma cells come out of it ~W:B_cell
+4 T cells with CXCR5 that release IL-21 help form and maintain it ~N:C176755
+4 Poorly developed in X-linked hyper-IgM syndrome, where T cells lack CD40 ligand ~W:Hyper-IgM_syndrome_type_1
+4 Most of its B cells carry little BCL-2, so they die unless selected ~W:Germinal_center_B-cell_like_diffuse_large_B-cell_lymphoma
+4 B cells expressing BCL-6 enter this reaction ~W:Memory_B_cell
+5 Site of somatic hypermutation and affinity maturation ~W:B_cell W:Affinity_maturation
+5 Holds macrophages with tingible bodies, the remains of dead B cells ~W:White_pulp
+5 Follicular lymphoma grows from its centrocytes and centroblasts ~W:Follicular_lymphoma
+! Mantle zone, Marginal zone, Paracortex, Medullary cord, Red pulp, Periarteriolar lymphoid sheath
+> B cells mutate their receptors here, compete for antigen, and die if they bind poorly. ~W:Memory_B_cell W:Affinity_maturation
+
+@ MHC class I
+1 A cell surface protein made of two different chains ~W:MHC_class_I
+2 Many people carry different versions, as its genes are highly polymorphic and codominant ~W:Major_histocompatibility_complex
+3 Only its longer chain passes through the cell membrane ~O:microbiology/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells
+3 Losing it exposes a cell to attack by natural killer cells ~W:MHC_class_I
+4 Many viruses and some tumors lower it on the cell surface to hide from cytotoxic T cells ~W:MHC_class_I
+4 Found on all nucleated cells and platelets, but not on red cells ~W:MHC_class_I
+4 Its peptides come mostly from proteins cut up by the proteasome ~W:MHC_class_I
+4 Its peptide groove is built from the alpha-1 and alpha-2 domains of one chain ~O:microbiology/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells W:Major_histocompatibility_complex
+5 Pairs its heavy chain with beta-2 microglobulin ~W:MHC_class_I W:Beta-2_microglobulin
+5 TAP moves peptides into the ER to be loaded on it ~W:MHC_class_I
+5 Shows peptides from inside the cell to CD8 T cells ~W:MHC_class_I N:C12542
+5 The B27 type linked to ankylosing spondylitis belongs to this group ~W:HLA-B27
+! MHC class II, T-cell receptor, B-cell receptor, CD4, CD28, CD40
+> Inside peptide, proteasome, TAP, ER, then the surface: every nucleated cell reports to CD8 cells. ~W:MHC_class_I
+
+@ MHC class II
+2 Both of its chains span the cell membrane ~O:microbiology/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells
+2 Thymic epithelial cells carry it, as T cells mature there ~W:MHC_class_II
+2 Interferon gamma can bring it out on cells that normally lack it ~W:MHC_class_II
+3 Toxic shock toxin clamps it to the T cell receptor outside its groove ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+4 Meets its peptide in a vesicle that holds digested outside protein ~W:MHC_class_II O:anatomy-and-physiology-2e/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+4 Peptide-presenting protein normally limited to dendritic cells, macrophages, B cells and a few others ~W:MHC_class_II O:microbiology/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells
+4 Its peptide groove is shared by the alpha-1 and beta-1 domains ~O:microbiology/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells W:Major_histocompatibility_complex
+4 The transactivator CIITA controls its expression ~W:MHC_class_II
+5 The invariant chain blocks its groove while it is in the ER ~W:MHC_class_II W:CD74
+5 CLIP has to leave its groove before a peptide can bind ~W:MHC_class_II W:CD74
+5 Presents foreign peptides to CD4 T cells ~W:MHC_class_II O:anatomy-and-physiology-2e/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+! MHC class I, T-cell receptor, B-cell receptor, CD8, CD28, CD40
+> The invariant chain keeps cell-made peptides out, so this molecule shows mainly what the cell has swallowed. ~W:MHC_class_II W:CD74
+
+@ IgG
+1 Two identical arms let it clump microbes together ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+2 Circulates as a monomer ~O:microbiology/18-1-overview-of-specific-adaptive-immunity O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies
+2 Can bind C1q and start the classical complement pathway ~W:Antibody
+2 Passes from the blood into the tissues to fight microbes outside cells ~O:microbiology/18-1-overview-of-specific-adaptive-immunity O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies
+4 Natural killer cells grip it through CD16 on a coated target ~W:Natural_killer_cell N:C12536
+4 Main serum antibody of a second response to the same antigen ~O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies N:C568
+4 The neonatal Fc receptor rescues it from lysosomes and prolongs its half-life ~W:Neonatal_Fc_receptor
+4 Divided into subclasses 1 to 4 in the human ~N:C568 W:Isotype_(immunology)
+5 Only antibody class that crosses the human placenta ~O:microbiology/18-1-overview-of-specific-adaptive-immunity W:Passive_immunity
+5 Accounts for about 80% of serum antibody ~O:microbiology/18-1-overview-of-specific-adaptive-immunity O:biology-2e/42-3-antibodies
+5 The mother's anti-D of this class destroys fetal red cells in a later pregnancy ~W:Rh_disease
+! IgM, IgA, IgE, IgD
+> A newborn's protection comes from the mother: this class through the placenta, IgA through milk. ~W:Passive_immunity W:Immunity_(medical)

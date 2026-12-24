@@ -1,0 +1,22 @@
+Infective endocarditis {bacterial endocarditis, endocarditis, ie} | dx | path micro | H | cardio.valve | -
+Acute bacterial endocarditis {acute endocarditis, acute infective endocarditis, abe} | dx | path micro | H | multi.bacteria | W:Infective_endocarditis
+Subacute bacterial endocarditis {subacute endocarditis, sbe, endocarditis lenta} | dx | path micro | H | multi.bacteria | -
+Tricuspid valve endocarditis {right-sided endocarditis, tricuspid endocarditis, right sided endocarditis} | dx | path micro | H | psych.substance pulm.vascular | W:Infective_endocarditis
+Nonbacterial thrombotic endocarditis {nbte, marantic endocarditis, non-bacterial thrombotic endocarditis} | dx | path | H | multi.cancer cardio.valve | -
+Libman-Sacks endocarditis {libman sacks endocarditis, verrucous endocarditis, lupus endocarditis} | dx | path immuno | H | multi.immune cardio.valve | -
+Janeway lesion {janeway lesions} | sign | path | H | skin.infect | -
+Osler node {osler nodes, osler's node, osler's nodes} | sign | path immuno | H | skin.infect | -
+Roth spot {roth spots, roth's spot, roth's spots} | sign | path | H | neuro.eye | -
+Rheumatic fever {acute rheumatic fever, arf} | dx | immuno micro | H | multi.immune cardio.valve | -
+Aschoff body {aschoff bodies, aschoff nodule, aschoff nodules} | sign | path histo | H | cardio.valve | N:C34984 M:D012215 W:Aschoff_cell
+Myocarditis {inflammatory cardiomyopathy, viral myocarditis} | dx | path micro | H | cardio.muscle multi.virus | -
+Syphilitic aortitis {luetic aortitis, cardiovascular syphilis, syphilitic aneurysm, syphilitic heart disease} | dx | path micro | H | cardio.vessel multi.bacteria | -
+Sydenham chorea {sydenham's chorea, chorea minor, rheumatic chorea, saint vitus dance, st vitus dance} | dx | immuno path | H | neuro.degen | -
+Culture-negative endocarditis {blood culture-negative endocarditis, culture negative endocarditis, bcne} | dx | micro path | L | multi.bacteria | W:HACEK_organisms W:Infective_endocarditis
+Splinter hemorrhage {splinter hemorrhages, splinter haemorrhage} | sign | path | L | skin.infect | -
+Jones criteria {jones criterion, revised jones criteria} | idea | path immuno | L | - | W:Rheumatic_fever
+Anitschkow cell {anitschkow cells, caterpillar cell, caterpillar cells, anitschkow myocyte} | sign | path histo | L | - | -
+Giant cell myocarditis {idiopathic giant cell myocarditis} | dx | path immuno | L | cardio.muscle | -
+Chagas cardiomyopathy {chagas heart disease, chagasic cardiomyopathy, chronic chagas cardiomyopathy} | dx | micro path | L | multi.parasite cardio.muscle | -
+Mycotic aneurysm {infected aneurysm, infectious aneurysm} | dx | path micro | L | cardio.vessel neuro.stroke | -
+Erythema marginatum {erythema marginatum rheumaticum} | sign | path immuno | L | skin.infect | -

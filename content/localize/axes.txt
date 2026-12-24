@@ -1,0 +1,243 @@
+%map axes | Hormone axes: hypothalamus to tissue | Step | Axis | Kind | Makes
+%levels Hypothalamus | Pituitary stalk | Posterior pituitary | Anterior pituitary | Target gland | Enzyme in target tissue | Receptor in target tissue
+%site crh | CRH neurons {crh neuron, corticotropin-releasing hormone neurons, corticotropin releasing hormone neurons, crh cells} | 1 | Adrenal | Nerve cell or its axon | Peptide or protein
+%site trh | TRH neurons {trh neuron, thyrotropin-releasing hormone neurons, thyrotropin releasing hormone neurons, trh cells} | 1 | Thyroid | Nerve cell or its axon | Peptide or protein
+%site gnrh | GnRH neurons {gnrh neuron, gonadotropin-releasing hormone neurons, gonadotropin releasing hormone neurons, gnrh cells} | 1 | Gonadal | Nerve cell or its axon | Peptide or protein
+%site ghrh | GHRH neurons {ghrh neuron, growth hormone-releasing hormone neurons, growth hormone releasing hormone neurons, ghrh cells} | 1 | Growth | Nerve cell or its axon | Peptide or protein
+%site sst | Somatostatin neurons {somatostatin neuron, periventricular somatostatin neurons, ghih neurons, somatostatin cells} | 1 | Growth | Nerve cell or its axon | Peptide or protein
+%site dopa | Tuberoinfundibular dopamine neurons {dopamine neurons, tida neurons, dopaminergic neurons, tuberoinfundibular neurons} | 1 | Prolactin | Nerve cell or its axon | Tyrosine derivative
+%site adhn | ADH neurons {supraoptic nucleus, vasopressin neurons, adh neuron, supraoptic neurons} | 1 | ADH and oxytocin | Nerve cell or its axon | Peptide or protein
+%site stalk | Pituitary stalk {infundibulum, stalk, infundibular stalk} | 2 | Several | Nerve cell or its axon | No hormone
+%site post | Posterior pituitary {neurohypophysis, posterior lobe, posterior pituitary nerve endings, pars nervosa} | 3 | ADH and oxytocin | Nerve cell or its axon | No hormone
+%site cortico | Corticotrophs {corticotroph, corticotropes, acth cells} | 4 | Adrenal | Gland cell | Peptide or protein
+%site thyro | Thyrotrophs {thyrotroph, thyrotropes, tsh cells} | 4 | Thyroid | Gland cell | Peptide or protein
+%site gonado | Gonadotrophs {gonadotroph, gonadotropes, lh and fsh cells} | 4 | Gonadal | Gland cell | Peptide or protein
+%site somato | Somatotrophs {somatotroph, somatotropes, growth hormone cells, gh cells} | 4 | Growth | Gland cell | Peptide or protein
+%site lacto | Lactotrophs {lactotroph, lactotropes, prolactin cells, mammotrophs} | 4 | Prolactin | Gland cell | Peptide or protein
+%site fasc | Zona fasciculata {fasciculata, adrenal zona fasciculata} | 5 | Adrenal | Gland cell | Steroid
+%site thyf | Thyroid follicle cell {thyroid follicular cell, thyroid, thyroid gland, thyrocyte, thyroid follicular cells} | 5 | Thyroid | Gland cell | Tyrosine derivative
+%site leydig | Leydig cells {leydig cell, interstitial cells of leydig} | 5 | Gonadal | Gland cell | Steroid
+%site sertoli | Sertoli cells {sertoli cell} | 5 | Gonadal | Gland cell | Peptide or protein
+%site granulosa | Granulosa cells {granulosa cell} | 5 | Gonadal | Gland cell | Steroid
+%site liver | Liver {hepatocyte, hepatocytes, liver cells} | 5 | Growth | Gland cell | Peptide or protein
+%site aro | Aromatase {cyp19a1, aromatase in fat} | 6 | Gonadal | Enzyme | Steroid
+%site five | 5-alpha reductase {5α-reductase, 5 alpha reductase, 5-alpha reductase type 2, 5-alpha-reductase} | 6 | Gonadal | Enzyme | Steroid
+%site ar | Androgen receptor {ar, testosterone receptor} | 7 | Gonadal | Receptor | No hormone
+%site er | Estrogen receptor {er} | 7 | Gonadal | Receptor | No hormone
+%site gr | Glucocorticoid receptor {gr, cortisol receptor} | 7 | Adrenal | Receptor | No hormone
+%site v2 | V2 receptor {vasopressin v2 receptor, avpr2, v2 vasopressin receptor, adh receptor} | 7 | ADH and oxytocin | Receptor | No hormone
+
+@l_axes_tertiaryai | physio path | endo.pituitary | H | crh
+A 40-year-old woman with a mass above her pituitary is tired and loses weight.
+Morning cortisol is low, and so is ACTH.
+Her potassium and aldosterone are normal, and her skin has not darkened.
+Repeated doses of ACTH wake her adrenal glands up.
+Her pituitary is intact and answers when the missing releasing signal is injected.
+> Tertiary adrenal insufficiency starts in the hypothalamus. Aldosterone is spared because renin and angiotensin control it, not ACTH.
+~ W:Adrenal_insufficiency N:C127157 W:ACTH_stimulation_test W:Adrenocorticotropic_hormone
+
+@l_axes_tertiaryhypo | physio path | endo.thyroid | H | trh
+A 52-year-old man with disease of the hypothalamus feels cold and slow.
+His free T4 is low.
+His TSH is not high, as it would be if the thyroid itself had failed.
+An injected test hormone makes his TSH rise, so the pituitary can still do its job.
+The thyroid fails only because nothing upstream tells the pituitary to act.
+> In tertiary hypothyroidism TSH rises after TRH is given. In pituitary failure it does not.
+~ W:TRH_stimulation_test W:Hypothyroidism W:Hypothalamic_disease W:Hypothalamic–pituitary–thyroid_axis
+
+@l_axes_fha | physio path | female.cycle | H | gnrh
+A 19-year-old distance runner has had no period for seven months.
+She eats very little and is under stress at college.
+A pregnancy test is negative, and prolactin and TSH are normal.
+FSH, LH and estradiol are all low, and her bones are thin.
+Her energy deficit has silenced the pulses that drive both FSH and LH.
+> Functional hypothalamic amenorrhea: too little food, hard training and stress switch off GnRH, so FSH, LH and estradiol fall together.
+~ W:Functional_hypothalamic_amenorrhea W:Hypoestrogenism W:Gonadotropin-releasing_hormone
+
+@l_axes_tesamorelin | pharm physio | endo.drugs | L | ghrh
+Researchers copy a natural peptide of 44 amino acids and make it harder to break down.
+Patients who inject the copy show a rise in IGF-1 in the blood.
+Their blood glucose may climb.
+The copy does nothing useful when the pituitary has been destroyed.
+It makes the pituitary put out its own growth hormone. Name the cells that make the natural peptide.
+> Tesamorelin copies GHRH, which neurons of the arcuate nucleus send through portal blood to the somatotrophs.
+~ W:Tesamorelin W:Growth_hormone–releasing_hormone
+
+@l_axes_octreotide | pharm physio | endo.pituitary | H | sst
+A 48-year-old man's rings and shoes no longer fit.
+His growth hormone stays high after he drinks glucose.
+A long-acting peptide drug brings the hormone down.
+The drug copies a natural signal that puts the brakes on somatotrophs.
+Name the cells near the third ventricle that send this brake through portal blood.
+> Octreotide imitates somatostatin, the hypothalamic brake on growth hormone.
+~ W:Octreotide W:Somatostatin W:Acromegaly W:Growth_hormone–releasing_hormone
+
+@l_axes_nursing | physio | ob.normal | H | dopa
+A healthy woman breastfeeds her three-week-old son many times a day.
+Each time he sucks, one of her anterior pituitary hormones climbs.
+Unlike the others, this hormone is held back, not driven, by the brain.
+While she nurses, the cells that hold it back fall silent.
+These cells sit in the arcuate nucleus and release a catecholamine into portal blood.
+> Prolactin is under constant inhibition by dopamine. Suckling quiets the dopamine neurons, and prolactin rises.
+~ W:Arcuate_nucleus W:Prolactin W:Lactation W:Dopamine
+
+@l_axes_fndi | gen physio | endo.pituitary | L | adhn
+A 6-year-old girl drinks all day and gets up often at night to urinate.
+Her father has had the same problem since childhood.
+Her urine is dilute, and it concentrates after desmopressin.
+The altered gene codes for one peptide hormone together with its carrier protein.
+Name the cells whose bodies build this prohormone before it travels down their axons.
+> ADH is made with neurophysin II in cell bodies of the hypothalamus. The posterior pituitary only stores and releases it.
+~ W:Central_diabetes_insipidus W:Vasopressin W:Neurophysin_I W:Fluid_deprivation_test W:Supraoptic_nucleus
+
+@l_axes_stalk | path anat | endo.pituitary | H | stalk
+A 50-year-old woman has headaches, no periods and milky discharge from both breasts.
+MRI shows a large tumor in the sella, yet tests find no hormone made by it.
+Prolactin is only mildly raised, far below the level a prolactinoma this big would give.
+The tumor squeezes a path, so dopamine from the hypothalamus no longer arrives.
+> The stalk effect: compression cuts off dopamine, so prolactin rises a little while other pituitary hormones may fall.
+~ W:Pituitary_adenoma W:Hypopituitarism W:Hyperprolactinaemia W:Galactorrhea
+
+@l_axes_herring | histo physio | endo.normal | H | post
+Under the microscope this tissue looks like nerve: pale axons and few cell bodies.
+Swellings filled with granules lie along the axon ends.
+The granules hold a nine-residue peptide bound to its carrier.
+When a baby sucks, bursts of firing empty them and milk is let down.
+The tissue stores and releases hormones but makes none itself.
+> Herring bodies are the storage swellings of axons whose cell bodies lie in the supraoptic and paraventricular nuclei.
+~ W:Herring_bodies N:C32738 W:Oxytocin W:Neurophysin_I O:anatomy-and-physiology-2e/17-3-the-pituitary-gland-and-hypothalamus
+
+@l_axes_cushingdis | path physio | endo.adrenal | H | cortico
+A 36-year-old woman has a round face, purple stretch marks and high blood pressure.
+Her cortisol is high after a low dose of dexamethasone at night.
+ACTH is high too, so the adrenal glands are only following orders.
+A high dose of dexamethasone does lower her cortisol.
+A small adenoma explains it all.
+> Cushing disease is a corticotroph adenoma. It still listens to a high dose of dexamethasone; ectopic ACTH usually does not.
+~ W:Cushing's_disease W:Dexamethasone_suppression_test W:Cushing's_syndrome
+
+@l_axes_nelson | path | endo.pituitary | H | cortico
+A 45-year-old man had both adrenal glands removed two years ago.
+The surgery was done to treat Cushing disease.
+His skin shows more and more hyperpigmentation.
+He now has visual loss on both sides, a bitemporal hemianopsia.
+With the feedback of cortisol lost, an old small adenoma shows rapid growth.
+> Nelson syndrome: bilateral adrenalectomy removes feedback on a corticotroph adenoma, so ACTH soars, skin darkens and the tumor grows.
+~ W:Nelson's_syndrome W:Cushing's_disease
+
+@l_axes_tshoma | path physio | endo.pituitary | L | thyro
+A 44-year-old woman has a goiter, tremor, palpitations and weight loss.
+Her eyes look normal, and no antibodies against the thyroid are found.
+Free T4 is high, but TSH is high as well.
+Her periods have become irregular, and she is losing side vision.
+The excess signal to the thyroid comes from an enlarged pituitary.
+> High T4 with a TSH that is not suppressed means a TSH-secreting adenoma or resistance to thyroid hormone. In Graves disease TSH is low.
+~ H:ORPHA:91347 W:Hyperthyroidism W:Thyrotropic_cell W:Graves'_disease
+
+@l_axes_leuprolide | pharm | male.drugs | H | gonado
+A 70-year-old man with prostate cancer gets a depot injection.
+In the first days his testosterone climbs above its usual level.
+Weeks later testosterone is very low, and he has hot flashes.
+The drug copies a hormone that normally comes in pulses, but it acts without a break.
+Its receptors were lost from the cells that make LH and FSH.
+> Steady stimulation by leuprolide first causes a flare, then removes GnRH receptors, so LH, FSH and testosterone fall.
+~ W:Leuprorelin W:Gonadotropin-releasing_hormone_agonist W:Gonadotropin-releasing_hormone
+
+@l_axes_acromegaly | path | endo.pituitary | H | somato
+A 47-year-old woman snores and has numb, tingling fingers at night.
+Her hat, gloves and shoes have all become too small.
+Her jaw juts forward, and gaps have opened between her teeth.
+IGF-1 is high, and a glucose drink fails to lower the hormone behind it.
+A benign tumor of a single cell type is the cause.
+> Acromegaly almost always comes from a somatotroph adenoma. Glucose normally suppresses growth hormone; here it does not.
+~ W:Acromegaly M:D000172 W:Growth_hormone
+
+@l_axes_risperidone | pharm physio | psych.drugs | H | lacto
+A 27-year-old man takes risperidone, and his voices have gone.
+He now has less interest in sex and a tender swelling under each nipple.
+A few drops of milk can be pressed out.
+MRI of the pituitary is normal.
+The drug has blocked the D2 receptors that hold these cells in check.
+> D2 blockers such as risperidone free lactotrophs from dopamine, so prolactin rises without any tumor.
+~ W:Hyperprolactinaemia W:Galactorrhea W:Risperidone W:Prolactin
+
+@l_axes_prolactinoma | path pharm | endo.pituitary | H | lacto
+A 29-year-old woman has not had a period for a year and cannot conceive.
+Milk leaks from both breasts, but a pregnancy test is negative.
+Tests show a hormone about six times the upper limit.
+MRI shows a 9 mm pituitary adenoma.
+Cabergoline shrinks it by copying the natural brake on these cells.
+> A prolactinoma still obeys dopamine, so a dopamine agonist lowers prolactin and shrinks the tumor.
+~ W:Prolactinoma W:Cabergoline W:Hyperprolactinaemia W:Prolactin
+
+@l_axes_withdrawal | physio path | endo.adrenal | H | fasc
+A 60-year-old woman took prednisone every day for two years and stopped last week.
+She is now weak and dizzy during a chest infection.
+Potassium is normal, because aldosterone is still made.
+A dose of ACTH hardly raises her cortisol.
+Without ACTH for so long, this layer has shrunk.
+> Long steroid use silences CRH and ACTH, and the zona fasciculata atrophies. The glomerulosa survives because angiotensin II drives it.
+~ W:Adrenal_insufficiency W:ACTH_stimulation_test M:D015383
+
+@l_axes_mole | path physio | ob.complicate | H | thyf
+A 24-year-old woman in her tenth week of pregnancy vomits all day and has bled.
+Her uterus is larger than her dates suggest.
+Ultrasound shows a mass with a snowstorm pattern and no fetus.
+She has a tremor and a pulse of 125, and her TSH is very low.
+Her enormous hCG level is acting on cells that it does not normally drive so hard.
+> hCG resembles TSH. In a molar pregnancy there is enough of it to stimulate the TSH receptor and cause hyperthyroidism.
+~ W:Molar_pregnancy W:Thyroid-stimulating_hormone W:Thyroid_disease_in_pregnancy M:D006828
+
+@l_axes_testotoxicosis | gen physio | dev.teen | L | leydig
+A 3-year-old boy has pubic hair, acne and a growth spurt.
+His father was already fully grown at 11; no girl in the family is affected.
+Testosterone is at an adult level, but LH and FSH are very low.
+A GnRH agonist does not help.
+An LH receptor is stuck in the active state.
+> Familial male-limited precocious puberty: an always-active LH receptor makes Leydig cells produce testosterone without LH.
+~ W:Familial_male-limited_precocious_puberty H:OMIM:176410 W:Leydig_cell W:Precocious_puberty
+
+@l_axes_granulosa | path | female.tumor | H | granulosa
+A 62-year-old postmenopausal woman has abnormal uterine bleeding.
+A large, complex mass sits in one ovary.
+The tumor produces estradiol and inhibin.
+It belongs to the sex cord-stromal group and grows slowly.
+Slides show a microfollicular pattern with Call-Exner bodies.
+> A granulosa cell tumor makes estrogen and inhibin. In girls it causes early puberty; after menopause it causes bleeding.
+~ M:D006106 N:C3070 W:Granulosa_cell_tumour N:C7288
+
+@l_axes_laron | gen path | endo.pituitary | L | liver
+A 5-year-old boy is far shorter than his peers and has a small penis.
+He has had spells of low blood sugar.
+Growth hormone in his blood is high, not low.
+Injected growth hormone changes nothing, but IGF-1 injections help him grow.
+The faulty receptor keeps the main source of blood IGF-1 from answering.
+> Laron syndrome: the growth hormone receptor fails, so growth hormone is high and IGF-1 is low.
+~ W:Laron_syndrome M:D046150 W:Growth_hormone
+
+@l_axes_letrozole | pharm physio | female.drugs | H | aro
+A 28-year-old woman with polycystic ovary syndrome wants to become pregnant.
+She rarely ovulates, so she takes a pill for a few days early in the cycle.
+Her estradiol falls for a short time, and FSH rises in response.
+A follicle then grows and ovulates.
+The same drug treats breast cancer after menopause, when estrogen comes mainly from fat.
+> Letrozole blocks the step from androgen to estrogen. Less estrogen means less negative feedback and more FSH.
+~ W:Letrozole W:Non_steroidal_aromatase_inhibitors W:Hypothalamic–pituitary–gonadal_axis W:Polycystic_ovary_syndrome W:Ovulation_induction
+
+@l_axes_finasteride | pharm physio | male.drugs | H | five
+A 66-year-old man gets up four times a night and has a weak urine stream.
+He takes a pill that slowly shrinks his prostate over months.
+He is pleased that his hair has stopped thinning too.
+His testosterone level has not fallen.
+A more potent androgen made from it, DHT, has dropped sharply.
+> Finasteride blocks the change of testosterone to DHT, the androgen that drives growth of the prostate and scalp hair loss.
+~ W:Finasteride W:5α-Reductase W:Benign_prostatic_hyperplasia O:pharmacology/36-8-alpha-blockers-and-5-alpha-reductase-inhibitors
+
+@l_axes_cais | gen path | male.function | H | ar
+A 17-year-old girl has never had a period.
+Her breasts are well developed, but she has almost no pubic or underarm hair.
+Her vagina is short, and ultrasound finds no uterus.
+Her karyotype is 46,XY, and she has testes in the abdomen.
+Testosterone and LH are high, yet her tissues do not respond.
+> Complete androgen insensitivity: testes make testosterone, but its receptor fails. Anti-Müllerian hormone still removes the uterus.
+~ W:Complete_androgen_insensitivity_syndrome W:Androgen_insensitivity_syndrome M:D013734 H:OMIM:300068

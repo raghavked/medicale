@@ -1,0 +1,240 @@
+%map lipid | How fat travels: gut to LDL receptor | Stop on the way | What it is | Where it works | Main load
+%levels Gut lumen | Enterocyte brush border | Inside the enterocyte | Lymph | Chylomicrons in blood | Capillary wall | Fat cell | Remnant uptake by the liver | Inside the liver cell | VLDL and IDL in blood | LDL in blood | LDL receptor | Inside the receiving cell | HDL and the way back
+%site micelle | Bile salt micelle {micelle, micelles, mixed micelle} | 1 | Particle | Gut | Both
+%site plipase | Pancreatic lipase {pancreatic triglyceride lipase} | 1 | Enzyme | Gut | Triglyceride
+%site npc | NPC1L1 {niemann-pick c1-like 1, npc1l1 transporter, npc1-like 1} | 2 | Membrane protein | Gut | Cholesterol
+%site abcg | ABCG5/ABCG8 {abcg5, abcg8, abcg5/8, abcg5/g8, sterolin} | 2 | Membrane protein | Gut | Cholesterol
+%site mtp | Microsomal triglyceride transfer protein {mtp, mttp, microsomal transfer protein} | 3 | Helper protein | Gut | Triglyceride
+%site b48 | ApoB-48 {apolipoprotein b-48, apolipoprotein b48, apo b48, b48} | 3 | Helper protein | Gut | Triglyceride
+%site sar | SAR1B {sar1b gtpase, sar1} | 3 | Helper protein | Gut | Triglyceride
+%site duct | Thoracic duct | 4 | Cell or vessel | Lymph or blood | Triglyceride
+%site chylo | Chylomicron {chylomicrons} | 5 | Particle | Lymph or blood | Triglyceride
+%site c2 | ApoC-II {apolipoprotein c-ii, apolipoprotein c2, apo c2, apo c-ii, apoc2} | 5 | Helper protein | Lymph or blood | Triglyceride
+%site lpl | Lipoprotein lipase {lpl} | 6 | Enzyme | Lymph or blood | Triglyceride
+%site hsl | Hormone-sensitive lipase {hsl} | 7 | Enzyme | Body tissue | Triglyceride
+%site apoe | ApoE {apolipoprotein e, apo e} | 8 | Helper protein | Lymph or blood | Both
+%site hmg | HMG-CoA reductase {hmgcr, hmg coa reductase} | 9 | Enzyme | Liver | Cholesterol
+%site cyp7 | Cholesterol 7-alpha-hydroxylase {cyp7a1, 7-alpha-hydroxylase, 7 alpha-hydroxylase, 7a-hydroxylase} | 9 | Enzyme | Liver | Cholesterol
+%site vldl | VLDL {vldl particle, very-low-density lipoprotein, very low density lipoprotein} | 10 | Particle | Lymph or blood | Triglyceride
+%site idl | IDL {idl particle, intermediate-density lipoprotein, vldl remnant} | 10 | Particle | Lymph or blood | Both
+%site ldl | LDL {ldl particle, low-density lipoprotein, ldl cholesterol} | 11 | Particle | Lymph or blood | Cholesterol
+%site ldlr | LDL receptor {ldlr, ldl-receptor, low-density lipoprotein receptor} | 12 | Membrane protein | Liver | Cholesterol
+%site pcsk9 | PCSK9 | 12 | Helper protein | Liver | Cholesterol
+%site lal | Lysosomal acid lipase {lal, acid lipase, lipa} | 13 | Enzyme | Body tissue | Both
+%site foam | Foam cell {foam cells, foamy macrophage} | 13 | Cell or vessel | Body tissue | Cholesterol
+%site abca1 | ABCA1 {abca1 transporter, atp-binding cassette transporter a1} | 14 | Membrane protein | Body tissue | Cholesterol
+%site lcat | LCAT {lecithin-cholesterol acyltransferase, lecithin cholesterol acyltransferase} | 14 | Enzyme | Lymph or blood | Cholesterol
+%site hdl | HDL {hdl particle, high-density lipoprotein} | 14 | Particle | Lymph or blood | Cholesterol
+%site cetp | CETP {cholesteryl ester transfer protein, cholesterol ester transfer protein} | 14 | Helper protein | Lymph or blood | Both
+
+@l_lip_orlistat | pharm | gi.drugs | H | plipase
+A 38-year-old woman starts a drug to help her lose weight.
+Hardly any of the drug reaches her blood.
+Oily, urgent stools follow every fatty meal.
+Her stool is full of whole triglycerides that were never split.
+> Orlistat blocks gastric and pancreatic lipases, so dietary triglyceride passes through uncut. That explains both the weight loss and the oily stools.
+~ W:Orlistat N:C189797
+
+@l_lip_micelle | physio path | gi.normal | H | micelle
+A 34-year-old man with Crohn disease has had much of his ileum removed.
+Large losses of bile acids in stool have shrunk his bile acid pool.
+His stools are now greasy, although his pancreas works well.
+Fatty acids and monoglycerides are released but do not reach the cell surface.
+The tiny spheres that should ferry them through the watery lumen are too few.
+> Bile salts wrap digested fat in micelles that carry it to the brush border. Losing the ileum loses bile salts, so fat absorption drops.
+~ W:Bile_acid_malabsorption O:biology-2e/34-3-digestive-system-processes W:Fat_globule W:Partial_ileal_bypass_surgery W:Bile
+
+@l_lip_ezetimibe | pharm | endo.drugs | H | npc
+A 60-year-old man on a statin still has an LDL that is too high.
+A second drug is added that acts at the gut lining.
+It does not bind bile acids or block fat digestion.
+Less dietary cholesterol enters the cell, so the liver takes more from blood.
+The target is a sterol uptake protein on the epithelial surface.
+> Ezetimibe blocks NPC1L1, the door for cholesterol on the enterocyte. The liver then pulls more cholesterol out of blood.
+~ W:Ezetimibe M:D000069438 W:Sterol-sensing_domain
+
+@l_lip_sitosterol | gen path | endo.family | L | abcg
+A 9-year-old boy has yellow lumps over his tendons.
+His cholesterol is only modestly raised, and his LDL receptors are normal.
+A blood smear shows giant platelets and stomatocytes.
+Plant sterols in his blood are many times the normal level.
+A pump that should push these sterols back into the gut lumen is broken.
+> ABCG5 and ABCG8 send plant sterols back to the lumen. In sitosterolemia they build up and cause xanthomas and early atherosclerosis.
+~ W:Sitosterolemia H:ORPHA:2882
+
+@l_lip_abeta | biochem gen | endo.family | H | mtp
+A 10-month-old has greasy stools and is not gaining weight.
+A blood smear shows red cells with irregular spikes.
+Without high-dose vitamins, ataxia and retinal damage may follow.
+Both apoB-48 and apoB-100 are missing from plasma, but the APOB gene is normal.
+The faulty protein loads lipid onto new apoB in the endoplasmic reticulum.
+> Without MTP, neither chylomicrons nor VLDL can be built. Abetalipoproteinemia starves the body of fat-soluble vitamins, above all vitamin E.
+~ W:Abetalipoproteinemia N:C83891 M:D001055 W:Microsomal_triglyceride_transfer_protein
+
+@l_lip_b48 | biochem gen | multi.genetics | H | b48
+A single gene is copied to the same mRNA in the liver and in the intestine.
+In the intestine, an enzyme changes one cytosine in that mRNA to uracil.
+A CAA codon becomes a stop codon, so translation ends early.
+The shortened protein lacks the part that binds the LDL receptor.
+It is the structural protein of particles made after a fatty meal.
+> RNA editing turns one APOB message into two proteins. The intestine makes short apoB-48 for chylomicrons, and the liver makes full-length apoB-100.
+~ M:D053283 M:D000071479 W:APOBEC1 M:D001055
+
+@l_lip_sar1b | biochem gen | multi.cell | L | sar
+An infant has diarrhea, vomiting and poor growth.
+Fasting LDL and HDL are very low, but fasting triglycerides are normal.
+After a fatty meal, neither chylomicrons nor apoB-48 appear in blood.
+Enterocytes are stuffed with fat droplets that cannot leave.
+The defect is in a small GTPase of the COPII coat between the ER and the Golgi.
+> In chylomicron retention disease, the particle is built but cannot travel from ER to Golgi because SAR1B fails.
+~ W:Chylomicron_retention_disease D:0060357 H:OMIM:246700 M:D001055
+
+@l_lip_chylothorax | anat path | pulm.chest | H | duct
+A 63-year-old man is short of breath a few days after esophageal surgery.
+Dullness and absent breath sounds point to fluid around one lung.
+The fluid is milky and grows no bacteria.
+Its triglyceride level is 400 mg/dL, and most of its cells are lymphocytes.
+The injured channel runs behind the esophagus and empties into the left neck veins.
+> Chylomicrons leave the gut by lymph and enter blood through the thoracic duct. A tear in the chest spills chyle into the pleural space.
+~ W:Chylothorax W:Lacteal W:Pleural_effusion
+
+@l_lip_chylo | biochem physio | endo.normal | H | chylo
+A healthy student gives blood two hours after a large, buttery meal.
+Her plasma is cloudy, but it was clear before breakfast.
+The cloudy material came through lymph and skipped the liver at first.
+It is the least dense of the lipoproteins.
+It carries dietary triglyceride and has apoB-48 as its structural protein.
+> Chylomicrons bring dietary fat from the gut into blood through lymph. They are the largest and least dense lipoproteins.
+~ W:Fatty_acid_metabolism W:Lipoprotein M:D053283 W:Low-density_lipoprotein W:Extracellular_fluid
+
+@l_lip_fcs | path biochem | endo.family | H | lpl
+A 7-year-old girl has repeated belly pain, and today her pancreas is inflamed.
+Crops of small yellow papules cover her skin.
+Her retinal vessels look pale and creamy, and her plasma is milky.
+Triglycerides are above 2000 mg/dL, and her cofactor protein levels are normal.
+After heparin, plasma normally gains an enzyme freed from vessel walls. Hers does not.
+> Lipoprotein lipase sits on capillary walls and unloads chylomicrons. Without it, triglycerides soar and pancreatitis is the main danger.
+~ W:Lipoprotein_lipase_deficiency W:Lipoprotein_lipase H:ORPHA:444490 W:Hypertriglyceridemia
+
+@l_lip_apoc2 | biochem gen | endo.family | L | c2
+A boy has pancreatitis and a large liver and spleen.
+Chylomicrons and triglycerides are high in his plasma.
+It looks like type I disease, but the gene for the clearing enzyme is normal.
+His lipoproteins lack a small protein that is the cofactor for this enzyme.
+> ApoC-II on the particle activates lipoprotein lipase. Losing the activator looks just like losing the enzyme.
+~ M:D053304 H:OMIM:207750 W:Lipoprotein_lipase
+
+@l_lip_dka | biochem physio | endo.sugar | H | hsl
+A 19-year-old man with type 1 diabetes has vomited since yesterday.
+He is breathing deeply, and his breath smells of fruit.
+His liver is turning a flood of fatty acids into ketones.
+The fatty acids come from stored fat, not from a meal.
+Insulin normally holds back the enzyme that frees them, and catecholamines turn it on.
+> Insulin restrains hormone-sensitive lipase in fat cells. Without insulin, fatty acids pour out and the liver makes ketones.
+~ W:Hormone-sensitive_lipase M:D008053 W:Diabetic_ketoacidosis
+
+@l_lip_dysbeta | biochem gen | endo.family | H | apoe
+A 45-year-old man has chest pain when he climbs stairs.
+Cholesterol and triglycerides are both high.
+Yellow-orange streaks run along the creases of his palms.
+Remnants of chylomicrons and VLDL pile up in his blood.
+The liver cannot hold on to them because their ligand is a faulty variant.
+> ApoE is the handle that liver receptors grab on remnants. The apoE2 form binds poorly, which can cause familial dysbetalipoproteinemia.
+~ W:Familial_dysbetalipoproteinemia H:ORPHA:412 W:Lipoprotein W:Apolipoprotein_E
+
+@l_lip_statin | pharm biochem | endo.drugs | H | hmg
+A 62-year-old man has aching thighs a month after starting a new drug.
+He began the drug after a heart attack.
+His creatine kinase is raised, and his LDL has fallen.
+The drug mimics a substrate and lowers the amount of mevalonate.
+Liver cells respond to low cholesterol by showing more LDL receptors.
+> Statins compete with HMG-CoA for the rate-limiting enzyme of cholesterol synthesis. Muscle injury is the side effect to know.
+~ W:Statin W:HMG-CoA_reductase O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
+
+@l_lip_resin | pharm biochem | endo.drugs | H | cyp7
+A 50-year-old woman takes a powder that lowers her LDL.
+The powder is a resin that never enters her blood.
+It traps bile acids in the gut, and they leave in the stool.
+Her liver makes more of them, using up the lipid that statins also lower.
+The enzyme that sets the pace of this conversion becomes busier.
+> Cholestyramine drains bile acids. The liver then turns more cholesterol into bile acids through cholesterol 7-alpha-hydroxylase.
+~ W:Colestyramine W:Cholesterol_7_alpha-hydroxylase M:D002790
+
+@l_lip_vldl | biochem path | endo.family | H | vldl
+A 47-year-old man with obesity has a fasting triglyceride level of 420 mg/dL.
+His father had the same result, and his LDL is not raised.
+There are no chylomicrons in the fasting sample.
+His liver makes too much of its own triglyceride-carrying particle.
+The particle holds apoB-100 and shrinks into IDL and then LDL.
+> Familial hypertriglyceridemia is overproduction of VLDL by the liver. A fasting triglyceride excess without chylomicrons points to VLDL.
+~ W:Familial_hypertriglyceridemia W:Lipoprotein M:D001055 W:Low-density_lipoprotein W:Hyperlipidemia
+
+@l_lip_ldl | biochem stats | cardio.ischemia | L | ldl
+A lab reports a lipid value that it never measured directly.
+It started with total cholesterol and subtracted two other numbers.
+One was HDL. The other was one-fifth of the triglycerides.
+The estimate fails when triglycerides are above 400 mg/dL.
+The particle in question ends up oxidized in artery walls when there is too much of it.
+> LDL is often estimated as total cholesterol minus HDL minus a fifth of the triglycerides, so very high triglycerides spoil the result.
+~ W:Cholesterol W:Low-density_lipoprotein
+
+@l_lip_fh | gen path | endo.family | H | ldlr
+A 33-year-old man has a heart attack, as his mother did at 41.
+His triglycerides are normal, but his total cholesterol is 390 mg/dL.
+Both Achilles tendons are thick and lumpy.
+Many families with this disorder make a protein that never reaches the cell surface.
+His liver takes up too few of the particles that carry apoB-100.
+> Familial hypercholesterolemia most often comes from faulty LDL receptors. Tendon xanthomas and early heart attacks are the clues.
+~ W:Familial_hypercholesterolemia W:Lipoprotein W:Hyperlipidemia
+
+@l_lip_alirocumab | pharm | endo.drugs | H | pcsk9
+A 57-year-old woman still has a high LDL on the strongest statin she can take.
+She starts a drug that she injects under the skin.
+It is a monoclonal antibody that works outside the cell.
+Her liver cells keep their LDL receptors for longer.
+The antibody binds the protein that sends those receptors to be destroyed.
+> PCSK9 marks LDL receptors for breakdown. Alirocumab and evolocumab block it, so more receptors stay on the liver cell.
+~ N:C174849 N:C174672 O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
+
+@l_lip_wolman | gen path | endo.family | L | lal
+A 2-month-old vomits, has greasy stools and is not growing.
+The liver and spleen are large.
+Imaging shows calcium in both adrenal glands.
+LDL enters the cells normally, but its cargo is never broken down.
+Cholesteryl esters and triglycerides pile up inside a digestive organelle.
+> Lysosomal acid lipase frees cholesterol from LDL after uptake. Its absence causes Wolman disease, with calcified adrenal glands.
+~ N:C61271 M:D015223 W:Lysosomal_acid_lipase_deficiency D:0080217 W:Cholesterol
+
+@l_lip_foam | path | cardio.vessel | H | foam
+Autopsy of a 20-year-old who died in a crash shows flat yellow lines in the aorta.
+They lie in the innermost layer of the wall and do not block flow.
+Monocytes had entered the wall where the endothelium was damaged.
+They then took in oxidized LDL through scavenger receptors, without a stop signal.
+Under the microscope they are swollen with many small, clear vacuoles.
+> Macrophages that swallow oxidized LDL become foam cells. Together they form the fatty streak, the first visible step of atherosclerosis.
+~ W:Atherosclerosis W:Scavenger_receptor_(immunology) W:Chronic_endothelial_injury_hypothesis
+
+@l_lip_tangier | gen biochem | endo.family | L | abca1
+A 12-year-old has nerve damage and an enlarged spleen.
+His HDL is very low.
+His tonsils are enlarged and yellow or orange.
+ApoA-I in his blood picks up very little lipid.
+Cells cannot push cholesterol out across their membrane to meet it.
+> ABCA1 loads cell cholesterol onto apoA-I to start HDL. In Tangier disease it fails, and cholesterol stays in tonsils, spleen and nerves.
+~ W:Tangier_disease H:OMIM:205400
+
+@l_lip_lcat | biochem gen | endo.family | L | lcat
+A 35-year-old man has cloudy corneas and protein in his urine.
+He has mild hemolytic anemia with target cells.
+His HDL is low, and the few particles are flat discs, not spheres.
+Free cholesterol in his plasma is not being turned into its ester.
+> LCAT esterifies cholesterol on HDL, which fills the core and rounds the particle. Deficiency clouds the cornea and harms the kidneys.
+~ W:Lecithin_cholesterol_acyltransferase_deficiency H:OMIM:245900 W:Reverse_cholesterol_transport W:Lecithin–cholesterol_acyltransferase
+
+@l_lip_cetp | pharm biochem | endo.drugs | L | cetp
+In a trial, a new drug raises HDL cholesterol sharply.
+It does not touch cholesterol synthesis or the LDL receptor.
+The trial is stopped because more people die on the drug.
+The target swaps cholesteryl esters in HDL for triglycerides from VLDL.
+> CETP moves cholesteryl esters from HDL to VLDL and LDL. Blocking it raised HDL, but torcetrapib increased deaths.
+~ N:C91058 W:Cholesteryl_ester_transfer_protein W:Torcetrapib W:CETP_inhibitor

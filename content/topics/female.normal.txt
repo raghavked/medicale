@@ -1,0 +1,57 @@
+Ovulation {release of the egg, follicular rupture} | idea | physio | H | female.cycle female.fertile | -
+LH surge {luteinizing hormone surge, preovulatory lh surge, lh peak} | idea | physio | H | female.cycle female.fertile endo.normal | W:Follicular_phase W:Luteinizing_hormone M:D007986
+Corpus luteum {yellow body, luteal body} | body | histo physio | H | ob.normal | -
+Estradiol {e2, 17-beta-estradiol, estrogen, oestradiol} | mol | physio | H | endo.normal female.cycle | -
+Progesterone {p4} | mol | physio | H | endo.normal ob.normal female.cycle | -
+Follicular phase {proliferative phase, preovulatory phase} | idea | physio histo | H | female.cycle | -
+Luteal phase {secretory phase, postovulatory phase} | idea | physio histo | H | female.cycle | -
+Menstruation {menses, menstrual phase, period, monthly bleeding, menstrual bleeding} | idea | physio | H | female.cycle | -
+Granulosa cell {granulosa cells, follicular cell, follicular cells} | body | histo physio | H | female.tumor | -
+Theca cell {theca cells, theca interna, theca interna cell, thecal cell} | body | histo physio | H | female.cycle female.tumor | -
+Aromatase {cyp19a1, estrogen synthase, estrogen synthetase, cyp19} | mol | physio biochem | H | endo.normal female.drugs female.breast | -
+Menopause {cessation of menses} | idea | physio | H | dev.old dev.adult female.cycle | -
+Fallopian tube {uterine tube, oviduct, salpinx} | body | anat histo | H | female.fertile ob.normal | -
+Ampulla of the fallopian tube {ampulla, ampulla of uterine tube, ampulla of the uterine tube, tubal ampulla} | body | anat | H | ob.complicate female.fertile | W:Fallopian_tube M:D005187
+Ovary {ovaries, female gonad} | body | anat | H | - | -
+Uterus {womb} | body | anat | H | ob.normal | -
+Endometrium {uterine lining, uterine mucosa} | body | histo | H | female.cycle | -
+Myometrium {uterine muscle, uterine smooth muscle} | body | histo | L | ob.labor | -
+Cervix {uterine cervix, cervix uteri, neck of the uterus} | body | anat histo | H | female.tumor | -
+Vagina {birth canal, vaginal canal} | body | anat histo | H | - | -
+Suspensory ligament of the ovary {infundibulopelvic ligament, ip ligament, suspensory ligament of ovary} | body | anat | H | female.structure | -
+Cardinal ligament {transverse cervical ligament, mackenrodt ligament, mackenrodt's ligament, lateral cervical ligament} | body | anat | H | female.structure female.tumor | -
+Round ligament of the uterus {round ligament, round ligament of uterus, ligamentum teres uteri} | body | anat | H | - | -
+Broad ligament {broad ligament of the uterus, ligamentum latum uteri} | body | anat | L | - | -
+Ovarian ligament {ligament of the ovary, proper ovarian ligament, ligamentum ovarii proprium, utero-ovarian ligament} | body | anat | L | - | -
+Uterine artery {uterine arteries} | body | anat | H | female.structure renal.normal | -
+Ovarian artery {ovarian arteries} | body | anat | L | - | -
+Pouch of Douglas {rectouterine pouch, cul-de-sac, posterior cul-de-sac, rectouterine excavation, rectovaginal pouch} | body | anat | H | female.cycle ob.complicate | -
+Uterosacral ligament {uterosacral ligaments, sacrocervical ligament, rectouterine ligament} | body | anat | L | female.cycle female.structure | -
+Primary oocyte {prophase i oocyte, dictyate oocyte, dictyotene oocyte} | body | physio gen | H | dev.embryo multi.genetics | -
+Secondary oocyte {metaphase ii oocyte} | body | physio gen | H | dev.embryo | -
+Polar body {polar bodies, polocyte} | body | physio gen | L | dev.embryo | -
+Primordial follicle {primordial follicles} | body | histo | L | - | -
+Graafian follicle {tertiary follicle, mature follicle, preovulatory follicle, dominant follicle, vesicular ovarian follicle} | body | histo physio | H | female.cycle | -
+Zona pellucida {oolemma, egg coat} | body | histo | H | dev.embryo | -
+Corpus albicans {white body} | body | histo | L | - | -
+Follicular atresia {atretic follicle, follicle atresia} | idea | physio histo | L | - | -
+Inhibin B {inhibin} | mol | physio | H | endo.normal male.normal female.tumor | -
+Anti-Mullerian hormone {amh, mullerian inhibiting substance, mullerian inhibiting factor, mif, anti-müllerian hormone} | mol | physio | H | female.fertile male.normal dev.embryo | -
+Estrone {e1, oestrone} | mol | physio | L | endo.normal female.cycle | -
+Spiral artery {spiral arteries, spiral arteriole, coiled artery} | body | histo physio | L | female.cycle ob.complicate | -
+Stratum functionalis {functional layer, functionalis, functional layer of the endometrium} | body | histo | L | female.cycle | -
+Stratum basalis {basal layer of the endometrium, basalis} | body | histo | L | female.structure | -
+Cervical mucus {cervical mucus plug} | body | physio | L | female.fertile | -
+Bartholin gland {greater vestibular gland, bartholin's gland, bartholin glands} | body | anat | L | female.infect male.normal | -
+Skene gland {paraurethral gland, lesser vestibular gland, skene's gland, skene glands, female prostate} | body | anat | L | female.infect male.normal | -
+Clitoris {glans clitoris} | body | anat | L | male.normal | -
+Labia majora {labium majus} | body | anat | L | male.normal | -
+Labia minora {labium minus} | body | anat | L | male.normal | -
+Mammary gland {breast, breast tissue} | body | anat histo | H | female.breast | -
+Lactiferous duct {milk duct, mammary duct, galactophorous duct} | body | histo anat | L | female.breast | -
+Terminal duct lobular unit {tdlu, breast lobule} | body | histo | L | female.breast | -
+Cooper ligaments {suspensory ligaments of the breast, cooper's ligaments, suspensory ligaments of cooper} | body | anat | H | female.breast | -
+Myoepithelial cell {myoepithelial cells, myoepithelium, basket cell of the breast} | body | histo | L | female.breast | -
+Levator ani {levator ani muscle, pelvic floor muscle, pubococcygeus, pelvic diaphragm} | body | anat | H | female.structure ob.labor gi.normal renal.normal | -
+Perineal body {central tendon of the perineum, central perineal tendon} | body | anat | L | ob.labor female.structure | W:Perineum W:Vaginal_support_structures
+Fimbriae {fimbria, fimbriae of the fallopian tube, fimbriae of uterine tube} | body | anat | L | female.fertile | W:Fallopian_tube M:D005187

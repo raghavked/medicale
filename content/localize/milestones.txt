@@ -1,0 +1,244 @@
+%map milestones | Child milestones by age | Usual age | Kind of skill | Uses most
+%levels Birth | 2 months | 4 months | 6 months | 9 months | 12 months | 18 months | 2 years | 3 years | 4 years | 5 years | 7 years or later
+%site moro | Moro reflex {moro, startle reflex, embrace reflex} | 1 | Reflex | Arms and hands
+%site root | Rooting reflex {rooting} | 1 | Reflex | Face and mouth
+%site grasp | Palmar grasp reflex {palmar grasp, grasp reflex} | 1 | Reflex | Arms and hands
+%site babin | Babinski reflex {babinski sign, babinski, extensor plantar response, upgoing toes, upgoing plantar response} | 1 | Reflex | Legs and feet
+%site smile | Social smile {smiling, smiles, smiles back} | 2 | Social | Face and mouth
+%site roll | Rolls over {rolling over, rolls from belly to back, rolling} | 3 | Big movement | Trunk
+%site sit | Sits alone {sitting, sits without support, sits up, sitting alone} | 4 | Big movement | Trunk
+%site transfer | Passes an object from hand to hand {transfers objects, hand-to-hand transfer, transfers objects between hands} | 4 | Hand skill | Arms and hands
+%site babble | Babbling {babbles, canonical babbling} | 4 | Language | Face and mouth
+%site pincer | Pincer grasp {pincer grip, finger-thumb grasp, thumb-finger grasp} | 5 | Hand skill | Arms and hands
+%site perm | Object permanence {looks for hidden objects} | 5 | Thinking | Mind
+%site stranger | Stranger anxiety {fear of strangers} | 5 | Social | Mind
+%site walk | Walks alone {walking, takes first steps, first steps, walks} | 6 | Big movement | Legs and feet
+%site word | First word {first words, says first word, says one word} | 6 | Language | Face and mouth
+%site point | Points to show interest {pointing, points, points at things} | 6 | Social | Arms and hands
+%site mirror | Knows self in the mirror {mirror self-recognition, self-recognition, mirror test, rouge test} | 7 | Thinking | Mind
+%site sep | Peak of separation anxiety {separation anxiety} | 7 | Social | Mind
+%site two | Two-word phrases {two-word sentences, telegraphic speech, combines two words, two word phrases} | 8 | Language | Face and mouth
+%site parallel | Parallel play {plays alongside others, side-by-side play} | 8 | Social | Mind
+%site trike | Pedals a tricycle {rides a tricycle, tricycle, rides tricycle} | 9 | Big movement | Legs and feet
+%site circle | Copies a circle {draws a circle, circle} | 9 | Hand skill | Arms and hands
+%site hop | Hops on one foot {hopping, hops} | 10 | Big movement | Legs and feet
+%site coop | Cooperative play {plays cooperatively, cooperates in play} | 10 | Social | Mind
+%site tom | Theory of mind {passes the false-belief test, false-belief task, sally-anne test} | 10 | Thinking | Mind
+%site triangle | Copies a triangle {draws a triangle, triangle} | 11 | Hand skill | Arms and hands
+%site conserve | Conservation {conservation of volume, conservation of matter, concrete operations} | 12 | Thinking | Mind
+
+@l_mile_moro | physio anat | neuro.trauma | H | moro
+A large baby boy is delivered after his shoulder gets stuck.
+His right arm hangs at his side, turned inward.
+His nurse lets his head drop back a little into her hand.
+The left arm flies up and out and then comes back in, and he cries. The right arm stays still.
+Find the newborn response that is lopsided here. It normally fades by 3 to 4 months.
+> A one-sided Moro points to a birth injury such as Erb palsy or a broken clavicle. The Moro normally fades by 3 to 4 months.
+~ W:Moro_reflex W:Primitive_reflexes W:Erb's_palsy
+
+@l_mile_grasp | physio anat | neuro.stroke | H | grasp
+A 70-year-old man has a stroke. His left leg is much weaker than his left arm.
+He sits without speaking and shows little interest in anything.
+He has started to wet himself.
+When the examiner strokes his left hand, the fingers close and will not let go.
+Find the infant response that has come back. Babies lose it at 5 to 6 months.
+> Damage to the frontal lobe can release reflexes that a baby loses in the first year.
+~ W:Anterior_cerebral_artery_syndrome W:Anterior_cerebral_artery W:Primitive_reflexes W:Frontal_release_sign
+
+@l_mile_babinski | physio nutr | neuro.cord | H | babin
+A 48-year-old woman has tingling feet and stumbles in the dark.
+She has eaten no animal products for many years and takes no supplements.
+She cannot feel a tuning fork on her ankles, and her legs are stiff.
+A key drawn along the outer sole makes her big toe rise and the others fan out.
+Find this response. It is normal in a baby, whose corticospinal tracts lack myelin.
+> Upgoing toes are normal up to about 1 year. In an adult they mean damage to upper motor neurons, here from low vitamin B12.
+~ W:Primitive_reflexes W:Subacute_combined_degeneration_of_spinal_cord W:Vitamin_B12_deficiency O:lifespan-development/3-2-motor-development-in-infants-and-toddlers
+
+@l_mile_smile | physio biochem | dev.child | H | smile
+A baby girl feeds and grows well, but her parents feel that she does not look at them.
+Her eyes do not follow a toy that moves.
+Both lenses are cloudy, and galactose is high in her blood.
+Her liver is normal. The enzyme she lacks is galactokinase.
+At 8 weeks she coos but gives nothing back to a happy face. Find the missing sign.
+> Babies smile back at a face by about 2 months. A baby with cataracts, as in galactokinase deficiency, may not.
+~ W:Galactokinase_deficiency O:lifespan-development/4-4-social-development-in-infants-and-toddlers O:lifespan-development/3-5-language-in-infants-and-toddlers W:Child_development
+
+@l_mile_roll | physio | social.safety | H | roll
+A 5-week-old girl has a swollen thigh and cries when it is touched.
+Her father says that she fell off the bed by herself while lying on her belly.
+On her belly she can raise her head only for a moment.
+The film shows a broken femur, and the team suspects abuse.
+Which skill does his story need? Babies gain it at about 4 months, before they sit.
+> An injury that needs a skill the child does not have yet suggests abuse. Babies turn from belly to back at about 4 months.
+~ W:Child_development_stages O:lifespan-development/3-2-motor-development-in-infants-and-toddlers M:D002649
+
+@l_mile_sit | physio gen | neuro.nerve | H | sit
+A 9-month-old boy smiles and follows faces, but he is very floppy.
+His cry is weak, and his tongue twitches.
+His tendon reflexes are gone.
+He has a deletion in the SMN1 gene, and he was weak before 6 months.
+Without treatment, a child with this severe form never reaches one trunk milestone, due at about 6 months. Find it.
+> In untreated Werdnig-Hoffmann disease, the anterior horn cells die early and the child never sits without help.
+~ D:13137 W:Spinal_muscular_atrophy W:Gross_motor_skill N:C98670
+
+@l_mile_transfer | physio | dev.child | H | transfer
+A 6-month-old girl comes for a checkup and seems well.
+She turns from belly to back and from back to belly.
+She rakes at a block with all her fingers and puts it in her mouth.
+She cannot yet pick up a raisin with her thumb and finger.
+You give her a second block. What does she now do with the first one?
+> At about 6 months a baby moves a toy across from one side to the other. The grasp of thumb and finger comes later.
+~ W:Child_development_stages O:lifespan-development/3-2-motor-development-in-infants-and-toddlers
+
+@l_mile_babble | physio | dev.child | H | babble
+A baby boy made cooing sounds at 2 months, just like his sister had.
+His mother had an infection with cytomegalovirus early in her pregnancy.
+At 11 months he does not turn when his name is called.
+His parents sign to him, and he plays with his hands as if he were trying out signs.
+Strings such as "ba-ba" and "da-da" never came. Find this missing step.
+> Deaf babies coo on time, but strings of syllables come late or not at all. Test hearing when they are missing.
+~ W:Vocabulary_development W:Congenital_cytomegalovirus_infection O:lifespan-development/3-5-language-in-infants-and-toddlers W:Child_development W:Sensory-motor_coupling
+
+@l_mile_pincer | physio | dev.child | H | pincer
+A 10-month-old boy is brought in after he choked on a peanut.
+He crawls everywhere and pulls himself up on the sofa.
+Two months ago he could only sweep small things into his palm.
+His parents did not know that he could lift something so small.
+He used his thumb and one finger. Find this new skill.
+> At about 9 to 10 months the thumb meets the finger, so small objects reach the mouth and choking becomes a danger.
+~ W:Choking W:Child_development_stages O:lifespan-development/3-2-motor-development-in-infants-and-toddlers W:Gross_motor_skill
+
+@l_mile_perm | behav | dev.child | H | perm
+A psychologist visits the same baby at 4 months and again at 9 months.
+Each time she shows him a toy duck and then covers it with a blanket.
+At 4 months he looks away as if there had never been a duck.
+At 9 months he pulls the blanket off and laughs.
+Find the idea he has gained. Piaget placed it in the sensorimotor stage.
+> Near 8 to 9 months a baby knows that a thing out of sight still exists. That is why peekaboo is fun.
+~ W:Object_permanence O:psychology-2e/9-2-lifespan-theories O:psychology-2e/9-3-stages-of-development W:Child_development
+
+@l_mile_stranger | behav | dev.child | H | stranger
+A 9-month-old girl used to smile at everyone.
+Her grandfather, who lives abroad, comes for his first visit in months.
+He reaches for her. She screams and hides her face in her mother's neck.
+Her mother has not left the room and is holding her.
+She plays happily again when he steps back. Find this normal stage.
+> This fear is of the unknown face, even while the parent is there. Distress when the parent leaves is a different stage.
+~ O:lifespan-development/4-4-social-development-in-infants-and-toddlers W:Child_development O:psychology-2e/9-2-lifespan-theories W:Stranger
+
+@l_mile_walk | physio | dev.child | H | walk
+A family films their son at his birthday party.
+He pulls himself up on the table and moves sideways while he holds on.
+His weight is three times what it was at birth.
+Then he lets go. His feet are wide apart, and his arms are held out.
+He crosses the room to his father and sits down hard. Find the new skill.
+> The average age for this is about 12 months, though up to 17 or 18 months is still normal.
+~ W:Child_development_stages W:Child_development O:lifespan-development/3-2-motor-development-in-infants-and-toddlers W:Gross_motor_skill
+
+@l_mile_word | behav | dev.child | H | word
+A baby girl has made strings of syllables since she was 6 months old.
+Until now, "da-da" did not mean anyone in particular.
+She is about 1 year old, and she waves bye-bye.
+Today she looks at the family dog and says "dog". She says it for no other animal.
+She does not yet join it to anything else. Find this step.
+> At about 12 months a sound gets a fixed meaning. Babbled syllables before that have none.
+~ O:lifespan-development/3-5-language-in-infants-and-toddlers O:psychology-2e/9-3-stages-of-development W:Child_development_stages
+
+@l_mile_point | behav | psych.child | H | point
+The parents of an 18-month-old boy worry because he speaks no words.
+His hearing is normal, and he walks well.
+He spins the wheels of a toy car for an hour and flaps his hands.
+When he wants juice, he pulls his mother's hand to the fridge.
+When a plane flies over, he does not use a finger to show it to her. Find this missing sign, which usually starts at about 1 year.
+> Children with autism spectrum disorder often do not use a finger to share something interesting.
+~ W:Pointing W:Autism_spectrum W:Joint_attention W:Developmental_disorder
+
+@l_mile_mirror | behav | dev.child | L | mirror
+A researcher secretly puts a red dot on the nose of each toddler.
+Then she lets each one look at a shiny surface.
+The 12-month-olds smile at the baby they see, as if it were a playmate.
+Most of the 20-month-olds reach up and touch their own nose.
+Find the skill that the older group has.
+> At about 18 months a child knows that the face in the glass is their own. It is an early sign of a sense of self.
+~ O:lifespan-development/4-1-autonomy-and-sense-of-self-in-infants-and-toddlers
+
+@l_mile_sep | behav | dev.child | H | sep
+A 15-month-old boy starts day care.
+He enjoys the room and even lets the teacher hold him.
+When his mother picks up her bag, he clings to her leg.
+He cries at the door after she has gone and calms down when she returns.
+This is normal and strongest at 14 to 18 months. In a teenager it could be a disorder.
+> The trigger is the parent leaving, not a new face. It is strongest at 14 to 18 months and then fades.
+~ O:lifespan-development/4-4-social-development-in-infants-and-toddlers W:Separation_anxiety_disorder M:D001010
+
+@l_mile_two | behav | dev.child | H | two
+A mother asks whether the speech of her son is on track.
+He knows about 100 words, and strangers understand more than half of what he says.
+He climbs stairs with help and kicks a ball.
+He says "more cookie" and "daddy go" but leaves out all the small words.
+Find this language step.
+> By 2 years a child joins two words. A child who does not should have hearing and development checked.
+~ W:Child_development_stages O:lifespan-development/3-5-language-in-infants-and-toddlers W:Child_development O:psychology-2e/9-3-stages-of-development
+
+@l_mile_parallel | behav | dev.child | H | parallel
+Two girls who have just turned 2 sit in the same sandbox.
+Each one fills her own bucket. They do not talk or trade tools.
+One watches the other for a moment and then copies what she does.
+A father worries that his daughter does not like other children.
+Find the normal stage that you can describe to him.
+> At about 2 years children do the same thing near each other but not together. Shared games with roles come at about 4.
+~ W:Child_development_stages O:psychology-2e/9-3-stages-of-development O:lifespan-development/5-5-play-in-early-childhood
+
+@l_mile_trike | physio | dev.child | H | trike
+A girl comes for a checkup. Strangers understand most of what she says.
+She goes up stairs with one foot on each step.
+She stacks nine blocks but cannot yet stay on one leg for long.
+She stays dry during the day.
+Her favorite birthday present has three wheels. Find what she does with it.
+> At about 3 years a child can push the foot controls and steer, climbs stairs with alternating feet and stacks eight or more blocks.
+~ W:Child_development_stages O:psychology-2e/9-3-stages-of-development O:lifespan-development/5-2-motor-development-and-physical-skills-in-early-childhood
+
+@l_mile_circle | physio | dev.child | H | circle
+A boy sits down with a crayon and holds it with two fingers and his thumb.
+A year ago he held it in his fist and only scribbled.
+His nurse draws a few shapes for him and asks him to make the same.
+His square has no corners, and his triangle is a tangle.
+One shape comes out well, because it is a single closed curve.
+> A closed curve comes at about 3 years. Shapes with corners take longer: a square and a triangle come by about 5.
+~ W:Child_development_stages O:lifespan-development/5-2-motor-development-and-physical-skills-in-early-childhood
+
+@l_mile_hop | physio | dev.child | H | hop
+A preschool girl tells long stories about a friend whom no one else can see.
+She knows her full name and counts to 20.
+She rides around corners on her three-wheeler, but she cannot skip yet.
+Her doctor wants to test her balance and cerebellum with a game.
+He lifts one of his legs and jumps up and down on the other. She does the same.
+> This jump on a single leg comes at about 4 years. Skipping, which switches legs, comes at about 5.
+~ W:Child_development_stages O:lifespan-development/5-2-motor-development-and-physical-skills-in-early-childhood O:anatomy-and-physiology-2e/16-5-the-coordination-and-gait-exams
+
+@l_mile_tom | behav | dev.child | L | tom
+Children watch a puppet show. Sally puts a marble in her basket and leaves.
+Anne moves the marble to a box, and Sally comes back.
+A 3-year-old says that Sally will look in the box, where the marble is.
+A 5-year-old says that she will look in the basket.
+Find the skill that the older child has. It is often delayed in autism.
+> From about 4 years a child knows that others can believe something that is not true.
+~ W:Theory_of_mind O:lifespan-development/5-3-cognition-in-early-childhood
+
+@l_mile_triangle | physio | dev.child | H | triangle
+A boy is tested before he starts kindergarten.
+He skips across the room and catches a ball.
+He prints some letters and cuts along a line with scissors.
+He has drawn round shapes since he was 3, and now he can draw a square too.
+The last shape on the test has fewer sides but slanted lines. He gets it right.
+> Shapes come in order: a circle at about 3 years, then a square, and a triangle at about 5.
+~ W:Child_development_stages O:psychology-2e/9-3-stages-of-development O:lifespan-development/5-2-motor-development-and-physical-skills-in-early-childhood
+
+@l_mile_conserve | behav | dev.child | H | conserve
+Two sisters watch their father pour juice from a wide cup into a tall, thin glass.
+The 4-year-old says that now there is more juice, because it is higher.
+The 8-year-old says that nothing was added, so nothing changed.
+She can also sort her cards in more than one way, but she struggles with abstract ideas.
+Find the idea that she has and her sister lacks.
+> Piaget: from about 7 years, in the concrete operational stage, a child knows that a new shape does not change the amount.
+~ W:Conservation_(psychology) O:lifespan-development/7-2-cognition-in-middle-childhood O:lifespan-development/5-3-cognition-in-early-childhood

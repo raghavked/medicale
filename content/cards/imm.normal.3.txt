@@ -1,0 +1,260 @@
+@ CD95
+2 Its gene lies on the long arm of chromosome 10 ~W:Fas_receptor
+2 It belongs to the tumor necrosis factor receptor superfamily ~W:Fas_receptor M:D019014
+2 The death domain in its tail binds the adaptor FADD, which pulls in caspase-8 ~W:Fas_receptor
+3 Activated B and T cells show more of it on their surface as an infection winds down ~W:Autoimmune_lymphoproliferative_syndrome
+4 It gives cytotoxic T cells a second way to kill, alongside perforin and granzymes ~O:microbiology/19-5-cancer-immunobiology-and-immunotherapy
+4 Repeated stimulation of the T cell receptor leads activated T lymphocytes to programmed death through it ~W:Activation-induced_cell_death
+4 When it fails, old lymphocytes pile up: big nodes and spleen without cancer, plus autoimmune cytopenias ~W:Autoimmune_lymphoproliferative_syndrome
+5 Once its ligand binds, it forms the death-inducing signaling complex on the cell membrane ~W:Fas_receptor
+5 Germline mutation of its gene is the usual cause of autoimmune lymphoproliferative syndrome ~W:Autoimmune_lymphoproliferative_syndrome M:D019014
+! TNF receptor 1, Perforin, Granzyme B, Bcl-2, Caspase-9, CD40
+> Fas (CD95) meets Fas ligand, FADD binds, caspase-8 fires: the extrinsic pathway that clears spent lymphocytes. ~W:Fas_receptor W:Fas_ligand
+
+@ FOXP3
+1 Infants who lack it often fail to thrive ~H:OMIM:304790
+2 Its loss raises serum IgE and the eosinophil count ~H:OMIM:304790 W:IPEX_syndrome
+2 It antagonizes RORγ and so inhibits Th17 differentiation ~W:IPEX_syndrome
+2 A bone marrow transplant is generally the best treatment for people born without a working copy ~W:IPEX_syndrome
+3 It sits on the IL-2 promoter with a corepressor complex and shuts that gene off ~W:IPEX_syndrome
+3 Loss of it causes autoimmune disease in infancy that is often fatal by age 2 or 3 if untreated ~W:IPEX_syndrome
+4 The gene for this transcription factor is on the short arm of the X chromosome ~W:IPEX_syndrome
+4 It is the transcription factor found in CD4 T cells that also carry large amounts of CD25 ~N:C111894 N:C176961
+5 Boys with a broken copy get intractable diarrhea, eczema and type 1 diabetes soon after birth ~W:IPEX_syndrome
+5 It is the master regulator of the regulatory T cell lineage ~W:IPEX_syndrome
+! AIRE, T-bet, GATA3, ROR-gamma-t, STAT3, BCL6
+> No FOXP3, no regulatory T cells: IPEX brings diarrhea, eczema and diabetes to a baby boy. ~W:IPEX_syndrome
+
+@ AIRE
+1 Some dendritic cells express it too ~W:Autoimmune_regulator
+2 It binds chromatin and reads marks on the tail of histone H3 ~W:Autoimmune_regulator
+2 People who lack it fall ill early in life, usually around 3 to 4 years of age ~W:Autoimmune_polyendocrine_syndrome_type_1
+3 Its gene is on chromosome 21 ~W:Autoimmune_regulator W:Autoimmune_polyendocrine_syndrome_type_1
+3 Loss of it can damage skin, nails and dental enamel ~W:Autoimmune_polyendocrine_syndrome_type_1
+3 Autosomal recessive loss of it causes autoimmune dysfunction of multiple endocrine glands ~W:Autoimmune_polyendocrine_syndrome_type_1
+4 This transcription factor works mainly in epithelial cells of the thymic medulla ~W:Autoimmune_regulator
+4 Without it, T cells that react to self escape negative selection ~W:Autoimmune_regulator
+5 It makes the thymus produce proteins of distant organs, such as insulin, to test T cells against ~W:Autoimmune_regulator
+5 Its mutation gives chronic mucocutaneous candidiasis, hypoparathyroidism and Addison disease ~W:Autoimmune_polyendocrine_syndrome_type_1
+! FOXP3, RAG1, GATA3, T-bet, TAP1
+> AIRE shows the thymus a sample of every organ, so T cells that attack those organs die there. Lose it: Candida, low PTH, adrenal failure. ~W:Autoimmune_regulator W:Autoimmune_polyendocrine_syndrome_type_1
+
+@ Interleukin-1
+1 Its release brings fever, lethargy and loss of appetite ~N:C20506
+2 It leads other cells to release prostaglandin E2, which resets the hypothalamus ~O:microbiology/17-5-inflammation-and-fever
+2 It makes endothelium near an infection display selectins so that leukocytes can roll ~W:Leukocyte_extravasation
+2 It stimulates bone resorption ~N:C20506
+2 Cells that secrete it carry receptors for it too, a textbook case of autocrine signaling ~O:anatomy-and-physiology-2e/17-1-an-overview-of-the-endocrine-system
+3 Its receptor passes the signal on through the adaptor MyD88 ~M:D017472
+4 Mutant NLRP3 causes a periodic fever syndrome by making cells pour out this cytokine ~W:Cryopyrin-associated_periodic_syndrome
+4 The body limits it with a natural antagonist that competes for its receptor ~N:C20506 W:Interleukin-1_receptor
+5 Its beta form stays inactive until caspase-1 cuts the precursor ~M:D053583 W:Caspase_1
+5 Anakinra blocks its receptor ~N:C38717 W:Anakinra
+! Tumor necrosis factor, Interleukin-6, Interleukin-8, Interleukin-2, Interferon-gamma
+> Inflammasome, then caspase-1, then active IL-1 beta, then fever. Anakinra blocks the last step at the receptor. ~W:Inflammasome W:Anakinra M:D053583
+
+@ Interleukin-2
+1 It signals mainly through the JAK-STAT pathway ~W:Interleukin_2
+2 It strengthens killing by natural killer cells and cytotoxic T cells ~W:Interleukin_2
+2 Its receptor uses the gamma chain that is missing in X-linked severe combined immunodeficiency ~W:Common_gamma_chain W:X-linked_severe_combined_immunodeficiency
+2 T cells need an antigen signal plus CD28 costimulation before they make it ~W:Interleukin_2
+2 FOXP3 shuts off the gene for this cytokine in regulatory T cells ~W:IPEX_syndrome
+4 Cyclosporine and tacrolimus inhibit calcineurin mainly to stop T cells from transcribing its gene ~W:Ciclosporin W:Tacrolimus
+4 High doses given as a drug can make capillaries leak, so fluid leaves the vessels ~W:Interleukin_2
+4 Activated T cells secrete it to expand helper, cytotoxic and regulatory T cells alike ~W:Interleukin_2
+5 Its recombinant form, aldesleukin, treats metastatic melanoma and renal cell carcinoma ~N:C160804
+5 Basiliximab blocks CD25, a chain of its receptor, to prevent kidney transplant rejection ~W:Basiliximab M:D000077552
+! Interleukin-1, Interleukin-4, Interleukin-5, Interleukin-12, Interferon-gamma
+> IL-2 makes T cells multiply. Calcineurin inhibitors stop its production, and basiliximab blocks its receptor. ~W:Interleukin_2 W:Ciclosporin W:Basiliximab
+
+@ Interleukin-4
+2 It raises expression of class II MHC ~W:Interleukin_4 M:D015847
+2 Its overproduction is associated with allergies ~W:Interleukin_4
+2 It puts VCAM-1 on endothelium and helps eosinophils cross into the airway ~W:Interleukin_4
+2 Mast cells, basophils, eosinophils and Th2 cells are its main sources ~W:Interleukin_4
+3 It holds down Th1 cells and their interferon-gamma ~W:Interleukin_4
+3 It steers macrophages toward the M2 type that repairs tissue ~W:Interleukin_4
+4 Its receptor turns on the transcription factor STAT6 ~W:STAT6
+4 It turns naive helper T cells into Th2 cells, which then secrete more of it ~W:Interleukin_4
+5 It switches B cells to making IgE ~W:Interleukin_4 W:Type_2_inflammation
+5 Dupilumab blocks the receptor chain it shares with IL-13 ~N:C162455 W:Dupilumab
+! Interleukin-2, Interleukin-5, Interleukin-12, Interferon-gamma, Interleukin-1, Interleukin-6
+> IL-4 makes Th2 cells and IgE. Its partner IL-5 brings the eosinophils. ~W:Type_2_inflammation W:Interleukin_4
+
+@ Interleukin-5
+2 Th2 cells and type 2 innate lymphoid cells secrete it ~W:Type_2_inflammation
+2 It helps activated B cells become antibody-secreting cells ~M:D015848
+2 Mice infected with a roundworm make more of it in the spleen ~W:Eosinophil
+3 It is a growth factor for B1 cells and so supports IgA production ~W:ILC2
+3 Its receptor shares a beta chain with the receptors for IL-3 and GM-CSF ~W:Interleukin-5_receptor
+4 T cells that overproduce it lie behind one form of hypereosinophilic syndrome ~W:Lymphocyte-variant_hypereosinophilia
+4 Benralizumab binds the receptor for this cytokine and destroys the eosinophils that carry it ~W:Interleukin-5_receptor N:C88594
+5 It drives growth, maturation and activation of eosinophils ~M:D015848 N:C590
+5 Mepolizumab and reslizumab neutralize it in eosinophilic asthma ~W:Interleukin-5_receptor W:Mepolizumab W:Reslizumab
+! Interleukin-2, Interleukin-4, Interleukin-6, Interleukin-8, Interleukin-10, Interleukin-12
+> IL-5 is the eosinophil cytokine: made by Th2 cells, blocked by mepolizumab. ~W:Type_2_inflammation W:Mepolizumab
+
+@ Interleukin-6
+1 T cells, monocytes and fibroblasts all make it ~M:D015850
+2 It pushes the marrow to make neutrophils ~W:Interleukin_6
+2 It crosses the blood-brain barrier and raises prostaglandin E2 in the hypothalamus ~W:Interleukin_6
+2 Osteoblasts secrete it to stimulate osteoclast formation ~W:Interleukin_6
+3 Contracting muscle releases it into blood during exercise, ahead of other cytokines ~W:Interleukin_6
+3 Bound to a soluble receptor, it can act on any cell that carries gp130 ~W:Interleukin_6
+4 It is a growth factor for plasmacytomas ~M:D015850
+4 Together with TGF-beta it turns CD4 T cells into Th17 cells ~W:CD4+_T_cells_and_antitumor_immunity W:Alloimmunity
+4 An older name for it is hepatocyte-stimulating factor, after its push on the liver's acute-phase proteins ~M:D015850 W:Interleukin_6
+5 Siltuximab neutralizes it in multicentric Castleman disease ~W:Anti-IL-6 N:C61084
+5 Tocilizumab blocks its receptor ~N:C84217 W:Anti-IL-6
+! Tumor necrosis factor, Interleukin-1, Interleukin-8, Interleukin-10, Interleukin-12, Interferon-gamma
+> IL-6 tells the liver to make acute-phase proteins and, with TGF-beta, tells T cells to become Th17. Tocilizumab blocks its receptor. ~W:Interleukin_6 W:CD4+_T_cells_and_antitumor_immunity N:C84217
+
+@ Interleukin-8
+1 Many kinds of cells secrete it in acute inflammation ~M:D016209
+2 Glucocorticoids cut transcription of its gene ~W:Immunosuppressive_drug
+2 It plays a role in angiogenesis ~N:C24507 N:C50942
+3 It raises calcium inside its target cells through G protein-coupled receptors ~W:Interleukin-8_receptor
+3 In diffuse panbronchiolitis, macrolides help by weakening its pull on neutrophils ~W:Diffuse_panbronchiolitis
+4 It belongs to the CXC family of chemokines ~M:D016209
+4 It makes neutrophils change shape, cross the endothelium and degranulate ~W:Interleukin-8_receptor
+5 It is the cytokine that calls neutrophils to a site of acute inflammation ~M:D016209 W:Neutrophil
+5 It binds CXCR1 and CXCR2 on neutrophils ~N:C26287 N:C26289
+! Interleukin-1, Interleukin-2, Interleukin-4, Interleukin-5, Interleukin-10, Interleukin-12
+> Neutrophils follow IL-8, C5a, leukotriene B4 and bacterial formyl peptides to the site of infection. ~W:Neutrophil
+
+@ Interleukin-10
+2 Its active form is a homodimer ~M:D016753
+2 Its receptor signals through JAK1, TYK2 and STAT3 ~W:Interleukin-10_receptor
+2 M2 macrophages make much of it and M1 macrophages little ~W:Macrophage
+2 It inhibits production of interferon-alpha ~W:Interferon
+3 It is released as a threat fades, to help inflammation resolve ~O:pharmacology/6-4-introduction-to-the-inflammatory-response-and-anti-inflammatory-drugs
+4 High levels go with poor control of visceral leishmaniasis, because it keeps macrophages from being activated ~W:Visceral_leishmaniasis
+4 Mutation of its receptor causes inflammatory bowel disease early in life ~N:C164676 N:C107584
+4 It reduces antigen presentation and cytokine release by macrophages and dendritic cells ~W:Anne_O'Garra
+5 Type 1 regulatory T cells, which lack stable FOXP3, suppress by secreting it in large amounts ~W:Type_1_regulatory_T_cell W:Infectious_tolerance
+5 It was first called cytokine synthesis inhibitory factor ~M:D016753 N:C20512
+! Interleukin-2, Interleukin-5, Interleukin-6, Interleukin-8, Interleukin-12, Interferon-gamma
+> IL-10 is a brake: it calms macrophages and Th1 cells. Lose its receptor and the infant gut stays inflamed. ~W:Anne_O'Garra W:T_helper_cell N:C164676
+
+@ Interleukin-12
+2 M1 macrophages secrete much of it and M2 macrophages little ~W:Macrophage
+2 Giving it to mice shifts them away from a Th2 response ~W:Eosinophil
+2 People born without it catch severe mycobacterial and Salmonella infections ~W:Innate_immune_defect D:0111950
+3 Interferon-gamma makes macrophages release more of it, a positive feedback loop ~W:Interferon_gamma W:Macrophage
+4 It is a heterodimer of a 35 kDa and a 40 kDa subunit ~M:D018664 N:C20514
+4 It acts on T cells through the transcription factor STAT4 ~N:C20514 W:STAT4
+4 An early name for it was natural killer cell stimulatory factor ~N:C20514
+5 Macrophages and dendritic cells release it to make T and natural killer cells produce interferon-gamma ~M:D018664 W:Interferon_gamma
+5 Dendritic cells release it to turn naive CD4 cells into Th1 cells ~W:Cell-mediated_immunity
+5 Ustekinumab binds the p40 subunit that it shares with IL-23 ~N:C84237 W:Psoriasis
+! Interleukin-2, Interleukin-4, Interleukin-5, Interleukin-6, Interleukin-10, Interferon-gamma
+> Macrophage makes IL-12, T cell answers with interferon-gamma, macrophage kills. A break in this loop lets mycobacteria spread. ~W:Interferon_gamma W:Innate_immune_defect
+
+@ Tumor necrosis factor
+1 It suppresses appetite ~W:Tumor_necrosis_factor
+2 It helps cause the wasting of chronic disease ~W:Cachexia W:Tumor_necrosis_factor
+2 It makes the liver release more C-reactive protein ~W:Tumor_necrosis_factor
+2 Phagocytes that engulf gram-negative bacteria release it, and it can lead to septic shock ~O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens W:Tumor_necrosis_factor
+3 It triggers serine phosphorylation of insulin receptor substrate 1, which causes insulin resistance ~W:Tumor_necrosis_factor
+4 It is made as a membrane protein, and the metalloprotease TACE (ADAM17) cuts it free ~W:Tumor_necrosis_factor
+4 One of its two receptors has a death domain that binds the adaptor TRADD ~W:Tumor_necrosis_factor
+5 Drugs that block it can wake latent tuberculosis, because granuloma formation depends on it ~W:Rheumatoid_arthritis W:Immune_reconstitution_inflammatory_syndrome
+5 Infliximab and etanercept neutralize it ~O:pharmacology/40-3-psoriatic-drugs
+! Interleukin-1, Interleukin-6, Interleukin-8, Interferon-gamma, TGF-beta, Interleukin-2
+> TNF activates macrophages and builds granulomas, so blocking it can let latent tuberculosis out. ~W:Immune_reconstitution_inflammatory_syndrome W:Rheumatoid_arthritis
+
+@ Interferon-gamma
+2 IL-4, IL-10 and TGF-beta turn its production down ~W:Interferon_gamma
+2 It switches B cells to IgG ~W:Interferon_gamma
+2 It raises class II MHC on antigen-presenting cells ~W:Interferon_gamma M:D007371
+3 Its receptor signals through JAK1 and JAK2 ~W:Interferon_gamma
+3 Th1 cells, CD8 T cells and natural killer cells are its main sources ~W:Interferon_gamma
+4 In sarcoidosis it drives the extra synthesis of active vitamin D ~W:Sarcoidosis
+4 A drug form of it helps the neutrophils of people with chronic granulomatous disease ~W:Interferon_gamma W:Cytokine
+4 Mutation of its receptor leaves a person open to weakly virulent mycobacteria ~N:C176806 N:C176805
+5 It lets macrophages overcome the block that mycobacteria put on phagolysosome maturation ~W:Interferon_gamma
+5 The blood test for tuberculosis infection measures T cell release of it in response to ESAT-6 and CFP-10 ~W:Tuberculosis_diagnosis
+! Type I interferon, Tumor necrosis factor, Interleukin-1, Interleukin-2, Interleukin-4, Interleukin-10
+> Interferon-gamma is the Th1 order to macrophages: kill what you swallowed. ~W:Interferon_gamma W:T_helper_cell
+
+@ Type I interferon
+2 It gives viral infections their fever and muscle aches ~W:Interferon
+2 It activates natural killer cells and macrophages ~W:Interferon W:Interferon_type_I
+2 Its many genes sit in a cluster on chromosome 9 ~W:Interferon_type_I
+3 Young people with lupus can secrete the alpha form of it abnormally ~W:Virginia_Pascual
+2 Fibroblasts make large amounts of its beta form ~W:Interferon_type_I
+4 The beta form is a treatment for relapsing-remitting multiple sclerosis ~M:D000068576 M:D000068556
+4 Its alpha form has been used against chronic hepatitis B and C ~W:Interferon W:Peginterferon_alfa-2a
+5 Plasmacytoid dendritic cells are its most potent producers ~W:Interferon_type_I N:C45236
+5 Cells infected with virus release it so that neighbors destroy RNA and slow protein synthesis ~O:microbiology/17-2-chemical-defenses W:Interferon
+! Interferon-gamma, Interleukin-2, Interleukin-12, Tumor necrosis factor, Interleukin-1, Interleukin-10
+> A cell infected by a virus makes interferon alpha and beta; its neighbors answer with protein kinase R and RNase L and stop making protein. ~W:Interferon O:microbiology/17-2-chemical-defenses
+
+@ TGF-beta
+1 Many kinds of cells make it, and almost all have receptors for it ~W:TGF_beta_1
+2 Platelets carry it in their alpha granules ~W:Growth_factor
+2 Regulatory T cells release it to hold back other T cells ~W:TGF_beta_1
+2 It keeps macrophages from making superoxide and nitric oxide ~W:TGF_beta_1
+3 Stellate cells of an injured liver secrete it, and scar tissue follows ~W:Cirrhosis
+4 With IL-6 it turns CD4 T cells into Th17 cells ~W:CD4+_T_cells_and_antitumor_immunity
+4 It is the best-known driver of fibrosis: macrophages release it and fibroblasts lay down matrix ~W:Fibrosis
+4 It signals from its receptor to the nucleus through SMAD proteins ~W:SMAD_(protein) M:D051785
+5 Fibrillin-1 holds it in a latent form, so its signaling rises in Marfan syndrome ~W:Marfan_syndrome W:Loeys–Dietz_syndrome
+5 Mutation of its receptors causes Loeys-Dietz aortic aneurysm syndrome ~W:TGF_beta_receptor_1 N:C51730
+! Platelet-derived growth factor, Vascular endothelial growth factor, Epidermal growth factor, Interleukin-10, Tumor necrosis factor
+> TGF-beta calms immune cells but makes scars. Its SMAD signal is too strong in Marfan and Loeys-Dietz syndromes. ~W:TGF_beta_1 W:Fibrosis W:Loeys–Dietz_syndrome
+
+@ Complement system
+2 The liver makes most of its proteins ~W:Complement_system
+2 Its proteins circulate in blood as inactive precursors ~W:Complement_system O:microbiology/17-2-chemical-defenses
+2 It links innate and adaptive immunity ~O:microbiology/17-2-chemical-defenses
+3 Active lupus uses it up, so its total activity in serum falls ~W:Total_complement_activity
+3 Fragments of it called anaphylatoxins make mast cells degranulate ~W:Complement_system W:Anaphylatoxin
+4 It destroys red cells that lack CD55 and CD59, as in paroxysmal nocturnal hemoglobinuria ~W:Decay-accelerating_factor
+4 The CH50 test measures it by how well serum lyses antibody-coated red cells ~W:Total_complement_activity
+5 Losing its last pieces, C5 to C9, invites Neisseria infections ~W:Complement_membrane_attack_complex W:Complement_system
+5 Its three routes meet at a C3 convertase and end in pores that lyse the target cell ~W:Complement_system
+! Coagulation cascade, Kinin system, Toll-like receptors, Interferons, Acute-phase response
+> Three routes, one goal: C3 is cut, C3b tags, C3a and C5a inflame, C5b to C9 punch holes. ~W:Complement_system W:C3-convertase
+
+@ Classical pathway
+2 It ends by assembling the membrane attack complex ~M:D003171
+2 It cuts C4 and C2 to build its C3 convertase ~M:D003171 W:Complement_system
+2 C1 inhibitor holds it back ~W:C1-inhibitor
+3 C-reactive protein bound to a microbe can also switch it on ~W:Pentraxins W:C3-convertase
+3 The CH50 test, which uses antibody-coated red cells, checks it from first component to last ~W:Total_complement_activity
+4 IgG1 and IgG3 activate it well, but IgG4 antibodies do not activate it ~W:Complement-dependent_cytotoxicity
+4 Sutimlimab blocks C1s and so shuts it down in cold agglutinin disease ~W:Sutimlimab N:C153093
+4 Genetic lack of its first component, C1q, usually leads to severe lupus at an early age ~N:C119990
+5 One pentameric IgM bound to antigen can start it, but several IgG molecules are needed ~W:Complement_system
+5 It begins when C1q binds the Fc part of antigen-bound antibody ~W:Complement_system M:D003171
+! Alternative pathway, Lectin pathway, Intrinsic coagulation pathway, Kinin system
+> The classical pathway starts with antibody: IgM or IgG on antigen, then C1, C4, C2, C3. ~W:Complement_system M:D003171
+
+@ Alternative pathway
+2 It needs no antibody to start ~W:Complement_system
+2 It is part of innate immunity and ends in the membrane attack complex ~W:Complement_system M:D003170
+2 Host cells escape it because they carry surface proteins such as CD46 and CD55 ~W:Complement_system
+3 It accounts for most of the terminal activation of complement ~W:Complement_system
+3 It works as an amplifier: each C3b it lays down can build another C3 convertase ~W:C3-convertase W:Complement_system
+4 In dense deposit disease, autoantibodies against its C3 convertase leave bands in the basement membrane ~M:D015432 N:C123039
+4 Factor H deficiency lets it run unchecked and uses up its components ~H:OMIM:609814
+4 Factor P stabilizes its C3 convertase, and lack of factor P is X-linked and invites Neisseria ~M:D003170 W:Complement_deficiency W:C3-convertase
+5 It idles all the time because C3 in plasma hydrolyzes on its own ~W:Complement_system
+5 Factor D cuts factor B bound to C3b to form its C3 convertase ~M:D003170 W:C3-convertase
+! Classical pathway, Lectin pathway, Intrinsic coagulation pathway, Kinin system
+> No antibody needed: C3 ticks over, factors B and D build the convertase, properdin steadies it and factor H stops it. ~W:Complement_system W:C3-convertase
+
+@ C3b
+2 It is the larger fragment generated when a convertase cleaves its parent protein ~M:D003179 W:C3-convertase
+2 All three routes of complement activation produce it ~W:Complement_system
+2 People who lack its parent protein get recurrent pyogenic infections ~W:List_of_primary_immunodeficiencies
+3 It coats red cells in cold agglutinin disease, so phagocytes in the liver and spleen remove them ~W:Cold_agglutinin_disease
+4 It bonds covalently to a microbial surface through its thioester ~W:C3-convertase
+4 Red cells use CR1 to carry immune complexes coated with it to the liver and spleen ~W:Immune_complex
+4 Factor I cuts it into an inactive form, with factor H as helper ~M:D017244 M:D017242
+4 It binds factor B, the first step in building the convertase of the alternative pathway ~W:C3-convertase M:D003170
+5 It is the most important opsonin of the complement system ~W:Complement_system
+5 Added to a C3 convertase, it turns the enzyme into a C5 convertase ~W:C3-convertase M:D003176
+! C3a, C5a, C5b, C4a, C1q, Factor D
+> C3b sticks and tags (opsonin); C3a drifts off and inflames (anaphylatoxin). ~W:C3-convertase W:Complement_system

@@ -1,0 +1,244 @@
+%map hivcycle | Virus life cycle and antivirals | Step in the cycle | Belongs to | What it is | Best known in
+%levels Attachment | Second receptor | Fusion and entry | Uncoating | RNA turned into DNA | Integration | Viral mRNA made | Viral proteins made | Long protein is cut | Genome is copied | Genome is packed | Release | Particle matures
+%site cd4 | CD4 {cd4 receptor, cd4 molecule} | 1 | Host cell | Surface protein | HIV
+%site gp120 | gp120 {glycoprotein 120, env gp120} | 1 | Virus | Surface protein | HIV
+%site ha | Hemagglutinin {ha, haemagglutinin, influenza hemagglutinin} | 1 | Virus | Surface protein | Influenza
+%site ace2 | ACE2 {angiotensin-converting enzyme 2, ace-2, angiotensin converting enzyme 2} | 1 | Host cell | Surface protein | RSV or SARS-CoV-2
+%site cd21 | CD21 {cr2, complement receptor 2, complement receptor type 2, c3d receptor} | 1 | Host cell | Surface protein | Herpes family
+%site ccr5 | CCR5 {ccr5 receptor, ccr5 coreceptor} | 2 | Host cell | Surface protein | HIV
+%site cxcr4 | CXCR4 {cxcr4 receptor, cxcr-4} | 2 | Host cell | Surface protein | HIV
+%site gp41 | gp41 {glycoprotein 41, env gp41} | 3 | Virus | Surface protein | HIV
+%site f | RSV F protein {fusion protein, f protein, rsv fusion protein} | 3 | Virus | Surface protein | RSV or SARS-CoV-2
+%site m2 | M2 proton channel {m2, m2 channel, m2 ion channel, m2 protein} | 4 | Virus | Other protein | Influenza
+%site capsid | HIV capsid {capsid, p24, p24 capsid protein, capsid protein} | 4 | Virus | Other protein | HIV
+%site rt | Reverse transcriptase {rt, hiv reverse transcriptase, hbv polymerase, rna-dependent dna polymerase} | 5 | Virus | Enzyme | HIV
+%site int | Integrase {hiv integrase} | 6 | Virus | Enzyme | HIV
+%site cap | Cap-dependent endonuclease {cap endonuclease, cap-snatching endonuclease, influenza endonuclease, influenza polymerase, pa endonuclease, endonuclease} | 7 | Virus | Enzyme | Influenza
+%site ribo | Host ribosome {ribosome, host translation, protein synthesis, translation} | 8 | Host cell | RNA and protein | Many viruses
+%site ns3 | NS3/4A protease {ns3, ns3 protease, hcv protease, hepatitis c protease, ns3/4a} | 9 | Virus | Enzyme | Hepatitis C
+%site mpro | SARS-CoV-2 main protease {main protease, mpro, 3cl protease, 3c-like protease, 3clpro} | 9 | Virus | Enzyme | RSV or SARS-CoV-2
+%site ns5a | NS5A {ns5a protein, nonstructural protein 5a} | 10 | Virus | Other protein | Hepatitis C
+%site ns5b | NS5B polymerase {ns5b, hcv polymerase, hcv rna polymerase, hepatitis c polymerase} | 10 | Virus | Enzyme | Hepatitis C
+%site tk | Viral thymidine kinase {thymidine kinase, tk, herpes thymidine kinase, hsv thymidine kinase} | 10 | Virus | Enzyme | Herpes family
+%site ul97 | UL97 kinase {ul97, pul97, cmv ul97, cmv kinase} | 10 | Virus | Enzyme | Herpes family
+%site pol | Herpesvirus DNA polymerase {viral dna polymerase, dna polymerase, ul54, cmv dna polymerase} | 10 | Virus | Enzyme | Herpes family
+%site rdrp | Coronavirus RNA polymerase {sars-cov-2 rna polymerase, sars-cov-2 rna-dependent rna polymerase, coronavirus rdrp, sars-cov-2 rdrp, nsp12} | 10 | Virus | Enzyme | RSV or SARS-CoV-2
+%site term | CMV terminase complex {terminase, viral terminase, cmv terminase, ul56, pul56} | 11 | Virus | Enzyme | Herpes family
+%site na | Neuraminidase {na, viral neuraminidase, sialidase, influenza neuraminidase} | 12 | Virus | Enzyme | Influenza
+%site pr | HIV protease {hiv-1 protease, hiv aspartyl protease} | 13 | Virus | Enzyme | HIV
+
+@l_hivc_ha | micro immuno | pulm.lower | H | ha
+Each winter, people who had this infection last year can catch it again.
+Small mutations collect in the gene for one spike, so the vaccine is updated every year.
+Protective antibodies are measured by whether they stop the virus from clumping red cells.
+The spike holds on to sialic acid on airway cells.
+It is not the spike that later cuts new virus loose from the cell.
+> Hemagglutinin gets influenza in by binding sialic acid; neuraminidase cuts sialic acid to let it out.
+~ W:Influenza W:Hemagglutinin_(influenza) N:C120688 W:Viral_neuraminidase W:Hemagglutinin
+
+@l_hivc_ace2 | micro physio | pulm.lower | H | ace2
+A man has fever and a dry cough, and coffee has lost its smell.
+Imaging shows a viral pneumonia, and he becomes short of breath.
+The virus entered type II alveolar cells through a surface enzyme.
+The virus grips this enzyme with its spike protein.
+The enzyme's normal work is to turn angiotensin II into angiotensin 1-7.
+> SARS-CoV-2 spike binds ACE2, which is plentiful on type II alveolar cells.
+~ W:COVID-19 W:Angiotensin-converting_enzyme_2
+
+@l_hivc_cd21 | micro immuno | heme.infect | H | cd21
+A college student has fever, a sore throat and swollen neck nodes.
+Given amoxicillin, he gets an itchy rash from head to toe.
+His blood shows large atypical lymphocytes, which are T cells.
+The virus itself lives in B cells.
+It gets a grip on them through the receptor for complement fragment C3d.
+> Epstein-Barr virus enters B cells through CD21; the atypical lymphocytes are CD8 T cells fighting back.
+~ W:Infectious_mononucleosis W:Epstein–Barr_virus M:D017464 N:C104979
+
+@l_hivc_ccr5 | gen immuno | imm.hiv | H | ccr5
+A man stays free of HIV despite many high-risk exposures.
+His helper T cells look normal in number.
+Both copies of one of his genes have a 32-base deletion.
+The missing protein is a chemokine receptor.
+Maraviroc copies his protection by blocking the same protein.
+> HIV needs CD4 plus a coreceptor. Loss of CCR5 protects, and maraviroc works only if the virus uses CCR5.
+~ W:CCR5 W:Maraviroc W:HIV
+
+@l_hivc_cxcr4 | micro pharm | imm.hiv | H | cxcr4
+A woman has had untreated HIV for many years.
+Her virus now infects T cells but no longer favors macrophages.
+A tropism test shows that maraviroc would not help her.
+The virus still needs CD4, followed by a chemokine receptor.
+The natural ligand of that receptor is stromal-derived factor 1 (CXCL12).
+> Late in infection HIV may switch to CXCR4, so test tropism before giving maraviroc.
+~ W:CXCR4 W:Maraviroc W:HIV
+
+@l_hivc_enf | pharm micro | imm.hiv | H | gp41
+A man whose HIV treatments have all failed starts a drug that must be injected.
+He gets itchy, hard nodules at nearly every injection site.
+The drug is a peptide, and it works outside the cell.
+The virus still docks on CD4 and its coreceptor.
+Its hairpin cannot fold, so the two membranes are never pulled together.
+> Enfuvirtide binds gp41 and stops fusion. Skin reactions where it is injected are nearly universal.
+~ W:Enfuvirtide W:Management_of_HIV/AIDS W:HIV
+
+@l_hivc_rsv | micro immuno | pulm.lower | H | f
+In winter a baby has a runny nose, then fast breathing, wheezing and retractions.
+A nasal swab finds a negative-sense RNA virus.
+Infected cells in culture merge into giant cells with many nuclei.
+High-risk infants can be protected with a monoclonal antibody.
+Nirsevimab locks its target in the shape it has before the membranes merge.
+> Palivizumab and nirsevimab bind the RSV F protein, which fuses virus to cell and cell to cell.
+~ W:Respiratory_syncytial_virus N:C2625 N:C170224 W:Nirsevimab
+
+@l_hivc_amant | pharm micro | pulm.lower | H | m2
+A man takes a drug for the jerky movements that came with his Parkinson treatment.
+Decades ago the same drug was used for the flu.
+It worked against influenza A only, and now it is no longer advised because of resistance.
+In cells treated with it, the virus gets in but stays stuck in the endosome.
+The inside of the virus particle can no longer turn acid.
+> Amantadine and rimantadine plug the M2 channel, so influenza A cannot uncoat. Resistance ended this use.
+~ W:Amantadine O:microbiology/14-4-mechanisms-of-other-antimicrobial-drugs W:Influenza
+
+@l_hivc_lena | pharm micro | imm.hiv | L | capsid
+A woman with drug-resistant HIV gets a drug under the skin and has a sore lump there.
+The drug blocks no enzyme and no receptor.
+It wedges between neighboring copies of one viral protein.
+Those copies form the cone around the viral RNA.
+The same protein is the antigen in the combined antigen and antibody screening test.
+> Lenacapavir binds p24, the protein of the HIV capsid, which must open in an orderly way for infection to go on.
+~ W:Lenacapavir N:C186395 W:HIV_capsid_inhibition W:HIV W:Diagnosis_of_HIV/AIDS
+
+@l_hivc_azt | pharm micro | imm.hiv | H | rt
+A man on treatment for HIV becomes anemic and neutropenic, and his muscles are weak.
+The drug at fault is a copy of a nucleoside.
+It must gain phosphates inside the cell before it works.
+Once built in, it ends the chain because it has no 3' OH group.
+The chain that ends is DNA, and the template is the viral RNA.
+> Zidovudine is a chain terminator for reverse transcriptase. Watch for bone marrow suppression.
+~ W:Zidovudine W:Management_of_HIV/AIDS O:microbiology/14-4-mechanisms-of-other-antimicrobial-drugs W:Nucleoside_analogue
+
+@l_hivc_hbv | pharm micro | gi.liver | H | rt
+A woman has had hepatitis B surface antigen in her blood for over six months.
+Her daily pill also prevents HIV in people at high risk.
+Years later she has thin bones and Fanconi syndrome.
+Her virus has a DNA genome, yet it copies itself through an RNA step.
+The pill is a nucleotide analog that blocks that RNA-to-DNA step.
+> Hepatitis B is a DNA virus that still uses reverse transcription, so tenofovir and lamivudine treat it.
+~ W:Tenofovir_disoproxil W:Hepatitis_B W:Tenofovir_alafenamide W:Lamivudine
+
+@l_hivc_dolu | pharm micro | imm.hiv | H | int
+A man starts HIV drugs and then sleeps badly.
+His creatinine is slightly up, but his true filtration rate is unchanged.
+One drug blocks an enzyme that depends on magnesium.
+Double-stranded viral DNA is still made in his cells.
+That DNA stays separate and never joins his chromosomes.
+> Drugs that end in -tegravir block strand transfer, so viral DNA cannot enter the host genome.
+~ W:Dolutegravir N:C121543 W:Management_of_HIV/AIDS W:HIV
+
+@l_hivc_balox | pharm micro | pulm.lower | L | cap
+A teenager with one day of flu gets a drug and is told not to take it with milk or antacids.
+The drug is not a neuraminidase inhibitor.
+In treated cells the virus enters and uncoats, but its proteins are not made.
+The virus normally steals the first 10 to 13 nucleotides of host transcripts.
+Without them it cannot prime its own mRNA.
+> Baloxavir stops influenza from snatching caps off host RNA, so viral mRNA synthesis never starts.
+~ W:Baloxavir_marboxil N:C166177 W:Influenza
+
+@l_hivc_ifn | immuno pharm | multi.immune | H | ribo
+A man injected with a cytokine for chronic hepatitis B has fevers, aches and low mood.
+The cytokine is the one infected cells release to warn their neighbors.
+It attacks no viral enzyme; it changes what the host cell does.
+Treated cells make protein kinase R and turn on RNase L.
+Phosphorylated eIF-2 then shuts one host process down, and viral proteins are not made.
+> Interferon makes cells ready to shut down translation, so a virus that gets in finds no working protein factory.
+~ W:Interferon W:Hepatitis_B W:EIF2 W:Protein_kinase_R
+
+@l_hivc_grazo | pharm micro | gi.liver | H | ns3
+A man with chronic hepatitis C takes a pill that holds two antivirals.
+One of the two has a name that ends in -previr.
+Viral RNA enters his liver cells and is translated into one long chain.
+The chain is never split into working parts, so no replication complex forms.
+The blocked enzyme cuts with a serine and needs a small helper as cofactor.
+> The ending -previr means an NS3/4A protease inhibitor of hepatitis C.
+~ N:C159973 W:Grazoprevir W:Elbasvir/grazoprevir W:Hepatitis_C
+
+@l_hivc_mpro | pharm micro | pulm.lower | H | mpro
+A 72-year-old with fever and loss of smell gets two drugs in one pack.
+Food then has an odd taste.
+One drug is there only to slow CYP3A4, so the other one lasts longer.
+The other drug works after viral RNA is translated, not when RNA is copied.
+Its target uses a cysteine to cut the long coronavirus chain at eleven sites.
+> In nirmatrelvir with ritonavir, nirmatrelvir hits the virus and ritonavir only boosts its level.
+~ W:Nirmatrelvir/ritonavir N:C188303 W:3C-like_protease W:COVID-19
+
+@l_hivc_sofo | pharm micro | gi.liver | H | ns5b
+A woman with chronic hepatitis C is treated with pills and no interferon.
+Her doctor first stops amiodarone, because the mix can slow the heart badly.
+She is also tested for past hepatitis B, which could flare.
+One pill holds a nucleotide prodrug whose name ends in -buvir.
+Its active form is a faulty building block, so no new viral RNA is made.
+> The ending -buvir means a polymerase (NS5B) inhibitor of hepatitis C; -asvir means NS5A.
+~ W:Sofosbuvir N:C101263 M:D000069474 W:Hepatitis_C
+
+@l_hivc_acv | pharm micro | skin.infect | H | tk
+A man with AIDS has painful genital ulcers that keep growing despite acyclovir.
+Valacyclovir fails as well.
+Foscarnet, which needs no activation, clears the ulcers.
+The enzyme that copies the herpes genome is normal.
+The virus can no longer add the first phosphate to acyclovir.
+> Herpes simplex usually resists acyclovir by losing thymidine kinase. Foscarnet skips that step.
+~ W:Aciclovir W:Foscarnet W:Valaciclovir W:Nucleoside_analogue
+
+@l_hivc_gcv | pharm micro | neuro.eye | H | ul97
+A man with AIDS has a CMV infection of the retina.
+His neutrophil count falls on the first drug, a guanosine analog.
+Weeks later the infection flares, and the virus resists that drug.
+Cidofovir, which already carries a phosphate, still works.
+The mutation is in the viral enzyme that adds the first phosphate to ganciclovir.
+> The UL97 kinase of CMV activates ganciclovir. Cidofovir and foscarnet do not need it.
+~ W:Ganciclovir W:Human_betaherpesvirus_5 W:Foscarnet W:Cidofovir
+
+@l_hivc_fosc | pharm micro | multi.virus | H | pol
+A woman with CMV retinitis gets a drug into a vein, and her creatinine rises.
+The drug is not a nucleoside, and no kinase has to switch it on.
+It still works when CMV has lost the kinase that activates ganciclovir.
+It imitates pyrophosphate.
+Its target adds nucleotides to the growing copy of the viral genome.
+> Foscarnet blocks the pyrophosphate site of viral DNA polymerase without activation. It harms the kidney.
+~ W:Foscarnet N:C71630
+
+@l_hivc_remd | pharm micro | pulm.lower | H | rdrp
+A man in the hospital with COVID-19 gets an antiviral into a vein.
+His liver enzymes rise.
+The drug is a prodrug, and its active form looks like ATP.
+Viral entry and the cutting of viral proteins go on as usual.
+New copies of the RNA genome stop short.
+> Remdesivir is an adenosine analog that stops the enzyme copying the RNA of SARS-CoV-2.
+~ W:Remdesivir N:C152185 W:COVID-19
+
+@l_hivc_leter | pharm micro | heme.transfuse | L | term
+A CMV-seropositive woman gets an allogeneic stem cell transplant.
+A drug prevents CMV disease in her, but it has no effect on other herpesviruses.
+In treated cells CMV DNA is still made, and the DNA polymerase is not blocked.
+The DNA stays uncut, as long chains of genomes joined end to end.
+No single genome length is cut off and packed into a procapsid.
+> Letermovir blocks the CMV terminase, which cuts new DNA to one genome length and helps pack it.
+~ W:Letermovir N:C115099
+
+@l_hivc_osel | pharm micro | pulm.lower | H | na
+A pregnant woman with one day of fever, cough and muscle aches is given a pill.
+A related drug is inhaled and is avoided in people with asthma.
+The pill works against both influenza A and B.
+New virus particles are complete, but they stay stuck to the cell that made them.
+Sialic acid on the cell surface is no longer cut.
+> Oseltamivir and zanamivir block neuraminidase, so new influenza particles cannot leave the cell.
+~ W:Oseltamivir W:Zanamivir N:C62061 W:Viral_neuraminidase O:pharmacology/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs W:Influenza
+
+@l_hivc_ataz | pharm micro | imm.hiv | H | pr
+A man on HIV treatment has yellow eyes, but his other liver tests are normal.
+The drug at fault slows the enzyme that conjugates bilirubin.
+Its relatives cause high triglycerides and a shift of body fat.
+His infected cells still make HIV RNA and long HIV chains and still release particles.
+Those particles are not infectious, because Gag and Gag-Pol stay uncut.
+> Drugs ending in -navir block HIV protease, so new virions never mature. Atazanavir raises bilirubin.
+~ W:Atazanavir W:HIV-1_protease W:Management_of_HIV/AIDS

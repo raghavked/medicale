@@ -1,0 +1,166 @@
+@cw16_anp | physio | cardio.failure | H | An overfilled heart tells the kidney to let salt go
+Extra blood volume stretches the walls of the atria
+Atrial muscle cells release a peptide hormone
+The hormone binds NPR-A receptors in the collecting duct
+Cyclic GMP rises inside the duct cells
+Epithelial sodium channels close
+More sodium and water leave in the urine
+Blood volume falls
+> Atrial natriuretic peptide works against renin and aldosterone. Its receptor is itself a guanylyl cyclase, so cyclic GMP is the messenger. In heart failure, salt-saving signals usually win.
+~ W:Atrial_natriuretic_peptide W:Natriuretic_peptide
+
+@cw16_avfistula | physio path | cardio.failure | H | A large arteriovenous fistula wears out a strong heart
+A fistula forms between a large artery and a vein
+Blood skips the arterioles and peripheral resistance falls
+The heart raises its output to keep the tissues supplied
+Long-term overload raises left ventricular filling pressure
+Pulmonary edema sets in, with systolic function still normal
+Overload brings on systolic failure
+Cardiac output drops to very low levels
+> High-output failure starts with low resistance or high demand, not with a weak muscle. Severe anemia, hyperthyroidism, Paget disease of bone and wet beriberi do the same.
+~ W:Arteriovenous_fistula W:High-output_heart_failure M:D016534
+
+@cw16_steal | pharm physio | cardio.ischemia | H | A drug stress test uncovers a narrowed coronary artery
+A plaque narrows one coronary artery
+Vessels past the narrowing dilate as far as they can
+Dipyridamole is given
+Arterioles in the healthy regions dilate
+Blood is shunted to the dilated healthy vessels
+Heart muscle past the narrowing becomes ischemic
+Chest pain and ECG changes appear
+> This is coronary steal. Vessels beyond a tight plaque are already wide open, so dipyridamole can widen only the healthy ones, at the expense of the sick region.
+~ W:Coronary_steal W:Dipyridamole
+
+@cw16_reperfusion | path | cardio.ischemia | H | Heart muscle is saved and hurt when blood returns
+A clot shuts a coronary artery
+Heart muscle cells run low on ATP
+A stent reopens the artery
+Calcium floods the cells as blood returns
+The contractile proteins clamp down too hard
+The cell membrane ruptures
+> The clamped sarcomeres show up as thick pink bands across the cell: contraction band necrosis, the microscopic mark of an infarct whose blood flow came back. Oxygen radicals add to the damage.
+~ W:Contraction_band_necrosis W:Reperfusion_injury W:Myocardial_infarction
+
+@cw16_alheart | path | cardio.muscle | H | An abnormal plasma cell clone stiffens the heart
+A clone of plasma cells expands in the bone marrow
+Extra immunoglobulin light chains enter the blood
+Light chains build up as fibrils between heart muscle cells
+The ventricular walls become thick and stiff
+The ventricles fill poorly in diastole
+Blood backs up and enlarges both atria
+> AL amyloidosis causes a restrictive cardiomyopathy. A clue is the mismatch: thick walls on echocardiography but low QRS voltage on the ECG, because amyloid is not muscle.
+~ W:Cardiac_amyloidosis W:Amyloidosis N:C158963
+
+@cw16_myocarditis | path micro | cardio.muscle | H | Coxsackievirus B leaves a heart wide and weak
+The virus binds a receptor on heart muscle cells
+The virus copies itself inside the cells
+The virus kills infected muscle cells
+T cells move in and carry on the damage
+The ventricles dilate and pump poorly
+The person gets short of breath from heart failure
+> Damage comes in two waves: the virus itself, then the T cells and antibodies. Most people recover, but some go on to dilated cardiomyopathy.
+~ W:Myocarditis W:Dilated_cardiomyopathy
+
+@cw16_constrict | path physio | cardio.muscle | H | Tuberculosis turns the heart sac into a shell
+Tubercle bacilli reach the pericardium
+The sac becomes inflamed
+Scar thickens the sac and fuses its two layers
+A rigid shell keeps the ventricles from expanding
+Blood backs up and raises pressure in the systemic veins
+The belly and legs swell with fluid
+> In constrictive pericarditis, the right heart cannot take the extra blood that a deep breath brings, so the neck veins rise with inspiration (Kussmaul sign). A pericardial knock may be heard.
+~ W:Constrictive_pericarditis M:D010494 M:D010495 W:Kussmaul's_sign
+
+@cw16_flail | path physio | cardio.valve | H | A floppy mitral valve causes sudden breathlessness
+Myxomatous change stretches the leaflets and chordae
+Still tethered, a leaflet bulges into the atrium in systole
+One of the chordae snaps
+The freed leaflet flails and blood pours back
+Left atrial pressure jumps
+Fluid is forced from lung capillaries into the alveoli
+> A left atrium that has had no time to stretch passes the pressure straight to the lungs. With slow regurgitation, the chambers enlarge and symptoms can stay away for years.
+~ W:Mitral_valve_prolapse W:Mitral_regurgitation W:Pulmonary_edema
+
+@cw16_valvehemolysis | path | cardio.valve | H | A leaky mechanical valve puts iron in the urine
+Blood jets at high speed past a leaky mechanical valve
+Red cells are torn into fragments
+Hemoglobin spills into the plasma
+Haptoglobin binds hemoglobin until it runs out
+Unbound hemoglobin is filtered by the glomeruli
+Proximal tubule cells store the iron as hemosiderin
+Tubule cells full of iron are shed into the urine
+> Schistocytes, low haptoglobin and hemosiderin in the urine point to red cells breaking inside the vessels. A new hemolytic anemia in a person with a mechanical valve suggests a leak.
+~ W:Schistocyte W:Haptoglobin W:Hemosiderinuria
+
+@cw16_htnbrain | path physio | cardio.pressure | H | Skipped blood pressure pills lead to swollen optic discs
+A person suddenly stops several blood pressure drugs
+Pressure climbs beyond the range of autoregulation
+Constricted brain arterioles are forced open
+The surge of pressure damages the blood-brain barrier
+Fluid leaks into the brain tissue
+Intracranial pressure rises
+The optic discs swell
+> Brain arterioles normally tighten as pressure rises. Past their limit they give way, and vasogenic edema follows. Headache, confusion and papilledema mark a hypertensive emergency.
+~ W:Hypertensive_encephalopathy W:Posterior_reversible_encephalopathy_syndrome W:Papilledema
+
+@cw16_lpl | biochem path | cardio.pressure | H | A child without lipoprotein lipase grows up to have diabetes
+A child inherits two faulty copies of the LPL gene
+Capillary walls lack a working enzyme
+Chylomicrons from meals pile up in the blood
+Very high triglycerides set off acute pancreatitis
+Repeated attacks wear out the pancreas
+Insulin runs short and blood glucose rises
+> Type I hyperlipoproteinemia: creamy fasting plasma, eruptive xanthomas and pancreatitis. A missing apo C-II, the enzyme's activator, looks the same.
+~ W:Lipoprotein_lipase_deficiency W:Lipoprotein_lipase W:Hyperlipidemia W:Hypertriglyceridemia W:Chronic_pancreatitis
+
+@cw16_hdl | biochem | cardio.pressure | H | Cholesterol leaves a foam cell for good
+The liver releases a flat, nearly empty HDL particle
+ABCA1 on a foam cell hands free cholesterol to the particle
+LCAT turns the free cholesterol into cholesteryl ester
+Ester fills the core and the particle becomes a sphere
+SR-BI on a liver cell takes up the ester
+The liver turns the cholesterol into bile acids
+Bile carries them into the intestine
+> Apo A-I is the main protein of HDL and picks up the cholesterol. Without ABCA1 (Tangier disease), HDL stays almost absent and cells fill with cholesterol.
+~ W:Reverse_cholesterol_transport W:High-density_lipoprotein W:Tangier_disease
+
+@cw16_raynaud | physio path | cardio.vessel | H | A bare finger in the cold changes color
+The finger is exposed to cold
+Small arteries of the finger go into spasm
+The skin turns white
+Blood trapped in the finger loses its oxygen
+The skin turns blue
+The arteries open again
+The skin turns red and burns
+> White is no flow, blue is blood without oxygen, red is the rush of returning flow. In systemic sclerosis, the same attacks can go on to ulcers of the fingertips.
+~ W:Raynaud_syndrome W:CREST_syndrome W:Cyanosis
+
+@cw16_kawasaki | path | cardio.vessel | H | A toddler's untreated fever ends in a heart attack
+The child has a fever and inflamed medium-sized arteries
+Inflammation breaks up the media of a coronary artery
+The weakened segment bulges into an aneurysm
+A clot forms inside the aneurysm
+The clot cuts off blood flow
+Heart muscle dies
+> Kawasaki disease is the leading cause of acquired heart disease in children in the US. Intravenous immunoglobulin given early makes coronary aneurysms much less likely.
+~ W:Kawasaki_disease W:Coronary_artery_aneurysm
+
+@cw16_gca | path immuno | cardio.vessel | H | An untreated headache in an older adult ends in blindness
+Dendritic cells in an artery's wall call in T cells
+T cells and macrophages form granulomas in the media
+Intimal hyperplasia narrows the artery
+Too little blood reaches the optic nerve
+Optic nerve fibers die and one eye loses sight
+The other eye goes blind within the next 2 weeks
+> Giant cell arteritis can blind, so steroids are started before the biopsy comes back. Interleukin 6 keeps the inflammation going, and blocking it helps too.
+~ W:Giant_cell_arteritis W:Arteritic_anterior_ischemic_optic_neuropathy
+
+@cw16_atheroemboli | path | cardio.vessel | H | An angiogram turns a toe black
+Plaque builds up in the wall of the abdominal aorta
+A catheter disturbs the plaque
+Cholesterol crystals spill into the blood
+Crystals wedge in small arteries of the foot
+A toe turns mottled and purple
+The toe tissue dies and turns black
+> Cholesterol emboli also hit the kidneys, so creatinine rises after the procedure. Look for livedo reticularis, a high eosinophil count and needle-shaped clefts in small arteries.
+~ W:Cholesterol_embolism W:Atherosclerosis

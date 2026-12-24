@@ -1,0 +1,143 @@
+@t42_multi_01 | pharm micro | multi.antimicrobial | H
+Keeps HIV from entering the cell: Maraviroc | Enfuvirtide | Ibalizumab | Fostemsavir
+Blocks HIV integrase: Raltegravir | Dolutegravir | Bictegravir | Cabotegravir
+Nucleoside analog, blocks HIV copying: Abacavir | Lamivudine | Emtricitabine | Zidovudine
+Blocks reverse transcriptase, not a nucleoside: Efavirenz | Etravirine | Rilpivirine | Nevirapine
+> Rilpivirine and cabotegravir are given together as one long-acting regimen, but their targets differ: reverse transcriptase for the first, integrase for the second.
+~ W:Maraviroc W:Enfuvirtide W:Ibalizumab W:Fostemsavir W:Raltegravir W:Dolutegravir W:Bictegravir W:Cabotegravir W:Abacavir W:Lamivudine W:Emtricitabine W:Zidovudine W:Efavirenz W:Etravirine W:Rilpivirine W:Nevirapine W:Cabotegravir/rilpivirine
+
+@t42_multi_02 | micro pharm | multi.antimicrobial | H
+A microbial enzyme disables the drug: Penicillinase | NDM-1 | Acetylated chloramphenicol | Phosphorylated kanamycin
+The drug's target is altered or replaced: PBP2a | D-Ala-D-Lac | rpoB mutation | gyrA mutation
+The prodrug is never switched on: Loss of KatG | pncA mutation | Lost viral thymidine kinase | UL97 mutation and ganciclovir
+The drug is pumped out or kept out: AcrAB-TolC | MexAB-OprM | Loss of porin OprD | Tetracycline efflux
+> Three of these gene changes are about tuberculosis drugs. An rpoB mutation reshapes the target of rifampin, while losing KatG or pncA leaves isoniazid or pyrazinamide inactive.
+~ W:Beta-lactamase W:New_Delhi_metallo-beta-lactamase_1 W:Chloramphenicol W:Kanamycin_kinase W:MecA W:Vancomycin-resistant_Enterococcus W:VanY_protein_domain W:RpoB W:Antibiotic_resistance_in_gonorrhea W:Isoniazid W:Pyrazinamide W:Aciclovir W:Human_betaherpesvirus_5 W:Efflux_(microbiology) W:Pseudomonas W:Ventilator-associated_pneumonia W:Tetracycline_antibiotics
+
+@t42_multi_03 | pharm micro | multi.antimicrobial | H
+Isoniazid: Activated by KatG | Stops mycolic acid synthesis | Vitamin B6 prevents its harm | Drug-induced lupus
+Rifampin: Blocks RNA polymerase | Orange urine and tears | Reduces contraceptive efficacy | Given to meningitis contacts
+Ethambutol: Optic neuritis | Red-green color blindness | Blocks arabinosyl transferase | Disrupts arabinogalactan
+Pyrazinamide: Works at acidic pH | Converted to an active acid | M. bovis is resistant to it | Resistance by pncA mutation
+> Isoniazid and ethambutol both damage the mycobacterial wall. Isoniazid stops mycolic acids; ethambutol stops the arabinose chains that they hang on.
+~ W:Isoniazid W:Drug-induced_lupus_erythematosus W:Rifampicin W:Ethambutol W:Pyrazinamide
+
+@t42_multi_04 | pharm | multi.antimicrobial | H
+Alcohol causes flushing and vomiting: Metronidazole | Tinidazole | Cefotetan | Griseofulvin
+Bursts red cells that lack G6PD: Primaquine | Tafenoquine | Dapsone | Nitrofurantoin
+Kidney damage often limits its use: Amphotericin B | Cidofovir | Gentamicin | Polymyxin B
+Slows the bone marrow: Flucytosine | Ganciclovir | Zidovudine | Linezolid
+> Amphotericin B and flucytosine are given as a pair, and each has its own harm: kidney for the first, marrow for the second. Cidofovir and ganciclovir split the same way.
+~ W:Disulfiram-like_drug W:Metronidazole W:Tinidazole W:Cefotetan W:Griseofulvin W:Glucose-6-phosphate_dehydrogenase_deficiency W:Primaquine W:Tafenoquine W:Dapsone W:Nitrofurantoin W:Amphotericin_B W:Cidofovir W:Gentamicin W:Polymyxin_B W:Flucytosine W:Ganciclovir W:Zidovudine W:Linezolid
+
+@t42_multi_05 | pharm micro | multi.antimicrobial | H
+Stops worms from building microtubules: Albendazole | Mebendazole | Triclabendazole | Thiabendazole
+Nitroimidazole: Metronidazole | Tinidazole | Secnidazole | Benznidazole
+Treats African sleeping sickness: Suramin | Melarsoprol | Eflornithine | Pentamidine
+Treats or prevents malaria: Mefloquine | Artemether | Atovaquone | Chloroquine
+> The ending -bendazole marks a drug that binds worm tubulin. A plain -nidazole is a nitro drug that makes radicals, and benznidazole is one of those: it treats Chagas disease, not worms.
+~ W:Albendazole W:Mebendazole W:Triclabendazole N:C873 W:Metronidazole W:Tinidazole W:Secnidazole W:Benznidazole W:Suramin W:Melarsoprol W:Eflornithine W:Pentamidine W:Mefloquine W:Artemether W:Atovaquone/proguanil W:Chloroquine
+
+@t42_multi_06 | pharm micro | multi.antimicrobial | H
+Blocks fungal glucan synthase: Caspofungin | Micafungin | Anidulafungin | Ibrexafungerp
+Blocks squalene epoxidase: Terbinafine | Naftifine | Butenafine | Tolnaftate
+Blocks lanosterol 14-alpha-demethylase: Fluconazole | Itraconazole | Posaconazole | Voriconazole
+Ends in -azole but spares ergosterol: Albendazole | Metronidazole | Sulfamethoxazole | Omeprazole
+> The ending -azole proves nothing. Albendazole hits worm tubulin, sulfamethoxazole blocks folate synthesis, and omeprazole blocks the stomach's proton pump.
+~ W:Caspofungin W:Micafungin W:Anidulafungin W:Ibrexafungerp W:Terbinafine W:Naftifine W:Butenafine W:Tolnaftate W:Fluconazole W:Itraconazole W:Posaconazole W:Voriconazole W:Albendazole W:Metronidazole W:Sulfamethoxazole W:Omeprazole
+
+@t42_multi_07 | pharm micro | multi.antimicrobial | H
+First-generation cephalosporin: Cefazolin | Cephalexin | Cefadroxil | Cephradine
+Second-generation cephalosporin: Cefuroxime | Cefaclor | Cefoxitin | Cefotetan
+Third generation, misses Pseudomonas: Ceftriaxone | Cefotaxime | Cefpodoxime | Cefditoren
+Cephalosporin that kills Pseudomonas: Ceftazidime | Cefepime | Ceftolozane | Cefiderocol
+> Ceftazidime is third generation like ceftriaxone, but only ceftazidime can be trusted against Pseudomonas. Cefoxitin and cefotetan stand out in their generation because they reach gut anaerobes.
+~ W:Cefazolin W:Cefalexin W:Cefadroxil W:Cefradine W:Cefuroxime W:Cefaclor W:Cefoxitin W:Cefotetan W:Ceftriaxone W:Cefotaxime W:Cefpodoxime W:Cefditoren W:Ceftazidime W:Cefepime W:Ceftolozane/tazobactam W:Cefiderocol
+
+@t42_multi_08 | pharm micro | multi.antimicrobial | H
+Usual first drug is a penicillin: Syphilis | Strep throat | Actinomycosis | Preventing rheumatic fever
+Usual first drug is doxycycline: Rocky Mountain spotted fever | Ehrlichiosis | Scrub typhus | Early Lyme disease
+Usual first drug is TMP-SMX: Nocardiosis | Pneumocystis pneumonia | Stenotrophomonas infection | Cystoisosporiasis
+Usual first drug is metronidazole: Trichomoniasis | Bacterial vaginosis | Amebic liver abscess | Tetanus
+> Actinomyces and Nocardia are both branching gram-positive rods, but penicillin treats the first and a sulfa drug the second.
+~ W:Syphilis W:Streptococcal_pharyngitis W:Actinomycosis W:Rheumatic_fever W:Benzathine_benzylpenicillin W:Rocky_Mountain_spotted_fever W:Ehrlichiosis W:Scrub_typhus W:Lyme_disease W:Nocardiosis W:Pneumocystis_pneumonia W:Stenotrophomonas_maltophilia W:Isosporiasis W:Trichomoniasis W:Bacterial_vaginosis W:Amoebiasis W:Entamoeba_histolytica W:Tetanus
+
+@t42_multi_09 | pharm micro | multi.antimicrobial | H
+Switched on by herpes thymidine kinase: Acyclovir | Valacyclovir | Famciclovir | Penciclovir
+Used for CMV, no viral kinase activates it: Foscarnet | Cidofovir | Letermovir | Maribavir
+Used against influenza: Zanamivir | Peramivir | Baloxavir | Oseltamivir
+Used against hepatitis C: Sofosbuvir | Ledipasvir | Velpatasvir | Ribavirin
+> A herpesvirus that loses its thymidine kinase escapes acyclovir and its relatives. Foscarnet still works, because it blocks the viral DNA polymerase without being phosphorylated.
+~ W:Aciclovir W:Valaciclovir W:Famciclovir W:Penciclovir W:Foscarnet W:Cidofovir W:Letermovir W:Maribavir W:Zanamivir W:Peramivir W:Baloxavir_marboxil W:Oseltamivir W:Sofosbuvir W:Ledipasvir W:Velpatasvir W:Ribavirin
+
+@t42_multi_10 | pharm micro | multi.antimicrobial | H
+Macrolide: Acts like motilin in the gut | Pyloric stenosis in newborns | First choice in whooping cough | Methylated 23S rRNA resists it
+Tetracycline: Keeps tRNA out of the A site | Stains growing teeth | Expired pills harm the tubule | One causes diabetes insipidus
+Fluoroquinolone: Achilles tendon rupture | Blocks DNA gyrase | Blocks topoisomerase IV | Can affect young cartilage
+Aminoglycoside: Makes ribosomes misread mRNA | Lasting hearing loss | Neuromuscular blockade | Useless against anaerobes
+> Two groups harm growing tissue: tetracyclines settle in teeth, fluoroquinolones threaten cartilage. Two act on the 30S subunit: one blocks the A site, the other makes the code misread.
+~ W:Erythromycin W:Whooping_cough W:23S_rRNA_(adenine2085-N6)-dimethyltransferase W:Tetracycline W:Tetracycline_antibiotics W:Demeclocycline W:Tendinopathy W:Ciprofloxacin W:Amikacin W:Kanamycin_A N:C61952 N:C519
+
+@t42_multi_11 | pharm | multi.antimicrobial | H
+Vancomycin: Flushing if infused too fast | Oral form for C. difficile | Glycopeptide | Binds D-Ala-D-Ala
+Linezolid: Serotonin syndrome | Stops translation at its start | Low platelets after weeks | Treats VRE by mouth
+Daptomycin: Can raise creatine kinase | Binds pulmonary surfactant | Depolarizes the membrane | Eosinophilic pneumonia
+Clindamycin: Often sets off C. difficile | Checked with a D-test | Topical form treats acne | Treats dental anaerobes
+> The same bug appears twice: clindamycin opens the door to C. difficile, and oral vancomycin treats it because it stays in the gut.
+~ W:Vancomycin W:Vancomycin-resistant_Enterococcus O:pharmacology/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs W:Linezolid W:Daptomycin W:Clindamycin
+
+@t42_multi_12 | pharm | multi.antimicrobial | H
+Speeds up drug breakdown by CYP3A4: Rifampin | Rifapentine | Nevirapine | Griseofulvin
+Slows drug breakdown by CYP3A4: Ritonavir | Clarithromycin | Ketoconazole | Cobicistat
+Blocks the folate pathway: Trimethoprim | Sulfadiazine | Pyrimethamine | Dapsone
+Makes a cell membrane leak: Daptomycin | Colistin | Amphotericin B | Nystatin
+> Griseofulvin and ketoconazole are both antifungals but pull CYP3A4 in opposite directions, so one weakens other drugs and the other makes them pile up.
+~ W:Rifampicin W:Levonorgestrel W:Rifapentine W:Nevirapine W:Griseofulvin W:Ritonavir W:Clarithromycin W:Ketoconazole W:Cobicistat W:Trimethoprim W:Sulfadiazine W:Pyrimethamine W:Dapsone W:Daptomycin W:Colistin W:Amphotericin_B W:Nystatin
+
+@t42_multi_13 | pharm micro | multi.antimicrobial | L
+Quinine: Ringing in the ears | Comes from tree bark | Bitter taste of tonic water | Blackwater fever
+Primaquine: Kills hypnozoites | Prevents relapse of vivax | Test G6PD before giving it | Contraindicated in pregnancy
+Artemisinin or a derivative: Endoperoxide bridge | Sweet wormwood | Kelch gene marks resistance | Best for severe malaria
+Chloroquine: Retinopathy | Resistance through PfCRT | Also for rheumatoid arthritis | Also for amebiasis outside gut
+> Only primaquine reaches the dormant liver stage here. The other three kill parasites in the blood, so P. vivax can come back after they have cleared it.
+~ W:Quinine W:Cinchonism W:Primaquine W:Glucose-6-phosphate_dehydrogenase_deficiency W:Artemisinin W:Artesunate W:Chloroquine
+
+@t42_multi_14 | path immuno | multi.immune | H
+Takayasu arteritis: Weak or absent arm pulses | Young woman of Asian descent | Subclavian steal syndrome | Renal artery stenosis
+Giant cell arteritis: Jaw pain on chewing | Tender scalp | Polymyalgia rheumatica | Begins after age 50
+Kawasaki disease: Strawberry tongue | Coronary artery aneurysms | Peeling hands and feet | Aspirin and immunoglobulin
+Behçet disease: Genital ulcers | Hypopyon | HLA-B51 | Pathergy
+> Two of these are granulomatous diseases of large arteries. Age tells them apart: Takayasu mostly strikes young women and takes the arm pulses, giant cell arteritis strikes after 50 and threatens sight.
+~ W:Takayasu's_arteritis W:Giant_cell_arteritis M:D013700 W:Kawasaki_disease W:Behçet's_disease W:Pathergy
+
+@t42_multi_15 | immuno path | multi.immune | H
+Antibody target in systemic sclerosis: Topoisomerase I | Centromere | RNA polymerase III | Fibrillarin
+Antibody target in autoimmune muscle disease: Jo-1 | Mi-2 | Signal recognition particle | HMG-CoA reductase
+Antibody target in autoimmune liver disease: Smooth muscle | Pyruvate dehydrogenase | LKM-1 | sp100
+Antibody target in lupus or MCTD: Smith | Double-stranded DNA | Histone | U1-RNP
+> Smith and smooth muscle share only their first letters: Smith antibodies point to lupus, smooth muscle antibodies to autoimmune hepatitis.
+~ W:Antinuclear_antibody H:ORPHA:90291 W:Fibrillarin W:Dermatomyositis H:ORPHA:206569 W:HMG-CoA_reductase W:Autoimmune_hepatitis W:Primary_biliary_cholangitis W:Lupus W:Mixed_connective_tissue_disease
+
+@t42_multi_16 | path immuno | multi.immune | H
+Systemic lupus erythematosus: Butterfly rash | Painless mouth ulcers | Wire loop glomerulonephritis | Low complement C4
+Systemic sclerosis: Renal crisis | Telangiectasias | Esophageal dysfunction | Digital pitting scars
+Sjögren syndrome: Swollen parotid glands | Lip biopsy confirms it | Dry eyes and dry mouth | Tooth decay, too little saliva
+Antiphospholipid syndrome: Repeated miscarriage | Clots despite a long PTT | Anticardiolipin antibodies | Stroke or deep vein thrombosis
+> The lupus anticoagulant slows clotting in the test tube but causes clots in the body. Both lupus and systemic sclerosis can wreck the kidney, by immune deposits in one and vessel damage in the other.
+~ W:Lupus W:Lupus_erythematosus H:ORPHA:536 W:Systemic_scleroderma H:ORPHA:90291 W:Sjögren_syndrome W:Meth_mouth W:Antiphospholipid_syndrome W:Partial_thromboplastin_time
+
+@t42_multi_17 | path immuno | multi.immune | H
+Sarcoidosis: Bilateral hilar lymph nodes | High ACE level | High blood calcium | Lupus pernio
+IgG4-related disease: Storiform fibrosis | Autoimmune pancreatitis | Riedel thyroiditis | Obliterative phlebitis
+Familial Mediterranean fever: Mutated pyrin gene | Attacks of peritonitis | Colchicine prevents attacks | AA amyloidosis
+Reactive arthritis: Urethritis | Circinate balanitis | Keratoderma blennorrhagicum | Follows Chlamydia infection
+> Lupus pernio is not lupus: it is a violet, hard swelling of the nose and cheeks in sarcoidosis. In IgG4-related disease the clue is a woven, storiform scar full of plasma cells, not a granuloma.
+~ W:Sarcoidosis W:Lupus_pernio W:IgG4-related_disease D:0080356 W:Familial_Mediterranean_fever W:Reactive_arthritis
+
+@t42_multi_18 | immuno path | multi.immune | L
+Immune complexes settle in small vessels: IgA vasculitis | Mixed cryoglobulinemia | Serum sickness | Lupus nephritis
+Granulomas without an infection: Sarcoidosis | Berylliosis | Takayasu arteritis | Giant cell arteritis
+Antibody binds a fixed tissue protein: Goodpasture syndrome | Graves disease | Myasthenia gravis | Pemphigus vulgaris
+Inherited autoinflammatory disorder: Familial Mediterranean fever | TRAPS | Muckle-Wells syndrome | Hyper-IgD syndrome
+> Goodpasture syndrome and lupus nephritis can both give crescents. In Goodpasture the antibody lines the basement membrane smoothly; in lupus the complexes leave lumps.
+~ D:11123 W:Henoch–Schönlein_purpura W:Cryoglobulinemia W:Serum_sickness W:Lupus_nephritis W:Pauci-immune W:Lupus W:Sarcoidosis W:Berylliosis W:Takayasu's_arteritis W:Giant_cell_arteritis W:Goodpasture_syndrome W:Graves'_disease W:Myasthenia_gravis W:Pemphigus_vulgaris W:Familial_Mediterranean_fever W:TNF_receptor_associated_periodic_syndrome D:0050854 W:Muckle–Wells_syndrome D:0081450 H:OMIM:260920

@@ -1,0 +1,244 @@
+%map arteries | Arteries from head to foot | Height in the body | Feeds | On both sides | Straight off the aorta
+%levels Head | Neck | Under the collarbone | End of the aortic arch | Aortic root | Chest behind the heart | Celiac trunk and its branches | Upper lumbar (L1) | Middle lumbar (L2 to L3) | Aortic fork and pelvis | Thigh | Back of the knee | Leg | Foot
+%site mma | Middle meningeal artery | 1 | Head outside the brain | Yes | No
+%site sta | Superficial temporal artery {temporal artery} | 1 | Head outside the brain | Yes | No
+%site spa | Sphenopalatine artery {nasopalatine artery} | 1 | Head outside the brain | Yes | No
+%site ica | Internal carotid artery {carotid artery, internal carotid, carotid} | 2 | Brain or spinal cord | Yes | No
+%site vert | Vertebral artery | 2 | Brain or spinal cord | Yes | No
+%site scl | Subclavian artery {left subclavian artery, proximal subclavian artery} | 3 | Limbs | Yes | Left side only
+%site isth | Aortic isthmus {descending aorta at the ligamentum arteriosum, juxtaductal aorta} | 4 | Several regions | No | It is the aorta
+%site root | Aortic root and ascending aorta {ascending aorta, aortic root, proximal aorta} | 5 | Several regions | No | It is the aorta
+%site desc | Descending thoracic aorta {descending aorta, thoracic aorta} | 6 | Several regions | No | It is the aorta
+%site bron | Bronchial arteries {bronchial artery} | 6 | Lung, kidney or womb | Yes | Yes
+%site adam | Artery of Adamkiewicz {great radicular artery, adamkiewicz artery, arteria radicularis magna} | 6 | Brain or spinal cord | No | No
+%site celiac | Celiac trunk {celiac artery, coeliac trunk, celiac axis} | 7 | Gut and spleen | No | Yes
+%site lga | Left gastric artery | 7 | Gut and spleen | No | No
+%site gda | Gastroduodenal artery | 7 | Gut and spleen | No | No
+%site splenic | Splenic artery {lienal artery} | 7 | Gut and spleen | No | No
+%site sma | Superior mesenteric artery {sma} | 8 | Gut and spleen | No | Yes
+%site renal | Renal artery {renal arteries} | 8 | Lung, kidney or womb | Yes | Yes
+%site infra | Infrarenal abdominal aorta {abdominal aorta, infrarenal aorta} | 9 | Several regions | No | It is the aorta
+%site ima | Inferior mesenteric artery {ima} | 9 | Gut and spleen | No | Yes
+%site fork | Aortic bifurcation {terminal aorta, aortoiliac bifurcation, bifurcation of the aorta} | 10 | Limbs | No | It is the aorta
+%site uter | Uterine artery | 10 | Lung, kidney or womb | Yes | No
+%site fem | Common femoral artery {femoral artery} | 11 | Limbs | Yes | No
+%site mcfa | Medial circumflex femoral artery {medial femoral circumflex artery} | 11 | Limbs | Yes | No
+%site pop | Popliteal artery | 12 | Limbs | Yes | No
+%site ata | Anterior tibial artery | 13 | Limbs | Yes | No
+%site dp | Dorsalis pedis artery {dorsal artery of the foot, dorsalis pedis} | 14 | Limbs | Yes | No
+
+@l_art_gca | path immuno | cardio.vessel | H | sta
+A 74-year-old woman has had a new headache for three weeks.
+Her shoulders and hips are stiff every morning.
+Her jaw hurts when she chews, and one eye went dim for a minute.
+The scalp is sore over a pulse just in front of the ear.
+Biopsy of this small branch of the external carotid shows giant cells in its wall.
+> Giant cell arteritis can blind. Steroids start on suspicion, and a temporal artery biopsy confirms it, although one can be normal.
+~ W:Giant_cell_arteritis W:Superficial_temporal_artery M:D013700
+
+@l_art_amaurosis | path | neuro.stroke | H | ica
+A 68-year-old smoker loses sight in one eye for five minutes.
+He says it was like a dark curtain coming down.
+The retina holds a bright yellow cholesterol crystal at a branch point.
+A bruit is heard on the same side, just under the jaw.
+Plaque has narrowed a vessel that feeds both the brain and the eye.
+> Amaurosis fugax is a warning: cholesterol or clot from carotid plaque travels to the eye on the same side.
+~ W:Amaurosis_fugax W:Carotid_artery_stenosis W:Hollenhorst_plaque W:Internal_carotid_artery
+
+@l_art_icadissect | path anat | neuro.stroke | H | ica
+A 35-year-old man has pain around one eye a day after a car crash.
+He hears a whooshing sound in time with his pulse.
+The eyelid droops and the pupil is small on the painful side.
+Later he cannot move the opposite arm and has trouble finding words.
+Blood has split the wall of a vessel that carries sympathetic fibers up from the neck.
+> Internal carotid dissection: neck or eye pain with Horner syndrome, then an anterior circulation stroke in a young adult.
+~ W:Carotid_artery_dissection W:Horner's_syndrome W:Internal_carotid_artery
+
+@l_art_vertdissect | path anat | neuro.stroke | H | vert
+A 37-year-old woman has pain at the back of the head after a sudden twist of the neck.
+Hours later she is unsteady and vomits.
+She chokes on water, and her voice is hoarse.
+One side of the face and the opposite side of the body cannot feel pain.
+The torn vessel climbs through holes in the transverse processes of the neck bones.
+> Vertebral artery dissection causes posterior circulation strokes, such as lateral medullary syndrome, in young adults.
+~ W:Vertebral_artery_dissection W:Vertebral_artery W:Lateral_medullary_syndrome
+
+@l_art_steal | path physio | cardio.vessel | H | scl
+A 64-year-old man with atherosclerosis has fainting spells.
+They come on when he uses his left arm, and that hand has poor circulation.
+Blood pressure is 145/80 mmHg in the right arm and 105/70 mmHg in the left.
+Blood flow in the left vertebral artery is reversed, toward the arm.
+A narrowing lies in the main vessel to the arm, before the vertebral artery leaves it.
+> Subclavian steal: a block before the vertebral origin makes the arm draw blood from the brainstem circulation.
+~ W:Subclavian_steal_syndrome W:Subclavian_artery M:D013349
+
+@l_art_coarct | path | cardio.birth | H | isth
+A 16-year-old girl is short, has a webbed neck and has never had a period.
+Her legs cramp when she runs.
+Blood pressure is high in both arms and low in the legs.
+The femoral pulse comes later than the radial pulse, and the lower edges of the ribs are notched.
+The narrow spot lies just past the origin of the left subclavian artery.
+> Coarctation sits near the old ductus arteriosus. Intercostal arteries enlarge to bypass it and notch the ribs. Think of Turner syndrome.
+~ W:Coarctation_of_the_aorta W:Turner_syndrome W:Notching_of_the_ribs M:D001017
+
+@l_art_decel | path anat | pulm.chest | H | isth
+A 28-year-old driver hits a tree at high speed, and his chest strikes the wheel.
+He is pale, and his blood pressure is falling.
+The chest film shows a widened mediastinum.
+Most people with this injury die before they reach a hospital.
+An irregular pouch bulges from the great vessel just beyond the takeoff of the left subclavian artery.
+> Sudden deceleration tears the aorta most often at the isthmus, just past the left subclavian artery.
+~ W:Traumatic_aortic_rupture W:Aortic_rupture
+
+@l_art_syphilis | micro path | cardio.infect | H | root
+A 69-year-old man is short of breath and has a diastolic murmur.
+He had a painless genital sore 35 years ago and was never treated.
+His pupils do not react to light, but they do constrict for near vision.
+Small arteries that feed the wall of a large vessel are inflamed and closing.
+The vessel bulges and has stretched the ring of the valve it starts from.
+> Tertiary syphilis destroys the vasa vasorum of the ascending aorta, causing aneurysm and aortic regurgitation.
+~ D:9880 W:Syphilitic_aortitis W:Syphilis W:Argyll_Robertson_pupil W:Annuloaortic_ectasia
+
+@l_art_typeb | path | cardio.vessel | H | desc
+A 66-year-old man has sudden, tearing pain between the shoulder blades.
+He stopped his blood pressure pills a month ago, and the reading is 210/115 mmHg.
+There is no murmur, and the pericardium is dry.
+CT shows two channels in one vessel, with a thin flap between them.
+The flap starts beyond the left subclavian artery and stops above the diaphragm.
+> A dissection that spares the ascending aorta is Stanford type B. High blood pressure is its main driver, and the back is where it hurts.
+~ W:Aortic_dissection N:C50461
+
+@l_art_hemoptysis | path anat | pulm.obstruct | L | bron
+A 26-year-old woman with cystic fibrosis coughs up two cups of bright red blood.
+CT shows wide, thick-walled airways in both upper lobes.
+Her pulmonary artery pressure is normal.
+Years of inflammation have made high-pressure vessels grow and join the lung circulation.
+Particles are injected into a small branch of the thoracic aorta to stop the bleeding.
+> Massive hemoptysis mostly comes from the bronchial arteries, which carry systemic pressure, and not from the pulmonary arteries.
+~ W:Bronchial_artery_embolization W:Bronchial_artery W:Hemoptysis W:Rasmussen's_aneurysm W:Bronchiectasis W:Cystic_fibrosis
+
+@l_art_adamk | anat path | neuro.cord | H | adam
+A 71-year-old man has surgery for an aneurysm of the aorta.
+Afterward both legs are paralyzed, and he has lost control of his bladder.
+Pain and temperature sensation are gone below the waist.
+Vibration and position sense are normal.
+The blocked vessel usually arises from a left posterior intercostal artery between T9 and T12.
+> The artery of Adamkiewicz feeds the anterior spinal artery of the lower cord. The dorsal columns have their own supply and are spared.
+~ W:Artery_of_Adamkiewicz W:Anterior_spinal_artery_syndrome
+
+@l_art_mals | anat path | gi.bowel | L | celiac
+A 32-year-old woman has cramps in the upper abdomen after most meals.
+She has lost 8 kg because she is afraid to eat.
+Endoscopy, liver tests and gallbladder ultrasound are normal.
+A bruit is heard in the epigastrium.
+A fibrous band of the diaphragm presses on the first large front branch of the abdominal aorta.
+> Median arcuate ligament syndrome: a band of the diaphragm squeezes the celiac trunk and its ganglion, so eating hurts.
+~ W:Median_arcuate_ligament_syndrome W:Celiac_artery M:D000074742
+
+@l_art_du | anat path | gi.upper | H | gda
+A 48-year-old man with Helicobacter pylori has had burning pain at night for months.
+Food used to ease the pain.
+Now he passes black stool and is pale and sweaty.
+There is no free air under the diaphragm.
+An ulcer in the back wall of the duodenal bulb has reached the vessel that runs just behind it.
+> Posterior duodenal ulcers bleed from the gastroduodenal artery. Anterior ones tend to perforate and leave free air.
+~ W:Duodenal_bulb W:Peptic_ulcer_disease W:Gastroduodenal_artery
+
+@l_art_splenic | path anat | ob.complicate | L | splenic
+A woman who is 34 weeks pregnant has sudden pain in the left upper abdomen.
+She goes into shock, because an aneurysm has ruptured into her abdomen.
+She smokes and has hypertension, but the uterus and the liver are normal.
+The vessel branches from the celiac artery and has a winding, tortuous path.
+It runs above the pancreas and gives branches to it and to the stomach.
+> Splenic artery aneurysms can rupture late in pregnancy and often kill mother and child. The artery is known for its winding course.
+~ W:Splenic_artery
+
+@l_art_smaembolus | path | gi.bowel | H | sma
+A 76-year-old woman has severe belly pain that started all at once.
+The abdomen is soft and hardly tender, although she is in agony.
+Her pulse is irregularly irregular.
+Blood lactate is high, and dead bowel reaches from the jejunum to the ascending colon.
+An embolus from the heart sits in the front branch of the aorta just below the celiac trunk.
+> Atrial fibrillation with pain out of proportion to the exam: suspect an embolus in the superior mesenteric artery.
+~ W:Intestinal_ischemia W:Superior_mesenteric_artery W:Acute_abdomen M:D065666
+
+@l_art_smasyn | anat path | gi.bowel | H | sma
+A 17-year-old girl has nausea, early fullness and stabbing abdominal pain after meals.
+It began after she lost a lot of weight.
+Symptoms ease when she lies prone or in a knee-to-chest position.
+Imaging shows that the third portion of the duodenum is compressed.
+Without its fat pad, a vessel leaves the aorta at a narrow angle and pins the bowel.
+> Loss of mesenteric fat narrows the angle between the superior mesenteric artery and the aorta, which traps the third part of the duodenum.
+~ W:Superior_mesenteric_artery_syndrome M:D013478
+
+@l_art_fmd | path physio | renal.flow | H | renal
+A 33-year-old woman has a blood pressure of 180/110 mmHg that three drugs do not control.
+She does not smoke, and her cholesterol is normal.
+A bruit is heard beside the navel.
+Renin and aldosterone are both high.
+Angiography shows a string of beads in the vessel that feeds one kidney.
+> Fibromuscular dysplasia thickens the media in bands, so the renal artery looks like beads. Older smokers more often have plaque there.
+~ W:Fibromuscular_dysplasia W:Renal_artery_stenosis
+
+@l_art_aaa | path | cardio.vessel | H | infra
+A 71-year-old man who has smoked for 50 years has sudden pain in the back and flank.
+He is pale, and his blood pressure is 80/50 mmHg.
+A pulsating mass is felt above the navel.
+The wall there has less elastin than the same vessel has in the chest.
+Years of inflammation and matrix breakdown widened a segment that starts below the arteries to the kidneys.
+> Most abdominal aortic aneurysms lie below the renal arteries. Smoking is the main risk factor that can be changed.
+~ W:Abdominal_aortic_aneurysm D:7693 M:D017544
+
+@l_art_iscolitis | path anat | gi.bowel | H | ima
+A 73-year-old man has bloody diarrhea two days after repair of an aortic aneurysm.
+His left lower abdomen is tender.
+His white cell count is high, and stool tests for infection are negative.
+Colonoscopy shows pale, swollen mucosa from the splenic flexure to the sigmoid.
+The graft covers the opening of a vessel that leaves the aorta at L3.
+> Aortic grafts can cover the inferior mesenteric artery. The left colon then lives on collaterals and may become ischemic.
+~ W:Ischemic_colitis W:Inferior_mesenteric_artery
+
+@l_art_leriche | path anat | cardio.vessel | H | fork
+A 59-year-old man who smokes gets pain in both buttocks when he walks uphill.
+The pain stops within minutes when he stands still.
+He has not been able to have an erection for a year.
+Neither femoral pulse can be felt.
+Plaque blocks the end of a large vessel where it splits in two in front of L4.
+> Leriche syndrome: buttock claudication, erectile dysfunction and weak femoral pulses point to a block at the aortic bifurcation.
+~ W:Aortoiliac_occlusive_disease M:D007925 W:Abdominal_aorta
+
+@l_art_uterine | anat | female.structure | H | uter
+A 46-year-old woman has flank pain three days after a hysterectomy.
+Ultrasound shows a swollen kidney on that side.
+The surgeon had to clamp a bleeding vessel deep in the cardinal ligament.
+The ureter passes right under this vessel, so it was caught in the clamp.
+The vessel is a branch of the internal iliac artery and grows a lot during pregnancy.
+> The ureter crosses beneath the uterine artery and is at risk when the artery is tied off.
+~ W:Uterine_artery W:Hysterectomy W:Ureter W:Cardinal_ligament W:Hydronephrosis
+
+@l_art_groin | anat path | cardio.ischemia | L | fem
+A 65-year-old man has a sore lump one day after coronary angiography.
+The lump throbs with each heartbeat, and a bruit is heard over it.
+Ultrasound shows blood swirling outside the vessel, held in by nearby tissue only.
+The pulse used for the puncture lies midway between the hip bone's front spine and the pubic symphysis.
+The nerve lies to its lateral side and the vein to its medial side.
+> After catheter access in the groin, a leak held in only by tissue is a pseudoaneurysm. From lateral to medial: nerve, artery, vein.
+~ W:Pseudoaneurysm W:Femoral_artery W:Femoral_triangle
+
+@l_art_popaneurysm | path anat | cardio.vessel | H | pop
+A 72-year-old man suddenly has a cold, pale and painful lower leg.
+He also has an aneurysm of the abdominal aorta.
+The femoral pulse is strong, but no pulse is felt at the ankle.
+The same vessel in his other leg is widened too.
+A clotted bulge lies deep in the hollow where the calf meets the thigh.
+> Popliteal aneurysms are the most common peripheral ones. Half are on both sides, and many patients also have an aortic aneurysm.
+~ W:Popliteal_artery_aneurysm W:Popliteal_artery
+
+@l_art_pedal | anat | cardio.vessel | H | dp
+A 70-year-old woman with diabetes has a sore toe that does not heal.
+Her calf hurts after she walks one block.
+The nurse checks the farthest pulse that is easy to feel and finds none.
+She presses just lateral to the tendon that lifts the big toe.
+The vessel is the direct continuation of the anterior tibial artery.
+> Feel for the dorsalis pedis pulse lateral to the extensor hallucis longus tendon. Feel for the posterior tibial pulse behind the medial malleolus.
+~ W:Dorsalis_pedis_artery W:Peripheral_artery_disease W:Peripheral_vascular_examination

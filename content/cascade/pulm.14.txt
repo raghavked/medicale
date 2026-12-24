@@ -1,0 +1,89 @@
+@c14_embolus | anat path | pulm.vascular | H | A clot behind the knee travels to the lung
+Popliteal vein
+Femoral vein
+External iliac vein
+Common iliac vein
+Inferior vena cava
+Right atrium
+Right ventricle
+Pulmonary trunk
+> Vein names change at landmarks: popliteal becomes femoral at the adductor hiatus, and femoral becomes external iliac at the inguinal ligament. A clot stuck where the pulmonary trunk divides is a saddle embolus.
+~ W:Femoral_vein W:External_iliac_vein W:Inferior_vena_cava W:Pulmonary_circulation W:Pulmonary_artery W:Deep_vein_thrombosis
+
+@c14_corpulmonale | physio path | pulm.vascular | H | Severe COPD wears out the right side of the heart
+Oxygen stays low in alveoli across both lungs
+Small pulmonary arteries constrict
+Pulmonary vascular resistance and pressure climb
+The right ventricle thickens to push against the load
+The overloaded right ventricle fails
+Blood backs up and raises pressure in the systemic veins
+Fluid seeps out of capillaries and the ankles swell
+> Constriction in one poorly aired patch helps match blood flow to air. When the whole lung is low in oxygen, the same reflex causes pulmonary hypertension.
+~ W:Hypoxic_pulmonary_vasoconstriction W:Pulmonary_hypertension W:Pulmonary_heart_disease W:Heart_failure
+
+@c14_tension | path physio | pulm.chest | H | A torn lung leads to obstructive shock
+Lung tissue tears and its edge acts as a one-way valve
+Air enters the pleural space with each breath and is trapped
+Pleural pressure rises and the lung collapses
+Pressure in the chest squeezes the veins that feed the heart
+Venous return falls
+The underfilled heart pumps out less blood
+Blood pressure drops
+> The pump itself works; it cannot fill. That is why letting the air out with a needle restores blood flow and reverses the shock.
+~ W:Pneumothorax W:Obstructive_shock
+
+@c14_chestneedle | anat | pulm.chest | H | A needle enters the side of the chest to drain an effusion
+Skin
+Superficial fascia
+Serratus anterior
+External intercostal muscle
+Internal intercostal muscle
+Innermost intercostal muscle
+Endothoracic fascia
+Parietal pleura
+> The intercostal nerve and vessels run between the internal and innermost intercostal muscles. The pleural space lies just past the parietal pleura.
+~ W:Thoracic_wall W:Innermost_intercostal_muscle W:Intercostal_muscles W:Endothoracic_fascia W:Thoracentesis
+
+@c14_diabeticrds | path physio | pulm.birth | H | A mother's diabetes makes it hard for her newborn to breathe
+The mother's blood glucose runs high in late pregnancy
+The fetus is exposed to extra glucose
+The fetal pancreas releases more insulin
+Insulin holds back surfactant production
+Surface tension in the newborn's air spaces stays high
+Air spaces collapse as the baby breathes out
+Blood leaves the lungs without picking up enough oxygen
+> Maternal glucose reaches the fetus but maternal insulin does not, so the high insulin is the baby's own. It slows surfactant production and raises the risk of respiratory distress syndrome.
+~ W:Gestational_diabetes W:Infant_respiratory_distress_syndrome
+
+@c14_albuterol | pharm physio | pulm.drugs | H | Albuterol opens a tight airway
+Albuterol binds beta-2 receptors on airway smooth muscle
+The receptor's Gs protein switches on adenylyl cyclase
+ATP is converted to cyclic AMP
+Cyclic AMP activates protein kinase A
+Myosin light-chain kinase is turned off
+Myosin light chains lose their phosphate and muscle relaxes
+The narrowed airway opens up
+> Kinase against kinase: protein kinase A adds a phosphate to myosin light-chain kinase and turns it off, so smooth muscle relaxes.
+~ W:Beta-2_adrenergic_receptor W:Salbutamol N:C215
+
+@c14_leukotriene | biochem pharm | pulm.drugs | H | From mast cell membrane to a leukotriene that tightens airways
+Phospholipase A2 frees arachidonic acid from the membrane
+5-Lipoxygenase adds oxygen to form 5-HPETE
+Leukotriene A4, an unstable epoxide, forms
+Glutathione is attached, giving leukotriene C4
+Outside the cell, leukotriene D4 is made
+Leukotriene D4 acts on its receptor on airway muscle
+The bronchi constrict
+> Zileuton blocks 5-lipoxygenase, near the start of this path. Montelukast blocks the cysteinyl leukotriene receptor, near its end.
+~ W:Leukotriene W:Arachidonate_5-lipoxygenase M:D017997 N:C180700 W:Zileuton W:Montelukast
+
+@c14_sildenafil | pharm physio | pulm.drugs | H | Sildenafil relaxes a pulmonary artery
+Endothelial cells make nitric oxide
+Nitric oxide diffuses into the smooth muscle cell
+Soluble guanylate cyclase is switched on
+Cyclic GMP is made, and sildenafil keeps it from breakdown
+Protein kinase G becomes more active
+Calcium inside the muscle cell falls
+The vessel widens and pulmonary artery pressure drops
+> Sildenafil blocks phosphodiesterase type 5, so it boosts a signal that nitric oxide must start. Nitrates feed the same pathway, and the two together can drop blood pressure dangerously.
+~ W:Endothelial_NOS W:Sildenafil W:Pulmonary_hypertension

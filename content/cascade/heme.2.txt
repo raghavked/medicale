@@ -1,0 +1,169 @@
+@c2_heme_erythro | histo physio | heme.normal | H | Building a red blood cell
+Erythroid colony-forming unit (CFU-E)
+Proerythroblast
+Basophilic erythroblast
+Polychromatophilic erythroblast
+Orthochromatic erythroblast with a small dense nucleus
+Reticulocyte that has pushed out its nucleus
+Mature red cell with no ribosomal RNA left
+> Color tracks content: early cells are blue with RNA, later ones pink with hemoglobin. The nucleus leaves before the last RNA does, so a reticulocyte has RNA but no nucleus.
+~ W:Proerythroblast W:Nucleated_red_blood_cell N:C13132 W:Reticulocyte
+
+@c2_heme_granulo | histo physio | heme.normal | H | Building a neutrophil
+Common myeloid progenitor
+Myeloblast
+Promyelocyte
+Myelocyte, where neutrophil granules can be told apart
+Metamyelocyte
+Band cell with a C-shaped nucleus
+Neutrophil with a multilobed nucleus
+> The myelocyte is the turning point: its granules show for the first time whether the cell will be a neutrophil, eosinophil or basophil.
+~ W:Myelopoiesis
+
+@c2_heme_pigment | biochem physio | heme.normal | H | The fate of heme from an old red cell
+A macrophage splits hemoglobin into heme and globin
+Heme oxygenase turns heme into a green pigment
+Biliverdin reductase makes the pigment yellow
+Albumin carries the pigment to the liver
+The liver joins the pigment to glucuronic acid
+Bile brings the conjugated pigment to the gut
+Gut bacteria make colorless urobilinogen
+Stercobilin colors the stool brown
+> Bilirubin is unconjugated and rides on albumin until the liver adds glucuronic acid. If bile is blocked, no stercobilin forms and stools turn pale.
+~ W:Jaundice W:Stercobilin O:anatomy-and-physiology-2e/18-3-erythrocytes
+
+@c2_heme_iron | physio biochem | heme.normal | H | Plant iron on its way into hemoglobin
+Dcytb on the duodenal brush border reduces ferric iron
+DMT1 carries ferrous iron into the enterocyte
+Ferroportin exports iron across the basolateral membrane
+Transferrin binds ferric iron in the blood
+An erythroblast takes in transferrin by its receptor
+Acid inside the vesicle pries iron off transferrin
+Iron crosses from the vesicle into the cytoplasm
+Mitochondria build the iron into heme
+> Iron crosses membranes as ferrous iron but rides on transferrin as ferric iron. Hepcidin shuts the ferroportin door.
+~ W:Human_iron_metabolism W:Transferrin
+
+@c2_heme_epo | physio | heme.normal | H | A lowlander moves to the high mountains
+Oxygen in the arterial blood falls
+Tissue fluid in the kidney becomes short of oxygen
+Kidney interstitial fibroblasts secrete erythropoietin
+Erythropoietin binds its receptor on red cell progenitors
+JAK2 starts STAT5 signaling
+More red cells enter the blood
+Oxygen supply to the kidney recovers
+Erythropoietin secretion drops back
+> The kidney senses oxygen in its own tissue and closes the loop. In polycythemia vera a JAK2 mutation keeps the signal on although erythropoietin is low.
+~ O:anatomy-and-physiology-2e/18-3-erythrocytes W:Erythropoietin W:Polycythemia_vera
+
+@c2_heme_plague | micro path | heme.infect | H | Plague, from a rodent to a second person
+A flea feeds on an infected rodent
+A bacterial biofilm blocks the flea's foregut
+The flea spits bacteria into a person's leg as it bites
+Lymph vessels carry bacteria toward the groin
+A groin node swells into a painful bubo
+Bacteria spill from the node into the blood
+The infection settles in the lungs
+Coughed droplets infect someone nearby
+> Buboes mark the node that drains the bite. Only the pneumonic form passes from person to person through the air.
+~ W:Yersinia_pestis W:Bubonic_plague O:microbiology/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems
+
+@c2_heme_dengue | micro immuno | heme.infect | H | How an old dengue infection can make a new one worse
+An Aedes bite brings in dengue virus of one serotype
+Lasting IgG forms against that serotype
+Short-lived protection against other serotypes fades
+Another bite brings in a different serotype
+Old IgG binds the new virus but does not neutralize it
+Fc receptors pull the coated virus into phagocytes
+Virus multiplies in phagocytes and viremia climbs
+Plasma leaks from vessels and blood pressure falls
+> This is antibody-dependent enhancement, the leading explanation for why severe dengue is more likely with a second serotype.
+~ W:Antibody-dependent_enhancement W:Dengue_fever
+
+@c2_heme_cml | path gen | heme.tumor | H | Untreated chronic myeloid leukemia
+Chromosomes 9 and 22 swap pieces in a marrow stem cell
+A BCR-ABL1 fusion protein is made
+A tyrosine kinase that never rests drives cell division
+Mature granulocytes pile up with few or no symptoms
+The disease moves into an accelerated phase
+Blasts take over as in an acute leukemia
+> Tyrosine kinase inhibitors such as imatinib block the third step here, and treatment that starts early usually stops the march to blast crisis.
+~ W:Chronic_myelogenous_leukemia M:D015464
+
+@c2_heme_apl | path pharm | heme.tumor | H | Acute promyelocytic leukemia, from cause to remission
+Chromosomes 15 and 17 swap pieces
+PML-RARA protein binds DNA and recruits a co-repressor
+Genes needed for granulocyte maturation go silent
+Promyelocytes collect in the marrow
+All-trans retinoic acid is given
+The co-repressor lets go of the receptor
+The stuck leukemic cells mature into granulocytes
+The matured leukemic cells die by apoptosis
+> Tretinoin does not kill the leukemic cells directly. It lifts the block so they mature and then die on their own.
+~ W:Acute_promyelocytic_leukemia
+
+@c2_heme_myeloma | path | heme.tumor | H | How multiple myeloma harms bone and kidney
+A plasma cell clone grows in the marrow
+Marrow stroma makes too much RANKL
+Osteoclasts are switched on
+Bone is resorbed
+Calcium in the blood climbs
+Calcium settles in the kidney tissue
+Kidney function declines
+> High calcium is one road to kidney failure in myeloma. Light chains that form casts in the tubules are another, and the more common one.
+~ W:Multiple_myeloma W:Nephrotic_syndrome
+
+@c2_heme_fibrosis | path | heme.tumor | H | A JAK2 mutation leads to a huge spleen
+A blood stem cell gains a JAK2 mutation
+Its abnormal megakaryocytes multiply
+Megakaryocytes release cytokines that act on fibroblasts
+Fibroblasts lay down collagen in the marrow
+Scar displaces the blood-forming cells
+Blood-forming cells settle in the spleen
+The spleen becomes massive
+Infarcts appear under the spleen's capsule
+> In primary myelofibrosis the fibroblasts are bystanders, not part of the clone. The big spleen comes from blood being made outside the marrow.
+~ W:Primary_myelofibrosis
+
+@c2_heme_chronic | path physio | heme.anemia | H | Long-lasting inflammation causes anemia
+Inflamed tissue releases interleukin-6
+Liver cells switch on the hepcidin gene by JAK/STAT
+Hepcidin binds ferroportin on macrophages and gut cells
+Ferroportin is broken down in lysosomes
+Iron stays trapped inside macrophages
+Iron in the serum falls
+The marrow makes too few red cells
+> In anemia of chronic disease the body has iron but cannot release it, so ferritin is normal or high while serum iron is low.
+~ W:Hepcidin W:Iron-deficiency_anemia W:Microcytic_anemia W:Ferritin
+
+@c2_heme_sickle | path gen | heme.anemia | H | From one DNA letter to a sickle cell pain crisis
+A GAG codon in the beta-globin gene becomes GTG
+Valine takes the place of glutamate in beta-globin
+Low oxygen bares a sticky patch on hemoglobin S
+Hemoglobin S molecules join into long fibers
+The red cell bends into a rigid sickle
+Sickled cells plug a capillary
+Tissue beyond the plug becomes ischemic and hurts
+> Only deoxygenated hemoglobin S polymerizes, so anything that lowers oxygen in the red cell favors sickling.
+~ W:Sickle_cell_disease
+
+@c2_heme_g6pd | path pharm | heme.anemia | H | Primaquine in a person with G6PD deficiency
+The drug puts oxidant stress on red cells
+Red cells run out of reduced glutathione
+Hemoglobin is oxidized and denatures
+Heinz bodies form in the red cells
+Splenic macrophages pluck out the clumps
+Bite cells appear on the smear
+> Without G6PD a red cell cannot make NADPH, its only means of keeping glutathione reduced. Heinz bodies come before bite cells.
+~ W:Glucose-6-phosphate_dehydrogenase_deficiency W:Heinz_body
+
+@c2_heme_sphero | path | heme.anemia | H | A faulty ankyrin gene ends in gallstones
+The scaffold under the red cell membrane is weak
+The destabilized lipid bilayer releases microvesicles
+The cell loses surface area and rounds up
+Stiff round cells get stuck in the splenic cords
+Splenic macrophages eat the trapped cells
+Unconjugated bilirubin rises
+Black pigment stones form in the gallbladder
+> In hereditary spherocytosis the spleen works normally; it removes cells that cannot bend. The stones are calcium bilirubinate from the chronic hemolysis.
+~ W:Hereditary_spherocytosis

@@ -1,0 +1,119 @@
+@t4_heme_01 | biochem path | heme.anemia | H
+Lead poisoning: Ferrochelatase blocked | Blue line on the gums | Dense lines at the metaphyses | Succimer
+Acute intermittent porphyria: Porphobilinogen deaminase low | Attack after a barbiturate | Hemin | HMBS gene mutation
+Porphyria cutanea tarda: UROD enzyme low | Blisters on sunlit skin | Hepatitis C infection | Phlebotomy
+Methemoglobinemia: Cytochrome b5 reductase low | Chocolate-brown blood | Methylene blue | Iron in the ferric state
+> Each group hides one weak enzyme. Three of them make heme; cytochrome b5 reductase only keeps finished heme iron in the ferrous state.
+~ W:Lead_poisoning W:Acute_intermittent_porphyria W:Hemin W:Porphyria_cutanea_tarda W:Methemoglobinemia
+
+@t4_heme_02 | gen path | heme.anemia | H
+Usually autosomal dominant: Hereditary spherocytosis | Hereditary elliptocytosis | Acute intermittent porphyria | Diamond-Blackfan anemia
+Usually autosomal recessive: Sickle cell anemia | Pyruvate kinase deficiency | Fanconi anemia | Hereditary pyropoikilocytosis
+X-linked: G6PD deficiency | ALAS2 sideroblastic anemia | DKC1 dyskeratosis congenita | Wiskott-Aldrich syndrome
+Acquired, not inherited: PNH with a PIGA mutation | Chromosome 5q deletion | Warm autoimmune hemolysis | Cold agglutinin disease
+> The PIGA gene of paroxysmal nocturnal hemoglobinuria sits on the X chromosome, but the mutation arises in a marrow stem cell and is never passed on.
+~ W:Hereditary_spherocytosis W:Hereditary_elliptocytosis W:Acute_intermittent_porphyria W:Diamond–Blackfan_anemia W:Sickle_cell_disease D:10923 W:Pyruvate_kinase_deficiency W:Fanconi_anemia W:Hereditary_pyropoikilocytosis W:Glucose-6-phosphate_dehydrogenase_deficiency W:Sideroblastic_anemia W:Dyskeratosis_congenita W:Wiskott–Aldrich_syndrome W:Paroxysmal_nocturnal_hemoglobinuria W:Chromosome_5q_deletion_syndrome W:Autoimmune_hemolytic_anemia
+
+@t4_heme_03 | pharm path | heme.anemia | H
+Sets off hemolysis in G6PD deficiency: Primaquine | Rasburicase | Fava beans | Naphthalene moth balls
+Hemolysis by antibody: Methyldopa | Penicillin | Ceftriaxone | Cefotetan
+Megaloblastic anemia: Methotrexate | Hydroxyurea | Azathioprine | Nitrous oxide
+Ring sideroblasts: Linezolid | Chloramphenicol | Excess zinc | Lead
+> Antibiotics sit in two groups: beta-lactams can provoke antibodies that destroy red cells, while linezolid and chloramphenicol harm mitochondria, where heme synthesis begins and ends.
+~ W:Glucose-6-phosphate_dehydrogenase_deficiency W:Warm_antibody_autoimmune_hemolytic_anemia W:Drug-induced_autoimmune_hemolytic_anemia W:Megaloblastic_anemia W:Hydroxycarbamide W:Sideroblastic_anemia W:Porphyria
+
+@t4_heme_04 | path gen | heme.anemia | H
+Sickle cell anemia: Valine at beta position 6 | Dactylitis | Acute chest syndrome | Spleen infarcted in childhood
+Cooley anemia: Bones of face and skull widen | Beta-gene splice mutation | Low beta-to-alpha chain ratio | Little or no beta chain
+Alpha-thalassemia, any form: Hemoglobin Barts | Tetramers of beta chains | Deletion on chromosome 16 | Hydrops fetalis
+Hereditary spherocytosis: High MCHC | Ankyrin loss | Osmotic fragility test | Microvesicles leave membrane
+> Beta chains that pair with each other mean alpha chains are missing. Fetal hemoglobin needs alpha chains too, so total loss of them is fatal around birth.
+~ W:Sickle_cell_disease N:C129699 H:OMIM:613985 W:Beta_thalassemia W:Thalassemia W:Alpha-thalassemia W:Hereditary_spherocytosis
+
+@t4_heme_05 | path nutr | heme.anemia | H
+Iron deficiency anemia: Hookworm | Heavy menstrual periods | Too much cow's milk | Low serum ferritin
+Vitamin B12 deficiency: Fish tapeworm | Ileal resection | Antibody to intrinsic factor | High methylmalonic acid
+Folate deficiency: Sulfasalazine | Trimethoprim | Phenytoin | No leafy green vegetables
+Anemia of chronic disease: Rheumatoid arthritis | Pulmonary tuberculosis | Raised hepcidin | Iron kept inside macrophages
+> Two worms, two anemias: hookworms drink blood and drain iron, while the fish tapeworm takes the vitamin B12.
+~ W:Iron-deficiency_anemia M:D018798 W:Megaloblastic_anemia W:Pernicious_anemia W:Vitamin_B12_deficiency W:Folate_deficiency W:Microcytic_anemia W:Rheumatoid_arthritis
+
+@t4_heme_06 | biochem path | heme.anemia | L
+Defective in hereditary spherocytosis: Ankyrin | Spectrin | Band 3 | Protein 4.2
+Lost in paroxysmal nocturnal hemoglobinuria: PIGA enzyme | GPI anchor | CD55 | CD59
+Works in glycolysis: Pyruvate kinase | Hexokinase | Aldolase A | Glucose-6-phosphate isomerase
+Shields red cells from oxidants: G6PD | Phosphogluconate dehydrogenase | Glutathione reductase | NADPH
+> Glucose-6-phosphate has two fates: the isomerase sends it down glycolysis for ATP, the dehydrogenase sends it to make NADPH.
+~ W:Hereditary_spherocytosis W:Paroxysmal_nocturnal_hemoglobinuria W:Pyruvate_kinase_deficiency W:Hexokinase_deficiency W:Aldolase_A W:Glucose-6-phosphate_isomerase W:Glucose-6-phosphate_dehydrogenase_deficiency W:6-Phosphogluconate_dehydrogenase W:Glutathione_reductase
+
+@t4_heme_07 | path immuno | heme.count | H
+Immune thrombocytopenia: IgG to glycoprotein IIb-IIIa | Platelets destroyed in spleen | Intravenous immunoglobulin | Anti-D immunoglobulin
+Thrombotic thrombocytopenic purpura: Antibody against ADAMTS13 | Large vWF multimers | Plasma exchange | Caplacizumab
+Typical childhood hemolytic uremic syndrome: E. coli O157:H7 | Undercooked meat | Shiga toxin | Bloody diarrhea comes first
+Aplastic anemia: Marrow replaced by fat | Benzene exposure | Anti-thymocyte globulin | Pancytopenia
+> Two groups have an autoantibody. One coats the platelet itself; the other blocks the enzyme that trims von Willebrand factor.
+~ W:Immune_thrombocytopenic_purpura W:Thrombotic_thrombocytopenic_purpura W:Hemolytic–uremic_syndrome W:Aplastic_anemia
+
+@t4_heme_08 | path pharm | heme.count | H
+Classic cause of high neutrophils: Pyogenic bacteria | Heart attack | Burns | Filgrastim
+Classic cause of high eosinophils: Strongyloidiasis | Trichinosis | Asthma | Atopic dermatitis
+Classic cause of high lymphocytes: Whooping cough | Infectious mononucleosis | Cytomegalovirus infection | Viral hepatitis
+Drug that can wipe out neutrophils: Clozapine | Methimazole | Propylthiouracil | Deferiprone
+> Whooping cough is bacterial, yet it raises lymphocytes, not neutrophils: pertussis toxin is behind it.
+~ W:Neutrophilia W:Filgrastim W:Eosinophilia W:Lymphocytosis W:Whooping_cough W:Clozapine W:Agranulocytosis W:Propylthiouracil W:Deferiprone W:Graves'_disease
+
+@t4_heme_09 | path physio | heme.count | H
+Low oxygen drives erythropoietin: High altitude | Obstructive sleep apnea | COPD | Cyanotic heart disease
+Tumor that can make erythropoietin: Renal cell carcinoma | Hemangioblastoma | Pheochromocytoma | Liver tumor
+Polycythemia vera: JAK2 mutation | Itching after a warm bath | Burning red hands and feet | Low serum erythropoietin
+Only the plasma volume is low: Severe burns | Dehydration | Diuretic use | Capillary leak syndrome
+> Start with erythropoietin. Low means the marrow grows on its own; high means low oxygen or a tumor. With lost plasma the red cell mass is normal.
+~ W:Polycythemia W:Polycythemia_vera W:Hemangioblastoma W:Complete_blood_count
+
+@t4_heme_10 | path physio | heme.clot | H
+Bernard-Soulier syndrome: Platelets lack GPIb | Giant platelets | Low platelet count | Ristocetin not fixed by plasma
+Glanzmann thrombasthenia: Platelets lack GPIIb/IIIa | Aggregates only to ristocetin | Clot does not retract | No fibrinogen bridges
+Von Willebrand disease, type 1: Most common inherited one | Usually autosomal dominant | Reduced factor VIII carrier | Desmopressin
+Severe hemophilia A: Bleeding into joints | Emicizumab | Gene inversion on the X | Inhibitors to factor VIII
+> Ristocetin tests the link between GPIb and von Willebrand factor. Added normal plasma supplies the factor, so it cannot fix a missing receptor.
+~ W:Bernard–Soulier_syndrome W:Glanzmann's_thrombasthenia D:2219 W:Von_Willebrand_disease W:Haemophilia_A
+
+@t4_heme_11 | path physio | heme.clot | H
+Long PT, normal PTT: Factor VII deficiency | First days of warfarin | Early vitamin K deficiency | Mild liver disease
+Long PTT, normal PT: Factor XII deficiency | Factor XI deficiency | Hemophilia B | Lupus anticoagulant
+Long PT and long PTT: Factor X deficiency | Factor V deficiency | No fibrinogen at all | Severe DIC
+Normal PT and normal PTT: Factor XIII deficiency | Glanzmann thrombasthenia | Aspirin | Immune thrombocytopenia
+> Factor XIII links fibrin after the clot has formed, so both tests miss it. Lack of factor XII lengthens the PTT but causes no bleeding.
+~ W:Prothrombin_time W:Partial_thromboplastin_time W:Warfarin W:Vitamin_K_deficiency H:ORPHA:327 D:2231 H:ORPHA:330 H:OMIM:612416 H:OMIM:306900 H:ORPHA:325 H:OMIM:227600 H:OMIM:227400 W:Fibrinogen W:Disseminated_intravascular_coagulation W:Factor_XIII W:Glanzmann's_thrombasthenia W:Aspirin W:Immune_thrombocytopenic_purpura
+
+@t4_heme_12 | path immuno | heme.clot | H
+Heparin-induced thrombocytopenia: Platelet factor 4 antibody | Low platelets, days 5 to 10 | Enoxaparin can cause it | Argatroban
+Antiphospholipid syndrome: Repeated miscarriage | False-positive syphilis test | Clots despite a long PTT | Livedo reticularis
+Antithrombin deficiency: Heparin works poorly | Lost in nephrotic urine | Thrombin and Xa not inhibited | SERPINC1 gene
+Protein C deficiency: Skin necrosis on warfarin | Purpura fulminans | Factors Va and VIIIa persist | PROC gene
+> Heparin only works through antithrombin, so a patient short of antithrombin resists it. The patient whose platelets fall on heparin has an antibody instead.
+~ N:C99111 W:Anticoagulant W:Discovery_and_development_of_direct_thrombin_inhibitors W:Enoxaparin_sodium W:Argatroban W:Antiphospholipid_syndrome W:Antithrombin_III_deficiency W:Antithrombin W:Nephrotic_syndrome W:Protein_C W:Purpura_fulminans D:3756 H:OMIM:613118
+
+@t4_heme_13 | path nutr | heme.clot | H
+Sets off DIC: Placental abruption | Acute promyelocytic leukemia | Amniotic fluid embolism | Snake venom
+Causes vitamin K deficiency: Blocked bile duct | Long antibiotic course | Newborn given no supplement | Cystic fibrosis
+Fragile or abnormal vessels: Scurvy | Cushing syndrome | Osler-Weber-Rendu syndrome | Solar purpura
+Enough platelets, but they work badly: Uremia | Aspirin | Glanzmann thrombasthenia | Missing dense granules
+> Lack of vitamin C weakens collagen in vessel walls, so clotting tests stay normal. Lack of vitamin K stops the liver from finishing clotting factors.
+~ W:Disseminated_intravascular_coagulation W:Vitamin_K_deficiency W:Vitamin_K_deficiency_bleeding W:Cystic_fibrosis W:Scurvy W:Purpura W:Cushing's_syndrome W:Hereditary_hemorrhagic_telangiectasia W:Solar_purpura W:Uremia W:Aspirin W:Glanzmann's_thrombasthenia M:D010981
+
+@t4_heme_14 | path immuno | heme.transfuse | H
+Acute hemolytic transfusion reaction: ABO mismatch | Hemoglobinuria | Flank pain | Host antibody to red cells
+Transfusion-related acute lung injury: Donor antibody to HLA | Donor with many pregnancies | Pulmonary edema, no overload | Activated neutrophils
+Transfusion circulatory overload: Swollen neck veins | High BNP | High blood pressure | Diuretic clears the lungs
+Anaphylactic transfusion reaction: IgA deficiency | Wheeze and hives | Epinephrine | Washed red cells next time
+> Ask whose antibody it is. In lung injury it comes in the donor's plasma; in hemolysis the recipient already has it. Overload needs no antibody.
+~ W:Acute_hemolytic_transfusion_reaction W:Transfusion-related_acute_lung_injury W:Transfusion-associated_circulatory_overload W:Allergic_transfusion_reaction W:Selective_immunoglobulin_A_deficiency W:Anaphylaxis W:Washed_red_blood_cells W:Blood_transfusion
+
+@t4_heme_15 | path micro | heme.transfuse | H
+Severe infection without a spleen: Streptococcus pneumoniae | Haemophilus influenzae | Neisseria meningitidis | Capnocytophaga canimorsus
+Blood finding after splenectomy: Howell-Jolly bodies | High platelet count | Target cells | Pappenheimer bodies
+Can make the spleen rupture: Infectious mononucleosis | Colonoscopy | Traffic collision | Contact sports
+Backs blood up into the spleen: Cirrhosis | Splenic vein thrombosis | Portal vein thrombosis | Budd-Chiari syndrome
+> Without a spleen, blood is poorly filtered: encapsulated bacteria survive, and red cells keep the inclusions that splenic macrophages would have removed.
+~ W:Asplenia W:Overwhelming_post-splenectomy_infection W:Splenectomy W:Howell–Jolly_body W:Codocyte W:Pappenheimer_bodies W:Splenic_injury W:Portal_hypertension H:ORPHA:131 W:Cirrhosis

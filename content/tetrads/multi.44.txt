@@ -1,0 +1,135 @@
+@t44_01 | pharm | multi.chemo | H
+Organ to watch, the heart: Doxorubicin | Daunorubicin | Idarubicin | Trastuzumab
+Organ to watch, the lungs: Bleomycin | Busulfan | Carmustine | Lomustine
+Organ to watch, the peripheral nerves: Vincristine | Paclitaxel | Oxaliplatin | Bortezomib
+Given to spare healthy tissue: Dexrazoxane | Mesna | Leucovorin | Amifostine
+> Dexrazoxane guards the heart from anthracyclines, so it sits with the protectors. Bleomycin and busulfan are linked to fibrosis of the lungs.
+~ W:Dexrazoxane W:Chemotherapy W:Doxorubicin W:Trastuzumab W:Pulmonary_fibrosis W:Interstitial_lung_disease W:Pulmonary_toxicity W:Lomustine W:Chemotherapy-induced_peripheral_neuropathy W:Mesna W:Folinic_acid W:Amifostine
+
+@t44_02 | pharm | multi.chemo | H
+Blocks the EGF receptor (HER1): Cetuximab | Panitumumab | Erlotinib | Osimertinib
+Aims at HER2: Trastuzumab | Pertuzumab | Tucatinib | Trastuzumab emtansine
+Blocks BCR-ABL: Imatinib | Dasatinib | Nilotinib | Ponatinib
+Blocks BRAF or MEK: Vemurafenib | Dabrafenib | Trametinib | Cobimetinib
+> The endings -tinib and -mab do not name the target, only a kinase blocker or an antibody. Trametinib and cobimetinib block MEK, one step below BRAF.
+~ W:Epidermal_growth_factor_receptor W:Cetuximab W:Trastuzumab W:Pertuzumab W:Tucatinib W:Trastuzumab_emtansine W:Bcr-Abl_tyrosine-kinase_inhibitor W:Vemurafenib W:Dabrafenib W:Trametinib W:Cobimetinib
+
+@t44_03 | pharm biochem | multi.chemo | H
+Poses as a purine: Thioguanine | Cladribine | Fludarabine | Clofarabine
+Blocks thymidylate synthase or DHFR: Methotrexate | Pemetrexed | Fluorouracil | Capecitabine
+Turns silenced genes back on: Azacitidine | Decitabine | Vorinostat | Romidepsin
+Blocks a kinase: Ibrutinib | Ruxolitinib | Palbociclib | Sunitinib
+> Azacitidine and decitabine look like plain nucleoside analogs, but they copy cytidine, a pyrimidine, and work by stopping DNA methylation.
+~ N:C876 W:Tioguanine W:Cladribine W:Fludarabine W:Clofarabine W:Dihydrofolate_reductase W:Pemetrexed N:C61614 W:Fluorouracil W:Capecitabine W:Hypomethylating_agent N:C288 N:C981 W:Vorinostat W:Romidepsin W:Ibrutinib W:Ruxolitinib W:Palbociclib W:Sunitinib
+
+@t44_04 | pharm immuno | multi.chemo | L
+Unarmed antibody that binds CD20: Rituximab | Ofatumumab | Obinutuzumab | Ocrelizumab
+Antibody that carries a cell poison: Brentuximab vedotin | Gemtuzumab ozogamicin | Inotuzumab ozogamicin | Trastuzumab emtansine
+Points T cells at tumor cells: Blinatumomab | Teclistamab | Tisagenlecleucel | Axicabtagene ciloleucel
+Blocks VEGF signaling: Bevacizumab | Ramucirumab | Sunitinib | Sorafenib
+> A second word after the antibody's name, such as vedotin or emtansine, is the attached poison. Blinatumomab needs none: it ties T cells to CD19 on B cells.
+~ W:Rituximab W:Ofatumumab W:Obinutuzumab N:C66250 W:Antibody-drug_conjugate W:Trastuzumab_emtansine W:Brentuximab_vedotin W:Blinatumomab W:Teclistamab W:Tisagenlecleucel W:Axicabtagene_ciloleucel W:Bevacizumab W:Ramucirumab W:VEGFR-2_inhibitor W:Sorafenib
+
+@t44_05 | pharm path | multi.chemo | H
+Tumor lysis syndrome: High potassium | High phosphate | High uric acid | Rasburicase
+Cytokine release syndrome: Infusion of CAR T cells | High IL-6 | Tocilizumab | First dose of muromonab-CD3
+Differentiation syndrome: Tretinoin | Arsenic trioxide | Promyelocytic leukemia | Weight gain, edema, dyspnea
+DPD deficiency: Capecitabine turns toxic | DPYD variant | Slow breakdown of uracil | Uridine triacetate
+> Four crises, four rescues: rasburicase clears uric acid, tocilizumab blocks the IL-6 receptor, dexamethasone calms differentiation syndrome, uridine triacetate counters fluorouracil.
+~ W:Tumor_lysis_syndrome W:Cytokine_release_syndrome W:Tocilizumab W:Muromonab-CD3 W:Acute_promyelocytic_leukemia N:C78597 W:Dihydropyrimidine_dehydrogenase_deficiency O:pharmacology/8-2-chemotherapeutic-drugs
+
+@t44_06 | pharm | multi.chemo | L
+Made by Streptomyces: Daunorubicin | Dactinomycin | Bleomycin | Mitomycin
+Derived from a plant compound: Vincristine | Paclitaxel | Etoposide | Irinotecan
+Relative of nitrogen mustard: Melphalan | Chlorambucil | Ifosfamide | Bendamustine
+Built around a metal or metalloid: Cisplatin | Carboplatin | Oxaliplatin | Arsenic trioxide
+> Mitomycin crosslinks DNA just as a mustard does, but it is an antibiotic made by Streptomyces.
+~ W:Streptomyces_peucetius W:Streptomyces_isolates W:Mitomycin_C W:Vincristine W:Paclitaxel W:Etoposide W:Irinotecan W:Nitrogen_mustard W:Ifosfamide W:Platinum-based_antineoplastic N:C1282 W:Cisplatin W:Arsenic_trioxide M:D058955
+
+@t44_07 | pharm | multi.chemo | H
+Methotrexate: Liver damage over years | Leucovorin rescue | Folic acid blocker | Inactivated by glucarpidase
+Cyclophosphamide: Acrolein in the bladder | Activated by liver P450 | Mesna as partner | Nitrogen mustard family
+Doxorubicin: Red discolored urine, no blood | Dilated cardiomyopathy | Blocks topoisomerase II | Dexrazoxane as partner
+Cisplatin: Hearing loss | Low magnesium | Binds DNA through platinum | Numbness in hands and feet
+> Red urine after doxorubicin is only the color of the drug. Red urine after cyclophosphamide is blood from a bladder burned by acrolein.
+~ W:Methotrexate W:Folinic_acid W:Glucarpidase N:C346 W:Cyclophosphamide W:Doxorubicin W:Dexrazoxane W:Cisplatin W:Chemotherapy-induced_peripheral_neuropathy
+
+@t44_08 | pharm biochem | multi.chemo | H
+Target of a -tinib or -rafenib: BCR-ABL | BRAF | JAK2 | ALK
+Target of a -mab: CD20 | CD38 | PD-1 | VEGF
+Target of an antimetabolite: Dihydrofolate reductase | Thymidylate synthase | Ribonucleotide reductase | DNA polymerase
+Target of -zomib, -clax, -parib, -degib: Proteasome | BCL-2 | PARP | Smoothened
+> Bevacizumab catches VEGF itself in the blood. Kinase blockers such as sunitinib act on its receptor, inside the cell.
+~ W:Bcr-Abl_tyrosine-kinase_inhibitor W:Vemurafenib W:Ruxolitinib W:Crizotinib W:Rituximab W:Daratumumab W:Pembrolizumab W:Bevacizumab W:VEGFR-2_inhibitor W:Dihydrofolate_reductase W:Fluorouracil N:C61614 W:Ribonucleotide_reductase W:Cytarabine W:Bortezomib W:Venetoclax W:Olaparib W:Vismodegib
+
+@t44_09 | pharm immuno | multi.chemo | H
+Harm of ipilimumab or nivolumab: Hypophysitis | Autoimmune diabetes | Immune colitis | Hypothyroidism
+Harm of bevacizumab: High blood pressure | Protein in the urine | Slow wound healing | Nose bleeds
+Harm of cetuximab: Acne-like rash | Low magnesium | Alpha-gal anaphylaxis | Photosensitivity
+Harm of vincristine: Foot drop | Constipation | Peripheral neuropathy | May kill given intrathecally
+> The harm follows the target: loosened T cells attack glands and gut, loss of VEGF hurts vessels and healing, EGFR loss shows in skin and magnesium, stalled microtubules starve nerves.
+~ W:Ipilimumab W:Nivolumab W:Hypophysitis W:Bevacizumab W:Cetuximab W:Vincristine
+
+@t44_10 | path histo | multi.injury | H
+Coagulative necrosis: Kidney infarct | Spleen infarct | Heart infarct | Dry gangrene
+Liquefactive necrosis: Brain infarct | Lung abscess | Boil | Brain abscess
+Caseous necrosis: Ghon focus | Scrofula | Tuberculoma | Pott disease
+Fibrinoid necrosis: Arthus reaction | Rheumatoid nodule | Aschoff body | Malignant hypertension
+> Infarcts of solid organs keep their outline, except in the brain, which turns to liquid. A tuberculoma can sit in the brain and is still cheesy.
+~ W:Anemic_infarct W:Gangrene W:Myocardial_infarction_diagnosis W:Liquefactive_necrosis W:Lung_abscess W:Boil W:Brain_abscess W:Ghon's_complex W:Mycobacterial_cervical_lymphadenitis W:Tuberculoma W:Pott_disease W:Arthus_reaction M:D012218 W:Aschoff_cell W:Arteriolosclerosis
+
+@t44_11 | path biochem | multi.injury | H
+Source of superoxide or hydroxyl: NADPH oxidase | Xanthine oxidase | Fenton reaction | Ionizing radiation
+Antioxidant, not a pigment: Catalase | Superoxide dismutase | Glutathione peroxidase | Vitamin E
+Protein that carries out apoptosis: Cytochrome c | BAX | Apaf-1 | Caspase-3
+Pigment that collects in tissue: Lipofuscin | Hemosiderin | Melanin | Bilirubin
+> Superoxide dismutase removes superoxide by turning it into hydrogen peroxide. Catalase or glutathione peroxidase must then finish the job, or iron makes hydroxyl radicals.
+~ W:NADPH_oxidase W:Xanthine_oxidase W:Superoxide W:Free_radical_damage_to_DNA W:Catalase W:Superoxide_dismutase W:Reactive_oxygen_species W:Glutathione_peroxidase W:Lipid_peroxidation W:Antioxidant W:Apoptosis M:D008062 W:Hemosiderin W:Melanin M:D001663
+
+@t44_12 | path immuno | multi.injury | H
+Slow rolling along the vessel wall: E-selectin | P-selectin | L-selectin | Sialyl Lewis X
+Integrin or partner for a firm grip: LFA-1 | Mac-1 | ICAM-1 | VCAM-1
+Chemical trail neutrophils follow: C5a | Leukotriene B4 | IL-8 | Formyl peptides
+Kills microbes inside the neutrophil: Myeloperoxidase | NADPH oxidase | Lysozyme | Lactoferrin
+> Selectins and their sugar let cells roll. Integrins such as LFA-1 then lock onto ICAM-1 and stop them.
+~ W:Leukocyte_extravasation W:Selectin M:D000080506 M:D036904 W:Neutrophil W:Chemotaxis W:Respiratory_burst W:Phagocyte
+
+@t44_13 | path immuno | multi.injury | H
+Stored ready-made in mast cells: Histamine | Heparin | Tryptase | Chymase
+Made from arachidonic acid: Leukotriene B4 | Prostaglandin E2 | Thromboxane A2 | Lipoxin A4
+Cut from a larger protein in blood: Bradykinin | C3a | C5a | Plasmin
+Cytokine that macrophages secrete: IL-1 | IL-6 | IL-8 | IL-12
+> Sort by origin, not by effect: histamine, bradykinin and prostaglandin E2 all widen vessels, and C5a, IL-8 and leukotriene B4 all draw neutrophils, yet each has its own source.
+~ W:Mast_cell W:Chemotaxis N:C181014 W:Thromboregulation W:Maresin M:D007704 M:D015926 W:Complement_component_5a N:C39607 W:Inflammation W:Neutrophil W:Interferon_gamma N:C1380 W:Macrophage
+
+@t44_14 | path | multi.injury | H
+Deposits as amyloid in some disease: Immunoglobulin light chain | Calcitonin | Amylin | Atrial natriuretic factor
+Blood level rises in acute inflammation: C-reactive protein | Hepcidin | Haptoglobin | Procalcitonin
+Blood level falls in acute inflammation: Albumin | Transferrin | Retinol-binding protein | Antithrombin
+Structural protein outside cells: Collagen | Elastin | Laminin | Fibrillin-1
+> Calcitonin forms the amyloid of medullary thyroid cancer. Its parent, procalcitonin, is a blood marker that climbs in bacterial infection.
+~ W:Amyloidosis N:C117241 M:D058228 W:Acute-phase_protein W:Hepcidin W:Haptoglobin W:Procalcitonin N:C17351 W:Fibrillin
+
+@t44_15 | path histo | multi.injury | H
+Slows the closing of a wound: Glucocorticoids | Lack of vitamin C | Lack of zinc | Ischemia
+Repair gone wrong: Keloid | Hypertrophic scar | Proud flesh | Burn contracture
+Secreted signal that drives repair: PDGF | TGF-beta | VEGF | FGF
+Normal part of granulation tissue: New blood vessels | Myofibroblasts | Type III collagen | Fibroblasts
+> Proud flesh is granulation tissue in excess. Myofibroblasts pull a normal wound shut; pulling too hard leaves a contracture.
+~ W:Glucocorticoid D:13724 M:D015032 W:Wound_healing W:Scar W:Granulation_tissue W:Wound_contracture W:Platelet-derived_growth_factor N:C20453 N:C97133 N:C18568 W:Granule_(cell_biology) M:D058628
+
+@t44_16 | path histo | multi.injury | H
+Infection that forms granulomas: Tuberculosis | Leprosy | Histoplasmosis | Coccidioidomycosis
+Granulomas without infection: Sarcoidosis | Crohn disease | Berylliosis | Giant cell arteritis
+Neutrophils and pus lead: Boil | Appendicitis | Bacterial meningitis | Bacterial pneumonia
+Lymphocytes lead, no granulomas: Hashimoto thyroiditis | Sjögren syndrome | Viral meningitis | Celiac disease
+> The leading cell tells the story: neutrophils for common bacteria, lymphocytes for viruses and autoimmunity, and epithelioid macrophages for what the body cannot clear.
+~ W:Interferon_gamma M:D003424 W:Boil W:Appendicitis W:Meningitis W:Bacterial_pneumonia W:Hashimoto's_thyroiditis W:Sjögren_syndrome M:D000075942 W:Microvillous_inclusion_disease
+
+@t44_17 | path histo | multi.injury | H
+Mineral settles in damaged tissue: Chalky fat necrosis | Porcelain gallbladder | Calcified mitral ring | Degenerated aortic valve
+Raises calcium, so healthy tissue calcifies: Primary hyperparathyroidism | Vitamin D toxicity | Milk-alkali syndrome | Sarcoidosis
+Metaplasia: Barrett esophagus | Squamous cells in a bronchus | Squamous cells in endocervix | Apocrine cells in the breast
+Hyperplasia: Graves thyroid | Benign enlarged prostate | Endometrium on estrogen alone | Breast glands in pregnancy
+> Dystrophic calcification needs only sick tissue; metastatic calcification needs a mineral excess in the blood. Metaplasia swaps the cell type, hyperplasia adds more of the same.
+~ N:C35992 W:Fat_necrosis W:Porcelain_gallbladder W:Mitral_annular_calcification W:Aortic_valve W:Calcinosis W:Calciphylaxis W:Vitamin_D_toxicity W:Cellular_adaptation N:C3237 N:C3974 N:C8359 N:C3071 W:Hyperplasia N:C2897

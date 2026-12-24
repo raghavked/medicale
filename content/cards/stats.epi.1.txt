@@ -1,0 +1,217 @@
+@ Prevalence
+1 Written as a percentage or as cases per 100,000 people ~W:Prevalence
+2 Reflects the burden that a disease places on society ~W:Incidence_(epidemiology)
+2 Fits long-lasting diseases such as HIV better than brief ones such as chickenpox ~W:Prevalence
+2 Can describe a habit such as smoking as well as a disease ~W:Prevalence
+3 Questionnaire surveys are a frequent way to estimate it ~W:Prevalence
+2 Its lifetime form is the proportion who have had the disease at some point in their life ~W:Prevalence
+4 A cross-sectional study at one point in time measures it ~W:Cross-sectional_study
+4 Predictive values change with it, but sensitivity and specificity do not ~W:Sensitivity_and_specificity
+4 Stays high after new cases dwindle if the disease takes long to cure ~W:Incidence_(epidemiology)
+5 Its numerator mixes old cases with new ones ~O:population-health/12-5-epidemiologic-measures M:D015994
+5 Roughly the rate of new cases multiplied by average disease duration ~W:Incidence_(epidemiology)
+! Incidence, Attack rate, Case fatality rate, Crude death rate, Relative risk
+> Prevalence is roughly incidence times duration, so a long-lasting disease can stay common even when new cases are few. ~W:Incidence_(epidemiology) W:Prevalence
+
+@ Incidence
+1 Often written per 100,000 people ~O:population-health/12-5-epidemiologic-measures
+2 Fits short illnesses such as chickenpox better than long-lasting ones ~W:Prevalence
+2 Always measured over a specified period of time ~M:D015994 W:Incidence_(epidemiology)
+3 A rise suggests that some risk factor is producing more disease ~W:Incidence_(epidemiology)
+3 Cohort studies follow people over time to observe it ~W:Cohort_study
+2 Person-time in the denominator handles observation times that differ between people ~W:Incidence_(epidemiology)
+4 People who already have the disease are left out of its denominator ~W:Incidence_(epidemiology)
+4 Tells how quickly a disease arises, not how widespread it is ~O:population-health/12-5-epidemiologic-measures W:Incidence_(epidemiology)
+4 If 28 of 1,000 people fall ill over two years, it is 14 per 1,000 person-years ~W:Incidence_(epidemiology)
+5 New cases in a period divided by the people at risk ~O:population-health/12-5-epidemiologic-measures W:Incidence_(epidemiology)
+! Prevalence, Case fatality rate, Crude death rate, Odds ratio, Infant mortality
+> Incidence counts only new cases; prevalence counts everyone who has the disease, new or old. ~O:population-health/12-5-epidemiologic-measures M:D015994
+
+@ Herd immunity
+1 Vaccination is the main way to raise it ~W:Herd_immunity
+2 Past infection can add to it, just as vaccines do ~W:Herd_immunity
+2 Helps newborns who are too young for many vaccines ~W:Herd_immunity
+2 Pressures a virus to produce escape mutants ~W:Herd_immunity
+2 Matters only for diseases that are contagious ~W:Herd_immunity
+3 Erodes as more people choose to go unvaccinated and rely on others ~W:Herd_immunity
+4 Vaccinating children against pneumococcus cut admissions in unvaccinated adults through it ~W:Herd_immunity
+4 For measles, about 95% of the population must be protected to reach it ~O:pharmacology/6-2-vaccine-preventable-diseases-vaccines-and-immunizations W:Herd_immunity
+4 Indirectly shields susceptible people who cannot be vaccinated ~W:Herd_immunity N:C173782
+5 Reached once the protected share of people exceeds 1 - 1/R0 ~N:C173782
+5 Too few susceptible people remain for the germ to spread effectively ~O:microbiology/18-5-vaccines
+! Passive immunity, Active immunity, Innate immunity, Mucosal immunity, Postexposure prophylaxis
+> The more contagious the germ, the higher the threshold: R0 of 2 needs 50% immune, R0 of 10 needs 90%. ~W:Herd_immunity
+
+@ Attack rate
+1 Written as a percentage of people ~O:population-health/12-5-epidemiologic-measures
+2 Not a true rate, because its units contain no time ~O:population-health/12-5-epidemiologic-measures
+2 Guides how much medical care and vaccine to prepare for an epidemic ~W:Attack_rate
+3 Counts only people with no immunity to the pathogen as the population at risk ~W:Attack_rate
+3 Projects how many infections to expect in an epidemic, as a share of those at risk ~W:Attack_rate
+4 Its secondary form compares vaccinated with unvaccinated contacts to judge a vaccine ~W:Transmission_risks_and_rates
+4 Calculated for each specific food after an outbreak of food poisoning at a party ~O:population-health/12-5-epidemiologic-measures
+5 Of 150 guests who ate the cheese, 50 fell ill, so it is 33% ~O:population-health/12-5-epidemiologic-measures
+5 Another name for the incidence proportion during an outbreak ~O:population-health/12-5-epidemiologic-measures
+! Prevalence, Case fatality rate, Crude death rate, Basic reproduction number, Odds ratio
+> Attack rate: people who fell ill divided by people at risk in an outbreak. Compute it separately for each food eaten. ~O:population-health/12-5-epidemiologic-measures W:Attack_rate
+
+@ Case fatality rate
+1 Usually given as a percentage ~W:Case_fatality_rate
+2 Can change when a new treatment arrives ~W:Case_fatality_rate
+2 Suits acute infections with a limited course better than slow diseases ~W:Case_fatality_rate
+2 An underestimate during a pandemic, because deaths lag several weeks behind cases ~W:Pandemic_Severity_Assessment_Framework
+3 A measure of how severe a disease is ~O:population-health/12-5-epidemiologic-measures
+4 Greater than 99% for rabies in unvaccinated people ~W:Case_fatality_rate
+4 An overestimate when the total number of cases is not known ~W:Pandemic_Severity_Assessment_Framework W:Case_fatality_rate
+4 Leaves people with silent, undiagnosed infection out of its denominator ~W:Case_fatality_rate
+5 Of 100 people diagnosed with a disease, 9 die from it: the value is 9% ~W:Case_fatality_rate
+5 Proportion of people with a disease who die from it ~O:population-health/12-5-epidemiologic-measures
+! Crude death rate, Standardized mortality ratio, Attack rate, Prevalence, Incidence, Infant mortality
+> Case fatality divides deaths by diagnosed cases; a mortality rate divides deaths by the whole population. ~W:Case_fatality_rate
+
+@ Primary prevention
+1 Can be aimed at one person at high risk or at an entire population ~O:population-health/15-2-health-promotion-and-disease-prevention-interventions
+2 Teaching people about healthy lifestyle factors is one form of it ~O:population-health/2-5-levels-of-prevention
+2 Done before a health problem or injury happens ~O:population-health/26-4-adult-health
+3 Teaching workers to lift with the legs instead of the back ~O:population-health/26-4-adult-health
+3 Turning down the home water heater so that a child is not scalded ~W:Preventive_healthcare
+4 A bicycle helmet on a healthy child is an example ~W:Preventive_healthcare
+4 Changes risk factors that already exist so that the disease never develops ~O:population-health/15-2-health-promotion-and-disease-prevention-interventions
+5 HPV vaccination fills this role against cervical cancer ~O:population-health/2-5-levels-of-prevention
+5 Immunization of healthy people is the textbook example ~N:C15306 O:population-health/2-5-levels-of-prevention
+! Secondary prevention, Tertiary prevention, Quaternary prevention, Primordial prevention, Screening
+> Primary: stop the disease from starting (vaccine). Secondary: find it early (screening). Tertiary: limit the damage (rehabilitation). ~O:population-health/2-5-levels-of-prevention
+
+@ Secondary prevention
+1 Can use a population approach or a high-risk approach ~O:population-health/15-2-health-promotion-and-disease-prevention-interventions
+2 Tries to slow or stop progression of a disease ~O:population-health/2-5-levels-of-prevention
+2 Routine health exams serve this purpose ~O:population-health/26-4-adult-health
+2 Low-dose aspirin after a heart attack, to avoid another event, usually goes here ~W:Aspirin
+3 A bone density scan that finds osteoporosis before any fracture is an example ~O:population-health/26-4-adult-health
+4 Mammography in a woman without symptoms belongs here ~W:Preventive_healthcare O:population-health/2-5-levels-of-prevention
+4 Disease is already present, but the person does not yet feel ill ~W:Quaternary_prevention W:Preventive_healthcare
+5 A Pap test does this for cervical cancer ~W:Preventive_healthcare O:population-health/2-5-levels-of-prevention
+5 Screening is its main activity ~O:population-health/2-5-levels-of-prevention
+! Primary prevention, Tertiary prevention, Quaternary prevention, Primordial prevention, Rehabilitation
+> For cervical cancer, the HPV vaccine is primary prevention and the Pap test is secondary prevention. ~O:population-health/2-5-levels-of-prevention W:Preventive_healthcare
+
+@ Tertiary prevention
+1 May use medicines, surgery or other therapies ~O:population-health/2-5-levels-of-prevention
+2 Seeks a better quality of life ~M:D055512 O:population-health/26-4-adult-health
+2 Tries to halt complications of a health condition ~O:population-health/2-5-levels-of-prevention
+3 Self-management programs and support groups for adults with chronic disease are examples ~O:population-health/26-4-adult-health
+4 Adjusting the workplace for a patient left blind by syphilis is an example ~W:Preventive_healthcare
+4 Physical therapy to regain strength after an injury is an example ~O:population-health/26-4-adult-health
+4 Makes the most of the abilities that a disabled patient still has ~W:Preventive_healthcare
+5 Rehabilitation of people with symptomatic disease is its classic tool ~W:Preventive_healthcare O:population-health/2-5-levels-of-prevention
+5 Aims at the clinical and outcome stages, to lessen severity and sequelae ~O:population-health/15-2-health-promotion-and-disease-prevention-interventions
+! Primary prevention, Secondary prevention, Quaternary prevention, Primordial prevention, Screening
+> If the patient already has symptoms and the goal is less disability, the level is tertiary. ~W:Preventive_healthcare O:population-health/15-2-health-promotion-and-disease-prevention-interventions
+
+@ Quaternary prevention
+1 Applies to tests as well as to treatments ~O:population-health/2-5-levels-of-prevention
+2 Favors interventions that are ethically acceptable ~W:Quaternary_prevention
+2 Weighs harm against good before anything is done ~M:D000081404 O:population-health/2-5-levels-of-prevention
+3 Protects people with unexplained symptoms from invasive diagnostic tests ~W:Quaternary_prevention
+4 Avoiding antibiotics when a respiratory infection is likely viral is an example ~O:population-health/2-5-levels-of-prevention
+4 Skipping a viral panel that would not change the plan of care fits here ~O:population-health/2-5-levels-of-prevention
+4 Deals mainly with what clinicians should not do ~O:population-health/2-5-levels-of-prevention
+5 Fits a patient who is experiencing illness with no identified disease ~W:Quaternary_prevention
+5 Shields patients from overmedicalization ~W:Quaternary_prevention O:population-health/2-5-levels-of-prevention
+! Primary prevention, Secondary prevention, Tertiary prevention, Primordial prevention, Rehabilitation
+> Quaternary prevention protects patients from medicine itself: care that is likely to do more harm than good. ~M:D000081404
+
+@ Basic reproduction number
+1 A dimensionless value, not a rate per unit of time ~W:Basic_reproduction_number
+2 Usually estimated from mathematical models ~W:Basic_reproduction_number
+2 Affected by the duration of infectivity of patients ~W:Basic_reproduction_number
+2 Varies with the environment and with how people behave, not only with the germ ~W:Basic_reproduction_number
+3 A value of 1 means that the disease becomes endemic, neither growing nor shrinking ~W:Mathematical_modelling_of_infectious_diseases
+4 Assumes that nobody in the population has been infected or vaccinated yet ~W:Basic_reproduction_number
+4 Below 1, an infection newly brought into a susceptible population dies out ~W:Mathematical_modelling_of_infectious_diseases
+5 New cases directly generated by one case when everyone is susceptible ~W:Basic_reproduction_number M:D050936
+5 If it is 10, in theory 90% of the population must be immune to stop transmission ~N:C173782 W:Herd_immunity
+5 Multiplied by the fraction of people still susceptible, it gives the effective value, Re ~W:Basic_reproduction_number W:Herd_immunity
+! Attack rate, Serial interval, Case fatality rate, Incidence, Prevalence
+> R0 above 1: the infection spreads. R0 below 1: it dies out. Vaccination lowers the effective number, not R0 itself. ~W:Mathematical_modelling_of_infectious_diseases W:Basic_reproduction_number
+
+@ Kaplan-Meier curve
+1 Suits a comparison of drug with placebo ~W:Survival_analysis
+2 A nonparametric method ~M:D053208
+2 The event can be death, recurrence or recovery ~W:Survival_analysis
+2 Allows for people whose event was not seen before the study ended ~M:D053208 W:Survival_analysis
+3 Handles a quantitative predictor such as age poorly ~W:Survival_analysis
+3 The x axis is time since observation began ~W:Survival_analysis
+4 Each vertical drop marks an event ~W:Survival_analysis
+4 The hazard ratio sums up the distance between two of these plots ~W:Hazard_ratio
+5 A small tick mark shows a patient who was censored ~W:Survival_analysis
+5 A staircase of horizontal steps going down over time ~N:C85436
+5 The log-rank test checks whether two treatment groups differ on it ~W:Survival_analysis
+! ROC curve, Forest plot, Funnel plot, Box plot, Histogram, Scatter plot
+> On a Kaplan-Meier plot a drop is an event and a tick is a censored patient. ~W:Survival_analysis
+
+@ Infant mortality
+1 Used as a marker of the overall health of a society ~O:lifespan-development/3-1-physical-development-in-infants-and-toddlers
+2 Higher in the United States than in peer countries ~O:population-health/4-3-health-in-america
+2 Clean water, sanitation and vaccines bring it down ~W:Infant_mortality
+2 Smoking during pregnancy is a common preventable cause ~W:Infant_mortality
+2 Low birth weight and short gestation both raise it ~W:Infant_mortality
+2 Birth defects are its leading cause in the United States ~W:Birth_defect W:Infant_mortality
+4 After the first month of life, SIDS is its leading cause in the United States ~W:Infant_mortality
+5 Adds the neonatal and postneonatal periods together ~M:D007226 W:Perinatal_mortality
+5 Counts children who die before their first birthday per 1,000 live births ~W:Infant_mortality
+! Perinatal mortality, Neonatal mortality, Maternal mortality, Stillbirth rate, Crude death rate
+> Neonatal: before day 28. Postneonatal: day 28 to one year. Infant mortality covers both, per 1,000 live births. ~M:D007226 W:Infant_mortality
+
+@ Maternal mortality
+1 Far higher in low-income than in high-income countries ~W:Maternal_death
+2 In the United States, it is exceptionally high among Black Americans ~O:population-health/4-3-health-in-america
+2 Family planning and skilled birth attendants bring it down ~W:Maternal_death
+2 More than 8 of 10 of these losses in the United States could be avoided ~O:population-health/4-3-health-in-america
+3 Oxytocin and magnesium sulfate help to lower it ~W:Maternal_death
+4 A fatal car crash or other accident during pregnancy does not count toward it ~N:C111860 W:Maternal_mortality_in_the_United_States
+4 Heart disease made worse by pregnancy counts toward it as an indirect cause ~W:Maternal_death N:C111859
+4 Obstetric hemorrhage is its most common cause in low-income countries ~W:Maternal_death
+5 Its time window closes 42 days after the end of pregnancy ~N:C111860
+5 Women who died of pregnancy complications per 100,000 live births ~W:Maternal_near_miss W:Maternal_death
+! Infant mortality, Perinatal mortality, Crude death rate, Case fatality rate, Stillbirth rate
+> Maternal deaths are counted per 100,000 live births; infant deaths per 1,000 live births. ~W:Maternal_near_miss W:Infant_mortality
+
+@ Standardized mortality ratio
+1 Can be reported with a confidence interval or p value ~W:Standardized_mortality_ratio
+2 May be multiplied by 100 and quoted as a percentage ~W:Standardized_mortality_ratio
+2 Helps to find out whether an occupation such as mining is dangerous ~W:Standardized_mortality_ratio
+3 Compares a study cohort with the general population ~W:Standardized_mortality_ratio
+3 Works even when age-specific rates of the study group are missing or unstable ~W:Standardized_mortality_ratio
+4 The healthy worker effect can push it below 1 in studies of employees ~M:D015989 W:Standardized_mortality_ratio
+4 A value of 1.7 means 70% more people died than the general population predicts ~W:Standardized_mortality_ratio
+5 Borrows age-specific rates from the general population to predict how many should die ~W:Standardized_mortality_ratio
+5 Observed deaths divided by expected deaths ~W:Standardized_mortality_ratio
+! Crude death rate, Case fatality rate, Odds ratio, Infant mortality, Attack rate
+> SMR of 1: as many deaths as expected. Above 1: more deaths than in the general population of the same ages. ~W:Standardized_mortality_ratio
+
+@ Age adjustment
+1 Used for both disease occurrence and mortality statistics ~N:C53352 N:C53360
+2 Not needed to work out life expectancy ~W:Age_adjustment
+2 The wrong tool for planning the total number of hospital beds ~W:Age_adjustment
+3 Results lie close to true rates if the yardstick comes from the same country ~W:Age_adjustment
+4 Uses a reference population, such as the one published by the WHO ~W:Age_adjustment
+4 Unmasks higher risk in a young population whose overall rate looks low ~W:Age_adjustment
+5 Reweights each age group's rate to match a reference population ~W:Age_adjustment
+5 Its indirect form yields the standardized mortality ratio ~W:Standardized_mortality_ratio
+5 Allows two populations with quite different age profiles to be compared ~W:Age_adjustment N:C53360
+! Randomization, Matching, Blinding, Restriction, Crossover design
+> Direct method: study rates applied to a standard population. Indirect method: standard rates applied to the study group (SMR). ~W:Age_adjustment W:Standardized_mortality_ratio
+
+@ Crude death rate
+1 Has dropped around the world over recent decades as medicine advanced ~W:Mortality_rate
+2 Reported per 1,000 or per 100,000 people ~W:Mortality_rate
+2 Best worked out from vital statistics and census data ~W:Mortality_rate
+2 Distinct from morbidity, the prevalence or incidence of a disease ~W:Mortality_rate
+3 Its denominator is the whole population, sick and healthy alike ~W:Mortality_rate W:Case_fatality_rate
+4 All-cause figure that misleads when populations with different age profiles are compared ~W:Age_adjustment W:Mortality_rate
+4 One figure for all causes and all ages of the population, with no adjustment ~W:Mortality_rate W:Age_adjustment
+5 Everyone who died during the year, divided by the midyear population ~W:Mortality_rate O:population-health/12-5-epidemiologic-measures
+5 If 3 million die in a year in a population of 400 million, it is 750 per 100,000 ~O:population-health/12-5-epidemiologic-measures
+! Case fatality rate, Infant mortality, Maternal mortality, Standardized mortality ratio, Attack rate
+> A crude rate ignores age, so an older population can look less healthy than it is. Adjust for age before you compare. ~W:Age_adjustment W:Standardized_rate

@@ -1,0 +1,257 @@
+@ CDK4
+1 It belongs to a family of Ser/Thr protein kinases ~W:Cyclin-dependent_kinase_4
+2 Its activity is confined to the G1 and S part of the cell cycle ~W:Cyclin-dependent_kinase_4
+2 Its gene lies on the long arm of chromosome 12 ~W:Liposarcoma
+3 The tumor suppressor p16 keeps it from working ~M:D051358 W:P16
+3 It must pair with a D-type cyclin to act on the retinoblastoma protein ~M:D051358
+3 Palbociclib and ribociclib hold a breast cancer cell in G1 by blocking it ~W:Palbociclib W:Cyclin-dependent_kinase_4
+4 Extra copies of it along with MDM2 mark a well-differentiated liposarcoma ~N:C6505 W:Liposarcoma
+4 The R24C mutation of this kinase was first found in people with melanoma ~W:Cyclin-dependent_kinase_4
+! CDK2, CDK1, Cyclin D1, MDM2, CDKN2A, BRAF
+> Cyclin D plus CDK4 phosphorylates RB, E2F comes loose, and the cell leaves G1. p16 is the natural brake. ~W:P16 W:Cyclin-dependent_kinase_4
+
+@ PIK3CA
+1 It is involved in second messenger signaling, cell growth and angiogenesis ~N:C21220
+2 It is often mutated in both type I and type II endometrial cancer ~W:Endometrial_cancer
+2 Missense changes in it switch its enzyme on in many common tumors ~W:P110α
+3 The gene is on chromosome 3q26 ~D:0081001
+4 Its product adds a phosphate to a membrane lipid, and PTEN takes it off again ~W:P110α W:Phosphoinositide_3-kinase
+4 Over a third of breast cancers have a mutation in it, mostly luminal and HER2-positive types ~W:P110α
+4 Mosaic mutations in it cause CLOVES syndrome, with fatty overgrowth and vascular malformations ~W:P110α N:C178285
+5 It encodes p110-alpha, the catalytic subunit of a lipid kinase ~W:P110α
+5 Alpelisib is meant for hormone receptor-positive breast cancers with a mutation in this gene ~W:Alpelisib
+! PTEN, AKT1, KRAS, ERBB2, BRAF, TP53
+> PIK3CA is the oncogene and PTEN the brake of one pathway: one makes PIP3, the other removes it. ~W:Phosphoinositide_3-kinase W:PTEN_(gene)
+
+@ MET
+1 Embryonic development and wound healing depend on it ~W:C-Met
+2 It crosses the cell membrane once and has tyrosine kinase activity ~W:C-Met
+2 When overactive in a tumor, it drives new vessels, invasion and distant spread ~W:C-Met
+3 Its gene is found at 7q31 ~W:C-Met
+3 Epithelial cells carry this receptor, while mesenchymal cells make its ligand ~W:C-Met
+3 Extra copies of its gene let lung cancer escape drugs against EGFR ~W:Adenocarcinoma_of_the_lung W:Epidermal_growth_factor_receptor
+4 Crizotinib blocks this receptor as well as ALK and ROS1 ~W:Non-small-cell_lung_cancer
+5 A germline mutation in it leads to type 1 papillary renal cell carcinoma ~W:Papillary_renal_cell_carcinoma
+5 Skipping of exon 14 in this gene is a drug target in non-small cell lung cancer ~W:Capmatinib
+! EGFR, VHL, KIT, RET, FGFR3, FH
+> Clear cell kidney cancer points to VHL. Hereditary type 1 papillary kidney cancer points to MET. ~W:Papillary_renal_cell_carcinoma W:Von_Hippel–Lindau_disease
+
+@ Hypoxia-inducible factor
+1 Deletion of its gene in mammals leads to perinatal death ~W:Hypoxia-inducible_factor
+2 It binds DNA as a pair of two different subunits ~W:Hypoxia-inducible_factor N:C17690
+3 It switches on the genes for VEGF and for enzymes of glycolysis ~W:Hypoxia-inducible_factor
+3 Its beta subunit, ARNT, is made all the time ~W:Hypoxia-inducible_factor
+4 A form of it controls how much erythropoietin an adult makes ~W:Hypoxia-inducible_factor
+4 Succinate builds up when SDHB is mutated and stabilizes it, even with oxygen present ~W:Hypoxia-inducible_factor
+4 Belzutifan blocks it to treat tumors of von Hippel-Lindau disease ~W:Belzutifan
+5 When oxygen is plentiful, its prolines are hydroxylated and VHL tags it for destruction ~W:Hypoxia-inducible_factor
+! VEGF, Erythropoietin, VHL, E2F, mTOR, TP53
+> No VHL means no breakdown of HIF: the cell acts as if starved of oxygen and makes VEGF. ~W:Hypoxia-inducible_factor W:Von_Hippel–Lindau_tumor_suppressor
+
+@ Lymphatic spread
+1 It worsens the outlook even when it has not gone far from the primary tumor ~W:Metastasis
+2 Sarcomas seldom take this route ~W:Metastasis W:Lymph_node_metastasis
+3 The first deposits of head and neck cancer usually travel this way ~W:Lymph_node_metastasis
+4 This is the usual first route for a carcinoma ~W:Metastasis
+4 Papillary thyroid cancer prefers this route to the bloodstream ~W:Papillary_thyroid_cancer
+4 Cells that take this route can end up in the great veins through the thoracic duct ~W:Metastasis
+5 Breast cancer typically reaches the axilla by this route ~W:Lymph_node_metastasis
+5 A sentinel biopsy is done to learn whether it has happened ~M:D021701
+! Hematogenous spread, Transcoelomic spread, Perineural invasion, Canalicular spread, Direct extension
+> Carcinomas usually go to nodes first and sarcomas go by blood. Kidney and follicular thyroid cancers break the rule. ~W:Metastasis
+
+@ Hematogenous spread
+1 Tumor cells must first break down the matrix around them ~W:Metastasis
+2 It is a way for a cancer to become stage IV ~W:Metastasis
+3 It is easier when tumor cells can stick to E-selectin on endothelium ~N:C69000
+4 Veins give way to it more often than arteries, because their walls are thinner ~W:Metastasis
+4 Choriocarcinoma reaches the lungs early by this route ~W:Choriocarcinoma
+4 Colorectal cancer gets to the liver this way, through the portal vein ~W:Metastasis
+4 Valveless veins along the spine let prostate cancer seed the vertebrae this way ~W:Batson_venous_plexus
+5 It is the typical route for sarcomas ~W:Metastasis
+5 Renal cell and follicular thyroid carcinomas favor this route, unlike most carcinomas ~W:Metastasis
+! Lymphatic spread, Transcoelomic spread, Perineural invasion, Canalicular spread, Direct extension
+> Follow the vein: colon drains to the liver, so that is where colon cancer lands. ~W:Metastasis
+
+@ Lymphangitic carcinomatosis
+= Tumor | Middle age | Either | Days to weeks | Not single-gene
+1 It most often affects people aged 40 to 49 ~W:Lymphangitis_carcinomatosa
+2 It makes the lungs stiff and breathing hard ~W:Carcinosis
+2 The chest film may show Kerley B lines ~W:Lymphangitis_carcinomatosa W:Kerley_lines
+3 Distended vessels compress the blood vessels that travel alongside them in the lung ~W:Carcinosis
+4 Breast, lung, stomach, pancreas and prostate are its most common sources ~W:Lymphangitis_carcinomatosa
+4 In about a fifth of cases a mass near the hilum blocks drainage and causes it ~W:Lymphangitis_carcinomatosa
+5 About 7% of tumors that reach the lung spread this way instead of forming nodules ~W:Carcinosis
+5 Vessels infiltrated by cancer cells can become palpable cords in the skin over the tumor ~N:C3870
+! Heart failure, Miliary tuberculosis, Idiopathic pulmonary fibrosis, Sarcoidosis, Silicosis, Hypersensitivity pneumonitis
+> Kerley B lines without heart failure in someone with cancer: think of tumor in the lymph vessels of the lung. ~W:Lymphangitis_carcinomatosa W:Kerley_lines
++ A 46-year-old woman has had worsening shortness of breath and a dry cough for five weeks.
++ Her pulse is 104/min, she breathes 26 times a minute, and she has no fever.
++ Her neck veins are flat, and an echocardiogram shows a normal ejection fraction.
++ The chest film shows short horizontal lines at the edges of both lung bases and no nodules.
++ She was treated for breast cancer two years ago, and a biopsy shows adenocarcinoma cells plugging lymph vessels.
+
+@ Field cancerization
+1 Epigenetic changes can play a part in it as well as mutations ~W:Neoplasm W:Colorectal_cancer
+2 In the colon it may start with one altered stem cell whose offspring replace the neighbors ~W:Neoplasm
+3 Long exposure to tobacco and alcohol causes it in the lining of the throat ~W:Laryngeal_cancer
+3 HPV-positive throat cancers do not show it, since they arise at a single spot ~W:HPV-positive_oropharyngeal_cancer
+4 It explains why a cured laryngeal cancer may be followed by a separate one in the lung ~W:Laryngeal_cancer
+4 Tissue that looks normal around a tumor already carries many of its alterations ~W:Neoplasm
+5 A wide patch of preconditioned epithelium gives rise to several independent cancers ~W:Neoplasm W:Head_and_neck_cancer
+! Metastasis, Two-hit hypothesis, Skip metastasis, Tumor promotion, Clonal evolution
+> A new tumor in the same smoke-damaged lining is often a second primary, not a metastasis. ~W:Head_and_neck_cancer W:Laryngeal_cancer
+
+@ NRAS
+1 It encodes a protein that relays growth signals into the cell ~N:C16889 N:C25786
+2 Its small protein is on when it holds GTP and off when it holds GDP ~N:C16889
+2 Panitumumab does not work in colorectal cancer when this gene is mutated ~W:Panitumumab
+2 It is among the genes mutated in chronic myelomonocytic leukemia ~W:Chronic_myelomonocytic_leukemia
+2 About half of follicular thyroid carcinomas have a mutation in it or in a sister gene ~W:Follicular_thyroid_cancer
+3 It is located at 1p13 ~D:0111530
+4 A somatic mutation in it causes the giant mole that covers skin at birth ~D:0111359
+4 Melanomas that lack the common BRAF change may have a codon 61 mutation in this gene ~W:Melanoma W:Binimetinib
+5 The third human member of its GTPase family, it was first found in neuroblastoma cells ~W:Ras_GTPase
+! KRAS, HRAS, BRAF, MYCN, KIT, EGFR
+> Do not mix up two N names: MYCN is amplified in neuroblastoma, NRAS was only first found there. ~W:Ras_GTPase N:C18405
+
+@ DCC
+1 Fetal tissues have more of it than adult tissues ~W:Netrin_receptor_DCC
+2 Its gene lies at 18q21, a region that advanced colon cancers often lose ~W:Netrin_receptor_DCC
+2 Its product is a receptor that spans the membrane once ~W:Netrin_receptor_DCC
+3 Tumors tend to delete it, while small mutations within it are uncommon ~W:Netrin_receptor_DCC
+4 Its protein resembles neural cell adhesion molecules ~M:D016163
+4 People with a fault in it can have mirror movements, one hand copying the other ~W:Congenital_mirror_movement_disorder
+4 It triggers apoptosis when nothing is bound to it, so cells need its ligand to live ~W:Netrin_receptor_DCC
+5 This tumor suppressor also guides growing axons in the embryo ~M:D000075389 W:Netrin_receptor_DCC
+! APC, SMAD4, TP53, CDH1, PTEN, MLH1
+> DCC shares 18q21 with SMAD4, which is why the loss of 18q in colon cancer is hard to pin on one gene. ~W:Netrin_receptor_DCC
+
+@ LMP1
+2 Infected B cells that make it are protected from apoptosis ~N:C18863
+2 The malignant cells of Hodgkin lymphoma often contain it ~W:Epstein–Barr_virus_latent_membrane_protein_1
+2 Its virus cannot transform B cells without it ~W:Epstein–Barr_virus
+3 It has six trans-membrane domains and a short cytoplasmic start ~W:Epstein–Barr_virus_latent_membrane_protein_1
+3 Three activating domains in its long tail recruit adaptor proteins ~W:Epstein–Barr_virus_latent_membrane_protein_1
+4 It keeps NF-κB, PI3K and JAK-STAT signaling running without a pause ~W:Epstein–Barr_virus–associated_lymphoproliferative_diseases
+5 A B cell that makes it behaves as if its CD40 were always switched on ~W:Epstein–Barr_virus_latent_membrane_protein_1 W:Epstein–Barr_virus–associated_lymphoproliferative_diseases
+5 It is the best-studied oncoprotein of the virus behind infectious mononucleosis ~W:Epstein–Barr_virus_latent_membrane_protein_1 W:Epstein–Barr_virus
+! EBNA1, EBNA2, LMP2A, HPV E6, HPV E7, Kaposi sarcoma herpesvirus LANA
+> LMP1 poses as CD40: NF-κB stays on, and the infected B cell survives and divides. ~W:Epstein–Barr_virus_latent_membrane_protein_1
+
+@ Neuron-specific enolase
+1 Small amounts are present in most cells of the body ~W:Enolase
+2 The chief cells of a paraganglioma stain for it ~W:Paraganglioma
+3 Neural tissue switches to it from an alpha form during development ~W:Enolase_2
+3 It is often elevated in Creutzfeldt-Jakob disease ~W:Creutzfeldt–Jakob_disease
+3 It can make up as much as 3% of the soluble protein in neural tissue ~W:Enolase
+4 It turns 2-phosphoglycerate into phosphoenolpyruvate ~W:Enolase M:D010751
+2 The three-lineage desmoplastic small round cell tumor stains for it ~W:Desmoplastic_small-round-cell_tumor
+5 This glycolytic enzyme helps to tell small cell carcinoma from other tumors ~W:Enolase_2 N:C62216
+! Chromogranin A, Synaptophysin, Calcitonin, GFAP, Alkaline phosphatase, Carcinoembryonic antigen
+> Small cell lung cancer is neuroendocrine, so it makes a neuron's glycolytic enzyme. ~W:Enolase_2
+
+@ Contact inhibition
+1 It is needed for normal development and tissue repair ~W:Contact_inhibition
+2 It ends in arrest of the cell cycle ~W:Contact_inhibition W:Cell_culture
+3 Merlin, the protein that is lost in neurofibromatosis type 2, probably works through it ~W:Merlin_(protein) W:Neurofibromatosis_type_II
+3 E-cadherin acts as its sensor at the cell surface ~W:Contact_inhibition W:Cadherin-1
+4 The Hippo pathway carries it out by keeping YAP out of the nucleus ~W:Contact_inhibition
+4 It keeps normal cells in a dish to a layer one cell thick ~W:Contact_inhibition
+4 Transformed cells pile up into raised, dense spots because they have lost it ~W:Viral_transformation
+5 A normal cell stops dividing once it touches its neighbors ~W:The_Hallmarks_of_Cancer O:microbiology/6-3-isolation-culture-and-identification-of-viruses
+! Anchorage dependence, Replicative senescence, Apoptosis, Autophagy, Terminal differentiation
+> Normal cells fill the dish once and stop. Cancer cells climb over each other. ~W:Contact_inhibition O:microbiology/19-5-cancer-immunobiology-and-immunotherapy
+
+@ Tumor promotion
+1 It is one stage in the way that chemicals cause cancer ~W:Mezerein W:Suresh_H._Moolgavkar
+2 Agents that cause it can also inflame tissue ~W:Phorbol
+3 Its agents strengthen the effect of other carcinogens but are not carcinogens themselves ~W:Phorbol
+4 Its agents spur growth through signaling pathways and do not cause mutations themselves ~W:Mezerein
+4 It gives a growth advantage to cells that already carry a mutation ~W:Mezerein
+4 Chemicals from croton oil do this by turning on protein kinase C in place of diacylglycerol ~N:C742 W:Phorbol
+5 In the two-stage model, this is the step that follows initiation ~N:C19098 N:C914
+! Initiation of cancer, Tumor progression, Metastasis, Field cancerization, Insertional mutagenesis, Genomic instability
+> The initiator mutates DNA. The promoter only makes the mutated cell multiply. ~W:Mezerein
+
+@ Thorotrast
+1 Millions of patients were treated with it before the danger of long-term exposure was understood ~W:Thorotrast
+2 It raises the risk of leukemia about twentyfold ~W:Thorotrast
+2 Hepatic angiosarcoma can follow many years after exposure to it ~W:Thorium_dioxide
+3 It gives off alpha particles inside the body ~W:Thorotrast
+4 After injection it settles in liver, spleen, lymph nodes and bone for decades ~W:Thorotrast
+4 Cholangiocarcinoma and liver angiosarcoma both occur after an x-ray study done with it ~W:Thorotrast N:C36187
+5 This radioactive contrast agent was once used for cerebral angiography ~W:Thorium_dioxide
+! Vinyl chloride, Arsenic, Aflatoxin B1, Asbestos, Benzene, Barium sulfate
+> Hepatic angiosarcoma has three classic exposures: vinyl chloride, arsenic and Thorotrast. ~W:Angiosarcoma W:Sarcoma
+
+@ Subacute sensory neuronopathy
+= Autoimmune | Older adult | Either | Days to weeks | Not single-gene
+1 It causes lancinating pain and paresthesia ~N:C5420 H:ORPHA:208999
+2 Reflexes fade, and the Romberg sign is positive ~H:ORPHA:208999
+2 The hidden cause is usually a small cell carcinoma ~N:C5420
+3 It worsens, then levels off with severe and permanent disability ~N:C5420
+4 Paresthesia is asymmetric and involves the face, trunk and proximal extremities ~N:C5420
+5 Cytotoxic T cells destroy the nerve cell bodies in the dorsal root ganglia ~N:C5420
+5 Anti-Hu antibodies are its typical serum finding, together with gait ataxia ~N:C5420 H:ORPHA:208999
+! Lambert-Eaton myasthenic syndrome, Guillain-Barré syndrome, Tabes dorsalis, Subacute combined degeneration, Diabetic polyneuropathy
+> Small cell lung cancer, lost position sense and anti-Hu: T cells are killing the dorsal root ganglia. ~N:C5420
++ A 64-year-old man has had asymmetric paresthesia of his face and right hand for six weeks.
++ He now has lancinating pain, gait ataxia and a positive Romberg sign.
++ Vibration and position sense are impaired and deep tendon reflexes are diminished, but strength is full.
++ A CT scan shows a hilar mass, and biopsy shows small cell carcinoma.
++ His serum is positive for anti-Hu antibodies.
+
+@ Stauffer syndrome
+= Tumor | Older adult | More men | Months to years | Not single-gene
+2 Hepatosplenomegaly may be found ~W:Stauffer_syndrome
+2 Blood tests show a pattern of poor bile flow ~W:Stauffer_syndrome
+2 It is a paraneoplastic syndrome ~W:Stauffer_syndrome
+3 Malignant tumors other than renal cell carcinoma are a rarer cause ~W:Stauffer_syndrome
+4 Liver tests are abnormal, yet no tumor has invaded the liver ~W:Stauffer_syndrome
+4 Interleukin-6 released by a distant tumor brings it about ~W:Stauffer_syndrome
+5 The liver recovers once a renal cell carcinoma is removed ~W:Stauffer_syndrome
+! Liver metastasis, Primary biliary cholangitis, Primary sclerosing cholangitis, Budd-Chiari syndrome, Drug-induced cholestasis
+> Abnormal liver tests in kidney cancer need not mean liver metastases. They can clear after the tumor is out. ~W:Stauffer_syndrome
++ A 63-year-old man has had weight loss and fever for four months.
++ Examination shows hepatosplenomegaly.
++ Liver function tests are abnormal and suggest cholestasis: alkaline phosphatase is 410 U/L.
++ CT shows a 7 cm renal tumor and no tumor infiltration of the liver.
++ After the renal cell carcinoma is removed, his abnormal liver tests resolve.
+
+@ Adenoma
+1 It can cause serious harm by compressing other structures ~W:Adenoma
+2 In the thyroid it is encapsulated and has no malignant characteristics ~N:C3502
+3 It may produce large amounts of hormone without feedback regulation ~W:Adenoma
+3 In the bowel it grows into the lumen as a polyp with dysplastic cells ~W:Adenoma N:C2855
+4 The villous type in the colon can cause watery diarrhea and low potassium ~W:Colorectal_adenoma
+4 The liver type is linked to birth control pills that contain estrogen ~W:Hepatocellular_adenoma
+4 A single one in a parathyroid gland raises parathyroid hormone ~W:Adenoma
+4 Many of them line the colon when a germline APC mutation is inherited ~N:C3339
+5 It is a benign epithelial tumor whose cells form glands ~M:D000236 D:657
+! Papilloma, Hamartoma, Leiomyoma, Lipoma, Hemangioma
+> Glands make it an adenoma and fingerlike fronds make it a papilloma. Both are benign epithelial tumors. ~M:D000236 M:D010212
+
+@ Papilloma
+1 Recurrence is rare after conservative excision in the mouth ~W:Papilloma
+2 It is a benign tumor of epithelium ~M:D010212
+3 On the skin, it is commonly called a wart ~O:microbiology/21-3-viral-infections-of-the-skin-and-eyes
+3 In the choroid plexus it can cause hydrocephalus ~H:OMIM:260500
+4 In a milk duct it is a benign cause of bloody nipple discharge ~W:Nipple_discharge M:D018300
+4 HPV types 6 and 11 cause it in the larynx, with hoarseness ~W:Laryngeal_papillomatosis
+4 In the bladder, it has a central fibrovascular core lined by normal urothelium ~N:C39858
+5 Fingerlike fronds with fibrovascular cores project from the surface ~M:D010212 N:C7440
+! Adenoma, Fibroma, Lipoma, Hamartoma, Hemangioma, Leiomyoma
+> Bleeding from the nipple and nothing to feel: a small, impalpable papilloma in a lactiferous duct can do this. ~M:D018300
+
+@ Cancer stem cell
+1 It has been described in leukemia, glioblastoma, breast and prostate cancer ~W:Tumour_heterogeneity
+2 It makes up only a small part of the tumor ~N:C68706 W:Recurrent_cancer
+3 The Notch and Hedgehog pathways help it renew itself ~W:Breast_cancer_stem_cell
+4 In breast cancer it carries CD44 but lacks CD24 ~W:Breast_cancer_stem_cell
+4 CD133 is the marker most often used to isolate it ~W:CD133
+4 It resists chemotherapy and radiation, so it is blamed for relapse ~W:Recurrent_cancer W:Glioblastoma N:C68706
+5 It divides into one copy of itself and one differentiated tumor cell ~W:Recurrent_cancer
+5 Only this subset of tumor cells can start a new tumor ~W:Tumour_heterogeneity
+! Circulating tumor cell, Cancer-associated fibroblast, Tumor-associated macrophage, Myeloid-derived suppressor cell, Endothelial progenitor cell
+> A small population of tumor cells resists drugs and causes recurrence, so new therapies aim at these stem cells. ~W:Recurrent_cancer N:C68706

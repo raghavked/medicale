@@ -1,0 +1,419 @@
+/* Medicale: pages, routes and everything around the games. */
+(() => {
+'use strict';
+const { h, mount, pic, icon, plural, longDate, say, copy, pct, calm } = UI;
+const G = Core.GAMES, GAME = Object.fromEntries(G.map(g => [g.key, g])), main = document.getElementById('main');
+const SITE = window.claude ? '' : (location.origin + location.pathname).replace(/index\.html$/, '').replace(/\/$/, '');
+let today = Core.dayKey(), page = '', turn = 0, live = null, playing = null;
+
+/* ---------- pieces used on several pages ---------- */
+
+const results = day => Store.state.days[day] || {};
+const nextUp = () => G.find(g => !results(today)[g.key]);
+const underWay = key => Store.progress(today, key);
+const go = (to, label, cls = 'big', id) => h('a.' + cls, { href: '#' + to, id: id || 'go-' + to }, label);
+const me = (pose = 'idle') => ({ rank: Store.career().rank, look: Store.state.prefs.look || {}, pose });
+const top = (title, sub, extra) => h('section.top', h('div.wide', h('h1', title), sub ? h('p', sub) : null, extra));
+const sheet = (...kids) => h('section.sheet', h('div.wide', kids));
+const share = text => [h('button.quiet#share', { onclick: e => copy(text, e.currentTarget) }, 'Copy my result'),
+  navigator.share && !window.claude ? h('button.quiet#send', { onclick: () => navigator.share({ text }).catch(() => {}) }, 'Send it') : null];
+const dayText = () => Core.shareText(today, results(today), { site: SITE, rank: Core.RANKS[Core.rankOf(Core.dayTotal(results(today)) / G.length)].name });
+
+/* ---------- today ---------- */
+
+function home() {
+  const got = results(today), left = nextUp(), n = Object.keys(got).length, run = Core.streak(Store.state.days, today), c = Store.career();
+  const lead = !n ? 'Eight short Step 1 puzzles. Everyone gets the same eight today.'
+    : left ? `${Core.dayTotal(got)} points so far, with ${plural(G.length - n, 'puzzle')} to go.` : `All eight done: ${Core.dayTotal(got)} of ${G.length * 100}. New ones come at midnight.`;
+  const act = left ? go(left.key, underWay(left.key) ? `Carry on with ${left.name}` : n ? `Next: ${left.name}` : `Start with ${left.name}`, 'big', 'start') : h('button.big#share-day', { onclick: e => copy(dayText(), e.currentTarget) }, 'Copy my result');
+  const room = g => {
+    const r = got[g.key], here = left && g.key === left.key;
+    return h('li', h('a.room', { href: '#' + g.key, id: 'room-' + g.key, class: r ? 'done' : here ? 'here' : '' },
+      pic('room-' + g.key, here ? { who: me(underWay(g.key) ? 'think' : 'idle') } : {}),
+      h('span.door', h('b', g.name), h('span', r ? [h('strong', String(r.s)), ' of 100'] : underWay(g.key) ? 'Carry on' : 'Play'))));
+  };
+  mount(main,
+    h('section.outside', pic('sky-tall', {}, 'sky slim'), pic('sky-wide', {}, 'sky broad'),
+      h('div.hello', h('h1', longDate(today)), h('p', lead), h('div.row', act, run > 1 ? h('p.streak', icon('flame'), `${run} days in a row`) : null)),
+      h('div.tower', pic('roof', {}, 'roof slim'), pic('roof-wide', {}, 'roof broad'), h('ol.rooms', G.map(room)),
+        h('a.room.lobby', { href: '#progress', id: 'lobby' }, pic('lobby', { who: left ? null : me('cheer') }, 'slim'), pic('lobby-wide', { who: left ? null : me('cheer') }, 'broad'),
+          h('span.door', h('b', Core.RANKS[c.rank].name), h('span', c.to ? `${(c.to - c.points).toLocaleString('en-US')} points to ${Core.RANKS[c.rank + 1].name}` : `${c.points.toLocaleString('en-US')} points`)))),
+      h('div.street', Array.from({ length: 5 }, () => pic('street')))),
+    sheet(h('div.pitch', h('div', h('h2', 'Practice without end'), h('p', 'Every game also runs endlessly, for free. In each one you choose the deck, the organ system or a single unit, and nothing comes back until you have met everything in it.'), go('practice', 'Choose a game to practice')),
+      h('div', h('h2', 'Compare with friends'), h('p', 'Your result copies as a few lines with no answers in it, ready for any chat. Whoever opens the site today gets the same eight puzzles.'), n ? h('div.row', share(dayText())) : null),
+      h('div#bank-note', h('h2', 'Where the questions come from')))));
+  Bank.index().then(ix => { const el = document.getElementById('bank-note'); if (el) mount(el, h('h2', 'Where the questions come from'), h('p', bankLine(ix)), go('sources', 'See the sources', 'quiet')); }).catch(() => {});
+}
+const bankLine = ix => `${(ix.totals.facts + ix.totals.calls + ix.totals.answers + ix.totals.groups + ix.totals.steps + ix.totals.lesions + ix.totals.cases).toLocaleString('en-US')} facts, questions and answers on ${ix.totals.topics.toLocaleString('en-US')} topics, filed under the official Step 1 content outline. Each one names the open source it was checked against.`;
+
+/* ---------- a game page ---------- */
+
+/* The room of a game beside its stage. Returns {stage, side, react}. */
+function frame(key, mode, extra) {
+  const g = GAME[key], room = pic('room-' + key, { who: me() }, 'big-room'), stage = h('div.stage', { id: 'stage', class: key });
+  let back = 0;
+  const now = {};   /* what the room shows besides the doctor: the picture on the screen, the groups solved on the board */
+  const react = (pose, more) => { Object.assign(now, more); clearTimeout(back); Art.draw(room, { ...now, who: me(pose) }); if (pose !== 'idle') back = setTimeout(() => Art.draw(room, { ...now, who: me() }), 2600); };
+  const how = h('details.howto', h('summary#howto', 'How to play'), h('ul.how', Games[key].how.map(t => h('li', t))));
+  const side = h('div.side-more');
+  mount(main, h('div.play.wide', h('aside', h('div.sign', room, h('div', h('h1', g.name), h('p', g.line))),
+    h('nav.modes', { 'aria-label': 'Mode' }, h('a', { href: '#' + key, id: 'mode-daily', 'aria-current': mode === 'daily' ? 'page' : null }, 'Daily'), h('a', { href: '#practice-' + key, id: 'mode-practice', 'aria-current': mode === 'practice' ? 'page' : null }, 'Practice')),
+    how, side, extra), stage));
+  return { stage, side, react, how };
+}
+let lexicon = null, names = null;
+const code = n => Core.hash(Core.norm(n)).toString(36);
+/* Everything a game needs besides its puzzle. */
+async function equip(r) {
+  if (r.game === 'rounds') {
+    const w = await Bank.load('bank/words');
+    lexicon = lexicon || Core.lexiconFrom(w);
+    Object.assign(r, { lexicon, code, clock: !!r.day || !Store.state.prefs.noclock, counts: {}, report: Store.canSave ? Store.report : null });
+    if (r.items.length) r.counts = await Promise.race([Store.counts(r.items.map(x => x.i)), new Promise(ok => setTimeout(ok, 2500, {}))]);
+  }
+  if (r.game === 'workup' || r.game === 'assay') {
+    if (!names) {
+      const [rows, ix] = await Promise.all([Bank.load('bank/names'), Bank.index()]);
+      names = rows.map(([id, n, al, k, u]) => ({ id, k, names: [n, ...al], u: u.map(i => ix.unit[i]) }));
+      names.by = new Map(names.map(x => [x.id, x]));
+    }
+    r.options = (kind, rows) => names.filter(x => rows ? rows.has(x.id) : x.k === kind);
+    r.nameOf = id => names.by.has(id) ? names.by.get(id).names[0] : id;
+  }
+  if (r.game === 'assay') r.traits = await Bank.load('bank/traits');
+  if (r.game === 'localize') r.maps = await Bank.load('bank/maps');
+  return r;
+}
+const wait = stage => mount(stage, h('p.wait', 'Fetching the chart…'));
+const broken = (stage, e) => { console.error(e); mount(stage, h('div.empty', h('p', 'The puzzle did not load. Check your connection, then try again.'), h('button.big#again', { onclick: show }, 'Try again'))); };
+
+/* ---------- the daily puzzle ---------- */
+
+async function playDaily(key, mine) {
+  const day = today, had = results(day)[key], f = frame(key, 'daily'), { stage } = f;
+  f.how.open = !had && key !== 'rounds' && !Store.progress(day, key) && !Object.values(Store.state.days).some(d => d[key]);
+  wait(stage);
+  try {
+    const all = await Bank.daily(day);
+    if (!all[key]) throw new Error('no puzzle for ' + day);
+    const r = await equip({ game: key, day, items: [].concat(all[key]), react: f.react });
+    if (mine !== turn) return;
+    const done = results(day)[key];
+    if (done) return score(r, done.s, done.d, stage, f);
+    live = { key, day }; playing = r;
+    r.saved = Store.progress(day, key);
+    r.save = x => Store.setProgress(day, key, x);
+    r.done = (s, d, marks) => {
+      live = null; playing = null;
+      const x = Store.finish(day, key, s, d, marks);
+      if (key === 'rounds') Store.vote(Object.fromEntries(d.filter(p => p[1]).map(p => [p[0], code(p[1])])));
+      score(r, x.s, x.d, stage, f, true);
+    };
+    Games[key].play(stage, r);
+  } catch (e) { if (mine === turn) broken(stage, e); }
+}
+function score(r, s, d, stage, f, just) {
+  const left = nextUp(), day = r.day, games = results(day), n = Object.keys(games).length, rank = Core.rankOf(s);
+  f.how.remove();
+  mount(stage, h('div.score', pic('badge-' + rank, {}, 'badge large'), h('div', h('p.figure', h('b', String(s)), ' of 100'), h('p.earned', Core.RANKS[rank].name), h('p', left ? `${Core.dayTotal(games)} of ${G.length * 100} today, ${plural(G.length - n, 'puzzle')} to go.` : `All eight done, ${Core.dayTotal(games)} of ${G.length * 100} today.`)),
+    just && s >= 59 && !calm() ? UI.confetti() : null),
+  h('div.row', left ? go(left.key, `Next: ${left.name}`) : go('', 'Back to the hospital', 'big', 'go-home'), share(n > 1 ? dayText() : Core.shareOne(r.game, day, games[r.game], { site: SITE })), go('practice-' + r.game, 'Practice this game', 'quiet')),
+  Games[r.game].recap(r, d));
+  f.react(s >= 59 ? 'cheer' : 'idle');
+  if (just) { scrollTo({ top: 0 }); say(`Score ${s} of 100, ${Core.RANKS[rank].name}`); }
+}
+
+/* ---------- practice ---------- */
+
+const saved = key => ({ deck: [], u: [], d: [], y: [], miss: false, ...((Store.state.prefs.f || {})[key] || {}) });
+const keep = (key, f) => Store.setPrefs({ f: { ...Store.state.prefs.f, [key]: f } });
+function practice() {
+  mount(main, top('Practice', 'Free and endless. Each game remembers its own choice of deck, system and unit.'),
+    sheet(h('ol.lobby-list', G.map(g => { const f = saved(g.key); return h('li', h('a', { href: '#practice-' + g.key, id: 'practice-' + g.key }, pic('room-' + g.key), h('span', h('b', g.name), h('span', g.line), h('span.chosen', h('span', { 'data-chosen': g.key }, chosen(f)))))); }))));
+  Bank.index().then(ix => { for (const el of main.querySelectorAll('[data-chosen]')) el.textContent = chosen(saved(el.dataset.chosen), ix); }).catch(() => {});
+}
+/* What a filter says, in words. */
+function chosen(f, ix) {
+  const unit = u => { if (!ix) return ''; const [s, k] = u.split('.'), sys = ix.systems.find(x => x.key === s); return sys ? k ? (sys.units.find(x => x[0] === k) || ['', ''])[1] : sys.name : ''; };
+  const parts = [f.miss ? 'only what you missed' : '', ...f.deck.map(k => Core.DECKS[k].name), ...(f.u.length > 3 ? [`${f.u.length} systems and units`] : f.u.map(unit)), ...f.d.map(k => Core.SUBJECTS[k]), ...f.y.map(y => y === 'H' ? 'high yield' : 'low yield')].filter(Boolean);
+  return parts.length ? parts.join(', ') : 'Everything';
+}
+async function practiceGame(key, mine) {
+  const g = GAME[key], fr = frame(key, 'practice'), { stage } = fr;
+  wait(stage);
+  let ix;
+  try { ix = await Bank.index(); } catch (e) { if (mine === turn) broken(stage, e); return; }
+  if (mine === turn) setup();
+
+  function setup() {
+    const f = saved(key), line = h('p.fits', { role: 'status' }), start = h('button.big#start-practice', { onclick: () => play(f) }, 'Start');
+    const set = () => { keep(key, f); count(); };
+    const count = () => {
+      const n = f.miss ? Bank.missed(key).length : Bank.fits(ix, key, f), full = { ...f, miss: false };
+      line.textContent = f.miss ? (n ? `${plural(n, 'thing')} you missed, narrowed by the choices below.` : 'Nothing missed yet in this game.') : n ? `${plural(n, unitOf(key))} fit${n === 1 ? 's' : ''}.` : Bank.fits(ix, 'oncall', full) && key === 'tetrads' ? 'No written boards fit, so boards are built from the topics.' : 'Nothing fits these choices.';
+      start.disabled = !n && !(key === 'tetrads' && !f.miss && Bank.fits(ix, 'oncall', full));
+      clear.hidden = !(f.miss || ['deck', 'u', 'd', 'y'].some(k => f[k].length));
+    };
+    const flip = (list, val) => list.includes(val) ? list.filter(v => v !== val) : [...list, val];
+    const chip = (k, val, label, sub) => h('button.chip', { id: `f-${k}-${val}`, 'aria-pressed': String(f[k].includes(val)), onclick: e => { f[k] = flip(f[k], val); e.currentTarget.setAttribute('aria-pressed', String(f[k].includes(val))); set(); } }, label, sub ? h('small', sub) : null);
+    const clear = h('button.quiet#f-clear', { onclick: () => { keep(key, undefined); setup(); } }, 'Clear the choices');
+    const toggles = key === 'rounds' ? h('fieldset', h('legend', 'Clock'), h('div.chips', h('button.chip#clock', { 'aria-pressed': String(!Store.state.prefs.noclock), onclick: e => { Store.setPrefs({ noclock: !Store.state.prefs.noclock }); e.currentTarget.setAttribute('aria-pressed', String(!Store.state.prefs.noclock)); } }, '25 seconds for each prompt'))) : null;
+    mount(stage, h('div.go-line', line, h('div.row', start, clear)),
+      h('fieldset', h('legend', 'Deck'), h('div.chips', Object.entries(Core.DECKS).map(([k, d]) => chip('deck', k, d.name, d.line)))),
+      h('fieldset', h('legend', 'Organ system and unit'), h('div.systems', ix.systems.map(s => system(s, f, set, flip)))),
+      h('fieldset', h('legend', 'Subject'), h('div.chips', ix.subjects.map(d => chip('d', d, Core.SUBJECTS[d])))),
+      h('fieldset', h('legend', 'Yield'), h('div.chips', chip('y', 'H', 'High yield'), chip('y', 'L', 'Low yield'), h('button.chip#f-miss', { 'aria-pressed': String(f.miss), onclick: e => { f.miss = !f.miss; e.currentTarget.setAttribute('aria-pressed', String(f.miss)); set(); } }, 'Only what I missed'))),
+      toggles, h('p.fine', 'Leave a row empty to include all of it. Deck choices go by subject: First Aid covers the whole exam, Boards & Beyond physiology and pathology, Pathoma pathology, Sketchy microbiology. No text from these products is used here.'));
+    count();
+  }
+
+  async function play(f) {
+    wait(stage); fr.how.open = false; scrollTo({ top: 0 });
+    const log = { n: 0, ok: 0, pts: 0, missed: [] }, tally = h('p.tally', { role: 'status' }), again = turn;
+    mount(fr.side, h('div.hud', tally, h('button.quiet#end', { onclick: finish }, 'End this session')));
+    hud();
+    let deal;
+    try { deal = await Bank.practice(key, f); } catch (e) { return broken(stage, e); }
+    const stream = key === 'oncall' || key === 'rounds';
+    if (again === turn) round();
+
+    async function round() {
+      let items;
+      try { items = await deal.next(stream ? 10 : 1); } catch (e) { return broken(stage, e); }
+      if (again !== turn) return;
+      if (!items.length) return mount(stage, h('div.empty', h('p', f.miss ? 'You have cleared everything you missed here.' : 'Nothing fits these choices.'), h('button.big#change', { onclick: back }, 'Change the choices')));
+      const r = await equip({ game: key, day: null, items, react: fr.react, saved: null, save: () => {}, endless: stream });
+      if (again !== turn) return;
+      playing = r;
+      let more = null;
+      r.more = () => more = more || deal.next(10).then(l => { r.items.push(...l.filter(x => !r.items.slice(-10).some(y => y.i === x.i && String(y.bits) === String(x.bits)))); more = null; }).catch(() => { more = null; });
+      r.tally = (marks, points, it, ok) => { note(marks, points / 2, it, ok); };
+      r.done = (s, d, marks) => {
+        note(marks, s / 2, items[0], s / 100);
+        mount(stage, h('div.score.small', pic('badge-' + Core.rankOf(s), {}, 'badge large'), h('div', h('p.figure', h('b', String(s)), ' of 100'), h('p.earned', Core.RANKS[Core.rankOf(s)].name))),
+          h('div.row', h('button.big#another', { onclick: () => { wait(stage); scrollTo({ top: 0 }); round(); } }, `Next ${g.unit === 'clue' ? 'grid' : g.unit}`), h('button.quiet#change', { onclick: back }, 'Change the choices')), Games[key].recap(r, d));
+        document.getElementById('another').focus({ preventScroll: true });
+        scrollTo({ top: 0 }); say(`Score ${s} of 100`);
+      };
+      mount(stage);
+      Games[key].play(stage, r);
+      const start = stage.querySelector('#rounds-start');
+      if (start && log.n) start.click();
+    }
+    function note(marks, points, it, ok) {
+      const pts = Math.round(points);
+      Store.practiced(marks, pts);
+      log.n += stream ? 1 : marks.length; log.ok += stream ? ok : marks.reduce((a, m) => a + m.ok, 0); log.pts += pts;
+      if (stream && ok < 1) log.missed.push(it);
+      hud();
+    }
+    function hud() { tally.textContent = log.n ? `${log.n} answered, ${pct(log.ok / log.n)} right, ${plural(log.pts, 'point')} for your career.` : `Playing: ${chosen(f, ix)}`; }
+    function stop() { if (playing && playing.leave) playing.leave(); playing = null; turn++; mount(fr.side); }
+    function back() { stop(); setup(); scrollTo({ top: 0 }); }
+    function finish() {
+      stop();
+      if (!log.n) return setup();
+      mount(stage, h('div.empty', h('h2', 'Session over'), h('p', `${log.n} answered, ${pct(log.ok / log.n)} right. ${plural(log.pts, 'point')} went toward your next rank.`), h('div.row', h('button.big#resume', { onclick: () => play(f) }, 'Go again'), h('button.quiet#change', { onclick: back }, 'Change the choices'))),
+        log.missed.length ? h('div.recap', h('h2', 'To look at again'), log.missed.slice(-30).map(it => h('details.entry', h('summary', h('span.q', it.q), h('span.yours', it.o ? it.o[it.k] : it.a[it.a.length - 1][1])), h('div.why', h('p', it.w), UI.sources(it.s))))) : null);
+      scrollTo({ top: 0 });
+    }
+  }
+}
+const unitOf = key => ({ oncall: 'question', rounds: 'prompt', workup: 'written case', tetrads: 'written board', crossmatch: 'clue', assay: 'sample', localize: 'lesion', cascade: 'sequence' })[key];
+/* One organ system: a button for all of it, and its units behind a second one. */
+function system(s, f, set, flip) {
+  const units = s.units.map(([k]) => `${s.key}.${k}`), some = () => f.u.filter(u => units.includes(u)).length;
+  const all = h('button.chip', { id: 'f-u-' + s.key, onclick: () => { f.u = f.u.includes(s.key) ? f.u.filter(u => u !== s.key) : [...f.u.filter(u => !units.includes(u)), s.key]; draw(); set(); } }, s.name);
+  const open = h('button.unfold', { id: 'units-' + s.key, 'aria-expanded': 'false', 'aria-label': `Units of ${s.name}`, onclick: () => { list.hidden = !list.hidden; open.setAttribute('aria-expanded', String(!list.hidden)); } }, icon('down'));
+  const list = h('div.units', { hidden: !some() }), box = h('div.system', h('div.sys-line', all, open), list);
+  open.setAttribute('aria-expanded', String(!list.hidden));
+  function draw() {
+    const whole = f.u.includes(s.key);
+    all.setAttribute('aria-pressed', whole ? 'true' : some() ? 'mixed' : 'false');
+    mount(list, s.units.map(([k, n]) => { const u = `${s.key}.${k}`; return h('button.chip', { id: 'f-u-' + u.replace('.', '-'), 'aria-pressed': String(whole || f.u.includes(u)), onclick: () => { f.u = whole ? [...f.u.filter(x => x !== s.key), ...units.filter(x => x !== u)] : flip(f.u, u); draw(); set(); document.getElementById('f-u-' + u.replace('.', '-')).focus(); } }, n); }));
+  }
+  draw();
+  return box;
+}
+
+/* ---------- leaderboard ---------- */
+
+let span = 'day';
+const SPANS = { day: 'Today', week: 'This week', all: 'All time' };
+async function board(mine) {
+  const list = h('ol.table');
+  mount(main, top('Leaderboard', Store.user ? 'Everyone plays the same eight puzzles, so scores compare fairly. All time counts practice too.' : 'Daily scores are out of 800.'),
+    sheet(h('div.chips', Object.entries(SPANS).map(([k, label]) => h('button.chip', { id: 'span-' + k, 'aria-pressed': String(span === k), onclick: () => { span = k; show(); } }, label))), list, Store.user && !Store.canSave && Store.status === 'viewonly' ? h('p.fine', 'You can play here, but this copy does not let you post a score.') : null));
+  mount(list, h('li.wait', 'Adding up the scores…'));
+  let all;
+  try { all = await Store.board(span); } catch (e) { console.warn(e); if (mine === turn) mount(list, h('li.empty', 'The scores did not load. Try again in a moment.')); return; }
+  if (mine !== turn) return;
+  if (!all.length) mount(list, h('li.empty', h('p', span === 'day' ? 'Nobody has finished a puzzle today. Yours could be first.' : 'No scores here yet.'), go((nextUp() || G[0]).key, 'Play now')));
+  else mount(list, all.map(r => h('li', { class: r.me ? 'me' : '' }, h('span.rank', String(r.place)), pic('face', { rank: r.rank, look: r.look }, 'face'),
+    h('span.who', h('b', r.me && Store.user ? `${r.name} (you)` : r.name), h('span', Core.RANKS[r.rank] ? Core.RANKS[r.rank].name : ''), h('span.barline', h('i', { style: { '--w': r.total / (all[0].total || 1) } }))), h('span.mark', h('b', r.total.toLocaleString('en-US')), h('span', plural(r.games, 'puzzle'))))));
+  if (!Store.user) list.append(h('li.empty', h('p', Store.auth ? 'Sign in to post your score and see everyone else’s.' : 'Only your own scores show here until accounts are switched on.'), Store.auth ? go('account', 'Sign in or join') : null));
+}
+
+/* ---------- progress ---------- */
+
+function progress() {
+  const days = Store.state.days, t = Core.totals(Store.state), c = Store.career(), played = Object.keys(days).filter(d => Object.keys(days[d]).length);
+  const best = played.length ? Math.max(...played.map(d => Core.dayTotal(days[d]))) : 0, two = h('div.two', h('p.wait', 'Reading your record…'));
+  const last = Core.addDays(Core.weekOf(today), 6), cal = Array.from({ length: 35 }, (_, i) => Core.addDays(last, i - 34));
+  mount(main, top('Career', c.to ? `${c.points.toLocaleString('en-US')} points. ${(c.to - c.points).toLocaleString('en-US')} more and you are ${/^[AEIOU]|^M\d/.test(Core.RANKS[c.rank + 1].name) ? 'an' : c.rank === 9 ? '' : 'a'} ${Core.RANKS[c.rank + 1].name}.`.replace('are  ', 'are ') : `${c.points.toLocaleString('en-US')} points. The department is yours.`),
+    sheet(h('ol.career', Core.RANKS.map((x, i) => h('li', { class: i < c.rank ? 'past' : i === c.rank ? 'now' : 'later', 'aria-current': i === c.rank ? 'step' : null }, pic('doctor', { ...me(i === c.rank ? 'cheer' : 'idle'), rank: i, flat: i > c.rank }), h('b', x.name), h('span', x.at.toLocaleString('en-US'))))),
+      h('p.fine', 'A daily puzzle earns its score. Practice earns half.'),
+      h('dl.figures', [[String(Core.streak(days, today)), 'days in a row'], [String(Core.bestStreak(days)), 'longest run'], [String(played.length), 'days played'], [String(best), 'best day, of 800']].map(([v, k]) => h('div', h('dd', v), h('dt', k)))), two,
+      h('h2', 'Last five weeks'), h('ol.cal', cal.map(d => { const n = Object.keys(days[d] || {}).length; return h('li', { class: d > today ? 'later' : d === today ? 'today' : '', style: { '--n': n / G.length }, 'aria-label': `${longDate(d)}: ${plural(n, 'puzzle')}` }, String(+d.slice(8))); }))));
+  const now = main.querySelector('.career .now');
+  if (now) now.parentNode.scrollLeft = now.offsetLeft - now.parentNode.clientWidth / 2 + now.offsetWidth / 2;
+  Bank.index().then(ix => {
+    if (!two.isConnected) return;
+    const bars = (all, got) => all.filter(([k]) => got[k]).map(([k, n]) => [k, n, got[k][0] / got[k][1], got[k][1]]).sort((a, b) => a[2] - b[2]);
+    const sys = bars(ix.systems.map(s => [s.key, s.name]), t.sys), sub = bars(Object.entries(Core.SUBJECTS), t.d), weak = sys.find(x => x[3] >= 5);
+    const rows = list => h('ul.bars', list.map(([, n, x, k]) => h('li', h('span', n), h('span.barline', { role: 'img', 'aria-label': `${pct(x)} right` }, h('i', { style: { '--w': x } })), h('b', pct(x)), h('small', plural(Math.round(k), 'answer')))));
+    mount(two, h('div', h('h2', 'Organ systems, weakest first'), sys.length ? rows(sys) : h('p.empty', 'Play a puzzle and it is sorted here by organ system.'), weak ? h('button.big#weak', { onclick: () => { keep('oncall', { ...saved('oncall'), u: [weak[0]], miss: false }); location.hash = 'practice-oncall'; } }, `Practice ${weak[1].charAt(0).toLowerCase() + weak[1].slice(1)}`) : null),
+      h('div', h('h2', 'Subjects'), sub.length ? rows(sub) : h('p.empty', 'And here by subject.')));
+  }).catch(() => mount(two));
+}
+
+/* ---------- account ---------- */
+
+let mode = 'in';
+const STATUS = { connecting: 'Connecting to your account…', synced: 'Saved to your account.', saving: 'Saving…', offline: 'You are offline. Everything is kept in this browser and will be saved when you reconnect.', viewonly: 'This copy is view only for you, so your record stays in this browser.', local: 'Your record is kept in this browser.' };
+const reach = () => !Store.user ? 'Clearing this browser’s data erases it.' : Store.status === 'viewonly' ? 'Your scores do not go to the leaderboard. Clearing this browser’s data erases your record.' : 'The leaderboard shows your name, rank, doctor and scores. Everything else in your record is only visible to you.';
+function account() {
+  const a = Store.auth, u = Store.user, title = u || !a ? 'Your doctor' : mode === 'up' ? 'Join' : 'Sign in';
+  mount(main, top(title, a && !u ? 'An account keeps your rank and streak on every device and puts you on the leaderboard.' : null),
+    sheet(h('div.two', a && !u ? signIn() : wardrobe(), a && !u ? wardrobe() : a ? mineAccount() : h('div.narrow', h('p.lead', u ? `Signed in through Claude as ${u.name}.` : 'No account is needed to play.'), h('p#status', STATUS[Store.status]), h('p#reach', reach())))));
+}
+/* Dress the doctor. */
+function wardrobe() {
+  const L = Art.LOOKS || {}, look = { ...L.start, ...Store.state.prefs.look }, big = pic('doctor', me('idle'), 'model');
+  const set = (k, v) => { look[k] = v; Store.setPrefs({ look: { ...look } }); Art.draw(big, me('cheer')); setTimeout(() => Art.draw(big, me()), 1200); };
+  const row = (k, label, list) => list && list.length ? h('fieldset', h('legend', label), h('div.swatches', { role: 'group', 'aria-label': label }, list.map((x, i) => h('button.swatch', { id: `look-${k}-${i}`, 'aria-label': x.name || `${label} ${i + 1}`, 'aria-pressed': String((look[k] || 0) === i), onclick: e => { for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); set(k, i); } }, x.colour ? h('i', { style: { background: x.colour } }) : pic('face', { ...me(), look: { ...look, [k]: i } }))))) : null;
+  const flag = (k, label) => h('button.chip', { id: 'look-' + k, 'aria-pressed': String(!!look[k]), onclick: e => { e.currentTarget.setAttribute('aria-pressed', String(!look[k])); set(k, !look[k]); } }, label);
+  return h('div.wardrobe', h('div.stand', big, h('p', Core.RANKS[Store.career().rank].name)), h('div', row('skin', 'Skin', L.skin), row('hair', 'Hair color', L.hair), row('style', 'Hair style', L.style), h('div.chips', flag('glasses', 'Glasses'), flag('beard', 'Beard'))));
+}
+function form(id, fields, button, act) {
+  const note = h('p.note', { role: 'status' }), send = h('button.big', { id: id + '-go', type: 'submit' }, button);
+  return h('form.stacked', { id, onsubmit: async e => {
+    e.preventDefault();
+    const v = Object.fromEntries(new FormData(e.currentTarget)), el = e.currentTarget;
+    send.disabled = true; note.textContent = 'One moment…';
+    try { note.textContent = await act(v, el) || ''; } catch (err) { note.textContent = plain(err); }
+    send.disabled = false;
+  } }, fields.map(([name, label, attrs]) => h('label', label, h('input', { id: `${id}-${name}`, name, required: true, ...attrs }))), send, note);
+}
+const EMAIL = ['email', 'Email', { type: 'email', autocomplete: 'email', maxlength: 254 }], NICK = ['name', 'Name on the leaderboard', { type: 'text', autocomplete: 'nickname', minlength: 2, maxlength: 24 }];
+const PASS = kind => ['password', kind === 'new' ? 'Password, at least 8 characters' : 'Password', { type: 'password', autocomplete: kind === 'new' ? 'new-password' : 'current-password', minlength: kind === 'new' ? 8 : 1, maxlength: 72 }];
+function plain(e) {
+  const m = String((e && (e.code || e.message)) || '');
+  if (/invalid-credential|wrong-password|user-not-found|invalid-login/i.test(m)) return 'That email and password do not match.';
+  if (/email-already-in-use/i.test(m)) return 'That email already has an account. Sign in instead.';
+  if (/account-exists-with-different-credential/i.test(m)) return 'That email signs in with a password. Use the form instead.';
+  if (/weak-password/i.test(m)) return 'Choose a longer or less common password.';
+  if (/invalid-email/i.test(m)) return 'That does not look like an email address.';
+  if (/popup-closed|cancelled-popup|user-cancelled/i.test(m)) return 'The Google window was closed before you signed in.';
+  if (/popup-blocked/i.test(m)) return 'Your browser blocked the Google window. Allow pop-ups for this site, then try again.';
+  if (/unauthorized-domain|operation-not-allowed/i.test(m)) return 'This way of signing in is not switched on for this site yet.';
+  if (/too-many|quota|429/i.test(m)) return 'Too many tries. Wait a few minutes, then try again.';
+  if (/network|fetch|unavailable/i.test(m)) return 'Could not reach the server. Check your connection and try again.';
+  return 'That did not work. Check what you typed and try again.';
+}
+function signIn() {
+  const a = Store.auth, swap = to => () => { mode = to; account(); }, note = h('p.note', { role: 'status' });
+  const google = a.google ? [h('button.google#google', { onclick: async () => { note.textContent = ''; try { await a.signInGoogle(); } catch (e) { note.textContent = plain(e); } } }, 'Continue with Google'), note] : null;
+  if (mode === 'up') return h('div.narrow', google, form('join', [EMAIL, NICK, PASS('new')], 'Create my account', async v => { await a.signUp(v.email.trim(), v.password, v.name.trim()); }), h('button.quiet#to-in', { onclick: swap('in') }, 'I already have an account'));
+  if (mode === 'forgot') return h('div.narrow', form('forgot', [EMAIL], 'Send me a link', async (v, el) => { await a.forgot(v.email.trim()); el.reset(); return 'If that email has an account, a link is on its way.'; }), h('button.quiet#to-in', { onclick: swap('in') }, 'Back to sign in'));
+  return h('div.narrow', google, form('signin', [EMAIL, PASS('old')], 'Sign in', async v => { await a.signIn(v.email.trim(), v.password); }), h('div.row', h('button.quiet#to-up', { onclick: swap('up') }, 'Create an account'), h('button.quiet#to-forgot', { onclick: swap('forgot') }, 'I forgot my password')),
+    h('p.fine', 'Anything you have played in this browser comes with you.'));
+}
+function mineAccount() {
+  const a = Store.auth, u = Store.user, status = h('p#status', STATUS[Store.status]);
+  let sure = false;
+  const erase = h('button.quiet.danger#erase', { onclick: async () => {
+    if (!sure) { sure = true; erase.textContent = 'Delete my account and every score?'; setTimeout(() => { sure = false; erase.textContent = 'Delete my account'; }, 6000); return; }
+    erase.disabled = true;
+    try { await a.remove(); } catch (err) { erase.disabled = false; if (/needs-password/.test((err && err.code) || '')) erase.replaceWith(form('erase-form', [PASS('old')], 'Delete my account', v => a.remove(v.password))); else status.textContent = plain(err); }
+  } }, 'Delete my account');
+  return h('div.narrow', h('p.lead#whoami', `Signed in as ${u.name || 'Player'}, ${u.email}.`), status, h('p#reach', reach()),
+    form('rename', [[...NICK.slice(0, 2), { ...NICK[2], value: u.name || '' }]], 'Save this name', async v => { await a.rename(v.name.trim()); document.getElementById('whoami').textContent = `Signed in as ${u.name}, ${u.email}.`; return 'Saved.'; }),
+    h('div.row', h('button.quiet#signout', { onclick: async e => { const b = e.currentTarget; b.disabled = true; try { await a.signOut(); } catch (err) { status.textContent = plain(err); b.disabled = false; } } }, 'Sign out'), erase));
+}
+
+/* ---------- where it all comes from ---------- */
+
+const LICENCE = [
+  ['USMLE Step 1 content outline and specifications', 'https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications', 'The official list of what the exam covers. It decides the systems, the units and how often each system comes up in the daily puzzles. Its text is not reproduced here.'],
+  ['OpenStax textbooks', 'https://openstax.org/subjects/science', 'Anatomy and Physiology, Biology, Microbiology, Chemistry, Psychology, Statistics, Pharmacology, Nutrition and the nursing series. Creative Commons BY-NC-SA 4.0. Read for facts; no wording is reused.'],
+  ['Medical Subject Headings', 'https://www.nlm.nih.gov/mesh/', 'Definitions from the US National Library of Medicine.'],
+  ['NCI Thesaurus', 'https://ncit.nci.nih.gov/', 'Definitions from the US National Cancer Institute. Creative Commons BY 4.0.'],
+  ['Disease Ontology', 'https://disease-ontology.org/', 'Names, causes and kinds of disease. Public domain (CC0).'],
+  ['Human Phenotype Ontology', 'https://hpo.jax.org/', 'Which findings go with which inherited disease, and how often.'],
+  ['Wikipedia', 'https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Medicine', 'Medical articles. Creative Commons BY-SA 4.0. Read for facts; no wording is reused.'],
+];
+function sourcesPage() {
+  const count = h('p.lead'), read = h('span');
+  mount(main, top('Sources', 'What the questions were written from, and what they are not.'),
+    sheet(h('div.narrow.wider', count, h('p', 'Every question was written for this site by AI, from the open sources below. A program checks that each fact names a source and that the source mentions it. ', read, ' No doctor has reviewed the bank and errors are still possible, so treat this as practice, not as medical advice.'),
+      h('ul.licences', LICENCE.map(([n, u, t]) => h('li', h('a', { href: u, target: '_blank', rel: 'noopener' }, n), h('span', t)))),
+      h('p.fine', 'Medicale is independent. It is not affiliated with or endorsed by the USMLE program, the NBME, the FSMB, First Aid, Boards & Beyond, Pathoma, Sketchy or AnKing, and uses no text, questions or pictures of theirs.'))));
+  Bank.index().then(ix => {
+    const done = ix.totals.read;
+    count.textContent = bankLine(ix);
+    read.textContent = `A second AI reader then compares every line with its source and corrects mistakes${done >= 100 ? '.' : `. So far it has gone through ${done}% of the bank.`}`;
+  }).catch(() => {});
+}
+
+/* ---------- routes ---------- */
+
+function show() {
+  if (playing && playing.leave) playing.leave();
+  live = playing = null;
+  today = Core.dayKey();
+  page = location.hash.slice(1);
+  const mine = ++turn, [first, rest] = page.split('-');
+  document.body.dataset.page = GAME[page] || (first === 'practice' && GAME[rest]) ? 'game' : page || 'home';
+  document.body.dataset.game = GAME[page] ? page : GAME[rest] ? rest : '';
+  if (GAME[page]) playDaily(page, mine);
+  else if (first === 'practice' && GAME[rest]) practiceGame(rest, mine);
+  else if (page === 'practice') practice();
+  else if (page === 'board') board(mine);
+  else if (page === 'progress') progress();
+  else if (page === 'account') { mode = 'in'; account(); }
+  else if (page === 'sources') sourcesPage();
+  else { page = ''; document.body.dataset.page = 'home'; home(); }
+  for (const a of document.querySelectorAll('header nav a')) { const to = a.hash.slice(1); if (to === first || (!to && GAME[page])) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+}
+function who() {
+  mount(document.getElementById('who'), pic('face', me(), 'face'), h('span', Store.user ? (Store.user.name || 'Account').split(' ')[0] : Store.auth ? 'Sign in' : 'Doctor'));
+}
+Store.on(what => {
+  if (what !== 'status' && what !== 'players') who();
+  if (live) { if (what === 'state' && results(live.day)[live.key]) show(); return; }
+  if (playing) return;
+  if (what === 'status') { const s = document.getElementById('status'); if (s) s.textContent = STATUS[Store.status]; const r = document.getElementById('reach'); if (r) r.textContent = reach(); if (page === 'board' && Store.status === 'synced') board(++turn); return; }
+  if (what === 'user' && page === 'account') return account();
+  if (what === 'user' && (page === 'board' || page === '')) return show();
+  if (what === 'state' && page === '') home();
+  if (what === 'state' && page === 'progress') progress();
+  if (what === 'players' && page === 'board') board(++turn);
+});
+function newDay() { if (Core.dayKey() !== today && !live && page === '') show(); }
+addEventListener('hashchange', () => { show(); scrollTo({ top: 0 }); const t = main.querySelector('h1'); if (t) { t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); } });
+/* A link to the page that is already open starts it afresh: the Practice tab leads out of a session, the name of the site back to today. */
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a && a.hash === location.hash && !e.defaultPrevented) { e.preventDefault(); show(); scrollTo({ top: 0 }); } });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) newDay(); });
+setInterval(newDay, 30000);
+
+function start(hot) {
+  Art.run();
+  Store.init(hot);
+  who();
+  show();
+  (window.requestIdleCallback || setTimeout)(() => { Bank.daily(today).catch(() => {}); });
+}
+const hot = window.claude && window.claude.hot;
+if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+})();

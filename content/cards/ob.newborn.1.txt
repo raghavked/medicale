@@ -1,0 +1,421 @@
+@ Apgar score
+1 Subjective items such as tone let the result vary between individual providers ~W:Apgar_score
+2 Needs no instrument other than a stethoscope ~O:anatomy-and-physiology-2e/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages
+2 Prematurity, or sedating the mother in labor, can lower it without asphyxia ~W:Apgar_score
+3 An anesthesiologist devised it to see how anesthesia given to the mother affects the baby ~O:anatomy-and-physiology-2e/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages
+3 Seven or more is reassuring; three or less is critically low ~W:Apgar_score
+4 A perfect 10 is uncommon because brief cyanosis takes a point off so many healthy babies ~W:Apgar_score
+4 It must not delay resuscitation, which starts before the first reading is taken ~W:Apgar_score
+5 Recorded one minute and five minutes after birth ~M:D001034 W:Apgar_score
+5 Adds 0 to 2 points each for color, pulse, grimace, tone and breathing ~W:Apgar_score M:D001034
+5 If still under 7 at five minutes, repeat it every five minutes for up to 20 minutes ~W:Apgar_score
+! Bishop score, Ballard score, Biophysical profile, Glasgow Coma Scale, Nonstress test
+> Taken at 1 and 5 minutes. The change between the two shows how the baby responds to resuscitation; a low first number alone does not predict lasting harm. ~W:Apgar_score
+
+@ Neonatal jaundice
+= Unknown or mixed | Newborn | Either | Days to weeks | Not single-gene
+1 Excess sleepiness and poor feeding may be the only complaints ~W:Neonatal_jaundice
+2 Preterm babies are affected more often than term babies, at about 80% ~W:Neonatal_jaundice
+2 A cephalohematoma or bruising from birth makes it more likely ~W:Neonatal_jaundice N:C99246
+2 Drugs such as sulfonamides destroy red cells in G6PD deficiency and so provoke it ~W:Neonatal_jaundice
+4 Spreads from the face and neck to the trunk, then to the lower extremities in severe cases ~W:Jaundice
+4 Onset in the first 24 hours, or lasting beyond two weeks, points to an underlying disease ~W:Neonatal_jaundice
+4 The feet are usually involved only above about 15 mg/dL ~W:Neonatal_jaundice
+4 Fetal hemoglobin is broken down faster than the immature liver can conjugate the pigment ~W:Neonatal_jaundice
+5 If blue light does not clear it, think of biliary atresia ~W:Neonatal_jaundice
+5 A light meter held against the skin can estimate its severity without a blood draw ~W:Neonatal_jaundice W:Bilirubin
+! Neonatal sepsis, Kernicterus, Congenital hypothyroidism, Neonatal polycythemia, Hydrops fetalis
+> Yellow in the first 24 hours is never assumed to be physiologic: look for hemolysis. Beyond two weeks, look for causes such as biliary atresia. ~W:Neonatal_jaundice N:C99246
++ A 10-hour-old term boy has a yellow face and chest.
++ Temperature is 36.9 C (98.4 F) and pulse is 148/min.
++ Total bilirubin is 11 mg/dL, nearly all of it unconjugated.
++ Mother and baby are both group O, Rh-positive, and his direct Coombs test is negative.
++ Color this deep on his first day is not normal; blue lights are started while the cause is sought.
++ A 3-day-old girl born at 34 weeks is sleepy and slow to feed.
++ She has a firm swelling over the right parietal bone that stops at the suture lines.
++ She is afebrile, and hematocrit and white cell count are normal.
++ Her sclerae are yellow, and so is her skin from the forehead down to the thighs.
++ Total bilirubin is 14 mg/dL and conjugated bilirubin is 0.4 mg/dL; blue lights are switched on.
+
+@ Hemolytic disease of the newborn
+= Autoimmune | Newborn | Either | Days to weeks | Not single-gene
+1 A pale baby with a large liver and spleen ~W:Hemolytic_disease_of_the_newborn
+2 Yellow skin deepens within 24 hours of birth ~W:Hemolytic_disease_of_the_newborn
+2 Reticulocytes rise as the marrow replaces lost red cells ~W:Hemolytic_disease_of_the_newborn
+2 Severe anemia can end in high-output heart failure and a swollen fetus ~W:Hemolytic_disease_of_the_newborn
+2 Bilirubin is no problem during pregnancy, as the maternal circulation compensates; it climbs once delivered ~W:Rh_disease
+3 A type II hypersensitivity reaction against red cells ~O:microbiology/19-1-hypersensitivities
+4 Direct Coombs test on the baby's red cells is positive ~W:Hemolytic_disease_of_the_newborn
+4 Exchange transfusion takes out antibody-coated red cells along with bilirubin ~W:Neonatal_red_cell_transfusion
+4 Antibodies to the Kell antigen cause a severe form that also holds back red cell production ~W:Hemolytic_disease_of_the_newborn_(anti-Kell)
+5 Maternal IgG crosses the placenta and attacks red cell antigens inherited from the father ~N:C101304
+5 In the Rh form a first pregnancy is usually spared, as the mother's early antibody is IgM ~W:Rh_disease
+5 Anti-D immune globulin given in pregnancy and after delivery prevents the classic form ~W:Rh_disease
+! Hereditary spherocytosis, Glucose-6-phosphate dehydrogenase deficiency, Physiologic jaundice of the newborn, Fetal parvovirus B19 infection, Hemoglobin Bart disease
+> IgM made after the first exposure stays with the mother. IgG from a later pregnancy crosses the placenta. Giving anti-D stops her from being sensitized. ~W:Rh_disease
++ A 6-hour-old boy is pale and is already turning yellow.
++ Pulse is 176/min, and his liver and spleen are both enlarged.
++ Hemoglobin is 8.9 g/dL, with many nucleated red cells on the smear.
++ His mother had no prenatal care; her older child was healthy at birth.
++ She is Rh-negative, he is Rh-positive, and his direct Coombs test is positive.
++ A fetus at 27 weeks is followed because the mother has a rising antibody titer.
++ She is group A, Rh-positive, and had several transfusions after a car crash years ago.
++ Ultrasound shows a thin rim of ascites and a large fetal liver.
++ Cord blood hematocrit is 18%, with fewer reticulocytes than expected.
++ The antibody in the mother's serum is directed against Kell on the fetal red cells.
+
+@ Kernicterus
+= Metabolic | Newborn | Either | Days to weeks | Not single-gene
+1 Lethargy and decreased feeding come early ~W:Kernicterus
+2 High-pitched cry with opisthotonus ~W:Kernicterus
+2 The Moro reflex may be absent or weak ~W:Kernicterus
+2 Sepsis favors it by impairing the blood-brain barrier ~M:D007647
+3 Hearing is lost because auditory nuclei in the brainstem are injured ~W:Kernicterus
+4 Athetosis, deafness and impaired vertical gaze occur together ~M:D007647
+4 Sulfonamides and aspirin raise the risk by pushing a pigment off albumin ~W:Kernicterus
+4 Exchange transfusion can head it off in severe cases, but does not undo the chronic stage ~W:Kernicterus
+5 Yellow staining of the basal ganglia, brainstem and cerebellum ~M:D007647
+5 Unconjugated heme breakdown pigment passes an immature blood-brain barrier and poisons neurons ~M:D007647 W:Kernicterus
+5 Before phototherapy, it killed children with Crigler-Najjar syndrome type I ~W:Crigler–Najjar_syndrome
+! Hypoxic-ischemic encephalopathy, Neonatal meningitis, Congenital hypothyroidism, Phenylketonuria, Krabbe disease
+> Only unconjugated bilirubin enters the brain. Drugs that take its place on albumin, such as sulfonamides, free more of it to cross. ~W:Kernicterus M:D007647
++ A 5-day-old boy has lethargy, hypotonia and decreased feeding.
++ He was born at home and has looked yellow since his first day.
++ He has a high-pitched cry, and by evening he lies in opisthotonus.
++ Temperature is 37.4 C (99.3 F), glucose is 74 mg/dL and spinal fluid shows no cells or bacteria.
++ Total bilirubin is 34 mg/dL, almost all unconjugated.
++ A 3-year-old girl has athetosis, spasticity and severe motor disability.
++ She turns to faces but not to voices; tests show auditory neuropathy.
++ Upward gaze is impaired when she follows a toy.
++ As a neonate she had severe jaundice and no light therapy.
++ MRI shows lesions in the basal ganglia, worst in the globus pallidus on both sides.
+
+@ Physiologic jaundice of the newborn
+= Developmental | Newborn | Either | Days to weeks | Not single-gene
+1 The baby has yellow skin and sclerae but feeds and behaves well ~W:Neonatal_jaundice M:D007567
+2 The rise is in unconjugated bilirubin ~W:Neonatal_jaundice
+2 Appearing in the first twenty four hours after birth speaks against it ~N:C99246
+2 The gut has few bacteria yet, so more bilirubin is reabsorbed ~W:Neonatal_jaundice W:Jaundice
+3 Red cells made before birth last only about 80 to 90 days, which adds to the pigment load ~W:Neonatal_jaundice
+3 It coincides with the switch from fetal to adult hemoglobin ~W:Neonatal_jaundice W:Jaundice
+4 In term babies it stays below about 12 mg/dL and is over in roughly 10 days ~W:Neonatal_jaundice
+4 Most babies have some of it in the first week of life ~W:Neonatal_jaundice
+5 Glucuronosyltransferase, held down before birth, needs time after birth to reach full activity ~W:Neonatal_jaundice
+5 The most common cause of a yellow infant, with no disease behind it ~W:Jaundice W:Neonatal_jaundice
+! ABO hemolytic disease of the newborn, Breast milk jaundice, Biliary atresia, Crigler-Najjar syndrome, Congenital hypothyroidism
+> Before birth, bilirubin must stay unconjugated to cross the placenta, so the conjugating enzyme is held down. After birth it takes days to catch up. ~W:Neonatal_jaundice
++ A 3-day-old term girl has a yellow face at her first check.
++ She feeds every two hours, has several wet diapers a day and has lost 4% of her birth weight.
++ Temperature is 36.8 C (98.2 F), and liver and spleen are not enlarged.
++ Bilirubin is 8.5 mg/dL, all unconjugated; hemoglobin is normal and the Coombs test is negative.
++ A week later her color is normal without any treatment.
++ A 60-hour-old boy of 38 weeks looks slightly yellow.
++ He is alert, and mother and baby are both group O, Rh-positive.
++ He takes formula well and passes yellow stools.
++ Reticulocyte count and smear are normal; bilirubin is 7 mg/dL, with 0.3 mg/dL conjugated.
++ The doctor explains that his liver enzyme for conjugation has not yet matured.
+
+@ Breast milk jaundice
+= Metabolic | Newborn | Either | Days to weeks | Not single-gene
+1 The baby is otherwise healthy ~N:C98846
+2 The rise is in unconjugated bilirubin ~W:Jaundice
+2 More bilirubin than usual is taken back up from the gut ~W:Neonatal_jaundice W:Jaundice
+2 Weight gain is good, yet the yellow color persists ~W:Breastfeeding
+3 Seen late in the newborn period, in up to a third of healthy nursed infants ~W:Neonatal_jaundice
+4 Bilirubin peaks between about days 6 and 14 ~W:Neonatal_jaundice
+4 Sets in within 2 weeks of birth and can take 4 to 13 weeks to fade ~W:Jaundice
+5 Beta-glucuronidase swallowed with feeds splits conjugated bilirubin so that it is reabsorbed ~W:Jaundice W:Beta-glucuronidase
+5 Fatty acids freed by a lipase in the feed are thought to inhibit hepatic glucuronyl transferase ~W:Neonatal_jaundice
+! Breastfeeding jaundice, Physiologic jaundice of the newborn, ABO hemolytic disease of the newborn, Biliary atresia, Crigler-Najjar syndrome
+> Breast milk jaundice is about what is in the milk: late, long and with good weight gain. Breastfeeding jaundice is about too little milk: early and with weight loss. ~W:Neonatal_jaundice W:Breastfeeding W:Jaundice
++ A 2-week-old girl is still yellow at her routine visit.
++ She nurses eagerly and is well above her birth weight.
++ Her stools are yellow and her urine is pale.
++ Bilirubin is 12 mg/dL with 0.4 mg/dL conjugated; hemoglobin, smear and thyroid tests are normal.
++ The level drifts down over the next two months while she goes on nursing.
++ A 12-day-old boy is brought in because his eyes are yellow.
++ He is alert, exclusively nursed and gaining about 30 g a day.
++ Mother and baby are both group A, Rh-positive, and his liver is not enlarged.
++ Bilirubin, 7 mg/dL on day 4, is now 14 mg/dL and entirely unconjugated.
++ The likely reason is an enzyme in his feeds that frees bilirubin in the gut.
+
+@ Breastfeeding jaundice
+= Metabolic | Newborn | Either | Days to weeks | Not single-gene
+1 Appears in the first week of life ~W:Neonatal_jaundice N:C114561
+2 More bilirubin than usual returns from the gut to the liver ~W:Neonatal_jaundice
+3 Low calorie intake, more than low fluid volume, seems to drive it ~W:Breastfeeding
+3 Late preterm babies and those with low muscle tone are at risk because they suck weakly ~W:Breastfeeding
+4 Dry mucous membranes, scant urine and constant hunger are clues to its cause ~W:Breastfeeding
+4 Often comes with dehydration and excessive weight loss ~W:Breastfeeding
+4 A poor latch is often what needs correcting ~W:Breastfeeding
+5 Bowel movements are too few to carry bilirubin out because too little milk is taken in ~W:Neonatal_jaundice
+5 Frequent nursing sessions of sufficient duration correct most cases ~W:Neonatal_jaundice
+! Breast milk jaundice, Physiologic jaundice of the newborn, ABO hemolytic disease of the newborn, Biliary atresia, Crigler-Najjar syndrome
+> Too little milk means too few stools, and bilirubin left in the gut is reabsorbed. The answer is more nursing, not less. ~W:Neonatal_jaundice
++ A 4-day-old girl has turned yellow down to her belly.
++ She was born at 36 weeks and falls asleep after a few sucks.
++ She has lost 13% of her birth weight; her mouth is dry and sodium is 149 mEq/L.
++ Bilirubin is 15 mg/dL, all unconjugated, and her Coombs test is negative.
++ She has had one wet diaper and no stool since yesterday.
++ A 5-day-old boy of a first-time mother cries with hunger soon after every feed.
++ The mother has cracked nipples and offers the breast five times a day.
++ His eyes and chest are yellow, and he still passes dark meconium.
++ Hemoglobin and blood smear are normal; bilirubin is 13 mg/dL.
++ With a better latch and ten to twelve feeds a day, he stools often and the color fades.
+
+@ ABO hemolytic disease of the newborn
+= Autoimmune | Newborn | Either | Days to weeks | Not single-gene
+1 It usually comes to light as jaundice in the first week of life ~W:Hemolytic_disease_of_the_newborn_(ABO)
+2 Generally mild, and transfusion is rarely needed ~W:Hemolytic_disease_of_the_newborn_(ABO)
+2 Spherocytes can appear on the blood smear ~W:Spherocytosis
+3 Direct Coombs test on cord blood is often only weakly positive ~W:Hemolytic_disease_of_the_newborn_(ABO)
+4 The report of the routine prenatal antibody screen leaves out the maternal antibody behind it ~W:Hemolytic_disease_of_the_newborn_(ABO)
+4 A mother's antibodies cause it, yet it does not get worse with each further pregnancy ~W:Hemolytic_disease_of_the_newborn_(ABO)
+4 The target antigen is still sparse on fetal red cells, which softens the attack ~W:Hemolytic_disease_of_the_newborn_(ABO)
+5 About half of cases occur in a firstborn, since the mother needs no earlier pregnancy to be primed ~W:Hemolytic_disease_of_the_newborn_(ABO)
+5 The mother is nearly always blood group O ~W:Hemolytic_disease_of_the_newborn_(ABO)
+5 Maternal IgG anti-A or anti-B crosses the placenta ~W:Hemolytic_disease_of_the_newborn_(ABO) N:C106273
+! Rh disease, Anti-Kell alloimmunization, Hereditary spherocytosis, Glucose-6-phosphate dehydrogenase deficiency, Physiologic jaundice of the newborn
+> A group O mother can harm her first group A or B baby because her antibodies do not need an earlier pregnancy. Rh disease usually waits for the second. ~W:Hemolytic_disease_of_the_newborn_(ABO) W:Rh_disease
++ A firstborn 20-hour-old girl has a yellow face and chest.
++ She feeds well; pulse is 140/min and the spleen is not felt.
++ Hemoglobin is 13.8 g/dL, reticulocytes are raised and bilirubin is 10 mg/dL.
++ Her direct Coombs test is weakly positive, and the mother's prenatal antibody screen was negative.
++ The mother is O-positive and the baby is A-positive.
++ A 2-day-old boy needs blue lights for a bilirubin of 15 mg/dL.
++ His older brother had the same trouble, no worse and no better.
++ His father has no anemia, and the boy's G6PD activity is normal.
++ The smear shows spherocytes, and mother and baby are both Rh-positive.
++ Cord blood is group B, and anti-B IgG from his group O mother is found on his red cells.
+
+@ Hydrops fetalis
+= Unknown or mixed | Newborn | Either | Days to weeks | Not single-gene
+1 Found and followed with prenatal ultrasound ~W:Hydrops_fetalis
+2 The placenta is often thickened ~H:ORPHA:1041
+2 In identical twins sharing a placenta, the recipient twin is the one at risk ~W:Hydrops_fetalis
+3 An overworked liver makes too little albumin, so oncotic pressure falls ~W:Hydrops_fetalis
+4 In effect it is heart failure before birth, often set off by severe anemia ~W:Hydrops_fetalis
+4 The mother can become swollen and hypertensive in step with her fetus ~W:Hydrops_fetalis
+4 Red cells transfused in the womb can rescue some affected fetuses ~W:Hydrops_fetalis
+5 Fluid gathers in two or more compartments, such as pleura, pericardium, belly and skin ~M:D015160 N:C84767
+5 Parvovirus B19 causes it by damaging red cell precursors in the bone marrow ~W:Parvovirus_B19 W:Hydrops_fetalis
+5 Loss of all four alpha-globin genes leads to it, with gamma-chain tetramers in the blood ~W:Hydrops_fetalis W:Fetal_hemoglobin
+! Polyhydramnios, Cystic hygroma, Gastroschisis, Potter sequence, Fetal growth restriction
+> Severe fetal anemia, whether from Rh antibodies, parvovirus B19 or hemoglobin Bart, drives the heart into failure and fluid leaks everywhere. ~W:Hydrops_fetalis W:Parvovirus_B19
++ A fetus at 22 weeks is scanned because the mother feels fewer movements.
++ She is a kindergarten teacher and had a rash and sore joints a month ago.
++ Her blood group is A-positive and her antibody screen is negative.
++ Hemoglobin in cord blood is 4 g/dL with almost no reticulocytes, and parvovirus DNA is found.
++ Ultrasound shows ascites, pleural effusions and thick, swollen scalp skin.
++ A boy born at 29 weeks has severe anemia and generalized edema.
++ His parents come from Southeast Asia, and both have mild microcytic anemia with normal iron.
++ The placenta is thick, and the mother developed hypertension and edema shortly before the birth.
++ Coombs test is negative, and electrophoresis shows mostly tetramers of gamma chains.
++ He has ascites with pleural and pericardial effusions.
+
+@ Phototherapy
+1 Treatment can be given safely at home in many cases ~W:Neonatal_jaundice
+2 More severe cases may require exchange transfusion instead ~W:Neonatal_jaundice W:Kernicterus
+3 A narrow ultraviolet band of it calms psoriasis and helps repigment vitiligo ~W:Light_therapy W:Vitiligo
+4 A bright white form eases depression that returns every winter ~M:D016574 N:C174524
+4 The baby's eyes are covered, or a glowing blanket is placed under the clothes ~W:Neonatal_jaundice
+4 Children with Crigler-Najjar syndrome type I may need it for 12 hours a day ~W:Crigler–Najjar_syndrome
+5 Changes the shape of bilirubin into isomers that dissolve in water ~W:Bilirubin W:Neonatal_jaundice
+5 Lets unconjugated bilirubin leave in bile without glucuronidation ~W:Bilirubin
+5 Works best at 460 to 490 nm, where bilirubin absorbs most ~W:Light_therapy
+5 Lumirubin, less toxic than its parent pigment, forms during it ~W:Lumirubin
+! Exchange transfusion, Phenobarbital, Intravenous immunoglobulin, Rho(D) immune globulin, Kangaroo mother care
+> Blue light breaks the internal hydrogen bonds of bilirubin by isomerizing it. The product dissolves in water and leaves in bile and urine without conjugation. ~W:Bilirubin W:Lumirubin
+
+@ Congenital toxoplasmosis
+= Infection | Newborn | Either | Months to years | Not single-gene
+1 Fever, rash and a large liver and spleen can be present at birth ~M:D014125
+2 A mother who was immune before pregnancy rarely passes it on ~W:Toxoplasmic_chorioretinitis W:Toxoplasmosis
+2 Seizures, deafness and psychomotor delay reflect injury to the fetal nervous system ~M:D014125
+3 The head may be enlarged by hydrocephalus ~W:Toxoplasmosis M:D014125
+4 Retina and choroid are inflamed in about three quarters of cases, usually in both eyes ~W:Toxoplasmic_chorioretinitis
+4 Spiramycin given to a newly infected mother lowers the chance of spread to the fetus ~O:microbiology/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems
+5 The infecting organism is a protozoan ~M:D014125
+5 Chorioretinitis, hydrocephalus and calcifications in the brain form its classic trio ~W:Toxoplasmosis W:Chorioretinitis
+5 The mother was exposed through undercooked meat or cat feces ~W:Toxoplasmic_chorioretinitis W:Blueberry_muffin_baby
+5 Treated with pyrimethamine plus sulfadiazine ~O:microbiology/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems
+! Congenital cytomegalovirus infection, Congenital rubella syndrome, Congenital syphilis, Neonatal herpes, Congenital Zika syndrome
+> Hydrocephalus, chorioretinitis and brain calcifications suggest toxoplasmosis; the danger is a mother's first infection during pregnancy. ~W:Toxoplasmosis
++ A 3-day-old boy has a seizure.
++ His head circumference is above the 97th percentile, and the fontanelle is full.
++ Head CT shows large ventricles and calcium specks scattered through the brain.
++ His mother had swollen neck glands in the second trimester and likes rare lamb.
++ Both retinas have yellow-white inflamed patches, one of them over the macula.
++ A 16-year-old girl notices blurred vision in one eye.
++ She has had no fever, and her HIV test is negative.
++ The retina shows a hazy white focus beside an old pigmented scar, and the other eye is scarred too.
++ A childhood scan had shown a few calcified spots in her brain.
++ Her mother cleaned a kitten's litter box every day while pregnant with her.
+
+@ Congenital cytomegalovirus infection
+= Infection | Newborn | Either | Months to years | Not single-gene
+1 Low birth weight and jaundice are common in sick babies ~W:Neonatal_infection W:Congenital_cytomegalovirus_infection
+2 Most infected newborns look well at birth ~W:Neonatal_infection
+2 Small head, seizures and a petechial rash in severe cases ~W:Congenital_cytomegalovirus_infection
+2 Hearing may worsen over years in a child who passed for healthy ~W:Congenital_cytomegalovirus_infection
+3 The mother may recall an illness like mononucleosis during pregnancy ~W:Congenital_cytomegalovirus_infection
+4 Mothers often pick it up from the saliva or diapers of a toddler in day care ~W:Congenital_cytomegalovirus_infection
+4 The most common infection acquired in the womb ~W:Congenital_cytomegalovirus_infection W:Neonatal_infection
+5 The most common nongenetic cause of sensorineural deafness in children ~W:Congenital_cytomegalovirus_infection
+5 Periventricular calcification with microcephaly ~W:Cytomegalic_inclusion_body_disease
+5 Infected cells hold an intranuclear inclusion that looks like an owl's eye ~W:Cytomegalic_inclusion_body_disease
+5 Valganciclovir or ganciclovir is the antiviral of choice ~W:Blueberry_muffin_baby
+! Congenital toxoplasmosis, Congenital rubella syndrome, Congenital syphilis, Neonatal herpes, Congenital Zika syndrome
+> Small head and calcium around the ventricles: cytomegalovirus. Large head and calcium with chorioretinitis: toxoplasmosis. ~W:Cytomegalic_inclusion_body_disease W:Toxoplasmosis
++ A newborn girl is small for her gestational age and covered in petechiae.
++ Her head circumference is below the 3rd percentile, and her liver is enlarged.
++ Platelets are 48,000/mm3 and conjugated bilirubin is 4 mg/dL.
++ Eyes show no cataract, and the heart is normal on echocardiography.
++ Brain ultrasound shows calcium along the walls of the ventricles, and viral DNA is found in her urine.
++ A 4-year-old boy no longer answers when he is called from another room.
++ He passed his newborn hearing test and has never had an ear infection.
++ No one in the family is deaf, and gene tests for hearing loss are negative.
++ While pregnant with him, his mother looked after toddlers and had weeks of fever and fatigue with a negative heterophile test.
++ His stored newborn blood spot contains DNA of a herpesvirus known for owl's eye inclusions.
+
+@ Congenital rubella syndrome
+= Infection | Newborn | Either | Months to years | Not single-gene
+1 Low birth weight, small head and intellectual disability are possible ~W:Congenital_rubella_syndrome
+2 Dark skin bumps mark blood cells being formed in the dermis ~W:Congenital_rubella_syndrome W:Blueberry_muffin_baby
+2 There is no antiviral drug for the baby ~W:Congenital_rubella_syndrome
+3 Diabetes mellitus can follow later in childhood ~W:Congenital_rubella_syndrome H:ORPHA:290
+4 About 90% of babies are harmed by infection in the first 11 weeks, and few in the last trimester ~W:Congenital_rubella_syndrome
+4 Pulmonary artery stenosis is one of its typical heart lesions ~W:Congenital_rubella_syndrome N:C34992
+4 The culprit is an enveloped single-stranded RNA virus that halts cell development ~W:Rubella
+5 The infection most often behind cataracts present at birth ~W:Childhood_cataract
+5 Classic trio of deafness, cataract and patent ductus arteriosus ~W:Congenital_rubella_syndrome
+5 A nonimmune woman should get the MMR vaccine after delivery, not during pregnancy ~W:Rubella
+! Congenital cytomegalovirus infection, Congenital toxoplasmosis, Congenital syphilis, Neonatal herpes, Fetal alcohol syndrome
+> Eyes, ears and heart: cataract, deafness and patent ductus arteriosus. The earlier in pregnancy the infection, the higher the risk. ~W:Congenital_rubella_syndrome
++ A newborn boy weighs 2,100 g at term and has bluish-purple bumps on his trunk.
++ He was born abroad, and his mother has never been vaccinated.
++ She had a mild rash and sore joints in the eighth week of pregnancy.
++ The red reflex is missing in both eyes.
++ A continuous machine-like murmur is heard below the left clavicle.
++ A 7-month-old girl does not startle or turn to loud sounds.
++ Her parents have noticed that both pupils look white.
++ A CT scan of her brain shows no calcifications, and her nose, teeth and bones are normal.
++ A systolic murmur is heard over both lung fields and the back, from narrow branch pulmonary arteries.
++ Her IgG against the German measles virus has stayed high since birth, though she has had no vaccine.
+
+@ Congenital syphilis
+= Infection | Newborn | Either | Months to years | Not single-gene
+1 Many infected babies show nothing at birth and fall ill later ~W:Congenital_syphilis
+2 Rash, fever and a large liver and spleen ~W:Congenital_syphilis
+2 It can cause stillbirth, or swelling of the whole fetus ~W:Congenital_syphilis
+2 The placenta may be large and pale ~W:Congenital_syphilis
+4 Osteochondritis with pseudoparalysis: the infant keeps a painful limb still ~W:Congenital_syphilis D:0050488
+4 Fissures around the mouth heal as straight scars ~W:Congenital_syphilis D:0050488
+4 A saddle nose and a high-arched palate develop if it goes untreated ~W:Congenital_syphilis
+5 Bloody, highly infectious nasal discharge known as snuffles ~W:Congenital_syphilis
+5 Shins curve forward like a saber in late disease ~W:Congenital_syphilis W:Blueberry_muffin_baby
+5 Notched incisors, interstitial keratitis and deafness make up its late triad ~W:Congenital_syphilis
+5 Penicillin given to the mother early in her illness prevents it ~W:Congenital_syphilis
+! Congenital rubella syndrome, Congenital cytomegalovirus infection, Congenital toxoplasmosis, Neonatal herpes, Perinatal HIV infection
+> Early signs: snuffles, rash and painful bones. Late signs, after age 2: Hutchinson teeth, saber shins, keratitis and deafness. ~W:Congenital_syphilis D:10039
++ A 5-week-old girl has had a stuffy, blood-streaked nose for two weeks.
++ She cries when her left arm is moved and otherwise keeps it still.
++ Her liver and spleen are enlarged, and the skin of her palms and soles is peeling.
++ X-rays show new bone along the shafts of several long bones.
++ Her mother had no prenatal care, and her RPR is positive at 1:64.
++ An 8-year-old boy has painful red eyes and avoids light.
++ Both corneas are hazy, with fine vessels growing into them.
++ He hears poorly, and the bridge of his nose is flat.
++ His shins are bowed forward.
++ His upper central incisors are peg-shaped, widely spaced and notched.
+
+@ Neonatal herpes
+= Infection | Newborn | Either | Days to weeks | Not single-gene
+1 Unstable temperature, lethargy and poor feeding ~W:Neonatal_herpes_simplex
+2 Seizures and a bulging fontanelle when the brain is involved ~W:Neonatal_herpes_simplex
+2 About 85% of affected babies are infected on the way through the birth canal ~W:Neonatal_herpes_simplex
+2 The mother often has no symptoms and does not know she is infected ~W:Neonatal_herpes_simplex W:Neonatal_infection
+3 The disseminated form affects internal organs, particularly the liver ~W:Neonatal_herpes_simplex
+4 A mother's first genital infection in the third trimester is far riskier for the baby than a recurrence ~W:Neonatal_herpes_simplex
+4 Cesarean delivery is advised if the mother has active genital sores in labor ~W:Neonatal_herpes_simplex
+5 Clusters of blisters on a red base, on the skin or near the eyes and mouth ~W:Neonatal_infection
+5 Sores tend to break out where a scalp electrode or forceps injured the skin ~W:Neonatal_herpes_simplex
+5 Acyclovir is the treatment ~O:microbiology/23-4-viral-infections-of-the-reproductive-system W:Neonatal_herpes_simplex
+! Congenital cytomegalovirus infection, Neonatal sepsis, Congenital syphilis, Congenital toxoplasmosis, Erythema toxicum neonatorum
+> Three patterns: skin, eye and mouth; brain; and widespread with liver failure. Up to 40% have no blisters, so a septic-looking newborn may still have it. ~W:Neonatal_herpes_simplex W:Neonatal_infection
++ A 9-day-old girl has sores on her scalp.
++ She was born vaginally, with a scalp electrode in place during a long labor.
++ She is afebrile, feeds well, and liver enzymes are normal.
++ Her mother has no history of genital sores.
++ At the electrode site are grouped blisters on a red base, and PCR finds a double-stranded DNA virus.
++ A 12-day-old boy stops feeding and has jerking of his right arm.
++ Temperature is 35.6 C (96.1 F), and the fontanelle bulges.
++ Spinal fluid shows lymphocytes, red cells and high protein; Gram stain and cultures are negative.
++ His skin is clear, but his mother had her first painful genital blisters in the last month of pregnancy.
++ MRI shows damage in the temporal lobes, and he improves only after acyclovir is added.
+
+@ Neonatal sepsis
+= Infection | Newborn | Either | Sudden | Not single-gene
+1 Trouble breathing and a temperature that is too high or too low ~W:Neonatal_sepsis W:Neonatal_infection
+1 Reduced sucking and reduced movements ~W:Neonatal_sepsis
+2 Vomiting, a swollen belly and jaundice may occur ~W:Neonatal_sepsis
+2 Preterm birth and early rupture of the membranes raise the risk ~W:Neonatal_infection W:Neonatal_sepsis
+3 A heart rate above 160 can precede other signs by up to a day ~W:Neonatal_sepsis
+4 More than 20% band cells on the differential white count supports it ~W:Neonatal_sepsis
+4 Late cases are often tied to intravascular catheters and other invasive care ~W:Neonatal_infection
+4 Early cases stem from organisms in the mother's genital tract and mostly show within 24 hours ~M:D000071074 W:Neonatal_sepsis
+5 Group B streptococcus and Escherichia coli are leading causes ~W:Neonatal_infection W:Neonatal_sepsis
+5 Usual empiric regimen is ampicillin with gentamicin; ampicillin is there for Listeria monocytogenes ~W:Neonatal_sepsis
+5 Antibiotics during labor for mothers carrying Streptococcus agalactiae have made it less common ~W:Neonatal_sepsis W:Group_B_streptococcal_infection
+! Neonatal respiratory distress syndrome, Transient tachypnea of the newborn, Neonatal hypoglycemia, Neonatal opioid withdrawal syndrome, Kernicterus
+> Signs are vague and collapse comes late, so treat on suspicion. Ceftriaxone is avoided in newborns because of the risk of kernicterus. ~W:Neonatal_sepsis
++ An 11-hour-old boy born at 35 weeks is grunting and will not suck.
++ His mother's membranes had been ruptured for 26 hours, and she had a fever in labor.
++ Temperature is 35.8 C (96.4 F), pulse is 184/min and glucose is 38 mg/dL.
++ He remains ill after his glucose is corrected; a third of his neutrophils are band forms.
++ Blood culture grows gram-positive cocci in chains that are beta-hemolytic.
++ A 19-day-old girl born at 27 weeks has new pauses in her breathing.
++ She had been breathing room air and gaining weight in the intensive care unit.
++ Her pulse drops to 78/min during the spells, and her belly is mildly swollen.
++ She is fed through a central venous catheter placed two weeks ago.
++ Two blood cultures grow coagulase-negative staphylococci.
+
+@ Ophthalmia neonatorum
+= Infection | Newborn | Either | Days to weeks | Not single-gene
+1 By definition it begins in the first month of life ~W:Neonatal_conjunctivitis
+2 The eyelids are swollen and the eyes are red and tender ~W:Neonatal_conjunctivitis
+2 Left untreated, it can cause blindness ~W:Neonatal_conjunctivitis
+3 The baby usually picks it up in the birth canal ~M:D009878 W:Neonatal_conjunctivitis
+4 The cornea can ulcerate and perforate ~W:Neonatal_conjunctivitis O:microbiology/21-2-bacterial-infections-of-the-skin-and-eyes
+4 A chemical form starts right after delivery and settles in 2 to 4 days ~W:Neonatal_conjunctivitis
+4 Pneumonitis may follow weeks later when Chlamydia is the cause ~W:Neonatal_conjunctivitis
+5 Heavy pus from both eyes in the first five days points to Neisseria gonorrhoeae ~W:Neonatal_conjunctivitis
+5 Erythromycin ointment put in within an hour of birth helps prevent it ~W:Neonatal_conjunctivitis O:microbiology/21-2-bacterial-infections-of-the-skin-and-eyes
+5 Silver nitrate drops, once routine for preventing it, could irritate the eye and cause it ~W:Neonatal_conjunctivitis M:D012835
+! Congenital glaucoma, Retinopathy of prematurity, Congenital cataract, Retinoblastoma, Interstitial keratitis
+> Time it: chemical on day 1, gonococcal by day 5 with thick pus, chlamydial from about day 5 to 14 with thinner discharge. ~W:Neonatal_conjunctivitis
++ A 3-day-old girl cannot open her eyes.
++ She was born at home and had no eye ointment.
++ Both lids are tense and swollen, and the conjunctivae bulge around the corneas.
++ Thick yellow pus runs out when the lids are parted.
++ Gram stain shows gram-negative diplococci inside neutrophils.
++ A 10-day-old boy has a sticky left eye, and now the right one too.
++ The discharge was watery at first and is now mucous with some pus.
++ Red reflexes are normal, and the corneas are clear and of normal size.
++ Gram stain shows neutrophils but no bacteria.
++ Conjunctival scrapings test positive for Chlamydia trachomatis; five weeks later he has a cough.
+
+@ TORCH infections
+1 Fever, lethargy and difficulty feeding ~W:TORCH_syndrome N:C98609
+2 Large liver and spleen with petechiae, anemia and jaundice ~W:TORCH_syndrome
+2 The mother may have had only a mild flu-like illness, or no symptoms at all ~W:Vertically_transmitted_infection
+2 Purple skin nodules can appear where blood cells form in the dermis ~W:Blueberry_muffin_baby
+3 Chorioretinitis and microcephaly are among the signs ~N:C98609
+4 Specific IgM in the baby's blood confirms the diagnosis ~W:TORCH_syndrome W:Vertically_transmitted_infection
+4 IgG that persists beyond 6 to 9 months is the baby's own, not the mother's ~W:TORCH_syndrome
+4 Treatment is mainly supportive, though medication exists for herpes and cytomegalovirus ~W:TORCH_syndrome
+5 Zika virus is a recent addition to the list ~W:TORCH_syndrome
+5 The letter for "other" covers syphilis, parvovirus B19 and varicella-zoster ~N:C98609 W:TORCH_syndrome
+5 The group includes Toxoplasma gondii, rubella, cytomegalovirus and herpes simplex virus ~N:C98609 D:0080835
+! Fetal alcohol syndrome, Hemolytic disease of the newborn, Neonatal sepsis, Ophthalmia neonatorum, Chorioamnionitis
+> They share jaundice, large liver and spleen, petechiae and chorioretinitis. Look for the detail that names one, such as cataracts for rubella. ~W:TORCH_syndrome W:Congenital_rubella_syndrome

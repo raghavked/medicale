@@ -1,0 +1,33 @@
+Keloid {keloids, keloid scar} | dx | path | H | multi.injury | W:Scar
+Hypertrophic scar {} | dx | path | H | multi.injury | W:Scar
+Granulation tissue {} | body | histo path | H | multi.injury | -
+Myofibroblast {myofibroblasts} | body | histo path | H | multi.injury | -
+Primary intention {healing by primary intention, healing by first intention, first intention, primary closure, primary union} | idea | path | L | multi.injury | W:Wound_healing O:anatomy-and-physiology-2e/4-6-tissue-injury-and-aging
+Secondary intention {healing by secondary intention, healing by second intention, second intention, secondary union} | idea | path | H | multi.injury | W:Wound_healing O:anatomy-and-physiology-2e/4-6-tissue-injury-and-aging
+Wound contraction {} | idea | path | L | multi.injury | W:Wound_healing W:Wound_contracture O:anatomy-and-physiology-2e/4-6-tissue-injury-and-aging
+Wound dehiscence {dehiscence, wound disruption} | dx | path | L | - | -
+Pressure ulcer {bedsore, decubitus ulcer, pressure sore, pressure injury, decubitus} | dx | path | H | dev.old | -
+First-degree burn {superficial burn, epidermal burn, first degree burn} | dx | path | L | - | W:Burn
+Second-degree burn {partial-thickness burn, partial thickness burn, second degree burn} | dx | path | H | - | W:Burn
+Third-degree burn {full-thickness burn, full thickness burn, third degree burn} | dx | path | H | - | W:Burn
+Rule of nines {wallace rule of nines} | idea | path | L | - | W:Burn
+Eschar {burn eschar} | sign | path | L | skin.infect | -
+Electrical burn {electric burn, electrical injury} | dx | path | L | multi.injury | M:D002058 M:D004556 W:Burn
+Frostbite {} | dx | path | H | multi.injury | -
+Chilblains {perniosis, pernio, chilblain} | dx | path | L | - | -
+Erythema ab igne {hot water bottle rash, toasted skin syndrome} | dx | path | L | - | -
+Sunburn {} | dx | path | H | - | -
+Ultraviolet B {uvb, uv-b, ultraviolet b rays, uvb light} | idea | path biochem | H | skin.tumor multi.cancer | N:C27987 W:Pyrimidine_dimer W:Photoaging
+Pyrimidine dimer {thymine dimer, thymine dimers, pyrimidine dimers} | mol | biochem gen | H | multi.cell | -
+Photoaging {actinic elastosis, solar elastosis, dermatoheliosis, photoageing} | dx | path histo | H | dev.old | -
+Xeroderma pigmentosum {xp} | dx | gen biochem | H | multi.genetic skin.tumor multi.cell | -
+Phototoxicity {phototoxic reaction, phototoxic dermatitis, photosensitivity, drug-induced photosensitivity} | dx | pharm path | H | multi.pharm | -
+Morbilliform drug eruption {exanthematous drug eruption, maculopapular drug eruption, morbilliform eruption, morbilliform rash} | dx | pharm immuno | H | multi.pharm | M:D003875 W:Morbilliform W:Drug_eruption
+Fixed drug eruption {fixed drug reaction} | dx | pharm immuno | H | multi.pharm | -
+Acute generalized exanthematous pustulosis {agep, pustular drug eruption} | dx | pharm immuno | L | multi.pharm | -
+Vancomycin infusion reaction {red man syndrome, vancomycin flushing syndrome, red neck syndrome} | dx | pharm immuno | H | multi.antimicrobial multi.pharm | W:Vancomycin N:C112202
+Palmar-plantar erythrodysesthesia {acral erythema, chemotherapy-induced acral erythema, ppe} | dx | pharm | L | multi.chemo | W:Chemotherapy-induced_acral_erythema
+Radiation dermatitis {radiodermatitis} | dx | path | L | multi.injury | N:C3349 M:D011855
+Congenital dermal melanocytosis {mongolian spot, slate gray nevus, dermal melanocytosis, slate grey nevus} | dx | path | H | ob.newborn dev.child skin.tumor | W:Mongolian_spot
+Cauliflower ear {auricular hematoma, perichondrial hematoma, wrestler's ear} | dx | path anat | L | neuro.ear | -
+Argyria {} | dx | path | L | multi.toxin | -

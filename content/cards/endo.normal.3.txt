@@ -1,0 +1,305 @@
+@ Cholesterol side-chain cleavage enzyme
+1 A heme enzyme of the cytochrome P450 superfamily ~M:D002786 W:Cholesterol_side-chain_cleavage_enzyme
+1 ACTH raises its expression in the zona fasciculata ~W:Cholesterol_side-chain_cleavage_enzyme
+2 It sits on the inner mitochondrial membrane and faces the matrix ~W:Cholesterol_side-chain_cleavage_enzyme
+2 Very active in the adrenal cortex, corpus luteum, theca cells and Leydig cells ~W:Cholesterol_side-chain_cleavage_enzyme
+2 Adrenodoxin shuttles electrons to it ~W:Cholesterol_side-chain_cleavage_enzyme
+2 Aminoglutethimide, ketoconazole and mitotane block it ~W:Cholesterol_side-chain_cleavage_enzyme
+4 Its output depends on how fast StAR brings substrate to the inner mitochondrial membrane ~W:Cholesterol_side-chain_cleavage_enzyme
+4 Its mutations explain a minority of cases of the lipoid form of congenital adrenal hyperplasia ~W:Cholesterol_side-chain_cleavage_enzyme
+5 Pregnenolone is its product ~M:D002786 W:Cholesterol_side-chain_cleavage_enzyme
+5 It splits the bond between carbons 20 and 22 of a C27 sterol ~M:D002786
+! 21-Hydroxylase, 11-Beta-hydroxylase, 17-Alpha-hydroxylase, Aromatase, 3-Beta-hydroxysteroid dehydrogenase, 5-Alpha-reductase
+> Every steroid hormone starts here: cholesterol becomes pregnenolone inside the mitochondrion, and StAR controls how much cholesterol gets in. ~W:Cholesterol_side-chain_cleavage_enzyme
+
+@ 11-Beta-hydroxysteroid dehydrogenase type 2
+1 Its inherited deficiency is autosomal recessive ~N:C131083 W:Apparent_mineralocorticoid_excess_syndrome
+2 It is unidirectional and depends on NAD ~M:D043209
+2 Kidney, colon, sweat glands and placenta contain most of it ~M:D043209
+2 A child who lacks it has hypertension, hypokalemia, low renin and low aldosterone ~N:C123231 H:OMIM:218030
+2 Spironolactone treats the hypertension that follows its loss ~W:Apparent_mineralocorticoid_excess_syndrome
+3 In placenta and testis it spares cells from the growth-inhibiting effect of cortisol ~W:11β-Hydroxysteroid_dehydrogenase
+4 Heavy licorice use blocks it, so blood pressure rises and potassium falls ~W:Apparent_mineralocorticoid_excess_syndrome W:11β-Hydroxysteroid_dehydrogenase
+4 Its deficiency raises the ratio of free cortisol to free cortisone in urine ~W:Apparent_mineralocorticoid_excess_syndrome
+5 It turns cortisol into cortisone in the aldosterone-sensitive cells of the kidney ~M:D043209 W:Apparent_mineralocorticoid_excess_syndrome
+5 Without it, cortisol itself switches on the mineralocorticoid receptor ~N:C131083 M:D043204
+! 11-Beta-hydroxylase, 21-Hydroxylase, Aldosterone synthase, 17-Alpha-hydroxylase, 5-Alpha-reductase, Aromatase
+> Cortisol fits the mineralocorticoid receptor as well as aldosterone does. This enzyme keeps it out by making cortisone; licorice removes the guard. ~W:11β-Hydroxysteroid_dehydrogenase
+
+@ Dehydroepiandrosterone
+1 The testis and ovary make small amounts of it ~M:D003687
+1 A C19 steroid whose synthesis starts from cholesterol ~M:D003687 W:Dehydroepiandrosterone_sulfate
+2 Peripheral tissues can turn it into testosterone and estradiol ~M:D003687
+2 Its level peaks near age 20 and then declines through life ~W:Dehydroepiandrosterone
+2 A weak androgen behind early pubic and axillary hair, body odor and mild acne ~W:Dehydroepiandrosterone
+4 In the brain it enhances NMDA receptors and dampens GABA-A receptors ~W:Dehydroepiandrosterone
+4 The fetal adrenal supplies its sulfated form, which the placenta takes up to make estriol ~W:Estriol
+5 The zona reticularis sulfates most of it before secretion ~M:D003687 W:Dehydroepiandrosterone_sulfate
+5 Its sulfate comes almost only from the adrenal, so it is measured in women with hirsutism ~W:Dehydroepiandrosterone_sulfate
+! Androstenedione, Testosterone, Cortisol, Estradiol, Aldosterone, Dihydrotestosterone
+> The sulfate form comes 95 to 100% from the adrenal cortex in women, so a high level points to the adrenal rather than the ovary. ~W:Dehydroepiandrosterone_sulfate
+
+@ 17-Hydroxyprogesterone
+1 A weak progestin that comes mostly from the adrenal glands ~W:17α-Hydroxyprogesterone
+2 The corpus luteum adds to the adrenal supply ~W:17α-Hydroxyprogesterone
+2 It climbs in the third trimester, mainly from the fetal adrenal ~W:17α-Hydroxyprogesterone
+2 An intermediate in the synthesis of both cortisol and the gonadal steroids ~M:D019326 W:17α-Hydroxyprogesterone
+2 It builds up when 11-beta-hydroxylase is defective ~W:17α-Hydroxyprogesterone
+4 CYP17A1 makes it in one step from the main hormone of the corpus luteum ~W:17α-Hydroxyprogesterone
+4 Pregnanetriol in the urine is its breakdown product ~M:D011279
+5 21-Hydroxylase converts it to 11-deoxycortisol ~W:21-Hydroxylase
+5 A high level on the newborn screening card suggests congenital adrenal hyperplasia ~W:Newborn_screening W:Congenital_adrenal_hyperplasia
+5 A morning level early in the menstrual cycle screens for late-onset 21-hydroxylase deficiency ~W:Late_onset_congenital_adrenal_hyperplasia
+! Pregnenolone, 11-Deoxycortisol, 11-Deoxycorticosterone, Androstenedione, Cortisol, Aldosterone
+> It is the substrate just before the block in 21-hydroxylase deficiency, so it piles up and serves as the newborn screening marker. ~W:21-Hydroxylase W:Newborn_screening
+
+@ Pro-opiomelanocortin
+1 It is also found in the skin and other peripheral tissues ~M:D011333
+2 Prohormone convertases cut it into several active peptides ~M:D011333
+2 The anterior pituitary and the hypothalamus are its main sites of synthesis ~M:D011333
+3 Basophils of the anterior pituitary that respond to CRH produce it ~W:Corticotropic_cell
+4 Cortisol slows its cleavage into ACTH and beta-endorphin ~W:Hypothalamic–pituitary–adrenal_axis
+4 In the arcuate nucleus, the neurons that make it oppose those that make AgRP ~O:introduction-behavioral-neuroscience/16-4-neural-control-of-feeding-behavior
+4 Beta-lipotropin, which promotes lipolysis, is its C-terminal fragment ~M:D008083
+5 A child without it has obesity, red hair and adrenal insufficiency ~H:ORPHA:71526
+5 ACTH and beta-endorphin are both cut from this one precursor ~M:D011333
+5 Overproduction of it in primary adrenal failure darkens skin creases and old scars ~W:Addison's_disease
+! Proinsulin, Proenkephalin, Prolactin, Corticotropin-releasing hormone, Proglucagon, Growth hormone
+> One precursor gives ACTH and MSH, so the high ACTH of Addison disease comes with dark skin. ~W:Addison's_disease W:Adrenal_insufficiency
+
+@ C-peptide
+1 Immature secretory granules are where it is cut free ~W:Beta_cell
+2 It is very low in type 1 diabetes ~W:Type_2_diabetes W:Type_1_diabetes
+2 It is normal or high in type 2 diabetes ~W:Type_2_diabetes
+2 It stays high during hypoglycemia caused by an insulinoma or a sulfonylurea ~W:C-peptide W:Hypoglycemia
+3 A chain of 31 amino acids that beta cells release when calcium triggers exocytosis ~W:Beta_cell W:C-peptide
+4 Its half-life is about 30 minutes, almost 8 times that of insulin ~M:D002096
+4 The liver metabolizes much of the secreted insulin but spares this fragment ~W:C-peptide
+5 Low together with a high insulin level, it exposes secret insulin injections ~W:Hypoglycemia
+5 It links the A chain to the B chain in proinsulin ~W:C-peptide M:D002096
+5 It shows how much insulin a patient still makes even while insulin is being injected ~W:C-peptide
+! Insulin, Amylin, Glucagon, Hemoglobin A1c, Somatostatin, Glucagon-like peptide 1
+> Beta cells release it mole for mole with insulin; injected insulin contains none. Hypoglycemia with high insulin and low C-peptide means injected insulin. ~M:D002096 W:Hypoglycemia
+
+@ GLUT4
+1 A member of solute carrier family 2 that lets glucose in by facilitated transport ~N:C89053
+2 It takes excess glucose out of the blood after a meal ~W:Glucose_uptake
+3 Endurance training raises its total amount in muscle ~W:AMP-activated_protein_kinase
+3 Mice without it are insulin resistant ~W:Nicotinamide_N-methyltransferase
+4 During fasting most of it waits in vesicles in the cytoplasm ~W:Glucose_uptake M:D051275
+4 Akt acts through SNARE proteins to fuse its vesicles with the plasma membrane ~W:Insulin_receptor
+5 Mature muscle cells and adipocytes rely on this glucose transporter ~M:D051275
+5 Insulin raises the number of these glucose carriers on the cell surface ~W:Glucose_uptake M:D051275
+5 Exercise brings this glucose transporter to the muscle surface even though insulin is low ~W:Exercise_physiology
+! GLUT1, GLUT2, GLUT3, GLUT5, SGLT1, SGLT2
+> Muscle and fat keep this transporter in vesicles. Insulin, through PI3K and Akt, moves it to the surface; exercise can do so when insulin is low. ~W:Insulin_receptor W:Exercise_physiology
+
+@ Insulin receptor
+1 The cell can take it in by endocytosis together with its bound ligand ~W:Insulin_receptor
+2 Its ligand docks on the alpha chains outside the cell ~W:Insulin_receptor
+2 Resting T cells show almost none of it; activated ones make more ~W:Insulin_receptor
+2 Grb2 and SOS connect it to Ras ~W:Insulin_receptor
+3 Binding makes its paired subunits phosphorylate each other on tyrosine ~W:Insulin_receptor
+4 Its signal turns off glycogen synthase kinase 3, so glycogen synthase stays active ~W:Insulin_receptor
+4 Blocking antibodies to it cause acanthosis nigricans with high androgens in some women ~W:HAIR-AN_syndrome
+5 It acts through IRS-1, PI3K and Akt to bring GLUT4 to the cell surface ~W:Insulin_receptor
+5 Homozygous loss causes Donohue syndrome: thick lips, low-set ears and severe growth failure ~W:Insulin_receptor N:C84676
+5 Rabson-Mendenhall syndrome, with abnormal teeth and a large pineal gland, comes from its mutation ~W:Insulin_receptor
+! Glucagon receptor, Growth hormone receptor, Leptin receptor, TSH receptor, Beta-2 adrenergic receptor, Glucocorticoid receptor
+> It is a tyrosine kinase, not a G protein-coupled receptor: the PI3K-Akt arm moves glucose and builds glycogen, the Ras arm drives gene transcription. ~W:Insulin_receptor
+
+@ ATP-sensitive potassium channel
+2 Heart, pancreatic islets and the collecting ducts of the kidney all have it ~M:D054086
+2 It lets positive charge leave the cell down a concentration gradient ~W:Beta_cell
+3 It is normally open at rest and helps hold the beta cell near -70 mV ~W:Beta_cell
+3 Minoxidil sulfate opens it ~M:D054086
+4 Activating mutations of its Kir6.2 subunit cause diabetes in the first months of life ~W:Permanent_neonatal_diabetes
+4 Inactivating mutations cause hyperinsulinism with low blood sugar in infants ~N:C131842 W:Congenital_hyperinsulinism
+5 Kir6 subunits form its pore and the sulfonylurea receptor regulates it ~M:D054086
+5 Glucose metabolism closes it, which depolarizes the beta cell and lets calcium in ~W:Beta_cell W:Insulin
+5 Glyburide shuts it, and insulin is released ~M:D054086 W:Beta_cell
+5 Diazoxide opens it and holds back insulin in insulinoma ~W:Diazoxide
+! Voltage-gated calcium channel, hERG channel, Epithelial sodium channel, Ryanodine receptor, CFTR channel, SGLT2
+> Closed means insulin out: glucose and sulfonylureas shut it, the beta cell depolarizes and calcium enters. Diazoxide does the reverse. ~W:Beta_cell W:Diazoxide
+
+@ Calcium-sensing receptor
+1 A G protein-coupled receptor of class C ~W:Calcium-sensing_receptor
+2 It works through phospholipase C and lowers cAMP ~W:Calcium-sensing_receptor
+2 Parathyroid gland, renal tubules and brain express most of it ~W:Calcium-sensing_receptor
+3 In the kidney its activation cuts the reabsorption of sodium and water ~W:Calcium-sensing_receptor
+4 Type 5 Bartter syndrome comes from mutations that activate it ~W:Calcium-sensing_receptor
+4 Severe neonatal hyperparathyroidism is linked to its mutations ~N:C201831
+5 Cinacalcet binds it at an allosteric site and lowers PTH ~W:Calcium-sensing_receptor W:Cinacalcet
+5 When stimulated, it stops exocytosis of PTH ~W:Calcium-sensing_receptor
+5 Loss of one copy causes familial hypocalciuric hypercalcemia, usually without symptoms ~W:Calcium-sensing_receptor D:0060700
+! PTH receptor 1, Vitamin D receptor, Vasopressin V2 receptor, Mineralocorticoid receptor, RANK, FGF receptor 1
+> Its loss makes the parathyroid and kidney blind to calcium: blood calcium is high, urine calcium is low and PTH is not suppressed. ~N:C123262 W:Hypercalcaemia
+
+@ 1-Alpha-hydroxylase
+1 A mitochondrial cytochrome P450 enzyme ~M:D015090
+2 Keratinocytes, immune cells and osteoblasts contain some of it ~W:25-Hydroxyvitamin_D_1-alpha-hydroxylase
+2 Proximal tubule cells hold most of its activity ~W:Calcitriol
+3 Prolactin raises its product, which helps supply calcium for milk ~W:Calcitriol
+4 Its loss in kidney disease lowers calcium absorption from the gut and raises PTH ~W:Chronic_kidney_disease-mineral_and_bone_disorder W:Calcitriol
+5 PTH stimulates this kidney enzyme to raise absorption of calcium ~W:Parathyroid_hormone W:Cholecalciferol
+5 FGF23 and high phosphate slow it, so less active vitamin D is made ~W:Calcitriol
+5 Macrophages express it in sarcoidosis, and blood calcium rises ~W:Calcitriol
+5 It converts calcidiol into calcitriol ~W:25-Hydroxyvitamin_D_1-alpha-hydroxylase M:D015090
+5 Its recessive defect gives rickets with normal calcidiol and low calcitriol ~N:C131073
+! 25-Hydroxylase, 24-Hydroxylase, 21-Hydroxylase, 11-Beta-hydroxylase, Cholesterol 7-alpha-hydroxylase, 7-Dehydrocholesterol reductase
+> The kidney step is the regulated one: PTH speeds it up, FGF23 and phosphate slow it down. In sarcoidosis macrophages make extra calcitriol outside the kidney. ~W:Calcitriol W:Cholecalciferol
+
+@ Leptin
+1 A 16-kDa peptide hormone ~M:D020738 N:C46081
+2 The hypothalamus is its main target ~W:Leptin
+3 Poor sleep lowers its level in the blood ~W:Leptin
+2 The placenta produces it, and its level rises during pregnancy and falls after childbirth ~W:Leptin
+3 With kisspeptin it helps set the start of puberty ~W:Leptin
+4 Most people with obesity have a high level of it, yet hunger persists ~W:Leptin
+4 Its receptor signals through JAK and STAT and is found in the hypothalamus ~W:Leptin
+5 Fat cell hormone that says you are full ~O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions O:biology-2e/37-5-endocrine-glands
+5 Its blood level rises in direct proportion to body fat ~O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions
+5 Infants born without it eat without limit and become extremely obese ~W:Leptin H:OMIM:614962
+! Ghrelin, Adiponectin, Neuropeptide Y, Cholecystokinin, Orexin, Peptide YY
+> Common obesity is a state of resistance to this hormone, not a lack of it. True deficiency is rare and starts in infancy. ~W:Leptin
+
+@ Parathyroid hormone-related protein
+2 It speeds bone resorption and saves calcium in the distal tubule ~W:Parathyroid_hormone-related_protein
+2 It blocks phosphate transport in the proximal tubule ~W:Parathyroid_hormone-related_protein
+2 Normally it exerts its actions locally and does not circulate in appreciable amounts ~M:D044162
+2 It may help move calcium across the placenta and into breast milk ~W:Parathyroid_hormone-related_protein
+4 The bone over a tooth is not resorbed without it, so the tooth stays in ~W:Parathyroid_hormone-related_protein
+4 In the growth plate it keeps young chondrocytes dividing, in a loop with Indian hedgehog ~W:Parathyroid_hormone-related_protein
+4 Mammary bud cells turn back into skin cells when it is missing ~W:Parathyroid_hormone-related_protein
+5 Squamous cell carcinoma of the lung releases it and blood calcium climbs ~W:Parathyroid_hormone-related_protein W:Adenocarcinoma_of_the_lung
+5 It causes most humoral hypercalcemia of malignancy ~W:Parathyroid_hormone-related_protein M:D044162
+! Calcitonin, Calcitriol, FGF23, Erythropoietin, Osteoprotegerin, Interleukin 6
+> High calcium with low PTH and high PTHrP suggests a cancer. It acts on the same receptor as PTH but raises calcitriol poorly. ~W:Hypercalcaemia W:Parathyroid_hormone-related_protein
+
+@ Negative feedback
+2 It works through a sensor, a control center and an effector ~O:anatomy-and-physiology-2e/1-5-homeostasis
+2 Most hormones are kept in a narrow range this way ~O:biology-2e/37-4-regulation-of-hormone-production
+3 Sweat glands and dilated skin vessels return body temperature to about 37°C by this principle ~O:anatomy-and-physiology-2e/1-5-homeostasis
+3 Insulin release stops once blood glucose has come down ~O:anatomy-and-physiology-2e/1-5-homeostasis
+4 A low dose of dexamethasone cuts cortisol in a healthy person because of it ~W:Dexamethasone_suppression_test
+4 TSH climbs in primary hypothyroidism because this brake is lost ~W:Hypothyroidism O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+4 Metyrapone blocks cortisol synthesis, removes this brake and makes ACTH rise ~N:C47619
+4 Inhibin from Sertoli cells holds down FSH in this way ~W:Follicle-stimulating_hormone O:biology-2e/43-4-hormonal-control-of-human-reproduction
+5 It reverses any drift from the set point ~O:anatomy-and-physiology-2e/1-5-homeostasis
+5 Rising T3 and T4 inhibit the pituitary and the hypothalamus ~O:biology-2e/37-4-regulation-of-hormone-production
+! Positive feedback, Permissive effect, Synergistic effect, Antagonistic effect, Up-regulation of receptors
+> Lose the end product and the trophic hormone climbs: a failing thyroid raises TSH, and a failing adrenal cortex raises ACTH. ~W:Hypothyroidism W:Adrenal_insufficiency
+
+@ Positive feedback
+1 A sensory neuron and a hormone can both take part in it ~W:Ferguson_reflex
+2 Few examples of it exist in animal bodies ~O:biology-2e/33-3-homeostasis
+2 When not properly regulated it leads to instability ~O:pharmacology/4-4-negative-feedback-loop
+3 Normal only when there is a definite end point ~O:anatomy-and-physiology-2e/1-5-homeostasis
+4 Platelets in a clot recruit and activate still more platelets ~O:pharmacology/4-4-negative-feedback-loop
+4 Sucking releases oxytocin, milk flows and the infant sucks on ~O:pharmacology/4-4-negative-feedback-loop
+4 Voltage-gated sodium channels open more of their kind at the axon hillock ~W:Axon_hillock
+5 It pushes a value further and further from the set point ~O:anatomy-and-physiology-2e/1-5-homeostasis
+5 High estradiol from the dominant follicle triggers the LH surge ~O:anatomy-and-physiology-2e/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system W:Luteinizing_hormone
+5 Stretch of the cervix releases oxytocin, and stronger contractions stretch it more ~W:Ferguson_reflex O:pharmacology/4-4-negative-feedback-loop
+! Negative feedback, Permissive effect, Synergistic effect, Antagonistic effect, Down-regulation of receptors
+> Positive feedback is normal only when there is a definite end point: childbirth ends the loop of cervical stretch, oxytocin and contraction. ~O:anatomy-and-physiology-2e/1-5-homeostasis
+
+@ Hypothalamic-pituitary-adrenal axis
+1 It influences digestion, immunity, mood and energy storage ~W:Hypothalamic–pituitary–adrenal_axis
+2 Its end hormone turns off the two levels above ~W:Hypothalamic–pituitary–adrenal_axis
+2 The paraventricular nucleus is where it starts ~W:Hypothalamic–pituitary–adrenal_axis
+2 It can be overactive in people with anxiety ~O:introduction-behavioral-neuroscience/12-4-clinical-implications-of-stress
+4 Several cytokines switch it on, and interleukin-1 is the strongest ~W:Hypothalamic–pituitary–adrenal_axis
+4 Vasopressin works with CRH to drive it ~W:Hypothalamic–pituitary–adrenal_axis
+4 Cortisol from it reaches a peak 30 to 45 minutes after wakening and a trough in the middle of the night ~W:Hypothalamic–pituitary–adrenal_axis
+5 Metyrapone lowers cortisol to test whether this system can respond with ACTH ~W:Metyrapone
+5 Long treatment with prednisone suppresses it, so surgery or illness may need stress doses ~W:Prednisone
+5 CRH, then ACTH, then cortisol are its three signals ~W:Hypothalamic–pituitary–adrenal_axis
+! Hypothalamic-pituitary-thyroid axis, Hypothalamic-pituitary-gonadal axis, Renin-angiotensin-aldosterone system, Growth hormone-IGF-1 axis, Sympathetic nervous system
+> High-dose steroids for more than a week begin to switch it off, and the adrenal cortex then cannot answer stress. ~W:Adrenal_insufficiency
+
+@ Permissive effect
+2 One of the ways two hormones interact at a target cell ~W:Endocrine_gland O:anatomy-and-physiology-2e/17-2-hormones
+2 Lack of iodine can disturb the reproductive system through it ~O:anatomy-and-physiology-2e/17-2-hormones
+3 Leptin has this kind of role in female puberty ~W:Puberty
+4 Prolactin builds the breast for milk only on a background of estrogen and progesterone ~O:anatomy-and-physiology-2e/17-3-the-pituitary-gland-and-hypothalamus
+4 Androgens must be present for prostate hyperplasia to occur but need not cause it directly ~W:Benign_prostatic_hyperplasia
+4 Norepinephrine constricts vessels less well when cortisol is missing ~W:Adrenal_insufficiency
+4 Estrogen makes the endometrium form receptors for progesterone ~W:Follicular_phase
+5 Thyroid hormone makes tissues more sensitive to epinephrine ~W:Thyroid_hormones
+5 Cortisol does this for glucagon, which then keeps blood glucose up ~W:Metyrapone
+5 One hormone cannot act fully unless another is also present ~W:Endocrine_gland O:anatomy-and-physiology-2e/17-2-hormones
+! Antagonistic effect, Negative feedback, Positive feedback, Down-regulation of receptors, Competitive inhibition
+> Synergy means two hormones with the same action add up to more. Here one hormone has to be present before the other can act fully. ~W:Endocrine_gland O:anatomy-and-physiology-2e/17-2-hormones
+
+@ Inferior parathyroid gland
+2 It develops from pharyngeal endoderm ~N:C34311 W:Development_of_the_endocrine_system
+2 Its chief cells raise blood calcium ~O:anatomy-and-physiology-2e/17-5-the-parathyroid-glands
+2 It usually lies against the back of the thyroid, inside its capsule ~N:C12765 W:Thyroid
+2 Branches of the thyroid arteries usually supply it ~W:Parathyroid_artery
+2 DiGeorge syndrome can leave it missing, and the newborn convulses from low calcium ~M:D004062 W:DiGeorge_syndrome
+2 The glossopharyngeal nerve supplies the derivatives of its pouch ~W:Pharyngeal_pouch_(embryology)
+4 A cyst that contains PTH most often sits here ~N:C4384
+4 In the embryo it moves down to the lower pole of the thyroid lobe ~W:Development_of_the_endocrine_system
+5 The dorsal wing of the third pharyngeal pouch forms it ~W:Pharyngeal_pouch_(embryology)
+5 The thymus grows from the same pharyngeal pouch ~N:C34311 W:Face_and_neck_development_of_the_human_embryo
+5 It starts one pouch above its sister gland but ends up below it ~W:Development_of_the_endocrine_system W:Pharyngeal_pouch_(embryology)
+! Superior parathyroid gland, Thyroid gland, Ultimobranchial body, Palatine tonsil, Submandibular gland
+> Third pouch, lower gland; fourth pouch, upper gland. The two pairs swap their order as they migrate to the poles of the thyroid. ~W:Pharyngeal_pouch_(embryology) W:Development_of_the_endocrine_system
+
+@ Melatonin
+1 An amine whose synthesis starts from tryptophan ~W:Melatonin N:C2267
+2 It scavenges free radicals ~W:Melatonin M:D008550
+2 Its production decreases with age ~W:Melatonin
+2 It acts on Gi-coupled receptors ~W:Melatonin
+2 After a flight across time zones it needs days to readjust, hence jet lag ~O:anatomy-and-physiology-2e/17-7-the-pineal-gland
+4 Children have more of it than adults, and it may hold back gonadotropins ~O:anatomy-and-physiology-2e/17-7-the-pineal-gland
+4 A path from the retina through the superior cervical ganglion controls its release ~W:Pineal_gland
+5 Ramelteon is an agonist at its receptors and treats insomnia with slow sleep onset ~W:Ramelteon
+5 Serotonin becomes this hormone after acetylation and methylation ~W:Melatonin
+5 Darkness raises its secretion and light shuts it off ~M:D008550 O:anatomy-and-physiology-2e/17-7-the-pineal-gland
+5 The pineal gland produces it ~M:D008550 W:Pineal_gland
+! Serotonin, Dopamine, Cortisol, Histamine, Orexin, Adenosine
+> Light on the retina reaches the suprachiasmatic nucleus, which silences the pineal gland. Darkness lifts the block and drowsiness follows. ~O:anatomy-and-physiology-2e/17-7-the-pineal-gland
+
+@ 25-Hydroxyvitamin D
+1 A binding protein carries it in the blood ~W:Calcifediol W:Cholecalciferol
+2 CYP24A1 breaks it down ~N:C107440
+2 Low activity of CYP2R1 in obesity affects its level ~W:Calcifediol
+4 Its half-life is measured in weeks, that of its product in hours ~W:Calcitriol
+2 Sun exposure and diet set its level, because the step that makes it is barely regulated ~W:Cholecalciferol
+4 A high level in hypercalcemia suggests too many supplements, not a granuloma ~W:Hypercalcaemia
+2 It stays normal when rickets is due to a missing kidney enzyme ~N:C131073
+5 Its blood level is the best measure of what the body has stored from sun and diet ~M:D002112 W:Vitamin_D_deficiency
+5 The liver makes this inactive form ~W:Vitamin_D_deficiency M:D002112
+5 The kidney turns it into calcitriol in a single step ~W:Calcifediol
+! Calcitriol, Cholecalciferol, Ergocalciferol, 7-Dehydrocholesterol, Parathyroid hormone, Calcitonin
+> Measure this form, not calcitriol, to judge stores: PTH controls the kidney step, so calcitriol can mislead. ~W:Vitamin_D_deficiency M:D002112
+
+@ Metanephrine
+2 It has no physiologic activity of its own ~M:D008676 N:C107556
+2 Tricyclic antidepressants can give a falsely high result ~W:Pheochromocytoma
+2 Fasting and no nicotine or caffeine are advised before the blood is drawn ~W:Pheochromocytoma
+2 S-adenosyl methionine supplies its extra methyl group ~W:Catechol-O-methyltransferase
+2 A 24-hour urine collection is the alternative to a blood test for it ~W:Pheochromocytoma
+4 It is checked before thyroid surgery for medullary carcinoma, to avoid a hypertensive crisis ~W:Medullary_thyroid_cancer
+5 Its free plasma level is the best test for pheochromocytoma ~W:Metanephrines W:Pheochromocytoma
+5 COMT makes it from epinephrine in one step ~N:C107556 W:Catechol-O-methyltransferase
+5 Monoamine oxidase then leads it toward vanillylmandelic acid ~W:Monoamine_oxidase
+! Vanillylmandelic acid, Homovanillic acid, 5-Hydroxyindoleacetic acid, Chromogranin A, Dopamine, Aldosterone
+> COMT turns epinephrine into metanephrine and norepinephrine into normetanephrine. High free plasma levels point to pheochromocytoma. ~W:Catechol-O-methyltransferase W:Pheochromocytoma
+
+@ Glucokinase
+1 It spends one ATP for each molecule of substrate ~W:Glucokinase
+2 Its product feeds both glycolysis and glycogen synthesis ~W:Glucokinase
+2 Loss of both gene copies causes diabetes in the newborn ~W:MODY_2 D:0060639
+2 The hepatocyte and the pancreatic islet are its main homes ~W:Glucokinase
+4 Insulin induces it in the liver through SREBP-1c ~W:Glucokinase
+4 It moves between nucleus and cytoplasm in liver cells ~W:Hexokinase
+4 Gain-of-function mutations cause hyperinsulinemic hypoglycemia ~W:Hyperinsulinemic_hypoglycemia D:0070216
+5 It phosphorylates glucose with low affinity, so it speeds up only after a meal ~W:Glucokinase O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+5 Unlike its relatives, it is not inhibited by glucose 6-phosphate ~W:Isozyme
+5 Glucose sensor of the beta cell ~W:MODY_2 W:Hexokinase
+5 Loss of one gene copy gives mild fasting hyperglycemia, often found by chance ~W:MODY_2
+! Hexokinase I, Phosphofructokinase-1, Pyruvate kinase, Glucose-6-phosphatase, Glycogen synthase, Fructokinase
+> High Km and no product inhibition let the liver store glucose after a meal, while hexokinase feeds other tissues even when glucose is low. ~W:Isozyme O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism

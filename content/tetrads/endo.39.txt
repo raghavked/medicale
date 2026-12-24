@@ -1,0 +1,55 @@
+@t39_endo_01 | pharm | endo.drugs | H
+Rapid- or short-acting insulin: Lispro | Aspart | Glulisine | Regular
+Intermediate- or long-acting insulin: Glargine | Detemir | Degludec | NPH
+Closes the beta cell's K-ATP channel: Glyburide | Glipizide | Repaglinide | Nateglinide
+Raises blood glucose: Diazoxide | Glucagon | Prednisone | Hydrochlorothiazide
+> Diazoxide acts on the same beta cell potassium channel as glyburide but holds it open, so insulin release falls and glucose climbs. Glulisine works at meals; glargine covers the hours between them.
+~ W:Insulin_lispro W:Insulin_aspart W:Insulin_glulisine W:Regular_insulin W:Insulin_glargine W:Insulin_detemir W:Insulin_degludec W:NPH_insulin W:Glibenclamide W:Glipizide W:Repaglinide W:Nateglinide W:Diazoxide W:Glucagon W:Prednisone W:Hydrochlorothiazide O:pharmacology/28-2-insulin-and-non-insulin-injectable-diabetes-drugs
+
+@t39_endo_02 | pharm | endo.drugs | H
+Classic warning for metformin: Lactic acidosis | Vitamin B12 deficiency | Metallic taste | Risk with iodinated contrast
+Classic warning for SGLT2 inhibitors: Ketoacidosis at normal glucose | Genital yeast from glucosuria | Fournier gangrene | Volume depletion
+Classic warning for thioamides: Agranulocytosis | Fulminant liver failure | ANCA vasculitis | Scalp skin defect in a newborn
+Harm of long-term glucocorticoids: High neutrophil count | Oral thrush | Cataracts | Wide purple stretch marks
+> Steroids raise the neutrophil count while thioamides can wipe it out. Metformin's acid is lactate; with SGLT2 inhibitors it is ketones, and a near-normal glucose can hide it.
+~ W:Metformin W:Polycystic_ovary_syndrome W:Diabetes_medication W:SGLT2_inhibitor W:Canagliflozin W:Dapagliflozin W:Antithyroid_agent W:Thiamazole W:Propylthiouracil W:Benzylthiouracil W:Aplasia_cutis_congenita W:Granulocyte_transfusion W:Leukocytosis W:Prednisone W:Stretch_marks W:Cushing's_syndrome
+
+@t39_endo_03 | pharm | endo.drugs | H
+Reason to give octreotide: Carcinoid flushing | Varices bleeding right now | Diarrhea from a VIPoma | Acromegaly
+Reason to give desmopressin: Central diabetes insipidus | Bedwetting | Mild hemophilia A | Type 1 von Willebrand disease
+Reason to give propranolol: Preventing a variceal bleed | Essential tremor | Tachycardia of hyperthyroidism | Preventing migraine
+Reason to give a glucocorticoid: Adrenal crisis | 21-hydroxylase deficiency | Lungs of a preterm fetus | Swelling around a brain tumor
+> Octreotide is for varices that are bleeding now; propranolol lowers the chance of a bleed. Desmopressin helps bleeding a different way, by releasing stored von Willebrand factor and factor VIII.
+~ W:Octreotide W:Desmopressin W:Propranolol W:Dexamethasone W:Betamethasone W:Hydrocortisone W:Adrenal_crisis W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency W:Antenatal_steroid W:Von_Willebrand_disease
+
+@t39_endo_04 | pharm | endo.drugs | H
+Blocks an adrenal enzyme that makes cortisol: Metyrapone | Etomidate | Osilodrostat | Mitotane
+Blocks a steroid hormone's receptor: Mifepristone | Eplerenone | Finerenone | Bicalutamide
+Turns on the glucocorticoid receptor: Dexamethasone | Betamethasone | Triamcinolone | Methylprednisolone
+Blocks aromatase or 5-alpha-reductase: Anastrozole | Letrozole | Finasteride | Dutasteride
+> Metyrapone cuts cortisol output, but mifepristone only blocks its receptor, so serum cortisol rises even as the drug works. Finerenone blocks the aldosterone receptor; finasteride blocks an enzyme.
+~ W:Metyrapone W:Etomidate W:Osilodrostat W:Mitotane W:Mifepristone M:D015735 M:D000077545 W:Mineralocorticoid_receptor W:Bicalutamide W:Dexamethasone W:Betamethasone W:Triamcinolone W:Methylprednisolone W:Anastrozole W:Letrozole W:Finasteride W:Dutasteride
+
+@t39_endo_05 | pharm | endo.drugs | L
+GnRH receptor agonist: Leuprolide | Goserelin | Nafarelin | Triptorelin
+GnRH receptor antagonist: Cetrorelix | Ganirelix | Degarelix | Elagolix
+Mimics GHRH, growth hormone or IGF-1: Somatropin | Mecasermin | Tesamorelin | Sermorelin
+Used to treat acromegaly: Octreotide | Lanreotide | Pegvisomant | Cabergoline
+> Do not trust "-relin" alone: tesamorelin and sermorelin act at the GHRH receptor, not the GnRH receptor. Pegvisomant is a changed growth hormone that blocks the growth hormone receptor.
+~ W:Leuprorelin W:Goserelin W:Nafarelin W:Triptorelin W:Cetrorelix W:Ganirelix W:Degarelix W:Elagolix N:C837 W:Mecasermin W:Tesamorelin W:Sermorelin W:Octreotide W:Lanreotide W:Acromegaly N:C61881 W:Cabergoline
+
+@t39_endo_06 | pharm | endo.drugs | H
+Slows conversion of T4 to T3: Propylthiouracil | Propranolol | Dexamethasone | Amiodarone
+Medicine that contains T4 or T3: Levothyroxine | Liothyronine | Liotrix | Desiccated thyroid
+Anion competing at the thyroid's NIS pump: Perchlorate | Pertechnetate | Thiocyanate | Iodine-131
+Lowers absorption of oral T4: Iron supplements | Calcium carbonate | Cholestyramine | Sucralfate
+> Propylthiouracil and propranolol both slow T4 to T3 conversion, an extra benefit in thyroid storm. Iron, calcium and bile acid resins hold T4 in the gut, so TSH climbs on an unchanged dose.
+~ W:Hashimoto's_thyroiditis W:Thyroid_storm W:Propylthiouracil W:Propranolol W:Levothyroxine W:Liothyronine W:Liotrix W:Desiccated_thyroid_extract W:Sodium/iodide_cotransporter W:Perchlorate W:Pertechnetate N:C47681 W:Iodine-131 O:pharmacology/27-2-thyroid-and-antithyroid-drugs
+
+@t39_endo_07 | pharm | endo.drugs | H
+Peptide drug: Calcitonin | Teriparatide | Etelcalcetide | Abaloparatide
+Vitamin D or a vitamin D analog: Calcitriol | Paricalcitol | Calcipotriene | Ergocalciferol
+Bisphosphonate: Alendronate | Risedronate | Zoledronic acid | Ibandronate
+Holds dietary phosphate in the gut: Calcium acetate | Sevelamer | Lanthanum carbonate | Ferric citrate
+> Etelcalcetide is a peptide that switches on the parathyroid calcium-sensing receptor, like oral cinacalcet, so PTH falls. Teriparatide is a piece of PTH that builds bone when given in daily pulses.
+~ M:D002116 W:Calcitonin W:Teriparatide M:D019379 N:C129712 W:Etelcalcetide W:Abaloparatide W:Calcitriol W:Paricalcitol W:Calcipotriol W:Ergocalciferol W:Alendronic_acid W:Risedronic_acid W:Zoledronic_acid W:Ibandronic_acid N:C47429 M:D000069603 N:C61801 W:Renal_osteodystrophy

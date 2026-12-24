@@ -1,0 +1,297 @@
+@ Protein kinase C
+1 Adds phosphate to serine and threonine residues of other proteins ~W:Protein_kinase_C N:C17017
+2 A hinge joins its regulatory part to its catalytic part ~N:C17017 W:Protein_kinase_C
+2 Helps desensitize receptors and plays a part in learning and memory ~W:Protein_kinase_C
+2 Stays active after the calcium wave that switched it on has passed ~W:Protein_kinase_C
+3 One form in muscle may cause insulin resistance by lowering IRS1-associated PI3K activity ~W:Diglyceride
+4 RACK proteins carry it to the plasma membrane once it is active ~W:Protein_kinase_C
+4 Ingenol mebutate, once approved as a gel for actinic keratosis, switches it on ~W:Protein_kinase_C W:Ingenol_mebutate
+4 The conventional forms need calcium, a phospholipid and a lipid second messenger ~W:Protein_kinase_C
+5 Diacylglycerol left in the membrane after PIP2 is split activates it ~O:biology-2e/9-2-propagation-of-the-signal
+5 Tumor-promoting phorbol esters bind to it and activate it ~M:D011493 W:Protein_kinase_C
+! Protein kinase A, Protein kinase G, Akt, MAP kinase, Phospholipase C
+> PIP2 splits in two: IP3 leaves to release calcium, diacylglycerol stays in the membrane, and protein kinase C answers to both. ~O:biology-2e/9-2-propagation-of-the-signal W:Protein_kinase_C
+
+@ Cyclic GMP
+1 Acts as a second messenger ~N:C534
+2 Relaxes vascular smooth muscle, so vessels widen ~W:Cyclic_guanosine_monophosphate
+2 Phosphodiesterases end its signal ~W:Phosphodiesterase
+2 Activates a serine/threonine kinase that affects smooth muscle and platelets ~W:CGMP-dependent_protein_kinase
+4 Heat-stable toxin of E. coli makes it build up in gut cells, which then lose water ~W:Heat-stable_enterotoxin
+4 Vericiguat raises it by stimulating a heme-containing enzyme in the cytoplasm ~N:C152862
+4 Atrial natriuretic peptide raises it through a receptor that is itself a cyclase ~W:NPR1 W:Cyclic_guanosine_monophosphate
+5 Nitric oxide from nitroglycerin raises it in smooth muscle ~N:C29294
+5 Sildenafil keeps PDE5 from breaking it down ~N:C61940
+5 Light lowers it in rods, so sodium channels close and the cell hyperpolarizes ~W:Cyclic_guanosine_monophosphate W:Rod_cell
+! Cyclic AMP, Inositol trisphosphate, Diacylglycerol, Cytosolic calcium, PIP3
+> Nitrates raise cyclic GMP and sildenafil stops its breakdown; both end in smooth muscle relaxation. ~N:C29294 N:C61940
+
+@ Receptor tyrosine kinase
+1 Protein on the cell surface that many growth factors bind ~O:biology-2e/9-3-response-to-the-signal
+2 A single helix takes it across the membrane ~O:biology-2e/9-1-signaling-molecules-and-cellular-receptors
+2 Two copies pair up when the signal molecule binds ~O:biology-2e/9-1-signaling-molecules-and-cellular-receptors
+2 Adaptor proteins without enzyme activity link it to downstream cascades ~W:Receptor_tyrosine_kinase
+3 VEGF drives new vessel growth through two receptors of this class ~W:Receptor_tyrosine_kinase
+4 Insulin acts through a receptor of this class ~W:Insulin_receptor N:C17072
+4 Imatinib blocks several members, among them KIT and PDGFR-beta ~W:Imatinib
+4 An overactive member, FGFR3, stunts cartilage growth in achondroplasia ~W:Achondroplasia W:Receptor_tyrosine_kinase
+5 RET belongs here: loss gives Hirschsprung disease, gain gives MEN 2 ~W:RET_proto-oncogene
+5 Class of HER2 and the EGF receptor ~O:biology-2e/9-1-signaling-molecules-and-cellular-receptors O:biology-2e/9-2-propagation-of-the-signal
+! G protein-coupled receptor, Ligand-gated ion channel, Cytokine receptor, Nuclear receptor, Guanylyl cyclase receptor
+> Ligand binds, two receptors pair, each phosphorylates the other's tail, and RAS then starts the MAP kinase cascade. ~W:Receptor_tyrosine_kinase O:biology-2e/9-3-response-to-the-signal
+
+@ MAP kinase
+1 Attaches phosphate to serine and threonine in its targets ~N:C16376
+2 Moves into the nucleus after activation and phosphorylates targets there ~N:C16376
+2 Promotes entry into the cell cycle ~N:C16376
+2 Neurofibromin normally holds back the RAS pathway it works in ~W:Neurofibromin_1
+2 Noonan syndrome is a disorder of the RAS signaling pathway it works in ~W:Noonan_syndrome
+4 Must be phosphorylated on both a threonine and a nearby tyrosine to work ~W:Mitogen-activated_protein_kinase
+4 The p38 and JNK members answer to cell stress and inflammatory cytokines ~W:Mitogen-activated_protein_kinase
+4 Boosts translation by phosphorylating MNK1, which then acts on eIF-4E ~O:biology-2e/9-3-response-to-the-signal
+5 MEK is the enzyme that activates it ~W:Extracellular_signal-regulated_kinases W:Zalutumumab
+5 Comes last in the row that starts with RAS, RAF and MEK ~W:Extracellular_signal-regulated_kinases O:biology-2e/9-3-response-to-the-signal
+! Protein kinase A, Protein kinase C, Akt, Janus kinase 2, Cyclin-dependent kinase, RAF kinase
+> RAS, RAF, MEK, ERK: vemurafenib and dabrafenib hit mutant BRAF, trametinib hits MEK, and ERK at the end falls silent. ~W:Targeted_therapy N:C77908 W:Extracellular_signal-regulated_kinases
+
+@ PI3 kinase
+1 Enzyme that growth factor receptors can switch on ~W:Phosphoinositide_3-kinase W:Protein_kinase_B
+2 Its inhibition may reduce tumor cell growth, motility and survival ~N:C82380
+2 Its signal helps insulin act in the cell ~W:Insulin_receptor
+3 Its lipid product holds a protein with a PH domain at the membrane ~W:Protein_kinase_B
+4 IRS-1, once activated by the insulin receptor, binds and activates it ~W:Insulin_receptor
+4 Over a third of breast cancers have a mutation in the gene for its alpha catalytic subunit ~W:P110α
+4 Pairs an 85-kDa regulatory subunit with a 110-kDa catalytic one ~W:P110α
+5 Turns PIP2 into PIP3 ~W:Phosphoinositide_3-kinase W:Protein_kinase_B
+5 PTEN undoes its work by taking a phosphate off its product ~W:Protein_kinase_B W:PTEN_(gene)
+5 Idelalisib blocks its delta form ~N:C78825 W:Idelalisib
+! Phospholipase C, Akt, mTOR, Protein kinase C, PDK1, Phosphodiesterase
+> PI3 kinase makes PIP3 and PTEN removes it, so losing PTEN acts like a stuck growth signal. ~W:Protein_kinase_B W:PTEN_(gene)
+
+@ mTOR
+1 Serine/threonine kinase ~N:C2201
+2 Regulates cell growth, survival and protein synthesis ~W:MTOR
+3 Blocking it makes T and B cells less sensitive to interleukin-2 ~W:Sirolimus
+4 Leucine and other amino acids help switch it on ~W:Ragulator-Rag_complex W:P70-S6_Kinase_1
+4 Blocks autophagy by phosphorylating Atg13, which keeps it out of the ULK1 complex ~W:MTORC1
+4 Rheb activates it on the surface of the lysosome ~W:MTOR W:P70-S6_Kinase_1
+4 Forms the catalytic core of two complexes, one of which contains Raptor ~W:MTOR
+5 Overactive when the hamartin and tuberin complex is lost ~W:Tuberous_sclerosis_protein W:Sirolimus
+5 Acts on S6 kinase and 4E-BP1 to speed up translation ~W:MTORC1
+5 Sirolimus blocks it after binding FKBP12 ~W:Sirolimus
+2 Insulin and IGF-1 signals feed into it ~W:MTOR
+! Akt, PI3 kinase, AMP-activated protein kinase, Calcineurin, MAP kinase, Protein kinase C
+> Sirolimus and tacrolimus both bind FKBP12, but the sirolimus complex blocks mTOR while the tacrolimus complex blocks calcineurin. ~W:Sirolimus
+
+@ JAK-STAT pathway
+1 Takes a signal from the cell surface to the genes ~M:D050791
+2 Dysregulated in many tumors ~W:STAT_protein
+2 Served by receptors that have no enzyme activity of their own ~W:Primary_myelofibrosis
+4 Growth hormone uses it to make the liver produce IGF-1 ~W:Growth_hormone
+2 Erythropoietin drives red cell precursors through it ~W:Erythropoietin
+4 Loss of one of its kinases causes SCID without T or NK cells but with B cells ~N:C176807
+4 Dominant hyper-IgE syndrome comes from a mutation in one of its transcription factors ~D:3261
+4 Interferon gamma turns on its target genes by this route ~W:STAT_protein
+5 A V617F mutation in it is strongly associated with polycythemia vera ~W:Polycythemia_vera
+5 Ruxolitinib shuts it down in myelofibrosis ~W:Ruxolitinib N:C77888
+3 Activated transcription factors pair by their SH2 domains and enter the nucleus ~W:STAT_protein M:D050791
+! Cyclic AMP pathway, MAP kinase pathway, PI3K/Akt pathway, NF-kappa B pathway, IP3 and DAG pathway
+> Cytokine receptors lack a kinase of their own: they borrow a JAK, which phosphorylates STATs that pair up and enter the nucleus. ~W:Primary_myelofibrosis M:D053612 M:D050791
+
+@ Wnt pathway
+1 Guides development of the embryo ~W:Wnt_signaling_pathway
+2 Helps set the axes of the embryo's body ~W:Wnt_signaling_pathway
+2 Renews bone marrow, skin and intestine in adults ~W:Wnt_signaling_pathway
+2 Its secreted signals carry an attached lipid ~W:Wnt_signaling_pathway
+4 Medulloblastomas of the subgroup named for it have an excellent prognosis ~W:Medulloblastoma
+4 Sclerostin from osteocytes blocks it, which lowers bone formation ~W:Sclerostin
+4 With no signal, a complex with axin and GSK3 destroys its messenger ~W:Wnt_signaling_pathway
+4 Gives the developing limb its dorsal side ~W:Limb_development W:Wnt_signaling_pathway
+5 Lets beta-catenin build up and enter the nucleus ~W:Wnt_signaling_pathway
+5 Its ligands bind Frizzled receptors ~W:Wnt_signaling_pathway
+5 APC mutations leave it switched on in most colon cancers ~W:HPG80 W:Ubiquitin
+! Hedgehog pathway, Notch pathway, TGF-beta pathway, FGF pathway, BMP pathway
+> APC belongs to the complex that destroys beta-catenin; lose APC and the cell behaves as if Wnt were always there. ~W:Wnt_signaling_pathway W:HPG80
+
+@ Nuclear receptor
+1 Protein that a hormone binds in its target cell ~O:biology-2e/37-2-how-hormones-work
+2 Coactivators and corepressors tune its effect ~N:C17671
+2 Its effects take hours to days to appear ~W:Steroid_hormone_receptor
+4 Glitazones act on a member of this class, PPAR-gamma ~W:Peroxisome_proliferator-activated_receptor_gamma
+4 Steroid hormones diffuse through the plasma membrane to reach it ~O:biology-2e/37-2-how-hormones-work
+4 A faulty member leaves XY people unable to respond to androgens ~W:Androgen_insensitivity_syndrome W:Androgen_receptor
+4 Vitamin D and retinoids act through this class ~N:C17671
+5 Hormone binding frees some members from a heat shock protein in the cytoplasm ~O:biology-2e/37-2-how-hormones-work W:Steroid_hormone_receptor
+5 Attaches to hormone response elements in DNA ~O:biology-2e/37-2-how-hormones-work
+5 Ligand-dependent transcription factor ~N:C17671
+2 Raises or lowers the amount of mRNA made from certain genes ~O:biology-2e/37-2-how-hormones-work
+! G protein-coupled receptor, Receptor tyrosine kinase, Ligand-gated ion channel, Guanylyl cyclase receptor, Cytokine receptor
+> The cortisol receptor waits in the cytosol with heat shock proteins; type II receptors wait in the nucleus without them. ~W:Hsp90 W:Steroid_hormone_receptor
+
+@ Polymerase chain reaction
+1 Used in genetic testing ~W:Polymerase_chain_reaction
+2 Stray DNA in the sample can give a false product ~W:Polymerase_chain_reaction
+2 Finds microbes that are slow to grow in the laboratory, such as tuberculosis ~W:Polymerase_chain_reaction
+3 Makes a trace of DNA from a crime scene large enough to study ~O:organic-chemistry/28-8-the-polymerase-chain-reaction W:Polymerase_chain_reaction
+4 Diagnoses HIV in babies who still carry antibodies from the mother ~W:HIV/AIDS
+4 Two short primers mark the ends of the stretch to be copied ~W:Polymerase_chain_reaction M:D016133
+4 Its enzyme comes from a bacterium that lives in hot springs ~O:organic-chemistry/28-8-the-polymerase-chain-reaction
+5 Heat, anneal, extend, repeat ~M:D016133 N:C17003
+5 Doubles the amount of its product with every cycle ~W:Polymerase_chain_reaction
+4 Runs through 20 to 40 rounds of heating and cooling ~W:Polymerase_chain_reaction
+! Southern blot, Sanger sequencing, DNA microarray, Fluorescence in situ hybridization, Western blot
+> The strands come apart with heat, primers settle on as it cools, and heat-stable Taq polymerase copies them. ~W:Polymerase_chain_reaction M:D016133
+
+@ Reverse transcription PCR
+1 Test that works with very little starting material ~W:Reverse_transcription_polymerase_chain_reaction
+2 Used to analyze gene expression ~W:Reverse_transcription_polymerase_chain_reaction
+3 Can be run in one tube or split into two steps ~W:Reverse_transcription_polymerase_chain_reaction
+3 Looks for tumor-specific mRNA from cancer cells in the blood ~W:Reverse_transcription_polymerase_chain_reaction
+4 Diagnoses influenza from its RNA genome and can tell subtypes apart ~W:Influenza O:microbiology/6-3-isolation-culture-and-identification-of-viruses
+4 Measures the amount of HIV RNA in plasma ~W:Amplicon W:Reverse_transcription_polymerase_chain_reaction
+4 Tracks residual leukemia by the BCR-ABL message instead of the DNA ~W:Minimal_residual_disease
+4 Replaced the northern blot as the usual way to measure RNA ~W:Reverse_transcription_polymerase_chain_reaction
+5 Turns RNA into cDNA and then amplifies it ~M:D020133
+5 Starts with an enzyme that builds DNA on an RNA template ~N:C18136
+! Northern blot, Southern blot, Western blot, ELISA, Sanger sequencing
+> RNA cannot go straight into PCR; it is first copied into cDNA. That is why RNA viruses and mRNA need this test. ~M:D020133 O:microbiology/6-3-isolation-culture-and-identification-of-viruses
+
+@ Southern blot
+1 Laboratory method that starts with a gel ~W:Southern_blot
+2 A labeled probe of matching sequence marks the target ~W:Southern_blot
+2 Slow, and needs a large amount of good-quality sample ~W:Southern_blot
+2 Can estimate how many copies of a gene a genome holds ~W:Southern_blot
+2 Misses single base changes that do not alter a restriction site ~W:Southern_blot
+4 Restriction enzymes cut the sample before it goes on the gel ~W:Southern_blot
+4 Alkali splits the double strands before transfer to the membrane ~W:Southern_blot
+4 Shows the methylation status of the gene in fragile X testing ~W:Fragile_X_syndrome
+5 DNA fragments are moved from a gel onto a membrane ~O:biology-2e/17-1-biotechnology W:Southern_blot
+5 Probes for a DNA sequence that has been sorted by fragment size ~W:Southern_blot
+! Northern blot, Western blot, Polymerase chain reaction, Fluorescence in situ hybridization, ELISA
+> Three blots, three molecules: Southern for DNA, northern for RNA, western for protein. ~O:biology-2e/17-1-biotechnology W:Western_blot
+
+@ Northern blot
+1 Sorts molecules by size in a gel ~W:Northern_blot
+2 Compares the activity of a gene between tissues or stages of development ~W:Northern_blot
+2 A probe with a complementary sequence finds the target on a membrane ~W:Northern_blot
+2 Usually looks at one gene or a few at a time ~W:Northern_blot
+2 RNases on the glassware can ruin the sample ~W:Northern_blot
+4 Formaldehyde in the gel keeps the sample from folding on itself ~W:Northern_blot
+4 Needs a lot of RNA, since nothing is amplified ~W:Reverse_transcription_polymerase_chain_reaction
+4 Less sensitive than RT-PCR, but highly specific ~W:Northern_blot
+5 RNA is moved from a gel onto a membrane ~O:biology-2e/17-1-biotechnology W:Northern_blot
+4 Its bands show both the size of an mRNA and how much of it a tissue makes ~W:Northern_blot O:microbiology/12-2-visualizing-and-characterizing-dna-rna-and-protein
+! Southern blot, Western blot, Reverse transcription PCR, ELISA, Sanger sequencing
+> A gene can be present but silent: the Southern blot shows the DNA, the northern blot shows whether it is transcribed. ~O:biology-2e/17-1-biotechnology
+
+@ Western blot
+1 Picks out one protein from a complex mixture ~W:Western_blot
+2 Milk is used to block nonspecific binding ~W:Western_blot
+2 A primary antibody finds the target and a secondary one makes it visible ~W:Western_blot
+3 Samples are often boiled first so that size decides how far they run ~W:Western_blot
+4 SDS gives everything in the sample a negative charge before the run ~W:Western_blot
+4 A housekeeping protein can serve as the loading control ~W:Western_blot
+4 Can tell protein isoforms apart, which helps in prion disease ~W:Western_blot
+4 Was long used to confirm a positive HIV ELISA ~O:microbiology/20-4-eias-and-elisas W:Western_blot
+5 Proteins go from a gel to a membrane and are then stained with antibodies ~W:Western_blot
+5 Bands show which HIV proteins the patient's serum has antibodies against ~W:Western_blot
+! ELISA, Southern blot, Northern blot, Immunohistochemistry, Flow cytometry
+> Antibody is the probe here, not nucleic acid: the band shows both that the protein is there and how large it is. ~W:Western_blot
+
+@ ELISA
+1 Relies on antibodies binding their target ~W:ELISA
+2 Can measure a hormone in blood or urine ~O:microbiology/20-4-eias-and-elisas
+2 Cross-reacting antibodies can make it falsely positive ~O:microbiology/20-4-eias-and-elisas
+2 Often uses horseradish peroxidase as its label ~W:ELISA
+3 Repeated washes clear unbound antibody from plastic wells ~O:microbiology/20-4-eias-and-elisas
+4 Screens blood for HIV antibodies; a positive result needs a second kind of test ~O:microbiology/20-4-eias-and-elisas
+4 The indirect form adds patient serum to wells coated with antigen ~O:microbiology/20-4-eias-and-elisas
+4 Known amounts of antigen in some wells give a standard curve ~O:microbiology/20-4-eias-and-elisas
+5 The sandwich form traps antigen between two antibodies ~O:microbiology/20-4-eias-and-elisas W:ELISA
+5 A colorless substrate changes color in the well, and the color shows the amount ~O:microbiology/20-4-eias-and-elisas
+! Western blot, Flow cytometry, Immunohistochemistry, Direct immunofluorescence, Latex agglutination
+> Indirect ELISA looks for the patient's antibody; sandwich ELISA looks for the antigen. ~O:microbiology/20-4-eias-and-elisas
+
+@ Flow cytometry
+1 Often uses antibodies that carry a fluorescent dye ~O:microbiology/20-5-fluorescent-antibody-techniques
+2 Helps identify the type of leukemia by surface markers ~W:Immunophenotyping W:Flow_cytometry
+2 Can examine tens of thousands of cells quickly ~W:Flow_cytometry
+3 A solid tumor must first be broken down into single cells ~O:microbiology/20-5-fluorescent-antibody-techniques
+4 Counts CD4 T cells in the blood of people with HIV ~O:microbiology/20-5-fluorescent-antibody-techniques
+4 Shows missing CD55 and CD59 on blood cells in paroxysmal nocturnal hemoglobinuria ~W:Paroxysmal_nocturnal_hemoglobinuria
+4 Reads the dihydrorhodamine test for chronic granulomatous disease ~W:Chronic_granulomatous_disease
+4 One version charges droplets and steers them into separate tubes ~O:microbiology/20-5-fluorescent-antibody-techniques
+5 Cells pass a laser beam in single file ~W:Flow_cytometry O:microbiology/20-5-fluorescent-antibody-techniques
+5 Forward scatter gives size and side scatter gives inner complexity ~W:Flow_cytometry
+! Immunohistochemistry, ELISA, Western blot, Fluorescence in situ hybridization, Direct immunofluorescence
+> Loose cells in fluid: flow cytometry. Cells still in place in a tissue slice: immunohistochemistry. ~O:microbiology/20-5-fluorescent-antibody-techniques
+
+@ Sanger sequencing
+1 Reaction that needs a primer and a polymerase ~W:Sanger_sequencing
+2 Starts from a single-stranded template ~W:Sanger_sequencing
+2 Sorts strands of different length by electrophoresis ~W:Sanger_sequencing O:biology-2e/17-3-whole-genome-sequencing
+2 Largely replaced by newer methods for whole genomes ~W:Sanger_sequencing
+4 The read becomes unreliable after about 700 to 900 bases ~W:Sanger_sequencing
+4 Still used to check results from next-generation machines ~W:Sanger_sequencing
+4 Normal nucleotides must outnumber the altered ones by about 100 to 1 ~W:Sanger_sequencing
+4 Capillary machines show its result as a row of colored fluorescent peaks ~W:Sanger_sequencing
+5 Nucleotides without a 3'-OH group stop the growing strand ~W:Sanger_sequencing O:biology-2e/17-3-whole-genome-sequencing
+5 Chain terminators in four colors show which base each strand ends with ~W:Sanger_sequencing O:biology-2e/17-3-whole-genome-sequencing
+! Polymerase chain reaction, Southern blot, DNA microarray, Next-generation sequencing, Fluorescence in situ hybridization
+> No 3'-OH, no next phosphodiester bond: every strand stops at a labeled base, and the lengths spell out the sequence. ~W:Sanger_sequencing
+
+@ Fluorescence in situ hybridization
+1 Can help explain a developmental disability in a child ~W:Fluorescence_in_situ_hybridization
+2 Can diagnose chronic myelogenous leukemia ~W:Fluorescence_in_situ_hybridization
+2 Its probe binds a stretch of matching sequence ~W:Fluorescence_in_situ_hybridization
+2 Finds deletions too small for a standard karyotype ~W:DiGeorge_syndrome W:Microdeletion_syndrome
+4 Classic test for the 22q11.2 deletion of DiGeorge syndrome ~W:DiGeorge_syndrome
+4 Settles HER2 status when the antibody stain is equivocal ~W:Endocrine_therapy_resistance_in_breast_cancer
+4 Reads chromosomes even in interphase nuclei ~M:D017404 N:C17563
+4 One variant paints a whole chromosome in a single color ~W:Fluorescence_in_situ_hybridization N:C18154
+5 A glowing DNA probe shows where a sequence lies on the chromosome ~W:Fluorescence_in_situ_hybridization
+5 Colored spots under the microscope show if a gene is present or missing ~W:Fluorescence_in_situ_hybridization
+! Karyotype, Polymerase chain reaction, Southern blot, Immunohistochemistry, Sanger sequencing
+> A karyotype surveys all chromosomes but misses microdeletions; FISH finds them if you know where to aim the probe. ~W:DiGeorge_syndrome W:Fluorescence_in_situ_hybridization
+
+@ Karyotype
+1 Can be done on fetal cells from amniotic fluid ~M:D000649
+2 Detects an extra copy of chromosome 21 ~O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+3 Offered to couples with failed implantation to look for balanced translocations ~W:Repeated_implantation_failure
+4 White blood cells must first be stimulated to divide ~O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+4 Colchicine stops the cells in metaphase before Giemsa stain is applied ~W:Karyotype O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+4 Overlooks deletions smaller than about 5 million base pairs ~W:Microdeletion_syndrome
+4 Light and dark bands appear after trypsin and Giemsa ~W:Karyotype
+4 Its result is written 45,X in Turner syndrome ~D:3491 M:D009634
+5 Pictures all the chromosomes in pairs, from largest to smallest ~M:D059785 W:Karyotype
+2 Compares size, banding and centromere position ~O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+! Fluorescence in situ hybridization, DNA microarray, Polymerase chain reaction, Sanger sequencing, Southern blot
+> Chromosomes are easiest to see in metaphase, when they are most condensed; that is why colchicine is added. ~W:Karyotype O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+
+@ Immunohistochemistry
+1 Uses antibodies to find an antigen ~W:Immunohistochemistry
+2 Helps pathologists type a tumor ~W:Immunohistochemistry
+2 A peroxidase label can produce the color ~W:Immunohistochemistry
+2 Cannot check the size of the protein it marks against a ladder ~W:Immunohistochemistry
+4 Heat or protease may be needed to uncover antigens after formalin ~W:Immunohistochemistry
+4 E-cadherin is positive in ductal and negative in lobular carcinoma in situ with this method ~W:Immunohistochemistry
+4 Shows estrogen receptor protein in breast cancer tissue ~W:Estrogen_receptor_test
+4 An antibody to CD8 shows where those T cells sit in a slice of tonsil ~O:microbiology/20-4-eias-and-elisas
+5 Shows exactly where in a tissue a protein is located ~W:Immunohistochemistry
+5 Antibody turns a thin tissue slice colored under an ordinary light microscope ~W:Immunohistochemistry
+! ELISA, Western blot, Flow cytometry, Fluorescence in situ hybridization, Hematoxylin and eosin stain
+> A western blot gives the size of a protein but not its place; immunohistochemistry gives the place but not the size. ~W:Immunohistochemistry
+
+@ CRISPR
+1 Used to change genes in a laboratory ~W:CRISPR_gene_editing
+2 Works by breaking both strands of DNA, which the cell then repairs ~W:CRISPR_gene_editing W:Cas9
+2 Can knock a gene out when end joining repairs the break with small errors ~W:CRISPR_gene_editing
+2 Cuts away from the intended target are a concern ~W:CRISPR_gene_editing
+4 One of its nucleases comes from Streptococcus pyogenes ~W:CRISPR_gene_editing W:CRISPR
+4 Used to edit BCL11A in stem cells for the sickle cell treatment exagamglogene autotemcel ~N:C169042
+4 The cut needs a short motif, called PAM, right next to the target sequence ~M:D000076987
+5 A guide RNA leads an enzyme to the matching DNA, which it cuts ~M:D000076987 W:Cas9
+5 Bacteria keep pieces of phage DNA in it as an immune memory ~W:CRISPR
+5 Short palindromic repeats in the bacterial genome, with viral spacers between them ~W:CRISPR
+! RNA interference, Restriction enzyme, Zinc finger nuclease, TALEN, Cre-lox recombination
+> The guide RNA picks the place, Cas9 cuts, and the cell repairs: end joining disrupts a gene, a template can insert one. ~W:CRISPR_gene_editing M:D000076987

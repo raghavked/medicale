@@ -1,0 +1,256 @@
+@ Arachidonic acid
+1 Fat of cell membranes, plentiful in liver, brain and glands ~M:D016718
+2 Snake or insect venom frees too much of it, and the bite swells and hurts ~W:Phospholipase_A2
+2 Once free, it can enter the nucleus and change which cytokine genes are read ~W:Essential_fatty_acid_interactions
+3 EPA from oily fish feeds a rival cascade that softens its inflammatory effects ~W:Essential_fatty_acid_interactions
+3 The body makes it by lengthening and desaturating dietary linoleic acid ~W:Essential_fatty_acid_interactions
+3 Released with ethanolamine when the cannabinoid anandamide is broken down ~W:Anandamide
+4 Omega-6 chain of 20 carbons with four cis double bonds ~W:Epoxygenase W:Essential_fatty_acid_interactions
+4 Glucocorticoids hold back its release by inducing lipocortins ~N:C29054
+5 Phospholipase A2 cuts it from the sn-2 position of membrane phospholipids ~W:Phospholipase W:PTGS1
+5 Cyclooxygenase turns it into PGH2, and 5-lipoxygenase turns it into leukotrienes ~M:D054513 W:Cyclooxygenase
+! Linoleic acid, Alpha-linolenic acid, Palmitic acid, Prostaglandin H2, Leukotriene A4, Thromboxane A2
+> Steroids stop the arachidonic acid cascade one step before NSAIDs do: at its release by phospholipase A2. ~N:C29054
+
+@ Cyclooxygenase
+1 Its products help cause the redness, swelling and pain of inflamed tissue ~O:pharmacology/14-2-nonopioid-analgesics
+2 Heme enzyme that works as a dimer anchored in a membrane ~W:Cyclooxygenase
+3 Blocking it late in pregnancy can narrow the ductus arteriosus too early ~W:Nonsteroidal_anti-inflammatory_drug
+3 Blocking it in the stomach costs the lining its shield of mucus ~W:Peptic_ulcer_disease
+2 Blocking it in the hypothalamus lowers a fever ~W:Nonsteroidal_anti-inflammatory_drug
+4 Platelets need it for the precursor of thromboxane A2 that low-dose aspirin cuts off ~O:pharmacology/20-3-antiplatelets W:PTGS1
+4 One isoform is always present, the other appears when cytokines induce it ~W:PTGS1 M:D051546 M:D051545
+4 Valine at position 523 instead of isoleucine opens a side pocket for selective inhibitors ~W:Cyclooxygenase
+5 Aspirin acetylates a serine in its active site ~W:Aspirin
+5 Adds two oxygen molecules to arachidonic acid to give PGG2, then reduces that to PGH2 ~W:PTGS1
+! Lipoxygenase, Phospholipase A2, Thromboxane synthase, Prostacyclin synthase, Leukotriene A4 hydrolase
+> Selective COX-2 inhibitors cause less gastric irritation, but thromboxane is left unbalanced by prostacyclin, so thrombosis risk rises. ~W:Cyclooxygenase
+
+@ Lipoxygenase
+1 Enzyme that adds oxygen to polyunsaturated fatty acids ~W:Lipoxygenase
+2 A rise in cytosolic calcium sends it from the cytoplasm to the nuclear membrane ~W:Arachidonate_5-lipoxygenase
+2 Two types acting in turn can make lipoxins, which help inflammation settle ~W:Lipoxygenase W:Arachidonate_5-lipoxygenase
+3 Holds a non-heme iron, gripped mainly by histidines ~W:Lipoxygenase
+3 Loss of its skin forms causes congenital ichthyosiform erythroderma ~W:Lipoxygenase
+4 One of its products, LTB4, draws neutrophils ~W:Leukotriene
+4 In aspirin-sensitive asthma, low PGE2 takes the brake off it ~W:Aspirin-exacerbated_respiratory_disease
+4 Converts arachidonic acid to LTA4, from which the airway-tightening LTC4 and LTD4 come ~W:Arachidonate_5-lipoxygenase W:Cysteinyl_leukotriene_receptor_1
+5 Zileuton blocks it to treat asthma ~W:Zileuton
+5 Needs the membrane helper FLAP to receive its substrate ~W:Arachidonate_5-lipoxygenase W:Leukotriene
+! Cyclooxygenase, Phospholipase A2, Thromboxane synthase, Prostacyclin synthase, Myeloperoxidase
+> Zileuton blocks 5-lipoxygenase itself; montelukast and zafirlukast block the leukotriene receptor. ~W:Antileukotriene
+
+@ C-reactive protein
+1 Blood level climbs with infection, trauma, tissue death or cancer ~W:C-reactive_protein
+2 The liver makes it when interleukin-6 rises ~W:C-reactive_protein
+2 Tends to stay lower in viral than in bacterial infection ~W:C-reactive_protein
+2 Liver failure is one of the few states that disturb its production ~W:C-reactive_protein
+3 Peaks 36 to 50 hours after an injury, then falls with a half-life of 19 hours ~W:C-reactive_protein
+3 Works as an opsonin, and macrophages carry a receptor for it ~W:C-reactive_protein
+4 A high-sensitivity assay above 3 mg/L points to cardiovascular risk ~W:C-reactive_protein
+4 Ring of five subunits, a member of the short pentraxins ~W:C-reactive_protein N:C60651
+5 First identified because it binds a cell wall polysaccharide of pneumococcus ~W:C-reactive_protein
+5 Sticks to phosphocholine on bacteria and dying cells, then starts complement through C1q ~W:C-reactive_protein
+! Procalcitonin, Ferritin, Fibrinogen, Hepcidin, Erythrocyte sedimentation rate, Haptoglobin
+> CRP is both a lab marker and a working part of innate immunity: it tags phosphocholine and turns on complement. ~W:C-reactive_protein
+
+@ Fever
+1 Comes with sleepiness, poor appetite and trouble concentrating ~W:Fever
+2 May set off a brief seizure in a child of 6 months to 5 years ~W:Febrile_seizure
+2 Slows germs with strict temperature needs and boosts T cell proliferation ~W:Fever
+3 Skin vessels narrow and the person feels cold while the body heats up ~W:Fever
+4 Shivering while it climbs, sweating and flushing when it breaks ~W:Fever
+4 Returns every 48 hours in vivax malaria ~W:Fever
+4 Ibuprofen lowers it by cutting prostaglandin synthesis ~W:Nonsteroidal_anti-inflammatory_drug W:Fever
+4 Interleukin-1 and interleukin-6 are its main internal triggers ~W:Fever
+5 Lipopolysaccharide on macrophage CD14 releases the cytokines that start it ~W:Fever
+5 Prostaglandin E2 acts on the preoptic area and moves the set point up ~W:Fever
+! Heat stroke, Malignant hyperthermia, Hot flash, Hyperthyroidism, Hypothermia
+> Fever raises the set point, so antipyretics work. In heat stroke the set point is normal, so they do not. ~W:Hyperthermia
+
+@ Abscess
+= Infection | Any age | Either | Days to weeks | Not single-gene
+1 Injecting drugs raises the risk of it ~W:Abscess
+1 Red, warm, painful swelling ~W:Abscess
+2 Methicillin-resistant Staphylococcus aureus is a frequent cause in the skin ~W:Abscess
+2 Liver lesions of this kind recur in chronic granulomatous disease ~W:Chronic_granulomatous_disease H:ORPHA:379
+3 The capsule of Bacteroides fragilis promotes it after a bowel perforation ~W:Bacteroides_fragilis
+2 In the brain it gives fever, focal deficits and a ring-enhancing mass ~W:Brain_abscess
+4 In the lung it favors the segments that lie lowest when a person aspirates lying down ~W:Lung_abscess
+4 The liver form caused by amebas holds brown fluid like anchovy paste ~W:Pus
+4 From a tuberculous lumbar spine it can track along the psoas into the upper thigh ~W:Psoas_muscle_abscess
+5 Pus in a new cavity made by tissue destruction, not in a natural body space ~N:C26686 W:Abscess
+5 Healthy cells wall off the pus, which also keeps immune cells away from the germs ~W:Abscess
+! Cellulitis, Empyema, Granuloma, Epidermoid cyst, Erysipelas, Septic arthritis
+> Neutrophil enzymes liquefy the center and a wall closes it off, so antibiotics alone seldom work: it has to be drained. ~W:Abscess W:Liquefactive_necrosis
++ A 29-year-old man who injects drugs has a throbbing lump on his forearm.
++ It has grown for five days. Temperature is 38.1 C (100.6 F).
++ The skin over it is red, warm and very tender.
++ The center feels soft, and ultrasound shows a pocket of fluid.
++ A cut releases thick pus full of neutrophils and gram-positive cocci in clusters.
++ A 54-year-old man with alcohol use disorder has had fever and cough for two weeks.
++ He was found unconscious after heavy drinking a month ago.
++ His breath and sputum smell foul, and most of his teeth are decayed.
++ Leukocytes are 18,000/mm3 with many neutrophils.
++ A chest film shows a 4 cm cavity with an air-fluid level in the lung itself, not in the pleural space.
+
+@ Granuloma
+1 Lesion of long-standing inflammation ~N:C3064 W:Granuloma
+2 Forms when neutrophils cannot get rid of an antigen ~W:Granuloma
+2 May show as a calcified nodule on a chest film ~W:Granuloma
+3 Schistosome ova carried to the liver by the portal vein cause it ~W:Granuloma
+3 Finding it in inflamed gut wall is a clue to Crohn disease ~W:Granuloma
+2 A splinter or a bit of suture left in tissue can provoke it ~W:Granuloma
+4 Its cells can activate vitamin D outside the kidney ~W:Sarcoidosis
+4 Has a cheesy dead center in tuberculosis but usually not in sarcoidosis ~W:Granuloma W:Crohn's_disease
+4 TNF blockers hinder its formation, so latent tuberculosis can wake up ~W:Immune_reconstitution_inflammatory_syndrome W:Rheumatoid_arthritis
+5 Tight ball of epithelioid macrophages with fused giant cells ~W:Granuloma
+5 Interferon gamma from Th1 cells activates the macrophages that build it ~W:Interferon_gamma
+! Abscess, Granulation tissue, Pannus, Lymphoid follicle, Keloid, Lipoma
+> Th1 cells send interferon gamma, macrophages answer with TNF, and the granuloma holds. Take TNF away and tuberculosis can escape. ~W:Interferon_gamma W:Immune_reconstitution_inflammatory_syndrome
+
+@ Amyloidosis
+= Metabolic | Older adult | Either | Months to years | Not single-gene
+1 Fatigue, weight loss and swollen legs ~W:Amyloidosis
+1 Feels faint on standing because the autonomic nerves are damaged ~W:Amyloidosis
+2 Heavy protein loss in the urine from deposits in the mesangium and capillary loops ~W:Amyloidosis
+2 Howell-Jolly bodies show that the spleen has stopped working ~W:Amyloidosis
+3 Bruises appear around the eyes, and factor X activity may be low ~W:Amyloidosis
+3 Ventricle walls look thick on echo, yet the ECG voltage is low ~W:Cardiac_amyloidosis
+4 After 14 or 15 years of hemodialysis, beta-2 microglobulin can cause it in the joints ~W:Amyloidosis W:Beta-2_microglobulin
+4 Electron microscopy shows long unbranched fibers 7 to 13 nm wide ~W:Amyloid
+5 Misfolded proteins stack as beta-pleated sheets between the cells ~W:Amyloid D:9120
+5 Deposits turn apple green under polarized light after Congo red ~W:Amyloidosis W:Amyloid
+! Light chain deposition disease, Hemochromatosis, Sarcoidosis, Diabetic nephropathy, Minimal change disease, Fabry disease
+> Amyloid is a shape, not one protein: light chains, serum amyloid A, transthyretin and beta-2 microglobulin all fold into the same sheets. ~W:Amyloidosis
++ A 67-year-old man has been short of breath on stairs for six months.
++ He has swollen legs, and his blood pressure drops when he stands up.
++ An ECG shows low voltage in the limb leads.
++ Echo shows thick ventricle walls, large atria and a restrictive filling pattern.
++ A heart biopsy shows pink material between the muscle cells that turns apple green under polarized light.
++ A 58-year-old woman on hemodialysis for 16 years has painful, stiff shoulders.
++ Both hands tingle at night, and she drops cups.
++ Nerve studies show that both median nerves are compressed at the wrist.
++ Serum beta-2 microglobulin is very high.
++ Tissue removed at wrist surgery binds Congo red.
+
+@ AL amyloidosis
+= Tumor | Older adult | More men | Months to years | Not single-gene
+1 Fatigue, weight loss and altered taste ~H:ORPHA:85443
+2 Nephrotic syndrome is common ~H:ORPHA:85443
+2 Urine may hold an excess of free kappa or lambda for years before symptoms ~W:Plasma_cell_dyscrasias
+2 Heart failure is very frequent, with raised NT-proBNP and troponin ~H:ORPHA:85443
+2 Melphalan followed by a stem cell transplant can treat it ~W:Amyloidosis
+3 Deposits in the shoulder joints give a padded look, the shoulder pad sign ~W:Amyloidosis
+4 One in five patients has an enlarged tongue ~W:Amyloidosis
+4 Periorbital purpura together with nephrotic syndrome and a restrictive cardiomyopathy ~H:ORPHA:85443 M:D000075363
+5 Clonal plasma cells in the marrow make the misfolded immunoglobulin that forms its fibrils ~D:0080933 N:C158963
+5 Serum immunofixation shows a monoclonal band, and tissue turns apple green after Congo red ~W:Cardiac_amyloidosis W:Monoclonal_gammopathy_of_renal_significance
+! AA amyloidosis, Transthyretin amyloidosis, Light chain deposition disease, Fabry disease, Familial Mediterranean fever
+> AL: antibody light chains, big tongue, bruised eyelids and a sick heart. AA: long inflammation, sick kidneys, heart usually spared. ~W:Amyloidosis H:ORPHA:85443
++ A 63-year-old man has lost 7 kg in five months and tires easily.
++ His speech has become thick, and his tongue shows tooth marks along the edges.
++ Purple bruises surround both eyes, though he has had no injury.
++ Urine protein is 6 g/day, and serum free lambda is far above normal.
++ Marrow shows a small clone of plasma cells, and a fat biopsy is positive with Congo red.
++ A 59-year-old woman has worsening breathlessness and ankle swelling.
++ Her neck veins are distended, and the heart walls are thick on echo.
++ The ECG shows low voltage, and NT-proBNP is high.
++ Both shoulders bulge as if she wore pads under her shirt.
++ Serum shows a monoclonal kappa band, and heart tissue turns apple green after Congo red.
+
+@ AA amyloidosis
+= Unknown or mixed | Older adult | Either | Months to years | Not single-gene
+1 Nausea, belly pain and chronic diarrhea ~H:ORPHA:85445
+2 Proteinuria is an almost constant finding ~H:ORPHA:85445
+2 The kidneys may be enlarged, and so may the liver ~H:ORPHA:85445
+2 From 40 to 60% of patients progress to end-stage kidney disease ~W:Amyloidosis
+3 Can arise as a distant effect of renal cell carcinoma ~W:Renal_cell_carcinoma
+4 Appears after years of rheumatoid arthritis, inflammatory bowel disease or psoriasis ~W:Amyloidosis
+4 Complicates long infection such as tuberculosis, osteomyelitis or bronchiectasis ~W:Amyloidosis
+4 Feared kidney complication of familial Mediterranean fever ~W:Amyloidosis H:OMIM:249100
+5 Its fibrils come from an acute-phase reactant that rises with interleukin-1 and interleukin-6 ~W:Amyloidosis W:High-density_lipoprotein D:0080936
+5 Congo red is positive in the kidney, but the heart is usually spared ~W:Amyloidosis
+! AL amyloidosis, Transthyretin amyloidosis, Dialysis-related amyloidosis, Light chain deposition disease, Diabetic nephropathy
+> Quieting the inflammation lowers serum amyloid A, the raw material of AA amyloidosis. ~W:Proteinopathy
++ A 61-year-old woman has had puffy ankles for two months.
++ She has had deforming rheumatoid arthritis for 22 years and often skips her medicine.
++ C-reactive protein has been high at each visit.
++ Urine protein is 8 g/day, and albumin is 2.1 g/dL. No monoclonal band is found.
++ Kidney biopsy shows pink mesangial deposits that turn apple green under polarized light.
++ A 34-year-old man of Armenian descent has foamy urine.
++ Since childhood he has had three-day attacks of fever, chest pain and severe belly pain.
++ He stopped taking colchicine years ago.
++ Creatinine is 2.4 mg/dL, and both kidneys look large on ultrasound.
++ Glomeruli stain with Congo red, and the deposits react with antibody to an acute-phase reactant.
+
+@ Transthyretin
+1 Carrier made by the liver and released into plasma ~W:Transthyretin
+2 Level falls with inflammation and liver disease ~O:nutrition/13-1-assess-and-analyze-the-impact-of-nutrition-on-the-pulmonary-system
+3 With a half-life of about two days, its level shifts faster than that of albumin ~W:Liver_function_tests
+3 Its deposits are a common cause of carpal tunnel syndrome in elderly men ~W:Wild-type_transthyretin_amyloid
+4 The normal form can stiffen and thicken the heart in men of great age ~W:Wild-type_transthyretin_amyloid
+4 The choroid plexus makes it, and it is the main T4 carrier in cerebrospinal fluid ~W:Transthyretin
+4 Inherited variants cause a dominant sensory and motor polyneuropathy ~W:Familial_amyloid_polyneuropathy
+5 About 4% of African Americans carry its Val122Ile variant, a cause of late heart disease ~W:Cardiac_amyloidosis
+5 Dissociation of its tetramer is the rate-limiting step in making fibrils ~W:Transthyretin
+5 Tafamidis stabilizes it so that the tetramer does not dissociate into monomers ~N:C84194
+! Albumin, Thyroxine-binding globulin, Serum amyloid A, Ceruloplasmin, Transferrin, Retinol-binding protein
+> The name says the job: it transports thyroxine and retinol. Normal protein clogs old hearts; mutant protein strikes earlier, in nerves and heart. ~W:Transthyretin W:Wild-type_transthyretin_amyloid
+
+@ Congo red
+1 Dye used in microscopy to stain biological structures ~N:C154782
+2 Turns blue in acid, so it can serve as a pH indicator ~N:C81102
+2 Once used to look for hydrochloric acid in stomach contents ~M:D003224
+3 Lights up the stroma of most medullary thyroid carcinomas ~N:C4193
+3 Picks out pale acellular deposits in glomeruli of patients with a plasma cell clone ~W:Monoclonal_gammopathy_of_renal_significance
+4 Deposits look salmon pink with it in plain light ~W:Cardiac_amyloidosis
+4 Turns positive on heart biopsy in old men with wild-type transthyretin deposits ~W:Wild-type_transthyretin_amyloid
+4 Its flat molecules slip between the beta strands of a fibril ~W:Amyloid
+5 Shows amyloid as apple green when viewed under cross-polarized light ~W:Amyloid
+5 Gold standard for proving amyloid in tissue ~W:Amyloid
+! Periodic acid-Schiff stain, Prussian blue stain, Masson trichrome stain, Oil Red O stain, Ziehl-Neelsen stain, Mucicarmine stain
+> Congo red reads the beta-sheet shape, so it is positive whichever protein built the amyloid. ~W:Proteinopathy
+
+@ Scar
+1 Permanent mark left on the skin by an old injury ~N:C34483
+2 Transforming growth factor beta is the best-known signal behind this kind of tissue ~W:Fibrosis
+2 Acne can leave a sunken, pitted type ~W:Scar
+3 Takes the place of dead heart muscle and leaves the pump weaker ~W:Scar
+3 Squamous cell carcinoma may arise in one decades after a burn ~N:C27918
+4 Lies flat on its base without rete pegs, so it shears easily ~W:Scar
+4 One variant extends beyond the original boundaries of the injury and may keep enlarging ~N:C3145 M:D007627
+4 Hair follicles and sweat glands do not grow back in it ~W:Scar
+5 At best 80% as strong as uninjured skin ~W:Wound_healing
+5 Dense collagen lined up in one direction instead of a basketweave ~W:Scar
+! Granulation tissue, Granuloma, Abscess, Pannus, Fibrin clot, Epidermoid cyst
+> A keloid extends beyond the original boundaries of the wound; a hypertrophic scar does not grow outside them. ~N:C3145 W:Scar
+
+@ Wound healing
+1 Smoking, diabetes and old age slow it down ~W:Wound_healing
+2 Lack of vitamin C stalls it, because collagen comes out defective ~W:Collagen W:Vitamin_C
+2 Bevacizumab may interfere with it by stopping new vessels ~W:Bevacizumab
+2 Zinc-dependent metalloproteinases clear a path through the matrix for moving cells ~W:Wound_healing
+3 Neutrophils lead for two days, then macrophages take over and call in fibroblasts ~W:Wound_healing
+3 Epithelial cells crawl over the raw bed to cover it ~W:Wound_healing
+4 Myofibroblasts use smooth muscle type actin to pull the edges of the gap together ~W:Wound_healing
+4 May go by secondary intention when the edges are left open ~W:Incision_and_drainage
+5 Granulation tissue brings type III collagen, later swapped for type I ~W:Healing W:Wound_healing
+5 Runs through clotting, inflammation, proliferation and remodeling ~W:Wound_healing
+5 Reaches about 20% of normal skin strength at three weeks and at most 80% by about week 12 ~W:Wound_healing
+! Angiogenesis, Hemostasis, Metaplasia, Granuloma formation, Hyperplasia, Thrombosis
+> Type III collagen comes first because it is quick to make; type I replaces it because it is strong. ~W:Granulation_tissue
+
+@ Vascular endothelial growth factor
+1 Signal that many tumors overproduce ~W:Vascular_endothelial_growth_factor W:Vascular_endothelial_growth_factor_A
+2 Low oxygen raises it through hypoxia-inducible factor ~W:Vascular_endothelial_growth_factor
+2 Stimulates angiogenesis, the making of new vessels from existing ones ~W:Vascular_endothelial_growth_factor
+3 High levels are part of POEMS syndrome, a plasma cell disorder ~W:POEMS_syndrome W:Plasma_cell_dyscrasias
+3 Drugs against it commonly cause hypertension and proteinuria ~W:VEGFR-2_inhibitor
+4 Originally named for its power to increase microvascular permeability ~W:Vascular_endothelial_growth_factor
+4 Ischemic retina in diabetes releases it ~W:Vascular_endothelial_growth_factor
+4 The placenta's soluble Flt-1 blocks it in preeclampsia ~W:Pre-eclampsia
+5 Target of bevacizumab ~O:pharmacology/6-3-immunosuppressants-biologics-monoclonal-antibodies-and-biosimilar-drugs
+5 Ranibizumab binds it to treat wet macular degeneration ~M:D000069579
+! Platelet-derived growth factor, Fibroblast growth factor, Epidermal growth factor, Transforming growth factor beta, Hepatocyte growth factor
+> Without working VHL protein, HIF is not destroyed, so renal carcinoma cells behave as if starved of oxygen and make VEGF. ~W:Ubiquitin W:Von_Hippel–Lindau_tumor_suppressor W:HIF1A

@@ -1,0 +1,154 @@
+Nucleolus {nucleoli} | body | histo biochem | H | - | -
+Rough endoplasmic reticulum {rer, rough er} | body | histo biochem | H | neuro.normal | -
+Smooth endoplasmic reticulum {ser, smooth er} | body | histo biochem | H | - | -
+Golgi apparatus {golgi, golgi body, golgi complex} | body | histo biochem | H | - | -
+Lysosome {lysosomes} | body | histo biochem | H | multi.genetic | -
+Peroxisome {peroxisomes, microbody} | body | histo biochem | H | multi.genetic | -
+Proteasome {proteasomes, 26s proteasome} | body | biochem histo | H | imm.normal | -
+Mitochondrion {mitochondria} | body | histo biochem | H | multi.biochem | -
+Ribosome {ribosomes, 80s ribosome} | body | biochem histo | H | - | -
+Clathrin {clathrin-coated pit, coated pits} | mol | biochem histo | H | - | -
+COPII {cop2, cop ii} | mol | biochem histo | H | - | -
+Signal recognition particle {srp} | mol | biochem | H | - | -
+Mannose-6-phosphate {m6p, mannose 6 phosphate} | mol | biochem | H | multi.genetic | W:I-cell_disease W:Insulin-like_growth_factor_2_receptor
+Microtubule {microtubules} | body | histo biochem | H | multi.chemo | -
+Kinesin {kinesins} | mol | histo biochem | H | neuro.normal | -
+Dynein {cytoplasmic dynein, axonemal dynein} | mol | histo biochem | H | neuro.normal pulm.obstruct | -
+Cilium {cilia, motile cilium, 9+2 axoneme, axoneme} | body | histo | H | pulm.normal | -
+Na+/K+-ATPase {sodium-potassium pump, sodium potassium pump, na k atpase, sodium pump} | mol | physio biochem | H | cardio.normal renal.normal | M:D000254 W:Sodium–potassium_pump
+Secondary active transport {cotransport, coupled transport} | idea | physio biochem | H | renal.normal | O:biology-2e/5-3-active-transport W:Cotransporter
+Receptor-mediated endocytosis {clathrin-mediated endocytosis} | idea | biochem physio | H | - | N:C18107 W:Endocytosis
+Cell cycle {cell division cycle} | idea | biochem path | H | multi.cancer | -
+G0 phase {g0, quiescence, quiescent phase} | idea | biochem path | H | multi.chemo | M:D016192
+S phase {synthesis phase} | idea | biochem path | H | multi.chemo | -
+Mitosis {m phase} | idea | biochem gen | H | multi.genetics | -
+Cyclin {cyclins} | mol | biochem path | H | multi.cancer | -
+Cyclin-dependent kinase {cdk, cdks, cyclin-dependent kinases} | mol | biochem path | H | multi.cancer | -
+Nucleosome {nucleosomes, beads on a string} | body | biochem gen | H | - | -
+Histone {histones} | mol | biochem gen | H | multi.immune | -
+Heterochromatin {condensed chromatin, facultative heterochromatin} | body | biochem histo | H | - | -
+DNA methylation {cpg methylation, cytosine methylation} | idea | biochem gen | H | multi.genetics | -
+Topoisomerase {topoisomerases, topoisomerase ii, topoisomerase i} | mol | biochem pharm | H | multi.chemo multi.antimicrobial | -
+DNA polymerase {dna polymerase iii, dna polymerases} | mol | biochem | H | - | -
+Okazaki fragment {okazaki fragments} | mol | biochem | H | - | -
+Telomere {telomeres} | body | gen biochem | H | dev.old | -
+Nucleotide excision repair {ner} | idea | biochem gen | H | skin.injury | -
+Base excision repair {ber} | idea | biochem gen | H | - | -
+Nonhomologous end joining {nhej, non-homologous end joining} | idea | biochem gen | H | imm.deficiency | M:D059766 N:C20207
+Missense mutation {missense} | idea | gen biochem | H | multi.genetics | -
+Nonsense mutation {nonsense, premature stop codon} | idea | gen biochem | H | multi.genetics | -
+Frameshift mutation {frameshift} | idea | gen biochem | H | multi.genetics | -
+Splice site mutation {splice-site mutation, splicing mutation} | idea | gen biochem | H | multi.genetics | -
+Genetic code {degeneracy, codon degeneracy, degenerate code} | idea | biochem gen | H | - | -
+Start codon {aug, initiation codon} | mol | biochem | H | - | -
+Wobble {wobble base pair, wobble hypothesis} | idea | biochem gen | H | - | -
+RNA polymerase II {rna pol ii, rna polymerase 2} | mol | biochem | H | multi.toxin | -
+Promoter {promoter region} | body | biochem gen | H | - | -
+Transcription factor {transcription factors} | mol | biochem gen | H | - | -
+Lac operon {lactose operon} | idea | biochem gen | H | multi.bacteria | -
+Intron {introns} | body | biochem gen | H | - | -
+RNA splicing {splicing, pre-mrna splicing} | idea | biochem gen | H | - | -
+Spliceosome {spliceosomes} | body | biochem | H | - | -
+snRNP {snrnps, small nuclear ribonucleoprotein, small nuclear ribonucleoproteins} | mol | biochem immuno | H | multi.immune | -
+5' cap {five-prime cap, 7-methylguanosine cap, 5 prime cap} | mol | biochem | H | - | M:D012315
+Poly-A tail {polyadenylation, polyadenylate tail, poly(a) tail} | mol | biochem | H | - | -
+MicroRNA {mirna, micrornas} | mol | biochem gen | H | multi.cancer | -
+Transfer RNA {trna} | mol | biochem | H | - | -
+Aminoacyl-tRNA synthetase {aminoacyl trna synthetase} | mol | biochem | H | msk.inflame | -
+Peptidyl transferase {peptidyltransferase} | mol | biochem pharm | H | multi.antimicrobial | -
+Elongation factor 2 {ef-2, ef2, eef2} | mol | biochem micro | H | multi.bacteria | -
+G protein-coupled receptor {gpcr, seven-transmembrane receptor, 7tm receptor} | mol | biochem pharm | H | endo.normal multi.pharm | -
+G protein {g proteins, gtp-binding protein, heterotrimeric g protein} | mol | biochem physio | H | endo.normal | -
+Gs protein {gs, gs alpha, stimulatory g protein, g alpha s} | mol | biochem physio | H | endo.normal multi.pharm | M:D019205 W:Gs_alpha_subunit
+Gi protein {gi, gi alpha, inhibitory g protein, g alpha i} | mol | biochem physio | H | endo.normal multi.pharm | M:D019206 W:Gi_alpha_subunit
+Gq protein {gq, gq alpha, g alpha q} | mol | biochem physio | H | endo.normal multi.pharm | M:D043802 W:Gq_alpha_subunit
+Adenylyl cyclase {adenylate cyclase} | mol | biochem physio | H | endo.normal | -
+Cyclic AMP {camp} | mol | biochem physio | H | endo.normal | -
+Phospholipase C {plc} | mol | biochem physio | H | endo.normal | -
+Inositol trisphosphate {ip3, inositol triphosphate} | mol | biochem physio | H | endo.normal | M:D015544 N:C580
+Diacylglycerol {dag} | mol | biochem physio | H | endo.normal | W:Diglyceride
+Protein kinase C {pkc} | mol | biochem physio | H | endo.normal | -
+Cyclic GMP {cgmp} | mol | biochem physio | H | cardio.normal | -
+Receptor tyrosine kinase {rtk, receptor tyrosine kinases} | mol | biochem path | H | endo.normal multi.cancer | -
+MAP kinase {mapk, mitogen-activated protein kinase, erk, mapk pathway} | mol | biochem path | H | endo.normal multi.cancer | -
+PI3 kinase {pi3k, phosphoinositide 3-kinase, pi3k/akt pathway} | mol | biochem path | H | endo.normal multi.cancer | -
+mTOR {mechanistic target of rapamycin, mammalian target of rapamycin} | mol | biochem pharm | H | imm.drugs multi.cancer | -
+JAK-STAT pathway {jak-stat, jak/stat, janus kinase, jak, stat} | idea | biochem immuno | H | endo.normal heme.tumor | M:D053612 M:D050791
+Wnt pathway {wnt, wnt signaling, wnt/beta-catenin pathway} | idea | biochem path | H | dev.embryo gi.tumor | M:D060449 W:Wnt_signaling_pathway
+Nuclear receptor {nuclear receptors, intracellular receptor, steroid receptor} | mol | biochem physio | H | endo.normal | -
+Polymerase chain reaction {pcr} | sign | biochem gen | H | - | -
+Reverse transcription PCR {rt-pcr, reverse transcriptase pcr} | sign | biochem gen | H | imm.hiv | M:D020133 N:C18136
+Southern blot {southern blotting} | sign | biochem gen | H | - | -
+Northern blot {northern blotting} | sign | biochem gen | H | - | -
+Western blot {western blotting, immunoblot} | sign | biochem immuno | H | - | -
+ELISA {enzyme-linked immunosorbent assay, eia, enzyme immunoassay} | sign | immuno biochem | H | imm.hiv | -
+Flow cytometry {facs, fluorescence-activated cell sorting} | sign | immuno biochem | H | heme.tumor imm.normal | -
+Sanger sequencing {dna sequencing, sanger method, dideoxy sequencing} | sign | gen biochem | H | - | -
+Fluorescence in situ hybridization {fish} | sign | gen biochem | H | multi.genetics heme.tumor | -
+Karyotype {karyotyping, karyogram} | sign | gen | H | multi.genetics | -
+Immunohistochemistry {ihc} | sign | path histo | H | multi.cancer | -
+CRISPR {crispr-cas9, cas9, crispr gene editing} | idea | gen biochem | H | - | -
+COPI {cop1, cop i, coatomer} | mol | biochem histo | L | - | -
+Nuclear lamina {lamin, lamins, lamin a} | body | histo biochem | L | - | -
+Caveolae {caveola} | body | histo biochem | L | - | -
+Phospholipid bilayer {lipid bilayer, fluid mosaic model} | body | biochem histo | L | - | -
+Phosphatidylserine {ptdser} | mol | biochem path | L | multi.injury | -
+Unfolded protein response {upr, er stress} | idea | biochem path | L | - | -
+Centrosome {microtubule-organizing center, mtoc} | body | histo | L | - | -
+Intermediate filament {intermediate filaments} | body | histo path | L | multi.cancer | -
+Neurofilament {neurofilaments} | mol | histo path | L | neuro.normal | -
+Stereocilia {stereocilium} | body | histo | L | male.normal neuro.ear | -
+Connexin {connexins, connexon, connexin 26} | mol | histo physio | L | neuro.ear | -
+Laminin {laminins} | mol | histo biochem | L | - | -
+Fibronectin | mol | histo biochem | L | multi.injury | -
+Facilitated diffusion {facilitated transport, passive-mediated transport} | idea | physio biochem | L | - | -
+Primary active transport | idea | physio biochem | L | - | M:D001693 O:biology-2e/5-3-active-transport
+Metaphase | idea | gen biochem | L | - | -
+Anaphase | idea | gen biochem | L | - | -
+Mitotic spindle {spindle apparatus} | body | histo gen | L | multi.chemo | -
+Centromere {centromeres} | body | gen biochem | L | - | -
+E2F {e2f transcription factor} | mol | biochem path | L | multi.cancer | M:D050684 N:C129647
+Labile cell {labile cells} | body | histo path | L | multi.injury | -
+Euchromatin | body | biochem histo | L | - | -
+Barr body {barr bodies} | body | gen histo | L | multi.genetics | -
+Histone acetylation | idea | biochem gen | L | - | -
+DNA replication {semiconservative replication, replication fork} | idea | biochem gen | L | - | -
+Helicase {dna helicase, helicases} | mol | biochem | L | - | -
+Single-strand binding protein {single-stranded binding protein, ssb} | mol | biochem | L | - | -
+Primase {dna primase} | mol | biochem | L | - | -
+DNA polymerase I {pol i} | mol | biochem | L | - | -
+DNA ligase {ligase} | mol | biochem | L | - | -
+Homologous recombination {homology directed repair} | idea | biochem gen | L | female.breast multi.cancer | -
+Silent mutation {synonymous mutation} | idea | gen biochem | L | multi.genetics | -
+Stop codon {termination codon, nonsense codon} | mol | biochem | L | - | -
+RNA polymerase I {rna pol i, rna polymerase 1} | mol | biochem | L | - | -
+RNA polymerase III {rna pol iii, rna polymerase 3} | mol | biochem | L | - | -
+Enhancer {enhancers} | body | biochem gen | L | - | -
+Zinc finger {zinc fingers, zinc finger motif} | mol | biochem | L | multi.nutrition | -
+Exon {exons} | body | biochem gen | L | - | -
+Alternative splicing | idea | biochem gen | L | - | -
+P-body {p-bodies, processing body, processing bodies} | body | biochem histo | L | - | -
+RNA editing | idea | biochem gen | L | multi.biochem | -
+RNA interference {rnai, sirna, small interfering rna} | idea | biochem gen | L | - | -
+Shine-Dalgarno sequence {shine dalgarno} | mol | biochem micro | L | multi.bacteria | W:Shine–Dalgarno_sequence
+Glycosylation {n-linked glycosylation, protein glycosylation, o-linked glycosylation} | idea | biochem | L | - | -
+Prenylation {farnesylation, isoprenylation} | idea | biochem | L | - | -
+Calmodulin {calcium-calmodulin} | mol | biochem physio | L | msk.normal | -
+Phosphodiesterase {phosphodiesterases, pde} | mol | biochem pharm | L | - | -
+AKT {protein kinase b, pkb} | mol | biochem path | L | multi.cancer | -
+Hedgehog pathway {hedgehog, hedgehog signaling pathway, smoothened} | idea | biochem path | L | dev.embryo skin.tumor | -
+Paracrine signaling {paracrine, paracrine signalling} | idea | physio biochem | L | endo.normal | M:D019899
+Real-time PCR {quantitative pcr, qpcr} | sign | biochem gen | L | - | M:D060888 W:Real-time_polymerase_chain_reaction
+Gel electrophoresis {agarose gel electrophoresis} | sign | biochem | L | - | -
+Southwestern blot {southwestern blotting} | sign | biochem gen | L | - | -
+Chromatin immunoprecipitation {chip, chip assay, chip-seq} | sign | biochem gen | L | - | -
+Microarray {dna microarray, gene chip, snp array} | sign | gen biochem | L | multi.genetics | -
+Next-generation sequencing {ngs, massively parallel sequencing} | sign | gen biochem | L | multi.genetics | N:C101293 M:D059014
+Immunofluorescence {direct immunofluorescence} | sign | immuno path | L | renal.glom | -
+Restriction enzyme {restriction endonuclease, restriction enzymes} | mol | biochem gen | L | - | -
+Complementary DNA {cdna} | mol | biochem gen | L | - | -
+Plasmid {plasmids, plasmid vector} | mol | micro gen | L | multi.bacteria | -
+Molecular cloning {dna cloning, recombinant dna} | idea | biochem gen | L | - | -
+Knockout mouse {gene knockout, knockout, knock-in} | idea | gen biochem | L | - | -
+Cre-lox recombination {cre-lox, cre/lox, cre recombinase} | idea | gen biochem | L | - | -
+Electron microscopy {electron microscope, transmission electron microscopy, em} | sign | histo path | L | renal.glom | -

@@ -1,0 +1,240 @@
+%map skullholes | Holes of the skull | Front to back | Main bone | Cranial fossa | Nerve work
+%levels Front of the face | Front of the hard palate | Floor of the front fossa | Back of the palate and nose | Back of the orbit | Front of the middle fossa | Center of the middle fossa | Back of the middle fossa | Just ahead of the ear | Around the inner and middle ear | Behind the petrous bone | Over the occipital condyle | Midline at the back
+%site supra | Supraorbital foramen {supraorbital notch} | 1 | Frontal | None | Feeling
+%site infra | Infraorbital foramen | 1 | Maxilla | None | Feeling
+%site mental | Mental foramen | 1 | Mandible | None | Feeling
+%site incis | Incisive foramen {incisive canal, nasopalatine foramen, nasopalatine canal} | 2 | Maxilla | None | Feeling
+%site crib | Cribriform plate {olfactory foramina, cribriform foramina, foramina of the cribriform plate} | 3 | Ethmoid | Front | Special sense
+%site grpal | Greater palatine foramen | 4 | Palatine | None | Feeling
+%site sphpal | Sphenopalatine foramen | 4 | Two or more | None | Mostly vessels
+%site optic | Optic canal {optic foramen} | 5 | Sphenoid | Middle | Special sense
+%site sof | Superior orbital fissure {sof} | 5 | Sphenoid | Middle | Mixed
+%site iof | Inferior orbital fissure {iof} | 5 | Two or more | None | Feeling
+%site rotund | Foramen rotundum | 6 | Sphenoid | Middle | Feeling
+%site vidian | Pterygoid canal {vidian canal} | 6 | Sphenoid | None | Autonomic
+%site ovale | Foramen ovale {foramen ovale of the skull} | 7 | Sphenoid | Middle | Mixed
+%site spin | Foramen spinosum | 8 | Sphenoid | Middle | Mostly vessels
+%site lacer | Foramen lacerum | 8 | Two or more | Middle | Autonomic
+%site carot | Carotid canal | 9 | Temporal | Middle | Mostly vessels
+%site ptymp | Petrotympanic fissure {glaserian fissure} | 9 | Temporal | None | Mixed
+%site iac | Internal auditory canal {internal acoustic meatus, internal auditory meatus, internal acoustic canal, iac} | 10 | Temporal | Rear | Mixed
+%site stylo | Stylomastoid foramen | 10 | Temporal | None | Movement
+%site jug | Jugular foramen | 11 | Two or more | Rear | Mixed
+%site hypo | Hypoglossal canal {anterior condylar canal, anterior condyloid foramen} | 12 | Occipital | Rear | Movement
+%site magnum | Foramen magnum | 13 | Occipital | Rear | Mixed
+
+@l_skl_brow | anat | neuro.nerve | L | supra
+A 19-year-old hockey player has a deep cut on the upper rim of the left orbit.
+The skin of the left forehead is numb up to the front of the scalp.
+He can wrinkle his forehead and lift the eyelid.
+Feeling in the cheek and upper lip is normal.
+The cut nerve is the end branch of the frontal nerve, from V1, where it reaches the skin.
+> The supraorbital nerve (V1) leaves the orbit at its upper rim and serves the forehead. The facial nerve moves the same skin, so movement survives.
+~ W:Supraorbital_nerve W:Ophthalmic_nerve W:Frontal_nerve W:Trigeminal_nerve W:Facial_nerve
+
+@l_skl_zmc | anat path | neuro.trauma | H | infra
+A 26-year-old man is punched in the face and sees double.
+His left cheek looks flat, and there is bruising around the eye.
+The skin of the cheek and upper lip on that side is numb.
+The palate still feels touch, and his bite is strong.
+CT shows a broken orbital floor and maxilla around the opening just below the eye socket.
+> Breaks of the orbital floor or cheekbone often bruise the infraorbital nerve, a V2 branch, so the cheek and upper lip go numb.
+~ W:Zygomaticomaxillary_complex_fracture W:Orbital_blowout_fracture W:Infraorbital_nerve
+
+@l_skl_chin | anat | neuro.nerve | L | mental
+A 48-year-old woman has a numb spot on her face after dental surgery.
+The lower lip and the front of the chin on the right have no feeling.
+Her tongue, cheek and lower molars feel normal.
+She chews and smiles with full strength.
+The surgeon worked beside the opening under the lower second premolar.
+> The inferior alveolar nerve sends its last skin branch out here to the chin and lower lip. The molars get their branches earlier, inside the jaw.
+~ W:Mental_nerve M:D000080383 M:D002680 W:Mandible W:Inferior_alveolar_nerve
+
+@l_skl_cleft | anat | dev.embryo | H | incis
+Milk runs out of a newborn's nose when he feeds.
+His lip and upper gum are whole.
+There is a midline gap through the soft palate and most of the hard palate.
+The palatal shelves of the maxillary prominences did not fuse with each other.
+The gap stops at the landmark just behind the front teeth, where two parts of the palate meet.
+> This opening marks the border of the primary and secondary palate. Behind it, clefts come from palatal shelves that failed to fuse.
+~ W:Secondary_palate_development W:Classification_of_cleft_lip_and_cleft_palate W:Palatine_process_of_maxilla N:C34292 W:Cleft_lip_and_cleft_palate
+
+@l_skl_csf | anat path | neuro.trauma | H | crib
+A 30-year-old man falls from a ladder onto his forehead.
+He has bruises around both eyes.
+Coffee no longer smells of anything to him.
+Clear fluid drips from his nose when he leans forward.
+Lab tests show that the fluid is CSF, so bone between brain and nasal roof is broken.
+> A break here tears the olfactory fibers and the dura: loss of smell, CSF from the nose and a risk of meningitis.
+~ W:Cribriform_plate W:Basilar_skull_fracture
+
+@l_skl_amoeba | anat micro | neuro.infect | H | crib
+A healthy 12-year-old boy has headache, fever and a stiff neck.
+Five days ago he dived into a warm lake.
+CSF has many neutrophils, but the Gram stain is negative.
+A wet mount shows moving trophozoites.
+The organism crept along olfactory nerve fibers to reach the brain.
+> Naegleria fowleri enters with fresh water up the nose and follows the olfactory nerve through the ethmoid bone. Swallowing the water does not cause it.
+~ W:Naegleria_fowleri W:Naegleriasis D:0050242 M:D004673
+
+@l_skl_kall | anat gen | endo.pituitary | H | crib
+A 17-year-old boy has not started puberty.
+Testosterone, LH and FSH are all low.
+He has never been able to smell food.
+In the embryo, his GnRH neurons began to migrate from the nose toward the hypothalamus.
+They never got through the bone that olfactory fibers cross.
+> In Kallmann syndrome, GnRH neurons and olfactory fibers fail to reach the brain together, so low sex hormones come with loss of smell.
+~ W:Kallmann_syndrome M:D017436
+
+@l_skl_polyp | anat path | pulm.upper | L | sphpal
+A 15-year-old boy has been blocked on one side of the nose for months.
+He has heavy nosebleeds from the same side.
+A smooth red mass lies far back in the nose, and no biopsy is taken for fear of bleeding.
+The tumor is benign, driven by hormones, and made of vessels and fibrous tissue.
+It starts where a branch of the maxillary artery enters the nose.
+> Juvenile angiofibroma is a tumor of teenage boys that starts at this foramen. The sphenopalatine artery comes through it, so bleeding is heavy.
+~ W:Nasopharyngeal_angiofibroma W:Sphenopalatine_artery M:D018322
+
+@l_skl_marble | anat gen | msk.birth | L | optic
+A 5-month-old boy is pale and bruises easily.
+His liver and spleen are large because they make blood cells.
+X-rays show very dense bones with no marrow space.
+Osteoclasts do not work, so extra bone crowds the holes at the skull base.
+He no longer follows a bright toy, because bone is squeezing CN II.
+> In severe osteopetrosis thick bone squeezes the cranial nerves. Pressure on CN II in its bony passage leads to blindness.
+~ W:Osteopetrosis M:D010022 H:ORPHA:667 W:Optic_nerve
+
+@l_skl_sof | anat path | neuro.trauma | H | sof
+A 35-year-old woman is hit near the eye by a baseball bat.
+Her right upper lid droops, and the eye bulges.
+The eye cannot move up, down, in or out.
+Her forehead is numb on that side, but her vision is normal.
+A fracture runs between the lesser and greater wings of the sphenoid.
+> CN III, IV, V1 and VI enter the orbit together here. Add loss of vision, and the lesion has reached the orbital apex.
+~ W:Superior_orbital_fissure W:Lesser_wing_of_sphenoid_bone W:Trigeminal_nerve
+
+@l_skl_v2 | anat | neuro.nerve | H | rotund
+A 63-year-old man has a numb patch that spreads over his left midface.
+The lower eyelid, cheek and upper lip have lost feeling.
+So have his upper teeth and palate.
+His forehead and chin feel normal, and he chews with full strength.
+MRI shows a small tumor on the nerve as it leaves the skull through the greater sphenoid wing.
+> V2 is purely sensory. Numb upper teeth and palate put the lesion behind the infraorbital opening, back where the whole nerve leaves the skull.
+~ W:Greater_wing_of_sphenoid_bone M:D008442 W:Trigeminal_nerve W:Infraorbital_nerve W:Greater_palatine_nerve
+
+@l_skl_vidian | anat | pulm.upper | L | vidian
+A 52-year-old woman has a watery nose all day long.
+Allergy tests are negative, and nasal sprays have failed.
+A surgeon cuts a small nerve that drives the glands of the nose.
+Since then her eye on that side has been dry.
+The nerve was formed by the greater and deep petrosal nerves and ran through the sphenoid bone.
+> The greater petrosal (parasympathetic) and deep petrosal (sympathetic) nerves run through this canal together to the pterygopalatine ganglion.
+~ W:Nonallergic_rhinitis W:Nerve_of_pterygoid_canal W:Greater_petrosal_nerve W:Deep_petrosal_nerve
+
+@l_skl_v3 | anat | neuro.nerve | H | ovale
+A 55-year-old man has pain and numbness on the right side of his face.
+The lower lip, the chin and the side of the tongue are numb.
+His cheek below the eye and his forehead feel normal.
+The right masseter and temporalis are thin, and his bite is weak.
+A tumor grips the only trigeminal branch that carries motor fibers, just as it leaves the skull.
+> V3 is the only division with motor fibers. A weak bite with a numb lower face points to its exit in the greater sphenoid wing.
+~ W:Mandibular_nerve W:Trigeminal_nerve W:Greater_wing_of_sphenoid_bone
+
+@l_skl_epidural | anat path | neuro.trauma | H | spin
+A 21-year-old man is hit on the temple by a golf ball.
+He loses consciousness, regains it for an hour, then becomes drowsy again.
+CT shows a biconvex hematoma and a fracture of the temporal bone.
+The torn vessel is a branch of the maxillary artery that feeds the dura.
+Find where that vessel enters the skull.
+> The middle meningeal artery enters through this small sphenoid hole and runs under the pterion, where a blow can tear it.
+~ W:Middle_meningeal_artery W:Epidural_hematoma W:Intracranial_hemorrhage W:Greater_wing_of_sphenoid_bone M:D006407
+
+@l_skl_lacer | anat | neuro.normal | L | lacer
+In a dry skull, a student sees a ragged gap beside the body of the sphenoid.
+Three bones share its border: sphenoid, temporal and occipital.
+In a living person the lower part is not open; cartilage fills it.
+The internal carotid passes above it rather than down through it.
+Two petrosal nerves join here before they enter the pterygoid canal.
+> This gap is filled with cartilage in life. The greater and deep petrosal nerves meet here to form the nerve of the pterygoid canal.
+~ O:anatomy-and-physiology-2e/7-2-the-skull W:Deep_petrosal_nerve W:Nerve_of_pterygoid_canal W:Clivus_(anatomy) W:Petrous_part_of_the_temporal_bone
+
+@l_skl_dissect | anat path | neuro.trauma | L | carot
+A 33-year-old woman has a skull base fracture after a car crash.
+Six hours later her left arm and leg become weak.
+Her right pupil is small, and the right lid droops slightly.
+CT angiography shows a torn wall in the artery that feeds most of the right hemisphere.
+The fracture runs through the petrous bone where this artery enters the skull.
+> A petrous fracture can injure the internal carotid artery. The sympathetic plexus rides on its wall, so Horner syndrome may appear too.
+~ W:Basilar_skull_fracture W:Internal_carotid_artery M:D006732 W:Deep_petrosal_nerve W:Carotid_artery_dissection
+
+@l_skl_chorda | anat | neuro.nerve | L | ptymp
+A 40-year-old man has lost taste on the front of the tongue on the left.
+Saliva from the glands under that side of the jaw is scant.
+His face moves normally, and the tongue still feels touch.
+So the damaged nerve has not yet joined the lingual nerve.
+It is cut in the slit by the jaw joint where it leaves the middle ear.
+> The chorda tympani leaves the middle ear through this slit, then joins the lingual nerve. It carries taste from the front of the tongue and drives saliva.
+~ W:Chorda_tympani M:D002814 W:Mandibular_fossa W:Tympanic_cavity
+
+@l_skl_nf2 | anat path gen | neuro.ear | H | iac
+A 24-year-old woman slowly loses hearing in both ears.
+She has ringing in the ears and feels off balance.
+Her father had the same trouble and also had a meningioma.
+MRI shows a small schwannoma on each side, inside the petrous bone.
+CN VII runs beside the tumor through the same bony passage.
+> Bilateral vestibular schwannomas mean neurofibromatosis type 2. The tumor starts in the bony canal that CN VII and VIII share.
+~ W:Vestibular_schwannoma M:D009464 N:C95443 M:D016518 W:Neurofibromatosis_type_II
+
+@l_skl_bell | anat | neuro.nerve | H | stylo
+A 36-year-old woman wakes up with a crooked smile.
+She cannot close her right eye or wrinkle the right side of her forehead.
+Taste, tears and saliva are normal, and loud sounds do not bother her.
+Hearing and balance are normal too.
+The nerve is damaged beyond its last branch in the bone, just before it reaches the parotid gland.
+> If CN VII fails but tears, taste and the stapedius are spared, the lesion is at or beyond its exit from the skull.
+~ W:Facial_nerve W:Bell's_palsy W:Intermediate_nerve W:Facial_canal W:Parotid_plexus
+
+@l_skl_vernet | anat | neuro.nerve | H | jug
+A 59-year-old man is hoarse and chokes on liquids.
+His uvula pulls to the left, and he has no gag reflex on the right.
+He cannot shrug the right shoulder well.
+The back third of the tongue on the right has no feeling, but the tongue moves normally.
+A meningioma presses on CN IX, X and XI where they leave the skull together.
+> CN IX, X and XI leave with the internal jugular vein. The uvula pulls away from the weak side. CN XII has its own canal.
+~ W:Jugular_foramen_syndrome N:C12496 W:Hypoglossal_nerve
+
+@l_skl_glomus | anat path | neuro.tumor | L | jug
+A 50-year-old woman hears her own pulse in the left ear.
+Hearing on that side has faded, and a mass shows behind the eardrum.
+She is also hoarse, and her left shoulder is weak.
+Biopsy shows nests of neuroendocrine cells with many vessels.
+The tumor grows from chemoreceptor tissue on the bulb of a large vein.
+> A glomus tumor here is a paraganglioma. It gives a pulse-like noise in the ear and can weaken CN IX, X and XI.
+~ W:Paraganglioma M:D005925 H:OMIM:168000 M:D010235 N:C3308
+
+@l_skl_tongue | anat | neuro.nerve | H | hypo
+A 65-year-old man has pain at the back of his head and slurred speech.
+His tongue points to the right when he sticks it out.
+The right half of the tongue is wasted.
+His voice, gag reflex, taste and shoulder shrug are normal.
+A metastasis in the occipital bone presses on a single motor nerve as it leaves the skull.
+> The tongue points toward a damaged CN XII. This nerve leaves through its own opening, so CN IX, X and XI can be spared.
+~ W:Hypoglossal_nerve W:Occipital_condyles W:Lateral_parts_of_occipital_bone
+
+@l_skl_chiari | anat path | neuro.birth | H | magnum
+A 28-year-old woman has headaches at the back of the head when she coughs.
+Her hands tingle, and her walk is unsteady.
+Her fingers no longer sense heat well.
+MRI shows a fluid cavity in the cervical cord.
+The cerebellar tonsils hang more than 5 mm below the skull.
+> In a Chiari I malformation the tonsils sit too low and block CSF flow, and a syrinx may form in the cord.
+~ W:Chiari_malformation W:Syringomyelia M:D001139
+
+@l_skl_coning | anat path | neuro.trauma | H | magnum
+A 44-year-old man with a cerebellar bleed becomes drowsy.
+He vomits, and his neck is stiff.
+Imaging shows a tight posterior fossa.
+His breathing turns irregular and then stops.
+The cerebellar tonsils were pushed down onto the medulla.
+> In tonsillar herniation the medulla is squeezed where it meets the cord. Breathing and heart control fail.
+~ W:Brain_herniation M:D005539 N:C12495

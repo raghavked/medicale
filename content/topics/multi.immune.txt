@@ -1,0 +1,55 @@
+Systemic lupus erythematosus {sle, lupus} | dx | path immuno | H | renal.glom skin.inflame heme.count | -
+Sjogren syndrome {sjögren syndrome, sjogren's syndrome, sjögren's syndrome, sjogren disease, sjögren disease, sjogren, sicca syndrome} | dx | path immuno | H | gi.upper neuro.eye | -
+Scleroderma {systemic sclerosis, diffuse cutaneous systemic sclerosis, diffuse scleroderma, diffuse systemic sclerosis, dcssc} | dx | path immuno | H | skin.inflame gi.upper pulm.restrict | -
+CREST syndrome {limited cutaneous systemic sclerosis, limited scleroderma, crest, limited systemic sclerosis, lcssc} | dx | path immuno | H | skin.inflame gi.upper pulm.vascular | -
+Sarcoidosis {sarcoid, boeck disease} | dx | path immuno | H | pulm.restrict | -
+Granulomatosis with polyangiitis {gpa, wegener granulomatosis, wegener's granulomatosis, wegener, wegener's} | dx | path immuno | H | renal.glom pulm.vascular | -
+Microscopic polyangiitis {mpa, microscopic polyarteritis} | dx | path immuno | H | renal.glom pulm.vascular | -
+Eosinophilic granulomatosis with polyangiitis {egpa, churg-strauss syndrome, churg-strauss, churg strauss syndrome, churg strauss, allergic granulomatosis} | dx | path immuno | H | pulm.obstruct neuro.nerve | -
+IgA vasculitis {henoch-schonlein purpura, henoch-schönlein purpura, hsp, henoch schonlein purpura, anaphylactoid purpura} | dx | path immuno | H | renal.glom dev.child skin.inflame | -
+Behcet disease {behcet syndrome, behçet syndrome, behçet disease, behçet's disease, behcet's disease, behcet, behcet's syndrome} | dx | path immuno | H | neuro.eye gi.upper | -
+Mixed connective tissue disease {mctd, sharp syndrome} | dx | path immuno | H | msk.inflame | -
+Drug-induced lupus {drug-induced lupus erythematosus, drug induced lupus, lupus-like syndrome, dil} | dx | immuno pharm | H | multi.pharm | -
+IgG4-related disease {igg4 disease, igg4-rd, igg4 related disease, igg4-related systemic disease} | dx | path immuno | H | gi.pancreas renal.flow | -
+Familial Mediterranean fever {fmf, mediterranean fever, familial paroxysmal polyserositis} | dx | gen immuno | H | multi.genetic | -
+Antinuclear antibody {ana, antinuclear antibodies, anti-nuclear antibody} | mol | immuno | H | - | -
+Anti-dsDNA {anti-double-stranded dna antibody, anti-dsdna antibody, anti-double stranded dna, dsdna antibody, anti-dna antibody} | mol | immuno | H | renal.glom | -
+Anti-Smith antibody {anti-sm, anti-sm antibody, anti-smith, smith antibody} | mol | immuno | H | - | -
+Anti-histone antibody {anti-histone, antihistone antibody, anti-histone antibodies, antihistone} | mol | immuno pharm | H | - | W:Antinuclear_antibody W:Drug-induced_lupus_erythematosus N:C111209
+Anticentromere antibody {anti-centromere antibody, anti-centromere, anticentromere, anti-centromere antibodies} | mol | immuno | H | - | N:C183520 W:Antinuclear_antibody
+Anti-topoisomerase I antibody {anti-scl-70, anti-scl-70 antibody, anti-topoisomerase i, scl-70, scl-70 antibody, anti-topoisomerase antibody, anti-topoisomerase 1} | mol | immuno | H | pulm.restrict | -
+Anti-Ro antibody {anti-ssa, anti-ro/ssa, anti-ss-a, anti-ssa antibody, anti-ro, ssa antibody} | mol | immuno | H | ob.newborn cardio.birth | -
+Anti-La antibody {anti-ssb, anti-la/ssb, anti-ss-b, anti-ssb antibody, anti-la, ssb antibody} | mol | immuno | H | - | -
+Anti-U1 RNP antibody {anti-u1 rnp, anti-rnp, anti-u1-rnp, anti-rnp antibody, u1 rnp antibody, anti-u1 ribonucleoprotein} | mol | immuno | H | - | N:C121325 H:ORPHA:809 W:Antinuclear_antibody
+Rheumatoid factor {rf} | mol | immuno | H | msk.inflame heme.infect | -
+Anti-CCP antibody {anti-ccp, anti-cyclic citrullinated peptide antibody, acpa, anti-citrullinated protein antibody, ccp antibody, anti-citrullinated peptide antibody} | mol | immuno | H | msk.inflame | M:D000075422 N:C121326
+Anti-Jo-1 antibody {anti-jo-1, anti-jo1, anti-histidyl-trna synthetase, jo-1 antibody} | mol | immuno | H | msk.inflame pulm.restrict | N:C183519 W:Antisynthetase_syndrome
+c-ANCA {pr3-anca, anti-proteinase 3, canca, cytoplasmic anca, anti-pr3, proteinase 3 antibody} | mol | immuno | H | renal.glom | M:D019268 W:Anti-neutrophil_cytoplasmic_antibody N:C17548
+p-ANCA {mpo-anca, anti-myeloperoxidase, panca, perinuclear anca, anti-mpo, myeloperoxidase antibody} | mol | immuno | H | renal.glom gi.bowel | M:D019268 W:Anti-neutrophil_cytoplasmic_antibody
+Anti-GBM antibody {anti-glomerular basement membrane antibody, anti-basement membrane antibody, anti-type iv collagen antibody} | mol | immuno | H | renal.glom pulm.vascular | W:Goodpasture_syndrome N:C35798 M:D019867
+Malar rash {butterfly rash, malar erythema} | sign | path | H | skin.inflame | -
+Palpable purpura {raised purpura} | sign | path | H | skin.inflame renal.glom | -
+Sclerodactyly {acrosclerosis} | sign | path | H | skin.inflame | -
+Scleroderma renal crisis {renal crisis} | dx | path | H | renal.failure cardio.pressure | -
+Molecular mimicry {antigenic mimicry, cross-reactive epitope} | idea | immuno | H | cardio.infect neuro.nerve | -
+Keratoconjunctivitis sicca {dry eye, dry eye syndrome, dry eye disease} | sign | path | H | neuro.eye | -
+Vasculitis {angiitis, inflammation of blood vessels} | idea | path immuno | H | cardio.vessel | -
+Schirmer test {schirmer's test, tear production test} | sign | path | L | neuro.eye | -
+Pathergy {pathergy test, pathergy phenomenon, skin pathergy} | sign | immuno path | L | skin.inflame | -
+Pyrin {mefv, marenostrin, mefv gene} | mol | gen immuno | L | multi.genetic | -
+LE cell {lupus erythematosus cell, lupus cell} | sign | histo immuno | L | - | -
+Calcinosis cutis {cutaneous calcification, calcinosis} | sign | path | L | skin.inflame | -
+Telangiectasia {spider veins, telangiectasias, telangiectases} | sign | path | L | skin.inflame | -
+Saddle nose {saddle nose deformity, saddle-nose deformity} | sign | path | L | pulm.upper | -
+Anti-RNA polymerase III antibody {anti-rna polymerase iii, anti-rna polymerase 3, rna polymerase iii antibody} | mol | immuno | L | - | N:C122147 W:Antinuclear_antibody
+Relapsing polychondritis {polychondritis} | dx | path immuno | L | neuro.ear | -
+TNF receptor-associated periodic syndrome {traps, familial hibernian fever, tumor necrosis factor receptor associated periodic syndrome} | dx | gen immuno | L | multi.genetic | W:TNF_receptor_associated_periodic_syndrome N:C119051 D:0090018
+Cryopyrin-associated periodic syndrome {caps, muckle-wells syndrome, familial cold autoinflammatory syndrome, cryopyrinopathy} | dx | gen immuno | L | multi.genetic | -
+PFAPA syndrome {pfapa, marshall syndrome with periodic fever, periodic fever aphthous stomatitis pharyngitis adenitis} | dx | immuno path | L | dev.child | -
+Epitope spreading {determinant spreading} | idea | immuno | L | imm.normal | -
+Macrophage activation syndrome {mas} | dx | immuno path | L | heme.infect | -
+Eosinophilic fasciitis {shulman syndrome, shulman's syndrome} | dx | path immuno | L | skin.inflame msk.inflame | -
+Cogan syndrome {cogan's syndrome} | dx | path immuno | L | neuro.ear neuro.eye | -
+HLA-DR3 {dr3, hla dr3, human leukocyte antigen dr3} | mol | immuno gen | L | imm.normal | M:D015803
+Lupus pernio | sign | path | L | skin.inflame pulm.restrict | -
+Heerfordt syndrome {uveoparotid fever, heerfordt-waldenstrom syndrome} | dx | path | L | pulm.restrict neuro.nerve | -

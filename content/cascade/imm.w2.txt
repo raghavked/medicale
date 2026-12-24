@@ -1,0 +1,117 @@
+@cw2_elisa | immuno micro | imm.hiv | H | An indirect ELISA finds antibodies to HIV
+HIV antigen is fixed to the wells of a plate
+Diluted serum from the patient is added
+A wash carries off serum proteins that did not bind
+An enzyme-linked antibody to human antibody is added
+A wash carries off unbound enzyme-linked antibody
+The enzyme's substrate is added
+A color change is measured
+> The test can miss early infection because it looks for the patient's antibodies, which take weeks to appear.
+~ W:Diagnosis_of_HIV/AIDS O:microbiology/20-4-eias-and-elisas
+
+@cw2_zidovudine | pharm micro | imm.hiv | H | Zidovudine cuts short the DNA copy of HIV
+Cell enzymes turn zidovudine into its triphosphate
+It competes with thymidine triphosphate for the viral enzyme
+Reverse transcriptase builds it into the new DNA strand
+The next nucleotide finds no 3' hydroxyl to attach to
+The viral DNA strand stops growing
+No complete viral DNA is ready to join the host genome
+> Nucleoside analogs must be phosphorylated by the cell. Non-nucleoside drugs need no activation and bind reverse transcriptase away from its active site.
+~ W:Zidovudine W:Discovery_and_development_of_nucleoside_and_nucleotide_reverse-transcriptase_inhibitors W:Discovery_and_development_of_non-nucleoside_reverse-transcriptase_inhibitors M:D015215
+
+@cw2_hyperacute | immuno path | imm.react | H | A mother loses a new kidney within hours
+Pregnancy exposes the mother to her child's foreign HLA
+She makes antibodies against that HLA
+The transplanted kidney carries that same foreign HLA
+Her antibodies bind the endothelium of the graft's vessels
+Complement is activated on the vessel walls
+Clots block the graft's vessels
+The graft becomes necrotic
+> Hyperacute rejection takes minutes to hours because the antibodies already exist. Pregnancy, transfusion or an earlier graft can cause them.
+~ W:Transplant_rejection N:C114848 W:Alloimmunity W:Liver_transplantation
+
+@cw2_gvhd | immuno path | imm.react | H | Donor marrow turns against its new host
+Conditioning chemotherapy injures the gut lining
+Microbial products cross the injured gut lining
+IL-1 and TNF rise and activate antigen-presenting cells
+Donor T cells are shown host antigens that look foreign
+The donor T cells multiply
+Donor effector T cells move into skin, gut and liver
+Rash, diarrhea and jaundice appear
+> In graft-versus-host disease the donor's T cells attack the recipient. It can happen even with HLA-matched siblings because of minor histocompatibility antigens.
+~ W:Graft-versus-host_disease O:microbiology/19-3-organ-transplantation-and-rejection N:C4980
+
+@cw2_mantoux | immuno micro | imm.react | H | Why an old TB infection makes a skin test swell
+Inhaled tubercle bacilli infect the lung
+Dendritic cells show bacterial antigen to naive CD4+ T cells
+Memory Th1 cells form
+Tuberculin is injected into the skin of the forearm
+Memory Th1 cells at the injection site release cytokines
+Cytokines activate local macrophages
+A firm raised area is measured at 48 to 72 hours
+> This is type IV hypersensitivity: T cells and macrophages, no antibody. Untreated HIV can make the test falsely negative.
+~ O:microbiology/19-1-hypersensitivities W:Mantoux_test W:Tuberculosis N:C3115
+
+@cw2_mycophenolate | pharm biochem | imm.drugs | H | Mycophenolate mofetil protects a transplanted kidney
+The liver turns the prodrug into mycophenolic acid
+Mycophenolic acid blocks IMP dehydrogenase
+Lymphocytes run short of guanosine monophosphate
+DNA synthesis in lymphocytes stalls
+T cells and B cells do not proliferate
+Fewer lymphocytes attack the graft
+> Lymphocytes depend on de novo purine synthesis. Most other cells can salvage purines, so they are hurt less.
+~ W:Mycophenolic_acid N:C673 M:D009173 O:pharmacology/6-3-immunosuppressants-biologics-monoclonal-antibodies-and-biosimilar-drugs
+
+@cw2_conjugate | immuno micro | imm.drugs | H | A conjugate vaccine teaches an infant to fight Hib
+Capsule sugar linked to a carrier protein is injected
+A B-cell receptor binds the vaccine
+The B cell takes the vaccine inside
+Carrier peptides are loaded onto MHC class II
+A helper T cell recognizes the carrier peptide
+Helper T-cell cytokines activate the B cell
+The B-cell clone switches from IgM to IgG
+> MHC molecules hold peptides, not sugars. The carrier protein brings in T-cell help, which gives infants a strong response with memory.
+~ W:Conjugate_vaccine W:Hib_vaccine O:microbiology/18-4-b-lymphocytes-and-humoral-immunity O:microbiology/18-5-vaccines
+
+@cw2_omalizumab | pharm immuno | imm.drugs | H | Omalizumab calms allergic asthma
+Omalizumab is injected under the skin
+The antibody captures free IgE in the blood
+Less IgE is left to sit on mast cells
+Mast cells display fewer high-affinity IgE receptors
+Inhaled allergen triggers less mast cell degranulation
+Fewer asthma attacks occur
+> Omalizumab does not bind IgE that already sits on a mast cell's high-affinity receptor, so it does not trigger the cell itself.
+~ W:Omalizumab
+
+@cw2_opv | micro immuno | imm.drugs | H | A live polio vaccine paralyzes an unvaccinated contact
+A child swallows live attenuated poliovirus
+The vaccine virus multiplies in the child's gut
+Mutations restore the virus's power to harm nerves
+The child sheds the reverted virus in stool
+An unvaccinated playmate swallows the shed virus
+The virus enters the playmate's bloodstream
+Anterior horn motor neurons are destroyed
+The playmate's leg becomes weak and floppy
+> The killed (Salk) vaccine cannot revert. The live oral (Sabin) vaccine rarely can, which is why the United States uses the killed one.
+~ W:Polio_vaccine W:Polio W:Poliovirus O:microbiology/26-3-acellular-diseases-of-the-nervous-system O:biology-2e/21-3-prevention-and-treatment-of-viral-infections
+
+@cw2_jarisch | immuno pharm | imm.drugs | H | A penicillin shot for syphilis brings on a fever
+Penicillin binds the bacterium's penicillin-binding proteins
+Cross-links are missing from the new cell wall
+Treponemes rupture
+Bacterial lipoproteins spill into the tissues
+Immune cells release TNF and interleukin-6
+Fever, headache and muscle pain begin
+> The Jarisch-Herxheimer reaction starts within hours of the first dose and fades within a day. It is not a penicillin allergy.
+~ W:Syphilis W:Jarisch–Herxheimer_reaction W:Penicillin
+
+@cw2_gcsf | pharm immuno | imm.drugs | H | Lymphoma patient gets back her own stem cells
+Filgrastim injections stimulate the bone marrow
+Stem cells leave the marrow for the blood
+Apheresis collects stem cells from the blood
+The collected stem cells are frozen
+High-dose chemotherapy destroys the marrow
+Thawed stem cells are infused into a vein
+Stem cells settle in the marrow and make new blood cells
+> Filgrastim is recombinant G-CSF. Because the cells are the patient's own, graft-versus-host disease is not expected.
+~ W:Hematopoietic_stem_cell_transplantation W:Granulocyte_colony-stimulating_factor W:Filgrastim M:D000069585 W:Cell_therapy

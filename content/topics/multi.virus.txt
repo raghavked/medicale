@@ -1,0 +1,71 @@
+HIV {human immunodeficiency virus, hiv-1, aids virus} | bug | micro immuno | H | imm.hiv | -
+Epstein-Barr virus {ebv, hhv-4, human herpesvirus 4, epstein barr virus} | bug | micro immuno | H | heme.infect heme.tumor pulm.upper | -
+Cytomegalovirus {cmv, hhv-5, human herpesvirus 5} | bug | micro | H | imm.hiv ob.newborn | -
+Herpes simplex virus 1 {hsv-1, hsv1, herpes simplex virus type 1, hhv-1, human herpesvirus 1} | bug | micro | H | neuro.infect skin.infect | -
+Herpes simplex virus 2 {hsv-2, hsv2, herpes simplex virus type 2, hhv-2, human herpesvirus 2} | bug | micro | H | female.infect male.infect ob.newborn | -
+Varicella-zoster virus {vzv, varicella zoster virus, hhv-3, human herpesvirus 3} | bug | micro | H | skin.infect neuro.infect | -
+Hepatitis B virus {hbv} | bug | micro | H | gi.infect | -
+Hepatitis C virus {hcv} | bug | micro | H | gi.infect | -
+Influenza virus {influenza a virus, influenza a, flu virus, influenzavirus} | bug | micro | H | pulm.lower pulm.upper | -
+Human papillomavirus {hpv, papillomavirus, human papilloma virus} | bug | micro path | H | female.infect female.tumor skin.infect | -
+Rabies virus {rabies lyssavirus, lyssavirus} | bug | micro | H | neuro.infect | -
+SARS-CoV-2 {severe acute respiratory syndrome coronavirus 2, covid-19 virus, novel coronavirus} | bug | micro | H | pulm.lower | -
+Respiratory syncytial virus {rsv} | bug | micro | H | pulm.lower | -
+Measles virus {rubeola virus, measles morbillivirus} | bug | micro | H | skin.infect neuro.infect | -
+Rubella virus {german measles virus} | bug | micro | H | skin.infect ob.newborn | -
+Mumps virus {mumps rubulavirus} | bug | micro | H | gi.infect male.infect | -
+Parvovirus B19 {human parvovirus b19, erythrovirus b19, b19 virus, parvovirus} | bug | micro | H | heme.anemia skin.infect ob.newborn | -
+Rotavirus {human rotavirus} | bug | micro | H | gi.infect | -
+Norovirus {norwalk virus, norwalk agent} | bug | micro | H | gi.infect | -
+Hepatitis A virus {hav} | bug | micro | H | gi.infect | -
+Human herpesvirus 8 {hhv-8, hhv8, kaposi sarcoma-associated herpesvirus, kshv} | bug | micro path | H | imm.hiv skin.tumor | -
+Poliovirus {polio virus} | bug | micro | H | neuro.infect | -
+Hepatitis D virus {hdv, delta agent, hepatitis delta virus} | bug | micro | H | gi.infect | -
+Hepatitis E virus {hev} | bug | micro | H | gi.infect | -
+JC virus {john cunningham virus, jc polyomavirus, jcv} | bug | micro | H | neuro.infect imm.hiv | -
+Adenovirus {human adenovirus, adenoviruses} | bug | micro | H | pulm.upper renal.infect neuro.eye | M:D000256 W:Adenoviridae
+Parainfluenza virus {parainfluenza, human parainfluenza virus, parainfluenza viruses} | bug | micro | H | pulm.upper | -
+Coxsackievirus {coxsackie, coxsackie virus, coxsackievirus b, coxsackievirus a} | bug | micro | H | cardio.infect skin.infect neuro.infect | -
+Dengue virus {denv} | bug | micro | H | heme.infect heme.count | -
+Zika virus {zikv} | bug | micro | H | ob.newborn | -
+West Nile virus {wnv} | bug | micro | H | neuro.infect | -
+Human herpesvirus 6 {hhv-6, hhv6, roseola virus} | bug | micro | H | skin.infect | -
+HTLV-1 {human t-lymphotropic virus 1, human t-cell leukemia virus type 1, htlv, htlv-i} | bug | micro path | H | heme.tumor | -
+Antigenic shift {genetic shift} | idea | micro gen | H | pulm.lower | W:Antigenic_variation W:Reassortment W:Influenza
+Antigenic drift {genetic drift of influenza} | idea | micro gen | H | pulm.lower | W:Antigenic_variation W:Influenza W:Original_antigenic_sin
+Reassortment {viral reassortment, genetic reassortment} | idea | micro gen | H | - | -
+Hemagglutinin {influenza hemagglutinin, haemagglutinin, ha glycoprotein} | mol | micro | H | pulm.lower | -
+Viral envelope {envelope, lipid envelope} | body | micro | H | - | M:D014759 O:microbiology/6-1-viruses
+Viral latency {latency, latent infection, virus latency} | idea | micro | H | - | -
+Owl eye inclusions {owl's eye inclusion, owl eye inclusion, owl-eye inclusion bodies, owl's eyes} | sign | micro path | H | - | W:Owl's_eye_appearance W:Cytomegalic_inclusion_body_disease
+Picornavirus {picornaviridae, picornaviruses} | bug | micro | H | - | -
+Retrovirus {retroviridae, retroviruses} | bug | micro | H | imm.hiv | -
+BK virus {bk polyomavirus, bkv} | bug | micro | L | renal.infect | -
+Rhinovirus {human rhinovirus, rhinoviruses} | bug | micro | L | pulm.upper | -
+Yellow fever virus {yfv} | bug | micro | L | heme.infect gi.infect | -
+Ebolavirus {ebola virus, zaire ebolavirus, ebov} | bug | micro | L | heme.infect | -
+Molluscum contagiosum virus {mcv, molluscipoxvirus} | bug | micro | L | skin.infect | -
+Hantavirus {sin nombre virus, orthohantavirus, hantaviruses} | bug | micro | L | pulm.lower renal.failure | -
+Human metapneumovirus {hmpv, metapneumovirus} | bug | micro | L | pulm.lower | -
+Chikungunya virus {chikv} | bug | micro | L | heme.infect msk.inflame | -
+Eastern equine encephalitis {eee, triple e, eastern equine encephalitis virus} | dx | micro | L | neuro.infect | -
+Lymphocytic choriomeningitis virus {lcmv} | bug | micro | L | neuro.infect ob.newborn | -
+Lassa virus {lassa mammarenavirus, lasv} | bug | micro | L | heme.infect | -
+Variola virus {smallpox virus} | bug | micro | L | skin.infect | -
+Merkel cell polyomavirus {mcpyv, merkel cell virus} | bug | micro | L | skin.tumor | -
+Echovirus {echoviruses, enteric cytopathic human orphan virus} | bug | micro | L | neuro.infect | -
+Colorado tick fever {mountain tick fever, colorado tick fever virus} | dx | micro | L | - | -
+Marburgvirus {marburg virus, marv} | bug | micro | L | heme.infect | -
+HIV-2 {human immunodeficiency virus type 2, human immunodeficiency virus 2} | bug | micro | L | imm.hiv | -
+RNA-dependent RNA polymerase {rdrp, viral rna polymerase, rna replicase} | mol | micro biochem | L | - | -
+Capsid {viral capsid, capsids} | body | micro | L | - | -
+Cowdry A inclusions {cowdry bodies, cowdry body, cowdry type a inclusions} | sign | micro path | L | - | W:Inclusion_bodies W:Herpetic_gingivostomatitis
+Syncytium {syncytia, viral syncytium} | body | micro path | L | - | -
+Viral recombination {genetic recombination in viruses, recombination of viruses} | idea | micro gen | L | - | W:Coinfection W:Genetic_recombination
+Bacteriophage {phage, phages, bacterial virus} | bug | micro gen | L | multi.bacteria | -
+Provirus {proviral dna, integrated viral dna} | idea | micro gen | L | imm.hiv | M:D011533 M:D016662
+F protein {fusion protein of paramyxoviruses, viral fusion protein, fusion protein} | mol | micro | L | pulm.lower | -
+Spike protein {s protein, coronavirus spike glycoprotein, spike glycoprotein} | mol | micro | L | pulm.lower | M:D064370 N:C178209
+Flavivirus {flaviviridae, flaviviruses} | bug | micro | L | - | -
+Paramyxovirus {paramyxoviridae, paramyxoviruses} | bug | micro | L | - | -
+Poxvirus {poxviridae, poxviruses} | bug | micro | L | skin.infect | -

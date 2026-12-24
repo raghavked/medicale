@@ -1,0 +1,244 @@
+%map cranial | Cranial nerves and brainstem nuclei | Where it sits | Kind | Work | Serves
+%levels Forebrain | Upper midbrain | Lower midbrain | Upper pons | Mid pons | Lower pons | Pontomedullary junction | Upper medulla | Lower medulla | Upper cervical cord
+%site olf | Olfactory nerve {cn i, cn 1, cranial nerve i, cranial nerve 1, first cranial nerve} | 1 | Nerve | Sensory | Nose
+%site optic | Optic nerve {cn ii, cn 2, cranial nerve ii, cranial nerve 2, second cranial nerve} | 1 | Nerve | Sensory | Eye
+%site cn3 | Oculomotor nerve {cn iii, cn 3, cranial nerve iii, cranial nerve 3, third nerve, third cranial nerve} | 2 | Nerve | Motor | Eye
+%site ew | Edinger-Westphal nucleus {accessory oculomotor nucleus, edinger westphal} | 2 | Nucleus | Parasympathetic | Eye
+%site red | Red nucleus {nucleus ruber} | 2 | Nucleus | Motor | Arms and legs
+%site gaze | Vertical gaze center {rimlf, dorsal midbrain, superior colliculus, pretectal area, rostral interstitial nucleus of mlf} | 2 | Nucleus | Motor | Eye
+%site nuc4 | Trochlear nucleus {nucleus of cn iv, fourth nerve nucleus} | 3 | Nucleus | Motor | Eye
+%site cn4 | Trochlear nerve {cn iv, cn 4, cranial nerve iv, cranial nerve 4, fourth nerve, fourth cranial nerve} | 3 | Nerve | Motor | Eye
+%site mlf | Medial longitudinal fasciculus {mlf} | 4 | Tract | Motor | Eye
+%site lc | Locus coeruleus {locus ceruleus, locus caeruleus} | 4 | Nucleus | Sets arousal | Whole brain
+%site cn5 | Trigeminal nerve {cn v, cn 5, cranial nerve v, cranial nerve 5, fifth nerve, fifth cranial nerve, trigeminal root} | 5 | Nerve | Mixed | Face and jaw
+%site mot5 | Trigeminal motor nucleus {motor nucleus of v, motor nucleus of cn v, masticatory nucleus} | 5 | Nucleus | Motor | Face and jaw
+%site basis | Base of the pons {basis pontis, ventral pons, central pons, anterior pons, pontine base} | 5 | Tract | Motor | Arms and legs
+%site nuc6 | Abducens nucleus {nucleus of cn vi, sixth nerve nucleus} | 6 | Nucleus | Motor | Eye
+%site nuc7 | Facial motor nucleus {facial nucleus, nucleus of cn vii, seventh nerve nucleus} | 6 | Nucleus | Motor | Face and jaw
+%site cn6 | Abducens nerve {cn vi, cn 6, cranial nerve vi, cranial nerve 6, sixth nerve, sixth cranial nerve, abducent nerve} | 7 | Nerve | Motor | Eye
+%site cn7 | Facial nerve {cn vii, cn 7, cranial nerve vii, cranial nerve 7, seventh nerve, seventh cranial nerve} | 7 | Nerve | Mixed | Face and jaw
+%site cn8 | Vestibulocochlear nerve {cn viii, cn 8, cranial nerve viii, cranial nerve 8, eighth nerve, eighth cranial nerve, vestibular nerve, acoustic nerve} | 7 | Nerve | Sensory | Ear
+%site amb | Nucleus ambiguus {ambiguus} | 8 | Nucleus | Motor | Mouth and throat
+%site nts | Solitary nucleus {nucleus tractus solitarius, nucleus of the solitary tract, nts, nucleus solitarius} | 8 | Nucleus | Sensory | Inner organs
+%site dmv | Dorsal motor nucleus of the vagus {dorsal nucleus of vagus nerve, dorsal vagal nucleus, vagal nucleus} | 8 | Nucleus | Parasympathetic | Inner organs
+%site ap | Area postrema {chemoreceptor trigger zone, ctz} | 8 | Nucleus | Sensory | Inner organs
+%site isn | Inferior salivatory nucleus {inferior salivary nucleus} | 8 | Nucleus | Parasympathetic | Mouth and throat
+%site nuc12 | Hypoglossal nucleus and nerve {hypoglossal nucleus, hypoglossal nerve, cn xii, cn 12, cranial nerve xii, cranial nerve 12, twelfth nerve} | 8 | Nucleus | Motor | Mouth and throat
+%site sp5 | Spinal trigeminal nucleus {spinal nucleus of v, spinal nucleus of the trigeminal nerve, nucleus of the spinal trigeminal tract} | 9 | Nucleus | Sensory | Face and jaw
+%site cn11 | Accessory nerve {cn xi, cn 11, cranial nerve xi, cranial nerve 11, spinal accessory nerve, eleventh nerve} | 10 | Nerve | Motor | Neck and shoulder
+
+@l_cran_kallmann | path gen | endo.pituitary | H | olf
+A 17-year-old boy has a high voice and no facial hair.
+LH, FSH and testosterone are all low.
+MRI shows a normal pituitary gland.
+Neurons that release GnRH should have crossed the cribriform plate beside these fibers.
+He has never been able to tell coffee from soap with his eyes closed.
+> In Kallmann syndrome the GnRH neurons fail to follow the smell fibers into the brain, so late puberty comes with anosmia.
+~ W:Kallmann_syndrome W:Olfactory_nerve
+
+@l_cran_fosterkennedy | path anat | neuro.tumor | L | optic
+A 58-year-old woman has headaches, vomiting and new careless behavior.
+MRI shows a meningioma under the frontal lobe.
+The disc of her left eye is swollen from raised pressure in the skull.
+The disc of her right eye is pale, with a blind spot in the middle of its field.
+The mass presses straight on the fibers that leave the right eye.
+> Foster Kennedy syndrome: direct pressure gives atrophy on the tumor side, and raised pressure gives papilledema on the other side.
+~ W:Foster_Kennedy_syndrome W:Optic_nerve
+
+@l_cran_pcom | path anat | neuro.stroke | H | cn3
+A 50-year-old woman has a sudden, severe headache.
+Her right eyelid droops and she sees double.
+The right eye rests down and out.
+The right pupil is wide and does not react to light.
+CT angiography shows an aneurysm of the posterior communicating artery pressing from outside.
+> Pupil fibers run on the surface of the third nerve, so an aneurysm blows the pupil. Diabetes harms the core and often spares it.
+~ W:Oculomotor_nerve_palsy W:Oculomotor_nerve W:Subarachnoid_hemorrhage
+
+@l_cran_ew | anat physio | neuro.eye | H | ew
+A scientist shines light in the eye of an animal and records from the brainstem.
+These cells do not move the eyeball at all.
+Their fibers end on a ganglion inside the orbit, the ciliary ganglion.
+Silencing them leaves a wide pupil and a lens that cannot focus up close.
+They are the most rostral parasympathetic cells of the brainstem.
+> This midbrain nucleus sends preganglionic fibers to the ciliary ganglion for the sphincter pupillae and the ciliary muscle.
+~ W:Edinger–Westphal_nucleus W:Oculomotor_nerve
+
+@l_cran_benedikt | path anat | neuro.stroke | L | red
+A 66-year-old man has a stroke from a branch of the posterior cerebral artery.
+His left eye points down and out, with double vision and a droopy lid.
+There is no paralysis of the right arm or leg.
+Instead, the right arm has ataxia, a tremor and writhing involuntary movements.
+The damaged cell group gives rise to a tract that helps flex the arms.
+> Benedikt syndrome is a third nerve palsy plus tremor and ataxia. Weber syndrome is a third nerve palsy plus hemiplegia.
+~ W:Benedikt_syndrome W:Oculomotor_nerve_palsy W:Weber's_syndrome W:Abnormal_posturing
+
+@l_cran_parinaud | path anat | neuro.tumor | H | gaze
+A 14-year-old boy has headaches and insomnia.
+His pupils constrict for near objects but react poorly to light.
+He has eyelid retraction and convergence-retraction nystagmus.
+Upward gaze is paralyzed, but he can look down.
+MRI shows a tumor of the pineal gland pressing on the brainstem.
+> Parinaud syndrome: a pineal mass presses on the dorsal midbrain, so upward gaze fails and the pupils show light-near dissociation.
+~ W:Parinaud's_syndrome W:Pinealoma N:C54102 W:Argyll_Robertson_pupil
+
+@l_cran_nuc4 | anat | neuro.eye | L | nuc4
+A 44-year-old man with multiple sclerosis sees one image above the other.
+Downward movement of his right eye is weak, and he tilts his head to the left.
+Only the right superior oblique muscle is weak.
+MRI shows one small plaque, and it lies in the left side of the brainstem.
+The plaque hits the cell bodies, before their fibers cross to the other side.
+> Fourth nerve fibers cross inside the brainstem. A lesion of the cells weakens the opposite eye; a lesion of the nerve weakens the same eye.
+~ W:Trochlear_nerve W:Fourth_nerve_palsy
+
+@l_cran_cn4 | anat path | neuro.trauma | H | cn4
+A 28-year-old man has double vision after a minor motorcycle crash.
+The two images sit one above the other.
+He tucks his chin and tilts his head away from the bad eye.
+The affected eye drifts up, since the muscle that depresses and intorts it is weak.
+This is the thinnest one, with the longest course in the skull, and it leaves from the back of the brainstem.
+> Head injury easily stretches the long, thin fourth nerve. The superior oblique is lost, and the head tilts to the opposite side.
+~ W:Trochlear_nerve W:Fourth_nerve_palsy W:Superior_oblique_muscle
+
+@l_cran_ino | path anat | neuro.degen | H | mlf
+A 27-year-old woman sees double when she looks to either side.
+Last year she had pain and blurred vision in one eye that went away.
+On left gaze the right eye stays at the midline and the left eye jerks.
+Both eyes still turn in when she looks at her nose.
+A plaque sits in the myelinated path that joins the sixth nerve cells to the opposite third nerve cells.
+> In internuclear ophthalmoplegia the eye on the side of the lesion fails to adduct, yet convergence is spared. When both sides are hit, think of MS.
+~ W:Internuclear_ophthalmoplegia W:Abducens_nucleus W:Multiple_sclerosis
+
+@l_cran_opioidwd | pharm behav | psych.substance | H | lc
+A 30-year-old man stopped using heroin yesterday.
+He is anxious, sweating and nauseated, and his heart is racing.
+A drug that stimulates alpha-2 receptors settles much of this.
+The cell group to blame is firing far too fast without the drug that used to quiet it.
+It looks bluish and is the main brain source of norepinephrine.
+> Opioid withdrawal unleashes noradrenergic cells in the pons. Alpha-2 agonists such as clonidine calm them.
+~ W:Opioid_withdrawal W:Substance_dependence N:C97333 M:D008125 W:Clonidine
+
+@l_cran_tn | path anat | neuro.nerve | H | cn5
+A 60-year-old woman lives in fear of the next attack of severe pain.
+Each episode feels like a shock on one side of the face and lasts seconds to minutes.
+Between episodes she has no pain, and her smile is normal.
+Any touch to the face, even washing it, can trigger one.
+MRI shows compression by a blood vessel where the fibers exit the brainstem.
+> Trigeminal neuralgia often comes from a vessel that wears off myelin at the root of the fifth nerve. In a young person, think of MS.
+~ W:Trigeminal_neuralgia
+
+@l_cran_cpm | path | multi.fluid | H | basis
+A 48-year-old woman with alcohol use disorder is admitted with a sodium of 104 mEq/L.
+By the next morning her sodium is 130 mEq/L.
+Days later she cannot swallow or speak clearly.
+All four limbs become weak and stiff.
+MRI shows lost myelin in the middle of the brainstem, where the corticospinal and corticobulbar fibers run.
+> Raising a chronically low sodium too fast strips myelin in the central pons: osmotic demyelination syndrome.
+~ W:Central_pontine_myelinolysis N:C84623 N:C12970
+
+@l_cran_nuc6 | anat path | neuro.stroke | H | nuc6
+A 72-year-old man wakes with double vision after a small stroke.
+Neither eye can look to the right.
+Both eyes still turn inward when he follows a finger toward his nose.
+The right side of his face is weak too, for the seventh nerve loops around this spot.
+The lost cells drive the right lateral rectus and also signal the left medial rectus.
+> A lesion of these cells stops both eyes from looking to that side. A lesion of the sixth nerve alone weakens just one eye.
+~ W:Abducens_nucleus W:Facial_motor_nucleus W:Abducens_nerve
+
+@l_cran_nuc7 | anat | neuro.normal | H | nuc7
+A tracer is injected into the stapedius and the muscle that closes the eye.
+It travels backward along the fibers to their cell bodies.
+On the way it loops around the sixth nerve cells.
+The labeled cells lie in the lower pons, toward the side.
+Cells for the upper face hear from both hemispheres; cells for the lower face hear mainly from the opposite one.
+> A cortical stroke spares the forehead because the cells for the upper face get input from both sides of the cortex.
+~ W:Facial_motor_nucleus W:Facial_nerve
+
+@l_cran_iih | path anat | neuro.nerve | H | cn6
+A 26-year-old woman with obesity has had headaches for a month.
+Both optic discs are swollen, but MRI shows no mass.
+Two images appear side by side, and they are farther apart at a distance.
+Her left eye cannot turn outward.
+Pressure harms this one most often; it leaves the brainstem low and climbs along the clivus.
+> A sixth nerve palsy can be a false localizing sign: raised pressure stretches the nerve wherever the problem is.
+~ W:Idiopathic_intracranial_hypertension W:Sixth_nerve_palsy W:Abducens_nerve
+
+@l_cran_lyme | micro path | neuro.infect | H | cn7
+A 12-year-old boy cannot close either eye fully or puff out his cheeks.
+His forehead does not wrinkle when he looks up.
+Food tastes dull on the front of his tongue.
+Three weeks ago he came back from a camping trip in Connecticut with a round red rash.
+Lyme disease is the most common infection to knock this out on both sides.
+> Weakness of the whole half of the face, forehead included, means the nerve itself. When both sides are weak, think of Lyme disease or sarcoidosis.
+~ W:Bell's_palsy W:Diplegia W:Lyme_disease W:Facial_nerve W:Facial_nerve_paralysis
+
+@l_cran_nf2 | gen path | neuro.tumor | H | cn8
+A 22-year-old man has ringing in both ears and is losing his hearing.
+He sways when he walks in the dark.
+His mother had a meningioma and an ependymoma.
+He carries a mutation in the gene for merlin on chromosome 22.
+MRI shows a tumor of Schwann cells in each internal auditory canal.
+> Vestibular schwannomas on both sides point to NF2-related schwannomatosis (long called neurofibromatosis type 2), a loss of merlin.
+~ W:Neurofibromatosis_type_II W:Vestibular_schwannoma H:ORPHA:637
+
+@l_cran_amb | anat path | neuro.stroke | H | amb
+A 63-year-old man suddenly feels the room spin and cannot swallow.
+His left pupil is small, and the left lid droops a little.
+Pain and temperature are lost on the right side of his body.
+His voice is hoarse, and the uvula pulls to the right.
+A clot in the left posterior inferior cerebellar artery starves the cells that move the palate and larynx.
+> Trouble swallowing and a hoarse voice single out lateral medullary (Wallenberg) syndrome, a stroke in PICA or vertebral artery territory.
+~ W:Lateral_medullary_syndrome W:Nucleus_ambiguus W:Horner's_syndrome
+
+@l_cran_nts | physio anat | cardio.normal | H | nts
+A 35-year-old woman has a sudden, regular heart rate of 180/min.
+Firm rubbing over the side of her neck brings it back to normal.
+Pressure sensors there send their signal through the ninth nerve.
+Sensors in the aortic arch send theirs to the same place through the tenth.
+Fibers for taste also end here, toward its upper end.
+> The solitary nucleus takes in signals from the inner organs and taste. Baroreceptors excite it, sympathetic tone falls and vagal tone rises.
+~ W:Carotid_sinus W:Solitary_nucleus W:Baroreflex
+
+@l_cran_dmv | path anat | neuro.degen | L | dmv
+A 61-year-old man has been constipated for years.
+He lost most of his sense of smell long before his hand began to shake.
+In stage 1 of the Braak scheme, clumps of alpha-synuclein already sit in the lower brainstem.
+The affected cells send parasympathetic fibers to the gut and lungs.
+They lie just in front of the floor of the fourth ventricle, in the medulla.
+> In the Braak scheme, Parkinson disease starts in this medullary nucleus and the smell pathway, well before the substantia nigra.
+~ W:Braak_staging W:Dorsal_nucleus_of_vagus_nerve W:Parkinson's_disease
+
+@l_cran_cisplatin | pharm physio | multi.chemo | H | ap
+A 55-year-old man vomits a few hours after his first dose of cisplatin.
+Ondansetron given before the next dose helps.
+Part of the effect of ondansetron is on 5-HT3 receptors in the brainstem.
+The drug in his blood reaches this spot directly, for it lies outside the blood-brain barrier.
+It is a small bump beside the fourth ventricle.
+> The chemoreceptor trigger zone samples the blood because it has no blood-brain barrier. It can start vomiting from drugs and toxins.
+~ M:D031608 N:C48007 N:C30143 W:Cisplatin
+
+@l_cran_medmed | anat path | neuro.stroke | H | nuc12
+A 69-year-old woman suddenly cannot move her right arm and leg.
+She has also lost vibration and position sense on the right side of the body.
+Pain sense is normal, and so is feeling on the face.
+A branch of the anterior spinal artery is blocked.
+When she sticks out her tongue, it points to the left, and weeks later the left half is thin.
+> Medial medullary syndrome: the tongue points to the side of the lesion, while weakness and loss of position sense are on the other side.
+~ W:Medial_medullary_syndrome W:Hypoglossal_nerve W:Hypoglossal_nucleus W:Alternating_hemiplegia
+
+@l_cran_syringobulbia | path anat | neuro.cord | L | sp5
+A 38-year-old woman has a syrinx in her neck that is slowly growing upward.
+She burned her left cheek on a hair dryer and did not feel it.
+Light touch with cotton on that cheek feels normal.
+The muscles that chew are strong.
+The cavity has reached a long column of cells that takes in pain and temperature from the same side of the face.
+> Pain and temperature fibers of the face run down to the medulla. A low lesion can cost the face its pain sense while touch in the pons is spared.
+~ W:Syringomyelia W:Syringobulbia W:Spinal_trigeminal_nucleus W:Principal_sensory_nucleus_of_trigeminal_nerve N:C33188
+
+@l_cran_nodebiopsy | anat | neuro.nerve | H | cn11
+A 33-year-old woman had a lymph node removed from the side of her neck.
+Now she cannot raise her arm well above the shoulder.
+Her left shoulder droops, and the shoulder blade sticks out a little.
+She cannot shrug on the left against resistance.
+The cut fibers began in the upper neck cord and entered the skull through the foramen magnum.
+> Neck surgery is the most common cause of injury to this nerve. The trapezius fails to shrug, and the sternocleidomastoid may fail to turn the head.
+~ W:Accessory_nerve_disorder W:Accessory_nerve

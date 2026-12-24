@@ -1,0 +1,291 @@
+@ LCAT
+1 Enzyme that the liver secretes into plasma ~M:D007862
+2 Its gene is on the long arm of chromosome 16 ~N:C202873 W:Lecithin_cholesterol_acyltransferase_deficiency
+2 Complete lack of it leads to protein in the urine and kidney failure ~W:Lecithin_cholesterol_acyltransferase_deficiency
+3 People born without it get target cell hemolytic anemia ~W:Lecithin_cholesterol_acyltransferase_deficiency
+4 Turns a flat, newly made HDL particle into a sphere ~W:High-density_lipoprotein W:Reverse_cholesterol_transport
+4 In its absence apolipoprotein A-I is cleared fast and HDL cannot mature ~W:Lecithin_cholesterol_acyltransferase_deficiency
+5 Moves a fatty acid from phosphatidylcholine onto the free sterol carried by HDL ~M:D007862 W:Lecithin–cholesterol_acyltransferase
+5 Partial deficiency clouds the cornea until it looks like the eye of a boiled fish ~W:Lecithin_cholesterol_acyltransferase_deficiency
+5 Plasma enzyme that makes sterol esters, which then sink into the core of HDL ~W:High-density_lipoprotein
+! Cholesteryl ester transfer protein, Lipoprotein lipase, Hepatic lipase, Lysosomal acid lipase, Phospholipase A2, Pancreatic lipase
+> LCAT esterifies the free cholesterol on HDL; the ester moves to the core and the disc becomes a sphere. ~W:High-density_lipoprotein W:Reverse_cholesterol_transport
+
+@ Chylomicron
+1 Holds fats in its core under a coat of phospholipid and protein ~O:biology-2e/34-3-digestive-system-processes O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look
+2 Gets apolipoproteins C-II and E from HDL once it is in the blood ~W:Lipoprotein
+2 Lipoprotein lipase on capillary walls strips its triglyceride ~W:Lipoprotein W:Lacteal
+2 Its leftover remnant is cholesterol-rich and can feed atherosclerosis ~M:D053298
+4 Forms the creamy top layer when plasma from type I hyperlipoproteinemia is left to stand ~M:D008072
+4 Least dense of all the lipoproteins ~W:Low-density_lipoprotein
+4 A SAR1B mutation leaves it stuck inside gut cells, causing steatorrhea and poor growth ~W:Chylomicron_retention_disease H:OMIM:246700
+5 Too big for blood capillaries, so it leaves the gut wall through lacteals ~O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look
+5 Carries dietary fat and enters the bloodstream by way of the thoracic duct ~W:Lipoprotein W:Lacteal
+5 Built in enterocytes around apolipoprotein B-48 ~W:Lipoprotein W:Lacteal
+! VLDL, LDL, HDL, IDL, Lipoprotein-X, Mixed micelle
+> Dietary fat skips the portal vein: chylomicrons go lacteal, thoracic duct, then blood. ~W:Lipoprotein W:Lacteal
+
+@ VLDL
+1 Moves fat through the bloodstream inside a protein-studded shell ~W:Lipoprotein
+2 Loses triglyceride to lipoprotein lipase in muscle and adipose tissue ~O:pharmacology/21-1-introduction-to-lipoprotein-and-apolipoproteins W:Lipoprotein
+2 Its lipase is switched on by apolipoprotein C-II donated by HDL ~W:Lipoprotein
+3 Raised together with chylomicrons in type V hyperlipoproteinemia ~W:Hyperlipidemia
+3 Niacin may lower cholesterol by inhibiting the synthesis of this lipoprotein ~N:C689
+4 A cholesterol-rich beta form of it builds up in people with two apolipoprotein E2 genes ~W:Hyperlipidemia
+4 Lomitapide blocks its assembly in the liver by stopping triglyceride loading onto apolipoprotein B ~N:C83891 W:Microsomal_triglyceride_transfer_protein
+5 Ships triglyceride made in the liver out to muscle and fat ~N:C173032
+5 Turns into IDL once lipase has taken much of its fat ~N:C173032 W:Lipoprotein
+5 New particle that hepatocytes release, wrapped with apolipoprotein B-100 and mostly triglyceride ~W:Lipoprotein O:pharmacology/21-1-introduction-to-lipoprotein-and-apolipoproteins
+! Chylomicron, LDL, HDL, IDL, Lipoprotein-X
+> Gut fat travels in chylomicrons, liver-made fat in VLDL; lipoprotein lipase unloads both. ~W:Lipoprotein
+
+@ LDL
+1 Fat-carrying particle in plasma with a shell of phospholipid ~W:Low-density_lipoprotein
+2 Enters cells through clathrin-coated pits ~W:Low-density_lipoprotein
+2 Holds one molecule of apolipoprotein B-100 ~W:Low-density_lipoprotein
+3 Low endosomal pH frees it from its receptor, then lysosomes break it down ~W:Low-density_lipoprotein
+3 Eating saturated and trans fat raises its level ~O:nutrition/11-2-plan-nutritional-strategies-to-impact-cardiovascular-wellness
+4 Once oxidized in the artery wall, it is eaten by macrophages that turn into foam cells ~W:Scavenger_receptor_(immunology)
+4 PCSK9 inhibitors lower it by sparing the receptor that clears it ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
+5 Main cholesterol carrier of the blood, bringing it to peripheral tissues ~W:Cholesterol
+5 Small particle left at the end of the line, after VLDL and IDL have lost their triglyceride ~W:Low-density_lipoprotein N:C173032
+5 Very high in familial hypercholesterolemia while triglycerides stay normal ~W:Familial_hypercholesterolemia
+! HDL, VLDL, Chylomicron, IDL, Lipoprotein-X
+> LDL brings cholesterol to tissues; once oxidized in the vessel wall it makes foam cells. ~W:Cholesterol W:Scavenger_receptor_(immunology)
+
+@ HDL
+1 The liver synthesizes this particle ~N:C25186 W:High-density_lipoprotein
+2 Grows as it circulates in the blood ~N:C25186 W:High-density_lipoprotein
+3 Regular exercise raises its level, and smoking and obesity lower it ~O:organic-chemistry/27-7-biosynthesis-of-steroids
+3 Niacin raises it ~W:High-density_lipoprotein N:C98151
+4 A blood level below 40 mg/dL goes with more heart disease ~W:High-density_lipoprotein
+4 Smallest and densest lipoprotein, with the most protein for its fat ~W:High-density_lipoprotein N:C25186
+4 Lends apolipoproteins C-II and E to newly released triglyceride-rich particles ~W:Lipoprotein
+5 Starts as a flat disc that takes up free cholesterol from cells through ABCA1 ~W:Reverse_cholesterol_transport W:High-density_lipoprotein
+5 Nearly absent in Tangier disease, with large orange tonsils ~M:D013631
+5 Carries cholesterol from the tissues back to the liver ~M:D008075
+5 Its main protein is apolipoprotein A-I ~M:D008075
+! LDL, VLDL, Chylomicron, IDL, Lipoprotein-X
+> HDL runs reverse cholesterol transport: ABCA1 loads it, LCAT esterifies, the liver receives. ~W:Reverse_cholesterol_transport
+
+@ Apolipoprotein B-48
+1 Protein set in the outer shell of a fat-carrying particle ~W:Lipoprotein
+2 Lacking when microsomal triglyceride transfer protein is mutated ~W:Abetalipoproteinemia
+2 Without it, fat and vitamins A, D, E and K are poorly absorbed ~W:Abetalipoproteinemia
+3 Shares its gene with a longer protein made in the liver ~M:D001055 M:D053283
+4 Absent after a meal in people with SAR1B mutations ~D:0060357
+4 Made only in the intestine ~M:D053283
+4 Shortened form of a liver protein, without the part that binds the LDL receptor ~M:D053283
+5 Short form that results when an editing enzyme puts a stop codon into its mRNA ~W:APOBEC1 M:D000071479
+5 Structural protein of chylomicrons ~M:D053283
+! Apolipoprotein B-100, Apolipoprotein C-II, Apolipoprotein E, Apolipoprotein A-I, Apolipoprotein C-III, Apolipoprotein(a)
+> One gene, two proteins: gut mRNA editing makes a stop codon, so B-48 lacks the LDL receptor site. ~M:D053283 M:D000071479 W:APOBEC1
+
+@ Apolipoprotein B-100
+1 Liver-made protein that rides on lipoproteins ~M:D053299
+2 Not made properly in abetalipoproteinemia ~W:Abetalipoproteinemia
+2 Its gene is on the short arm of chromosome 2 ~W:Familial_hypercholesterolemia
+2 Mutations in its gene can cause acanthocytosis, steatorrhea and low vitamin E ~H:OMIM:615558
+4 Giant protein of about 513 kDa that the liver makes ~M:D053299
+4 Hepatocytes need it to release new VLDL into the blood ~W:Lipoprotein
+4 One copy sits on each LDL particle ~W:Low-density_lipoprotein W:Cholesterol
+5 LDL uses it to dock on the LDL receptor ~M:D053299
+5 Arginine 3500 swapped for glutamine in it causes familial hypercholesterolemia ~W:Familial_hypercholesterolemia
+5 Linked by a disulfide bond to apoprotein(a) in lipoprotein(a) ~M:D053241 W:Lipoprotein(a)
+! Apolipoprotein B-48, Apolipoprotein C-II, Apolipoprotein E, Apolipoprotein A-I, Apolipoprotein C-III
+> A faulty LDL receptor and a faulty apoB-100 look alike: both leave LDL stuck in the blood. ~W:Familial_hypercholesterolemia
+
+@ Apolipoprotein E
+1 Helps move cholesterol and fat-soluble vitamins around the body ~W:Apolipoprotein_E
+2 Found on several lipoproteins, HDL and VLDL among them ~M:D001057 W:Apolipoprotein_E
+2 Made outside the brain mostly by the liver and macrophages ~W:Apolipoprotein_E
+2 Its gene is on chromosome 19 in a cluster with those of other lipoprotein proteins ~W:Apolipoprotein_E
+4 Main cholesterol carrier of the brain, made there by astrocytes ~W:Apolipoprotein_E
+4 Comes in three common versions that differ at amino acids 112 and 158 ~W:Apolipoprotein_E
+4 Helps the brain break down beta-amyloid, and one common version does this poorly ~W:Apolipoprotein_E
+5 Its epsilon 4 allele raises the risk of late-onset Alzheimer disease ~W:Apolipoprotein_E O:biology-2e/35-5-nervous-system-disorders
+5 Two epsilon 2 copies can cause type III hyperlipoproteinemia with yellow palm creases ~W:Hyperlipidemia W:Familial_dysbetalipoproteinemia
+5 Liver receptors grip this protein to take up chylomicron remnants and IDL ~W:Lipoprotein W:Familial_dysbetalipoproteinemia
+! Apolipoprotein B-48, Apolipoprotein B-100, Apolipoprotein C-II, Apolipoprotein A-I, Apolipoprotein C-III
+> E2 clears remnants badly (type III hyperlipoproteinemia); E4 raises Alzheimer risk. ~W:Hyperlipidemia W:Apolipoprotein_E
+
+@ Apolipoprotein C-II
+1 Small protein that travels on lipoproteins ~M:D053304
+2 HDL hands it over to new chylomicrons and VLDL ~W:Lipoprotein
+2 Goes back to HDL after triglycerides have been broken down ~M:D001056
+2 Its gene is on chromosome 19 ~D:0111418 W:Apolipoprotein_E
+3 Its inherited deficiency can cause pancreatitis and splenomegaly ~H:OMIM:207750
+4 Mutations in its gene cause fasting chylomicronemia ~D:0111418
+4 Without it lipoprotein lipase stays idle, so plasma left to stand grows a creamy top layer ~M:D008072
+5 Lipoprotein lipase needs it as a cofactor ~W:Lipoprotein_lipase M:D053304
+5 Deficiency of it is called type Ib hyperlipoproteinemia ~M:D053304
+5 Protein on mature chylomicrons that switches on the lipase of the vessel wall ~W:Lipoprotein
+! Apolipoprotein C-III, Apolipoprotein E, Apolipoprotein A-I, Apolipoprotein B-48, Apolipoprotein B-100
+> Missing apoC-II looks just like missing lipoprotein lipase: chylomicrons and triglycerides pile up. ~M:D008072 M:D053304
+
+@ LDL receptor
+1 Membrane protein that brings its cargo in by endocytosis ~O:biology-2e/5-4-bulk-transport N:C17074
+2 Gathers in clathrin-coated pits ~W:Low-density_lipoprotein
+2 Releases its cargo in the endosome at low pH, then returns to the plasma membrane ~W:Low-density_lipoprotein
+3 Its gene is on the short arm of chromosome 19 ~W:Familial_hypercholesterolemia
+4 SREBP makes cells build more of it when they run short of cholesterol ~W:Cholesterol
+4 Statins raise its number on liver cells ~W:HMG-CoA_reductase
+4 Two faulty copies of its gene can cause severe heart disease in childhood ~W:Familial_hypercholesterolemia
+5 PCSK9 marks it for breakdown in the lysosome ~W:Low-density_lipoprotein
+5 Defective or missing in familial hypercholesterolemia ~O:biology-2e/5-4-bulk-transport
+5 Recognizes apolipoprotein B-100 on cholesterol-rich particles ~M:D053299 W:Cholesterol
+! Transferrin receptor, ABCA1, Scavenger receptor B1, Asialoglycoprotein receptor, CD36
+> Less cholesterol in the liver cell means more LDL receptors on it, so more LDL leaves the blood. ~W:HMG-CoA_reductase W:Cholesterol
+
+@ Triglyceride
+1 Does not dissolve in water, so it needs a protein-coated particle to travel in blood ~W:Lipoprotein
+2 Made in the liver and in gut cells after a meal ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+2 High in the blood with obesity, diabetes and heavy alcohol use ~W:Hypertriglyceridemia
+3 Glucose beyond what the body needs is turned into this for long-term storage ~W:Glucose O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+4 Main content of body fat ~W:Triglyceride
+4 Very high levels turn the retinal vessels creamy white ~W:Lipaemia_retinalis
+4 Makes up most of a VLDL particle ~O:pharmacology/21-1-introduction-to-lipoprotein-and-apolipoproteins
+5 Blood levels above 1000 mg/dL can set off acute pancreatitis ~W:Hypertriglyceridemia
+5 Three fatty acids joined to one glycerol ~N:C906 W:Triglyceride
+5 Pancreatic lipase cuts it into two fatty acids and a monoglyceride ~W:Lipoprotein
+! Cholesterol, Phosphatidylcholine, Sphingomyelin, Ceramide, Prostaglandin, Cholesteryl ester
+> Very high triglycerides threaten the pancreas; high LDL threatens the arteries. ~W:Hypertriglyceridemia N:C25187
+
+@ Cholesterol
+1 All animal cells can make it ~W:Cholesterol
+2 Helps set the fluidity of cell membranes ~W:Cholesterol
+2 Found in large amounts in liver, brain and spinal cord ~N:C369
+3 Its deposits form a ring at the edge of the cornea ~W:Arcus_senilis
+4 Main ingredient of most gallstones ~W:Cholesterol
+4 Its dissolved crystals leave empty needle-like clefts in tissue sections ~N:C120870 W:Atherosclerosis
+4 Mycoplasma needs it for growth, unlike most bacteria ~W:Cholesterol
+4 Ezetimibe blocks its uptake at the brush border of the small intestine ~N:C47529
+5 Building block for bile acids, vitamin D and all steroid hormones ~W:Cholesterol
+5 HMG-CoA reductase catalyzes the rate-limiting step in making it ~W:Cholesterol
+5 Abnormally low in plasma when 7-dehydrocholesterol reductase is missing ~M:D019082
+! Triglyceride, Phosphatidylcholine, Sphingomyelin, Ergosterol, Cortisol, Ceramide
+> Cholesterol leaves the body through bile, as itself or as bile acids. ~W:Cholesterol
+
+@ Glucose
+1 Sugar with six carbon atoms ~W:Glucose
+2 Crosses into gut cells together with sodium through SGLT1 ~W:Glucose
+2 Reducing sugar with an aldehyde group ~W:Glucose
+3 Added to oral rehydration salts so that the gut can take up sodium ~W:Oral_rehydration_therapy
+4 Main fuel of the brain, and too little of it causes confusion and coma ~W:Glucose
+4 Taken up by muscle and fat cells through GLUT4 ~W:Glucose
+4 SGLT2 in the kidney returns about 90% of it from the filtrate ~W:Glucose
+4 Tumors take up large amounts of it and make lactate even when oxygen is present ~W:Glucose
+5 Beta cells release insulin when its blood level is high ~O:anatomy-and-physiology-2e/17-9-the-endocrine-pancreas
+5 Glycolysis begins when hexokinase phosphorylates it on carbon 6 ~W:Glucose O:organic-chemistry/29-5-catabolism-of-carbohydrates-glycolysis
+! Fructose, Galactose, Mannose, Ribose, Sucrose, Lactose
+> Phosphorylation traps glucose in the cell, because the charged phosphate cannot cross the membrane. ~W:Glucose
+
+@ Glycogen
+1 Energy reserve that the body can use quickly ~W:Glycogen
+2 Branched polymer made of glucose units ~W:Glycogen
+2 Has alpha-1,4 chains with alpha-1,6 branch points ~W:Glycogen
+2 Packs the pale cytoplasm of some clear cell tumors ~D:5310 N:C40368
+4 Liver store that runs out in about a day without food ~W:Starvation_response
+4 Muscle keeps its own supply because it lacks glucose-6-phosphatase ~W:Glycogen
+4 Long-distance runners "hit the wall" when it is used up ~W:Glycogen
+4 In liver sections it stains with PAS, but not after diastase treatment ~W:Glycogen_storage_disease_type_0 W:Alpha-1_antitrypsin_deficiency
+5 Fills lysosomes of heart and muscle in Pompe disease ~M:D006009
+5 In liver and muscle, a phosphorylase frees glucose-1-phosphate from its nonreducing ends ~W:Glycogen
+5 Insulin turns on the synthase that lengthens it with glucose from UDP-glucose ~W:Glycogen
+! Starch, Triglyceride, Cellulose, Amylopectin, Glucose, Hyaluronic acid
+> Liver glycogen feeds the blood; muscle glycogen feeds only the muscle. ~W:Glycogen
+
+@ Fructose
+1 Simple sugar absorbed from the gut into the portal vein ~W:Fructose
+2 Handled almost entirely by the liver ~W:Fructolysis
+2 Its uptake by the liver does not depend on insulin ~W:Fructose
+3 Tastes sweetest of all natural sugars ~W:Fructose
+4 Found harmlessly in urine when ketohexokinase is missing ~W:Essential_fructosuria D:0111680
+4 Babies with aldolase B deficiency get sick when fruit is added to the diet ~W:Hereditary_fructose_intolerance
+4 Joined to glucose, it makes table sugar ~O:organic-chemistry/25-1-classification-of-carbohydrates
+4 A six-carbon sugar that is a ketone, not an aldehyde ~W:Fructose
+5 GLUT5 brings it into cells of the small intestine ~M:D051296 W:Fructose
+5 Its absence from semen points to blocked or missing seminal vesicles ~W:Seminal_vesicles
+5 Made from sorbitol by sorbitol dehydrogenase ~W:Sorbitol_dehydrogenase
+! Glucose, Galactose, Mannose, Lactose, Ribose, Maltose
+> Seminal vesicles make fructose from glucose by way of sorbitol, without spending ATP. ~W:Sorbitol_dehydrogenase W:Aldose_reductase
+
+@ Fructokinase
+1 Liver enzyme that uses ATP ~W:Fructokinase
+2 Works in the liver, intestine and kidney cortex ~W:Fructokinase
+2 Its gene is on the short arm of chromosome 2 ~W:Essential_fructosuria
+3 In its deficiency, hexokinase in adipose tissue and muscle can act on the same sugar ~W:Essential_fructosuria
+4 Lack of it is harmless and is found by chance on a urine sugar test ~W:Essential_fructosuria
+4 Traps fruit sugar inside liver cells ~W:Fructolysis
+4 Its Km of 0.5 mM lets it beat glucokinase to fruit sugar in the liver ~W:Fructolysis
+5 Uses up phosphate and ATP when aldolase B, the next enzyme, is missing ~W:Hereditary_fructose_intolerance
+5 First enzyme to act on fruit sugar in the liver, adding a phosphate at carbon 1 ~W:Fructokinase W:Essential_fructosuria
+! Aldolase B, Hexokinase, Glucokinase, Phosphofructokinase-1, Galactokinase, Triose kinase
+> Lack of fructokinase is harmless; lack of aldolase B traps phosphate and stops glucose production. ~W:Hereditary_fructose_intolerance
+
+@ Aldolase B
+1 Enzyme built from four identical subunits ~W:Aldolase_B
+2 Takes part in both glycolysis and gluconeogenesis ~W:Aldolase_B
+2 Splits a six-carbon sugar into two three-carbon pieces ~W:Aldolase_B
+3 Its gene is on chromosome 9q31 ~D:9869
+3 People without enough of it stay healthy unless they ingest fructose, sucrose or sorbitol ~W:Hereditary_fructose_intolerance
+4 Adults born without it often dislike fruit and have no dental caries ~W:Hereditary_fructose_intolerance
+4 When it is missing, fructose-1-phosphate piles up and ties up phosphate, so ATP and glucose output fall ~W:Hereditary_fructose_intolerance W:Aldolase_B
+5 Splits fructose-1-phosphate into DHAP and glyceraldehyde ~W:Aldolase_B
+5 A baby who lacks it vomits and becomes hypoglycemic once fruit or sucrose is fed ~D:9869 W:Hereditary_fructose_intolerance
+5 The liver form of an enzyme whose muscle and red cell form is called A ~W:Aldolase_B
+! Fructokinase, Aldolase A, Galactokinase, Phosphofructokinase-1, Glucose-6-phosphatase, Triose kinase
+> Aldolase B deficiency shows itself only after fructose, sucrose or sorbitol enters the diet. ~W:Hereditary_fructose_intolerance
+
+@ ATP synthase
+1 Protein complex in the inner mitochondrial membrane ~W:ATP_synthase
+2 Lets protons flow back into the matrix ~O:biology-2e/7-4-oxidative-phosphorylation
+2 Part of it is encoded by mitochondrial DNA ~W:MT-ATP6
+2 Defects in it can cause lactic acidosis, cardiomyopathy and high blood ammonia ~H:ORPHA:254913
+4 Has a head that sticks into the matrix and a proton channel set in the membrane ~W:ATP_synthase W:Oligomycin
+4 Turns like a motor as protons pass through it ~W:ATP_synthase O:biology-2e/7-4-oxidative-phosphorylation
+4 2,4-Dinitrophenol makes protons bypass it ~W:2,4-Dinitrophenol
+5 Oligomycin plugs its proton channel ~W:Oligomycin
+5 Joins ADP to phosphate with energy from the proton gradient ~O:biology-2e/7-4-oxidative-phosphorylation W:ATP_synthase
+! Cytochrome c oxidase, NADH dehydrogenase, Cytochrome bc1 complex, Thermogenin, Succinate dehydrogenase, Sodium-potassium pump
+> Block ATP synthase with oligomycin and electron flow slows too; only the proton leak keeps it going. ~W:Oligomycin
+
+@ Cytochrome c oxidase
+1 Large protein complex of the inner mitochondrial membrane ~W:Cytochrome_c_oxidase W:Oxidative_phosphorylation
+2 Pumps protons across the membrane ~W:Cytochrome_c_oxidase
+2 Three of its subunits come from mitochondrial DNA ~W:Cytochrome_c_oxidase
+2 Faults in its assembly can cause Leigh syndrome ~W:Cytochrome_c_oxidase
+4 Needs copper as well as heme ~W:Cytochrome_c_oxidase O:biology-2e/34-2-nutrition-and-energy-production
+4 Azide and hydrogen sulfide shut it down ~W:Cytochrome_c_oxidase
+4 A lab test for it is positive in Pseudomonas and negative in E. coli ~O:microbiology/8-3-cellular-respiration
+5 Cyanide binds its heme a3 and copper center, so cells cannot use oxygen ~W:Cyanide_poisoning
+5 Turns one oxygen molecule into two of water in mitochondria ~W:Cytochrome_c_oxidase
+5 Last enzyme of the electron transport chain ~W:Cytochrome_c_oxidase
+! ATP synthase, NADH dehydrogenase, Cytochrome bc1 complex, Succinate dehydrogenase, Coenzyme Q, Cytochrome P450
+> Cyanide stops cytochrome c oxidase: oxygen is in the blood, but the cells cannot use it. ~W:Cyanide_poisoning
+
+@ 2,4-Dinitrophenol
+1 Toxic chemical that acts on mitochondria ~M:D019297 W:2,4-Dinitrophenol
+2 Poisoning brings nausea, sweating, dizziness and headache ~W:2,4-Dinitrophenol
+3 Long-term use can cause cataracts ~W:2,4-Dinitrophenol
+3 Yellow crystalline solid that is explosive when dry ~W:2,4-Dinitrophenol
+4 Used as a weight-loss drug until 1938, then dropped as too dangerous ~O:biology-2e/7-4-oxidative-phosphorylation W:2,4-Dinitrophenol
+4 Raises metabolic rate because each unit of fuel yields less ATP ~W:2,4-Dinitrophenol
+4 Overdose kills by extreme hyperthermia ~W:2,4-Dinitrophenol
+5 Carries protons across the inner mitochondrial membrane, bypassing ATP synthase ~W:2,4-Dinitrophenol
+5 Synthetic uncoupler of oxidative phosphorylation that turns the proton gradient into heat ~W:2,4-Dinitrophenol M:D019297
+! Oligomycin, Cyanide, Rotenone, Antimycin A, Carbon monoxide, Sodium azide
+> An uncoupler does not block the electron transport chain; fuel burns faster, but as heat. ~W:2,4-Dinitrophenol
+
+@ Thermogenin
+1 Protein of the inner mitochondrial membrane ~W:Uncoupling_protein
+2 Lets protons leak back into the matrix ~W:Thermogenesis W:Uncoupling_protein
+2 Thyroid hormone and norepinephrine increase it ~W:Uncoupling_protein
+2 Belongs to a family of mitochondrial carrier proteins ~W:Uncoupling_protein
+4 Free fatty acids turn it on by lifting the block that ADP and GDP put on it ~W:Thermogenesis
+4 First found in the tissue that keeps hibernating animals warm ~W:Uncoupling_protein
+5 Found in brown adipose tissue ~M:D000071256
+5 Prevents heat loss in neonates through nonshivering heat production ~M:D000071256
+5 Natural proton channel that makes heat instead of ATP ~W:Uncoupling_protein W:Thermogenesis
+! ATP synthase, Cytochrome c oxidase, Sodium-potassium pump, ADP/ATP translocase, Cytochrome bc1 complex
+> Brown fat burns fuel for heat: thermogenin lets protons skip ATP synthase. ~W:Thermogenesis

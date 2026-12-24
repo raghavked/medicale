@@ -1,0 +1,56 @@
+Apgar score {apgar, apgar scoring} | sign | physio | H | dev.child | -
+Neonatal jaundice {newborn jaundice, neonatal hyperbilirubinemia, jaundice of the newborn} | dx | path physio | H | gi.liver | -
+Hemolytic disease of the newborn {hdn, hemolytic disease of the fetus and newborn, hdfn, erythroblastosis fetalis} | dx | immuno path | H | heme.transfuse ob.prenatal | -
+Kernicterus {bilirubin encephalopathy, bilirubin-induced neurologic dysfunction, chronic bilirubin encephalopathy} | dx | path biochem | H | gi.liver | -
+Physiologic jaundice of the newborn {physiologic jaundice, physiological jaundice, physiologic neonatal jaundice} | dx | physio biochem | H | gi.liver | M:D007567 W:Neonatal_jaundice W:Jaundice
+Breast milk jaundice {breastmilk jaundice} | dx | physio biochem | H | gi.liver | W:Jaundice
+Breastfeeding jaundice {breastfeeding failure jaundice, lactation failure jaundice, suboptimal intake jaundice} | dx | physio nutr | H | gi.liver | W:Neonatal_jaundice
+ABO hemolytic disease of the newborn {abo hemolytic disease, abo incompatibility in the newborn, abo hdn} | dx | immuno path | H | heme.transfuse | W:Hemolytic_disease_of_the_newborn_(ABO)
+Hydrops fetalis {fetal hydrops, hydrops, immune hydrops} | dx | path | H | ob.prenatal heme.anemia | -
+Phototherapy {bili light, bili lights, blue light therapy, bilirubin lights} | idea | physio biochem | H | skin.inflame | -
+Congenital toxoplasmosis {fetal toxoplasmosis} | dx | micro path | H | multi.parasite neuro.infect | -
+Congenital cytomegalovirus infection {congenital cmv, congenital cytomegalovirus, ccmv} | dx | micro path | H | multi.virus neuro.ear | -
+Congenital rubella syndrome {congenital rubella, crs, gregg triad} | dx | micro path | H | multi.virus cardio.birth neuro.eye | -
+Congenital syphilis {fetal syphilis} | dx | micro path | H | multi.bacteria | -
+Neonatal herpes {neonatal hsv, neonatal herpes simplex, congenital herpes, neonatal herpes simplex virus infection} | dx | micro | H | multi.virus neuro.infect | W:Neonatal_herpes_simplex N:C115988
+Neonatal sepsis {early-onset sepsis, newborn sepsis, sepsis neonatorum} | dx | micro path | H | multi.bacteria | -
+Ophthalmia neonatorum {neonatal conjunctivitis, newborn conjunctivitis, gonococcal ophthalmia neonatorum} | dx | micro | H | neuro.eye multi.bacteria | -
+TORCH infections {torch, torch syndrome, torches, torch complex, torch infection} | idea | micro | H | ob.prenatal | N:C98609 D:0080835 W:Vertically_transmitted_infection
+Blueberry muffin rash {blueberry muffin baby, dermal erythropoiesis, blueberry muffin spots} | sign | path micro | H | skin.infect | W:Blueberry_muffin_baby
+Hutchinson teeth {hutchinson's teeth, hutchinson incisors, notched teeth} | sign | micro anat | H | multi.bacteria | W:Hutchinson's_teeth
+Neonatal abstinence syndrome {nas, neonatal opioid withdrawal syndrome, neonatal withdrawal, nows, neonatal drug withdrawal} | dx | pharm behav | H | psych.substance ob.drugs | -
+Retinopathy of prematurity {rop, retrolental fibroplasia} | dx | path physio | H | neuro.eye | -
+Germinal matrix hemorrhage {intraventricular hemorrhage, ivh, neonatal intraventricular hemorrhage, intraventricular hemorrhage of prematurity} | dx | path anat | H | neuro.stroke | W:Intraventricular_hemorrhage N:C101324
+Prematurity {premature infant, preterm infant, preemie, premature newborn} | idea | physio path | H | ob.labor | W:Preterm_birth M:D007234
+Cephalohematoma {cephalhematoma, subperiosteal hematoma} | dx | anat path | H | neuro.trauma | -
+Caput succedaneum {caput} | dx | anat path | H | neuro.trauma | -
+Vitamin K deficiency bleeding {hemorrhagic disease of the newborn, vkdb, neonatal vitamin k deficiency} | dx | path nutr | H | heme.clot multi.nutrition | -
+Sudden infant death syndrome {sids, crib death, cot death} | dx | path behav | H | dev.child | W:SIDS
+Neonatal hypoglycemia {hypoglycemia of the newborn, newborn hypoglycemia} | dx | physio biochem | H | endo.sugar | -
+Infant of a diabetic mother {diabetic fetopathy, idm, infant of diabetic mother} | dx | physio path | H | endo.sugar ob.prenatal | N:C98955 N:C111909 N:C131835
+Macrosomia {fetal macrosomia, large for gestational age, lga} | dx | physio | H | ob.complicate endo.sugar | W:Large_for_gestational_age
+Neonatal lupus {neonatal lupus erythematosus, nle} | dx | immuno path | H | multi.immune cardio.rhythm | -
+Perinatal asphyxia {birth asphyxia, neonatal asphyxia, asphyxia neonatorum} | dx | path physio | H | neuro.birth ob.labor | -
+Meconium {first stool} | body | physio | H | gi.birth ob.labor | -
+Erythema toxicum neonatorum {erythema toxicum, etn, toxic erythema of the newborn} | dx | path histo | H | skin.inflame | -
+Neonatal meningitis {newborn meningitis, meningitis of the newborn} | dx | micro path | H | neuro.infect multi.bacteria | W:Meningitis W:Neonatal_sepsis
+Subgaleal hemorrhage {subgaleal hematoma, subaponeurotic hemorrhage} | dx | anat path | L | neuro.trauma | -
+Congenital varicella syndrome {fetal varicella syndrome, congenital varicella, fetal varicella zoster syndrome} | dx | micro path | L | multi.virus | -
+Congenital Zika syndrome {congenital zika, zika embryopathy, fetal zika syndrome} | dx | micro path | L | multi.virus neuro.birth | D:0080180 W:Zika_fever
+Saber shins {saber shin, sabre shins, saber tibia, anterior tibial bowing} | sign | micro anat | L | multi.bacteria | W:Saber_shin
+Mulberry molars {mulberry molar, moon molars, fournier molars} | sign | micro anat | L | multi.bacteria | W:Mulberry_molar
+Snuffles {syphilitic rhinitis, bloody nasal discharge} | sign | micro | L | multi.bacteria | W:Congenital_syphilis
+Clutton joints {clutton's joints, clutton joint} | sign | micro anat | L | multi.bacteria | W:Clutton's_joints
+Neonatal tetanus {tetanus neonatorum, umbilical tetanus} | dx | micro | L | neuro.infect multi.bacteria | -
+Omphalitis {umbilical stump infection, omphalitis of newborn} | dx | micro | L | imm.deficiency | -
+Umbilical granuloma {umbilical stump granuloma} | dx | path | L | gi.birth | -
+Periventricular leukomalacia {pvl, white matter injury of prematurity} | dx | path anat | L | neuro.birth | -
+Apnea of prematurity {aop, neonatal apnea} | dx | physio | L | pulm.birth | -
+Anemia of prematurity {premature infant anemia} | dx | physio path | L | heme.anemia | -
+Neonatal polycythemia {polycythemia neonatorum, polycythemia of the newborn, neonatal hyperviscosity} | dx | path physio | L | heme.normal | N:C27069 W:Polycythemia
+Exchange transfusion {double volume exchange transfusion, blood exchange transfusion} | idea | physio immuno | L | heme.transfuse | -
+Small for gestational age {sga, small for dates age} | dx | physio | L | ob.complicate | -
+Neonatal seizure {neonatal seizures, seizures in newborn} | dx | path physio | L | neuro.fits | -
+Vernix caseosa {vernix} | body | histo physio | L | skin.normal dev.embryo | -
+Acrocyanosis {peripheral cyanosis of the newborn, blue hands and feet} | sign | physio | L | cardio.vessel | -
+Milia {milium, milk spots, milium cyst} | dx | path | L | skin.tumor | W:Milium_(dermatology) N:C3238

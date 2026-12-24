@@ -1,0 +1,241 @@
+%map urinetract | From kidney calyx to urethra | Level | Lies in | Found in | How many
+%levels Tip of the medulla | Calyces | Renal pelvis | Pelvis-ureter junction | Ureter in the abdomen | Ureter at the pelvic brim | Ureter in the pelvis | Ureter-bladder junction | Body of the bladder | Base and neck of the bladder | Upper urethra | Urethra at its sphincter | Bulb of the penis | End of the urethra
+%site papilla | Renal papilla {renal papillae, papilla, tip of the renal pyramid} | 1 | Kidney | Both sexes | Many per side
+%site medcd | Medullary collecting ducts {medullary collecting duct, papillary duct, ducts of bellini, duct of bellini} | 1 | Kidney | Both sexes | Many per side
+%site calyx | Renal calyces {renal calyx, calyx, minor calyx, minor calyces, major calyx, major calyces} | 2 | Kidney | Both sexes | Many per side
+%site rpelvis | Renal pelvis {pelvis of the kidney, pyelum} | 3 | Kidney | Both sexes | One per side
+%site upj | Ureteropelvic junction {upj, pelviureteric junction, puj} | 4 | Kidney | Both sexes | One per side
+%site abdureter | Abdominal ureter {upper ureter, proximal ureter, lumbar ureter} | 5 | Abdomen | Both sexes | One per side
+%site brim | Ureter at the pelvic brim {ureter at the iliac vessels, pelvic brim, iliac crossing of the ureter} | 6 | Pelvis | Both sexes | One per side
+%site pelvureter | Pelvic ureter {distal ureter, lower ureter} | 7 | Pelvis | Both sexes | One per side
+%site uvj | Ureterovesical junction {uvj, vesicoureteric junction, vesicoureteral junction, ureteral orifice, intramural ureter} | 8 | Pelvis | Both sexes | One per side
+%site dome | Bladder dome {dome of the bladder, bladder apex, apex of the bladder} | 9 | Pelvis | Both sexes | Single
+%site urothelium | Bladder urothelium {bladder lining, bladder mucosa, bladder epithelium, lining of the bladder} | 9 | Pelvis | Both sexes | Single
+%site detrusor | Detrusor muscle {detrusor, bladder wall muscle, bladder muscle} | 9 | Pelvis | Both sexes | Single
+%site trigone | Bladder trigone {trigone, vesical trigone, trigone of the bladder} | 10 | Pelvis | Both sexes | Single
+%site neck | Internal urethral sphincter {bladder neck, internal sphincter, neck of the bladder} | 10 | Pelvis | Both sexes | Single
+%site prosturethra | Prostatic urethra | 11 | Pelvis | Men only | Single
+%site extsph | External urethral sphincter {external sphincter, striated urethral sphincter, rhabdosphincter} | 12 | Perineum | Both sexes | Single
+%site membur | Membranous urethra {membranous part of the urethra} | 12 | Perineum | Men only | Single
+%site cowper | Bulbourethral glands {bulbourethral gland, cowper gland, cowper glands} | 12 | Perineum | Men only | One per side
+%site femur | Female urethra {urethra in women} | 12 | Pelvis | Women only | Single
+%site bulbur | Bulbar urethra {bulbous urethra, proximal spongy urethra} | 13 | Perineum | Men only | Single
+%site penur | Penile urethra {pendulous urethra, distal spongy urethra} | 14 | Perineum | Men only | Single
+%site meatus | Urethral meatus {external urethral meatus, urinary meatus, external urethral orifice, meatus} | 14 | Perineum | Both sexes | Single
+%site skene | Skene glands {skene gland, paraurethral glands, lesser vestibular glands} | 14 | Perineum | Women only | One per side
+
+@l_uri_papnec | path physio | renal.tubule | H | papilla
+A 24-year-old man passes red urine and has cramping flank pain.
+He has sickle cell disease and has taken ibuprofen every day this month.
+Cells sickle easily in this salty, oxygen-poor zone fed by the vasa recta.
+Blocking prostaglandins cut its blood flow even more.
+Dead tissue from the tips of the pyramids broke off into his urine.
+> The papillae sit at the far end of the kidney's blood supply. Sickling, NSAIDs, diabetes, obstruction and pyelonephritis can each kill them.
+~ W:Renal_papillary_necrosis W:Sickle_cell_nephropathy W:Analgesic_nephropathy
+
+@l_uri_sponge | path anat | renal.birth | L | medcd
+A 45-year-old woman has renal colic, passing about two stones a year.
+She also gets urinary tract infections, and no relative has cystic kidneys.
+Ultrasound shows clusters of small stones deep in the pyramids of both kidneys.
+Urography shows a paintbrush pattern where dye pools in dilated tubules.
+These cystic tubes are the last ones urine passes through before it leaves the pyramid.
+> Medullary sponge kidney widens the collecting ducts deep in the medulla. Stones and infections are common, but kidney failure is not.
+~ W:Medullary_sponge_kidney M:D007691 N:C34751
+
+@l_uri_pacemaker | physio anat | renal.normal | L | calyx
+A scientist wants to know what starts the waves that push urine toward the bladder.
+Parasympathetic nerves strengthen the waves, and sympathetic nerves weaken them.
+Pacemaker cells fire when the wall of a small chamber is stretched by urine.
+Each small chamber caps the apex of a pyramid.
+Two or three of these cups join to make a bigger one, which drains into a funnel.
+> Urine leaves the papilla into a minor calyx, then a major calyx, then the renal pelvis. Pacemakers in the calyces start the peristalsis.
+~ W:Renal_calyx W:Renal_medulla N:C33460
+
+@l_uri_staghorn | path micro | renal.failure | H | rpelvis
+A 58-year-old woman keeps getting urinary infections.
+Urine pH is 8, and Proteus mirabilis grows.
+The germ splits urea into ammonia, so struvite crystals build up.
+CT shows a huge stone shaped like deer antlers in her left kidney.
+The branches fill the cups; the body of the stone fills the funnel that the cups drain into.
+> Urease-positive germs such as Proteus make urine alkaline. Struvite then forms a staghorn stone that fills the renal pelvis and branches into the calyces.
+~ M:D000069856 W:Renal_pelvis W:Kidney_stone_disease
+
+@l_uri_aristolochic | path | renal.tumor | L | rpelvis
+A 60-year-old farmer from a village on the Danube has painless blood in his urine.
+Many neighbors have slowly failing kidneys, and so does he.
+Wheat there is mixed with seeds of a plant that carries aristolochic acid.
+The tumor is made of transitional cells, but cystoscopy shows a clean bladder.
+It grows inside the kidney, in the wide funnel just above the start of the ureter.
+> Urothelium runs all the way up to the kidney. Aristolochic acid and phenacetin are linked to urothelial carcinoma of the renal pelvis and ureter.
+~ W:Balkan_endemic_nephropathy W:Renal_pelvis W:Phenacetin W:Transitional_cell_carcinoma
+
+@l_uri_upj | path anat | renal.birth | H | upj
+A prenatal scan shows one swollen kidney in a boy with normal amniotic fluid.
+After birth he is well, and his bladder empties normally.
+A voiding study shows no reflux.
+Ultrasound shows a wide collecting system on the left, but the ureter is not dilated at all.
+A nuclear scan shows urine held up where the funnel narrows into its tube.
+> A dilated renal pelvis with a normal ureter puts the block at the ureteropelvic junction, a common cause of hydronephrosis found before birth.
+~ W:Hydronephrosis N:C123168 N:C99007 D:0111145
+
+@l_uri_rpf | path immuno | renal.flow | H | abdureter
+A 55-year-old man has dull low back pain and a rising creatinine.
+He takes no drugs, and no cancer is found.
+CT shows hydronephrosis on both sides and a sheet of tissue wrapped around the aorta.
+Biopsy shows dense fibrosis with many IgG4-positive plasma cells.
+Both squeezed tubes are pulled toward the midline as they run down the psoas muscle.
+> Retroperitoneal fibrosis surrounds the aorta and squeezes both ureters. Many cases without another cause belong to IgG4-related disease.
+~ W:Retroperitoneal_fibrosis M:D012185 N:C26876 W:Ureter W:IgG4-related_disease
+
+@l_uri_brim | anat path | renal.failure | L | brim
+A 35-year-old man writhes with waves of flank pain that shoot to his groin.
+CT shows a small stone that has moved part of the way down.
+It has already left the front of the psoas muscle.
+It has not yet reached the seminal vesicles or the bladder.
+It sits right where its tube passes over the front of the common iliac artery as that vessel forks.
+> Each ureter crosses in front of the iliac vessels as it enters the pelvis. Stones can stop there, at the renal pelvis outlet or at the bladder wall.
+~ W:Ureter W:Excretory_system W:Common_iliac_artery W:Renal_colic W:Kidney_stone_disease
+
+@l_uri_hyster | anat | female.normal | H | pelvureter
+A 47-year-old woman has flank pain two days after surgery for large fibroids.
+Ultrasound shows new hydronephrosis on the right side only.
+The operation was difficult, with heavy bleeding beside the cervix.
+The surgeon clamped a vessel in the cardinal ligament without a clear view.
+The tube that was tied off by mistake runs just under the uterine artery.
+> The ureter passes under the uterine artery close to the cervix, so it is at risk whenever that artery is tied in a hysterectomy.
+~ W:Hysterectomy W:Uterine_artery W:Ureter W:Cardinal_ligament
+
+@l_uri_vur | path anat | renal.flow | H | uvj
+A 3-year-old girl has her third febrile urinary infection.
+Her brother had the same problem as a baby.
+Contrast put into the bladder climbs to both kidneys as she voids.
+A tunnel through muscle should be squeezed shut as the bladder fills.
+In her, that oblique tunnel is too short, so the one-way valve leaks.
+> The ureter normally tunnels at an angle through the bladder wall. A short tunnel lets urine reflux and carry bacteria up to the kidney.
+~ W:Vesicoureteral_reflux N:C84467 W:Voiding_cystourethrography
+
+@l_uri_vujstone | anat path | renal.failure | H | uvj
+A 40-year-old man has severe pain that comes in waves from flank to groin.
+He cannot lie still, and his urine contains blood.
+CT shows a 4 mm stone and a mildly widened tube above it along its full length.
+The stone has passed the pelvic brim but has not dropped into the bladder.
+It is stuck at the narrowest point of the upper urinary tract.
+> Stones most often stick where the ureter enters the bladder, the tightest spot on the way down. Most small ones still pass without help.
+~ W:Renal_colic W:Kidney_stone_disease
+
+@l_uri_urachal | path anat | renal.tumor | H | dome
+A 50-year-old man has blood and strings of mucus in his urine.
+He has never smoked and has no other tumor.
+Biopsy shows a gland-forming adenocarcinoma, not a urothelial cancer.
+The mass contains flecks of calcium and extends toward the navel.
+It began in the remnant of the fetal channel that became the median umbilical ligament.
+> The urachus links the top of the fetal bladder to the navel. Its leftovers can form a cyst or an adenocarcinoma at the bladder dome.
+~ W:Urachal_cancer W:Development_of_the_urinary_system W:Bladder W:Urachal_cyst
+
+@l_uri_acrolein | pharm path | renal.drugs | H | urothelium
+A 38-year-old woman passes bloody urine and has burning with each void.
+She is being treated for severe lupus nephritis.
+Urine culture is negative, and there are no red cell casts.
+Her drug is turned into acrolein, which leaves the body in urine.
+Mesna would have bound the toxin before it burned the surface that holds stored urine.
+> Cyclophosphamide and ifosfamide release acrolein, which damages the bladder lining. Mesna and plenty of fluid help to prevent hemorrhagic cystitis.
+~ W:Hemorrhagic_cystitis W:Cyclophosphamide
+
+@l_uri_bcg | path pharm | renal.tumor | H | urothelium
+A 66-year-old man has painless red urine.
+He smoked for 40 years and worked in a factory that made aniline dyes.
+CT shows normal kidneys and ureters.
+Biopsy shows a papillary growth of transitional cells that has not reached muscle.
+Live BCG is put in through a catheter to stir up immune cells against the tumor.
+> Smoking and aromatic amines are the main risks for bladder urothelial carcinoma. BCG in the bladder treats tumors that have not invaded muscle.
+~ W:Transitional_cell_carcinoma W:Bladder_cancer N:C83496
+
+@l_uri_mirabegron | pharm physio | renal.drugs | H | detrusor
+A 63-year-old woman rushes to the toilet 14 times a day and sometimes does not make it.
+Coughing and lifting do not cause leaks.
+Oxybutynin helped but gave her a very dry mouth.
+Her new drug turns on beta-3 receptors and may raise her blood pressure.
+Both drugs calm the smooth muscle whose contraction empties the bladder.
+> M3 receptors contract the detrusor and beta-3 receptors relax it. Urge incontinence is treated with antimuscarinics or mirabegron.
+~ W:Mirabegron W:Oxybutynin O:pharmacology/35-2-urinary-antispasmodics-antimuscarinics-and-anticholinergics
+
+@l_uri_trigone | anat | renal.normal | H | trigone
+A researcher traces cell origins in the wall of a hollow pelvic organ.
+Most of its inner surface comes from endoderm of the urogenital sinus.
+One smooth patch near the outlet instead began as mesoderm.
+That patch formed from the lower ends of the mesonephric ducts.
+Its three corners are the two ureteric openings and the start of the urethra.
+> The trigone comes from the mesonephric ducts, while the rest of the bladder comes from the urogenital sinus.
+~ W:Trigone_of_urinary_bladder W:Development_of_the_urinary_system W:Bladder
+
+@l_uri_retrograde | physio pharm | male.function | H | neck
+A 62-year-old man has orgasms without any semen coming out.
+The first urine he passes after sex contains many sperm.
+The problem began after a transurethral operation on his prostate.
+Tamsulosin can cause the same thing, because it blocks the alpha-1 receptors that keep this muscle tight.
+A ring of smooth muscle fails to close, so semen flows back into the bladder.
+> Sympathetic nerves tighten the internal sphincter through alpha-1 receptors. If it cannot close, ejaculation runs backward into the bladder.
+~ W:Retrograde_ejaculation W:Internal_urethral_sphincter W:Transurethral_resection_of_the_prostate W:Tamsulosin
+
+@l_uri_puv | path anat | renal.birth | H | prosturethra
+A baby boy breathes poorly at birth, and his lungs are too small.
+There was very little amniotic fluid during the pregnancy.
+Both kidneys are swollen, and the bladder wall is thick.
+A voiding study shows the outflow channel narrowing suddenly below a wide segment.
+Thin folds of tissue arise near the ridge where the ejaculatory ducts open.
+> Posterior urethral valves occur only in boys. They back urine up into both kidneys, and the low amniotic fluid keeps the lungs small.
+~ W:Posterior_urethral_valve N:C99021 W:Seminal_colliculus N:C13106
+
+@l_uri_bph | path pharm | male.function | H | prosturethra
+A 70-year-old man has a weak stream and gets up four times a night.
+An over-the-counter decongestant made him unable to pass urine at all.
+The bladder is full, and its wall is thick.
+Nodules of the transition zone squeeze the channel that runs through them.
+Tamsulosin eases the flow by relaxing smooth muscle around that channel.
+> Benign prostatic hyperplasia grows in the transition zone around the upper urethra. Cancer usually starts in the outer peripheral zone.
+~ W:Benign_prostatic_hyperplasia N:C128571 W:Tamsulosin O:pharmacology/39-3-otic-antihistamines-decongestants-and-cerumenolytics
+
+@l_uri_pelvicfx | anat | renal.flow | H | membur
+A 28-year-old motorcyclist is brought in after a crash.
+His pelvis is unstable, and the pubic rami are broken.
+He cannot void, and a drop of blood shows at the tip of the penis.
+On rectal exam the prostate sits higher than normal.
+A contrast study shows a leak into the deep perineal space, below the prostate.
+> A pelvic fracture tears the short membranous urethra. Do a retrograde urethrogram before passing a catheter when there is blood at the meatus.
+~ W:Urethral_rupture W:Foley_catheter N:C33091 W:Retrograde_urethrogram
+
+@l_uri_dyssynergia | physio anat | neuro.cord | H | extsph
+A 30-year-old woman has wetting day and night, urinary retention and infections.
+A spinal cord injury in the thoracic region preceded the problem.
+During voiding, bladder pressure rises while the flow is interrupted.
+Signals from the pons no longer inhibit the motor neurons in Onuf nucleus.
+A muscle under voluntary control, supplied by the pudendal nerve, contracts instead of relaxing.
+> The pons normally relaxes the external sphincter as the detrusor contracts. A spinal cord lesion breaks this teamwork, so both contract together.
+~ W:Bladder_sphincter_dyssynergia W:External_sphincter_muscle_of_female_urethra W:Pudendal_nerve
+
+@l_uri_straddle | anat | renal.flow | H | bulbur
+A 12-year-old boy has a straddle injury on the bar of his bicycle.
+Films show no fracture of the pelvis.
+Blood shows at the tip of the penis.
+Blood and urine escape into the scrotum, but they do not spread into the thighs.
+Blunt trauma to the perineum crushed this segment against the pubic symphysis.
+> A straddle injury hurts the bulbar urethra. Urine can spread into the scrotum and penis, but the fascia keeps it out of the thighs.
+~ W:Urethral_rupture W:Urethral_stricture N:C160607
+
+@l_uri_hypospadias | anat path | male.function | H | penur
+A newborn boy has a hooded foreskin that covers only the top of the glans.
+When he urinates, the stream points straight down.
+Both testes are in the scrotum.
+The shaft bends downward slightly.
+The meatus lies on the underside of the shaft, because the last stretch of the channel stayed an open strip.
+> In hypospadias the urethra opens on the underside of the penis. In epispadias it opens on top, often together with bladder exstrophy.
+~ W:Hypospadias N:C40341 M:D007021 W:Epispadias
+
+@l_uri_stress | anat physio | renal.flow | H | femur
+A 52-year-old woman leaks a little urine when she laughs, sneezes or jumps.
+She never feels a sudden need to go.
+She has had four vaginal births.
+Weak pelvic floor muscles no longer support the passage that should stay shut.
+A sling can be placed under this 4 cm tube, which lies in the front wall of the vagina.
+> Stress incontinence is a problem of the outlet: a poorly supported urethra opens when abdominal pressure rises. Pelvic floor exercises help.
+~ W:Stress_incontinence W:Urethra O:pharmacology/33-3-introduction-to-the-urinary-system

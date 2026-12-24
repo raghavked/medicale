@@ -1,0 +1,24 @@
+Systolic heart failure {hfref, heart failure with reduced ejection fraction, systolic dysfunction, reduced ejection fraction} | dx | path physio | H | - | W:Heart_failure N:C196136
+Diastolic heart failure {hfpef, heart failure with preserved ejection fraction, diastolic dysfunction} | dx | path physio | H | - | -
+Left-sided heart failure {left heart failure, left ventricular failure, left sided heart failure, lvf} | dx | path physio | H | pulm.vascular | W:Heart_failure
+Right-sided heart failure {right heart failure, right ventricular failure, right sided heart failure, rvf} | dx | path physio | H | - | W:Heart_failure
+Cor pulmonale {pulmonary heart disease} | dx | path physio | H | pulm.vascular | -
+High-output heart failure {high-output cardiac failure, high output heart failure, high-output failure} | dx | path physio | H | heme.anemia endo.thyroid multi.nutrition | -
+Cardiogenic pulmonary edema {pulmonary edema, acute pulmonary edema, flash pulmonary edema} | dx | path physio | H | pulm.vascular | -
+Heart failure cells {hemosiderin-laden macrophages, siderophages, heart failure cell, siderophage} | sign | path histo | H | pulm.vascular | W:Brown_induration
+Nutmeg liver {congestive hepatopathy, chronic passive congestion of liver, hepatic congestion} | sign | path histo | H | gi.liver | -
+Orthopnea | sign | path physio | H | pulm.normal | -
+Paroxysmal nocturnal dyspnea {pnd} | sign | path physio | H | - | -
+Kerley B lines {kerley lines, septal lines, kerley b line} | sign | path | H | pulm.vascular | -
+Ventricular remodeling {cardiac remodeling, left ventricular remodeling} | idea | path physio | H | cardio.ischemia cardio.drugs | -
+Pitting edema {peripheral edema, dependent edema, pedal edema, ankle edema} | sign | path physio | H | multi.fluid | -
+Chordae tendineae rupture {ruptured chordae tendineae, chordal rupture, flail leaflet, flail mitral valve} | dx | path anat | H | cardio.valve | W:Chordae_tendineae W:Mitral_regurgitation
+Eccentric hypertrophy {eccentric cardiac hypertrophy, volume overload hypertrophy} | idea | path physio | L | cardio.valve | W:Ventricular_hypertrophy W:Ventricular_remodeling
+Acute decompensated heart failure {adhf, decompensated heart failure, acute heart failure} | dx | path physio | L | - | -
+Tachycardia-induced cardiomyopathy {tachycardia-mediated cardiomyopathy, tachycardiomyopathy} | dx | path physio | L | cardio.rhythm cardio.muscle | -
+Pulsus alternans | sign | physio path | L | - | -
+Cardiorenal syndrome {crs} | dx | path physio | L | renal.failure | -
+Cardiomegaly {enlarged heart, megalocardia} | sign | path | L | cardio.muscle | -
+Cardiac cachexia {cachexia of heart failure} | sign | path | L | - | W:Cachexia O:nutrition/10-1-the-impact-of-nutrition-on-hematologic-wellness-across-the-lifespan
+Pulmonary vascular redistribution {cephalization, upper lobe diversion, vascular redistribution, upper lobe blood diversion} | sign | path physio | L | - | W:Pulmonary_edema
+Anasarca {generalized edema} | sign | path | L | multi.fluid renal.glom | -

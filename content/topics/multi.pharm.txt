@@ -1,0 +1,63 @@
+Bioavailability {oral bioavailability} | idea | pharm | H | - | N:C70913 O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+Volume of distribution {vd, distribution volume, apparent volume of distribution} | idea | pharm | H | - | N:C70917 W:Biological_half-life
+Half-life {t1/2, elimination half-life, half life, biological half-life} | idea | pharm | H | - | -
+First-order elimination {first-order kinetics, first order kinetics, first order elimination, linear kinetics} | idea | pharm | H | - | W:Biological_half-life
+Zero-order elimination {zero-order kinetics, zero order kinetics, zero order elimination, saturation kinetics, capacity-limited elimination} | idea | pharm | H | - | W:Biological_half-life
+Steady state {steady-state concentration, steady-state} | idea | pharm | H | - | N:C151966 W:Biological_half-life
+Loading dose | idea | pharm | H | - | W:Biological_half-life N:C38275 W:Vortioxetine
+Butyrylcholinesterase {pseudocholinesterase, plasma cholinesterase, pseudocholinesterase deficiency} | mol | pharm gen | L | neuro.drugs | -
+First-pass effect {first-pass metabolism, first pass effect, first pass metabolism, presystemic metabolism} | idea | pharm | H | gi.normal | O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics W:Drug_metabolism
+Plasma protein binding {protein binding, albumin binding} | idea | pharm | L | - | -
+Ion trapping {urine alkalinization, urinary alkalinization, ph trapping} | idea | pharm physio | H | multi.toxin renal.normal | W:Salicylate_poisoning W:Diuresis W:Indometacin W:Drug_interaction
+Phase I metabolism {phase 1 metabolism, phase i reaction, phase i reactions} | idea | pharm biochem | H | gi.liver | M:D050216 W:Drug_metabolism
+Phase II metabolism {phase 2 metabolism, conjugation reaction, phase ii reaction, phase ii reactions} | idea | pharm biochem | H | gi.liver | M:D050217 W:Drug_metabolism
+Cytochrome P450 {cyp450, p450, cyp, cytochrome p-450} | mol | pharm biochem | H | gi.liver | -
+CYP3A4 {cytochrome p450 3a4} | mol | pharm biochem | H | - | -
+CYP2D6 {cytochrome p450 2d6} | mol | pharm gen | H | - | -
+CYP2C9 {cytochrome p450 2c9} | mol | pharm gen | L | - | N:C21597
+CYP2E1 {cytochrome p450 2e1} | mol | pharm biochem | H | gi.liver | -
+Enzyme induction {cyp450 induction, enzyme inducer, cyp450 inducer} | idea | pharm biochem | H | - | -
+Enzyme inhibitor {enzyme inhibition, cyp450 inhibitor, cyp450 inhibition} | idea | pharm biochem | H | - | -
+N-acetyltransferase 2 {nat2, slow acetylator, slow acetylation, fast acetylator} | mol | pharm gen | H | - | -
+Prodrug {prodrugs, pro-drug} | idea | pharm | H | - | -
+Therapeutic index {therapeutic window, narrow therapeutic index, ti, therapeutic ratio} | idea | pharm | H | - | -
+Potency {drug potency} | idea | pharm | H | - | W:Agonist W:EC50 W:Dose–response_relationship
+Efficacy {drug efficacy, maximal efficacy, emax, intrinsic activity} | idea | pharm | H | - | -
+EC50 {half maximal effective concentration, ed50, half-maximal effective concentration} | idea | pharm | H | - | -
+Competitive antagonist {competitive antagonism, reversible competitive antagonist} | idea | pharm | H | - | W:Receptor_(biochemistry) W:Schild_equation W:Neurotransmitter
+Noncompetitive antagonist {noncompetitive antagonism, irreversible antagonist, non-competitive antagonist} | idea | pharm | H | - | W:Receptor_(biochemistry) W:Schild_equation
+Partial agonist {partial agonism} | idea | pharm | H | - | N:C154900 W:Agonist W:Receptor_(biochemistry)
+Tachyphylaxis {acute tolerance, rapid tolerance} | idea | pharm | H | - | -
+Drug tolerance {pharmacologic tolerance, drug desensitization} | idea | pharm | L | psych.substance | -
+Dose-response relationship {dose-response curve, dose response curve} | idea | pharm | L | - | W:Dose–response_relationship
+Alpha-1 receptor {alpha-1 adrenergic receptor, α1 receptor, alpha 1, alpha-1, α1} | mol | pharm physio | H | cardio.normal neuro.normal | -
+Alpha-2 receptor {alpha-2 adrenergic receptor, α2 receptor, alpha 2, alpha-2, α2} | mol | pharm physio | H | cardio.normal neuro.normal | -
+Beta-1 receptor {beta-1 adrenergic receptor, β1 receptor, beta 1, beta-1, β1} | mol | pharm physio | H | cardio.normal | -
+Beta-2 receptor {beta-2 adrenergic receptor, β2 receptor, beta 2, beta-2, β2} | mol | pharm physio | H | pulm.normal cardio.normal | -
+Beta-3 receptor {beta-3 adrenergic receptor, β3 receptor, beta 3, beta-3, β3} | mol | pharm physio | L | renal.normal | -
+M2 receptor {muscarinic m2 receptor, m2, muscarinic acetylcholine receptor m2, m2 muscarinic receptor} | mol | pharm physio | H | cardio.normal | -
+M3 receptor {muscarinic m3 receptor, m3, muscarinic acetylcholine receptor m3, m3 muscarinic receptor} | mol | pharm physio | H | pulm.normal neuro.eye | -
+Nicotinic receptor {nicotinic acetylcholine receptor, nachr, muscle-type nicotinic receptor, nm receptor, nn receptor} | mol | pharm physio | H | neuro.normal msk.normal | -
+Gs protein {gs, stimulatory g protein, gs alpha subunit, gs alpha} | mol | pharm biochem | H | multi.cell | W:Gs_alpha_subunit
+Gi protein {gi, inhibitory g protein, gi alpha subunit, gi alpha} | mol | pharm biochem | H | multi.cell | W:Gi_alpha_subunit
+Gq protein {gq, gq alpha subunit, gq alpha} | mol | pharm biochem | H | multi.cell | W:Gq_alpha_subunit
+Anticholinergic toxidrome {anticholinergic syndrome, anticholinergic toxicity, antimuscarinic toxicity, atropine poisoning, anticholinergic poisoning} | dx | pharm path | H | multi.toxin | M:D064807 W:Toxidrome
+Cholinergic crisis {cholinergic toxidrome, cholinergic toxicity, cholinergic syndrome} | dx | pharm path | H | multi.toxin neuro.nerve | W:Toxidrome
+Sympathomimetic toxidrome {sympathomimetic toxicity, adrenergic toxidrome} | dx | pharm path | L | multi.toxin psych.substance | W:Toxidrome
+Extrapyramidal symptoms {eps, extrapyramidal side effects, extrapyramidal disorder} | sign | pharm path | H | psych.drugs neuro.degen | -
+M1 receptor {muscarinic m1 receptor, m1, muscarinic acetylcholine receptor m1, m1 muscarinic receptor} | mol | pharm physio | L | neuro.normal gi.normal | -
+D1 receptor {dopamine receptor d1, dopamine d1 receptor, d1} | mol | pharm physio | L | neuro.normal renal.normal | -
+H1 receptor {histamine h1 receptor} | mol | pharm immuno | L | imm.normal | -
+V1 receptor {vasopressin receptor 1a, v1a receptor, avpr1a} | mol | pharm physio | L | cardio.normal | -
+CYP1A2 {cytochrome p450 1a2} | mol | pharm biochem | L | - | N:C26519
+CYP2C19 {cytochrome p450 2c19} | mol | pharm gen | L | - | N:C26512
+Inverse agonist {inverse agonism} | idea | pharm | L | - | -
+Allosteric modulator {positive allosteric modulator, allosteric modulation} | idea | pharm | L | - | -
+Spare receptors {receptor reserve, spare receptor} | idea | pharm | L | - | W:Receptor_theory W:Receptor_(biochemistry)
+Dissociation constant {kd, affinity, drug affinity} | idea | pharm biochem | L | - | -
+Drug synergism {synergy, synergistic effect, synergistic interaction} | idea | pharm | L | - | -
+Idiosyncratic drug reaction {idiosyncrasy, type b reaction, idiosyncratic reaction} | idea | pharm immuno | L | - | -
+Median lethal dose {ld50, lethal dose 50, td50} | idea | pharm | L | - | -
+Therapeutic drug monitoring {drug monitoring, drug level monitoring, trough level} | idea | pharm | L | - | -
+Vesicular monoamine transporter {vmat, vmat2, vesicular monoamine transporter 2} | mol | pharm physio | L | neuro.normal | -
+Norepinephrine transporter {norepinephrine reuptake transporter, uptake-1} | mol | pharm physio | L | neuro.normal | -

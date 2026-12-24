@@ -1,0 +1,115 @@
+@ Anti-LKM1 antibody
+1 One of several blood markers checked when cirrhosis has no clear cause ~W:Cirrhosis
+2 Goes along with type 1 diabetes, vitiligo and autoimmune thyroid disease ~N:C176732
+2 The disease it marks affects women about 10 times more often than men ~W:Autoimmune_hepatitis N:C176732
+3 Less common than ANA in autoimmune hepatitis, but more specific for it ~W:Hepatitis
+3 Predicts frequent relapses and a poorer response to corticosteroids ~N:C176732
+4 Marks type 2 autoimmune hepatitis, whose patients tend to be younger and sicker ~N:C176732
+4 May appear together with an antibody against cytosol type 1 in the same hepatitis ~N:C176732 W:Autoimmune_hepatitis
+5 Its target is the drug-metabolizing enzyme CYP2D6 ~N:C201391 N:C17287
+! Anti-smooth muscle antibody, Antimitochondrial antibody, Antinuclear antibody, p-ANCA, Anti-double-stranded DNA antibody
+> Smooth muscle antibody and ANA mean type 1 autoimmune hepatitis; anti-LKM1, aimed at CYP2D6, means type 2. ~N:C176732 N:C176731 N:C201391
+
+@ Microscopic colitis
+= Unknown or mixed | Older adult | More women | Months to years | Not single-gene
+1 Chronic watery diarrhea with no obvious cause ~M:D046728
+2 Its symptoms can pass for irritable bowel syndrome ~W:Irritable_bowel_syndrome
+2 May explain symptoms that persist in celiac disease despite a gluten-free diet ~W:Coeliac_disease
+3 Use of sertraline or a proton pump inhibitor has been linked to it ~W:Sertraline W:Proton-pump_inhibitor
+3 Budesonide is the drug of choice both to bring on and to maintain remission ~W:Budesonide
+5 Colonoscopy is normal, so diagnosis rests on biopsy of ordinary-looking colon ~M:D046728 D:0060182
+5 One form has a thick collagen band, the other lymphocytes in the epithelium ~M:D046728 M:D046729 M:D046730
+! Irritable bowel syndrome, Ulcerative colitis, Crohn disease, Celiac disease, Lactose intolerance, Pseudomembranous colitis
+> Watery diarrhea with a normal colonoscopy still needs biopsies: the disease is visible only in the tissue. ~M:D046728
++ A 66-year-old woman has had six watery stools a day for four months.
++ There is no blood in the stool and no fever; blood pressure is 124/76 mm Hg.
++ She started sertraline last year.
++ Stool cultures and Clostridioides difficile toxin are negative, and colonoscopy looks normal.
++ Random biopsies of this normal-looking colon show inflammation that the endoscopist could not see.
+
+@ Collagenous colitis
+= Unknown or mixed | Older adult | More women | Months to years | Not single-gene
+1 Chronic watery diarrhea of unknown origin ~M:D046729 N:C27021
+2 Colonoscopy shows mucosa that looks normal ~N:C27021 M:D046729
+2 Budesonide is the drug of choice ~W:Budesonide
+2 Arthritis may accompany it, as in celiac and Whipple disease ~W:Enteropathic_arthropathy
+4 Adults with a matching deposit under the stomach epithelium may have it too ~N:C122082
+4 The basement membrane of the colon is thickened, as it is in the skin in lichen sclerosus ~W:Basement_membrane
+5 Colon biopsy shows an abnormally wide fibrous band just under the surface epithelium ~M:D046729 D:0060183 N:C96216
+! Lymphocytic colitis, Ulcerative colitis, Crohn disease, Irritable bowel syndrome, Ischemic colitis
+> Same story and same normal colonoscopy as lymphocytic colitis; the thick subepithelial collagen band tells them apart. ~M:D046728 M:D046729
++ A 68-year-old woman has had watery diarrhea for five months and wakes at night to pass stool.
++ She has lost 2 kg but has seen no blood; temperature is 36.8 C.
++ Hemoglobin is normal, and stool studies find no infection.
++ Colonoscopy to the terminal ileum shows normal mucosa, and biopsies are taken.
++ A trichrome stain shows a thick blue band just beneath the surface epithelium.
+
+@ Lymphocytic colitis
+= Unknown or mixed | Older adult | More women | Months to years | Not single-gene
+1 Chronic watery diarrhea of unknown origin ~M:D046730 N:C27147
+2 Colonoscopy shows a normal lining ~N:C27147 M:D046730
+2 Belongs to a group of colon diseases associated with celiac disease ~W:Coeliac_disease N:C27147
+2 Budesonide is recommended to induce and maintain remission ~W:Budesonide
+3 An esophageal disease with the same kind of infiltrate exists but seldom occurs with it ~W:Lymphocytic_esophagitis
+4 Its sister disease, told apart only by histology, has a thick subepithelial collagen band ~M:D046728 M:D046729
+5 White cells such as T cells crowd the epithelium and lamina propria of a normal-looking colon ~N:C27147 M:D046730 W:Lymphocyte
+! Collagenous colitis, Ulcerative colitis, Crohn disease, Irritable bowel syndrome, Pseudomembranous colitis
+> Normal colonoscopy, but lymphocytes fill the colonic epithelium and lamina propria on biopsy. ~N:C27147
++ A 61-year-old man with celiac disease has watery stools again after two good years.
++ He keeps a strict gluten-free diet, and IgA anti-tissue transglutaminase is now negative.
++ Pulse is 78/min, and the abdomen is soft and not tender.
++ Colonoscopy is normal from rectum to cecum.
++ Biopsies show many small round cells between the surface epithelial cells and no thick collagen band.
+
+@ Cobblestoning
+1 Seen when barium coats the inside of the small bowel ~W:Upper_gastrointestinal_series
+2 Tells about the bowel lining but nothing about disease outside the lumen ~W:Upper_gastrointestinal_series
+2 Barium shows this mucosal change better than CT or MRI does ~W:Upper_gastrointestinal_series
+3 Skin thickened by mucin in scleromyxedema can have the same look ~M:D053718
+3 The posterior third of the tongue has this appearance from underlying lymphoid nodules ~N:C32482
+3 Keeps company with noncaseating granulomas and inflammation of all bowel wall layers ~N:C2965 W:Upper_gastrointestinal_series
+4 Bumpy oral mucosa of this kind in a person without dentures suggests Crohn disease ~W:Epulis_fissuratum W:Crohn's_disease
+5 On barium follow-through, Crohn disease makes the bowel mucosa look like a paved street ~W:Upper_gastrointestinal_series
+! Lead pipe colon, Pseudopolyps, Apple core lesion, Bird beak sign, Villous atrophy, Crypt abscess
+> A cobblestone pattern on barium follow-through is typical of Crohn disease. ~W:Upper_gastrointestinal_series
+
+@ String sign
+1 Seen on X-rays taken after the patient drinks contrast ~W:String_sign
+2 Points to severe narrowing of a loop of bowel ~W:String_sign
+2 Carcinoid tumor and colon cancer are among its causes ~W:String_sign
+3 In infants it reflects a pylorus narrowed by thickened muscle ~W:String_sign W:Pyloric_stenosis
+3 Ultrasound has largely replaced the study that shows it in vomiting infants ~W:String_sign W:Pyloric_stenosis
+4 In Crohn disease it is most often found at the terminal ileum ~W:String_sign
+4 Spasm around severe ulcers keeps the bowel lumen from filling with barium ~W:String_sign
+5 The lumen shows up as one thin stripe of contrast, like a thread ~W:String_sign
+! Bird beak sign, Apple core lesion, Lead pipe colon, Double bubble sign, Coffee bean sign, Thumbprinting
+> Thin line of barium: think terminal ileum in Crohn disease, or the pylorus in a vomiting infant. ~W:String_sign W:Pyloric_stenosis
+
+@ Fecal calprotectin
+1 Rises in infectious colitis, celiac disease and colorectal cancer ~W:Faecal_calprotectin
+2 Aspirin and other NSAIDs can make it falsely positive ~W:Faecal_calprotectin
+2 Cannot tell ulcerative colitis from Crohn disease ~W:Calprotectin
+3 A low result makes inflammatory bowel disease very unlikely, below 1 percent ~W:Ulcerative_colitis
+3 Reflects neutrophils that have moved into the bowel lining and lumen ~W:Faecal_calprotectin W:Calprotectin
+4 Usually normal in irritable bowel syndrome but up to 10 times higher in active Crohn disease ~W:Calprotectin W:Faecal_calprotectin
+4 The protein it detects holds manganese and zinc away from microbes ~W:Faecal_calprotectin W:Calprotectin
+5 Detects the S100A8 and S100A9 complex, which resists breakdown in stool ~W:Faecal_calprotectin W:Calprotectin
+! Fecal elastase, Fecal occult blood test, C-reactive protein, Anti-tissue transglutaminase antibody, p-ANCA, Stool osmotic gap
+> A neutrophil protein in stool: high in inflamed bowel, usually normal in irritable bowel syndrome. ~W:Faecal_calprotectin
+
+@ Pouchitis
+= Unknown or mixed | Young adult | Either | Comes and goes | Not single-gene
+1 Crampy belly pain with frequent, urgent stools ~W:Pouchitis
+2 Nocturnal seepage of stool, pelvic discomfort and joint pain ~W:Pouchitis
+2 Cytomegalovirus or Clostridioides difficile is sometimes behind it ~W:Pouchitis W:Ileo-anal_pouch
+3 About 45 percent of patients have a first episode within 10 years of surgery ~W:Pouchitis
+4 Follows surgery for ulcerative colitis more often than surgery for familial adenomatous polyposis ~W:Ileo-anal_pouch
+4 First treatment is usually ciprofloxacin or metronidazole ~W:Pouchitis W:Ileo-anal_pouch
+5 Red, fragile lining in the reservoir that replaced a removed rectum ~W:Pouchitis M:D019449
+! Cuffitis, Crohn disease, Ulcerative colitis, Ischemic colitis, Diversion colitis, Irritable bowel syndrome
+> Diarrhea after colectomy for ulcerative colitis: the new ileal pouch is inflamed, and antibiotics usually come first. ~W:Pouchitis
++ A 34-year-old man has had 14 loose stools a day for a week, up from his usual five.
++ He has cramps, urgency and leakage at night; temperature is 38.1 C.
++ Two years ago he had his colon and rectum removed for ulcerative colitis.
++ The stool test for Clostridioides difficile is negative.
++ Endoscopy shows red, fragile mucosa throughout the reservoir made from his ileum.

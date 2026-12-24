@@ -1,0 +1,243 @@
+%map pregweeks | Weeks of development, counted from fertilization | Weeks | Body part | What happens | Called then
+%levels Week 1 | Week 2 | Week 3 | Week 4 | Weeks 5 to 8 | Weeks 9 to 12 | Weeks 13 to 20 | Weeks 21 to 30 | Week 31 to birth
+%site cleave | Cleavage {cleavage divisions, morula, morula formation, early cell divisions} | 1 | Whole embryo | Cells divide or sort | Pre-embryo
+%site blast | Blastocyst formation {blastocyst, blastulation, blastocoel formation} | 1 | Whole embryo | Cells divide or sort | Pre-embryo
+%site implant | Start of implantation {implantation, attachment to the endometrium, blastocyst attachment} | 1 | Whole embryo | Part moves or attaches | Pre-embryo
+%site bilam | Two-layered disc {bilaminar disc, bilaminar embryonic disc, epiblast and hypoblast, bilaminar germ disc} | 2 | Whole embryo | Cells divide or sort | Pre-embryo
+%site syn | Invasion by the syncytiotrophoblast {syncytiotrophoblast, syncytiotrophoblast invasion, lacunar stage} | 2 | Whole embryo | Starts to work | Pre-embryo
+%site gast | Gastrulation {primitive streak, primitive streak formation, trilaminar disc} | 3 | Whole embryo | Cells divide or sort | Embryo
+%site noto | Notochord formation {notochord} | 3 | Nerves, bones or skin | New part appears | Embryo
+%site neural | Neural tube closure {neurulation, closure of the neural tube, neuropore closure} | 4 | Nerves, bones or skin | Parts join, split or close | Embryo
+%site heart | First heartbeat {heartbeat begins, heart starts to beat, start of the heartbeat} | 4 | Heart or lungs | Starts to work | Embryo
+%site lungbud | Lung bud {respiratory diverticulum, lung bud formation, laryngotracheal bud} | 4 | Heart or lungs | New part appears | Embryo
+%site limb | Limb buds {limb bud, limb bud formation, arm buds} | 4 | Nerves, bones or skin | New part appears | Embryo
+%site kidney | Permanent kidney appears {metanephros, permanent kidney, ureteric bud, metanephric kidney} | 5 | Urinary or genital | New part appears | Embryo
+%site septum | Ventricular septum closure {ventricular septation, interventricular septum, ventricular septum, closure of the interventricular septum} | 5 | Heart or lungs | Parts join, split or close | Embryo
+%site hern | Midgut loops out into the cord {physiological herniation, midgut herniation, physiologic midgut herniation, physiological umbilical hernia} | 5 | Gut or face | Part moves or attaches | Embryo
+%site vit | Vitelline duct closure {vitelline duct, omphalomesenteric duct closure, omphalomesenteric duct, loss of the vitelline duct} | 5 | Gut or face | Parts join, split or close | Embryo
+%site testis | Testis formation {gonad differentiation, testis differentiation, testis determination, testicular differentiation} | 5 | Urinary or genital | New part appears | Embryo
+%site finger | Fingers separate {digit separation, separation of the digits, separation of the fingers, interdigital apoptosis} | 5 | Nerves, bones or skin | Parts join, split or close | Embryo
+%site palate | Palatal shelf fusion {palate fusion, secondary palate fusion, fusion of the palatal shelves, palatal shelves} | 6 | Gut or face | Parts join, split or close | Fetus
+%site gutback | Midgut returns and rotates {return of the midgut, midgut rotation, intestinal rotation, midgut return} | 6 | Gut or face | Part moves or attaches | Fetus
+%site genit | External genitals take male or female form {external genitalia differentiation, sexual differentiation of the external genitalia, external genital differentiation} | 6 | Urinary or genital | New part appears | Fetus
+%site quick | Quickening {first felt fetal movements, first fetal movements felt, mother feels movement} | 7 | Nerves, bones or skin | Starts to work | Fetus
+%site lanugo | Lanugo coat {lanugo, lanugo hair, lanugo growth} | 7 | Nerves, bones or skin | New part appears | Fetus
+%site surf | Surfactant production begins {surfactant, surfactant production, surfactant synthesis} | 8 | Heart or lungs | Starts to work | Fetus
+%site desc | Testicular descent {descent of the testes, testis descent, inguinal descent, descent of the testis} | 8 | Urinary or genital | Part moves or attaches | Fetus
+%site fat | Main gain of fat under the skin {subcutaneous fat, subcutaneous fat deposition, fat deposition, fat stores} | 9 | Nerves, bones or skin | New part appears | Fetus
+
+@l_pw_cleave | gen physio | dev.embryo | L | cleave
+A couple who both carry a cystic fibrosis mutation choose in vitro fertilization.
+On day 3, the lab takes one cell from an embryo and tests its DNA.
+The rest of the embryo makes up for the loss and develops as usual.
+Each cell can still form any tissue, and none has grown between its divisions.
+Name the process that has turned one large cell into eight small ones.
+> Early mitoses split the large zygote into smaller cells without growth. Removing one cell for testing does not stop development.
+~ W:Preimplantation_genetic_diagnosis W:Human_embryonic_development W:Cleavage_(embryo) O:anatomy-and-physiology-2e/28-2-embryonic-development
+
+@l_pw_ectopic | path anat | ob.complicate | H | implant
+A 24-year-old woman has sharp pain low in her belly and light bleeding.
+She missed her last period, and years ago she had pelvic inflammatory disease.
+Her hCG is raised, but ultrasound shows an empty uterus.
+A small mass sits beside her left ovary.
+The embryo hatched while it was still in the tube and did there what it should do in the uterus on day 6.
+> The blastocyst hatches and attaches about 6 days after fertilization. If it is held up in a scarred tube, it settles there.
+~ W:Ectopic_pregnancy O:anatomy-and-physiology-2e/28-2-embryonic-development W:Implantation_(embryology) W:Human_embryonic_development
+
+@l_pw_bilam | anat | dev.embryo | L | bilam
+A museum slide shows a human embryo already sunk into the endometrium.
+It has no nervous system, no heart and no mesoderm.
+Its inner cell mass has become flat.
+Tall columnar cells face a new amniotic cavity, and low cuboidal cells face the yolk sac.
+Ectoderm, mesoderm and endoderm will all come from the columnar cells.
+> In week 2 the inner cell mass forms epiblast and hypoblast. The epiblast later supplies ectoderm, mesoderm and endoderm.
+~ W:Human_embryonic_development W:Bilaminar_embryonic_disc W:Epiblast W:Hypoblast
+
+@l_pw_chorio | path histo | ob.complicate | H | syn
+A 30-year-old woman coughs up blood three months after a complete mole was removed.
+Her chest film shows several round shadows, and her hCG is very high.
+Biopsy shows two kinds of malignant cells and no villi.
+One kind is a large cell with many nuclei that makes the hCG.
+In a normal pregnancy that layer has no cell borders and erodes the mother's capillaries. Find when it first does so.
+> Syncytiotrophoblast makes hCG and opens maternal vessels as it digs in. Choriocarcinoma copies both habits and spreads by blood.
+~ W:Choriocarcinoma W:Human_embryonic_development W:Molar_pregnancy W:Human_chorionic_gonadotropin
+
+@l_pw_sct | path anat | dev.embryo | H | gast
+A newborn girl has a large firm mass at the base of her spine.
+Prenatal ultrasound had already shown it, partly solid and partly cystic.
+Under the microscope it holds hair, cartilage and gut lining.
+It is the most common tumor of newborns.
+It grew from a leftover of the midline groove through which epiblast cells dive to form new layers.
+> A sacrococcygeal teratoma comes from remains of the primitive streak, the structure that makes three germ layers in week 3.
+~ W:Sacrococcygeal_teratoma W:Human_embryonic_development W:Primitive_streak W:Teratoma O:anatomy-and-physiology-2e/28-2-embryonic-development N:C99055
+
+@l_pw_chordoma | path anat | msk.tumor | H | noto
+A 58-year-old man has had low back pain and constipation for months.
+A firm mass can be felt behind his rectum.
+MRI shows a midline tumor that destroys the sacrum.
+The same tumor can also grow at the base of the skull.
+Its parent tissue was a rod that lay under the neural plate and survives only inside the discs of the spine.
+> Chordoma arises from remains of the notochord, which forms in week 3 and persists as the nucleus pulposus.
+~ N:C2947 M:D002817 W:Notochord O:anatomy-and-physiology-2e/28-2-embryonic-development W:Human_embryonic_development W:Timeline_of_human_prenatal_development N:C129927
+
+@l_pw_anenceph | path nutr | neuro.birth | H | neural
+A 22-year-old woman takes valproate and learns late that she is pregnant.
+Her serum alpha-fetoprotein is far above normal.
+Ultrasound shows a fetus with no skull vault and hardly any brain.
+Extra folate before conception might have prevented this.
+An opening at the head end should have sealed by about day 25.
+> Anencephaly means that the front opening of the neural tube stayed open. This happens before many women know they are pregnant.
+~ W:Anencephaly W:Neural_tube_defect W:Neurulation W:Valproate W:Neural_tube
+
+@l_pw_heart | physio anat | cardio.normal | H | heart
+A woman is 6 weeks past her last period and has some spotting.
+Transvaginal ultrasound shows an embryo of 5 mm in her uterus.
+She is relieved when the screen shows a quick flicker.
+It comes from a simple tube with no chambers walled off yet.
+This is the first organ of the embryo to do its job, from about day 22.
+> The heart tube beats from about day 22 after fertilization, long before its septa are complete.
+~ W:Human_embryonic_development O:anatomy-and-physiology-2e/19-5-development-of-the-heart W:Obstetric_ultrasonography O:anatomy-and-physiology-2e/28-2-embryonic-development
+
+@l_pw_tef | anat path | gi.birth | H | lungbud
+A pregnant woman had far too much amniotic fluid.
+Her newborn drools and turns blue at his first feeding.
+A feeding tube stops in the upper chest.
+A film shows it coiled in a blind pouch, yet there is gas in the stomach.
+In the embryo, an outgrowth of the foregut had not parted properly from the tube behind it.
+> The airway starts as a bud from the front of the foregut in week 4. Poor separation leaves esophageal atresia with a fistula.
+~ W:Tracheoesophageal_fistula W:Esophageal_atresia W:Human_embryonic_development W:Tracheoesophageal_septum W:Tracheal_agenesis
+
+@l_pw_thalidomide | pharm anat | msk.birth | H | limb
+In 1961 a doctor sees several newborns with the same rare defect.
+Their mothers had felt sick early in pregnancy and had taken a new sedative.
+The babies' hands seem to grow straight from the shoulders.
+The same drug is used today against multiple myeloma.
+It did its harm when small outgrowths of mesenchyme under a ridge of ectoderm had just begun to sprout.
+> Thalidomide causes phocomelia when it is taken about 3 to 5 weeks after fertilization, as the arms and legs start to grow.
+~ W:Thalidomide W:Human_embryonic_development W:Amelia_(birth_defect) W:Apical_ectodermal_ridge O:anatomy-and-physiology-2e/28-2-embryonic-development
+
+@l_pw_potter | path anat | renal.birth | H | kidney
+Ultrasound at 20 weeks shows almost no amniotic fluid around the fetus.
+The baby is born with bowed legs and clubbed feet.
+He cannot be ventilated, because his lungs are far too small.
+His bladder is empty, and autopsy finds nothing in either flank.
+A duct had failed to send out the bud that should have entered the mesenchyme.
+> Without a ureteric bud there is no metanephros, no urine and little amniotic fluid, so the lungs stay small: Potter sequence.
+~ W:Potter_sequence N:C34207 W:Renal_agenesis W:Human_embryonic_development W:Oligohydramnios
+
+@l_pw_vsd | path anat | cardio.birth | H | septum
+A 2-month-old boy sweats at feedings and gains little weight.
+He was sent home well, with no murmur noticed at birth.
+Now a harsh murmur fills all of systole at the left lower sternal border.
+He is not blue, and echo shows blood crossing from left to right.
+A thin membranous piece should have shut the last gap above the muscle.
+> The membranous part of the wall between the ventricles closes last, within weeks 5 to 8. It is the usual site of a defect.
+~ W:Ventricular_septal_defect W:Heart_development O:anatomy-and-physiology-2e/19-5-development-of-the-heart W:Human_embryonic_development
+
+@l_pw_hernia | anat | gi.birth | L | hern
+A woman has a scan 9 weeks after her last period.
+The sonographer sees a small bulge where the umbilical cord meets the embryo.
+The embryo is fine, and the doctor plans only a repeat scan.
+A big liver has left too little room inside the abdomen.
+A fast-growing loop has therefore left through the umbilical ring, as it does in every embryo.
+> The midgut normally sits in the cord from week 6 to about week 10 of development, so a bulge at that time is not an omphalocele.
+~ W:Omphalocele W:Development_of_the_digestive_system O:anatomy-and-physiology-2e/28-2-embryonic-development
+
+@l_pw_meckel | path anat | gi.birth | H | vit
+A 20-month-old boy passes dark red stool but does not seem to be in pain.
+His hemoglobin is low.
+A technetium scan lights up a spot in the right lower abdomen.
+A pouch with gastric mucosa is found on the ileum, two feet before the cecum.
+It is what remains of the channel that once linked the midgut to the yolk sac.
+> A Meckel diverticulum is the unclosed gut end of the vitelline duct, which should vanish between weeks 5 and 8.
+~ W:Meckel's_diverticulum M:D008467 W:Timeline_of_human_prenatal_development
+
+@l_pw_swyer | gen anat | female.structure | H | testis
+A 17-year-old girl of normal height has had neither breast growth nor a period.
+She has a normal vagina and a small uterus.
+FSH is high, and her karyotype is 46,XY.
+Fibrous streaks are found where the gonads should be, and they are removed to prevent cancer.
+Her Y chromosome lacks SRY, so Sertoli cells never formed and never made anti-Müllerian hormone.
+> SRY turns the indifferent gonad toward a testis around week 7. Without it, there is no anti-Müllerian hormone and the uterus stays.
+~ W:XY_gonadal_dysgenesis W:Androgen_insensitivity_syndrome W:Sexual_differentiation_in_humans
+
+@l_pw_syndactyly | path gen | msk.birth | H | finger
+A newborn has a tall, pointed skull and a flat midface.
+The sutures at the front of his skull have closed too soon.
+He has an FGFR2 mutation.
+His hands look like mittens.
+Programmed cell death should have cleared the tissue in the grooves of the hand plate.
+> Apoptosis removes the web between the digits within weeks 5 to 8. In Apert syndrome it does not happen, and the digits stay joined.
+~ W:Apert_syndrome W:Syndactyly O:anatomy-and-physiology-2e/28-2-embryonic-development W:Timeline_of_human_prenatal_development
+
+@l_pw_robin | anat path | gi.birth | H | palate
+A newborn has noisy breathing that gets worse when he lies on his back.
+His lower jaw is very small, and his upper lip is whole.
+Milk comes out of his nose when he feeds.
+His tongue sits far back and high.
+In the fetus it had stayed between two plates that should have swung level and met in the midline.
+> In Pierre Robin sequence a small jaw keeps the tongue high, so the palatal shelves cannot meet at about week 9.
+~ W:Pierre_Robin_sequence W:Secondary_palate_development W:Cleft_lip_and_cleft_palate
+
+@l_pw_malrot | anat path | gi.birth | H | gutback
+A 5-day-old girl suddenly vomits green fluid.
+Her belly becomes tense, and her stool turns bloody.
+A contrast study shows a corkscrew of small bowel on the right side.
+At surgery the cecum lies high, and bands cross the duodenum.
+Her small bowel hangs from a narrow stalk, because it never made its full 270-degree turn.
+> The midgut turns 270 degrees and is back in the abdomen by week 10 to 12. A failed turn leaves Ladd bands and a risk of volvulus.
+~ W:Intestinal_malrotation W:Development_of_the_digestive_system W:Omphalocele W:Volvulus
+
+@l_pw_5ar | biochem gen | male.function | H | genit
+A child raised as a girl grows a deep voice and large muscles at age 12.
+No breasts develop, and no uterus is found.
+The karyotype is 46,XY, and both testes lie in the groin.
+Testosterone is normal, but dihydrotestosterone is low.
+In the womb, lack of this hormone kept the phallus small and the urethral folds open.
+> Dihydrotestosterone shapes the penis and scrotum early in the fetal period; testosterone drives most of the changes at puberty.
+~ W:5α-Reductase_2_deficiency O:anatomy-and-physiology-2e/28-3-fetal-development W:Timeline_of_human_prenatal_development W:Sexual_differentiation_in_humans
+
+@l_pw_quick | physio | ob.prenatal | H | quick
+A 25-year-old woman is halfway through her first pregnancy.
+All of her scans have been normal.
+The fetus has moved its hands, hips and knees since about week 9, but she never knew.
+This week, for the first time, she senses light taps from within.
+A woman who has given birth before typically notices this a little earlier.
+> The fetus moves long before the mother can feel it. She usually notices the first kicks near the middle of pregnancy.
+~ W:Fetal_movement W:Fetus O:anatomy-and-physiology-2e/28-3-fetal-development W:Timeline_of_human_prenatal_development
+
+@l_pw_lanugo | behav histo | psych.eating | L | lanugo
+A 17-year-old girl eats very little and is afraid of weight gain.
+Her BMI is 14.5, her pulse is 44, and her periods have stopped.
+Soft, fine hair has grown over her face and back.
+A fetus wears the same kind of hair and sheds most of it before term.
+Find when the fetus first grows this coat over its whole skin.
+> Lanugo covers the fetus in weeks 17 to 20 and is shed before birth. It can return in anorexia nervosa.
+~ W:Anorexia_nervosa O:anatomy-and-physiology-2e/28-3-fetal-development W:Timeline_of_human_prenatal_development W:Hypertrichosis
+
+@l_pw_rds | path physio | pulm.birth | H | surf
+A boy is born very early to a mother with diabetes.
+Within an hour he grunts, and his chest pulls in with each breath.
+His lungs collapse at the end of every breath out.
+Steroids before birth would have sped up what he lacks.
+His type II cells had barely begun to fill and release lamellar bodies.
+> Type II cells begin to release surfactant in weeks 21 to 30, so very early birth brings respiratory distress. Insulin slows it.
+~ W:Infant_respiratory_distress_syndrome O:anatomy-and-physiology-2e/28-3-fetal-development W:Antenatal_steroid W:Pulmonary_surfactant
+
+@l_pw_crypt | anat path | male.function | H | desc
+A boy is born ten weeks early and does well.
+At his checkup, one side of his scrotum is small and empty.
+A soft lump the size of a pea can be felt in his groin.
+If it stays there, he has a higher risk of cancer and infertility.
+The missing organ had not finished its trip through the inguinal canal.
+> The testes pass through the inguinal canal in about the seventh month, so a boy born early often has an empty scrotum.
+~ W:Cryptorchidism O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system O:anatomy-and-physiology-2e/28-3-fetal-development M:D003456
+
+@l_pw_fat | physio | ob.newborn | L | fat
+A baby born 9 weeks early lies in a warm incubator.
+Her lungs work well, but she cools quickly when she is taken out.
+Her skin is red and wrinkled, and small vessels show through it.
+Babies born at term look plump and pink beside her.
+She missed the last weeks in the womb, when a layer of insulation fills out the hypodermis.
+> Most subcutaneous fat is laid down from week 31 to birth, which is why preterm babies look thin and lose heat fast.
+~ O:anatomy-and-physiology-2e/28-3-fetal-development W:Low_birth_weight W:Preterm_birth

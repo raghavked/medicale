@@ -1,0 +1,271 @@
+@ Recall bias
+1 Skews a study in a set direction, not at random ~O:population-health/12-5-epidemiologic-measures
+2 Cross-sectional studies are very susceptible to it ~W:Cross-sectional_study
+2 May have produced an abortion and breast cancer link that prospective cohorts did not find ~W:Abortion–breast_cancer_hypothesis
+3 Symptoms noted often in a patient diary help to reduce it ~W:Patient_diary
+3 Measuring a biomarker of drug or toxin exposure can eliminate it ~W:Biomarker_(cell)
+3 Questionnaires on past prescriptions create it, as people underreport drugs taken briefly ~W:Commonly_prescribed_drugs
+4 Comes from human memory, which rebuilds past events and gets them wrong ~W:Diary_studies
+4 In a dementia study, the cases may underreport their old exposures ~O:population-health/12-5-epidemiologic-measures
+4 In a case-control study, the sick remember an old exposure better than the healthy ~O:population-health/12-5-epidemiologic-measures
+5 Women with breast cancer remember past hormone therapy more readily than women without cancer ~W:Clinical_study_design
+! Selection bias, Observer bias, Lead-time bias, Publication bias, Confounding, Hawthorne effect
+> Think case-control study: people who are ill have searched their memory for a cause, and healthy controls have not. ~O:population-health/12-5-epidemiologic-measures W:Clinical_study_design
+
+@ Misclassification bias
+1 Averaging many observations does not shrink an error of this systematic kind ~W:Observational_error
+2 Retrospective cohorts risk it, since they lean on records that others kept ~W:Retrospective_cohort_study
+2 Case-control studies risk it because exposure must be worked out from the past ~O:population-health/12-5-epidemiologic-measures
+3 Forgetful dementia cases can bring it about and make a real risk factor look less important ~O:population-health/12-5-epidemiologic-measures
+3 Uncommon in genetic exposure data, because modern genotyping makes few measurement errors ~W:Mendelian_randomization
+4 Assigning exposure by job title alone can cause its nondifferential form ~W:Job-exposure_matrix
+4 Judging exposure from records that reveal the patient's job can cause its differential form ~W:Job-exposure_matrix
+4 Better memory of exposure among cases than among controls is one form of it ~O:population-health/12-5-epidemiologic-measures
+5 Stems from poor measuring of exposure or disease, not from how participants were picked ~O:population-health/12-5-epidemiologic-measures
+! Selection bias, Confounding, Publication bias, Lead-time bias, Effect modification
+> Selection bias is about who gets into the study; information bias is about how exposure and disease are measured. ~O:population-health/12-5-epidemiologic-measures
+
+@ Observer bias
+1 Typically a subconscious influence, present even in people who believe they are not affected ~W:Blinded_experiment
+2 Poor blinding lets it in, and the effect of the treatment then tends to look inflated ~W:Blinded_experiment
+2 Matters most when the outcome is a subjective rating, as with pain or mood ~W:Rating_(clinical_trials)
+3 Clear written criteria for what to record and how to classify it protect against this ~O:psychology-2e/2-2-approaches-to-research
+3 Missed abnormalities, faulty technique and misread data are among its sources ~M:D015588
+3 Records of one event by several raters are compared to guard against it ~O:psychology-2e/2-2-approaches-to-research
+4 Significantly lower when assessors are not told which treatment group a patient belongs to ~W:Rating_(clinical_trials)
+4 A scorer who knows the group reads sloppy handwriting in favor of the hypothesis ~O:psychology-2e/2-3-analyzing-findings
+4 A nurse charts the note-taking of a sane pseudopatient as pathological ~W:Rosenhan_experiment
+5 The researcher's own hopes slant what gets written down about the subjects ~O:psychology-2e/2-2-approaches-to-research
+! Recall bias, Hawthorne effect, Placebo effect, Selection bias, Confounding, Publication bias
+> Blind the person who scores the outcome. Blinding only the patients leaves the scorer's expectations in play. ~W:Rating_(clinical_trials) O:psychology-2e/2-3-analyzing-findings
+
+@ Hawthorne effect
+1 May explain part of the change seen in a case series, which lacks a comparator group ~W:Case_series
+2 Many studies have looked for it and failed to find it ~W:Hawthorne_effect
+2 The gain it brings is short-lived ~W:Hawthorne_effect
+3 The novelty and attention of being a research subject may explain it ~W:Hawthorne_effect
+3 An inconspicuous researcher who blends into the setting helps avoid it ~O:psychology-2e/2-2-approaches-to-research
+3 Output slumped again once the original study came to an end ~W:Hawthorne_effect
+4 In its classic story, almost any change in factory lighting was said to raise output ~W:Hawthorne_effect O:psychology-2e/13-1-what-is-industrial-and-organizational-psychology
+4 Driving differently because a police car is behind you is an everyday example ~O:psychology-2e/2-2-approaches-to-research
+5 People change what they do because they know that they are being watched ~W:Hawthorne_effect
+! Placebo effect, Observer bias, Recall bias, Regression to the mean, Selection bias, Confounding
+> Here the watched subject changes. In observer bias it is the watcher's record that is slanted. ~W:Hawthorne_effect O:psychology-2e/2-2-approaches-to-research
+
+@ Placebo effect
+1 Has no impact on the disease itself ~W:Placebo
+2 Contact with a health care provider may be enough to set it off ~O:introduction-behavioral-neuroscience/14-2-psychotherapeutics
+2 Keeping participants unaware of their group helps control for it ~O:psychology-2e/2-3-analyzing-findings
+2 Shows up in subjective, continuous measures, above all in pain ~W:Placebo
+3 Endogenous opioid release and prefrontal cortex activity have been linked to it ~O:introduction-behavioral-neuroscience/9-4-pain-relief
+3 Cues tied to pain relief in the past make it stronger ~O:introduction-behavioral-neuroscience/9-4-pain-relief
+4 People with insomnia feel that they sleep better, yet time to sleep onset does not improve ~W:Placebo
+4 Equals the change after sham treatment minus the change with no treatment ~W:Placebo
+4 Benefit that is due to the power of suggestion ~M:D015990
+5 A sugar pill eases pain because the patient expects it to work ~O:introduction-behavioral-neuroscience/9-4-pain-relief W:Placebo
+! Hawthorne effect, Observer bias, Regression to the mean, Selection bias, Recall bias, Confounding
+> A nocebo is the opposite: an inert treatment does harm because the person expects harm. ~W:Placebo
+
+@ Loss to follow-up
+1 Leaves a study with incomplete results that may be biased ~W:Lost_to_follow-up
+2 Adverse effects of the treatment are one reason for it ~W:Intention-to-treat_analysis
+3 Cohort studies are sensitive to it, since they run for a long time ~W:Cohort_study
+3 Counts as selection bias, although it arises after enrollment ~O:population-health/12-5-epidemiologic-measures
+3 Stands in the way of a full intention-to-treat analysis, which needs every outcome ~W:Intention-to-treat_analysis
+4 In smoking cessation trials, people to whom this happens are routinely counted as failures ~W:Jadad_scale
+4 The last value on record may be carried forward to fill the gap that it leaves ~N:C81198 W:Analysis_of_clinical_trials
+4 Survival data are censored when it hides the time to the event ~N:C118962
+4 If patients with more serious illness are the ones affected, an ineffective drug may appear to help ~W:Intention-to-treat_analysis
+5 Participants move away or cannot be reached, so their outcomes stay unknown ~W:Lost_to_follow-up M:D059012
+! Recall bias, Lead-time bias, Observer bias, Publication bias, Confounding
+> If patients with more serious problems leave at a higher rate, even an ineffective treatment may appear to provide benefit among those who finish. ~W:Intention-to-treat_analysis
+
+@ Ecological fallacy
+1 Leads to false conclusions ~W:Aggregate_data
+2 Tends to overstate how strongly two variables are associated ~W:Clinical_study_design
+2 The study design prone to it is still useful for generating hypotheses ~W:Ecological_study
+3 A disease map shaded by district can mislead the reader in this way ~W:Choropleth_map
+3 Applying a long-run trend to one single experiment is an example ~W:Frequentist_inference
+4 A risk when census figures are used because no individual records are available ~W:Cross-sectional_study
+4 Its mirror image, the atomistic error, makes assumptions about groups from individual data ~W:Cross-sectional_study
+4 Diet and cancer rates compared across countries cannot show what one resident risks ~W:Ecological_study
+5 Data on whole groups are used to draw a conclusion about individuals ~W:Clinical_study_design
+! Confounding, Selection bias, Reverse causation, Recall bias, Regression to the mean, Observer bias
+> In an ecological study the unit is the group, so a link between countries or regions may not hold for the people in them. ~W:Ecological_study
+
+@ External validity
+2 Case studies of people with a rare trait are weak on this point ~O:psychology-2e/2-2-approaches-to-research
+2 Observational studies of everyday patients can add what a trial lacks here ~W:Observational_study
+3 Running a trial at many centers improves it by bringing in a wider range of patients ~W:Multicenter_trial
+3 Watching people in their natural setting helps to check it ~W:Observational_methods_in_psychology
+3 Including every consecutive case, whatever the outcome, strengthens it ~W:Consecutive_controlled_case_series
+3 Matching can lower it, as controls become more like the cases than like the public ~W:Matching_(statistics)
+4 Suffers when only college students take part ~O:psychology-2e/2-3-analyzing-findings
+4 Limited when a trial enrolls younger, healthier patients than those seen in routine care ~W:Observational_study
+4 Missing from a parachute trial in which people jumped two feet from a parked aircraft ~W:Randomized_controlled_trial
+5 The extent to which trial findings can be extrapolated to a broader patient population ~N:C142429
+! Internal validity, Reliability, Precision, Construct validity, Face validity, Statistical power
+> A trial can be run flawlessly and still say little about older patients with many diseases if none were enrolled. ~W:Observational_study
+
+@ Effect modification
+2 Subgroup analysis is done to look for it ~W:Subgroup_analysis
+3 Can be synergistic or antagonistic ~W:Gene–environment_interaction
+3 A factorial design can detect it, while changing one factor at a time cannot ~W:Factorial_experiment
+3 Shown by lines that are not parallel when two genotypes are plotted across environments ~W:Gene–environment_interaction
+3 The Cochran-Mantel-Haenszel test supposes that there is none ~W:Cochran–Mantel–Haenszel_statistics
+3 Age does this to family history: affected siblings raise the relative risk of a clot most in the young ~W:Venous_thrombosis
+4 The Breslow-Day test looks for it by asking if a treatment works the same in all strata ~W:Cochran–Mantel–Haenszel_statistics
+4 Sunlight raises skin cancer risk more in fair-skinned people than in those with darker skin ~W:Gene–environment_interaction
+4 Support from coworkers eased stress only in lower-income single mothers ~W:Social_support
+5 The association between two variables differs with the level of a third ~W:Subgroup_analysis
+! Confounding, Selection bias, Reverse causation, Regression to the mean, Recall bias
+> The strata disagree with each other. That difference is a finding to report by subgroup, for example smokers and non-smokers. ~W:Subgroup_analysis
+
+@ Regression to the mean
+2 A control group deals with it more reliably than a mathematical correction ~W:Regression_toward_the_mean
+2 One statistical reason why many patients get better with no treatment at all ~W:Placebo-controlled_study
+3 A reason to repeat the measurement when a study picks out only the most extreme results ~W:Regression_toward_the_mean
+3 Made speed cameras at accident blackspots look more useful than they were ~W:Regression_toward_the_mean
+3 Would not occur if test scores held no luck at all ~W:Regression_toward_the_mean
+3 Galton described it from the heights of parents and offspring ~W:Regression_toward_the_mean
+4 The worst scorers on day one tend to improve on day two, while the best do worse ~W:Regression_toward_the_mean
+4 Very tall parents tend to have children who are tall, but less so than they are ~W:Regression_toward_the_mean
+5 An unusually high reading is likely to be followed by a less extreme one ~W:Placebo W:Regression_toward_the_mean
+! Placebo effect, Hawthorne effect, Selection bias, Confounding, Recall bias, Reverse causation
+> Pick people for one very high value and the next value will probably be lower, treated or not. A control group shows how much is due to this. ~W:Regression_toward_the_mean W:Placebo-controlled_study
+
+@ Statistical significance
+2 May be hard to reproduce in a second study ~W:Statistical_significance
+2 Particle physics demands about five sigma before claiming it ~W:Statistical_significance
+3 Its absence does not prove that the null hypothesis is true ~W:Clinical_significance
+3 Data dredging finds it by running many tests and reporting only the hits ~W:Data_dredging
+3 Allows the investigator to reject the null hypothesis ~W:Statistical_significance
+4 Even a trivial difference reaches it if enough subjects are studied ~W:Minimal_important_difference
+4 Gives no hint of how large the difference is, or whether it matters to patients ~W:Clinical_significance
+4 With a cutoff of 0.05, a true null hypothesis still yields it 5% of the time ~W:Statistical_significance
+5 Claimed when the p-value is at or below the preset cutoff ~W:Statistical_significance
+! Clinical significance, Statistical power, Effect size, External validity, Type II error
+> A small p-value says that chance is an unlikely explanation. It does not say that the effect is big or useful. ~W:Clinical_significance W:Minimal_important_difference
+
+@ Clinical significance
+1 A finding that has it affects how a patient is managed ~N:C82562
+2 A 2017 review doubted it for SSRIs in depression, although they beat placebo on statistical tests ~W:Selective_serotonin_reuptake_inhibitor
+3 One shortcut sets its cutoff at half a standard deviation of the outcome score ~W:Minimal_important_difference
+3 Can be present in a small study whose p-value is above 0.05 ~W:Minimal_important_difference
+4 Number needed to treat and effect size inform about it; a p-value does not ~W:Clinical_significance
+4 Can be lacking when a p-value is small only because a very large number of subjects was studied ~W:Minimal_important_difference
+4 In psychotherapy, met when the patient no longer fits the criteria for the diagnosis ~W:Clinical_significance
+4 Its threshold is the smallest change that a patient would care about ~W:Minimal_important_difference
+5 Asks whether a treatment makes a real, noticeable difference to daily life ~W:Clinical_significance
+! Statistical significance, Statistical power, External validity, Internal validity, Reliability, Alpha
+> A blood pressure drug can win on the p-value and still not matter if the change is too small for any patient to notice. ~W:Minimal_important_difference
+
+@ Multiple comparisons
+2 Weakens confidence that a result will hold up in independent data ~W:Multiple_comparisons_problem
+3 Strict correction for it costs power and yields more false negatives ~W:Bonferroni_correction
+3 Post hoc analysis, planned only after the data were seen, typically creates this problem ~W:Post_hoc_analysis
+3 Data dredging disregards it ~W:Data_dredging
+3 Of 100 intervals at 95% confidence, five are expected to miss the true value ~W:Multiple_comparisons_problem
+3 Tukey's range test guards against it ~W:Tukey's_range_test
+4 Controlling the false discovery rate is one answer to it ~N:C64214 W:False_discovery_rate
+4 The more symptoms are considered, the likelier a drug appears better on at least one by chance ~W:Multiple_comparisons_problem
+5 Bonferroni answers it by dividing alpha by the number of tests ~W:Data_dredging
+5 If 100 null hypotheses are all true, testing each at 5% gives about five false positives ~W:Multiple_comparisons_problem
+! Publication bias, Confounding, Type II error, Regression to the mean, Selection bias, Effect modification
+> One surprising hit among many subgroups is probably chance. Demand a stricter cutoff for each test. ~W:Multiple_comparisons_problem W:Data_dredging
+
+@ Sample size
+2 A gain from running a trial at several centers ~W:Multicenter_trial
+2 Raising it makes random error less likely but does not rule it out ~O:population-health/12-5-epidemiologic-measures
+3 The larger it is, the narrower the confidence interval ~W:Confidence_interval
+3 As it grows, the distribution of the means approaches a normal curve ~O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
+3 With power kept the same, it must be larger when the effect that you hope to detect is small ~W:Effect_size
+4 Increasing it is often the easiest way to boost power ~W:Power_of_a_test
+4 The standard error is the standard deviation divided by the square root of this ~W:Standard_deviation
+4 Power analysis works out the minimum needed to detect an effect of a given magnitude ~W:Power_of_a_test
+4 When it is small, use Fisher's exact test in place of chi-squared ~W:Chi-squared_test
+5 The number of participants in a study ~O:population-health/12-5-epidemiologic-measures
+! Effect size, Standard deviation, Confidence level, Prevalence, Statistical power
+> More participants means a smaller standard error, a narrower confidence interval and more power. ~W:Standard_deviation W:Confidence_interval W:Power_of_a_test
+
+@ Reverse causation
+2 One proposed explanation of the obesity paradox ~W:Obesity_paradox
+2 Twin studies can help to rule it out ~W:Twin_study
+3 Limited by excluding people who are already sick at baseline ~W:Obesity_paradox
+3 Limited by leaving out deaths that occur soon after a study begins ~W:Obesity_paradox
+3 Cross-sectional data cannot rule it out, because the order of events is unknown ~W:Cross-sectional_study
+4 Mendelian randomization avoids it, since disease cannot alter genes fixed at conception ~W:Mendelian_randomization
+4 Low BMI looks deadly because people lose weight as they near death ~W:Obesity_paradox
+4 Low cholesterol seems to raise mortality because serious illness lowers cholesterol ~W:Cholesterol
+4 Does family size shape a career? A raise at work may make a woman defer a child ~W:Natural_experiment
+5 The trait under study turns out to be a consequence of the outcome ~W:Mendelian_randomization
+! Confounding, Effect modification, Selection bias, Recall bias, Ecological fallacy, Regression to the mean
+> Check the temporal relationship: a causal exposure must occur before the disease develops. ~O:population-health/12-5-epidemiologic-measures
+
+@ Paired t-test
+1 Its null hypothesis says that the treatment made no difference ~W:Student's_t-test
+2 The price is that each subject has to be measured twice ~W:Student's_t-test
+2 In observational studies it can help to reduce confounding ~W:Student's_t-test
+3 Assumes that the differences are roughly normal, or that there are many of them ~O:introductory-statistics-2e/10-4-matched-or-paired-samples
+4 Gains power because variation from patient to patient has been removed ~W:Student's_t-test
+4 Its degrees of freedom are the number of differences minus one ~O:introductory-statistics-2e/10-4-matched-or-paired-samples
+4 The Wilcoxon signed-rank test takes its place when differences are not normal ~W:Paired_difference_test
+4 A comparison of two means in which each patient serves as their own control ~W:Student's_t-test W:Paired_difference_test
+5 Compares mean blood pressure in the same patients before and after a drug ~W:Student's_t-test
+! Two-sample t-test, ANOVA, Chi-squared test, McNemar test, Fisher exact test, Pearson correlation
+> Same people measured twice, or matched couples: test the differences. Two separate groups need the unpaired form. ~W:Student's_t-test
+
+@ Fisher exact test
+2 A non-parametric test ~N:C45725
+2 Looks for a nonrandom association between two categorical variables ~N:C45725
+3 Tends to be conservative: its true type I error rate lies below the stated level ~W:Exact_test
+3 Stays valid with large samples, but the arithmetic becomes difficult ~W:Fisher's_exact_test
+4 First used to check whether a woman could taste if the milk went in before the tea ~W:Fisher's_exact_test
+4 Treats the row and column totals of the table as fixed ~W:Fisher's_exact_test
+4 Under its null hypothesis, the cell counts follow a hypergeometric distribution ~W:Fisher's_exact_test
+4 Works out the p-value of a contingency table directly, without an approximation ~W:Fisher's_exact_test
+5 Chosen over chi-squared for a 2 x 2 table when expected cell counts fall below 5 ~W:Fisher's_exact_test
+! Chi-squared test, McNemar test, Two-sample t-test, ANOVA, Paired t-test, Pearson correlation
+> Two categorical variables: chi-squared if the sample is large, Fisher if it is small. ~W:Chi-squared_test N:C45725
+
+@ Alpha
+2 Particle physics sets it at a much stricter level than the usual 5% ~W:Statistical_significance
+3 Set by the investigator in light of the consequences of a type I error ~N:C41265
+3 Relaxing it raises power ~W:Type_I_and_type_II_errors
+3 Not derived from the data but fixed beforehand, commonly at 0.05 ~W:P-value
+4 The rejection region takes up this share of the sampling distribution ~W:Statistical_significance
+4 A two-tailed test splits it, for example into 2.5% at each end ~W:Statistical_significance
+4 Making it more stringent cuts the risk of a type I error ~W:Type_I_and_type_II_errors
+4 Bonferroni correction divides it by the number of tests done ~W:Data_dredging
+4 The null hypothesis is rejected when the p-value does not exceed it ~W:P-value
+5 The probability of rejecting a null hypothesis that is in fact true ~N:C72484
+! Beta, P-value, Statistical power, Standard error, Effect size
+> Alpha is chosen in advance; the p-value comes from the data. Reject the null hypothesis when p is at or below alpha. ~W:P-value
+
+@ Multiple regression
+2 Helped to replace the sum of age and percent burn as a guide to survival in severe burns ~W:Futile_medical_care
+3 Can estimate the length of a pregnancy from parity, age and race together ~W:Estimated_date_of_delivery
+3 Least squares gives the best fit when the relationship is a straight line ~M:D012044
+3 An F test asks whether at least one of its coefficients differs from zero ~W:Omnibus_test
+4 Its logistic form is used when the dependent variable is qualitative, not continuous ~M:D012044
+4 Goes wrong when predictors are highly correlated, since shared variance cannot be divided up ~W:Variance_inflation_factor
+4 Adding a predictor never lowers its R-squared, even if that predictor is irrelevant ~W:Coefficient_of_determination
+4 Group membership must be dummy coded before it can enter as a predictor ~W:Categorical_variable
+4 Adjusts statistically for smoking when birth weight is linked to infant death ~W:Low_birth-weight_paradox
+5 Finds the function that best relates one dependent variable to two or more independent ones ~M:D012044
+! Pearson correlation, ANOVA, Chi-squared test, Two-sample t-test, Kaplan-Meier analysis, Meta-analysis
+> Multivariable regression and stratification are two ways to adjust for a confounder, such as smoking, during the analysis. ~W:Low_birth-weight_paradox
+
+@ Categorical variable
+1 Takes one of a limited, usually fixed, number of values ~W:Categorical_variable
+2 Often summarized as counts in a contingency table ~W:Categorical_variable
+2 Called binary when only two values are possible ~W:Categorical_variable
+2 As an outcome, it calls for logistic rather than linear regression ~M:D012044 W:Categorical_variable
+3 Nationality, ethnicity and biological species are examples ~W:Level_of_measurement
+4 Sits on the lowest of the four levels of measurement ~W:Level_of_measurement
+4 Its groups have no inherent order ~N:C47798
+4 If its values are coded 1, 2 and 3, the numbers are arbitrary labels ~W:Categorical_variable
+5 The mode is the only average that makes sense; there is no mean or median ~W:Categorical_variable W:Level_of_measurement
+5 Blood type A, B, AB or O is an example ~W:Categorical_variable
+! Ordinal variable, Interval variable, Ratio variable, Continuous variable
+> No order: nominal. Order without equal steps: ordinal. Compare two nominal variables with chi-squared, not a t-test. ~W:Level_of_measurement W:Chi-squared_test

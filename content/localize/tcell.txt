@@ -1,0 +1,243 @@
+%map tcell | T cell development and selection | Stage | Kind | CD4 or CD8 on the T cell | MHC class involved
+%levels Bone marrow | Thymus: early cortex | Thymus: later cortex | Thymus: medulla | Blood | Lymph node: T cell area | Lymph node: B cell follicle | Tissue
+%site hsc | Hematopoietic stem cell {hsc, blood stem cell, haematopoietic stem cell, bone marrow stem cell} | 1 | Stem or progenitor cell | Not a T cell | None
+%site clp | Common lymphoid progenitor {clp, lymphoid progenitor, lymphoid progenitor cell, lymphoid stem cell} | 1 | Stem or progenitor cell | Not a T cell | None
+%site dn | Double-negative thymocyte {double negative thymocyte, double-negative t cell, dn thymocyte, double negative, early thymocyte} | 2 | T cell | Neither | None
+%site vdj | V(D)J recombination {vdj recombination, t cell receptor gene rearrangement, tcr gene rearrangement, tcr rearrangement, receptor gene rearrangement, beta chain rearrangement} | 2 | Step | Neither | None
+%site beta | Beta selection {beta-selection, pre-tcr checkpoint, pre-tcr signaling, pre-t cell receptor checkpoint} | 2 | Step | Neither | None
+%site dp | Double-positive thymocyte {double positive thymocyte, double-positive t cell, dp thymocyte, double positive, cortical thymocyte} | 3 | T cell | Both | I and II
+%site ctec | Cortical thymic epithelial cell {ctec, thymic cortical epithelial cell, cortical epithelial cell} | 3 | Supporting cell | Not a T cell | I and II
+%site pos | Positive selection {thymic positive selection} | 3 | Step | Both | I and II
+%site sp | Single-positive thymocyte {single positive thymocyte, sp thymocyte, mature thymocyte, single positive, medullary thymocyte} | 4 | T cell | One of the two | I or II
+%site neg | Negative selection {clonal deletion, central tolerance, thymic negative selection} | 4 | Step | One of the two | I or II
+%site mtec | Medullary thymic epithelial cell {mtec, thymic medullary epithelial cell, medullary epithelial cell} | 4 | Supporting cell | Not a T cell | I and II
+%site hass | Hassall corpuscle {hassall's corpuscle, hassall corpuscles, hassall's corpuscles, thymic corpuscle} | 4 | Supporting cell | Not a T cell | None
+%site naive | Naive T cell {mature naive t cell, recent thymic emigrant, naive t lymphocyte, naive t cells} | 5 | T cell | One of the two | I or II
+%site dc | Dendritic cell {mature dendritic cell, langerhans cell} | 6 | Supporting cell | Not a T cell | I and II
+%site sig1 | T cell receptor signaling {signal 1, first signal, tcr signaling, t cell receptor signal, tcr signal} | 6 | Step | One of the two | I or II
+%site sig2 | CD28 costimulation {costimulation, signal 2, second signal, cd28 signal, b7-cd28 signal, costimulatory signal} | 6 | Step | One of the two | None
+%site il2 | IL-2 driven clonal expansion {clonal expansion, il-2 signaling, il-2 signal, il-2 receptor signaling, t cell proliferation} | 6 | Step | One of the two | None
+%site tfh | Follicular helper T cell {tfh, tfh cell, t follicular helper cell, follicular t helper cell} | 7 | T cell | CD4 | II
+%site th1 | Th1 cell {th1, type 1 helper t cell, t helper 1 cell, th1 helper cell} | 8 | T cell | CD4 | II
+%site th2 | Th2 cell {th2, type 2 helper t cell, t helper 2 cell, th2 helper cell} | 8 | T cell | CD4 | II
+%site th17 | Th17 cell {th17, t helper 17 cell, th17 helper cell} | 8 | T cell | CD4 | II
+%site treg | Regulatory T cell {treg, t reg, regulatory t lymphocyte, suppressor t cell} | 8 | T cell | CD4 | II
+%site ctl | Cytotoxic T cell {ctl, cd8 t cell, killer t cell, cytotoxic t lymphocyte, cd8+ t cell, cytotoxic cd8 t cell} | 8 | T cell | CD8 | I
+%site exh | Exhausted T cell {t cell exhaustion, exhausted t cells, exhausted cd8 t cell} | 8 | T cell | One of the two | I or II
+%site mem | Memory T cell {memory t lymphocyte, memory t cells, tissue-resident memory t cell, memory helper t cell} | 8 | T cell | One of the two | I or II
+
+@l_tc_rd | immuno gen | imm.deficiency | L | hsc
+A newborn boy is septic in his first days of life.
+His blood holds almost no neutrophils and almost no lymphocytes.
+Hearing tests show that he is deaf in both ears.
+Both copies of his gene for mitochondrial adenylate kinase 2 are faulty.
+Which cell, the parent of every blood cell, runs short of energy and cannot mature?
+> Reticular dysgenesis: loss of AK2 starves the stem cell of energy, so both granulocytes and lymphocytes are missing.
+~ W:Reticular_dysgenesis D:0060020 H:ORPHA:33355 H:OMIM:267500 N:C27070
+
+@l_tc_il7r | immuno gen | imm.deficiency | L | dn
+A 4-month-old boy has thrush, diarrhea, and a stubborn pneumonia.
+He has B cells and NK cells but almost no T cells.
+The alpha chain of his interleukin-7 receptor is defective.
+In the thymic cortex, that cytokine feeds newcomers from the marrow and helps them multiply.
+Name these newcomers by the two surface markers that they still lack.
+> IL-7 keeps the earliest thymocytes, without CD4 or CD8, growing. Defects of its receptor give SCID with B and NK cells spared.
+~ N:C203825 D:0090014 W:Cortical_thymic_epithelial_cells W:T_cell W:Interleukin-7_receptor
+
+@l_tc_omenn | immuno gen | imm.deficiency | H | vdj
+A 6-week-old girl has red, scaling skin all over and does not gain weight.
+Her lymph nodes, liver, and spleen are large.
+Eosinophils and IgE are high, but she has no B cells.
+Her few T cells are all copies of a handful of clones.
+A gene that cuts DNA to make diverse antigen receptors, RAG1, works poorly. Which step fails?
+> Omenn syndrome: weak RAG activity lets only a few T cells rearrange their receptors, and those attack the body.
+~ W:Omenn_syndrome W:T_cell W:V(D)J_recombination
+
+@l_tc_dp | immuno histo | imm.normal | H | dp
+A piece of thymus is removed from a healthy infant during heart surgery.
+Cells from its outer region are stained with antibodies and sorted by a laser.
+One group already carries a complete T cell receptor.
+Most cells of this group will die by neglect.
+Each cell of the group stains for both coreceptors. Name the cell.
+> Cortical thymocytes carry CD4 and CD8 together while they are tested on self MHC. Over 90% bind too weakly and die.
+~ W:Cortical_thymic_epithelial_cells W:T_cell W:Thymus
+
+@l_tc_bls2 | immuno gen | imm.deficiency | H | pos
+A 9-month-old boy has long-lasting diarrhea, thrush, and repeated chest infections.
+His total lymphocyte count is near normal.
+CD8 T cells are present, but CD4 T cells are few.
+His cells show no MHC class II because CIITA is defective.
+Which step in the thymus did his would-be CD4 cells fail for lack of a survival signal?
+> Thymocytes need a gentle grip on self MHC to survive. Without class II, few CD4 cells pass positive selection.
+~ W:Bare_lymphocyte_syndrome_type_II N:C171268 W:T_cell W:Central_tolerance H:OMIM:209920
+
+@l_tc_neg | immuno | imm.normal | H | neg
+Thymocytes in a dish are shown a peptide of the body's own on self MHC.
+They already passed an earlier test of whether they can hold on to MHC at all.
+Those that bind weakly live on.
+Those that bind very tightly die by apoptosis.
+Name the step that the dish imitates.
+> Thymocytes that bind self too tightly are deleted. This is central tolerance, and it keeps many self-reactive cells out of the blood.
+~ W:T_cell W:Central_tolerance W:Clonal_deletion N:C19317 O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+
+@l_tc_apeced | immuno gen | endo.family | H | mtec
+A 7-year-old girl has had thrush in her mouth and on her nails since she was 3.
+She now has cramps, and her calcium is low from hypoparathyroidism.
+A year later her adrenal glands fail.
+Her parents are healthy cousins, and both carry a mutation in AIRE.
+Which cell normally uses this gene to show organ proteins, such as insulin, to young T cells?
+> AIRE lets medullary thymic epithelial cells make proteins of other organs, so that T cells against them are deleted.
+~ W:Autoimmune_polyendocrine_syndrome_type_1 W:Autoimmune_regulator W:Medullary_thymic_epithelial_cells W:Promiscuous_gene_expression
+
+@l_tc_hassall | histo anat | imm.normal | H | hass
+A student looks at an unlabeled slide of lymphoid tissue from a child.
+Lobules have a dark rim packed with lymphocytes and a pale middle.
+There are no follicles and no germinal centers.
+In the pale middle lie pink, round bodies of flat cells wrapped around each other.
+Their centers contain keratin. Name these bodies.
+> Whorls of keratinized epithelial cells in a pale medulla identify the thymus on a slide.
+~ N:C13170 W:Hassall's_corpuscles O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+
+@l_tc_trec | immuno gen | imm.deficiency | H | naive
+A newborn's heel-prick card is flagged before she has had any infection.
+PCR finds almost none of the small DNA circles left over from T cell receptor assembly.
+Her calcium is low, and she has a heart defect with a 22q11 deletion.
+Her thymus is very small.
+Which cell, fresh from the thymus and yet to meet its antigen, is missing from her blood?
+> TRECs mark T cells that have just left the thymus, so a low count warns of SCID or a missing thymus.
+~ W:Newborn_screening W:X-linked_severe_combined_immunodeficiency W:DiGeorge_syndrome W:T_helper_cell H:DECIPHER:16
+
+@l_tc_nickel | immuno path | skin.inflame | H | dc
+A 23-year-old woman has worn cheap earrings for a few weeks.
+Nickel ions pass through her skin and stick to its proteins.
+Nothing itches yet, but her immune system is being primed.
+A cell of the epidermis takes up the altered protein and leaves for the nearest lymph node.
+There it shows the antigen on MHC class II to naive CD4 cells. Name the carrier.
+> Sensitization: Langerhans cells, the dendritic cells of the epidermis, carry nickel-bound protein to the node.
+~ W:Nickel_allergy W:Patch_test W:Langerhans_cell
+
+@l_tc_tacro | pharm immuno | imm.drugs | H | sig1
+A 44-year-old man takes a daily pill to protect his new kidney.
+The drug binds FKBP12 inside his T cells.
+The complex blocks calcineurin, so NFAT stays out of the nucleus.
+Little interleukin-2 gets made, even when antigen is present.
+The drug cuts the calcium pathway that starts when antigen on MHC is bound. Which step is this?
+> Antigen binding raises calcium, which turns on calcineurin and NFAT. Tacrolimus and cyclosporine cut this path.
+~ W:Tacrolimus W:Ciclosporin
+
+@l_tc_tss | micro immuno | multi.shock | H | sig1
+A 20-year-old woman has a high fever, vomiting, and a rash like a sunburn.
+She has used one very absorbent tampon for two days.
+Her blood pressure is 74/40.
+A staphylococcal toxin has made up to a fifth of all her T cells fire at once.
+It clamps MHC class II to a T cell protein, whatever the peptide. Which step does it force?
+> TSST-1 is a superantigen: it ties MHC class II to the T cell receptor from outside and sets off a cytokine storm.
+~ W:Toxic_shock_syndrome W:Superantigen
+
+@l_tc_abatacept | pharm immuno | msk.inflame | H | sig2
+A 52-year-old woman has stiff, swollen knuckles every morning.
+A TNF blocker did not help enough.
+Her new drug joins part of CTLA-4 to the tail of an IgG1 antibody.
+It covers CD80 and CD86 on antigen-presenting cells.
+Her T cells still see their antigen but do not respond. Which step is missing?
+> Abatacept covers B7 (CD80 and CD86). Antigen without this second signal cannot activate a T cell.
+~ W:Abatacept O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+
+@l_tc_ipi | pharm immuno | imm.drugs | H | sig2
+A 60-year-old man has melanoma that has spread to his lungs.
+An antibody shrinks it, but he gets bloody diarrhea from colitis.
+His own T cells, now freed from a brake, attack both tumor and bowel.
+The brake was CTLA-4, which activated T cells put on their surface.
+CTLA-4 wins the contest for B7. Which activating step gets B7 back?
+> CTLA-4 outcompetes CD28 for B7. Ipilimumab blocks CTLA-4, so costimulation goes on and T cells attack the tumor.
+~ W:Ipilimumab W:T_cell
+
+@l_tc_basilix | pharm immuno | imm.drugs | H | il2
+A 38-year-old woman is about to receive a kidney from her sister.
+She gets a chimeric antibody to prevent acute rejection.
+It binds CD25 and leaves T cells alive.
+Her T cells can still see antigen and get their second signal.
+They cannot hear the growth cytokine that they make themselves. Which step is blocked?
+> CD25 is the alpha chain of the IL-2 receptor. Basiliximab covers it, so activated T cells do not multiply.
+~ W:Basiliximab W:T_cell W:Tacrolimus
+
+@l_tc_siro | pharm immuno | imm.drugs | H | il2
+A 45-year-old man with a new kidney switches to a drug that also coats coronary stents.
+The drug binds FKBP12 but does not touch calcineurin.
+His T cells still release their cytokines.
+It blocks mTOR, which carries the message from a cytokine receptor to the cell cycle.
+Which step of the T cell response fails?
+> Sirolimus blocks mTOR, so T cells respond poorly to IL-2. Tacrolimus acts earlier and stops IL-2 from being made.
+~ W:Sirolimus W:Tacrolimus W:MTOR
+
+@l_tc_aitl | path immuno | heme.tumor | L | tfh
+A 69-year-old man has fever, an itchy rash, and swollen nodes in many places.
+His immunoglobulins are high and of many clones, and he has a Coombs-positive anemia.
+A node shows many new venules and wide webs of dendritic cells that trap antigen.
+Some B cells in it carry Epstein-Barr virus, but the tumor cells are CD4 T cells.
+Their healthy twin wears CXCR5, makes IL-21, and helps B cells in germinal centers. Name it.
+> Angioimmunoblastic T-cell lymphoma comes from follicular helper T cells, which explains the overactive B cells around it.
+~ W:Angioimmunoblastic_T-cell_lymphoma N:C139005 N:C176755 N:C7528
+
+@l_tc_tb | immuno micro | pulm.lower | H | th1
+A 35-year-old man has coughed for two months and sweats at night.
+A lung biopsy shows granulomas with a dead center.
+Infected macrophages release IL-12.
+The CD4 cells that answer it turn on T-bet.
+They send back interferon gamma, which helps macrophages kill what they have eaten. Name them.
+> Macrophage IL-12 makes Th1 cells; their interferon gamma lets macrophages kill mycobacteria.
+~ W:T_helper_cell W:Interferon_gamma W:Macrophage
+
+@l_tc_ascaris | immuno micro | multi.parasite | H | th2
+A 5-year-old boy from the rural tropics has a dry cough and wheezes.
+His chest film shows shadows that move from one visit to the next.
+Eosinophils make up a quarter of his white cells, and his IgE is high.
+Weeks later a long, round worm appears in his stool.
+Which cell, driven by IL-4 and GATA3, made the IL-5 that called up his eosinophils?
+> Worms call for Th2 cells: IL-4 switches B cells to IgE, and IL-5 raises eosinophils.
+~ W:T_helper_cell W:Ascariasis W:Eosinophil W:Type_2_inflammation
+
+@l_tc_job | immuno gen | imm.deficiency | H | th17
+A 10-year-old girl has eczema and still has most of her baby teeth.
+Her skin abscesses are not warm or red.
+Staphylococcal pneumonia has left air-filled cysts in her lungs.
+IgE is very high, and one copy of STAT3 is mutated.
+Which helper cell, normally a guard against bacteria and fungi, fails to form?
+> In STAT3 hyper-IgE (Job) syndrome, Th17 cells fail to form, and defense against staphylococci and fungi suffers.
+~ W:Hyperimmunoglobulin_E_syndrome W:T_helper_cell
+
+@l_tc_ipex | immuno gen | endo.family | H | treg
+A 2-month-old boy has severe diarrhea that does not respond to treatment.
+His skin shows widespread eczema.
+He already has type 1 diabetes and needs insulin.
+Two uncles on his mother's side died in infancy.
+FOXP3 on his X chromosome is mutated. Which cell cannot do its work?
+> IPEX: without FOXP3 there are no working regulatory T cells, so gut, skin, and glands come under attack.
+~ W:IPEX_syndrome N:C131009 D:0090110
+
+@l_tc_hbv | micro immuno | gi.liver | H | ctl
+A 27-year-old man feels sick and turns yellow three months after a new tattoo.
+His ALT is 2,100, and hepatitis B surface antigen is positive.
+The virus itself does little harm to liver cells.
+Most of the injury comes from cells that kill any hepatocyte that shows viral peptide on MHC class I.
+Name these killers.
+> Hepatitis B injures the liver mainly through CD8 cytotoxic T cells that kill infected hepatocytes.
+~ W:Hepatitis_B W:Cytotoxic_T_cell
+
+@l_tc_pembro | pharm immuno | pulm.tumor | H | exh
+A 66-year-old woman has lung cancer that makes a lot of PD-L1.
+Her tumor is full of T cells, yet it keeps growing.
+Months of contact with tumor antigen have worn these cells out.
+They make little IL-2 or TNF and hardly kill.
+An antibody against PD-1 wakes them up. Name the state of these cells.
+> Long exposure to antigen raises PD-1 and wears T cells out. Pembrolizumab blocks PD-1 and frees them to kill.
+~ W:Pembrolizumab W:T_cell W:Programmed_cell_death_protein_1
+
+@l_tc_ppd | immuno | multi.immune | H | mem
+A nurse feels well, and her chest film is clear.
+A purified protein is injected into the skin of her forearm.
+Nothing happens for a day; by 48 hours there is a firm bump of 16 mm.
+Antibodies play no part in this reaction.
+Which long-lived cells, left over from an earlier contact with tuberculosis, made the bump?
+> A positive tuberculin test is type IV hypersensitivity: memory T cells return, release cytokines, and call in macrophages.
+~ O:microbiology/19-1-hypersensitivities N:C85997 M:D014374 O:microbiology/18-3-t-lymphocytes-and-cellular-immunity

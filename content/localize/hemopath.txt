@@ -1,0 +1,224 @@
+%map hemopath | Heme: made and taken apart | Step on the path | What it is | Where in the cell | Porphyria if stuck here
+%levels Raw materials | Step 1: first acid is made | Step 2: one ring is made | Step 3: four rings in a row | Step 4: the row closes into a circle | Step 5: four carbons cut off | Step 6: two side arms trimmed | Step 7: hydrogens removed | Step 8: metal goes in | The circle is cut open | The last bile pigment
+%site gly | Glycine {gly} | 1 | Raw material or helper | Mitochondrion | None
+%site succ | Succinyl-CoA {succinyl coa, succinyl coenzyme a} | 1 | Raw material or helper | Mitochondrion | None
+%site b6 | Pyridoxal phosphate {vitamin b6, b6, pyridoxine, plp, pyridoxal 5-phosphate} | 2 | Raw material or helper | Mitochondrion | None
+%site alas | ALA synthase {aminolevulinic acid synthase, alas, alas1, alas2, delta-aminolevulinic acid synthase, aminolevulinate synthase} | 2 | Enzyme | Mitochondrion | None
+%site ala | Aminolevulinic acid {ala, delta-aminolevulinic acid, 5-aminolevulinic acid, aminolevulinate, 5-ala} | 2 | Intermediate | Mitochondrion | Nerves
+%site alad | ALA dehydratase {aminolevulinic acid dehydratase, alad, porphobilinogen synthase, delta-aminolevulinic acid dehydratase} | 3 | Enzyme | Cytosol | Nerves
+%site pbg | Porphobilinogen {pbg} | 3 | Intermediate | Cytosol | Nerves
+%site hmbs | Porphobilinogen deaminase {hydroxymethylbilane synthase, pbg deaminase, hmbs, uroporphyrinogen i synthase} | 4 | Enzyme | Cytosol | Nerves
+%site hmb | Hydroxymethylbilane {hmb, preuroporphyrinogen, hydroxymethyl bilane} | 4 | Intermediate | Cytosol | Sunlit skin
+%site uros | Uroporphyrinogen III synthase {uros, uroporphyrinogen iii cosynthase, uroporphyrinogen cosynthetase} | 5 | Enzyme | Cytosol | Sunlit skin
+%site uro3 | Uroporphyrinogen III {uroporphyrinogen} | 5 | Intermediate | Cytosol | Sunlit skin
+%site urod | Uroporphyrinogen decarboxylase {urod, uroporphyrinogen iii decarboxylase} | 6 | Enzyme | Cytosol | Sunlit skin
+%site copro3 | Coproporphyrinogen III {coproporphyrinogen} | 6 | Intermediate | Cytosol | Nerves and skin
+%site cpox | Coproporphyrinogen oxidase {cpox, coproporphyrinogen iii oxidase} | 7 | Enzyme | Mitochondrion | Nerves and skin
+%site protogen | Protoporphyrinogen IX {protoporphyrinogen} | 7 | Intermediate | Mitochondrion | Nerves and skin
+%site ppox | Protoporphyrinogen oxidase {ppox, protox, protoporphyrinogen ix oxidase} | 8 | Enzyme | Mitochondrion | Nerves and skin
+%site ppix | Protoporphyrin IX {protoporphyrin, ppix} | 8 | Intermediate | Mitochondrion | Sunlit skin
+%site iron | Ferrous iron {iron, fe2+, fe} | 9 | Raw material or helper | Mitochondrion | None
+%site fech | Ferrochelatase {fech, heme synthase, heme synthetase} | 9 | Enzyme | Mitochondrion | Sunlit skin
+%site heme | Heme {haem, hemin, heme b, protoheme} | 9 | Colored end product | Mitochondrion | None
+%site hmox | Heme oxygenase {hmox1, ho-1, haem oxygenase, heme oxygenase 1} | 10 | Enzyme | Endoplasmic reticulum | None
+%site biliv | Biliverdin | 10 | Colored end product | Endoplasmic reticulum | None
+%site bvr | Biliverdin reductase {bvr, blvra} | 11 | Enzyme | Cytosol | None
+%site bili | Bilirubin {unconjugated bilirubin, indirect bilirubin} | 11 | Colored end product | Cytosol | None
+
+@l_heme_glycine | biochem physio | multi.biochem | L | gly
+This small molecule helps to build purines as well as this pathway.
+In the spinal cord it opens chloride channels and quiets neurons.
+Strychnine blocks its receptor there and causes deadly overexcitation.
+In the mitochondrion it is joined to a four-carbon acid that carries coenzyme A.
+Find the amino acid that enters at the very start.
+> Glycine and succinyl-CoA are the two starting materials of heme. Glycine is also an inhibitory transmitter in the cord and part of every purine ring.
+~ W:Glycine W:Aminolevulinic_acid_synthase W:Aminolevulinic_acid
+
+@l_heme_succinyl | biochem | multi.biochem | L | succ
+Researchers feed labeled fuel to young red cells and follow the carbon atoms.
+The label moves through the citric acid cycle.
+Soon it also turns up in the rings of hemoglobin, myoglobin and cytochromes.
+Most of the ring carbons leave the cycle at this one intermediate.
+It loses its coenzyme A when it meets an amino acid in the first, rate-limiting reaction.
+> Most porphyrin carbons come from succinyl-CoA, an intermediate of the citric acid cycle. That ties the first step to the mitochondrion.
+~ W:Citric_acid_cycle W:Aminolevulinic_acid_synthase W:Aminolevulinic_acid
+
+@l_heme_isoniazid | pharm biochem | heme.anemia | H | b6
+A 46-year-old man has taken a drug for latent tuberculosis for four months.
+He is pale, and his feet are numb.
+Young red cells in his marrow carry a ring of iron granules around the nucleus.
+All enzymes of the pathway are normal, but the first one lacks its helper.
+Find the cofactor that this drug makes scarce.
+> Isoniazid interferes with vitamin B6. ALA synthase cannot run without pyridoxal phosphate, so iron piles up in ringed sideroblasts.
+~ W:Isoniazid W:Sideroblastic_anemia W:Aminolevulinic_acid_synthase W:Pyridoxine
+
+@l_heme_hemin | pharm biochem | heme.drugs | H | alas
+A 29-year-old woman is in the hospital with severe belly pain and weak arms.
+Her abdomen is soft, and her urine is dark red.
+Glucose and an iron-containing pigment are given into a vein.
+The pigment does not repair her inherited defect, but toxic precursors fall.
+Find the enzyme, the slowest of the pathway, that the infusion turns down.
+> Hemin acts like the end product: it feeds back on ALA synthase, the rate-limiting step, so fewer toxic precursors are made in an acute attack.
+~ W:Hemin W:Acute_intermittent_porphyria W:Aminolevulinic_acid_synthase W:Porphyria
+
+@l_heme_xlsa | gen path | heme.anemia | H | alas
+A 19-year-old man has been pale and tired since childhood.
+His red cells are small, yet his iron stores are too full.
+His brother has the same anemia; his parents do not.
+A marrow stain shows iron-laden mitochondria ringing the nuclei of red cell precursors.
+The faulty gene is on the X chromosome and codes for the enzyme of the very first step.
+> X-linked sideroblastic anemia comes from ALAS2, the red cell form of ALA synthase. Iron arrives, finds no porphyrin ring and stays in the mitochondria.
+~ W:Sideroblastic_anemia W:Aminolevulinic_acid_synthase H:ORPHA:75563 D:8955
+
+@l_heme_pdt | pharm path | skin.tumor | L | ala
+A 70-year-old farmer has rough, scaly spots on his bald scalp.
+A solution is dabbed on them, and he waits indoors.
+The solution is harmless in the dark; his own cells turn it into something that is not.
+Blue light then sets off singlet oxygen, which kills the abnormal cells.
+Find the substance in the bottle, the first product of the pathway.
+> Aminolevulinic acid enters after the rate-limiting step, so cells pile up protoporphyrin IX, which light turns toxic. It treats actinic keratoses.
+~ M:D000622 N:C234 W:Light_therapy W:Actinic_keratosis W:Aminolevulinic_acid W:Photodynamic_therapy
+
+@l_heme_lead_alad | path biochem | heme.anemia | H | alad
+A 38-year-old man takes old car batteries apart for a living.
+He has cramps in his belly, constipation and tingling hands.
+A smear shows small red cells with blue dots.
+Aminolevulinic acid is high because two copies of it are no longer joined together.
+Find the enzyme in the cytosol, poisoned by his metal, that should make the first ring.
+> Lead blocks two enzymes: ALA dehydratase in the cytosol, so ALA rises, and ferrochelatase in the mitochondrion, so protoporphyrin rises.
+~ W:Lead_poisoning W:Delta-aminolevulinic_acid_dehydratase W:Aminolevulinic_acid_dehydratase_deficiency_porphyria W:Aminolevulinic_acid_synthase
+
+@l_heme_watson | path biochem | heme.anemia | H | pbg
+A 31-year-old woman has her third attack of severe colicky belly pain this year.
+Her pulse is 118, and she is constipated and anxious.
+Sunlight has never bothered her skin.
+Her urine turns color when Ehrlich reagent is added, and chloroform does not take the color out.
+Find the single-ring molecule that was measured.
+> A high urine porphobilinogen during an attack points to an acute porphyria. Stool porphyrins then help to tell the types apart.
+~ W:Watson–Schwartz_test W:Acute_intermittent_porphyria W:Porphobilinogen W:Porphyrin W:Hereditary_coproporphyria
+
+@l_heme_aip | path gen | heme.anemia | H | hmbs
+A 24-year-old woman has severe belly pain two days after she started a new seizure drug.
+She sees no reason for her fear and has weak legs without tendon reflexes.
+Sunlight has never hurt her skin.
+Two precursors are high in her urine, but porphyrins in her stool are normal.
+Find the enzyme that should link four single rings into a row.
+> Acute intermittent porphyria: PBG deaminase is weak, so ALA and PBG build up before any porphyrin forms. Nerves suffer, skin does not.
+~ W:Acute_intermittent_porphyria W:Porphobilinogen_deaminase M:D011163 H:ORPHA:79276 N:C84536 W:Porphyrin
+
+@l_heme_bilane | biochem | multi.biochem | L | hmb
+An extract has the first three enzymes of heme synthesis, but not the fourth.
+Porphobilinogen is used up, and ammonia is released.
+Four of these pyrrole units now form one product, yet it is not a circle.
+Its last ring still has to be inverted before the ends are linked.
+Find this linear molecule.
+> PBG deaminase makes a linear chain of four rings. Uroporphyrinogen III synthase then flips the last ring and closes the circle.
+~ W:Porphobilinogen_deaminase W:Uroporphyrinogen_III_synthase M:D014576 M:D011163
+
+@l_heme_cep | path gen | heme.anemia | L | uros
+A newborn has red stains in every diaper.
+Blisters and scars soon form wherever daylight reaches his skin.
+His first teeth come in reddish brown, and he needs transfusions for anemia.
+Precursors with one ring are normal in his urine; porphyrins are very high.
+Both parents carry a weak gene for the enzyme that turns a row of four rings into a circle.
+> Congenital erythropoietic porphyria is recessive: without uroporphyrinogen III synthase, porphyrins stain teeth and urine and make skin burn in light.
+~ W:Gunther_disease W:Uroporphyrinogen_III_synthase H:ORPHA:79277 M:D014576
+
+@l_heme_pct | path | skin.inflame | H | urod
+A 52-year-old man has blisters on the backs of his hands every summer.
+His skin tears easily, and new hair grows on his cheeks.
+He drinks heavily and has hepatitis C.
+He has never had attacks of belly pain.
+Find the liver enzyme that is too weak to cut four carboxyl groups off the first closed ring.
+> Porphyria cutanea tarda, the most common porphyria: low uroporphyrinogen decarboxylase. Alcohol, estrogen, iron and hepatitis C bring it out.
+~ W:Porphyria_cutanea_tarda W:Uroporphyrinogen_III_decarboxylase M:D014575 N:C27725 M:D017119
+
+@l_heme_hcp | path gen | heme.anemia | L | cpox
+A 35-year-old woman has attacks of abdominal pain, vomiting and muscle weakness.
+Sunlight gives her blisters, and her skin is fragile and scarred.
+The disorder is autosomal dominant, and porphobilinogen is high during attacks.
+Her stool and urine hold a great excess of coproporphyrin III.
+The weak enzyme sits in the mitochondrion and carries out the sixth step.
+> Hereditary coproporphyria is a block at step 6: acute attacks as in intermittent porphyria, plus fragile, blistering skin in the sun.
+~ W:Hereditary_coproporphyria W:Coproporphyrinogen_III_oxidase H:ORPHA:79273 M:D003304 W:Acute_intermittent_porphyria
+
+@l_heme_vp | path gen | heme.anemia | L | ppox
+A 40-year-old South African man has belly pain and confusion after a crash diet.
+He also has scars and fragile, blistered skin on his hands.
+The trait is far more common in his country than almost anywhere else.
+His plasma porphyrins are markedly raised.
+The weak enzyme pulls six hydrogens off its substrate, one step before the metal goes in.
+> Variegate porphyria harms nerves and skin. The enzyme, protoporphyrinogen oxidase, works at step 7, just before ferrochelatase.
+~ W:Variegate_porphyria W:Protoporphyrinogen_oxidase M:D050768 H:ORPHA:79473 H:OMIM:176200
+
+@l_heme_glow | biochem path | neuro.tumor | L | ppix
+A 58-year-old man drinks a clear liquid a few hours before brain surgery.
+Under blue light, the edge of his glioblastoma glows, and normal brain does not.
+The tumor cells have too little of the last enzyme of heme synthesis.
+So a ring that is ready for its metal waits in their mitochondria.
+Find the glowing molecule, not the drug that he drank.
+> Aminolevulinic acid is the drug; protoporphyrin IX is what glows. Tumor cells low in ferrochelatase cannot turn it into heme fast enough.
+~ W:Glioblastoma W:Aminolevulinic_acid N:C234 W:Ferrochelatase W:Photodynamic_therapy W:Brain_tumor
+
+@l_heme_zpp | nutr path | heme.anemia | H | iron
+A 27-year-old woman with heavy periods is tired and chews ice.
+Her red cells are small and pale, and her ferritin is very low.
+Her lead level is normal, and none of her enzymes is faulty.
+Even so, her red cells hold too much ring that has taken up zinc instead.
+Find what is missing at the last step.
+> When iron is short, zinc takes its place in the ring. So zinc protoporphyrin is high in iron deficiency as well as in lead poisoning.
+~ N:C123793 W:Zinc_protoporphyrin W:Ferrochelatase M:D005294 W:Iron_deficiency
+
+@l_heme_epp | path gen | heme.anemia | H | fech
+A 4-year-old boy screams within minutes when he plays in the sun.
+His skin turns red, swells and itches, but it seldom blisters.
+He has never had an attack of belly pain or weakness.
+His red cells hold a large excess of free protoporphyrin.
+Find the weak enzyme that should have used it up.
+> Erythropoietic protoporphyria: ferrochelatase cannot put iron into protoporphyrin. Expect pain in the sun within minutes, and later gallstones or liver harm.
+~ W:Erythropoietic_protoporphyria W:Ferrochelatase H:ORPHA:79278 N:C84698 M:D005294
+
+@l_heme_xfactor | micro | multi.bacteria | H | heme
+A 3-year-old child who missed her vaccines has meningitis.
+Small gram-negative rods from her spinal fluid do not grow on plain agar.
+They grow on chocolate agar, made with heated blood.
+The germ needs NAD, called factor V, and one more thing from the red cells.
+Find that "factor X" on this pathway.
+> Haemophilus influenzae needs factor X (hemin) and factor V (NAD). Heating blood for chocolate agar sets both free.
+~ W:Haemophilus_influenzae W:Hemin O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract W:Neisseria_gonorrhoeae
+
+@l_heme_co | biochem physio | heme.anemia | H | hmox
+A newborn whose red cells are being destroyed is watched in the nursery.
+Nobody near him smokes, and the heater is safe.
+Still, his breath holds more carbon monoxide than that of a healthy baby.
+The gas comes from macrophages that recycle hemoglobin, and iron is set free with it.
+Find the enzyme of the endoplasmic reticulum that makes this gas.
+> Heme oxygenase opens the ring and releases iron, biliverdin and carbon monoxide. Exhaled carbon monoxide therefore tracks hemolysis.
+~ W:Heme_oxygenase W:Hemolytic_jaundice W:Carbon_monoxide W:Jaundice
+
+@l_heme_green | path biochem | skin.injury | H | biliv
+A 20-year-old goalkeeper was hit on the thigh by a ball.
+At first the mark was red, then blue.
+Macrophages at the site have been taking up spilled red cells.
+Now the rim of the mark is green; soon it will be yellow.
+Find the pigment that gives the present color.
+> A bruise shows heme breakdown in color: red-blue hemoglobin, green biliverdin, yellow bilirubin, then golden-brown hemosiderin.
+~ W:Bruise W:Heme_oxygenase W:Bilirubin O:anatomy-and-physiology-2e/18-3-erythrocytes
+
+@l_heme_bvr | biochem | gi.liver | L | bvr
+A dish holds cells that keep changing one pigment back and forth.
+Free radicals push the yellow form back to green.
+Then an enzyme in the cytosol spends NADPH to turn green into yellow again.
+Without this enzyme, the cells stay green and stand up poorly to oxidants.
+Find the enzyme; the green pigment is its substrate.
+> Biliverdin reductase uses NADPH to make bilirubin, an antioxidant. Oxidants turn bilirubin back into biliverdin, so the cycle can run again.
+~ W:Biliverdin_reductase W:Bilirubin W:Jaundice
+
+@l_heme_kernicterus | path physio | ob.newborn | H | bili
+A 3-day-old boy born five weeks early feeds poorly and is limp.
+The whites of his eyes and his skin are yellow.
+The substance in question is made faster than his young liver can conjugate it.
+It passes his immature blood-brain barrier and harms the basal nuclei.
+Blue light on his skin changes its shape, so that it can leave in bile.
+> Unconjugated bilirubin can enter the newborn brain and cause kernicterus. Phototherapy makes isomers that dissolve better and leave without conjugation.
+~ W:Bilirubin W:Kernicterus W:Neonatal_jaundice W:Hemolytic_jaundice

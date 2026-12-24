@@ -1,0 +1,272 @@
+@ Therapeutic index
+1 It weighs what a treatment does for a patient against what it risks ~M:D000076162
+2 Levothyroxine needs careful, individual dosing because of it ~O:pharmacology/27-2-thyroid-and-antithyroid-drugs
+2 Makers of generic copies meet tighter equivalence rules when it is narrow ~W:Bioequivalence
+2 Lithium's is low, so blood levels are checked closely ~W:Lithium_(medication)
+3 Warfarin, aminoglycosides and some antiepileptics have a narrow one ~W:Pharmacology
+3 Direct oral anticoagulants have a wider one than warfarin ~W:Anticoagulant
+4 A value close to 1 means the dose that works is close to the dose that poisons ~W:Pharmacology
+4 The larger it is, the safer the drug ~N:C18223
+5 Divide the TD50 by the ED50 to get it ~W:Agonist
+5 It compares the concentration that brings clinical benefit with the one that brings toxicity ~N:C18223
+! Potency, Efficacy, Bioavailability, EC50, Affinity, Half-life
+> TD50 over ED50: a big number is a safe drug. Digoxin, lithium and warfarin have small ones. ~W:Agonist W:Digoxin W:Lithium_(medication) W:Plasma_protein_binding
+
+@ Potency
+2 It is best compared between drugs with similar maximum effects ~W:Agonist
+2 A drug's margin of safety, not this, is stressed when judging how useful it is ~W:Agonist
+2 Affinity and efficacy together set it ~W:Ligand_(biochemistry) W:EC50
+3 First-generation antipsychotics are sorted into low, medium and high groups by it ~O:pharmacology/13-2-antipsychotics
+3 Antipsychotics low on it, such as chlorpromazine, need larger doses and cause more dry mouth ~W:Chlorpromazine
+4 Haloperidol outranks chlorpromazine on it, yet both can relieve psychosis equally well ~O:pharmacology/13-2-antipsychotics
+4 Milligram for milligram, hydromorphone beats morphine on it about fivefold ~W:Hydromorphone
+5 A smaller EC50 means a greater value for it ~W:Agonist
+5 It tells how much drug is needed for a given response, not how large the response can get ~W:Agonist O:pharmacology/13-2-antipsychotics
+! Efficacy, Therapeutic index, Bioavailability, Selectivity, Half-life
+> How much drug you need is potency; how much effect you can get is efficacy. A low EC50 means high potency. ~W:Agonist W:Efficacy
+
+@ Efficacy
+2 In trials it means benefit over placebo in ideal, tightly controlled conditions ~W:Efficacy
+2 Along with affinity, it describes what a ligand does at its receptor ~W:Receptor_(biochemistry)
+2 It is one of two properties that set a drug's potency ~W:EC50
+3 Increasing the dosage brings diminishing returns near its upper limit ~N:C21126
+3 First-generation antipsychotics share the same level of it although their potencies differ ~O:pharmacology/13-2-antipsychotics
+4 It links the share of receptors occupied to the response they set off ~W:EC50
+4 Antagonists have affinity for a receptor but are said to have none of this ~M:D004336 W:Neurotransmitter
+4 Buprenorphine binds opioid receptors very tightly but has less of this than methadone, so its effect hits a ceiling ~W:Buprenorphine W:Opioid_use_disorder
+5 It is the largest response a drug can produce ~W:Efficacy
+5 A partial agonist has less of it than a full agonist, even with every receptor filled ~W:Agonist
+! Potency, Affinity, Therapeutic index, EC50, Selectivity, Bioavailability
+> Look at the height of the dose-response curve for efficacy. A partial agonist never reaches the top. ~W:Efficacy W:Agonist
+
+@ EC50
+2 It is given in molar units ~W:EC50
+2 Its value changes with the length of exposure ~W:EC50
+2 The number should not be confused with the constant that describes binding affinity ~W:EC50
+3 Two of these, with and without an antagonist, give the dose ratio ~W:Schild_equation
+4 It sums up an agonist assay, while the IC50 sums up an antagonist assay ~W:EC50
+4 The dose version is the bottom number in the therapeutic index ~W:Agonist
+4 On a quantal curve it marks the amount that brings the drug's effect in 50% of people ~W:Effective_dose_(pharmacology) W:EC50
+5 A competitive antagonist raises it but leaves the agonist's top response unchanged ~W:Schild_equation
+5 The smaller it is, the more potent the agonist ~W:Agonist
+5 At this concentration of an agonist, the response is midway between baseline and maximum ~W:EC50
+! IC50, Dissociation constant, Median toxic dose, Median lethal dose, Emax, Michaelis constant
+> Left-shifted curve, lower EC50, more potent drug. Height of the curve is a separate matter: that is efficacy. ~W:Agonist W:Efficacy
+
+@ Competitive antagonist
+2 It binds to its receptor without activating it ~W:Neurotransmitter
+2 It has no intrinsic activity of its own ~W:Neurotransmitter
+3 Its strength can be read from a Schild plot ~W:Schild_equation
+3 Atropine plays this role at muscarinic receptors ~N:C28840
+4 Naloxone is one at mu, delta and kappa opioid receptors ~M:D009270
+4 Flumazenil works this way at the benzodiazepine site ~W:Flumazenil
+4 Phentolamine is this kind of alpha blocker, while phenoxybenzamine is not ~N:C62066 W:Phenoxybenzamine
+5 Giving enough extra agonist overcomes its block at the receptor ~W:Neurotransmitter
+5 By sharing the agonist's binding site, it shifts the agonist's curve right in parallel, with the same maximum ~W:Schild_equation W:Neurotransmitter
+! Noncompetitive antagonist, Partial agonist, Full agonist, Physiologic antagonist, Chemical antagonist
+> The agonist's curve shifts right but its maximum is unchanged, because more agonist can reverse the block. ~W:Schild_equation W:Neurotransmitter
+
+@ Noncompetitive antagonist
+2 It attaches to a receptor but produces no response itself ~W:Neurotransmitter
+2 Perampanel blocks AMPA receptors in this fashion ~W:Perampanel
+3 Picrotoxin acts this way at GABA-A receptors and causes convulsions ~M:D010852
+3 Prasugrel blocks the platelet P2Y12 receptor in a lasting way as one of these ~W:Prasugrel
+4 One type wears off only when the cell makes new receptors ~W:Receptor_(biochemistry)
+4 Phenoxybenzamine is one, because it bonds covalently to alpha receptors ~W:Phenoxybenzamine
+4 Its depression of the maximum response is desirable if pheochromocytoma surgery may release a bolus of pressor amine ~W:Phenoxybenzamine
+5 It lowers the top of the agonist's dose-response curve, and more agonist cannot restore it ~W:Phenoxybenzamine W:Neurotransmitter
+5 It may block by binding an allosteric site instead of the agonist's own site ~W:NMDA_receptor_antagonist
+! Competitive antagonist, Partial agonist, Full agonist, Inverse agonist, Physiologic antagonist
+> The curve gets shorter instead of sliding right. Phenoxybenzamine does this to norepinephrine. ~W:Phenoxybenzamine W:Schild_equation
+
+@ Partial agonist
+1 It binds a receptor and turns it on ~N:C154900
+3 The same drug may act as a full agonist in a tissue with a different number of receptors ~W:Agonist
+3 Pindolol is a beta blocker with this added property ~W:Discovery_and_development_of_beta-blockers
+3 Varenicline is one at the brain's nicotinic receptors, so smoking cravings ease ~W:Varenicline
+4 Aripiprazole is one at the dopamine D2 receptor ~W:Aripiprazole
+4 Buprenorphine is one at the mu receptor, so its risk of respiratory depression is lower ~W:Buprenorphine W:Opioid_use_disorder
+4 It has affinity for the receptor but only moderate intrinsic activity ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+5 It gives a submaximal response even when it fills every receptor ~W:Agonist N:C154900
+5 It stimulates when alone but acts like an antagonist beside a full agonist ~W:4-Androstenediol
+! Full agonist, Competitive antagonist, Noncompetitive antagonist, Inverse agonist, Positive allosteric modulator
+> Low ceiling: it turns the receptor on halfway and keeps a full agonist from doing more. ~W:Agonist W:Varenicline
+
+@ Tachyphylaxis
+2 Increasing the dosage may bring back some of the drug's effect ~W:Drug_tolerance W:Ephedrine
+2 It has been shown with benzphetamine and its class of appetite suppressants ~W:Benzphetamine
+2 Loss of receptors under a very potent, long-acting agonist can bring it on ~W:A-77636
+3 In immunology the word means quick protection from a toxic extract after small earlier injections ~M:D013618
+3 Round-the-clock nitroglycerin patches lead to it, so short pulses of drug work better ~W:Nitroglycerin_(medication)
+3 At mu-opioid receptors, arrestins help bring it on ~W:Μ-opioid_receptor
+4 Repeated ephedrine boluses cause it as catecholamine stores run out ~W:Ephedrine
+4 Receptors that uncouple from their G proteins under a high agonist level can cause it ~W:Homologous_desensitization
+5 The response to a drug falls quickly after only a few doses ~M:D013618
+! Physical dependence, Withdrawal syndrome, Enzyme induction, Drug sensitization, Denervation supersensitivity, Idiosyncratic reaction
+> Fast loss of effect after a few doses. Ephedrine is a classic case: the stored norepinephrine it releases runs out. ~M:D013618 W:Ephedrine
+
+@ Alpha-1 receptor
+2 It is usually found on the postsynaptic side of the synapse ~M:D018340
+2 Carvedilol blocks it along with other adrenergic receptors ~W:Carvedilol
+2 Pale skin during fright comes from its effect on blood vessels ~W:Alpha-1_adrenergic_receptor
+3 It contracts the seminal tract to bring about ejaculation ~W:Alpha-1_adrenergic_receptor
+4 Midodrine acts on it to raise low blood pressure ~N:C61846 M:D008879
+4 Prazosin blocks it, and the first dose can drop blood pressure on standing ~W:Prazosin W:First-dose_phenomenon
+4 It tightens the internal urethral sphincter ~W:Alpha-1_adrenergic_receptor
+4 Norepinephrine raises IP3 and diacylglycerol by way of Gq at this receptor ~W:Alpha-1_adrenergic_receptor
+5 It contracts the iris dilator muscle, so phenylephrine drops widen the pupil ~W:Alpha-1_adrenergic_receptor W:Phenylephrine
+5 Tamsulosin blocks it to ease urine flow in benign prostatic hyperplasia ~M:D000077409
+! Alpha-2 receptor, Beta-1 receptor, Beta-2 receptor, M2 receptor, M3 receptor
+> Gq squeezes: vessels, bladder outlet and iris dilator. Block it and pressure falls while urine flows. ~W:Alpha-1_adrenergic_receptor W:Prazosin
+
+@ Alpha-2 receptor
+2 It decreases motility of the gastrointestinal tract ~W:Alpha-2_adrenergic_receptor
+2 It inhibits the breakdown of fat ~W:Alpha-2_adrenergic_receptor
+3 It promotes platelet aggregation ~W:Alpha-2_adrenergic_receptor
+3 Guanfacine acts on it in the prefrontal cortex to treat attention deficit hyperactivity disorder ~W:Alpha-2_adrenergic_receptor
+3 Its activation cuts aqueous humor production in the ciliary body ~W:Alpha-2_adrenergic_receptor
+4 Dexmedetomidine acts on it, and such drugs give sedation and pain relief in anesthesia ~M:D020927 W:Alpha-2_adrenergic_receptor
+4 It inhibits insulin release from the pancreas ~W:Alpha-2_adrenergic_receptor
+4 Mirtazapine blocks it, which frees more norepinephrine and serotonin ~M:D000078785
+5 Clonidine stimulates it in the brain and so lowers sympathetic outflow ~N:C380
+5 Norepinephrine acts on it at the nerve ending that released it and so shuts off further release ~W:Alpha-2_adrenergic_receptor M:D018341
+! Alpha-1 receptor, Beta-1 receptor, Beta-2 receptor, M2 receptor, M3 receptor
+> The brake on norepinephrine release: Gi, less cyclic AMP. Clonidine presses it and mirtazapine lets it go. ~W:Alpha-2_adrenergic_receptor N:C380 M:D000078785
+
+@ Beta-1 receptor
+2 It works through Gs and raises cyclic AMP ~W:Beta-1_adrenergic_receptor
+2 Protein kinase A downstream of it phosphorylates phospholamban and troponin I ~W:Beta-1_adrenergic_receptor
+2 It mediates lipolysis ~N:C17062
+3 A rare mutation in it lets carriers wake up after only 4 to 6.5 hours of sleep ~W:Beta-1_adrenergic_receptor
+3 In reflex tachycardia, norepinephrine acts on it to speed the heart when a vasodilator lowers blood pressure ~W:Phentolamine
+2 Epinephrine and norepinephrine stimulate it equally well ~M:D018342
+4 Esmolol blocks it selectively and wears off fast ~W:Esmolol
+4 Metoprolol binds it with high affinity as an antagonist ~M:D018342
+5 Dobutamine stimulates it to strengthen a failing heart ~N:C61733 W:Beta-1_adrenergic_receptor
+5 Juxtaglomerular cells release renin when it is stimulated ~W:Juxtaglomerular_apparatus
+! Beta-2 receptor, Alpha-1 receptor, Alpha-2 receptor, M2 receptor, M3 receptor
+> One heart and one hormone: it speeds the beat and releases renin, so blockers lower blood pressure twice. ~W:Beta-1_adrenergic_receptor W:Nadolol
+
+@ Beta-2 receptor
+2 Its activation starts glycogen breakdown in the liver ~W:Beta-2_adrenergic_receptor
+2 It works through Gs and raises cyclic AMP ~W:Beta-2_adrenergic_receptor
+3 It stops mast cells from releasing histamine ~W:Beta-2_adrenergic_receptor
+3 Timolol blocks it in the ciliary body, and less aqueous humor is made ~W:Beta-2_adrenergic_receptor W:Levobunolol
+3 Clenbuterol builds muscle through it and is banned in sports ~W:Beta-2_adrenergic_receptor
+4 It responds better to epinephrine than to norepinephrine, and terbutaline binds it tightly ~M:D018343
+4 Its stimulation can cause hypokalemia as potassium shifts into cells ~W:Hypokalemia
+4 Epinephrine dilates the arterioles of skeletal muscle through it ~W:Beta-2_adrenergic_receptor W:Vasodilation
+4 Drugs that stimulate it relax the pregnant uterus and have been used to stop early labor ~W:Alpha-1_adrenergic_receptor
+5 Albuterol and salmeterol stimulate it to open the airways ~W:Salbutamol M:D000068299
+! Beta-1 receptor, Alpha-1 receptor, Alpha-2 receptor, M2 receptor, M3 receptor
+> It relaxes smooth muscle in the airways, uterus and muscle arterioles, and it sends potassium into cells. ~W:Beta-2_adrenergic_receptor W:Alpha-1_adrenergic_receptor W:Hypokalemia
+
+@ M2 receptor
+1 It belongs to a family with seven stretches that cross the membrane ~W:Muscarinic_acetylcholine_receptor
+2 Diphenhydramine is among the drugs that block it ~W:Muscarinic_acetylcholine_receptor_M2
+3 It is present in smooth muscle but seems to play no part in its contraction ~M:D043585
+3 Reflex bradycardia, as in the oculocardiac reflex, acts through it ~W:Reflex_bradycardia
+2 It appears to act as an autoreceptor for acetylcholine ~W:Muscarinic_acetylcholine_receptor_M2
+4 It weakens the atria but has little effect on the ventricles ~W:Muscarinic_acetylcholine_receptor_M2
+4 It slows conduction through the atrioventricular node ~W:Muscarinic_acetylcholine_receptor_M2
+4 Acetylcholine lowers cyclic AMP by way of Gi at this receptor ~W:Muscarinic_acetylcholine_receptor_M2
+5 Parasympathetic nerves slow the sinus rate through it ~W:Muscarinic_acetylcholine_receptor_M2
+5 G protein beta-gamma subunits released by it open potassium channels in pacemaker cells ~W:Muscarinic_acetylcholine_receptor_M2
+! M3 receptor, M1 receptor, Nicotinic receptor, Beta-1 receptor, Alpha-2 receptor
+> Gi lowers cAMP, and beta-gamma opens potassium channels, so the heart rate slows. Atropine blocks it and brings tachycardia. ~W:Muscarinic_acetylcholine_receptor_M2 N:C28840
+
+@ M3 receptor
+1 It is found in glands, lungs, pancreas and brain ~W:Muscarinic_acetylcholine_receptor_M3
+2 It makes many smooth muscles contract ~M:D043587
+3 Olanzapine and clozapine block it, which may upset insulin control ~W:Muscarinic_acetylcholine_receptor_M3
+3 Accommodation of the eye is one of its effects ~W:Muscarinic_acetylcholine_receptor_M3
+4 Acetylcholine raises IP3 and calcium in smooth muscle by way of Gq at this receptor ~W:Muscarinic_acetylcholine_receptor_M3
+4 Darifenacin blocks it to calm an overactive bladder ~W:Darifenacin W:Muscarinic_acetylcholine_receptor_M3
+4 Vagal signals reach parietal cells through it and raise gastric acid output ~W:Cushing_ulcer
+4 Cevimeline stimulates it to ease the dry mouth of Sjögren syndrome ~W:Cevimeline
+5 On endothelium, acetylcholine triggers nitric oxide release through it, so vessels relax ~W:Muscarinic_acetylcholine_receptor_M3
+5 Methacholine narrows the airways through it during a bronchial challenge test ~W:Bronchial_challenge_test
+5 Inhaled tiotropium blocks it to keep airway muscle from contracting ~N:C61974
+! M2 receptor, Nicotinic receptor, Alpha-1 receptor, Alpha-2 receptor, Beta-2 receptor
+> Gq for glands, airways and bladder. Vessels are the odd one out: endothelial nitric oxide relaxes them. ~W:Muscarinic_acetylcholine_receptor_M3 W:Darifenacin
+
+@ Nicotinic receptor
+2 Long exposure to its agonist leaves it desensitized ~W:Nicotinic_acetylcholine_receptor
+2 Five subunits form a ring around its pore ~W:Nicotinic_acetylcholine_receptor
+3 A snake venom toxin, alpha-bungarotoxin, blocks it and paralyzes ~M:D002038 W:Nicotinic_acetylcholine_receptor
+3 Varenicline partly activates a brain form of it to help people stop smoking ~N:C73609 W:Varenicline
+4 Its activation in the adrenal medulla releases catecholamines ~W:Acetylcholine_receptor
+4 Hexamethonium blocks it and so weakens the baroreflex ~W:Nicotinic_acetylcholine_receptor
+4 It passes the signal in both sympathetic and parasympathetic ganglia ~O:anatomy-and-physiology-2e/15-1-divisions-of-the-autonomic-nervous-system
+5 In myasthenia gravis, antibodies attack it at the neuromuscular junction ~W:Acetylcholine_receptor
+5 Two acetylcholine molecules open it, letting sodium in and potassium out ~W:Nicotinic_acetylcholine_receptor
+5 Succinylcholine opens it at the motor end plate, and flaccid paralysis follows ~N:C61955
+! M1 receptor, M2 receptor, M3 receptor, NMDA receptor, GABA-A receptor
+> An ion channel, not a G protein receptor. Find it at the motor end plate, in every autonomic ganglion and in the adrenal medulla. ~O:anatomy-and-physiology-2e/15-1-divisions-of-the-autonomic-nervous-system W:Acetylcholine_receptor
+
+@ Extrapyramidal symptoms
+2 The Simpson-Angus and Barnes scales are used to grade them ~W:Extrapyramidal_symptoms
+2 The form with rigidity and bradykinesia is a greater risk in the elderly ~W:Extrapyramidal_symptoms
+3 A masklike face, tremor and shuffling gait appear after a new drug is started ~W:Extrapyramidal_symptoms
+3 One form is pacing and inner restlessness, often eased by propranolol ~W:Extrapyramidal_symptoms
+2 The antiemetic metoclopramide can bring them on by blocking dopamine ~W:Extrapyramidal_symptoms
+4 Months to years on an antipsychotic may bring lip smacking and tongue movements ~W:Tardive_dyskinesia
+4 One acute form locks the eyes in an upward gaze ~W:Extrapyramidal_symptoms
+4 The acute form is a painful spasm of neck and jaw, most often in young men on antipsychotics ~W:Extrapyramidal_symptoms
+5 Haloperidol and fluphenazine cause them more than atypical antipsychotics do ~W:Extrapyramidal_symptoms
+5 Benztropine or diphenhydramine relieves the acute muscle spasms ~W:Extrapyramidal_symptoms W:Dystonia
+! Serotonin syndrome, Hemiballismus, Essential tremor, Cerebellar ataxia, Restless legs syndrome
+> Spasm, restlessness, stiffness, then late facial movements: all from blocked D2 receptors, worst with haloperidol and fluphenazine. ~W:Extrapyramidal_symptoms
+
+@ Anticholinergic toxidrome
+= Toxic or drug | Any age | Either | Sudden | Not single-gene
+1 Fever and a fast pulse come with confusion ~W:Toxidrome M:D064807
+2 Near vision blurs and bright light hurts ~W:Anticholinergic
+2 Severe cases go on to seizures and coma ~M:D064807
+2 Hallucinations of people not actually there can occur ~W:Anticholinergic
+3 Tricyclic antidepressants can cause it, and a wide QRS then argues against the antidote ~W:Anticholinergic
+4 Body temperature is increased because sweating has ceased ~W:Anticholinergic
+4 An overdose of the sleep aid diphenhydramine can cause it ~W:Diphenhydramine W:Atropine W:Deliriant
+4 Bowel sounds are decreased, with urinary retention and tachycardia ~M:D064807
+5 Physostigmine reverses it because it reaches the brain and raises acetylcholine ~W:Physostigmine M:D010830
+5 Pupils are wide and the skin is hot, red and dry ~W:Toxidrome W:Atropine
+5 Eating jimsonweed can cause it ~W:Physostigmine M:D013286 W:Deliriant
+! Cholinergic crisis, Sympathomimetic toxidrome, Opioid toxidrome, Serotonin syndrome, Neuroleptic malignant syndrome, Sedative-hypnotic toxidrome
+> Mydriasis and tachycardia also occur with sympathomimetics. Feel the skin: dry here, but diaphoresis with a sympathomimetic. ~W:Toxidrome
++ A 74-year-old woman becomes confused overnight and tugs at her bedsheets.
++ She has taken several extra tablets of an over-the-counter sleep aid.
++ Pulse is 124/min and temperature is 38.6 °C (101.5 °F).
++ Bowel sounds are nearly absent, and a scan shows 700 mL of urine in her bladder.
++ Her pupils are wide, and her skin is flushed and completely dry.
++ A 16-year-old boy is brought in from a field party, talking to people who are not there.
++ He cannot read the text on his phone and shields his eyes from the light.
++ Pulse is 138/min, and his face is bright red.
++ His mouth and armpits are dry, and his pupils barely react.
++ Friends say he ate jimsonweed seeds, and physostigmine clears his mind.
+
+@ Cholinergic crisis
+= Toxic or drug | Any age | Either | Sudden | Not single-gene
+1 Vomiting and cramps are early complaints ~W:Cholinergic_crisis
+2 Bradycardia comes with diaphoresis ~W:Toxidrome
+2 Death usually comes from failure of the breathing muscles ~W:Organophosphate_poisoning
+3 Nerve agents such as sarin set it off ~W:Cholinergic_crisis
+3 Too much of the drug that reverses surgical paralysis can cause it ~W:Cholinergic_crisis
+4 Miosis comes with muscle fasciculations and weakness ~W:Toxidrome
+4 Ingestion of Inocybe or Clitocybe mushrooms can cause it ~W:Cholinergic_crisis W:Muscarine
+4 Organophosphate insecticides cause it by phosphorylating a serine on acetylcholinesterase ~W:Organophosphate_poisoning
+5 Salivation, lacrimation, urination and diarrhea occur together ~W:Cholinergic_crisis W:Toxidrome
+5 Edrophonium, a test drug no longer made, worsens this weakness but improves that of myasthenia gravis ~W:Cholinergic_crisis W:Myasthenia_gravis
+5 Atropine dries the secretions but leaves the muscle paralysis untouched ~W:Cholinergic_crisis N:C28840
+5 Too much pyridostigmine can cause it in a person with myasthenia gravis ~O:pharmacology/10-2-cholinergic-drugs W:Cholinergic_crisis
+! Myasthenic crisis, Opioid toxidrome, Anticholinergic toxidrome, Botulism, Lambert-Eaton syndrome, Sympathomimetic toxidrome
+> Atropine blocks muscarinic receptors and will not improve muscle strength. Pralidoxime reactivates the enzyme, but not once aging has occurred. ~W:Cholinergic_crisis W:Pralidoxime W:Organophosphate_poisoning
++ A 45-year-old farm worker collapses in a field.
++ He has vomited and soiled himself.
++ He is drooling, tearing and wheezing.
++ His pupils are tiny and his muscles twitch.
++ Red cell acetylcholinesterase activity is very low.
++ A 38-year-old woman with drooping eyelids for years now struggles to lift her head.
++ Last week she doubled her own pills because she felt weak.
++ She has cramps, diarrhea and a pulse of 46/min.
++ Her pupils are 1 mm, and her mouth is full of saliva.
++ Her arm muscles twitch, and each extra dose of pyridostigmine leaves her weaker.

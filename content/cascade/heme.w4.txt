@@ -1,0 +1,170 @@
+@cw4_iron_stages | path | heme.anemia | H | Iron runs out, one lab value after another
+Marrow iron stores shrink and serum ferritin falls
+Serum iron and transferrin saturation drop below normal
+Hemoglobin falls while the red cells still look normal
+Microcytosis: red cells come out small
+Hypochromia: red cells lose their color
+Spoon-shaped nails appear
+> Stores empty before the blood shows it. That is why a low ferritin finds iron deficiency early, and why early iron deficiency anemia can still be normocytic.
+~ W:Latent_iron_deficiency W:Koilonychia
+
+@cw4_beta_thal_major | path gen | heme.anemia | H | Two faulty beta-globin genes reshape a child's face
+Hemoglobin F fades after birth, but beta chains are scarce
+Alpha chains pile up without a partner
+The unpaired chains precipitate inside red cell precursors
+Precursors die in the marrow before they are released
+Severe anemia makes the kidneys release more erythropoietin
+The marrow swells with even more red cell precursors
+The bones of the face protrude
+> This is ineffective erythropoiesis: a crowded marrow, yet few red cells get out. Babies seem well at first because hemoglobin F needs no beta chains.
+~ W:Hemoglobinopathy W:Fetal_hemoglobin W:Facies_(medical) W:Beta_thalassemia W:Erythropoietin
+
+@cw4_aplastic_crisis | micro path | heme.anemia | H | A virus meets a child with hereditary spherocytosis
+The child breathes in droplets carrying parvovirus B19
+The virus invades red cell precursors in the marrow
+Infected precursors die and red cell production halts
+Reticulocytes almost vanish from the blood
+Hemoglobin plunges as short-lived spherocytes go unreplaced
+A transfusion carries the child through the crisis
+> A low reticulocyte count tells an aplastic crisis from a hemolytic one. A healthy person hardly notices the pause, because normal red cells live about 120 days.
+~ W:Parvovirus_B19 W:Reticulocytopenia W:Hereditary_spherocytosis
+
+@cw4_cold_agglutinin | immuno path | heme.anemia | H | A winter walk destroys red cells
+Blood cools in the capillaries of the bare hands
+IgM grips the I antigen on red cells
+The bound IgM switches on the classical complement pathway
+C3b is deposited on the red cell surface
+Phagocytes in the liver recognize the C3b and eat the cells
+Hemoglobin falls
+> This IgM binds best in the cold. Phagocytes then clear the C3b-coated cells. Clumped cells also block small vessels, so the fingers turn blue.
+~ W:Cold_agglutinin_disease W:Autoimmune_hemolytic_anemia
+
+@cw4_pnh | path immuno | heme.anemia | H | A PIGA mutation turns the morning urine red
+A marrow stem cell acquires a mutation in PIGA
+Its daughter cells cannot build the GPI anchor
+Red cells enter the blood without CD55 and CD59
+Complement builds membrane attack complexes on them
+The red cells burst inside the vessels
+Freed hemoglobin passes into the urine and colors it
+> CD55 breaks up C3 convertase and CD59 blocks the membrane attack complex. Without both, red cells lyse, and clots form in odd places such as the hepatic vein.
+~ W:Paroxysmal_nocturnal_hemoglobinuria
+
+@cw4_ttp | path immuno | heme.count | H | An antibody against ADAMTS13 uses up the platelets
+Autoantibodies form against the enzyme ADAMTS13
+ADAMTS13 activity drops below 10% of normal
+Very large von Willebrand factor multimers stay uncut
+Platelets clump on the huge multimers in small vessels
+Platelet-rich clots narrow the vessels
+Passing red cells are sheared into schistocytes
+> Plasma exchange removes the antibody and brings fresh enzyme. Platelets are spent in the clots, so giving more platelets can feed the disease.
+~ W:Thrombotic_thrombocytopenic_purpura N:C200445 W:Upshaw–Schulman_syndrome
+
+@cw4_aplastic_anemia | path immuno | heme.count | H | T cells empty the bone marrow
+HLA-DR presents a marrow antigen to CD4+ T cells
+The activated T cells multiply
+The expanded T cells release interferon-gamma and TNF-alpha
+Hematopoietic stem cells die by apoptosis
+Counts of red cells, white cells and platelets all fall
+> Fat takes the place of the lost stem cells, so the biopsy shows an empty, fatty marrow. Suppressing T cells or replacing the stem cells treats it.
+~ W:Aplastic_anemia
+
+@cw4_ptt_tube | physio path | heme.clot | H | What happens inside a PTT tube
+Silica added to the plasma activates factor XII
+Factor XIIa activates factor XI
+Factor XIa activates factor IX
+Factor IXa, helped by VIIIa, activates factor X
+Factor Xa turns prothrombin into thrombin
+Thrombin turns fibrinogen into fibrin
+Fibrin monomers link into a solid clot
+> The PTT misses factor VII, which only the PT tests, and factor XIII. Lack of VIII, IX or XI prolongs the PTT alone.
+~ W:Partial_thromboplastin_time O:pharmacology/20-1-introduction-to-clotting-and-coagulation
+
+@cw4_protein_c | physio path | heme.clot | H | Thrombin switches off its own production
+Thrombin from a wound drifts to healthy endothelium
+It binds thrombomodulin on the endothelial surface
+The bound thrombin activates protein C
+Activated protein C pairs with protein S
+The pair breaks down factors Va and VIIIa
+Less new thrombin is made
+> Factor V Leiden resists the cut by activated protein C, so clotting goes on too long and veins clot.
+~ W:Thrombin W:Protein_C M:D011486 W:Activated_protein_C_resistance
+
+@cw4_hemophilic_joint | path | heme.clot | H | Severe hemophilia A ruins a knee
+A small vessel in the knee tears and no firm clot forms
+Blood fills the joint space
+Iron from the trapped blood settles in the synovium
+The iron inflames the synovium and new vessels sprout
+Cartilage and bone are eaten away
+The knee becomes permanently disfigured
+> Bleeding into joints points to a missing clotting factor. The swollen synovium bleeds easily, so each bleed invites the next.
+~ W:Haemophilia
+
+@cw4_delayed_hemolysis | immuno path | heme.transfuse | H | A negative antibody screen, then late hemolysis
+A Jk(a)-negative patient receives Jk(a)-positive cells
+The patient makes anti-Jk(a) antibodies
+Over months the antibody fades below detection
+The antibody screen before a second transfusion is negative
+Jk(a)-positive red cells are transfused again
+An anamnestic response makes anti-Jk(a) surge
+Macrophages destroy the antibody-coated donor cells
+> Anti-Kidd antibodies are known for hiding from the screen. Hemolysis comes days later, unlike the ABO reaction, which starts within the first 24 hours.
+~ W:Kidd_antigen_system W:Delayed_hemolytic_transfusion_reaction
+
+@cw4_trali | immuno path | heme.transfuse | H | Donor plasma floods the lungs
+A woman is exposed to fetal blood in several pregnancies
+She forms antibodies against foreign HLA antigens
+She donates plasma that contains these antibodies
+The plasma is given to a patient after surgery
+The antibodies activate neutrophils in lung capillaries
+Neutrophils release substances that make capillaries leak
+Fluid fills the lungs and oxygen saturation falls
+> TRALI starts within 6 hours of a transfusion. The edema comes from leaky capillaries, not from a failing heart or too much volume.
+~ W:Transfusion-related_acute_lung_injury W:Blood_transfusion
+
+@cw4_heparin_trap | pharm | heme.drugs | H | Heparin helps antithrombin trap thrombin
+Heparin's pentasaccharide binds antithrombin
+Antithrombin changes shape and exposes its reactive loop
+Thrombin docks on the same heparin chain and meets the loop
+Thrombin cuts the loop and is trapped by it
+Heparin drops off the thrombin-antithrombin complex
+> Heparin only speeds up antithrombin, so it works poorly when antithrombin is lacking. Fondaparinux is the pentasaccharide alone, so it blocks Xa but not thrombin.
+~ W:Serpin W:Heparin W:Antithrombin N:C73142
+
+@cw4_warfarin_necrosis | pharm path | heme.drugs | H | Warfarin causes a clot before it prevents one
+A woman with hidden protein C deficiency starts warfarin
+Protein C, with its short half-life, falls very low
+Longer-lived factors II and X now act without this brake
+Clots block small vessels in the fatty skin of the thigh
+The skin there becomes painful and red
+Necrosis sets in and a dark eschar forms
+> Protein C has a half-life of about 8 hours; factor II lasts days. Giving heparin during the first days covers this gap.
+~ W:Warfarin_necrosis W:Purpura_fulminans W:Warfarin
+
+@cw4_desmopressin_vwd | pharm physio | heme.drugs | H | Desmopressin before a tooth is pulled in type 1 VWD
+Desmopressin binds V2 receptors on endothelial cells
+Weibel-Palade bodies empty their contents into the blood
+Plasma von Willebrand factor rises
+The dentist pulls the tooth and exposes collagen
+Von Willebrand factor sticks to the bare collagen
+Platelets catch hold of it through glycoprotein Ib
+> The drug frees what the patient has already made, so it helps mild type 1 disease and fails in type 3, where there is almost nothing to release.
+~ N:C61701 W:Desmopressin W:Von_Willebrand_disease W:Von_Willebrand_factor W:Weibel–Palade_body
+
+@cw4_hydroxyurea | pharm biochem | heme.drugs | H | Hydroxyurea lowers a high platelet count
+Hydroxyurea disables the radical in ribonucleotide reductase
+Cells run short of deoxyribonucleotides
+DNA synthesis stalls in dividing marrow cells
+Bone marrow suppression lowers platelet output
+The platelet count in the blood falls
+> The same block explains its main toxicity, marrow suppression. In sickle cell disease the drug helps in another way: it raises hemoglobin F, which keeps hemoglobin S from polymerizing.
+~ W:Hydroxycarbamide N:C560
+
+@cw4_methylene_blue | pharm biochem | heme.drugs | H | A numbing spray turns a patient blue
+Benzocaine is sprayed on the throat before an endoscopy
+Heme iron is oxidized from ferrous to ferric
+Blood turns chocolate brown and the skin looks blue
+Methylene blue is injected into a vein
+Red cells reduce the dye to leucomethylene blue
+Leucomethylene blue turns ferric iron back to ferrous
+> Oxygen alone does not clear this cyanosis. The dye needs NADPH from G6PD, so in G6PD deficiency it can cause hemolysis and is avoided.
+~ W:Glucose-6-phosphate_dehydrogenase_deficiency W:Methemoglobinemia W:Methylene_blue

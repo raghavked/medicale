@@ -1,0 +1,233 @@
+%map coag | Clotting cascade and its drugs | Step | Works as | Pathway | Made with vitamin K
+%levels Liver finishes the factors | Cascade is triggered | First enzymes switch on | Factor X is activated | Thrombin is made | Thrombin acts | Fibrin forms | Fibrin is cross-linked | Plasminogen is switched on | Plasmin cuts fibrin | Fragments are left
+%site vkor | Vitamin K epoxide reductase {vkor, vkorc1, epoxide reductase} | 1 | Enzyme | Vitamin K cycle | No
+%site ggcx | Gamma-glutamyl carboxylase {gamma carboxylase, ggcx, gamma-carboxylation} | 1 | Enzyme | Vitamin K cycle | No
+%site tf | Tissue factor {factor iii, thromboplastin} | 2 | Cofactor | Extrinsic | No
+%site f12 | Factor XII {factor 12, hageman factor, xii} | 2 | Enzyme | Intrinsic | No
+%site pk | Prekallikrein {kallikrein, fletcher factor} | 2 | Enzyme | Intrinsic | No
+%site f7 | Factor VII {factor 7, factor viia, vii} | 3 | Enzyme | Extrinsic | Yes
+%site f11 | Factor XI {factor 11, factor xia, xi} | 3 | Enzyme | Intrinsic | No
+%site tfpi | Tissue factor pathway inhibitor {tfpi} | 3 | Inhibitor | Natural brake | No
+%site f9 | Factor IX {factor 9, factor ixa, christmas factor, ix} | 4 | Enzyme | Intrinsic | Yes
+%site f8 | Factor VIII {factor 8, factor viiia, antihemophilic factor, viii} | 4 | Cofactor | Intrinsic | No
+%site f10 | Factor X {factor 10, factor xa, stuart-prower factor} | 5 | Enzyme | Common | Yes
+%site f5 | Factor V {factor 5, factor va, proaccelerin} | 5 | Cofactor | Common | No
+%site pc | Protein C {activated protein c, apc} | 5 | Enzyme | Natural brake | Yes
+%site ps | Protein S | 5 | Cofactor | Natural brake | Yes
+%site f2 | Thrombin {prothrombin, factor ii, factor iia, factor 2} | 6 | Enzyme | Common | Yes
+%site at3 | Antithrombin {antithrombin iii, at iii} | 6 | Inhibitor | Natural brake | No
+%site tm | Thrombomodulin | 6 | Cofactor | Natural brake | No
+%site f1 | Fibrinogen {factor i, factor 1} | 7 | Raw material or remnant | Common | No
+%site f13 | Factor XIII {factor 13, factor xiiia, fibrin stabilizing factor, xiii} | 8 | Enzyme | Common | No
+%site tpa | Tissue plasminogen activator {tpa, t-pa} | 9 | Enzyme | Clot breakdown | No
+%site pai | Plasminogen activator inhibitor-1 {pai-1, pai} | 9 | Inhibitor | Clot breakdown | No
+%site plg | Plasmin {plasminogen} | 10 | Enzyme | Clot breakdown | No
+%site a2ap | Alpha-2 antiplasmin {alpha 2-antiplasmin, antiplasmin, plasmin inhibitor} | 10 | Inhibitor | Clot breakdown | No
+%site ddimer | D-dimer {d dimer, ddimer} | 11 | Raw material or remnant | Clot breakdown | No
+
+@l_coag_warfarin | pharm biochem | heme.drugs | H | vkor
+A 70-year-old man takes a pill to prevent stroke from atrial fibrillation.
+He was started on heparin with it, because the pill takes days to work.
+Metronidazole for an infection pushes his INR to 7.
+Some people need less drug because of a variant in the gene for its target.
+The blocked enzyme turns an oxidized helper molecule back into its working form.
+> Warfarin stops the recycling of vitamin K, so factors II, VII, IX and X and proteins C and S come out unfinished.
+~ W:Warfarin W:Vitamin_K_epoxide_reductase W:Metronidazole N:C945 W:Coagulation
+
+@l_coag_vkdb | nutr biochem | ob.newborn | H | ggcx
+A 3-week-old girl born at home has a seizure from bleeding in the brain.
+She is fed only breast milk and got no injection at birth.
+Her liver works well but releases clotting factors that cannot hold calcium.
+Factors II, VII, IX and X are all weak, and one vitamin shot would fix them.
+The enzyme that adds CO2 to these factors sits idle for lack of its helper.
+> Vitamin K is the helper of gamma-glutamyl carboxylase. Without Gla residues, factors cannot bind calcium and phospholipid.
+~ W:Vitamin_K_deficiency_bleeding W:Gamma-glutamyl_carboxylase W:Coagulation O:nutrition/10-1-the-impact-of-nutrition-on-hematologic-wellness-across-the-lifespan
+
+@l_coag_dic | path physio | heme.clot | H | tf
+A 30-year-old woman with septic shock oozes from every needle site.
+Platelets and fibrinogen are low; PT and aPTT are both long.
+Endotoxin, interleukin-1 and tumor necrosis factor set this off.
+The starting protein sits on cell membranes, normally out of contact with the blood.
+It is plentiful in placenta, brain and lung, and it pairs with factor VII.
+> DIC begins when tissue factor meets blood. Clots use up platelets and factors, so the patient clots and bleeds together.
+~ W:Disseminated_intravascular_coagulation W:Coagulation
+
+@l_coag_f12 | path physio | heme.clot | H | f12
+A healthy 35-year-old man has a routine blood test before hernia repair.
+His aPTT is very long, but his PT is normal.
+He had teeth pulled and a broken leg fixed without extra bleeding.
+His parents, brothers and sisters never bled either.
+The missing protein should switch on in the test tube and then activate factor XI.
+> Lack of factor XII gives a very long aPTT but no bleeding, so it matters in the test tube more than in the patient.
+~ W:Factor_XII M:D005175 H:OMIM:234000 W:Partial_thromboplastin_time W:Coagulation
+
+@l_coag_f7 | path physio | heme.clot | H | f7
+An 8-year-old girl has nosebleeds and bled for days after a tooth was pulled.
+Her parents are cousins; a brother has the same problem.
+Her PT is long, but her aPTT is normal.
+Platelets, liver tests and vitamin K are normal.
+The weak protein should join tissue factor to activate factor X.
+> A long PT with a normal aPTT points to factor VII. Its short half-life also makes PT the first test to rise in liver disease.
+~ H:OMIM:227500 M:D005167 W:Prothrombin_time W:Coagulation W:Vitamin_K_deficiency
+
+@l_coag_f11 | path gen | heme.clot | L | f11
+A 28-year-old woman bleeds heavily after having her tonsils out.
+She has never bled without an injury, and her joints are fine.
+Her aPTT is long, and her PT is normal.
+Both of her parents are of Ashkenazi Jewish descent, and a sister is affected too.
+The protein she lacks normally activates factor IX.
+> Hemophilia C is autosomal, not X-linked. Bleeding follows surgery or injury and seldom enters joints.
+~ W:Factor_XI D:2229 H:OMIM:612416 W:Coagulation
+
+@l_coag_hemb | path gen | heme.clot | H | f9
+A 3-year-old boy has a swollen, painful knee after a small fall.
+His mother's brother had the same trouble.
+His aPTT is long, and it corrects when mixed with normal plasma.
+Factor VIII activity is normal.
+He lacks a vitamin K-dependent enzyme that factor VIII helps to activate factor X.
+> Hemophilia B looks just like hemophilia A. Only the factor assay tells them apart.
+~ W:Haemophilia_B W:Factor_IX H:OMIM:306900 W:Partial_thromboplastin_time M:D002836
+
+@l_coag_hema | path pharm | heme.clot | H | f8
+A 9-year-old boy has had many bleeds into his ankles and knees.
+A maternal uncle died of bleeding after minor surgery.
+His aPTT is long; PT and platelet count are normal.
+He now takes emicizumab, an antibody with two different arms.
+It holds factor IXa next to factor X, doing the work of the protein he lacks.
+> Factor VIII is a cofactor: it brings IXa to X. Emicizumab copies that job in hemophilia A.
+~ N:C159541 W:Haemophilia_A H:OMIM:306700 W:Factor_VIII
+
+@l_coag_vwd | path physio | heme.clot | H | f8
+A 22-year-old woman has heavy periods and bleeding gums; so does her father.
+Her platelet count is normal, but her platelets stick poorly to damaged vessels.
+Her aPTT is slightly long and corrects when mixed with normal plasma.
+The large protein she lacks also carries a clotting protein in the blood.
+Without its carrier, that passenger lasts 1 to 2 hours instead of 8 to 12. Name the passenger.
+> Von Willebrand factor protects factor VIII. In von Willebrand disease factor VIII can fall and lengthen the aPTT.
+~ W:Von_Willebrand_factor W:Von_Willebrand_disease W:Partial_thromboplastin_time H:ORPHA:903
+
+@l_coag_doac | pharm | heme.drugs | H | f10
+A 74-year-old woman takes a pill for atrial fibrillation and needs no routine lab checks.
+Today she vomits blood.
+Vitamin K and protamine would not help her.
+Idarucizumab would not help her either, because it catches only dabigatran.
+Her drug, apixaban, blocks the enzyme that cuts prothrombin.
+> Apixaban and rivaroxaban block factor Xa directly. Fondaparinux and heparin need antithrombin to do it.
+~ W:Apixaban W:Dabigatran W:Factor_X W:Thrombin W:Heparin M:D000077425
+
+@l_coag_amyloid | path | heme.clot | L | f10
+A 61-year-old man has a large tongue, heavy protein loss in the urine and easy bruising.
+Purple patches appear around his eyes.
+A fat biopsy stained with Congo red glows apple green in polarized light.
+His PT and aPTT are both long, but his liver is making enough clotting factors.
+Deposits in his vessels trap one protein: the enzyme where both pathways meet.
+> AL amyloid can soak up factor X. One missing factor of the common pathway makes both PT and aPTT long.
+~ W:Factor_X W:Amyloidosis H:ORPHA:85443 W:Coagulation W:Amyloid_purpura
+
+@l_coag_leiden | gen path | heme.clot | H | f5
+A 27-year-old woman gets a deep vein clot two months after starting birth control pills.
+Her mother and an aunt also had leg clots.
+Protein C, protein S and antithrombin levels are normal.
+Adding activated protein C to her plasma does not slow clotting as it should.
+One amino acid change removed the spot where this cofactor should be cut.
+> Factor V Leiden resists being cut by activated protein C. It is the most common inherited clotting tendency in people of European descent.
+~ W:Factor_V_Leiden M:D020016 W:Activated_protein_C_resistance
+
+@l_coag_dabigatran | pharm | heme.drugs | H | f2
+A 68-year-old man with atrial fibrillation takes a capsule that often upsets his stomach.
+He is hit by a car and needs surgery at once.
+Idarucizumab is given to reverse his drug.
+Argatroban, given into a vein after heparin drops the platelets, has the same target.
+The blocked enzyme turns fibrinogen into fibrin.
+> Dabigatran (by mouth) and argatroban (into a vein) block thrombin directly and do not need antithrombin.
+~ W:Dabigatran N:C73224 W:Argatroban W:Thrombin N:C128646
+
+@l_coag_nephrotic | path pharm | renal.glom | H | at3
+A 40-year-old man with nephrotic syndrome has sudden flank pain and blood in his urine.
+CT shows a clot in his left renal vein.
+A liver protein is leaking into his urine along with albumin.
+Heparin barely changes his aPTT, because the drug has too little partner to work with.
+The lost protein normally shuts down thrombin and factor Xa.
+> Heparin has no effect alone: it speeds up antithrombin. Losing antithrombin in urine explains clots in nephrotic syndrome.
+~ W:Nephrotic_syndrome W:Renal_vein_thrombosis W:Antithrombin W:Heparin
+
+@l_coag_necrosis | pharm path | heme.drugs | H | pc
+A 45-year-old woman starts warfarin for a leg clot without any heparin.
+On day 4 her breast is painful, and the skin turns black.
+Biopsy shows clots filling the small vessels of the skin.
+She was born with half the normal amount of a vitamin K-dependent enzyme.
+Once switched on, this enzyme destroys factors Va and VIIIa.
+> Warfarin lowers protein C faster than most clotting factors. Early on, this can tip the balance toward clotting.
+~ W:Warfarin W:Protein_C M:D020151 W:Purpura_fulminans
+
+@l_coag_ps | path biochem | heme.clot | L | ps
+A 33-year-old man has his second pulmonary embolism.
+Factor V is normal, and so is antithrombin.
+His disorder is autosomal dominant and looks just like a lack of protein C.
+Warfarin lowers the level of the missing protein even more.
+The protein cuts nothing itself; it helps activated protein C do its job.
+> Protein C is the enzyme and protein S its cofactor. Both need vitamin K, and lack of either causes venous clots.
+~ M:D018455 W:Coagulation W:Warfarin
+
+@l_coag_afib | path gen | heme.clot | L | f1
+A newborn bleeds from the umbilical stump, and pressure hardly slows it.
+His parents are healthy cousins.
+PT, aPTT and thrombin time are all far too long.
+Even when pure thrombin is added, his plasma does not clot.
+Cryoprecipitate, which is rich in the protein he lacks, stops the bleeding.
+> Thrombin time tests only the last step, fibrinogen to fibrin. Cryoprecipitate replaces fibrinogen.
+~ W:Congenital_afibrinogenemia N:C180873 W:Cryoprecipitate W:Thrombin_time H:OMIM:202400
+
+@l_coag_f13 | biochem path | heme.clot | L | f13
+A 2-week-old boy has prolonged bleeding from the umbilical cord stump.
+After a heel stick, bleeding is delayed and a large bruise forms.
+His fibrinogen level and platelet count are normal.
+In the lab his plasma forms a clot, but the clot dissolves in urea.
+He lacks the enzyme that crosslinks fibrin.
+> Thrombin activates factor XIII, a transglutaminase that crosslinks fibrin. Without it a clot still forms but is weak.
+~ W:Factor_XIII H:ORPHA:331 D:2211 M:D005177
+
+@l_coag_alteplase | pharm | neuro.stroke | H | tpa
+A 66-year-old woman loses speech and right arm strength one hour before arrival.
+A head CT shows no bleeding.
+She gets a drug that breaks up a clot already there.
+Aminocaproic acid would be the antidote if she bled.
+The drug copies an enzyme from vessel lining cells that makes plasmin.
+> Alteplase dissolves a clot that exists; heparin and warfarin only stop new clot. Bleeding in the head rules it out.
+~ W:Alteplase W:Tissue_plasminogen_activator W:Aminocaproic_acid
+
+@l_coag_pai | path physio | heme.clot | L | pai
+A 52-year-old man with obesity and metabolic syndrome has a heart attack.
+His clotting factors and natural anticoagulants are at normal levels.
+His clots last too long once they form.
+A serpin in his blood is far above normal.
+It blocks tPA and urokinase, so little plasmin is made.
+> PAI-1 is the main brake on tPA. High levels in obesity and metabolic syndrome favor thrombosis.
+~ W:Plasminogen_activator_inhibitor-1 W:Metabolic_syndrome
+
+@l_coag_txa | pharm | female.drugs | H | plg
+A 34-year-old woman with heavy periods wants a treatment without hormones.
+She takes a pill only on the days she bleeds.
+The drug does not speed up clotting; it keeps clots from dissolving.
+It looks like lysine and is a stronger cousin of aminocaproic acid.
+It fills the lysine-binding spots on a liver-made enzyme that is still inactive.
+> Tranexamic acid fills the lysine sites of plasminogen, so plasminogen cannot be turned into plasmin on the clot.
+~ W:Tranexamic_acid W:Plasmin W:Aminocaproic_acid W:Heavy_menstrual_bleeding
+
+@l_coag_a2ap | path physio | gi.liver | L | a2ap
+A 57-year-old man with cirrhosis oozes for days after a tooth is pulled.
+Even after he gets clotting factors, his clots melt away too soon.
+A lab clot from his plasma breaks up much faster than normal.
+tPA and its own inhibitor are at normal levels.
+His liver makes too little of the serpin that shuts down the enzyme cutting fibrin.
+> A sick liver makes fewer clotting factors and also less alpha-2 antiplasmin, so clots form poorly and dissolve early.
+~ W:Alpha_2-antiplasmin H:ORPHA:79 W:Coagulation W:Plasminogen_activator_inhibitor-1 W:Euglobulin_lysis_time
+
+@l_coag_ddimer | path stats | pulm.vascular | H | ddimer
+A 29-year-old woman has mild chest pain, and a lung clot seems unlikely.
+One blood test comes back negative, and the CT scan is cancelled.
+Had it been positive, it would have proved little.
+In DIC the same value is very high.
+What the test measures exists only after factor XIII and then plasmin have done their work.
+> D-dimer shows that cross-linked fibrin has been broken down. It is good for ruling a clot out, not for proving one.
+~ W:D-dimer W:Disseminated_intravascular_coagulation

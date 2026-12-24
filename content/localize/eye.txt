@@ -1,0 +1,225 @@
+%map eye | The eye from front to back | Layer | Coat | Main job | Develops from
+%levels Surface membrane | Cornea | Anterior chamber and its angle | Iris | Ciliary body | Lens and its ligaments | Vitreous | Inner retina | Photoreceptor layer | Pigment epithelium and Bruch membrane | Choroid | Sclera | Optic nerve and its head
+%site conj | Conjunctiva {tarsal conjunctiva, palpebral conjunctiva} | 1 | Outer coat | Support or supply | Surface ectoderm
+%site kepi | Corneal epithelium {cornea epithelium, surface of the cornea} | 2 | Outer coat | Passes or bends light | Surface ectoderm
+%site kstroma | Corneal stroma {cornea stroma, stroma of the cornea} | 2 | Outer coat | Passes or bends light | Mesenchyme
+%site descemet | Descemet membrane {descemet's membrane, posterior limiting membrane} | 2 | Outer coat | Support or supply | Mesenchyme
+%site kendo | Corneal endothelium {cornea endothelium} | 2 | Outer coat | Makes or moves fluid | Mesenchyme
+%site ac | Anterior chamber {anterior chamber of the eye} | 3 | Inside the globe | Passes or bends light | Mesenchyme
+%site tm | Trabecular meshwork {drainage angle, iridocorneal angle, anterior chamber angle} | 3 | Outer coat | Makes or moves fluid | Mesenchyme
+%site istroma | Iris stroma {iris surface, front of the iris} | 4 | Middle coat | Support or supply | Mesenchyme
+%site sphincter | Pupillary sphincter {iris sphincter, sphincter pupillae, iris sphincter muscle, pupillary constrictor} | 4 | Middle coat | Muscle | Neuroectoderm
+%site dilator | Pupillary dilator {iris dilator, dilator pupillae, iris dilator muscle, radial muscle of the iris} | 4 | Middle coat | Muscle | Neuroectoderm
+%site cepi | Ciliary epithelium {ciliary processes, ciliary body epithelium} | 5 | Middle coat | Makes or moves fluid | Neuroectoderm
+%site cmuscle | Ciliary muscle | 5 | Middle coat | Muscle | Mesenchyme
+%site lens | Lens {crystalline lens} | 6 | Inside the globe | Passes or bends light | Surface ectoderm
+%site zonule | Zonular fibers {zonules, zonule of zinn, suspensory ligament of the lens, ciliary zonule, suspensory ligaments} | 6 | Inside the globe | Support or supply | Neuroectoderm
+%site vit | Vitreous body {vitreous, vitreous humor, vitreous chamber} | 7 | Inside the globe | Passes or bends light | Mesenchyme
+%site inner | Inner retina {inner retinal layers, ganglion cell layer, nerve fiber layer, retinal ganglion cells} | 8 | Inner coat | Senses or relays light | Neuroectoderm
+%site rods | Rods {rod photoreceptors, rod cells} | 9 | Inner coat | Senses or relays light | Neuroectoderm
+%site fovea | Macula {fovea, fovea centralis, macula lutea, foveal cones} | 9 | Inner coat | Senses or relays light | Neuroectoderm
+%site rpe | Retinal pigment epithelium {rpe, pigment epithelium, pigmented layer of the retina} | 10 | Inner coat | Support or supply | Neuroectoderm
+%site bruch | Bruch membrane {bruch's membrane, basal lamina of the choroid} | 10 | Middle coat | Support or supply | Mesenchyme
+%site choroid | Choroid {posterior uvea} | 11 | Middle coat | Support or supply | Mesenchyme
+%site sclera | Sclera {white of the eye} | 12 | Outer coat | Support or supply | Mesenchyme
+%site disc | Optic disc {optic nerve head, optic papilla} | 13 | Inner coat | Senses or relays light | Neuroectoderm
+%site nerve | Optic nerve {cranial nerve ii, cn ii, retrobulbar optic nerve} | 13 | Behind the globe | Senses or relays light | Neuroectoderm
+
+@l_eye_trachoma | micro path | multi.bacteria | H | conj
+Eye irritation passes among preschool children in a crowded village with little clean water.
+Flies and shared cloths help it spread.
+White lumps, which are lymphoid follicles, dot the inside of the upper lids.
+Years of scarring there can turn the lashes inward, so that they scratch the cornea.
+Chlamydia trachomatis grows in cells of this thin, vessel-rich mucous membrane.
+> Trachoma starts as follicles under the upper lid. Scarring turns the lashes in, and the scratched cornea clouds.
+~ W:Trachoma M:D014141 W:Conjunctiva
+
+@l_eye_hsv | micro path | neuro.eye | H | kepi
+A 31-year-old man has a red, watery right eye and feels grit in it.
+He had a similar attack on the same side two years ago.
+Touching the front of the eye with cotton makes him blink less than on the left.
+Fluorescein lights up a branching ulcer, like a twig, in the outermost cell layer.
+> Herpes simplex keratitis gives a dendritic ulcer in the corneal epithelium and dulls corneal sensation as it recurs.
+~ W:Herpes_simplex_keratitis M:D016849 W:Cornea
+
+@l_eye_syphilis | micro path | multi.bacteria | H | kstroma
+A 10-year-old girl has two painful red eyes that water in bright light.
+Her upper front teeth are notched, and she is losing her hearing.
+Her mother had an infection in pregnancy that was never treated.
+Vessels have grown into the thick, normally clear collagen layer, leaving it pink and hazy.
+> Interstitial keratitis, notched teeth and eighth nerve deafness form the Hutchinson triad of late congenital syphilis.
+~ W:Hutchinson's_triad W:Interstitial_keratitis W:Congenital_syphilis W:Cornea
+
+@l_eye_wilson | gen path | gi.liver | H | descemet
+A 19-year-old college student has a new tremor and slurred speech.
+His liver enzymes are high, and his older sister has cirrhosis.
+Golden-brown rings circle the edge of both corneas on slit lamp.
+Copper has settled deep in the cornea, in the basement membrane of its innermost cells.
+> Kayser-Fleischer rings are copper in Descemet membrane, seen in Wilson disease and at times in long-standing cholestasis.
+~ W:Kayser–Fleischer_ring W:Wilson's_disease W:Cornea
+
+@l_eye_fuchs | path physio | neuro.eye | L | kendo
+A 63-year-old woman sees through a haze when she wakes up.
+By noon her vision clears, though it takes longer each year.
+Both eyes are affected, without redness or pain.
+Droplike bumps called guttae stud the basement membrane under a thinning sheet of pump cells.
+With fewer pumps, water from the aqueous humor soaks into the stroma.
+> Fuchs dystrophy: endothelial pump cells fail, so the cornea swells. It is worst on waking because closed lids stop evaporation.
+~ W:Fuchs'_dystrophy M:D005642 W:Cornea
+
+@l_eye_behcet | path immuno | multi.immune | H | ac
+A 29-year-old man has painful sores in his mouth and on his scrotum again.
+This time his right eye is red, painful and blurred.
+Slit lamp exam shows white cells floating in front of the iris.
+When he sits up, they settle into a flat white layer at the bottom, behind the cornea.
+> A hypopyon is a layer of white cells in the anterior chamber. In Behçet disease it comes from anterior uveitis.
+~ W:Hypopyon W:Behçet's_disease W:Uveitis N:C50593
+
+@l_eye_poag | path physio | neuro.eye | H | tm
+A 67-year-old man feels fine, but his eye pressure is high on a routine check.
+His father lost his sight late in life.
+He makes aqueous humor at a normal rate, and the iris is well out of the way.
+Fluid leaves too slowly through a spongy filter at the base of the cornea.
+> In open-angle glaucoma the angle looks open, but aqueous humor drains too slowly through the trabecular meshwork.
+~ W:Glaucoma W:Trabecular_meshwork M:D005902
+
+@l_eye_lisch | gen path | endo.family | H | istroma
+A 12-year-old boy has freckles in both armpits and soft bumps on his skin.
+His mother has several flat, light brown patches.
+His vision is normal, but slit lamp exam shows small yellow-brown domes in both eyes.
+The domes are clumps of melanocytes on the colored part of the eye.
+> Lisch nodules are pigmented hamartomas of the iris. They do not harm vision but help to diagnose neurofibromatosis type 1.
+~ W:Lisch_nodule W:Neurofibromatosis_type_I N:C128454 W:Iris_(anatomy)
+
+@l_eye_adie | physio pharm | neuro.eye | H | sphincter
+A 32-year-old woman notices that one pupil is larger than the other.
+It barely moves in bright light but shrinks slowly when she reads.
+Her ankle jerks are absent.
+Very dilute pilocarpine shrinks this pupil but has no effect on the normal one.
+The target lost its input from the ciliary ganglion and became oversensitive to acetylcholine.
+> In Adie syndrome the denervated sphincter is supersensitive, so weak pilocarpine constricts the tonic pupil and leaves a normal one alone.
+~ W:Adie_syndrome W:Ciliary_ganglion W:Iris_(anatomy) N:C33586
+
+@l_eye_phenyl | pharm | neuro.drugs | H | dilator
+Before a retina exam, a student gets a drop of phenylephrine.
+The pupil soon widens.
+Unlike with a muscarinic blocker, she can still focus on her phone.
+The drug stimulates alpha-1 receptors on smooth muscle fibers laid out like spokes.
+> Phenylephrine contracts the radial dilator through alpha-1 receptors. Muscarinic blockers widen the pupil by paralyzing its opponent.
+~ W:Phenylephrine W:Iris_(anatomy) W:Tropicamide W:Mydriasis W:Cycloplegia
+
+@l_eye_timolol | pharm physio | neuro.drugs | H | cepi
+A 58-year-old man with glaucoma starts two kinds of eye drops.
+One blocks beta receptors, and the other blocks carbonic anhydrase.
+Neither changes his pupils or opens the drainage route.
+Both slow the making of aqueous humor behind the iris.
+> Timolol and dorzolamide lower eye pressure by cutting the aqueous humor that the ciliary epithelium secretes.
+~ W:Timolol W:Dorzolamide W:Ciliary_body N:C203504
+
+@l_eye_cyclo | pharm physio | neuro.drugs | H | cmuscle
+A 6-year-old boy squints, and he needs an exact glasses prescription.
+He gets cyclopentolate drops, a muscarinic blocker.
+Distant signs look the same as before, but his picture book is a blur for hours.
+A ring of smooth muscle that normally slackens the zonular fibers has stopped contracting.
+> Paralysis of the ciliary muscle (cycloplegia) keeps the zonules tight and the lens flat, so near focus is lost.
+~ W:Cycloplegia W:Ciliary_muscle W:Ciliary_body W:Presbyopia
+
+@l_eye_galactose | biochem gen | multi.biochem | H | lens
+A 4-month-old boy does not track faces and has no social smile.
+He feeds and grows well, and his liver tests are normal.
+A reducing sugar other than glucose is found in his urine.
+He lacks galactokinase, so aldose reductase turns the spare sugar into galactitol.
+Galactitol traps water in clear fibers behind the pupil, and they turn cloudy.
+> In galactokinase deficiency, galactitol draws water into the lens. Cataracts in infancy may be the main or only sign.
+~ W:Galactosemic_cataract W:Galactokinase_deficiency M:D004376 W:Cataract
+
+
+@l_eye_marfan | gen path | multi.genetic | H | zonule
+A 16-year-old girl is tall and thin, with very long fingers.
+A murmur leads to a scan that shows a wide aortic root.
+Her sight has become blurred, and slit lamp exam shows both lenses shifted up and out.
+Her FBN1 mutation weakens the fine strands that tie the lens to the ciliary body.
+> Fibrillin-1 is a main part of the zonules. In Marfan syndrome they stretch, and the lens usually moves up and out.
+~ W:Marfan_syndrome W:Zonule_of_Zinn W:Ectopia_lentis
+
+@l_eye_vithem | path | endo.sugar | H | vit
+A 54-year-old man with long-standing diabetes sees cobwebs drifting in one eye.
+By evening dark streaks and a reddish tint cover his view.
+He has no pain, and the front of the eye is clear.
+Fragile new vessels on the retina have torn and bled into the clear gel in front of it.
+> In proliferative diabetic retinopathy, weak new vessels break and bleed into the vitreous, causing floaters and painless vision loss.
+~ W:Vitreous_hemorrhage W:Diabetic_retinopathy W:Vitreous_body
+
+@l_eye_crao | path anat | neuro.eye | H | inner
+A 72-year-old man loses sight in one eye within seconds, without pain.
+He has a bruit over the carotid artery on that side.
+The back of the eye looks pale and swollen, apart from a cherry-red spot.
+The blocked artery feeds the ganglion cells, while the rods and cones live off the choroid.
+> The central retinal artery feeds the inner retina. The thin fovea still shows the red choroid beneath, hence the cherry-red spot.
+~ W:Central_retinal_artery_occlusion W:Cherry-red_spot W:Choroid W:Retina
+
+@l_eye_rp | gen path | neuro.eye | H | rods
+A 17-year-old boy has trouble finding his seat in a dark cinema.
+Over the years his side vision has narrowed to a tunnel.
+An uncle went through the same thing.
+The fundus shows dark, spidery pigment clumps, thin vessels and a waxy pale disc.
+The first cells to die are those that work in dim light.
+> Retinitis pigmentosa kills rods first, so night vision and side vision go early. Cones fail later.
+~ W:Retinitis_pigmentosa M:D012174 W:Rod_cell
+
+@l_eye_hcq | pharm path | msk.drugs | H | fovea
+A 46-year-old woman with lupus has taken the same drug daily for 12 years.
+She now has trouble with small print, while her side vision is normal.
+The drug is an antimalarial that also calms her joints and rash.
+The fundus shows a bull's-eye pattern around the point of sharpest sight.
+> Long-term hydroxychloroquine can cause a retinopathy with a bull's-eye macula, so patients on it get regular eye exams.
+~ W:Hydroxychloroquine W:Macula W:Fovea_centralis
+
+@l_eye_rd | path anat | neuro.eye | H | rpe
+A 59-year-old man with strong nearsightedness sees flashes and a burst of floaters.
+Hours later a dark curtain slides over part of his view, without pain.
+Fluid has passed through a tear and lifted the light-sensing sheet away.
+Its rods and cones have come off the cell layer that feeds them and digests their shed tips.
+> In retinal detachment the sensory retina lifts off the retinal pigment epithelium, which nourishes photoreceptors and clears their debris.
+~ W:Retinal_detachment W:Retinal_pigment_epithelium M:D055213
+
+@l_eye_pxe | gen path | skin.normal | L | bruch
+A 30-year-old woman has loose skin with small yellow bumps on her neck and armpits.
+She has an ABCC6 mutation that lets minerals build up in elastic fibers.
+Breaks spread out from the disc like cracks in dry mud.
+The cracked sheet has an elastic core and lies between the pigment cells and the choroid.
+> Angioid streaks are cracks in a mineralized Bruch membrane. Vessels can grow through them and bleed, as in pseudoxanthoma elasticum.
+~ W:Pseudoxanthoma_elasticum W:Bruch's_membrane H:OMIM:264800
+
+@l_eye_melanoma | path | multi.cancer | H | choroid
+A 61-year-old man has flashes of light and a blurred patch in one eye.
+A brown, dome-shaped mass bulges forward under the retina.
+The tumor has a GNAQ mutation, and BRAF is normal.
+Its melanocytes sat among the vessels that feed the outer retina.
+Two years after treatment, scans show spread to the liver.
+> Uveal melanoma arises from melanocytes in the choroid, ciliary body or iris. It spreads through blood, above all to the liver.
+~ W:Uveal_melanoma W:Choroid W:Retina
+
+@l_eye_oi | gen path | msk.birth | H | sclera
+A 3-year-old girl has her fourth fracture after a minor fall.
+Her father breaks bones easily and lost his hearing early.
+Her teeth look worn and gray.
+Type I collagen is in short supply, so the eye's tough outer coat is thin and looks blue.
+> Too little normal type I collagen thins the sclera in osteogenesis imperfecta, and the darker layer beneath gives it a blue color.
+~ W:Osteogenesis_imperfecta W:Sclera M:D010013
+
+@l_eye_cupping | path anat | neuro.eye | H | disc
+A 70-year-old woman bumps into tables but still reads the newspaper.
+Her side vision has shrunk in both eyes over years, without pain.
+Both of her retinas and lenses look healthy.
+The pale central pit is wide and deep where ganglion cell axons leave the eye.
+> In glaucoma, axons die at the nerve head and the cup grows relative to the disc. Side vision fails before central vision.
+~ W:Glaucoma W:Optic_disc M:D005901
+
+@l_eye_glioma | path gen | neuro.tumor | H | nerve
+A 5-year-old girl has bulging of the left eye and squints.
+She has eight flat, light brown spots (café au lait) on her skin.
+Visual loss on that side is severe, but the right eye sees normally.
+MRI shows a tumor of glial cells between the globe and the chiasm.
+> Optic nerve glioma is a childhood tumor linked to neurofibromatosis type 1. It causes vision loss and proptosis.
+~ M:D020339 N:C4537 W:Neurofibromatosis_type_I N:C4801 H:ORPHA:2086

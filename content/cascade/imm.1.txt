@@ -1,0 +1,201 @@
+@c1_lymph | anat | imm.normal | H | Lymph from an infected foot returns to the blood
+Afferent lymphatic vessel
+Subcapsular sinus of a lymph node
+Cortical sinus
+Medullary sinus
+Efferent lymphatic vessel
+Cisterna chyli
+Thoracic duct
+Left subclavian vein
+> The right lymphatic duct drains only the right arm and the right side of the head and chest. Everything else goes by the thoracic duct.
+~ W:Lymph_node O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+
+@c1_altcomp | immuno | imm.normal | H | Alternative complement pathway on a microbe
+C3b sticks to the microbe's surface
+Factor B binds to the C3b
+Factor D cuts factor B, which leaves C3bBb
+C3bBb splits many more molecules of C3
+Added C3b turns the enzyme into a C5 convertase
+C5 is split into C5a and C5b
+C5b gathers C6, C7, C8 and C9 into a pore
+> No antibody is needed here. Properdin steadies C3bBb; decay-accelerating factor takes it apart on our own cells.
+~ W:Complement_system M:D003170 W:C3-convertase W:Decay-accelerating_factor
+
+@c1_mhc1 | immuno | imm.normal | H | A cell reveals the virus inside it
+A viral protein in the cytosol is tagged with ubiquitin
+The proteasome chops the protein into peptides
+TAP carries the peptides into the endoplasmic reticulum
+A peptide settles in the groove of MHC class I
+The loaded MHC passes through the Golgi apparatus
+The peptide is displayed on the cell surface
+A CD8+ T cell recognizes the peptide
+> Class I needs beta-2 microglobulin and is loaded in the endoplasmic reticulum with proteins made inside the cell.
+~ W:Antigen_processing W:Peptide_loading_complex W:Antigen_presentation
+
+@c1_ctlkill | immuno | imm.normal | H | A cytotoxic T cell kills an infected cell
+The T-cell receptor recognizes viral peptide on MHC class I
+Granules empty into the synapse between the two cells
+Perforin opens the way into the target cell
+Granzymes reach the target's cytosol
+Caspases are switched on
+The target cell breaks up into apoptotic bodies
+Macrophages swallow the pieces
+> Natural killer cells use the same granules, but they do not need to recognize a peptide on MHC.
+~ W:Cytotoxic_T_cell W:Granzyme W:Apoptosis W:Natural_killer_cell
+
+@c1_tcrsignal | immuno biochem | imm.normal | H | From T-cell receptor to interleukin-2
+The T-cell receptor binds peptide on MHC
+Lck phosphorylates the ITAMs of CD3
+ZAP-70 docks and phosphorylates LAT
+Phospholipase C-gamma makes IP3
+Calcium rises in the cytosol
+Calcineurin removes phosphate from NFAT
+NFAT moves into the nucleus
+The interleukin-2 gene is transcribed
+> Cyclosporine and tacrolimus both block calcineurin, so NFAT keeps its phosphate and interleukin-2 is not made.
+~ W:Linker_for_activation_of_T_cells W:T_cell W:T-cell_receptor W:PLCG1 W:Ciclosporin W:Tacrolimus
+
+@c1_siga | immuno | imm.normal | H | IgA travels from the gut wall to the lumen
+A plasma cell in the lamina propria releases dimeric IgA
+IgA binds the polymeric Ig receptor on the basolateral side
+The epithelial cell takes in receptor and IgA together
+Vesicles carry them across to the apical side
+An enzyme cuts the receptor from its membrane tail
+IgA enters the lumen with secretory component attached
+IgA coats a microbe and keeps it off the mucosa
+> Secretory component is a leftover piece of the epithelial receptor. The receptor grips the J chain, which only polymeric antibodies carry.
+~ W:Polymeric_immunoglobulin_receptor M:D019056 W:J_chain W:Gut-associated_lymphoid_tissue W:Microbial_symbiosis_and_immunity
+
+@c1_vdj | immuno gen | imm.normal | H | A lymphocyte cuts and rejoins its receptor gene
+RAG proteins bind the recombination signal sequences
+RAG proteins nick the DNA beside a gene segment
+The coding ends close up into hairpins
+Artemis opens the hairpins
+TdT adds random nucleotides to the open ends
+The strands pair up and unpaired nucleotides are trimmed
+DNA ligase seals the coding joint
+> Loss of RAG or Artemis causes severe combined immunodeficiency. Artemis also repairs breaks from radiation, so its loss adds radiosensitivity.
+~ W:Artemis_complex W:Recombination-activating_gene W:Terminal_deoxynucleotidyl_transferase W:V(D)J_recombination D:0090013
+
+@c1_phago | immuno | imm.normal | H | A phagocyte eats a coated bacterium
+IgG coats the bacterium
+Fc receptors on the phagocyte grip the coat
+Pseudopods wrap around the bacterium
+A phagosome pinches off inside the cell
+Lysosomes fuse with the phagosome
+Enzymes digest the bacterium
+Undigested debris is expelled from the cell
+> IgG and C3b are the two great opsonins. In Chediak-Higashi syndrome the fusion of phagosome with lysosome fails.
+~ O:microbiology/17-4-pathogen-recognition-and-phagocytosis W:Antibody_opsonization W:Opsonin W:Chédiak–Higashi_syndrome
+
+@c1_hae | immuno path | imm.deficiency | H | Hereditary angioedema makes a lip swell
+A SERPING1 mutation leaves too little working C1 inhibitor
+Active factor XII goes unchecked
+Prekallikrein is turned into kallikrein
+Kallikrein cuts high-molecular-weight kininogen
+Bradykinin builds up
+Small blood vessels leak fluid
+The lip swells without hives
+> C4 is low, histamine is not to blame, and ACE inhibitors are contraindicated because they slow the breakdown of bradykinin.
+~ W:Hereditary_angioedema W:C1-inhibitor W:Kinin–kallikrein_system W:Bradykinin W:Angioedema M:D019679
+
+@c1_ada | biochem immuno | imm.deficiency | H | A missing purine enzyme wipes out lymphocytes
+Both copies of the adenosine deaminase gene are faulty
+Deoxyadenosine piles up
+dATP builds up inside cells
+Ribonucleotide reductase is inhibited
+DNA synthesis stops
+Developing T and B cells cannot divide
+The infant has pneumonia and chronic diarrhea
+> This is an autosomal recessive form of severe combined immunodeficiency. Lymphocyte precursors suffer most because they divide so fast.
+~ W:Adenosine_deaminase_deficiency W:Deoxyadenosine_triphosphate
+
+@c1_hivcourse | immuno micro | imm.hiv | H | Untreated HIV, from the day of infection
+HIV uses CCR5 to enter CD4+ T cells of the mucosa
+Viral RNA becomes detectable in blood
+p24 antigen becomes detectable in blood
+Antibodies to HIV become detectable
+A long clinical latency brings few or no symptoms
+CD4 count drops below 200: Pneumocystis can strike
+CD4 count drops below 50: CMV retinitis can strike
+> In the window period antibody tests are still negative, but the person can already pass on the virus. RNA testing shortens the window most.
+~ W:Diagnosis_of_HIV/AIDS W:HIV/AIDS W:Pneumocystis_jirovecii W:Cytomegalovirus_retinitis
+
+@c1_iris | immuno path | imm.hiv | H | HIV treatment unmasks a hidden infection
+HIV depletes CD4+ T cells
+An opportunistic infection takes hold with few signs
+Antiretroviral drugs are started
+HIV replication is suppressed
+T-cell immunity recovers
+T cells react to antigen of the hidden microbe
+Fever and inflammation flare up
+> Immune reconstitution inflammatory syndrome looks like treatment failure, but it comes from an immune system that is getting better.
+~ W:Immune_reconstitution_inflammatory_syndrome M:D054019 W:HIV/AIDS W:Management_of_HIV/AIDS
+
+@c1_beesting | immuno | imm.react | H | Bee venom allergy, from a harmless sting to shock
+A dendritic cell shows venom peptide to a helper T cell
+Th2 cells release IL-4 and IL-13
+B cells switch from IgM to IgE
+IgE settles on Fc receptors of mast cells
+Venom from another sting cross-links the IgE
+Mast cells release histamine
+Blood vessels dilate and leak fluid
+Blood pressure falls
+> The sensitizing sting causes no allergic reaction. Epinephrine reverses the effects of the mediators; serum tryptase shows that mast cells fired.
+~ O:microbiology/19-1-hypersensitivities W:Anaphylaxis W:Histamine W:Tryptase
+
+@c1_serumsick | immuno path | imm.react | H | Horse antivenom causes serum sickness
+Horse protein enters the patient's blood
+B cells make antibodies against horse protein
+Immune complexes form in the blood
+Complexes lodge in vessel walls
+Complement is activated and used up
+Neutrophils injure the vessel walls
+Fever, rash and joint pain appear
+Macrophages clear the antigen and symptoms fade
+> Symptoms need about 5 to 10 days because antibody must be made. This is type III hypersensitivity, and serum C3 is low.
+~ W:Serum_sickness O:microbiology/19-1-hypersensitivities
+
+@c1_hybridoma | immuno | imm.drugs | H | Making a monoclonal antibody
+A mouse is injected with the antigen
+B cells are taken from the mouse's spleen
+The B cells are fused with myeloma cells
+HAT medium kills the unfused myeloma cells
+The survivors are diluted to one cell per well
+Each well is tested for antibody to the antigen
+The chosen clone is grown in bulk
+> Myeloma cells for this method lack HGPRT, so aminopterin kills them. The fused cells live on the HGPRT that they got from the B cell.
+~ W:Hybridoma_technology W:Monoclonal_antibody
+
+@c1_mrnavax | immuno pharm | imm.drugs | H | An mRNA vaccine raises antibodies to a viral spike
+A lipid nanoparticle binds to a cell's plasma membrane
+mRNA is released into the cytoplasm
+Ribosomes make spike protein
+A B cell takes up spike and shows pieces on MHC class II
+A helper T cell activates the B cell
+The B cell's offspring become plasma cells
+Antibodies to the spike enter the blood
+> The mRNA works in the cytoplasm. It does not have to enter the nucleus and does not integrate into the genome.
+~ N:C172736 W:RNA_therapeutics O:biology-2e/42-2-adaptive-immune-response W:Adaptive_immune_system
+
+@c1_cart | immuno pharm | imm.drugs | L | CAR T cells against a B-cell leukemia
+T cells are collected from the patient's blood
+IL-2 and anti-CD3 antibody stimulate the T cells
+A viral vector delivers the receptor gene
+The engineered cells are infused into the patient
+The new receptor binds CD19 on leukemia cells
+Activated T cells flood the body with cytokines
+Tocilizumab calms the fever by blocking IL-6 signals
+> CD19 sits on normal B cells too, so these are killed along with the leukemia.
+~ W:CAR_T_cell W:Tisagenlecleucel W:Axicabtagene_ciloleucel W:Tocilizumab
+
+@c1_prednisone | pharm immuno | imm.drugs | H | Prednisone lowers prostaglandins
+The liver converts prednisone to prednisolone
+The drug binds its receptor in the cytosol
+The drug and its receptor move into the nucleus
+The complex binds glucocorticoid response elements
+Annexin A1 (lipocortin) is made
+Phospholipase A2 is suppressed
+Production of prostaglandins and leukotrienes falls
+> Steroids act upstream at phospholipase A2, so they lower both. 5-Lipoxygenase makes leukotrienes; cyclooxygenase makes prostaglandins.
+~ W:Prednisone W:Prednisolone W:Glucocorticoid W:Annexin_A1 W:Annexin W:Arachidonate_5-lipoxygenase W:Epoxygenase

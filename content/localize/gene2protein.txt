@@ -1,0 +1,244 @@
+%map gene2protein | From gene to protein | Step | Kind | Where in the cell | Makes or handles
+%levels DNA copying | DNA repair and chromosome ends | Chromatin and gene marks | Transcription | RNA processing | Control of finished mRNA | Loading of tRNA | Translation: start | Translation: chain grows | Translation: stop | Entry into the ER | Changes to the new protein | Protein breakdown
+%site pol | DNA polymerase {dna polymerases, dna pol, viral dna polymerase} | 1 | Enzyme | Nucleus | DNA
+%site mmr | Mismatch repair {dna mismatch repair, mmr, mlh1, msh2} | 2 | Protein team | Nucleus | DNA
+%site ner | Nucleotide excision repair {ner, excision repair} | 2 | Protein team | Nucleus | DNA
+%site hr | Homologous recombination {homologous recombination repair, recombinational repair, brca1, brca2, double-strand break repair} | 2 | Protein team | Nucleus | DNA
+%site tert | Telomerase {tert, terc} | 2 | RNA with protein | Nucleus | DNA
+%site dnmt | DNA methyltransferase {dna methylation, dnmt, cpg methylation, promoter methylation, hypermethylation} | 3 | Enzyme | Nucleus | DNA
+%site hdac | Histone deacetylase {hdac, histone deacetylases, histone deacetylation} | 3 | Enzyme | Nucleus | Protein
+%site mecp | MeCP2 {mecp2, methyl-cpg-binding protein 2, methyl cpg binding protein 2} | 3 | Protein factor | Nucleus | DNA
+%site tata | Promoter {tata box, gene promoter, promoter region} | 4 | Stretch of DNA or RNA | Nucleus | DNA
+%site pol2 | RNA polymerase II {rna pol ii, rna polymerase 2, pol ii} | 4 | Enzyme | Nucleus | RNA
+%site cap | 5' cap {five prime cap, mrna cap, 7-methylguanosine cap, cap, 5 prime cap, 5' capping} | 5 | Stretch of DNA or RNA | Nucleus | RNA
+%site spl | Spliceosome {snrnp, snrnps, splicing, rna splicing, small nuclear ribonucleoproteins, pre-mrna splicing} | 5 | RNA with protein | Nucleus | RNA
+%site polya | Poly-A tail {polyadenylation, poly(a) tail, poly a tail, polya tail, 3' tail} | 5 | Stretch of DNA or RNA | Nucleus | RNA
+%site risc | RNA-induced silencing complex {risc, rna interference, rnai, argonaute, sirna pathway} | 6 | RNA with protein | Cytosol | RNA
+%site nmd | Nonsense-mediated decay {nmd, nonsense mediated mrna decay, nonsense-mediated mrna decay} | 6 | Protein team | Cytosol | RNA
+%site ars | Aminoacyl-tRNA synthetase {trna synthetase, aminoacyl trna synthetase, histidyl-trna synthetase, histidyl trna synthetase, trna charging} | 7 | Enzyme | Cytosol | RNA
+%site eif2 | eIF2 {initiation factor 2, eif-2, eukaryotic initiation factor 2} | 8 | Protein factor | Cytosol | RNA
+%site eif4f | eIF4F cap-binding complex {eif4f, eif4g, eif4e, cap-binding complex, initiation factor 4g} | 8 | Protein team | Cytosol | RNA
+%site r60 | 60S ribosomal subunit {60s, 28s rrna, large ribosomal subunit, 28s ribosomal rna, 60s ribosome} | 9 | RNA with protein | Cytosol | Protein
+%site ef2 | Elongation factor 2 {ef-2, ef2, eef2, eef-2} | 9 | Protein factor | Cytosol | Protein
+%site stop | Stop codon {termination codon, translation termination, nonsense codon} | 10 | Stretch of DNA or RNA | Cytosol | RNA
+%site srp | Signal recognition particle {srp} | 11 | RNA with protein | Cytosol | Protein
+%site p4h | Prolyl hydroxylase {proline hydroxylase, prolyl hydroxylation, hydroxylation of proline, lysyl hydroxylase, collagen hydroxylation} | 12 | Enzyme | ER or Golgi | Protein
+%site m6p | Mannose-6-phosphate tagging {mannose 6-phosphate, mannose-6-phosphate, n-acetylglucosamine-1-phosphotransferase, m6p, phosphotransferase} | 12 | Enzyme | ER or Golgi | Protein
+%site e3 | Ubiquitin ligase {e3 ligase, e3 ubiquitin ligase, ubiquitination, ube3a} | 13 | Enzyme | Cytosol | Protein
+%site prot | Proteasome {26s proteasome, proteasomes, 20s proteasome} | 13 | Protein team | Cytosol | Protein
+
+@l_g2p_foscarnet | pharm micro | multi.antimicrobial | H | pol
+A man with AIDS has blurred vision and floaters in one eye.
+He has retinitis with bleeding, and cytomegalovirus is found.
+Ganciclovir has failed, so he gets a drug that no viral kinase has to activate.
+The drug is an analog of pyrophosphate; the herpesvirus can no longer copy its genome.
+Find the kind of enzyme that the drug blocks.
+> Foscarnet sits in the pyrophosphate site of viral DNA polymerase. It needs no viral kinase, unlike acyclovir and ganciclovir.
+~ N:C71630 N:C1193 W:Cytomegalovirus_retinitis W:Foscarnet
+
+@l_g2p_lynch | gen path | gi.tumor | H | mmr
+A 41-year-old woman has cancer in the right colon and only a few polyps.
+Her mother had endometrial cancer at 45, and an uncle had colon cancer at 39.
+The trait is autosomal dominant.
+In the tumor, short repeated stretches of DNA vary in length from cell to cell.
+Find the faulty cleanup crew that follows DNA polymerase.
+> Lynch syndrome: faults in MLH1, MSH2 or MSH6 leave copying errors in place and cause microsatellite instability.
+~ W:Hereditary_nonpolyposis_colorectal_cancer W:Microsatellite_instability W:Muir–Torre_syndrome
+
+@l_g2p_xp | gen path | skin.tumor | H | ner
+A 5-year-old boy gets a severe sunburn after a few minutes outdoors.
+His face is covered with freckles, and he already has a skin cancer.
+His parents are healthy cousins.
+Ultraviolet light joins neighboring thymines in his DNA, and the joined pair stays.
+Find the system that should cut out this bulky damage.
+> Xeroderma pigmentosum: pyrimidine dimers stay in the DNA because nucleotide excision repair fails.
+~ M:D014983 W:Xeroderma_pigmentosum W:Pyrimidine_dimer W:XPB
+
+@l_g2p_brca | gen pharm | female.breast | H | hr
+A 37-year-old woman has breast cancer, and her sister had ovarian cancer.
+Both carry the same inherited mutation on chromosome 17.
+Her tumor responds to olaparib, while her healthy cells tolerate it.
+Breaks across both strands build up in the tumor cells as they copy their DNA.
+Find the missing accurate path, which copies the lost bases from the sister chromatid.
+> BRCA-deficient cells cannot repair double-strand breaks by homologous recombination, so a PARP inhibitor kills them.
+~ W:Poly_(ADP-ribose)_polymerase W:Treatment_of_cancer W:PARP1 W:Homologous_recombination
+
+@l_g2p_dkc | gen path | heme.count | L | tert
+A 19-year-old man has low counts of all blood cells and a nearly empty marrow.
+He has thin split nails and a lacy brown pattern on the skin of his neck.
+A white patch on his tongue does not rub off.
+The ends of his chromosomes are far too short for his age.
+Find the machine, active in germ cells and most cancers, that does not work well.
+> Dyskeratosis congenita: telomere upkeep fails. Telomerase is a reverse transcriptase that carries its own RNA template.
+~ W:Dyskeratosis_congenita W:Telomerase W:WRAP53
+
+@l_g2p_fragilex | gen biochem | psych.child | H | dnmt
+A 14-year-old boy has intellectual disability, a long face and large ears.
+His testes are larger than expected after puberty.
+His mother has a milder form of the same change on her X chromosome.
+More than 200 CGG repeats sit at the start of a gene that has no error in its protein code.
+Find the enzyme that lays a small silencing mark on these repeats.
+> In fragile X syndrome the long CGG repeat is methylated, which silences FMR1.
+~ W:Fragile_X_syndrome W:FMR1
+
+@l_g2p_rett | gen path | psych.child | H | mecp
+A girl grows normally until the age of one year.
+Then she stops using words and loses the use of her hands.
+Her head grows too slowly, and she wrings her hands all day.
+The fault lies on the X chromosome, usually as a new mutation.
+Find the faulty protein, a reader of methyl marks on DNA.
+> Rett syndrome: MECP2 mutations. The protein binds methylated DNA and tunes the activity of many genes in neurons.
+~ W:Rett_syndrome W:MECP2 N:C75727 N:C75728
+
+@l_g2p_gilbert | gen path | gi.liver | H | tata
+A 22-year-old student has faintly yellow eyes during exam week.
+He feels well and has skipped meals for two days.
+Only unconjugated bilirubin is raised; other liver tests and blood counts are normal.
+His UGT1A1 enzyme has a normal sequence, but his liver makes too little of it.
+Two extra bases, T and A, explain this. Find the DNA element that holds them.
+> The usual form of Gilbert syndrome has an extra TA in the TATA box of the UGT1A1 promoter, so less enzyme is made.
+~ W:Gilbert's_syndrome W:UDP_glucuronosyltransferase_1_family,_polypeptide_A1
+
+@l_g2p_amanita | path pharm | multi.toxin | H | pol2
+A family eats wild mushrooms and feels fine until the next morning.
+Then they have cramps and watery diarrhea, which ease after a day or two.
+On day three the father turns yellow and confused, and his INR is 6.
+His liver cells still have old mRNA, but they make no new mRNA.
+Find the enzyme that the mushroom toxin blocks.
+> Amatoxins of the death cap block RNA polymerase II. The liver can make no new mRNA and dies.
+~ W:Amanita_phalloides W:Amatoxin M:D053959 W:Α-Amanitin W:Amanullin
+
+@l_g2p_baloxavir | pharm micro | multi.virus | L | cap
+A 30-year-old man has had fever, aches and a cough since yesterday.
+A swab is positive for influenza A.
+He takes one dose of a pill that does not act on neuraminidase.
+The virus can no longer steal short primers from the ends of human mRNA.
+Find the part of human mRNA that the virus was snatching.
+> Influenza cuts capped 5' ends off host transcripts to prime its own mRNA. Baloxavir blocks that endonuclease.
+~ W:Baloxavir_marboxil W:Influenza N:C166177
+
+@l_g2p_azacitidine | pharm | heme.drugs | H | dnmt
+A 74-year-old woman has a myelodysplastic syndrome and needs transfusions.
+She gets a cytidine analog that becomes part of her DNA.
+The order of the bases in her genome hardly matters for its effect.
+As her marrow cells copy their DNA, genes that had been silent switch on again.
+Find the enzyme that the drug traps, which marks cytosines.
+> Azacitidine and decitabine inhibit DNA methyltransferase. Silenced genes lose their methyl marks and are expressed again.
+~ W:Azacitidine W:Hypomethylating_agent W:Decitabine N:C122369
+
+@l_g2p_sma | pharm gen | neuro.cord | H | spl
+A 5-month-old girl is alert but floppy, with no tendon reflexes.
+Her tongue shows fine twitches.
+Both copies of SMN1 are missing, and most of her SMN2 transcripts lack exon 7.
+Nusinersen, given into the spinal fluid, makes exon 7 stay in.
+Find the step of mRNA making that the drug changes.
+> Nusinersen changes the splicing of SMN2, so that exon 7 is kept and more working SMN protein is made.
+~ W:Spinal_muscular_atrophy W:Risdiplam W:Exonic_splicing_silencer
+
+@l_g2p_patisiran | pharm gen | neuro.nerve | L | risc
+A 52-year-old man has numb, burning feet and dizziness on standing.
+His father died of the same illness with a thick, stiff heart.
+Biopsy shows amyloid made of transthyretin.
+An infusion of short double-stranded RNA lowers transthyretin made by his liver.
+Find the complex that uses one strand as a guide and cuts the matching mRNA.
+> Patisiran is a small interfering RNA. Its guide strand joins RISC, which cuts transthyretin mRNA.
+~ W:Patisiran N:C116792 W:RNA_interference W:Argonaute
+
+@l_g2p_jo1 | immuno path | msk.inflame | H | ars
+A 49-year-old woman struggles to climb stairs and to comb her hair.
+The skin on the sides of her fingers is thick and cracked.
+She is short of breath, and a scan shows interstitial lung disease.
+Her blood contains anti-Jo-1.
+Find the target, which joins histidine to its carrier RNA.
+> Anti-Jo-1 binds histidyl-tRNA synthetase. Expect myositis, interstitial lung disease and mechanic's hands.
+~ W:Antisynthetase_syndrome W:Dermatomyositis
+
+@l_g2p_vwm | gen biochem | neuro.degen | L | eif2
+A 3-year-old boy who walked well becomes unsteady and stiff.
+After a fever he gets much worse and falls into a coma.
+On MRI most of the white matter of his brain has been lost.
+His ribosomes are normal, but too little GTP is loaded onto a factor that they need.
+Find this factor, which brings the first methionine tRNA to the small subunit.
+> In vanishing white matter disease eIF2B is faulty and cannot recharge eIF2 with GTP, so initiation suffers.
+~ W:Leukoencephalopathy_with_vanishing_white_matter W:EIF2
+
+@l_g2p_polio | micro biochem | multi.virus | L | eif4f
+Cells in a dish are infected with poliovirus.
+Within hours the cells stop translating their own mRNA.
+The mRNA is intact, and the ribosomes still translate the RNA of the virus.
+A viral protease has cut a protein that ties host mRNA to the small ribosomal subunit.
+Find the complex that the protease has broken.
+> Poliovirus cuts eIF4G, so host mRNA cannot be translated by its 5' cap. Viral RNA uses its internal ribosome entry site.
+~ W:Internal_ribosome_entry_site W:Eukaryotic_initiation_factor_4F
+
+@l_g2p_shiga | micro path | renal.failure | H | r60
+A 4-year-old boy has bloody diarrhea after eating undercooked beef.
+A week later he is pale, bruises easily and passes little urine.
+The blood smear shows broken red cells, and platelets are low.
+The toxin removes a single adenine from an RNA in his cells, and translation stops.
+Find the part of the cell that the toxin breaks.
+> Shiga toxin, like ricin, removes an adenine from 28S rRNA of the 60S subunit. The result can be hemolytic uremic syndrome.
+~ W:Hemolytic–uremic_syndrome W:Schistocyte W:Ribosome-inactivating_protein
+
+@l_g2p_diphtheria | micro path | pulm.upper | H | ef2
+A 6-year-old who never had vaccines has a sore throat and a swollen neck.
+A thick gray layer covers the tonsils.
+Ten days later the ECG shows an arrhythmia.
+The toxin moves ADP-ribose from NAD onto a protein in heart and throat cells.
+Find this protein, which moves the ribosome along the mRNA.
+> Diphtheria toxin, like exotoxin A of Pseudomonas, puts ADP-ribose on elongation factor 2, and protein chains stop growing.
+~ W:Diphtheria M:D004167 W:Diphtheria_toxin M:D020652 W:Pseudomonas_exotoxin
+
+@l_g2p_constantspring | gen biochem | heme.anemia | L | stop
+A man with alpha-thalassemia has his hemoglobin studied.
+A few of his alpha chains are about 30 amino acids too long.
+All the normal amino acids are present, in the right order.
+Splicing is normal, and only one base of the alpha-2 gene differs.
+Find the signal that this change destroyed.
+> In hemoglobin Constant Spring the stop codon codes for glutamine, so the ribosome reads on until the next stop.
+~ N:C185541 W:Release_factor M:D010454
+
+@l_g2p_srp | immuno path | msk.inflame | L | srp
+A 45-year-old man gets weaker over weeks and cannot rise from a chair.
+His skin is normal, and his creatine kinase is 9,000 U/L.
+Muscle biopsy shows dying fibers but few lymphocytes.
+He takes no statin, and he has no antibodies to HMG-CoA reductase or Jo-1.
+Find the target of his antibodies, which guides ribosomes to the rough ER.
+> Immune-mediated necrotizing myopathy: antibodies against the signal recognition particle or HMG-CoA reductase.
+~ H:ORPHA:206569 W:Dermatomyositis W:Signal_recognition_particle_receptor W:Membrane_bound_polyribosome
+
+@l_g2p_scurvy | nutr biochem | multi.nutrition | H | p4h
+A 71-year-old man who lives alone eats only toast and tea.
+His gums bleed, and he has tiny bleeds around his hair follicles.
+An old scar has opened again.
+His collagen chains have the right amino acid order but do not hold together well.
+Find the enzyme that lacks its cofactor, vitamin C.
+> Vitamin C is a cofactor for prolyl and lysyl hydroxylase. Without it, collagen is poorly stabilized and vessels and wounds fail.
+~ W:Scurvy W:Collagen W:Procollagen-proline_dioxygenase
+
+@l_g2p_vorinostat | pharm biochem | multi.chemo | L | hdac
+A man has cutaneous T-cell lymphoma that returned after two treatments.
+He starts vorinostat, which changes the expression of his genes.
+The drug does not touch the methyl marks on his DNA.
+Acetylated proteins accumulate in the nucleus, and tumor cells differentiate or die.
+Find the enzyme that the drug inhibits.
+> Vorinostat inhibits histone deacetylases. Histones keep their acetyl groups, and genes for differentiation are expressed.
+~ N:C1796 M:D000077337 W:Vorinostat
+
+@l_g2p_angelman | gen path | multi.genetics | H | e3
+A 4-year-old boy laughs often, flaps his hands and hardly speaks.
+He walks with a jerky, unsteady gait and has had seizures.
+A piece of the chromosome 15 that came from his mother is missing.
+In his neurons the copy from his father is silent.
+Find the lost enzyme, which marks proteins for destruction.
+> Angelman syndrome: loss of the maternal UBE3A, a ubiquitin ligase. The paternal copy is imprinted in neurons.
+~ W:Angelman_syndrome N:C75436 N:C75435 W:Topotecan
+
+@l_g2p_vhl | gen path | renal.tumor | H | e3
+A 33-year-old man has clear cell tumors in both kidneys.
+He also has a hemangioblastoma of the cerebellum, and his father had one too.
+His tumor cells make far too much VEGF, although oxygen is plentiful.
+HIF piles up because nothing marks it for the proteasome.
+Find the kind of enzyme that has lost its von Hippel-Lindau part.
+> The VHL protein lets a ubiquitin ligase recognize HIF when oxygen is present. Without it, HIF persists and drives VEGF.
+~ W:Von_Hippel–Lindau_tumor_suppressor W:Hemangioblastoma W:Hypoxia-inducible_factor W:Von_Hippel–Lindau_disease

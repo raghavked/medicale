@@ -1,0 +1,127 @@
+@t38_01 | path | endo.thyroid | H
+Points to papillary carcinoma: Psammoma bodies | Orphan Annie eye nuclei | Nuclear grooves | RET/PTC translocation
+Points to medullary carcinoma: Amyloid stroma | High calcitonin | Germline RET mutation | Parafollicular C cells
+Points to follicular carcinoma: PAX8-PPARγ fusion | Tumor breaks its capsule | Bone spread via bloodstream | Same cytology as an adenoma
+Points to Hashimoto thyroiditis: Hürthle cells and lymphocytes | Germinal centers in the gland | Peroxidase antibodies | Risk of B-cell lymphoma
+> RET turns up twice: a translocation that fuses the gene points to papillary cancer, while an inherited mutation points to medullary cancer. Hürthle cells with lymphocytes and germinal centers mean Hashimoto, not a tumor.
+~ W:Papillary_thyroid_cancer N:C187644 W:Medullary_thyroid_cancer W:Follicular_thyroid_cancer W:Hashimoto's_thyroiditis
+
+@t38_02 | physio path | endo.thyroid | H
+Thyroid hormone high, the gland overproduces it: Graves disease | Toxic adenoma | Toxic multinodular goiter | Molar pregnancy
+Thyroid hormone leaked, swallowed or made elsewhere: Early subacute thyroiditis | Early postpartum thyroiditis | Levothyroxine overdose | Struma ovarii
+Low free T4, high TSH: Late Hashimoto thyroiditis | Absent thyroid at birth | Severe iodine deficiency | After total thyroidectomy
+Low free T4, TSH not raised: Sheehan syndrome | Craniopharyngioma | Autoimmune hypophysitis | Pituitary radiation
+> Radioiodine uptake sorts the first two groups: high in Graves disease, low in thyroiditis, where damaged follicles only leak stored hormone. When the pituitary fails, TSH cannot rise to answer a low T4.
+~ W:Graves'_disease N:C46122 W:Thyroid_adenoma W:Toxic_multinodular_goitre W:Molar_pregnancy W:Hyperthyroidism W:De_Quervain's_thyroiditis W:Subacute_thyroiditis W:Postpartum_thyroiditis W:Levothyroxine M:D013330 W:Hashimoto's_thyroiditis W:Congenital_hypothyroidism W:Hypothyroidism W:Goitre W:Sheehan's_syndrome W:Craniopharyngioma W:Autoimmune_hypophysitis W:Hypopituitarism W:Radioactive_iodine_uptake_test
+
+@t38_03 | path physio | endo.thyroid | H
+Graves autoimmunity itself, not high hormone: Bulging eyes | Pretibial myxedema | Acropachy | Optic nerve compression
+High thyroid hormone from any cause: Lid lag | Fine hand tremor | Heat intolerance | Lighter menstrual periods
+Low thyroid hormone in an adult: Slow ankle reflex relaxation | Cold intolerance | Depressed mood | Weight gain
+Low thyroid hormone in a newborn: Umbilical hernia | Open posterior fontanelle | Jaundice | Hoarse cry
+> Pretibial myxedema belongs to Graves disease despite its name. Lid lag comes with any thyrotoxicosis, but eyes pushed forward mean immune inflammation behind them.
+~ W:Graves'_disease W:Graves'_ophthalmopathy W:Acropachy W:Hyperthyroidism W:Hypothyroidism W:Congenital_hypothyroidism
+
+@t38_04 | path anat | endo.thyroid | H
+Points to anaplastic carcinoma: Rapidly enlarging neck mass | Undifferentiated cells | Spindle and giant tumor cells | Survival often under a year
+Points to Riedel thyroiditis: IgG4 plasma cells | Woody gland without pain | Fibrosis beyond the capsule | Retroperitoneal disease too
+Points to de Quervain thyroiditis: Painful gland with fever | After a respiratory infection | High, then low hormone levels | Usually self-limited
+Points to thyroglossal duct cyst: Midline neck mass | Moves when tongue protrudes | Usually below the hyoid bone | Persistent embryonic duct
+> Riedel thyroiditis and anaplastic cancer both feel hard and invade the neck. Slow fibrosis with IgG4 plasma cells is Riedel; a mass that grows fast with bizarre cells is anaplastic cancer.
+~ W:Anaplastic_thyroid_cancer N:C3878 W:Riedel's_thyroiditis N:C35827 W:De_Quervain's_thyroiditis W:Subacute_thyroiditis W:Thyroglossal_cyst
+
+@t38_05 | physio path | endo.calcium | H
+High calcium, PTH not suppressed: Parathyroid adenoma | Long-term lithium use | Tertiary hyperparathyroidism | Inactivating CaSR mutation
+High calcium, PTH suppressed: Sarcoidosis | PTHrP from squamous cancer | Milk-alkali syndrome | Vitamin D intoxication
+Low calcium, PTH high: Pseudohypoparathyroidism | Chronic kidney failure | Untreated celiac disease | Nutritional rickets
+Low calcium, PTH low or absent: DiGeorge syndrome | Damage in thyroid surgery | Severe magnesium deficiency | Overactive CaSR mutation
+> Kidney failure first gives low calcium with high PTH. After years the glands stop listening and calcium climbs: tertiary disease. Magnesium is needed to release PTH, so severe lack looks like hypoparathyroidism.
+~ N:C201831 D:0060700 D:0090107 H:OMIM:601198 W:Hyperparathyroidism W:Primary_hyperparathyroidism W:Tertiary_hyperparathyroidism W:Calcium-sensing_receptor W:Hypercalcaemia W:Calcitriol W:Parathyroid_hormone-related_protein W:Milk-alkali_syndrome W:Pseudohypoparathyroidism W:Secondary_hyperparathyroidism W:Vitamin_D_deficiency W:Rickets W:DiGeorge_syndrome W:Hypoparathyroidism W:Magnesium_deficiency
+
+@t38_06 | path anat | endo.calcium | H
+Bone lesion of severe hyperparathyroidism: Brown tumor | Osteitis fibrosa cystica | Salt and pepper skull | Cysts lined by osteoclasts
+Skeletal finding in a child with rickets: Rachitic rosary | Craniotabes | Harrison groove | Fraying of the metaphyses
+Nerve, muscle or ECG sign of low calcium: Chvostek sign | Trousseau sign | Numbness around the mouth | Long QT interval
+Feature of Albright osteodystrophy: Short fourth metacarpal | Round face | Obesity | Subcutaneous ossifications
+> People with pseudohypoparathyroidism type 1a have the Albright build and can also show Chvostek and Trousseau signs. The build comes from the GNAS mutation, the twitching from the low calcium.
+~ W:Osteitis_fibrosa_cystica W:Brown_tumor W:Rickets W:Craniotabes W:Chvostek_sign W:Trousseau_sign_of_latent_tetany W:Hypocalcemia N:C116137 H:ORPHA:94090 W:Pseudohypoparathyroidism N:C118434
+
+@t38_07 | physio biochem | endo.calcium | L
+Cause of low calcidiol (25-OH-D): Too little sunlight | Celiac disease | Phenytoin | Exclusive breastfeeding
+Cause of high calcitriol (1,25-(OH)2-D): Sarcoidosis | Tuberculosis | Lymphoma | Defective vitamin D receptor
+Kidney wastes phosphate, PTH is not the cause: PHEX mutation | Mesenchymal tumor with FGF23 | Fanconi syndrome | FGF23 gene mutation
+High phosphate with low calcium: Hypoparathyroidism | Pseudohypoparathyroidism | Tumor lysis syndrome | Rhabdomyolysis
+> Sarcoid and lymphoma raise calcitriol because their macrophages carry the activating enzyme. With a broken receptor calcitriol is high as well, yet calcium is low, because the message never arrives.
+~ W:Vitamin_D_deficiency W:Phenytoin W:Calcitriol W:Sarcoidosis N:C131075 W:X-linked_hypophosphatemia W:Oncogenic_osteomalacia W:Fanconi_syndrome W:Autosomal_dominant_hypophosphatemic_rickets W:Hyperphosphatemia W:Hypocalcemia
+
+@t38_08 | physio path | endo.adrenal | H
+Steroid excess, ACTH high: Cushing disease | Small-cell lung cancer | Bronchial carcinoid | Thymic carcinoid
+Steroid excess, ACTH low: Adrenal adenoma | Adrenocortical carcinoma | Macronodular hyperplasia | Long prednisone treatment
+Cortisol deficiency symptoms, ACTH high: Autoimmune adrenalitis | Tuberculosis of the adrenals | Adrenoleukodystrophy | Waterhouse-Friderichsen
+Cortisol deficiency symptoms, ACTH low: Sheehan syndrome | Pituitary apoplexy | Craniopharyngioma | Prednisone stopped suddenly
+> Prednisone sits in two places. While it is taken it acts like cortisol and shuts ACTH off; when it stops suddenly, the pituitary and the shrunken adrenals cannot catch up, so ACTH and cortisol are both low.
+~ W:Cushing's_syndrome W:Cushing's_disease N:C4387 W:Adrenocortical_carcinoma W:Adrenocortical_adenoma H:ORPHA:189427 W:Prednisone W:Addison's_disease W:Adrenal_insufficiency W:Waterhouse–Friderichsen_syndrome W:Pituitary_apoplexy W:Sheehan's_syndrome W:Craniopharyngioma
+
+@t38_09 | path | endo.adrenal | H
+Points to pheochromocytoma: Zellballen | Chromaffin cell tumor | Succinate dehydrogenase defect | Headache, sweats, tachycardia
+Points to neuroblastoma: MYCN amplification | Homer Wright pseudorosettes | Opsoclonus and myoclonus | Small round blue cells
+Points to Waterhouse-Friderichsen syndrome: Meningococcal sepsis | Purpura with DIC | Bleeding into both adrenals | Sudden low blood pressure
+Points to primary aldosteronism: Low renin | Low potassium | Metabolic alkalosis | Relief with spironolactone
+> Pheochromocytoma and neuroblastoma both raise catecholamine products, so look at the cells: nests called zellballen in one, small blue cells in pseudorosettes in the other.
+~ W:Pheochromocytoma W:Zellballen N:C3326 W:Neuroblastoma M:D009447 W:Waterhouse–Friderichsen_syndrome W:Primary_aldosteronism W:Hyperaldosteronism
+
+@t38_10 | physio | endo.adrenal | L
+Hyperaldosteronism driven by high renin: Renal artery stenosis | Juxtaglomerular cell tumor | Bartter syndrome | Massive ascites
+Hyperaldosteronism that keeps renin low: Conn adenoma | Bilateral adrenal hyperplasia | Aldosterone-making carcinoma | CYP11B1-CYP11B2 gene fusion
+Low potassium, but renin and aldosterone low: Liddle syndrome | Glycyrrhizin in licorice | 17α-hydroxylase deficiency | HSD11B2 mutation
+High potassium from lost aldosterone action: Addison disease | 21-hydroxylase deficiency | ACE inhibitor | Type 4 renal tubular acidosis
+> If renin and aldosterone are both low yet potassium is low, something else pushes the pathway: an open sodium channel (Liddle), cortisol on the mineralocorticoid receptor (licorice), or deoxycorticosterone (17α-hydroxylase).
+~ W:Hyperaldosteronism W:Renal_artery_stenosis W:Juxtaglomerular_cell_tumor W:Bartter_syndrome W:Primary_aldosteronism W:Glucocorticoid_remediable_aldosteronism W:Liddle's_syndrome W:Apparent_mineralocorticoid_excess_syndrome W:Glycyrrhizin W:Corticosteroid_11-beta-dehydrogenase_isozyme_2 W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency W:Hypoaldosteronism W:Addison's_disease W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency W:Familial_hyperaldosteronism
+
+@t38_11 | physio path | endo.adrenal | H
+Body sign of too much cortisol: Purple striae | Moon face | Buffalo hump | Weak hip and shoulder muscles
+Virilization of a woman by androgens: Deepened voice | Enlarged clitoris | Increased muscle strength | Shrinking breasts
+Sudden spells from a catecholamine tumor: Headache | Racing heart | Sweating | Pallor
+Lack of cortisol and aldosterone: Darkened palmar crease | Craving for salt | High blood potassium | Low blood sodium
+> Muscle tells cortisol from androgen: cortisol wastes the hips and shoulders, androgens build muscle. Dark creases come from the high ACTH of primary adrenal failure.
+~ W:Cushing's_syndrome W:Virilization W:Pheochromocytoma W:Addison's_disease
+
+@t38_12 | physio pharm | endo.pituitary | H
+Too much ADH action (SIADH): Small-cell lung cancer | Carbamazepine | Cyclophosphamide | Fluvoxamine
+Central diabetes insipidus: Craniopharyngioma | Autoimmune hypophysitis | Langerhans histiocytosis | Vasopressin gene mutation
+Kidney does not respond to ADH: Lithium | Demeclocycline | Aquaporin-2 mutation | High blood calcium
+Osmotic diuresis: Mannitol | Uncontrolled diabetes mellitus | SGLT2 inhibitor | Glycerin
+> A tumor above the sella takes ADH away; a small-cell tumor in the lung adds it. Lithium blocks the kidney's answer to ADH, while carbamazepine can cause SIADH. Central diabetes insipidus is now also called AVP deficiency.
+~ W:Vasopressin W:Carbamazepine W:Cyclophosphamide W:Fluvoxamine H:ORPHA:54595 W:Autoimmune_hypophysitis W:Central_diabetes_insipidus W:Diabetes_insipidus W:Nephrogenic_diabetes_insipidus W:Demeclocycline W:Aquaporin-2 W:Mannitol W:Polyuria W:SGLT2_inhibitor W:Dapagliflozin N:C29077 H:ORPHA:178029
+
+@t38_13 | path physio | endo.pituitary | H
+Feature of acromegaly: Protruding lower jaw | Teeth spacing | High IGF-1 | Large hands and feet
+Cause of high prolactin: Risperidone | Metoclopramide | Primary hypothyroidism | Pituitary stalk compression
+Feature of craniopharyngioma tissue: From Rathke's pouch | Calcification on CT | Cholesterol crystals in cysts | Keratin pearls
+Feature of Sheehan syndrome: Heavy bleeding at delivery | Failure to lactate | Ischemic pituitary necrosis | No periods after childbirth
+> Prolactin is the pituitary hormone that dopamine holds down. Block dopamine or squeeze the stalk and it rises; kill the gland, as in Sheehan syndrome, and milk never comes in.
+~ W:Acromegaly W:Hyperprolactinaemia W:Craniopharyngioma W:Sheehan's_syndrome N:C35300
+
+@t38_14 | path physio | endo.pituitary | H
+Hypogonadism, LH and FSH low: Kallmann syndrome | Prolactinoma | Hemochromatosis | Long-term opioid use
+Hypogonadism, LH and FSH high: Turner syndrome | Klinefelter syndrome | Mumps orchitis | Primary ovarian insufficiency
+Short child with healthy gonads: Laron syndrome | Achondroplasia | Isolated GH deficiency | Severe emotional deprivation
+Early puberty: Hypothalamic hamartoma | McCune-Albright syndrome | Leydig cell tumor | 21-hydroxylase deficiency
+> Turner syndrome makes a girl short too, but her ovaries fail, so LH and FSH rise. In Kallmann syndrome the gonads are only idle: the signal from the hypothalamus is what is missing.
+~ W:Hypogonadotropic_hypogonadism W:Kallmann_syndrome W:Hypogonadism W:Hyperprolactinaemia W:Prolactinoma W:Hereditary_haemochromatosis W:Hypergonadotropic_hypogonadism W:Klinefelter_syndrome W:Turner_syndrome W:Testicular_atrophy W:Primary_ovarian_insufficiency W:Laron_syndrome W:Achondroplasia W:Growth_hormone_deficiency W:Psychosocial_short_stature W:Precocious_puberty N:C6356 W:Leydig_cell_tumour
+
+@t38_15 | path gen | endo.family | H
+Typical of MEN 1: Prolactinoma | Gastrinoma | Insulinoma | Facial angiofibromas
+Typical of MEN 2B: Mucosal neuromas | Marfanoid body | RET M918T variant | Bowel ganglioneuromas
+Typical of von Hippel-Lindau disease: CNS hemangioblastoma | Clear cell kidney cancer | Endolymphatic sac tumor | Loss of HIF1α degradation
+Typical of neurofibromatosis type 1: Lisch nodules | Café au lait spots | Optic nerve glioma | Freckling of the axillae
+> Pheochromocytoma can occur in MEN 2B, von Hippel-Lindau disease and neurofibromatosis type 1, so it cannot settle the diagnosis. Use the company it keeps: mucosal neuromas, hemangioblastomas or Lisch nodules.
+~ W:Multiple_endocrine_neoplasia_type_1 W:Multiple_endocrine_neoplasia W:Multiple_endocrine_neoplasia_type_2B W:Von_Hippel–Lindau_disease W:Neurofibromatosis_type_I W:Gastrinoma W:Pheochromocytoma
+
+@t38_16 | biochem gen | endo.family | H
+Typical of 21-hydroxylase deficiency: CYP21A2 mutation | Salt loss in the newborn | Gene in the HLA complex | About 95% of all CAH
+Typical of 11β-hydroxylase deficiency: CYP11B1 mutation | High 11-deoxycortisol | Hypertension from excess DOC | About 5% of all CAH
+Typical of complete androgen insensitivity: X-linked recessive | Breasts but no uterus | Sparse pubic hair | High testosterone, no effect
+Typical of 5α-reductase type 2 deficiency: SRD5A2 mutation | Low dihydrotestosterone | Virilizes only at puberty | Step that finasteride blocks
+> Both hydroxylase defects push precursors toward androgens. The block at 21 loses salt; the block at 11β builds up deoxycorticosterone (DOC), which holds salt and raises blood pressure.
+~ W:Congenital_adrenal_hyperplasia W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency W:Congenital_adrenal_hyperplasia_due_to_11β-hydroxylase_deficiency N:C131085 H:OMIM:202010 W:Complete_androgen_insensitivity_syndrome H:ORPHA:99429 W:5α-Reductase_2_deficiency W:Finasteride

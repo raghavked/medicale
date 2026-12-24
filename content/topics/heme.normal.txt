@@ -1,0 +1,77 @@
+Hemoglobin {hgb, hb, haemoglobin} | mol | physio biochem | H | pulm.normal | -
+Erythrocyte {red blood cell, rbc, red cell, red blood corpuscle} | body | physio histo | H | - | -
+Platelet {thrombocyte, platelets} | body | physio histo | H | - | -
+Neutrophil {neutrophils, polymorphonuclear leukocyte, pmn, neutrophilic granulocyte} | body | histo immuno | H | imm.normal | -
+Eosinophil {eosinophils, eosinophilic granulocyte} | body | histo immuno | H | imm.normal | -
+Basophil {basophils, basophilic granulocyte} | body | histo immuno | L | imm.normal | -
+Monocyte {monocytes} | body | histo immuno | H | imm.normal | -
+Reticulocyte {reticulocytes, immature red blood cell} | body | histo path | H | - | -
+Megakaryocyte {megakaryocytes} | body | histo | L | - | -
+Bone marrow {marrow, red marrow, red bone marrow} | body | histo anat | L | imm.normal | -
+Hematopoietic stem cell {hsc, blood stem cell, cd34 cell, hemocytoblast} | body | histo | L | imm.normal | -
+Erythropoietin {epo, hematopoietin} | mol | physio | H | renal.normal | -
+Thrombopoietin {tpo, thpo, megakaryocyte growth and development factor} | mol | physio | L | gi.normal | -
+Fetal hemoglobin {hemoglobin f, hbf, hb f, foetal haemoglobin} | mol | physio biochem | H | ob.newborn | -
+Hemoglobin A2 {hba2, hb a2} | mol | biochem path | L | - | -
+2,3-Bisphosphoglycerate {2,3-bpg, 2,3-dpg, bpg, dpg, 2,3-bisphosphoglyceric acid, 2,3-diphosphoglycerate} | mol | physio biochem | H | pulm.normal multi.biochem | M:D019794
+Heme {haem, iron protoporphyrin} | mol | biochem | H | multi.biochem | -
+Methemoglobin {methb, met-hb, ferric hemoglobin} | mol | biochem physio | H | multi.toxin | -
+Transferrin {siderophilin} | mol | biochem | H | multi.nutrition | -
+Ferritin {serum ferritin} | mol | biochem path | H | multi.nutrition | -
+Hepcidin {hamp} | mol | biochem physio | H | gi.normal | -
+Haptoglobin {haptoglobins} | mol | biochem path | H | - | -
+Von Willebrand factor {vwf} | mol | physio histo | H | cardio.vessel | -
+Glycoprotein IIb/IIIa {gpiib/iiia, gp iib/iiia, gp2b3a, gpiib-iiia, integrin alpha iib beta 3, fibrinogen receptor} | mol | physio path | H | - | M:D019039
+Glycoprotein Ib {gpib, gp ib, gp1b, gpib-ix-v, glycoprotein ib-ix-v complex} | mol | physio path | H | - | M:D019038 W:Glycoprotein_Ib-IX-V_complex N:C126122
+Thromboxane A2 {txa2, thromboxane} | mol | physio pharm | H | cardio.normal | -
+Tissue factor {factor iii, thromboplastin, cd142, coagulation factor iii, tissue thromboplastin} | mol | physio | L | - | -
+Thrombin {factor iia, activated factor ii} | mol | physio | H | - | -
+Prothrombin {factor ii, coagulation factor ii} | mol | physio | L | - | -
+Fibrinogen {factor i, coagulation factor i} | mol | physio | L | - | -
+Fibrin {fibrin clot} | mol | physio path | L | - | -
+Factor VIII {factor 8, antihemophilic factor, coagulation factor viii, fviii} | mol | physio path | H | - | -
+Factor IX {factor 9, christmas factor, coagulation factor ix} | mol | physio path | H | - | -
+Factor VII {factor 7, proconvertin, coagulation factor vii, stable factor} | mol | physio pharm | H | - | -
+Factor X {factor 10, stuart-prower factor, coagulation factor x, stuart factor} | mol | physio pharm | H | - | -
+Factor V {factor 5, proaccelerin, labile factor, coagulation factor v} | mol | physio | L | - | -
+Factor XIII {factor 13, fibrin stabilizing factor, coagulation factor xiii} | mol | physio | L | - | -
+Factor XII {factor 12, hageman factor, coagulation factor xii} | mol | physio | L | - | -
+Protein C {activated protein c} | mol | physio | H | - | -
+Protein S | mol | physio | L | - | -
+Antithrombin {antithrombin iii, at iii, atiii} | mol | physio pharm | L | - | -
+Plasmin {fibrinolysin} | mol | physio pharm | H | - | -
+Tissue plasminogen activator {tpa, t-pa} | mol | physio | L | - | -
+D-dimer {d dimer, fibrin degradation fragment} | sign | path physio | H | pulm.vascular | -
+Vitamin K epoxide reductase {vkor, vkorc1, epoxide reductase} | mol | biochem pharm | H | multi.nutrition | -
+ADAMTS13 {vwf-cleaving protease, von willebrand factor cleaving protease} | mol | biochem path | H | - | -
+Bradykinin {bk} | mol | physio | L | imm.normal | -
+Prothrombin time {pt, inr, pt/inr, international normalized ratio, protime} | sign | path physio | H | gi.liver | -
+Partial thromboplastin time {ptt, aptt, activated partial thromboplastin time} | sign | path physio | H | - | -
+Bleeding time | sign | path physio | L | - | -
+Mean corpuscular volume {mcv, mean cell volume} | sign | path | H | - | -
+Red cell distribution width {rdw, red blood cell distribution width} | sign | path | L | - | -
+Hematocrit {hct, packed cell volume, pcv, erythrocyte volume fraction} | sign | physio | L | - | -
+Erythrocyte sedimentation rate {esr, sed rate, blood sedimentation} | sign | path | L | multi.immune | -
+ABO blood group system {abo, abo antigens, abo blood group, abo system} | mol | immuno physio | H | heme.transfuse | -
+Rh blood group system {rhesus factor, rh factor, rhd antigen, d antigen, rh antigen, rh system} | mol | immuno physio | H | heme.transfuse ob.newborn | -
+Duffy antigen {duffy, fy antigen, darc, ackr1, duffy blood group} | mol | immuno micro | L | heme.infect | M:D004375 W:Duffy_antigen_system
+Spectrin | mol | histo path | H | - | -
+Schistocyte {schistocytes, helmet cell, helmet cells, fragmented red cell, schizocyte} | sign | path histo | H | heme.count heme.anemia | -
+Spherocyte {spherocytes, microspherocyte} | sign | path histo | H | heme.anemia | -
+Target cell {target cells, codocyte, codocytes} | sign | path histo | H | heme.anemia gi.liver | W:Codocyte
+Dacrocyte {teardrop cell, tear drop cell, teardrop cells, dacryocyte} | sign | path histo | L | heme.tumor | -
+Degmacyte {bite cell, bite cells} | sign | path histo | H | heme.anemia | -
+Acanthocyte {spur cell, spur cells, acanthocytes} | sign | path histo | L | gi.liver | -
+Echinocyte {burr cell, burr cells, crenated red cell, echinocytes} | sign | path histo | L | renal.failure | -
+Howell-Jolly body {howell-jolly bodies, howell jolly} | sign | path histo | H | heme.transfuse | W:Howell–Jolly_body
+Heinz body {heinz bodies, heinz-ehrlich body} | sign | path histo | H | heme.anemia | -
+Basophilic stippling {punctate basophilia} | sign | path histo | H | heme.anemia multi.toxin | -
+Ringed sideroblast {ring sideroblast, sideroblast, ringed sideroblasts} | sign | path histo | H | heme.anemia | N:C4036 W:Sideroblastic_anemia
+Rouleaux {rouleaux formation, rouleau} | sign | path histo | H | heme.tumor | -
+Hypersegmented neutrophil {hypersegmentation, neutrophil hypersegmentation} | sign | path histo | H | heme.anemia | -
+Auer rod {auer rods, auer body, auer bodies} | sign | path histo | H | heme.tumor | -
+Atypical lymphocyte {reactive lymphocyte, downey cell, atypical lymphocytes, reactive lymphocytes} | sign | path histo | H | heme.infect | -
+Smudge cell {smudge cells, gumprecht shadow} | sign | path histo | L | heme.tumor | N:C74627 W:Chronic_lymphocytic_leukemia
+Dohle body {dohle bodies, doehle body} | sign | path histo | L | heme.count | W:Döhle_bodies
+Pelger-Huet anomaly {pseudo-pelger-huet cell, pelger-huet cell, pelger huet} | sign | path histo | L | heme.tumor | -
+Extramedullary hematopoiesis {emh, myeloid metaplasia} | idea | path | L | heme.anemia heme.tumor | -

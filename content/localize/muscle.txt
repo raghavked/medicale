@@ -1,0 +1,244 @@
+%map muscle | Nerve impulse to contraction | From nerve to filaments | Kind | Belongs to | Mainly handles calcium
+%levels Motor neuron and axon | Nerve terminal | Synaptic cleft | Motor end plate | Surface membrane | T tubule | Sarcoplasmic reticulum | Thin filament | Thick filament | Sarcomere frame
+%site ahc | Anterior horn cell {motor neuron, lower motor neuron, motor neuron cell body, alpha motor neuron} | 1 | Cell or sheath | Nerve | No
+%site myelin | Motor axon myelin {myelin, myelin sheath, schwann cell sheath, schwann cell myelin} | 1 | Cell or sheath | Nerve | No
+%site navn | Axon sodium channel {nerve sodium channel, neuronal sodium channel} | 1 | Channel | Nerve | No
+%site cac | Presynaptic calcium channel {p/q-type calcium channel, p/q calcium channel, vgcc} | 2 | Channel | Nerve | Yes
+%site kv | Presynaptic potassium channel {nerve terminal potassium channel, voltage-gated potassium channel} | 2 | Channel | Nerve | No
+%site cht | Choline transporter {choline carrier, choline reuptake transporter} | 2 | Carrier or pump | Nerve | No
+%site vacht | Vesicular acetylcholine transporter {vacht} | 2 | Carrier or pump | Nerve | No
+%site snare | SNARE complex {snare, snare proteins, snap-25, synaptobrevin, syntaxin} | 2 | Other protein | Nerve | No
+%site ache | Acetylcholinesterase {ache, cholinesterase} | 3 | Enzyme | Cleft | No
+%site agrin | Agrin | 3 | Other protein | Cleft | No
+%site nachr | Nicotinic acetylcholine receptor {nicotinic receptor, acetylcholine receptor, nachr, achr} | 4 | Channel | Muscle | No
+%site musk | MuSK {muscle-specific kinase} | 4 | Enzyme | Muscle | No
+%site navm | Muscle sodium channel {nav1.4, scn4a} | 5 | Channel | Muscle | No
+%site clc | Muscle chloride channel {clc-1, clcn1, chloride channel} | 5 | Channel | Muscle | No
+%site dys | Dystrophin | 5 | Other protein | Muscle | No
+%site dhpr | Dihydropyridine receptor {dhpr, l-type calcium channel, cav1.1, cacna1s} | 6 | Channel | Muscle | Yes
+%site ryr | Ryanodine receptor {ryr1, ryr, calcium release channel} | 7 | Channel | Muscle | Yes
+%site serca | SERCA {calcium atpase, serca1, sarcoplasmic reticulum calcium pump} | 7 | Carrier or pump | Muscle | Yes
+%site casq | Calsequestrin | 7 | Other protein | Muscle | Yes
+%site trop | Troponin {troponin c, troponin i, troponin t, troponin complex} | 8 | Filament protein | Muscle | Yes
+%site tpm | Tropomyosin | 8 | Filament protein | Muscle | No
+%site actin | Actin | 8 | Filament protein | Muscle | No
+%site neb | Nebulin | 8 | Filament protein | Muscle | No
+%site myo | Myosin head {myosin, myosin heavy chain, beta-myosin heavy chain} | 9 | Filament protein | Muscle | No
+%site titin | Titin | 10 | Filament protein | Muscle | No
+%site zline | Alpha-actinin of the Z line {alpha-actinin, z line, z disc, z disk} | 10 | Filament protein | Muscle | No
+
+@l_mus_sma | gen path | neuro.degen | H | ahc
+A 4-month-old girl feeds poorly and cannot hold up her head.
+Her legs are floppy, and no reflexes can be found.
+Her face is lively, and she follows people with her eyes.
+Her tongue twitches at rest.
+Both copies of SMN1 are lost, so cells in the spinal cord die.
+> Spinal muscular atrophy kills lower motor neurons: weakness, wasting, twitching and lost reflexes, with normal feeling.
+~ W:Spinal_muscular_atrophy H:OMIM:253300 D:12377
+
+@l_mus_gbs | path immuno | neuro.nerve | H | myelin
+A 35-year-old man had bloody diarrhea two weeks ago.
+Now his legs are weak, and the weakness climbs day by day.
+His feet tingle, and his ankle reflexes are gone.
+CSF protein is high, but the cell count is normal.
+Nerve impulses travel slowly because macrophages strip the axon's wrapping.
+> Guillain-Barré syndrome: immune cells attack the Schwann cell sheath, often after Campylobacter.
+~ W:Guillain–Barré_syndrome N:C116345 M:D020275
+
+@l_mus_ttx | physio pharm | multi.toxin | H | navn
+A 40-year-old man eats a pufferfish that a friend prepared.
+Within 30 minutes he has paresthesia of the lips and tongue.
+Soon he has paralysis and respiratory failure.
+The motor nerve carries no impulses at all.
+The toxin blocks the inward flow that makes the rising phase of the action potential.
+> Tetrodotoxin plugs voltage-gated sodium channels from outside, so nerves cannot fire and the diaphragm gets no signal.
+~ W:Tetrodotoxin N:C78845
+
+@l_mus_lems | path immuno | neuro.nerve | H | cac
+A 62-year-old smoker finds it hard to rise from a chair.
+His mouth is dry, and he has trouble with erections.
+Knee reflexes are weak but grow stronger right after exercise.
+A chest film shows a mass that proves to be small cell carcinoma.
+His antibodies keep the ion that triggers vesicle release out of the nerve ending.
+> Lambert-Eaton syndrome: less calcium enters, so less acetylcholine leaves. Repeated use builds calcium up, and strength improves.
+~ W:Lambert–Eaton_myasthenic_syndrome N:C3155 M:D015624
+
+@l_mus_amifam | pharm | neuro.nerve | L | kv
+A woman with small cell lung cancer has weak thighs.
+Her doctor starts amifampridine, and her strength improves.
+The drug does not slow the breakdown of acetylcholine.
+Each action potential now lasts longer, so more calcium enters.
+The drug blocks the outflow that normally ends the action potential.
+> Slow the repolarization of the nerve ending and its calcium channels stay open longer: more acetylcholine per impulse.
+~ W:Amifampridine M:D000077770 N:C82687 W:Lambert–Eaton_myasthenic_syndrome
+
+@l_mus_hemi | pharm physio | neuro.normal | L | cht
+A nerve and muscle preparation is bathed in hemicholinium-3.
+The first twitches are normal, but they fade as stimulation goes on.
+Vesicles still fuse, but they hold less and less transmitter.
+The enzyme that makes the transmitter works, yet it runs out of raw material.
+The drug stops the nerve from taking back what the cleft enzyme sets free.
+> Taking choline back up is the rate-limiting step in making acetylcholine, and hemicholinium-3 blocks it.
+~ W:Hemicholinium-3 M:D006426 W:Choline_transporter W:Acetylcholine
+
+@l_mus_vesam | pharm physio | neuro.normal | L | vacht
+A nerve and muscle preparation is bathed in vesamicol.
+Action potentials reach the nerve ending, and calcium flows in.
+The transmitter is still made in the cytosol.
+Vesicles fuse, yet the muscle hardly twitches.
+The vesicles are empty: nothing trades their protons for transmitter.
+> Acetylcholine is loaded into vesicles in exchange for protons. Vesamicol blocks this step, and empty vesicles carry no message.
+~ M:D050494 W:Neurotransmitter_transporter W:Reuptake_inhibitor W:Neuromuscular_junction
+
+@l_mus_botulism | micro path | neuro.infect | H | snare
+A 4-month-old boy has not passed stool for four days.
+His cry is weak, and he sucks poorly.
+His eyelids droop, and his arms and legs are floppy.
+His parents dipped his pacifier in honey.
+A protease from gut bacteria leaves full vesicles unable to fuse.
+> Botulinum toxin cuts the proteins that fuse vesicles at the motor nerve ending. Tetanus toxin cuts one too, but in inhibitory neurons.
+~ W:Botulism N:C128343 W:Botulinum_toxin W:SNARE_(protein) W:Tetanus
+
+@l_mus_op | pharm | multi.toxin | H | ache
+A 45-year-old farm worker is found confused beside a sprayer.
+He is sweating, drooling and wheezing.
+His pupils are tiny, and his pulse is slow.
+Muscles twitch all over his body and then grow weak.
+The transmitter piles up because nothing breaks it down.
+> Organophosphates block the enzyme that clears acetylcholine, so both muscarinic and nicotinic sites are driven too hard.
+~ W:Organophosphate_poisoning W:Acetylcholinesterase M:D000110
+
+@l_mus_mg | path immuno | neuro.nerve | H | nachr
+A 28-year-old woman sees double in the evening.
+Her eyelids sag when she looks up for a minute.
+Chewing a steak tires her jaw, but rest brings the strength back.
+A chest CT shows a large thymus.
+IgG and complement destroy the binding site for the nerve's transmitter.
+> In myasthenia gravis the muscle has too few working receptors. Repeated use makes it weaker, unlike in Lambert-Eaton syndrome.
+~ W:Myasthenia_gravis M:D009157 N:C60989
+
+@l_mus_sux | pharm | neuro.drugs | H | nachr
+A 37-year-old man needs a breathing tube at once.
+He gets a drug into the vein, and his muscles ripple briefly.
+Within a minute he is fully limp.
+Plasma cholinesterase, not the enzyme in the cleft, ends the effect.
+The drug holds its target open, so the end plate stays depolarized.
+> Succinylcholine acts like acetylcholine that will not leave. An end plate that cannot repolarize cannot pass on another signal.
+~ W:Suxamethonium_chloride W:Neuromuscular_blocking_agents M:D013390
+
+@l_mus_musk | immuno path | neuro.nerve | L | musk
+A 36-year-old woman has slurred speech and trouble swallowing by evening.
+Rest brings her strength back.
+Antibodies to the acetylcholine receptor are absent.
+Receptors no longer gather in tight clusters across from the nerve.
+Her antibodies hit the tyrosine kinase that agrin switches on.
+> Agrin from the nerve switches this kinase on, and it gathers the receptors. Antibodies to it explain some receptor-negative myasthenia.
+~ W:MuSK_protein M:D009157 W:Myasthenia_gravis W:Agrin
+
+@l_mus_hyperkpp | gen physio | neuro.nerve | L | navm
+A 9-year-old boy has had episodes of weakness since early childhood.
+They come when he rests after exercise and pass within an hour.
+His father has the same attacks.
+Potassium is high during attacks, and potassium-rich food can trigger one.
+What drives the upstroke of the spike in his muscles fails to inactivate.
+> Hyperkalemic periodic paralysis: leaky sodium channels hold the membrane depolarized, and it can no longer fire.
+~ W:Hyperkalemic_periodic_paralysis M:D020513 W:Periodic_paralysis
+
+@l_mus_myotonia | gen physio | neuro.nerve | L | clc
+A 12-year-old boy looks like a bodybuilder but does not train.
+After a handshake he needs seconds to let go.
+Repeating the movement a few times loosens him up.
+He has no cataracts, and his heart is normal.
+His muscle membrane lacks the anion flow that calms it after each spike.
+> Myotonia congenita: without enough chloride flow the membrane keeps firing, so the muscle relaxes late.
+~ W:Myotonia_congenita N:C84912 M:D009224 W:Myotonia W:Myotonic_dystrophy
+
+@l_mus_dmd | gen path | msk.birth | H | dys
+A 5-year-old boy falls often and walks on his toes.
+His calves are large but weak.
+He pushes his hands up his thighs to stand.
+Creatine kinase is extremely high.
+The gene for the link between the inner skeleton and the membrane has a frameshift.
+> Without this X-linked protein the membrane tears with each contraction. A shortened but working form gives the milder Becker type.
+~ W:Duchenne_muscular_dystrophy W:Dystrophin W:Becker_muscular_dystrophy N:C75482 W:Exon_skipping
+
+@l_mus_hypokpp | gen physio | neuro.nerve | L | dhpr
+A 17-year-old boy wakes up unable to move his arms or legs.
+He ate a large plate of pasta late in the evening.
+His mother has had similar mornings.
+Serum potassium is 2.2 mEq/L.
+The mutated protein senses voltage deep in the fiber and tugs open the store beside it.
+> Familial hypokalemic periodic paralysis can come from CACNA1S, the gene for the voltage sensor of the T tubule.
+~ W:Hypokalemic_periodic_paralysis H:OMIM:170400 N:C84775 W:Muscle_contraction
+
+@l_mus_mh | pharm gen | neuro.drugs | H | ryr
+A 24-year-old man is put to sleep with sevoflurane and succinylcholine.
+His jaw stiffens, and his carbon dioxide climbs fast.
+His temperature reaches 40.5 C, and his potassium is rising.
+An uncle died during a small operation.
+Dantrolene stops the calcium leak from the internal store.
+> Malignant hyperthermia: a mutated release channel lets calcium flood the fiber, and burning ATP makes the heat.
+~ W:Malignant_hyperthermia W:Dantrolene N:C61697 M:D008305
+
+@l_mus_brody | gen physio | msk.birth | L | serca
+A 23-year-old man gets stiff, cramping muscles when he runs.
+Cold weather makes it worse.
+His muscles contract normally but take too long to relax.
+The electromyogram shows no myotonic discharges.
+ATP is there, but calcium goes back into its store too slowly.
+> Relaxation costs ATP as well: this pump must clear calcium from the cytosol. In Brody myopathy it is faulty.
+~ W:Brody_myopathy H:OMIM:601003 W:SERCA D:0050692
+
+@l_mus_casq | physio biochem | msk.normal | L | casq
+A lab opens the internal calcium stores of muscle fibers.
+Total calcium is very high, but free calcium is far lower.
+One acidic protein holds dozens of calcium ions per molecule.
+It neither spans the membrane nor uses ATP.
+It waits inside the store, right beside the release channel.
+> This buffer lets the sarcoplasmic reticulum store much calcium while the free level stays low, so the pump can keep filling it.
+~ M:D002155 W:Calsequestrin W:Sarcoplasmic_reticulum
+
+@l_mus_trop | physio path | cardio.ischemia | H | trop
+A 59-year-old man has had crushing chest pain for five hours.
+A protein of the contractile machinery has leaked into his blood.
+In a living cell it sits at regular steps along actin.
+It has three parts, and one of them holds back contraction.
+Another part is where calcium binds to start contraction.
+> Subunit C binds calcium, I inhibits and T ties the complex to its long neighbor. The heart forms of I and T reveal infarction.
+~ M:D014336 W:Troponin_C_type_1 N:C17343 N:C38041 M:D019210 M:D020107 W:Myocardial_infarction W:Cardiac_marker
+
+@l_mus_tpm | physio | msk.normal | H | tpm
+A lab rebuilds a contractile filament from purified proteins.
+With actin and myosin alone, sliding goes on even without calcium.
+Adding two more proteins makes it stop until calcium arrives.
+One of the two binds the calcium; the other is the one sought.
+It is a long strand that covers the myosin sites until it is pulled aside.
+> Calcium binds troponin, troponin shifts this strand, and the sites on actin lie open.
+~ M:D014335 O:anatomy-and-physiology-2e/10-3-muscle-fiber-contraction-and-relaxation W:Sarcomere O:biology-2e/38-4-muscle-contraction-and-locomotion
+
+@l_mus_nemaline | gen path | msk.birth | L | neb
+An infant girl is floppy and breathes weakly.
+Her face hardly moves, but her eyes move fully.
+She swallows poorly and is slow to gain motor skills.
+Her muscle biopsy shows clusters of thread-like rods in the fibers.
+The mutated giant protein runs along actin like a ruler.
+> Nemaline myopathy most often comes from this gene. Its protein lies along the thin filament and helps set its length.
+~ W:Nemaline_myopathy W:Nebulin D:3191 H:OMIM:256030 W:Sarcomere
+
+@l_mus_rigor | physio biochem | msk.normal | H | myo
+A man is found dead at home four hours after his last phone call.
+His limbs are stiff and hard to bend.
+Calcium has leaked into the cytosol of his muscle fibers.
+The stiffness will pass by itself with time.
+Without ATP, the part that does the pulling cannot let go of actin.
+> A new ATP has to bind before the head can let go of actin. After death none is made, so the cross-bridges stay locked.
+~ W:Rigor_mortis M:D012298 W:Muscle_contraction O:anatomy-and-physiology-2e/10-3-muscle-fiber-contraction-and-relaxation
+
+@l_mus_titin | gen physio | cardio.muscle | L | titin
+A 41-year-old man has leg swelling and breathlessness.
+His left ventricle is wide and thin-walled and pumps poorly.
+His mother and a brother have the same heart disease.
+A shortened copy of a huge protein is found.
+Normally it works as a spring between the Z line and the M line.
+> This giant recoils after stretch and makes much of a resting muscle's stiffness. Truncated forms cause familial dilated cardiomyopathy.
+~ W:Titin W:Dilated_cardiomyopathy N:C101758

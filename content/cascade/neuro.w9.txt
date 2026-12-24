@@ -1,0 +1,167 @@
+@cw9_temozolomide | pharm | neuro.tumor | H | Temozolomide, from capsule to dead glioblastoma cell
+The capsule's drug is absorbed from the gut
+The intact drug crosses the blood-brain barrier
+Body pH turns it into the short-lived MTIC
+MTIC adds a methyl group to guanine at O6
+The damaged DNA cannot be copied
+The tumor cell dies
+> Temozolomide needs no liver enzyme to become active, unlike dacarbazine. Tumors whose MGMT repair gene is silenced by methylation respond better.
+~ N:C1244 W:Temozolomide W:Glioblastoma W:Glioma
+
+@cw9_schwannoma | path anat | neuro.tumor | H | From a lost NF2 gene to a crushed brainstem
+A Schwann cell stops making normal merlin
+Schwann cells multiply on the vestibular nerve
+A small tumor fills the internal auditory canal
+The tumor bulges into the cerebellopontine angle
+It reaches the trigeminal nerve and the face goes numb
+The brainstem is compressed and life is in danger
+> Hearing loss and tinnitus come early, while the tumor is still inside the canal. Tumors on both sides point to NF2-related schwannomatosis (once called neurofibromatosis type 2), chromosome 22.
+~ W:Vestibular_schwannoma W:Neurofibromatosis_type_II N:C3276 H:ORPHA:637
+
+@cw9_amaurosis | anat path | neuro.stroke | H | A crumb of carotid plaque dims one eye
+Fork of the common carotid artery
+Carotid canal in the temporal bone
+Carotid segment inside the cavernous sinus
+Ophthalmic artery
+Central retinal artery
+Small arteries on the inner surface of the retina
+> The ophthalmic artery is the first branch of the internal carotid beyond the cavernous sinus. Brief painless blindness in one eye warns of carotid disease and a coming stroke.
+~ W:Amaurosis_fugax W:Carotid_artery_stenosis W:Internal_carotid_artery W:Ophthalmic_artery W:Central_retinal_artery M:D020757
+
+@cw9_steal | anat physio | neuro.stroke | H | Left subclavian blocked at its origin: blood's detour to the arm
+Brachiocephalic trunk
+Right subclavian artery
+Right vertebral artery, flowing up
+Junction where the basilar artery begins
+Left vertebral artery, flowing down
+Left subclavian artery past the blockage
+Left axillary artery
+> The arm steals from the brainstem. Using the arm brings on dizziness or fainting, and the pulse and blood pressure are lower on the blocked side.
+~ W:Subclavian_steal_syndrome W:Vertebral_artery W:Subclavian_artery M:D013349 N:C35044
+
+@cw9_putamen | path anat | neuro.stroke | H | Untreated hypertension ends in a deep brain bleed
+Blood pressure stays high for years
+The walls of the lenticulostriate arteries are damaged
+Charcot-Bouchard microaneurysms bulge out
+A microaneurysm bursts
+Blood collects in the putamen
+The internal capsule is damaged
+Contralateral hemiplegia sets in
+> Berry aneurysms sit on large arteries and bleed into the subarachnoid space. Charcot-Bouchard aneurysms sit on tiny penetrating arteries and bleed into the brain.
+~ W:Charcot–Bouchard_aneurysm W:Intracerebral_hemorrhage W:Lenticulostriate_arteries W:Intracranial_aneurysm
+
+@cw9_cavernous | path anat | neuro.stroke | H | A squeezed pimple beside the nose threatens both eyes
+Staphylococcus aureus infects the skin beside the nose
+Bacteria enter the angular vein
+Infection runs back through the superior ophthalmic vein
+An infected clot forms in the cavernous sinus
+Exophthalmos and a sixth nerve palsy appear in one eye
+Infection spreads to the contralateral cavernous sinus
+The other eye begins to bulge as well
+> The abducens nerve runs through the sinus itself and is the one most often paralyzed. Nerves III, IV, V1 and V2 lie there as well. The intercavernous sinuses join the two sides.
+~ W:Cavernous_sinus_thrombosis W:Cavernous_sinus W:Angular_vein
+
+@cw9_adamkiewicz | anat | neuro.cord | H | Blood on its way to the lumbar spinal cord
+Aortic arch
+Descending thoracic aorta
+Left posterior intercostal artery
+Artery of Adamkiewicz
+Anterior spinal artery
+Sulcal artery
+Front part of the lumbar cord
+> Surgery on an aortic aneurysm can cut off this route. Strength, pain and temperature are lost in the legs, while vibration and position sense stay.
+~ W:Artery_of_Adamkiewicz W:Anterior_spinal_artery W:Anterior_spinal_artery_syndrome O:anatomy-and-physiology-2e/20-5-circulatory-pathways
+
+@cw9_pott | path micro | neuro.cord | H | From a tuberculous lung to weak legs
+Mycobacteria leave the lung in the bloodstream
+They settle in a lower thoracic vertebra
+Two neighboring vertebrae become infected
+The disc between them loses its nutrients and dies
+The vertebrae collapse into a sharp forward bend
+The spinal cord is compressed
+Both legs become paralyzed
+> The disc has no blood vessels of its own, so it is spared until the vertebrae on both sides are diseased. The infection can also track into the psoas muscle.
+~ W:Pott_disease W:Gibbus_deformity W:Spinal_cord_compression W:Osteomyelitis
+
+@cw9_gaze | anat physio | neuro.nerve | H | Looking left: how the order reaches the right eye
+Left paramedian pontine reticular formation
+Left abducens nucleus
+Right medial longitudinal fasciculus
+Right oculomotor nucleus
+Right oculomotor nerve
+Right medial rectus
+> Cut the right medial longitudinal fasciculus and the right eye cannot turn in on left gaze, yet it still converges. The left eye turns out with nystagmus.
+~ W:Internuclear_ophthalmoplegia W:Abducens_nucleus W:Conjugate_gaze_palsy O:anatomy-and-physiology-2e/16-3-the-cranial-nerve-exam
+
+@cw9_facial | anat | neuro.nerve | H | A motor fiber runs from brainstem to smile
+Facial motor nucleus in the pons
+Internal auditory canal
+Bend at the geniculate ganglion
+Wall of the middle ear
+Stylomastoid foramen
+Parotid gland
+Muscle at the corner of the mouth
+> A lesion before the stapedius branch can add painfully loud sounds and lost taste to the droop. A parotid tumor weakens the face and spares both.
+~ W:Facial_nerve W:Facial_canal M:D005154 W:Bell's_palsy W:Stapedius_muscle
+
+@cw9_biceps | anat | neuro.nerve | H | From the neck to a bent elbow, through the brachial plexus
+C5 and C6 nerve roots
+Upper trunk
+Anterior division
+Lateral cord
+Musculocutaneous nerve
+Biceps muscle
+> Roots, trunks, divisions, cords, branches. Tearing the upper trunk (Erb palsy) weakens the biceps, so the arm hangs with the elbow straight.
+~ W:Brachial_plexus W:Musculocutaneous_nerve W:Erb's_palsy M:D009138
+
+@cw9_laryngeal | anat | neuro.nerve | H | The long detour of the left recurrent laryngeal nerve
+Fibers leave the medulla
+They exit the skull at the jugular foramen
+They descend in the carotid sheath
+They loop beneath the aortic arch
+From the chest they climb between trachea and esophagus
+They pass behind the thyroid lobe
+They enter the larynx behind the cricothyroid joint
+> A lung cancer or thyroid surgery can injure this nerve and leave the voice hoarse. The right nerve turns higher up, under the right subclavian artery.
+~ W:Recurrent_laryngeal_nerve W:Vagus_nerve
+
+@cw9_tau | path biochem | neuro.degen | H | How a neuron fills with tangles in Alzheimer disease
+Kinases load tau with too many phosphate groups
+Tau lets go of the microtubules
+Loose tau clumps into paired helical filaments
+A neurofibrillary tangle forms in the cell body
+The neuron dies
+A ghost tangle is left outside any cell
+> Tangles lie inside neurons, plaques lie between them. The number of tangles tracks the severity of dementia.
+~ W:Neurofibrillary_tangle W:Tau_protein W:Biochemistry_of_Alzheimer's_disease W:Cyclin-dependent_kinase_5
+
+@cw9_nusinersen | pharm gen | neuro.degen | H | Nusinersen rescues an infant's motor neurons
+The drug is injected into the spinal fluid
+It binds the RNA copied from the SMN2 gene
+Splicing now keeps exon 7
+Ribosomes make full-length SMN protein
+More anterior horn cells survive
+The infant's motor function improves
+> Spinal muscular atrophy comes from loss of SMN1. The backup gene SMN2 usually skips exon 7, so its protein is short and works poorly.
+~ W:Nusinersen W:Spinal_muscular_atrophy W:Risdiplam W:Exonic_splicing_silencer W:Antisense_therapy
+
+@cw9_mptp | path biochem | neuro.degen | H | A tainted street opioid causes parkinsonism in days
+MPTP is injected along with the opioid
+MPTP crosses the blood-brain barrier
+MAO-B in astrocytes turns it into MPP+
+The dopamine transporter carries MPP+ into neurons
+Complex I in the mitochondria is blocked
+ATP runs out
+Neurons of the substantia nigra die
+> MPTP itself is harmless until MAO-B converts it, so selegiline given beforehand protects. The dopamine transporter explains why dopamine neurons are hit.
+~ W:MPTP W:MPP+
+
+@cw9_hemiballismus | path physio | neuro.degen | H | A tiny stroke makes one arm fling wildly
+A small deep artery of the brain is blocked
+Neurons of the subthalamic nucleus die
+The internal globus pallidus loses its excitatory drive
+The thalamus is released from inhibition
+The motor cortex becomes overactive
+The limbs on the opposite side fling about
+> The subthalamic nucleus normally strengthens the brake on movement. Lose it and movement breaks loose on the other side of the body.
+~ W:Hemiballismus W:Basal_ganglia W:Basal_ganglia_disease O:anatomy-and-physiology-2e/13-2-the-central-nervous-system

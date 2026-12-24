@@ -1,0 +1,283 @@
+@ Lactoferrin
+1 Glycoprotein that helps guard mucosal surfaces ~N:C67046
+2 Found with lysozyme in tears and airway secretions ~O:microbiology/17-2-chemical-defenses
+2 Stored in the specific (secondary) granules of neutrophils ~W:Specific_granule
+2 Measured in stool as a marker of intestinal inflammation ~W:Ulcerative_colitis
+3 Enzymes that digest it free a small peptide that kills bacteria ~W:Respiratory_tract_antimicrobial_defense_system W:Iron-binding_proteins
+4 Relative of the plasma iron carrier, most concentrated in colostrum ~W:Iron-binding_proteins
+4 Its N-terminal serine protease disables the bacterial type III secretion system ~M:D007781
+5 Starves microbes by holding on to free iron in milk and other secretions ~W:Iron-binding_proteins N:C67046
+5 Binds iron about 300 times more tightly than the plasma iron carrier does ~W:Iron-binding_proteins
+! Lysozyme, Myeloperoxidase, Defensin, Neutrophil elastase, Hepcidin, Cathepsin G
+> Lactoferrin keeps iron away from bacteria in milk, tears and neutrophil granules; lysozyme cuts their peptidoglycan. ~W:Iron-binding_proteins O:microbiology/17-2-chemical-defenses
+
+@ Neutrophil extracellular trap
+1 Helps the innate defenses kill bacteria outside the cell ~W:Neutrophil_extracellular_traps
+2 Reactive oxygen from NADPH oxidase helps set off its release ~W:Neutrophil_extracellular_traps
+3 Catches Candida hyphae outside the cell ~W:Neutrophil_extracellular_traps
+3 Platelets that sense severe infection through TLR4 trigger it inside vessels ~W:Neutrophil_extracellular_traps
+4 Some people with lupus nephritis break it down poorly because DNase 1 is inhibited ~W:Lupus
+4 Holds elastase and cathepsin G close to microbes and away from nearby tissue ~W:Neutrophil_extracellular_traps N:C180931
+5 PAD4 citrullinates histones so that chromatin can loosen and be thrown out of the cell ~W:Neutrophil_extracellular_traps
+5 Mesh of DNA and histones studded with granule proteins ~N:C180931 O:microbiology/17-3-cellular-defenses
+! Phagolysosome, Respiratory burst, Membrane attack complex, Degranulation, Opsonization, Pyroptosis
+> A neutrophil can throw out its own chromatin: PAD4 loosens the histones, and the DNA web holds and kills microbes. ~W:Neutrophil_extracellular_traps
+
+@ Granzyme
+1 Protein kept in the granules of killer lymphocytes ~N:C20619
+2 Belongs to the serine proteases ~N:C20619 W:Granzyme
+2 Handed over at the synapse between a killer cell and its target ~W:Granzyme
+2 Found at raised levels in the joint fluid of people with rheumatoid arthritis ~W:Granzyme
+3 T cell protease kept inactive by serglycin and by the acid inside its granules ~W:Granzyme_B
+4 Once delivered into a target cell, cleaves BID so that mitochondria leak cytochrome c ~W:Granzyme W:Granzyme_B
+5 Switches on caspases inside a virus-infected cell after a CD8+ T cell delivers it ~N:C20619 W:Granzyme_B
+5 Slips into the target through the pores that perforin makes and triggers apoptosis ~O:biology-2e/42-1-innate-immune-response O:anatomy-and-physiology-2e/21-2-barrier-defenses-and-the-innate-immune-response
+! Perforin, Caspase-3, Lysozyme, Neutrophil elastase, Defensin, Fas ligand
+> Perforin opens the door; granzyme walks in and turns on the caspases. ~W:Granzyme O:biology-2e/42-1-innate-immune-response
+
+@ Pathogen-associated molecular pattern
+1 Sets off cytokine and interferon release ~W:Pathogen-associated_molecular_pattern
+2 Read by Toll-like receptors on phagocytes ~O:microbiology/17-4-pathogen-recognition-and-phagocytosis
+2 Takes a macrophage from a dormant state to proliferation and stronger killing ~O:microbiology/17-4-pathogen-recognition-and-phagocytosis
+3 Unmethylated CpG DNA, seen by TLR9 inside the cell, is one ~W:Pathogen-associated_molecular_pattern
+4 Double-stranded RNA seen by TLR3 is a viral example ~W:Pathogen-associated_molecular_pattern
+4 Flagellin seen by TLR5 is an example made of protein ~W:Pathogen-associated_molecular_pattern
+5 Lipid A of gram-negative endotoxin, seen by TLR4, is the classic example ~W:Pathogen-associated_molecular_pattern
+5 Motif shared by a whole class of microbes but missing from the host ~W:Pathogen-associated_molecular_pattern
+! Damage-associated molecular pattern, Opsonin, Superantigen, Hapten, Defensin, Autoantigen
+> Innate receptors read shapes that microbes cannot easily change: TLR4 lipid A, TLR5 flagellin, TLR3 double-stranded RNA, TLR9 CpG DNA. ~W:Pathogen-associated_molecular_pattern
+
+@ Inflammasome
+1 Assembly of many proteins in the cytosol ~W:Inflammasome
+2 Part of innate immunity in macrophages ~W:NLRP3
+3 A fall in potassium inside the cell triggers its best-known form ~W:Inflammasome
+3 Asbestos and silica particles can set it off ~W:Inflammasome
+4 Colchicine interferes with this interleukin-activating complex in neutrophils and monocytes ~W:Colchicine
+4 Overactive in inherited cryopyrin-associated periodic syndromes ~W:NLRP3
+5 Its caspase cleaves gasdermin D, which leads to pyroptosis ~W:Inflammasome
+5 Turns on caspase-1, which matures IL-1 beta and IL-18 ~M:D058847 W:Inflammasome
+5 Urate crystals activate it in gout, and IL-1 beta output rises ~W:Inflammasome W:NLRP3
+! Apoptosome, Proteasome, Membrane attack complex, NADPH oxidase, Spliceosome, Death-inducing signaling complex
+> Danger signal, inflammasome, caspase-1, IL-1 beta: the same path links gout and the periodic fever syndromes. ~W:Inflammasome W:NLRP3
+
+@ NF-kB
+1 Present in almost every kind of animal cell ~W:NF-κB
+2 Turns on genes for cytokines and for cell survival ~W:NF-κB
+2 Ready-made in resting cells, so it can act without new protein synthesis ~W:NF-κB
+3 Toll-like receptors work through it ~W:NF-κB
+3 RANK signaling uses it when osteoclasts form ~W:NF-κB
+4 Its family members share a Rel homology domain ~W:NF-κB
+4 Often a dimer of p50 and RelA (p65) ~M:D016328 W:NF-κB
+5 An inhibitor with ankyrin repeats holds it in the cytoplasm by hiding its nuclear signal ~W:NF-κB
+5 Freed to enter the nucleus once its inhibitor is phosphorylated and sent to the proteasome ~N:C17380 W:NF-κB
+! STAT3, p53, HIF-1, SMAD4, CREB, MYC
+> Break down the inhibitor IkB and NF-kB enters the nucleus, where it switches on inflammatory genes. ~N:C17380 W:NF-κB
+
+@ Hapten
+1 Its molecular mass is usually below 1000 Da ~W:Hapten
+2 Can be a drug, a pesticide or a plant oil ~W:Hapten O:microbiology/18-1-overview-of-specific-adaptive-immunity
+3 Hydralazine acting this way can bring on a lupus-like illness ~W:Hapten
+3 Halothane hepatitis appears to start with a molecule of this kind ~W:Hapten
+4 Penicillin acts as one when it coats red cells and provokes hemolysis ~W:Drug-induced_autoimmune_hemolytic_anemia W:Warm_antibody_autoimmune_hemolytic_anemia
+4 Urushiol from poison ivy is one, and causes a type IV skin reaction ~O:microbiology/18-1-overview-of-specific-adaptive-immunity O:microbiology/19-1-hypersensitivities
+4 Free molecules of it occupy antibodies without causing an immune response ~W:Hapten
+5 Too small to be immunogenic until it joins a larger carrier protein ~W:Hapten O:microbiology/18-1-overview-of-specific-adaptive-immunity
+! Adjuvant, Superantigen, Toxoid, Carrier protein, Endotoxin, Autoantigen
+> A hapten is all target and no trigger: urushiol and penicillin need a body protein as carrier before the immune system reacts. ~W:Hapten O:microbiology/18-1-overview-of-specific-adaptive-immunity
+
+@ Epitope
+1 One large protein can carry several of them ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+2 Only a few of them draw most of the response to a pathogen ~W:Immunodominance
+3 Comes in linear and conformational kinds ~W:Linear_epitope W:Epitope_mapping
+4 When microbe and host share one, molecular mimicry can start autoimmunity ~W:Molecular_mimicry
+4 After a protein is boiled and denatured, antibodies can still find only the linear kind ~W:Linear_epitope
+4 T cells see it only when an MHC groove displays it, while B cells need no MHC ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+5 The part of an antigen that meets the antibody's paratope ~W:Linear_epitope W:Paratope
+! Paratope, Fc region, Adjuvant, Superantigen, Isotype, Hinge region
+> Epitope sits on the antigen; paratope sits on the antibody. ~W:Linear_epitope W:Paratope
+
+@ Active immunity
+1 Can come about naturally or through medical care ~O:microbiology/18-5-vaccines
+2 Tends to last longer after a viral protein than after a capsule sugar ~O:microbiology/18-5-vaccines
+3 Can protect for life after a single infection ~O:microbiology/18-5-vaccines
+4 The person's own cells make the antibodies instead of receiving them ready-made ~O:pharmacology/6-2-vaccine-preventable-diseases-vaccines-and-immunizations
+4 Leaves memory B cells behind, unlike a dose of serum antibodies ~O:pharmacology/6-2-vaccine-preventable-diseases-vaccines-and-immunizations
+5 What a person gains by recovering from chickenpox or measles ~O:microbiology/18-5-vaccines
+5 What a tetanus vaccine gives, but a tetanus antibody injection does not ~W:Tetanus_vaccine O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies
+! Passive immunity, Innate immunity, Herd immunity, Immune tolerance, Anergy, Adoptive cell transfer
+> Active: your own lymphocytes do the work and remember. Passive: borrowed antibodies, fast but short-lived. ~O:pharmacology/6-2-vaccine-preventable-diseases-vaccines-and-immunizations O:microbiology/18-5-vaccines
+
+@ Antigenic variation
+1 Way for a microbe to escape adaptive immunity ~O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+2 Lets the same germ infect a person again ~W:Antigenic_variation
+3 Makes a lasting vaccine hard to design for relapsing fever ~W:Relapsing_fever
+3 In Lyme disease, recombination keeps changing the surface lipoprotein VlsE ~O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+4 Lets gonococci keep changing their pili, so earlier antibodies no longer fit ~W:Neisseria_gonorrhoeae
+4 Explains why influenza vaccines must be given every year ~O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+5 Gives African sleeping sickness its waves of fever as the surface coat keeps changing ~O:microbiology/26-4-fungal-and-parasitic-diseases-of-the-nervous-system W:Antigenic_variation
+5 Surface proteins change, so antibodies to the old ones no longer bind ~O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+! Capsule formation, Latency, Molecular mimicry, Quorum sensing, Biofilm formation, IgA protease secretion
+> Trypanosomes, Borrelia, gonococci and influenza all change coats faster than antibodies can follow. ~W:Relapsing_fever O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens O:microbiology/26-4-fungal-and-parasitic-diseases-of-the-nervous-system
+
+@ HLA-DR4
+1 Protein that takes part in antigen presentation ~N:C62757
+2 One of the class II types linked to autoimmune polyendocrine syndrome type 2 ~W:Autoimmune_polyendocrine_syndrome_type_2
+2 Linked to mixed connective tissue disease ~W:Mixed_connective_tissue_disease
+3 Raises the risk of polymyalgia rheumatica ~W:Polymyalgia_rheumatica
+4 Linked to pemphigus vulgaris as well as inflammatory joint disease ~W:Autoimmunity
+4 Travels with DQ8 in people at raised risk of type 1 diabetes ~W:Type_1_diabetes
+5 The major genetic factor in rheumatoid arthritis ~W:Rheumatoid_arthritis
+5 Some people with arthritis, a big spleen and neutropenia (Felty syndrome) share this type ~W:Felty's_syndrome
+! HLA-DR2, HLA-B27, HLA-DQ2, HLA-B8, HLA-A3, HLA-B51
+> DR4 goes with rheumatoid arthritis and, together with DQ8, with type 1 diabetes. ~W:Rheumatoid_arthritis W:Type_1_diabetes
+
+@ HLA-DQ2
+1 Inherited cell surface type that helps show peptides to T cells ~W:HLA-DQ
+2 Raises the risk of type 1 diabetes ~W:HLA-DQ
+2 Especially common in Ireland and parts of Spain ~W:HLA-DQ2 W:Coeliac_disease
+3 Often inherited in one block with DR3 ~W:HLA-DQ2 W:HLA_A1-B8-DR3-DQ2
+4 Linked to dermatitis herpetiformis, an itchy blistering rash of gluten sensitivity ~W:Dermatitis_herpetiformis
+4 Holds deamidated gliadin tightly and shows it to CD4+ T cells ~W:Coeliac_disease W:Dermatitis_herpetiformis
+5 If both this type and DQ8 are absent, celiac disease is very unlikely ~W:Duodenal_lymphocytosis W:Coeliac_disease
+5 Carried by most people with celiac disease ~W:Coeliac_disease W:HLA-DQ2
+! HLA-DR4, HLA-B27, HLA-DR2, HLA-B57, HLA-A3, HLA-B51
+> DQ2 or DQ8 is needed for celiac disease but not enough: 20 to 30% of people without it carry one of them. ~W:Coeliac_disease
+
+@ Invariant chain
+1 Works in the rough endoplasmic reticulum of antigen-presenting cells ~W:Antigen_processing
+2 Forms a trimer that binds newly made MHC proteins ~W:CD74 W:Antigen_processing
+3 Its cell surface form is the receptor for macrophage migration inhibitory factor ~W:CD74
+3 Autoantibodies to it are a possible early marker of axial spondyloarthritis ~W:CD74
+4 A signal in its tail sends class II molecules to the endosome ~W:CD74
+4 HLA-DM removes its last fragment so that a foreign peptide can load ~W:CLIP_(protein) W:Antigen_processing
+5 Fills the class II groove so that the cell's own peptides cannot bind there ~W:Antigen_processing W:CD74
+5 Cathepsin S cuts it down until only the small CLIP fragment is left ~W:CD74 W:CLIP_(protein)
+! HLA-DM, Beta-2 microglobulin, Tapasin, Calnexin, Cathepsin S, Calreticulin
+> Invariant chain plugs the class II groove, is cut to CLIP in the endosome, and HLA-DM then swaps CLIP for the antigen peptide. ~W:Antigen_processing W:CLIP_(protein)
+
+@ Antigen processing transporter
+1 Sits in the membrane of the endoplasmic reticulum ~W:Antigen_processing
+2 Belongs to the ATP-binding cassette family ~W:Transporter_associated_with_antigen_processing
+2 Works with tapasin and calreticulin in one large complex ~W:Peptide_loading_complex
+3 Moves peptides of about 8 to 12 amino acids best ~W:Transporter_associated_with_antigen_processing
+4 Brings the products of the proteasome to MHC class I ~W:Peptide_loading_complex
+5 Its inherited loss causes bare lymphocyte syndrome type I, with little or no HLA class I on cells ~W:Bare_lymphocyte_syndrome
+5 Two-part pump that uses ATP to move cytosolic peptides into the endoplasmic reticulum ~W:MHC_class_I M:D000071181
+! Proteasome, HLA-DM, Invariant chain, Calnexin, Cathepsin S, Sec61 channel
+> Proteasome cuts, TAP carries, class I displays. Without TAP, hardly any class I reaches the surface. ~W:Peptide_loading_complex W:Bare_lymphocyte_syndrome
+
+@ Memory cell
+1 Mature lymphocyte that can circulate in blood ~W:Memory_B_cell N:C13123
+2 Can live for years, even decades ~W:Memory_B_cell O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets
+3 One B-lineage kind forms in germinal centers and then rests until called ~W:Memory_B_cell
+4 In T cells, CD45RO marks this state ~N:C104082 W:T_cell
+4 Not formed after a T-independent response to a plain polysaccharide ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity W:Hib_vaccine
+2 Booster doses of a vaccine keep its numbers up ~W:Subunit_vaccine
+5 Makes the second response to the same germ faster and stronger than the first ~O:biology-2e/42-2-adaptive-immune-response N:C104082
+! Plasma cell, Naive T cell, Natural killer cell, Follicular dendritic cell, Neutrophil, Mast cell
+> Memory cells cut the lag to a few days, and the second response is mostly high-affinity IgG. ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+
+@ Follicular helper T cell
+1 Lymphocyte that carries CD4 ~N:C176755
+2 Uses CD40 ligand to signal to B cells ~N:C176755 W:Memory_B_cell
+3 Transcription factor Bcl6 belongs to its program ~W:NFAT
+4 Angioimmunoblastic lymphoma of older adults arises from this lineage ~N:C7528 N:C139005
+4 Carries CXCR5, which draws it toward the center of the B cell follicle ~N:C176755 W:GPR183
+4 Secretes IL-21 together with IL-4 ~N:C176755
+5 Gives survival signals to germinal center B cells whose receptors bind best ~W:Affinity_maturation W:Memory_B_cell
+5 T cell that helps form and maintain germinal centers ~N:C176755
+! Th1 cell, Th17 cell, Regulatory T cell, Cytotoxic T cell, Natural killer cell, Gamma delta T cell
+> Tfh cells stand beside germinal center B cells and let only the best binders live. ~W:Affinity_maturation N:C176755
+
+@ Gamma delta T cell
+1 Lymphocyte that carries the CD3 complex ~N:C17432 M:D016692
+2 Can kill target cells and secrete cytokines ~W:TRG_(gene)
+3 Usually lacks both CD4 and CD8 ~M:D016692
+3 Aminobisphosphonates such as pamidronate can activate it ~W:Pamidronic_acid W:T_cell
+4 Makes up only a few percent of all T cells but is common among the lymphocytes of the gut lining ~W:T_cell
+4 Reacts to small nonpeptide microbial antigens ~W:TRG_(gene)
+5 Hepatosplenic lymphoma in young men on infliximab and azathioprine usually arises from it ~W:Hepatosplenic_T-cell_lymphoma N:C8459
+5 T cell that needs no MHC to see antigen and lacks the usual alpha-beta receptor ~W:T_cell
+! Cytotoxic T cell, Regulatory T cell, Follicular helper T cell, Th17 cell, Th1 cell, Th2 cell
+> A rare T cell of the gut lining: no MHC needed, usually neither CD4 nor CD8, halfway between innate and adaptive. ~W:T_cell M:D016692 W:TRG_(gene)
+
+@ Follicular dendritic cell
+1 Has long branching processes ~M:D020566
+2 Belongs to the stromal cells of lymph nodes ~W:Lymph_node_stromal_cell
+3 Makes CXCL13, which draws in B cells ~W:Lymph_node_stromal_cell
+3 Carries CD21, the receptor that Epstein-Barr virus also uses ~M:D017464 W:Lymph_node_stromal_cell
+4 Has no MHC class II, although its name suggests an antigen-presenting cell ~M:D020566
+4 Comes from mesenchymal stem cells, not from blood-forming cells ~M:D020566
+5 Holds antigen-antibody complexes on its surface for long periods for B cells to test ~M:D020566
+5 Its antigen display lets the B cells with the highest affinity win in the germinal center ~W:Affinity_maturation
+! Langerhans cell, Plasmacytoid dendritic cell, Mast cell, Macrophage, Plasma cell, M cell
+> It shares only a shape and a name with other dendritic cells: it holds whole immune complexes for B cells and has no class II. ~M:D020566
+
+@ White pulp
+1 Lymphoid tissue of an abdominal organ ~W:White_pulp
+2 Its B cells undergo class switching and somatic hypermutation ~W:White_pulp
+3 Makes up about one quarter of the organ that holds it ~W:White_pulp
+3 Splenic site that chronic lymphocytic leukemia mainly infiltrates ~N:C7300
+4 Swells in lymphoid leukemia and shrinks in myeloid leukemia ~W:Red_pulp
+4 Receives antigen that the neighboring marginal zone has trapped ~W:Marginal_zone
+5 T cells form a sheath around the central arteriole here ~W:White_pulp W:Periarteriolar_lymphoid_sheaths
+5 Looks like the lymphoid follicles of a node but lies inside the spleen ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+! Red pulp, Marginal zone, Paracortex, Thymic cortex, Peyer patch, Medullary sinus
+> White pulp is the immune part of the spleen: T cells around the arteriole, B cells in follicles beside them. ~W:White_pulp W:Periarteriolar_lymphoid_sheaths
+
+@ Red pulp
+1 Rich in macrophages ~W:Red_pulp
+2 Holds a large reserve of monocytes ~W:Red_pulp
+3 Usual splenic site of blood formation outside the marrow ~W:Extramedullary_hematopoiesis
+3 Hairy cell leukemia infiltrates and expands it ~N:C7301
+4 Makes up more than three quarters of the spleen ~W:Red_pulp
+4 Spherocytes fail to pass through here and are phagocytosed ~W:Cords_of_Billroth
+5 Its sinusoids have gaps that filter worn-out red cells from the blood ~W:Red_pulp
+5 Gets its color from sinusoids that are full of blood ~W:Red_pulp
+! White pulp, Marginal zone, Paracortex, Thymic medulla, Peyer patch, Germinal center
+> Red pulp tests every red cell: those that cannot bend through the sinusoid gaps are eaten. ~W:Red_pulp W:Cords_of_Billroth
+
+@ Marginal zone
+1 Receives a large share of blood from the general circulation ~W:Marginal_zone
+2 Holds macrophages and dendritic cells among its B cells ~W:Marginal_zone_B-cell
+3 In humans it is not fully formed until 1 to 2 years of age ~W:Marginal_zone_B-cell
+4 Its B cells answer capsular polysaccharides quickly without T cell help ~W:Marginal_zone_B-cell
+4 Mucosal lymphoid tissue has one too, and MALT lymphoma starts from its B cells ~W:MALT_lymphoma
+5 Border region between the red pulp and the white pulp ~W:Marginal_zone
+5 Traps particulate antigen from the blood and shows it to the spleen's lymphocytes ~W:Marginal_zone O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+! Red pulp, White pulp, Paracortex, Germinal center, Thymic medulla, Subcapsular sinus
+> Marginal zone B cells are the fast IgM guard against pneumococcus, meningococcus and Haemophilus. ~W:Marginal_zone_B-cell
+
+@ Hassall corpuscle
+1 Spherical or ovoid, and often larger with age ~W:Hassall's_corpuscles
+2 Made of concentric eosinophilic cells ~W:Hassall's_corpuscles
+3 Its cells contain keratohyalin ~W:Hassall's_corpuscles
+3 Seen in increasing numbers through life in a gland that itself shrinks ~W:Thymus
+3 May be seen in type B1 thymoma ~N:C6887
+4 Potent source of TSLP, a cytokine that can favor Foxp3+ regulatory T cells ~W:Hassall's_corpuscles
+4 Forms from medullary epithelial cells after they stop expressing AIRE ~W:Hassall's_corpuscles
+5 Whorl of keratinized squamous cells in the organ where T cells mature ~N:C13170 W:Thymus
+! Psammoma body, Russell body, Call-Exner body, Germinal center, Asteroid body, Pacinian corpuscle
+> Concentric pink whorls of epithelium mean thymic medulla. ~N:C13170 W:Hassall's_corpuscles
+
+@ High endothelial venule
+1 Vessel found just past the capillaries ~N:C32739 O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+2 Can be found in ectopic lymphoid formations caused by persistent infection or autoimmune disease ~N:C176410
+3 Proliferates prominently in angioimmunoblastic T-cell lymphoma ~N:C7528
+4 Lies in the paracortex and lets both B and T cells into the node ~W:Lymph_node
+4 Displays addressins that lymphocyte homing receptors hold on to ~W:Addressin M:D016201
+5 Its lining cells are thick and columnar instead of flat ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+5 Naive lymphocytes use L-selectin to leave the blood here ~W:L-selectin M:D019041
+! Afferent lymphatic vessel, Efferent lymphatic vessel, Splenic sinusoid, Subcapsular sinus, Glomerular capillary, Arteriole
+> Lymph brings antigen in through the afferent vessels; blood lymphocytes enter through the tall-walled venules of the paracortex. ~W:Lymph_node O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+
+@ Mucosa-associated lymphoid tissue
+1 A secondary immune tissue, unlike the thymus and marrow ~W:Mucosal_immunology W:Lymphatic_system
+2 Contains follicles just beneath an epithelium ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+3 Found in the lungs, eyes and breast as well as the gut ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+4 M cells carry particles from the lumen to it ~O:biology-2e/42-2-adaptive-immune-response W:Microfold_cell
+4 In the salivary gland, Sjogren syndrome is linked to a B cell cancer of this tissue ~W:MALT_lymphoma
+5 Helicobacter pylori can drive a B cell cancer of this tissue in the stomach ~W:MALT_lymphoma
+5 Peyer patches are its form in the small intestine ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+! White pulp, Red pulp, Thymic medulla, Bone marrow, Paracortex, Splenic marginal zone
+> Clear Helicobacter pylori and early gastric MALT lymphoma often goes away. ~W:MALT_lymphoma

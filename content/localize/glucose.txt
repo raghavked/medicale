@@ -1,0 +1,242 @@
+%map glucose | Glucose breakdown, from entry to ATP | Step | Kind | Found in | Uses or makes
+%levels Entering the cell | Adding the first phosphate | Splitting six carbons into three | First ATP and NADH | Last steps to pyruvate | Fate of pyruvate | Citric acid cycle: six and five carbons | Citric acid cycle: four carbons | Electron transport | Protons flow back
+%site glut1 | GLUT1 {glucose transporter 1, slc2a1, glut-1} | 1 | Transporter | Cell membrane | None of these
+%site glut2 | GLUT2 {glucose transporter 2, slc2a2, glut-2} | 1 | Transporter | Cell membrane | None of these
+%site glut4 | GLUT4 {glucose transporter 4, slc2a4, glut-4, insulin-responsive glucose transporter} | 1 | Transporter | Cell membrane | None of these
+%site hk | Hexokinase {hexokinase 1, hexokinase 2, hk1, hk2} | 2 | Kinase | Cytosol | Uses ATP
+%site gk | Glucokinase {hexokinase 4, hexokinase iv, gck} | 2 | Kinase | Cytosol | Uses ATP
+%site pfk | Phosphofructokinase-1 {pfk1, pfk-1, pfk, phosphofructokinase, pfkm} | 3 | Kinase | Cytosol | Uses ATP
+%site aldo | Aldolase A {aldolase, aldoa, fructose bisphosphate aldolase} | 3 | Lyase or isomerase | Cytosol | None of these
+%site tpi | Triosephosphate isomerase {tpi, tim, triose phosphate isomerase} | 3 | Lyase or isomerase | Cytosol | None of these
+%site gapdh | Glyceraldehyde-3-phosphate dehydrogenase {gapdh, g3pdh} | 4 | Dehydrogenase | Cytosol | Makes NADH
+%site pgk | Phosphoglycerate kinase {pgk, pgk1} | 4 | Kinase | Cytosol | Makes ATP
+%site eno | Enolase {phosphopyruvate hydratase} | 5 | Lyase or isomerase | Cytosol | None of these
+%site pk | Pyruvate kinase {pk, pklr, pkm2} | 5 | Kinase | Cytosol | Makes ATP
+%site ldh | Lactate dehydrogenase {ldh, ldha} | 6 | Dehydrogenase | Cytosol | Uses NADH
+%site pdh | Pyruvate dehydrogenase complex {pyruvate dehydrogenase, pdh, pdc, pdha1} | 6 | Dehydrogenase | Mitochondrial matrix | Makes NADH
+%site aco | Aconitase {aconitate hydratase} | 7 | Lyase or isomerase | Mitochondrial matrix | None of these
+%site idh | Isocitrate dehydrogenase {idh, idh1, idh2, idh3} | 7 | Dehydrogenase | Mitochondrial matrix | Makes NADH
+%site akg | Alpha-ketoglutarate dehydrogenase {oxoglutarate dehydrogenase, 2-oxoglutarate dehydrogenase, ogdh, alpha-kgdh, ketoglutarate dehydrogenase} | 7 | Dehydrogenase | Mitochondrial matrix | Makes NADH
+%site sdh | Succinate dehydrogenase {complex ii, sdh, sdhb, sdhd} | 8 | Dehydrogenase | Inner mitochondrial membrane | Makes FADH2
+%site fh | Fumarase {fumarate hydratase, fh} | 8 | Lyase or isomerase | Mitochondrial matrix | None of these
+%site c1 | Complex I {nadh dehydrogenase, nadh-ubiquinone oxidoreductase, complex 1} | 9 | Proton mover | Inner mitochondrial membrane | Uses NADH
+%site c3 | Complex III {cytochrome bc1 complex, cytochrome c reductase, coenzyme q-cytochrome c reductase, complex 3} | 9 | Proton mover | Inner mitochondrial membrane | None of these
+%site c4 | Complex IV {cytochrome c oxidase, cytochrome oxidase, cox, complex 4} | 9 | Proton mover | Inner mitochondrial membrane | None of these
+%site atps | ATP synthase {complex v, f1f0 atpase, atp synthetase, complex 5} | 10 | Proton mover | Inner mitochondrial membrane | Makes ATP
+%site ucp | Uncoupling protein 1 {thermogenin, ucp1, ucp, uncoupling protein, ucp-1} | 10 | Proton mover | Inner mitochondrial membrane | None of these
+
+@l_glc_glut1def | gen path | neuro.fits | L | glut1
+A 3-month-old girl has seizures that three drugs have not stopped.
+Her head has grown slowly since birth.
+Blood sugar is normal, but sugar in her spinal fluid is low.
+A diet of mostly fat calms the seizures, since ketones reach the brain another way.
+The faulty protein also sits on every red blood cell.
+> GLUT1 carries glucose across the blood-brain barrier. When it fails, ketones become the brain's spare fuel.
+~ W:GLUT1_deficiency M:D051272 H:OMIM:606777 H:ORPHA:71277
+
+@l_glc_bickel | gen path | multi.genetic | L | glut2
+A 2-year-old boy has severe short stature and a distended abdomen.
+He has fasting hypoglycemia, yet his glucose climbs too high after a feed.
+He has rickets, and his proximal tubules waste glucose and phosphate.
+His large liver is packed with glycogen because glucose cannot exit.
+The same protein lets pancreatic beta cells sample blood glucose.
+> Fanconi-Bickel syndrome: without GLUT2, sugar is stuck in the liver and in proximal tubule cells.
+~ W:Fanconi–Bickel_syndrome H:ORPHA:2088 M:D051273 W:Beta_cell
+
+@l_glc_walk | physio | endo.sugar | H | glut4
+A 52-year-old man with type 2 diabetes starts to walk fast after dinner.
+During the walk his insulin level drops, yet his blood sugar falls as well.
+A biopsy taken after the walk shows more sugar carriers on the surface of his muscle.
+At rest the same carriers wait in small vesicles inside the cell.
+Fat cells keep them too, but liver and brain do not depend on them.
+> Muscle and fat move GLUT4 to the surface when insulin rises. Exercise does the same without insulin.
+~ M:D051275 W:Exercise_physiology W:Hyperinsulinemia W:Blood_sugar_regulation
+
+@l_glc_fdg | physio path | multi.cancer | H | hk
+A 63-year-old smoker has a lung mass that shines on a PET scan.
+The tracer is a sugar with a fluorine atom in place of one hydroxyl group.
+It enters many cells but builds up in those that are hungry for sugar.
+Once it carries a phosphate, it can neither leave the cell nor be broken down.
+The enzyme has a high affinity for sugar and is blocked by its own product.
+> Hexokinase adds a phosphate and traps the FDG tracer. Tumors burn much glucose, so they glow.
+~ W:Fluorodeoxyglucose_(18F) W:Positron_emission_tomography W:Hexokinase
+
+@l_glc_mody | gen path | endo.sugar | H | gk
+A lean 24-year-old woman has a fasting sugar of 126 mg/dL on a routine test.
+It was the same five years ago, and she feels well.
+Her father and grandfather have the same mild, steady numbers.
+Her beta cells release plenty of insulin, but only once sugar climbs above a raised threshold.
+The enzyme at fault is the sugar sensor of beta cells and is not blocked by its product.
+> MODY 2: a weak glucokinase resets the beta cell sensor upward. The result is mild, stable, dominant high sugar.
+~ W:MODY_2 W:Glucokinase W:Hexokinase
+
+@l_glc_tarui | path biochem | msk.birth | L | pfk
+A 19-year-old man gets painful cramps and nausea whenever he sprints.
+Hours later his urine is dark.
+He also has mild hemolytic anemia and a high uric acid.
+A muscle biopsy shows too much glycogen.
+The missing enzyme runs the rate-limiting step of glycolysis.
+> Tarui disease: with muscle PFK-1 missing, neither glycogen nor glucose can fuel a sprint, and red cells suffer as well.
+~ W:Phosphofructokinase_deficiency H:ORPHA:371 W:Phosphofructokinase_1
+
+@l_glc_tpi | gen path | heme.anemia | L | tpi
+A toddler has had chronic hemolytic anemia since neonatal jaundice.
+He has dystonia and progressive muscle weakness.
+Cardiomyopathy and frequent infections follow.
+Weak breathing leads to respiratory failure; many children die early.
+Dihydroxyacetone phosphate piles up in his red cells.
+> Triosephosphate isomerase turns DHAP into its twin. Its loss gives hemolysis plus severe nerve and muscle disease.
+~ W:Triosephosphate_isomerase_deficiency H:OMIM:615512 W:Triosephosphate_isomerase
+
+@l_glc_arsenate | biochem | multi.toxin | L | gapdh
+Red cells in a dish are given arsenate, which mimics an ion that glycolysis needs.
+They still turn sugar into the same end products.
+Yet glycolysis now yields no net ATP.
+An unstable arsenic compound forms and falls apart, so one ATP-making step is skipped.
+Find the enzyme that took the wrong ion, at the one step of glycolysis that makes NADH.
+> Arsenate replaces phosphate at GAPDH. The product breaks down by itself, so the ATP of the next step is lost.
+~ W:Arsenic_poisoning W:Glycolysis W:Glyceraldehyde_3-phosphate_dehydrogenase
+
+@l_glc_pgk | gen biochem | heme.anemia | L | pgk
+A 9-year-old boy has hemolytic anemia with a high reticulocyte count.
+Exercise brings muscle cramps and myoglobinuria.
+He also has seizures and an intellectual disability.
+His mother is well: she carries the mutant gene on one X chromosome.
+The missing enzyme catalyzes the first ATP-generating step of glycolysis.
+> Phosphoglycerate kinase deficiency is X-linked, unlike most glycolytic defects. It can hit red cells, muscle, and brain.
+~ H:OMIM:300653 N:C126738 W:Phosphoglycerate_kinase
+
+@l_glc_fluoride | biochem | endo.sugar | L | eno
+A blood sample waits three hours before it reaches the laboratory.
+In a plain tube the measured sugar would drift down, because blood cells keep eating it.
+This sample was drawn into a tube that contains fluoride.
+The salt binds along with magnesium and phosphate in the active site of one enzyme.
+That enzyme normally removes water from 2-phosphoglycerate.
+> Fluoride blocks enolase, so blood cells stop using the glucose in the tube.
+~ W:Anticoagulant W:Enolase W:Glycolysis
+
+@l_glc_pk | path biochem | heme.anemia | H | pk
+A 6-year-old girl is pale and has a large spleen.
+She was jaundiced on her first day of life; her parents are well.
+Her hemoglobin is 8 g/dL, yet she keeps up with her friends.
+2,3-Bisphosphoglycerate is high in her red cells, so hemoglobin lets go of oxygen easily.
+Her red cells cannot make the last ATP of glycolysis, so their ion pumps fail.
+> Pyruvate kinase deficiency: little ATP means hemolysis, but high 2,3-BPG shifts the oxygen curve right and helps.
+~ W:Pyruvate_kinase_deficiency H:OMIM:266200
+
+@l_glc_sprint | physio biochem | multi.biochem | H | ldh
+A runner sprints 400 meters, and her blood pH falls.
+Her calf muscles need ATP faster than oxygen can arrive.
+Glycolysis would stop within moments if NAD+ ran out.
+One enzyme refills NAD+ by passing electrons to the three-carbon end product of glycolysis.
+In the liver the same enzyme runs backward as part of the Cori cycle.
+> Turning pyruvate into lactate gives back the NAD+ that glycolysis needs when oxygen is short.
+~ W:Lactate_dehydrogenase W:Cori_cycle W:Lactate_shuttle_hypothesis
+
+@l_glc_pdh | gen biochem | multi.genetic | H | pdh
+A 4-month-old boy is floppy, feeds poorly, and has seizures.
+His blood shows metabolic acidosis with high lactate and high alanine.
+A drip of glucose would only make the acidosis worse.
+A diet high in fat and low in carbohydrate helps.
+The usual gene is on the X chromosome; its product would have made acetyl-CoA from glucose.
+> Without pyruvate dehydrogenase, pyruvate becomes lactate and alanine. Fat supplies acetyl-CoA by another road.
+~ W:Pyruvate_dehydrogenase_deficiency H:OMIM:312170 N:C103968
+
+@l_glc_1080 | biochem | multi.toxin | L | aco
+A farmer's dog runs wildly and has convulsions after it eats a baited rat.
+The poison is a salt that looks like acetate with one fluorine atom.
+Cells join it to oxaloacetate, just as they do with acetyl-CoA.
+Citrate builds up in the blood.
+The enzyme that should rearrange citrate is held tight by the false product.
+> Fluoroacetate becomes fluorocitrate, which jams aconitase and halts the citric acid cycle.
+~ W:Sodium_fluoroacetate W:Aconitase
+
+@l_glc_ena | pharm biochem | heme.tumor | H | idh
+A 71-year-old man has acute myeloid leukemia that has come back.
+His blasts are full of 2-hydroxyglutarate, which healthy cells hardly make.
+A pill called enasidenib lowers it, and the blasts start to mature.
+Doctors warn him about differentiation syndrome.
+The normal form of the mutant enzyme makes alpha-ketoglutarate and CO2.
+> Mutant IDH1 or IDH2 makes 2-hydroxyglutarate, a tumor-driving product. It is seen in AML and in gliomas. The citric acid cycle itself runs on IDH3, which makes NADH.
+~ N:C111573 W:Enasidenib W:Isocitrate_dehydrogenase
+
+@l_glc_b1 | biochem nutr | multi.nutrition | H | akg
+Mitochondria are taken from the liver of a rat fed no thiamine.
+Given isocitrate, they release only one CO2 from it and then stall.
+Given succinate, they use oxygen at a normal rate.
+The stalled enzyme shares one of its three subunits with the complex that makes acetyl-CoA.
+Its normal product is succinyl-CoA.
+> Thiamine serves pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase, so its lack starves the cycle twice.
+~ W:Oxoglutarate_dehydrogenase_complex W:OGDH M:D013835 W:Isocitrate_dehydrogenase W:Succinate_dehydrogenase
+
+@l_glc_para | gen path | endo.family | H | sdh
+A 34-year-old man has a slow, painless lump at the side of his neck.
+His father had one too, and an aunt had a pheochromocytoma.
+Biopsy shows a paraganglioma.
+The mutant gene codes for part of an enzyme bound to a membrane.
+It alone serves both the citric acid cycle and electron transport; malonate blocks it.
+> Mutations in SDHB, SDHC, or SDHD (complex II) cause familial paraganglioma and pheochromocytoma.
+~ W:Paraganglioma W:Succinate_dehydrogenase W:Competitive_inhibition
+
+@l_glc_hlrcc | gen path | renal.tumor | L | fh
+A 31-year-old woman has painful red-brown bumps on her arm.
+Biopsy shows a benign tumor of smooth muscle.
+She had many large fibroids removed at 26, and so did her mother.
+Now a scan shows a renal cell carcinoma.
+The enzyme lost in this family adds water to make malate.
+> Hereditary leiomyomatosis and renal cell cancer: loss of fumarate hydratase lets fumarate build up.
+~ W:Hereditary_leiomyomatosis_and_renal_cell_cancer_syndrome W:Fumarase
+
+@l_glc_lhon | gen path | neuro.eye | H | c1
+A 22-year-old man loses the center of his vision in one eye.
+Six weeks later the other eye follows.
+His mother sees well, but her brother went blind at 25.
+His sister could pass the condition on, but he cannot.
+The mutant mitochondrial gene codes for the part of the chain that accepts electrons from NADH.
+> Leber hereditary optic neuropathy: mitochondrial DNA mutations in complex I kill retinal ganglion cells.
+~ W:Leber's_hereditary_optic_neuropathy H:ORPHA:104
+
+@l_glc_mptp | pharm path | neuro.degen | H | c1
+A 28-year-old man becomes stiff and slow within days of injecting a homemade opioid.
+His face shows little expression, and his steps are small.
+A contaminant was turned into a toxic ion by monoamine oxidase B.
+The ion killed dopamine neurons in his substantia nigra.
+Rotenone, a pesticide, harms mitochondria at the same place.
+> MPTP becomes MPP+, which blocks complex I. The result looks like Parkinson disease.
+~ W:MPTP W:Rotenone
+
+@l_glc_antimycin | biochem | multi.cell | L | c3
+Mitochondria in a sealed chamber are using oxygen quickly.
+An antibiotic made by Streptomyces is added, and oxygen use stops.
+Carriers of electrons before the block fill up; cytochrome c, after the block, empties.
+Neither NADH nor succinate can restart the oxygen use.
+The drug is antimycin A, which stops ubiquinol from handing on its electrons.
+> Antimycin A blocks complex III, where the paths from complex I and complex II have already joined.
+~ W:Coenzyme_Q_–_cytochrome_c_reductase W:Antimycin_A M:D000968 W:Electron_transport_chain W:Rotenone
+
+@l_glc_fire | path pharm | multi.toxin | H | c4
+A 36-year-old woman is carried out of a burning apartment, deeply unconscious.
+Her blood pressure is 70/40, and her lactate is 14 mmol/L.
+Venous blood holds nearly as much oxygen as arterial blood.
+She wakes after an infusion of hydroxocobalamin.
+The poison stops electrons from reaching oxygen, the last step of the chain.
+> Burning plastics release cyanide, which blocks complex IV. Tissues cannot use the oxygen that blood brings.
+~ W:Cyanide_poisoning W:Blood
+
+@l_glc_oligo | biochem | multi.cell | H | atps
+A drug from a soil bacterium is added to healthy mitochondria that are using oxygen.
+Oxygen use falls sharply, though every electron carrier still works.
+The proton gradient grows too steep to pump against.
+Dinitrophenol, which carries protons across, brings oxygen use back but not energy capture.
+The drug, oligomycin, plugs the channel through which protons should return.
+> With ATP synthase plugged, protons back up and the whole chain stalls. An uncoupler lets the protons leak.
+~ W:Oligomycin W:Oxidative_phosphorylation W:2,4-Dinitrophenol
+
+@l_glc_brown | physio | ob.newborn | H | ucp
+A newborn lies in a cool delivery room and does not shiver.
+Even so, the skin between his shoulder blades is warm.
+The fat there is packed with mitochondria and small lipid droplets.
+Norepinephrine makes it burn fatty acids, yet it captures little ATP.
+Protons slip back across the inner membrane, and their energy leaves as heat.
+> Thermogenin (UCP1) in brown fat lets protons bypass ATP synthase, so newborns make heat without shivering.
+~ M:D000071256 N:C32235 M:D002001 W:Uncoupling_protein W:Thermogenesis W:Cellular_respiration

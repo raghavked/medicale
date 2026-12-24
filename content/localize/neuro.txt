@@ -1,0 +1,623 @@
+%map neuro | Nervous system | Level | Position | Main signs show in | Main artery
+%levels Cerebral cortex | Deep forebrain | Midbrain | Pons | Cerebellum | Medulla | Spinal cord | Root or plexus | Nerve or its route | Junction with muscle
+%site fef | Frontal eye field {frontal eye fields, fef} | 1 | Frontal | Opposite side | Middle cerebral
+%site broca | Broca area {brocas area, broca's area, inferior frontal gyrus} | 1 | Frontal | Mind or language | Middle cerebral
+%site wern | Wernicke area {wernickes area, wernicke's area, superior temporal gyrus} | 1 | Temporal | Mind or language | Middle cerebral
+%site arcuate | Supramarginal gyrus and arcuate fasciculus {arcuate fasciculus, supramarginal gyrus} | 1 | Parietal | Mind or language | Middle cerebral
+%site gerst | Dominant angular gyrus {angular gyrus, dominant parietal lobe, left parietal lobe} | 1 | Parietal | Mind or language | Middle cerebral
+%site neglect | Nondominant parietal lobe {nondominant parietal cortex, right parietal lobe, right parietal cortex} | 1 | Parietal | Opposite side | Middle cerebral
+%site legmotor | Motor cortex, leg area {paracentral lobule, leg area of motor cortex, medial motor cortex} | 1 | Frontal | Opposite side | Anterior cerebral
+%site armmotor | Motor cortex, face and arm area {face and arm area of motor cortex, lateral motor cortex} | 1 | Frontal | Opposite side | Middle cerebral
+%site v1 | Primary visual cortex {occipital lobe, visual cortex, occipital cortex, calcarine cortex, v1} | 1 | Occipital | Opposite side | Posterior cerebral
+%site prefront | Prefrontal cortex {frontal lobe, frontal lobes} | 1 | Frontal | Mind or language | No single one
+%site meyer | Meyer loop {temporal optic radiation, meyers loop, meyer's loop} | 2 | Temporal | Opposite side | Middle cerebral
+%site amyg | Both amygdalae {amygdala, amygdalae, bilateral amygdala} | 2 | Temporal | Mind or language | No single one
+%site hippo | Both hippocampi {hippocampus, hippocampi, bilateral hippocampus} | 2 | Temporal | Mind or language | Posterior cerebral
+%site ic | Internal capsule, posterior limb {internal capsule, posterior limb of the internal capsule} | 2 | Central | Opposite side | Lenticulostriate
+%site vpl | Thalamus, VPL and VPM {thalamus, vpl, ventral posterior thalamus, ventral posterolateral nucleus} | 2 | Central | Opposite side | Posterior cerebral
+%site stn | Subthalamic nucleus {stn} | 2 | Central | Opposite side | Posterior cerebral
+%site caud | Caudate nucleus {caudate, striatum} | 2 | Central | Both sides | No single one
+%site mamm | Mammillary bodies {mammillary body} | 2 | Midline | Mind or language | No single one
+%site chiasm | Optic chiasm | 2 | Midline | Both sides | No single one
+%site vmh | Ventromedial hypothalamus {hypothalamus, ventromedial nucleus of the hypothalamus, ventromedial nucleus, satiety center} | 2 | Midline | Mind or language | No single one
+%site tectum | Dorsal midbrain {superior colliculi, superior colliculus, midbrain tectum, pretectum, tectum, pretectal area} | 3 | Dorsal | Both sides | No single one
+%site weber | Ventral midbrain, cerebral peduncle {ventral midbrain, cerebral peduncle, medial midbrain} | 3 | Ventral | Crossed | Posterior cerebral
+%site snc | Substantia nigra {substantia nigra pars compacta} | 3 | Ventral | Opposite side | No single one
+%site mlf | Medial longitudinal fasciculus {mlf} | 4 | Medial | Same side | Basilar
+%site pprf | Paramedian pontine reticular formation {pprf, abducens nucleus, horizontal gaze center, medial pons} | 4 | Medial | Crossed | Basilar
+%site aica | Lateral pons | 4 | Lateral | Crossed | Anterior inferior cerebellar
+%site ventpons | Ventral pons {basis pontis, basilar pons, base of the pons} | 4 | Ventral | Both sides | Basilar
+%site cpa | Cerebellopontine angle {internal auditory canal, vestibulocochlear nerve, cn viii} | 4 | Lateral | Same side | No single one
+%site hemi | Cerebellar hemisphere {lateral cerebellum} | 5 | Lateral | Same side | No single one
+%site vermis | Cerebellar vermis {vermis} | 5 | Midline | Both sides | No single one
+%site pica | Lateral medulla | 6 | Lateral | Crossed | Posterior inferior cerebellar
+%site medmed | Medial medulla | 6 | Medial | Crossed | Anterior spinal
+%site antcord | Anterior two thirds of the cord {anterior cord, anterior spinal cord} | 7 | Ventral | Both sides | Anterior spinal
+%site dorscol | Dorsal columns {posterior columns, dorsal column} | 7 | Dorsal | Both sides | Posterior spinal
+%site syrinx | Central cord at C8 to T1 {central cord, anterior white commissure, cervical central cord} | 7 | Central | Both sides | No single one
+%site hemicord | Half of the cord {hemicord, spinal cord hemisection, hemisection} | 7 | Lateral | Crossed | No single one
+%site scd | Dorsal columns and lateral corticospinal tracts {dorsal and lateral columns, posterior and lateral columns} | 7 | Dorsal | Both sides | No single one
+%site ahorn | Anterior horn {anterior horn cells, ventral horn} | 7 | Ventral | Same side | Anterior spinal
+%site als | Upper and lower motor neurons {motor neurons, corticospinal tract and anterior horn} | 7 | Ventral | Both sides | No single one
+%site conus | Conus medullaris {conus} | 7 | Central | Both sides | No single one
+%site cauda | Cauda equina | 8 | Leg | Both sides | No single one
+%site erb | Upper trunk, C5 and C6 {upper trunk, c5 c6, c5 and c6, upper brachial plexus} | 8 | Arm | Same side | No single one
+%site klumpke | Lower trunk, C8 and T1 {lower trunk, c8 t1, c8 and t1, lower brachial plexus} | 8 | Arm | Same side | No single one
+%site c7 | C7 root {c7} | 8 | Arm | Same side | No single one
+%site l4 | L4 root {l4} | 8 | Leg | Same side | No single one
+%site l5 | L5 root {l5} | 8 | Leg | Same side | No single one
+%site s1 | S1 root {s1} | 8 | Leg | Same side | No single one
+%site radial | Radial nerve at the midshaft humerus {radial nerve, radial nerve in the spiral groove} | 9 | Arm | Same side | No single one
+%site mediancarp | Median nerve at the wrist {median nerve, carpal tunnel} | 9 | Arm | Same side | No single one
+%site ulnar | Ulnar nerve at the elbow {ulnar nerve, cubital tunnel} | 9 | Arm | Same side | No single one
+%site axill | Axillary nerve | 9 | Arm | Same side | No single one
+%site lthor | Long thoracic nerve | 9 | Trunk | Same side | No single one
+%site peron | Common peroneal nerve {common fibular nerve, peroneal nerve, fibular nerve} | 9 | Leg | Same side | No single one
+%site tibial | Tibial nerve | 9 | Leg | Same side | No single one
+%site femoral | Femoral nerve | 9 | Leg | Same side | No single one
+%site obtur | Obturator nerve | 9 | Leg | Same side | No single one
+%site supglut | Superior gluteal nerve | 9 | Leg | Same side | No single one
+%site optic | Optic nerve {cn ii, cn 2, second cranial nerve, cranial nerve 2, cranial nerve ii} | 9 | Head and neck | Same side | No single one
+%site cn3 | Oculomotor nerve {cn iii, cn 3, third nerve, cranial nerve 3, cranial nerve iii} | 9 | Head and neck | Same side | No single one
+%site cn4 | Trochlear nerve {cn iv, cn 4, fourth nerve, cranial nerve 4, cranial nerve iv} | 9 | Head and neck | Same side | No single one
+%site cn6 | Abducens nerve {cn vi, cn 6, sixth nerve, cranial nerve 6, cranial nerve vi} | 9 | Head and neck | Same side | No single one
+%site cn7 | Facial nerve {cn vii, cn 7, seventh nerve, cranial nerve 7, cranial nerve vii} | 9 | Head and neck | Same side | No single one
+%site cavern | Cavernous sinus | 9 | Head and neck | Same side | No single one
+%site jugfor | Jugular foramen | 9 | Head and neck | Same side | No single one
+%site rln | Recurrent laryngeal nerve {recurrent laryngeal} | 9 | Head and neck | Same side | No single one
+%site symp | Cervical sympathetic chain {sympathetic chain, superior cervical ganglion, stellate ganglion, cervical sympathetics} | 9 | Head and neck | Same side | No single one
+%site nmjpost | Neuromuscular junction, muscle side {postsynaptic neuromuscular junction, acetylcholine receptor, neuromuscular junction, nicotinic receptor} | 10 | Throughout | Both sides | No single one
+%site nmjpre | Neuromuscular junction, nerve side {presynaptic neuromuscular junction, presynaptic calcium channel, presynaptic terminal} | 10 | Throughout | Both sides | No single one
+
+@l_neuro_fef | anat | neuro.stroke | H | fef
+A 74-year-old man had a sudden stroke this morning.
+Both of his eyes are turned to the right and stay there.
+His left arm and the lower left side of his face are weak.
+The damage is in the right hemisphere, so his eyes look toward it.
+The lost region normally sends the eyes toward things the person wants to look at.
+> With a stroke in the hemisphere the eyes turn toward the lesion. With a stroke in the pons they cannot turn toward it.
+~ W:Middle_cerebral_artery_syndrome W:Middle_cerebral_artery O:anatomy-and-physiology-2e/14-3-motor-responses W:Foville's_syndrome M:D005625
+
+@l_neuro_broca | anat | neuro.stroke | H | broca
+A right-handed woman cannot get her words out.
+Her speech is slow and halting, and it is made mostly of content words.
+She understands what is said to her, and she is frustrated.
+Her right lower face and right arm are weak.
+The clot sits in the superior division of the left middle cerebral artery.
+> The superior division of the middle cerebral artery takes speech output. The inferior division takes comprehension.
+~ W:Expressive_aphasia W:Broca's_area W:Middle_cerebral_artery W:Middle_cerebral_artery_syndrome
+
+@l_neuro_wernicke | anat | neuro.stroke | H | wern
+A man talks easily after a stroke, but he makes no sense.
+His speech has a normal rate and rhythm and is full of wrong or made-up words.
+He cannot follow a spoken command.
+He does not seem to know that anything is wrong.
+The clot sits in the inferior division of the left middle cerebral artery.
+> Fluent speech with poor understanding points to the back of the dominant temporal lobe. These patients are usually unaware of their errors.
+~ W:Receptive_aphasia W:Wernicke's_area W:Middle_cerebral_artery W:Aphasiology W:Aphasia
+
+@l_neuro_conduction | anat | neuro.stroke | H | arcuate
+A woman speaks fluently after a small stroke, with some swapped sounds.
+She understands everything that is said to her.
+Asked to repeat a short phrase, she cannot.
+The lesion cuts the white matter that joins two language areas.
+> Conduction aphasia: speech is fluent and understanding is good, but repetition fails.
+~ M:D018886 W:Aphasia W:Aphasiology
+
+@l_neuro_gerstmann | anat | neuro.stroke | H | gerst
+A bookkeeper can no longer do simple mathematics after a stroke.
+She has also lost the ability to write.
+She cannot distinguish the fingers of her own hand.
+She mixes up left and right.
+> Gerstmann syndrome: trouble with calculation, writing, naming fingers, and telling left from right.
+~ W:Gerstmann_syndrome M:D005862 W:Middle_cerebral_artery
+
+@l_neuro_neglect | anat | neuro.stroke | H | neglect
+A man shaves only one side of his face after a stroke.
+He leaves the food on the left half of his plate, although he says he is hungry.
+He says that his left arm belongs to someone else.
+He draws a clock with all twelve numbers crowded on the right.
+> The right hemisphere attends to both sides of space, the left mostly to the right side. So lasting neglect nearly always means a right-sided lesion.
+~ W:Hemispatial_neglect W:Somatoparaphrenia W:Middle_cerebral_artery
+
+@l_neuro_leg | anat | neuro.stroke | H | legmotor
+A woman trips because her left leg is suddenly weak.
+Her left arm and face are nearly normal.
+Stroking her left sole makes the big toe go up.
+The right anterior cerebral artery is blocked past its first segment.
+> The leg is mapped on the inner surface of the hemisphere, which the anterior cerebral artery feeds. Face and arm belong to the middle cerebral artery.
+~ W:Anterior_cerebral_artery W:Anterior_cerebral_artery_syndrome W:Upper_motor_neuron_lesion W:Middle_cerebral_artery W:Middle_cerebral_artery_syndrome
+
+@l_neuro_arm | anat | neuro.stroke | H | armmotor
+A man wakes up with a clumsy, weak right hand.
+The lower right side of his face droops, but his forehead still wrinkles on both sides.
+His right leg is much stronger than his right arm.
+MRI shows an infarct on the outer surface of the left hemisphere, in the precentral gyrus.
+> The forehead gets fibers from both hemispheres, so a lesion of the brain on one side spares it.
+~ W:Middle_cerebral_artery_syndrome W:Facial_nerve W:Middle_cerebral_artery W:Upper_motor_neuron W:Motor_system N:C97339
+
+@l_neuro_v1 | anat | neuro.eye | H | v1
+A woman keeps bumping into things on her left.
+The left half of the view is missing in each eye.
+The very center of her vision is spared.
+She has had a stroke of the right posterior cerebral artery.
+> The usual explanation for macular sparing is a double blood supply, from the posterior and the middle cerebral artery.
+~ W:Macular_sparing W:Posterior_cerebral_artery_syndrome W:Visual_pathway_lesions W:Hemianopsia
+
+@l_neuro_prefrontal | anat behav | neuro.normal | H | prefront
+A polite accountant now swears at strangers.
+He can no longer plan a meal or keep to social rules.
+His strength and feeling are normal.
+He grasps a finger that is placed in his palm, as a newborn does.
+> Primitive reflexes can return in adults when the frontal lobes no longer hold them down.
+~ W:Frontal_lobe_disorder W:Dysexecutive_syndrome W:Primitive_reflexes
+
+@l_neuro_meyer | anat | neuro.eye | H | meyer
+A man does not notice things on high shelves.
+It began after surgery on the front of the right temporal lobe for seizures.
+Both eyes miss the same upper quarter of the view, on the left.
+The nickname for this field defect is "pie in the sky."
+> Fibers for the upper field sweep forward through the temporal lobe. A parietal lesion takes the lower quarter instead.
+~ W:Visual_pathway_lesions W:Hemianopsia W:Anterior_temporal_lobectomy
+
+@l_neuro_amygdala | anat behav | neuro.infect | H | amyg
+A man seems to fear nothing and has become strangely placid.
+He puts all sorts of objects into his mouth.
+His sexual behavior is out of character.
+It followed encephalitis from herpes simplex virus.
+> Klüver-Bucy syndrome: damage to the front inner part of both temporal lobes.
+~ W:Klüver–Bucy_syndrome M:D020232
+
+@l_neuro_hippocampus | anat | neuro.normal | H | hippo
+A woman asks the same question every five minutes.
+Her childhood memories are intact.
+She can repeat a phone number right after hearing it.
+It began after her brain went without oxygen for several minutes.
+> This structure turns short-term memories into lasting ones. It is also among the brain regions most easily hurt by lack of oxygen.
+~ M:D020324 O:anatomy-and-physiology-2e/16-2-the-mental-status-exam W:Hypoxia_(medical) W:Amnesia
+
+@l_neuro_capsule | anat path | neuro.stroke | H | ic
+A 68-year-old man wakes up with weakness on one side.
+His face, arm and leg are equally weak.
+Touch, language and vision are normal.
+He has had high blood pressure for years.
+MRI shows a tiny infarct in the territory of a lenticulostriate artery.
+> Pure motor stroke. Hypertension causes hyaline arteriolosclerosis of the lenticulostriate arteries, which feed the packed motor fibers.
+~ W:Lenticulostriate_arteries W:Hemiparesis W:Motor_system M:D059409 W:Lipohyalinosis W:Upper_motor_neuron_lesion
+
+@l_neuro_thalamus | anat path | neuro.stroke | H | vpl
+A woman's face, arm and leg are suddenly numb on one side.
+Her strength and her language are normal.
+A small deep branch of the posterior cerebral artery is blocked.
+Weeks later the numbness gives way to burning, and even a breeze on that side hurts.
+> Pure sensory stroke that turns into central post-stroke pain: Dejerine-Roussy syndrome.
+~ W:Dejerine–Roussy_syndrome W:Posterior_cerebral_artery W:Posterior_cerebral_artery_syndrome W:Trigeminal_nerve N:C196012
+
+@l_neuro_subthalamic | anat | neuro.degen | H | stn
+A 71-year-old man suddenly cannot control the movements of one side.
+His right arm and leg are unaffected.
+His left arm flies outward from the shoulder, again and again.
+MRI shows a small stroke deep in the right side of the brain.
+> Hemiballismus. This nucleus normally drives the brake on the thalamus. When it is lost, the opposite limbs fling.
+~ W:Hemiballismus W:Basal_ganglia M:D020531
+
+@l_neuro_caudate | anat path gen | neuro.degen | H | caud
+A 42-year-old man has quick, random, dance-like movements.
+His mood and personality changed several years before.
+His mother had the same illness.
+The cells that die earliest are medium spiny neurons that use GABA.
+> Huntington disease is autosomal dominant. Imaging can show atrophy of the caudate early in the disease.
+~ W:Huntington's_disease M:D006816 W:Proenkephalin W:Medium_spiny_neuron
+
+@l_neuro_mammillary | anat nutr | neuro.degen | H | mamm
+A man makes up stories to fill the gaps in his memory.
+His gait is wide and unsteady, and he has nystagmus.
+He drinks heavily and eats poorly.
+Thiamine was given too late.
+> Wernicke encephalopathy often resolves with prompt thiamine. The memory loss of Korsakoff syndrome is often permanent.
+~ W:Wernicke–Korsakoff_syndrome W:Korsakoff_syndrome W:Wernicke_encephalopathy
+
+@l_neuro_chiasm | anat | neuro.eye | H | chiasm
+A driver keeps clipping his side mirrors on both sides.
+Each eye has lost the outer half of its view.
+The damaged fibers come from the nasal half of each retina.
+MRI shows a large pituitary adenoma that pushes up from below.
+> Pressure from below starts in the upper outer fields. A craniopharyngioma presses from above and starts in the lower outer fields.
+~ W:Pituitary_adenoma W:Chiasmal_syndrome W:Craniopharyngioma W:Visual_pathway_lesions
+
+@l_neuro_vmh | anat physio | neuro.normal | L | vmh
+A child eats far more than before and never feels satiety.
+The weight gain has led to severe obesity.
+Leptin is high, but the brain does not respond to it.
+It began after surgery for a craniopharyngioma.
+> The ventromedial area signals fullness, so losing it causes overeating. The lateral area promotes feeding.
+~ W:Ventromedial_nucleus_of_the_hypothalamus W:Hypothalamus W:Lateral_hypothalamus W:Craniopharyngioma
+
+@l_neuro_parinaud | anat | neuro.tumor | H | tectum
+A teenager has headaches and vomits.
+His ventricles are large because the cerebral aqueduct is blocked.
+He cannot look up.
+His pupils do not react to light, but they narrow for near objects.
+He has a pineal tumor.
+> Parinaud syndrome: upward gaze palsy, pupils that respond to near but not to light, and convergence-retraction nystagmus.
+~ W:Parinaud's_syndrome W:Pineal_gland W:Pinealoma N:C54102
+
+@l_neuro_weber | anat | neuro.stroke | H | weber
+A man wakes up with ptosis of the right eye.
+His right eye points down and out.
+His right pupil is dilated and fixed.
+He has hemiparesis on the left.
+> Weber syndrome. Crossed signs mean brainstem, and a third nerve palsy puts the lesion at its top.
+~ W:Weber's_syndrome W:Posterior_cerebral_artery W:Midbrain
+
+@l_neuro_nigra | anat path | neuro.degen | H | snc
+A man's hand shakes at rest, as if he were rolling a pill.
+He takes short, shuffling steps.
+His arm moves like a ratchet when the examiner bends it.
+The lost neurons made dopamine and held a dark pigment.
+> Parkinson disease. The surviving neurons hold Lewy bodies, which are made mainly of alpha-synuclein.
+~ W:Parkinson's_disease M:D013378 M:D010300
+
+@l_neuro_mlf | anat | neuro.nerve | H | mlf
+A 27-year-old woman sees double when she looks to one side.
+When she looks left, her right eye does not turn in.
+Her left eye turns out, but it jerks as it does so.
+Both eyes turn in normally for a near object.
+> Internuclear ophthalmoplegia. The lesion is on the side of the eye that fails to turn in. On both sides in a young adult, think of multiple sclerosis.
+~ W:Internuclear_ophthalmoplegia W:Abducens_nucleus
+
+@l_neuro_pprf | anat | neuro.stroke | H | pprf
+A woman had a sudden stroke, and neither eye can look to the right.
+The right side of her face is weak, forehead included.
+Her left arm and leg are weak.
+A perforating branch of the basilar artery is blocked on the right.
+> In the pons, the lesion is on the side that the eyes cannot look toward. In a stroke of the hemisphere, the eyes turn toward the lesion.
+~ W:Foville's_syndrome W:Conjugate_gaze_palsy W:Abducens_nucleus W:Middle_cerebral_artery_syndrome W:Facial_nerve W:Facial_nerve_paralysis
+
+@l_neuro_aica | anat | neuro.stroke | H | aica
+A man has sudden vertigo and vomiting.
+Pain and temperature sense are lost on the left side of his body.
+The whole right side of his face droops, forehead included.
+His right ear is suddenly deaf and rings.
+> Deafness and a full facial palsy point to the territory of the anterior inferior cerebellar artery. Hoarseness and trouble swallowing point one level lower.
+~ W:Anterior_inferior_cerebellar_artery W:Lateral_pontine_syndrome W:Lateral_medullary_syndrome W:Facial_nerve_paralysis
+
+@l_neuro_lockedin | anat | neuro.stroke | H | ventpons
+A woman is awake but cannot speak.
+Her arms, legs and face are paralyzed.
+She can still blink and move her eyes up and down.
+Her very low sodium was corrected too quickly.
+> Locked-in syndrome. It can follow osmotic demyelination or a stroke of the basilar artery. The person is fully aware.
+~ W:Locked-in_syndrome W:Central_pontine_myelinolysis W:Basilar_artery
+
+@l_neuro_cpa | anat path | neuro.tumor | H | cpa
+A 52-year-old man has slowly lost the hearing in one ear.
+That ear also rings, and he feels unsteady.
+The cornea on that side has lost some of its feeling.
+Biopsy shows a Schwann cell tumor with dense areas and nuclei lined up in rows.
+> Vestibular schwannoma. If there is one on each side, think of neurofibromatosis type 2.
+~ W:Vestibular_schwannoma W:Cerebellopontine_angle_syndrome W:Verocay_body N:C3276
+
+@l_neuro_hemisphere | anat | neuro.normal | H | hemi
+A man reaches for a cup and overshoots it with his right hand.
+The hand shakes more as it nears the target.
+He cannot turn that hand over and back quickly.
+MRI shows a tumor at the back of the skull, on the right side.
+> Cerebellar signs show on the same side as the lesion. A lateral lesion disturbs the limbs, a midline lesion the trunk.
+~ W:Tremor M:D002524 W:Ataxia O:anatomy-and-physiology-2e/16-5-the-coordination-and-gait-exams
+
+@l_neuro_vermis | anat path | neuro.tumor | H | vermis
+A 6-year-old boy vomits and has headaches in the morning.
+He walks with a wide, drunken gait and falls often.
+He sways even when he sits.
+His arms are steady when he reaches for a toy.
+MRI shows a medulloblastoma in the midline, behind the fourth ventricle.
+> The midline of the cerebellum steadies the trunk and the gait. The hemispheres steady the limbs.
+~ W:Truncal_ataxia W:Medulloblastoma M:D065814 W:Ataxia O:anatomy-and-physiology-2e/16-5-the-coordination-and-gait-exams N:C5401
+
+@l_neuro_wallenberg | anat | neuro.stroke | H | pica
+A man has sudden vertigo and vomiting.
+His right pupil is small, and that lid droops slightly.
+Pain and temperature sense are lost on the right side of the face and the left side of the body.
+His voice is hoarse, and he chokes when he swallows.
+> Wallenberg syndrome, from the posterior inferior cerebellar or the vertebral artery. Trouble with voice and swallowing sets it apart from a stroke one level up.
+~ W:Lateral_medullary_syndrome M:D014854 N:C84807 W:Anterior_inferior_cerebellar_artery
+
+@l_neuro_medmedulla | anat | neuro.stroke | H | medmed
+A woman suddenly has weakness of her left arm and leg.
+Vibration and position sense are lost on the left as well.
+Pain and temperature sense are normal, and so is feeling in the face.
+The right half of her tongue is weak and wastes over the next weeks.
+> The pyramid, the medial lemniscus and the twelfth nerve are hit. Body signs are on the opposite side, the tongue on the same side.
+~ W:Medial_medullary_syndrome W:Hypoglossal_nerve
+
+@l_neuro_antcord | anat path | neuro.cord | H | antcord
+Both of a man's legs are paralyzed when he wakes from repair of an aortic aneurysm.
+His bladder does not empty.
+Pain and temperature sense are lost below the waist.
+Vibration and position sense are intact.
+> The great radicular artery of Adamkiewicz feeds the lower cord through the anterior spinal artery. The dorsal columns have two arteries of their own.
+~ W:Anterior_spinal_artery_syndrome W:Artery_of_Adamkiewicz M:D020759
+
+@l_neuro_tabes | anat micro | neuro.infect | H | dorscol
+Sharp, shooting pains run down a man's legs.
+He sways and falls when he closes his eyes.
+His knee jerks are gone.
+His small pupils narrow for near objects but not for light.
+> Tabes dorsalis, a late form of syphilis. Loss of position sense can lead to Charcot joints.
+~ W:Tabes_dorsalis W:Neurosyphilis W:Argyll_Robertson_pupil W:Romberg's_test
+
+@l_neuro_syrinx | anat path | neuro.cord | H | syrinx
+A woman burned both hands without feeling it.
+Touch and position sense in her hands are normal.
+The area without pain sense spreads like a cape over her arms and upper chest.
+The small muscles of her hands are wasting.
+She has a Chiari malformation.
+> Syringomyelia. Pain fibers cross close to the middle of the cord, so a cavity there cuts them on both sides and leaves touch alone.
+~ W:Syringomyelia W:Dissociated_sensory_loss W:Myotome
+
+@l_neuro_brownsequard | anat | neuro.cord | H | hemicord
+A man was stabbed in the back.
+His right leg is weak and stiff, with an upgoing toe.
+Vibration sense is lost in the right leg.
+Pain and temperature sense are lost in the left leg.
+> Brown-Séquard syndrome. Pain fibers cross soon after they enter the cord. Motor and vibration fibers cross in the brainstem.
+~ W:Brown-Séquard_syndrome M:D018437 W:Dissociated_sensory_loss W:Motor_system
+
+@l_neuro_b12 | anat nutr | neuro.cord | H | scd
+A woman's feet tingle, and it slowly gets worse.
+She walks unsteadily, more so in the dark.
+Her legs are stiff, with upgoing toes.
+She often inhales nitrous oxide for fun.
+> Subacute combined degeneration from lack of working vitamin B12. Nitrous oxide inactivates the vitamin, so the blood level can look normal.
+~ W:Subacute_combined_degeneration_of_spinal_cord M:D052879 W:Vitamin_B12_deficiency W:Romberg's_test W:Ataxia
+
+@l_neuro_polio | anat micro | neuro.infect | H | ahorn
+A child has fever, and one leg becomes floppy within days.
+The reflexes in that leg are gone, and its muscles twitch.
+Feeling in the leg is normal.
+The child has had no vaccines.
+> Poliomyelitis gives pure lower motor neuron signs. Spinal muscular atrophy (SMN1) kills the same cells.
+~ W:Polio M:D011051 W:Lower_motor_neuron_lesion W:Spinal_muscular_atrophy N:C12645
+
+@l_neuro_als | anat path | neuro.degen | H | als
+A 60-year-old man's hand is wasting, and its muscles flicker.
+His legs are stiff, with brisk reflexes.
+Feeling, bowel and bladder are normal.
+His eyes still move normally, although he can hardly swallow.
+> Amyotrophic lateral sclerosis mixes wasting and twitching with brisk reflexes. SOD1 is one of the genes behind inherited cases.
+~ W:ALS M:D000690 H:OMIM:105400
+
+@l_neuro_conus | anat | neuro.cord | H | conus
+A man falls from a roof and soon loses control of bladder and bowel.
+The skin around his anus is numb, equally on both sides.
+His ankle jerks are absent, but his big toes go up.
+CT shows a burst fracture of the L1 vertebra.
+> The cord ends near L1 to L2. A lesion there mixes upper and lower motor neuron signs and is usually symmetric.
+~ W:Spinal_cord_injury W:Tetraplegia N:C12832 W:Cauda_equina W:Upper_motor_neuron_lesion
+
+@l_neuro_cauda | anat | neuro.cord | H | cauda
+A woman has severe back pain that shoots down both legs.
+The saddle area is numb, more on one side.
+Her knee and ankle reflexes are lost, and her toes do not go up.
+Her bladder no longer empties.
+MRI shows a large disc herniation at L4-L5.
+> This is a surgical emergency. Nerve roots are hit, not the cord, so there are only lower motor neuron signs.
+~ W:Cauda_equina_syndrome N:C35436 M:D000077684 W:Spinal_cord_injury W:Tetraplegia W:Lower_motor_neuron_lesion
+
+@l_neuro_erb | anat | neuro.nerve | H | erb
+A baby's shoulder was stuck during delivery.
+One arm hangs at the side, turned inward.
+The elbow stays straight, and the forearm is pronated.
+The fingers still grasp normally.
+> Erb palsy, the waiter's tip posture. Pulling the head and neck sideways during birth can cause it.
+~ W:Erb's_palsy N:C116723 W:Brachial_plexus_injury W:Myotome
+
+@l_neuro_klumpke | anat | neuro.nerve | H | klumpke
+A man grabbed a branch while falling from a tree.
+The small muscles of that hand are weak.
+All of its fingers are clawed.
+His eyelid droops and his pupil is small on that side.
+> Klumpke palsy. Sympathetic fibers for the eye leave the cord at T1, so Horner syndrome can come with it.
+~ W:Brachial_plexus_injury N:C116724 W:Pancoast_tumor W:Horner's_syndrome W:Brachial_plexus
+
+@l_neuro_c7 | anat | neuro.cord | H | c7
+A man has neck pain that runs down one arm.
+His middle finger is numb.
+He is weak when he straightens the elbow.
+His triceps reflex is absent.
+> The usual cause is a herniated disc between C6 and C7. In the neck, a disc hits the root with the number of the vertebra below it.
+~ W:Nerve_root W:Dermatome_(anatomy) W:Myotome W:Triceps W:Spinal_disc_herniation W:Radiculopathy
+
+@l_neuro_l4 | anat | neuro.cord | H | l4
+A woman has back pain that runs over the front of the thigh and the shin.
+The pain ends at her inner ankle.
+She is weak when she straightens the knee.
+Her knee jerk is reduced.
+> A disc between L3 and L4 is the usual cause. In the lower back, a disc most often hits the root that leaves one level below it.
+~ W:Nerve_root W:Dermatome_(anatomy) W:Reflex W:Spinal_disc_herniation
+
+@l_neuro_l5 | anat | neuro.cord | H | l5
+A man's back pain runs down the outer leg to the top of the foot.
+He is weak when he lifts the big toe.
+His hip also drops when he stands on that leg.
+His knee and ankle reflexes are normal.
+> A disc between L4 and L5 is the usual cause. Weak hip abduction sets it apart from a common peroneal nerve palsy.
+~ W:Nerve_root W:Myotome W:Dermatome_(anatomy) W:Spinal_disc_herniation W:Superior_gluteal_nerve W:Trendelenburg's_sign
+
+@l_neuro_s1 | anat | neuro.cord | H | s1
+A woman's back pain runs down the back of her thigh and calf.
+The outer side of her heel is numb.
+She cannot stand on tiptoe on that side.
+Her ankle jerk is absent.
+> A disc between L5 and the sacrum is the usual cause.
+~ W:Nerve_root W:Dermatome_(anatomy) W:Reflex W:Myotome W:Spinal_disc_herniation
+
+@l_neuro_radial | anat | neuro.nerve | H | radial
+A man slept off a night of drinking with one arm over a chair back.
+Now he cannot lift that wrist.
+The back of his hand is numb over the first web space.
+He can still straighten his elbow.
+> Saturday night palsy: the nerve is squeezed in the spiral groove. Elbow extension is lost only with damage higher up, as in the armpit.
+~ W:Radial_nerve_dysfunction W:Radial_nerve W:Wrist_drop
+
+@l_neuro_median | anat | neuro.nerve | H | mediancarp
+A woman wakes up at night with a tingling hand.
+The thumb, index and middle fingers are numb.
+The skin over the base of the thumb feels normal.
+The muscles at the base of the thumb are shrinking.
+> Carpal tunnel syndrome. The palmar branch passes over the tunnel, so the skin over the thenar muscles keeps its feeling.
+~ W:Carpal_tunnel_syndrome W:Palmar_branch_of_the_median_nerve M:D002349
+
+@l_neuro_ulnar | anat | neuro.nerve | H | ulnar
+A man's little finger is numb.
+When he pinches a sheet of paper, the tip of his thumb bends.
+He cannot spread his fingers.
+He spends his days leaning on a bent arm at his desk.
+> The claw looks worse after injury at the wrist than at the elbow, because the long flexor of the last two fingers still pulls.
+~ W:Ulnar_nerve_entrapment W:Ulnar_nerve W:Froment's_sign W:Ulnar_claw
+
+@l_neuro_axillary | anat | msk.trauma | H | axill
+A man's shoulder came out of joint toward the front.
+A patch of skin over the outer upper arm is numb.
+He cannot lift that arm out to the side past the first few degrees.
+Weeks later the round contour of his shoulder is gone.
+> This nerve is also at risk when the surgical neck of the humerus breaks. It supplies the deltoid and the teres minor.
+~ W:Axillary_nerve W:Dislocated_shoulder W:Axillary_nerve_palsy W:Wrist_drop
+
+@l_neuro_longthoracic | anat | neuro.nerve | H | lthor
+A woman had a mastectomy with removal of lymph nodes from the armpit.
+She has trouble raising that arm above her head.
+Feeling in the arm is normal.
+When she pushes against a wall, one shoulder blade sticks out.
+> The serratus anterior holds the scapula to the chest wall. Its nerve comes from C5 to C7.
+~ W:Long_thoracic_nerve W:Winged_scapula W:Serratus_anterior_muscle
+
+@l_neuro_peroneal | anat | neuro.nerve | H | peron
+A man wore a cast that was too tight just below the knee.
+His foot slaps the floor, so he lifts the knee high.
+The top of his foot is numb.
+His foot can still turn inward, but it cannot turn outward.
+> The nerve is exposed where it winds around the neck of the fibula. Inversion survives because the tibial nerve supplies the tibialis posterior.
+~ W:Common_fibular_nerve W:Peroneal_nerve_paralysis W:Foot_drop W:Superficial_fibular_nerve W:Tibialis_posterior_muscle
+
+@l_neuro_tibial | anat | neuro.nerve | L | tibial
+A woman was cut deeply behind the knee.
+The sole of her foot is numb.
+She cannot curl her toes.
+She cannot stand on tiptoe on that side.
+> Lower down, pressure behind the inner ankle bone hits the same nerve: tarsal tunnel syndrome.
+~ W:Tibial_nerve W:Popliteal_fossa W:Tarsal_tunnel_syndrome W:Gastrocnemius_muscle
+
+@l_neuro_femoral | anat | neuro.nerve | H | femoral
+A man's knee buckles while he walks.
+The front of his thigh and his inner calf are numb.
+His knee jerk is absent, and he cannot straighten the knee.
+He takes warfarin and has bled behind the peritoneum.
+> The saphenous branch explains the numb inner calf.
+~ W:Femoral_nerve W:Femoral_nerve_dysfunction M:D020428 W:Retroperitoneal_bleeding W:Saphenous_nerve
+
+@l_neuro_obturator | anat | neuro.nerve | H | obtur
+A woman had pelvic lymph nodes removed.
+A patch on her inner thigh is numb.
+She cannot squeeze that thigh against the other one.
+Her knee jerk is normal.
+> The nerve runs along the side wall of the pelvis, where node surgery can injure it. It supplies the adductors of the thigh.
+~ W:Obturator_nerve W:Cystectomy W:Femoral_nerve W:Hannington-Kiff_sign
+
+@l_neuro_supgluteal | anat | neuro.nerve | H | supglut
+A man limps after an injection in the buttock.
+Standing on his left leg, he lets the right side of his pelvis drop.
+His knee and foot are strong.
+He is weak when he moves his left thigh out to the side.
+> Gluteus medius and minimus hold the pelvis level. In Trendelenburg sign, the side that drops is opposite the weak side.
+~ W:Superior_gluteal_nerve W:Trendelenburg's_sign W:Gluteal_sulcus
+
+@l_neuro_optic | anat | neuro.eye | H | optic
+A 29-year-old woman lost the sight in one eye over a few days.
+It hurts to move that eye.
+Red looks washed out to it.
+When a light swings to that eye, both pupils widen.
+> Neuritis with a relative afferent pupillary defect. In a young adult, think of multiple sclerosis.
+~ W:Optic_neuritis W:Relative_afferent_pupillary_defect
+
+@l_neuro_cn3 | anat path | neuro.nerve | H | cn3
+A woman suddenly has the worst headache of her life.
+Her right eyelid has dropped shut.
+Under it, the eye looks down and out.
+The right pupil is wide and does not react.
+Her arms and legs are strong.
+> The pupil fibers lie on the surface, so an aneurysm of the posterior communicating artery hits them. Diabetes hurts the core and usually spares the pupil.
+~ W:Oculomotor_nerve_palsy W:Subarachnoid_hemorrhage W:Oculomotor_nerve
+
+@l_neuro_cn4 | anat | neuro.nerve | H | cn4
+A man sees double when he walks down stairs.
+Reading is hard for him too.
+The two images are one above the other.
+He tilts his head away from the affected eye.
+> It supplies the superior oblique muscle. It is the only cranial nerve that leaves from the back of the brainstem.
+~ W:Trochlear_nerve W:Fourth_nerve_palsy W:Congenital_fourth_nerve_palsy
+
+@l_neuro_cn6 | anat | neuro.nerve | H | cn6
+A woman with headaches sees two images side by side.
+It is worse when she looks far away.
+One eye does not turn outward.
+Both optic discs are swollen.
+> Raised pressure in the skull can stretch this nerve along its long course. So its palsy may say little about where the lesion is.
+~ W:Sixth_nerve_palsy W:Abducens_nerve W:Papilledema W:Idiopathic_intracranial_hypertension
+
+@l_neuro_cn7 | anat | neuro.nerve | H | cn7
+A man wakes up with half of his face drooping.
+His forehead does not wrinkle on that side.
+Sounds are too loud in that ear.
+Taste is lost on the front of the tongue on that side.
+> Bell palsy. Lyme disease, sarcoidosis, herpes zoster and tumors can look the same.
+~ W:Bell's_palsy W:Facial_nerve W:Facial_nerve_paralysis
+
+@l_neuro_cavernous | anat | neuro.infect | H | cavern
+A man has an infected furuncle on his nose, then a fever and a headache.
+One eye is bulging, with swelling around it.
+That eye hardly moves in any direction.
+He has sensory loss over the forehead and cheek on that side.
+> Nerves III, IV, V1, V2 and VI and the internal carotid artery run through it or its wall.
+~ W:Cavernous_sinus_thrombosis M:D020226 W:Cavernous_sinus
+
+@l_neuro_jugular | anat | neuro.nerve | L | jugfor
+A woman's voice is hoarse.
+Her gag reflex is lost on one side.
+She cannot shrug the shoulder on that side.
+A glomus tumor is found at the base of her skull.
+> Nerves IX, X and XI leave the skull here together with the internal jugular vein.
+~ W:Jugular_foramen_syndrome N:C12496 W:Paraganglioma
+
+@l_neuro_rln | anat | neuro.nerve | H | rln
+A woman has been hoarse since an operation.
+She swallows solid food without trouble.
+One of her vocal cords does not move.
+Her thyroid gland was removed.
+> The left nerve loops under the aortic arch, so a large left atrium or a lung tumor can harm it too.
+~ W:Recurrent_laryngeal_nerve W:Vocal_cord_paresis W:Thyroidectomy W:Ortner's_syndrome
+
+@l_neuro_horner | anat path | neuro.nerve | H | symp
+A man has one small pupil that is slow to widen in the dark.
+That eyelid droops slightly.
+Half of his face does not sweat.
+He smokes, and he has pain in the arm on that side.
+> Horner syndrome from a Pancoast tumor at the tip of the lung.
+~ W:Horner's_syndrome W:Pancoast_tumor M:D006732 M:D010178
+
+@l_neuro_myasthenia | immuno anat | neuro.nerve | H | nmjpost
+A woman sees double by evening.
+Her jaw tires as she chews.
+Her weakness gets worse with activity and better with rest.
+An ice pack on her drooping eyelid lifts it for a while.
+> Myasthenia gravis: antibodies block or destroy nicotinic acetylcholine receptors.
+~ W:Myasthenia_gravis M:D009157 N:C60989
+
+@l_neuro_lambert | immuno anat | neuro.nerve | H | nmjpre
+A man has weakness of the proximal muscles of his arms and legs.
+His mouth is dry, and he is constipated.
+His reflexes are reduced at rest and increase after he uses the muscle.
+He is found to have small cell lung cancer.
+> Lambert-Eaton syndrome: antibodies block calcium channels in the nerve ending, so less acetylcholine is released.
+~ W:Lambert–Eaton_myasthenic_syndrome M:D015624

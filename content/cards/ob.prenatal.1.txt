@@ -1,0 +1,215 @@
+@ Quad screen
+1 A high-risk result does not settle the diagnosis; it leads to a more specific test ~W:Triple_test
+1 The result is weighed against the mother's age, her weight and the stage of pregnancy ~N:C92865 W:Triple_test
+2 Offered in the second trimester, from about 15 weeks of pregnancy ~W:Triple_test
+2 Carries much lower risk to the fetus than invasive testing ~W:Triple_test
+3 Wrong dating of the pregnancy is the usual reason for a misleading alpha-fetoprotein value ~W:Triple_test
+3 Estimates the risk of an open neural tube defect and of trisomy 21 from maternal serum proteins and steroids ~W:Triple_test
+4 Flags about 81% of Down syndrome pregnancies at 15 to 18 weeks, with 5% false positives ~W:Triple_test
+4 Helps to find trisomies 18 and 21, but its pattern in trisomy 13 varies too much to be reliable ~W:Patau_syndrome
+5 Down syndrome pattern: hCG and inhibin A up, alpha-fetoprotein and estriol down ~W:Activin_and_inhibin
+5 Combines alpha-fetoprotein, hCG, unconjugated estriol and inhibin A into one risk estimate ~N:C92865
+! Nuchal translucency, Cell-free fetal DNA, Amniocentesis, Chorionic villus sampling, Glucose challenge test, Indirect Coombs test
+> In trisomy 21, hCG and inhibin A are high while alpha-fetoprotein and estriol are low. It is a screen: confirm with a fetal karyotype. ~W:Activin_and_inhibin W:Triple_test
+
+@ Inhibin A
+1 Glycoprotein hormone from the gonads ~N:C2277
+1 The placenta is one of its sources ~M:D007265
+2 Turns down FSH without touching GnRH release from the hypothalamus ~W:Activin_and_inhibin
+2 Belongs to the TGF-beta superfamily, like anti-Müllerian hormone ~W:Activin_and_inhibin
+2 A positive blood test can point to a granulosa cell tumor of the ovary ~W:Ovarian_cancer
+3 The corpus luteum makes it along with progesterone and estradiol ~W:Corpus_luteum
+4 Reaches its highest level in the mid-luteal phase, while its sister hormone peaks in the follicular phase ~W:Activin_and_inhibin
+4 An alpha subunit joined to a beta-A subunit by a disulfide bond ~M:D007265 N:C2277
+5 High in maternal serum when the fetus has trisomy 21, but unchanged in trisomy 18 ~W:Triple_test
+5 Adding this serum marker turns the second-trimester triple test into a four-marker panel ~W:Triple_test
+! Inhibin B, Activin A, Alpha-fetoprotein, Human chorionic gonadotropin, Estriol, PAPP-A
+> It is the added marker of the quad screen: high in trisomy 21, unchanged in trisomy 18. ~W:Triple_test
+
+@ Estriol
+1 The placenta produces a large amount of this steroid during pregnancy ~M:D004964 W:Estriol
+2 Hardly detectable in the blood of a woman who is not pregnant ~W:Estriol
+2 Activates the alpha and beta estrogen receptors, but far more weakly than estradiol does ~W:Estriol
+2 The unconjugated form in maternal serum is one marker of the triple test ~N:C92900
+3 The ovaries do not secrete it; outside pregnancy the liver forms it by 16-alpha-hydroxylation ~W:Estriol
+4 Abnormally low in the blood of a pregnant woman whose fetus has Down syndrome or Edwards syndrome ~W:Estriol
+4 Makes up about 90% of the estrogens in the urine of a pregnant woman ~W:Estriol
+4 A fetus that cannot make cholesterol, as in Smith-Lemli-Opitz syndrome, lacks the usual precursor for it ~W:Smith–Lemli–Opitz_syndrome
+5 Fetal adrenal DHEA-S is 16-hydroxylated in the fetal liver, then the placenta turns it into this hormone ~W:Estriol
+! Estradiol, Estrone, Progesterone, Human placental lactogen, Human chorionic gonadotropin, Inhibin A
+> Fetal adrenals, fetal liver and placenta all take part in making it, so a low maternal level can point to a problem in the fetus. ~W:Estriol
+
+@ Nuchal translucency
+1 A noninvasive prenatal screen, so an abnormal value still has to be confirmed ~W:Nuchal_scan
+1 A prenatal ultrasound measurement ~M:D048208
+2 Abnormal in trisomies 13, 18 and 21, Turner syndrome and triploidy ~W:Nuchal_scan
+3 A high value with a normal karyotype still raises concern for a congenital heart defect ~W:Nuchal_scan
+3 By itself it finds about 62% of Down syndrome, with 5% false positives ~W:Nuchal_scan
+4 Best done at 11 to 14 weeks; later the lymphatics can drain the excess fluid and hide the problem ~W:Nuchal_scan
+4 Works better when combined with maternal hCG, which tends to rise, and PAPP-A, which tends to fall, in Down syndrome ~W:Nuchal_scan
+4 One fixed cutoff in millimeters misleads, because the normal value grows with crown-rump length ~W:Nuchal_scan
+5 Measures the clear space under the skin at the back of the fetal neck ~M:D048208
+5 Blocked flow in the developing lymphatic system widens this fluid-filled stripe ~W:Nuchal_scan
+! Crown-rump length, Biparietal diameter, Fundal height, Quad screen, Cell-free fetal DNA, Chorionic villus sampling
+> A thick stripe in the first trimester means trapped lymph fluid. Think of trisomies, Turner syndrome and heart defects. ~W:Nuchal_scan
+
+@ Cell-free fetal DNA
+1 Needs only a blood draw from the mother, so there is no risk of miscarriage ~W:Noninvasive_prenatal_testing
+1 A concerning result should be followed by an invasive test ~W:Prenatal_testing
+2 Can suggest Turner or Klinefelter syndrome as well as trisomies 13, 18 and 21 ~W:Noninvasive_prenatal_testing
+2 There is usually enough of it to analyze after 10 weeks, and the amount rises over time ~W:Noninvasive_prenatal_testing
+3 Detects trisomy 21 with more than 99% sensitivity, but trisomy 13 less reliably ~W:Noninvasive_prenatal_testing
+4 Can show that the fetus is RhD negative without a needle in the uterus, which spares the mother needless anti-D ~W:Noninvasive_prenatal_testing W:Cell-free_fetal_DNA
+4 No longer found in the mother's blood two hours after delivery ~W:Cell-free_fetal_DNA
+5 Fragments under 200 base pairs in maternal plasma, shorter than the mother's own ~W:Noninvasive_prenatal_testing W:Cell-free_fetal_DNA
+5 Its source is trophoblasts of the placenta, which shed fragments into maternal blood ~W:Cell-free_fetal_DNA
+! Amniocentesis, Chorionic villus sampling, Quad screen, Nuchal translucency, Cordocentesis, Kleihauer-Betke test
+> The fragments come from the placenta, not from the fetus itself. A high-risk result is still a screen and needs an invasive test to confirm it. ~W:Noninvasive_prenatal_testing W:Prenatal_testing
+
+@ Amniocentesis
+1 Pregnancy loss is a small but real risk ~W:Amniocentesis
+1 Commonly used to determine the fetal karyotype ~M:D000649
+2 Can mix fetal and maternal blood and so worsen Rh sensitization ~W:Amniocentesis
+2 Usually done between 15 and 20 weeks, often after an abnormal screen ~W:Amniocentesis
+3 Doing it too early, at 10 to 13 weeks, is linked to clubfoot and membrane rupture ~W:Amniocentesis
+4 Its sample can be tested for acetylcholinesterase, which helps confirm an open neural tube defect ~W:Cholinesterase W:Prenatal_testing
+4 Lets the lab measure the lecithin-sphingomyelin ratio to judge fetal lung maturity ~W:Amniocentesis
+4 Supplies the fluid whose Gram stain and culture can prove chorioamnionitis ~W:Amniocentesis
+4 Can also be a treatment: it takes off excess fluid in severe polyhydramnios ~W:Amniocentesis
+5 A needle through the mother's abdomen draws off the liquid around the fetus, which holds fetal cells ~W:Amniocentesis
+! Chorionic villus sampling, Cordocentesis, Cell-free fetal DNA, Quad screen, Nuchal translucency
+> It samples fluid, so besides a karyotype it can give alpha-fetoprotein and acetylcholinesterase. Usual time: 15 to 20 weeks. ~W:Amniocentesis W:Prenatal_testing
+
+@ Chorionic villus sampling
+1 Carries a risk of miscarriage and of infection ~W:Chorionic_villus_sampling
+1 An option when both parents are known carriers of a genetic disorder ~W:Chorionic_villus_sampling
+2 Yields cells for FISH or PCR ~W:Chorionic_villus_sampling
+2 A leak of amniotic fluid afterwards can lead to oligohydramnios and underdeveloped lungs ~W:Chorionic_villus_sampling
+2 Contamination with cells from the mother can lead to a discrepant result ~W:Chorionic_villus_sampling
+4 The preferred invasive test before 15 weeks, usually done at 10 to 12 weeks ~W:Chorionic_villus_sampling
+4 Limb reduction defects are a feared harm, more so the earlier it is done ~W:Chorionic_villus_sampling
+4 The biopsied cells can carry a trisomy that is confined to the placenta while the fetus is normal ~W:Confined_placental_mosaicism
+5 Biopsy of placental tissue to look for genetic defects of the fetus ~N:C92755
+5 Placental tissue is taken by a transcervical or a transabdominal route ~W:Chorionic_villus_sampling
+! Amniocentesis, Cordocentesis, Cell-free fetal DNA, Quad screen, Nuchal translucency
+> It gives an answer in the first trimester, but it tests the placenta, which can carry a trisomy that the fetus does not have. ~W:Chorionic_villus_sampling W:Confined_placental_mosaicism
+
+@ Gestational diabetes
+= Metabolic | Young adult | More women | Months to years | Not single-gene
+1 Most patients notice nothing; a few report more thirst and urination ~W:Gestational_diabetes
+1 Being overweight and having a parent with type 2 disease raise the risk ~W:Gestational_diabetes
+2 Polycystic ovary syndrome makes it more likely ~W:Gestational_diabetes
+2 Raises the risk of preeclampsia and of cesarean delivery ~W:Gestational_diabetes
+2 The large newborn may suffer shoulder dystocia ~W:Gestational_diabetes
+2 The newborn keeps up high insulin production after birth and can become hypoglycemic ~W:Gestational_diabetes
+3 Half of the women who need insulin for it have permanent disease within five years ~W:Gestational_diabetes
+4 High blood sugar goes away after delivery in about 90% of cases ~W:Gestational_diabetes
+4 High glucose harms the fetus in the second and third trimesters, not during organ formation ~W:Diabetes_and_pregnancy
+5 Cortisol, progesterone and placental lactogen cause insulin resistance that beta cells cannot overcome ~W:Gestational_diabetes
+5 In people at normal risk, screening is done between 24 and 28 weeks ~W:Gestational_diabetes
+! Type 1 diabetes, Type 2 diabetes, Maturity-onset diabetes of the young, Preeclampsia, Central diabetes insipidus
+> Glucose crosses the placenta but insulin does not. The fetus makes its own insulin, grows large, and becomes hypoglycemic once the cord is cut. ~W:Gestational_diabetes
++ A 33-year-old woman at 26 weeks comes for a routine visit and feels well.
++ Her body mass index is 32 kg/m2, and her mother developed high blood sugar at age 50.
++ Blood pressure is 118/74 mm Hg, and the urine has no protein.
++ Fasting glucose was 84 mg/dL at her first prenatal visit.
++ Today, one hour after a 50 g glucose drink, it is 172 mg/dL, and a three-hour tolerance test is also abnormal.
++ A 38-year-old woman delivers a boy of 4,700 g at 39 weeks, after his shoulder was stuck.
++ One hour later he is jittery, and his heel-stick glucose is 28 mg/dL.
++ His heart and spine are normally formed.
++ Her fasting glucose was 82 mg/dL at 9 weeks, but she missed every visit after 18 weeks.
++ On admission in labor her glucose was 236 mg/dL; six weeks after delivery a glucose tolerance test is normal.
+
+@ Kleihauer-Betke test
+1 A smear is made from the mother's blood ~W:Kleihauer–Betke_test
+2 Ordered after a car crash or another event that may let fetal blood cross the placenta ~W:Rh_disease
+2 Can show that heavy blood loss was the likely cause of a stillbirth ~W:Kleihauer–Betke_test
+2 The positive cells make up over 90% in full-term newborns but under 0.01% in normal adults ~W:Kleihauer–Betke_test
+2 Can be falsely positive when the mother's own red cells keep making fetal hemoglobin ~W:Kleihauer–Betke_test
+4 Follows a positive rosette test to put a number on the bleed ~W:Rho(D)_immune_globulin
+4 Its result sets the dose of Rh immune globulin for an Rh-negative mother ~W:Kleihauer–Betke_test
+5 Acid washes adult hemoglobin out of red cells, but fetal hemoglobin stays in ~W:Kleihauer–Betke_test
+5 Fetal cells stain rose-pink among pale ghosts of the mother's red cells ~W:Kleihauer–Betke_test
+! Rosette test, Apt test, Direct Coombs test, Indirect Coombs test, Hemoglobin electrophoresis, Osmotic fragility test
+> Rosette asks whether fetal cells are there; this one counts them, so the dose of Rh immune globulin fits the bleed. ~W:Rho(D)_immune_globulin W:Kleihauer–Betke_test
+
+@ Indirect Coombs test
+1 Clumping of red cells means a positive result ~W:Coombs_test
+2 Run on a sample of the patient before a blood transfusion ~W:Coombs_test
+2 Part of the routine laboratory work in prenatal care ~W:Coombs_test
+2 Uses antihuman globulin made by immunizing animals ~W:Coombs_test
+2 Not used to predict disease of the newborn caused by anti-A or anti-B ~W:Hemolytic_disease_of_the_newborn_(ABO)
+4 Finds maternal IgG that could cross the placenta and destroy fetal red cells ~W:Coombs_test
+4 A rising titer means that an Rh-negative mother is making more anti-Rh ~W:Titer
+4 In a crossmatch it tests the recipient's serum against the donor's red cells ~W:Coombs_test
+5 Detects antibodies that float free in serum rather than those already stuck to the patient's red cells ~W:Coombs_test
+5 Patient serum is first mixed with red cells of known antigens, and only then is antihuman globulin added ~W:Coombs_test
+! Direct Coombs test, Kleihauer-Betke test, Rosette test, Osmotic fragility test, Apt test, Hemoglobin electrophoresis
+> Mother: free antibody in serum, so the indirect test. Newborn: antibody already on the red cells, so the direct test. ~W:Coombs_test W:Hemolytic_disease_of_the_newborn
+
+@ Group B streptococcus screening
+1 Offered to every pregnant person, even without symptoms ~W:Group_B_streptococcal_infection
+2 Positive in roughly 10 to 30% of pregnancies ~W:Group_B_streptococcal_infection
+2 A positive result usually means harmless carriage in the mother ~W:Group_B_streptococcal_infection
+3 If positive, no antibiotic is needed for a cesarean before labor with intact membranes ~W:Group_B_streptococcal_infection
+3 The result predicts carriage at birth for only about five weeks ~W:Group_B_streptococcal_infection
+4 If positive, intravenous penicillin is given during labor, not at the time of the result ~W:Streptococcus_agalactiae
+4 Aims to prevent sepsis, pneumonia and meningitis in the first week of life ~W:Streptococcus_agalactiae
+4 The laboratory looks for colonies with a narrow zone of beta-hemolysis and a positive CAMP test ~W:Group_B_streptococcal_infection
+5 Done at 36 to 37 weeks of pregnancy ~W:Group_B_streptococcal_infection
+5 Takes swabs from the lower vagina and the rectum ~W:Group_B_streptococcal_infection N:C92805
+! Urine culture, Pap smear, Rapid plasma reagin test, Hepatitis B surface antigen test, Glucose challenge test, Chlamydia nucleic acid amplification test
+> Carriage comes and goes, so the swab is taken late and the penicillin waits for labor. ~W:Group_B_streptococcal_infection W:Streptococcus_agalactiae
+
+@ Naegele rule
+1 If an early ultrasound contradicts it, the ultrasound date is used ~W:Estimated_date_of_delivery
+2 Only about 4% of children are delivered on the date that it gives ~W:Estimated_date_of_delivery
+2 Early pregnancy bleeding that is mistaken for a period throws it off ~W:Gestational_age
+2 It can be a few days off because calendar months differ in length ~W:Estimated_date_of_delivery
+3 Needs only the first day of the last menstrual period ~W:Estimated_date_of_delivery
+3 Assumes that birth comes 280 days after the starting point ~W:Estimated_date_of_delivery
+3 After in vitro fertilization its starting point is set 14 days before egg retrieval ~W:Estimated_date_of_delivery
+5 Add one year, subtract three months, add seven days ~W:Estimated_date_of_delivery
+5 Turns a last period that began on May 8 into a birth expected on February 15 ~W:Estimated_date_of_delivery
+! McDonald rule, Ballard score, Bishop score, Apgar score, Crown-rump length, Biophysical profile
+> First day of the last period, minus three months, plus seven days, plus one year: about 280 days, or 40 weeks. ~W:Estimated_date_of_delivery
+
+@ Crown-rump length
+1 Taken on ultrasound, without any needle ~W:Crown-rump_length
+2 A better guide to the age of a fetus than its weight ~M:D018568
+2 Smoking and folic acid intake of the mother may influence how fast it grows ~W:Crown-rump_length
+2 Accurate to within about 5 days at 8 weeks, but less so later ~W:Crown-rump_length
+3 The fetus should lie in its natural C-shaped curve, not stretched out ~W:Crown-rump_length
+3 The normal limit for nuchal translucency depends on it ~W:Nuchal_scan
+4 The most accurate way to date a pregnancy between 7 and 13 weeks ~W:Obstetric_ultrasonography
+4 If it is 7 mm or more without a heartbeat on transvaginal ultrasound, the pregnancy has failed ~N:C128776
+5 Runs from the top of the head to the bottom of the buttocks ~W:Crown-rump_length
+! Biparietal diameter, Femur length, Head circumference, Abdominal circumference, Fundal height, Nuchal translucency
+> First trimester: this length dates the pregnancy best. After 13 weeks, head and femur measurements take over. ~W:Obstetric_ultrasonography
+
+@ Glucose challenge test
+1 Used to screen for a disease that typically gives no symptoms ~W:Gestational_diabetes
+2 Can be done at any time of day ~W:Glucose_tolerance_test
+2 No fasting is needed beforehand ~W:Gestational_diabetes
+2 A high value is not yet a diagnosis; a second test has to follow ~W:Gestational_diabetes
+2 Done earlier than usual when suspicion is high ~W:Gestational_diabetes
+3 Lowering its cutoff from 140 to 130 mg/dL finds more cases but sends more healthy women for a longer test ~W:Gestational_diabetes
+4 If abnormal, a fasting test with 100 g over three hours comes next ~W:Glucose_tolerance_test W:Gestational_diabetes
+2 Offered between 24 and 28 weeks of pregnancy ~W:Gestational_diabetes
+5 A drink with 50 g of sugar, then one blood sample an hour later ~W:Gestational_diabetes
+! Oral glucose tolerance test, Hemoglobin A1c, Fasting plasma glucose, Random plasma glucose, C-peptide level, Urine glucose dipstick
+> Step one: 50 g, one hour, no fasting. Step two, if step one is high: 100 g over three hours. ~W:Glucose_tolerance_test
+
+@ Gestational age
+1 The best estimate comes from early in pregnancy ~W:Gestational_age
+2 Needed to interpret maternal serum screening for Down syndrome ~W:Gestational_age N:C92865
+2 Helps predict what a drug or an infection will do to the fetus ~W:Gestational_age
+2 Bleeding mistaken for a period can make it come out too low ~W:Gestational_age
+2 A better predictor of brain bleeding in premature babies than days since birth ~W:Gestational_age
+3 Respiratory distress syndrome falls from 98% at 24 weeks by this count to 5% at 34 weeks ~W:Infant_respiratory_distress_syndrome
+4 In weeks, it roughly equals fundal height in centimeters between 16 and 36 ~W:Fundal_height
+4 Birth before 37 weeks by this count is preterm ~W:Gestational_age
+5 Counts from the first day of the last menstrual period, not from conception ~W:Gestational_age
+5 About two weeks longer than the time since conception ~W:Crown-rump_length
+! Fertilization age, Postnatal age, Corrected age, Fundal height, Birth weight, Bone age
+> An embryo that is 4 weeks old belongs to a pregnancy of 6 weeks, because the clock starts with the last period. ~W:Crown-rump_length

@@ -1,0 +1,127 @@
+@t50_stats_01 | stats | stats.epi | H
+Divided by live births: Infant mortality rate | Neonatal mortality rate | Maternal mortality ratio | Postneonatal mortality rate
+Divided by everyone, sick or well: Crude death rate | Cause-specific death rate | Point prevalence | Period prevalence
+Divided by people with the disease: Case fatality rate | Five-year survival rate | Sensitivity of a test | False negative rate
+Divided by people not yet ill: Incidence rate | Cumulative incidence | Attack rate | Secondary attack rate
+> Name the denominator first. A cause-specific death rate counts deaths among everyone; a case fatality rate counts them only among those who caught the disease.
+~ M:D007226 W:Infant_mortality W:Maternal_death O:population-health/12-5-epidemiologic-measures W:Incidence_(epidemiology) W:Attack_rate W:Case_fatality_rate W:Survival_rate W:Sensitivity_and_specificity W:Positive_and_negative_predictive_values W:Receiver_operating_characteristic
+
+@t50_stats_02 | stats path | stats.epi | H
+Primary, keeps illness from starting: HPV vaccine | Bicycle helmet | Hand washing | Safe sex
+Secondary, finds silent illness: Pap smear | Mammography | Fecal occult blood test | Aortic aneurysm ultrasound
+Tertiary, limits harm of known illness: Cardiac rehabilitation | Foot care in diabetes | Adapting work after blindness | Physical therapy after stroke
+Quaternary, spares needless care: No antibiotics for a cold | Deprescribing | No scan for simple back pain | No viral panel for a cold
+> One cancer can sit at two levels: the HPV vaccine is primary prevention and the Pap smear is secondary. Ask whether illness is absent, silent, known, or being overtreated.
+~ O:population-health/2-5-levels-of-prevention W:Preventive_healthcare W:Screening_(medicine) M:D000072038 O:population-health/26-5-older-adult-health W:Deprescribing W:Low_back_pain W:Quaternary_prevention M:D055512 W:Stroke
+
+@t50_stats_03 | stats micro | stats.epi | H
+Suggests a point source: Contaminated picnic dish | Exposure under one incubation | Steep increase, then tapering | Short and localized
+Suggests person-to-person spread: Each case infects others | No single source to stop | Successive waves of illness | Longer than one incubation
+Step in an outbreak investigation: Create a case definition | Verify the diagnosis | Map the cases | Develop a hypothesis
+Can erode herd immunity: Free riders | Antigenic drift | Serotype replacement | Waning vaccine protection
+> A point source acts for less than one incubation period, so cases rise once and taper off. Propagated spread keeps going, because every new case becomes the next source.
+~ O:microbiology/16-2-tracking-infectious-diseases W:Disease_outbreak W:Epidemic_curve W:Herd_immunity
+
+@t50_stats_04 | stats | stats.epi | H
+Years of potential life lost: Reference age, often 75 | Death at 60 counts as 15 | Death at 80 counts as zero | Measures early death alone
+Disability-adjusted life years: Sum of YLL and YLD | 1 equals a lost healthy year | Global disease burden metric | Gap from ideal health
+Quality-adjusted life years: Perfect health scores 1 | Dead scores 0 | Values a medical intervention | Negative if worse than dead
+Standardized mortality ratio: Observed over expected deaths | 1 means no excess deaths | Adjusts for age indirectly | Cohort against general public
+> DALYs are health lost, so fewer is better. QALYs are health gained, so more is better. Potential years lost ignore illness that does not kill early.
+~ W:Years_of_potential_life_lost M:D000071219 W:Disease_burden O:population-health/4-2-performance-metrics W:Quality-adjusted_life_year W:Standardized_mortality_ratio
+
+@t50_stats_05 | stats path | stats.epi | H
+Top US killer in the first year: Congenital anomalies | Preterm birth | Low birth weight | SIDS
+Leading injury death, ages 1 to 44: Drowning | Drug overdose | Motor vehicle crash | Falls
+Long-term illness in US top ten: Heart disease | COPD | Diabetes | Alzheimer disease
+Obstetric cause of maternal death: Postpartum hemorrhage | Eclampsia | Peripartum cardiomyopathy | Amniotic fluid embolism
+> Age sets the answer: birth-related problems before the first birthday, unintentional injury from 1 to 44, then heart disease and cancer.
+~ O:population-health/26-1-maternal-health W:Infant_mortality O:population-health/4-3-health-in-america W:Injury_prevention W:Drug_overdose W:Maternal_death W:Peripartum_cardiomyopathy W:Eclampsia
+
+@t50_stats_06 | stats | stats.epi | H
+Raises prevalence, not incidence: Longer survival without cure | Arrival of sick people | Slower recovery | Lower case fatality
+Lowers prevalence, not incidence: Quicker cure | Departure of sick people | Higher case fatality | Shorter illness
+Lowers true incidence: Vaccination | Herd immunity | Clean drinking water | Preventing tobacco use
+Raises incidence on paper only: Broader case definition | New screening program | More complete reporting | Overdiagnosis
+> With steady new cases, prevalence follows incidence times duration. Care that prolongs life without cure fills the pool; quick cure or quick death drains it.
+~ W:Prevalence W:Incidence_(epidemiology) W:Case_fatality_rate O:microbiology/16-1-the-language-of-epidemiologists W:Overdiagnosis W:Screening_(medicine) W:Herd_immunity W:Preventive_healthcare W:Public_health_surveillance W:Disease_outbreak
+
+@t50_stats_07 | stats | stats.design | H
+Case-control study: Good for uncommon diseases | Compares previous exposures | Comparison group is well | Groups defined by outcome
+Cross-sectional study: Snapshot in time | Measures prevalence | Exposure and outcome at once | Community survey
+Ecological study: Whole groups are the unit | Cancer rates by national diet | No inference on individuals | Compares regions, not people
+Case series: No comparison group | Tracks patients on one drug | Very low internal validity | Placebo effect may explain it
+> Find what is being compared: sick with well, everyone at one moment, whole regions, or nobody at all. Only a design with a comparison group can test a cause.
+~ O:population-health/12-4-types-of-study-design W:Case–control_study W:Rare_disease_assumption W:Cross-sectional_study W:Clinical_study_design W:Ecological_study W:Aggregate_data W:Case_series
+
+@t50_stats_08 | stats | stats.design | L
+Crossover trial: Washout period | Patient is own control | Order effects | Best for chronic conditions
+Cluster trial: Whole villages randomized | Limits contamination | Intraclass correlation | Can test a radio show
+Factorial trial: Each drug alone and together | Placebo X with vitamin Y | Every combination represented | Four groups from two vitamins
+Noninferiority trial: Chosen margin | Active comparator | No worse than standard | May lack assay sensitivity
+> Washout protects a crossover trial from the first drug lingering into the second period. Randomizing whole groups keeps neighbors from sharing the intervention.
+~ W:Crossover_study N:C42872 W:Randomized_controlled_trial W:Cluster-randomised_controlled_trial N:C82638 N:C184386 M:D000074099 W:Assay_sensitivity
+
+@t50_stats_09 | stats | stats.design | H
+Limits confounding by design: Randomization | Matching | Patient as own control | Stratified randomization
+Limits confounding in the analysis: Multivariable regression | Age standardization | Mantel-Haenszel test | Comparing within strata
+Hides who gets which treatment: Identical placebo | Sealed opaque envelopes | Masked outcome assessor | Pharmacy-controlled allocation
+Helps results fit other patients: Random sampling | Broad inclusion criteria | Many centers | Everyday practice setting
+> Random sampling decides who enters the study, so it helps generalizability. Randomization decides who gets which arm, so it balances confounders.
+~ O:population-health/12-5-epidemiologic-measures W:Crossover_study W:Randomized_controlled_trial W:Stratification_(clinical_trials) W:Cochran–Mantel–Haenszel_statistics W:Age_adjustment W:Cohort_study W:Blinded_experiment W:Placebo W:Multicenter_trial W:Pragmatic_clinical_trial W:Inclusion_and_exclusion_criteria N:C147145 W:Relative_risk M:D012044
+
+@t50_stats_10 | stats | stats.design | H
+Intention to treat: Dropouts still counted | Compared as first assigned | Preserves randomization | Drug never taken, still in
+Per protocol: Completers only | Best-case scenario | Dropouts not counted | Biased by who adheres
+Kaplan-Meier curve: Drops at each death | Tick marks for censoring | Time on the horizontal axis | Gives median survival time
+Forest plot: Squares sized by weight | Diamond for pooled result | Vertical line of no effect | One row per study
+> Dropping people after randomization can undo the balance that chance created. That is why intention to treat keeps even those who never took a dose.
+~ W:Intention-to-treat_analysis W:Analysis_of_clinical_trials M:D057194 W:Survival_analysis M:D053208 W:Forest_plot
+
+@t50_stats_11 | stats | stats.design | H
+Cohort study: Smokers and others followed | Framingham Heart Study | Exposed or not, by old records | Incidence in the exposed
+Case-control study: Lung cancer or not, who smoked | Ill and well, foods compared | Nested inside a cohort | Rare disease, past exposures
+Cross-sectional study: One-time health survey | Obesity prevalence today | Alcohol and cirrhosis at once | Prevalence of hypertension
+Experimental study: Vaccine or placebo by chance | Villages assigned at random | Both drugs, random order | Arm set by random numbers
+> Looking back does not make a study case-control. If people are sorted by exposure it is a cohort, even when every record is old.
+~ W:Cohort_study O:population-health/12-4-types-of-study-design W:Case–control_study W:Clinical_study_design W:Cross-sectional_study W:Randomized_controlled_trial W:Cluster-randomised_controlled_trial W:Crossover_study W:Nested_case–control_study
+
+@t50_stats_12 | stats | stats.assoc | H
+Equals 1 when exposure does nothing: Relative risk | Odds ratio | Hazard ratio | Rate ratio
+Equals 0 when exposure does nothing: Risk difference | Relative risk reduction | Attributable risk percent | Population attributable risk
+Counts people per one outcome: Number needed to treat | Number needed to harm | Number needed to screen | Number needed to vaccinate
+Describes one group on its own: Absolute risk | Hazard rate | Control event rate | Odds of disease
+> No effect is 1 for anything you divide and 0 for anything you subtract. Relative risk reduction is 1 minus the relative risk, so it sits with the zeros.
+~ W:Relative_risk W:Odds_ratio W:Hazard_ratio O:population-health/12-5-epidemiologic-measures W:Risk_difference W:Relative_risk_reduction W:Attributable_fraction_among_the_exposed W:Attributable_fraction_for_the_population W:Number_needed_to_treat W:Number_needed_to_harm W:Abdominal_aortic_aneurysm W:Number_needed_to_vaccinate W:Absolute_risk W:Experimental_event_rate
+
+@t50_stats_13 | stats | stats.assoc | H
+Odds ratio: a × d over b × c | Usual case-control result | Approaches RR if disease rare | Symmetric in its two events
+Hazard ratio: Cox model | Survival analysis | Instantaneous risk | Time-to-event data
+Population attributable risk: Depends on exposure prevalence | Community cases due to factor | Total minus unexposed rate | Fall in cases if factor goes
+Number needed to treat: Inverse of absolute reduction | Ideal value is 1 | Higher means less effective | Patients per one helped
+> A strong risk factor that few people have can matter less to a community than a weak one that most people have. Only the population measure shows that.
+~ W:Odds_ratio O:population-health/12-5-epidemiologic-measures W:Rare_disease_assumption W:Hazard_ratio W:Attributable_fraction_for_the_population N:C20038 W:Number_needed_to_treat
+
+@t50_stats_14 | stats | stats.test | H
+Rises as disease gets more common: Positive predictive value | Pretest probability | Count of true positives | False omission rate
+Falls as disease gets more common: Negative predictive value | False discovery rate | Count of true negatives | Count of false positives
+Stays put as disease gets more common: Sensitivity | Specificity | Positive likelihood ratio | Area under the ROC curve
+Judges agreement, not accuracy: Cohen's kappa | Test-retest reliability | Inter-rater reliability | Intraclass correlation
+> False positives come from healthy people, so a rare disease means many of them and a low positive predictive value, even with a good test.
+~ W:Positive_and_negative_predictive_values W:Sensitivity_and_specificity W:Binary_classification W:Likelihood_ratios_in_diagnostic_testing W:Receiver_operating_characteristic W:Inter-rater_reliability N:C78689
+
+@t50_stats_15 | stats | stats.test | H
+Calls for high sensitivity: Negative result must rule out | Failing to treat is serious | Few false negatives wanted | Screens before confirmation
+Calls for high specificity: Positive result must rule in | Confirming a positive screen | Few false positives wanted | Positives need expensive tests
+Makes a disease worth screening for: Latent stage | Important health problem | Known natural history | Treatment exists
+Harm of screening healthy people: Overdiagnosis | False sense of security | Misdiagnosis | Treatment that does no good
+> A screen is chosen to miss few people, so its false alarms are expected. A second, more specific test sorts them out.
+~ W:Sensitivity_and_specificity W:Screening_(medicine) W:Overdiagnosis
+
+@t50_stats_16 | stats | stats.test | H
+ROC curve: Diagonal means guessing | Best point is upper left | One point per cutoff | Sensitivity on the y-axis
+Likelihood ratio: Multiplies pretest odds | Close to 1 is poor evidence | Separate one for negatives | True over false positive rate
+Reliability: Same answer on repeat testing | Raters agree | Little random error | Can still miss the true value
+Validity: Close to the true value | Matches the gold standard | Little systematic error | Measures what it claims to
+> A scale that always reads five pounds heavy is reliable but not valid. Repeating the measurement cannot reveal a systematic error.
+~ W:Receiver_operating_characteristic W:Likelihood_ratios_in_diagnostic_testing N:C73622 N:C78689 W:Inter-rater_reliability W:Accuracy_and_precision W:Gold_standard_(test) W:Psychological_statistics W:Sensitivity_and_specificity

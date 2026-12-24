@@ -1,0 +1,149 @@
+@cw21_eoe | immuno path | gi.inflame | H | A food allergy ends with steak stuck in the esophagus
+An allergen in food activates Th2 cells
+Th2 cells secrete IL-13
+Esophageal epithelial cells make eotaxin-3
+Eosinophils move from the blood into the epithelium
+Eosinophil products inflame the esophageal wall
+Lasting inflammation remodels the wall into a stricture
+Swallowed food becomes impacted
+> The esophagus normally has no eosinophils. Rings and linear furrows on endoscopy fit, and a biopsy with at least 15 eosinophils per high-power field supports the diagnosis.
+~ W:Eosinophilic_esophagitis W:Type_2_inflammation
+
+@cw21_toxicmega | path | gi.inflame | H | Severe ulcerative colitis becomes a surgical emergency
+Ulcers break the mucosal barrier of the colon
+Inflammation spreads down into the muscle layer
+Muscle cells and ganglion cells are damaged
+The colon wall loses its tone and stops moving
+Stool stays put and pressure stretches the colon past 6 cm
+The colon wall perforates
+Bacteria spill out and cause peritonitis
+> Ulcerative colitis usually stays in the mucosa. Toxic megacolon starts once deeper inflammation paralyzes the muscle. C. difficile colitis can cause it too.
+~ W:Toxic_megacolon W:Ulcerative_colitis W:Peritonitis
+
+@cw21_gastrinoma | path physio | gi.tumor | H | A duodenal tumor makes the stools greasy
+A neuroendocrine tumor releases gastrin into the blood
+Parietal cells multiply and secrete excess acid
+An abnormally large acid load enters the duodenum
+Acid inactivates pancreatic lipase
+Triglycerides in the meal stay undigested
+Fat passes out in the stool
+> In Zollinger-Ellison syndrome, acid causes both the ulcers and the diarrhea. Think of it with ulcers in the jejunum, and look for MEN 1.
+~ W:Multiple_endocrine_neoplasia_type_1 W:Zollinger–Ellison_syndrome W:Steatorrhea W:Gastrinoma
+
+@cw21_rectal_lung | anat path | gi.tumor | H | A low rectal cancer reaches the lung without crossing the liver
+Tumor cells enter the middle rectal vein
+Tumor cells pass into the internal iliac vein
+Tumor cells pass into the common iliac vein
+Tumor cells rise in the inferior vena cava
+Tumor cells enter the right atrium
+Tumor cells cross the tricuspid valve
+Tumor cells are pumped into the pulmonary artery
+Tumor cells lodge in lung capillaries
+> The superior rectal vein drains to the portal system, so most colorectal cancers seed the liver before the lung. The middle and inferior rectal veins drain to the vena cava instead.
+~ W:Middle_rectal_veins W:Internal_iliac_vein W:Inferior_vena_cava W:Rectal_venous_plexus W:Pulmonary_artery W:Heart W:Metastasis
+
+@cw21_hp_cancer | path micro | gi.tumor | H | A childhood stomach infection leads to cancer decades later
+Helicobacter pylori colonizes the gastric mucosa
+Chronic gastritis sets in
+Gastric glands waste away
+Epithelium with goblet cells replaces gastric epithelium
+The metaplastic epithelium becomes dysplastic
+Adenocarcinoma breaks through the muscularis mucosae
+Tumor reaches the muscularis propria
+> This path leads to the intestinal type of gastric adenocarcinoma. Familial diffuse gastric cancer comes from a CDH1 mutation, the gene for E-cadherin.
+~ W:Gastritis W:Intestinal_metaplasia W:Stomach_cancer N:C3955 W:Helicobacter_pylori
+
+@cw21_peutz | path gen | gi.tumor | H | Freckled lips, then bloody stool and sudden belly pain
+An STK11 mutation leads to a hamartomatous polyp
+Peristalsis drags the polyp downstream
+The attached bowel folds into the next segment
+Blood supply to the trapped bowel is squeezed off
+Oxygen-starved mucosa sloughs into the lumen
+The bowel loop becomes necrotic and perforates
+> In Peutz-Jeghers syndrome, small bowel polyps act as lead points for intussusception. Sloughed mucosa mixed with blood and mucus makes red currant jelly stool.
+~ W:Peutz–Jeghers_syndrome W:Intussusception_(medical_disorder)
+
+@cw21_hp_duodenal | physio micro | gi.upper | H | An infection of the antrum makes an ulcer in the duodenum
+Urease surrounds Helicobacter pylori with ammonia
+D cells of the antrum die
+Somatostatin secretion falls
+G cells release more gastrin
+Parietal cells secrete more acid
+Excess acid passes the pylorus
+The duodenal mucosa ulcerates
+> Antral infection removes the somatostatin brake, so acid rises and the duodenum ulcerates. Infection of the body of the stomach lowers acid and favors gastric ulcer and cancer.
+~ W:Delta_cell W:Peptic_ulcer_disease W:Helicobacter_pylori
+
+@cw21_achalasia | path physio | gi.upper | H | Lost neurons in the esophagus lead to pneumonia
+Inhibitory neurons of the myenteric plexus are lost
+Less nitric oxide reaches the lower esophageal sphincter
+The sphincter stays closed during a swallow
+Food and saliva pool in the esophagus
+Pooled contents flow back up to the throat
+Regurgitated food is inhaled into the lungs
+Pneumonia develops
+> Achalasia combines a sphincter that will not relax with absent peristalsis. A barium swallow shows a dilated esophagus that tapers like a bird's beak.
+~ W:Esophageal_achalasia W:Myenteric_plexus
+
+@cw21_caries | micro path | gi.upper | H | Sugary drinks end in pus at the root of a tooth
+Streptococcus mutans turns sucrose into sticky dextran
+Bacteria held together by dextran pile up as plaque
+Lactic acid from plaque pulls mineral out of the enamel
+Decay enters the dentin and cold drinks hurt
+Bacteria invade the pulp and the ache turns constant
+The pulp dies and the tooth no longer feels cold
+Pus collects around the tip of the root
+> Dextran also helps viridans streptococci stick to damaged heart valves.
+~ W:Viridans_streptococci W:Dental_plaque W:Streptococcus_mutans W:Tooth_decay W:Dental_abscess M:D010482
+
+@cw21_zenker | path anat | gi.upper | H | An older man's swallowing problem gives him foul breath
+The cricopharyngeus fails to relax during a swallow
+Pressure climbs in the lower pharynx
+Mucosa bulges out through the Killian triangle
+Swallowed food gets trapped in the pouch
+Microbes break down the stagnant food
+The breath smells foul
+> A Zenker diverticulum is a false diverticulum: not every layer of the wall pushes out. It sits just above the cricopharyngeus, and undigested food may come back up.
+~ W:Zenker's_diverticulum W:Killian's_dehiscence
+
+@cw21_gallstone_ileus | path anat | gi.bowel | H | A gallstone blocks the small bowel
+A large stone keeps the gallbladder inflamed
+The gallbladder sticks to the duodenum
+The stone erodes a fistula between the two organs
+The stone drops into the duodenum
+The stone travels down the small intestine
+The stone lodges near the ileocecal valve
+The bowel above the blockage distends
+> The fistula also lets bowel gas into the biliary tree. Air in the bile ducts plus small bowel obstruction points to gallstone ileus.
+~ W:Gallstone_ileus W:Cholecystitis W:Pneumobilia W:Bowel_obstruction
+
+@cw21_colovesical | path anat | gi.bowel | H | Colon pouches lead to bubbles in the urine
+Pressure rises inside the sigmoid colon
+Mucosa herniates where vessels pierce the muscle layer
+Bacteria infect the pouch and inflame it
+The inflamed colon sticks to the bladder
+A channel opens between the colon and the bladder
+Colonic gas enters the bladder
+Bubbles pass with the urine
+> Diverticulitis is the most common cause of a fistula between colon and bladder. Air or stool in the urine and repeated urinary infections give it away.
+~ W:Diverticulosis W:Diverticulitis W:Vesicointestinal_fistula W:Pneumaturia
+
+@cw21_heyde | path | gi.bowel | H | A stiff aortic valve makes the colon bleed
+Blood speeds up through a narrowed aortic valve
+Shear stress unfolds von Willebrand factor
+ADAMTS13 cuts the unfolded von Willebrand factor
+Too little working von Willebrand factor is left in plasma
+Platelets fail to seal a leaking angiodysplasia
+Ongoing blood loss from the colon causes anemia
+> Heyde syndrome is aortic stenosis plus bleeding angiodysplasia. The valve causes an acquired type 2A von Willebrand disease, which valve replacement can correct.
+~ W:Heyde's_syndrome W:Angiodysplasia
+
+@cw21_fissure | path physio | gi.bowel | H | Why a small anal tear turns into a chronic ulcer
+Hard stool overstretches the anal lining
+A tear opens in the anal mucosa
+The internal anal sphincter goes into spasm
+Blood flow to the anal mucosa falls
+The tear cannot heal and deepens into an ulcer
+A skin tag grows over the unhealed ulcer
+> Spasm starves the tear of blood. Topical nitrates, calcium channel blockers and botulinum toxin relax the internal sphincter, so blood flow returns and the tear can heal.
+~ W:Anal_fissure

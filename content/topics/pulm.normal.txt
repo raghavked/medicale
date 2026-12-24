@@ -1,0 +1,91 @@
+Type II pneumocyte {type 2 pneumocyte, type ii alveolar cell, type ii alveolar epithelial cell, great alveolar cell, septal cell} | body | histo physio | H | pulm.birth pulm.restrict | N:C32055 M:D056809 W:Pulmonary_alveolus
+Surfactant {pulmonary surfactant, lung surfactant} | mol | physio biochem | H | pulm.birth | -
+Functional residual capacity {frc} | idea | physio | H | pulm.obstruct pulm.restrict | -
+Oxygen-hemoglobin dissociation curve {oxygen dissociation curve, oxyhemoglobin dissociation curve, hemoglobin dissociation curve, odc} | idea | physio | H | heme.normal | W:Oxygen–hemoglobin_dissociation_curve
+Hypoxic pulmonary vasoconstriction {hypoxic vasoconstriction, hpv, euler-liljestrand mechanism} | idea | physio | H | pulm.vascular | -
+Alveolar-arterial gradient {a-a gradient, aa gradient, alveolar-arterial oxygen gradient} | idea | physio | H | pulm.vascular | W:Alveolar–arterial_gradient
+Ventilation-perfusion ratio {v/q ratio, vq ratio, v/q, ventilation/perfusion ratio} | idea | physio | H | pulm.vascular | -
+Residual volume {residual lung volume} | idea | physio | H | pulm.obstruct | -
+Tidal volume {vt, tv} | idea | physio | H | - | -
+Vital capacity {vc, forced vital capacity, fvc} | idea | physio | H | pulm.restrict pulm.obstruct | -
+Total lung capacity {tlc} | idea | physio | H | pulm.restrict pulm.obstruct | -
+FEV1/FVC ratio {fev1/fvc, tiffeneau-pinelli index, tiffeneau index, fev1 to fvc ratio} | sign | physio path | H | pulm.obstruct pulm.restrict | -
+FEV1 {forced expiratory volume in one second, forced expiratory volume in 1 second, forced expiratory volume} | sign | physio | H | pulm.obstruct | -
+Lung compliance {pulmonary compliance, compliance} | idea | physio | H | pulm.restrict pulm.obstruct | -
+Anatomic dead space {anatomical dead space, conducting zone volume} | idea | physio | H | - | W:Dead_space_(physiology) M:D012126
+Physiologic dead space {physiological dead space, total dead space} | idea | physio | H | pulm.vascular | W:Dead_space_(physiology) W:Bohr_equation
+Pulmonary shunt {right-to-left shunt in the lung, intrapulmonary shunt, shunt} | idea | physio | H | pulm.vascular | -
+Bohr effect {bohr shift} | idea | physio biochem | H | heme.normal | -
+Haldane effect | idea | physio biochem | H | heme.normal | -
+Chloride shift {hamburger phenomenon, hamburger shift} | idea | physio biochem | H | heme.normal | -
+Alveolar gas equation {alveolar oxygen equation} | idea | physio | H | pulm.vascular | -
+Type I pneumocyte {type 1 pneumocyte, type i alveolar cell, type i alveolar epithelial cell, squamous alveolar cell} | body | histo | H | - | N:C13144 M:D056809 W:Pulmonary_alveolus
+Club cell {clara cell, bronchiolar exocrine cell, club cells} | body | histo | H | - | -
+Alveolar macrophage {dust cell, dust cells, pulmonary macrophage, alveolar macrophages} | body | histo immuno | H | pulm.restrict cardio.failure | -
+Respiratory epithelium {pseudostratified ciliated columnar epithelium, ciliated pseudostratified columnar epithelium, airway epithelium} | body | histo | H | - | -
+Carboxyhemoglobin {cohb, hbco} | mol | physio biochem | H | multi.toxin heme.normal | -
+Diffusing capacity {dlco, diffusing capacity for carbon monoxide, diffusion capacity, tlco} | sign | physio | H | pulm.restrict pulm.obstruct | -
+Cooperative binding {cooperativity, positive cooperativity} | idea | biochem physio | H | heme.normal | -
+Elastic recoil {lung recoil} | idea | physio | H | pulm.obstruct | -
+Intrapleural pressure {pleural pressure, intrathoracic pressure} | idea | physio | H | pulm.chest | -
+Pulmonary vascular resistance {pvr} | idea | physio | H | pulm.vascular cardio.normal | W:Vascular_resistance
+Central chemoreceptors {central chemoreceptor, medullary chemoreceptors} | body | physio | H | neuro.normal | -
+Peripheral chemoreceptors {peripheral chemoreceptor} | body | physio | H | cardio.normal | -
+Hering-Breuer reflex {hering-breuer inflation reflex, inflation reflex, lung stretch reflex} | idea | physio | L | - | W:Hering–Breuer_reflex W:Pulmonary_stretch_receptors
+J receptors {j receptor, juxtacapillary receptors, juxtacapillary receptor, pulmonary c-fiber receptors, pulmonary c fibers} | body | physio | L | cardio.failure pulm.vascular | -
+Acclimatization {altitude acclimatization, high altitude acclimatization, acclimatisation} | idea | physio | H | - | -
+Diaphragm {thoracic diaphragm} | body | anat physio | H | pulm.chest msk.normal | -
+Bronchopulmonary segment {bronchopulmonary segments, lung segment} | body | anat | H | - | -
+Right main bronchus {right mainstem bronchus, right primary bronchus} | body | anat | H | pulm.chest pulm.lower | W:Bronchus
+Carina {carina of trachea, tracheal carina, tracheal bifurcation} | body | anat | H | - | -
+Terminal bronchiole {terminal bronchioles} | body | histo anat | H | pulm.obstruct | W:Bronchiole
+Respiratory bronchiole {respiratory bronchioles} | body | histo anat | H | pulm.obstruct pulm.restrict | W:Bronchiole
+Alveolus {alveoli, pulmonary alveolus} | body | anat histo | H | - | -
+Mucociliary clearance {mucociliary escalator, mucociliary transport} | idea | physio | H | pulm.birth pulm.lower | -
+Crackles {rales, crepitations, crackle} | sign | path | H | pulm.lower cardio.failure pulm.restrict | -
+Wheeze {wheezing, wheezes} | sign | path physio | H | pulm.obstruct | -
+Stridor | sign | path anat | H | pulm.upper | -
+Tactile fremitus {vocal fremitus, tactile vocal fremitus, fremitus} | sign | path | H | pulm.lower pulm.chest | -
+Egophony {aegophony, e to a change} | sign | path | H | pulm.lower pulm.chest | -
+Cyanosis {central cyanosis, peripheral cyanosis} | sign | physio path | H | cardio.birth | -
+Spirometry {pulmonary function test} | sign | physio | H | pulm.obstruct pulm.restrict | -
+Pulse oximetry {pulse oximeter, spo2} | sign | physio | H | multi.toxin | -
+Kussmaul breathing {kussmaul respiration, kussmaul respirations} | sign | physio path | H | endo.sugar multi.fluid | -
+Cheyne-Stokes respiration {cheyne-stokes breathing} | sign | physio path | H | cardio.failure neuro.normal | -
+High-altitude pulmonary edema {hape, high altitude pulmonary oedema} | dx | path physio | H | multi.injury | -
+Cricothyrotomy {cricothyroidotomy, cricothyrotomy airway} | idea | anat | H | pulm.upper | -
+Posterior cricoarytenoid muscle {posterior cricoarytenoid} | body | anat | H | endo.thyroid | -
+Lecithin {phosphatidylcholine, dppc, dipalmitoylphosphatidylcholine, dipalmitoyl phosphatidylcholine} | mol | biochem physio | H | pulm.birth ob.newborn | W:Pulmonary_surfactant
+Carbonic anhydrase {ca ii, carbonate dehydratase, carbonic anhydrase ii} | mol | physio biochem | H | renal.normal | -
+Minute ventilation {minute volume, respiratory minute volume, expired minute volume} | idea | physio | H | - | -
+P50 {p-50, half-saturation pressure} | idea | physio | H | heme.normal | W:P50_(pressure) N:C102279
+Expiratory reserve volume {erv} | idea | physio | L | - | -
+Inspiratory reserve volume {irv} | idea | physio | L | - | -
+Inspiratory capacity {ic} | idea | physio | L | - | -
+Flow-volume loop {flow volume loop, flow-volume curve} | sign | physio | L | pulm.obstruct pulm.restrict | W:Spirometry M:D008449
+Airway resistance {raw} | idea | physio | L | pulm.obstruct | -
+Dynamic airway compression {dynamic compression of airways, airway collapse in forced expiration, equal pressure point} | idea | physio | L | pulm.obstruct | W:Dynamic_compression_of_the_airways
+Zones of the lung {west zones, lung zones, zones of west} | idea | physio | L | - | -
+Respiratory quotient {rq, respiratory exchange ratio, rer} | idea | physio biochem | L | multi.biochem | -
+Carbaminohemoglobin {carbaminohaemoglobin, carbhemoglobin} | mol | physio biochem | L | heme.normal | O:anatomy-and-physiology-2e/22-5-transport-of-gases W:Haldane_effect
+VO2 max {maximal oxygen consumption, maximal oxygen uptake, aerobic capacity, vo2max} | idea | physio | L | cardio.normal | -
+Pre-Botzinger complex {pre-boetzinger complex, prebotzinger complex} | body | physio | L | neuro.normal | W:Pre-Bötzinger_complex
+Pneumotaxic center {pontine respiratory group, pneumotaxic centre} | body | physio | L | neuro.normal | W:Control_of_ventilation O:anatomy-and-physiology-2e/22-3-the-process-of-breathing
+Goblet cell {goblet cells} | body | histo | L | gi.normal pulm.obstruct | -
+Pulmonary neuroendocrine cell {kulchitsky cell, neuroendocrine cell of the lung, kulchitsky cells} | body | histo | L | pulm.tumor | W:Neuroendocrine_cell
+Blood-air barrier {air-blood barrier, alveolar-capillary membrane, blood-gas barrier, respiratory membrane} | body | histo physio | L | - | -
+Pores of Kohn {pore of kohn, interalveolar pores, alveolar pores} | body | histo | L | pulm.lower pulm.chest | -
+Lingula {lingula of the lung, lingula of left lung} | body | anat | L | - | -
+Oblique fissure {major fissure} | body | anat | L | - | W:Lung N:C33021 N:C33020 N:C33022
+Parietal pleura {costal pleura} | body | anat | L | pulm.chest | -
+Bronchial artery {bronchial arteries} | body | anat | L | pulm.vascular | -
+External intercostal muscles {external intercostals, external intercostal muscle} | body | anat physio | L | msk.normal | -
+Epiglottis | body | anat histo | L | pulm.upper | -
+Vocal cords {vocal cord, vocal folds, true vocal cords, vocal fold} | body | anat histo | L | pulm.tumor | -
+Cricothyroid muscle {cricothyroid} | body | anat | L | endo.thyroid | -
+Piriform recess {piriform sinus, piriform fossa, pyriform sinus} | body | anat | L | pulm.chest | -
+Bronchial breath sounds {bronchial breathing, tubular breath sounds} | sign | path | L | pulm.lower | W:Respiratory_sounds W:Lung_abscess
+Whispered pectoriloquy | sign | path | L | pulm.lower | -
+Pleural friction rub {pleural rub, friction rub of the pleura} | sign | path | L | pulm.chest | -
+Rhonchi {rhonchus, sonorous wheeze} | sign | path | L | pulm.obstruct | -
+Acute mountain sickness {altitude sickness, mountain sickness, ams} | dx | path physio | L | multi.injury | -

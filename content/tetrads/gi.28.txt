@@ -1,0 +1,135 @@
+@t28_dysphagia | path pharm | gi.upper | H
+Fixed narrowing that catches solid food: Schatzki ring | Esophageal web | Peptic stricture | Esophageal cancer
+Muscle squeezes or relaxes abnormally: Achalasia | Nutcracker esophagus | Diffuse esophageal spasm | Scleroderma
+Pill that burns the esophageal lining: Doxycycline | Alendronate | Potassium chloride | Iron tablet
+Drug that relaxes the lower sphincter: Nifedipine | Nitroglycerin | Isosorbide dinitrate | Botulinum toxin
+> Achalasia closes the lower sphincter but is a nerve and muscle problem, so solids and liquids both stick. A web, ring or stricture troubles solids first.
+~ W:Schatzki_ring W:Esophageal_stricture W:Esophageal_food_bolus_obstruction W:Esophageal_motility_disorder W:Esophageal_motility_study W:Esophageal_dysphagia W:Doxycycline W:Alendronic_acid W:Esophagitis W:Esophageal_achalasia
+
+@t28_salivary | path pharm | gi.upper | H
+Drug that dries the mouth: Atropine | Amitriptyline | Diphenhydramine | Clonidine
+Swells the parotid but is not a tumor: Mumps | Bulimia nervosa | Sjögren syndrome | Sarcoidosis
+Salivary gland tumor: Pleomorphic adenoma | Warthin tumor | Mucoepidermoid carcinoma | Adenoid cystic carcinoma
+White patches or lines in the mouth: Leukoplakia | Oral hairy leukoplakia | Oral lichen planus | Thrush
+> Sjögren syndrome dries the mouth too, but it is a disease and not a drug. Warthin tumor swells the parotid, but it is a tumor.
+~ W:Atropine W:Amitriptyline W:Diphenhydramine W:Clonidine W:Parotitis W:Mumps W:Heerfordt_syndrome N:C2854 N:C190161 N:C190273 N:C8026 N:C36262 D:0060315 N:C7406 W:Oral_candidiasis
+
+@t28_gastritis | path micro physio | gi.upper | H
+Lab finding in pernicious anemia: Parietal cell antibodies | Low vitamin B12 | High gastrin | Achlorhydria
+Virulence factor of H. pylori: Urease | CagA | VacA | Flagella
+Stomach's own shield against acid: Mucus | Bicarbonate | Tight junctions | Prostaglandin E2
+Trigger of acute erosive gastritis: Aspirin | Alcohol | Severe burn | Sepsis
+> Urease makes ammonia that buffers acid, but it shelters the bacterium and not the stomach. Aspirin does harm by shutting off prostaglandins.
+~ W:Pernicious_anemia W:Achlorhydria W:Atrophic_gastritis W:Gastrin W:Helicobacter_pylori W:Peptic_ulcer_disease O:anatomy-and-physiology-2e/23-4-the-stomach W:Misoprostol W:Gastritis W:Curling's_ulcer
+
+@t28_ulcer | path physio | gi.upper | H
+Points to a duodenal ulcer: Pain relieved by a meal | Pain wakes from sleep | Gastroduodenal artery bleed | Weight gain
+Points to an ulcer in the stomach: Pain during a meal | Lesser curvature | Left gastric artery bleed | Possible malignancy
+Points to Zollinger-Ellison syndrome: Secretin raises gastrin | Ulcer in the jejunum | Diarrhea | Multiple endocrine neoplasia 1
+Illness that sets off stress ulcers: Severe burns | High intracranial pressure | Sepsis | Mechanical ventilation
+> Food buffers acid at a duodenal ulcer and brings weight gain. It stirs up acid at a gastric ulcer. Ulcers past the duodenum with diarrhea should bring gastrinoma to mind.
+~ W:Peptic_ulcer_disease W:Left_gastric_artery W:Zollinger–Ellison_syndrome W:Curling's_ulcer W:Cushing_ulcer W:Stress_ulcer O:pharmacology/31-2-histamine-blockers-and-proton-pump-inhibitors
+
+@t28_reflux | path | gi.upper | H
+Makes acid reflux more likely: Hiatal hernia | Obesity | Pregnancy | Scleroderma
+Esophageal damage from acid reflux: Peptic stricture | Barrett metaplasia | Erosive esophagitis | Adenocarcinoma
+Reflux harm outside the esophagus: Chronic cough | Hoarse voice | Laryngitis | Breakdown of tooth enamel
+Risk for squamous cell esophageal cancer: Betel nut | Very hot drinks | Plummer-Vinson syndrome | Swallowed caustics
+> Reflux and obesity lead to adenocarcinoma, by way of Barrett metaplasia. Squamous cell cancer follows direct injury to the normal lining, as from hot drinks.
+~ W:Gastroesophageal_reflux_disease W:Esophageal_dysphagia W:Esophageal_food_bolus_obstruction W:Esophageal_cancer M:D001471
+
+@t28_malabsorb | path biochem nutr | gi.bowel | H
+Small-bowel lining is diseased: Celiac disease | Tropical sprue | Giardiasis | Whipple disease
+Too little lipase or bile in the gut: Chronic pancreatitis | Cystic fibrosis | Primary biliary cholangitis | Biliary atresia
+Sign of a missing fat-soluble vitamin: Night blindness | Osteomalacia | Long prothrombin time | Keratomalacia
+Sign of a missing B vitamin: Casal necklace | Hypersegmented neutrophils | Wernicke encephalopathy | Magenta tongue
+> Cystic fibrosis plugs the pancreatic ducts, so fat goes undigested although the villi are normal. Vitamins A, D, E and K are lost along with the fat.
+~ W:Coeliac_disease W:Giardiasis W:Whipple's_disease W:Chronic_pancreatitis H:OMIM:219700 H:ORPHA:186 W:Biliary_atresia W:Cholestasis W:Steatorrhea W:Malabsorption D:10138 W:Vitamin_A_deficiency N:C26838 W:Casal_collar W:Megaloblastic_anemia D:2384 W:Glossitis
+
+@t28_obstruct | path | gi.bowel | H
+Physically blocks the bowel: Adhesions | Gallstone ileus | Intussusception | Incarcerated hernia
+Stops peristalsis, bowel stays open: Hypokalemia | Opioids | Spinal cord injury | Diabetic ketoacidosis
+Vascular event that starves the bowel: Atrial fibrillation | Aortic dissection | Mesenteric vein thrombosis | Hypotensive shock
+Sign on abdominal imaging: Coffee bean sign | Thumbprinting | Target sign | Pneumatosis intestinalis
+> Gallstone ileus is misnamed: a stone lodged in the small bowel is a true mechanical block, not a paralyzed gut.
+~ W:Bowel_obstruction W:Gallstone_ileus W:Hernia W:Ileus W:Intestinal_ischemia W:Ischemic_colitis W:Acute_abdomen W:Aortic_dissection M:D065666 W:Sigmoid_colon_volvulus W:Thumbprint_sign W:Intussusception_(medical_disorder) N:C122580
+
+@t28_dentate | anat path | gi.bowel | H
+Normal anatomy above the dentate line: Columnar lining | Superior rectal artery | Insensitive mucosa | Endoderm origin
+Normal anatomy below the dentate line: Squamous lining | Inferior rectal artery | Superficial inguinal nodes | Ectoderm origin
+Causes anal pain: Anal fissure | Perianal abscess | Proctalgia fugax | Thrombosed external hemorrhoid
+Bleeds from the rectum without pain: Internal hemorrhoids | Diverticulosis | Angiodysplasia | Meckel diverticulum
+> The dentate line parts gut from skin. Internal hemorrhoids arise above it and bleed without pain. External ones lie below it and hurt when they clot.
+~ W:Anal_canal O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines W:Hemorrhoid W:Large_intestine W:Rectal_pain W:Proctalgia_fugax W:Anal_fissure W:Anorectal_abscess W:Diverticulosis W:Angiodysplasia W:Meckel's_diverticulum W:Superior_rectal_artery W:Inferior_rectal_artery
+
+@t28_appendix | path anat | gi.bowel | H
+Exam sign of appendicitis: Rovsing sign | Psoas sign | Obturator sign | McBurney point tenderness
+Sign of gallbladder or pancreas disease: Murphy sign | Cullen sign | Grey Turner sign | Courvoisier sign
+Can plug the appendix: Fecalith | Swollen lymphoid tissue | Carcinoid tumor | Parasites
+Different disease that mimics appendicitis: Mesenteric adenitis | Ectopic pregnancy | Ovarian torsion | Meckel diverticulitis
+> Swollen lymphoid tissue in the wall can plug the appendix and start appendicitis. Swollen nodes in the mesentery only imitate it.
+~ W:Appendicitis W:Rovsing's_sign W:Psoas_sign W:Obturator_sign W:McBurney's_point W:Murphy's_sign W:Cullen's_sign W:Grey_Turner's_sign W:Courvoisier's_law W:Appendix_(anatomy)
+
+@t28_ibs | path | gi.bowel | H
+Fits irritable bowel syndrome: Relieved by passage of stool | Bloating | Mucus in the stool | Incomplete evacuation
+Alarm feature against irritable bowel: Weight loss | Nocturnal symptoms | Anemia | Onset after age 50
+Complication of diverticulitis: Abscess | Fistula to the bladder | Perforation | Stricture
+Slows the colon without blocking it: Hypothyroidism | Parkinson disease | Hypercalcemia | Verapamil
+> Irritable bowel pain changes with stool, and routine tests come back normal. Anemia, weight loss or symptoms that break sleep mean another disease.
+~ W:Irritable_bowel_syndrome W:Manning_criteria W:Diverticulitis W:Diverticulosis W:Vesicointestinal_fistula W:Constipation
+
+@t28_cirrhosis | path physio | gi.liver | H
+Caused by high portal pressure: Esophageal varices | Caput medusae | Splenomegaly | Ascites
+Sex hormone imbalance of cirrhosis: Spider angiomas | Palmar erythema | Gynecomastia | Testicular atrophy
+Lab sign that the liver makes too little: Low albumin | Long prothrombin time | Low fibrinogen | Low antithrombin
+Sign of hepatic encephalopathy: Asterixis | Day-night sleep reversal | Disorientation | Clonus
+> Caput medusae and spider angiomas are both dilated vessels in the skin. The first is a detour for portal blood; the second reflects excess estrogen.
+~ W:Cirrhosis W:Portal_hypertension W:Spider_angioma W:Liver W:Antithrombin W:Fibrinogen W:Hepatic_encephalopathy W:Sleep_inversion W:Schistosomiasis W:Gynecomastia
+
+@t28_inherited | gen path biochem | gi.liver | H
+Wilson disease: Kayser-Fleischer ring | Low ceruloplasmin | ATP7B mutation | Hemolytic anemia
+Hereditary hemochromatosis: Bronze skin | Diabetes | C282Y mutation | High transferrin saturation
+Alpha-1 antitrypsin deficiency: Panlobular emphysema | PAS-positive globules | PiZZ genotype | Neutrophil elastase damage
+Low UGT1A1 activity: Jaundice after fasting | Kernicterus | Irinotecan toxicity | Phenobarbital lowers bilirubin
+> Kernicterus and Wilson disease both harm the basal ganglia, one with unconjugated bilirubin and the other with copper.
+~ H:ORPHA:905 W:Wilson's_disease W:Hereditary_haemochromatosis W:Iron_overload W:Alpha-1_antitrypsin_deficiency W:Alpha-1_antitrypsin W:Gilbert's_syndrome W:Crigler–Najjar_syndrome W:Irinotecan
+
+@t28_cholangitis | path immuno | gi.liver | H
+Primary biliary cholangitis: Antimitochondrial antibody | Granulomas around ducts | Destroys small bile ducts | Xanthelasma
+Primary sclerosing cholangitis: Beading of the bile ducts | Onion-skin fibrosis | Ulcerative colitis | Mostly men
+Autoimmune hepatitis: Smooth muscle antibody | LKM-1 antibody | Spares the biliary tree | High IgG
+Acute bacterial cholangitis: Charcot triad | Reynolds pentad | Escherichia coli | Common bile duct stone
+> Match the antibody to its target: mitochondria point to primary biliary cholangitis, smooth muscle to autoimmune hepatitis. PSC has no antibody that settles the diagnosis.
+~ W:Primary_biliary_cholangitis W:Primary_sclerosing_cholangitis W:Cholestasis W:Autoimmune_hepatitis W:Ascending_cholangitis
+
+@t28_livertests | path biochem | gi.liver | H
+Liver injury with ALT in the thousands: Acetaminophen overdose | Shock liver | Acute hepatitis A | Acute hepatitis B
+Cholestasis, ALP and GGT both high: Primary biliary cholangitis | Primary sclerosing cholangitis | Cholangiocarcinoma | Biliary atresia
+ALP high, GGT not: Paget disease of bone | Osteomalacia | Healing fracture | Third trimester pregnancy
+AST leaks from outside the liver: Myocardial infarction | Hemolytic anemia | Crush injury | Intense exercise
+> A high ALP comes from bile ducts, bone or placenta. A high GGT points to the bile ducts, because bone does not release it.
+~ W:Ischemic_hepatitis W:Jaundice W:Hepatitis W:Paracetamol_poisoning W:Elevated_alkaline_phosphatase W:Gamma-glutamyltransferase W:Liver_function_tests W:Primary_biliary_cholangitis W:Primary_sclerosing_cholangitis W:Cholangiocarcinoma H:ORPHA:30391 W:Aspartate_transaminase W:Elevated_transaminases W:Rhabdomyolysis
+
+@t28_gallstones | path | gi.liver | H
+Raises the risk of cholesterol stones: Obesity | Pregnancy | Rapid weight loss | Fibrates
+Raises the risk of pigment stones: Sickle cell disease | Hereditary spherocytosis | Cirrhosis | Clonorchis
+Result of a stone leaving the gallbladder: Gallstone ileus | Acute pancreatitis | Ascending cholangitis | Obstructive jaundice
+Change in the wall of the bile reservoir: Porcelain gallbladder | Cholesterolosis | Adenomyomatosis | Rokitansky-Aschoff sinuses
+> Cholesterolosis is cholesterol packed into the gallbladder lining, so it is a change in the wall and not a stone. Hemolysis gives pigment stones because bilirubin floods the bile.
+~ W:Gallstone W:Clonorchis_sinensis W:Gallstone_ileus W:Biliary_colic W:Ascending_cholangitis W:Porcelain_gallbladder W:Cholesterolosis_of_gallbladder W:Adenomyomatosis
+
+@t28_histology | path | gi.liver | H
+Large fat droplets push the nucleus aside: Obesity | Type 2 diabetes | Corticosteroids | Days of heavy drinking
+Tiny fat droplets, nucleus stays central: Reye syndrome | Fatty liver of pregnancy | Tetracycline | Jamaican vomiting sickness
+Cell death around the central vein: Acetaminophen overdose | Ischemic injury | Budd-Chiari syndrome | Right heart failure
+Granulomas in the liver: Sarcoidosis | Schistosomiasis | Tuberculosis | Primary biliary cholangitis
+> The zone around the central vein gets the least oxygen and holds the most P450, so shock and acetaminophen strike the same cells.
+~ W:Fatty_liver_disease W:Steatosis W:Acute_fatty_liver_of_pregnancy W:Alcoholic_liver_disease W:Acute_liver_failure W:Lobules_of_liver W:Congestive_hepatopathy W:Budd–Chiari_syndrome W:Granuloma D:407 W:Primary_biliary_cholangitis
+
+@t28_portal | path pharm | gi.liver | H
+Varices, cause lies before the liver: Portal vein thrombosis | Splenic vein thrombosis | Arteriovenous fistula | Massive splenomegaly
+Varices, cause lies inside the liver: Cirrhosis | Schistosomiasis | Sarcoidosis | Congenital hepatic fibrosis
+Varices, cause lies beyond the liver: Hepatic vein thrombosis | Constrictive pericarditis | Vena cava obstruction | Right heart failure
+Brings portal pressure down: Propranolol | Octreotide | Terlipressin | TIPS
+> Schistosome eggs lodge in portal tracts inside the liver. A clot in the portal vein raises pressure before the liver; a clot in the hepatic veins does so after it.
+~ W:Portal_hypertension W:Budd–Chiari_syndrome W:Schistosomiasis W:Propranolol W:Terlipressin W:Octreotide W:Gastrointestinal_bleeding W:Esophageal_varices W:Transjugular_intrahepatic_portosystemic_shunt

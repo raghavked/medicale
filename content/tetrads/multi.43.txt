@@ -1,0 +1,79 @@
+@t43_paraneo | path | multi.cancer | H
+Skin sign of a hidden cancer: Acanthosis nigricans | Leser-Trélat sign | Sweet syndrome | Necrolytic migratory erythema
+Paraneoplastic nerve or muscle disease: Lambert-Eaton syndrome | Cerebellar degeneration | Limbic encephalitis | Opsoclonus-myoclonus
+Hormone product a cancer can release: ACTH | PTHrP | Erythropoietin | Antidiuretic hormone
+Antibody set off by a tumor: Anti-Hu | Anti-Yo | Anti-NMDA receptor | Anti-calcium channel
+> Sort the antibody from the disease it causes: calcium channel antibodies go with Lambert-Eaton syndrome, and anti-Yo goes with cerebellar degeneration.
+~ W:Paraneoplastic_syndrome W:Leser–Trélat_sign W:Necrolytic_migratory_erythema M:D016463 W:Lambert–Eaton_myasthenic_syndrome H:ORPHA:43393 M:D020362 M:D020363 M:D053578 W:Anti-NMDA_receptor_encephalitis W:Parathyroid_hormone-related_protein W:Cushing's_syndrome W:Syndrome_of_inappropriate_antidiuretic_hormone_secretion
+
+@t43_germs | micro path | multi.cancer | H
+Human papillomavirus: E6 breaks down p53 | E7 binds RB | Cancer of the anus | Cancer of the cervix
+Helicobacter pylori: CagA injected into cells | Makes urease | Cancer of the stomach | MALT lymphoma
+Human herpesvirus 8: Primary effusion lymphoma | Multicentric Castleman disease | Viral copy of interleukin-6 | Spindle cells and slits
+Human T-lymphotropic virus 1: Tax protein | Retrovirus | Adult T-cell leukemia | Tropical spastic paraparesis
+> Three of these germs cause a lymphoid cancer: effusion lymphoma from herpesvirus 8, T-cell leukemia from HTLV-1, and MALT lymphoma of the stomach from H. pylori.
+~ W:Human_papillomavirus_infection W:Oncovirus W:Helicobacter_pylori W:MALT_lymphoma W:Primary_effusion_lymphoma W:Kaposi's_sarcoma W:Kaposi's_sarcoma-associated_herpesvirus N:C114503 W:Human_T-lymphotropic_virus_1 W:Adult_T-cell_leukemia/lymphoma M:D015493 W:Primate_T-lymphotropic_virus
+
+@t43_carcinogen | path | multi.cancer | H
+Mainly raises the risk of liver cancer: Aflatoxin B1 | Vinyl chloride | Hepatitis B virus | Hemochromatosis
+Mainly raises the risk of bladder cancer: Benzidine | 2-Naphthylamine | 4-Aminobiphenyl | Schistosoma haematobium
+Mainly raises the risk of lung cancer: Asbestos | Radon | Hexavalent chromium | Bis(chloromethyl) ether
+Mainly raises the risk of leukemia: Benzene | Etoposide | HTLV-1 | Down syndrome
+> Benzene harms the marrow and leads to leukemia. Benzidine, an aromatic amine used to make dyes, leads to bladder cancer.
+~ W:Hepatocellular_carcinoma M:D016604 M:D014752 W:Vinyl_chloride N:C44335 N:C44430 W:Bladder_cancer W:Chlornaphazine N:C44343 W:Lung_cancer W:Hexavalent_chromium W:Benzene W:Etoposide W:Acute_monocytic_leukemia W:Adult_T-cell_leukemia/lymphoma W:Down_syndrome
+
+@t43_signal | biochem gen | multi.cancer | H
+Secreted signal, not a receptor: PDGF-B | TGF-alpha | FGF3 | Hepatocyte growth factor
+Receptor tyrosine kinase: EGFR | HER2 | KIT | RET
+Kinase or GTPase with no receptor part: KRAS | BRAF | JAK2 | ABL1
+Transcription factor: MYC | MYCN | FOS | JUN
+> Follow the signal inward: growth factor, receptor, relay protein, transcription factor. Each step has oncogenes. TGF-alpha is the signal, and EGFR is the receptor it binds.
+~ N:C17135 N:C18278 M:D016211 N:C20549 W:Hepatocyte_growth_factor W:Epidermal_growth_factor_receptor W:HER2 W:KIT_(gene) W:RET_proto-oncogene N:C17383 W:BRAF_(gene) N:C28494 N:C17390 W:Myc W:N-Myc M:D016760 N:C17451
+
+@t43_grade_stage | path histo | multi.cancer | H
+Pushes the grade of a cancer up: Nuclear pleomorphism | High mitotic count | Few tubules formed | Loss of differentiation
+Sets the T, N or M stage: Size of the primary tumor | Number of nodes involved | Distant metastasis is present | Direct extent of the tumor
+Cell event on the way to a metastasis: Loss of E-cadherin | Type IV collagen is cut | Intravasation | Extravasation
+Points to a benign tumor: Fibrous capsule | Slower growth | Well-differentiated cells | Growth in a contained area
+> Grade is how the cells look and divide. Stage is how large the tumor is and how far it has gone.
+~ W:Grading_(tumors) N:C25595 N:C48224 N:C138986 W:TNM_staging_system W:Epithelial–mesenchymal_transition W:MMP2 W:Intravasation W:Invasion_(cancer) W:Benign_tumor
+
+@t43_hallmarks | path biochem | multi.cancer | H
+Helps a cancer escape immune attack: PD-L1 on the tumor cell | Loss of MHC class I | Regulatory T cells | CTLA-4 signal
+Favors the growth of new vessels: VEGF-A | FGF-2 | Less thrombospondin-1 | Less endostatin
+Blocks the tumor cell's apoptosis: Extra BCL2 | Loss of BAX | Survivin | XIAP
+Part of the Warburg effect: Extra GLUT1 | Pyruvate kinase M2 | Lactate made despite oxygen | High glucose uptake on PET
+> PD-L1 stops the T cell that would kill the tumor. BCL2 stops the tumor cell from killing itself.
+~ W:Cancer_immunotherapy W:Immunoediting M:D019139 M:D042461 M:D016222 W:Thrombospondin W:Endostatin M:D019700 W:Bcl-2 W:Apoptosis W:Apoptosis_regulator_BAX W:Survivin W:XIAP W:Tumor_hypoxia W:Warburg_effect_(oncology) W:PKM2
+
+@t43_stains | histo path | multi.cancer | H
+Stain for melanoma: S100 | SOX10 | HMB-45 | MART-1
+Stain for a neuroendocrine tumor: CD56 | Synaptophysin | Chromogranin A | INSM1
+Stain for rhabdomyosarcoma: Desmin | Myogenin | MyoD1 | Muscle-specific actin
+Stain for a B-cell lymphoma: CD19 | CD20 | CD22 | CD79a
+> CD numbers do not always mean lymphoma. CD56 marks neuroendocrine tumors such as small-cell lung cancer, as well as natural killer cells.
+~ W:S100_protein W:Biphenotypic_sinonasal_sarcoma N:C118893 N:C33992 W:Lung_cancer W:Neural_cell_adhesion_molecule N:C43574 W:Neuroendocrine_tumor W:Rhabdomyosarcoma W:Embryonal_rhabdomyosarcoma W:B-cell_prolymphocytic_leukemia W:Primary_mediastinal_(thymic)_large_B_cell_lymphoma
+
+@t43_serum | path | multi.cancer | H
+Well-known reason for a high CA-125: Endometriosis | Uterine fibroids | Menstruation | Ovarian cancer
+Well-known reason for a high CEA: Colorectal cancer | Heavy smoking | Medullary thyroid cancer | Gastric carcinoma
+Well-known reason for a high AFP: Yolk sac tumor | Hepatoblastoma | Ataxia-telangiectasia | Fetal neural tube defect
+Well-known reason for a high PSA: Prostatitis | Benign prostatic hyperplasia | Recent ejaculation | Prostate cancer
+> Tumor markers also rise without cancer, so they are better for following a known tumor than for finding a new one. Medullary thyroid cancer raises CEA as well as calcitonin.
+~ W:Ovarian_cancer W:Endometriosis N:C325 W:Carcinoembryonic_antigen W:Medullary_thyroid_cancer W:Alpha-fetoprotein W:Elevated_alpha-fetoprotein W:Prostate-specific_antigen
+
+@t43_repair | gen path | multi.cancer | H
+Xeroderma pigmentosum: Sunburn after minutes outside | Freckles at an early age | No nucleotide excision repair | Skin cancer by age 10
+Lynch syndrome: Microsatellite instability | Endometrial cancer | Proximal colon cancer | MSH2 mutation
+Fanconi anemia: Abnormal thumbs | Absent radii | Bone marrow failure | Mitomycin C breaks chromosomes
+Ataxia-telangiectasia: ATM mutation | Wobbly gait in a toddler | Dilated vessels on the eyes | Low IgA
+> Each syndrome fails at a different repair: UV damage in xeroderma pigmentosum, mismatches in Lynch syndrome, DNA crosslinks in Fanconi anemia, and the ATM response to broken DNA in ataxia-telangiectasia.
+~ W:Xeroderma_pigmentosum N:C3452 W:Hereditary_nonpolyposis_colorectal_cancer W:Fanconi_anemia M:D005199 W:Ataxia–telangiectasia H:OMIM:208900 H:ORPHA:100
+
+@t43_syndromes | gen path | multi.cancer | H
+Li-Fraumeni syndrome: TP53 mutation | Osteosarcoma | Adrenocortical carcinoma | Choroid plexus carcinoma
+Cowden syndrome: PTEN mutation | Trichilemmomas of the face | Follicular thyroid cancer | Cerebellar gangliocytoma
+Gorlin syndrome: PTCH1 mutation | Jaw keratocysts | Bifid ribs | Pits in the palms
+Tuberous sclerosis: TSC2 mutation | Cardiac rhabdomyoma | Kidney angiomyolipoma | Subependymal nodules
+> Name the brain lesion to split them: choroid plexus carcinoma in Li-Fraumeni syndrome, cerebellar gangliocytoma in Cowden syndrome, and subependymal nodules in tuberous sclerosis.
+~ N:C3476 H:ORPHA:524 N:C3076 H:ORPHA:201 W:Cowden_syndrome W:Lhermitte–Duclos_disease W:Nevoid_basal-cell_carcinoma_syndrome H:ORPHA:377 D:2512 W:Tuberous_sclerosis

@@ -1,0 +1,172 @@
+@cw15_valsalva | physio | cardio.normal | H | A healthy person strains for 15 seconds, then lets go
+High chest pressure pushes lung blood into the left atrium
+Stroke volume falls because venous return is blocked
+Vessels narrow and the pulse speeds up by reflex
+Chest pressure is released and the aorta re-expands
+Dammed-up venous blood pours back into the chest
+Stroke volume overshoots its resting level
+Stroke volume and pulse rate settle back to normal
+> While the strain lasts, less blood reaches the heart, so the murmur of aortic stenosis gets softer. After release the heart refills, output overshoots and the fast pulse slows.
+~ W:Valsalva_maneuver W:Aortic_stenosis
+
+@cw15_split_s2 | physio | cardio.normal | H | A deep breath in splits the second heart sound
+The chest wall expands
+Pressure inside the chest becomes more negative
+More venous blood is drawn into the right atrium
+The right ventricle fills with a larger volume
+The right ventricle needs more time to eject
+The pulmonary valve closes later than usual
+> Breathing in delays P2 and brings A2 slightly forward, so the gap between them widens. A split that widens on breathing out instead points to a late aortic valve.
+~ W:Split_S2
+
+@cw15_artery_wall | histo anat | cardio.normal | H | Wall of a large artery, from the blood outward
+Endothelium
+Basement membrane
+Internal elastic membrane
+Smooth muscle layers of the tunica media
+External elastic membrane
+Tunica externa with its vasa vasorum
+> High pressure would squash small vessels near the lumen of an artery, so the vasa vasorum stay in the outer layers. The low pressure in veins lets them run closer to the blood.
+~ O:anatomy-and-physiology-2e/20-1-structure-and-function-of-blood-vessels
+
+@cw15_active_hyperemia | physio | cardio.normal | H | Calf muscle sets its own blood flow during a run
+Contracting muscle steps up its metabolic rate
+Adenosine and carbon dioxide build up around the fibers
+Smooth muscle in the local arterioles relaxes
+Vascular resistance in the muscle falls
+Blood flow into its capillary bed increases
+The run ends and the extra metabolites wash out
+The vasodilation reverses
+> Local metabolites match flow to need without any nerve. This is functional (active) hyperemia; the extra flow after a blocked artery reopens is reactive hyperemia.
+~ W:Hyperaemia
+
+@cw15_starling | physio | cardio.normal | H | More blood returns, so the heart pumps more
+Extra venous blood flows into the ventricle
+End-diastolic volume increases
+Sarcomeres are stretched toward their optimal length
+Troponin becomes more sensitive to calcium
+More cross-bridges form between actin and myosin
+The ventricle contracts with more force
+Stroke volume rises
+> The Frank-Starling mechanism needs no nerve or hormone. It keeps the outputs of the right and left ventricles equal from beat to beat.
+~ W:Frank–Starling_law W:Pressure–volume_loop_analysis_in_cardiology
+
+@cw15_relaxation | physio biochem | cardio.normal | H | Heart muscle lets go and the left ventricle refills
+SERCA pumps calcium back into the sarcoplasmic reticulum
+The calcium concentration in the cytosol falls
+Calcium comes off troponin
+Tropomyosin covers the myosin-binding sites on actin
+Muscle tension fades and ventricular pressure drops
+Pressure falls below that in the left atrium
+The mitral valve opens and blood flows in
+> Relaxation is active work, because SERCA is a calcium pump that runs on ATP. Catecholamines lift the phospholamban brake off SERCA, so the heart relaxes faster.
+~ W:Muscle_contraction W:Diastole W:SERCA W:Phospholamban W:Lusitropy
+
+@cw15_anp | physio | cardio.normal | H | The heart tells the kidney to get rid of salt
+Blood volume expands
+The walls of the atria are stretched
+Atrial muscle cells release a peptide hormone
+The hormone binds its receptor in the collecting duct
+The receptor converts GTP to cyclic GMP
+Protein kinase G becomes active
+Less sodium is reabsorbed from the tubular fluid
+Water follows sodium into the urine and volume falls
+> The receptor for atrial natriuretic peptide is itself a guanylyl cyclase. Sacubitril blocks neprilysin, the enzyme that breaks natriuretic peptides down.
+~ W:Atrial_natriuretic_peptide N:C162629 O:biology-2e/41-5-hormonal-control-of-osmoregulatory-functions
+
+@cw15_vagus | physio pharm | cardio.normal | H | Vagus nerve endings slow the sinus node
+Vagal endings release acetylcholine at the sinus node
+Acetylcholine binds the M2 receptor
+The receptor activates an inhibitory G protein (Gi)
+G protein beta-gamma subunits open potassium channels
+Potassium leaves the pacemaker cell
+The membrane potential becomes more negative
+The cell fires less often and the heart rate falls
+> Atropine blocks the M2 receptor, so the pulse goes up. The right vagus nerve mainly supplies the sinus node; the left mainly supplies the AV node.
+~ W:Sinoatrial_node W:Muscarinic_acetylcholine_receptor_M2 W:Vagus_nerve
+
+@cw15_radial_cath | anat | cardio.normal | H | Catheter from the right wrist to the left coronary artery
+Radial artery
+Brachial artery
+Axillary artery
+Right subclavian artery
+Brachiocephalic trunk
+Ascending aorta
+Left main coronary artery
+> The brachiocephalic trunk exists only on the right. From the left wrist, the catheter would pass from the left subclavian artery straight into the aortic arch.
+~ O:anatomy-and-physiology-2e/20-5-circulatory-pathways W:Cardiac_catheterization W:Coronary_circulation
+
+@cw15_aorta_branches | anat | cardio.normal | H | Branches of the aorta, from the heart downward
+Coronary arteries
+Brachiocephalic trunk
+Left common carotid artery
+Left subclavian artery
+Celiac trunk
+Superior mesenteric artery
+Renal arteries
+Inferior mesenteric artery
+> Most abdominal aortic aneurysms sit below the renal arteries. The inferior mesenteric artery leaves the aorta at L3, just above the split into the common iliac arteries at L4.
+~ O:anatomy-and-physiology-2e/20-5-circulatory-pathways W:Aorta W:Inferior_mesenteric_artery W:Abdominal_aortic_aneurysm
+
+@cw15_crt_lead | anat | cardio.normal | L | A pacing lead travels to the left ventricle's outer wall
+Left subclavian vein
+Left brachiocephalic vein
+Superior vena cava
+Right atrium
+Coronary sinus
+Cardiac vein on the surface of the left ventricle
+> The coronary sinus opens into the right atrium, so a lead can pace the left ventricle without ever entering the left side of the heart.
+~ W:Cardiac_resynchronization_therapy O:anatomy-and-physiology-2e/20-5-circulatory-pathways O:anatomy-and-physiology-2e/19-1-heart-anatomy W:Artificial_cardiac_pacemaker
+
+@cw15_endocarditis | path micro | cardio.infect | H | A damaged heart valve, a pulled tooth, then a stroke
+Endothelium is lost from a damaged heart valve
+Platelets and fibrin form a sterile clot on the valve
+Mouth bacteria from a tooth socket reach the clot
+Sticky dextran fixes the bacteria to platelets and fibrin
+Bacteria multiply and build a large vegetation
+A piece of the vegetation breaks off
+The infected fragment blocks an artery in the brain
+> Viridans streptococci make dextran from sugar and so need a clot to hold on to. Valves have no blood supply of their own, which shields the vegetation from white cells and drugs.
+~ W:Infective_endocarditis W:Viridans_streptococci
+
+@cw15_coxsackie | path micro | cardio.infect | H | Coxsackievirus B leaves a young adult with a weak heart
+The virus binds a receptor on the heart muscle cell
+Virus enters the cell and copies itself
+Infected myocytes die in the first days
+T cells and antibodies join in over the next weeks
+Over months the ventricle dilates and its wall thins
+Heart failure develops
+> Virus harms the heart muscle cells early, the immune response adds damage later. Many people recover fully; some are left with dilated cardiomyopathy.
+~ W:Myocarditis W:Coxsackievirus-induced_cardiomyopathy
+
+@cw15_pvc_pause | physio | cardio.rhythm | H | A "skipped beat" is followed by a thump in the chest
+A Purkinje fiber fires ahead of the sinus node
+The ventricle contracts before it has filled normally
+A long pause follows the early beat
+Extra filling time raises end-diastolic volume
+Stretched heart muscle contracts more forcefully
+A larger than normal stroke volume is ejected
+> The thump is the normal beat after the pause, not the early one. The sinus node usually is not reset by a premature ventricular beat, which is why the pause is fully compensatory.
+~ W:Premature_ventricular_contraction W:Frank–Starling_law W:Palpitations W:Bigeminy
+
+@cw15_lbbb | physio | cardio.rhythm | H | One heartbeat in left bundle branch block
+The impulse leaves the AV node through the bundle of His
+It travels on through the right bundle branch alone
+The right ventricle starts to contract
+The left ventricle starts to contract, later than normal
+The pulmonary valve closes
+The aortic valve closes
+> The late aortic valve reverses the normal order of the second sound. The split is heard on breathing out and narrows on breathing in: paradoxical splitting.
+~ W:Left_bundle_branch_block W:Bundle_branch_block W:Split_S2
+
+@cw15_cpvt | path gen | cardio.rhythm | H | A teen with a ryanodine receptor mutation faints in a race
+Exercise releases catecholamines
+Beta receptors switch on protein kinase A
+Extra calcium is loaded into the sarcoplasmic reticulum
+Faulty channels spill calcium between heartbeats
+The sodium-calcium exchanger carries the calcium out
+Its current causes a delayed afterdepolarization
+Bidirectional ventricular tachycardia starts
+Blood flow to the brain drops and the teen passes out
+> In catecholaminergic polymorphic ventricular tachycardia the heart looks normal and the resting ECG is normal. Beta blockers cut off the trigger.
+~ W:Catecholaminergic_polymorphic_ventricular_tachycardia W:Syncope_(medicine)

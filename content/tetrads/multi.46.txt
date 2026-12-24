@@ -1,0 +1,135 @@
+@t46_01 | path physio | multi.shock | H
+Too little blood or fluid in the vessels: Ruptured ectopic pregnancy | Splenic rupture | Ruptured aortic aneurysm | Diabetic ketoacidosis
+Heart muscle or a valve fails as a pump: Papillary muscle rupture | Fulminant myocarditis | Myocardial contusion | Large myocardial infarction
+Flow is blocked or filling is squeezed: Cardiac tamponade | Tension pneumothorax | Massive pulmonary embolism | Constrictive pericarditis
+Vessels dilate and resistance falls: Anaphylaxis | Upper spinal cord injury | Gram-negative sepsis | Toxic shock syndrome
+> Not every rupture bleeds you dry. A torn papillary muscle causes sudden mitral regurgitation, so the pump fails while the blood volume stays the same.
+~ W:Hypovolemic_shock W:Abdominal_aortic_aneurysm W:Shock_(circulatory) W:Myocardial_infarction_complications W:Myocarditis W:Obstructive_shock W:Pulmonary_embolism W:Distributive_shock W:Sepsis
+
+@t46_02 | path physio | multi.shock | H
+Cardiac tamponade: Muffled heart sounds | QRS height alternates by beat | Equal diastolic pressures | Needle into the pericardium
+Tension pneumothorax: Trachea displaced to one side | Hyperresonant percussion | Needle decompression | Quiet breath sounds, one side
+Pulmonary embolism: S1Q3T3 on the ECG | Clot from a leg vein | High V/Q in part of the lung | Treated with thrombolysis
+Neurogenic shock: Warm, flushed skin | Priapism | Slowed heart rate | Loss of sympathetic tone
+> Two of these are treated with a needle: into the pericardium for tamponade, into the pleural space for tension pneumothorax. A slow pulse with warm skin points to lost sympathetic tone.
+~ W:Cardiac_tamponade W:Electrical_alternans W:Postpericardiotomy_syndrome W:Pneumothorax W:Pulmonary_embolism W:Ventilation/perfusion_ratio W:Neurogenic_shock W:Pericarditis
+
+@t46_03 | path immuno | multi.shock | H
+Anaphylaxis: Tryptase in the blood | IgE on mast cells | Hives and stridor | Epinephrine into a muscle
+Staphylococcal toxic shock syndrome: Superantigen | Rash like a sunburn | Very absorbent tampons | Rash peels off after 10 days
+Meningococcemia: Lipooligosaccharide | Bleeding into both adrenals | Lack of C5 to C9 | Star-shaped petechiae
+Shock after a large myocardial infarction: High wedge pressure | Helped by dobutamine | Ventricular assist device | Pulmonary edema
+> Two of these start with a bacterial product. TSST-1 ties MHC class II to T-cell receptors, while meningococcal lipooligosaccharide acts as an endotoxin.
+~ W:Anaphylaxis W:Toxic_shock_syndrome W:Toxic_shock_syndrome_toxin-1 W:Neisseria_meningitidis W:Waterhouse–Friderichsen_syndrome W:Meningococcal_disease W:Cardiogenic_shock H:ORPHA:97292
+
+@t46_04 | path | multi.shock | H
+Suggests that someone harmed an infant: Retinal hemorrhages | Bucket-handle fracture | Torn frenulum | Subdural hematoma
+Innocent cause that is mistaken for child abuse: Osteogenesis imperfecta | Dermal melanocytosis | Glutaric aciduria type 1 | Inherited bleeding disorder
+Done by the pressure wave of an explosion: Perforated eardrum | Lung contusion without a wound | Damaged cochlear hair cells | Gastrointestinal injury
+Found after muscle is crushed: Dark urine with myoglobin | High potassium | High creatine kinase | Low calcium
+> Air-filled organs suffer most from a blast wave: ears, lungs and gut. In an infant, retinal and subdural bleeding with corner fractures suggests abuse, but rule out the mimics.
+~ W:Shaken_baby_syndrome W:Child_bone_fracture W:Frenulum W:Osteogenesis_imperfecta W:Mongolian_spot W:Glutaric_aciduria_type_1 O:population-health/28-5-family-violence W:Blast_injury W:Rhabdomyolysis W:Crush_syndrome
+
+@t46_05 | biochem gen | multi.genetic | H
+Without it, a sphingolipid builds up: Hexosaminidase A | Glucocerebrosidase | Arylsulfatase A | Alpha-galactosidase A
+Without it, a mucopolysaccharide builds up: Alpha-L-iduronidase | Iduronate-2-sulfatase | Arylsulfatase B | Galactosamine-6-sulfatase
+Without it, glycogen builds up: Glucose-6-phosphatase | Acid alpha-glucosidase | Myophosphorylase | Debranching enzyme
+Without it, an amino acid or its product builds up: Phenylalanine hydroxylase | Homogentisate oxidase | Cystathionine beta-synthase | Tyrosine aminotransferase
+> One letter matters: lack of arylsulfatase A causes metachromatic leukodystrophy, and lack of arylsulfatase B causes Maroteaux-Lamy syndrome.
+~ W:Tay–Sachs_disease W:Gaucher's_disease W:Metachromatic_leukodystrophy W:Fabry_disease W:Hurler_syndrome W:Hunter_syndrome W:Maroteaux–Lamy_syndrome N:C84901 W:Glycogen_storage_disease_type_I W:Glycogen_storage_disease_type_II W:Glycogen_storage_disease_type_III W:Glycogen_storage_disease_type_V W:Phenylketonuria W:Alkaptonuria W:Homocystinuria W:Tyrosine_aminotransferase
+
+@t46_06 | path biochem | multi.genetic | H
+Gaucher disease: Cells like crumpled paper | Flask-shaped distal femur | Avascular necrosis of bone | Glucocerebroside
+Niemann-Pick disease: Sea-blue histiocytes | NPC1 gene | Sphingomyelin | Foamy cells full of vacuoles
+Tay-Sachs disease: HEXA gene | GM2 ganglioside | Startles at sudden noises | Neurons swell from 6 months
+Fabry disease: Angiokeratomas | Burning hands and feet | Cornea verticillata | Too little sweating
+> Bone crises and wrinkled macrophages mean Gaucher disease. Foamy macrophages mean Niemann-Pick disease. Limb pain with skin spots means Fabry disease, the X-linked one.
+~ W:Gaucher's_disease H:ORPHA:355 W:Niemann–Pick_disease W:Tay–Sachs_disease W:Fabry_disease
+
+@t46_07 | gen | multi.genetic | H
+X-linked, with no repeat expansion: Hunter syndrome | Lesch-Nyhan syndrome | Menkes disease | OTC deficiency
+Trinucleotide repeat grows: Fragile X syndrome | Huntington disease | Friedreich ataxia | Myotonic dystrophy type 1
+Change in mitochondrial DNA: MELAS | MERRF | Leber optic neuropathy | Kearns-Sayre syndrome
+Imprinting error: Prader-Willi syndrome | Angelman syndrome | Beckwith-Wiedemann syndrome | Silver-Russell syndrome
+> Frataxin works in mitochondria and OTC sits there too, yet both genes are in the nucleus. Friedreich ataxia is a GAA repeat disorder; OTC deficiency is X-linked.
+~ W:Hunter_syndrome W:Lesch–Nyhan_syndrome W:Menkes_disease W:Ornithine_transcarbamylase_deficiency W:Fragile_X_syndrome W:Huntington's_disease W:Friedreich's_ataxia W:Myotonic_dystrophy W:MELAS_syndrome W:MERRF_syndrome W:Leber's_hereditary_optic_neuropathy W:Kearns–Sayre_syndrome W:Prader–Willi_syndrome W:Angelman_syndrome W:Beckwith–Wiedemann_syndrome W:Silver–Russell_syndrome
+
+@t46_08 | gen path | multi.genetic | H
+Down syndrome: Brushfield spots | Duodenal atresia | Early Alzheimer disease | Childhood leukemia
+Patau syndrome: Holoprosencephaly | Cutis aplasia | Polydactyly | Cleft lip and palate
+Turner syndrome: Streak gonads | Webbed neck | Coarctation of the aorta | Short fourth metacarpal
+Klinefelter syndrome: Gynecomastia | Small testes | One Barr body in a male | Long arms and legs
+> Barr bodies number one fewer than the X chromosomes. A 47,XXY male has one, like a 46,XX female, and a 45,X female has none.
+~ W:Down_syndrome W:Patau_syndrome W:Turner_syndrome W:Klinefelter_syndrome W:Barr_body
+
+@t46_09 | gen | multi.genetic | H
+Fault on chromosome 4: Huntington disease | Achondroplasia | Wolf-Hirschhorn syndrome | PKD2 gene
+Fault on chromosome 13: Retinoblastoma | Wilson disease | Patau syndrome | BRCA2 gene
+Fault on chromosome 15: Marfan syndrome | Prader-Willi syndrome | Angelman syndrome | Tay-Sachs disease
+Fault on chromosome 17: Neurofibromatosis type 1 | Li-Fraumeni syndrome | BRCA1 gene | Pompe disease
+> The two breast cancer genes sit apart: BRCA1 is on chromosome 17 with TP53 and NF1, and BRCA2 is on chromosome 13 with the RB1 and Wilson disease genes.
+~ W:Huntington's_disease D:4480 W:Fibroblast_growth_factor_receptor_3 W:Wolf–Hirschhorn_syndrome W:Autosomal_dominant_polycystic_kidney_disease W:Retinoblastoma W:Wilson's_disease W:Patau_syndrome M:D024522 W:Marfan_syndrome W:Prader–Willi_syndrome W:Angelman_syndrome W:Tay–Sachs_disease W:Neurofibromatosis_type_I W:Li–Fraumeni_syndrome W:BRCA1 W:Glycogen_storage_disease_type_II
+
+@t46_10 | biochem gen | multi.genetic | H
+Urea cycle defect: OTC deficiency | Citrullinemia | Argininosuccinic aciduria | Argininemia
+Organic acids pile up, no urea cycle enzyme missing: Propionic acidemia | Methylmalonic acidemia | Isovaleric acidemia | Glutaric aciduria type 1
+Fat burning fails: MCAD deficiency | VLCAD deficiency | CPT I deficiency | Primary carnitine deficiency
+A simple sugar cannot be used normally: Classic galactosemia | Galactokinase deficiency | Essential fructosuria | Aldolase B deficiency
+> Argininosuccinic aciduria sounds like an organic acidemia, but it is a urea cycle defect: argininosuccinate lyase is missing and ammonia rises.
+~ W:Ornithine_transcarbamylase_deficiency W:Citrullinemia W:Argininosuccinic_aciduria W:Argininemia W:Propionic_acidemia W:Methylmalonic_acidemia W:Isovaleric_acidemia W:Glutaric_aciduria_type_1 W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency D:0080155 D:0090129 W:Systemic_primary_carnitine_deficiency W:Galactosemia W:Galactokinase_deficiency W:Essential_fructosuria W:Hereditary_fructose_intolerance
+
+@t46_11 | biochem gen | multi.genetic | H
+Phenylketonuria: Mousy odor | Must avoid aspartame | Low tyrosine | BH4 is the cofactor
+Alkaptonuria: Urine turns black in open air | Dark ear cartilage | Homogentisic acid | Nitisinone blocks the pigment
+Homocystinuria: Lens dislocates downward | Stroke and thromboembolism | Methionine is high | Some respond to vitamin B6
+Maple syrup urine disease: Sweet odor in a crisis | Leucine is high | Some respond to thiamine | Isoleucine and valine are high
+> Match the cofactor to the enzyme: vitamin B6 for cystathionine synthase, thiamine for the branched-chain keto acid dehydrogenase, BH4 for phenylalanine hydroxylase.
+~ W:Phenylketonuria W:Tetrahydrobiopterin W:Alkaptonuria W:Nitisinone W:Ectopia_lentis H:OMIM:236200 W:Homocystinuria W:Cystathionine_beta_synthase W:Maple_syrup_urine_disease
+
+@t46_12 | path gen | multi.genetic | H
+Marfan syndrome: Lens shifts up and out | FBN1 gene | Thumb sign | Dural ectasia
+Vascular Ehlers-Danlos syndrome: COL3A1 gene | Thin, see-through skin | Colon perforation | Uterine rupture
+Osteogenesis imperfecta: COL1A1 gene | Opalescent teeth | Hearing loss | Bones helped by pamidronate
+Menkes disease: Kinky, brittle hair | ATP7A gene | Deficient lysyl oxidase | Copper deficiency
+> In Menkes disease the collagen gene is normal. Lysyl oxidase needs copper to cross-link collagen, so the fault in copper transport weakens the tissue.
+~ W:Marfan_syndrome D:14756 H:ORPHA:286 W:Ehlers–Danlos_syndromes W:Uterine_rupture W:Osteogenesis_imperfecta W:Menkes_disease W:Lysyl_oxidase W:Occipital_horn_syndrome
+
+@t46_13 | path gen | multi.genetic | H
+Cystic fibrosis: Salty skin | Meconium blocks the gut | Absent vas deferens | Chloride channel gene
+Primary ciliary dyskinesia: Faulty dynein arms | Organs in mirror image | Immotile sperm | DNAI1 gene
+Alpha-1 antitrypsin deficiency: Diastase-resistant globules | Panlobular emphysema | PiZZ genotype | SERPINA1 gene
+Wilson disease: Kayser-Fleischer rings | Sunflower cataract | Low ceruloplasmin | Deposits in the putamen
+> Men are often infertile in both cystic fibrosis and ciliary dyskinesia. In the first the duct is missing; in the second the sperm tail does not beat.
+~ W:Cystic_fibrosis W:Primary_ciliary_dyskinesia W:Alpha-1_antitrypsin_deficiency W:Wilson's_disease
+
+@t46_14 | biochem path | multi.genetic | H
+Von Gierke disease: Glucose-6-phosphatase lacking | Doll-like facies | Lactic acid rises on fasting | Frequent feedings, cornstarch
+Pompe disease: Glycogen inside lysosomes | Cardiomegaly in a floppy baby | Acid maltase lacking | Alglucosidase alfa infusion
+McArdle disease: Second wind | Failure of lactate to rise | Muscle phosphorylase lacking | Myoglobin in urine
+Hereditary fructose intolerance: Vomiting after sucrose | Aldolase B lacking | Begins when fruits are added | Few dental caries in adults
+> Follow the lactate: it climbs with fasting in von Gierke disease, because the liver cannot release glucose, and stays flat with exercise in McArdle disease.
+~ W:Glycogen_storage_disease_type_I H:OMIM:232200 H:OMIM:232220 M:D005953 W:Glycogen_storage_disease_type_II W:Glycogen_storage_disease_type_V W:Hereditary_fructose_intolerance
+
+@t46_15 | path biochem | multi.genetic | H
+Acute intermittent porphyria: Set off by barbiturates | Porphobilinogen deaminase low | Attack treated with hematin | Port-wine urine, no blisters
+Porphyria cutanea tarda: Blisters on sun-exposed skin | UROD enzyme is deficient | Hepatitis C is a risk factor | Chloroquine is a treatment
+Lead poisoning: Basophilic stippling | Blue line on the gums | ALA dehydratase blocked | Treated with succimer
+Hereditary hemochromatosis: Bronze skin and diabetes | C282Y variant | Gut absorbs too much metal | Arthritis of the hand joints
+> Lead blocks two enzymes of heme synthesis, ALA dehydratase and ferrochelatase, so it can look like a porphyria: belly pain and nerve damage.
+~ W:Acute_intermittent_porphyria W:Porphyria_cutanea_tarda W:Lead_poisoning W:Hereditary_haemochromatosis
+
+@t46_16 | path gen | multi.genetic | H
+Faulty peroxisome: Zellweger syndrome | Adrenoleukodystrophy | Refsum disease | Primary hyperoxaluria type 1
+Faulty lysosome: Metachromatic leukodystrophy | Krabbe disease | Fabry disease | Pompe disease
+Faulty mitochondrion: Friedreich ataxia | Leber optic neuropathy | Kearns-Sayre syndrome | PDH complex deficiency
+Faulty cilium: Bardet-Biedl syndrome | Joubert syndrome | Kartagener syndrome | Polycystic kidney disease
+> Not every leukodystrophy is lysosomal. Metachromatic leukodystrophy stores sulfatides in lysosomes, but adrenoleukodystrophy is peroxisomal and very long chain fatty acids pile up.
+~ W:Zellweger_syndrome W:Adrenoleukodystrophy W:Refsum_disease D:0111670 W:Metachromatic_leukodystrophy W:Krabbe_disease W:Fabry_disease W:Glycogen_storage_disease_type_II W:Friedreich's_ataxia W:Leber's_hereditary_optic_neuropathy W:Kearns–Sayre_syndrome W:Pyruvate_dehydrogenase_deficiency W:Bardet–Biedl_syndrome W:Joubert_syndrome W:Primary_ciliary_dyskinesia W:Autosomal_dominant_polycystic_kidney_disease
+
+@t46_17 | gen path | multi.genetic | H
+Williams syndrome: Supravalvular aortic stenosis | One elastin gene is lost | High calcium | Friendly to strangers
+DiGeorge syndrome: Low calcium | Absent thymus | Truncus arteriosus | 22q11.2 deletion
+Prader-Willi syndrome: Paternal 15q genes missing | Hyperphagia and obesity | Hypogonadism | Almond-shaped eyes
+Angelman syndrome: UBE3A gene | Frequent laughter | Hand flapping | Wide-based, jerky gait
+> Calcium splits the first two: high in Williams syndrome, low in DiGeorge syndrome because the parathyroids are missing or small.
+~ W:Williams_syndrome W:DiGeorge_syndrome W:Prader–Willi_syndrome W:Angelman_syndrome

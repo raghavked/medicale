@@ -1,0 +1,61 @@
+Root cause analysis {rca} | idea | behav | H | - | O:population-health/29-1-occupational-health
+Swiss cheese model {reason's swiss cheese model, reason model, swiss cheese model of accident causation} | idea | behav | H | - | W:Healthcare_error_proliferation_model O:pharmacology/3-2-drug-errors-and-prevention W:Medical_error
+Near miss {close call, near-miss event, good catch} | idea | behav | H | - | M:D000067491 W:Medical_error O:pharmacology/3-3-documentation-and-informatics
+Never event {never events, serious reportable event} | idea | behav | H | - | -
+Sentinel event | idea | behav | H | - | W:Patient_safety_organization W:Critical_Test_Results_Management
+Active error {active failure, active errors, sharp-end error} | idea | behav | H | - | O:pharmacology/3-3-documentation-and-informatics
+Latent error {latent failure, latent condition, latent errors, blunt-end error} | idea | behav | H | - | O:pharmacology/3-3-documentation-and-informatics W:Healthcare_error_proliferation_model
+Failure mode and effects analysis {fmea, hfmea, failure modes and effects analysis, healthcare failure mode and effect analysis} | idea | behav | H | - | M:D000067495
+Plan-do-study-act {pdsa, pdsa cycle, plan-do-check-act, pdca, deming cycle} | idea | behav | H | - | O:population-health/29-2-school-health
+Patient handoff {handoff, handover, sign-out, hand-off} | idea | behav | H | - | M:D062209 W:Critical_Test_Results_Management
+SBAR {situation background assessment recommendation} | idea | behav | H | social.talk | -
+Medication reconciliation {med rec} | idea | pharm behav | H | multi.pharm dev.old | O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
+Surgical time-out {time-out, timeout, universal protocol, surgical timeout} | idea | behav | H | - | M:D000067494 W:WHO_Surgical_Safety_Checklist
+Surgical safety checklist {checklist, who surgical safety checklist, preoperative checklist} | idea | behav | H | - | W:WHO_Surgical_Safety_Checklist M:D057189
+Computerized physician order entry {cpoe, electronic prescribing, computerized provider order entry} | idea | behav pharm | L | - | -
+Medication error {drug error, prescribing error} | idea | pharm behav | H | multi.pharm | O:pharmacology/3-2-drug-errors-and-prevention
+Adverse event {preventable adverse event} | idea | behav | L | stats.ethics | -
+High reliability organization {hro, high-reliability organization, high reliability} | idea | behav | L | - | W:Healthcare_error_proliferation_model W:Blame_in_organizations W:Training_and_development
+Just culture {culture of safety, safety culture, blame-free culture, no-blame culture} | idea | behav | H | - | O:pharmacology/3-3-documentation-and-informatics W:Blame_in_organizations
+Error disclosure {disclosure of medical error, disclosing an error, medical error disclosure} | idea | behav | H | social.ethics social.talk | W:Medical_error W:Emergency_medicine
+Incident report {event report, event reporting system, incident reporting, safety report} | idea | behav | H | - | M:D012308 W:Patient_safety_organization W:Confidential_incident_reporting O:pharmacology/3-3-documentation-and-informatics
+Process measure {process measures} | idea | stats behav | H | - | M:D017064 M:D010043 W:Rapid_response_system
+Outcome measure {outcome measures} | idea | stats behav | H | stats.design | M:D010043 W:Outcomes_research
+Balancing measure {balance measure, balancing measures} | idea | stats behav | H | - | W:Rapid_response_system
+Structure measure {structural measure, structure measures} | idea | stats behav | L | - | M:D010043 W:Outcomes_research
+Anchoring bias {anchoring, anchoring heuristic, anchoring error} | idea | behav stats | H | - | O:psychology-2e/7-3-problem-solving W:Heuristic_(psychology)
+Availability bias {availability heuristic} | idea | behav stats | H | - | O:psychology-2e/7-3-problem-solving W:Confirmation_bias
+Confirmation bias {confirmatory bias} | idea | behav stats | H | stats.infer | O:psychology-2e/7-3-problem-solving
+Framing effect {framing, framing bias} | idea | behav stats | L | - | W:Fuzzy-trace_theory
+Medicare | idea | behav | H | dev.old | -
+Medicaid | idea | behav | H | - | O:population-health/7-1-factors-affecting-public-health-policy
+Medicare Part A {hospital insurance} | idea | behav | L | dev.old | -
+Medicare Part B {supplementary medical insurance} | idea | behav | L | dev.old | -
+Medicare Part C {medicare advantage} | idea | behav | L | dev.old | -
+Medicare Part D {medicare drug benefit} | idea | behav | L | dev.old | -
+Children's Health Insurance Program {chip, schip} | idea | behav | L | dev.child | -
+Health maintenance organization {hmo} | idea | behav | H | - | -
+Preferred provider organization {ppo} | idea | behav | H | - | -
+Point-of-service plan {pos, point of service, point of service plan} | idea | behav | L | - | N:C203279
+Exclusive provider organization {epo, exclusive provider organization plan} | idea | behav | L | - | -
+Accountable care organization {aco} | idea | behav | H | - | -
+Patient-centered medical home {medical home, pcmh} | idea | behav | L | - | O:population-health/7-1-factors-affecting-public-health-policy M:D018802
+Fee-for-service {ffs, fee for service} | idea | behav | H | - | M:D018588 N:C17752
+Capitation {capitated payment, capitation fee} | idea | behav | H | - | M:D002204 O:population-health/7-1-factors-affecting-public-health-policy
+Bundled payment {episode-based payment, bundled payments} | idea | behav | L | - | O:population-health/7-1-factors-affecting-public-health-policy
+Diagnosis-related group {drg} | idea | behav | L | - | -
+Deductible {insurance deductible} | idea | behav | L | - | M:D003669 M:D017047 W:Medical_billing
+Copayment {copay, co-pay, co-payment} | idea | behav | L | - | M:D017047 W:Medical_billing
+Hospital-acquired infection {nosocomial infection, health care-associated infection, hai} | dx | micro behav | H | multi.bacteria | W:Hospital-acquired_infection
+Central line-associated bloodstream infection {clabsi, central line infection, catheter-related bloodstream infection} | dx | micro | H | multi.bacteria | N:C121607 W:Infection_rate W:Bloodstream_infections
+Catheter-associated urinary tract infection {cauti, catheter-associated uti} | dx | micro | H | renal.infect multi.bacteria | -
+Surgical site infection {ssi, surgical wound infection, postoperative wound infection} | dx | micro path | H | multi.bacteria skin.infect | M:D013530
+Hand hygiene {hand washing, handwashing} | idea | micro behav | L | gi.infect | -
+Retained surgical item {retained foreign body, gossypiboma, retained sponge, retained surgical instrument} | dx | path | H | - | W:Retained_surgical_instruments W:Gossypiboma M:D005547
+Wrong-site surgery {wrong site surgery, wrong-patient surgery, wrong-site procedure} | idea | behav | H | - | M:D019300 W:Never_event
+Alert fatigue {alarm fatigue} | idea | behav | L | - | M:D000071064 W:Computerized_physician_order_entry
+Run chart | sign | stats | L | - | -
+Control chart {shewhart chart, statistical process control chart} | sign | stats | L | - | -
+Fishbone diagram {ishikawa diagram, cause-and-effect diagram, cause and effect diagram} | sign | behav | L | - | O:population-health/29-1-occupational-health
+Medical overuse {overutilization, overuse, low-value care} | idea | behav | L | stats.test | M:D000069342 W:Choosing_Wisely
+Antimicrobial stewardship {antibiotic stewardship} | idea | micro pharm | L | multi.antimicrobial | -

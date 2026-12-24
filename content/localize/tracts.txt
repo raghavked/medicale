@@ -1,0 +1,240 @@
+%map tracts | Spinal cord in cross section | Back to front | Made of | Carries | Body side served
+%levels Behind the cord | Posterior columns | Entry zone at the back edge | Posterior horn | Back of the lateral column | Beside the central canal | Just in front of the canal | Anterior horn and beside it | Anterior column | Front surface and beyond
+%site drg | Dorsal root ganglion {drg, spinal ganglion, posterior root ganglion, dorsal root ganglia, sensory ganglion} | 1 | Cell bodies | All feeling | Same side
+%site droot | Dorsal root {posterior root, sensory root, dorsal nerve root, dorsal roots} | 1 | Axons toward the brain | All feeling | Same side
+%site psa | Posterior spinal artery {posterior spinal arteries, psa} | 1 | Vessel or canal | Blood or fluid | Same side
+%site grac | Fasciculus gracilis {gracile fasciculus, gracile tract, gracilis, medial posterior column, medial dorsal column} | 2 | Axons toward the brain | Touch and position | Same side
+%site cune | Fasciculus cuneatus {cuneate fasciculus, cuneate tract, cuneatus, lateral posterior column, lateral dorsal column} | 2 | Axons toward the brain | Touch and position | Same side
+%site liss | Lissauer tract {tract of lissauer, lissauer's tract, dorsolateral tract, posterolateral tract} | 3 | Axons toward the brain | Pain and temperature | Same side
+%site subst | Substantia gelatinosa {lamina ii, lamina 2, rexed lamina ii, superficial dorsal horn} | 4 | Cell bodies | Pain and temperature | Same side
+%site clarke | Clarke column {clarke's column, clarke's nucleus, clarke nucleus, nucleus dorsalis, posterior thoracic nucleus} | 4 | Cell bodies | Touch and position | Same side
+%site lcst | Lateral corticospinal tract {corticospinal tract, lcst, crossed pyramidal tract, lateral pyramidal tract, pyramidal tract} | 5 | Axons toward the body | Movement | Same side
+%site dsct | Dorsal spinocerebellar tract {spinocerebellar tract, posterior spinocerebellar tract, dsct} | 5 | Axons toward the brain | Touch and position | Same side
+%site rubro | Rubrospinal tract | 5 | Axons toward the body | Movement | Same side
+%site ilm | Lateral horn {intermediolateral column, intermediolateral cell column, intermediolateral nucleus, iml, lateral gray column} | 6 | Cell bodies | Autonomic | Same side
+%site canal | Central canal {ependymal canal, central canal of the spinal cord} | 6 | Vessel or canal | Blood or fluid | Both sides
+%site awc | Anterior white commissure {ventral white commissure, white commissure, anterior commissure of the cord} | 7 | Axons toward the brain | Pain and temperature | Both sides
+%site stt | Spinothalamic tract {lateral spinothalamic tract, anterolateral system, anterolateral tract, stt} | 8 | Axons toward the brain | Pain and temperature | Opposite side
+%site ah | Anterior horn {ventral horn, anterior gray column, anterior horn cells, lower motor neurons} | 8 | Cell bodies | Movement | Same side
+%site onuf | Onuf nucleus {onuf's nucleus, nucleus of onuf} | 8 | Cell bodies | Movement | Same side
+%site acst | Anterior corticospinal tract {ventral corticospinal tract, acst, direct pyramidal tract, uncrossed corticospinal tract} | 9 | Axons toward the body | Movement | Both sides
+%site vest | Vestibulospinal tract {lateral vestibulospinal tract, medial vestibulospinal tract, vestibulospinal tracts} | 9 | Axons toward the body | Movement | Same side
+%site tecto | Tectospinal tract {tectospinal fibers} | 9 | Axons toward the body | Movement | Same side
+%site asa | Anterior spinal artery {asa} | 10 | Vessel or canal | Blood or fluid | Both sides
+%site vroot | Ventral root {anterior root, motor root, ventral nerve root, ventral roots} | 10 | Axons toward the body | Movement | Same side
+
+@l_trt_zoster | anat micro | neuro.infect | H | drg
+A 70-year-old man has burning pain in a band around the left chest.
+Two days later grouped blisters fill the same band and stop at the midline.
+He had chickenpox as a child, and the virus never left his body.
+It stayed silent in nerve cell bodies that lie just outside the cord.
+Each of these cells has one process that splits, one arm to the skin and one to the cord.
+> Varicella-zoster virus hides in sensory ganglia. When it wakes, it travels down the axons to the one dermatome that the ganglion serves.
+~ W:Shingles M:D005727 W:Dermatome_(anatomy)
+
+@l_trt_b6 | anat nutr | neuro.nerve | H | drg
+A 45-year-old woman has numb hands and feet and stumbles in the dark.
+She takes large daily doses of a vitamin for wrist pain.
+Position sense is poor, but her muscles are strong.
+Motor cell bodies are safe because the blood-brain barrier keeps pyridoxine out of the cord.
+The damaged cell bodies are sensory and lie outside that barrier.
+> Too much vitamin B6 is a pure sensory poison: the ganglia lie outside the blood-brain barrier, while motor neurons lie inside it.
+~ W:Megavitamin-B6_syndrome W:Ataxia
+
+@l_trt_sdr | anat | neuro.birth | L | droot
+A 5-year-old boy with cerebral palsy walks on his toes with stiff legs.
+The stiffness gets worse when his muscles are stretched quickly.
+His brain sends too little GABA-driven calm down to the cord.
+A surgeon opens the lower spine and tests nerve strands with electrodes and EMG.
+She cuts only the strands that bring too much excitation from muscle into the cord.
+> Selective dorsal rhizotomy cuts overactive sensory rootlets, so less excitation reaches the motor neurons and tone falls.
+~ W:Rhizotomy M:D013126 W:Dorsal_root_of_spinal_nerve
+
+@l_trt_psa | anat path | neuro.cord | L | psa
+A 66-year-old man suddenly walks as if he cannot tell where his feet are.
+His strength is close to normal, and he feels pinprick on both legs.
+Vibration and joint position are lost below the chest.
+MRI shows a fresh infarct in the white matter at the back of the cord.
+The blocked vessel is one of a pair; the vessel on the other surface is single.
+> The paired vessels at the back feed the dorsal columns, so vibration and position fail while pain, temperature and most strength survive.
+~ W:Posterior_spinal_artery W:Posterior_spinal_artery_syndrome W:Anterior_spinal_artery_syndrome W:Spinal_cord_injury W:Spinal_cord_stroke
+
+@l_trt_tabes | anat micro | neuro.infect | H | grac
+A 58-year-old man has had stabbing pains in his legs for a year.
+His pupils react poorly to light, and his ankle jerks are gone.
+He sways and nearly falls when he closes his eyes.
+He cannot tell which way his toes are moved, but his fingers are normal.
+Find the bundle next to the midline that has lost its myelin.
+> Tabes dorsalis strips myelin from the dorsal columns. Leg fibers run medially (gracilis) and arm fibers laterally (cuneatus).
+~ W:Tabes_dorsalis W:Ataxia W:Spinal_cord O:anatomy-and-physiology-2e/14-2-central-processing
+
+@l_trt_lherm | anat immuno | neuro.infect | H | cune
+A 31-year-old woman feels an electric jolt down her back when she bends her neck.
+A year ago she lost vision in one eye for a few weeks.
+She cannot sense how her right fingers are placed, though the hand is strong.
+Vibration is gone in the right hand but normal in both feet.
+MRI shows a plaque at C4 in white matter that carries arm fibers up to the medulla.
+> Fibers that enter above T6 climb in the lateral part of the posterior column. Bending the neck stretches a plaque there and causes Lhermitte sign.
+~ W:Lhermitte's_sign W:Spinal_cord W:Multiple_sclerosis M:D009103
+
+@l_trt_gap | anat | neuro.cord | L | liss
+A man is stabbed in the back, and the right half of his cord is cut at T8.
+His right leg is weak and has lost vibration sense.
+On the left he cannot feel pinprick or cold.
+Yet that loss starts only one or two segments below the cut.
+Name the small bundle in which pain fibers climb before their first synapse.
+> Pain fibers climb one or two segments near the tip of the dorsal horn before they synapse and cross, so the sensory level sits below the cut.
+~ W:Brown-Séquard_syndrome W:Dissociated_sensory_loss W:Spinal_cord N:C33800
+
+@l_trt_morph | pharm anat | neuro.drugs | H | subst
+A 62-year-old man with bone metastases gets morphine through a pump into his spinal fluid.
+His pain eases, yet he can still move and feel touch.
+The endings of his pain fibers now release less glutamate.
+The drug sits on mu receptors, both before and after the synapse.
+Find the gray matter where C fibers meet their second neuron.
+> Mu receptors are dense in the superficial dorsal horn. Opioids there cut transmitter release and quiet the cells that carry pain upward.
+~ W:Μ-opioid_receptor W:Group_C_nerve_fiber O:introduction-behavioral-neuroscience/9-4-pain-relief N:C12641 W:Intrathecal_pump
+
+@l_trt_clarke | anat physio | neuro.normal | L | clarke
+A researcher labels the nerve fibers that sense stretch in a cat's hind leg.
+The label passes through the sensory ganglion and into the cord.
+These fibers report limb position, not pain.
+They make a synapse in gray matter on the side they entered.
+The next axon runs up the edge of the cord and ends in the cerebellum, not the thalamus.
+> Leg proprioception relays here, and the second neuron's axon forms the dorsal spinocerebellar tract.
+~ W:Spinal_cord M:D066148 M:D020824
+
+@l_trt_hsp | anat gen | neuro.degen | H | lcst
+A 34-year-old man has had slowly stiffening legs for ten years.
+His father and sister walk in the same way.
+Knee jerks are brisk, there is clonus, and both big toes go up.
+His leg muscles are not wasted, and his arms work well.
+The longest axons from the motor cortex are dying back after crossing in the medulla.
+> Hereditary spastic paraplegia hits the longest axons first, so upper motor neuron signs appear in the legs.
+~ W:Hereditary_spastic_paraplegia H:OMIM:182601 H:OMIM:600363 W:Spinal_cord
+
+@l_trt_als | anat path | neuro.degen | H | lcst
+A 60-year-old man has progressive weakness and atrophy of his hands.
+Fasciculations are seen in his arms and legs.
+Sensation is normal, but his speech is slurred.
+Death of lower motor neurons explains the atrophy, but not his hyperreflexia.
+Find the bundle from the cortex whose loss explains the spasticity and Babinski sign.
+> ALS kills upper and lower motor neurons. Wasting and twitching come from the anterior horn, brisk jerks and spasticity from the corticospinal tract.
+~ M:D000690 H:OMIM:105400 W:Lower_motor_neuron_lesion W:Upper_motor_neuron W:Spinal_cord
+
+@l_trt_abeta | anat nutr | multi.nutrition | H | dsct
+An infant has failure to thrive and fatty, foul-smelling stools.
+The blood smear shows spiny red cells, and cholesterol is very low.
+Later in childhood he develops ataxia and poor night vision.
+His gut cannot pack fat into lipoproteins with apoB, so he has absorbed too little vitamin E.
+Find the damaged bundle that takes muscle position straight to the cerebellum.
+> Without apoB-containing lipoproteins, vitamin E is not absorbed. The spinocerebellar tracts and dorsal columns then degenerate.
+~ W:Abetalipoproteinemia M:D000012 H:OMIM:200100 M:D014811 M:D020824
+
+@l_trt_decort | anat physio | neuro.trauma | H | rubro
+A 50-year-old woman is comatose after a large bleed deep in the brain.
+A hard pinch makes both legs stretch out stiffly.
+The same pinch makes her elbows bend and her fists close over the chest.
+Her lesion lies above the midbrain, so one midbrain nucleus has lost its brake.
+Find the fibers from that nucleus that drive the arm flexors.
+> In decorticate posturing the red nucleus still works, so the arms flex. A lesion below it removes that drive, and the arms extend.
+~ W:Abnormal_posturing N:C164188 W:Reticular_formation W:Midbrain
+
+@l_trt_msa | anat path | neuro.degen | H | ilm
+A 61-year-old man faints whenever he stands up from bed.
+Standing drops his pressure by 40 mm Hg, and his pulse hardly changes.
+He is also slow, stiff and clumsy.
+Imaging shows shrinkage of the pons and cerebellum.
+In his cord, preganglionic cells between T1 and L2 have died.
+> Multiple system atrophy kills autonomic neurons, including the sympathetic cells of the cord, so standing causes a fall in pressure.
+~ M:D019578 W:Multiple_system_atrophy M:D001339 W:White_ramus_communicans M:D066152 W:Orthostatic_hypotension
+
+@l_trt_epend | anat path | neuro.tumor | H | canal
+A 38-year-old man has had back pain and weak legs for a year.
+MRI shows a mass inside the cord.
+The tumor cells arrange themselves around small vessels in pseudorosettes.
+They come from the simple columnar cells that line a space filled with CSF.
+The space is what is left of the hollow of the neural tube.
+> Ependymal cells line the ventricles and the canal of the cord. In adults an ependymoma is often spinal; in children it is usually intracranial.
+~ W:Ependymoma N:C3017 W:Ependyma O:anatomy-and-physiology-2e/13-3-circulation-and-the-central-nervous-system
+
+@l_trt_syrinx | anat path | neuro.cord | H | awc
+A 29-year-old woman burns her fingers on a pan and does not notice.
+She feels no pinprick or cold across both arms and the upper chest.
+Light touch in the same skin is normal, and so are her legs.
+MRI shows low cerebellar tonsils and a cavity in the cervical cord.
+The cavity has cut second-order pain fibers just as they pass to the other side.
+> A syrinx first cuts the crossing pain fibers, which gives a cape-like loss of pain and temperature on both sides while touch survives.
+~ W:Syringomyelia W:Dissociated_sensory_loss W:Central_cord_syndrome W:Dorsal_root_of_spinal_nerve
+
+@l_trt_cordot | anat | neuro.cord | H | stt
+A 67-year-old man has severe pain on the right side from pleural mesothelioma.
+Morphine and other opioids no longer relieve the pain.
+Under CT guidance, a surgeon makes a lesion in the left side of the cord at C1-C2.
+The right side now has loss of pain and temperature sensation.
+Fine touch, proprioception and strength on that side are preserved.
+> Pain fibers cross soon after they enter the cord, so a cut on the left stops pain from the right side of the body.
+~ W:Cordotomy N:C21001 M:D013133 W:Dissociated_sensory_loss
+
+@l_trt_polio | micro anat | neuro.infect | H | ah
+A 4-year-old boy who never had vaccines gets fever and a sore throat.
+Days later his left leg is limp and weak.
+Knee and ankle jerks are gone in that leg, but he feels every touch.
+Stool culture grows an RNA virus that spreads by the fecal-oral route.
+The virus has killed the cell bodies whose axons go straight to skeletal muscle.
+> Poliovirus destroys lower motor neurons: flaccid, uneven weakness with lost reflexes and normal sensation.
+~ W:Polio M:D011051 M:D000870 W:Poliovirus
+
+@l_trt_sma | gen anat | neuro.degen | H | ah
+A 4-month-old girl lies limp and has never held up her head.
+Her cry is weak, and her tongue shows small twitches.
+Reflexes are absent, but she follows faces with bright eyes.
+Both copies of the SMN1 gene on chromosome 5 are faulty.
+Autopsy of such infants shows loss of the large nerve cells in the cord's front gray matter.
+> Spinal muscular atrophy is a recessive loss of SMN protein. Lower motor neurons die, and babies are floppy but alert.
+~ W:Spinal_muscular_atrophy W:Spinal_muscular_atrophies M:D009134 M:D014897 H:OMIM:253300
+
+@l_trt_trunk | anat | neuro.normal | L | acst
+A volunteer reaches for a cup, and the trunk muscles brace on both sides.
+The command for the trunk comes from the motor cortex.
+About one in ten cortical motor axons stays on its own side in the medulla.
+These axons run down close to the midline of the cord.
+Many send branches to motor neurons on both sides.
+> Fibers that do not cross in the pyramids steer the axial muscles on both sides. A cut through one half of the cord therefore spares most trunk control.
+~ O:anatomy-and-physiology-2e/14-3-motor-responses W:Upper_motor_neuron W:Spinal_cord N:C32466
+
+@l_trt_decer | anat physio | neuro.trauma | H | vest
+A 24-year-old man is comatose after a motorcycle crash.
+A hard pinch makes his arms and legs straighten and his back arch.
+Imaging shows damage in the upper pons, below the red nucleus.
+The drive to his arm flexors is gone, so the extensors win.
+Find the fibers that start in the balance nuclei and still drive the extensors.
+> Decerebrate posture follows a brainstem lesion between the red nucleus and the vestibular nuclei: the flexor drive is lost and the extensor drive remains.
+~ W:Abnormal_posturing M:D003655 W:Decerebration W:Vestibular_nuclei
+
+@l_trt_flash | anat physio | neuro.eye | L | tecto
+A light flashes at the edge of a cat's view.
+Its eyes jump to the light, and its head turns with them.
+The turn fails if the superior colliculi are destroyed.
+Limb strength and balance stay normal.
+The lost fibers run from the roof of the midbrain to the neck part of the cord.
+> The superior colliculus lines up the eyes and head with things seen. Its descending fibers reach the cervical cord.
+~ M:D065844 W:Midbrain O:anatomy-and-physiology-2e/14-3-motor-responses
+
+@l_trt_aorta | anat path | neuro.cord | H | asa
+A 72-year-old man has paralysis of both legs after repair of an aortic aneurysm.
+Pain and temperature sensation are lost below the level of the lesion.
+Proprioception and vibration sense in his toes are preserved.
+He also has hypotension from loss of autonomic fibers.
+Low flow through the artery of Adamkiewicz has starved the front two-thirds of the cord.
+> One vessel feeds the front two-thirds of the cord. Its loss takes strength, pain and temperature but leaves vibration and position.
+~ W:Anterior_spinal_artery_syndrome M:D020759 W:Artery_of_Adamkiewicz W:Anterior_spinal_artery W:Spinal_cord_stroke
+
+@l_trt_magendie | anat physio | neuro.normal | L | vroot
+A scientist cuts one kind of nerve bundle along one side of a frog's spinal cord.
+The muscles of the leg on that side are paralyzed.
+Sensory impulses from the skin of that leg still reach the cord.
+Stimulation of the far end of the cut nerve makes the leg muscles contract.
+The cut axons came from motor neurons and preganglionic autonomic cells.
+> Motor fibers leave the cord at the front and sensory fibers enter at the back (Bell-Magendie law). Preganglionic autonomic fibers leave with the motor ones.
+~ W:Bell–Magendie_law M:D013126 W:Ventral_root_of_spinal_nerve M:D001339 M:D000870 W:Spinal_cord

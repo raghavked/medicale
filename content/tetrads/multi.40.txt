@@ -1,0 +1,103 @@
+@t40_01 | micro biochem | multi.bacteria | H
+Raises cAMP in the host cell: Cholera toxin | Heat-labile enterotoxin | Pertussis toxin | Edema factor
+Stops host protein synthesis: Diphtheria toxin | Pseudomonas exotoxin A | Shiga toxin | Shiga-like toxin of E. coli
+Punches pores in membranes: Streptolysin O | Listeriolysin O | Pneumolysin | S. aureus alpha toxin
+Superantigen: TSST-1 | Staph enterotoxin A | Staph enterotoxin B | Strep pyrogenic exotoxin A
+> "Exotoxin A" names two different toxins. The Pseudomonas one disables EF-2; the streptococcal one links MHC class II to the T-cell receptor.
+~ W:Superantigen W:Cholera_toxin W:Heat-labile_enterotoxin_family W:Pertussis_toxin W:Anthrax_toxin M:D004167 W:Pseudomonas_exotoxin W:Ribosome-inactivating_protein N:C120546 W:Hemolytic–uremic_syndrome W:Cholesterol-dependent_cytolysin W:Pore-forming_toxin W:Staphylococcus_aureus_alpha_toxin W:Toxic_shock_syndrome_toxin-1 N:C1083 N:C1084 W:Scarlet_fever
+
+@t40_02 | micro | multi.bacteria | H
+Staphylococcus aureus: Protein A | Coagulase | Staphyloxanthin | Exfoliative toxin
+Streptococcus pyogenes: M protein | Streptokinase | DNase B | Erythrogenic toxin
+Pseudomonas aeruginosa: Pyocyanin | Pyoverdine | Alginate | Exoenzyme S
+Bacillus anthracis: Protective antigen | Lethal factor | Edema factor | Poly-D-glutamic acid
+> Protein A grabs the Fc end of IgG, M protein blocks opsonization by C3b, and protective antigen carries the two anthrax factors into the cell.
+~ W:Protein_A W:Coagulase W:Staphylococcus_aureus M:D005083 W:M_protein_(Streptococcus) O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens W:Anti-DNase_B W:Streptococcal_pyrogenic_exotoxin W:Pseudomonas_aeruginosa M:D000077322 O:microbiology/21-2-bacterial-infections-of-the-skin-and-eyes W:Anthrax
+
+@t40_03 | micro | multi.bacteria | H
+Straight gut rod, quick to ferment lactose: Escherichia coli | Klebsiella pneumoniae | Klebsiella aerogenes | Enterobacter cloacae
+Straight gut rod, does not ferment lactose: Shigella dysenteriae | Salmonella enterica | Proteus mirabilis | Providencia stuartii
+Comma-shaped or spiral rod: Vibrio cholerae | Vibrio parahaemolyticus | Campylobacter jejuni | Helicobacter pylori
+Tiny coccobacillus, not a gut rod: Haemophilus influenzae | Bordetella pertussis | Francisella tularensis | Brucella abortus
+> Oxidase helps split the gut pathogens. The straight gut rods are oxidase-negative, while Vibrio, Campylobacter and Helicobacter are oxidase-positive.
+~ W:MacConkey_agar W:Coliform_bacteria W:Klebsiella_pneumoniae N:C86356 W:Enterobacter M:D016972 W:Shigella_dysenteriae W:Salmonella_enterica W:Proteus_mirabilis W:Providencia_stuartii N:C86841 N:C86846 N:C86235 W:Oxidase_test W:Coccobacillus N:C76205 W:Francisella_tularensis N:C86215 W:Brucella_abortus
+
+@t40_04 | micro | multi.bacteria | H
+Culture medium: Bordet-Gengou | Löwenstein-Jensen | Hektoen enteric | Eosin methylene blue
+Stain for a slide: Ziehl-Neelsen | Warthin-Starry | Auramine-rhodamine | India ink
+Looks for antibodies in the patient: Weil-Felix | Widal | VDRL | FTA-ABS
+Detects a bacterial enzyme: Tube coagulase | PYR | Urea breath | Urine nitrite dipstick
+> Eosin methylene blue sounds like a stain but is an agar. E. coli grows on it with a green metallic sheen.
+~ W:Bordetella_pertussis N:C85507 W:Shigellosis W:Eosin_methylene_blue N:C85831 N:C23040 W:Auramine–rhodamine_stain N:C85642 W:Weil–Felix_test W:Widal_test N:C74716 W:Fluorescent_treponemal_antibody_absorption_test W:Coagulase W:Streptococcus_pyogenes W:Urea_breath_test O:microbiology/23-2-bacterial-infections-of-the-urinary-system
+
+@t40_05 | micro | multi.bacteria | H
+Lives in humans only, never as harmless flora: Treponema pallidum | Neisseria gonorrhoeae | Bordetella pertussis | Salmonella Typhi
+Main home is soil or water: Legionella pneumophila | Vibrio vulnificus | Burkholderia pseudomallei | Nocardia asteroides
+Main home is an animal other than humans: Coxiella burnetii | Brucella melitensis | Chlamydia psittaci | Leptospira interrogans
+Normal flora of healthy people: Actinomyces israelii | Bacteroides fragilis | Staphylococcus epidermidis | Streptococcus sanguinis
+> Actinomyces and Nocardia are both branching gram-positive rods, but Actinomyces already lives in the mouth and gut, while Nocardia is picked up from soil.
+~ W:Treponema_pallidum W:Neisseria_gonorrhoeae W:Bordetella_pertussis W:Salmonella W:Intracellular_parasite W:Legionella_pneumophila O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract M:D016957 N:C86611 W:Q_fever W:Brucella_abortus W:Brucellosis D:11262 W:Leptospirosis M:D007921 W:Actinomyces_israelii W:Bacteroides_fragilis W:Cutibacterium_acnes W:Staphylococcus_epidermidis W:Streptococcus_sanguinis
+
+@t40_06 | micro biochem | multi.bacteria | H
+Part of the gram-negative outer membrane: Lipid A | O antigen | Core oligosaccharide | Braun's lipoprotein
+Capsule material: K antigen | Vi antigen | Hyaluronic acid | Poly-D-glutamic acid
+Part of the mycobacterial envelope: Mycolic acid | Cord factor | Arabinogalactan | Lipoarabinomannan
+Part of a bacterial spore: Dipicolinic acid | Small acid-soluble protein | Exosporium | Cortex
+> Four acids, three places. Mycolic acid makes a wall waxy, dipicolinic acid sits in spores, and hyaluronic and poly-D-glutamic acid are capsules.
+~ W:Lipopolysaccharide W:Bacterial_outer_membrane W:Braun's_lipoprotein W:Pathogenic_Escherichia_coli W:Vi_capsular_polysaccharide_vaccine W:Streptococcus_pyogenes W:Anthrax W:Mycobacterium M:D003311 N:C61755 W:Group_1_CD1-restricted_T_cells W:Bacillus_anthracis O:microbiology/3-3-unique-characteristics-of-prokaryotic-cells W:Spore_photoproduct_lyase
+
+@t40_07 | micro path | multi.bacteria | H
+Secondary syphilis: Condylomata lata | Mucous patches in the mouth | Rash on palms and soles | Patchy moth-eaten hair loss
+Tertiary syphilis: Gumma | Tabes dorsalis | Aortitis | General paresis
+Late congenital syphilis: Hutchinson teeth | Mulberry molars | Saber shins | Clutton joints
+Lyme disease: Erythema migrans | Facial palsy | AV block | Arthritis of an adult's knee
+> Clutton joints are swollen knees too, but they come from congenital syphilis and appear between about 5 and 20 years of age.
+~ W:Lyme_disease W:Condylomata_lata O:microbiology/23-3-bacterial-infections-of-the-reproductive-system N:C128413 W:Madarosis W:Syphilis D:8200 W:Tabes_dorsalis W:Syphilitic_aortitis M:D009494 W:Hutchinson's_teeth W:Mulberry_molar W:Rhagades W:Clutton's_joints W:Erythema_migrans W:Facial_nerve_paralysis H:ORPHA:91546 W:Atrioventricular_block W:Knee_arthritis
+
+@t40_08 | micro path | multi.bacteria | H
+Clostridium perfringens: Lecithinase | Double zone of hemolysis | Crepitus from gas in tissue | Cramps after reheated meat
+Clostridioides difficile: Colon pseudomembranes | Rho GTPase inactivation | Illness after clindamycin | Toxic megacolon
+Clostridium tetani: Blocks glycine release | Risus sardonicus | Infected umbilical stump | Drumstick-shaped cell
+Clostridium botulinum: Blocks acetylcholine release | Honey fed to an infant | Descending flaccid paralysis | Drooping eyelids
+> Both neurotoxins stop vesicle release. Losing glycine and GABA leaves muscles rigid; losing acetylcholine leaves them limp.
+~ W:Gas_gangrene W:Lecithinase W:Clostridium_perfringens W:Crepitus W:Clostridioides_difficile_infection W:Clostridioides_difficile M:D004761 N:C35286 W:Clindamycin W:Tetanus W:Tetanospasmin W:Neonatal_tetanus W:Clostridium_tetani M:D001905 W:Botulism W:Clostridium_botulinum W:Flaccid_paralysis
+
+@t40_09 | micro | multi.bacteria | H
+Has no cell wall at all: Mycoplasma pneumoniae | Mycoplasma genitalium | Mycoplasma hominis | Ureaplasma urealyticum
+Spirochete: Treponema pallidum | Borrelia burgdorferi | Borrelia recurrentis | Leptospira interrogans
+Obligate intracellular: Chlamydia pneumoniae | Chlamydia psittaci | Coxiella burnetii | Rickettsia prowazekii
+Facultative intracellular: Legionella pneumophila | Listeria monocytogenes | Francisella tularensis | Brucella melitensis
+> Three causes of atypical pneumonia live in three ways. Mycoplasma lacks a wall, Chlamydia multiplies only inside a host cell, and Legionella can grow inside or outside one.
+~ W:Mycoplasma W:Mycoplasma_pneumoniae W:Mycoplasma_genitalium M:D019535 W:Ureaplasma_urealyticum W:Spirochaete W:Treponema_pallidum M:D007921 W:Chlamydia_pneumoniae M:D002691 W:Coxiella_burnetii W:Rickettsia_prowazekii W:Legionella_pneumophila W:Intracellular_parasite W:Francisella_tularensis W:Brucella W:Brucella_abortus
+
+@t40_10 | micro | multi.bacteria | L
+Pigment that is red, gold, orange or blue-green: Serratia marcescens | Staphylococcus aureus | Streptococcus agalactiae | Pseudomonas aeruginosa
+Moves by swarming, tumbling, darting or corkscrew: Proteus mirabilis | Listeria monocytogenes | Campylobacter jejuni | Treponema pallidum
+Smear like safety pins, fish, letters or coffee beans: Yersinia pestis | Haemophilus ducreyi | Corynebacterium diphtheriae | Neisseria gonorrhoeae
+Colony like an egg, mercury, Medusa or green metal: Mycoplasma hominis | Bordetella pertussis | Bacillus anthracis | Escherichia coli
+> Two green clues, two bugs. A metallic green sheen on eosin methylene blue agar is E. coli; the blue-green pigment pyocyanin is Pseudomonas.
+~ W:Serratia_marcescens W:Staphylococcus_aureus W:Streptococcus_agalactiae W:Pseudomonas_aeruginosa W:Proteus_mirabilis W:Listeria_monocytogenes W:Campylobacter_upsaliensis N:C86235 W:Treponema_pallidum W:Yersinia_pestis W:Haemophilus_ducreyi W:Corynebacterium_diphtheriae W:Neisseria_gonorrhoeae W:Mycoplasma_hominis W:Bordetella_pertussis W:Anthrax W:Eosin_methylene_blue W:Pathogenic_Escherichia_coli
+
+@t40_11 | micro path | multi.bacteria | H
+Watery, bloodless stool from the small bowel: Vibrio cholerae | Enterotoxigenic E. coli | Enteropathogenic E. coli | Type A C. perfringens
+Bloody stool from an injured colon: Shigella dysenteriae | Campylobacter jejuni | Enterohemorrhagic E. coli | Enteroinvasive E. coli
+Swallowed, but illness is mainly outside the gut: Listeria monocytogenes | Brucella melitensis | Clostridium botulinum | Vibrio vulnificus
+Climbs the urethra to the bladder: Uropathogenic E. coli | Proteus mirabilis | Staphylococcus saprophyticus | Klebsiella pneumoniae
+> Enteropathogenic E. coli sits on pedestals and flattens microvilli, so stool is watery. Enterohemorrhagic E. coli makes a Shiga-like toxin, so stool is bloody.
+~ M:D056689 O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract W:Pathogenic_Escherichia_coli W:Escherichia_coli W:Shigella_dysenteriae W:Campylobacteriosis W:Campylobacter_jejuni M:D054324 W:Enteroinvasive_Escherichia_coli W:Listeriosis W:Listeria_monocytogenes W:Brucellosis W:Brucella_abortus W:Botulism W:Vibrio_vulnificus W:Proteus_mirabilis W:Staphylococcus_saprophyticus O:microbiology/23-2-bacterial-infections-of-the-urinary-system
+
+@t40_12 | micro immuno | multi.bacteria | H
+Breaks out of the phagosome into the cytosol: Listeria monocytogenes | Shigella flexneri | Rickettsia rickettsii | Francisella tularensis
+Multiplies inside a vacuole it has taken over: Legionella pneumophila | Coxiella burnetii | Chlamydia trachomatis | Salmonella enterica
+Cuts IgA1 with a protease: Neisseria gonorrhoeae | Neisseria meningitidis | Haemophilus influenzae | Streptococcus pneumoniae
+Stays outside cells while its exotoxin does the harm: Vibrio cholerae | Clostridium tetani | Corynebacterium diphtheriae | Clostridioides difficile
+> Shigella and Salmonella both invade gut cells, but Shigella escapes into the cytosol and spreads sideways, while Salmonella stays in its vacuole.
+~ W:Listeriolysin_O W:Actin O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract W:Rocky_Mountain_spotted_fever O:microbiology/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems W:Phagosome M:D016997 W:Chlamydia_trachomatis W:IRGs W:Salmonella W:Salmonella_enterica W:IgA_specific_serine_endopeptidase W:Cholera_toxin W:Tetanospasmin M:D004167 W:Clostridioides_difficile
+
+@t40_13 | micro path | multi.bacteria | H
+Neisseria meningitidis: Ferments maltose | Bleeding into both adrenals | African belt epidemics | Vaccine for types A, C, W, Y
+Neisseria gonorrhoeae: Ferments glucose, not maltose | Pus from a newborn's eyes | Tenosynovitis and pustules | Inflamed liver capsule in PID
+Haemophilus influenzae: Needs factors X and V | Satellites around S. aureus | Epiglottitis | PRP capsule
+Streptococcus pneumoniae: Bile soluble | Optochin-sensitive | Rusty sputum | Lancet-shaped pairs
+> Both Neisseria species use glucose, so maltose is what separates them. Haemophilus grows beside S. aureus because lysed red cells give it factor V.
+~ W:Gonococcemia N:C96391 W:Neisseria N:C86603 W:Waterhouse–Friderichsen_syndrome M:D014884 W:Neisseria_meningitidis O:microbiology/8-7-biogeochemical-cycles W:Pneumococcal_infection N:C116816 M:D009878 W:Septic_arthritis W:Neisseria_gonorrhoeae W:Fitz-Hugh–Curtis_syndrome N:C86431 W:Haemophilus_influenzae W:Epiglottitis W:Streptococcus_pneumoniae W:Pneumonia

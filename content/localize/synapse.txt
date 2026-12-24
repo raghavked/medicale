@@ -1,0 +1,244 @@
+%map synapse | Life of a transmitter at the synapse | Step | Transmitter | Kind | Blocking it gives
+%levels Raw material taken up | Transmitter made | Loaded into vesicles | Calcium comes in | Vesicle fuses | Receptor answers | Brake on release | Taken back up | Broken down
+%site cht | Choline transporter {high-affinity choline transporter, cht1, choline uptake, slc5a7} | 1 | Acetylcholine | Transporter | Less signal
+%site th | Tyrosine hydroxylase {th, tyrosine 3-monooxygenase} | 2 | Monoamine | Enzyme | Less signal
+%site aadc | DOPA decarboxylase {aromatic l-amino acid decarboxylase, aadc, ddc, aromatic amino acid decarboxylase} | 2 | Monoamine | Enzyme | Less signal
+%site chat | Choline acetyltransferase {chat, choline acetylase} | 2 | Acetylcholine | Enzyme | Less signal
+%site gad | Glutamate decarboxylase {gad, gad65, glutamic acid decarboxylase} | 2 | GABA or glycine | Enzyme | Less signal
+%site vmat | Vesicular monoamine transporter {vmat, vmat2, vesicular monoamine transporter 2} | 3 | Monoamine | Transporter | Less signal
+%site vacht | Vesicular acetylcholine transporter {vacht} | 3 | Acetylcholine | Transporter | Less signal
+%site cav | Presynaptic calcium channel {voltage-gated calcium channel, p/q-type calcium channel, n-type calcium channel, calcium channel, vgcc} | 4 | Many | Channel | Less signal
+%site synb | Synaptobrevin {vamp, vesicle-associated membrane protein} | 5 | Many | Release protein | Less signal
+%site snap | SNAP-25 {snap25, synaptosomal-associated protein 25} | 5 | Many | Release protein | Less signal
+%site sv2a | SV2A {synaptic vesicle glycoprotein 2a, synaptic vesicle protein 2a} | 5 | Many | Release protein | Less signal
+%site achr | Muscle nicotinic receptor {nicotinic acetylcholine receptor, nicotinic receptor, nachr, achr, acetylcholine receptor} | 6 | Acetylcholine | Receptor | Less signal
+%site gabaa | GABA-A receptor {gabaa receptor, gaba receptor, gabaa} | 6 | GABA or glycine | Receptor | Less signal
+%site gly | Glycine receptor {glyr, strychnine-sensitive glycine receptor} | 6 | GABA or glycine | Receptor | Less signal
+%site nmda | NMDA receptor {nmdar, n-methyl-d-aspartate receptor, nmda glutamate receptor} | 6 | Glutamate | Receptor | Less signal
+%site d2 | D2 receptor {dopamine d2 receptor, dopamine receptor d2, dopamine receptor} | 6 | Monoamine | Receptor | Less signal
+%site a2 | Alpha-2 receptor {alpha-2 adrenergic receptor, alpha 2 receptor, alpha-2 autoreceptor, a2 receptor, alpha-2 adrenoceptor} | 7 | Monoamine | Receptor | More signal
+%site sert | Serotonin transporter {sert, 5-htt, 5-ht transporter, slc6a4} | 8 | Monoamine | Transporter | More signal
+%site net | Norepinephrine transporter {net, noradrenaline transporter, slc6a2} | 8 | Monoamine | Transporter | More signal
+%site dat | Dopamine transporter {dat, slc6a3} | 8 | Monoamine | Transporter | More signal
+%site gat | GABA transporter 1 {gat-1, gat1, gaba transporter, gaba reuptake transporter} | 8 | GABA or glycine | Transporter | More signal
+%site ache | Acetylcholinesterase {ache, cholinesterase} | 9 | Acetylcholine | Enzyme | More signal
+%site maoa | Monoamine oxidase A {mao-a, maoa} | 9 | Monoamine | Enzyme | More signal
+%site maob | Monoamine oxidase B {mao-b, maob} | 9 | Monoamine | Enzyme | More signal
+%site comt | COMT {catechol-o-methyltransferase, catechol o-methyltransferase} | 9 | Monoamine | Enzyme | More signal
+%site gabat | GABA transaminase {gaba-t, 4-aminobutyrate transaminase, gaba aminotransferase} | 9 | GABA or glycine | Enzyme | More signal
+
+@l_syn_hemicholinium | pharm physio | neuro.normal | L | cht
+A nerve in a bath makes its muscle twitch, and a new compound is added.
+At first nothing changes; after many shocks the twitches fade away.
+Vesicles still fuse, but they carry less and less acetylcholine.
+The nerve can no longer recycle what the esterase leaves in the cleft.
+The compound, hemicholinium-3, blocks the rate-limiting step of acetylcholine synthesis.
+> Choline uptake limits the making of acetylcholine. Hemicholinium stops it, and the stores run down with use.
+~ W:Hemicholinium-3 M:D006426 W:Choline_transporter W:Acetylcholinesterase
+
+@l_syn_metyrosine | pharm biochem | endo.adrenal | L | th
+A 41-year-old man has bouts of pounding headache, sweating and high blood pressure.
+His urine is full of catecholamine products, and a tumor sits on one kidney.
+While he waits for surgery, a drug cuts the amount of catecholamine he makes.
+It blocks the slowest step, the one before DOPA.
+The enzyme it blocks needs iron, oxygen and tetrahydrobiopterin.
+> Metyrosine blocks tyrosine hydroxylase, the rate-limiting step from tyrosine to DOPA, in pheochromocytoma.
+~ N:C998 W:Metirosine W:Tyrosine_hydroxylase W:Pheochromocytoma
+
+@l_syn_carbidopa | pharm biochem | neuro.degen | H | aadc
+A 69-year-old man has a resting tremor, stiffness and small steps.
+His first tablet helps the tremor but makes him sick to his stomach.
+A second drug is added; the nausea eases, and more of the first drug reaches his brain.
+The second drug does not cross the blood-brain barrier.
+It blocks the enzyme that would turn levodopa into dopamine too early.
+> Carbidopa blocks DOPA decarboxylase outside the brain only, so more levodopa gets in and there is less nausea.
+~ W:Carbidopa W:Carbidopa/levodopa W:Aromatic_L-amino_acid_decarboxylase W:Parkinson's_disease
+
+@l_syn_stiff_person | immuno path | neuro.nerve | L | gad
+A 44-year-old woman has had a stiff back for months, and her belly is hard as a board.
+A slammed door throws her into painful spasms, and she falls like a statue.
+She also has type 1 diabetes.
+Diazepam helps, because she has too little of a calming transmitter.
+Her antibodies bind the enzyme that makes that transmitter in one step from an amino acid.
+> Stiff-person syndrome: antibodies to GAD, the enzyme that makes GABA. The same antibodies occur in type 1 diabetes.
+~ W:Stiff-person_syndrome W:Glutamate_decarboxylase
+
+@l_syn_tetrabenazine | pharm | neuro.degen | H | vmat
+A 43-year-old man fidgets and jerks, and his father died with the same illness.
+Genetic testing shows a long CAG repeat on chromosome 4.
+A drug calms the chorea, but his doctor watches closely for depression.
+It drains nerve endings of dopamine, norepinephrine and serotonin all at once.
+Reserpine, an old blood pressure drug, hits the same target but does not let go.
+> Tetrabenazine and reserpine stop amines from entering vesicles. Tetrabenazine is used for chorea and can cause depression.
+~ W:Tetrabenazine W:Reserpine W:Vesicular_monoamine_transporter_2 W:Huntington's_disease
+
+@l_syn_lems | immuno path | neuro.nerve | H | cav
+A 63-year-old smoker has trouble getting out of a chair, and his mouth is dry.
+His reflexes are weak, but they return after he uses the muscle.
+Rapid nerve stimulation makes the response of the muscle grow.
+A chest film shows a mass near the hilum; biopsy shows small cells.
+His antibodies keep vesicles from getting the signal to fuse.
+> Lambert-Eaton syndrome: antibodies to presynaptic calcium channels, often with small cell lung cancer. Strength improves with use.
+~ W:Lambert–Eaton_myasthenic_syndrome M:D015624 H:ORPHA:43393
+
+@l_syn_tetanus | micro path | neuro.infect | H | synb
+A newborn stops feeding on day 7, with jaws clamped shut.
+His mother was never vaccinated, and the cord was cut with an unclean blade.
+The slightest noise makes his back arch.
+A toxin has climbed up axons to inhibitory interneurons in the spinal cord.
+There it cuts a SNARE protein that sits on the vesicle, so glycine and GABA stay locked in.
+> Tetanus toxin cuts synaptobrevin in inhibitory interneurons: spasm. Botulinum toxins act at motor nerve endings: flaccid paralysis.
+~ W:Tetanospasmin W:Tetanus W:Synaptobrevin W:SNARE_(protein)
+
+@l_syn_botulism | micro path | neuro.infect | H | snap
+A 5-month-old girl is constipated, and then her cry turns weak.
+Her eyelids droop, her head flops, and her arms and legs go limp.
+She has no fever; her parents had put honey on her pacifier.
+Stool shows a toxin of type A, which has entered her motor nerve endings.
+It cuts a SNARE protein, so acetylcholine cannot get out.
+> Botulinum toxin A cuts SNAP-25, which keeps vesicles of acetylcholine from fusing: descending flaccid paralysis.
+~ W:Botulism N:C82623 W:SNAP25 W:Botulinum_toxin
+
+@l_syn_levetiracetam | pharm | neuro.fits | H | sv2a
+A young woman with epilepsy starts a second anticonvulsant.
+It makes her sleepy and dizzy, and her family notices aggression.
+It does not inhibit sodium channels or bind to GABA receptors.
+It reduces the release of transmitters from the presynaptic side.
+The drug, levetiracetam, binds a glycoprotein in the wall of the vesicle.
+> Levetiracetam binds SV2A on synaptic vesicles. Watch for sleepiness and changes in mood, such as aggression.
+~ W:Levetiracetam
+
+@l_syn_myasthenia | immuno path | neuro.nerve | H | achr
+A 29-year-old woman sees double by evening and is fine after a night of sleep.
+Her eyelids sag if she keeps looking up.
+CT shows a large thymus.
+Pyridostigmine makes her stronger.
+IgG antibodies and complement attack the muscle side of the junction.
+> Myasthenia gravis: antibodies against the acetylcholine receptor of muscle. Weakness grows with use, unlike in Lambert-Eaton syndrome.
+~ W:Myasthenia_gravis W:Pyridostigmine
+
+@l_syn_flumazenil | pharm | psych.substance | H | gabaa
+A 33-year-old man is found asleep, with slurred speech when shaken.
+Naloxone does nothing.
+An antidote into a vein soon wakes him.
+The antidote competes with diazepam for a site between two subunits.
+The protein is a pore for chloride, and barbiturates and alcohol act on it as well.
+> Flumazenil blocks the benzodiazepine site of the GABA-A receptor. It can set off seizures in people who depend on these drugs.
+~ W:Flumazenil W:Benzodiazepine W:Benzodiazepine_overdose W:GABAA_receptor W:Barbiturate
+
+@l_syn_strychnine | pharm path | multi.toxin | L | gly
+A farmhand swallows an unlabeled rat poison.
+Fifteen minutes later his jaw locks, and his face is pulled into a grin.
+A touch on the arm sets off spasms of the whole body, with his back arched.
+The picture looks like tetanus, but it came on in minutes.
+The poison competes with an inhibitory transmitter of the spinal cord at a chloride channel.
+> Strychnine blocks glycine receptors, tetanus toxin blocks glycine release: the spasms look alike.
+~ W:Strychnine W:Strychnine_poisoning W:Glycine_receptor W:Tetanospasmin
+
+@l_syn_nmda | immuno path | neuro.infect | H | nmda
+A 21-year-old woman hears voices and sends odd messages for a week.
+She then has a seizure, stops speaking, and her pulse and blood pressure swing.
+Brain MRI is normal, but the CSF shows inflammation.
+An ultrasound finds a teratoma of the ovary.
+Her antibodies bind the same channel that ketamine and phencyclidine block.
+> Psychosis, seizures and an ovarian teratoma in a young woman suggest anti-NMDA receptor encephalitis.
+~ W:Anti-NMDA_receptor_encephalitis W:Ketamine W:Phencyclidine
+
+@l_syn_haloperidol | pharm | psych.drugs | H | d2
+A 23-year-old man gets his first treatment for hearing voices.
+Hours later his neck twists to one side and he cannot straighten it.
+Benztropine, an anticholinergic drug, loosens it.
+Weeks later the drug has raised his prolactin.
+The drug, haloperidol, calms the voices by the same block.
+> Blocking D2 receptors treats psychosis, but also causes acute dystonia, parkinsonism and high prolactin.
+~ W:Haloperidol W:Extrapyramidal_symptoms W:Benzatropine
+
+@l_syn_mirtazapine | pharm | psych.mood | H | a2
+A 78-year-old widow is depressed, sleeps badly and has lost weight.
+Her new pill makes her drowsy and hungry.
+It does not block reuptake or any enzyme that breaks down amines.
+Instead it takes the foot off a brake, so nerve endings release more.
+Clonidine does the opposite: it presses this brake and lowers blood pressure.
+> Mirtazapine blocks presynaptic alpha-2 receptors, which frees norepinephrine and serotonin. H1 block explains sleep and weight gain.
+~ W:Mirtazapine W:Clonidine
+
+@l_syn_fluoxetine | pharm | psych.mood | H | sert
+A 27-year-old woman washes her hands for hours, driven by a fear of germs.
+A daily pill helps after some weeks.
+She now has trouble reaching orgasm.
+The pill hardly touches norepinephrine or dopamine at usual doses.
+It leaves more of one amine, made from tryptophan, in the cleft.
+> SSRIs block the serotonin transporter. Sexual side effects are common, and other serotonergic drugs raise the risk of serotonin syndrome.
+~ W:Fluoxetine W:Serotonin_transporter W:Selective_serotonin_reuptake_inhibitor W:Serotonin W:Obsessive–compulsive_disorder
+
+@l_syn_horner | pharm anat | neuro.eye | L | net
+A 57-year-old smoker has a small left pupil and a drooping left lid.
+Cocaine drops are put into both eyes.
+The right pupil widens; the left does not.
+The drops only work if the sympathetic nerve to the iris is releasing its transmitter.
+Find what the drops block in the right eye.
+> Cocaine drops keep norepinephrine in the cleft. In Horner syndrome little is released, so the pupil stays small.
+~ W:Horner's_syndrome W:Cocaine W:Norepinephrine_transporter
+
+@l_syn_cocaine | pharm | psych.substance | H | dat
+A 31-year-old man at a party is wide awake, talkative and full of confidence.
+His pupils are wide, and his heart races.
+The drug he snorted also numbs mucous membranes, so surgeons sometimes use it in the nose.
+It blocks three reuptake pumps in the wall of the nerve ending.
+Find the one behind his euphoria.
+> Cocaine blocks the reuptake of dopamine, norepinephrine and serotonin. More dopamine explains the high.
+~ W:Cocaine W:Dopamine_transporter
+
+@l_syn_tiagabine | pharm | neuro.fits | L | gat
+A 34-year-old man still has focal seizures on one drug, so a second is added.
+The new drug strengthens the main calming transmitter of the brain.
+In a brain slice, inhibitory signals last longer than before.
+The receptor is untouched, and so is the enzyme that breaks the transmitter down.
+The drug, tiagabine, keeps the inhibitory transmitter in the cleft.
+> Tiagabine blocks GABA reuptake through GAT-1. Vigabatrin blocks GABA breakdown. Benzodiazepines act on the receptor.
+~ W:Tiagabine M:D000078308 W:GABA_transporter W:Vigabatrin W:Reuptake N:C50689
+
+@l_syn_organophosphate | pharm path | multi.toxin | H | ache
+A 38-year-old farm worker walks out of a sprayed field sweating and drooling.
+His pupils are tiny, he vomits, and his muscles twitch.
+Atropine dries his lungs but does not stop the twitching.
+Pralidoxime works on the cause if it is given early.
+The poison has bound the enzyme that clears acetylcholine from the cleft.
+> Organophosphates block acetylcholinesterase. Atropine treats the muscarinic effects; pralidoxime frees the enzyme.
+~ W:Organophosphate_poisoning W:Pralidoxime N:C47792 M:D011220
+
+@l_syn_tyramine | pharm | psych.drugs | H | maoa
+A 52-year-old man takes an old type of antidepressant that forbids some foods.
+At a party he eats aged cheese and cured sausage.
+Soon he has a crushing headache, and his blood pressure is 220/120.
+Tyramine from the food was not destroyed and forced out norepinephrine.
+Two forms of the enzyme exist; find the one that handles serotonin, norepinephrine and tyramine.
+> MAO-A breaks down serotonin, norepinephrine and dietary tyramine. When it is blocked, aged cheese can cause a hypertensive crisis.
+~ W:Phenelzine W:Tranylcypromine W:Monoamine_oxidase W:Tyramine W:Monoamine_oxidase_A
+
+@l_syn_mptp | pharm path | neuro.degen | H | maob
+Several young people turn rigid and slow within days of injecting a homemade opioid.
+The batch held a contaminant that kills cells in the substantia nigra.
+The contaminant itself is harmless until an enzyme in astrocytes changes it.
+Selegiline, given first, protects laboratory animals.
+In Parkinson disease the same drug spares dopamine by blocking this enzyme.
+> MAO-B turns MPTP into the toxin MPP+. Selegiline and rasagiline block MAO-B and are used in Parkinson disease.
+~ W:MPTP W:Selegiline W:Rasagiline W:Parkinson's_disease
+
+@l_syn_entacapone | pharm biochem | neuro.degen | H | comt
+A 72-year-old woman with Parkinson disease finds that each dose wears off too soon.
+She already takes levodopa with carbidopa.
+A third drug makes each dose last longer, and her urine turns orange.
+A related drug does the same but can harm the liver.
+Both block an enzyme that adds a methyl group taken from SAM.
+> Entacapone and tolcapone block COMT and make levodopa last longer. Tolcapone also enters the brain and can damage the liver.
+~ W:Entacapone W:Tolcapone W:Catechol-O-methyltransferase
+
+@l_syn_vigabatrin | pharm | neuro.fits | L | gabat
+A 7-month-old boy folds forward in clusters of brief spasms.
+His mother has noticed that he smiles less than before.
+A drug stops the spasms, but his eyes must be checked regularly.
+It can shrink the field of vision for good.
+It binds for good to the enzyme that destroys the main inhibitory transmitter of the brain.
+> Vigabatrin blocks GABA transaminase irreversibly. It treats infantile spasms and can narrow the visual fields.
+~ W:Vigabatrin W:Epileptic_spasms

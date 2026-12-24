@@ -1,0 +1,204 @@
+%map gut | Digestive tract | Segment | Artery | Lining
+%levels Esophagus | Gastroesophageal junction | Upper stomach | Outlet of the stomach | Duodenum | Jejunum | Ileum | Cecum and appendix | Colon | Rectum | Anal canal
+%site uesoph | Pharyngoesophageal junction {killian triangle, killians triangle, upper esophagus, cricopharyngeus, upper esophageal sphincter} | 1 | Inferior thyroid | Squamous
+%site mesoph | Middle esophagus {mid esophagus, middle third of the esophagus} | 1 | Thoracic aorta branches | Squamous
+%site ges | Lower esophageal sphincter {les, gastroesophageal junction, distal esophagus, lower esophagus} | 2 | Celiac | Squamous
+%site body | Stomach body and fundus {gastric body, stomach body, fundus, stomach fundus} | 3 | Celiac | Columnar
+%site antrum | Gastric antrum {antrum, stomach antrum, pyloric antrum} | 4 | Celiac | Columnar
+%site pyl | Pylorus {pyloric sphincter, pyloric canal} | 4 | Celiac | Columnar
+%site d1 | First part of the duodenum {duodenal bulb, duodenum first part} | 5 | Celiac | Columnar
+%site d2 | Second part of the duodenum {ampulla of vater, descending duodenum, duodenum second part, major papilla} | 5 | Celiac and superior mesenteric | Columnar
+%site jej | Jejunum | 6 | Superior mesenteric | Columnar
+%site meck | Ileum, 2 feet from the valve {meckel diverticulum, meckels diverticulum, mid ileum} | 7 | Superior mesenteric | Columnar
+%site til | Terminal ileum {distal ileum, last part of the ileum} | 7 | Superior mesenteric | Columnar
+%site cec | Cecum {ascending colon, right colon} | 8 | Superior mesenteric | Columnar
+%site app | Appendix {vermiform appendix} | 8 | Superior mesenteric | Columnar
+%site spl | Splenic flexure {left colic flexure} | 9 | Superior and inferior mesenteric | Columnar
+%site sig | Sigmoid colon {sigmoid} | 9 | Inferior mesenteric | Columnar
+%site rect | Rectum | 10 | Inferior mesenteric and internal iliac | Columnar
+%site abovep | Anal canal above the pectinate line {above the pectinate line, above the dentate line} | 11 | Inferior mesenteric | Columnar
+%site belowp | Anal canal below the pectinate line {below the pectinate line, below the dentate line} | 11 | Internal pudendal | Squamous
+
+@l_gut_zenker | anat path | gi.upper | H | uesoph
+A 76-year-old man has bad breath that brushing does not help.
+He coughs at meals and has trouble swallowing.
+Undigested food comes back up into his mouth.
+Barium fills a pouch that bulges from the back wall of the throat.
+> Zenker diverticulum: a muscle that will not relax raises the pressure, and mucosa bulges out through Killian triangle. It is a false diverticulum.
+~ W:Zenker's_diverticulum M:D016672 W:Esophageal_arteries
+@l_gut_squamous | path anat | gi.tumor | H | mesoph
+A 66-year-old man has lost 12 kg in 3 months.
+Bread and meat stick when he swallows, and lately soft food does too.
+He smokes, drinks heavily and likes his tea scalding hot.
+Biopsy shows squamous cell carcinoma.
+The muscle layer at the level of the tumor mixes striated and smooth fibers.
+> Tobacco, alcohol and very hot drinks lead to squamous cell carcinoma. Adenocarcinoma arises lower down, from Barrett esophagus.
+~ W:Esophageal_cancer N:C4024 N:C12254
+@l_gut_barrett | path | gi.upper | H | ges
+A 58-year-old man has had heartburn for 20 years.
+It is worst when he lies down after a late meal.
+Endoscopy shows salmon-pink mucosa where the lining should be paler.
+Biopsy shows columnar cells with goblet cells in place of squamous cells.
+> Barrett esophagus: acid reflux drives intestinal metaplasia, the step before adenocarcinoma.
+~ M:D001471 W:Barrett's_esophagus W:Gastroesophageal_reflux_disease W:Esophagus
+@l_gut_varices | path anat | gi.liver | H | ges
+A 54-year-old man with cirrhosis vomits a large amount of blood.
+His spleen is enlarged and his platelets are low.
+Endoscopy shows swollen veins just under the mucosa.
+The veins at this spot empty into the left gastric vein, and so into the portal vein.
+> Ruptured varices. In portal hypertension, blood backs up through the left gastric vein into thin veins of the lower esophagus.
+~ W:Esophageal_varices W:Portal_hypertension W:Cirrhosis
+@l_gut_mallory | path | gi.upper | H | ges
+A 28-year-old man with alcohol use disorder has bouts of violent retching.
+After the last bout he is vomiting blood.
+A chest film shows no air in the mediastinum.
+Endoscopy shows longitudinal tears in the mucosa.
+> Mallory-Weiss tears stay in the mucosa. Boerhaave syndrome tears the whole wall and lets air into the mediastinum.
+~ N:C84881 M:D008309 W:Mallory–Weiss_syndrome W:Esophageal_rupture
+@l_gut_autoimmune | path immuno | gi.upper | H | body
+A 61-year-old woman is tired and has tingling feet.
+Her red cells are few and large, and vitamin B12 is low.
+Serum gastrin is very high, yet almost no acid is made.
+Antibodies attack the cells that make acid and intrinsic factor.
+> Autoimmune gastritis destroys parietal cells, so it stays in the body and fundus. Gastritis from Helicobacter pylori favors the antrum.
+~ W:Atrophic_gastritis W:Pernicious_anemia N:C156076
+@l_gut_helicobacter | micro path | gi.infect | H | antrum
+A 44-year-old man has burning pain in the upper belly.
+A urea breath test is positive.
+Biopsy shows curved gram-negative rods in the mucus.
+The infection sits away from the acid-making cells.
+Inflamed G cells at this spot release extra of their hormone, so acid rises.
+> Helicobacter pylori here drives up gastrin and acid, and the extra acid makes duodenal ulcers.
+~ W:Helicobacter_pylori M:D016480 O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract
+@l_gut_pyloric | anat path | gi.birth | H | pyl
+A 5-week-old firstborn boy vomits forcefully after every feed.
+The vomit never contains bile.
+He is always hungry, and blood tests show low chloride and alkalosis.
+A firm mass the size of an olive can be felt in the upper belly.
+> Hypertrophic pyloric stenosis: a thick muscle blocks the way out. Early erythromycin raises the risk.
+~ W:Pyloric_stenosis D:12638 H:OMIM:179010
+@l_gut_ulcer | path anat | gi.upper | H | d1
+A 50-year-old man wakes at night with pain in the upper belly.
+Eating makes the pain better.
+One evening he vomits blood and faints.
+The bleeding ulcer is on the back wall, just past the pylorus.
+It has eaten into the gastroduodenal artery.
+> Back wall ulcers of the duodenal bulb bleed, front wall ulcers perforate into the peritoneal cavity.
+~ W:Duodenal_bulb W:Peptic_ulcer_disease W:Gastroduodenal_artery
+@l_gut_annular | anat gen | gi.birth | H | d2
+A newborn cannot keep feeds down and vomits.
+The mother had too much amniotic fluid.
+X-ray shows two bubbles of air and none beyond them.
+At surgery a ring of pancreas squeezes the bowel.
+> Annular pancreas wraps around the second part of the duodenum. Duodenal atresia, linked with Down syndrome, gives the same double bubble.
+~ W:Annular_pancreas W:Duodenal_atresia W:Neonatal_bowel_obstruction
+@l_gut_ampulla | path anat | gi.tumor | H | d2
+A 67-year-old man has yellow skin and eyes but no pain.
+The jaundice comes and goes over some weeks.
+His gallbladder is enlarged and not tender.
+Endoscopy shows a tumor where the bile duct and pancreatic duct open.
+> Cancer at the ampulla. Painless jaundice with a palpable gallbladder (Courvoisier sign) points to a tumor, not to a stone.
+~ W:Periampullary_cancer W:Courvoisier's_law W:Major_duodenal_papilla
+@l_gut_applepeel | path anat | gi.birth | H | jej
+A newborn vomits bile soon after birth, and the belly is swollen.
+Part of the bowel lost its blood supply before birth.
+The blind end lies just past the suspensory muscle of the duodenum.
+Beyond the gap, the bowel spirals around a single artery like an apple peel.
+> Atresia beyond the duodenum usually comes from a vascular accident in the womb.
+~ W:Intestinal_atresia W:Small_intestine
+@l_gut_meckel | anat path | gi.birth | H | meck
+A 20-month-old boy passes blood in his stool without pain.
+A technetium scan shows a spot far from the stomach.
+The spot is acid-making gastric mucosa in the wrong place.
+Surgery finds a true diverticulum, a remnant of the vitelline duct.
+> Meckel diverticulum, the rule of 2s: 2% of people, 2 inches long, 2 feet from the ileocecal valve, often by age 2.
+~ W:Meckel's_diverticulum
+@l_gut_resection | path nutr | gi.bowel | H | til
+A 33-year-old woman with Crohn disease had bowel removed last year.
+Since then she has had watery diarrhea.
+She now has a calcium oxalate kidney stone.
+Her vitamin B12 is low.
+Bile acids are no longer taken back up and spill into the colon.
+> Without the last part of the ileum, bile acids and B12 are lost. Unabsorbed fat binds calcium in the colon, so free oxalate is absorbed.
+~ W:Crohn's_disease W:Bile_acid_malabsorption
+@l_gut_gallstone | path anat | gi.bowel | L | til
+A 79-year-old woman has a blocked small bowel.
+X-ray also shows air in the bile ducts.
+A hole has formed between her gallbladder and the bowel.
+A large gallstone is stuck in the narrowest stretch, just before the large bowel.
+> Gallstone ileus: a blocked bowel, air in the bile ducts and a stone in the wrong place. The ileum is the narrowest part of the small bowel.
+~ W:Gallstone_ileus M:D007082 W:Rigler's_triad
+@l_gut_rightcancer | path | gi.tumor | H | cec
+A 70-year-old man is tired and pale.
+His hemoglobin is low, and his stool contains hidden blood.
+His stools are of normal width and nothing is blocked.
+Colonoscopy shows a bulky cancer that grows into the lumen.
+The scope had to pass the hepatic flexure to reach it.
+> Right-sided cancers grow outward into a wide lumen and cause anemia. Left-sided cancers ring the bowel, narrow the stool and block it.
+~ W:Histopathology_of_colorectal_adenocarcinoma W:Large_intestine W:Colorectal_cancer
+@l_gut_heyde | path physio | gi.bowel | L | cec
+A 77-year-old woman has anemia, and her stool is black at times.
+She also has severe aortic stenosis.
+Her large von Willebrand factor is cut up by high shear stress.
+Colonoscopy shows small tufts of dilated vessels near the ileocecal valve.
+> Angiodysplasia often sits in the cecum or ascending colon. When aortic stenosis makes it bleed, it is called Heyde syndrome.
+~ W:Angiodysplasia W:Heyde's_syndrome M:D016888 W:Cecum
+@l_gut_appendicitis | anat path | gi.bowel | H | app
+A 19-year-old woman has had pain around the navel since this morning.
+She has no appetite and has vomited once.
+The pain has moved to the right lower belly.
+Pressing on the left side hurts on the right.
+CT shows a swollen blind tube with a hard piece of stool in it.
+> Visceral pain is felt first at T10, around the navel. When the inflamed appendix irritates the parietal peritoneum, the pain moves over McBurney point.
+~ W:Appendicitis W:Abdominal_pain W:Appendix_(anatomy)
+@l_gut_watershed | anat path | gi.bowel | H | spl
+A 74-year-old man had very low blood pressure during heart surgery.
+The next day he has belly pain and bloody stool.
+The injured segment has few collateral vessels.
+It lies where the last branches of two mesenteric arteries meet.
+It is the bend between the transverse and descending colon.
+> Ischemic colitis at a watershed. The rectosigmoid junction is another weak spot.
+~ W:Ischemic_colitis W:Acute_abdomen N:C12267
+@l_gut_diverticulitis | path | gi.bowel | H | sig
+A 62-year-old man has a fever and sudden pain in the left lower belly.
+His white cell count is high.
+CT shows a thick wall, small pouches and inflamed fat around them.
+Such pouches favor this S-shaped loop, where pressure runs high.
+> Diverticulitis. These are false diverticula: only mucosa and submucosa push out through the muscle layer.
+~ W:Diverticulitis W:Diverticulum W:Diverticulosis W:Sigmoid_colon
+@l_gut_volvulus | anat path | gi.bowel | H | sig
+An 81-year-old man has been constipated for years.
+Now his belly is hugely swollen, and he passes no stool or gas.
+X-ray shows a gas-filled loop shaped like a coffee bean.
+In adults, no other part of the bowel twists as often.
+> Sigmoid volvulus. In babies the midgut twists instead, because of malrotation.
+~ W:Volvulus W:Sigmoid_colon_volvulus
+@l_gut_colitis | path | gi.inflame | H | rect
+A 25-year-old man has had bloody diarrhea with mucus for 6 weeks.
+He feels an urgent need to go but passes little.
+Biopsy shows inflammation that stays in the mucosa.
+The disease almost always involves this segment and spreads backward from it without gaps.
+> Ulcerative colitis is continuous from the rectum. Crohn disease is patchy and often spares it.
+~ W:Ulcerative_colitis M:D003093 W:Crohn's_disease
+@l_gut_hirschsprung | anat path | gi.birth | H | rect
+A newborn has passed no meconium by 48 hours.
+The belly is swollen, and he vomits bile.
+A finger exam is followed by a burst of gas and stool.
+A suction biopsy taken just above the anal canal shows no ganglion cells.
+> Hirschsprung disease: neural crest cells migrate from head to tail and never reach the end of the gut, so the last segment cannot relax.
+~ W:Hirschsprung's_disease M:D006627 W:Chronic_diarrhea_of_infancy
+@l_gut_internalpiles | anat path | gi.bowel | H | abovep
+A 45-year-old man sees bright red blood on his stool.
+It does not hurt.
+A soft lump comes out when he strains and then goes back in.
+The swollen vessels lie under columnar epithelium, which has no pain receptors.
+> Internal hemorrhoids arise from the superior hemorrhoidal plexus. They hurt only when they clot or die off.
+~ W:Hemorrhoid W:Anal_canal
+@l_gut_externalpiles | anat path | gi.bowel | H | belowp
+A 38-year-old man has severe pain when he sits.
+A firm, tender lump appeared at the anus yesterday.
+Inside the lump is clotted blood.
+The skin over it is supplied by the inferior rectal nerve.
+Lymph from this area drains to the superficial inguinal nodes.
+> A clotted external hemorrhoid hurts because the skin and anoderm feel pain. Squamous cell cancer of the anus is mostly caused by HPV.
+~ W:Hemorrhoid W:Large_intestine W:Inferior_anal_nerves W:Anal_cancer

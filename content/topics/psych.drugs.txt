@@ -1,0 +1,83 @@
+SSRIs {ssri, selective serotonin reuptake inhibitor, selective serotonin reuptake inhibitors, serotonin reuptake inhibitor} | drug | pharm behav | H | psych.mood psych.anxiety | -
+Lithium {lithium carbonate, lithobid} | drug | pharm behav | H | psych.mood renal.tubule multi.toxin | -
+Clozapine {clozaril} | drug | pharm behav | H | psych.psychosis heme.count | -
+Haloperidol {haldol} | drug | pharm behav | H | psych.psychosis | -
+Neuroleptic malignant syndrome {nms} | dx | pharm path | H | psych.psychosis multi.toxin | -
+Serotonin syndrome {serotonin toxicity, serotonin toxidrome} | dx | pharm path | H | multi.toxin psych.mood | -
+Tardive dyskinesia {td, tardive syndrome} | dx | pharm path | H | psych.psychosis neuro.degen | -
+Tricyclic antidepressants {tca, tcas, tricyclic antidepressant, tricyclics} | drug | pharm behav | H | psych.mood | -
+MAO inhibitors {maoi, maois, monoamine oxidase inhibitor, monoamine oxidase inhibitors, mao inhibitor} | drug | pharm behav | H | psych.mood | -
+SNRIs {snri, serotonin-norepinephrine reuptake inhibitor, serotonin-norepinephrine reuptake inhibitors, serotonin norepinephrine reuptake inhibitor} | drug | pharm behav | H | psych.mood | M:D000068760 O:pharmacology/13-1-antidepressants
+Typical antipsychotics {typical antipsychotic, first-generation antipsychotic, first-generation antipsychotics, conventional antipsychotic, neuroleptic, neuroleptics, fga} | drug | pharm behav | H | psych.psychosis | W:Antipsychotic N:C29710 O:pharmacology/13-2-antipsychotics
+Atypical antipsychotics {atypical antipsychotic, second-generation antipsychotic, second-generation antipsychotics, sga} | drug | pharm behav | H | psych.psychosis | W:Antipsychotic N:C29710 O:pharmacology/13-2-antipsychotics
+Benzodiazepines {benzodiazepine, benzo, benzos, bzd} | drug | pharm behav | H | psych.anxiety psych.substance neuro.drugs | -
+Fluoxetine {prozac} | drug | pharm behav | H | psych.mood psych.eating | -
+Sertraline {zoloft} | drug | pharm behav | H | psych.mood psych.anxiety | -
+Bupropion {wellbutrin, zyban} | drug | pharm behav | H | psych.mood psych.substance | -
+Mirtazapine {remeron} | drug | pharm behav | H | psych.mood | -
+Trazodone {desyrel} | drug | pharm behav | H | psych.mood male.function | -
+Venlafaxine {effexor} | drug | pharm behav | H | psych.mood psych.anxiety | -
+Duloxetine {cymbalta} | drug | pharm behav | H | psych.mood neuro.nerve | -
+Amitriptyline {elavil} | drug | pharm behav | H | psych.mood neuro.drugs | -
+Olanzapine {zyprexa} | drug | pharm behav | H | psych.psychosis endo.sugar | -
+Risperidone {risperdal} | drug | pharm behav | H | psych.psychosis endo.pituitary | -
+Quetiapine {seroquel} | drug | pharm behav | H | psych.psychosis | -
+Aripiprazole {abilify} | drug | pharm behav | H | psych.psychosis | -
+Ziprasidone {geodon} | drug | pharm behav | H | psych.psychosis cardio.rhythm | -
+Buspirone {buspar} | drug | pharm behav | H | psych.anxiety | -
+Methylphenidate {ritalin, concerta} | drug | pharm behav | H | psych.child | -
+Acute dystonia {acute dystonic reaction, dystonic reaction, drug-induced dystonia} | dx | pharm path | H | psych.psychosis neuro.degen | W:Dystonia W:Extrapyramidal_symptoms W:Oculogyric_crisis
+Akathisia {drug-induced akathisia} | dx | pharm path | H | psych.psychosis | M:D017109
+Drug-induced parkinsonism {neuroleptic-induced parkinsonism, antipsychotic-induced parkinsonism, pseudoparkinsonism} | dx | pharm path | H | psych.psychosis neuro.degen | N:C195930 N:C34899 W:Parkinsonism W:Extrapyramidal_symptoms
+Lithium toxicity {lithium poisoning, lithium overdose} | dx | pharm path | H | psych.mood multi.toxin | -
+Tricyclic antidepressant overdose {tca overdose, tca toxicity, tricyclic overdose, tca poisoning} | dx | pharm path | H | multi.toxin cardio.rhythm | -
+Tyramine reaction {cheese reaction, cheese effect, tyramine crisis, tyramine hypertensive crisis, tyramine pressor response} | dx | pharm path | H | cardio.pressure multi.toxin | W:Tyramine W:Phenelzine W:Tranylcypromine N:C667
+Imipramine {tofranil} | drug | pharm behav | H | psych.child | -
+Clomipramine {anafranil} | drug | pharm behav | H | psych.anxiety | -
+Nortriptyline {pamelor} | drug | pharm behav | H | psych.mood | -
+Phenelzine {nardil} | drug | pharm behav | H | psych.mood | -
+Tranylcypromine {parnate} | drug | pharm behav | H | psych.mood | -
+Paroxetine {paxil} | drug | pharm behav | H | psych.mood female.cycle | -
+Citalopram {celexa} | drug | pharm behav | H | psych.mood cardio.rhythm | -
+Escitalopram {lexapro} | drug | pharm behav | H | psych.mood | -
+Chlorpromazine {thorazine} | drug | pharm behav | H | psych.psychosis neuro.eye | -
+Alprazolam {xanax} | drug | pharm behav | H | psych.anxiety | -
+Lorazepam {ativan} | drug | pharm behav | H | neuro.fits psych.substance | -
+Diazepam {valium} | drug | pharm behav | H | neuro.fits psych.substance | -
+Chlordiazepoxide {librium} | drug | pharm behav | H | psych.substance | -
+Flumazenil {romazicon} | drug | pharm | H | multi.toxin psych.substance | -
+Zolpidem {ambien} | drug | pharm behav | H | neuro.drugs | -
+Varenicline {chantix} | drug | pharm behav | H | psych.substance | -
+Disulfiram {antabuse} | drug | pharm biochem | H | psych.substance | -
+Naltrexone {vivitrol, revia} | drug | pharm behav | H | psych.substance neuro.drugs | -
+Atomoxetine {strattera} | drug | pharm behav | H | psych.child | -
+Clonazepam {klonopin} | drug | pharm behav | L | psych.anxiety neuro.fits | -
+Fluphenazine {prolixin} | drug | pharm behav | L | psych.psychosis | -
+Thioridazine {mellaril} | drug | pharm behav | L | psych.psychosis neuro.eye | -
+Antidepressant discontinuation syndrome {ssri discontinuation syndrome, discontinuation syndrome, ssri withdrawal, antidepressant withdrawal} | dx | pharm behav | L | psych.mood | -
+Dextroamphetamine {adderall, dexedrine, dexamphetamine} | drug | pharm behav | L | psych.child psych.substance | -
+Lisdexamfetamine {vyvanse} | drug | pharm behav | L | psych.child psych.eating | -
+Modafinil {provigil} | drug | pharm behav | L | neuro.drugs | -
+Guanfacine {intuniv, tenex} | drug | pharm behav | L | psych.child cardio.drugs | -
+Acamprosate {campral} | drug | pharm behav | L | psych.substance | -
+Ramelteon {rozerem} | drug | pharm behav | L | neuro.drugs | -
+Suvorexant {belsomra} | drug | pharm behav | L | neuro.drugs | -
+Hydroxyzine {atarax, vistaril} | drug | pharm behav | L | psych.anxiety skin.inflame | -
+Eszopiclone {lunesta} | drug | pharm behav | L | neuro.drugs | -
+Sodium oxybate {xyrem, ghb, gamma-hydroxybutyrate, gamma hydroxybutyrate} | drug | pharm behav | L | neuro.drugs psych.substance | -
+Fluvoxamine {luvox} | drug | pharm behav | L | psych.anxiety multi.pharm | -
+Desipramine {norpramin} | drug | pharm behav | L | psych.mood | -
+Doxepin {silenor, sinequan} | drug | pharm behav | L | psych.mood | -
+Milnacipran {savella} | drug | pharm behav | L | msk.inflame | -
+Vortioxetine {trintellix, brintellix} | drug | pharm behav | L | psych.mood | -
+Vilazodone {viibryd} | drug | pharm behav | L | psych.mood | -
+Esketamine {spravato} | drug | pharm behav | L | psych.mood | -
+Brexanolone {zulresso, allopregnanolone} | drug | pharm behav | L | psych.mood ob.drugs | -
+Valbenazine {ingrezza} | drug | pharm | L | neuro.drugs | -
+Pimavanserin {nuplazid} | drug | pharm behav | L | psych.psychosis neuro.degen | -
+Lurasidone {latuda} | drug | pharm behav | L | psych.psychosis psych.mood | -
+Cariprazine {vraylar} | drug | pharm behav | L | psych.psychosis | -
+Pimozide {orap} | drug | pharm behav | L | psych.child | -
+Xanomeline-trospium {xanomeline, cobenfy, karxt, xanomeline/trospium} | drug | pharm behav | L | psych.psychosis | -
+Triazolam {halcion} | drug | pharm behav | L | - | -
+Oxazepam {serax} | drug | pharm behav | L | psych.substance gi.liver | -

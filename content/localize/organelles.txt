@@ -1,0 +1,244 @@
+%map organelles | Organelles and their diseases | Place in the cell | Membrane around it | Main job | Its proteins are made on
+%levels Inside the nucleus | Edge of the nucleus | Endoplasmic reticulum | Golgi and beyond | Mitochondrion | Recycling vesicles | Free in the cytosol | Cytoskeleton | Cell surface and junctions | Outside the cell
+%site splice | Spliceosome {snrnp, snrnps, small nuclear ribonucleoprotein, splicing machinery} | 1 | None | Keeps or reads genes | Free ribosomes
+%site nucleo | Nucleosome {histone, histones, histone octamer} | 1 | None | Keeps or reads genes | Free ribosomes
+%site lamina | Nuclear lamina {lamin, lamin a, lamins} | 2 | None | Gives shape or movement | Free ribosomes
+%site rer | Rough endoplasmic reticulum {rough er, rer} | 3 | One | Makes or ships goods | Rough ER
+%site ser | Smooth endoplasmic reticulum {smooth er, ser} | 3 | One | Makes or ships goods | Rough ER
+%site golgi | Golgi apparatus {golgi, golgi body, golgi complex} | 4 | One | Makes or ships goods | Rough ER
+%site gran | Secretory granule {secretory vesicle, secretory granules, secretory vesicles, beta granule} | 4 | One | Makes or ships goods | Rough ER
+%site mom | Mitochondrial outer membrane {outer mitochondrial membrane} | 5 | Part of one | Guards cell death | Free ribosomes
+%site mim | Mitochondrial inner membrane {inner mitochondrial membrane, cristae} | 5 | Part of one | Makes energy | Free ribosomes
+%site mat | Mitochondrial matrix {matrix of the mitochondrion} | 5 | Two | Makes energy | Free ribosomes
+%site endo | Endosome {endosomes, early endosome, late endosome} | 6 | One | Takes things in | Rough ER
+%site lyso | Lysosome {lysosomes} | 6 | One | Breaks things down | Rough ER
+%site perox | Peroxisome {peroxisomes, microbody} | 6 | One | Breaks things down | Free ribosomes
+%site ribo | Ribosome {ribosomes, free ribosome, ribosomal subunit, polysome} | 7 | None | Makes or ships goods | Free ribosomes
+%site prot | Proteasome {proteasomes, 26s proteasome} | 7 | None | Breaks things down | Free ribosomes
+%site mt | Microtubule {microtubules, tubulin} | 8 | None | Gives shape or movement | Free ribosomes
+%site ifil | Intermediate filament {intermediate filaments, keratin, cytokeratin, keratin filament} | 8 | None | Gives shape or movement | Free ribosomes
+%site actin | Actin filament {actin, microfilament, microfilaments, actin filaments} | 8 | None | Gives shape or movement | Free ribosomes
+%site moto | Motile cilium {motile cilia, respiratory cilium, respiratory cilia} | 9 | One | Gives shape or movement | Free ribosomes
+%site prim | Primary cilium {primary cilia, sensory cilium, nonmotile cilium} | 9 | One | Senses signals | Both
+%site mv | Microvillus {microvilli, brush border} | 9 | One | Takes things in | Both
+%site desmo | Desmosome {desmosomes, macula adherens} | 9 | Part of one | Holds tissue together | Both
+%site tight | Tight junction {tight junctions, zonula occludens, occluding junction} | 9 | Part of one | Holds tissue together | Both
+%site bm | Basement membrane {basal lamina, type iv collagen, glomerular basement membrane, gbm} | 10 | None | Holds tissue together | Rough ER
+%site coll | Collagen fibril {collagen, collagen fibrils, collagen fiber, type iii collagen} | 10 | None | Holds tissue together | Rough ER
+%site micro | Fibrillin microfibril {fibrillin, microfibril, microfibrils, elastic fiber, fibrillin-1} | 10 | None | Holds tissue together | Rough ER
+
+@l_org_smith | immuno path | multi.immune | H | splice
+A 26-year-old woman has sore joints and a rash across both cheeks.
+Her urine contains protein and red cells.
+Her antinuclear antibody test is positive.
+A second antibody is rare in other diseases, though many patients like her lack it.
+Its target is a set of small RNA-protein particles that cut introns out of new RNA.
+> Anti-Smith antibodies bind snRNPs, the parts of the spliceosome. They are very specific for lupus but not sensitive.
+~ N:C121324 W:Lupus W:Spliceosome W:Antinuclear_antibody
+
+@l_org_dil | pharm immuno | multi.immune | H | nucleo
+A 64-year-old man has had muscle and joint pain for a month.
+A year ago he began hydralazine for high blood pressure.
+Tests show that he is a slow acetylator.
+His antinuclear antibody is positive, and he feels better once the drug is stopped.
+His antibodies bind the basic proteins around which DNA is wound.
+> Anti-histone antibodies mark drug-induced lupus. Hydralazine and procainamide are the classic causes.
+~ W:Drug-induced_lupus_erythematosus W:Histone W:Antinuclear_antibody
+
+@l_org_progeria | gen path | multi.genetic | L | lamina
+A 6-year-old boy is very short and has lost all his hair.
+He has a small jaw, a pinched nose and tight, wrinkled skin.
+He already has atherosclerosis.
+A new mutation makes a protein that is not processed as it should be.
+The mesh that should hold up the compartment around his DNA is weak, so its outline is warped.
+> Hutchinson-Gilford progeria comes from faulty lamin A (progerin), which weakens the support of the nucleus.
+~ W:Progeria
+
+@l_org_a1at | path gen | gi.liver | H | rer
+A 39-year-old man who never smoked is short of breath.
+He had jaundice as a newborn.
+His liver tests are abnormal, and his brother has cirrhosis.
+Elastase from neutrophils is left free to damage his lungs.
+In his liver cells, a misfolded protein sticks to itself and never leaves the place where it was made.
+> In alpha-1 antitrypsin deficiency the Z protein polymerizes in the endoplasmic reticulum: liver damage from buildup, lung damage from lack.
+~ W:Alpha-1_antitrypsin_deficiency
+
+@l_org_pheno | pharm | multi.cell | H | ser
+A 30-year-old man has taken phenobarbital for years to prevent seizures.
+Other drugs now wear off sooner in his body, because his liver makes more P450 enzymes.
+Electron microscopy of his liver focuses on the organelle that clears drugs and poisons.
+In the adrenal cortex, the same organelle makes steroid hormones.
+It forms a network of tubes, and its surface carries few or no ribosomes.
+> The smooth endoplasmic reticulum makes lipids and steroids, stores calcium and detoxifies drugs with P450 enzymes.
+~ W:Phenobarbital O:biology-2e/4-4-the-endomembrane-system-and-proteins O:anatomy-and-physiology-2e/3-2-the-cytoplasm-and-cellular-organelles
+
+@l_org_icell | biochem gen | multi.genetic | H | golgi
+A 7-month-old girl fails to thrive and cannot sit.
+She has coarse facial features, stiff joints and hands like claws.
+Her plasma holds very high levels of enzymes that belong inside lysosomes.
+Her fibroblasts are full of dark inclusions.
+Find where a phosphate should have been added to mannose on those enzymes.
+> In I-cell disease a Golgi phosphotransferase fails. Without mannose 6-phosphate, lysosomal enzymes are secreted.
+~ W:I-cell_disease
+
+@l_org_cpep | physio biochem | endo.sugar | H | gran
+A 28-year-old nurse is found confused, with a glucose of 34 mg/dL.
+Her insulin level is high.
+Her C-peptide is very low, so the insulin did not come from her own body.
+Beta cells always release the two together, in equal numbers.
+Find where proinsulin is cut and both pieces wait for calcium to rise.
+> Insulin and C-peptide leave the beta-cell secretory granule in equal amounts. High insulin with low C-peptide means injected insulin.
+~ W:C-peptide W:Beta_cell
+
+@l_org_bcl2 | path biochem | heme.tumor | H | mom
+A 61-year-old man has had large lymph nodes in his neck and groin for a year.
+Biopsy shows crowded follicles of small B cells.
+The cells carry a translocation between chromosomes 14 and 18.
+The protein that they overproduce stops them from dying on time.
+Find where this protein sits and keeps cytochrome c from leaking out.
+> t(14;18) raises BCL2, which guards the outer mitochondrial membrane and blocks the release of cytochrome c.
+~ W:Follicular_lymphoma W:Bcl-2 N:C3209 M:D008224
+
+@l_org_cyanide | biochem | multi.toxin | H | mim
+A 45-year-old man is pulled from a house fire in a coma.
+His skin is cherry red, and the blood in his veins is still bright with oxygen.
+His lactate is 14 mmol/L.
+His cells cannot use the oxygen that reaches them.
+Find the home of the enzyme that hands electrons to oxygen and is now blocked.
+> Cyanide blocks complex IV (cytochrome c oxidase) in the inner mitochondrial membrane, so tissues turn to anaerobic glycolysis.
+~ W:Cyanide_poisoning W:Electron_transport_chain O:biology-2e/7-4-oxidative-phosphorylation
+
+@l_org_melas | gen path | multi.genetic | H | mat
+An 11-year-old boy has headaches with vomiting, then sudden weakness on one side.
+His mother has diabetes and poor hearing.
+Lactate is high in his blood and spinal fluid.
+A muscle biopsy shows ragged red fibers.
+Find where the cell keeps the small genome that carries his mutation.
+> MELAS is passed on by the mother. The mutated mitochondrial DNA lies in the matrix, next to its own ribosomes.
+~ W:MELAS_syndrome W:Mitochondrial_matrix
+
+@l_org_flu | micro pharm | multi.virus | L | endo
+A researcher adds influenza A virus to cells in a dish.
+The virus enters the cells, but its RNA never reaches the nucleus.
+The dish also contains amantadine, which plugs the viral M2 channel.
+Without the drug, protons would flow through M2 and loosen the virus core.
+Find the vesicle, freshly formed from the cell surface, whose acid the virus needs.
+> Influenza uncoats in the acid endosome. M2 lets protons into the virus, and amantadine blocks M2; most strains now resist it.
+~ W:M2_proton_channel W:Influenza
+
+@l_org_hurler | biochem gen | multi.genetic | H | lyso
+A 14-month-old boy is slow to learn and has a coarse face.
+His corneas are cloudy, and his liver and spleen are large.
+Dermatan sulfate and heparan sulfate build up in his tissues.
+He lacks alpha-L-iduronidase.
+Find the sac in which this enzyme should break down long sugar chains.
+> Hurler syndrome is a lysosomal storage disease. Unlike Hunter syndrome, it clouds the cornea and is not X-linked.
+~ W:Hurler_syndrome
+
+@l_org_zellweger | biochem gen | multi.genetic | H | perox
+A newborn girl is very floppy, has seizures and cannot feed.
+She has a high forehead, a wide fontanel and a large liver.
+Very long chain fatty acids are high in her blood.
+Her plasmalogens are low.
+A PEX gene is mutated, so one organelle is not put together at all.
+> Zellweger syndrome: without peroxisomes, very long chain and branched chain fatty acids pile up and plasmalogens run short.
+~ W:Zellweger_syndrome W:Peroxisome
+
+@l_org_ald | gen path | multi.genetic | H | perox
+An 8-year-old boy who did well at school has become restless and has seizures.
+His skin has darkened, and his cortisol is low.
+MRI shows loss of myelin on both sides of the brain.
+His mother's brother had the same illness.
+A transporter for very long chain fatty acids, ABCD1, is missing from the wall of one organelle.
+> X-linked adrenoleukodystrophy: peroxisomes cannot burn very long chain fatty acids, which harms myelin and the adrenal cortex.
+~ W:Adrenoleukodystrophy M:D000326 N:C61252 H:ORPHA:43
+
+@l_org_bort | pharm | multi.chemo | H | prot
+A 68-year-old man has back pain, anemia and a high calcium.
+His serum has a spike of one antibody, and his skull has punched-out holes.
+He starts bortezomib, and his feet later become numb and painful.
+In his plasma cells, damaged proteins pile up until the cells die.
+Find the barrel that chews up proteins tagged with ubiquitin.
+> Bortezomib blocks the 26S proteasome. It treats multiple myeloma and can cause peripheral neuropathy.
+~ W:Bortezomib N:C3242 W:Proteasome W:Multiple_myeloma
+
+@l_org_dba | path gen | heme.anemia | L | ribo
+A 3-month-old girl is pale, and each of her thumbs has three bones.
+Her red cells are large and few; her white cells and platelets are normal.
+Her marrow holds almost no red cell precursors.
+One copy of her RPS19 gene is faulty.
+The gene codes for a part of the machine that turns mRNA into protein.
+> Diamond-Blackfan anemia usually comes from mutations in ribosomal protein genes. White cells and platelets are usually spared.
+~ W:Diamond–Blackfan_anemia H:ORPHA:124 W:Ribosome
+
+@l_org_colch | pharm | msk.drugs | H | mt
+A 58-year-old man wakes with a red, very painful big toe.
+Fluid from the joint contains needle-shaped crystals.
+He cannot take NSAIDs, so he gets another drug, and it gives him diarrhea.
+Neutrophils stop crawling toward the crystals.
+Find the hollow tubes that his neutrophils can no longer build.
+> Colchicine binds tubulin and blocks microtubule assembly, so neutrophils cannot migrate. Diarrhea is its common side effect.
+~ W:Colchicine W:Gout W:Microtubule
+
+@l_org_mallory | path | gi.liver | H | ifil
+A 49-year-old man with alcohol use disorder has jaundice, fever and a tender liver.
+His AST is more than twice his ALT.
+Biopsy shows swollen liver cells and many neutrophils.
+Some of the cells hold ropy pink clumps in their cytoplasm.
+The clumps are tangled fibers of the kind that also toughens skin cells.
+> Mallory bodies are clumps of damaged keratin, an intermediate filament. They are typical of alcoholic hepatitis but not unique to it.
+~ W:Alcoholic_hepatitis N:C35381 M:D059609 W:Keratin W:Alcoholic_liver_disease
+
+@l_org_listeria | micro | multi.bacteria | H | actin
+A 32-year-old pregnant woman has fever and aches after she ate soft cheese.
+Gram-positive rods grow from her blood.
+The microbe can multiply in a refrigerator.
+It spreads from cell to cell and never has to meet an antibody outside.
+Inside the cell it rides on a comet tail built from the host's own fibers.
+> Listeria uses ActA to grow a tail of host actin that pushes it into the next cell.
+~ W:Listeria_monocytogenes W:Listeriosis
+
+@l_org_pcd | path gen | pulm.birth | H | moto
+A 23-year-old man has had sinus and ear infections since he was a baby.
+A CT scan shows widened bronchi in both lungs.
+He and his wife have tried to have a child for two years.
+His heart lies on the right side.
+Electron microscopy shows that dynein arms are missing.
+> In primary ciliary dyskinesia motile cilia and sperm tails beat poorly. With situs inversus it is called Kartagener syndrome.
+~ W:Primary_ciliary_dyskinesia W:Bronchiectasis
+
+@l_org_adpkd | path gen | renal.birth | H | prim
+A 42-year-old woman has flank pain and high blood pressure.
+Both of her kidneys are large and full of cysts.
+Her father died when an aneurysm in his brain burst.
+The faulty gene, PKD1, codes for a protein that is thought to sense urine flow.
+Find the single hairlike sensor on each tubule cell that carries this protein.
+> Polycystin-1 and polycystin-2 sit on the primary cilium of kidney tubule cells. ADPKD is a ciliopathy.
+~ W:Autosomal_dominant_polycystic_kidney_disease
+
+@l_org_epec | micro path | gi.infect | L | mv
+A 9-month-old boy has had watery diarrhea for days, with fever and vomiting.
+His stool contains no blood.
+The bacterium injects its own receptor, Tir, into the cells of his gut.
+The bacterial protein intimin then binds to Tir and holds on tight.
+The cell surface loses its tiny absorbing fingers, and pedestals rise in their place.
+> Enteropathogenic E. coli attaches with intimin and flattens the microvilli, so the infant absorbs poorly.
+~ O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract N:C157841 M:D054308
+
+@l_org_naxos | path gen | cardio.muscle | L | desmo
+A 19-year-old man from Greece faints during a race.
+He has woolly hair, and the skin of his palms and soles is thick.
+His ECG shows a small notch after the QRS complex in V1.
+Fat and scar replace the muscle of his right ventricle.
+His plakoglobin is faulty, so the spot welds between his heart cells tear.
+> Naxos disease and other arrhythmogenic cardiomyopathies come from weak desmosomes, which join cells that bear strain.
+~ D:0080551 W:Naxos_syndrome W:Arrhythmogenic_cardiomyopathy W:Desmosome
+
+@l_org_alport | path gen | renal.glom | H | bm
+A 15-year-old boy has blood in his urine on every test.
+He has begun to lose his hearing.
+His mother's brother needed a kidney transplant.
+The front of his lens bulges.
+Electron microscopy of his glomeruli shows a thin and thick layer that splits like a woven basket.
+> Alport syndrome: faulty type IV collagen splits the glomerular basement membrane and also harms the ear and eye.
+~ W:Alport_syndrome H:ORPHA:88917 H:OMIM:301050

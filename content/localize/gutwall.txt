@@ -1,0 +1,235 @@
+%map gutwall | Layers of the gut wall | Layer | Found in | Made of | Main job
+%levels Mucus on the surface | Surface epithelium | Crypts and glands | Lamina propria | Muscularis mucosae | Submucosa | Circular muscle | Between the muscle coats | Outer muscle coat | Serosa or adventitia | Mesentery
+%site mucus | Surface mucus layer {mucus, mucus layer, mucous layer, gastric mucus, mucus gel} | 1 | Whole tract | Mucus | Defense
+%site entero | Enterocyte brush border {enterocyte, enterocytes, brush border, microvilli, absorptive cell} | 2 | Small intestine | Epithelium | Absorption
+%site goblet | Goblet cell {goblet cells} | 2 | Bowel | Epithelium | Secretion
+%site mcell | M cell {m cells, microfold cell, microfold cells} | 2 | Bowel | Epithelium | Defense
+%site stem | Crypt stem cell {crypt stem cells, intestinal stem cell, intestinal stem cells, stem cell, crypt base columnar cell} | 3 | Bowel | Epithelium | Renewal
+%site paneth | Paneth cell {paneth cells} | 3 | Small intestine | Epithelium | Defense
+%site parietal | Parietal cell {parietal cells, oxyntic cell, oxyntic cells} | 3 | Stomach | Epithelium | Secretion
+%site chief | Chief cell {chief cells, gastric chief cell, peptic cell, zymogenic cell} | 3 | Stomach | Epithelium | Secretion
+%site gcell | G cell {g cells, gastrin cell} | 3 | Stomach | Epithelium | Secretion
+%site ecl | Enterochromaffin-like cell {ecl cell, ecl cells, enterochromaffin-like cells} | 3 | Stomach | Epithelium | Secretion
+%site ec | Enterochromaffin cell {ec cell, enterochromaffin cells, argentaffin cell, kulchitsky cell} | 3 | Stomach and bowel | Epithelium | Secretion
+%site lp | Lamina propria | 4 | Whole tract | Connective tissue | Support
+%site peyer | Peyer patch {peyer patches, peyer's patch, peyer's patches} | 4 | Small intestine | Lymphoid tissue | Defense
+%site lacteal | Lacteal {lacteals, villus lymphatic, intestinal lymphatic} | 4 | Small intestine | Vessel | Absorption
+%site mm | Muscularis mucosae {muscularis mucosa, lamina muscularis mucosae} | 5 | Whole tract | Smooth muscle | Movement
+%site submucosa | Submucosal connective tissue {submucosa, tela submucosa} | 6 | Whole tract | Connective tissue | Support
+%site brunner | Brunner glands {brunner gland, brunner's glands, duodenal glands} | 6 | Small intestine | Epithelium | Secretion
+%site meissner | Submucosal plexus {meissner plexus, meissner's plexus, submucous plexus} | 6 | Whole tract | Nerve | Secretion
+%site subves | Submucosal blood vessels {submucosal veins, submucosal vein, submucosal vessels, submucosal venous plexus, submucosal artery} | 6 | Whole tract | Vessel | Support
+%site circ | Inner circular muscle {circular muscle, circular muscle layer, circular smooth muscle} | 7 | Whole tract | Smooth muscle | Movement
+%site auerbach | Myenteric plexus {auerbach plexus, auerbach's plexus} | 8 | Whole tract | Nerve | Movement
+%site icc | Interstitial cell of Cajal {interstitial cells of cajal, icc, cajal cell, cajal cells} | 8 | Whole tract | Connective tissue | Movement
+%site longm | Outer longitudinal muscle {longitudinal muscle, teniae coli, taeniae coli, tenia coli, longitudinal muscle layer} | 9 | Whole tract | Smooth muscle | Movement
+%site serosa | Serosa {visceral peritoneum, serous membrane} | 10 | Stomach and bowel | Connective tissue | Support
+%site adventitia | Adventitia {tunica adventitia} | 10 | Esophagus | Connective tissue | Support
+%site mesentery | Mesentery {mesenteries, small bowel mesentery} | 11 | Bowel | Connective tissue | Support
+
+@l_gw_hpylori | micro path | gi.upper | H | mucus
+A 48-year-old man has burning pain in the upper belly that wakes him at night.
+A curved, microaerophilic bacterium is living in his stomach.
+It makes urease and uses flagella to swim away from the acidic lumen.
+Most of the organisms sit just above the epithelial cells, not inside them.
+NSAIDs thin this same barrier by blocking prostaglandins that drive its secretion.
+> H. pylori swims into the mucus, where it is less acidic than the lumen. Loss of prostaglandins thins the same barrier, so NSAIDs cause ulcers too.
+~ W:Helicobacter_pylori W:Peptic_ulcer_disease
+
+@l_gw_lactose | physio path | gi.bowel | H | entero
+A 25-year-old woman has cramps, bloating and gas after meals.
+Symptoms follow ice cream and milk but not hard exercise or stress.
+Her hydrogen breath test is positive because colon bacteria ferment a sugar.
+The missing enzyme splits a disaccharide into glucose and galactose.
+That enzyme is fixed in the membrane that faces the small-bowel lumen.
+> Lactase sits in the enterocyte brush border. Any injury to that surface, not only genes, can cause lactose intolerance.
+~ W:Lactose_intolerance W:Lactase M:D010694 N:C3154
+
+@l_gw_barrett | path | gi.upper | H | goblet
+A 58-year-old man has had heartburn for fifteen years.
+Endoscopy shows red mucosa reaching up from the stomach into the lower esophagus.
+Biopsy shows columnar epithelium where squamous epithelium should be.
+One cell type that belongs in the bowel must be seen to confirm the diagnosis.
+It secretes mucus and is scattered among the columnar cells.
+> Goblet cells in the esophagus mean intestinal metaplasia. That is Barrett esophagus, which can progress to adenocarcinoma.
+~ W:Barrett's_esophagus M:D001471 W:Gastrointestinal_wall
+
+@l_gw_shigella | micro immuno | gi.infect | H | mcell
+A 4-year-old at day care has fever, cramps and small bloody stools.
+Stool culture grows a nonmotile gram-negative rod.
+In a gut model, the bacterium cannot cross most of the epithelium from the lumen.
+It gets through at a cell that carries antigens from the lumen to immune cells.
+Prions and poliovirus exploit the same cell, which overlies lymphoid follicles.
+> M cells sample the lumen for the immune system. Shigella, Salmonella and poliovirus use that open door.
+~ W:Microfold_cell W:Shigellosis W:Shigella_dysenteriae W:Shigella
+
+@l_gw_stem | histo path | multi.cell | L | stem
+In mice, one intestinal cell type is tagged so that all of its descendants glow.
+Days later, whole ribbons of absorptive and secretory cells glow.
+The tagged cells express LGR5 and divide often.
+APC mutations that start colon cancers most likely arise in this cell type.
+It sits at the base of the gland and replaces the lining that food wears away.
+> LGR5-positive stem cells at the crypt base renew the gut lining. An APC mutation here can begin the path to colorectal cancer.
+~ W:LGR5 W:Intestinal_gland W:Colorectal_cancer
+
+@l_gw_paneth | histo immuno | gi.normal | H | paneth
+A slide of normal ileum is reviewed for its defenses against bacteria.
+One cell type is packed with large, bright pink granules.
+Exposed to bacteria, it releases lysozyme and defensins.
+It is normal in the small bowel, but in the left colon it signals metaplasia.
+It sits at the very bottom of the gland, below the stem cells.
+> Paneth cells guard the crypt base with lysozyme and defensins. Finding them in the distal colon points to chronic injury, as in Crohn disease.
+~ W:Paneth_cell W:Crohn's_disease W:Intestinal_gland
+
+@l_gw_pernicious | path immuno | gi.inflame | H | parietal
+A 66-year-old woman is tired, and both feet tingle.
+She has large red cells and a low vitamin B12 level.
+Antibodies in her serum block the protein that carries B12 to the ileum.
+Biopsy of the gastric body shows atrophy, while the antrum is spared.
+The destroyed cell also made hydrochloric acid.
+> Parietal cells make both acid and intrinsic factor. Autoimmune loss of them causes pernicious anemia and achlorhydria.
+~ W:Pernicious_anemia W:Atrophic_gastritis W:Gastric_glands W:Stomach
+
+@l_gw_gcell | physio pharm | gi.normal | H | gcell
+A volunteer is given atropine, and then the vagus nerve is stimulated.
+One gastric hormone still rises.
+The nerve reaches this hormone's cell with a peptide, not with acetylcholine.
+Amino acids in the stomach stimulate the same cell.
+It sits in the pyloric glands, and its hormone drives histamine release.
+> The vagus reaches G cells through gastrin-releasing peptide, so atropine does not block the gastrin response.
+~ W:G_cell W:Enterochromaffin-like_cell W:Gastrin-releasing_peptide
+
+@l_gw_ecl | path physio | gi.tumor | L | ecl
+A 60-year-old woman with autoimmune atrophic gastritis has several small gastric nodules.
+Her stomach makes almost no acid, and her serum gastrin is very high.
+Biopsy of the nodules shows a neuroendocrine tumor.
+Years of gastrin stimulation drove one cell type to multiply.
+Normally this cell answers gastrin by releasing histamine next to parietal cells.
+> Low acid raises gastrin, and gastrin makes ECL cells grow. That is how autoimmune gastritis can end in a gastric carcinoid.
+~ W:Atrophic_gastritis W:Enterochromaffin-like_cell
+
+@l_gw_carcinoid | path biochem | gi.tumor | H | ec
+A 55-year-old man has attacks of facial flushing and watery diarrhea.
+He wheezes during attacks, and CT shows masses in the ileum and the liver.
+His 24-hour urine has too much 5-HIAA.
+Tryptophan is being diverted, so he is at risk of pellagra.
+The normal counterpart of the tumor cell stores serotonin and stains with silver.
+> Enterochromaffin cells make serotonin. Their tumors cause carcinoid syndrome mostly after liver spread, when hormone escapes first-pass metabolism.
+~ W:Carcinoid_syndrome M:D004759 W:Carcinoid
+
+@l_gw_whipple | path micro | gi.infect | H | lp
+A 52-year-old man has lost weight and has greasy diarrhea.
+Pain has moved among his large joints for several years.
+Duodenal biopsy shows many swollen, foamy macrophages.
+They are PAS-positive but negative on acid-fast stain.
+They crowd the loose tissue just under the epithelium and above the thin muscle sheet.
+> In Whipple disease, macrophages full of Tropheryma whipplei fill the lamina propria. PAS positive but not acid-fast separates it from mycobacteria.
+~ W:Whipple's_disease W:Gastrointestinal_wall W:Muscularis_mucosae
+
+@l_gw_typhoid | micro path | gi.infect | H | peyer
+A 24-year-old has had rising fever for two weeks after a trip.
+Blood culture grows a gram-negative rod that infects only humans.
+In the third week he passes blood, and then his belly turns rigid.
+Surgery finds a perforation in the distal ileum.
+The bacteria had multiplied in clusters of lymphoid tissue in the bowel wall.
+> Salmonella Typhi grows in Peyer patches, so late typhoid can bleed or perforate in the distal ileum, where they lie.
+~ W:Typhoid_fever W:Small_intestine N:C12771
+
+@l_gw_lymphangi | path | gi.bowel | L | lacteal
+A 3-year-old has chronic diarrhea and swelling of both legs.
+Serum albumin and IgG are low, but the urine has no protein.
+The lymphocyte count is low, and stool alpha-1 antitrypsin is high.
+Fat and fat-soluble vitamins are absorbed poorly.
+Villus biopsy shows widened channels that normally pick up chylomicrons.
+> Dilated lacteals leak lymph into the gut. Protein, lymphocytes and fat are lost together in intestinal lymphangiectasia.
+~ H:ORPHA:90363 H:ORPHA:90362 W:Lymphangiectasia W:Lacteal
+
+@l_gw_erosion | path histo | gi.upper | H | mm
+Two patients who take NSAIDs both have breaks in the gastric lining.
+The first has shallow breaks that spare the thin sheet beneath the glands.
+The second has a deep, punched-out break that has gone through that sheet.
+Only the second defect is called an ulcer.
+The sheet is thin smooth muscle that separates lamina propria from submucosa.
+> An erosion stops short of the muscularis mucosae. An ulcer goes through it and reaches at least the submucosa.
+~ W:Peptic_ulcer_disease W:Muscularis_mucosae
+
+@l_gw_varices | path anat | gi.liver | H | subves
+A 51-year-old man vomits a large amount of bright red blood.
+He has ascites and a small, firm liver.
+Blood that cannot pass through the liver takes side routes to the systemic veins.
+Endoscopy shows tense blue columns lifting the mucosa of the lower esophagus.
+The dilated channels lie just deep to the muscularis mucosae.
+> Portal hypertension swells the submucosal veins of the lower esophagus. They bulge under thin mucosa and can bleed heavily.
+~ W:Esophageal_varices W:Muscularis_mucosae W:Portal_hypertension
+
+@l_gw_brunner | histo physio | gi.normal | H | brunner
+A biopsy taken just past the pylorus is compared with one from the jejunum.
+Both have villi, but only the first has tubular glands deep to the mucosa.
+Their secretion is rich in mucus and bicarbonate.
+It protects the bowel from acid that arrives with chyme.
+The glands lie above the level of the sphincter of Oddi.
+> Brunner glands mark the duodenum. They lie in the submucosa and pour out alkaline mucus against gastric acid.
+~ W:Brunner's_glands W:Gastrointestinal_wall W:Duodenum
+
+@l_gw_hirsch | path anat | gi.birth | H | meissner
+A 2-day-old boy with Down syndrome has not passed meconium.
+His belly is swollen, and barium shows a narrow distal segment.
+A suction biopsy is taken from the narrow part.
+The sample holds no thick muscle, yet it is enough to show that ganglion cells are absent.
+The network examined normally supplies the epithelium and the muscularis mucosae.
+> Hirschsprung disease lacks both plexuses. When a biopsy holds no thick muscle, only the submucosal plexus can be checked.
+~ W:Hirschsprung's_disease W:Submucosal_plexus
+
+@l_gw_pyloric | path anat | gi.birth | H | circ
+A 5-week-old boy vomits forcefully after each feeding.
+The vomit has no bile, and he is dehydrated.
+A firm lump the size of an olive is felt in the upper belly.
+The outlet of the stomach is narrow because one muscle coat has overgrown.
+In peristalsis, the same coat squeezes behind the bolus.
+> Hypertrophic pyloric stenosis thickens the circular muscle at the gastric outlet. Vomit is not bilious because the block is above the bile duct.
+~ W:Pyloric_stenosis M:D046248 W:Peristalsis
+
+@l_gw_achalasia | path physio | gi.upper | H | auerbach
+A 42-year-old woman has trouble swallowing both solids and liquids.
+She has lost weight and brings up undigested food.
+The lower esophageal sphincter stays tight, and peristalsis is absent.
+Neurons that release nitric oxide and VIP have disappeared.
+Chagas disease destroys the same network, which drives the thick muscle coats.
+> Achalasia loses inhibitory ganglion cells of the myenteric plexus, between the circular and longitudinal muscle. The sphincter cannot relax.
+~ W:Esophageal_achalasia W:Myenteric_plexus W:Megaesophagus W:Enteric_nervous_system H:ORPHA:930
+
+@l_gw_gist | path pharm | gi.tumor | H | icc
+A 61-year-old man has black stools and a round mass in the stomach wall.
+It grows from within the wall, not from the lining.
+The tumor is mesenchymal and stains for CD117.
+It has an activating KIT mutation, and imatinib shrinks it.
+The normal counterpart sets the slow-wave rhythm of the gut.
+> GIST arises from the pacemaker cells of Cajal. KIT drives most cases, so a tyrosine kinase inhibitor works.
+~ W:Gastrointestinal_stromal_tumor W:Interstitial_cell_of_Cajal N:C3868
+
+@l_gw_teniae | anat | gi.normal | H | longm
+A surgeon looks at a loop of bowel and must decide which part it is.
+Small fat-filled tags hang along its outside.
+The wall is gathered into a row of pouches.
+The pouches form because one muscle coat is shorter than the bowel itself.
+In this part of the bowel, that coat is split into three narrow bands.
+> In the colon the longitudinal muscle is gathered into three teniae coli. Their steady pull makes the haustra.
+~ O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines N:C32931 W:Large_intestine
+
+@l_gw_serosa | anat histo | gi.normal | H | serosa
+A pathologist compares cross sections of the mid-esophagus and the jejunum.
+Both have a mucosa, a submucosa and two muscle coats.
+Only the jejunum has a covering of simple squamous cells called mesothelium.
+That covering lets bowel loops slide on each other with little friction.
+Most of the esophagus has only fibrous tissue in its place.
+> Bowel inside the peritoneum is wrapped in serosa. Most of the esophagus has adventitia instead.
+~ W:Gastrointestinal_wall W:Esophagus N:C13169 O:anatomy-and-physiology-2e/23-1-overview-of-the-digestive-system
+
+@l_gw_volvulus | anat path | gi.birth | H | mesentery
+A 6-day-old girl suddenly vomits green fluid.
+Imaging shows the small bowel on the right and the cecum high in the abdomen.
+Fibrous bands cross in front of the duodenum.
+The whole small bowel has twisted and is turning dark from lack of blood.
+It could twist because the double fold of peritoneum that anchors it was too narrow.
+> Malrotation leaves a narrow mesentery. The midgut can twist around it and cut off its own blood supply.
+~ W:Intestinal_malrotation W:Mesentery W:Volvulus

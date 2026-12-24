@@ -1,0 +1,71 @@
+Acute lymphoblastic leukemia {all, acute lymphocytic leukemia, acute lymphoid leukemia, b-all} | dx | path | H | dev.child | -
+Acute myeloid leukemia {aml, acute myelogenous leukemia, acute myeloblastic leukemia} | dx | path | H | - | -
+Acute promyelocytic leukemia {apl, apml, aml m3, m3 leukemia} | dx | path gen | H | - | -
+Chronic lymphocytic leukemia {cll, small lymphocytic lymphoma, sll, cll/sll} | dx | path immuno | H | - | -
+Chronic myeloid leukemia {cml, chronic myelogenous leukemia} | dx | path gen | H | - | -
+Hodgkin lymphoma {hodgkin disease, hodgkin's lymphoma, hodgkins lymphoma, hl} | dx | path | H | - | -
+Multiple myeloma {myeloma, plasma cell myeloma} | dx | path immuno | H | - | -
+Burkitt lymphoma {burkitt, burkitt's lymphoma} | dx | path gen | H | - | -
+Diffuse large B-cell lymphoma {dlbcl} | dx | path | H | - | -
+Follicular lymphoma {t(14;18) lymphoma} | dx | path gen | H | - | -
+Mantle cell lymphoma {mcl} | dx | path gen | H | - | -
+Marginal zone lymphoma {malt lymphoma, maltoma, marginal zone b-cell lymphoma, mzl} | dx | path | H | gi.tumor | -
+Adult T-cell leukemia/lymphoma {adult t-cell leukemia, adult t-cell lymphoma, atll, atl} | dx | path micro | H | multi.virus | -
+Hairy cell leukemia {hcl} | dx | path | H | - | -
+Essential thrombocythemia {et, primary thrombocythemia, essential thrombocytosis} | dx | path | H | heme.count | -
+Primary myelofibrosis {myelofibrosis, agnogenic myeloid metaplasia, pmf} | dx | path | H | - | -
+Myelodysplastic syndrome {mds, myelodysplasia, myelodysplastic neoplasm} | dx | path | H | heme.anemia | -
+MGUS {monoclonal gammopathy of undetermined significance, monoclonal gammopathy of unknown significance} | dx | path immuno | H | - | -
+Waldenstrom macroglobulinemia {waldenstrom, macroglobulinemia, lymphoplasmacytic lymphoma} | dx | path immuno | H | - | -
+Reed-Sternberg cell {reed sternberg, reed-sternberg, rs cell, owl eye cell} | body | path | H | - | M:D016539 W:Reed–Sternberg_cell
+Philadelphia chromosome {t(9;22), bcr-abl, bcr-abl1, bcr-abl fusion} | mol | path gen | H | multi.cancer | -
+PML-RARA {pml-rar alpha, pml/rara, t(15;17), pml-rara fusion} | mol | path gen | H | - | -
+Tumor lysis syndrome {tls} | dx | path biochem | H | multi.cancer renal.failure heme.drugs | -
+Bence Jones protein {bence jones, bence jones proteins, bence jones proteinuria, urinary light chains} | mol | path immuno | H | - | -
+M protein {m spike, monoclonal spike, paraprotein, monoclonal protein, m component} | sign | path immuno | H | - | -
+Blast crisis {blastic phase, blast phase} | dx | path | H | - | -
+TdT {terminal deoxynucleotidyl transferase, terminal transferase, dna nucleotidylexotransferase} | mol | path immuno | H | imm.normal | -
+Cyclin D1 {ccnd1, bcl-1, bcl1} | mol | path gen | H | multi.cancer | -
+B symptoms {constitutional symptoms} | sign | path | H | - | -
+Nodular sclerosis {nodular sclerosing hodgkin lymphoma, nodular sclerosis hodgkin lymphoma} | dx | path | H | - | -
+Richter transformation {richter syndrome, richter's transformation} | dx | path | H | - | -
+Langerhans cell histiocytosis {lch, histiocytosis x, eosinophilic granuloma, langerhans histiocytosis} | dx | path | H | - | -
+ETV6-RUNX1 {t(12;21), tel-aml1} | mol | path gen | H | - | -
+Starry sky pattern {starry sky, starry-sky appearance} | sign | path | H | - | N:C7188 W:Burkitt_lymphoma
+TRAP stain {tartrate-resistant acid phosphatase, trap} | mol | path | H | - | -
+T-cell acute lymphoblastic leukemia {t-all, t-lymphoblastic lymphoma, t-lymphoblastic leukemia} | dx | path | H | - | -
+Plasmacytoma {solitary plasmacytoma} | dx | path | H | - | -
+Myeloid sarcoma {chloroma, granulocytic sarcoma} | dx | path | H | - | -
+Serum protein electrophoresis {spep, protein electrophoresis} | sign | path immuno | H | - | -
+CD30 {ki-1, ki-1 antigen, tnfrsf8} | mol | path immuno | H | imm.normal | -
+JAK2 {jak2 v617f, janus kinase 2, v617f mutation} | mol | path gen | H | multi.cancer heme.count | -
+Hyperviscosity syndrome {hyperviscosity} | dx | path | H | heme.count | -
+Mixed cellularity Hodgkin lymphoma {mixed cellularity} | dx | path | L | - | N:C3517
+Lymphocyte-depleted Hodgkin lymphoma {lymphocyte depleted, lymphocyte depletion hodgkin lymphoma} | dx | path | L | - | N:C9283
+Popcorn cell {lp cell, l&h cell, popcorn cells} | body | path | L | - | W:Nodular_lymphocyte_predominant_Hodgkin_lymphoma W:Reed–Sternberg_cell
+Sezary syndrome {sezary, sezary disease} | dx | path | L | skin.tumor | -
+Anaplastic large cell lymphoma {alcl} | dx | path gen | L | - | -
+Primary effusion lymphoma {pel, body cavity lymphoma} | dx | path micro | L | imm.hiv | -
+Extranodal NK/T-cell lymphoma {nk/t-cell lymphoma, nasal type lymphoma, lethal midline granuloma} | dx | path micro | L | - | -
+Large granular lymphocytic leukemia {lgl leukemia, lgll} | dx | path | L | - | -
+Smoldering myeloma {smoldering multiple myeloma, asymptomatic myeloma} | dx | path | L | - | -
+POEMS syndrome {poems, crow-fukase syndrome} | dx | path | L | neuro.nerve | -
+Chronic myelomonocytic leukemia {cmml} | dx | path | L | - | -
+5q- syndrome {5q minus syndrome, deletion 5q, 5q deletion, 5q deletion syndrome} | dx | path gen | L | - | W:Chromosome_5q_deletion_syndrome D:0090016
+Calreticulin {calr} | mol | path gen | L | - | -
+Systemic mastocytosis {mastocytosis, mast cell disease} | dx | path | L | skin.tumor | -
+Castleman disease {angiofollicular lymph node hyperplasia, giant lymph node hyperplasia} | dx | path | L | - | -
+Acute monocytic leukemia {acute monoblastic leukemia, aml m5} | dx | path | L | - | -
+Acute megakaryoblastic leukemia {amkl, aml m7, acute megakaryocytic leukemia} | dx | path gen | L | - | -
+Leukostasis {hyperleukocytosis, symptomatic hyperleukocytosis} | dx | path | L | - | -
+FLT3 {fms-like tyrosine kinase 3, cd135} | mol | path gen | L | - | -
+MYD88 {myd88 l265p} | mol | path gen | L | imm.normal | -
+Birbeck granule {birbeck granules, birbeck body} | body | path histo | L | - | -
+CD10 {calla, neprilysin, common acute lymphoblastic leukemia antigen} | mol | path immuno | L | imm.normal | -
+Nodular lymphocyte predominant Hodgkin lymphoma {nlphl, nodular lymphocyte predominant, lymphocyte predominant hodgkin lymphoma} | dx | path | L | - | -
+Plasma cell leukemia {pcl} | dx | path | L | - | -
+Transient myeloproliferative disease {transient abnormal myelopoiesis, tam, transient leukemia of down syndrome} | dx | path gen | L | ob.newborn | -
+KMT2A {mll, mixed lineage leukemia gene, 11q23 rearrangement} | mol | path gen | L | - | -
+Pel-Ebstein fever | sign | path | L | - | W:Pel–Ebstein_fever
+Clonal hematopoiesis {chip, clonal hematopoiesis of indeterminate potential} | idea | path gen | L | - | -
+Erythromelalgia {burning hands and feet} | sign | path | L | heme.count | -

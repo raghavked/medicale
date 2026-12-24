@@ -1,0 +1,264 @@
+@ Acidophil
+1 It secretes peptide hormones into the blood ~W:Acidophil_cell W:Anterior_pituitary
+2 It is one of the two chromophil types in the pars distalis ~W:Anterior_pituitary
+2 Eosin colors this cell red ~W:Acidophile_(histology)
+3 One of its subtypes multiplies during pregnancy and enlarges the anterior lobe ~W:Sheehan's_syndrome W:Lactotropic_cell
+4 Dopamine inhibits its prolactin type, and somatostatin inhibits its growth hormone type ~W:Lactotropic_cell W:Somatotropic_cell
+4 A tumor of this cell type can cause gigantism or acromegaly ~M:D000239
+4 An adenoma of these cells may cause galactorrhea outside the postpartum period ~M:D000239
+5 Its two subtypes release growth hormone and prolactin ~W:Acidophil_cell
+! Basophil of the pituitary, Chromophobe cell, Pituicyte, Melanotroph, Corticotroph
+> Acidophils make growth hormone and prolactin; the other anterior pituitary hormones come from basophils. ~W:Acidophil_cell W:Corticotropic_cell W:Thyrotropic_cell W:Gonadotropic_cell
+
+@ Basophil of the pituitary
+1 A releasing hormone from the hypothalamus reaches it through portal vessels ~W:Corticotropic_cell
+2 Its hormone types cannot be distinguished with standard stains ~W:Basophil_cell
+2 It belongs to the chromophil group in the pars distalis ~W:Anterior_pituitary
+3 Hematoxylin-type dyes turn this anterior lobe cell deep blue or purple ~W:Basophil_cell
+3 Estradiol inhibits the cells of this group that produce gonadotropins ~W:Gonadotropic_cell
+4 A small tumor of this cell type can cause Cushing syndrome ~M:D000237
+4 Some of these cells produce POMC, which is cleaved to ACTH ~W:Corticotropic_cell
+5 CRH, TRH and GnRH each drive a different subtype of this cell ~W:Corticotropic_cell W:Thyrotropic_cell W:Gonadotropic_cell
+5 Its subtypes release ACTH, TSH, FSH and LH ~W:Corticotropic_cell W:Thyrotropic_cell W:Gonadotropic_cell
+! Acidophil, Chromophobe cell, Pituicyte, Somatotroph, Lactotroph
+> Pituitary basophils make ACTH, TSH, FSH and LH; acidophils make growth hormone and prolactin. ~W:Corticotropic_cell W:Thyrotropic_cell W:Gonadotropic_cell W:Acidophil_cell
+
+@ Herring bodies
+1 They store hormones that were created in the hypothalamus ~W:Posterior_pituitary W:Herring_bodies
+2 A signal from the hypothalamus makes them empty their granules into the blood ~W:Herring_bodies
+3 They sit among pituicytes in the pars nervosa ~W:Posterior_pituitary
+3 They contain ATP and a carrier protein for the hormone they store ~W:Herring_bodies
+4 Each one stores either oxytocin or ADH, not both at the same time ~W:Herring_bodies
+4 They belong to axons that start in the supraoptic and paraventricular nuclei ~W:Herring_bodies W:Posterior_pituitary
+5 They are axon endings packed with stored ADH or oxytocin ~W:Herring_bodies
+! Pituicytes, Rathke cleft remnants, Chromophobe cells, Acidophils, Nissl bodies
+> Herring bodies are storage sites at axon ends: ADH and oxytocin are made in the hypothalamus and wait here for release. ~W:Herring_bodies W:Posterior_pituitary
+
+@ Neurophysin
+2 It is a carrier protein of about 10 kDa ~M:D009481
+2 Nerve cell bodies in the hypothalamus make it ~W:Neurophysin_I M:D009481
+3 It is released together with its hormone, but its own biological action is unclear ~W:Neurophysin_I
+3 It rides in vesicles down axons to the posterior pituitary ~W:Neurophysin_I
+4 Herring bodies hold it together with ATP and a hormone ~W:Herring_bodies
+4 A mutation in the gene that encodes it and vasopressin causes dominant central diabetes insipidus ~N:C52392
+4 It is cut from the same precursor as the oxytocin it carries ~W:Neurophysin_I
+5 Type I of it binds oxytocin and type II binds ADH ~W:Herring_bodies M:D009481
+! Transcortin, Thyroxine-binding globulin, Transthyretin, Sex hormone-binding globulin, Albumin
+> Neurophysin I goes with oxytocin and neurophysin II with vasopressin, from precursor to axon ending. ~M:D009481 W:Neurophysin_I
+
+@ Oxyphil cell
+2 It has a small round nucleus with condensed chromatin ~N:C33269
+2 Its cytoplasm contains abundant glycogen ~W:Oxyphil_cell_(parathyroid)
+3 Its Golgi, endoplasmic reticulum and secretory granules are poorly developed ~W:Oxyphil_cell_(parathyroid)
+3 Its function is not known, although a main hormone maker lies beside it ~O:biology-2e/37-5-endocrine-glands O:anatomy-and-physiology-2e/17-5-the-parathyroid-glands
+3 It is absent at birth, appears around puberty and grows in number with age ~W:Oxyphil_cell_(parathyroid)
+4 Tightly packed mitochondria make its cytoplasm pink ~N:C33269 N:C12654
+4 It takes up technetium sestamibi on a nuclear scan of the neck ~W:Oxyphil_cell_(parathyroid)
+5 It is larger and paler than the chief cell next to it ~W:Oxyphil_cell_(parathyroid)
+5 The same kind of cell in the thyroid is called a Hürthle cell ~N:C12654 M:D024862
+! Parathyroid chief cell, Parafollicular cell, Thyroid follicular cell, Adipocyte, Chromaffin cell
+> Oxyphil cells are pink because of mitochondria; the chief cells beside them make the parathyroid hormone. ~N:C33269 O:anatomy-and-physiology-2e/17-5-the-parathyroid-glands
+
+@ Thyroid colloid
+2 It makes up much of a common benign nodule in the neck ~W:Colloid_nodule W:Thyroid_nodule
+3 It fills the large follicles of struma ovarii ~M:D013330
+3 It builds up and enlarges the gland when the diet lacks iodine ~O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+3 In subacute (de Quervain) inflammation it escapes and causes a brief hyperthyroid phase ~W:De_Quervain's_thyroiditis
+4 TSH makes the surrounding cells take it up by endocytosis ~O:anatomy-and-physiology-2e/17-4-the-thyroid-gland W:Thyroglobulin
+4 Lysosomal enzymes digest it to free T3 and T4 ~O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+4 Pendrin delivers iodide into it ~W:Thyroid_follicular_cell W:Thyroid_hormones
+5 It is the sticky fluid in the center of a follicle, where iodine joins a glycoprotein ~O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+! Amyloid stroma, Psammoma body, Parafollicular cell, Thyroid follicular cell, Hürthle cell
+> Hormone is built outside the cell, on thyroglobulin in the colloid; TSH then brings it back in for digestion. ~O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+
+@ Pendrin
+2 Without it, less iodine is built into thyroid hormone ~W:Pendred_syndrome
+2 Its loss gives a positive perchlorate test ~W:Pendrin
+3 It is found in the inner ear, the thyroid and the kidney ~W:Pendred_syndrome
+3 It resembles the band 3 protein of red blood cells ~W:Pendrin
+4 It trades chloride for iodide or bicarbonate ~W:Pendrin
+4 Its loss widens the vestibular aqueduct ~W:Pendred_syndrome W:Pendrin
+5 Recessive loss of it causes deafness from birth and a goiter ~W:Pendred_syndrome W:Pendrin
+5 It moves iodide out of the follicular cell across the apical membrane ~W:Pendrin W:Thyroid_hormones
+! Sodium-iodide symporter, Thyroid peroxidase, Thyroglobulin, Prestin, Connexin 26
+> The sodium-iodide symporter brings iodide in at the base; pendrin lets it out into the colloid at the apex. ~W:Thyroid_follicular_cell W:Thyroid_peroxidase
+
+@ Diiodotyrosine
+1 Iodine is part of its structure ~M:D004105 W:Thyroid_hormones
+2 Thyroid peroxidase makes it on thyroglobulin ~W:Thyroid_hormones W:Triiodothyronine
+2 It forms outside the cell, in the follicle lumen ~W:Thyroid O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+2 A flavin enzyme removes its halogen so that the thyroid can use it again ~W:Iodotyrosine_deiodinase
+4 It couples with its singly iodinated partner to form T3 ~W:Triiodothyronine
+5 Two copies of it couple to form T4 ~O:anatomy-and-physiology-2e/17-4-the-thyroid-gland M:D004105
+5 It is one tyrosine ring that carries two iodine atoms ~W:Thyroid_hormones O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+! Monoiodotyrosine, Triiodothyronine, Reverse T3, Thyroxine, Thyroglobulin
+> Count the iodines: DIT + DIT gives T4, and MIT + DIT gives T3. ~W:Triiodothyronine O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+
+@ Fibroblast growth factor 23
+2 It reduces the release of parathyroid hormone ~W:Parathyroid_hormone
+2 It lowers sodium-phosphate cotransporters in the proximal tubule ~N:C119744
+3 Loss-of-function mutations in it leave calcium phosphate deposits around joints ~N:C131851
+4 It needs α-klotho to act ~W:Klotho_(biology)
+4 A benign mesenchymal tumor that secretes it softens the bones ~W:Oncogenic_osteomalacia
+4 Bone cells release it when blood phosphate is high ~O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions N:C119744
+5 PHEX mutations raise it and cause X-linked hypophosphatemia ~W:X-linked_hypophosphatemia W:PHEX
+5 Burosumab binds it and raises serum phosphate ~N:C119744
+5 It makes the kidney waste phosphate and form less calcitriol ~O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions
+! Parathyroid hormone, Calcitriol, Calcitonin, Sclerostin, Osteocalcin
+> FGF23 and PTH both make the kidney waste phosphate, but FGF23 lowers calcitriol while PTH raises it. ~O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions W:Parathyroid_hormone
+
+@ Pregnenolone
+2 It has 21 carbon atoms ~M:D011284
+2 It is also made in the brain, where it works as a neurosteroid ~W:Pregnenolone
+2 It builds up when 3β-hydroxysteroid dehydrogenase is missing ~W:Congenital_adrenal_hyperplasia_due_to_3β-hydroxysteroid_dehydrogenase_deficiency
+3 The placenta makes it, and the fetal adrenal turns it into DHEA ~W:Estriol
+3 It is formed inside mitochondria, on the inner membrane ~W:Pregnenolone W:Cholesterol_side-chain_cleavage_enzyme
+4 3β-hydroxysteroid dehydrogenase turns it into progesterone ~W:Pregnenolone W:3β-Hydroxysteroid_dehydrogenase
+5 It is the first product when the side chain of cholesterol is cut off ~W:Pregnenolone W:Cholesterol_side-chain_cleavage_enzyme
+5 Every adrenal and gonadal steroid hormone descends from it ~M:D011284 N:C82315
+! Progesterone, Dehydroepiandrosterone, 17-Hydroxyprogesterone, 11-Deoxycortisol, Androstenedione
+> Cholesterol becomes pregnenolone in the mitochondria; 3β-HSD sends it to progesterone and 17α-hydroxylase toward DHEA. ~W:Pregnenolone
+
+@ Androstenedione
+2 It is a weak androgen ~W:Androstenedione
+2 Its release rises at about 6 to 8 years of age, at adrenarche ~W:Androstenedione
+2 Its level is high in 21-hydroxylase deficiency ~H:ORPHA:90794
+3 It is the main steroid that the ovary makes after menopause ~W:Androstenedione
+2 ACTH drives its output from the adrenal, and gonadotropins drive it in the gonads ~W:Androstenedione
+4 3β-hydroxysteroid dehydrogenase makes it from DHEA ~W:3β-Hydroxysteroid_dehydrogenase W:Androstenedione
+4 Aromatase in fat tissue turns it into estrone ~W:Polycystic_ovary_syndrome W:Estrone
+5 17β-hydroxysteroid dehydrogenase turns it into testosterone ~W:Androstenedione
+5 Theca cells hand it to granulosa cells, which make estrogen from it ~W:Theca_of_follicle W:Androstenedione
+! Dehydroepiandrosterone, Estrone, 17-Hydroxyprogesterone, Progesterone, Dihydrotestosterone
+> Androstenedione stands at a fork: 17β-HSD makes testosterone from it, and aromatase makes estrone. ~W:Androstenedione
+
+@ 11-Deoxycorticosterone
+2 In excess it causes high blood pressure and low potassium ~W:Secondary_hypertension
+2 It retains sodium but has almost no glucocorticoid effect ~W:11-Deoxycorticosterone
+3 It has about one twentieth of the sodium-retaining power of aldosterone ~W:11-Deoxycorticosterone
+2 5α-reductase starts its change into a sedative steroid that acts on the GABA-A receptor ~W:Tetrahydrodeoxycorticosterone
+4 Most of it comes from the zona fasciculata, although it acts like aldosterone ~W:11-Deoxycorticosterone
+5 21-hydroxylase makes it from progesterone ~W:11-Deoxycorticosterone
+5 11β-hydroxylase turns it into corticosterone ~W:11-Deoxycorticosterone W:Congenital_adrenal_hyperplasia_due_to_11β-hydroxylase_deficiency
+5 It builds up in 11β-hydroxylase deficiency and raises the blood pressure ~W:Congenital_adrenal_hyperplasia_due_to_11β-hydroxylase_deficiency
+! 11-Deoxycortisol, Corticosterone, Aldosterone, Progesterone, 17-Hydroxyprogesterone, Cortisol
+> In 11β-hydroxylase deficiency DOC does the work of aldosterone, so the child has hypertension, not salt wasting. ~W:Congenital_adrenal_hyperplasia W:Congenital_adrenal_hyperplasia_due_to_11β-hydroxylase_deficiency
+
+@ Corticosterone
+1 ACTH raises its release from the adrenal cortex ~O:anatomy-and-physiology-2e/17-6-the-adrenal-glands W:Corticosterone
+2 It is a steroid with 21 carbon atoms ~W:Corticosterone
+2 Metyrapone blocks its synthesis ~N:C81114
+3 In people it has only weak glucocorticoid and weak mineralocorticoid effects ~W:Corticosterone N:C393
+4 It rises 50- to 100-fold in 17α-hydroxylase deficiency and so prevents adrenal crisis ~W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency
+5 It is the main stress hormone of rats and mice, in place of cortisol ~O:introduction-behavioral-neuroscience/12-2-neural-mechanisms-and-circuitry-of-the-stress-response W:Corticosterone
+5 Aldosterone synthase turns it into aldosterone ~W:Corticosterone W:11-Deoxycorticosterone
+! 11-Deoxycortisol, 11-Deoxycorticosterone, Cortisone, Progesterone, Aldosterone, Cortisol
+> In people corticosterone is mostly a step on the way to aldosterone; in rodents it does the job of cortisol. ~W:Corticosterone O:introduction-behavioral-neuroscience/12-2-neural-mechanisms-and-circuitry-of-the-stress-response
+
+@ 3-Beta-hydroxysteroid dehydrogenase
+2 The adrenal gland, ovary, testis and placenta all contain it ~W:3β-Hydroxysteroid_dehydrogenase
+2 A complete lack of it causes salt wasting in infancy ~W:Congenital_adrenal_hyperplasia_due_to_3β-hydroxysteroid_dehydrogenase_deficiency
+3 Trilostane inhibits it ~W:3β-Hydroxysteroid_dehydrogenase
+3 The early fetal adrenal lacks it and so cannot make cortisol ~W:3β-Hydroxysteroid_dehydrogenase
+4 Its deficiency leaves the genitals ambiguous in both XX and XY infants ~W:Congenital_adrenal_hyperplasia_due_to_3β-hydroxysteroid_dehydrogenase_deficiency
+4 Without it, DHEA and 17-hydroxypregnenolone pile up ~W:Congenital_adrenal_hyperplasia_due_to_3β-hydroxysteroid_dehydrogenase_deficiency
+5 It is the one enzyme of adrenal corticosteroid synthesis that is not a cytochrome P450 ~W:3β-Hydroxysteroid_dehydrogenase
+5 It converts pregnenolone to progesterone ~W:3β-Hydroxysteroid_dehydrogenase
+5 It converts DHEA to androstenedione ~W:3β-Hydroxysteroid_dehydrogenase
+! 21-Hydroxylase, 11β-Hydroxylase, 17α-Hydroxylase, Cholesterol side-chain cleavage enzyme, Aromatase
+> Without 3β-HSD only weak DHEA is made: enough to virilize a girl a little, too little to virilize a boy fully. ~W:Congenital_adrenal_hyperplasia_due_to_3β-hydroxysteroid_dehydrogenase_deficiency
+
+@ Steroidogenic acute regulatory protein
+2 Its loss leaves large adrenals that are filled with lipid ~W:Lipoid_congenital_adrenal_hyperplasia W:Steroidogenic_acute_regulatory_protein
+2 Theca, luteal, Leydig and adrenal cortex cells all make it ~W:Steroidogenic_acute_regulatory_protein
+3 ACTH, LH or angiotensin II makes its amount rise quickly, mostly through cAMP ~W:Steroidogenic_acute_regulatory_protein
+3 Its entry into the mitochondria ends its function ~W:Steroidogenic_acute_regulatory_protein
+4 The human placenta makes its hormones without it ~W:Steroidogenic_acute_regulatory_protein
+4 It is thought to hold a single cholesterol molecule in a pocket for delivery to P450scc ~W:Steroidogenic_acute_regulatory_protein
+5 It controls the rate-limiting step in making cortisol, aldosterone and sex hormones ~W:Steroidogenic_acute_regulatory_protein W:Cholesterol_side-chain_cleavage_enzyme
+5 It moves cholesterol from the outer to the inner mitochondrial membrane ~W:Steroidogenic_acute_regulatory_protein N:C131081
+! Cholesterol side-chain cleavage enzyme, LDL receptor, HMG-CoA reductase, Aromatase, Carnitine palmitoyltransferase I
+> The slow step in steroid synthesis is not an enzyme reaction but the transport of cholesterol into the mitochondrion by StAR. ~W:Cholesterol_side-chain_cleavage_enzyme W:Steroidogenic_acute_regulatory_protein
+
+@ Vanillylmandelic acid
+2 It is inactive and leaves the body in the urine ~W:Norepinephrine
+2 A timed urine collection measures it, often over 24 hours ~W:Vanillylmandelic_acid
+2 Its urine level can be high in a child with neuroblastoma ~H:OMIM:256700 W:Neuroblastoma
+2 Its urine level is high in pheochromocytoma ~W:Vanillylmandelic_acid
+3 It is also an intermediate in making artificial vanilla flavor ~W:Vanillylmandelic_acid
+4 COMT makes it from 3,4-dihydroxymandelic acid ~W:Catechol-O-methyltransferase
+5 It is the final breakdown product of epinephrine and norepinephrine ~W:Catecholamine M:D014642
+! Homovanillic acid, Metanephrine, 5-Hydroxyindoleacetic acid, Normetanephrine, 3-Methoxytyramine
+> Norepinephrine and epinephrine end as VMA, and dopamine ends as homovanillic acid. ~W:Catecholamine
+
+@ Glucocorticoid receptor
+1 It regulates transcription after a ligand activates it ~N:C28571 M:D011965
+2 Without its hormone it waits in the cytosol, bound to Hsp90 ~W:Hsp90
+2 After binding its hormone it forms dimers and attaches to DNA ~W:Hsp90
+2 Nearly every cell in the body has it ~O:introduction-behavioral-neuroscience/12-2-neural-mechanisms-and-circuitry-of-the-stress-response W:Glucocorticoid
+4 Mifepristone blocks it, and ACTH and cortisol rise in response ~W:Mifepristone
+4 It calms inflammation by keeping NF-κB from turning on its genes ~W:Glucocorticoid
+4 Mutations in it cause high cortisol together with hypertension and hirsutism ~H:OMIM:615962 N:C126809
+5 The effects of cortisol on glucose, protein and fat metabolism go through it ~M:D011965
+! Mineralocorticoid receptor, Androgen receptor, Estrogen receptor, Progesterone receptor, Thyroid hormone receptor
+> The receptor waits in the cytosol with Hsp90; cortisol frees it to enter the nucleus and change gene expression. ~W:Hsp90 W:Selective_glucocorticoid_receptor_modulator
+
+@ Mineralocorticoid receptor
+1 It is a nuclear receptor whose ligand diffuses into the cell ~W:Mineralocorticoid_receptor
+2 It is active in the kidney, colon and sweat glands ~W:Mineralocorticoid_receptor
+3 Progesterone is a potent endogenous antagonist of it ~W:Mineralocorticoid_receptor
+4 Fludrocortisone is a synthetic drug that activates it ~W:Mineralocorticoid_receptor
+4 Loss-of-function mutations in it cause low sodium and high potassium ~N:C126810
+4 An activating mutation in it causes early hypertension that pregnancy makes worse ~W:Mineralocorticoid_receptor
+5 11β-HSD2 protects it from cortisol, which binds it as well as aldosterone does ~W:Mineralocorticoid_receptor
+5 Spironolactone and eplerenone block it ~W:Mineralocorticoid_receptor
+5 Its activation raises ENaC and the Na+/K+ pump in epithelial cells ~W:Mineralocorticoid_receptor
+! Glucocorticoid receptor, Androgen receptor, Estrogen receptor, Thyroid hormone receptor, Vitamin D receptor
+> The receptor cannot tell cortisol from aldosterone; 11β-HSD2 in the target cell makes the difference by destroying cortisol. ~W:Mineralocorticoid_receptor
+
+@ Fetal adrenal cortex
+2 It comes from intermediate mesoderm ~W:Development_of_the_endocrine_system
+2 It can be recognized within four weeks of pregnancy ~W:Development_of_the_endocrine_system
+3 It is absent in an inherited hypoplasia that is associated with anencephaly ~N:C131867
+3 Too much androgen from it before birth virilizes an XX infant ~W:Virilization
+4 CRH acts on it directly to raise DHEA before labor ~W:Corticotropin-releasing_hormone
+4 Its early lack of 3β-hydroxysteroid dehydrogenase keeps it from making cortisol ~W:3β-Hydroxysteroid_dehydrogenase
+5 The estriol level of the mother falls when it cannot make DHEA ~W:Lipoid_congenital_adrenal_hyperplasia W:Estriol
+5 It supplies most of the DHEA sulfate that the placenta turns into estrogen ~W:Estriol
+! Adrenal medulla, Zona glomerulosa, Placenta, Fetal liver, Gonadal ridge
+> The placenta makes pregnenolone, the fetal adrenal turns it into DHEA sulfate, and the placenta makes estrogen from that. ~W:Estriol
+
+@ Amylin
+2 It slows gastric emptying and promotes satiety ~W:Amylin
+2 It holds back glucagon after a meal ~W:Amylin M:D058228
+2 People with type 1 diabetes lack it ~W:Pramlintide
+3 Peptidases in the kidney clear it, and none appears in the urine ~W:Amylin
+4 The calcitonin receptor forms the core of its receptor complexes ~W:Amylin
+4 Beta cells release about 1 molecule of it for every 100 of insulin ~W:Amylin
+5 It is the peptide of the amyloid that collects in the islets in type 2 diabetes ~W:Amylin M:D058228
+5 Pramlintide is a synthetic copy of it that is injected before meals ~W:Amylin W:Pramlintide O:pharmacology/28-2-insulin-and-non-insulin-injectable-diabetes-drugs
+! C-peptide, Glucagon-like peptide 1, Glucagon, Somatostatin, Peptide YY, Insulin
+> Amylin leaves the beta cell with insulin; in type 2 diabetes it can fold into amyloid that harms the islets. ~W:Amylin
+
+@ Pancreatic polypeptide
+2 It is a peptide of 36 amino acids with a structure like neuropeptide Y ~W:Pancreatic_polypeptide
+2 Protein meals, fasting, exercise and low blood sugar raise it ~W:Pancreatic_polypeptide
+2 Somatostatin and intravenous glucose lower it ~W:Pancreatic_polypeptide
+3 It inhibits release of bicarbonate and digestive enzymes but stimulates stomach acid ~W:Pancreatic_polypeptide
+4 Atropine or cutting the vagus nerve blocks its rise after a meal ~W:Pancreatic_polypeptide
+4 The cells that make it are most numerous in the head of the gland, near the duodenum ~W:Pancreatic_polypeptide W:Pancreatic_polypeptide_cells
+5 Islet F cells, once called gamma cells, make it ~W:Pancreatic_polypeptide W:Pancreatic_polypeptide_cells
+! Peptide YY, Somatostatin, Cholecystokinin, Glucagon, Secretin, Amylin
+> Vagal activity after a meal releases pancreatic polypeptide, which opposes cholecystokinin and quiets the exocrine pancreas. ~W:Pancreatic_polypeptide
+
+@ Pulsatile secretion
+2 Cortisol shows this pattern, with its highest peaks before waking ~W:Pulsatile_secretion
+3 Gap junctions and calcium oscillations let beta cells release insulin in this way ~W:Pulsatile_secretion
+3 About ten bursts of TSH in 24 hours are an example ~W:Pulsatile_secretion
+3 Because of it, growth hormone is low in the blood between peaks ~W:Growth_hormone
+4 It keeps target cells sensitive, while a steady signal downregulates their receptors ~W:Pulsatile_secretion
+4 A pump that copies it can restore ovulation in Kallmann syndrome ~W:Kallmann_syndrome W:Gonadotropin-releasing_hormone_modulator
+5 GnRH works only this way: a constant level shuts down LH and FSH ~W:Pulsatile_secretion W:Gonadotropin-releasing_hormone_agonist N:C1910
+5 With GnRH, a low frequency of it favors FSH release and a high frequency favors LH ~W:Gonadotropin-releasing_hormone
+! Negative feedback, Circadian rhythm, Positive feedback, Paracrine signaling, Permissive effect
+> GnRH in bursts stimulates LH and FSH; a long-acting GnRH agonist gives a steady signal and turns them off. ~W:Pulsatile_secretion N:C1910

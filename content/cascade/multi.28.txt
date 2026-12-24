@@ -1,0 +1,179 @@
+@c28_ras_erk | biochem physio | multi.cell | H | A growth factor's signal reaches the nucleus
+Epidermal growth factor binds its receptor
+Two receptors pair up in the membrane
+The receptor tails add phosphates to their own tyrosines
+GRB2 docks on the phosphates and brings in SOS
+Ras trades its GDP for GTP
+Raf is switched on
+MEK is switched on
+ERK is switched on and enters the nucleus
+> Every step hands the signal to the next. The BRAF V600E mutation leaves Raf active, so MEK and ERK keep driving growth.
+~ W:Epidermal_growth_factor_receptor W:MTORC1 W:Extracellular_signal-regulated_kinases W:Mitogen-activated_protein_kinase W:Src_homology_domain N:C98283
+
+@c28_jak_stat | biochem physio | multi.cell | H | Erythropoietin keeps a red cell precursor alive
+Erythropoietin changes the shape of its receptor
+The two attached JAK2 molecules activate each other
+JAK2 adds phosphates to the receptor's tail
+STAT5 docks on the phosphorylated tail
+JAK2 adds a phosphate to STAT5
+Two STAT5 molecules pair up
+The STAT5 pair enters the nucleus
+The gene for the survival protein Bcl-xL is read
+> The receptor has no kinase of its own and borrows JAK2. An overactive JAK2 keeps this pathway on in polycythemia vera.
+~ W:Erythropoietin_receptor W:STAT_protein W:Interleukin_20_receptor,_alpha_subunit
+
+@c28_gq | biochem physio | multi.cell | H | Angiotensin II signals through a Gq protein
+Angiotensin II binds its AT1 receptor
+The alpha subunit of Gq swaps GDP for GTP
+The alpha subunit turns on phospholipase C
+PIP2 in the membrane is split into IP3 and DAG
+IP3 opens calcium channels in the endoplasmic reticulum
+Calcium rises in the cytosol
+Calcium joins DAG in turning on protein kinase C
+> IP3 leaves the membrane to release calcium. DAG stays in the membrane, where protein kinase C meets it.
+~ W:Angiotensin_II_receptor_type_1 W:Gq_alpha_subunit O:biology-2e/9-2-propagation-of-the-signal W:Protein_kinase_C
+
+@c28_steroid | physio biochem | multi.cell | H | Aldosterone changes what a kidney cell makes
+Aldosterone diffuses through the cell membrane
+Aldosterone binds a receptor in the cytosol
+A heat shock protein lets go of the receptor
+The hormone and receptor enter the nucleus
+The complex binds a hormone response element
+Transcription of the ENaC subunit genes goes up
+More sodium channels sit in the luminal membrane
+> This route needs no second messenger. It works through new proteins, so the effect takes hours, not seconds.
+~ W:Steroid_hormone_receptor W:Aldosterone W:Mineralocorticoid_receptor
+
+@c28_nak_pump | physio biochem | multi.cell | H | One cycle of the sodium-potassium pump, from sodium
+Three sodium ions bind from the cytosol
+ATP gives a phosphate to the pump
+The pump opens outward and releases sodium
+Two potassium ions bind from outside
+The phosphate comes off the pump
+The pump opens inward and releases potassium
+> The phosphate turns the pump outward, and its loss turns it back. Digoxin binds the phosphorylated pump from outside, where potassium would bind.
+~ O:biology-2e/5-3-active-transport W:Sodium–potassium_pump
+
+@c28_ubiquitin | biochem | multi.cell | H | A cell tags and shreds an unwanted protein
+An E1 enzyme spends ATP to activate ubiquitin
+Ubiquitin is handed to an E2 enzyme
+An E3 ligase joins one ubiquitin to the target protein
+More ubiquitins are added to build a chain
+The cap of the proteasome grabs the ubiquitin chain
+The target passes into the hollow core
+Proteases in the core cut the target into short peptides
+> E3 ligases pick the target. Bortezomib blocks the last step, so unwanted proteins pile up in myeloma cells.
+~ W:Ubiquitin W:Proteasome W:Bortezomib
+
+@c28_ber | biochem gen | multi.cell | H | A cell repairs a cytosine that lost its amino group
+Cytosine turns into uracil within the DNA
+A glycosylase clips the uracil off its sugar
+An AP endonuclease cuts the backbone at the empty site
+DNA polymerase beta puts in a new cytosine
+DNA ligase seals the strand
+> Base excision repair fixes small lesions one base at a time. Bulky ones, such as thymine dimers, go to nucleotide excision repair.
+~ W:Base_excision_repair O:biology-2e/14-6-dna-repair
+
+@c28_western | biochem immuno | multi.cell | H | Western blot, from tissue extract to visible band
+Boil the protein sample to unfold it
+Run the sample through a polyacrylamide gel
+Transfer the proteins from the gel to a membrane
+Coat the bare membrane with milk protein
+Add a primary antibody to the target protein
+Add an enzyme-linked antibody to the primary antibody
+Add a substrate that the enzyme turns into color
+> The gel sorts by size, and the antibodies name the protein. Skip the milk and antibodies stick everywhere.
+~ W:Western_blot O:microbiology/20-2-detecting-antigen-antibody-complexes
+
+@c28_rtpcr | biochem micro | multi.cell | H | RT-PCR finds an RNA virus, from RNA to positive result
+Reverse transcriptase copies viral RNA into cDNA
+High temperature separates the two strands
+Cooling lets primers stick to the target
+Taq polymerase extends the primers
+Repeat cycles double the target again and again
+The fluorescent signal crosses the threshold
+> A signal that crosses the threshold after few cycles means much viral RNA in the sample. Taq is used because it survives the heat.
+~ W:Reverse_transcription_polymerase_chain_reaction W:Polymerase_chain_reaction W:Real-time_polymerase_chain_reaction
+
+@c28_meiosis | gen biochem | multi.genetics | H | How meiosis shuffles and halves the chromosomes
+Each chromosome is copied into two sister chromatids
+Matching maternal and paternal chromosomes pair up
+Nonsister chromatids swap pieces of DNA
+Chiasmata come into view as the paired chromosomes loosen
+Chromosome pairs line up at the middle of the spindle
+Maternal and paternal partners go to opposite poles
+Sister chromatids go to opposite poles
+> Meiosis I separates homologs, and meiosis II separates sister chromatids. An error in meiosis I is the usual cause of trisomy 21.
+~ W:Meiosis O:biology-2e/11-1-the-process-of-meiosis W:Nondisjunction
+
+@c28_upd | gen path | multi.genetics | H | Prader-Willi syndrome without a deletion
+Both of a mother's chromosomes 15 end up in one egg
+A sperm brings in a third chromosome 15
+The embryo loses the father's chromosome 15
+A newborn has weak muscles and feeds poorly
+The child becomes constantly hungry
+Severe obesity develops
+> This is maternal uniparental disomy. The genes are all there, but the imprint keeps both maternal copies of the key genes silent.
+~ W:Nondisjunction W:Prader–Willi_syndrome W:Genomic_imprinting
+
+@c28_hardy | gen stats | multi.genetics | H | From births with a recessive disease to a couple's risk
+Count affected births: 1 in 10,000
+Take the square root to get q, the disease allele: 1/100
+Subtract q from 1 to get p, the normal allele: 99/100
+Work out 2pq, the share of carriers: about 1/50
+Square that share: both partners are carriers, 1/2,500
+Multiply that by 1/4 for an affected child: 1/10,000
+> For a rare recessive disease p is close to 1, so the carrier rate is about 2q, twice the square root of the birth rate.
+~ W:Hardy–Weinberg_principle O:anatomy-and-physiology-2e/28-7-patterns-of-inheritance
+
+@c28_xinact | gen | multi.genetics | H | Why a female carrier's tissues are a patchwork
+Both X chromosomes are active in a cell of the embryo
+One X sharply raises its output of Xist RNA
+Xist RNA spreads along the X that made it
+Most genes on the coated X fall silent
+Daughter cells keep the same X turned off
+Tissue has patches with different active X chromosomes
+> The first choice is random, but each cell line then sticks to it. By chance, too many cells may silence the healthy X, and a carrier has symptoms.
+~ W:X-inactivation W:Barr_body
+
+@c28_rifampin_pill | pharm | multi.pharm | H | Rifampin makes a birth control pill fail
+Rifampin binds the pregnane X receptor in the liver
+The receptor turns up transcription of the CYP3A4 gene
+Liver cells hold more CYP3A4 enzyme
+Ethinyl estradiol is broken down faster
+Less hormone reaches the pituitary
+The LH surge returns
+An ovary releases an egg
+> Barbiturates, phenytoin and carbamazepine induce the same enzyme and weaken the pill too.
+~ M:D000077297 W:CYP3A4 W:Rifampicin W:Ethinylestradiol W:Combined_oral_contraceptive_pill
+
+@c28_irinotecan | pharm | multi.pharm | H | Irinotecan's active form circles between liver and gut
+Irinotecan is given into a vein
+An esterase turns it into the active drug SN-38
+UGT1A1 in the liver joins SN-38 to glucuronic acid
+The inactive conjugate leaves the liver in bile
+Gut bacteria cut the glucuronic acid off
+Free SN-38 is absorbed back from the gut
+> Glucuronidation is phase II metabolism. People with low UGT1A1 activity, as in Gilbert syndrome, clear SN-38 slowly and get more diarrhea and neutropenia.
+~ W:Irinotecan W:Enterohepatic_circulation W:Glucuronic_acid
+
+@c28_desens | pharm physio | multi.pharm | H | A beta-2 receptor grows deaf to its agonist
+An agonist binds the receptor
+The receptor activates its G protein
+A kinase called GRK phosphorylates the active receptor
+Beta-arrestin binds and shuts out the G protein
+The receptor gathers in a clathrin-coated pit
+The receptor sits inside the cell in an endosome
+The receptor returns to the surface or is destroyed
+> Losing response during steady exposure is desensitization. First the receptor is uncoupled from its G protein, then it is pulled inside.
+~ W:Arrestin W:G_protein-coupled_receptor
+
+@c28_codeine | pharm gen | multi.pharm | H | A usual dose of codeine puts a child in danger
+A child inherits extra copies of the CYP2D6 gene
+The liver makes an excess of CYP2D6 enzyme
+Codeine is turned into morphine too fast
+Morphine overstimulates mu receptors in the brain
+Breathing becomes slow and shallow
+Oxygen in the blood falls
+> Codeine is a prodrug. Ultrarapid metabolizers risk overdose from a usual dose, while poor metabolizers get little pain relief.
+~ W:Codeine W:Opioid_overdose W:Morphine

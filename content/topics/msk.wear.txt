@@ -1,0 +1,41 @@
+Osteoporosis {porous bone, postmenopausal osteoporosis, senile osteoporosis} | dx | path physio | H | dev.old female.cycle | -
+Osteoarthritis {oa, degenerative joint disease, djd} | dx | path | H | dev.old | -
+Gout {gouty arthritis, acute gout} | dx | path biochem | H | - | -
+Pseudogout {cppd, calcium pyrophosphate deposition disease, calcium pyrophosphate crystal arthritis} | dx | path | H | endo.calcium | W:Calcium_pyrophosphate_dihydrate_crystal_deposition_disease
+Osteomalacia {adult rickets} | dx | path nutr | H | endo.calcium multi.nutrition | -
+Paget disease of bone {osteitis deformans, paget's disease of bone} | dx | path | H | - | -
+Osteonecrosis {avascular necrosis, avn, aseptic necrosis, bone infarct, ischemic bone necrosis} | dx | path anat | H | heme.anemia msk.trauma | -
+Rhabdomyolysis {rhabdo, muscle breakdown} | dx | path physio | H | renal.failure msk.drugs | -
+Monosodium urate {msu, urate crystal, urate crystals, sodium urate, monosodium urate crystals} | mol | biochem path | H | - | M:D014527 W:Tophus W:Synovial_fluid
+Calcium pyrophosphate {cpp, calcium pyrophosphate dihydrate, cpp crystals} | mol | path biochem | H | - | -
+Hyperuricemia {high uric acid, elevated uric acid} | sign | biochem path | H | multi.biochem | -
+Tophus {tophi, gouty tophus} | sign | path histo | H | - | -
+Podagra {big toe gout} | sign | path | H | - | W:Gout
+Chondrocalcinosis {cartilage calcification} | sign | path | H | - | -
+Heberden node {heberden nodes, heberden's node, heberden's nodes} | sign | anat path | H | - | -
+Bouchard node {bouchard nodes, bouchard's node, bouchard's nodes} | sign | anat path | H | - | -
+Osteophyte {osteophytes, bone spur, bone spurs} | sign | path | H | - | -
+DXA scan {dexa, dxa, dexa scan, dual-energy x-ray absorptiometry, bone densitometry, bone density scan} | sign | path | H | dev.old | N:C61545
+Vertebral compression fracture {compression fracture, wedge fracture} | dx | path anat | H | msk.trauma | -
+Pathologic fracture {pathological fracture, fragility fracture} | dx | path | H | msk.tumor msk.trauma | -
+Osteopenia {low bone mass, low bone density} | dx | path | H | - | -
+Renal osteodystrophy {ckd-mbd, uremic osteodystrophy, renal bone disease} | dx | path physio | H | renal.failure endo.calcium | -
+Spondylolisthesis {vertebral slip} | dx | anat path | H | msk.trauma | -
+Legg-Calve-Perthes disease {perthes disease, legg-calve-perthes, perthes, lcpd} | dx | path anat | H | msk.trauma | W:Legg–Calvé–Perthes_disease
+Osgood-Schlatter disease {osgood-schlatter, tibial tubercle apophysitis, osgood schlatter} | dx | anat path | H | msk.trauma dev.teen | N:C34874 D:7489 H:ORPHA:97335 W:Osgood–Schlatter_disease
+Dupuytren contracture {dupuytren's contracture, palmar fibromatosis, dupuytren, dupuytren disease} | dx | path anat | H | - | -
+Heterotopic ossification {myositis ossificans, ectopic ossification} | dx | path histo | H | msk.trauma multi.injury | -
+Myoglobinuria {urine myoglobin, tea-colored urine} | sign | path biochem | H | renal.failure | -
+Neurogenic arthropathy {charcot joint, charcot foot, neuropathic arthropathy, neuropathic joint, charcot arthropathy} | dx | path | L | endo.sugar | -
+Degenerative disc disease {disc degeneration, ddd, intervertebral disc degeneration} | dx | path anat | L | neuro.cord | -
+Spondylosis {spinal osteoarthritis, spinal degeneration, cervical spondylosis} | dx | path anat | L | neuro.cord | -
+Spondylolysis {pars defect, pars interarticularis defect, pars interarticularis fracture} | dx | anat path | L | msk.trauma | -
+Joint effusion {knee effusion, swollen joint, fluid in the joint} | sign | path | L | msk.inflame msk.trauma | -
+Chondromalacia patellae {patellofemoral pain syndrome, runner's knee, chondromalacia, patellar chondromalacia} | dx | anat path | L | msk.trauma | -
+Looser zone {looser zones, pseudofracture, milkman pseudofracture, looser's zone, pseudofractures} | sign | path | L | - | -
+Muscle atrophy {disuse atrophy, muscle wasting, muscular atrophy} | sign | path physio | L | multi.injury msk.normal | -
+Hemarthrosis {bleeding into a joint, joint bleed} | sign | path | L | heme.clot msk.trauma | -
+Eburnation {eburnated bone} | sign | path | L | - | -
+Subchondral cyst {geode, subchondral bone cyst} | sign | path | L | - | M:D001845 W:Osteoarthritis
+Diffuse idiopathic skeletal hyperostosis {dish, forestier disease} | dx | path | L | - | -
+Osteosclerosis {increased bone density, bone sclerosis} | sign | path | L | - | -

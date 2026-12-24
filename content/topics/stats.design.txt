@@ -1,0 +1,42 @@
+Cohort study {prospective cohort study, prospective study, longitudinal cohort study, cohort} | idea | stats | H | stats.assoc | -
+Case-control study {case control study, case-control, case-referent study} | idea | stats | H | stats.assoc | W:Case–control_study M:D016022
+Cross-sectional study {prevalence study, cross-sectional, cross-sectional survey} | idea | stats | H | - | -
+Randomized controlled trial {rct, randomised controlled trial, randomized clinical trial, randomized trial} | idea | stats | H | stats.ethics | -
+Crossover study {crossover trial, cross-over study} | idea | stats | H | - | -
+Meta-analysis {metaanalysis, pooled analysis} | idea | stats | H | - | -
+Systematic review {systematic literature review} | idea | stats | H | - | M:D000078202 W:Preferred_Reporting_Items_for_Systematic_Reviews_and_Meta-Analyses
+Case report | idea | stats | H | - | -
+Case series {clinical series} | idea | stats | H | - | -
+Ecological study {ecologic study, aggregate study} | idea | stats | H | - | -
+Twin study {twin concordance study, twin studies} | idea | stats gen | H | multi.genetics | -
+Adoption study {adoptee study, adoption studies} | idea | stats gen | L | multi.genetics | -
+Randomization {random allocation, random assignment, randomisation} | idea | stats | H | stats.infer | W:Randomized_controlled_trial
+Blinding {double-blind, double blind, masking, single-blind, blinded experiment, triple-blind} | idea | stats | H | stats.infer | N:C49068 N:C15228 M:D004311 W:Randomized_controlled_trial
+Matching {matched pairs, matched controls, pair matching} | idea | stats | H | stats.infer | N:C142604 M:D016555 M:D016022 W:Nested_case–control_study
+Intention-to-treat analysis {intention to treat, itt, intent-to-treat, intention-to-treat} | idea | stats | H | - | -
+Per-protocol analysis {per protocol, per-protocol, on-treatment analysis} | idea | stats | H | - | N:C142635 W:Intention-to-treat_analysis W:Analysis_of_clinical_trials
+Placebo {sham treatment, sugar pill, dummy pill} | idea | stats | H | stats.ethics stats.infer | -
+Control group {controls, control arm, comparison group} | idea | stats | H | - | W:Treatment_and_control_groups
+Forest plot {blobbogram} | idea | stats | H | stats.assoc | -
+Funnel plot {funnel graph, funnel diagram} | idea | stats | H | - | -
+Heterogeneity {study heterogeneity, i squared, i2, statistical heterogeneity} | idea | stats | H | - | W:Homogeneity_and_heterogeneity_(statistics) W:Forest_plot
+Stratified randomization {stratified randomisation, stratification} | idea | stats | H | stats.infer | W:Stratification_(clinical_trials)
+Allocation concealment {concealed allocation} | idea | stats | H | stats.infer | W:Randomized_controlled_trial W:Zelen's_design
+Non-inferiority trial {noninferiority trial, noninferiority, non-inferiority} | idea | stats | H | stats.ethics | N:C184386 M:D000074099 W:Assay_sensitivity
+Retrospective cohort study {historical cohort study, retrospective study, retrospective cohort} | idea | stats | H | - | -
+Factorial design {factorial experiment, factorial trial, 2x2 factorial design} | idea | stats | L | - | N:C82638 W:Factorial_experiment
+Cluster randomized trial {cluster randomization, cluster-randomised controlled trial, cluster randomised trial, group-randomized trial} | idea | stats | L | - | W:Cluster-randomised_controlled_trial
+Nested case-control study {nested case control study, nested case-control} | idea | stats | L | - | W:Nested_case–control_study
+Natural experiment {quasi-experiment, quasi-experimental study} | idea | stats | L | - | -
+Composite endpoint {composite end point, composite outcome, combined endpoint} | idea | stats | L | stats.infer | -
+Washout period {washout, wash-out period} | idea | stats pharm | L | multi.pharm | -
+Dependent variable {outcome variable, response variable} | idea | stats | L | stats.infer | -
+Independent variable {predictor variable, explanatory variable, exposure variable} | idea | stats | L | stats.infer | -
+Inclusion criteria {eligibility criteria, exclusion criteria, inclusion and exclusion criteria} | idea | stats | L | - | W:Inclusion_and_exclusion_criteria
+Random sampling {simple random sample, simple random sampling, random sample} | idea | stats | L | stats.infer | O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+Convenience sampling {convenience sample, accidental sampling} | idea | stats | L | stats.infer | O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+Qualitative research {qualitative study, qualitative analysis} | idea | stats behav | L | - | -
+Focus group {focus groups} | idea | stats behav | L | - | M:D017144
+Propensity score matching {propensity score, propensity matching} | idea | stats | L | stats.infer | M:D057216
+Hierarchy of evidence {evidence pyramid, levels of evidence, evidence hierarchy} | idea | stats | L | - | -
+Patient compliance {adherence, noncompliance, nonadherence, medication adherence} | idea | stats behav | L | social.talk | -

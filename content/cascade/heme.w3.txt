@@ -1,0 +1,142 @@
+@cw3_heme_platelet | histo physio | heme.normal | H | Building a platelet
+Myeloid stem cell
+Megakaryoblast
+Megakaryocyte with a large, lobed nucleus
+Cell extensions reach through a marrow capillary wall
+Cytoplasmic fragments break off into the blood
+Macrophages consume the leftover megakaryocyte nucleus
+> A platelet is a membrane-wrapped piece of megakaryocyte cytoplasm, so it has no nucleus. Thrombopoietin from the liver and kidneys drives the line.
+~ O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets O:anatomy-and-physiology-2e/18-2-production-of-the-formed-elements
+
+@cw3_heme_intrinsic | physio biochem | heme.normal | H | Blood clots in a glass tube, by the intrinsic pathway
+Factor XII touches the negatively charged glass
+Factor XI is activated
+Factor IX is activated
+Factor IXa, helped by factor VIIIa, activates factor X
+Prothrombin becomes thrombin
+Fibrinogen becomes fibrin
+> The aPTT tests this route. Lack of factor VIII or IX causes hemophilia, but lack of factor XII causes no excess bleeding, though it starts the chain in a tube.
+~ O:anatomy-and-physiology-2e/18-5-hemostasis W:Coagulation W:Factor_XII W:Partial_thromboplastin_time
+
+@cw3_heme_coop | biochem physio | heme.normal | H | Why hemoglobin's oxygen curve is S-shaped
+Deoxygenated hemoglobin sits in the tense state
+One oxygen molecule binds to a heme iron
+That iron moves into the plane of its porphyrin ring
+The pull on histidine strains the protein helix
+The strain passes to the other subunits
+Oxygen binds more easily to the remaining hemes
+> Binding at one heme raises the affinity of the others, so the curve is sigmoid. Low pH, high CO2 and 2,3-BPG favor the tense state and unload oxygen in tissue.
+~ W:Hemoglobin
+
+@cw3_heme_proteinc | physio biochem | heme.normal | H | Thrombin puts a brake on its own production
+Factor Xa turns prothrombin into thrombin
+Thrombin binds thrombomodulin on the endothelium
+The thrombin-thrombomodulin complex activates protein C
+Activated protein C binds its cofactor, protein S
+Factors Va and VIIIa are inactivated
+Less new thrombin is formed
+> Bound to thrombomodulin, thrombin switches from clot maker to clot limiter. Factor V Leiden resists activated protein C, so the brake slips and veins clot.
+~ W:Protein_C W:Thrombin N:C128894 W:Factor_V_Leiden
+
+@cw3_heme_smear | histo path | heme.normal | L | Making a peripheral blood smear
+A drop of blood is placed near one end of a slide
+A spreader slide draws the drop into a thin film
+The film dries in the air
+Methanol fixes the cells to the glass
+Wright-Giemsa stain colors the cells
+Cells in the monolayer are examined under the microscope
+> Read the monolayer near the feathered edge, where the cells lie far enough apart to be counted and told from each other.
+~ W:Blood_smear W:Romanowsky_stain
+
+@cw3_heme_coombs | immuno path | heme.normal | H | A positive indirect Coombs test
+Serum is separated from the patient's blood sample
+The serum is incubated with red cells of known antigens
+Antibodies from the serum bind to the red cells
+The red cells are washed with saline
+Antihuman globulin is added
+The red cells agglutinate
+> The indirect test finds antibody free in serum, as in pregnancy or before a transfusion. The direct test starts with the patient's own red cells, already coated in the body.
+~ W:Coombs_test
+
+@cw3_heme_babesia | micro path | heme.infect | H | Babesia, from a mouse to a hiker's red cells
+An Ixodes tick takes up gametocytes from a mouse
+Gametes fuse in the tick's gut
+Sporozoites form in the tick's salivary glands
+Sporozoites enter a hiker's red cells
+Trophozoite rings appear in the red cells
+Merozoites form a Maltese cross
+Infected red cells rupture
+> Ring forms look like Plasmodium falciparum, but the Maltese cross points to Babesia. The burst red cells cause hemolytic anemia. The same tick carries Lyme disease.
+~ W:Babesia W:Babesiosis W:Ixodes_scapularis M:D041001
+
+@cw3_heme_ebola | micro path | heme.infect | H | Ebola, from a break in the skin to shock
+The virus enters through a break in the skin
+It infects macrophages and dendritic cells
+Infected immune cells carry it to a nearby lymph node
+The virus spreads through the bloodstream
+Endothelial cells break down throughout the body
+Bleeding and fluid loss lower the blood volume
+Shock develops
+> Infected macrophages release tissue factor, which turns on the extrinsic pathway and deranges clotting. Heavy bleeding is uncommon; death is often due to shock from fluid loss. Ebola is a filovirus spread by contact with body fluids.
+~ W:Ebola O:microbiology/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+
+@cw3_heme_mantle | path biochem | heme.tumor | H | How t(11;14) drives mantle cell lymphoma
+t(11;14) arises in a B cell
+Cyclin D1 is overexpressed
+Extra cyclin D1-CDK4 complexes form
+The retinoblastoma protein is phosphorylated
+E2F is set free
+Genes for S phase are transcribed
+> Cyclin D1 pushes B cells from G1 into S phase. The tumor cells are usually CD5 positive; a rare case without cyclin D1 can be found by SOX11.
+~ W:Mantle_cell_lymphoma N:C4337 W:Cyclin-dependent_kinase_4 W:Cyclin_D W:Retinoblastoma_protein
+
+@cw3_heme_burkitt | path biochem | heme.tumor | H | How Burkitt lymphoma gets its starry sky
+t(8;14) arises in a germinal center B cell
+An immunoglobulin gene enhancer drives MYC
+MYC makes the B cells divide rapidly
+Many of the crowded tumor cells die by apoptosis
+Macrophages take up the dead tumor cells
+The tumor has a starry sky appearance at low power
+> The stars are macrophages full of dead tumor cells; the sky is the sheet of dark B cells. Epstein-Barr virus is found in nearly all cases of the endemic, African form.
+~ W:Burkitt_lymphoma D:8584 W:Myc
+
+@cw3_heme_follicular | path biochem | heme.tumor | H | From t(14;18) to an aggressive lymphoma
+t(14;18) sets BCL2 beside an antibody heavy chain gene
+BCL2 protein is overproduced
+BAX and BAK cannot open the mitochondrial membrane
+Cytochrome c stays inside the mitochondria
+B cells that should die survive in the germinal center
+Enlarged lymph nodes wax and wane for months to years
+Diffuse large B-cell lymphoma develops
+> Follicular lymphoma grows because cells fail to die, not because they divide fast. A node that suddenly grows quickly suggests a change to diffuse large B-cell lymphoma.
+~ W:Follicular_lymphoma W:Bcl-2 W:Bcl-2_family
+
+@cw3_heme_hodgkin | path anat | heme.tumor | H | Untreated Hodgkin lymphoma climbs the Ann Arbor stages
+A germinal center B cell becomes a Reed-Sternberg cell
+The disease sits in a single node region of the neck
+Two node regions above the diaphragm are involved
+Nodes both above and below the diaphragm are involved
+The bone marrow is involved
+> Stage I is one region, II is two or more on one side of the diaphragm, III is both sides, IV is spread to organs such as marrow or liver. B symptoms add the letter B.
+~ W:Ann_Arbor_staging W:Hodgkin_lymphoma W:Reed–Sternberg_cell
+
+@cw3_heme_walden | path immuno | heme.tumor | H | Waldenström macroglobulinemia blurs a man's vision
+A MYD88 mutation arises in a B cell
+The mutant B cell proliferates into a clone
+The clone releases large amounts of monoclonal IgM
+The blood becomes too viscous
+Retinal veins dilate
+Vision blurs
+Plasmapheresis takes the paraprotein out of the blood
+> IgM molecules clump and bind water, so they thicken the blood. Plasmapheresis removes the protein but not the clone that makes it, so that needs its own treatment.
+~ W:Waldenström_macroglobulinemia W:Hyperviscosity_syndrome
+
+@cw3_heme_tmds | path pharm | heme.tumor | H | A cancer drug leads to leukemia years later
+An alkylating agent is given for a solid tumor
+A marrow stem cell loses all or part of chromosome 5 or 7
+An abnormal clone expands in the marrow
+Its cells fail to mature, so blood counts fall
+Myeloblasts reach 20% of the marrow cells
+Acute myeloid leukemia is diagnosed
+> Alkylating agents can cause myelodysplasia several years later, and it may turn into acute myeloid leukemia. The marrow's blood cells do not mature properly, so the blood shows cytopenias.
+~ N:C7643 N:C27913 W:Myelodysplastic_syndrome

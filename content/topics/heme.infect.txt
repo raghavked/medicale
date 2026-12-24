@@ -1,0 +1,31 @@
+Malaria {paludism, plasmodium infection} | dx | micro path | H | multi.parasite | -
+Cerebral malaria {falciparum encephalopathy} | dx | micro path | L | neuro.infect | -
+Babesiosis {babesia infection, babesiasis} | dx | micro path | H | multi.parasite | -
+Plague {bubonic plague, black death, yersinia pestis infection} | dx | micro | H | multi.bacteria | -
+Bubo {buboes} | sign | path micro | L | - | -
+Cat-scratch disease {cat scratch fever, cat scratch disease, bartonella henselae infection} | dx | micro path | H | multi.bacteria | -
+Infectious mononucleosis {mono, glandular fever, kissing disease, ebv mononucleosis} | dx | micro path | H | multi.virus pulm.upper | -
+Heterophile antibody test {monospot, monospot test, paul-bunnell test} | sign | immuno micro | H | multi.virus | -
+Dengue fever {dengue, breakbone fever, dengue virus infection} | dx | micro | H | multi.virus | -
+Severe dengue {dengue hemorrhagic fever, dengue shock syndrome, dhf} | dx | micro immuno | L | multi.virus multi.shock | -
+Yellow fever {yellow fever virus infection} | dx | micro path | H | multi.virus gi.liver | -
+Ebola virus disease {ebola, ebola hemorrhagic fever, evd, ebola virus infection} | dx | micro | H | multi.virus | -
+Marburg virus disease {marburg, marburg hemorrhagic fever, marburg fever} | dx | micro | L | multi.virus | -
+Lassa fever {lassa, lassa hemorrhagic fever} | dx | micro | L | multi.virus | -
+Chikungunya {chikungunya fever, chik, chikungunya virus disease} | dx | micro | H | multi.virus msk.inflame | -
+Zika virus disease {zika, zika fever, zika virus infection} | dx | micro | H | multi.virus ob.prenatal | -
+Ehrlichiosis {human monocytic ehrlichiosis, hme, ehrlichia infection} | dx | micro | H | multi.bacteria | -
+Anaplasmosis {human granulocytic anaplasmosis, hga, human granulocytic ehrlichiosis} | dx | micro | H | multi.bacteria | -
+Tularemia {rabbit fever, deer fly fever, francisella tularensis infection} | dx | micro | H | multi.bacteria skin.infect | -
+Brucellosis {undulant fever, malta fever, mediterranean fever, brucella infection} | dx | micro | L | multi.bacteria | -
+Visceral leishmaniasis {kala-azar, kala azar, black fever} | dx | micro path | H | multi.parasite | -
+Lymphatic filariasis {elephantiasis, bancroftian filariasis, wuchereria infection} | dx | micro path | H | multi.parasite | -
+Lymphadenitis {lymph node infection, lymph node inflammation} | dx | path micro | H | - | -
+Lymphangitis {lymphatic vessel inflammation} | dx | path micro | L | skin.infect | -
+Scrofula {tuberculous lymphadenitis, tuberculous cervical lymphadenitis, king's evil} | dx | path micro | L | pulm.lower | M:D014388 W:Mycobacterial_cervical_lymphadenitis
+Relapsing fever {borrelia recurrentis infection, tick-borne relapsing fever, louse-borne relapsing fever} | dx | micro immuno | L | multi.bacteria | -
+Hemophagocytic lymphohistiocytosis {hlh, hemophagocytic syndrome} | dx | immuno path | L | heme.count | -
+Cryoglobulinemia {mixed cryoglobulinemia, essential mixed cryoglobulinemia, cryoglobulinemic vasculitis} | dx | immuno path | H | cardio.vessel renal.glom | -
+Hypnozoite {hypnozoites, dormant liver stage} | body | micro | H | multi.parasite | W:Plasmodium_vivax W:Recrudescence W:Primaquine W:Malaria
+Maltese cross {maltese cross form, merozoite tetrad} | sign | micro | L | multi.parasite | W:Babesia W:Babesiosis
+Giemsa stain {giemsa, giemsa-stained blood smear} | sign | micro histo | L | multi.parasite | N:C85598 W:Romanowsky_stain

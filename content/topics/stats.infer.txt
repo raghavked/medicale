@@ -1,0 +1,70 @@
+P value {p, p-value, probability value, significance probability} | idea | stats | H | - | W:P-value
+Confounding {confounder, confounding variable, confounding bias, confounding factor, lurking variable} | idea | stats | H | stats.assoc | M:D015986
+Confidence interval {ci, 95% ci, 95% confidence interval, confidence limits} | idea | stats | H | stats.assoc | -
+Type I error {type 1 error, alpha error, false positive error, false-positive error} | idea | stats | H | - | W:Type_I_and_type_II_errors O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+Type II error {type 2 error, beta error, false negative error, false-negative error} | idea | stats | H | - | W:Type_I_and_type_II_errors O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+Power {statistical power, power of a test, 1 - beta, study power} | idea | stats | H | stats.design | O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+Null hypothesis {h0, hypothesis of no difference} | idea | stats | H | - | -
+Alternative hypothesis {h1, ha, research hypothesis} | idea | stats | H | - | -
+Normal distribution {gaussian distribution, gaussian, bell curve, bell-shaped curve, gaussian curve} | idea | stats | H | - | -
+Standard deviation {sd, sigma} | idea | stats | H | - | -
+Standard error {sem, se, standard error of the mean} | idea | stats | H | - | -
+Mean {average, arithmetic mean, arithmetic average} | idea | stats | H | - | O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+Median {50th percentile, middle value, second quartile} | idea | stats | H | - | O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+Mode {most common value, most frequent value, modal value} | idea | stats | H | - | O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+Positive skew {right skew, right-skewed distribution, positively skewed distribution, skewed right, skewed to the right} | idea | stats | H | - | W:Skewness O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+Negative skew {left skew, left-skewed distribution, negatively skewed distribution, skewed left, skewed to the left} | idea | stats | H | - | W:Skewness O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+t-test {t test, student t test, student's t-test, two-sample t-test, unpaired t-test, independent t-test} | idea | stats | H | - | -
+ANOVA {analysis of variance, one-way anova, f test} | idea | stats | H | - | -
+Chi-square test {chi square, chi-squared, chi-squared test, pearson chi-square test} | idea | stats | H | - | -
+Pearson correlation coefficient {correlation coefficient, pearson r, r value, pearson correlation, r} | idea | stats | H | stats.assoc | M:D000078331
+Selection bias {sampling bias, sample selection bias, nonrepresentative sample} | idea | stats | H | stats.design | -
+Recall bias {recall error} | idea | stats | H | stats.design | W:Clinical_study_design W:Patient_diary W:Case–control_study O:population-health/12-5-epidemiologic-measures
+Misclassification bias {information bias, measurement bias, misclassification} | idea | stats | H | stats.design | O:population-health/12-5-epidemiologic-measures W:Forensic_epidemiology W:Retrospective_cohort_study W:Job-exposure_matrix M:D015982
+Observer bias {observer-expectancy effect, experimenter bias, pygmalion effect, rosenthal effect, expectancy bias, experimenter effect} | idea | stats behav | H | stats.design | M:D015588 W:Rating_(clinical_trials) W:Blinded_experiment W:Rosenhan_experiment
+Hawthorne effect {hawthorne, observer effect} | idea | stats behav | H | stats.design | -
+Placebo effect {placebo response} | idea | stats behav | H | stats.design | M:D015990 W:Placebo
+Loss to follow-up {attrition bias, attrition, lost to follow-up, dropout bias} | idea | stats | H | stats.design | W:Lost_to_follow-up N:C142444
+Ecological fallacy {ecologic fallacy, aggregation bias} | idea | stats | H | stats.design | W:Clinical_study_design W:Aggregate_data W:Ecological_study W:Cross-sectional_study
+External validity {generalizability, generalisability, applicability of results} | idea | stats | H | stats.design | N:C142429 W:Matching_(statistics) W:Consecutive_controlled_case_series W:Randomized_controlled_trial
+Effect modification {effect modifier, interaction, effect measure modification} | idea | stats | H | stats.assoc | W:Subgroup_analysis W:Cochran–Mantel–Haenszel_statistics
+Regression to the mean {regression toward the mean, reversion to the mean} | idea | stats | H | - | -
+Statistical significance {statistically significant, significant result} | idea | stats | H | - | -
+Clinical significance {clinical importance, practical significance, clinically significant} | idea | stats | H | - | -
+Multiple comparisons {multiple testing, multiple comparisons problem, look-elsewhere effect} | idea | stats | H | - | -
+Sample size {study size} | idea | stats | H | stats.design | -
+Reverse causation {reverse causality} | idea | stats | H | stats.assoc | W:Obesity_paradox W:Mendelian_randomization W:Natural_experiment W:Lothian_birth-cohort_studies
+Paired t-test {dependent t-test, paired samples t-test, matched t-test, paired t test} | idea | stats | H | - | W:Student's_t-test
+Fisher exact test {fisher's exact test, fisher test, fisher exact} | idea | stats | H | - | -
+Alpha {significance level, alpha level} | idea | stats | H | - | -
+Multiple regression {multivariable regression, multiple linear regression, multivariable analysis} | idea | stats | H | stats.assoc | M:D012044 M:D015999 N:C53237
+Categorical variable {nominal variable, nominal data, categorical data, qualitative variable, nominal scale} | idea | stats | H | - | -
+Berkson bias {berkson's bias, berkson paradox, berkson fallacy, admission bias, hospital admission bias, admission rate bias} | idea | stats | L | stats.design | W:Berkson's_paradox W:Collider_(statistics)
+Internal validity {study validity} | idea | stats | L | stats.design | W:Randomized_controlled_trial W:Case_series W:Assay_sensitivity W:Consecutive_controlled_case_series
+Outlier {extreme value, outlying value} | idea | stats | L | - | -
+Spearman correlation {spearman rho, spearman rank correlation, rank correlation, spearman coefficient} | idea | stats | L | - | N:C65171 W:Spearman's_rank_correlation_coefficient
+Z-score {z score, standard score, z value, standardized value} | idea | stats | L | - | -
+Linear regression {simple linear regression, regression line, least squares line} | idea | stats | L | - | M:D016014 M:D012044 N:C53237 O:introductory-statistics-2e/12-3-the-regression-equation
+Logistic regression {logit model, logistic model} | idea | stats | L | stats.assoc | M:D016015 M:D012044 W:Odds_ratio
+Coefficient of determination {r squared, r-squared, r2} | idea | stats | L | - | -
+Variance {sigma squared, squared standard deviation} | idea | stats | L | - | -
+Interquartile range {iqr, middle fifty, midspread} | idea | stats | L | - | -
+Bimodal distribution {bimodal, two-peaked distribution} | idea | stats | L | - | W:Statistical_population O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode W:Normality_test
+Ordinal variable {ordinal data, ordinal scale, ranked data} | idea | stats | L | - | -
+Continuous variable {continuous data, quantitative variable, interval data, ratio data} | idea | stats | L | - | -
+Mann-Whitney U test {mann-whitney, wilcoxon rank-sum test, rank-sum test, mann whitney} | idea | stats | L | - | N:C53247 W:Mann–Whitney_U_test
+Central limit theorem {clt} | idea | stats | L | - | O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages O:introductory-statistics-2e/7-2-the-central-limit-theorem-for-sums O:introductory-statistics-2e/7-3-using-the-central-limit-theorem
+Bonferroni correction {bonferroni, bonferroni adjustment} | idea | stats | L | - | -
+Subgroup analysis {subgroup analyses} | idea | stats | L | stats.design | -
+Post hoc analysis {post-hoc analysis, post hoc test} | idea | stats | L | stats.design | -
+Data dredging {p-hacking, data fishing, p hacking, data snooping} | idea | stats | L | stats.ethics | -
+Effect size {cohen d, cohen's d, standardized mean difference} | idea | stats | L | stats.assoc | -
+Healthy worker effect {healthy worker bias, healthy worker} | idea | stats | L | stats.epi | -
+Social desirability bias {social desirability} | idea | stats behav | L | stats.design | -
+Bradford Hill criteria {hill criteria, criteria for causation, causal criteria, bradford hill} | idea | stats | L | stats.assoc | M:D015984
+Simpson's paradox {simpson paradox, yule-simpson effect} | idea | stats | L | stats.assoc | -
+Healthy user bias {healthy volunteer bias, volunteer bias, self-selection bias, healthy user effect} | idea | stats | L | stats.design | -
+Two-tailed test {two-sided test, 2-tailed test, two tailed test, two-tailed hypothesis test} | idea | stats | L | - | W:One-_and_two-tailed_tests
+Nonparametric test {non-parametric test, distribution-free test, nonparametric statistics} | idea | stats | L | - | N:C53229 W:Nonparametric_statistics M:D018709
+Scatter plot {scatterplot, scattergram, scatter diagram, scatter graph} | idea | stats | L | stats.assoc | -
+Box plot {boxplot, box and whisker plot, box-and-whisker plot} | idea | stats | L | - | -

@@ -1,0 +1,88 @@
+Glomerulus {glomeruli, renal glomerulus, glomerular capillary tuft} | body | histo physio | H | renal.glom | W:Glomerulus_(kidney)
+Proximal convoluted tubule {proximal tubule, proximal renal tubule} | body | physio histo | H | renal.tubule | -
+Loop of Henle {henle loop, nephron loop, henle's loop} | body | physio histo | H | renal.drugs | -
+Thick ascending limb {tal, thick ascending limb of loop of henle, ascending limb of loop of henle, ascending limb} | body | physio | H | renal.tubule renal.drugs | -
+Distal convoluted tubule {dct, distal tubule} | body | physio histo | H | renal.drugs | -
+Collecting duct {collecting tubule, collecting duct system, kidney collecting duct} | body | physio histo | H | renal.tubule renal.drugs | -
+Principal cell {principal cells, collecting duct principal cell} | body | physio histo | H | renal.drugs | W:Collecting_duct_system N:C29519 M:D000584
+Intercalated cell {intercalated cells, alpha-intercalated cell, beta-intercalated cell, type a intercalated cell} | body | physio histo | H | renal.tubule | N:C32344 W:Collecting_duct_system W:Distal_renal_tubular_acidosis W:Band_3_anion_transport_protein
+Macula densa | body | histo physio | H | - | -
+Juxtaglomerular cells {jg cells, juxtaglomerular cell, granular cells of the kidney} | body | histo physio | H | cardio.pressure | -
+Juxtaglomerular apparatus {jga, juxtaglomerular complex} | body | histo physio | H | - | -
+Podocyte {podocytes, visceral epithelial cell, foot process cell} | body | histo | H | renal.glom | -
+Mesangial cell {mesangial cells, mesangium, intraglomerular mesangial cell} | body | histo | H | renal.glom | -
+Glomerular basement membrane | body | histo | H | renal.glom | -
+Afferent arteriole {afferent arterioles, afferent glomerular arteriole} | body | anat physio | H | renal.drugs | -
+Efferent arteriole {efferent arterioles, efferent glomerular arteriole} | body | anat physio | H | renal.drugs | -
+Vasa recta {vasa recta renis, straight arterioles of kidney} | body | anat physio | H | - | W:Vasa_recta_(kidney)
+Renal artery {renal arteries} | body | anat | H | renal.flow | -
+Ureter {ureters} | body | anat | H | female.normal | -
+Urinary bladder {bladder} | body | anat physio | H | renal.flow | -
+Detrusor muscle {detrusor, detrusor urinae} | body | anat physio | H | renal.flow | -
+Metanephros {metanephric kidney, permanent kidney} | body | anat | H | renal.birth dev.embryo | -
+Ureteric bud {metanephric diverticulum, metanephrogenic diverticulum} | body | anat | H | renal.birth dev.embryo | -
+Glomerular filtration rate {gfr} | idea | physio | H | renal.failure | -
+Renal plasma flow {rpf, effective renal plasma flow, erpf} | idea | physio | H | - | -
+Filtration fraction {ff} | idea | physio | H | - | -
+Renal clearance {clearance, kidney clearance} | idea | physio | H | multi.pharm | -
+Transport maximum {tubular maximum, tubular transport maximum} | idea | physio | H | - | W:Glycosuria W:Splay_(physiology) O:biology-2e/41-2-the-kidneys-and-osmoregulatory-organs O:anatomy-and-physiology-2e/25-6-tubular-reabsorption
+Tubuloglomerular feedback {tgf} | idea | physio | H | - | -
+Countercurrent multiplication {countercurrent multiplier, counter current multiplication} | idea | physio | H | - | W:Countercurrent_exchange W:Loop_of_Henle O:anatomy-and-physiology-2e/25-6-tubular-reabsorption
+Renin | mol | physio | H | cardio.pressure endo.normal | -
+Angiotensin II {ang ii, angiotensin 2} | mol | physio | H | cardio.normal renal.drugs | W:Angiotensin N:C107562
+Angiotensin-converting enzyme {ace, kininase ii} | mol | physio biochem | H | cardio.pressure pulm.normal | -
+Renin-angiotensin-aldosterone system {raas, renin-angiotensin system} | idea | physio | H | cardio.pressure endo.normal | W:Renin–angiotensin_system
+Inulin | mol | physio | H | - | -
+Para-aminohippuric acid {para-aminohippurate, p-aminohippuric acid, aminohippuric acid} | mol | physio | H | - | W:PAH_clearance
+Creatinine {serum creatinine} | mol | physio biochem | H | renal.failure | -
+Urea {blood urea nitrogen, bun, carbamide} | mol | physio biochem | H | renal.failure | -
+SGLT2 {sodium-glucose cotransporter 2, sodium/glucose cotransporter 2, slc5a2} | mol | physio | H | endo.sugar endo.drugs | M:D051297 N:C98083 W:Renal_glucose_reabsorption
+NKCC2 {na-k-2cl cotransporter, na-k-cl cotransporter 2, sodium-potassium-chloride cotransporter, slc12a1, nkcc} | mol | physio | H | renal.drugs renal.tubule | M:D064466 W:Tubuloglomerular_feedback M:D028021
+Sodium-chloride cotransporter {ncc, nacl cotransporter, sodium-chloride symporter, thiazide-sensitive cotransporter, slc12a3, na-cl cotransporter} | mol | physio | H | renal.drugs renal.tubule | W:Cation-chloride_cotransporter M:D049992
+Epithelial sodium channel {enac, amiloride-sensitive sodium channel} | mol | physio | H | renal.drugs renal.tubule | -
+Aquaporin-2 {aqp2, aquaporin 2, aquaporin} | mol | physio | H | renal.tubule | -
+Nephrin {nphs1} | mol | histo gen | H | renal.glom | -
+V2 receptor {vasopressin receptor 2, avpr2, vasopressin v2 receptor, v2r} | mol | physio | H | renal.tubule endo.normal | -
+Red blood cell cast {rbc cast, red cell cast, rbc casts, erythrocyte cast} | sign | path | H | renal.glom | N:C38095 N:C74772 N:C123199 W:IgA_nephropathy
+White blood cell cast {wbc cast, white cell cast, wbc casts, leukocyte cast} | sign | path | H | renal.infect | N:C38095 N:C74778
+Granular cast {granular casts, muddy brown casts, muddy brown cast} | sign | path | H | renal.failure | N:C38095 N:C74768
+Urachus | body | anat | H | renal.birth dev.embryo | -
+Glomerular filtration barrier {filtration barrier, renal filtration barrier} | body | physio histo | H | renal.glom | M:D060730 W:Renal_corpuscle W:Glomerulus_(kidney)
+Hematuria {haematuria, blood in urine} | sign | path | H | renal.glom renal.tumor renal.failure | -
+Thin descending limb {descending limb of loop of henle, thin descending limb of loop of henle, descending limb} | body | physio | L | - | -
+Bowman capsule {bowman's capsule, glomerular capsule, bowman space} | body | histo | L | - | -
+Renal cortex {kidney cortex} | body | anat | L | - | -
+Renal medulla {kidney medulla, medullary pyramids} | body | anat | L | - | -
+Left renal vein | body | anat | L | male.normal | W:Renal_vein W:Gonadal_vein W:Testicular_vein
+Urothelium {transitional epithelium, transitional cell epithelium, uroepithelium} | body | histo | L | renal.tumor | -
+Internal urethral sphincter | body | anat physio | L | renal.flow | -
+External urethral sphincter | body | anat physio | L | renal.flow | N:C128612 W:Urethral_sphincters M:D014521
+Pelvic splanchnic nerves {nervi erigentes, pelvic splanchnic nerve} | body | anat | L | male.normal renal.flow | -
+Metanephric blastema {metanephric mesenchyme, metanephrogenic blastema, metanephric mesoderm} | body | anat | L | renal.birth renal.tumor | -
+Pronephros {pronephric kidney} | body | anat | L | dev.embryo | -
+Mesonephros {mesonephric kidney} | body | anat | L | dev.embryo | -
+Free water clearance {cwater} | idea | physio | L | - | -
+Renal glucose threshold {renal threshold, glucose threshold} | idea | physio | L | endo.sugar | W:Glycosuria W:Oxyhyperglycemia W:Renal_glucose_reabsorption
+Angiotensinogen {renin substrate} | mol | physio | L | gi.normal | W:Angiotensin
+Sodium-hydrogen exchanger 3 {nhe3, na-h exchanger, sodium-hydrogen antiporter 3, na+/h+ exchanger, slc9a3} | mol | physio | L | - | -
+ROMK channel {romk, renal outer medullary potassium channel, kcnj1, kir1.1} | mol | physio | L | renal.tubule | D:0110143 N:C126812 W:Pseudohypoaldosteronism
+Uromodulin {tamm-horsfall protein, tamm-horsfall mucoprotein, thp} | mol | physio histo | L | renal.failure | -
+Ammoniagenesis {renal ammoniagenesis, ammonium excretion, ammonia production} | idea | physio biochem | L | renal.tubule | W:Acid–base_disorder W:Renal_tubular_acidosis W:Proximal_tubule W:Ammonia
+Titratable acid {titratable acidity} | idea | physio | L | multi.fluid | -
+Osmolality {urine osmolality, serum osmolality, plasma osmolality} | idea | physio | L | multi.fluid | -
+Hyaline cast {hyaline casts} | sign | path | L | - | N:C38095 N:C74770 W:Hypertensive_kidney_disease
+Fatty cast {fatty casts, oval fat bodies, maltese cross sign} | sign | path | L | renal.glom | N:C38095 N:C74766 W:Focal_segmental_glomerulosclerosis
+Waxy cast {waxy casts, broad cast, broad casts} | sign | path | L | renal.failure | N:C38095 N:C74777 N:C96588
+Urinalysis {ua, urine dipstick, urine test} | sign | path | L | renal.infect | -
+Micturition reflex {voiding reflex, micturition, urination reflex} | idea | physio | L | renal.flow | W:Urination M:D014554
+Trigone of the bladder {trigone, bladder trigone, trigone of urinary bladder} | body | anat | L | - | -
+Renal papilla {papilla of kidney, renal papillae} | body | anat | L | renal.failure | -
+Renal pelvis {kidney pelvis} | body | anat | L | - | -
+Gerota fascia {renal fascia, gerota's fascia} | body | anat | L | - | -
+Peritubular capillaries {peritubular capillary} | body | anat physio | L | - | -
+Slit diaphragm {filtration slit, slit pore, filtration slits} | body | histo | L | renal.glom | W:Podocyte N:C189788 W:Nephrin
+Accessory renal artery {accessory renal arteries, aberrant renal artery} | body | anat | L | renal.birth | -
+Aldosterone escape {mineralocorticoid escape} | idea | physio | L | endo.adrenal | -
+Creatinine clearance {crcl} | idea | physio | L | renal.failure | -
+Cystatin C | mol | physio | L | renal.failure | -
+Dysuria {painful urination} | sign | path | L | renal.infect male.infect | -

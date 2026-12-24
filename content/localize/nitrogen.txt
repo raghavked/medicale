@@ -1,0 +1,244 @@
+%map nitrogen | Amino acid breakdown and the urea cycle | Step | Kind | Works in | Helper
+%levels Cutting protein in the gut | Uptake from the gut | Ring amino acids: first steps | Ring amino acids: later steps | Sulfur amino acids | Branched-chain amino acids | Moving the amino group | Making carbamoyl phosphate | Making citrulline | Making arginine | Releasing urea
+%site entk | Enteropeptidase {enterokinase, tmprss15} | 1 | Hydrolase | Brush border | Other or none
+%site tryp | Trypsin {trypsinogen, prss1} | 1 | Hydrolase | Gut lumen | Other or none
+%site b0 | Neutral amino acid transporter {b0at1, slc6a19, tryptophan transporter, hartnup transporter} | 2 | Transporter | Brush border | Other or none
+%site rbat | Cystine transporter {rbat, slc3a1, slc7a9, dibasic amino acid transporter, cystine and dibasic amino acid transporter, cola transporter} | 2 | Transporter | Brush border | Other or none
+%site pah | Phenylalanine hydroxylase {pah} | 3 | Oxygenase | Cytosol | BH4
+%site tat | Tyrosine aminotransferase {tyrosine transaminase, tat} | 3 | Transferase | Cytosol | Vitamin B6
+%site hpd | 4-Hydroxyphenylpyruvate dioxygenase {hppd, hpd, hydroxyphenylpyruvate dioxygenase} | 4 | Oxygenase | Cytosol | Other or none
+%site hgd | Homogentisate oxidase {homogentisate dioxygenase, hgd, homogentisate 1,2-dioxygenase, homogentisic acid oxidase} | 4 | Oxygenase | Cytosol | Other or none
+%site fah | Fumarylacetoacetate hydrolase {fumarylacetoacetase, fah} | 4 | Hydrolase | Cytosol | Other or none
+%site cbs | Cystathionine beta-synthase {cbs, cystathionine synthase} | 5 | Lyase or isomerase | Cytosol | Vitamin B6
+%site ms | Methionine synthase {homocysteine methyltransferase, mtr} | 5 | Transferase | Cytosol | Vitamin B12
+%site bckd | Branched-chain ketoacid dehydrogenase {bckdh, branched-chain alpha-ketoacid dehydrogenase, bckad, branched-chain alpha-keto acid dehydrogenase, bckdc} | 6 | Dehydrogenase | Mitochondrion | Thiamine
+%site ivd | Isovaleryl-CoA dehydrogenase {ivd} | 6 | Dehydrogenase | Mitochondrion | Other or none
+%site pcc | Propionyl-CoA carboxylase {pcc} | 6 | Ligase | Mitochondrion | Biotin
+%site mut | Methylmalonyl-CoA mutase {mut, mmut, methylmalonyl coa isomerase} | 6 | Lyase or isomerase | Mitochondrion | Vitamin B12
+%site alt | Alanine transaminase {alt, alanine aminotransferase, sgpt, gpt} | 7 | Transferase | Cytosol | Vitamin B6
+%site gdh | Glutamate dehydrogenase {gdh, glud1} | 7 | Dehydrogenase | Mitochondrion | Other or none
+%site gs | Glutamine synthetase {glul} | 7 | Ligase | Cytosol | ATP
+%site gls | Glutaminase {gls} | 7 | Hydrolase | Mitochondrion | Other or none
+%site nags | N-acetylglutamate synthase {nags, nag synthase, acetylglutamate synthase} | 8 | Transferase | Mitochondrion | Other or none
+%site cps | Carbamoyl phosphate synthetase I {cps1, cps i, cpsi, carbamoyl phosphate synthetase 1, carbamoyl phosphate synthetase} | 8 | Ligase | Mitochondrion | ATP
+%site ornt | Mitochondrial ornithine transporter {ornithine translocase, ornt1, slc25a15, ornithine transporter} | 9 | Transporter | Mitochondrion | Other or none
+%site otc | Ornithine transcarbamylase {otc, ornithine carbamoyltransferase} | 9 | Transferase | Mitochondrion | Other or none
+%site ass | Argininosuccinate synthetase {ass1, argininosuccinate synthase, ass} | 10 | Ligase | Cytosol | ATP
+%site asl | Argininosuccinate lyase {asl, argininosuccinase} | 10 | Lyase or isomerase | Cytosol | Other or none
+%site arg | Arginase {arg1, arginase 1, arginase-1} | 11 | Hydrolase | Cytosol | Other or none
+
+@l_n2_entk | physio | gi.normal | L | entk
+Digestive enzymes taken straight from a dog's pancreas are inert against protein.
+Mixed with secretions of the duodenum, they become potent.
+The duodenal factor hardly digests food; it activates a zymogen of the pancreas.
+People who lack this factor have impaired digestion in the intestine.
+It is a serine protease anchored in the brush border, and it cuts trypsinogen.
+> Enteropeptidase turns trypsinogen into trypsin, and trypsin then turns on the other pancreatic zymogens.
+~ W:Enteropeptidase M:D004765
+
+@l_n2_hartnup | gen nutr | multi.genetic | H | b0
+A 7-year-old boy gets a scaly red rash on sun-exposed skin each spring.
+During one flare he staggers, and his eyes jerk.
+He eats well, yet he looks as if he lacks niacin.
+His urine is loaded with tryptophan and other uncharged building blocks of protein.
+The gut and the proximal tubule share the defect.
+> Hartnup disease: tryptophan is lost, so less niacin is made. The picture looks like pellagra.
+~ W:Hartnup_disease H:ORPHA:2116 D:1060
+
+@l_n2_cystinuria | gen path | renal.tubule | H | rbat
+A 17-year-old has his fourth kidney stone in two years.
+His brother forms stones too.
+Plain x-ray barely shows the stone.
+Under the microscope his urine holds flat, six-sided crystals.
+Ornithine, lysine, and arginine are lost in the urine along with the stone maker.
+> Cystinuria: one carrier in gut and proximal tubule serves cystine, ornithine, lysine, and arginine. Only cystine forms stones.
+~ W:Cystinuria H:OMIM:220100 M:D003555
+
+@l_n2_pku | gen biochem | multi.genetic | H | pah
+A 14-month-old boy, born at home and never screened, cannot sit yet.
+He has eczema and much fairer hair and skin than his parents.
+His diapers have a musty smell.
+Diet drinks with aspartame would harm him.
+For him, tyrosine is an amino acid that the diet must supply.
+> Phenylketonuria: without the hydroxylase, tyrosine must come from food, and little of it means little melanin.
+~ W:Phenylketonuria M:D010661 H:OMIM:261600 H:ORPHA:716
+
+@l_n2_tyr2 | gen path | multi.genetic | L | tat
+A 3-year-old girl keeps her eyes shut in bright light, and they water.
+Walking hurts because of thick, painful spots on her soles.
+Her palms have the same calluses.
+Her liver and kidneys work well.
+A dietitian limits two ring amino acids; the block is at a step that needs vitamin B6.
+> Tyrosinemia type II hurts eyes, palms, and soles. Type I, a later block, hurts liver and kidney.
+~ W:Tyrosinemia_type_II W:Tyrosine_aminotransferase W:Tyrosinemia_type_I
+
+@l_n2_nitis | pharm biochem | multi.genetic | L | hpd
+A 58-year-old man with black ear cartilage and a stiff back joins a drug trial.
+On the drug, homogentisic acid almost vanishes from his urine.
+Now his tyrosine level is high, and light hurts his eyes.
+The same drug shields the liver of children with tyrosinemia type I.
+Find the enzyme that the drug, nitisinone, blocks.
+> Nitisinone stops the step before homogentisic acid, so toxic products further down never form.
+~ W:Nitisinone W:Alkaptonuria W:4-Hydroxyphenylpyruvate_dioxygenase
+
+@l_n2_alk | gen path | multi.genetic | H | hgd
+A 45-year-old man has worn-out hips and a painful, stiff lower back.
+The whites of his eyes have brown spots, and his ears look bluish.
+At surgery the cartilage of his hip is black.
+His mother recalls that his wet diapers darkened if left out.
+His liver is healthy; the acid in his urine turns dark in air.
+> Alkaptonuria: homogentisic acid builds up, darkens urine in air, and stains and wears down cartilage.
+~ W:Alkaptonuria H:OMIM:203500 M:D000474 D:9270
+
+@l_n2_tyr1 | gen path | multi.genetic | H | fah
+A 5-month-old girl grows poorly and bleeds from small scratches.
+She has jaundice and a big liver.
+Her kidneys waste phosphate, and her wrists show rickets.
+Succinylacetone is high in her urine.
+Even with a good diet she would risk liver cancer; the block is at the last step for tyrosine.
+> Tyrosinemia type I is the severe form: succinylacetone poisons the liver and the proximal tubule.
+~ N:C98641 W:Tyrosinemia_type_I H:ORPHA:882 W:Nitisinone
+
+@l_n2_cbs | gen path | multi.genetic | H | cbs
+A tall 15-year-old boy with long fingers has a stroke.
+The lens of his left eye is out of place.
+Unlike most teenagers with this build, he has an intellectual disability.
+Methionine and homocysteine are both high in his blood.
+High doses of vitamin B6 help some people with this defect.
+> Homocystinuria looks like Marfan syndrome, but adds clots and intellectual disability. High methionine points to CBS.
+~ H:OMIM:236200 W:Homocystinuria M:D003541 W:Cystathionine_beta_synthase
+
+@l_n2_n2o | path pharm | multi.nutrition | H | ms
+A 23-year-old man inhales nitrous oxide from small canisters every weekend.
+Now his feet are numb, and he sways when he closes his eyes.
+The gas has disabled the cobalt in one of his vitamins.
+Homocysteine is high in his blood.
+His folate is stuck in its methyl form, with nobody to take the methyl group.
+> Nitrous oxide disables vitamin B12. Methionine synthase stops, homocysteine rises, and folate is trapped.
+~ W:Gaseous_signaling_molecules W:Vitamin_B12_deficiency W:Methionine_synthase W:Folate_deficiency W:Cyanocobalamin
+
+@l_n2_msud | gen biochem | multi.genetic | H | bckd
+A newborn feeds well for one day, then becomes sleepy and refuses the breast.
+On day 5 he arches his back and has a seizure.
+His ear wax and urine smell sweet, like pancake syrup.
+Leucine, isoleucine, and valine are high in his blood.
+Some children with a milder form improve on thiamine.
+> Maple syrup urine disease: the ketoacids of leucine, isoleucine, and valine cannot lose their CO2.
+~ W:Maple_syrup_urine_disease H:OMIM:248600 M:D008375
+
+@l_n2_iva | gen biochem | multi.genetic | L | ivd
+A 6-day-old girl vomits and becomes lethargic after poor feeding.
+She has metabolic ketoacidosis and a low leukocyte count.
+Her body has the odor of sweaty feet.
+Only the breakdown of leucine is disrupted; valine and isoleucine are spared.
+The faulty enzyme carries out the third step for leucine.
+> Isovaleric acidemia blocks leucine alone. Sweaty feet is its smell; maple syrup belongs to the shared earlier step.
+~ W:Isovaleric_acidemia H:OMIM:243500 M:D050769
+
+@l_n2_pa | gen biochem | multi.genetic | L | pcc
+A 4-day-old boy is limp, vomits, and breathes fast.
+Blood tests show acidosis, high ammonia, and high glycine.
+No methylmalonic acid is found in his urine.
+Valine, isoleucine, threonine, and odd-chain fats all feed the blocked step.
+The enzyme adds CO2 to a three-carbon unit with the help of biotin.
+> Propionyl-CoA comes from odd-chain fats and a few amino acids. A biotin enzyme turns it into methylmalonyl-CoA.
+~ W:Propionic_acidemia H:OMIM:606054 W:Propionyl-CoA_carboxylase
+
+@l_n2_mma | gen biochem | multi.genetic | H | mut
+A 5-day-old boy vomits, breathes fast, and becomes limp.
+He has acidosis, ketones, and high ammonia.
+An injection of vitamin B12 does not help, and his homocysteine is normal.
+The step that needs biotin works in his cells.
+The next step should have delivered succinyl-CoA to the citric acid cycle.
+> Methylmalonic acid with normal homocysteine points to the mutase itself, not to a lack of vitamin B12.
+~ W:Methylmalonic_acidemia W:Methylmalonyl-CoA_mutase W:Propionyl-CoA_carboxylase W:Megaloblastic_anemia W:Vitamin_B12
+
+@l_n2_alt | path | gi.liver | H | alt
+A 49-year-old man with obesity and type 2 diabetes feels well.
+He drinks no alcohol, but ultrasound shows a bright, fatty liver.
+Two enzymes that swap amino groups are raised in his blood.
+In people who drink heavily, the other one would be the higher of the two.
+The enzyme sought turns its amino acid into pyruvate.
+> In fatty liver without alcohol, ALT is usually above AST. In alcoholic disease, AST is often more than twice ALT.
+~ W:Fatty_liver_disease W:Alanine_transaminase W:Aspartate_transaminase
+
+@l_n2_hiha | gen physio | endo.sugar | L | gdh
+An 8-month-old girl has a seizure; her blood sugar is 34 mg/dL.
+Her insulin is high at that moment, which it should not be.
+Her father has the same condition.
+Ammonia is raised as well, although no urea cycle enzyme is missing.
+A matrix enzyme that frees ammonia no longer obeys its brake, GTP.
+> Overactive glutamate dehydrogenase frees ammonia and also drives beta cells to release insulin.
+~ W:Hyperinsulinism-hyperammonemia_syndrome W:Glutamate_dehydrogenase W:Glutamate_dehydrogenase_1
+
+@l_n2_he | path biochem | gi.liver | H | gs
+A 61-year-old man with cirrhosis is confused two days after a gut bleed.
+His outstretched hands flap.
+Lactulose lowers the toxin that his liver fails to clear.
+In his brain, astrocytes soak up this toxin and swell.
+Find the enzyme there that spends ATP to join ammonia to an excitatory transmitter.
+> Astrocytes detoxify ammonia by making glutamine. Too much glutamine may pull in water and swell the cells.
+~ W:Hepatic_encephalopathy W:Glutamine_synthetase
+
+@l_n2_nags | gen pharm | multi.genetic | L | nags
+A 3-day-old girl is drowsy, breathes fast, and then has a seizure.
+Ammonia is very high; there is no acidosis.
+Citrulline is low, and orotic acid is not raised.
+Carglumic acid, a drug that turns on the first enzyme of the cycle, brings ammonia down.
+Her own cells cannot make the natural activator from acetyl-CoA.
+> N-acetylglutamate switches on CPS I. Carglumic acid can stand in for it when the synthase is missing.
+~ W:N-Acetylglutamate_synthase_deficiency H:OMIM:237310 W:Carglumic_acid W:Ornithine_transcarbamylase_deficiency
+
+@l_n2_cps | gen biochem | multi.genetic | H | cps
+A 2-day-old girl stops feeding and slips into a coma.
+Ammonia is 900 umol/L, and her blood is alkaline from fast breathing.
+Citrulline is low, and orotic acid is not raised.
+Carglumic acid makes no difference, although her cells make its natural counterpart.
+The missing enzyme joins ammonia to bicarbonate at the cost of ATP.
+> CPS I deficiency: high ammonia, low citrulline, and no extra orotic acid, since carbamoyl phosphate is never made.
+~ W:Carbamoyl_phosphate_synthetase_I_deficiency H:OMIM:237300 W:Carbamoyl_phosphate_synthetase_I W:Ornithine_transcarbamylase_deficiency W:Carglumic_acid
+
+@l_n2_otc | gen biochem | multi.genetic | H | otc
+A 2-day-old boy, well at birth, becomes irritable and then hard to wake.
+Two brothers of his mother died in their first week.
+His mother avoids meat because it makes her feel ill.
+Ammonia is very high, and citrulline is low.
+Orotic acid is high, because carbamoyl phosphate spills into pyrimidine synthesis.
+> OTC deficiency is X-linked and the most common urea cycle defect. High orotic acid sets it apart from CPS I deficiency.
+~ W:Ornithine_transcarbamylase_deficiency H:OMIM:311250 N:C84957 M:D020163
+
+@l_n2_hhh | gen biochem | multi.genetic | L | ornt
+A 6-year-old boy avoids meat and walks with stiff legs.
+After a feast he becomes drowsy, and his ammonia is high.
+All the enzymes of his urea cycle work when tested in broken-up liver cells.
+Homocitrulline is found in his urine.
+In whole cells, one amino acid made in the cytosol cannot get back into the matrix.
+> HHH syndrome: ornithine is trapped in the cytosol. The result is high ornithine, high ammonia, and homocitrulline in urine.
+~ W:Ornithine_translocase_deficiency H:OMIM:238970 D:0050720
+
+@l_n2_ctln | gen biochem | multi.genetic | L | ass
+A 3-day-old girl has vomiting, lethargy, hypotonia, and then seizures.
+Her ammonia is very high, and she has raised intracranial pressure.
+Citrulline in her blood is far above normal.
+The compound that should come next in the cycle cannot be found.
+Aspartate would have brought in the second nitrogen of urea at this step.
+> Citrullinemia type I: citrulline cannot join aspartate, so it piles up while ammonia rises.
+~ W:Citrullinemia_type_I W:Argininosuccinate_synthase M:D020159 H:ORPHA:247525
+
+@l_n2_asa | gen biochem | multi.genetic | L | asl
+A 4-year-old girl learns slowly and has an enlarged liver.
+Her hair is dry, sparse, and breaks easily.
+Under the microscope her hair shafts have nodes where they fray.
+Ammonia rises when she is ill, and citrulline is somewhat high.
+The missing enzyme releases fumarate, a link to the citric acid cycle.
+> Brittle hair with high ammonia points to argininosuccinic aciduria, a defect of the lyase.
+~ W:Argininosuccinic_aciduria H:OMIM:207900 H:ORPHA:23 M:D001123
+
+@l_n2_arg | gen biochem | multi.genetic | L | arg
+A 4-year-old boy walks on stiff legs that cross, and he falls often.
+He was well as a newborn but is now losing skills.
+His ammonia is only high at times.
+A basic amino acid is far above normal in his blood and spinal fluid.
+The missing enzyme holds manganese and cuts with water to give back ornithine.
+> Arginase deficiency shows itself as progressive spastic legs in a child, more than as a newborn ammonia crisis.
+~ M:D020162 H:OMIM:207800 W:Arginase W:Argininemia

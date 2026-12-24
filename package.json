@@ -1,0 +1,15 @@
+{
+  "name": "medicale",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eight daily puzzle games for USMLE Step 1, with free practice",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "python3 tools/build.py",
+    "daily": "node tools/schedule.mjs",
+    "test": "node tests/bank.mjs && node tests/play.mjs desktop && node tests/play.mjs phone"
+  }
+}

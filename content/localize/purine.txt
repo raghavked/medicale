@@ -1,0 +1,242 @@
+%map purine | Purines: made, recycled, broken down | Step on the path | What it is | Route | Handles
+%levels Ribose 5-phosphate | PRPP is made | Committed step | The ring is built | IMP | IMP becomes AMP or GMP | AMP goes back to IMP | DNA building blocks | Phosphate comes off | Nucleosides | Free bases | Xanthine | Uric acid | Urate is cleared
+%site r5p | Ribose 5-phosphate {ribose-5-phosphate, r5p} | 1 | Small molecule | Making and recycling | Ring not finished
+%site prpps | PRPP synthetase {phosphoribosyl pyrophosphate synthetase, phosphoribosylpyrophosphate synthetase, ribose-phosphate diphosphokinase, ribose-phosphate pyrophosphokinase, prps1} | 2 | Enzyme | Making and recycling | Ring not finished
+%site prpp | PRPP {phosphoribosyl pyrophosphate, 5-phosphoribosyl-1-pyrophosphate, phosphoribosylpyrophosphate} | 2 | Small molecule | Making and recycling | Ring not finished
+%site gpat | Amidophosphoribosyltransferase {glutamine prpp amidotransferase, glutamine-prpp amidotransferase, prpp amidotransferase, glutamine phosphoribosylpyrophosphate amidotransferase, gpat, ppat} | 3 | Enzyme | Making new | Ring not finished
+%site atic | AICAR transformylase {atic, aicar formyltransferase} | 4 | Enzyme | Making new | Ring not finished
+%site imp | IMP {inosine monophosphate, inosinic acid, inosinate} | 5 | Small molecule | Making and recycling | Adenine and guanine
+%site adss | Adenylosuccinate synthase {adenylosuccinate synthetase, adss} | 6 | Enzyme | Making new | Adenine side
+%site adsl | Adenylosuccinate lyase {adsl, adenylosuccinase} | 6 | Enzyme | Making new | Adenine side
+%site impdh | IMP dehydrogenase {impdh, inosine monophosphate dehydrogenase} | 6 | Enzyme | Making new | Guanine side
+%site ampd | AMP deaminase {myoadenylate deaminase, ampd1, adenosine monophosphate deaminase} | 7 | Enzyme | Breaking down and recycling | Adenine side
+%site rnr | Ribonucleotide reductase {rnr, ribonucleoside diphosphate reductase} | 8 | Enzyme | Making new | Adenine and guanine
+%site nt5 | 5'-nucleotidase {5' nucleotidase, 5-nucleotidase, nucleotidase} | 9 | Enzyme | Breaking down | Adenine and guanine
+%site ado | Adenosine | 10 | Small molecule | Breaking down and recycling | Adenine side
+%site ada | Adenosine deaminase {ada} | 10 | Enzyme | Breaking down | Adenine side
+%site adk | Adenosine kinase {adk} | 10 | Enzyme | Recycling | Adenine side
+%site pnp | Purine nucleoside phosphorylase {pnp} | 11 | Enzyme | Breaking down | Adenine and guanine
+%site hx | Hypoxanthine | 11 | Small molecule | Breaking down and recycling | Adenine side
+%site hgprt | HGPRT {hprt, hprt1, hypoxanthine-guanine phosphoribosyltransferase, hypoxanthine guanine phosphoribosyltransferase} | 11 | Enzyme | Recycling | Adenine and guanine
+%site aprt | Adenine phosphoribosyltransferase {aprt} | 11 | Enzyme | Recycling | Adenine side
+%site xan | Xanthine | 12 | Small molecule | Breaking down | Adenine and guanine
+%site xo | Xanthine oxidase {xanthine dehydrogenase, xanthine oxidoreductase, xo, xdh} | 12 | Enzyme | Breaking down | Adenine and guanine
+%site ua | Uric acid {urate, monosodium urate} | 13 | Small molecule | Breaking down | Adenine and guanine
+%site urat | URAT1 {urate transporter 1, slc22a12, urate transporter} | 14 | Transporter | Breaking down | Adenine and guanine
+%site uox | Urate oxidase {uricase, rasburicase, pegloticase} | 14 | Enzyme | Breaking down | Adenine and guanine
+
+@l_pur_gierke | biochem path | multi.biochem | L | r5p
+A 16-year-old boy with a large liver has his first attack of gout.
+Since infancy he has had low blood glucose and high lactate between meals.
+His liver cannot turn glucose 6-P into free glucose, so glucose 6-P piles up.
+The excess spills into the pathway that also yields NADPH.
+Find the five-carbon sugar at the end of that pathway, the raw material of nucleotides.
+> Von Gierke disease raises uric acid twice: more sugar for new purines, and lactate that competes with urate in the kidney.
+~ W:Glycogen_storage_disease_type_I W:Pentose_phosphate_pathway
+
+@l_pur_prps | gen biochem | multi.biochem | L | prpps
+A 19-year-old man has gout and has already passed two kidney stones.
+He has hyperuricemia, and his urine holds too much uric acid as well.
+He has had a sensorineural hearing impairment since childhood, and ataxia.
+Only males in his family are affected, and his salvage enzymes work normally.
+The enzyme that puts a pyrophosphate on ribose 5-phosphate runs too fast.
+> Too much activity here floods the path with PRPP, so purines are overmade: X-linked gout, often with deafness.
+~ H:ORPHA:3222 H:OMIM:300661 D:0111260 H:ORPHA:411543 W:Ribose-phosphate_diphosphokinase
+
+@l_pur_prpp | biochem | multi.biochem | H | prpp
+A lab compares red cells from healthy boys and from boys who bite their own lips and fingers.
+One small molecule is far too plentiful in the sick boys, because salvage no longer uses it up.
+The extra amount drives the making of new purines.
+The same molecule also joins orotic acid on the way to pyrimidines.
+Find the activated sugar that carries a pyrophosphate group.
+> In Lesch-Nyhan syndrome PRPP is not spent on salvage, so it pushes the committed step of new purine synthesis.
+~ W:Lesch–Nyhan_syndrome W:Purine_metabolism W:Orotidine_5'-monophosphate M:D010754
+
+@l_pur_gpat | biochem | multi.biochem | H | gpat
+Liver cells in a dish are fed glycine with a radioactive label.
+The label soon shows up in adenine and in guanine.
+Then the cells are flooded with AMP and GMP, and new purines stop being made.
+Ribose with its pyrophosphate builds up, but no nitrogen is put on it.
+Find the braked enzyme, which takes that first nitrogen from glutamine.
+> The committed step of purine synthesis is held back by its own end products, AMP, GMP and IMP.
+~ W:Amidophosphoribosyltransferase W:Purine_metabolism
+
+@l_pur_mtx | pharm biochem | msk.drugs | L | atic
+A 52-year-old woman has swollen knuckles and morning stiffness that lasts two hours.
+She takes a folate look-alike as a tablet once a week.
+At this low dose, blocking dihydrofolate reductase is not thought to be the main effect.
+Adenosine builds up around her inflamed joints and calms them.
+Find the blocked enzyme, which adds a one-carbon unit late in the making of the purine ring.
+> In rheumatoid arthritis, low-dose methotrexate is thought to work largely through adenosine, after the next-to-last step of ring building is blocked.
+~ W:Methotrexate O:pharmacology/6-4-introduction-to-the-inflammatory-response-and-anti-inflammatory-drugs W:Purine_metabolism
+
+@l_pur_adsl | gen biochem | multi.biochem | L | adsl
+A 10-month-old girl has seizures, a small head and slow development.
+She avoids eye contact and repeats the same hand movements.
+Her trunk is floppy, but her arms and legs are stiff.
+Spinal fluid and urine contain two purines that still carry a succinyl group.
+Find the enzyme that should cut fumarate off, both in ring building and on the way to AMP.
+> One enzyme does two steps of purine synthesis and releases fumarate each time. Without it, succinylpurines collect in urine and spinal fluid.
+~ W:Adenylosuccinate_lyase_deficiency W:Adenylosuccinate_lyase W:Purine_metabolism
+
+@l_pur_mmf | pharm immuno | imm.drugs | H | impdh
+A 44-year-old man got a new kidney three months ago.
+One of his drugs to prevent rejection gives him diarrhea and a low white cell count.
+His lymphocytes suffer most, because they rely on new purines and hardly on salvage.
+Inside those cells GMP runs short, while AMP can still be made.
+The drug is mycophenolate; find its target.
+> Mycophenolate stops lymphocytes from making guanine nucleotides, which they cannot get in enough amount from salvage.
+~ W:Mycophenolic_acid N:C673 W:Purine_metabolism
+
+@l_pur_riba | pharm micro | multi.antimicrobial | L | impdh
+A 57-year-old man is treated for chronic hepatitis C with an oral look-alike of guanosine.
+Two weeks later he is pale and tired, and his hemoglobin has dropped by 3 g/dL.
+Haptoglobin is low: his red cells are breaking down.
+He was told not to father a child during treatment, because the drug harms the fetus.
+Once it carries one phosphate, the drug blocks a cell enzyme, and GTP runs out.
+> Ribavirin monophosphate blocks the first step from IMP to GMP. It can cause hemolytic anemia, and it is teratogenic.
+~ W:Ribavirin W:Daclatasvir W:Purine_metabolism
+
+@l_pur_imp | biochem | multi.biochem | H | imp
+A flavor maker sells a powder from meat waste that makes soup taste meatier.
+The same nucleotide is made in your own liver, on top of a ribose phosphate.
+It is the first one on the path whose purine ring is complete.
+Its base is neither adenine nor guanine.
+From here the path splits: one branch uses aspartate and GTP, the other an oxidation.
+> IMP is the fork of purine synthesis. AMP needs GTP and GMP needs ATP, which keeps the two in balance.
+~ W:Inosinic_acid W:Purine_metabolism W:GMP_synthase W:Adenylosuccinate_synthase
+
+@l_pur_ampd | path biochem | msk.birth | L | ampd
+A 27-year-old man gets cramps and sore muscles whenever he exercises hard.
+At rest his strength is normal, and his urine has never turned dark.
+He squeezes a ball while a cuff stops the blood flow to his forearm.
+Lactate rises as it should, but ammonia does not rise at all.
+Find the muscle enzyme that should take an amino group off a nucleotide.
+> In McArdle disease lactate stays flat and ammonia rises. Here it is the other way round: AMP cannot be turned into IMP.
+~ W:AMP_deaminase W:Adenosine_monophosphate_deaminase_deficiency_type_1 W:Acquired_non-inflammatory_myopathy H:OMIM:615511 W:Glycogen_storage_disease_type_V
+
+@l_pur_hu | pharm biochem | heme.drugs | H | rnr
+A 9-year-old girl has been in the hospital four times this year with severe bone pain.
+Her blood smear shows curved, pointed red cells.
+She starts a daily capsule, and months later her fetal hemoglobin is higher.
+Her blood counts need checks, because the drug also slows the marrow.
+Find its target, which takes the 2' hydroxyl off the sugar so that DNA can be made.
+> Hydroxyurea blocks the step from ribonucleotides to deoxyribonucleotides. More fetal hemoglobin means less sickling.
+~ W:Hydroxycarbamide W:Ribonucleotide_reductase W:Sickle_cell_disease N:C560 N:C2150
+
+@l_pur_svt | pharm physio | cardio.drugs | H | ado
+A 24-year-old woman feels her heart race; her pulse is regular at 190.
+Bearing down and carotid massage do not help.
+A fast push into a vein stops the rhythm within seconds.
+Her chest feels tight for a moment, and then she is well.
+Had she taken theophylline, she would have needed more. Find what was injected.
+> Adenosine blocks the AV node for seconds. Caffeine and theophylline sit on the same receptors and blunt it.
+~ W:Adenosine O:pharmacology/22-2-cardiac-emergency-drugs W:Adenosine_receptor_antagonist
+
+@l_pur_scid | immuno gen | imm.deficiency | H | ada
+A 4-month-old girl has had pneumonia twice, thrush and diarrhea that will not stop.
+She is falling off her growth curve, and no thymus is seen on a chest film.
+B cells and T cells are both very few.
+Her cells are full of dATP, which shuts down the enzyme that makes deoxyribonucleotides.
+Find the missing enzyme, which should turn a nucleoside into inosine.
+> ADA deficiency: dATP blocks ribonucleotide reductase, so lymphocytes cannot copy DNA. It is an autosomal recessive form of SCID.
+~ W:Adenosine_deaminase_deficiency W:Deoxyadenosine_triphosphate W:Adenosine_deaminase N:C3962 W:Severe_combined_immunodeficiency
+
+@l_pur_tbada | micro path | pulm.chest | L | ada
+A 38-year-old man has had fever, night sweats and weight loss for six weeks.
+The left lung base is dull to tapping, with no breath sounds.
+The fluid drawn from his chest is rich in protein and lymphocytes; the acid-fast smear is negative.
+One enzyme in the fluid is well above 40 units per liter, which points to tuberculosis.
+In the body, that enzyme takes an amino group off a nucleoside.
+> A high level of this enzyme in pleural fluid supports tuberculosis, and a low level makes it unlikely.
+~ W:Adenosine_deaminase W:Pleural_effusion W:Tuberculosis_diagnosis
+
+@l_pur_pnp | immuno gen | imm.deficiency | L | pnp
+A 2-year-old boy keeps getting infections of the lungs and the gut.
+He also walks late, has stiff legs and once had autoimmune hemolytic anemia.
+T cells are low, but B cells are nearly normal in number.
+Uric acid is very low in both blood and urine.
+dGTP piles up, because inosine and guanosine cannot be split into base and sugar.
+> dGTP poisons T cells while B cells are mostly spared. Low uric acid shows that purine breakdown is blocked.
+~ W:Purine_nucleoside_phosphorylase_deficiency H:ORPHA:760 W:Purine_nucleoside_phosphorylase
+
+@l_pur_hat | immuno biochem | multi.immune | L | hx
+A lab wants cells that make one antibody forever, so it fuses B cells with myeloma cells.
+The mix grows in a dish where aminopterin blocks new purines and pyrimidines.
+Unfused myeloma cells die, because they lack one salvage enzyme.
+Fused cells live on two things added to the broth: thymidine and a purine base.
+Find that base, which one salvage step turns into IMP.
+> HAT medium leaves only salvage open. Fused cells got HGPRT from the B cell, so they alone keep growing.
+~ W:Monoclonal_antibody W:Hybridoma_technology W:Somatic_fusion W:Hypoxanthine-guanine_phosphoribosyltransferase
+
+@l_pur_lesch | gen biochem | multi.biochem | H | hgprt
+A 3-year-old boy cannot sit without support, and his limbs writhe.
+His mother finds orange, sand-like crystals in his diapers.
+His uncle had the same illness and gout as a teenager.
+For the past few months he has bitten his lips and fingers until they bleed.
+Find the enzyme that should put two free bases back onto a sugar phosphate.
+> Lesch-Nyhan syndrome is X-linked. Without salvage, bases become uric acid, and unused PRPP drives even more new purines.
+~ W:Lesch–Nyhan_syndrome W:Hypoxanthine-guanine_phosphoribosyltransferase N:C61255 H:OMIM:300322
+
+@l_pur_6mp | pharm biochem | multi.chemo | L | hgprt
+A 6-year-old girl takes 6-mercaptopurine by mouth to keep her leukemia away.
+The drug is harmless until a cell turns it into a nucleotide.
+Her leukemia comes back, and the new clone ignores the drug.
+Breakdown of the drug in these cells is no faster than before.
+The clone has lost the salvage enzyme that attaches ribose phosphate to the drug.
+> Thiopurines are prodrugs. Salvage switches them on; xanthine oxidase and TPMT switch them off.
+~ N:C195 W:Mercaptopurine W:Hypoxanthine-guanine_phosphoribosyltransferase W:Thiopurine_methyltransferase W:Allopurinol
+
+@l_pur_aprt | gen path | renal.failure | L | aprt
+A 30-year-old woman has passed five kidney stones, and her creatinine is rising.
+Plain X-rays never show the stones, but ultrasound does.
+Everyone assumed that they were uric acid, yet her blood level is normal.
+As a baby she left reddish-brown spots in her diapers.
+The stones are 2,8-dihydroxyadenine, from a base that was never salvaged.
+> When adenine is not turned back into AMP, it is oxidized to an insoluble product that looks like uric acid stone on X-ray.
+~ W:Adenine_phosphoribosyltransferase_deficiency H:ORPHA:976 W:Adenine_phosphoribosyltransferase
+
+@l_pur_xanstone | biochem path | multi.biochem | L | xan
+A 12-year-old girl has blood in her urine and pain in her flank.
+She takes no medicine, and her diet is ordinary.
+Uric acid is almost absent from her blood and urine.
+She was born without the enzyme that allopurinol blocks.
+Her stone is made of the last purine base before uric acid.
+> When the final oxidation fails, uric acid falls and the poorly soluble base before it can form stones.
+~ W:Xanthinuria H:ORPHA:3467 W:Xanthine_oxidase W:Allopurinol
+
+@l_pur_aza | pharm | imm.drugs | H | xo
+A 49-year-old man takes azathioprine for Crohn disease and has done well for years.
+Last month another doctor treated his gout with a new daily pill.
+Now he has fever, mouth sores and very low white cells and platelets.
+The immune drug was no longer broken down, so it poisoned his marrow.
+Find the enzyme that the gout pill blocked.
+> Allopurinol stops the breakdown of 6-mercaptopurine, which the body makes from azathioprine. The usual dose then becomes an overdose.
+~ W:Allopurinol W:Azathioprine W:Febuxostat W:Mercaptopurine
+
+@l_pur_gout | path | msk.inflame | H | ua
+A 58-year-old man wakes at night because the bed sheet hurts his foot.
+The evening before, he had steak and a lot of beer.
+The joint at the base of his big toe is red, hot and swollen.
+Joint fluid holds neutrophils and needles that look yellow in parallel light and blue in perpendicular light.
+Find the end product of human purine breakdown that forms these needles.
+> Gout crystals are needles with negative birefringence. Pseudogout crystals are rhomboid and weakly positive.
+~ W:Gout W:Synovial_fluid W:Calcium_pyrophosphate_dihydrate_crystal_deposition_disease
+
+@l_pur_urat | pharm physio | renal.drugs | L | urat
+A 61-year-old man has gout and high blood pressure.
+His uric acid is high, yet he passes little of it in 24 hours of urine.
+After he switches to losartan, his uric acid falls a little.
+Probenecid would do the same, more strongly, but could bring on stones.
+Find the carrier in the proximal tubule that both drugs block.
+> Most filtered urate is taken back in the proximal tubule. Blocking its carrier sends more into the urine.
+~ W:Losartan N:C772 M:D011339 W:Hyperuricemia W:Gout
+
+@l_pur_tls | pharm path | multi.chemo | H | uox
+A 7-year-old boy with Burkitt lymphoma is about to start chemotherapy.
+To protect his kidneys he gets an infusion that turns uric acid into soluble allantoin.
+Hours later he is jaundiced, his urine is dark, and he looks blue despite oxygen.
+He turns out to have G6PD deficiency, and the drug makes hydrogen peroxide.
+Most mammals make this enzyme themselves, but humans lost it.
+> Rasburicase clears uric acid in tumor lysis syndrome. Its peroxide causes hemolysis and methemoglobinemia in G6PD deficiency.
+~ W:Rasburicase W:Urate_oxidase W:Glucose-6-phosphate_dehydrogenase_deficiency W:Tumor_lysis_syndrome W:Gout

@@ -1,0 +1,238 @@
+%map growthplate | Growth plate and bone parts | Zone | Tissue | Own blood vessels | After growth ends
+%levels Joint end | Epiphysis | Resting zone | Dividing zone | Enlarging zone | Calcifying zone | Metaphysis | Shaft: outer surface | Shaft: compact wall | Shaft: center
+%site artic | Articular cartilage {joint cartilage, hyaline cartilage of the joint} | 1 | Cartilage | No | Stays
+%site synov | Synovial membrane {synovium, synovial lining} | 1 | Soft tissue | Yes | Stays
+%site epi | Epiphysis {secondary ossification center, bone end, epiphyses} | 2 | Bone | Yes | Stays
+%site subch | Subchondral bone {subchondral bone plate, subchondral plate} | 2 | Bone | Yes | Stays
+%site apo | Apophysis {tibial tubercle, tibial tuberosity, traction epiphysis} | 2 | Bone | Yes | Stays
+%site rest | Resting zone of the growth plate {resting zone, reserve zone, zone of reserve cartilage} | 3 | Cartilage | No | Disappears
+%site prolif | Proliferative zone of the growth plate {proliferative zone, proliferation zone, zone of proliferation, columnar zone} | 4 | Cartilage | No | Disappears
+%site hyper | Hypertrophic zone of the growth plate {hypertrophic zone, zone of hypertrophy, zone of maturation and hypertrophy} | 5 | Cartilage | No | Disappears
+%site calc | Zone of provisional calcification {calcification zone, zone of calcified matrix, zone of calcified cartilage, calcified zone} | 6 | Cartilage | No | Disappears
+%site meta | Metaphysis {metaphyseal bone, metaphyses} | 7 | Bone | Yes | Stays
+%site trab | Trabecular bone {spongy bone, cancellous bone, trabeculae} | 7 | Bone | Yes | Stays
+%site howship | Howship lacuna {resorption pit, resorption bay, osteoclast pit, howship's lacuna} | 7 | Bone | No | Stays
+%site perio | Periosteum {periosteal membrane} | 8 | Soft tissue | Yes | Stays
+%site cortex | Cortical bone {compact bone, cortex of the shaft, bone cortex} | 9 | Bone | Yes | Stays
+%site hav | Haversian canal {central canal, central canal of the osteon, osteonal canal} | 9 | Bone | Yes | Stays
+%site volk | Volkmann canal {perforating canal, volkmann's canal} | 9 | Bone | Yes | Stays
+%site lac | Osteocyte lacuna {osteocyte, bone lacuna} | 9 | Bone | No | Stays
+%site canal | Canaliculi {canaliculus, bone canaliculi} | 9 | Bone | No | Stays
+%site endo | Endosteum {endosteal lining, endosteal membrane} | 10 | Soft tissue | Yes | Stays
+%site marrow | Medullary cavity {marrow cavity, bone marrow, marrow, marrow canal} | 10 | Soft tissue | Yes | Stays
+
+@l_gp_cppd | path | msk.inflame | H | artic
+A 74-year-old man wakes with a hot, swollen knee.
+Fluid from the joint grows nothing on culture.
+Under polarized light, short rhomboid crystals show weak positive birefringence.
+An X-ray shows a thin white line of calcium that follows the gliding surface of the femur.
+The tissue that holds this calcium is smooth, glassy, and has no nerves or vessels.
+> Calcium pyrophosphate deposits in joint cartilage show up as chondrocalcinosis; the acute attack is called pseudogout.
+~ W:Calcium_pyrophosphate_dihydrate_crystal_deposition_disease W:Hyaline_cartilage
+
+@l_gp_oa | path anat | msk.wear | H | artic
+A 66-year-old woman with obesity has had knee pain for years.
+It builds up during the day, and only her joints are affected.
+The film shows a narrow joint space, and spurs grow on the joint margins.
+The space is narrow because its slippery covering has broken down.
+That covering is fed by diffusion from the joint fluid, so it repairs itself poorly.
+> Osteoarthritis wears away avascular joint cartilage; the bone beneath then thickens and forms cysts and spurs.
+~ W:Osteoarthritis O:anatomy-and-physiology-2e/6-4-bone-formation-and-development W:Hyaline_cartilage
+
+@l_gp_ra | path immuno | msk.inflame | H | synov
+A 44-year-old woman has stiff, swollen hands every morning.
+The same small joints hurt on both sides, and her blood has anti-CCP antibodies.
+Granulation tissue full of new vessels creeps over the joint surface.
+Its enzymes eat into cartilage and nearby bone.
+The tissue grew from the lining that makes hyaluronan-rich joint fluid.
+> In rheumatoid arthritis the inflamed synovium forms a pannus that destroys cartilage and bone.
+~ W:Rheumatoid_arthritis W:Synovial_fluid
+
+@l_gp_gct | path | msk.tumor | H | epi
+A 28-year-old woman has a slowly worsening ache at the knee.
+The film shows a lytic lesion in the lower femur; growth ended years ago.
+Biopsy shows mononuclear cells mixed with many large cells that have dozens of nuclei.
+These large cells resemble osteoclasts.
+The tumor sits in the rounded end of the bone, right up against the joint.
+> Giant cell tumor of bone favors the ends of long bones in young adults: benign, but locally aggressive.
+~ N:C121932 M:D018212 W:Epiphysis
+
+@l_gp_perthes | path anat | msk.wear | H | epi
+A 6-year-old boy has limped for two months.
+The ache in his hip is mild; turning the hip inward is limited.
+He has no fever and no sickle cell disease.
+The film shows a small, dense, flattened femoral head.
+The part that ossifies from its own secondary center has lost its blood supply.
+> Legg-Calve-Perthes disease is avascular necrosis of the capital femoral epiphysis, most often at age 4 to 8.
+~ W:Legg–Calvé–Perthes_disease W:Epiphysis W:Avascular_necrosis
+
+@l_gp_avn | path pharm | msk.wear | H | subch
+A 39-year-old man has taken high-dose steroids for lupus for a year.
+Pain in his hip joint has increased over months, and he moves less.
+Early X-rays looked normal, although the blood supply had already failed.
+A late X-ray shows a radiolucent crescent in the femoral head.
+The layer that props up the joint cartilage from below has collapsed.
+> In avascular necrosis the crescent sign marks collapse of subchondral bone; high-dose steroids and alcohol are common causes.
+~ W:Avascular_necrosis W:Epiphysis
+
+@l_gp_osgood | anat path | msk.trauma | H | apo
+A 13-year-old boy who plays basketball has pain at the front of one knee.
+It hurts when he jumps, climbs stairs, or kneels, and it eases with rest.
+Straightening the knee against resistance brings the pain back.
+There is a tender bump just below the kneecap.
+The patellar ligament keeps pulling on the growing bump where it inserts.
+> Osgood-Schlatter disease is a traction injury where the patellar ligament meets the tibia; it settles once growth slows.
+~ W:Osgood–Schlatter_disease W:Epiphysis
+
+@l_gp_rest | histo physio | msk.normal | L | rest
+A histologist studies the upper tibia of a growing child.
+In one band she sees small chondrocytes scattered in plenty of matrix.
+They are not stacked in columns, and they add nothing to the length of the bone.
+The matrix around them holds no mineral.
+This band lies nearest the joint and fastens the cartilage to the bone end.
+> The reserve cells anchor the growth plate to the epiphysis; the stacked cells below them do the dividing.
+~ O:anatomy-and-physiology-2e/6-4-bone-formation-and-development
+
+@l_gp_achon | gen path | msk.birth | H | prolif
+A newborn has short upper arms and thighs, a large forehead, and a trunk of normal length.
+Both parents are of average height; the father is 47.
+A new mutation keeps the receptor FGFR3 switched on at all times.
+That receptor normally acts as a brake on bones that form from cartilage.
+The layer with stacks of chondrocytes in mitosis is held back the most directly.
+> Achondroplasia: gain of function in FGFR3 inhibits chondrocyte proliferation, so bones that form from cartilage stay short.
+~ W:Achondroplasia M:D000130 W:Fibroblast_growth_factor_receptor_3 O:anatomy-and-physiology-2e/6-4-bone-formation-and-development
+
+@l_gp_giant | physio path | endo.pituitary | H | prolif
+A 10-year-old girl is taller than her mother and still growing fast.
+She has headaches, and MRI shows a mass in the pituitary gland.
+The hormone in excess would widen the hands and jaw of an adult, but she gets longer.
+It can do this because the cartilage near the ends of her bones has not yet closed.
+There the hormone drives mitosis in the flat, stacked chondrocytes.
+> Growth hormone before growth plate fusion causes gigantism; after fusion it causes acromegaly.
+~ W:Gigantism O:anatomy-and-physiology-2e/6-6-exercise-nutrition-hormones-and-bone-tissue O:anatomy-and-physiology-2e/6-4-bone-formation-and-development
+
+@l_gp_scfe | path anat | msk.wear | H | hyper
+A 13-year-old boy with obesity has had thigh and knee pain for three weeks.
+He limps, and his foot turns outward.
+His knee is normal, but turning the hip inward is limited.
+The film shows that the femoral neck has slid away from the head.
+The break ran through the layer where cartilage cells have stopped dividing and swollen.
+> Slipped capital femoral epiphysis is a shear failure through the hypertrophic zone; obesity is the main risk factor.
+~ W:Slipped_capital_femoral_epiphysis O:anatomy-and-physiology-2e/6-4-bone-formation-and-development
+
+@l_gp_rickets | path nutr | msk.wear | H | calc
+A 20-month-old boy has bowed legs and wide wrists.
+He was fed only breast milk for a long time and was seldom out in the sun.
+Calcium and phosphate are low, and alkaline phosphatase is high.
+Mineral does not settle in the matrix around the oldest chondrocytes.
+The layer at fault is the last cartilage before the shaft, on which new bone is normally laid.
+> Without vitamin D the oldest cartilage matrix does not mineralize, so the growth plate widens and the metaphysis next to it cups and frays.
+~ W:Rickets O:anatomy-and-physiology-2e/6-4-bone-formation-and-development
+
+@l_gp_osteomy | path micro | msk.inflame | H | meta
+A 7-year-old girl has a fever, bone pain, and redness, and she cannot walk.
+She was healthy before; the bacteria spread there through the blood.
+Staphylococcus aureus grows in culture.
+Fluid drawn from the nearest joint is clear and free of bacteria.
+The infection began in the richly supplied, slow-flowing bed next to the growth plate.
+> In children, blood-borne osteomyelitis settles in the metaphysis of long bones, and Staphylococcus aureus is the usual cause.
+~ W:Osteomyelitis W:Metaphysis
+
+@l_gp_osteosarc | path gen | msk.tumor | H | meta
+A 15-year-old boy has knee pain that wakes him at night.
+As an infant he lost one eye to retinoblastoma.
+The film shows a sunburst pattern and a lifted triangle of periosteum.
+Biopsy shows malignant cells that lay down osteoid.
+The tumor began in the flared part of the femur between the shaft and the growth plate.
+> Osteosarcoma arises where bone grows fastest: the metaphysis around the knee. RB1 and TP53 defects raise the risk.
+~ W:Osteosarcoma W:Osteoid W:Metaphysis
+
+@l_gp_lead | path physio | multi.toxin | H | meta
+A 3-year-old boy lives in an old house with peeling paint.
+He is irritable, constipated, and slow to learn new words.
+A blood smear shows anemia with basophilic stippling.
+A knee film shows dense white bands across the ends of the shafts, beside the growth plates.
+The bands come from extra calcium there, not from the metal itself.
+> Lead lines are dense bands at the metaphyses of growing long bones, best seen around the knee.
+~ W:Lead_poisoning W:Metaphysis
+
+@l_gp_chondroma | path gen | msk.tumor | H | meta
+A 14-year-old boy notices a hard, painless lump just above his knee.
+His father and his sister have several lumps like it.
+The film shows a stalk of bone that points away from the joint.
+Biopsy shows chondrocytes in a cap that covers mature bone.
+Such growths arise on the surface of the flared zone beside the growth plate.
+> Osteochondroma: a benign bony outgrowth with a cartilage cap from the metaphysis; many of them suggest hereditary multiple exostoses.
+~ N:C3295 W:Hereditary_multiple_exostoses W:Metaphysis
+
+@l_gp_op | path physio | msk.wear | H | trab
+A 71-year-old woman has lost 2 inches of height.
+Calcium, phosphate, and alkaline phosphatase are all normal.
+She broke her wrist last year, and now a vertebra has collapsed.
+Estrogen loss after menopause sped up bone turnover.
+The sponge-like lattice, with its large surface for osteoclasts, thins out first.
+> Trabecular bone turns over fastest, so osteoporosis breaks the bones that rely on it: vertebrae, wrist, and hip.
+~ W:Osteoporosis
+
+@l_gp_petrosis | path gen | msk.birth | H | howship
+A 4-year-old girl has had three fractures, yet her bones look very dense on film.
+She has anemia, hearing loss, and a large spleen.
+She lacks carbonic anhydrase II.
+Large cells with many nuclei cannot pump enough protons onto the bone.
+The small sealed hollow beneath each of these cells never becomes acidic.
+> In osteopetrosis, osteoclasts cannot acidify the resorption pit, so bone builds up, crowds the marrow, and still breaks easily.
+~ W:Osteopetrosis W:Osteoclast
+
+@l_gp_bisph | pharm | msk.drugs | H | howship
+A 68-year-old woman starts alendronate for low bone density.
+The drug binds tightly to mineral at bone surfaces.
+A large cell seals itself to the bone, releases acid, and takes the drug in.
+Its folded membrane breaks down, and then the cell undergoes apoptosis.
+The drug does its work in the shallow hollow that this cell has dug.
+> Bisphosphonates act where osteoclasts resorb bone: the cells lose their ruffled border and die.
+~ W:Bisphosphonate W:Osteoclast
+
+@l_gp_hpoa | path | pulm.tumor | H | perio
+A 63-year-old man with lung cancer has aching joints and was told it was arthritis.
+The normal angle between nail and nail bed is lost, and the fingertips are swollen.
+No bacteria, crystals, or bone metastases are found.
+X-ray films show new bone laid along the outside of the long bones.
+The membrane that made it also has the pain nerves of bone and anchors tendons.
+> Hypertrophic osteoarthropathy joins clubbing with new bone from the periosteum; look for lung cancer.
+~ W:Nail_clubbing W:Periosteum W:Periosteal_reaction
+
+@l_gp_hav | histo anat | msk.normal | L | hav
+A ground section of the femoral shaft shows many round units like tree rings.
+In each unit, 5 to 20 plates of matrix wrap around one opening.
+The opening runs along the length of the bone, not across it.
+A fracture through the shaft tears the vessels inside it and causes a hematoma.
+It holds one or two capillaries and nerve fibers at the core of each osteon.
+> Haversian canals run along the shaft at the core of each osteon; Volkmann canals cross between them.
+~ W:Osteon W:Haversian_canal N:C33293
+
+@l_gp_romo | pharm physio | msk.drugs | H | lac
+A 72-year-old woman with osteoporosis still breaks bones despite alendronate.
+Her new drug is an antibody that raises bone formation.
+It binds sclerostin, which normally blocks Wnt signaling in osteoblasts.
+The cells that make sclerostin were once osteoblasts themselves.
+Each now lives alone in a small hollow, walled in by the matrix it made.
+> Osteocytes sit in lacunae and secrete sclerostin; romosozumab blocks it, so osteoblasts build more bone.
+~ W:Sclerostin N:C152246 W:Osteocyte W:Osteon
+
+@l_gp_ewing | path gen | msk.tumor | H | marrow
+A 12-year-old boy has fever, thigh pain, and a tender mass.
+White cells are raised, so an infection is suspected first.
+The film shows thin layers of new bone, like an onion, around the middle of the femur.
+Biopsy shows small round blue cells with CD99 and a t(11;22) translocation.
+The tumor began in the soft core of the shaft and then broke outward.
+> Ewing sarcoma: small round blue cells with EWSR1-FLI1, often in the shaft, where it grows out from the medullary cavity.
+~ W:Ewing_sarcoma W:Bone_sarcoma N:C4835 W:Onion_skin_periosteal_reaction
+
+@l_gp_fat | path | msk.trauma | H | marrow
+A 22-year-old man breaks the shaft of his femur in a motorcycle crash.
+A day later he is confused and short of breath.
+Tiny red spots appear on his chest, and his platelets fall.
+Droplets that stain for lipid are found in his lung capillaries.
+The droplets escaped from the yellow tissue in the hollow center of the broken bone.
+> Fat embolism syndrome: breathlessness, confusion, and petechiae 12 hours to 3 days after a long bone fracture releases marrow fat.
+~ W:Fat_embolism_syndrome O:anatomy-and-physiology-2e/6-3-bone-structure

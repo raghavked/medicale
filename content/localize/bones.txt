@@ -1,0 +1,244 @@
+%map bones | Bones and joints | Top to bottom, arms at the sides | Body part | Kind | Crosses midline
+%levels Head | Neck | Shoulder | Chest | Elbow | Low back and pelvis | Hip | Wrist | Hand | Knee | Foot
+%site vault | Skull vault {calvaria, cranial vault, skullcap} | 1 | Head | Flat bone | Yes
+%site temporal | Temporal bone {mastoid process, mastoid, mastoid bone} | 1 | Head | Irregular bone | No
+%site sphenoid | Sphenoid bone {sphenoid, sella turcica} | 1 | Head | Irregular bone | Yes
+%site mandible | Mandible {lower jaw, jaw, jawbone} | 1 | Head | Irregular bone | Yes
+%site atlas | Atlas {c1, first cervical vertebra} | 2 | Neck or trunk | Irregular bone | Yes
+%site axis | Axis {c2, second cervical vertebra, dens, odontoid process} | 2 | Neck or trunk | Irregular bone | Yes
+%site clavicle | Clavicle {collarbone} | 3 | Shoulder or arm | Long bone | No
+%site shoulder | Shoulder joint {glenohumeral joint, shoulder} | 3 | Shoulder or arm | Joint | No
+%site ribs | Ribs {rib, costochondral junction} | 4 | Neck or trunk | Flat bone | No
+%site thoracic | Thoracic vertebrae {thoracic vertebra, thoracic spine} | 4 | Neck or trunk | Irregular bone | Yes
+%site disthum | Distal humerus {supracondylar humerus} | 5 | Shoulder or arm | Long bone | No
+%site radhead | Radial head {head of the radius, proximal radius} | 5 | Shoulder or arm | Long bone | No
+%site lumbar | Lumbar vertebrae {lumbar vertebra, lumbar spine, l5, fifth lumbar vertebra} | 6 | Neck or trunk | Irregular bone | Yes
+%site si | Sacroiliac joint {si joint} | 6 | Pelvis or leg | Joint | No
+%site hip | Hip joint {hip, acetabulum, hip socket} | 7 | Pelvis or leg | Joint | No
+%site femhead | Femoral head {head of the femur} | 7 | Pelvis or leg | Long bone | No
+%site femneck | Femoral neck {neck of the femur} | 7 | Pelvis or leg | Long bone | No
+%site distrad | Distal radius | 8 | Shoulder or arm | Long bone | No
+%site scaphoid | Scaphoid {scaphoid bone} | 8 | Shoulder or arm | Short bone | No
+%site mcp | Metacarpophalangeal joints {mcp, mcp joint, metacarpophalangeal joint, knuckles} | 9 | Shoulder or arm | Joint | No
+%site dip | Distal interphalangeal joints {dip, dip joint, distal interphalangeal joint} | 9 | Shoulder or arm | Joint | No
+%site distfem | Distal femur {lower femur} | 10 | Pelvis or leg | Long bone | No
+%site knee | Knee joint {knee} | 10 | Pelvis or leg | Joint | No
+%site tibtub | Tibial tuberosity {tibial tubercle} | 10 | Pelvis or leg | Long bone | No
+%site metat | Metatarsals {metatarsal, metatarsal bones, metatarsal shaft} | 11 | Pelvis or leg | Long bone | No
+%site mtp | First metatarsophalangeal joint {first mtp, big toe joint, first mtp joint} | 11 | Pelvis or leg | Joint | No
+
+@l_bone_paget | path | msk.wear | H | vault
+A 71-year-old man has had headaches for two years.
+He now hears poorly in both ears.
+Serum alkaline phosphatase is high, while calcium and phosphate are normal.
+Bone breakdown runs too fast, and the new bone is laid down without order.
+His old hats no longer fit.
+> Paget disease here enlarges the head, and narrowed bony canals squeeze the hearing nerves.
+~ W:Paget's_disease_of_bone
+
+@l_bone_mastoid | path anat | neuro.ear | H | temporal
+A 4-year-old boy has had fever and ear pain for ten days.
+His parents stopped his antibiotic early.
+Brown discharge stains his pillow.
+The skin behind the ear is red, swollen and tender.
+Pus fills the air cells of the bone that also houses the inner ear.
+> Untreated otitis media can spread back into the mastoid air cells, and from there to the brain.
+~ W:Mastoiditis W:Temporal_bone N:C12797
+
+@l_bone_sella | path anat | endo.pituitary | H | sphenoid
+A 33-year-old woman has not had a period for eight months.
+Milk leaks from both breasts, and a pregnancy test is negative.
+She misses objects at both outer edges of her view.
+Her prolactin is very high.
+Imaging shows a widened bony saddle just above two paired air sinuses.
+> The pituitary sits in the sella turcica, a dip in this bone's body. A growing adenoma widens the saddle and presses on the chiasm.
+~ W:Sphenoid_bone W:Prolactinoma W:Sella_turcica W:Pituitary_adenoma
+
+@l_bone_onj | pharm path | msk.drugs | H | mandible
+A 68-year-old woman with bone metastases gets zoledronic acid infusions.
+She had a tooth pulled three months ago.
+The wound never closed, and the area aches.
+Dead bone lies bare in her mouth.
+The empty socket is in the lower row of teeth.
+> Drugs that shut down osteoclasts can cause osteonecrosis of the jaw, often after a tooth is pulled. The lower jaw is hit more than the upper.
+~ W:Medication-related_osteonecrosis_of_the_jaw N:C94497 W:Zoledronic_acid N:C12290
+
+@l_bone_hangman | anat path | msk.trauma | L | axis
+A 70-year-old woman falls down the stairs and hits her chin.
+Her head snaps backward, and her neck hurts badly.
+Her arms and legs move normally.
+CT shows both pedicles of one vertebra broken.
+The broken vertebra is the one with the peg around which the head turns.
+> Forced extension breaks both pedicles of C2: the hangman's fracture. A Jefferson fracture instead bursts the ring of C1.
+~ W:Hangman's_fracture W:Axis_(anatomy) W:Jefferson_fracture
+
+@l_bone_ccd | gen anat | msk.birth | L | clavicle
+A 9-year-old girl still has many of her baby teeth.
+She has a broad forehead and is the shortest in her class.
+Her father looks alike and has the same RUNX2 mutation.
+The gap at the front of her head closed years late.
+She can bring both shoulders together in front of her chest.
+> RUNX2 drives bone formation. In cleidocranial dysplasia the collarbones are small or missing, so nothing props the shoulders apart.
+~ W:Cleidocranial_dysostosis H:OMIM:119600 W:Clavicle
+
+@l_bone_dislocate | anat | msk.trauma | H | shoulder
+A 22-year-old basketball player falls onto his outstretched arm.
+He holds the arm still and will not let anyone move it.
+The deltoid is weak, and the skin over it is numb.
+The normal round contour of the area is gone.
+Films show a ball that has slipped forward off its shallow socket.
+> Most shoulder dislocations go forward, and the axillary nerve is the one hurt most. Seizures and electric shock cause the rare backward kind.
+~ W:Dislocated_shoulder W:Axillary_nerve W:Shoulder_joint
+
+@l_bone_rosary | nutr path | msk.wear | H | ribs
+An 18-month-old boy walks late, and his legs are bowed.
+He has been fed only breast milk and rarely sees the sun.
+Calcium and phosphate are low, and alkaline phosphatase is high.
+Cartilage piles up at his growth plates because it cannot mineralize.
+Two rows of hard beads can be felt down the front of his chest.
+> In rickets the junctions of bone and cartilage swell into knobs: the rachitic rosary.
+~ W:Rickets W:Rachitic_rosary
+
+@l_bone_pott | micro path | msk.inflame | H | thoracic
+A 38-year-old man has had back pain and night sweats for five months.
+He was treated for tuberculosis of the lungs years ago.
+His legs are getting weak and numb.
+A sharp hump sticks out in the middle of his back.
+MRI shows T10 and T11 collapsed, with a cold abscess beside them.
+> Tuberculosis reaches the spine by blood, most often the lower thoracic and upper lumbar part, and can crush the cord.
+~ W:Pott_disease M:D014399 W:Tuberculosis W:Gibbus_deformity W:Thoracic_vertebrae
+
+@l_bone_supra | anat | msk.trauma | H | disthum
+A 6-year-old boy falls from the monkey bars onto his outstretched arm.
+The injured part swells within minutes.
+The hand is pale, and no radial pulse can be felt.
+He cannot make an OK sign with thumb and index finger.
+Films show a break just above the two condyles where the arm bone ends.
+> The broken end can injure the brachial artery and the median nerve, above all its anterior interosseous branch.
+~ W:Supracondylar_humerus_fracture W:Humerus W:Brachial_artery
+
+@l_bone_pars | anat path | msk.trauma | L | lumbar
+A 15-year-old gymnast has had back pain for two months.
+Bending backward and landing jumps make it worse.
+Reflexes, strength and feeling in the legs are normal.
+The oblique film shows a break in the pars interarticularis.
+The break lies in the lowest movable segment, just above the sacrum.
+> Repeated extension cracks the pars, most often at L5. If both sides give way, the vertebral body can slide forward.
+~ W:Spondylolysis W:Spondylolisthesis W:Pars_interarticularis W:Lumbar_vertebrae
+
+@l_bone_as | path immuno | msk.inflame | H | si
+A 26-year-old man wakes with stiffness that eases when he moves.
+Rest does not help, but exercise does.
+He had a red, painful eye last year.
+He carries HLA-B27.
+The pain sits deep in both buttocks, where the spine meets the pelvis.
+> Ankylosing spondylitis usually shows first where the sacrum meets the ilium, then moves up the spine.
+~ W:Ankylosing_spondylitis W:Sacroiliac_joint W:Sacroiliitis
+
+@l_bone_ddh | anat path | msk.birth | H | hip
+A newborn girl was in the breech position until birth.
+Her older sister had the same problem as a baby.
+One thigh looks shorter than the other.
+Pushing the bent thigh backward makes the ball slip out.
+Lifting the thigh outward brings it back with a clunk.
+> The Barlow test pushes the ball out and the Ortolani test brings it back in. The socket is too shallow to hold it.
+~ W:Hip_dysplasia W:Ortolani_test N:C89512 N:C89517
+
+@l_bone_avn | path | msk.wear | H | femhead
+A 29-year-old woman has had groin pain for three months.
+Turning the thigh inward hurts the most.
+She has taken high-dose prednisone for lupus for two years.
+The first film was normal, but MRI shows dead bone.
+A later film shows a thin clear line under a collapsing round surface.
+> Steroids, alcohol, sickle cell disease and broken bones cut off its thin blood supply. The crescent sign means the dead bone is caving in.
+~ W:Avascular_necrosis N:C34841 W:Femoral_head W:Chandler's_disease
+
+@l_bone_hipfx | path anat | msk.trauma | H | femneck
+An 82-year-old woman with osteoporosis trips on a rug.
+She has groin pain and cannot stand.
+The injured leg is shorter than the other and turned outward.
+Branches of the medial circumflex artery may be torn.
+The bone has snapped where shaft and ball are joined by a narrow bridge.
+> A break here can tear the vessels that climb to the ball of the hip, so avascular necrosis may follow.
+~ W:Hip_fracture W:Medial_circumflex_femoral_artery W:Femoral_neck M:D005265
+
+@l_bone_colles | anat path | msk.trauma | H | distrad
+A 66-year-old woman slips on ice and lands on her open palm.
+She went through menopause 16 years ago and takes no hormones.
+Her thumb and index finger tingle.
+From the side, her forearm and hand look like a dinner fork.
+The broken end of the forearm bone on the thumb side is bent backward.
+> A Colles fracture tilts backward after a fall on the palm. It points to weak bone and can squeeze the median nerve.
+~ W:Colles'_fracture W:Distal_radius_fracture M:D003100
+
+@l_bone_scaphoid | anat path | msk.trauma | H | scaphoid
+A 20-year-old skateboarder falls on his outstretched hand.
+The first film looks normal.
+Pressing between the thumb tendons on the back of the wrist hurts.
+The bone heals slowly, and its near end may die.
+Its blood enters at the far end and flows backward.
+> The proximal pole depends on backward flow, so a break can starve it: nonunion and avascular necrosis.
+~ W:Scaphoid_fracture W:Scaphoid_bone W:Anatomical_snuffbox
+
+@l_bone_ra | path immuno | msk.inflame | H | mcp
+A 47-year-old woman has had stiff hands every morning for four months.
+The stiffness lasts more than an hour.
+Antibodies to citrullinated proteins are positive.
+The ends of the fingers next to the nails are spared.
+The swelling sits where the fingers meet the palm, and the fingers drift to the ulnar side.
+> Rheumatoid arthritis goes for the joints at the base and middle of the fingers and spares the last ones.
+~ W:Rheumatoid_arthritis W:Interphalangeal_joints_of_the_hand W:Metacarpophalangeal_joint N:C2884
+
+@l_bone_oa | path | msk.wear | H | dip
+A 69-year-old retired seamstress has aching fingers.
+Morning stiffness is gone after ten minutes.
+Inflammation markers and rheumatoid factor are normal.
+Hard, bony lumps have grown slowly on several fingers.
+The lumps sit just behind her fingernails.
+> Osteophytes at the last finger joints are Heberden nodes; at the middle ones they are Bouchard nodes.
+~ W:Heberden's_node W:Osteoarthritis W:Interphalangeal_joints_of_the_hand W:Rheumatoid_arthritis N:C34671
+
+@l_bone_osteosarc | path | msk.tumor | H | distfem
+A 15-year-old boy has had pain in his leg for six weeks, worse at night.
+He blames soccer, but a firm swelling is growing.
+Serum alkaline phosphatase is high.
+Films show the periosteum lifted into a triangle by a tumor that makes bone.
+The tumor grows in the thigh bone near its busiest growth plate.
+> Osteosarcoma likes the fast-growing ends of long bones: lower femur, upper tibia, upper humerus. It spreads to the lungs.
+~ W:Osteosarcoma N:C9145 H:ORPHA:668 W:Codman_triangle W:Femur
+
+@l_bone_cppd | path | msk.inflame | H | knee
+A 74-year-old man has a hot, swollen joint since yesterday.
+His uric acid is normal, and the Gram stain is negative.
+The fluid holds rhomboid crystals with weak positive birefringence.
+Similar attacks have come and gone for years.
+Films show thin white lines in the two menisci.
+> Calcium pyrophosphate settles in cartilage, most often here, and looks like gout that chose a bigger joint.
+~ W:Calcium_pyrophosphate_dihydrate_crystal_deposition_disease W:Chondrocalcinosis W:Meniscus_(anatomy) W:Gout N:C32898
+
+@l_bone_osgood | anat path | msk.wear | H | tibtub
+A 13-year-old basketball player has leg pain when he jumps.
+It has come and gone for two months and eases with rest.
+He had a growth spurt this year.
+Going up stairs hurts, and resisted kicking brings the pain back.
+There is a tender bump where the patellar ligament attaches.
+> Osgood-Schlatter disease: the strong quadriceps pulls again and again on a growth plate that has not closed.
+~ W:Osgood–Schlatter_disease N:C34874
+
+@l_bone_march | path | msk.trauma | H | metat
+A 19-year-old army recruit has had pain for two weeks.
+He recalls no injury, but his training doubled last month.
+The first film is normal.
+One spot of bone is tender, and squeezing it hurts.
+The pain is in the forefoot, behind the second toe.
+> Repeated load cracks bone faster than it can repair itself. The second and third are hit most, because they stay fixed in walking.
+~ W:March_fracture W:Metatarsal_bones W:Stress_fracture
+
+@l_bone_gout | path | msk.inflame | H | mtp
+A 54-year-old man wakes at 3 a.m. with severe pain.
+He had beer and steak the evening before.
+He takes hydrochlorothiazide for high blood pressure.
+The fluid holds needle crystals with strong negative birefringence.
+Even the bed sheet on his big toe is too much.
+> Urate comes out of solution where the body is cool, so the first attack often strikes the base of the big toe.
+~ W:Gout N:C34650 M:D006073

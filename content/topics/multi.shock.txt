@@ -1,0 +1,33 @@
+Septic shock {} | dx | path physio | H | multi.bacteria | -
+Sepsis {septicemia, blood poisoning, septicaemia, urosepsis} | dx | path immuno | H | multi.bacteria | -
+Hypovolemic shock {hemorrhagic shock, hypovolaemic shock, haemorrhagic shock} | dx | physio path | H | multi.fluid | -
+Cardiogenic shock {pump failure} | dx | physio path | H | cardio.ischemia cardio.failure | -
+Neurogenic shock {} | dx | physio path | H | neuro.cord | -
+Obstructive shock {extracardiac obstructive shock} | dx | physio path | H | cardio.muscle pulm.vascular | -
+Distributive shock {vasodilatory shock, warm shock, vasoplegic shock, vasoplegia} | dx | physio path | H | imm.react | -
+Systemic inflammatory response syndrome {sirs} | dx | path immuno | H | multi.injury gi.pancreas | -
+Multiple organ dysfunction syndrome {mods, multiorgan failure, multiple organ failure, multiorgan dysfunction, multi-organ failure} | dx | path | H | multi.injury | -
+Meningococcemia {meningococcal sepsis, meningococcal septicemia, meningococcal disease} | dx | micro path | H | multi.bacteria neuro.infect endo.adrenal | W:Meningococcal_disease W:Neisseria_meningitidis
+Child physical abuse {child abuse, battered child syndrome, nonaccidental trauma, non-accidental trauma, nat} | dx | behav path | H | dev.child social.ethics | M:D002649 M:D001497
+Abusive head trauma {shaken baby syndrome, shaken baby, inflicted head injury, inflicted head trauma} | dx | path | H | neuro.trauma neuro.eye dev.child | W:Shaken_baby_syndrome M:D038642
+Child neglect {neglect of a child} | dx | behav | H | dev.child social.ethics | M:D002649 W:Failure_to_thrive
+Child sexual abuse {sexual abuse of a child} | dx | behav | H | dev.child social.ethics | M:D002650
+Elder abuse {elder mistreatment, elder neglect, elder maltreatment} | dx | behav | H | dev.old social.ethics | -
+Intimate partner violence {domestic violence, domestic abuse, partner abuse, spousal abuse} | dx | behav | H | dev.adult social.ethics | -
+Sexual assault {rape, sexual violence} | dx | behav | H | psych.anxiety social.ethics | -
+Blast injury {explosion injury, primary blast injury, blast trauma} | dx | path | H | neuro.ear pulm.chest | -
+Bacteremia {bacteraemia, bloodstream infection, transient bacteremia} | dx | micro path | H | multi.bacteria cardio.infect | -
+Crush syndrome {bywaters syndrome, bywaters' syndrome, traumatic rhabdomyolysis} | dx | path | H | msk.trauma renal.failure multi.fluid | -
+Trauma triad of death {lethal triad, triad of death, trauma triad} | idea | path physio | H | heme.clot | -
+Central venous pressure {cvp, right atrial pressure} | sign | physio | H | cardio.normal | -
+Capillary refill time {capillary refill, crt, nail blanch test} | sign | physio path | L | multi.fluid | W:Capillary_refill
+Shock index {heart rate to systolic pressure ratio} | sign | physio | L | - | W:Hypovolemic_shock W:Shock_(circulatory)
+SOFA score {sofa, qsofa, sequential organ failure assessment, quick sofa} | sign | path | L | - | -
+Capillary leak syndrome {systemic capillary leak syndrome, clarkson disease, vascular leak syndrome} | dx | path | L | multi.chemo multi.fluid | -
+Classic metaphyseal lesion {metaphyseal corner fracture, corner fracture, bucket handle fracture, bucket-handle fracture} | sign | path anat | L | msk.trauma | W:Shaken_baby_syndrome W:Child_bone_fracture
+Retinal hemorrhage {retinal haemorrhage, retinal hemorrhages, retinal bleeding} | sign | path | L | neuro.eye | -
+FAST exam {fast, focused assessment with sonography for trauma, efast, trauma ultrasound} | sign | anat path | L | gi.pancreas cardio.muscle | W:Focused_assessment_with_sonography_for_trauma
+Primary survey {abcde, abcs of trauma, advanced trauma life support, atls, abcde approach} | idea | path | L | neuro.trauma | W:Advanced_trauma_life_support
+Human trafficking {sex trafficking, labor trafficking, trafficking} | idea | behav | L | social.ethics | -
+Massive transfusion {massive transfusion protocol, mtp} | idea | physio path | L | heme.transfuse | W:Blood_transfusion W:Hypovolemic_shock W:Damage_control_surgery
+Triage {trauma triage, sorting of casualties} | idea | path | L | social.safety | -

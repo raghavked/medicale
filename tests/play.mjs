@@ -1,0 +1,191 @@
+/* Plays every game in a real browser, winning and losing, daily and practice, and checks what gets saved.
+     node tests/play.mjs [phone|desktop] [part of a test's name, or 1/2 and 2/2 to share the work]      needs Playwright; starts the server itself */
+import { createRequire } from 'node:module';
+import { spawn } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import assert from 'node:assert/strict';
+const require = createRequire(import.meta.url), { chromium, devices } = require('playwright');
+const C = require('../site/js/core.js'), Deal = require('../site/js/deal.js');
+const root = fileURLToPath(new URL('../site/', import.meta.url)), shots = process.env.SHOTS, [, , kind = 'desktop', only] = process.argv;
+if (shots) mkdirSync(shots, { recursive: true });
+const cache = new Map(), load = n => { if (!cache.has(n)) cache.set(n, existsSync(join(root, n + '.json')) ? JSON.parse(readFileSync(join(root, n + '.json'))) : null); return cache.get(n); };
+const day = C.dayKey(), ix = load('bank/index'), traits = load('bank/traits'), maps = load('bank/maps'), names = load('bank/names');
+const plan = (load('daily/' + C.weekOf(day)) || {})[day] || await Deal.day(day, ix, (k, s) => load(`bank/${k}-${s}`) || [], traits);
+
+const port = 5200 + Math.floor(Math.random() * 700), base = `http://127.0.0.1:${port}/`;
+const server = spawn(process.execPath, [fileURLToPath(new URL('../server.mjs', import.meta.url))], { env: { ...process.env, PORT: port }, stdio: ['ignore', 'pipe', 'inherit'] });
+await new Promise(ok => server.stdout.once('data', ok));
+const browser = await chromium.launch(), problems = [];
+
+async function open(name, opts = {}) {
+  const ctx = await browser.newContext({ ...(kind === 'phone' ? devices['iPhone 13'] : { viewport: { width: 1280, height: 900 } }), defaultBrowserType: undefined, colorScheme: opts.dark ? 'dark' : 'light', reducedMotion: 'reduce' });
+  await ctx.route(u => !u.href.startsWith(base), r => r.abort());
+  const p = await ctx.newPage();
+  p.on('pageerror', e => problems.push(`${name}: ${e.message}`));
+  /* A week without a calendar file is normal: the day is dealt on the spot. */
+  p.on('console', m => { if (m.type() === 'error' && !/ERR_FAILED/.test(m.text()) && !/daily\//.test(m.location().url + m.text())) problems.push(`${name}: ${m.text()} ${m.location().url}`); });
+  p.setDefaultTimeout(9000);
+  p.shot = async n => { if (shots) await p.screenshot({ path: join(shots, `${kind}-${n}.png`), fullPage: true }); };
+  p.saved = () => p.evaluate(() => JSON.parse(localStorage.getItem('medicale.v2')));
+  p.wide = async where => { const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 0) problems.push(`${name}: ${where} is ${o}px too wide`); };
+  p.result = async (game, want) => {
+    await p.waitForSelector('.score');
+    const r = (await p.saved()).state.days[day][game];
+    assert.equal(r.s, want, `${name}: score`);
+    assert.equal(await p.textContent('.figure b'), String(want));
+    assert.equal(await p.textContent('.earned'), C.RANKS[C.rankOf(want)].name);
+    await p.wide('result');
+    /* The finished day opens again after a reload, with the same answers on show. */
+    const before = await p.textContent('.recap');
+    await p.reload(); await p.waitForSelector('.recap');
+    assert.equal(await p.textContent('.recap'), before, `${name}: the same score sheet after a reload`);
+    return r;
+  };
+  return p;
+}
+const tests = {
+  async 'on call, first and second tries'() {
+    const p = await open('oncall'); await p.goto(base + '#oncall');
+    for (const [i, it] of plan.oncall.entries()) {
+      await p.waitForSelector('.pager h2'); assert.equal(await p.textContent('.pager h2'), it.q); assert.equal(await p.locator('.pips li').count(), 10);
+      const off = [0, 1, 2, 3].filter(k => k !== it.k);
+      if (i === 0) { await p.wide('question'); await p.shot('oncall-question'); }
+      if (i === 1 || i === 2) { await p.click('#choice-' + off[0]); assert.match(await p.textContent('.note'), /One more try/); await p.reload(); await p.waitForSelector('#choice-' + off[0]); assert.ok(await p.isDisabled('#choice-' + off[0]), 'the wrong choice stays out after a reload'); }
+      if (i === 2) await p.click('#choice-' + off[1]);
+      else if (i > 3 && kind === 'desktop') await p.keyboard.press(String(it.k + 1));
+      else await p.click('#choice-' + it.k);
+      await p.waitForSelector('.verdict'); assert.match(await p.textContent('.verdict'), i === 1 ? /second try/ : i === 2 ? /The answer is/ : /^Right\.$/);
+      assert.ok(await p.isVisible('.sources summary'), 'names its source'); if (i < 3) await p.shot('oncall-answer-' + i);
+      if (i === 0) { await p.click('.sources summary'); await p.waitForSelector('.sources a[href^=http]'); }
+      if (i === 3) { await p.reload(); await p.waitForSelector('.verdict'); }
+      await p.click('#oncall-next');
+    }
+    const r = await p.result('oncall', 84); assert.equal(r.d.length, 10); await p.shot('oncall-result');
+    const s = (await p.saved()).state; assert.equal(Object.keys(s.seen.calls || {}).length, plan.oncall.filter(x => !x.bits).length); for (const x of plan.oncall.filter(x => x.bits)) assert.ok(s.topic[x.i], 'a fact counts for its topic');
+  },
+  async 'rounds, rare answers'() {
+    const p = await open('rounds win'), prompts = plan.rounds; await p.goto(base + '#rounds'); await p.waitForSelector('#rounds-start'); await p.shot('rounds-ready'); await p.click('#rounds-start');
+    for (const [i, it] of prompts.entries()) {
+      assert.ok((await p.textContent('.prompt h2')).includes(it.q));
+      if (i === 0) { await p.fill('#rounds-answer', 'qqq nonsense'); await p.click('#rounds-go'); assert.match(await p.textContent('.note'), /not on the list/); await p.wide('prompt'); await p.shot('rounds-prompt'); }
+      if (i === 2) { await p.reload(); await p.waitForSelector('#rounds-answer'); }
+      const a = it.a[it.a.length - 1], typed = a[2][0] || a[1];
+      await p.fill('#rounds-answer', typed); await p.press('#rounds-answer', 'Enter'); await p.waitForSelector('#rounds-next');
+      assert.ok((await p.textContent('.catch h2')).includes(a[1]), `${typed} counts as ${a[1]}`); assert.equal(await p.textContent('.catch .pts'), String(C.TIERS[a[0] - 1].pts));
+      if (i === 1) { await p.wide('between'); await p.shot('rounds-between'); await p.reload(); await p.waitForSelector('#rounds-next'); }
+      assert.deepEqual(await p.locator('.typed').allTextContents(), C.full(typed) === C.full(a[1]) ? [] : [`You typed “${typed}”.`]);
+      await p.click('#rounds-next');
+    }
+    const r = await p.result('rounds', C.average(prompts.map(it => C.TIERS[it.a[it.a.length - 1][0] - 1].pts))); assert.equal(r.d.length, 5); await p.shot('rounds-result'); assert.equal(Object.keys((await p.saved()).prog).length, 0);
+  },
+  async 'rounds, clock runs out and passing'() {
+    const p = await open('rounds lose'), prompts = plan.rounds; await p.clock.install(); await p.goto(base + '#rounds'); await p.waitForSelector('#rounds-start'); await p.click('#rounds-start');
+    await p.clock.runFor(20500); assert.ok(await p.$('.late')); await p.shot('rounds-late');
+    /* What is in the box when time runs out still counts. */
+    await p.fill('#rounds-answer', prompts[0].a[0][1]); await p.clock.runFor(5000); await p.waitForSelector('.catch:not(.none)');
+    await p.click('#rounds-next'); await p.clock.runFor(26000); await p.waitForSelector('.catch.none');
+    for (let i = 2; i < 5; i++) { await p.click('#rounds-next'); await p.click('#rounds-pass'); await p.waitForSelector('.catch.none'); }
+    await p.shot('rounds-missed'); await p.click('#rounds-next'); await p.clock.resume(); await p.result('rounds', Math.round(C.TIERS[prompts[0].a[0][0] - 1].pts / 5));
+  },
+  async 'workup, first clue'() {
+    const p = await open('workup win'), it = plan.workup; await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', it.a.slice(0, 5)); await p.waitForSelector('.suggest li'); await p.wide('typing'); await p.shot('workup-typing');
+    await p.fill('#dx', it.a); await p.press('#dx', 'Enter'); await p.result('workup', 100); await p.shot('workup-result');
+  },
+  async 'workup, wrong guesses then right'() {
+    const p = await open('workup late'), it = plan.workup, sys = it.u.map(u => u.split('.')[0]), of = n => n[4].map(i => ix.unit[i]), same = names.filter(n => n[3] === it.k && n[0] !== it.i);
+    const kin = same.find(n => of(n).some(u => sys.includes(u.split('.')[0]))), far = same.find(n => !of(n).some(u => sys.includes(u.split('.')[0])));
+    await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', kin[1]); await p.press('#dx', 'Enter'); await p.waitForSelector('.tried .near'); await p.reload(); await p.waitForSelector('.tried .near');
+    await p.fill('#dx', kin[1]); await p.press('#dx', 'Enter'); assert.match(await p.textContent('#dx-note'), /already tried/); await p.fill('#dx', 'zzzz'); await p.press('#dx', 'Enter'); assert.match(await p.textContent('#dx-note'), /not one of the choices/);
+    await p.fill('#dx', far[1]); await p.press('#dx', 'Enter'); await p.click('#dx-skip'); assert.equal(await p.locator('.clues li:not(.dark)').count(), 4); await p.shot('workup-clues');
+    await p.fill('#dx', it.a); await p.press('#dx', 'Enter'); await p.result('workup', 50);
+  },
+  async 'workup, given up'() { const p = await open('workup lose'); await p.goto(base + '#workup'); await p.waitForSelector('#dx-skip'); for (let i = 0; i < 5; i++) await p.click('#dx-skip'); await p.result('workup', 0); },
+  async 'tetrads, solved with one mistake'() {
+    const p = await open('tetrads win'), it = plan.tetrads; await p.goto(base + '#tetrads'); await p.waitForSelector('.tile'); for (const k of [0, 1, 2, 4]) await p.click('#tile-' + k);
+    await p.wide('board'); await p.shot('tetrads-picked'); await p.click('#tet-go'); assert.match(await p.textContent('.note'), /three of those/); await p.click('#tet-go'); assert.match(await p.textContent('.note'), /already tried/); await p.click('#tet-clear');
+    for (const g of [0, 1, 2]) { for (const j of [0, 1, 2, 3]) await p.click('#tile-' + (g * 4 + j)); await p.click('#tet-go'); if (g === 1) { await p.reload(); await p.waitForSelector('.tile'); assert.equal(await p.locator('.band').count(), 2); await p.shot('tetrads-half'); } }
+    await p.result('tetrads', 85); await p.shot('tetrads-result'); assert.ok((await p.textContent('.recap')).includes(it.g[3][0]));
+  },
+  async 'tetrads, four mistakes'() {
+    const p = await open('tetrads lose'); await p.goto(base + '#tetrads'); await p.waitForSelector('.tile'); for (const j of [0, 1, 2, 3]) await p.click('#tile-' + j); await p.click('#tet-go');
+    for (const last of [4, 5, 6, 7]) { if (!await p.isDisabled('#tet-clear')) await p.click('#tet-clear'); for (const k of [8, 9, 12, last]) await p.click('#tile-' + k); await p.click('#tet-go'); }
+    await p.result('tetrads', 10); assert.equal(await p.locator('.missed').count(), 3);
+  },
+  async 'crossmatch, filled in'() {
+    const p = await open('cross win'), e = C.unpackGrid(plan.crossmatch.grid, plan.crossmatch.words); await p.goto(base + '#crossmatch'); await p.waitForSelector('.cell'); assert.equal(await p.locator('.lists button').count(), e.length); assert.ok((await p.textContent('.lists')).includes(e[0].c));
+    for (const [i, w] of e.entries()) {
+      if (await p.$('.score')) break;
+      await p.click('#clue-' + i); await p.waitForFunction(() => document.activeElement.id === 'grid-type');
+      if (await p.evaluate(() => [...document.querySelectorAll('.cell.in, .cell.at')].every(c => c.lastChild.textContent))) continue;
+      for (let k = 0; k < w.w.length && !await p.$('.score'); k++) if (await p.evaluate(() => !document.querySelector('.cell.at').lastChild.textContent)) await p.keyboard.type(await p.evaluate(({ e, i }) => { const all = [...document.querySelectorAll('.cells > *')], W = +getComputedStyle(document.querySelector('.cells')).getPropertyValue('--cols'), k = all.indexOf(document.querySelector('.cell.at')), w = e[i]; return w.w[w.d ? Math.floor(k / W) - w.y : k % W - w.x]; }, { e: e.map(x => ({ w: x.w, d: x.d, x: x.x, y: x.y })), i }));
+      if (i === 1) { await p.wide('grid'); await p.shot('cross-half'); await p.click('#grid-check'); assert.match(await p.textContent('.xword .note'), /is right/); await p.reload(); await p.waitForSelector('.cell'); }
+    }
+    const r = await p.result('crossmatch', 95); assert.ok(r.d[0].every(Boolean)); await p.shot('cross-result');
+  },
+  async 'crossmatch, reveal, wrong letters and finish'() {
+    const p = await open('cross lose'), e = C.unpackGrid(plan.crossmatch.grid, plan.crossmatch.words); await p.goto(base + '#crossmatch'); await p.waitForSelector('.cell'); await p.click('#clue-0'); await p.keyboard.type('QQ'); await p.keyboard.press('Backspace'); await p.click('#grid-check'); assert.equal(await p.locator('.cell.wrong').count(), 1); await p.shot('cross-wrong');
+    await p.keyboard.press('ArrowRight'); await p.keyboard.press('ArrowDown'); await p.keyboard.press('Enter'); await p.click('#clue-0'); await p.click('#grid-show'); assert.equal(await p.locator('.cell.shown').count(), e[0].w.length); await p.click('#grid-on'); await p.click('#grid-back');
+    await p.click('#grid-end'); assert.equal(await p.locator('.score').count(), 0, 'finishing early asks first'); await p.click('#grid-end'); const r = await p.result('crossmatch', 0); assert.equal(r.d[0].filter(Boolean).length, 0);
+  },
+  async 'assay, fourth guess'() {
+    const p = await open('assay win'), it = plan.assay, t = traits[it.deck], name = new Map(names.map(n => [n[0], n[1]])), goal = t.rows.find(r => r[0] === it.i), others = t.rows.filter(r => r[0] !== it.i).slice(0, 3); await p.goto(base + '#assay'); await p.waitForSelector('#sample');
+    for (const [i, o] of others.entries()) { await p.fill('#sample', name.get(o[0])); await p.press('#sample', 'Enter'); await p.waitForFunction(n => document.querySelectorAll('.wset:not(.blank)').length === n, i + 1); }
+    assert.equal(await p.locator('.hints li').count(), 3); assert.equal(await p.locator('.wset:not(.blank)').nth(0).locator('.well.on').count(), others[0].slice(1).filter((v, c) => v === goal[c + 1]).length); await p.wide('wells'); await p.shot('assay-clues'); await p.reload(); await p.waitForSelector('.hints li');
+    await p.fill('#sample', it.n); await p.press('#sample', 'Enter'); await p.result('assay', 60); await p.shot('assay-result');
+  },
+  async 'assay, given up'() { const p = await open('assay lose'); await p.goto(base + '#assay'); await p.waitForSelector('#sample-quit'); await p.click('#sample-quit'); await p.result('assay', 0); },
+  async 'localize, second guess and miss'() {
+    const p = await open('localize win'), it = plan.localize, sites = maps[it.m].sites, goal = sites.find(s => s.k === it.p), off = sites.find(s => s.l > goal.l) || sites.find(s => s.l < goal.l);
+    await p.goto(base + '#localize'); await p.waitForSelector('#site'); await p.fill('#site', off.n); await p.press('#site', 'Enter'); await p.waitForSelector('.guesses li'); assert.match(await p.textContent('.guesses'), off.l > goal.l ? /Go higher/ : /Go lower/); assert.ok(await p.locator('.ladder .out').count() > 0); await p.wide('ladder'); await p.shot('localize-miss'); await p.reload(); await p.waitForSelector('.guesses li');
+    await p.fill('#site', goal.n); await p.press('#site', 'Enter'); await p.result('localize', 80); await p.shot('localize-result');
+    const q = await open('localize lose'); await q.goto(base + '#localize'); await q.waitForSelector('#site'); for (const s of sites.filter(s => s !== goal).slice(0, 5)) { await q.fill('#site', s.n); await q.press('#site', 'Enter'); await q.waitForTimeout(60); } await q.result('localize', 0);
+  },
+  async 'cascade, arrows then drag'() {
+    const p = await open('cascade win'), it = plan.cascade; await p.goto(base + '#cascade'); await p.waitForSelector('.steps li'); const order = () => p.$$eval('.step-text', l => l.map(x => x.textContent));
+    await p.click('#steps-go'); assert.match(await p.textContent('.stage .note'), /place/); await p.shot('cascade-checked'); const first = await p.locator('.steps li:not(.locked)').first().boundingBox(), lastOpen = await p.locator('.steps li:not(.locked)').last().boundingBox(), before = await order();
+    if (kind === 'desktop') { await p.mouse.move(first.x + 80, first.y + 20); await p.mouse.down(); await p.mouse.move(first.x + 80, lastOpen.y + 24, { steps: 6 }); await p.shot('cascade-drag'); await p.mouse.up(); assert.notDeepEqual(await order(), before, 'dragging moves a step'); }
+    await p.reload(); await p.waitForSelector('.steps li');
+    for (let i = 0; i < it.o.length; i++) for (let guard = 0; guard < 20; guard++) { const at = (await order()).indexOf(it.o[i]); if (at <= i) break; await p.locator('.steps li').nth(at).locator('button').first().click(); }
+    assert.deepEqual(await order(), it.o); await p.wide('steps'); await p.click('#steps-go'); await p.result('cascade', 75); await p.shot('cascade-result');
+  },
+  async 'cascade, out of checks'() { const p = await open('cascade lose'), it = plan.cascade; await p.goto(base + '#cascade'); await p.waitForSelector('.steps li'); for (let i = 0; i < 4; i++) await p.click('#steps-go'); await p.waitForSelector('.score'); const r = (await p.saved()).state.days[day].cascade; assert.ok(r.s <= 20 * (it.o.length - 1) / it.o.length); await p.result('cascade', r.s); },
+
+  async 'practice: choices, counts, endless questions'() {
+    const p = await open('practice'); await p.goto(base + '#practice'); await p.waitForSelector('#practice-oncall'); assert.equal(await p.locator('.lobby-list li').count(), 8); await p.wide('practice'); await p.shot('practice'); await p.click('#practice-oncall'); await p.waitForSelector('#f-deck-pa');
+    const fits = await p.textContent('.fits'); await p.click('#f-deck-pa'); await p.click('#units-heme'); await p.click('#f-u-heme-anemia'); await p.click('#f-y-H'); assert.notEqual(await p.textContent('.fits'), fits); assert.equal(await p.getAttribute('#f-u-heme', 'aria-pressed'), 'mixed'); await p.wide('choices'); await p.shot('practice-choices');
+    const n = +(await p.textContent('.fits')).replace(/\D/g, ''), want = f => ix.count[f].filter(r => r[0].some(u => ix.unit[u] === 'heme.anemia') && r[2] === 'H' && r[1] >> ix.subjects.indexOf('path') & 1); assert.equal(n, want('calls').reduce((a, r) => a + r[3], 0) + want('cards').reduce((a, r) => a + r[4], 0), 'the count is the real one');
+    await p.reload(); await p.waitForSelector('#f-deck-pa'); assert.equal(await p.getAttribute('#f-u-heme-anemia', 'aria-pressed'), 'true', 'choices are kept'); await p.click('#start-practice');
+    const met = new Set(); for (let i = 0; i < 23; i++) { await p.waitForSelector('.choice:not([disabled])'); const q = await p.textContent('.pager h2') + await p.locator('.choices').textContent(); assert.ok(!met.has(q), 'no question twice'); met.add(q); await p.click('#choice-0'); if (!await p.$('.verdict')) await p.click('#choice-1'); await p.waitForSelector('.verdict'); if (i === 1) await p.shot('practice-oncall'); await p.click('#oncall-next'); }
+    assert.match(await p.textContent('.tally'), /^23 answered/); await p.click('#end'); await p.waitForSelector('#resume'); await p.shot('practice-over'); const s = await p.saved(); assert.deepEqual(s.state.days, {}, 'practice does not touch the daily'); assert.ok(Object.keys(s.state.topic).length + Object.keys(s.state.seen.calls || {}).length >= 15);
+    await p.click('#mode-practice'); await p.waitForSelector('#f-miss'); await p.click('#f-miss'); assert.match(await p.textContent('.fits'), /you missed/); await p.click('#start-practice'); await p.waitForSelector('.choice');
+    /* The choices of one game leave the others alone. */
+    await p.goto(base + '#practice-workup'); await p.waitForSelector('#f-deck-pa'); assert.equal(await p.getAttribute('#f-deck-pa', 'aria-pressed'), 'false');
+  },
+  async 'practice: every other game'() {
+    const p = await open('practice all'), start = async g => { await p.goto(base + '#practice-' + g); await p.waitForSelector('#start-practice'); await p.click('#start-practice'); };
+    for (const [g, sel, quit] of [['workup', '#dx', async () => { for (let i = 0; i < 5; i++) await p.click('#dx-skip'); }], ['assay', '#sample', () => p.click('#sample-quit')], ['localize', '#site', () => p.click('#site-quit')], ['cascade', '.steps li', async () => { for (let i = 0; i < 4 && !await p.$('.score'); i++) await p.click('#steps-go'); }], ['crossmatch', '.cell', async () => { await p.click('#grid-end'); await p.click('#grid-end'); }]]) {
+      await start(g); for (let i = 0; i < 3; i++) { await p.waitForSelector(sel); await quit(); await p.waitForSelector('#another'); await p.wide(g); if (i < 2) await p.click('#another'); } await p.shot('practice-' + g);
+    }
+    await start('tetrads'); await p.waitForSelector('.tile'); await start('rounds'); await p.click('#rounds-start'); for (let i = 0; i < 6; i++) { await p.click('#rounds-pass'); await p.click('#rounds-next'); } assert.match(await p.textContent('.tally'), /^6 answered, 0% right/); await p.shot('practice-rounds');
+    await p.click('#mode-practice'); await p.waitForSelector('#clock'); await p.click('#clock'); await p.click('#start-practice'); await p.click('#rounds-start'); assert.equal(await p.locator('.meter').count(), 0, 'the clock can be switched off');
+  },
+  async 'the hospital, a full day, scores, career and doctor'() {
+    const p = await open('home', { dark: true }); await p.goto(base); await p.waitForSelector('.room'); assert.equal(await p.locator('.rooms li').count(), 8); await p.shot('home-dark');
+    await p.evaluate(({ day, prev, keys }) => { const s = JSON.parse(localStorage.getItem('medicale.v2')) || { state: { v: 2, days: {}, seen: {}, topic: {}, stat: {}, prefs: {} }, prog: {}, device: 'x' }; keys.forEach((k, i) => { (s.state.days[day] ||= {})[k] = { s: 30 + i * 10, at: 1, d: null }; (s.state.days[prev] ||= {})[k] = { s: 50, at: 1 }; }); s.state.stat = { x: { pts: 5200, n: 20, sys: { cardio: [6, 9], neuro: [2, 8] }, d: { path: [5, 8] } } }; localStorage.setItem('medicale.v2', JSON.stringify(s)); }, { day, prev: C.addDays(day, -1), keys: C.GAMES.map(g => g.key).slice(1) });
+    await p.reload(); await p.waitForSelector('.streak'); assert.match(await p.textContent('.hello'), /1 puzzle to go/); assert.match(await p.textContent('.streak'), /2 days/); assert.match(await p.textContent('#start'), /On Call/); await p.wide('home'); await p.shot('home-played');
+    await p.goto(base + '#board'); await p.waitForSelector('.table .me'); await p.wide('scores'); await p.shot('board'); await p.click('#span-week'); assert.match(await p.textContent('.table .me'), /14 puzzles/);
+    await p.goto(base + '#progress'); await p.waitForSelector('.bars li'); assert.equal(await p.locator('.career li').count(), 11); assert.match(await p.textContent('.career .now'), new RegExp(C.RANKS[C.career(5200).rank].name)); await p.wide('career'); await p.shot('career'); await p.click('#weak'); await p.waitForSelector('#f-u-neuro'); assert.equal(await p.getAttribute('#f-u-neuro', 'aria-pressed'), 'true');
+    await p.goto(base + '#account'); await p.waitForSelector('#look-skin-3'); await p.click('#look-skin-3'); await p.click('#look-glasses'); assert.match(await p.textContent('#status'), /this browser/); await p.wide('doctor'); await p.shot('doctor'); const look = (await p.saved()).state.prefs.look; assert.equal(look.skin, 3); assert.equal(look.glasses, false);
+    await p.goto(base + '#sources'); await p.waitForSelector('.licences li'); await p.wide('sources'); await p.shot('sources');
+  },
+};
+let failed = 0;
+const share = /^(\d)\/(\d)$/.exec(only || ''), todo = Object.entries(tests).filter(([n], i) => share ? i % share[2] === share[1] - 1 : !only || n.includes(only)), run = async () => { for (let t; (t = todo.shift());) { const [name, f] = t; try { await f(); console.log('ok  ', name); } catch (e) { failed++; console.log('FAIL', name, '\n     ', (e.stack || e.message).split('\n').filter(l => !/node_modules|node:internal/.test(l)).slice(0, 9).join('\n      ')); } } };
+const total = todo.length;
+await Promise.all([run(), run()]);
+if (problems.length) { failed++; console.log('Problems on the page:\n  ' + [...new Set(problems)].join('\n  ')); }
+await browser.close(); server.kill();
+console.log(failed ? `${failed} failed` : `all ${total} passed on ${kind}`);
+process.exit(failed ? 1 : 0);

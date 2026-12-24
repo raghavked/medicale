@@ -1,0 +1,103 @@
+@t26_gi_01 | anat | gi.normal | L
+Peritoneal fold with one end on the liver: Falciform ligament | Coronary ligament | Left triangular ligament | Hepatogastric ligament
+Peritoneal fold with one end on the spleen: Splenorenal ligament | Gastrosplenic ligament | Splenocolic ligament | Phrenicosplenic ligament
+Runs inside the hepatoduodenal ligament: Proper hepatic artery | Portal vein | Common bile duct | Hepatic nerve plexus
+Runs in the fold from stomach to spleen: Short gastric arteries | Short gastric veins | Left gastroepiploic artery | Left gastroepiploic vein
+> The vessels to the left side of the greater curvature travel in the gastrosplenic ligament. The splenic artery and vein themselves run in the splenorenal ligament.
+~ W:Peritoneal_ligament W:Greater_omentum W:Falciform_ligament W:Coronary_ligament W:Left_triangular_ligament W:Hepatogastric_ligament W:Splenocolic_ligament W:Hepatoduodenal_ligament W:Lesser_omentum W:Hepatic_plexus W:Gastrosplenic_ligament
+
+@t26_gi_02 | physio | gi.normal | H
+Hormone of the islets of Langerhans: Glucagon | Amylin | Insulin | Pancreatic polypeptide
+Hormone of the intestinal L cells: Peptide YY | GLP-1 | GLP-2 | Oxyntomodulin
+Made mostly by the duodenum and jejunum: Secretin | Motilin | Cholecystokinin | Gastric inhibitory peptide
+Secreted into the lumen of the stomach: Intrinsic factor | Pepsinogen | Gastric lipase | Hydrochloric acid
+> Gastric inhibitory peptide comes from duodenal K cells, not from the stomach. Pancreatic polypeptide and peptide YY look alike, but peptide YY comes from ileal and colonic L cells.
+~ W:Enteroendocrine_cell W:Peptide_YY W:Pancreatic_polypeptide W:Amylin W:Motilin W:Secretin W:Cholecystokinin W:Gastric_glands W:Gastric_chief_cell W:Zymogen
+
+@t26_gi_03 | histo | gi.normal | H
+Innermost layer of the gut wall: Paneth cell | Lacteal | Lamina propria | Muscularis mucosae
+Second layer, under the innermost: Meissner plexus | Brunner glands | Esophageal glands proper | Esophageal varices
+Third layer, which drives peristalsis: Auerbach plexus | Interstitial cells of Cajal | Internal anal sphincter | Oblique layer of the stomach
+Outermost layer or beyond it: Mesothelium | Adventitia | Epiploic appendages | Visceral peritoneum
+> The muscularis mucosae is smooth muscle, yet it is the deepest part of the mucosa. Brunner glands and the esophageal glands proper lie one layer deeper, in the submucosa.
+~ W:Gastrointestinal_wall W:Paneth_cell W:Brunner's_glands W:Esophageal_gland W:Esophageal_varices W:Basal_electrical_rhythm N:C32833 W:Anatomical_terms_of_microanatomy O:anatomy-and-physiology-2e/23-1-overview-of-the-digestive-system O:anatomy-and-physiology-2e/23-4-the-stomach N:C32931 W:Epiploic_appendagitis
+
+@t26_gi_04 | physio biochem | gi.normal | L
+Carries a nutrient in from the gut lumen: SGLT1 | GLUT5 | DMT1 | PEPT1
+On the blood side of the enterocyte: GLUT2 | Ferroportin | Hephaestin | Sodium-potassium pump
+On the parietal cell and raises acid: H+/K+ ATPase | Histamine H2 receptor | CCK-B receptor | M3 receptor
+Moves its load from hepatocyte into bile: MRP2 | BSEP | MDR3 | ABCG5/ABCG8
+> GLUT5 brings fructose in from the lumen, and GLUT2 lets sugars out to the blood. DMT1 brings iron in, and ferroportin lets it out. The CCK-B receptor is the gastrin receptor.
+~ W:Enterocyte W:Oral_rehydration_therapy W:Human_iron_metabolism M:D000074011 W:Ferroportin W:Hephaestin N:C65538 N:C29412 M:D043887 W:Cushing_ulcer W:Dubin–Johnson_syndrome W:Cholestasis W:Sitosterolemia
+
+@t26_gi_05 | histo physio | gi.normal | H
+Greater in liver zone 1 than in zone 3: Gluconeogenesis | Beta-oxidation | Oxygen supply | Iron in hemochromatosis
+Greater in liver zone 3 than in zone 1: Glycolysis | Lipogenesis | CYP2E1 | Ischemic injury
+In the connective tissue of the triad: Bile ductule | Hepatic arteriole | Portal venule | Lymphatic vessel
+In or beside the liver sinusoid: Kupffer cell | Stellate cell | Space of Disse | Fenestrated endothelium
+> Zone 1 lies next to the portal triad and gets oxygen first, so it makes glucose and burns fat. Zone 3 lies by the central vein, runs glycolysis, makes fat and suffers first in shock.
+~ W:Lobules_of_liver W:Liver_sinusoid W:Kupffer_cell W:Portal_vein N:C32995
+
+@t26_gi_06 | biochem physio | gi.normal | H
+Bile acid built by the liver: Cholic acid | Chenodeoxycholic acid | Glycocholic acid | Taurocholic acid
+Made by gut bacteria: Deoxycholic acid | Lithocholic acid | Urobilinogen | Butyrate
+Made as macrophages break down heme: Biliverdin | Carbon monoxide | Free iron | Bilirubin
+Freed from food by pancreatic enzymes: Monoglyceride | Maltotriose | Alpha-dextrin | Nucleotide
+> Bacteria take a hydroxyl group off the liver's bile acids: cholic acid becomes deoxycholic acid, and chenodeoxycholic acid becomes lithocholic acid.
+~ W:Bile_acid W:Bile M:D006000 W:Bilirubin W:Jaundice W:Hemolytic_jaundice W:Large_intestine O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look
+
+@t26_gi_07 | biochem physio | gi.normal | H
+Fixed to the brush border of the enterocyte: Lactase | Enteropeptidase | Sucrase | Aminopeptidase
+Zymogen from the pancreas: Trypsinogen | Proelastase | Chymotrypsinogen | Procarboxypeptidase
+Already active in the duct of Wirsung: Pancreatic amylase | Pancreatic lipase | Ribonuclease | Deoxyribonuclease
+In saliva: Lysozyme | Lingual lipase | Ptyalin | Immunoglobulin A
+> Enteropeptidase sits on the duodenal brush border and turns trypsinogen into trypsin. Trypsin then switches on the other pancreatic zymogens.
+~ O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look W:Zymogen W:Enteropeptidase W:Digestive_enzyme O:anatomy-and-physiology-2e/23-3-the-mouth-pharynx-and-esophagus W:Alpha-amylase
+
+@t26_gi_08 | anat | gi.normal | H
+From the ventral mesentery: Falciform ligament | Lesser omentum | Coronary ligament | Visceral peritoneum of liver
+From the dorsal mesentery: Greater omentum | Gastrosplenic ligament | Spleen | Transverse mesocolon
+From foregut endoderm: Hepatocyte | Gallbladder lining | Pancreatic acinar cell | Pancreatic islet cell
+Closed remnant of a fetal vessel or duct: Round ligament of the liver | Ligamentum venosum | Medial umbilical ligament | Median umbilical ligament
+> The spleen has a foregut artery but grows from mesoderm in the dorsal mesentery. The round ligament lies in the edge of the falciform ligament but is the closed umbilical vein.
+~ W:Falciform_ligament W:Mesentery W:Septum_transversum W:Greater_omentum W:Gastrosplenic_ligament W:Spleen W:Liver W:Gallbladder W:Pancreatic_progenitor_cell W:Umbilical_cord W:Median_umbilical_ligament
+
+@t26_gi_09 | anat | gi.normal | H
+Branch of the superior mesenteric artery: Middle colic artery | Right colic artery | Ileocolic artery | Inferior pancreaticoduodenal
+Runs along a curvature of the stomach: Left gastric artery | Right gastric artery | Left gastroepiploic artery | Right gastroepiploic artery
+Leaves the abdominal aorta directly: Celiac trunk | Inferior mesenteric artery | Gonadal artery | Middle suprarenal artery
+Branch of the internal iliac artery: Middle rectal artery | Uterine artery | Obturator artery | Internal pudendal artery
+> Three arteries here are called "middle": the middle colic comes from the superior mesenteric, the middle rectal from the internal iliac, and the middle suprarenal from the aorta.
+~ W:Arterial_tree W:Inferior_pancreaticoduodenal_artery W:Left_gastric_artery W:Right_gastric_artery W:Greater_omentum W:Celiac_artery W:Inferior_mesenteric_artery W:Middle_suprarenal_arteries W:Middle_rectal_artery W:Uterine_artery W:Obturator_artery W:Internal_pudendal_artery
+
+@t26_gi_10 | anat | gi.normal | L
+Drains into the superior mesenteric vein: Right gastroepiploic vein | Middle colic vein | Right colic vein | Ileocolic vein
+Drains into the inferior mesenteric vein: Left colic vein | Sigmoid veins | Superior rectal vein | Rectosigmoid veins
+Drains into the splenic vein: Inferior mesenteric vein | Short gastric veins | Left gastroepiploic vein | Pancreatic tail veins
+Drains to a vena cava, bypassing the liver: Middle rectal vein | Inferior rectal vein | Superior epigastric vein | Internal pudendal vein
+> The rectum drains two ways. The superior rectal vein is portal. The middle and inferior rectal veins are systemic, so they swell when portal pressure rises.
+~ W:Superior_mesenteric_vein W:Inferior_mesenteric_vein W:Splenic_vein W:Gastric_varices W:Left_gastroepiploic_vein W:Middle_rectal_veins W:Rectal_venous_plexus W:Superior_epigastric_vein
+
+@t26_gi_11 | physio anat | gi.normal | H
+Made of skeletal muscle: Cricopharyngeus | Puborectalis | External anal sphincter | Wall of the upper esophagus
+Closes a passage with smooth muscle: Internal anal sphincter | Pyloric sphincter | Sphincter of Oddi | Lower esophageal sphincter
+Makes smooth muscle of the gut contract: Acetylcholine | Substance P | Motilin | Erythromycin
+Relaxes smooth muscle of the gut: Nitric oxide | VIP | Dopamine | Atropine
+> In peristalsis, acetylcholine and substance P squeeze the gut behind the bolus. Nitric oxide and VIP relax it ahead of the bolus.
+~ W:Peristalsis W:Anismus O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines W:Pylorus W:Ampulla_of_Vater W:Motilin W:Erythromycin N:C62046 W:Cricopharyngeal_spasm W:Esophagus W:Vasoactive_intestinal_peptide W:Vagus_nerve W:Anticholinergic
+
+@t26_gi_12 | anat physio | gi.normal | H
+Esophagus: Crosses the diaphragm at T10 | Stratified squamous lining | Skeletal muscle at its top | Lies behind the trachea
+Duodenum: Site of most iron uptake | Main source of secretin | Opening of the bile duct | Surrounds the pancreas head
+Ileum: Vitamin B12 uptake | Bile salt uptake | Peyer patches | Ends at the cecum
+Colon: Haustra | Taeniae coli | Short-chain fatty acid uptake | Vitamin K from bacteria
+> Iron goes in at the duodenum, vitamin B12 and bile salts at the ileum. Losing the ileum therefore costs B12 and bile salts but spares iron.
+~ W:Small_intestine W:Duodenum W:Secretin N:C176316 W:Large_intestine W:Dietary_fiber W:Vitamin_K_deficiency W:Esophagus W:Human_digestive_system
+
+@t26_gi_13 | anat | gi.normal | H
+Function of CN V3: Masseter | Medial pterygoid | Tensor veli palatini | Touch, front of the tongue
+Function of CN VII: Submandibular saliva | Sublingual saliva | Buccinator | Taste, front of the tongue
+Function of CN IX: Parotid saliva | Stylopharyngeus | Touch, back of the tongue | Taste, back of the tongue
+Function of CN X: Palatoglossus | Cricopharyngeus | Gastric acid secretion | Levator veli palatini
+> The front two thirds of the tongue uses V3 for touch and VII for taste. The back third uses IX for both. Palatoglossus is the one tongue muscle run by X instead of XII.
+~ W:Masseter_muscle W:Medial_pterygoid_muscle W:Tensor_veli_palatini_muscle W:Lingual_nerve W:Facial_nerve W:Buccinator_muscle M:D005930 W:Glossopharyngeal_nerve W:Palatoglossus_muscle W:Inferior_pharyngeal_constrictor_muscle W:Vagus_nerve

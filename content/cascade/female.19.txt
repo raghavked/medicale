@@ -1,0 +1,199 @@
+@c19_estradiol | biochem physio | female.normal | H | Two ovarian cells turn cholesterol into estradiol
+StAR brings cholesterol to the inner mitochondrial membrane
+Side-chain cleavage makes pregnenolone
+17α-hydroxylase makes 17-hydroxypregnenolone
+17,20-lyase makes DHEA
+3β-HSD turns DHEA into androstenedione
+Androstenedione passes from the theca to the granulosa cell
+Aromatase makes estrone
+17β-HSD turns estrone into estradiol
+> Theca cells answer LH and lack aromatase; granulosa cells answer FSH and lack 17α-hydroxylase. Neither can make estradiol from cholesterol alone.
+~ W:Steroidogenic_acute_regulatory_protein W:Pregnenolone W:Androstenedione W:Estradiol W:Estrogen W:Theca_of_follicle
+
+@c19_follicle | histo physio | female.normal | H | An ovarian follicle, from resting state to scar
+Flat granulosa cells surround a resting oocyte
+Granulosa cells turn cuboidal in a single layer
+Granulosa cells stack up and a theca layer appears
+A fluid-filled antrum opens beside the oocyte
+The follicle wall ruptures and the oocyte leaves
+Blood fills the collapsed follicle and clots
+Lipid-filled lutein cells pour out progesterone
+Fibroblasts lay down collagen, leaving a white scar
+> Primordial, primary, secondary, antral, then corpus hemorrhagicum, luteum and albicans. The early steps do not need gonadotropins; growth depends on FSH from the antral stage on.
+~ W:Folliculogenesis O:anatomy-and-physiology-2e/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system W:Corpus_hemorrhagicum W:Corpus_albicans W:Corpus_luteum
+
+@c19_endoartery | anat histo | female.normal | L | Blood from the pelvis to the lining of the uterus
+Common iliac artery
+Internal iliac artery
+Uterine artery
+Arcuate arteries
+Radial arteries
+Spiral arteries
+> Arcuate arteries circle within the myometrium. Radial arteries feed straight arteries to the basal layer and spiral arteries to the functional layer, the part that is shed.
+~ N:C142329 N:C34013 W:Arcuate_vessels_of_uterus W:Internal_iliac_artery W:Common_iliac_artery
+
+@c19_menopause | physio | female.normal | H | The aging ovary reaches menopause
+Fewer small antral follicles are recruited in each cycle
+Inhibin B falls
+FSH rises although periods still come
+Some cycles skip ovulation and periods turn erratic
+Estradiol falls sharply and bleeding stops for good
+Twelve months without bleeding confirm the diagnosis
+> FSH rises early because inhibin B, its brake, comes from the small follicles. Estradiol may stay normal or even run high during perimenopause and falls late.
+~ W:Follicle-stimulating_hormone W:Menopause
+
+@c19_ductalcancer | path | female.breast | H | From atypical breast duct cells to axillary spread
+Atypical cells grow in one duct, in an area under 2 mm
+Malignant cells fill ducts, basement membrane still intact
+Tumor cells break through the basement membrane
+Tumor cells lodge in the sentinel lymph node
+Tumor cells travel on to other axillary lymph nodes
+> Atypical ductal hyperplasia and low-grade DCIS look alike; extent separates them. The basement membrane separates DCIS (stage 0) from invasive cancer.
+~ W:Atypical_ductal_hyperplasia W:Ductal_carcinoma_in_situ W:Breast_cancer W:Sentinel_lymph_node W:Metastasis
+
+@c19_sentinel | path anat | female.breast | L | Sentinel node biopsy with tracer and blue dye
+Technetium-labeled colloid is injected near the tumor
+Scintigraphy shows the node that takes up the tracer
+Blue dye is injected, minutes before the incision
+A gamma probe finds the radioactive node in the open wound
+The surgeon removes the stained, radioactive node
+A pathologist looks for tumor cells under the microscope
+> The sentinel node is the one that drains the tumor first. If it is free of cancer, a full axillary dissection and its risk of lymphedema can often be avoided.
+~ W:Sentinel_lymph_node W:Gamma_probe
+
+@c19_pidectopic | micro path | female.infect | H | A silent cervical infection ends in an ectopic pregnancy
+Chlamydia infects the cervix without symptoms
+Bacteria spread up through the uterus to the tubes
+Healing leaves scar tissue and damaged cilia in the tube
+A fertilized egg travels too slowly along the tube
+The embryo implants in the wall of the tube
+The tube ruptures and bleeds into the abdomen
+> Scarring that blocks both tubes causes infertility. Partial damage is what sets up an ectopic pregnancy: sperm and egg still meet, but the embryo is stuck.
+~ W:Chlamydia W:Pelvic_inflammatory_disease W:Ectopic_pregnancy O:microbiology/23-3-bacterial-infections-of-the-reproductive-system
+
+@c19_vaginalph | micro physio | female.infect | H | How the vagina loses its acid defense after menopause
+The ovaries stop making estrogen
+Vaginal epithelial cells store less glycogen
+Lactobacilli run short of food and dwindle
+Less lactic acid is made
+Vaginal pH climbs to 6 or higher
+Harmful bacteria can overgrow
+> Estrogen feeds the lactobacilli through glycogen, and their lactic acid guards the vagina. Vaginal estrogen can restore the acid pH.
+~ W:Vaginal_discharge O:microbiology/23-1-anatomy-and-normal-microbiota-of-the-urogenital-tract O:microbiology/15-2-how-pathogens-cause-disease W:Atrophic_vaginitis W:Menopause
+
+@c19_hpvcervix | micro path | female.tumor | H | From HPV 16 exposure to cervical cancer
+Virus enters basal cells through a tiny abrasion
+Viral DNA integrates into the host genome, breaking E2
+E6 and E7 are made without restraint
+p53 is degraded and Rb is bound
+Damaged cells keep dividing and collect mutations
+High-grade dysplasia (CIN 3) develops
+Squamous cancer invades beyond the epithelium
+> E2 normally holds E6 and E7 down. E6 sends p53 to the proteasome; E7 binds Rb and frees E2F. Progression usually takes 10 to 20 years, so screening can catch it.
+~ W:Human_papillomavirus_infection W:Cervical_intraepithelial_neoplasia W:Cervical_cancer
+
+@c19_endocancer | path | female.tumor | H | Obesity leads to endometrial cancer
+Extra adipose tissue turns more androstenedione into estrone
+High estrone levels stop ovulation
+No corpus luteum forms, so progesterone is lacking
+Unopposed estrogen makes the endometrial glands overgrow
+Gland nuclei become atypical
+Endometrioid adenocarcinoma arises
+> Any source of estrogen without progesterone acts this way: anovulation, a granulosa cell tumor or estrogen therapy alone. Progestins protect the endometrium.
+~ W:Endometrial_cancer W:Endometrial_hyperplasia W:Abnormal_uterine_bleeding
+
+@c19_serous | path | female.tumor | H | High-grade serous cancer, from tube to omentum
+Cells of the fimbriae acquire abnormal p53
+Carcinoma in situ forms within the tubal epithelium
+Tubal cells implant in the ovary where an egg broke out
+A tumor mass grows within the ovary
+Cancer cells burst through the ovarian capsule
+Loose cells drift through the peritoneal cavity
+Deposits grow on the omentum
+> Most high-grade serous "ovarian" cancers seem to start in the fallopian tube. That is why surgery to prevent it takes out the tubes. Nearly all of these tumors carry TP53 mutations.
+~ W:High-grade_serous_carcinoma W:Ovarian_cancer
+
+@c19_pcos | physio path | female.cycle | H | High insulin throws off the ovary in PCOS
+Insulin resistance drives up insulin in the blood
+The hypothalamus releases GnRH pulses more often
+The pituitary secretes more LH relative to FSH
+Theca cells make too much androgen
+Follicles arrest at a small size
+Ovulation fails, so no corpus luteum forms
+Estrogen thickens the endometrium without progesterone
+> The "cysts" are arrested follicles. Infertility, irregular bleeding and the risk of endometrial hyperplasia all follow from the missing ovulation.
+~ W:Polycystic_ovary_syndrome W:Infertility_in_polycystic_ovary_syndrome W:Abnormal_uterine_bleeding W:Theca_of_follicle
+
+@c19_cramps | physio | female.cycle | H | Primary dysmenorrhea: from ovary to cramp
+The corpus luteum degenerates
+Progesterone levels drop
+The endometrium releases prostaglandins
+Uterine muscle contracts hard
+Blood vessels to the endometrium are squeezed
+Tissue runs short of oxygen and cramping pain begins
+> NSAIDs block prostaglandin synthesis. Hormonal contraceptives help by stopping ovulation and by reducing the tissue that is shed.
+~ W:Menstrual_cycle W:Dysmenorrhea W:Corpus_luteum W:Endometrium
+
+@c19_ivf | physio | female.fertile | L | One round of in vitro fertilization
+Daily FSH injections make many follicles grow
+An hCG shot makes the grown eggs complete their maturation
+Eggs are drawn from the ovaries through the vaginal wall
+Eggs and sperm are incubated together
+Two pronuclei appear in the egg
+The embryo reaches six to eight cells
+A catheter places the embryo in the uterus
+> hCG acts like LH. Eggs are collected about 34 to 36 hours after it, just before the follicles would rupture. hCG also raises the risk of ovarian hyperstimulation syndrome.
+~ W:In_vitro_fertilisation W:Final_maturation_induction W:Ovarian_hyperstimulation_syndrome W:Ovulation_induction
+
+@c19_pill | pharm physio | female.fertile | H | How the progestin in the pill prevents ovulation
+Progestin acts on the hypothalamus
+GnRH pulses slow down
+The pituitary secretes less FSH and LH
+No follicle grows to full size
+Estradiol never climbs to its usual midcycle level
+The LH surge fails to occur
+No egg is released
+> Without a big follicle there is no estradiol peak, and without that peak there is no LH surge. The estrogen in the pill also lowers FSH and steadies the endometrium.
+~ W:Combined_oral_contraceptive_pill W:Hormonal_contraception W:Medroxyprogesterone_acetate
+
+@c19_hymen | anat path | female.structure | H | An imperforate hymen shows itself at puberty
+The sinovaginal bulbs fail to canalize in the fetus
+The endometrium sheds at menarche
+Trapped blood distends the vagina
+Blood backs up and distends the uterus
+Blood spills through the tubes into the pelvis
+Endometrial implants grow on the peritoneum
+> Think of it in a teenager with normal breast development, no visible periods, monthly pelvic pain and a bulging blue membrane. Opening the hymen treats it.
+~ W:Imperforate_hymen W:Hematocolpos W:Hematometra W:Endometriosis W:Cryptomenorrhea
+
+@c19_mullerian | anat | female.structure | H | Paired Müllerian ducts become uterus and vagina
+Two ducts invaginate lateral to the mesonephric ducts
+The growing ducts cross to the medial side
+The ducts meet in the midline and fuse
+The fused tip enters the wall of the urogenital sinus
+A solid vaginal plate grows from the contact point
+The center of the plate breaks down to form a lumen
+> Failure to fuse gives uterus didelphys or a bicornuate uterus. If the ducts fuse but the wall between them stays, the uterus is septate. A plate that does not open leaves a vaginal septum.
+~ W:Development_of_the_reproductive_system W:Fallopian_tube W:Vagina W:Uterine_malformation
+
+@c19_leuprolide | pharm physio | female.drugs | H | Steady leuprolide shuts down the ovaries
+The drug binds GnRH receptors in the pituitary
+LH and FSH rise in a brief flare
+Estradiol climbs for a short time
+Pituitary cells pull in and lose their GnRH receptors
+LH and FSH fall
+Estradiol falls to menopausal levels
+Hot flashes begin and endometriosis implants shrink
+> GnRH works only in pulses. Steady stimulation desensitizes the pituitary, so an agonist ends up acting as a blocker after the flare. GnRH antagonists cause no flare.
+~ W:Leuprorelin W:Gonadotropin-releasing_hormone_agonist W:Gonadotropin-releasing_hormone_antagonist W:Endometriosis
+
+@c19_clomiphene | pharm physio | female.drugs | H | Clomiphene brings on ovulation
+The drug blocks estrogen receptors in the hypothalamus
+Negative feedback by estrogen on the hypothalamus is lifted
+GnRH pulses speed up
+The pituitary releases more FSH and LH
+Ovarian follicles grow
+A ripe follicle ruptures
+The corpus luteum raises progesterone
+> Clomiphene makes the hypothalamus act as if estrogen were low, so it needs a working hypothalamus, pituitary and ovary. A progesterone level about a week after ovulation shows that it worked.
+~ W:Clomifene N:C61745 W:Corpus_luteum

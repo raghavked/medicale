@@ -1,0 +1,266 @@
+@ Neural crest
+1 Its cells are multipotent ~N:C34222
+2 These cells turn from epithelial to mesenchymal before they set off ~W:Neural_crest
+3 A short-lived cell population that spreads from its birthplace all over the embryo ~W:Neural_crest N:C34222
+4 Chromaffin cells of the adrenal medulla descend from it ~N:C12554
+4 Schwann cells and the satellite glia of ganglia come from it ~W:Neural_crest
+4 It supplies part of the septum that divides the aorta from the pulmonary trunk ~W:Neural_crest W:Cardiac_neural_crest
+4 It has an ectodermal origin, yet it builds cartilage and bone of the face ~W:Neural_crest
+4 It forms the odontoblasts of the teeth, but not the enamel ~W:Neural_crest W:Surface_ectoderm
+5 White skin patches with congenital deafness reflect faulty migration of these cells ~W:Neural_crest
+5 When its cells do not colonize the bowel, a segment of colon lacks ganglia ~W:Neural_crest W:Hirschsprung's_disease
+5 Melanocytes in the skin are its descendants ~W:Neural_crest M:D009432
+! Neural tube, Surface ectoderm, Mesoderm, Endoderm, Notochord
+> The neural crest travels: melanocytes, Schwann cells, adrenal medulla, gut ganglia, facial bones and the outflow septum all come from it. ~W:Neural_crest N:C12554
+
+@ Gastrulation
+2 In mammals it reworks the blastocyst ~M:D054262 W:Gastrulation
+2 In humans it takes place in week 3 ~O:introduction-behavioral-neuroscience/5-1-gastrulation-and-formation-of-the-neural-tube-neurulation
+2 It comes after cleavage and before organogenesis ~W:Gastrulation
+3 It lays down the body axes, such as front to back and dorsal to ventral ~W:Gastrulation
+3 Pluripotent cells set out on separate lineages during it ~W:Bilaminar_embryonic_disc W:Gastrulation
+4 A longitudinal streak on the dorsal epiblast marks its start ~O:introduction-behavioral-neuroscience/5-1-gastrulation-and-formation-of-the-neural-tube-neurulation O:anatomy-and-physiology-2e/28-2-embryonic-development
+4 Epiblast cells lose E-cadherin, sink inward and spread out as new sheets ~W:Epiblast
+4 Leftovers of the streak seen in this event can grow into a sacrococcygeal teratoma ~W:Sacrococcygeal_teratoma N:C28402
+5 It turns a two-layered disc into a three-layered one ~O:anatomy-and-physiology-2e/28-2-embryonic-development M:D054262
+5 Ectoderm, mesoderm and endoderm all arise from the epiblast in this event ~W:Epiblast W:Trilaminar_embryonic_disc
+! Neurulation, Implantation, Cleavage, Somitogenesis, Fertilization
+> Week 3 makes three layers: the primitive streak appears and epiblast cells dive through it to form all three germ layers. ~O:introduction-behavioral-neuroscience/5-1-gastrulation-and-formation-of-the-neural-tube-neurulation W:Epiblast
+
+@ Neurulation
+2 It is a reshaping of ectoderm ~M:D054261
+2 In humans most of it is over by the end of week 4 ~W:Neural_tube
+3 Fusion starts near the level of the fourth somite and runs toward head and tail ~W:Neurulation
+4 The notochord sets it off by signaling the ectoderm above ~W:Neurulation
+4 Edges that must fuse switch from E-cadherin to N-cadherin so they recognize each other ~W:Neurulation
+4 Valproate upsets it through an antifolate effect ~W:Birth_defect
+4 Low maternal folate raises the risk that it fails ~W:Neural_tube_defect
+4 High maternal serum alpha-fetoprotein can reveal that it went wrong ~W:Neural_tube_defect W:Spina_bifida
+5 A flat plate folds into a groove and then closes as a hollow tube ~W:Neurulation W:Neural_tube
+5 The head-end opening shuts near day 24 and the tail-end opening near day 28 ~W:Neurulation
+5 Its failure at the head end causes anencephaly ~W:Neurulation D:0060668
+! Gastrulation, Somitogenesis, Implantation, Cleavage, Myogenesis
+> Plate, groove, folds, tube. An open cranial neuropore gives anencephaly and an open caudal neuropore gives spina bifida. ~W:Neurulation
+
+@ Mesoderm
+1 It is present by the third week of development ~W:Mesoderm
+3 Notochord, muscle and blood vessels all trace back to it ~W:Mesoderm W:Notochord
+3 Migrating epiblast cells settle between two other layers to create it ~W:Mesoderm
+3 Smooth muscle and connective tissue of the gut wall come from it ~N:C34303
+4 Microglia come from it, unlike the other glia of the brain ~W:Mesoderm W:List_of_human_cell_types_derived_from_the_germ_layers
+4 Kidneys and gonads develop from its intermediate part ~W:Mesoderm N:C34193
+4 The adrenal cortex comes from it, but the medulla does not ~M:D000302 N:C12554
+4 The spleen comes from it although the organ shares the foregut's blood supply ~W:Germ_layer W:Foregut
+4 The heart and blood cells come from its lateral plate ~W:Mesoderm
+5 Its paraxial part breaks up into paired somites ~W:Mesoderm W:Somite
+5 It is the middle of the three germ layers ~N:C12750
+! Endoderm, Surface ectoderm, Neural crest, Neural tube, Trophoblast
+> Paraxial makes somites, intermediate makes kidneys and gonads, lateral plate makes heart and blood. The spleen is mesodermal, not endodermal. ~W:Mesoderm W:Germ_layer
+
+@ Surface ectoderm
+2 It takes part in forming the eye ~W:Eye_development
+3 It is the most superficial layer of the early embryo ~N:C34309
+3 The external ear canal is lined from this tissue ~W:Pharyngeal_groove
+3 It lines the mouth and nasal cavity and forms their glands ~W:Surface_ectoderm
+3 Mammary glands begin as a thickened ridge of it ~W:Mammary_ridge W:Amastia
+4 A placode of it sinks in and pinches off to become the inner ear vesicle ~W:Otic_placode
+4 A craniopharyngioma grows from a remnant of its pouch in the roof of the mouth ~M:D003397 W:Rathke's_pouch
+4 A ridge of it at the tip of the limb bud drives limb outgrowth ~W:Surface_ectoderm W:Apical_ectodermal_ridge
+5 The lens of the eye comes from it, but the retina does not ~W:Eye_development N:C34202
+5 The anterior pituitary comes from it, but the posterior lobe does not ~W:Surface_ectoderm W:Anterior_pituitary
+5 It forms the epidermis, hair, nails and tooth enamel ~W:Surface_ectoderm
+! Neural crest, Neural tube, Mesoderm, Endoderm, Notochord
+> Lens, enamel, epidermis and anterior pituitary are surface ectoderm. Retina and posterior pituitary are neuroectoderm. ~W:Eye_development W:Surface_ectoderm W:Anterior_pituitary
+
+@ Endoderm
+1 It arises from the epiblast in the third week ~W:Trilaminar_embryonic_disc W:Epiblast
+2 Its cells start out flat and later become columnar ~W:Endoderm
+2 Endocrine glands that arise from it make amine, peptide or protein hormones, not steroids ~O:anatomy-and-physiology-2e/17-11-development-and-aging-of-the-endocrine-system
+3 It lines the middle ear and the auditory tube ~W:Pharyngeal_pouch_(embryology)
+4 The lower part of the vagina develops from paired swellings of this tissue ~N:C34297
+4 Most of the bladder lining comes from it, but the trigone does not ~W:Trigone_of_urinary_bladder
+4 Folding tucks part of the yolk sac into the embryo, where this tissue forms the gut tube ~N:C34268 W:Development_of_the_digestive_system
+4 The thyroid begins as a proliferation of it at the foramen cecum ~N:C34312
+5 Liver and pancreas cells come from it ~W:Endoderm W:Organogenesis
+5 It forms the epithelial lining of the gut and airways ~N:C12706
+! Mesoderm, Surface ectoderm, Neural crest, Neural tube, Notochord
+> Endoderm makes linings and the glands that bud from them: gut, lungs, liver, pancreas, thyroid. The muscle around the gut is mesoderm. ~W:Organogenesis N:C34312 N:C34303
+
+@ Notochord
+1 It appears during the third week of development ~O:anatomy-and-physiology-2e/7-5-embryonic-development-of-the-axial-skeleton
+2 In humans it is a transient structure ~M:D009672
+3 A core of glycoproteins sits inside a sheath of collagen fibers ~W:Notochord
+3 If it does not part from the nasopharynx, a midline Tornwaldt cyst may form ~W:Notochord
+4 It makes the ectoderm above it thicken into a plate ~W:Neurulation
+4 It lies ventral to the future spinal cord and dorsal to the gut ~W:Notochord
+4 Its sonic hedgehog sets the ventral side of the future spinal cord ~W:Notochord W:Neural_tube
+4 Vertebral bodies form around it and replace it ~O:biology-2e/29-1-chordates M:D009672
+5 A tumor of its remnants favors the sacrum and skull base and has bubbly, vacuolated cells ~N:C2947 N:C178563
+5 It survives in adults as the nucleus pulposus ~W:Vertebral_column O:anatomy-and-physiology-2e/28-2-embryonic-development
+! Neural tube, Somite, Neural crest, Primitive streak, Endoderm
+> The notochord induces the neural plate with its signals, then shrinks to the nucleus pulposus. Its leftovers can become a chordoma. ~W:Neurulation W:Vertebral_column N:C2947
+
+@ Neural tube
+1 It is complete by about the fourth week of pregnancy ~W:Neural_tube
+2 It is made of ectodermal tissue ~M:D054259
+3 It closes before many women know they are pregnant ~W:Folate_deficiency
+3 Sonic hedgehog patterns its ventral side, while BMP and Wnt pattern its dorsal side ~W:Neural_tube
+4 Astrocytes and oligodendrocytes come from it, but Schwann cells do not ~W:List_of_human_cell_types_derived_from_the_germ_layers
+4 If it stays open, acetylcholinesterase and alpha-fetoprotein rise in the amniotic fluid ~W:Prenatal_testing W:Spina_bifida
+4 Its dorsal alar plate handles sensation and its ventral basal plate handles movement ~W:Neural_tube
+5 Its lumen becomes the ventricles and the central canal ~M:D054259
+5 Its front end swells into the forebrain, midbrain and hindbrain ~W:Neurulation W:Neural_tube
+5 Spina bifida results when its tail end stays open ~W:Neurulation W:Neural_tube
+! Neural crest, Notochord, Surface ectoderm, Mesoderm, Endoderm
+> The neural tube makes the brain, spinal cord and their glia. Schwann cells and ganglia come from the crest beside it. ~M:D054259 W:List_of_human_cell_types_derived_from_the_germ_layers
+
+@ Organogenesis
+1 Less specialized cells become specialized by switching on certain genes ~W:Organogenesis
+2 Neighboring cells steer it with juxtacrine and paracrine signals ~W:Organogenesis
+3 Cell sheets fold, split and condense to carry it out ~W:Organogenesis
+2 The heart starts to beat during this stage, around day 21 or 22 ~O:anatomy-and-physiology-2e/19-5-development-of-the-heart W:Developmental_toxicity
+3 The nervous system stays open to toxic harm even after this stage ends ~O:lifespan-development/2-3-pregnancy-and-prenatal-development
+4 Limb buds sprout during this stage ~N:C34203 W:Developmental_toxicity
+4 Thalidomide taken during it stunts the limbs ~W:Developmental_toxicity W:Thalidomide
+4 By its end every organ system exists in rudimentary form, though most barely work ~O:anatomy-and-physiology-2e/28-2-embryonic-development
+5 It spans weeks 3 to 8 after fertilization ~W:Developmental_toxicity O:anatomy-and-physiology-2e/28-2-embryonic-development
+5 The embryo is at greatest risk of structural birth defects from teratogens during it ~W:Developmental_toxicity O:lifespan-development/2-3-pregnancy-and-prenatal-development
+! Gastrulation, Implantation, Cleavage, Fetal period, Fertilization
+> Weeks 3 to 8 build the organs, so this is when a teratogen does the most structural harm. ~W:Developmental_toxicity
+
+@ First pharyngeal arch
+2 It appears in the fourth week of development ~W:Pharyngeal_arch
+3 It borders the primitive mouth ~N:C34306 W:Pharyngeal_arch
+3 It divides into an upper and a lower process ~W:Pharyngeal_arch
+3 If crest cells do not migrate into it, the face is malformed ~W:Human_embryonic_development
+4 Branches V2 and V3 of the trigeminal nerve supply what it forms ~W:Pharyngeal_arch
+4 The mylohyoid and the anterior belly of the digastric come from it ~W:Pharyngeal_arch
+4 The tensor tympani and tensor veli palatini come from it ~W:Pharyngeal_arch W:Trigeminal_motor_nucleus
+4 Its artery persists in part as the maxillary artery ~W:Pharyngeal_arch W:Aortic_arches
+4 It forms the mucosa of the front two-thirds of the tongue ~W:Pharyngeal_arch
+5 The muscles of mastication come from it ~W:Pharyngeal_arch N:C34175
+5 Meckel cartilage in it gives rise to the malleus and incus ~W:Pharyngeal_arch W:Meckel's_cartilage
+! Second pharyngeal arch, Third pharyngeal arch, Fourth pharyngeal arch, Sixth pharyngeal arch, First pharyngeal cleft
+> First arch: jaws, chewing muscles, malleus and incus, all served by the trigeminal nerve. ~W:Pharyngeal_arch
+
+@ Second pharyngeal arch
+1 It carries its own artery, cranial nerve, cartilage and muscle ~N:C34249
+2 It helps to form the side and front of the neck ~W:Pharyngeal_arch
+3 Its abnormal development underlies neck cysts with ear and kidney defects ~N:C98983
+3 Its artery gives off a branch through the stapes that normally withers in humans ~W:Aortic_arches W:Stapes
+4 It grows down over the lower grooves and buries them in the cervical sinus ~W:Pharyngeal_groove
+4 The styloid process and stylohyoid ligament come from it ~N:C34288
+4 The lesser horn and upper body of the hyoid come from it ~W:Hyoid_bone W:Pharyngeal_arch
+4 The stapedius and the posterior belly of the digastric come from it ~W:Pharyngeal_arch
+5 The facial nerve supplies its muscles ~W:Pharyngeal_arch W:Facial_nerve
+5 The muscles of facial expression come from it ~N:C34288 W:Facial_muscles
+5 Reichert cartilage in it forms the stapes ~W:Pharyngeal_arch
+! First pharyngeal arch, Third pharyngeal arch, Fourth pharyngeal arch, Sixth pharyngeal arch
+> Second arch: the face muscles and stapedius on cranial nerve VII, plus the stapes and styloid process. ~W:Pharyngeal_arch N:C34288
+
+@ Third pharyngeal arch
+1 It is a mesenchymal bar with ectoderm outside and endoderm inside ~N:C34249 W:Face_and_neck_development_of_the_human_embryo
+2 It appears in the fourth week of development ~W:Pharyngeal_arch
+3 The nerve of this bar carries taste from the back of the tongue ~W:Glossopharyngeal_nerve W:Pharyngeal_arch
+3 Its muscle lifts the larynx and widens the pharynx in swallowing ~W:Stylopharyngeus_muscle
+4 Its nerve also brings parasympathetic fibers to the parotid gland ~W:Glossopharyngeal_nerve W:Pharyngeal_arch
+4 Most of the mucosa at the back of the tongue grows from its endoderm ~W:Hypopharyngeal_eminence W:Tongue
+4 The greater horn and lower body of the hyoid come from it ~W:Hyoid_bone
+5 Its artery becomes the common carotid and the first part of the internal carotid ~W:Aortic_arches
+5 The stylopharyngeus is its only muscle ~W:Pharyngeal_arch
+5 The glossopharyngeal nerve supplies what it forms ~W:Pharyngeal_arch
+! First pharyngeal arch, Second pharyngeal arch, Fourth pharyngeal arch, Sixth pharyngeal arch
+> One muscle, one nerve, one artery: stylopharyngeus, cranial nerve IX and the carotids. ~W:Pharyngeal_arch W:Aortic_arches
+
+@ Fourth pharyngeal arch
+2 A branch of the vagus nerve supplies it ~W:Pharyngeal_arch
+2 It takes part in forming the laryngeal cartilages ~W:Recurrent_laryngeal_nerve W:Lung_bud
+3 It gives the smaller part of a midline swelling that forms the back of the tongue ~W:Hypopharyngeal_eminence
+3 Together with the lowest arch, it forms most muscles of the pharynx, soft palate and larynx ~W:Pharyngeal_arch
+4 The epiglottis arises from it ~W:Epiglottis W:Lung_bud
+4 Its nerve works the cricothyroid, which tenses the vocal cords ~W:Recurrent_laryngeal_nerve W:Cricothyroid_muscle
+4 Loss of its right artery can leave the right subclavian running behind the esophagus ~W:Dysphagia_lusoria W:Aortic_arches
+5 The superior laryngeal nerve is its nerve ~W:Recurrent_laryngeal_nerve W:Pharyngeal_arch
+5 The right subclavian gets its most proximal segment from it ~W:Aortic_arches
+5 Its left artery forms the aorta between the left common carotid and the left subclavian ~W:Aortic_arches
+! First pharyngeal arch, Second pharyngeal arch, Third pharyngeal arch, Sixth pharyngeal arch
+> Fourth arch: aortic arch on the left, proximal subclavian on the right, superior laryngeal nerve on both sides. ~W:Aortic_arches W:Recurrent_laryngeal_nerve
+
+@ Sixth pharyngeal arch
+2 A branch of the vagus nerve supplies it ~W:Pharyngeal_arch
+2 It takes part in forming the laryngeal cartilages ~W:Recurrent_laryngeal_nerve W:Lung_bud
+3 The neighbor just above it never forms or soon regresses in humans ~W:Aortic_arches
+3 Damage to its nerve on both sides brings stridor ~W:Vocal_cord_paresis W:Recurrent_laryngeal_nerve
+4 The distal part of its right artery is lost, so the right nerve loops under the subclavian ~W:Recurrent_laryngeal_nerve W:Aortic_arches
+4 Its nerve moves every intrinsic muscle of the larynx except the cricothyroid ~W:Recurrent_laryngeal_nerve
+4 The proximal pulmonary arteries come from its vessels ~W:Aortic_arches
+4 A remnant of its left artery is the ligamentum arteriosum ~W:Recurrent_laryngeal_nerve W:Aortic_arches
+5 Its left artery is the ductus arteriosus ~W:Aortic_arches W:Ductus_arteriosus
+5 The recurrent laryngeal nerve is its nerve ~W:Recurrent_laryngeal_nerve
+! First pharyngeal arch, Second pharyngeal arch, Third pharyngeal arch, Fourth pharyngeal arch
+> The sixth arch holds the ductus arteriosus and the recurrent laryngeal nerve, which is why the left nerve loops so low in the chest. ~W:Recurrent_laryngeal_nerve
+
+@ Third pharyngeal pouch
+1 It is a paired outpocketing of endoderm ~N:C34311
+2 Its failure can cause seizures from low calcium in a newborn ~W:DiGeorge_syndrome W:Thymus
+2 It develops poorly in 22q11 deletion ~W:Thymus M:D004062
+2 It has a dorsal and a ventral wing ~W:Pharyngeal_pouch_(embryology)
+4 Its failure leaves an infant short of T cells ~W:Thymus W:DiGeorge_syndrome
+4 A gland from it migrates down to the lower poles of the thyroid ~W:Development_of_the_endocrine_system
+4 An organ that it forms ends up in the anterior mediastinum, behind the sternum ~W:Thymus N:C34311
+4 A cyst beside the carotid sheath may hold both kinds of gland tissue that it forms ~W:Cervical_thymic_cyst
+5 The inferior parathyroids come from its dorsal wings ~W:Pharyngeal_pouch_(embryology) N:C34311
+5 The epithelial cells of the thymus, both cortical and medullary, come from it ~W:Medullary_thymic_epithelial_cells W:Cortical_thymic_epithelial_cells
+! First pharyngeal pouch, Second pharyngeal pouch, Fourth pharyngeal pouch, Rathke pouch, Thyroglossal duct
+> Third pouch gives the thymus and the inferior parathyroids. These glands migrate to the lower poles of the thyroid, below those from the fourth pouch. ~W:Pharyngeal_pouch_(embryology) W:Development_of_the_endocrine_system
+
+@ Fourth pharyngeal pouch
+1 It is a paired outpocketing of endoderm ~N:C34181
+2 It develops poorly in 22q11 deletion ~W:Thymus M:D004062
+3 The rudimentary fifth one becomes part of it ~W:Pharyngeal_pouch_(embryology)
+3 It adds pale cells that lie beside the thyroid follicles ~W:Parafollicular_cell W:Ultimopharyngeal_body
+4 A gland from it migrates to the upper poles of the thyroid ~W:Development_of_the_endocrine_system
+4 Cells from it can turn into a thyroid cancer with amyloid stroma ~W:Ultimopharyngeal_body W:Medullary_thyroid_cancer W:Parafollicular_cell
+5 The calcitonin-making cells of the thyroid come from it ~W:Ultimopharyngeal_body
+5 It gives rise to the ultimobranchial body ~M:D014460 W:Pharyngeal_pouch_(embryology)
+5 The superior parathyroids come from it ~N:C34181
+! First pharyngeal pouch, Second pharyngeal pouch, Third pharyngeal pouch, Rathke pouch, Thyroglossal duct
+> Fourth pouch gives the superior parathyroids and, through the ultimobranchial body, the C cells of the thyroid. ~W:Pharyngeal_pouch_(embryology)
+
+@ First pharyngeal pouch
+1 It is a paired outpocketing of endoderm ~N:C34176
+2 It forms at the same time as the arches that flank it ~W:Face_and_neck_development_of_the_human_embryo
+3 Its inner part stays narrow while its outer part widens into a chamber ~W:Human_embryonic_development
+3 It lines up with the only groove that persists in the adult ~W:Pharyngeal_pouch_(embryology) W:Face_and_neck_development_of_the_human_embryo
+4 It lines the mastoid antrum ~W:Pharyngeal_pouch_(embryology)
+4 It lines the space that holds the ossicles, though the bones come from cartilage nearby ~W:Human_embryonic_development
+4 When the tube it forms works poorly, fluid collects and otitis media follows ~N:C34176 W:Otitis_media
+5 The inner layer of the eardrum comes from it ~W:Pharyngeal_pouch_(embryology)
+5 The Eustachian tube comes from it ~N:C34176 W:Human_embryonic_development
+! Third pharyngeal pouch, Fourth pharyngeal pouch, First pharyngeal cleft, Second pharyngeal arch, Rathke pouch
+> At the eardrum, pouch meets cleft: endoderm lines the middle ear side and ectoderm lines the ear canal. ~W:Pharyngeal_pouch_(embryology) W:Pharyngeal_groove
+
+@ Branchial cleft cyst
+= Developmental | Young adult | Either | Months to years | Not single-gene
+2 Painless neck lump that often shows itself after a cold, when it becomes infected ~W:Branchial_cleft_cyst
+2 Incomplete excision lets it come back ~W:Branchial_cleft_cyst
+2 The mass stays put when the person swallows ~W:Branchial_cleft_cyst
+3 It accounts for almost a fifth of neck masses in children ~W:Branchial_cleft_cyst
+3 In an older adult, a cystic metastasis from the tonsil or tongue base can mimic it ~W:Branchial_cleft_cyst
+4 A squamous lining wrapped in lymphoid tissue with germinal centers is its usual histology ~W:Branchial_cleft_cyst
+2 Cholesterol crystals may be found in its fluid ~W:Branchial_cleft_cyst
+4 Pits on both sides of the neck with this lesion suggest a syndrome that affects ears and kidneys ~W:Branchial_cleft_cyst W:Branchio-oto-renal_syndrome
+5 A groove between embryonic neck swellings, usually the second, fails to close ~N:C2908 W:Branchial_cleft_cyst
+5 It lies in the upper lateral neck, in front of the sternocleidomastoid ~W:Branchial_cleft_cyst N:C2908
+! Thyroglossal duct cyst, Cystic hygroma, Dermoid cyst, Cervical lymphadenitis, Ranula
+> Lateral neck, in front of the sternocleidomastoid, does not move with swallowing. A midline lump that does move is a thyroglossal duct cyst. ~W:Branchial_cleft_cyst W:Thyroglossal_cyst
++ A 22-year-old man has a tender swelling on the left side of his neck.
++ He had a cold last week, and his temperature is 38.1 C (100.6 F).
++ He recalls a small painless lump at the same place for years.
++ The mass lies in front of the upper sternocleidomastoid and stays put when he swallows.
++ Its fluid holds cholesterol crystals, and its wall shows squamous epithelium over lymphoid tissue.
++ A 9-year-old girl has a soft, painless lump on the right side of her neck.
++ She has no fever, and her heart rate and blood count are normal.
++ The lump does not rise when she sticks out her tongue.
++ A tiny skin opening along the front edge of the sternocleidomastoid leaks clear fluid.
++ Imaging shows a cyst with a tract left from the second embryonic groove of the neck.

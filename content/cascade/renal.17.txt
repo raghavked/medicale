@@ -1,0 +1,194 @@
+@c17_filter_barrier | anat physio histo | renal.normal | H | A glucose molecule crosses the glomerular filter
+Glomerular capillary lumen
+Fenestra between endothelial cells
+Glomerular basement membrane
+Filtration slit between podocyte foot processes
+Bowman space
+Lumen of the proximal convoluted tubule
+> Three layers make the filter: fenestrated endothelium, basement membrane and podocyte slits. Red cells and most albumin never get through a healthy one.
+~ W:Glomerulus_(kidney) O:anatomy-and-physiology-2e/25-4-microscopic-anatomy-of-the-kidney W:Glomerular_basement_membrane
+
+@c17_adh | physio | renal.normal | H | Dehydration to concentrated urine
+Plasma osmolality rises
+Hypothalamic osmoreceptors shrink and fire
+Posterior pituitary releases vasopressin
+V2 receptors on collecting duct cells switch on Gs
+Cyclic AMP rises inside the principal cell
+Vesicles insert aquaporin-2 in the apical membrane
+More water is reabsorbed and urine volume falls
+> Central diabetes insipidus breaks this chain at vasopressin release. The nephrogenic form breaks it at the V2 receptor or at aquaporin-2.
+~ W:Nephrogenic_diabetes_insipidus W:Osmoreceptor W:Vasopressin W:Vasopressin_receptor W:Aquaporin-2
+
+@c17_tgf | physio | renal.normal | H | Tubuloglomerular feedback after a surge in filtration
+GFR rises
+Filtrate rushes past, so less NaCl is reabsorbed upstream
+More NaCl reaches the macula densa
+Macula densa cells release ATP and adenosine
+Smooth muscle of the afferent arteriole constricts
+Pressure in the glomerular capillaries falls
+GFR returns toward normal
+> Adenosine widens most vessels but narrows the afferent arteriole. That is how a nephron guards itself against filtering too much.
+~ W:Adenosine O:anatomy-and-physiology-2e/25-7-regulation-of-renal-blood-flow W:Tubuloglomerular_feedback W:Juxtaglomerular_apparatus
+
+@c17_micturition | physio anat | renal.normal | H | The voiding reflex of an infant
+Filling stretches the bladder wall
+Pelvic nerve afferents carry the signal inward
+Neurons in the sacral cord are activated
+Parasympathetic fibers release acetylcholine
+The detrusor contracts
+Urine is pushed out through the urethra
+> Parasympathetic outflow empties the bladder, and sympathetic outflow through the hypogastric nerves helps it store urine.
+~ O:anatomy-and-physiology-2e/25-2-gross-anatomy-of-urine-transport
+
+@c17_bicarb | physio biochem | renal.normal | H | Proton secretion saves a filtered bicarbonate
+A proton enters the proximal lumen in exchange for sodium
+The proton joins filtered bicarbonate as carbonic acid
+Brush border carbonic anhydrase makes CO2 and water
+CO2 diffuses across the apical membrane into the cell
+Carbonic anhydrase in the cytoplasm rebuilds carbonic acid
+Carbonic acid splits into a proton and bicarbonate
+Bicarbonate leaves across the basal membrane with sodium
+> Acetazolamide blocks carbonic anhydrase, so bicarbonate stays in the urine and the blood turns acidic.
+~ O:anatomy-and-physiology-2e/25-6-tubular-reabsorption W:Acetazolamide
+
+@c17_upec | micro path | renal.infect | H | Gut E. coli climb to the kidney
+Bacteria from the stool colonize the urethra
+Bacteria enter the bladder and grip its urothelium
+Burning, frequent urination begins without fever
+Bacteria travel up a ureter
+Kidney tissue becomes inflamed, with fever and flank pain
+Sepsis develops
+> P fimbriae let uropathogenic E. coli hold on to urothelium. A short urethra makes the climb easier, so women get far more of these infections.
+~ W:Pathogenic_Escherichia_coli W:Urinary_tract_infection W:Pyelonephritis
+
+@c17_nephrotic | path physio | renal.glom | H | Leaky glomeruli to edema, by the underfill route
+Glomerular permeability to protein increases
+Albumin spills into the urine
+Blood albumin falls
+Plasma oncotic pressure falls
+Fluid shifts from capillaries into the interstitium
+Low plasma volume activates the renin-angiotensin system
+The kidneys retain sodium and water, which adds edema
+> Nephrotic edema also has an overfill route: proteases in the urine switch on ENaC, so sodium is retained directly.
+~ W:Nephrotic_syndrome W:Oncotic_pressure
+
+@c17_crescent | path immuno | renal.glom | H | Anti-GBM antibody to kidney failure
+Autoantibody binds type IV collagen in the glomerulus
+Complement is activated along the basement membrane
+The injured basement membrane becomes more permeable
+Fibrin passes into Bowman space
+Capsule cells multiply and monocytes move in
+A crescent compresses the capillary loops
+The kidney fails within weeks to months
+> Fibrin in Bowman space is the trigger for a crescent. Many glomeruli with crescents mean rapidly progressive glomerulonephritis.
+~ W:Goodpasture_syndrome W:Glomerulonephritis W:Rapidly_progressive_glomerulonephritis
+
+@c17_liddle | physio gen | renal.tubule | H | Liddle syndrome, from gene to hormone levels
+A mutation removes the PY motif of ENaC
+The ubiquitin ligase Nedd4 cannot recognize the channel
+ENaC builds up on the apical membrane
+Collecting ducts reabsorb too much sodium
+Water follows and extracellular volume expands
+Blood pressure rises
+Renin release is suppressed
+Aldosterone secretion falls
+> Aldosterone is low, so spironolactone does not help. Amiloride and triamterene block ENaC itself.
+~ W:Liddle's_syndrome W:Amiloride W:Renin–angiotensin_system
+
+@c17_rhabdo | path biochem | renal.tubule | H | Crushed muscle to acute kidney injury
+Damaged muscle fibers release myoglobin
+Myoglobin exceeds what plasma proteins can bind
+Glomeruli filter free myoglobin
+Myoglobin meets Tamm-Horsfall protein in the tubule
+Casts form and obstruct the nephron
+GFR falls and creatinine rises
+> Myoglobin also harms tubule cells through its iron, which makes reactive oxygen species. The dipstick reads blood, yet microscopy shows no red cells.
+~ W:Rhabdomyolysis W:Myoglobin
+
+@c17_vhl | path gen | renal.tumor | H | Lost VHL protein to a vascular kidney cancer
+A kidney tubule cell loses working VHL protein
+Hydroxylated HIF alpha is no longer tagged with ubiquitin
+HIF alpha escapes the proteasome and accumulates
+HIF alpha pairs with HIF beta
+The pair turns on the gene for VEGF
+New blood vessels grow and feed the tumor
+> Without VHL protein, a well-oxygenated cell behaves as if it were hypoxic. HIF also raises erythropoietin, so these tumors can raise the red cell count.
+~ W:Von_Hippel–Lindau_tumor_suppressor W:Von_Hippel–Lindau_disease W:Renal_cell_carcinoma
+
+@c17_ckd_bone | path physio | renal.failure | H | Chronic kidney disease wears down bone
+Damaged kidneys excrete less phosphate
+Fibroblast growth factor 23 climbs in the blood
+FGF23 cuts calcitriol production in the kidney
+The gut absorbs less calcium
+Blood calcium falls
+Parathyroid glands secrete more hormone
+Osteoclasts resorb more bone
+> This is secondary hyperparathyroidism: high PTH with low or normal calcium. Giving calcitriol and phosphate binders attacks two links in the chain.
+~ W:Chronic_kidney_disease W:Renal_osteodystrophy W:Chronic_kidney_disease-mineral_and_bone_disorder W:Secondary_hyperparathyroidism W:Bone_resorption
+
+@c17_struvite | micro path | renal.failure | H | Proteus builds a staghorn stone
+Proteus mirabilis infects the urinary tract
+Bacterial urease splits urea
+Ammonia accumulates in the urine
+Urine pH climbs
+Magnesium ammonium phosphate crystallizes
+The stone grows to fill the renal calyces
+Urine flow is blocked and the kidney fails
+> Bacteria live inside the stone, so infection comes back after antibiotics until the stone is removed.
+~ W:Proteus_mirabilis W:Kidney_stone_disease W:Urease M:D000069877
+
+@c17_reflux | path anat | renal.flow | H | A short ureter tunnel leads to high blood pressure
+A ureter enters the bladder wall too straight
+Its opening is not pressed shut as the bladder fills
+Bladder urine flows backward up the ureter
+Bacteria in that urine reach the kidney
+Acute pyelonephritis develops
+The renal cortex heals with scars
+Hypertension develops
+> Infection does the scarring in vesicoureteral reflux, so treatment aims to prevent urinary infections while the child grows.
+~ W:Vesicoureteral_reflux M:D014718 W:Urinary_tract_infection
+
+@c17_stone_path | anat | renal.flow | H | A small stone passes from the kidney
+Minor calyx
+Major calyx
+Renal pelvis
+Ureteropelvic junction
+Crossing in front of the iliac vessels
+Ureterovesical junction
+Bladder
+Urethra
+> Stones classically lodge at three points in the ureter: where it leaves the renal pelvis, where it crosses the iliac vessels and where it enters the bladder.
+~ W:Renal_calyx W:Ureter O:anatomy-and-physiology-2e/25-2-gross-anatomy-of-urine-transport
+
+@c17_potter | path anat | renal.birth | H | Bilateral renal agenesis to a newborn in distress
+The mesonephric ducts produce no working ureteric bud
+The metanephric mesenchyme is not induced
+Both kidneys fail to develop
+The fetus makes no urine
+Amniotic fluid volume drops
+The lungs stay underdeveloped
+The newborn cannot breathe well enough
+> Too little amniotic fluid also lets the uterus press on the fetus, which causes the facial changes and clubbed feet of Potter sequence.
+~ W:Potter_sequence W:Renal_agenesis W:Oligohydramnios W:Amniocentesis
+
+@c17_loop_calcium | pharm physio | renal.drugs | H | Furosemide to low blood calcium
+The drug blocks NKCC2 in the thick ascending limb
+Less potassium enters the tubule cell from the lumen
+Less potassium leaks back into the lumen
+The lumen loses its positive charge
+Paracellular calcium reabsorption drops
+More calcium is lost in the urine
+Blood calcium falls
+> Loop diuretics make the kidney waste calcium and magnesium, because the tubule lumen is no longer positive. Bartter syndrome acts like a loop diuretic for the same reason.
+~ W:Furosemide W:Ascending_limb_of_loop_of_Henle W:Bartter_syndrome O:pharmacology/34-2-loop-diuretics
+
+@c17_aminoglycoside | pharm path | renal.drugs | H | Amikacin injures the proximal tubule
+Glomeruli filter the drug into the tubule
+The charged drug binds the surface of proximal tubule cells
+Cells take it up by pinocytosis
+The drug disturbs phospholipid breakdown in lysosomes
+Lysosomal enzymes leak into the cytoplasm
+Tubule cells are damaged
+Serum creatinine rises
+> Uptake by proximal cells lifts the drug level in the renal cortex to about ten times the plasma level, so this segment is hit hardest.
+~ W:Amikacin W:Nephrotoxicity W:Proximal_tubule

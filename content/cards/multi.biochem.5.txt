@@ -1,0 +1,261 @@
+@ Glutamine-PRPP amidotransferase
+1 Allosteric enzyme that sets the pace of its whole pathway ~W:Purine_metabolism W:Mercaptopurine
+1 Its reaction releases pyrophosphate ~W:Purine_metabolism W:Amidophosphoribosyltransferase
+2 Blocking it halts DNA synthesis and arrests the cell cycle ~N:C2254
+3 High levels of AMP, GMP and IMP all slow it down ~W:Purine_metabolism
+3 The activated ribose that it uses as a substrate also switches it on ~W:Purine_metabolism W:Amidophosphoribosyltransferase
+3 Its product has a half-life of 38 seconds and is likely channeled to GAR synthetase ~W:Amidophosphoribosyltransferase W:Purine_metabolism
+3 A 20 angstrom channel carries ammonia from one of its active sites to the other ~W:Amidophosphoribosyltransferase
+4 Nucleotides made from 6-mercaptopurine block this rate-limiting enzyme ~W:Mercaptopurine
+4 The human gene PPAT encodes it ~N:C45562 W:Amidophosphoribosyltransferase
+5 Catalyzes the committed step of de novo purine synthesis ~W:Amidophosphoribosyltransferase W:Purine_metabolism
+! Hypoxanthine-guanine phosphoribosyltransferase, Dihydroorotate dehydrogenase, Thymidylate synthase, Adenosine deaminase, Xanthine oxidase
+> Purine synthesis is committed here: PRPP pushes the enzyme on, while AMP, GMP and IMP turn it off. ~W:Purine_metabolism
+
+@ Xanthine oxidase
+1 Found normally in serum and in the lungs ~W:Xanthine_oxidase
+1 Binds FAD along with several iron atoms ~W:Xanthine_oxidase M:D014969
+2 Spills into the blood when the liver is badly damaged ~W:Xanthine_oxidase
+2 Generates superoxide and other reactive oxygen species ~W:Xanthine_oxidase
+2 Its recessive deficiency leaves serum uric acid low ~H:OMIM:278300 M:D014969
+3 Holds molybdenum at its active site ~W:Xanthine_oxidase
+3 Oxidized sulfhydryl groups or a protease cut change it from its NAD-using form ~W:Xanthine_oxidase
+3 Blocked before chemotherapy to protect the kidneys from tumor lysis ~W:Tumor_lysis_syndrome
+4 Breaks down 6-mercaptopurine, so blocking it makes that drug more toxic ~W:Mercaptopurine
+5 Allopurinol and febuxostat lower uric acid by blocking it ~W:Hyperuricemia
+5 Makes uric acid in the last step of human purine breakdown ~M:D014527 W:Purine_metabolism
+! Adenosine deaminase, Purine nucleoside phosphorylase, Hypoxanthine-guanine phosphoribosyltransferase, Monoamine oxidase, Aldehyde dehydrogenase
+> Allopurinol blocks xanthine oxidase, which also breaks down 6-mercaptopurine, the product of azathioprine: watch for marrow toxicity. ~W:Xanthine_oxidase W:Azathioprine
+
+@ Adenosine deaminase
+1 Gives off ammonia as it works ~M:D000243
+1 Takes part in purine breakdown and salvage ~W:Adenosine_deaminase
+2 A zinc ion in its active site activates a water molecule ~W:Adenosine_deaminase
+2 Mutations that make too much of it can cause hemolytic anemia ~W:Adenosine_deaminase
+3 More active in T cells than in B cells ~N:C732
+3 When it is missing, weekly injections of a recombinant form replace it ~W:Elapegademase
+4 Its level in pleural fluid is high in tuberculosis ~W:Adenosine_deaminase
+4 Makes inosine by swapping an amino group for a keto group ~W:Adenosine_deaminase
+4 Pentostatin blocks it to treat hairy cell leukemia ~N:C732 W:Adenosine_deaminase
+5 Without it, dATP builds up and shuts down ribonucleotide reductase ~W:Adenosine_deaminase_deficiency
+5 Its recessive loss causes severe combined immunodeficiency without T, B or NK cells ~H:OMIM:102700
+! Purine nucleoside phosphorylase, Xanthine oxidase, Hypoxanthine-guanine phosphoribosyltransferase, Adenosine kinase, IMP dehydrogenase
+> No adenosine deaminase means high dATP, a blocked ribonucleotide reductase and lymphocytes that cannot divide. ~W:Adenosine_deaminase_deficiency
+
+@ Uric acid
+1 Its blood level rises in chronic kidney disease ~W:Hyperuricemia
+1 Leaves the body through both the urine and the gut ~W:Hyperuricemia
+2 Alcohol, organ meats and shellfish raise it ~W:Gout
+2 Thiazide and loop diuretics raise its blood level ~W:Hyperuricemia
+2 Forms kidney stones when the urine is acidic ~W:Kidney_stone_disease
+3 Provides over half of the antioxidant capacity of human serum ~W:Antioxidant
+3 Fructose both boosts its production and hinders its excretion ~W:Hyperuricemia
+4 Probenecid and losartan increase its loss in the urine ~O:pharmacology/6-4-introduction-to-the-inflammatory-response-and-anti-inflammatory-drugs W:Losartan
+4 Rasburicase turns it into allantoin, which dissolves far better ~N:C2404
+4 Accumulates in all body fluids of boys who bite their own lips and fingers ~W:Lesch–Nyhan_syndrome
+5 End product of purine breakdown in humans ~M:D014527
+5 Its needle-shaped, strongly negatively birefringent crystals inflame the big toe ~W:Gout
+! Allantoin, Urea, Creatinine, Cystine, Calcium oxalate, Calcium pyrophosphate
+> Most high uric acid comes from too little excretion by the kidney, not from overproduction. ~W:Gout
+
+@ Orotic acid
+1 Its inherited buildup is autosomal recessive ~W:Orotic_aciduria H:OMIM:258900
+1 People who cannot convert it may have developmental delay ~W:Orotic_aciduria
+2 An intermediate on the way to pyrimidine nucleotides ~M:D009963
+2 Its excretion can bring crystalluria and hematuria ~H:OMIM:258900
+3 Giving uridine triacetate bypasses the defect that makes it accumulate ~W:Orotic_aciduria
+3 The mitochondrial enzyme blocked by leflunomide makes it ~W:Dihydroorotate_dehydrogenase
+4 Its hereditary excess brings megaloblastic anemia that B12 and folate do not cure ~W:Orotic_aciduria
+4 Gains a ribose phosphate, then loses carbon dioxide to become UMP ~W:Uridine_monophosphate_synthase
+5 High in urine along with high blood ammonia when ornithine transcarbamylase is lacking ~W:Orotic_aciduria W:Ornithine_transcarbamylase_deficiency
+5 Piles up when UMP synthase is defective ~W:Orotic_aciduria
+! Methylmalonic acid, Homogentisic acid, Homocysteine, Uric acid, Argininosuccinate, Carbamoyl phosphate
+> Orotic acid in urine: high ammonia means ornithine transcarbamylase deficiency; megaloblastic anemia with normal ammonia means a UMP synthase defect. ~W:Orotic_aciduria
+
+@ Ribonucleotide reductase
+1 Busiest in dividing cells during S phase ~N:C17101
+1 Built from a large and a small kind of subunit ~W:Ribonucleotide_reductase
+2 Keeps the four DNA precursors in balanced supply ~W:Ribonucleotide_reductase
+3 Works through a free radical mechanism ~W:Ribonucleotide_reductase
+3 Depends on iron, which gallium can displace ~N:C133020 W:Ribonucleotide_reductase
+3 The diphosphate form of gemcitabine inhibits it ~N:C74085
+4 Thioredoxin hands it electrons that come from NADPH ~W:Ribonucleotide_reductase
+4 Its shutdown keeps lymphocytes from dividing when adenosine deaminase is missing ~W:Adenosine_deaminase_deficiency
+5 Hydroxyurea inhibits it, preventing cells from leaving the G1/S phase ~N:C560
+5 ATP turns it on and dATP turns it off ~W:Ribonucleotide_reductase
+5 Removes the 2' hydroxyl group from the ribose of ADP, GDP, CDP and UDP ~W:Ribonucleotide_reductase
+! Thymidylate synthase, Dihydrofolate reductase, DNA polymerase, Dihydroorotate dehydrogenase, Thymidine kinase
+> Hydroxyurea and excess dATP both stop ribonucleotide reductase, so the cell runs out of DNA building blocks. ~N:C560 W:Ribonucleotide_reductase
+
+@ Thymidylate synthase
+1 Its activity climbs during S phase ~W:Thymidylate_synthase
+1 The enzyme is a homodimer ~W:Thymidylate_synthase
+2 Pemetrexed is one of the drugs that block it ~N:C61614
+2 Forms a temporary covalent bond to its substrate through a cysteine ~W:Thymidylate_synthase
+3 Flucytosine is converted inside fungi to a drug that blocks it ~O:pharmacology/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs
+3 When it is blocked, dUMP builds up and DNA is damaged ~W:Thymidylate_synthase
+4 Takes a carbon from methylenetetrahydrofolate and yields dihydrofolate ~W:Thymidylate_synthase M:D013940
+4 Leucovorin helps the active form of 5-fluorouracil stay bound to it ~N:C71631
+5 The 5-fluorouracil product FdUMP blocks it ~W:Thymidylate_synthase
+5 Adds a methyl group to dUMP, making dTMP ~W:Thymidylate_synthase
+! Dihydrofolate reductase, Ribonucleotide reductase, Thymidine kinase, Methionine synthase, Dihydropteroate synthase
+> Leucovorin rescues cells from methotrexate but strengthens 5-fluorouracil, because it holds FdUMP on thymidylate synthase. ~N:C71631 W:Folinic_acid
+
+@ Dihydrofolate reductase
+1 Uses NADPH as its electron donor ~W:Dihydrofolate_reductase
+1 Its human gene lies on chromosome 5 ~W:Dihydrofolate_reductase
+2 Mutations in it make some microbes resistant to treatment ~W:Dihydrofolate_reductase
+2 Needed for new purines, thymidylate and certain amino acids ~W:Dihydrofolate_reductase
+3 Its rare inherited lack causes megaloblastic anemia and too little folate in the brain ~W:Dihydrofolate_reductase
+4 Restores tetrahydrofolate from the oxidized folate that thymidylate synthesis leaves ~W:Dihydrofolate_reductase W:Thymidylate_synthase
+4 Pyrimethamine blocks the protozoal form ~N:C788 W:Sulfadoxine/pyrimethamine
+4 Leucovorin rescues cells after a chemotherapy drug blocks it ~W:Folate W:Aminopterin
+5 Trimethoprim blocks the bacterial form ~N:C908 W:Dihydrofolate_reductase
+5 Methotrexate, a structural mimic of folate, blocks the human form ~W:Competitive_inhibition W:Dihydrofolate_reductase
+! Thymidylate synthase, Dihydropteroate synthase, Methionine synthase, Methylenetetrahydrofolate reductase, Ribonucleotide reductase
+> One enzyme, three drugs: methotrexate for human cells, trimethoprim for bacteria, pyrimethamine for protozoa. ~W:Dihydrofolate_reductase W:Sulfadoxine/pyrimethamine
+
+@ Fed state
+1 Sugar and amino acids pour into the blood while fats enter the lymph ~O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+2 Lasts up to about 4 hours ~O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+2 The body builds more than it breaks down ~O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+3 Beta cells of the pancreas answer rising glucose with insulin ~O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+3 Insulin sends GLUT4 to the surface of muscle and fat cells ~W:Insulin W:Glucose_uptake
+3 Extra glucose is stored as glycogen and as fat ~O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+4 Liver glucokinase traps glucose that then lengthens glycogen chains ~W:Glycogen_storage_disease_type_I
+4 Insulin holds back hormone-sensitive lipase, so fat cells keep their triglycerides ~W:Ketogenesis W:Lipolysis
+5 Acetyl-CoA carboxylase loses its phosphate and starts fatty acid synthesis ~W:Fatty_acid_metabolism
+5 Lipoprotein lipase activity goes up in fat tissue and down in muscle ~W:Lipoprotein_lipase
+! Overnight fast, Prolonged starvation, Strenuous exercise, Diabetic ketoacidosis, Stress response
+> After a meal insulin leaves glycogen synthase and acetyl-CoA carboxylase dephosphorylated and active: the body stores. ~W:Fatty_acid_metabolism W:Glycogen_synthase
+
+@ Starvation
+1 Muscle protein is broken down for fuel ~W:Starvation_response
+2 Insulin falls while glucagon and epinephrine rise ~W:Starvation_response
+2 Muscle turns from glucose to fatty acids ~O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+2 Glycerol released from fat is made into glucose by the liver ~W:Starvation_response O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+3 Uric acid rises because ketones hinder its excretion ~W:Hyperuricemia
+4 Glycogen stores are used up in about 24 hours ~W:Starvation_response
+4 A sudden return to full meals can drop phosphate, potassium and magnesium ~W:Refeeding_syndrome
+4 The intestinal lining gives up its protein before muscle does ~O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+5 After some three weeks ketone bodies supply up to two-thirds of the brain's fuel ~W:Ketone_bodies
+5 Ketones feed the brain so that muscle can be spared for weeks ~W:Starvation_response
+! Fed state, Hyperthyroidism, Strenuous exercise, Insulinoma, Cushing syndrome
+> Order of fuels without food: glycogen for a day, then fat and glucose made by the liver, then ketones for the brain, which spare muscle protein. ~W:Starvation_response O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+
+@ MCAD
+2 Oxidation of fatty acids in the mitochondria depends on it ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+1 Its deficiency is autosomal recessive ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+2 Each of its four subunits holds one FAD ~W:Acyl-CoA_dehydrogenase
+2 Without it, a child who skips meals has low glucose and few ketones ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+2 Loss of it can be mistaken for Reye syndrome ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+2 Undiagnosed lack of it can end in sudden infant death ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+3 Passes its electrons to electron transfer flavoprotein ~M:D042964
+3 Puts a double bond into a fatty acid at the start of a beta-oxidation cycle ~W:Acyl-CoA_dehydrogenase
+4 A common defect puts glutamic acid in place of lysine at position 304 ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+5 When it is missing, newborn screening finds high octanoylcarnitine ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+5 Handles fatty acids of 6 to 12 carbons ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+! Carnitine palmitoyltransferase I, Carnitine palmitoyltransferase II, HMG-CoA synthase, Pyruvate carboxylase, HMG-CoA lyase
+> Low glucose with low ketones after a missed meal means fat is not being burned; a high C8 acylcarnitine points to MCAD. ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+
+@ Michaelis constant
+1 Its value shifts with temperature and pH ~W:Michaelis–Menten_kinetics
+4 Equals (koff + kcat) divided by kon ~W:Dissociation_rate
+2 Adding more enzyme does not change it ~W:Michaelis–Menten_kinetics
+2 A low value suggests that a protein holds its substrate tightly ~W:Glucose_uptake
+2 Falls when an inhibitor binds only the enzyme-substrate complex ~W:Enzyme_inhibitor
+2 Stays the same with a noncompetitive inhibitor ~W:Non-competitive_inhibition W:Enzyme_inhibitor
+4 A competitive inhibitor raises it ~W:Competitive_inhibition W:Enzyme_inhibitor
+4 For glucose it is far lower in brain hexokinase than in the liver form ~W:Michaelis–Menten_kinetics
+5 Sets where a double-reciprocal plot crosses the x-axis ~W:Lineweaver–Burk_plot
+5 Substrate concentration that gives half the maximal reaction rate ~W:Specificity_constant N:C47823
+! Vmax, Turnover number, Activation energy, Half-life, Therapeutic index
+> Low Km, high affinity: brain hexokinase works even when glucose is scarce, while liver glucokinase waits for a flood. ~W:Michaelis–Menten_kinetics W:Glucose_uptake
+
+@ Vmax
+1 Can be read from a plot of reaction velocity ~W:Competitive_inhibition
+2 Uncompetitive inhibitors lower it ~W:Enzyme_inhibitor
+2 Its value applies to a given enzyme concentration ~W:Michaelis–Menten_kinetics
+3 Near it, the reaction follows zero-order kinetics ~W:Michaelis–Menten_kinetics
+3 Forms the plateau of a graph of rate against substrate ~W:Enzyme_assay
+4 A noncompetitive inhibitor lowers it ~W:Non-competitive_inhibition
+4 Still reached with extra substrate when a competitive inhibitor is present ~W:Competitive_inhibition W:Enzyme_inhibitor
+4 Sets where a double-reciprocal plot crosses the y-axis ~W:Lineweaver–Burk_plot
+5 The rate when all active sites are filled with substrate ~W:Enzyme N:C47822
+5 The Michaelis constant is the substrate level that gives half of it ~W:Competitive_inhibition W:Enzyme_inhibitor
+! Michaelis constant, Dissociation constant, Hill coefficient, Activation energy, Equilibrium constant
+> Extra substrate can outrun a competitive inhibitor, so Vmax holds; a noncompetitive one takes enzyme out of play, so Vmax falls. ~W:Enzyme_inhibitor W:Non-competitive_inhibition
+
+@ Competitive inhibition
+1 Many medicines work this way ~W:Competitive_inhibition
+1 Occurs at receptors as well as at enzymes ~W:Competitive_inhibition
+2 Usually comes from reversible binding ~W:Competitive_inhibition
+3 Statins act on HMG-CoA reductase in this way ~N:C66523
+3 Fomepizole acts on alcohol dehydrogenase in this way ~M:D000077604
+4 Sulfa drugs act against PABA in this way in bacteria ~W:Sulfonamide_(medicine) W:Sulfanilamide
+4 Malonate blocks succinate dehydrogenase in this way ~W:Competitive_inhibition
+4 The blocker usually looks like the substrate and sits in the active site ~W:Competitive_inhibition
+4 The enzyme can hold the blocker or the substrate, but never both ~W:Competitive_inhibition
+4 Double-reciprocal lines with and without the blocker meet on the y-axis ~W:Lineweaver–Burk_plot
+5 Raises Km and leaves Vmax unchanged ~W:Competitive_inhibition W:Enzyme_inhibitor
+5 Enough extra substrate overcomes it ~W:Competitive_inhibition W:Enzyme_inhibitor
+! Noncompetitive inhibition, Uncompetitive inhibition, Allosteric activation, Covalent modification, Enzyme induction
+> Competitive: Km up, Vmax the same, and the double-reciprocal lines cross on the y-axis. ~W:Competitive_inhibition W:Lineweaver–Burk_plot
+
+@ Noncompetitive inhibition
+1 Slows a reaction, most often through reversible binding ~W:Non-competitive_inhibition
+2 The blocker usually sits away from the active site ~O:biology-2e/6-5-enzymes W:Non-competitive_inhibition
+2 Enzyme, substrate and blocker can form one complex that makes no product ~W:Non-competitive_inhibition
+2 Lowers the effective amount of working enzyme ~W:Non-competitive_inhibition
+2 The blocker can work at a concentration much lower than that of the substrate ~O:microbiology/8-1-energy-matter-and-enzymes
+3 Nevirapine and efavirenz act on reverse transcriptase in this way ~W:Management_of_HIV/AIDS
+3 High dATP acts on ribonucleotide reductase in this way ~W:Deoxyadenosine_triphosphate
+3 Echinocandins act on fungal glucan synthase in this way ~W:Echinocandin N:C1850
+4 On a double-reciprocal plot the y-intercept rises while the x-intercept stays put ~W:Lineweaver–Burk_plot
+5 Lowers Vmax and leaves Km unchanged ~W:Non-competitive_inhibition W:Enzyme_inhibitor
+5 The blocker binds equally well whether or not substrate is already bound ~W:Non-competitive_inhibition
+! Competitive inhibition, Uncompetitive inhibition, Allosteric activation, Substrate inhibition, Enzyme induction
+> Noncompetitive: Vmax down, Km the same, and extra substrate does not help. ~W:Non-competitive_inhibition W:Enzyme_inhibitor
+
+@ Alcohol dehydrogenase
+1 Most abundant in the liver ~W:Alcohol_(drug)
+2 Also present in the lining of the stomach ~W:Alcohol_dehydrogenase
+2 Produces NADH as it works ~W:Alcohol_dehydrogenase M:D000426
+3 Holds zinc at its active site ~W:Alcohol_dehydrogenase M:D000426
+3 Interconverts retinol and retinal ~W:Alcohol_dehydrogenase
+3 Yeast run it in reverse to regain NAD+ during fermentation ~W:Alcohol_dehydrogenase
+4 Begins the change of ethylene glycol into glycolate and oxalate ~N:C47538 W:Fomepizole
+4 Starts turning methanol into formaldehyde and formic acid ~W:Methanol_toxicity W:Alcohol_dehydrogenase
+4 Saturates at low ethanol levels, so ethanol leaves the blood at a constant rate ~W:Alcohol_(drug)
+5 Fomepizole blocks it ~M:D000077604
+5 Main enzyme that turns ethanol into acetaldehyde ~W:Alcohol_(drug)
+! Aldehyde dehydrogenase, CYP2E1, Lactate dehydrogenase, Catalase, Glucose-6-phosphate dehydrogenase
+> In antifreeze or methanol poisoning, fomepizole blocks alcohol dehydrogenase before the toxic acids can form. ~N:C47538
+
+@ Aldehyde dehydrogenase
+1 Found in many tissues, with the highest concentration in the liver ~W:Aldehyde_dehydrogenase
+2 The human genome holds nineteen genes for this family ~W:Aldehyde_dehydrogenase
+2 Its work adds to the NADH that heavy drinking builds up ~W:Lactate_dehydrogenase
+3 Turns its substrates into carboxylic acids ~W:Aldehyde_dehydrogenase
+3 When it fails, a drink brings facial flushing, palpitations and nausea ~W:Aldehyde_dehydrogenase
+4 The mitochondrial form releases nitric oxide from nitroglycerin ~W:Nitroglycerin
+4 Many people of East Asian descent carry a weak or inactive variant ~W:Ethanol W:Alcohol_flush_reaction
+4 A weak variant raises the risk of esophageal cancer in drinkers ~W:Alcohol_flush_reaction W:Aldehyde_dehydrogenase
+5 Disulfiram blocks it, so acetaldehyde builds up after a drink ~M:D004221 W:Alcohol_(drug)
+5 Turns acetaldehyde into acetate ~W:Alcohol_(drug) W:Ethanol
+! Alcohol dehydrogenase, CYP2E1, Lactate dehydrogenase, Catalase, Monoamine oxidase
+> Disulfiram and the common East Asian variant do the same thing: acetaldehyde piles up and the face turns red. ~M:D004221 W:Alcohol_flush_reaction
+
+@ Pyruvate
+1 Cells can use it with or without oxygen ~W:Pyruvic_acid N:C116012
+2 Can end up as glucose, fat or an amino acid ~W:Pyruvic_acid
+2 A defect in its mitochondrial carrier causes lactic acidosis ~N:C202117
+3 Simplest of the alpha-keto acids ~W:Pyruvic_acid
+3 Serine and cysteine become this when they lose their amino group ~W:Citric_acid_cycle
+3 Excess NADH from heavy drinking pushes it toward lactate ~W:Lactate_dehydrogenase
+4 Alanine transaminase moves an amino group onto it, making alanine ~W:Pyruvic_acid N:C25293
+4 A biotin enzyme adds carbon dioxide to it, making oxaloacetate ~M:D011766 W:Pyruvate_carboxylase
+5 A mitochondrial complex that needs thiamine turns it into acetyl-CoA ~W:Pyruvate_dehydrogenase W:Pyruvic_acid
+5 Each glucose yields two of these at the end of glycolysis ~W:Pyruvic_acid
+! Lactate, Acetyl-CoA, Oxaloacetate, Alpha-ketoglutarate, Malate
+> Pyruvate has four exits: lactate, alanine, oxaloacetate and acetyl-CoA. ~W:Pyruvic_acid

@@ -1,0 +1,242 @@
+%map sleep | Stages of sleep | Stage | What it is | In healthy people | How you catch it
+%levels Awake and alert | Awake, eyes closed | Falling asleep (N1) | Light sleep (N2) | Deep sleep (N3) | REM sleep | Waking up
+%site beta | Beta waves {beta rhythm, beta activity} | 1 | Brain wave | Every day | EEG
+%site cataplexy | Cataplexy {cataplectic attack} | 1 | Loss of muscle tone | No, a disorder | Watching
+%site alpha | Alpha waves {alpha rhythm, posterior dominant rhythm, alpha activity} | 2 | Brain wave | Every day | EEG
+%site theta | Theta waves {theta rhythm, theta activity} | 3 | Brain wave | Every day | EEG
+%site hypnic | Hypnic jerk {sleep start, hypnagogic jerk, sleep myoclonus, hypnic jerks} | 3 | Movement | Now and then | Watching
+%site hypnag | Hypnagogic hallucination {hypnagogic hallucinations} | 3 | Experience | Now and then | The sleeper's story
+%site slowroll | Slow rolling eye movements {slow eye movements, slow eye movement} | 3 | Movement | Every day | Eye leads
+%site spindle | Sleep spindles {spindle, spindles, sleep spindle, sigma waves} | 4 | Brain wave | Every day | EEG
+%site kcomplex | K-complex {k-complexes, k complex, k complexes} | 4 | Brain wave | Every day | EEG
+%site delta | Delta waves {slow waves, delta activity, delta rhythm} | 5 | Brain wave | Every day | EEG
+%site gh | Growth hormone surge {growth hormone, growth hormone peak, gh surge, growth hormone release} | 5 | Hormone release | Every day | Blood test
+%site walk | Sleepwalking {somnambulism, sleep walking} | 5 | Movement | No, a disorder | Watching
+%site terror | Night terror {sleep terror, night terrors, sleep terrors} | 5 | Experience | No, a disorder | Watching
+%site enuresis | Bedwetting {nocturnal enuresis, enuresis, sleep enuresis, bed wetting} | 5 | Body function | No, a disorder | Watching
+%site confuse | Confusional arousal {confusional arousals} | 5 | Experience | No, a disorder | Watching
+%site rems | Rapid eye movements {rem, rems, rapid eye movement} | 6 | Movement | Every day | Eye leads
+%site atonia | Muscle atonia {atonia, rem atonia, sleep atonia, rem paralysis} | 6 | Loss of muscle tone | Every day | Muscle leads
+%site nightmare | Nightmare {nightmares, bad dream} | 6 | Experience | Now and then | The sleeper's story
+%site rbd | REM behavior disorder {rem sleep behavior disorder, rbd, rapid eye movement sleep behavior disorder} | 6 | Movement | No, a disorder | Muscle leads
+%site erection | Nocturnal erection {nocturnal penile tumescence, sleep-related erection, penile tumescence, npt} | 6 | Body function | Every day | Penile cuff
+%site sawtooth | Sawtooth waves {sawtooth wave, saw-tooth waves} | 6 | Brain wave | Every day | EEG
+%site paralysis | Sleep paralysis {waking paralysis} | 7 | Loss of muscle tone | Now and then | The sleeper's story
+%site inertia | Sleep inertia {grogginess} | 7 | Experience | Now and then | Testing on waking
+%site hypnopomp | Hypnopompic hallucination {hypnopompic hallucinations} | 7 | Experience | Now and then | The sleeper's story
+
+@l_sleep_beta | physio | neuro.normal | H | beta
+A 26-year-old volunteer wears scalp electrodes in a sleep laboratory.
+He sits with his eyes open and solves hard sums.
+The tracing is fast and low, with little regularity.
+It runs at about 20 cycles per second, the highest frequency of the set.
+As he relaxes and shuts his eyes, this pattern gives way to a slower one.
+> An alert brain writes fast, low waves (13 to 30 Hz). Waves then get slower and taller all the way down to deep sleep.
+~ O:psychology-2e/4-3-stages-of-sleep W:Sleep W:Electroencephalography
+
+@l_sleep_alpha | physio | neuro.normal | H | alpha
+A 30-year-old woman has a routine EEG for a single faint.
+She has not slept yet; she lies relaxed and hears every word.
+A regular rhythm of 10 cycles per second runs over both occipital regions.
+It fades as soon as she is told to open her eyes.
+She closes them, and it returns at once.
+> Relaxed with eyes closed gives 8 to 13 Hz over the back of the head. Opening the eyes blocks it, and faster beta waves take over.
+~ W:Electroencephalography W:Neural_oscillation O:psychology-2e/4-3-stages-of-sleep W:Neuroscience_of_sleep
+
+@l_sleep_cataplexy | path physio | neuro.fits | H | cataplexy
+A 19-year-old student falls asleep in class although he slept well.
+At a party a friend tells him a joke, and he laughs.
+His jaw drops, his knees buckle, and he sinks slowly to the floor.
+He hears and understands everything, and a minute later he is well.
+Neurons in his lateral hypothalamus that make orexin are gone.
+> Strong emotion sets off sudden weakness with clear awareness. It is the muscle switch-off of REM sleep breaking into the waking day.
+~ W:Cataplexy W:Narcolepsy W:Rapid_eye_movement_sleep
+
+@l_sleep_theta | physio | neuro.normal | H | theta
+A bored volunteer nods off while a technician watches her EEG.
+Her muscles are a little looser, and she wakes at a whisper.
+She insists that she has not been asleep at all.
+The relaxed 10-cycle rhythm on her tracing had just broken up.
+A rhythm of 4 to 7 cycles per second took over, with no bursts or tall single peaks yet.
+> As stage N1 begins, alpha waves drop out and waves of 4 to 7 Hz replace them. People woken here often deny that they slept.
+~ W:Non-rapid_eye_movement_sleep O:psychology-2e/4-3-stages-of-sleep W:Neuroscience_of_sleep
+
+@l_sleep_hypnic | physio | neuro.fits | H | hypnic
+A 23-year-old man is afraid that he has epilepsy.
+He is under stress, short of sleep, and takes caffeine in the evening.
+While he is falling asleep, his whole body jumps once, and he wakes.
+He had just had the sensation of falling into a void.
+There is no tongue bite and no confusion, and his EEG is normal.
+> One sudden jump at sleep onset is a harmless myoclonus. Caffeine, stress and lack of sleep make it more likely.
+~ W:Hypnic_jerk W:Neuroscience_of_sleep
+
+@l_sleep_hypnag | path physio | neuro.fits | H | hypnag
+A 22-year-old woman dozes off at work every day in spite of long nights.
+Her knees give way when she laughs hard.
+She fears that she is going mad, but by day she never hears voices.
+Each evening in bed, as she drifts off, she sees a stranger beside her.
+The figure is gone once she is fully awake or fast asleep.
+> Visions while going to sleep are hypnagogic; those on waking are hypnopompic. Both fit narcolepsy, and healthy people can have them too.
+~ W:Narcolepsy M:D009290 W:Hallucination W:Hypnagogia W:Cataplexy
+
+@l_sleep_slowroll | physio | neuro.normal | L | slowroll
+Electrodes beside a sleeper's eyes record each change of gaze.
+The lights went out four minutes ago, and she is drowsy.
+Her chin muscles are still active.
+Her EEG is passing from 10 cycles per second to about 5.
+The lead beside each eye draws long, lazy swings instead of quick darts.
+> Eyes roll slowly at sleep onset, lie still in N2 and N3, and dart in REM sleep.
+~ W:Neuroscience_of_sleep W:Non-rapid_eye_movement_sleep O:introduction-behavioral-neuroscience/15-3-regulation-of-sleep W:Polysomnography
+
+@l_sleep_spindle | physio | neuro.normal | H | spindle
+A researcher studies how a night of rest helps people to remember word lists.
+Volunteers who learned the most show more of one event on the EEG that night.
+It is a rapid burst at 12 to 14 cycles per second that lasts about a second.
+It is born in the reticular nucleus of the thalamus.
+It appears in the stage in which adults spend about half of the night.
+> Bursts from the thalamic reticular nucleus mark stage N2, the stage that fills about half of adult sleep, and go along with memory storage.
+~ W:Sleep_spindle W:Neuroscience_of_sleep
+
+@l_sleep_kcomplex | physio | neuro.normal | H | kcomplex
+A volunteer has slept for 20 minutes in the laboratory.
+A technician knocks softly at the door, but the sleeper does not wake.
+At that moment the EEG shows a single, very large wave.
+A sharp negative peak is followed by a slower positive one.
+No other event in a healthy EEG is as tall; a short burst of spindles follows.
+> A lone giant wave in N2 can answer a noise. It may help to keep the sleeper asleep when the noise means no danger.
+~ W:K-complex W:Non-rapid_eye_movement_sleep
+
+@l_sleep_delta | physio | dev.old | H | delta
+A healthy 78-year-old woman says that her nights no longer refresh her.
+She wakes at small noises that she used to sleep through.
+Her study shows ample light sleep and somewhat less dreaming sleep than at age 20.
+What she has lost most is what fills her grandson's first third of the night.
+That pattern is the slowest and tallest that a sleeping brain draws.
+> Deep sleep (N3) shrinks with age, and with it the tall waves below 4 Hz that define it.
+~ W:Slow-wave_sleep O:psychology-2e/4-3-stages-of-sleep W:Neuroscience_of_sleep W:Polysomnography
+
+@l_sleep_gh | physio | endo.pituitary | H | gh
+Blood is drawn from a healthy 12-year-old boy every 20 minutes for a day.
+One substance stays low for hours, then rises in short pulses.
+Its largest peak comes about an hour after he falls asleep.
+It comes from somatotropic cells of the anterior pituitary.
+It is greatest while tall slow waves fill his EEG, and it drives his bones to grow.
+> The biggest pulse of growth hormone of the day comes with the first slow-wave sleep of the night.
+~ W:Growth_hormone W:Slow-wave_sleep W:Neuroscience_of_sleep
+
+@l_sleep_walk | path behav | neuro.fits | H | walk
+A 9-year-old boy's parents wake to a noise an hour after he went to bed.
+They find him in the kitchen, taking plates out of a cupboard.
+His eyes are open but glassy, and his answers make no sense.
+He is calm, and he lets his mother lead him back to bed.
+In the morning he remembers nothing of it.
+> Simple, calm acts in the first third of the night with no memory of them come out of N3, when muscles are not switched off.
+~ W:Sleepwalking W:Non-rapid_eye_movement_sleep
+
+@l_sleep_zolpidem | pharm behav | psych.drugs | H | walk
+A 44-year-old woman starts a new pill because she lies awake for hours.
+It binds the GABA-A receptor but is not a benzodiazepine.
+Twice since then she has found dirty pans on the stove in the morning.
+Her husband saw her cook, with a blank stare and open eyes.
+She has no memory of getting out of bed.
+> Zolpidem can set off complex acts during sleep, such as walking, cooking or driving, with no memory afterward.
+~ W:Zolpidem W:Sleepwalking
+
+@l_sleep_terror | path behav | neuro.fits | H | terror
+A 5-year-old girl worries her parents about once a week.
+About an hour after bedtime she sits bolt upright and screams.
+She is sweating, her heart races, and her pupils are wide.
+Nothing they do consoles her, and she does not seem to see them.
+Ten minutes later she sleeps on; the next day she can tell no story about it.
+> Panic, a racing heart and no recall early in the night point to N3. A child who tells you the whole dream had a nightmare in REM sleep.
+~ W:Night_terror W:Nightmare_disorder
+
+@l_sleep_enuresis | path behav | psych.child | H | enuresis
+A 7-year-old boy refuses to go to a sleepover.
+He grows well, has no pain or fever, and his urine test is normal.
+By day he uses the toilet without trouble.
+His father had the same problem until the age of 9.
+An alarm that wakes him at the first drops works better than any scolding.
+> Most of these children have a delay in development, not an illness, and it runs in families. The event is classed with those of N3.
+~ W:Nocturnal_enuresis W:Neuroscience_of_sleep W:Enuresis
+
+@l_sleep_confuse | path behav | neuro.fits | L | confuse
+A 3-year-old boy sits up in bed two hours after he fell asleep.
+He whimpers, moans and says "go away" when his father comes near.
+He does not get up, scream, or look terrified.
+Attempts to comfort him only make him more upset for 15 minutes.
+His EEG still shows slow waves, as if part of his brain had stayed asleep.
+> The brain can wake in part from N3. Without panic it is a confusional arousal; with a scream and a racing heart, a night terror.
+~ W:Confusional_arousals W:Night_terror
+
+@l_sleep_mslt | path physio | neuro.fits | H | rems
+A 20-year-old man takes five short naps in a sleep laboratory in one day.
+He has slept for eight hours, yet he drifts off within four minutes each time.
+In healthy people the event you seek first comes after stage N3.
+In him the leads beside the eyes show it within minutes in three of the naps.
+Sharp darts of gaze under closed lids give it away.
+> Narcolepsy lets REM sleep start within minutes of falling asleep instead of after deep sleep.
+~ W:Narcolepsy M:D009290 O:psychology-2e/4-3-stages-of-sleep W:Polysomnography W:Multiple_Sleep_Latency_Test
+
+@l_sleep_rebound | pharm physio | psych.drugs | H | rems
+A 35-year-old woman stops the paroxetine she has taken for two years.
+For the next week her nights are full of long, vivid dreams.
+Her drug had held one stage of sleep down, and that stage is now catching up.
+Alcohol in the evening does the same within a single night.
+Leads beside her eyes are busy for a far larger share of the night.
+> SSRIs and alcohol suppress REM sleep. When they are gone, it rebounds, and dreams become long and vivid.
+~ W:REM_rebound O:psychology-2e/4-3-stages-of-sleep W:Rapid_eye_movement_sleep
+
+@l_sleep_atonia | physio | neuro.normal | H | atonia
+A scientist makes a tiny lesion in the pons of a cat.
+By day the cat behaves as it did before.
+Asleep, it now lifts its head and strikes at prey that is not there.
+Its EEG at that moment is as fast as in a waking cat.
+Find the normal state that the lesion took away; motor neurons are no longer hyperpolarized.
+> In REM sleep the brain stem silences motor neurons, so dreams stay still. The diaphragm keeps working, so breathing goes on.
+~ W:Rapid_eye_movement_sleep W:Rapid_eye_movement_sleep_behavior_disorder O:psychology-2e/4-3-stages-of-sleep W:Sleep_and_breathing
+
+@l_sleep_nightmare | path pharm | psych.anxiety | H | nightmare
+A 33-year-old veteran dreads going to bed.
+Toward morning he often wakes with a start, sweating.
+He is alert at once and can tell every detail of an ambush.
+His wife says that he lies still until he wakes.
+Prazosin, a blocker of alpha-1 receptors, makes these events less frequent.
+> Full recall and quick alertness late in the night point to REM sleep. Prazosin is used when they come with PTSD.
+~ W:Nightmare_disorder W:Nightmare W:Prazosin
+
+@l_sleep_rbd | path physio | neuro.degen | H | rbd
+A 67-year-old man comes in with a bruised hand, and his wife with a black eye.
+Over the last two years he has lost much of his sense of smell.
+Toward morning he shouts, punches and kicks with his eyes shut.
+When she wakes him, he tells her about a fight that matches his blows.
+Chin leads show muscle tone just when there should be none.
+> Acting out dreams means that REM sleep has lost its paralysis. It can come years before Parkinson disease or dementia with Lewy bodies.
+~ W:Rapid_eye_movement_sleep_behavior_disorder O:psychology-2e/4-4-sleep-problems-and-disorders
+
+@l_sleep_erection | physio path | male.function | H | erection
+A 29-year-old man has not been able to have intercourse for three months.
+The trouble began on the day he changed jobs, and he is very anxious.
+Pulses, sensation and blood tests are normal.
+He sleeps for two nights with a small ring that measures girth.
+The ring records four events a night, mostly while he dreams, so his vessels and nerves work.
+> Erections normally come with REM sleep. If they are present at night, trouble when awake is more likely psychological than physical.
+~ W:Nocturnal_penile_tumescence W:Rapid_eye_movement_sleep W:Erectile_dysfunction
+
+@l_sleep_paralysis | path physio | neuro.fits | H | paralysis
+A 21-year-old man is terrified by something that happened twice during exams.
+He opened his eyes in the morning and saw his room clearly.
+He could breathe, but he could not lift a finger or call out.
+He sensed a dark figure and a weight on his chest.
+It passed within two minutes; the stillness of dreaming had outlasted the dream.
+> The mind is awake while the muscles still obey REM sleep. It is common and harmless, and it is also part of narcolepsy.
+~ W:Sleep_paralysis O:psychology-2e/4-3-stages-of-sleep M:D020188
+
+@l_sleep_inertia | physio | neuro.normal | L | inertia
+A nurse who has hardly rested for two days takes a nap on her night shift.
+An alarm causes an abrupt awakening from stage N3.
+She is awake and can answer, but her reaction time is slow.
+Her hands are less skilled, and she fails a simple subtraction task.
+The drowsy, dull state fades within 30 minutes of being awake.
+> Thinking lags for 15 to 30 minutes after waking, most of all when one is pulled out of N3 with a sleep debt.
+~ W:Sleep_inertia W:Sleep_deprivation

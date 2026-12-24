@@ -1,0 +1,95 @@
+@t21_cardio_01 | path physio | cardio.pressure | H
+Renin high, aldosterone high: Renal artery stenosis | Juxtaglomerular cell tumor | Fibromuscular dysplasia | Bartter syndrome
+Renin low, aldosterone high: Bilateral adrenal hyperplasia | Conn syndrome | Familial hyperaldosteronism | CYP11B1/CYP11B2 gene fusion
+Renin low, aldosterone low: Liddle syndrome | Too much licorice | 17α-hydroxylase deficiency | Impaired cortisol inactivation
+Renin high, aldosterone low: Addison disease | ACE inhibitor treatment | Losartan treatment | Salt-wasting 21-OH deficiency
+> Sort by two questions: who is driving, and does the adrenal answer? Liddle syndrome and licorice copy aldosterone excess with almost no aldosterone. Bartter syndrome has high levels of both, yet blood pressure is not raised.
+~ W:Hyperaldosteronism W:Renal_artery_stenosis W:Juxtaglomerular_cell_tumor W:Bartter_syndrome W:Primary_aldosteronism N:C84827 W:Enoxolone W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency M:D043204 W:Apparent_mineralocorticoid_excess_syndrome W:Addison's_disease W:ACE_inhibitor W:Losartan W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency W:Familial_hyperaldosteronism
+
+@t21_cardio_02 | biochem gen | cardio.pressure | H
+Familial chylomicronemia: Lipoprotein lipase deficiency | Apo C-II deficiency | Creamy fasting plasma | Acute pancreatitis
+Familial hypercholesterolemia: PCSK9 gain of function | LDL receptor mutation | Tendon xanthomas | Corneal arcus
+Dysbetalipoproteinemia: E2/E2 genotype | Palmar xanthomas | High IDL | Broad-beta lipoprotein
+Abetalipoproteinemia: Transfer protein mutation | Spiny red blood cells | Retinal degeneration | Apo B-48 deficiency
+> Know the apoproteins: without C-II lipase stays off, with faulty E remnants pile up, and without B-48 chylomicrons never form. Palms point to remnants, tendons to LDL.
+~ W:Lipoprotein_lipase_deficiency W:Hyperlipidemia W:Familial_hypercholesterolemia W:Familial_dysbetalipoproteinemia M:D006952 W:Abetalipoproteinemia M:D000012 H:OMIM:200100
+
+@t21_cardio_03 | path histo | cardio.pressure | H
+Hyaline arteriolosclerosis: Plasma protein leakage | Homogeneous pink wall | Benign nephrosclerosis | Calcineurin inhibitor effect
+Hyperplastic arteriolosclerosis: Onion-skin layers | Malignant hypertension | Fibrinoid necrosis | Duplicated basement membrane
+Mönckeberg sclerosis: Calcium in the tunica media | Pipestem radial artery | Incidental mammogram finding | Ankle-brachial index over 1.3
+Atherosclerosis: Foam cells | Fibrous cap | Fatty streak | Needle-like cholesterol clefts
+> High pressure harms arterioles in two ways: years of mild pressure push plasma proteins into a glassy wall, while a sudden severe rise makes smooth muscle pile up in rings.
+~ W:Arteriolosclerosis W:Hypertensive_kidney_disease W:Monckeberg's_arteriosclerosis M:D050380 W:Atherosclerosis
+
+@t21_cardio_04 | physio pharm | cardio.pressure | H
+Pressure drops on standing from alpha-1 block: Prazosin | Quetiapine | Trazodone | Chlorpromazine
+Pressure drops on standing from low volume: Furosemide | Severe diarrhea | Bleeding | Lack of aldosterone
+Pressure drops on standing from nerve failure: Parkinson disease | Multiple system atrophy | Diabetic neuropathy | Lewy body dementia
+Raises blood pressure: Midodrine | Fludrocortisone | Ibuprofen | Nasal decongestants
+> Midodrine and prazosin act on the same alpha-1 receptor in opposite directions. Fludrocortisone replaces the salt-saving signal that a failed adrenal gland no longer sends.
+~ W:Orthostatic_hypotension W:Prazosin W:Quetiapine W:Trazodone W:Chlorpromazine W:Furosemide W:Diarrhea W:Addison's_disease W:Multiple_system_atrophy W:Diabetic_neuropathy W:Midodrine W:Fludrocortisone W:Ibuprofen W:Secondary_hypertension
+
+@t21_cardio_05 | path immuno | cardio.vessel | H
+Granulomatosis with polyangiitis: Saddle-nose deformity | Proteinase 3 antibodies | Lung cavities | Subglottic stenosis
+Eosinophilic granulomatosis with polyangiitis: Worsening asthma | Nasal polyps | Allergic rhinitis | Reported with zafirlukast
+Polyarteritis nodosa: Hepatitis B immune complexes | Rosary sign on angiography | Lung vessels rarely affected | Medium muscular arteries
+IgA vasculitis: Intussusception | Purpura on the buttocks | Recent throat infection | Mesangial immune deposits
+> The nose and the lungs split this board. A collapsed bridge and cavities mean granulomatosis with polyangiitis; polyps and wheeze mean the eosinophilic form; quiet lungs with beaded kidney arteries mean polyarteritis nodosa.
+~ W:Granulomatosis_with_polyangiitis W:Eosinophilic_granulomatosis_with_polyangiitis W:Zafirlukast W:Polyarteritis_nodosa M:D010488 W:Henoch–Schönlein_purpura N:C34963
+
+@t21_cardio_06 | path | cardio.vessel | H
+Abdominal aortic aneurysm: Palpable pulsatile mass | Mostly below the kidneys | Ultrasound screen in smokers | Popliteal artery dilation
+Aortic dissection: False lumen | Tearing chest pain | Unequal pulses | Intimal flap
+Syphilitic aortitis: Narrowed vasa vasorum | Begins in the adventitia | Penicillin treatment | Medial scarring
+Saccular brain aneurysm: Thunderclap headache | Polycystic kidney disease | Subarachnoid bleeding | Rounded outpouching
+> Two sudden pains, two vessels: tearing chest pain is blood splitting the aortic media, and a thunderclap headache is a burst berry aneurysm. Syphilis scars the media, so dissection there is rare.
+~ W:Abdominal_aortic_aneurysm W:Popliteal_artery_aneurysm W:Aortic_dissection W:Syphilitic_aortitis W:Intracranial_aneurysm D:0060228 M:D002532
+
+@t21_cardio_07 | path | cardio.vessel | H
+Peripheral artery disease: Calf pain relieved by rest | Low ankle-brachial index | Hair loss on the leg | Absent foot pulses
+Deep vein thrombosis: Vein that will not compress | Tenderness and warmth | Source of pulmonary embolism | Protein C deficiency
+Chronic venous insufficiency: Ulcer by medial malleolus | Reflux through vein valves | Stasis dermatitis | Lipodermatosclerosis
+Cholesterol embolism: Livedo reticularis | High eosinophil count | Follows aortic catheterization | Set off by anticoagulants
+> Ask what is blocked and where. Plaque narrows a large artery, crystals from a plaque block tiny ones, a clot fills a deep vein, and leaky valves let blood pool until the skin near the ankle breaks down.
+~ W:Peripheral_artery_disease W:Deep_vein_thrombosis W:Ultrasonography_of_deep_vein_thrombosis W:Chronic_venous_insufficiency W:Venous_ulcer W:Cholesterol_embolism
+
+@t21_cardio_08 | path pharm | cardio.vessel | H
+Weakens the wall of the aorta: Marfan syndrome | Loeys-Dietz syndrome | Ehlers-Danlos type IV | Tertiary syphilis
+Promotes clots in deep veins: Homocystinuria | Factor V Leiden | Long-haul travel | Antithrombin deficiency
+Sets off Raynaud phenomenon: Ergotamine | Prolonged vibration | Scleroderma | Cold agglutinin disease
+Can lead to angiosarcoma: Arsenic | Chronic lymphedema | Radiation therapy | Thorotrast
+> Homocystinuria and Marfan syndrome can both dislocate the lens, but homocystinuria is known for clots and Marfan syndrome for aortic aneurysm and dissection.
+~ W:Aortic_aneurysm W:Thoracic_aortic_aneurysm W:Loeys–Dietz_syndrome W:Marfan_syndrome W:Syphilitic_aortitis H:ORPHA:394 W:Homocystinuria W:Deep_vein_thrombosis W:Raynaud_syndrome W:Angiosarcoma
+
+@t21_cardio_09 | path micro | cardio.vessel | H
+Kaposi sarcoma: Human herpesvirus 8 | Spindle cells forming slits | Lymphatic endothelium | Painless purple plaques
+Bacillary angiomatosis: Bartonella henselae | Neutrophils on biopsy | Treated with erythromycin | Follows a cat scratch
+Glomus tumor: Pain in cold water | Found under the nail | Modified smooth muscle cells | Extremely painful, blue-red
+Infantile hemangioma: GLUT-1 stain | Shrinks over the next years | Treated with propranolol | Premature babies
+> Kaposi sarcoma and bacillary angiomatosis look alike on the skin of a person with AIDS. Biopsy settles it: spindle cells and slits mean the virus, neutrophils mean the bacterium, and only the second clears with an antibiotic.
+~ W:Kaposi's_sarcoma W:Bacillary_angiomatosis W:Glomus_tumor M:D005918 W:Infantile_hemangioma
+
+@t21_cardio_10 | gen path | cardio.birth | H
+Congenital rubella syndrome: Pulmonary artery stenosis | Blueberry muffin rash | Pigmentary retinopathy | Congenital glaucoma
+DiGeorge syndrome: Interrupted aortic arch | Low serum calcium | Absent thymus | Truncus arteriosus
+Turner syndrome: Coarctation of the aorta | Webbed neck | Horseshoe kidney | Bicuspid aortic valve
+Down syndrome: Atrioventricular septal defect | Duodenal atresia | Brushfield spots | Hirschsprung disease
+> An aortic arch with a gap suggests DiGeorge syndrome; an aorta with one narrow segment suggests Turner syndrome. Both the rubella and Down groups have an eye clue, but Brushfield spots sit harmlessly on the iris.
+~ W:Congenital_rubella_syndrome W:DiGeorge_syndrome W:Interrupted_aortic_arch W:Turner_syndrome W:Horseshoe_kidney W:Down_syndrome W:Atrioventricular_septal_defect W:Duodenal_atresia
+
+@t21_cardio_11 | physio pharm | cardio.birth | H
+Helps the ductus arteriosus stay open: Alprostadil | Premature birth | Congenital rubella | Hypoxia
+Helps the ductus arteriosus close: Indomethacin | Ibuprofen | High blood oxygen | Fall in prostaglandin E2
+Needs an open ductus arteriosus to survive: Hypoplastic left heart | Interrupted aortic arch | Pulmonary atresia | Transposed great arteries
+Shunts blood from left to right: Ventricular septal defect | Atrial septal defect | Atrioventricular septal defect | Patent ductus arteriosus
+> Prostaglandin E keeps the duct open and oxygen shuts it. Block prostaglandin with indomethacin to close an unwanted duct; give alprostadil when the duct is the only route to the lungs or the body.
+~ W:Prostaglandin_E1 W:Patent_ductus_arteriosus W:Ductus_arteriosus W:Fetal_circulation W:Hypoplastic_left_heart_syndrome W:Interrupted_aortic_arch W:Pulmonary_atresia W:Transposition_of_the_great_vessels W:Acyanotic_heart_defect
+
+@t21_cardio_12 | path anat | cardio.birth | H
+Transposition of the great arteries: Egg-shaped heart on x-ray | Two parallel circuits | Aorta from the right ventricle | Mother with diabetes
+Tetralogy of Fallot: Boot-shaped heart on x-ray | Aorta over both ventricles | Relief from squatting | Septum shifted forward
+Total anomalous pulmonary venous return: Snowman shape on x-ray | No veins enter left atrium | Oxygenated blood to vena cava | Lung vein obstruction
+Ebstein anomaly: Low-set tricuspid leaflets | Atrialized right ventricle | Extra conduction pathway | Mother taking lithium
+> Track the aorta. If it sits over the septal defect, both ventricles feed it: tetralogy. If it rises from the right ventricle alone, blue blood circles the body without passing the lungs: transposition.
+~ W:Transposition_of_the_great_vessels M:D014188 W:Tetralogy_of_Fallot W:Anomalous_pulmonary_venous_connection N:C98585 W:Ebstein's_anomaly

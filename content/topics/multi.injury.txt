@@ -1,0 +1,84 @@
+Coagulative necrosis {coagulation necrosis} | idea | path histo | H | cardio.ischemia | -
+Liquefactive necrosis {colliquative necrosis, liquefaction necrosis} | idea | path histo | H | neuro.stroke | -
+Caseous necrosis {caseation, caseation necrosis, caseating necrosis} | idea | path histo | H | pulm.lower | W:Tubercle W:Ghon's_complex W:Tuberculous_lymphadenitis
+Enzymatic fat necrosis {saponification, fat saponification} | idea | path histo | H | gi.pancreas | W:Fat_necrosis W:Acute_pancreatitis M:D005218
+Fibrinoid necrosis {fibrinoid change} | idea | path histo | H | cardio.vessel multi.immune | N:C82863 M:D012218 N:C118136
+Gangrene {gangrenous necrosis, dry gangrene, wet gangrene} | dx | path | H | cardio.vessel | -
+Apoptosis {programmed cell death, apoptotic} | idea | path | H | multi.cell | -
+Necrosis {necrotic cell death} | idea | path | H | - | -
+Necroptosis {programmed necrosis, regulated necrosis} | idea | path | L | - | -
+Pyroptosis | idea | path immuno | L | - | -
+Autophagy {macroautophagy, self-eating} | idea | path | L | multi.cell | -
+Caspase {caspases, caspase-3, caspase 3} | mol | path biochem | H | multi.cell | -
+Cytochrome c {cyt c} | mol | path biochem | L | multi.cell multi.biochem | -
+BCL-2 {bcl2, bcl 2, b-cell lymphoma 2} | mol | path | H | heme.tumor multi.cell | -
+BAX {bcl-2-associated x protein, bak} | mol | path | L | multi.cell | -
+Fas ligand {fasl, cd95l, cd95 ligand} | mol | path immuno | L | imm.normal | -
+Karyolysis {nuclear fading} | sign | path histo | L | - | W:Cell_damage W:Myocardial_infarction_complications
+Pyknosis {nuclear shrinkage, pyknotic nucleus} | sign | path histo | H | - | W:Cell_damage W:Red_neuron W:Ischemic_cell_death
+Karyorrhexis {nuclear fragmentation} | sign | path histo | L | - | -
+Cellular swelling {hydropic change, cell swelling, hydropic degeneration, cloudy swelling} | sign | path histo | H | - | W:Cell_damage W:Ischemic_cell_death
+Steatosis {fatty change, fatty degeneration} | sign | path histo | H | gi.liver | -
+Reperfusion injury {ischemia-reperfusion injury, ischemia reperfusion injury} | idea | path | H | cardio.ischemia | -
+Red infarct {hemorrhagic infarct, hemorrhagic infarction, red infarction} | sign | path | H | pulm.vascular | -
+Pale infarct {white infarct, anemic infarct} | sign | path | L | cardio.ischemia | -
+Watershed area {watershed zone, border zone, watershed region} | idea | path anat | H | neuro.stroke gi.bowel | W:Ischemic_colitis W:Stroke
+Free radical {free radicals, reactive oxygen species, ros, oxygen radical} | mol | path biochem | H | - | -
+Fenton reaction {fenton chemistry} | idea | biochem path | L | gi.liver | W:Free_radical_damage_to_DNA W:Respiratory_burst
+Lipid peroxidation {membrane lipid peroxidation} | idea | biochem path | L | - | -
+Glutathione {gsh, reduced glutathione} | mol | biochem path | H | heme.anemia multi.biochem | -
+Superoxide dismutase {sod} | mol | biochem path | L | neuro.degen | -
+Atrophy {cellular atrophy} | idea | path | H | - | -
+Hypertrophy {cellular hypertrophy} | idea | path | H | cardio.failure | -
+Hyperplasia {cellular hyperplasia} | idea | path | H | multi.cancer | -
+Metaplasia {metaplastic change} | idea | path histo | H | gi.upper multi.cancer | -
+Squamous metaplasia {squamous cell metaplasia} | sign | path histo | H | pulm.obstruct multi.nutrition | -
+Dysplasia {epithelial dysplasia, cellular dysplasia} | idea | path histo | H | multi.cancer | -
+Dystrophic calcification {dystrophic calcium deposition} | idea | path histo | H | cardio.valve | -
+Metastatic calcification | idea | path | L | endo.calcium | W:Calcinosis W:Vitamin_D_toxicity
+Psammoma body {psammoma bodies} | sign | path histo | H | endo.thyroid neuro.tumor | N:C4331 N:C176887 D:2632
+Lipofuscin {wear-and-tear pigment, wear and tear pigment, age pigment, lipochrome} | mol | path histo | L | dev.old | -
+Hemosiderin {iron pigment} | mol | path histo | H | heme.anemia | -
+Ubiquitin {ubiquitin-proteasome pathway} | mol | path biochem | L | multi.cell | -
+Heat shock protein {hsp, heat shock proteins, chaperone, hsp70} | mol | path biochem | L | multi.cell | -
+Acute inflammation {cardinal signs of inflammation} | idea | path | H | - | W:Inflammation N:C82967 M:D007249
+Chronic inflammation {chronic inflammatory infiltrate} | idea | path immuno | H | - | -
+Leukocyte extravasation {diapedesis, transmigration, leukocyte transmigration} | idea | path immuno | H | imm.normal | -
+Margination {leukocyte margination} | idea | path physio | L | - | W:Leukocyte_extravasation W:Neutrophilia W:Inflammation
+Chemotaxis {leukocyte chemotaxis} | idea | path immuno | H | imm.normal | -
+Selectin {selectins, e-selectin, p-selectin, l-selectin} | mol | path immuno | H | imm.deficiency | -
+Integrin {integrins, lfa-1, mac-1} | mol | path immuno | H | imm.deficiency | -
+ICAM-1 {icam1, icam, cd54, intercellular adhesion molecule 1, intercellular adhesion molecule-1} | mol | path immuno | L | - | -
+PECAM-1 {pecam1, pecam, cd31} | mol | path immuno | L | - | M:D019408 N:C17402
+Sialyl Lewis X {sialyl-lewis x, sialyl lewis-x, cd15s} | mol | path immuno | L | imm.deficiency | -
+Leukotriene B4 {ltb4, leukotriene-b4} | mol | path immuno | H | - | -
+Leukotriene D4 {ltd4, cysteinyl leukotriene, ltc4, lte4, slow-reacting substance of anaphylaxis} | mol | path physio | H | pulm.obstruct | -
+Prostaglandin E2 {pge2} | mol | path physio | H | - | -
+Arachidonic acid {arachidonate} | mol | biochem path | H | - | -
+Phospholipase A2 {pla2} | mol | biochem pharm | L | - | -
+Cyclooxygenase {cox, cox-2, cox-1, prostaglandin synthase, prostaglandin h synthase} | mol | biochem pharm | H | msk.drugs | -
+Lipoxygenase {5-lipoxygenase, 5-lox, lox} | mol | biochem pharm | H | pulm.drugs | -
+Lipoxin {lipoxins, lipoxin a4, lxa4} | mol | path | L | - | -
+Platelet-activating factor {paf, platelet activating factor} | mol | path | L | - | -
+C-reactive protein {crp} | sign | path | H | multi.immune | -
+Acute-phase reactant {acute phase protein, acute phase reactant, acute-phase protein, acute-phase response} | idea | path physio | L | - | -
+Procalcitonin | sign | path micro | L | multi.shock | -
+Fever {pyrexia, febrile} | sign | physio path | H | - | -
+Exudate {exudation, inflammatory exudate} | sign | path | L | pulm.chest | -
+Transudate {transudation} | sign | path | L | pulm.chest | -
+Abscess {abscesses, pus collection} | dx | path micro | H | multi.bacteria | -
+Granuloma {granulomas, granulomata, granulomatous inflammation} | sign | path histo immuno | H | pulm.restrict | -
+Epithelioid cell {epithelioid histiocyte, epithelioid macrophage, epithelioid cells} | body | path histo | L | - | -
+Multinucleated giant cell {giant cell, langhans giant cell, langhans cell} | body | path histo | L | - | -
+Amyloidosis {systemic amyloidosis, amyloid} | dx | path | H | renal.glom cardio.muscle | -
+AL amyloidosis {primary amyloidosis, light chain amyloidosis} | dx | path | H | heme.tumor | -
+AA amyloidosis {secondary amyloidosis, reactive amyloidosis} | dx | path | H | multi.immune | -
+Transthyretin {ttr, attr, prealbumin} | mol | path | H | cardio.muscle multi.nutrition | -
+Congo red {congo red stain, apple-green birefringence} | sign | path histo | H | renal.glom | -
+Scar {scar tissue, cicatrix} | sign | path histo | H | skin.injury | -
+Granulation tissue {proud flesh} | body | path histo | H | skin.injury | -
+Wound healing {tissue repair, wound repair} | idea | path | H | skin.injury | -
+Matrix metalloproteinase {mmp, matrix metalloproteinases, collagenase, metalloproteinase} | mol | path biochem | L | - | -
+Vascular endothelial growth factor {vegf} | mol | path | H | multi.cancer | -
+Platelet-derived growth factor {pdgf} | mol | path | L | - | -
+Angiogenesis {neovascularization} | idea | path | L | multi.cancer | -

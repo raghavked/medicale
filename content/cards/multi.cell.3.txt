@@ -1,0 +1,321 @@
+@ Transcription factor
+1 Mutations in proteins of this kind cause a range of inherited diseases ~W:Transcription_factor
+2 It helps decide in the embryo which genes are on and so what a cell becomes ~W:Transcription_factor
+2 A signal from a hormone or other messenger often ends its chain at this kind of protein ~W:Transcription_factor
+3 With about 1,600 human members, this is one of the largest protein families ~W:Transcription_factor
+3 Its members are sorted into classes by the domain that grips a specific DNA sequence ~W:Transcription_factor
+4 Many members carry a leucine zipper or a helix-loop-helix motif ~M:D050976 M:D051778
+4 RNA polymerase II cannot begin work at a eukaryotic gene until a set of these has gathered at the promoter ~O:biology-2e/15-3-eukaryotic-transcription O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+4 p53 and MYC both work as this kind of protein ~W:Li–Fraumeni_syndrome W:Myc
+4 PAX3 and MITF, both linked to Waardenburg syndrome, are proteins of this kind ~M:D000072041 M:D051739
+5 A protein that binds a promoter or enhancer and turns mRNA production from that gene up or down ~W:Transcription_factor
+! RNA polymerase II, Histone acetyltransferase, Coactivator, Enhancer, Histone, DNA methyltransferase
+> It must touch a specific DNA sequence. Coactivators and histone-modifying enzymes change gene activity too, but have no DNA-binding domain. ~W:Transcription_factor
+
+@ Lac operon
+1 It belongs to E. coli and many other enteric bacteria ~W:Lac_operon
+2 One promoter drives three structural genes, which are copied into a single polycistronic mRNA ~W:Lac_operon O:microbiology/11-7-gene-regulation-operon-theory
+2 Its enzymes let a bacterium digest another sugar when glucose is not available ~W:Lac_operon
+2 One protein blocks its genes and a different protein boosts them ~W:Lac_operon O:biology-2e/16-2-prokaryotic-gene-regulation
+3 Plenty of glucose keeps cAMP low, so its activator protein cannot switch it on ~W:Diauxic_growth
+3 The inducer binds the repressor, changes its shape and frees the operator ~O:microbiology/11-7-gene-regulation-operon-theory
+3 The gene for its repressor lies nearby and is always expressed ~W:Lac_operon
+4 CAP carrying cAMP helps RNA polymerase attach to its promoter ~W:Lac_operon O:biology-2e/16-2-prokaryotic-gene-regulation
+4 IPTG, a mimic of the natural inducer, is used in the laboratory to switch it on ~W:Isopropyl_β-D-1-thiogalactopyranoside W:Lac_operon
+5 Its three structural genes make β-galactosidase, a permease and an acetyltransferase ~M:D007763
+! Trp operon, Transposon, Plasmid, Enhancer, Ribosome binding site
+> Full activity needs both: lactose present (repressor off) and glucose absent (cAMP and CAP on). ~O:biology-2e/16-2-prokaryotic-gene-regulation O:microbiology/11-7-gene-regulation-operon-theory
+
+@ Intron
+1 It is a noncoding sequence of DNA ~N:C13249
+2 A single gene can hold more than 70 of these ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+2 It is missing from cDNA made from mature mRNA ~W:CDNA_library
+3 The genes for the core histones do without it ~W:Histone_variants W:Post-transcriptional_modification
+3 Its borders with the coding parts are called the donor site and the acceptor site ~N:C45389 N:C45390
+3 An error of one nucleotide in taking it out shifts the reading frame of the message ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+4 Some of these act as ribozymes and cut themselves out of the RNA without any protein ~W:Spliceosome
+4 It holds a branch point adenosine, 10 to 50 nucleotides before its 3' end ~W:Split_gene_theory
+5 It starts with GU and ends with AG ~O:biology-2e/15-4-rna-processing-in-eukaryotes W:Spliceosome
+5 It is transcribed, but removed and degraded in the nucleus while the mRNA matures ~N:C13249 O:biology-2e/15-4-rna-processing-in-eukaryotes
+! Exon, Promoter, Enhancer, 5' untranslated region, 3' untranslated region
+> Introns stay in the nucleus and exons are expressed. GU at the start and AG at the end mark what to cut. ~O:biology-2e/15-4-rna-processing-in-eukaryotes O:microbiology/11-3-rna-transcription
+
+@ RNA splicing
+1 It must be finished before a eukaryotic message can be translated ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
+2 It takes place in the nucleus, before the transcript is sent to the cytoplasm ~M:D012326
+2 Errors in this step are a known cause of β-thalassemia ~W:Interrupted_gene W:Beta_thalassemia
+3 A slip of one nucleotide here shifts the sequence of the joined coding parts and ruins the protein ~O:microbiology/11-3-rna-transcription
+3 In myotonic dystrophy it goes wrong for the insulin receptor, so muscle makes too much of isoform A ~W:Exonic_splicing_silencer
+3 Some transcripts carry out this step on themselves, with no protein enzyme ~W:Spliceosome
+4 By joining different sets of exons, it lets one gene yield several proteins ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation N:C16280
+4 Nusinersen treats spinal muscular atrophy by changing this step for SMN2 ~W:Spinal_muscular_atrophy
+5 Its intermediate is a lariat, looped back onto an adenosine near the 3' end of the piece to be removed ~W:Split_gene_theory
+5 Introns are taken out and exons are joined together ~N:C17106 O:biology-2e/15-4-rna-processing-in-eukaryotes
+! RNA capping, Polyadenylation, RNA interference, RNA editing, DNA mismatch repair
+> One gene, many proteins: choosing different exons in alternative splicing explains why proteins outnumber genes. ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation W:Spliceosome
+
+@ Spliceosome
+1 It is a large complex built from RNA and protein ~W:Spliceosome
+2 It is found mainly in the nucleus of eukaryotic cells ~W:Spliceosome
+2 Part of its assembly on RNA consumes ATP ~W:Spliceosome
+3 It assembles on each pre-mRNA, at every junction between exon and intron ~W:Spliceosome
+3 A minor version of it handles a rare class of U12-type introns ~W:Spliceosome
+4 SF3B1 and SRSF2, parts of this machine, are among the genes mutated in clonal hematopoiesis ~W:Clonal_hematopoiesis
+4 GU at one end and AG at the other end tell it where to cut ~W:Spliceosome O:biology-2e/15-4-rna-processing-in-eukaryotes
+4 Its five RNAs are called U1, U2, U4, U5 and U6 because they are rich in uridine ~W:Spliceosome
+5 U1 binds the 5' end of the intron first, then U2 settles on the branch point ~W:Spliceosome
+5 It cuts introns out of pre-mRNA and seals the exons together ~W:Spliceosome
+! Ribosome, Proteasome, Nucleosome, RNA-induced silencing complex, RNA polymerase II, Exosome complex
+> The spliceosome is made of snRNPs, the same particles that anti-Smith antibodies attack in lupus. ~W:SnRNP N:C121324
+
+@ snRNP
+1 It is a particle made of both RNA and protein ~W:SnRNP
+2 The RNA inside it is only about 150 nucleotides long ~W:SnRNP
+2 It does its main job in the nucleus of eukaryotic cells ~W:SnRNP
+3 Its RNA is sent out to the cytoplasm, picks up a ring of proteins and is then imported back ~W:Small_nuclear_RNA
+3 The U7 type helps to process the 3' end of histone messages ~W:SnRNP
+4 SMN, the protein that is deficient in spinal muscular atrophy, helps build it ~W:SnRNP W:Small_nuclear_RNA
+4 Several of these particles gather on pre-mRNA to remove its introns ~W:SnRNP
+4 Antibodies to its U1 form are strongly linked to mixed connective tissue disease ~N:C121325
+5 Anti-Smith antibodies, highly specific for lupus, are directed against it ~N:C121324
+5 The usual types are called U1, U2, U4, U5 and U6 ~W:SnRNP
+! Signal recognition particle, Histone, Topoisomerase I, Histidyl-tRNA synthetase, Ribosome
+> Anti-Smith and anti-U1 RNP both hit snRNPs: the first is specific for lupus, the second points to mixed connective tissue disease. ~N:C121324 N:C121325
+
+@ 5' cap
+1 It shields messenger RNA from nucleases ~M:D012315
+2 It helps with the export of mRNA from the nucleus ~W:Capping_enzyme
+2 It promotes the start of translation ~M:D012315
+2 RNAs made by RNA polymerase I or III do not get one ~W:Capping_enzyme
+3 It is put on early, when the growing transcript is only about 25 nucleotides long ~W:Capping_enzyme
+3 Poliovirus shuts down host translation that depends on it and uses an internal entry site instead ~W:Picornain_3C
+4 S-adenosylmethionine donates the methyl group that completes it ~W:Post-transcriptional_modification
+4 The initiation factor eIF4E recognizes it and helps recruit the ribosome ~N:C105124 W:Eukaryotic_initiation_factor_4F
+4 Influenza polymerase steals it from host messages, a step that baloxavir blocks ~W:Baloxavir_marboxil
+5 A methylated guanosine attached backward to the message through three phosphates ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation W:Post-transcriptional_modification
+! Poly-A tail, Shine-Dalgarno sequence, Kozak sequence, TATA box, Start codon
+> The cap goes on first, backward, with a methyl group from SAM. eIF4E then uses it to bring in the ribosome. ~W:Capping_enzyme W:Post-transcriptional_modification N:C105124
+
+@ Poly-A tail
+1 It guards a message against exonucleases ~W:Messenger_RNA
+2 It signals that a transcript is ready to leave the nucleus ~O:microbiology/11-3-rna-transcription
+3 In bacteria it speeds the breakdown of a message instead of slowing it ~W:Messenger_RNA
+3 It sits at the 3' end of the message, past the stop codon ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+3 Special exonucleases shorten it over time, which exposes the message to decay ~W:Messenger_RNA
+4 An oligo-dT primer or column binds it, which helps to isolate and copy messenger RNA ~W:CDNA_library N:C201929
+4 The mRNA of the core histones lacks it ~M:D026723 W:Post-transcriptional_modification
+4 A polymerase adds it without reading a template ~N:C41038
+5 About 200 adenine nucleotides are strung together at the end of the pre-mRNA ~O:microbiology/11-3-rna-transcription
+5 The sequence AAUAAA marks where the transcript is cut and this is added ~M:D026723 O:biology-2e/15-4-rna-processing-in-eukaryotes
+! 5' cap, 5' untranslated region, Kozak sequence, Start codon, Stop codon
+> AAUAAA is copied from DNA, but the tail is not: poly-A polymerase adds it without a template. ~M:D026723 N:C41038
+
+@ MicroRNA
+1 It is copied from DNA but never translated ~N:C25966
+2 It fine-tunes how much protein a cell makes from a message ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
+3 It is only 20 to 25 nucleotides long ~N:C25966
+3 It works inside a silencing complex that contains an argonaute protein ~M:D034743
+4 The number 155 form silences MLH1, so its excess can mimic a loss of mismatch repair ~W:Genome_instability W:DNA_methylation_in_cancer
+4 The number 122 form, found in the liver, helps hepatitis C virus instead of silencing it ~W:Antagomir
+4 Let-7, one of this family, holds the RAS oncogene in check ~N:C48183
+4 Dicer cuts its hairpin precursor into the mature form ~W:Dicer O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
+5 Drosha trims its long precursor in the nucleus, then Dicer finishes it in the cytoplasm ~W:DCL1 W:Drosha
+5 It pairs imperfectly with a target mRNA and blocks its translation or makes it unstable ~W:MIR187
+! Messenger RNA, Transfer RNA, Small nuclear RNA, Ribosomal RNA, Small nucleolar RNA
+> Order of processing: Drosha in the nucleus, Dicer in the cytoplasm, then the silencing complex. ~W:DCL1 W:MIR187
+
+@ Transfer RNA
+1 It helps to build proteins, but no protein is built from its sequence ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+2 RNA polymerase III makes it ~W:RNA_polymerase_III O:biology-2e/15-3-eukaryotic-transcription
+2 It is cut out of a longer precursor, and some of its bases are methylated ~O:biology-2e/15-4-rna-processing-in-eukaryotes
+3 It is only about 70 to 90 nucleotides long ~O:microbiology/10-3-structure-and-function-of-rna
+3 Mutations in its mitochondrial genes are linked to MELAS and MERRF ~W:Non-coding_RNA
+4 It docks in the A, P and E sites of the ribosome ~W:Transfer_RNA
+4 Fewer than 61 kinds are enough for a cell, because of wobble at the third codon base ~W:Transfer_RNA
+4 The sequence CCA at its 3' end holds the amino acid ~W:Transfer_RNA O:microbiology/11-4-protein-synthesis-translation
+4 A special type that carries methionine binds the start codon ~M:D012358
+5 It folds into a cloverleaf, with an anticodon at one end and an amino acid at the other ~O:organic-chemistry/28-5-translation-of-rna-protein-biosynthesis O:microbiology/11-4-protein-synthesis-translation
+! Messenger RNA, Ribosomal RNA, Small nuclear RNA, MicroRNA, Elongation factor Tu
+> Two ends matter: the anticodon reads the message, and CCA at the 3' end carries the amino acid. ~O:microbiology/11-4-protein-synthesis-translation
+
+@ Aminoacyl-tRNA synthetase
+1 It is an enzyme that is needed for protein synthesis ~W:Aminoacyl_tRNA_synthetase
+2 It spends ATP and leaves AMP and pyrophosphate behind ~W:Aminoacyl_tRNA_synthetase
+2 It is known for extreme accuracy in choosing its substrates ~W:Aminoacyl_tRNA_synthetase
+3 It comes in two classes, which attach their cargo to either the 2' or the 3' hydroxyl ~W:Aminoacyl_tRNA_synthetase
+4 It can edit its errors: a bond to an incorrect amino acid is hydrolyzed ~W:Aminoacyl_tRNA_synthetase
+4 Mupirocin blocks the bacterial version that handles isoleucine ~N:C29271
+4 The anti-Jo-1 antibody of polymyositis is directed against the type that handles histidine ~W:Antinuclear_antibody
+4 Antibodies against it go with myositis, interstitial lung disease and mechanic's hands ~W:Antisynthetase_syndrome
+5 There is at least one type for each of the 20 amino acids used in translation ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+5 It charges an adaptor RNA with the amino acid that matches its anticodon ~O:biology-2e/15-5-ribosomes-and-protein-synthesis W:Aminoacyl_tRNA_synthetase
+! Peptidyl transferase, RNA polymerase, Elongation factor 2, Release factor, Topoisomerase I, Dihydropteroate synthase
+> Three ways it is asked: charging with ATP, the target of mupirocin, and the target of anti-Jo-1. ~W:Aminoacyl_tRNA_synthetase N:C29271 W:Antinuclear_antibody
+
+@ Peptidyl transferase
+1 It speeds a reaction by lowering its activation energy ~W:Peptidyl_transferase
+2 It acts during the growth of a polypeptide chain ~W:Peptidyl_transferase
+2 Some antibiotics stop bacterial protein synthesis by blocking it ~W:Peptidyl_transferase
+3 It mainly works by holding its two substrates close and in the right orientation ~W:Peptidyl_transferase
+3 The energy for its reaction comes from the bond between each amino acid and its carrier RNA ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+4 Release factors make it use water, which sets the finished protein free ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+4 Chloramphenicol binds the 23S rRNA and shuts it down ~W:Peptidyl_transferase
+4 It is a ribozyme in the large ribosomal subunit ~W:Peptidyl_transferase O:biology-2e/15-5-ribosomes-and-protein-synthesis
+5 It joins the amino group of the A-site amino acid to the carboxyl group of the one in the P site ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+! Aminoacyl-tRNA synthetase, Elongation factor 2, Release factor, RNA polymerase, DNA gyrase, Signal peptidase
+> The ribosome's key enzyme is RNA, not protein. Chloramphenicol blocks it on the 50S subunit. ~W:Peptidyl_transferase N:C363
+
+@ Elongation factor 2
+1 It is a protein that takes part in translation ~N:C38586
+2 Hydrolysis of GTP to GDP powers it ~M:D020652
+2 It is found in eukaryotes and archaea ~W:Diphthamide
+3 Calcium and calmodulin switch on a kinase that phosphorylates it and slows protein synthesis ~N:C119728 M:D054736
+3 Some cancer immunotoxins kill the tumor cell by inactivating it ~N:C1549
+4 It carries diphthamide, a modified histidine that a bacterial toxin attacks ~W:Diphthamide W:Diphtheria_toxin
+4 Exotoxin A of Pseudomonas aeruginosa adds ADP-ribose to it and stops protein synthesis ~W:Pseudomonas_exotoxin
+5 The toxin behind a gray throat membrane and bull neck disables it with ADP-ribose from NAD ~W:Diphtheria_toxin W:Diphtheria O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+5 It moves the growing chain from the A site to the P site of a human ribosome ~M:D020652 N:C38586
+! Eukaryotic initiation factor 2, Peptidyl transferase, Aminoacyl-tRNA synthetase, Release factor, Eukaryotic initiation factor 4E, Elongation factor Tu
+> Two toxins, one target: diphtheria toxin and Pseudomonas exotoxin A both add ADP-ribose to EF-2. ~W:Pseudomonas_exotoxin W:Diphtheria_toxin
+
+@ G protein-coupled receptor
+1 It sits in the cell membrane and senses molecules outside the cell ~W:G_protein-coupled_receptor
+2 Its N-terminus faces outward and its C-terminus lies inside the cell ~W:G_protein-coupled_receptor
+3 About a third of approved drugs act on members of this family ~W:G_protein-coupled_receptor
+3 More than 800 human genes are predicted to code for members of this family ~W:G_protein-coupled_receptor
+4 Rhodopsin, the light sensor of the retina, belongs to this family ~N:C18239 W:G_protein-coupled_receptor
+4 Muscarinic and adrenergic signals are both sensed by members of this family ~W:Muscarinic_acetylcholine_receptor_M5 W:Alpha-1_adrenergic_receptor
+4 The V2 type binds vasopressin, and its loss causes nephrogenic diabetes insipidus ~W:Vasopressin_receptor W:Gs_alpha_subunit
+4 After it is phosphorylated, β-arrestin binds and turns it off for a while ~W:G_protein-coupled_receptor
+5 When a ligand binds, it makes its partner inside the cell swap GDP for GTP ~W:G_protein-coupled_receptor
+5 Its chain passes through the membrane seven times ~W:G_protein-coupled_receptor N:C18239
+! Receptor tyrosine kinase, Ligand-gated ion channel, Nuclear receptor, Guanylyl cyclase receptor, Integrin
+> Seven passes, three loops on each side. The inner loops turn on a G protein, and β-arrestin ends the signal. ~W:G_protein-coupled_receptor
+
+@ G protein
+1 It relays a signal from outside the cell to targets inside it ~W:G_protein
+2 It is held on the inner face of the cell membrane ~W:G_protein
+3 It works as a molecular switch and turns itself off by its own enzyme activity ~W:G_protein
+4 RAS belongs to the small, single-chain branch of this family ~W:G_protein W:Ras_GTPase
+4 RGS proteins shorten its signal by speeding up its enzyme activity ~W:G_protein W:G_protein-coupled_receptor
+4 In the retina, the kind called transducin links rhodopsin to a phosphodiesterase ~M:D015293
+4 Cholera toxin and pertussis toxin each add ADP-ribose to a member of this family ~W:Cholera_toxin
+5 When it is activated, its alpha subunit lets go of the beta-gamma pair ~W:G_protein W:Heterotrimeric_G_protein W:G_alpha_subunit
+5 It is on when bound to GTP and off when bound to GDP ~W:G_protein
+! Protein kinase A, Phospholipase C, Adenylyl cyclase, Calmodulin, Receptor tyrosine kinase, Janus kinase
+> GTP on, GDP off. The receptor swaps in GTP, and the alpha subunit splits it to end the signal. ~W:G_protein
+
+@ Gs protein
+1 It carries a message from a membrane receptor to an enzyme ~W:Gs_alpha_subunit
+2 It has alpha, beta and gamma subunits ~W:Gs_alpha_subunit
+2 At rest it holds GDP, and its receptor makes it take up GTP ~W:Gs_alpha_subunit
+3 A close relative of it, in the same family, carries smell signals ~W:Gs_alpha_subunit
+4 β1 receptors in the heart signal through it ~W:Beta-1_adrenergic_receptor
+4 ACTH, LH and corticotropin-releasing hormone all act through it ~W:Gs_alpha_subunit
+4 Vasopressin uses it at V2 receptors ~W:Gs_alpha_subunit
+4 A mosaic mutation that keeps it active causes café-au-lait spots, fibrous dysplasia and early puberty ~W:McCune–Albright_syndrome N:C48627
+4 Loss of the maternal copy of its gene makes the kidney resistant to parathyroid hormone ~N:C131135
+5 Cholera toxin locks it in the active state ~W:Cholera_toxin
+5 It switches on adenylyl cyclase, so cAMP rises ~M:D019205 W:Gs_alpha_subunit
+! Gi protein, Gq protein, G12/13 protein, Rho, RAS
+> GNAS codes for its alpha subunit: too active in McCune-Albright syndrome, deficient in pseudohypoparathyroidism. ~W:McCune–Albright_syndrome N:C129721
+
+@ Gi protein
+1 It takes orders from a receptor in the cell membrane ~W:Gi_alpha_subunit
+2 Its alpha subunit works with a beta-gamma pair ~M:D019206
+2 It is a target of a toxin that attaches ADP-ribose ~W:Gi_alpha_subunit
+3 When it is active, protein kinase A becomes less active ~W:Gi_alpha_subunit
+4 Its freed beta-gamma pair opens inward-rectifying potassium channels ~W:Gi_alpha_subunit M:D019206
+4 Morphine acts through it at μ-opioid receptors ~W:Μ-opioid_receptor W:Gi_alpha_subunit
+4 M2 receptors use it to slow the heart ~W:Muscarinic_acetylcholine_receptor_M2 W:Reflex_bradycardia
+4 α2 receptors signal through it to hold back norepinephrine release ~W:Alpha-2_adrenergic_receptor
+4 Dopamine D2 receptors, the main target of antipsychotic drugs, are coupled to it ~W:Dopamine_receptor_D2
+5 The toxin of whooping cough locks it in the inactive, GDP-bound state ~W:Pertussis_toxin
+5 It holds back adenylyl cyclase, so cAMP falls ~M:D019206 W:Gi_alpha_subunit
+! Gs protein, Gq protein, G12/13 protein, Rho, RAS
+> Cholera toxin keeps Gs on and pertussis toxin keeps Gi off. Both raise cAMP. ~W:Cholera_toxin W:Pertussis_toxin
+
+@ Gq protein
+1 It passes on signals from receptors at the cell surface ~W:Gq_alpha_subunit
+2 It splits into an alpha part and a beta-gamma pair once GTP is bound ~W:Gq_alpha_subunit
+3 When it is active, calcium is released from stores inside the cell ~W:Gq_alpha_subunit
+3 Its downstream pathway turns on protein kinase C ~W:Gq_alpha_subunit
+4 α1 receptors use it to contract vascular smooth muscle ~M:D018340 W:Alpha-1_adrenergic_receptor
+4 The odd-numbered muscarinic receptors M1, M3 and M5 are coupled to it ~W:Muscarine W:Gq_alpha_subunit
+4 Histamine at H1 receptors and angiotensin II at type 1 receptors both signal through it ~W:Histamine_H1_receptor W:Angiotensin_II_receptor_type_1
+4 A mosaic mutation of its gene causes a port-wine stain with Sturge-Weber syndrome ~W:Sturge–Weber_syndrome W:Phakomatosis
+4 Melanoma of the eye, unlike most skin melanoma, often carries a mutation of its gene ~W:Uveal_melanoma W:Gq_alpha_subunit
+5 It activates phospholipase C, which splits PIP2 ~W:Gq_alpha_subunit M:D043802
+! Gs protein, Gi protein, G12/13 protein, Transducin, RAS
+> Gq leads to phospholipase C, which gives IP3 (calcium) and DAG (protein kinase C). ~W:Gq_alpha_subunit
+
+@ Adenylyl cyclase
+1 It is an enzyme bound to the cell membrane ~O:biology-2e/37-2-how-hormones-work
+2 One active copy makes many messenger molecules, which amplifies a hormone signal ~O:biology-2e/37-2-how-hormones-work
+2 It needs magnesium or manganese as a cofactor ~W:Adenylyl_cyclase
+3 Most mammalian forms cross the membrane 12 times ~W:Adenylyl_cyclase
+3 E. coli raises its activity when glucose is scarce ~O:microbiology/11-7-gene-regulation-operon-theory
+4 The liver form responds more to glucagon, the muscle form more to epinephrine ~W:Cyclic_adenosine_monophosphate
+4 The edema factor of anthrax is itself an enzyme of this kind ~W:Bacillus_anthracis W:Microbial_toxin
+4 Forskolin, a plant product, activates it directly ~M:D005576 W:CAMP-dependent_pathway
+4 Cholera toxin makes it overactive by locking its G protein partner in the on state ~W:Cholera_toxin
+5 Gs stimulates it and Gi inhibits it ~W:Cyclic_adenosine_monophosphate M:D019205 M:D019206
+5 It turns ATP into cAMP and pyrophosphate ~W:Adenylyl_cyclase
+! Guanylyl cyclase, Phospholipase C, Phosphoinositide 3-kinase, Phosphodiesterase, Phospholipase A2
+> Three bacteria raise cAMP in three ways: cholera keeps Gs on, pertussis blocks Gi, and anthrax brings its own cyclase. ~W:Cholera_toxin W:Pertussis_toxin W:Bacillus_anthracis
+
+@ Cyclic AMP
+1 It is a small molecule that carries signals inside cells ~O:biology-2e/9-2-propagation-of-the-signal
+2 Phosphodiesterase breaks it down and so ends its signal ~O:anatomy-and-physiology-2e/17-2-hormones
+2 Caffeine and theophylline keep its level up by slowing its breakdown ~W:CAMP-dependent_pathway
+3 Somatostatin lowers its level in the pituitary, so less growth hormone is released ~O:anatomy-and-physiology-2e/17-2-hormones
+4 Glucagon, TSH and ACTH use it as their second messenger ~M:D000242 O:anatomy-and-physiology-2e/17-2-hormones
+4 Milrinone blocks its degradation in the heart and so improves contractile force ~N:C61848
+4 In E. coli it builds up when glucose is scarce and then binds the activator protein CAP ~O:microbiology/11-7-gene-regulation-operon-theory
+4 Cholera toxin can raise its level in gut cells more than 100-fold ~W:Cholera_toxin
+4 Vasopressin uses it to boost the aquaporin-2 gene in the collecting duct ~W:Vasopressin
+5 It binds the regulatory subunits of protein kinase A and frees the catalytic ones ~W:Cyclic_adenosine_monophosphate
+5 It is made from ATP and has one phosphate tied to both the 3' and 5' positions of its sugar ~N:C208 M:D000242
+! Cyclic GMP, Inositol trisphosphate, Diacylglycerol, Nitric oxide, Arachidonic acid
+> Gs raises cAMP, Gi lowers it, and phosphodiesterase clears it. Its main target is protein kinase A. ~W:Cyclic_adenosine_monophosphate
+
+@ Phospholipase C
+1 It is an enzyme that acts at the cell membrane ~W:Phospholipase_C
+2 It needs calcium to work ~W:Phospholipase_C
+2 Some bacteria use an enzyme of this kind as a toxin that lyses cells ~W:Phospholipase_C
+3 It makes two second messengers in a single cut ~O:biology-2e/9-2-propagation-of-the-signal W:Phospholipase_C
+3 GnRH activates it in the pituitary, and calcium is then mobilized ~W:Gonadotropin-releasing_hormone
+4 α1, M3 and H1 receptors all work by switching it on ~W:Phospholipase_C
+4 Its beta form answers to Gq, while its gamma form answers to tyrosine kinases ~M:D051966 W:PLCG2 W:Gq_alpha_subunit
+4 It cuts a membrane lipid just before the phosphate group ~W:Phospholipase_C
+5 The alpha toxin of Clostridium perfringens, the cause of gas gangrene, has this enzyme activity ~W:Alpha_toxin W:Phospholipase_C
+5 It splits PIP2 into IP3 and DAG ~O:biology-2e/9-2-propagation-of-the-signal W:Phospholipase_C
+! Adenylyl cyclase, Phospholipase A2, Lipoprotein lipase, Phosphoinositide 3-kinase, Guanylyl cyclase
+> PLC cuts PIP2 in two. PI3K instead adds a phosphate to PIP2 and makes PIP3. ~W:Phospholipase_C W:Phosphoinositide_phospholipase_C
+
+@ Inositol trisphosphate
+1 It is a second messenger inside cells ~M:D015544
+2 Thyrotropes of the pituitary form it when TRH activates their receptor ~W:Thyrotropin-releasing_hormone_receptor
+2 It dissolves in the cytosol and diffuses away from the membrane where it was made ~W:Phospholipase_C W:Signal_transduction
+3 The calcium that it frees goes on to act on calmodulin ~M:D015544
+4 Lithium may lower its level by blocking the recycling of its ring, which is needed to make PIP2 ~W:Lithium_(medication)
+4 A kinase adds a fourth phosphate to it, at position 3 ~W:Inositol-trisphosphate_3-kinase
+4 Its receptor is itself a calcium channel, similar to the ryanodine receptor ~W:Signal_transduction W:Inositol_trisphosphate_receptor
+5 It opens calcium channels in the endoplasmic reticulum ~W:Phospholipase_C O:biology-2e/9-2-propagation-of-the-signal
+5 It is the soluble half of PIP2, let go when phospholipase C cuts it ~W:Phospholipase_C
+! Cyclic AMP, Cyclic GMP, Diacylglycerol, Nitric oxide, Arachidonic acid, Calmodulin
+> IP3 leaves the membrane and frees calcium. DAG stays behind and, with calcium, turns on protein kinase C. ~W:Phospholipase_C
+
+@ Diacylglycerol
+1 It is a lipid ~W:Diglyceride
+2 It acts as a second messenger when Gq is switched on ~W:Gq_alpha_subunit
+3 It holds two fatty acid chains, each bonded through an ester linkage ~W:Diglyceride
+3 The endocannabinoid 2-AG is made from it ~W:2-Arachidonoylglycerol W:Diglyceride
+3 Through PKC-θ in muscle, it may dampen insulin signaling and cause insulin resistance ~W:Diglyceride
+4 Tumor-promoting phorbol esters mimic it ~W:Diglyceride N:C742
+4 A kinase turns off its signal by converting it to phosphatidic acid ~W:Diacylglycerol_kinase
+4 One more fatty acyl-CoA turns it into a triglyceride ~W:Diglyceride_acyltransferase
+5 It stays in the plasma membrane and activates protein kinase C ~O:biology-2e/9-2-propagation-of-the-signal
+5 It is the half of PIP2 that stays in the membrane after phospholipase C has cut it ~W:Phospholipase_C W:Signal_transduction
+! Inositol trisphosphate, Cyclic AMP, Cyclic GMP, Ceramide, Nitric oxide
+> Calcium freed by IP3 and DAG in the membrane work together to activate protein kinase C. ~W:Phospholipase_C

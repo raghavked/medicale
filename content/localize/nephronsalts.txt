@@ -1,0 +1,243 @@
+%map nephronsalts | Transporters along the nephron | Segment | Side of the cell | Handles | Main hormone
+%levels Proximal convoluted tubule | Proximal straight tubule | Thin descending limb | Thick ascending limb | Distal convoluted tubule | Cortical collecting duct | Inner medullary collecting duct
+%site sglt2 | SGLT2 {sodium-glucose cotransporter 2, sodium glucose transporter 2, slc5a2} | 1 | Urine side | Sugar, amino acid or waste | None
+%site nhe3 | NHE3 {sodium-hydrogen exchanger 3, sodium hydrogen exchanger, na/h exchanger, sodium-hydrogen antiporter, slc9a3} | 1 | Urine side | Acid or base | Angiotensin II
+%site npt2a | NPT2a {sodium-phosphate cotransporter, sodium phosphate cotransporter 2a, napi-iia, napi-2a, slc34a1} | 1 | Urine side | Calcium, magnesium or phosphate | Parathyroid hormone
+%site ca | Carbonic anhydrase {carbonate dehydratase} | 1 | More than one place | Acid or base | None
+%site nbce1 | NBCe1 {sodium-bicarbonate cotransporter, sodium bicarbonate cotransporter, slc4a4} | 1 | Blood side | Acid or base | None
+%site bat | Cystine transporter {cystine and dibasic amino acid transporter, slc3a1, slc7a9, rbat, dibasic amino acid transporter} | 1 | Urine side | Sugar, amino acid or waste | None
+%site b0at1 | Neutral amino acid transporter {b0at1, slc6a19, tryptophan transporter} | 1 | Urine side | Sugar, amino acid or waste | None
+%site urat1 | URAT1 {urate transporter 1, urate transporter, slc22a12} | 1 | Urine side | Sugar, amino acid or waste | None
+%site oat1 | OAT1 {organic anion transporter 1, organic anion transporter, organic acid transporter, slc22a6} | 1 | Blood side | Sugar, amino acid or waste | None
+%site sglt1 | SGLT1 {sodium-glucose cotransporter 1, sodium glucose transporter 1, slc5a1} | 2 | Urine side | Sugar, amino acid or waste | None
+%site aqp1 | Aquaporin-1 {aquaporin 1, aqp1} | 3 | More than one place | Water | None
+%site nkcc2 | NKCC2 {na-k-2cl cotransporter, na-k-cl cotransporter, sodium-potassium-chloride cotransporter, sodium potassium chloride cotransporter, slc12a1} | 4 | Urine side | Sodium, potassium or chloride | None
+%site romk | ROMK {romk potassium channel, potassium channel, kcnj1, renal outer medullary potassium channel} | 4 | Urine side | Sodium, potassium or chloride | None
+%site clckb | ClC-Kb {basolateral chloride channel, chloride channel kb, clcnkb} | 4 | Blood side | Sodium, potassium or chloride | None
+%site cldn16 | Claudin-16 {claudin 16, paracellin-1, cldn16} | 4 | Between cells | Calcium, magnesium or phosphate | None
+%site casr | CaSR {calcium-sensing receptor, calcium sensing receptor} | 4 | Blood side | Calcium, magnesium or phosphate | None
+%site ncc | NCC {sodium-chloride cotransporter, sodium chloride cotransporter, thiazide-sensitive cotransporter, na-cl cotransporter, slc12a3} | 5 | Urine side | Sodium, potassium or chloride | Aldosterone
+%site trpv5 | TRPV5 {epithelial calcium channel, calcium channel} | 5 | Urine side | Calcium, magnesium or phosphate | Parathyroid hormone
+%site enac | ENaC {epithelial sodium channel, sodium channel, amiloride-sensitive sodium channel} | 6 | Urine side | Sodium, potassium or chloride | Aldosterone
+%site aqp2 | Aquaporin-2 {aquaporin 2, aqp2, vasopressin-regulated water channel} | 6 | Urine side | Water | Vasopressin
+%site v2r | V2 receptor {vasopressin receptor 2, vasopressin v2 receptor, v2 vasopressin receptor, adh receptor, avpr2} | 6 | Blood side | Water | Vasopressin
+%site hatpase | Proton pump of alpha-intercalated cells {h-atpase, h+-atpase, h+ atpase, v-atpase, vacuolar h+ atpase, proton pump, hydrogen pump} | 6 | Urine side | Acid or base | Aldosterone
+%site ae1 | Band 3 {anion exchanger 1, ae1, basolateral chloride-bicarbonate exchanger, band 3 anion transport protein, slc4a1} | 6 | Blood side | Acid or base | None
+%site pendrin | Pendrin {slc26a4} | 6 | Urine side | Acid or base | Aldosterone
+%site uta1 | Urea transporter A1 {urea transporter, ut-a1, ut-a, slc14a2} | 7 | Urine side | Sugar, amino acid or waste | Vasopressin
+
+@l_neps_gliflozin | pharm physio | endo.drugs | H | sglt2
+A 59-year-old woman with type 2 diabetes starts a new pill.
+She now passes more urine and has a vaginal yeast infection.
+Her hemoglobin A1c falls without any help from insulin.
+She is warned about ketoacidosis, even with a nearly normal blood sugar.
+Canagliflozin makes her early proximal tubule leave glucose in the urine.
+> Gliflozins block SGLT2 in the proximal tubule. Sugar in the urine lowers blood glucose but feeds yeast.
+~ N:C98083 W:SGLT2_inhibitor W:Canagliflozin M:D051297
+
+@l_neps_nhe3 | physio | renal.normal | H | nhe3
+A man has vomited for two days and is badly dehydrated.
+His bicarbonate is 36 mEq/L, and his kidneys take back still more of it.
+Angiotensin II drives this recovery directly, before aldosterone plays any part.
+Each turn brings one sodium into the cell and sends one hydrogen ion out.
+It sits in the brush border and does much of the bulk sodium recovery.
+> Angiotensin II speeds NHE3. Secreted acid captures filtered bicarbonate, so a dry patient holds on to an alkalosis.
+~ W:Sodium–hydrogen_antiporter M:D000074083 W:Milk-alkali_syndrome N:C114478 W:Angiotensin W:Amiloride W:Sodium-hydrogen_exchange_regulatory_cofactor_2
+
+@l_neps_altitude | pharm physio | renal.drugs | H | ca
+A 29-year-old climber takes a pill before a fast trip to 4,500 meters.
+Her fingers tingle and food tastes metallic.
+Her urine turns alkaline, and her blood becomes slightly acidic.
+The same drug is used for glaucoma.
+It slows a zinc enzyme that makes acid and bicarbonate from CO2 and water.
+> Acetazolamide blocks carbonic anhydrase, mostly in the proximal tubule. Bicarbonate is lost, and the mild acidosis helps breathing at altitude.
+~ W:Acetazolamide N:C28809 M:D002256 W:Altitude_sickness W:Carbonic_anhydrase
+
+@l_neps_cystinuria | gen biochem | renal.tubule | H | bat
+A 17-year-old boy passes his third kidney stone.
+His sister has the same problem, but his parents do not.
+His urine is positive in a cyanide-nitroprusside test.
+Lysine, arginine and ornithine are lost in his urine as well.
+Under the microscope the crystals are flat hexagons.
+> In cystinuria the proximal tubule cannot take back cystine, ornithine, lysine and arginine. Only cystine is poorly soluble, so it forms stones.
+~ W:Cystinuria M:D003555 N:C84664 H:OMIM:220100
+
+@l_neps_hartnup | gen nutr | renal.tubule | H | b0at1
+A 6-year-old boy gets a scaly red rash wherever the sun reaches.
+At times he walks unsteadily.
+Niacin helps, although his diet has plenty of it.
+His brother is affected too, but his parents are healthy.
+His gut and kidneys fail to take up tryptophan.
+> Hartnup disease wastes neutral amino acids. Without tryptophan, the body makes too little niacin, and the result looks like pellagra.
+~ W:Hartnup_disease N:C84748 M:D006250 H:OMIM:234500 W:Pellagra
+
+@l_neps_losartan | pharm | msk.drugs | L | urat1
+A 60-year-old man has high blood pressure and attacks of gout.
+Losartan is chosen for him because it does more than block angiotensin II.
+His serum uric acid falls, and his urine holds more of it.
+Lesinurad was made to hit the same target.
+Pyrazinamide acts here too, but it makes gout worse.
+> URAT1 takes uric acid back from the urine. Losartan and lesinurad block it, so uric acid leaves the body.
+~ W:Losartan W:Lesinurad W:Pyrazinamide W:Hypouricemia
+
+@l_neps_probenecid | pharm physio | renal.normal | H | oat1
+In the first years of penicillin, doctors collected urine to use the drug again.
+The kidney cleared most of a dose within a few hours.
+Giving probenecid with it kept penicillin levels high.
+Aminohippurate, used to measure renal plasma flow, leaves the blood the same way.
+The protein sits on the blood side of the proximal cell and trades for a dicarboxylic acid.
+> Organic anions such as penicillin and aminohippurate are secreted by the proximal tubule. Probenecid competes for the carrier and slows their loss.
+~ W:Penicillin W:Organic_anion_transporter_1 M:D010130 M:D011339 W:Cephaloridine
+
+@l_neps_xlh | gen path | renal.tubule | H | npt2a
+A 3-year-old girl has bowed legs and is short for her age.
+Vitamin D pills have not helped.
+Her father has the same bone disease.
+Calcium is normal, but phosphate is very low and spills into the urine.
+Too much FGF23 has cut the number of these carriers in the proximal tubule.
+> In X-linked hypophosphatemia, FGF23 lowers phosphate uptake in the proximal tubule. Parathyroid hormone has the same effect on phosphate.
+~ W:X-linked_hypophosphatemia N:C119744 N:C104384 W:Parathyroid_hormone W:Cotransporter
+
+@l_neps_ggm | gen physio | gi.birth | L | sglt1
+A newborn has severe watery diarrhea from the first feeds.
+It stops when milk sugar is replaced with fructose.
+Her urine holds a little glucose, although her blood sugar is normal.
+The faulty carrier in her gut also takes up galactose.
+In the kidney, the same carrier picks up what is left after the early proximal tubule.
+> SGLT1 does most sugar uptake in the gut but only the clean-up in the kidney, so the diarrhea is severe and the glucose loss is mild.
+~ W:Glucose-galactose_malabsorption H:OMIM:606824 D:0070563 W:Splay_(physiology) W:SGLT2_inhibitor N:C77166
+
+@l_neps_aqp1 | physio | renal.normal | L | aqp1
+A lab samples fluid from a tubule as it runs down into the medulla.
+The fluid gets steadily more concentrated, with little salt entering or leaving.
+Vasopressin makes no difference.
+The cells here are flat and have pores for water on both faces.
+Red blood cells and proximal tubule cells carry the same pore.
+> The thin descending limb lets water out through aquaporin-1, with or without vasopressin. Aquaporin-2, by contrast, waits for vasopressin.
+~ W:Aquaporin-1 W:Loop_of_Henle O:biology-2e/41-2-the-kidneys-and-osmoregulatory-organs O:anatomy-and-physiology-2e/25-6-tubular-reabsorption W:Aquaporin-2
+
+@l_neps_furosemide | pharm | renal.drugs | H | nkcc2
+A 74-year-old man with fluid in his lungs gets a drug into a vein.
+He passes a large amount of urine within the hour.
+His ears ring after a fast second dose.
+Potassium, magnesium and calcium all leak into his urine.
+The drug stops one carrier from moving four ions out of the urine at once.
+> Loop diuretics block NKCC2 in the thick ascending limb. They waste calcium and magnesium and can harm hearing.
+~ W:Furosemide N:C49184 O:pharmacology/34-2-loop-diuretics W:Bartter_syndrome O:pharmacology/19-5-diuretics
+
+@l_neps_bartter2 | gen physio | renal.birth | L | romk
+A baby is born early after a pregnancy with too much amniotic fluid.
+He passes a lot of urine and fails to grow.
+Blood shows low potassium, alkalosis, and high renin and aldosterone.
+The carrier that furosemide blocks is itself intact, but his urine is full of calcium.
+The faulty gene codes for the pore that lets potassium back into the urine.
+> The thick limb must recycle potassium to keep NKCC2 running. Without ROMK, the baby looks as if he were on a loop diuretic.
+~ D:0110143 H:OMIM:241200 W:Bartter_syndrome W:Ascending_limb_of_loop_of_Henle
+
+@l_neps_claudin | gen physio | renal.tubule | L | cldn16
+A 7-year-old girl has muscle spasms and a seizure.
+Magnesium is very low, yet her urine is full of it.
+Her urine also has too much calcium, and both kidneys are calcified.
+Her kidney function is slowly getting worse.
+The faulty protein lines the tight junctions of the thick ascending limb.
+> The positive charge of the lumen pushes magnesium and calcium between the cells of the thick limb. Claudin-16 forms part of that path.
+~ W:Magnesium_transporter D:0060880 H:OMIM:248250 W:Magnesium_deficiency W:Bartter_syndrome W:Tight_junction_proteins
+
+@l_neps_fhh | gen physio | endo.calcium | H | casr
+A healthy 35-year-old man has a calcium of 11.0 mg/dL on a routine test.
+His mother also had high calcium, and removing her parathyroids did not cure it.
+His parathyroid hormone is high-normal, and magnesium is slightly raised.
+His urine contains very little calcium.
+His glands and kidneys both act as if blood calcium were lower than it is.
+> In familial hypocalciuric hypercalcemia, a weak calcium-sensing receptor resets the level. Low urine calcium separates it from primary hyperparathyroidism.
+~ N:C123262 D:0060700 H:OMIM:145980 W:Calcium-sensing_receptor W:Primary_hyperparathyroidism
+
+@l_neps_thiazide | pharm | renal.drugs | H | ncc
+A 44-year-old man keeps forming calcium stones.
+His urine calcium is high, but his blood calcium is normal.
+A daily pill for blood pressure cuts the calcium in his urine.
+A year later he has his first attack of gout, and his potassium is low.
+The pill acts just past the macula densa, in the distal convoluted tubule.
+> Thiazides block NCC in the distal convoluted tubule. They keep calcium in, which helps prevent stones; loop diuretics waste it.
+~ W:Hydrochlorothiazide W:Hypercalciuria O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics W:Distal_convoluted_tubule W:Gout
+
+@l_neps_gitelman | gen physio | renal.tubule | H | ncc
+A 19-year-old woman has cramps, tiredness and a craving for salt.
+Her blood pressure is 96/60 mm Hg.
+Potassium and magnesium are low, and bicarbonate is high.
+She takes no pills, and a urine screen for diuretics is negative.
+Urine calcium is low, which fits a thiazide effect and not a loop one.
+> Gitelman syndrome acts like a lifelong thiazide: low potassium, low magnesium, low urine calcium. Bartter syndrome acts like a loop diuretic.
+~ W:Gitelman_syndrome N:C84730 M:D053579 H:OMIM:263800 W:Bartter_syndrome
+
+@l_neps_pth | physio | endo.calcium | L | trpv5
+A 48-year-old woman has tingling lips the day after thyroid surgery.
+Tapping in front of her ear makes her face twitch.
+Phosphate is high, and calcium is lost in the urine although blood calcium is low.
+The missing hormone normally opens a way in from the urine in the distal convoluted tubule.
+The ion enters through this pore and leaves on the blood side in exchange for sodium.
+> Parathyroid hormone raises calcium uptake in the distal convoluted tubule. Calcium enters through TRPV5 and leaves by sodium-calcium exchange.
+~ W:Distal_convoluted_tubule W:Parathyroid_hormone W:Hypoparathyroidism W:Chvostek_sign
+
+@l_neps_liddle | gen physio | renal.tubule | H | enac
+A 20-year-old man has high blood pressure, as do his father and aunt.
+Potassium is low, and bicarbonate is high.
+Renin and aldosterone are both low.
+Spironolactone does nothing, but amiloride works well.
+A mutation leaves too many of these pores open on the urine side of principal cells.
+> Liddle syndrome is overactive ENaC. It looks like high aldosterone, but aldosterone is low, so blocking its receptor does not help.
+~ M:D056929 N:C84827 D:0050477 H:ORPHA:526 M:D000584 W:Epithelial_sodium_channel N:C840
+
+@l_neps_pha1 | gen physio | renal.birth | L | enac
+A 10-day-old girl is limp, vomiting and dehydrated.
+Sodium is 121 mEq/L and potassium is 8.2 mEq/L.
+Aldosterone is very high, and extra hormone does not help.
+Her sweat and saliva are also salty, and she gets chest infections.
+Her disease is recessive, and her aldosterone receptor gene is normal.
+> Recessive pseudohypoaldosteronism is loss of ENaC in kidney, lung and sweat glands. The milder dominant form affects the mineralocorticoid receptor.
+~ W:Pseudohypoaldosteronism H:OMIM:264350 N:C123251 M:D011546 W:Epithelial_sodium_channel
+
+@l_neps_tolvaptan | pharm physio | endo.pituitary | H | v2r
+A 67-year-old smoker with small cell lung cancer is confused.
+Sodium is 118 mEq/L, and his urine is far too concentrated.
+A pill makes him lose water without losing salt.
+The hormone his tumor makes is still present, but the kidney no longer hears it.
+The blocked protein would raise cyclic AMP in collecting duct cells.
+> Tolvaptan blocks the V2 receptor, so vasopressin cannot place water channels. The result is water loss without salt loss.
+~ W:Tolvaptan M:D000077602 W:Vasopressin_receptor_2 W:Syndrome_of_inappropriate_antidiuretic_hormone_secretion W:Diabetes_insipidus
+
+@l_neps_lithium | pharm physio | psych.drugs | H | aqp2
+A 46-year-old woman with bipolar disorder drinks and urinates all day.
+Her urine is very dilute, and desmopressin does not concentrate it.
+The cause is a drug she has taken for ten years.
+Amiloride may ease the problem.
+Her principal cells keep too few water pores in the membrane that faces the urine.
+> Lithium harms the collecting duct response to vasopressin, and aquaporin-2 falls. The result is acquired nephrogenic diabetes insipidus.
+~ W:Aquaporin-2 W:Aquaporin W:Diabetes_insipidus O:pharmacology/34-4-potassium-sparing-diuretics W:Nephrogenic_diabetes_insipidus W:Lithium_(medication)
+
+@l_neps_drta | gen physio | renal.tubule | H | hatpase
+A 2-year-old boy grows poorly and has calcium in both kidneys.
+He was born with nerve deafness.
+Blood shows a low bicarbonate, low potassium and high chloride.
+His urine pH is 7, although his blood is acidic.
+His collecting duct cells cannot use ATP to push acid into the urine.
+> In distal renal tubular acidosis, urine stays alkaline despite acidosis, and stones form. Loss of the acid pump itself can also cause deafness.
+~ H:OMIM:267300 W:Distal_renal_tubular_acidosis N:C13146 W:Band_3_anion_transport_protein W:Renal_tubular_acidosis H:OMIM:602722 H:ORPHA:18
+
+@l_neps_ae1 | gen physio | renal.tubule | L | ae1
+A 22-year-old woman has repeated kidney stones, and so does her father.
+Bicarbonate and potassium are low, and her hearing is normal.
+Her urine never becomes acid, even when her blood is.
+Acid still leaves the cell for the urine, but bicarbonate cannot leave toward the blood.
+Red blood cells use the same protein to swap chloride and to anchor their skeleton.
+> Band 3 returns bicarbonate to the blood from alpha-intercalated cells. Its loss causes distal renal tubular acidosis, often dominant and later in life.
+~ W:Band_3_anion_transport_protein H:OMIM:179800 W:Distal_renal_tubular_acidosis W:Renal_tubular_acidosis
+
+@l_neps_uta | physio | renal.normal | L | uta1
+A dehydrated runner makes a small amount of very concentrated urine.
+Water has already left the tubule higher up, under the effect of vasopressin.
+That has concentrated a waste product of protein in the fluid that remains.
+Near the papilla, vasopressin now lets this waste move into the medulla.
+There it adds to the pull that draws out more water.
+> Vasopressin opens the inner medullary collecting duct to urea as well as water. Recycled urea helps keep the deep medulla concentrated.
+~ W:Urea_transporter W:Vasopressin W:Collecting_duct_system

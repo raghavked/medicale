@@ -1,0 +1,242 @@
+%map antibiotic | Where antibacterials hit | Layer or step | What it is | Found in | Part in the drug story
+%levels Outermost coat | Space under the outer coat | Cell wall | Cell membrane | Cytoplasm: drugs switched on or off | Cytoplasm: wall blocks made | Cytoplasm: folate made | Cytoplasm: tRNA loaded | Ribosome | RNA made from DNA | Chromosome
+%site lps | Lipopolysaccharide {lps, endotoxin, lipid a, outer membrane lipid, outer membrane lipopolysaccharide} | 1 | Building material | Gram-negatives | Drug target
+%site porin | Porin channel {porin, porins, oprd, outer membrane porin} | 1 | Channel or pump | Gram-negatives | Resistance
+%site mycolic | Mycolic acid coat {mycolic acid, mycolic acids, mycolic acid layer} | 1 | Building material | Mycobacteria | Drug target
+%site blase | Beta-lactamase {β-lactamase, penicillinase, beta lactamase, cephalosporinase} | 2 | Enzyme | Some strains only | Resistance
+%site pbp | Penicillin-binding protein {transpeptidase, pbp, pbps, penicillin-binding proteins, dd-transpeptidase} | 3 | Enzyme | Nearly all | Drug target
+%site dala | D-Ala-D-Ala end of the wall peptide {d-ala-d-ala, d-alanyl-d-alanine, wall peptide, peptidoglycan precursor, d-ala d-ala} | 3 | Building material | Nearly all | Drug target
+%site ag | Arabinogalactan and its arabinosyltransferase {arabinogalactan, arabinosyl transferase, arabinosyltransferase} | 3 | Building material | Mycobacteria | Drug target
+%site mem | Cell membrane lipids {cell membrane, cytoplasmic membrane, plasma membrane, inner membrane, phospholipid bilayer} | 4 | Building material | Nearly all | Drug target
+%site carrier | Bactoprenol, the lipid carrier {bactoprenol, undecaprenyl phosphate, c55-isoprenyl pyrophosphate, bactoprenol pyrophosphate, lipid carrier} | 4 | Building material | Nearly all | Drug target
+%site atp | ATP synthase {atp synthetase, mycobacterial atp synthase} | 4 | Enzyme | Nearly all | Drug target
+%site efflux | Efflux pump {teta, drug efflux pump, tetracycline efflux pump} | 4 | Channel or pump | Some strains only | Resistance
+%site katg | KatG {catalase-peroxidase, mycobacterial catalase-peroxidase} | 5 | Enzyme | Mycobacteria | Turns a drug on
+%site mura | MurA {enolpyruvyl transferase, udp-n-acetylglucosamine enolpyruvyl transferase, pyruvyl transferase, enolpyruvyltransferase} | 6 | Enzyme | Nearly all | Drug target
+%site alr | Alanine racemase {l-alanine racemase, d-alanine racemase} | 6 | Enzyme | Nearly all | Drug target
+%site dhps | Dihydropteroate synthase {dhps, dihydropteroate synthetase} | 7 | Enzyme | Nearly all | Drug target
+%site dhfr | Dihydrofolate reductase {dhfr, dihydrofolic acid reductase} | 7 | Enzyme | Nearly all | Drug target
+%site iles | Isoleucyl-tRNA synthetase {iles, isoleucine-trna ligase, isoleucyl trna synthetase, ilers} | 8 | Enzyme | Nearly all | Drug target
+%site s30 | 30S ribosomal subunit {30s, 30s subunit, small ribosomal subunit, 16s rrna} | 9 | RNA or DNA | Nearly all | Drug target
+%site ptc | Peptidyl transferase center {peptidyl transferase, peptidyltransferase, peptidyl transferase centre} | 9 | RNA or DNA | Nearly all | Drug target
+%site tunnel | Peptide exit tunnel {exit tunnel, ribosomal exit tunnel, polypeptide exit tunnel} | 9 | RNA or DNA | Nearly all | Drug target
+%site rnap | RNA polymerase {dna-dependent rna polymerase, bacterial rna polymerase, rpob} | 10 | Enzyme | Nearly all | Drug target
+%site gyrase | DNA gyrase {gyrase, topoisomerase ii, gyra} | 11 | Enzyme | Nearly all | Drug target
+%site topo4 | Topoisomerase IV {topo iv, parc, topoisomerase 4} | 11 | Enzyme | Nearly all | Drug target
+%site dna | DNA strands {dna, bacterial dna, chromosomal dna, dna strand} | 11 | RNA or DNA | Nearly all | Drug target
+
+@l_abx_colistin | pharm micro | multi.antimicrobial | H | lps
+A man on a ventilator has pneumonia from Acinetobacter that resists nearly every drug.
+A last-resort drug is started, and his serum creatinine soon rises.
+The drug does nothing to gram-positive bacteria.
+It acts like a detergent and pushes calcium and magnesium off its target.
+A plasmid gene, mcr-1, protects bacteria from it by altering the lipid part of the target.
+> Polymyxins grip lipopolysaccharide, so they work on gram-negatives only; kidney and nerve toxicity limit them.
+~ W:Colistin O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@l_abx_oprd | micro pharm | multi.antimicrobial | L | porin
+Pseudomonas from a patient with ventilator pneumonia no longer responds to imipenem.
+No enzyme that breaks down carbapenems is found.
+The drug's target enzyme has not changed, and no pump throws the drug out.
+The drug simply no longer gets into the bacterium.
+The strain makes too little of a barrel-shaped outer membrane protein that let the drug pass.
+> Pseudomonas can resist imipenem by closing the door: it makes less of the OprD porin.
+~ O:microbiology/14-5-drug-resistance W:Ventilator-associated_pneumonia W:Porin_(protein)
+
+@l_abx_inh | pharm micro | pulm.lower | H | mycolic
+A man with cough and night sweats has a sputum smear that needs a special stain.
+One of his four drugs works only against mycobacteria and is a prodrug.
+That drug can cause hepatitis and numb feet; vitamin B6 prevents the numbness.
+Its active form blocks InhA, an enzyme that builds long fatty acids.
+The waxy layer that keeps out the Gram stain can no longer be made.
+> Isoniazid stops mycolic acid synthesis. Give vitamin B6 with it to protect the nerves.
+~ W:Isoniazid N:C600 W:Mycobacterium_tuberculosis W:Tuberculosis
+
+@l_abx_clav | pharm micro | multi.antimicrobial | H | blase
+A toddler's ear infection comes back within a month of amoxicillin.
+The doctor adds a second compound to the same antibiotic.
+That compound is a poor antibiotic when used alone.
+It binds a serine in its target for good, a suicide inhibitor.
+In gram-negatives, the target would otherwise cut open the antibiotic's four-membered ring.
+> Clavulanate is bait: it sacrifices itself to beta-lactamase so that amoxicillin survives.
+~ W:Clavulanic_acid W:Otitis_media W:Discovery_and_development_of_cephalosporins W:Amoxicillin/clavulanic_acid O:microbiology/14-5-drug-resistance M:D047090
+
+@l_abx_mrsa | micro pharm | skin.infect | H | pbp
+A high school football player has a skin abscess where turf scraped his arm.
+Gram-positive cocci grow. Oxacillin and nearly all its relatives fail.
+The strain gained one extra gene by horizontal transfer.
+Ceftaroline, a fifth-generation cephalosporin, still works.
+The strain carries mecA, which makes a cross-linking enzyme with low affinity for these drugs.
+> MRSA resists through a new transpeptidase, PBP2a, not through beta-lactamase. Ceftaroline can still bind PBP2a.
+~ W:Methicillin-resistant_Staphylococcus_aureus N:C96703 O:microbiology/14-5-drug-resistance W:MecA
+
+@l_abx_vre | micro pharm | multi.antimicrobial | H | dala
+A woman's face and neck flush and itch while an antibiotic runs in too quickly.
+The drug is too large to cross the outer membrane of gram-negative bacteria.
+Later, Enterococcus that this drug cannot kill grows from her blood.
+The strain has changed one building block, not an enzyme's active site.
+Lactate now sits where the last amino acid used to be, so the drug binds poorly.
+> Vancomycin holds the D-Ala-D-Ala tail. Enterococci escape by ending the chain in D-lactate.
+~ W:Vancomycin W:Vancomycin-resistant_Enterococcus O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@l_abx_emb | pharm micro | neuro.eye | H | ag
+A man takes four drugs for a lung infection.
+After some weeks he confuses red with green and reads poorly.
+The drug at fault only slows bacterial growth.
+It blocks an enzyme that links arabinose sugars.
+The polymer that anchors the outer waxy layer to peptidoglycan is not built.
+> Ethambutol stops arabinogalactan synthesis; watch for optic neuritis and red-green color loss.
+~ W:Ethambutol N:C61755 W:Arabinosyltransferase
+
+@l_abx_dapto | pharm micro | multi.antimicrobial | H | mem
+A man with Staphylococcus aureus on his tricuspid valve gets a lipopeptide drug.
+His creatine kinase is checked regularly, and his statin is paused.
+The drug would be useless if his infection were pneumonia, because surfactant binds it.
+It kills gram-positive bacteria only.
+It makes holes that leak ions, so the bacterium loses its electrical charge difference.
+> Daptomycin depolarizes the gram-positive cell membrane. Watch the muscles, and never use it for pneumonia.
+~ W:Daptomycin N:C47470 O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@l_abx_bacitracin | pharm micro | skin.infect | L | carrier
+A child's scraped knee is covered with an over-the-counter ointment.
+One of its three drugs is kept to the skin because it harms the kidneys if given inside the body.
+That drug starves the cell wall, yet it never touches a wall enzyme or a wall peptide.
+Wall building blocks pile up in the cytoplasm because their ride across is stuck.
+The ride is a 55-carbon molecule that must lose a phosphate before each new trip.
+> Bacitracin stops the recycling of bactoprenol, the shuttle that carries wall units across the membrane.
+~ W:Bacitracin O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@l_abx_bdq | pharm micro | pulm.lower | L | atp
+A woman's tuberculosis resists both isoniazid and rifampin.
+A diarylquinoline is added, and she has regular ECGs because the QT may lengthen.
+The drug kills mycobacteria without touching their wall, ribosomes or DNA.
+It binds subunit c of its target.
+The bacteria run out of energy.
+> Bedaquiline cuts the power: it blocks mycobacterial ATP synthase and can prolong the QT interval.
+~ W:Bedaquiline N:C87658 O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@l_abx_teta | micro pharm | multi.antimicrobial | H | efflux
+Two strains of the same bacterium are grown with doxycycline; only one survives.
+In the survivor, the drug's binding site on the ribosome is normal and unprotected.
+The drug is not broken down.
+It enters the survivor easily but never builds up inside.
+The survivor has picked up a gene for a protein that uses energy to throw the drug out.
+> Two common ways to resist tetracyclines: pump the drug out, or shield the ribosome from it.
+~ W:Tetracycline W:Tetracycline_antibiotics O:microbiology/14-5-drug-resistance W:Tetracycline-controlled_transcriptional_activation
+
+@l_abx_katg | micro pharm | pulm.lower | H | katg
+A man's tuberculosis no longer responds to isoniazid.
+The coat that isoniazid attacks is made in the normal way.
+Rifampin and ethambutol still work.
+The drug enters the bacterium but stays an inactive prodrug.
+His strain has lost an enzyme that also breaks down hydrogen peroxide.
+> Isoniazid needs KatG to become active, so losing this catalase-peroxidase makes the germ resistant.
+~ W:Isoniazid W:KatG O:microbiology/14-3-mechanisms-of-antibacterial-drugs O:microbiology/14-5-drug-resistance W:Catalase
+
+@l_abx_fosfo | pharm micro | renal.infect | L | mura
+A 26-year-old woman has a bladder infection; her kidneys are not involved.
+She takes a single dose of a drug by mouth, and later gets a vaginal yeast infection.
+The drug kills bacteria by interfering with the cell wall, but it is not a beta-lactam.
+The drug is an analog of phosphoenolpyruvate.
+It inactivates the enzyme that catalyzes the committed step of peptidoglycan synthesis.
+> Fosfomycin blocks MurA, the earliest wall step that a common drug hits, and one dose treats cystitis.
+~ W:Fosfomycin N:C47541
+
+@l_abx_cyclo | pharm micro | pulm.lower | L | alr
+A man takes a second-line drug for tuberculosis that resists the usual drugs.
+He becomes confused and has a seizure.
+Vitamin B6 can lower the risk of such brain effects.
+The drug looks like a small amino acid and interferes with cell wall synthesis.
+It stops the bacterium from flipping an L-amino acid into its mirror image.
+> Cycloserine mimics D-alanine: the bacterium can neither make it nor join two of them.
+~ W:Cycloserine N:C47466 W:Alanine_racemase
+
+@l_abx_dapsone | pharm micro | skin.infect | H | dhps
+A man has pale, numb patches on his arms and thickened nerves.
+One of his drugs gives him anemia and dark urine; he lacks glucose-6-phosphate dehydrogenase.
+The same drug can also cause methemoglobinemia.
+It competes with para-aminobenzoic acid.
+Human cells lack the target, because we get folate from food.
+> Dapsone and the sulfonamides both compete with PABA at dihydropteroate synthase.
+~ W:Dapsone N:C415 W:Leprosy W:Dihydropteroate_synthase W:Glucose-6-phosphate_dehydrogenase_deficiency
+
+@l_abx_tmp | pharm | renal.infect | H | dhfr
+A 70-year-old man takes a two-drug pill for a urinary infection.
+His potassium rises, because one of the two drugs acts on the kidney like amiloride.
+His creatinine also rises a little, though his kidneys filter normally.
+That drug interferes with folate, but it does not compete with para-aminobenzoic acid.
+Bacteria can no longer make tetrahydrofolate from its precursor.
+> Trimethoprim blocks bacterial DHFR, later in the folate pathway than the sulfonamide. It also blocks ENaC, so potassium climbs.
+~ W:Trimethoprim W:Trimethoprim/sulfamethoxazole N:C29739
+
+@l_abx_mupi | pharm micro | skin.infect | L | iles
+A child has honey-colored crusts around the nose.
+An ointment is prescribed; the same drug clears resistant staphylococci from the nostrils.
+It stops protein synthesis but does not bind the ribosome.
+Resistant strains carry a spare copy of the target enzyme.
+Uncharged tRNA piles up for just one amino acid.
+> Mupirocin blocks isoleucyl-tRNA synthetase, so tRNA cannot be loaded with isoleucine.
+~ W:Mupirocin W:Impetigo N:C29271
+
+@l_abx_doxy | pharm micro | multi.antimicrobial | H | s30
+A woman 30 weeks pregnant asks for the acne pill that her brother takes.
+Her doctor refuses, because it could stain the baby's teeth for good.
+Her brother has a bad sunburn after a short walk.
+The drug only stops bacterial growth and does not kill.
+It keeps loaded tRNA from docking at the A site.
+> Tetracyclines bind the 30S subunit and block tRNA entry. Avoid them in pregnancy and in children under 8, but doxycycline treats Rocky Mountain spotted fever even in young children.
+~ W:Tetracycline_antibiotics W:Doxycycline O:microbiology/14-3-mechanisms-of-antibacterial-drugs W:Rocky_Mountain_spotted_fever
+
+@l_abx_genta | pharm micro | neuro.ear | H | s30
+A man treated for gram-negative sepsis feels unsteady and hears poorly.
+His serum creatinine has doubled.
+The drug at fault kills aerobic gram-negative rods but does little against anaerobes.
+Bacteria exposed to it make proteins with the wrong amino acids.
+It lodges next to protein S12, where the codon of the mRNA is read.
+> Aminoglycosides make the 30S subunit misread mRNA. They harm the inner ear and the kidney.
+~ N:C519 W:Gentamicin O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@l_abx_chlor | pharm micro | heme.count | H | ptc
+A newborn on an antibiotic gets a swollen belly, low blood pressure and ashen skin.
+An adult who took the drug weeks ago now has pancytopenia with an empty marrow.
+The drug also harms human mitochondria, whose ribosomes resemble those of bacteria.
+It binds 23S rRNA of the large subunit and halts bacterial growth.
+No bond can form between one amino acid and the next.
+> Chloramphenicol blocks peptide bond formation. Fear gray baby syndrome and aplastic anemia.
+~ W:Chloramphenicol O:microbiology/14-3-mechanisms-of-antibacterial-drugs W:Gray_baby_syndrome W:Aplastic_anemia
+
+@l_abx_macro | pharm micro | multi.antimicrobial | H | tunnel
+A man allergic to penicillin takes a drug that gives him cramps and diarrhea.
+The drug mimics motilin, so it is also used off-label to move a slow stomach.
+It can lengthen the QT interval.
+It binds the 50S subunit, but chloramphenicol, not this drug, directly blocks substrate binding there.
+It works like a plug: a growing protein chain soon has no way out.
+> Macrolides sit in the exit path of the 50S subunit, so the new chain is stuck and cannot move on.
+~ W:Erythromycin W:Chloramphenicol W:Folding@home O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@l_abx_rif | pharm micro | multi.antimicrobial | H | rnap
+A student whose roommate has meningococcal meningitis is given a few days of a drug.
+Her tears and urine turn orange.
+She becomes pregnant although she takes her birth control pills.
+Used alone against an active infection, the drug soon meets resistance.
+Bacterial genes are still there but are no longer transcribed.
+> Rifampin blocks RNA polymerase, colors body fluids orange, and revs up cytochrome P450.
+~ W:Rifampicin O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@l_abx_cipro | pharm micro | male.infect | H | gyrase
+A 65-year-old man on prednisone has gonorrhea that ciprofloxacin fails to cure.
+During treatment he feels sudden pain above the heel, where a tendon has torn.
+The strain has efflux pumps and a changed target enzyme.
+That enzyme cuts both strands, passes a loop through, and seals the break.
+Its special skill is adding negative supercoils ahead of the replication fork.
+> Fluoroquinolones block DNA gyrase and topoisomerase IV. Tendon rupture is more likely with age and steroids.
+~ W:Ciprofloxacin W:Antibiotic_resistance_in_gonorrhea W:DNA_gyrase W:Levofloxacin
+
+@l_abx_metro | pharm micro | female.infect | H | dna
+A woman with bacterial vaginosis takes an oral drug and notes a metallic taste.
+She is told to skip alcohol, because it might bring on flushing and vomiting.
+The drug kills anaerobes and some protozoa but spares aerobic bacteria.
+It is harmless until the microbe hands it electrons.
+Then it forms free radicals that attack the genetic material directly; no enzyme is blocked.
+> Metronidazole is activated only in anaerobes and protozoa, where its radicals break DNA.
+~ W:Metronidazole W:Bacterial_vaginosis O:microbiology/14-3-mechanisms-of-antibacterial-drugs

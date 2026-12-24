@@ -1,0 +1,63 @@
+@tw10_iv_anesthetics | pharm | neuro.drugs | H
+Points to propofol: Soybean oil emulsion | Pain on injection | High blood triglycerides | Rhabdomyolysis, long infusion
+Points to ketamine: Related to phencyclidine | Raises blood pressure | Dreams on emergence | Preserved airway reflexes
+Points to etomidate: Blocks 11β-hydroxylase | Small drop in blood pressure | Adrenal insufficiency | Can treat cortisol excess
+Points to halothane: Rare immune hepatitis | Sensitizes the heart | Uterine relaxation | Trifluoroacetic acid made
+> Rhabdomyolysis after days of propofol is propofol infusion syndrome, not malignant hyperthermia, which halothane sets off. Etomidate keeps blood pressure steady; ketamine pushes it up.
+~ W:Propofol W:Propofol_infusion_syndrome W:Ketamine W:Etomidate W:Halothane W:Malignant_hyperthermia
+
+@tw10_drug_fate | pharm biochem | neuro.drugs | H
+Split by plasma cholinesterase: Succinylcholine | Procaine | Mivacurium | Cocaine
+Prodrug: Fosphenytoin | Levodopa | Codeine | Latanoprost
+Induces liver CYP enzymes: Phenytoin | Phenobarbital | Modafinil | St. John's wort
+Leaves in urine mostly unchanged: Gabapentin | Pregabalin | Levetiracetam | Amantadine
+> Fosphenytoin must become phenytoin before it works, so it is the prodrug and phenytoin the inducer. Gabapentin, pregabalin and levetiracetam skip the liver: few interactions, but lower doses in kidney disease.
+~ W:Suxamethonium_chloride W:Procaine W:Mivacurium_chloride W:Cocaine W:Butyrylcholinesterase N:C65766 M:D007980 W:Codeine W:Latanoprost W:Phenytoin W:Phenobarbital W:Modafinil N:C2589 W:Elbasvir W:Gabapentin W:Pregabalin W:Levetiracetam W:Amantadine
+
+@tw10_opioid_clues | pharm | neuro.drugs | H
+Points to methadone: Full agonist for addiction | Opioid best known for long QT | Dispensed at special clinics | Also blocks NMDA receptors
+Points to buprenorphine: Ceiling on slowed breathing | Blocks κ receptors | Withdrawal if started too soon | Combined with naloxone
+Points to fentanyl: Wooden chest syndrome | 50 to 100 times morphine | Often laced into street drugs | Lozenge for cancer pain
+Points to tramadol: Lowers seizure threshold | CYP2D6 makes its active form | Blocks norepinephrine reuptake | SNRI-type withdrawal
+> Methadone and buprenorphine both treat opioid use disorder. Buprenorphine binds tightly but only partly activates the μ receptor, so it can push a full agonist off and start withdrawal.
+~ W:Methadone O:pharmacology/15-2-opioid-use-disorder-drugs W:Buprenorphine W:Opioid_use_disorder W:Fentanyl W:Tramadol
+
+@tw10_antidotes | pharm | neuro.drugs | H
+Overdose reversed by naloxone: Heroin | Codeine | Oxycodone | Hydrocodone
+Overdose reversed by flumazenil: Triazolam | Zaleplon | Lorazepam | Chlordiazepoxide
+Overdose treated with physostigmine: Atropine | Scopolamine | Diphenhydramine | Benztropine
+Boosts GABA-A, yet has no antidote: Alcohol | Secobarbital | Thiopental | Pentobarbital
+> Flumazenil works only at the benzodiazepine site. Zaleplon binds there without being a benzodiazepine; barbiturates and alcohol act elsewhere on the receptor. Diphenhydramine is sold for sleep, but its poisoning is antimuscarinic.
+~ W:GABAA_receptor W:Naloxone W:Opioid_overdose W:Heroin W:Codeine W:Oxycodone W:Hydrocodone W:Flumazenil M:D014229 N:C29551 W:Lorazepam M:D002707 W:Physostigmine W:Atropine W:Scopolamine W:Diphenhydramine M:D001590 W:Barbiturate W:Barbiturate_overdose M:D012631 M:D013874 M:D010424
+
+@tw10_which_disease | pharm immuno | neuro.drugs | H
+Treats multiple sclerosis: Natalizumab | Fingolimod | Glatiramer | Ocrelizumab
+Treats myasthenia gravis: Pyridostigmine | Neostigmine | Eculizumab | Efgartigimod
+Treats a motor neuron disease: Riluzole | Edaravone | Nusinersen | Tofersen
+Treats Alzheimer disease: Memantine | Rivastigmine | Galantamine | Lecanemab
+> Four cholinesterase inhibitors sit here. Rivastigmine and galantamine reach the brain and are used for dementia; pyridostigmine and neostigmine stay outside it and strengthen muscle. Nusinersen corrects SMN2 splicing in spinal muscular atrophy.
+~ W:Natalizumab W:Fingolimod W:Glatiramer_acetate N:C66250 W:Multiple_sclerosis W:Pyridostigmine W:Neostigmine W:Eculizumab W:Efgartigimod_alfa W:Riluzole W:Edaravone W:Nusinersen W:Tofersen W:Memantine W:Rivastigmine W:Galantamine W:Lecanemab
+
+@tw10_parkinson_clues | pharm | neuro.drugs | H
+Points to pramipexole: Compulsive gambling | Sudden sleep attacks | Relieves restless legs | Prefers D3 receptors
+Points to selegiline: Amphetamine metabolites | Skin patch for depression | High levels inhibit MAO-A | Irreversible enzyme inhibitor
+Points to amantadine: Net-like purple skin | Once treated influenza A | Treats levodopa dyskinesia | Weakly blocks NMDA receptors
+Points to entacapone: Orange or red-brown urine | Does not enter the brain | Pointless without levodopa | Reversible enzyme inhibitor
+> Entacapone only keeps levodopa from being broken down outside the brain, so it does nothing alone. Selegiline blocks MAO-B for good; in large doses it also hits MAO-A and tyramine becomes a danger.
+~ W:Levodopa-induced_dyskinesia W:Pramipexole W:Ropinirole O:pharmacology/11-2-anti-parkinsonian-drugs W:Selegiline W:Amantadine W:Entacapone W:Carbidopa/levodopa/entacapone
+
+@tw10_nonopioid_pain | pharm path | neuro.drugs | H
+Points to acetaminophen: Toxic metabolite NAPQI | Uses up liver glutathione | Zone III liver injury | Acetylcysteine is antidote
+Points to celecoxib: Contains a sulfonamide | COX-2 block, normal platelets | Heart attack and stroke risk | Can still cause ulcers
+Points to gabapentin: Binds the α2δ subunit | Weight gain with edema | Also controls focal seizures | Capsule for postherpetic pain
+Points to capsaicin: Activates TRPV1 | Taken from chili peppers | Burning where it is applied | Patch for postherpetic pain
+> Postherpetic pain follows shingles and is nerve pain, so gabapentin or capsaicin fits better than celecoxib. Gabapentin looks like GABA but does not bind GABA receptors; it acts on calcium channels.
+~ W:Paracetamol W:NAPQI W:Acute_liver_failure W:Celecoxib W:Gabapentin N:C339 M:D002211 W:Postherpetic_neuralgia W:Group_C_nerve_fiber W:Arthralgia
+
+@tw10_paralysis_reversal | pharm physio | neuro.drugs | H
+Paralyzes at the motor end plate: Vecuronium | Pancuronium | Cisatracurium | Tubocurarine
+Reverses a surgical paralytic: Sugammadex | Neostigmine | Edrophonium | Pyridostigmine
+Relaxes muscle by acting in the CNS: Baclofen | Tizanidine | Cyclobenzaprine | Methocarbamol
+Organophosphate: Sarin | Parathion | Malathion | Echothiophate
+> Sugammadex traps rocuronium and vecuronium but leaves cholinesterase alone. The stigmines and edrophonium block cholinesterase for a while; organophosphates bind it so firmly that the block can end in paralysis.
+~ W:Vecuronium_bromide W:Pancuronium_bromide W:Cisatracurium_besilate W:Tubocurarine_chloride N:C80629 M:D000077122 W:Neostigmine W:Edrophonium W:Pyridostigmine W:Baclofen W:Tizanidine W:Cyclobenzaprine W:Methocarbamol W:Sarin W:Parathion W:Malathion W:Organophosphate_poisoning W:Echothiophate

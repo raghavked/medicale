@@ -1,0 +1,24 @@
+Primary hyperparathyroidism {phpt, hyperparathyroidism} | dx | path physio | H | endo.family | -
+Secondary hyperparathyroidism {shpt} | dx | path physio | H | renal.failure | -
+Tertiary hyperparathyroidism | dx | path physio | H | renal.failure | -
+Hypoparathyroidism {postsurgical hypoparathyroidism, primary hypoparathyroidism} | dx | path physio | H | imm.deficiency | -
+Pseudohypoparathyroidism {php, pseudohypoparathyroidism type 1a, pth resistance, albright hereditary osteodystrophy} | dx | gen physio | H | multi.genetics | -
+Pseudopseudohypoparathyroidism {pphp, pseudo-pseudohypoparathyroidism} | dx | gen physio | H | multi.genetics | -
+Familial hypocalciuric hypercalcemia {fhh, familial benign hypercalcemia, familial benign hypocalciuric hypercalcemia} | dx | gen physio | H | - | -
+Parathyroid adenoma {adenoma of the parathyroid gland} | dx | path | H | - | -
+Osteitis fibrosa cystica {von recklinghausen disease of bone, osteitis fibrosa} | dx | path histo | H | msk.wear | -
+Brown tumor {brown tumors, brown tumour, osteoclastoma of hyperparathyroidism} | sign | path histo | H | msk.tumor | -
+Humoral hypercalcemia of malignancy {hypercalcemia of malignancy, hhm, malignancy-associated hypercalcemia} | dx | path physio | H | multi.cancer pulm.tumor | W:Hypercalcaemia W:Parathyroid_hormone-related_protein
+X-linked hypophosphatemia {xlh, x-linked hypophosphatemic rickets, vitamin d-resistant rickets, hypophosphatemic rickets} | dx | gen physio | H | renal.tubule multi.genetics | -
+Milk-alkali syndrome {calcium-alkali syndrome, milk alkali syndrome, burnett syndrome} | dx | path physio | H | multi.fluid | -
+Chvostek sign {chvostek's sign, facial nerve twitch, chvostek} | sign | physio path | H | multi.fluid | -
+Trousseau sign of latent tetany {trousseau sign, trousseau's sign, carpopedal spasm, carpal spasm} | sign | physio path | H | multi.fluid | -
+Tetany {hypocalcemic tetany, tetanic spasm} | sign | physio path | L | multi.fluid | -
+Vitamin D-dependent rickets type 1 {vddr1, 1-alpha-hydroxylase deficiency, pseudovitamin d deficiency rickets, vitamin d-dependent rickets type i} | dx | gen physio | L | - | W:Rickets H:OMIM:264700 W:25-Hydroxyvitamin_D_1-alpha-hydroxylase
+Vitamin D-dependent rickets type 2 {vddr2, hereditary vitamin d-resistant rickets, vitamin d receptor defect, vitamin d-dependent rickets type ii} | dx | gen physio | L | - | W:Rickets H:OMIM:277440 W:Vitamin_D_receptor
+Hungry bone syndrome {hungry bones syndrome, hungry bone} | dx | physio path | L | - | W:Parathyroidectomy W:Calciphylaxis W:Hypophosphatemia
+Parathyroid sestamibi scan {sestamibi scan, sestamibi parathyroid scintigraphy, technetium sestamibi scan} | sign | path | L | - | -
+Autosomal dominant hypocalcemia {activating casr mutation, familial hypercalciuric hypocalcemia, autosomal dominant hypoparathyroidism} | dx | gen physio | L | - | W:Calcium-sensing_receptor W:Hypoparathyroidism
+Tumor-induced osteomalacia {oncogenic osteomalacia, oncogenic hypophosphatemic osteomalacia} | dx | path physio | L | msk.wear multi.cancer | -
+Parathyroid carcinoma {parathyroid cancer} | dx | path | L | - | -
+Parathyroid hyperplasia {four-gland hyperplasia} | dx | path | L | endo.family | N:C3989

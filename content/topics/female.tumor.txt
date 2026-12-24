@@ -1,0 +1,47 @@
+Cervical cancer {cervical carcinoma, cervix cancer, carcinoma of the cervix, cancer of the cervix, cervical squamous cell carcinoma} | dx | path micro | H | multi.cancer female.infect | -
+Cervical intraepithelial neoplasia {cin, cervical dysplasia, cervical squamous intraepithelial lesion} | dx | path histo | H | multi.cancer female.infect | -
+Uterine leiomyoma {uterine fibroid, fibroid, fibroids, uterine fibroids, leiomyoma, leiomyoma uteri, leiomyomata uteri, myoma} | dx | path | H | female.cycle | -
+Endometrial cancer {endometrial carcinoma, endometrial adenocarcinoma, uterine cancer, cancer of the endometrium} | dx | path | H | female.cycle multi.cancer | -
+Endometrial hyperplasia {hyperplasia of the endometrium, endometrial intraepithelial neoplasia} | dx | path histo | H | female.cycle | -
+Ovarian cancer {epithelial ovarian cancer, ovarian carcinoma, cancer of the ovary} | dx | path | H | multi.cancer | -
+Serous cystadenocarcinoma {serous carcinoma of the ovary, ovarian serous carcinoma, high-grade serous carcinoma, serous ovarian cancer, ovarian serous cystadenocarcinoma} | dx | path histo | H | multi.cancer | W:Serous_tumour W:Surface_epithelial-stromal_tumor
+Serous cystadenoma {ovarian serous cystadenoma, serous cystadenoma of the ovary} | dx | path histo | H | - | W:Serous_tumour
+Mucinous cystadenoma {ovarian mucinous cystadenoma, mucinous cystadenoma of the ovary} | dx | path histo | H | - | W:Surface_epithelial-stromal_tumor
+Mature cystic teratoma {dermoid cyst, dermoid, ovarian teratoma, mature teratoma, ovarian dermoid cyst} | dx | path histo | H | - | W:Teratoma
+Dysgerminoma {ovarian dysgerminoma} | dx | path histo | H | male.tumor | -
+Yolk sac tumor {endodermal sinus tumor, yolk sac tumour, yolk sac carcinoma, ovarian yolk sac tumor} | dx | path histo | H | male.tumor | -
+Choriocarcinoma {chorionic carcinoma, gestational choriocarcinoma} | dx | path histo | H | ob.complicate male.tumor | -
+Granulosa cell tumor {granulosa cell tumour, granulosa-theca cell tumor, granulosa cell tumor of the ovary} | dx | path histo | H | female.cycle | -
+Sertoli-Leydig cell tumor {sertoli-leydig cell tumour, arrhenoblastoma} | dx | path | H | male.tumor female.cycle | W:Sertoli–Leydig_cell_tumour N:C2880
+Meigs syndrome {meigs' syndrome} | dx | path | H | pulm.chest | W:Meigs's_syndrome
+Struma ovarii {ovarian struma} | dx | path histo | H | endo.thyroid | W:Teratoma
+Immature teratoma {malignant teratoma, immature ovarian teratoma} | dx | path histo | H | male.tumor | W:Teratoma
+Ovarian fibroma {fibroma of the ovary} | dx | path histo | H | - | -
+Brenner tumor {brenner tumour, ovarian transitional cell tumor} | dx | path histo | L | - | -
+Follicular cyst {follicular cyst of ovary, ovarian follicular cyst} | dx | path physio | H | - | W:Ovarian_cyst
+Theca lutein cyst {theca-lutein cyst, theca lutein cysts, hyperreactio luteinalis} | dx | path physio | H | ob.complicate | -
+Sarcoma botryoides {botryoid rhabdomyosarcoma, botryoid sarcoma} | dx | path histo | H | msk.tumor dev.child | -
+Clear cell adenocarcinoma of the vagina {vaginal clear cell adenocarcinoma, clear cell carcinoma of the vagina} | dx | path pharm | H | ob.drugs | W:Clear-cell_adenocarcinoma_of_the_vagina W:Diethylstilbestrol
+Vulvar cancer {vulvar carcinoma, vulvar squamous cell carcinoma, cancer of the vulva} | dx | path | H | - | -
+Koilocyte {koilocytes, koilocytosis, koilocytic atypia} | sign | histo path | H | female.infect multi.virus | O:microbiology/23-4-viral-infections-of-the-reproductive-system W:Pap_test W:Cervical_intraepithelial_neoplasia
+Transformation zone {squamocolumnar junction, cervical transformation zone} | body | histo anat | H | female.normal | W:Cervix W:Cervical_canal W:Cervical_ectropion
+Call-Exner bodies {call-exner body} | sign | histo path | H | - | N:C3070 N:C7288 W:Granulosa_cell_tumour
+Schiller-Duval body {schiller-duval bodies} | sign | histo path | H | male.tumor | W:Endodermal_sinus_tumor
+Colposcopy {colposcopic examination} | sign | path | H | female.infect | -
+Endometrial polyp {uterine polyp, endometrial polyps} | dx | path | H | female.cycle | -
+Extramammary Paget disease {extramammary paget's disease, vulvar paget disease, paget disease of the vulva} | dx | path histo | L | skin.tumor | -
+Vulvar intraepithelial neoplasia {vin, vulvar dysplasia} | dx | path histo | L | female.infect | -
+Uterine serous carcinoma {serous endometrial carcinoma, uterine papillary serous carcinoma, papillary serous carcinoma, endometrial serous adenocarcinoma} | dx | path | L | - | -
+Mucinous cystadenocarcinoma {ovarian mucinous carcinoma, ovarian mucinous cystadenocarcinoma, mucinous carcinoma of the ovary} | dx | path histo | L | gi.tumor | W:Surface_epithelial-stromal_tumor
+Ovarian thecoma {thecoma, theca cell tumor} | dx | path | L | - | -
+Corpus luteum cyst {corpus luteal cyst, luteal cyst} | dx | path physio | L | ob.normal | W:Ovarian_cyst
+Vaginal cancer {vaginal carcinoma, vaginal squamous cell carcinoma, cancer of the vagina} | dx | path | L | - | -
+Vaginal adenosis {adenosis of the vagina} | dx | path histo | L | ob.drugs female.structure | W:Diethylstilbestrol W:Vaginal_epithelium W:Vaginal_anomalies
+Endometrioid carcinoma of the ovary {ovarian endometrioid carcinoma, endometrioid tumor, endometrioid adenocarcinoma of the ovary} | dx | path | L | - | -
+Uterine carcinosarcoma {carcinosarcoma, malignant mixed mullerian tumor, mmmt, uterine carcinosarcomas} | dx | path histo | L | - | W:Mixed_Müllerian_tumor
+Cervical ectropion {cervical erosion, ectropion of the cervix, cervical ectopy, cervical eversion} | sign | path histo | L | female.normal | -
+Cervical polyp {endocervical polyp, cervical polyps} | dx | path | L | female.cycle | -
+Nabothian cyst {nabothian cysts, nabothian follicle, cervical mucous retention cyst} | dx | path histo | L | - | -
+Endometrial biopsy {endometrial sampling} | sign | path histo | L | female.cycle | W:Endometrial_cancer W:Menometrorrhagia
+Gonadoblastoma {gonadal germ cell-sex cord stromal tumor} | dx | path gen | L | male.tumor female.fertile | -
+Cervical conization {cone biopsy, conization, leep, loop electrosurgical excision procedure} | idea | path | L | ob.complicate | -

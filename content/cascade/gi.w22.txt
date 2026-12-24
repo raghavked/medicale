@@ -1,0 +1,143 @@
+@cw22_gallstone_ileus | path anat | gi.liver | H | A gallstone blocks the small bowel
+A large gallstone keeps the gallbladder wall inflamed
+The gallbladder sticks to the duodenum
+The stone erodes a fistula between the two organs
+The stone drops into the lumen of the duodenum
+It travels on through the jejunum
+It wedges in the narrow distal ileum
+Bowel above the stone fills and swells
+> The stone enters through a fistula between gallbladder and bowel, not through the bile duct. Despite the word ileus, this is a mechanical blockage.
+~ W:Gallstone_ileus W:Gallstone W:Bowel_obstruction M:D007583
+
+@cw22_cholangitis | path micro | gi.liver | H | A stone in the bile duct leads to shock
+A stone slips out of the gallbladder
+It lodges in the common bile duct
+Bile stands still and no longer flushes the duct
+Bacteria climb from the duodenum into the still bile
+High duct pressure forces the infected bile into blood
+Blood pressure falls and the patient grows confused
+> Fever, jaundice and right upper quadrant pain make Charcot's triad. Add low blood pressure and confusion and it is Reynolds' pentad.
+~ W:Ascending_cholangitis W:Charcot's_cholangitis_triad W:Reynolds'_pentad W:Gallstone
+
+@cw22_cystic_artery | anat | gi.liver | H | Arterial blood reaches the gallbladder by its usual route
+Abdominal aorta
+Celiac trunk
+Common hepatic artery
+Proper hepatic artery
+Right hepatic artery
+Cystic artery
+> The common hepatic artery becomes the proper hepatic artery once it has given off the gastroduodenal artery. The proper one then runs beside the portal vein and bile duct.
+~ W:Cystic_artery W:Hepatic_artery_proper N:C32729 M:D002445
+
+@cw22_bile_bleeding | path physio | gi.liver | H | A blocked bile duct makes a patient bleed easily
+A stone closes the common bile duct
+Bile salts no longer reach the gut
+Vitamin K passes through the gut unabsorbed
+Liver stores of vitamin K run low
+Clotting factors leave the liver without carboxylation
+Prothrombin time becomes longer
+Partial thromboplastin time becomes longer too
+> Factor VII has the shortest half-life of the vitamin K factors, so the prothrombin time changes before the partial thromboplastin time.
+~ W:Vitamin_K_deficiency W:Cholestasis N:C29365
+
+@cw22_stellate | path histo | gi.liver | H | An inflamed liver scars and chokes its own blood flow
+Chronic hepatitis injures liver cells
+Stellate cells beside them turn into myofibroblasts
+Collagen fills the space of Disse
+Blood meets more resistance on its way through the liver
+Pressure rises in the portal vein
+Veins of the lower esophagus swell
+> A resting stellate cell stores vitamin A. Once activated, it loses that store and becomes the main source of scar tissue in the liver.
+~ W:Hepatic_stellate_cell W:Perisinusoidal_space W:Cirrhosis W:Esophageal_varices W:Portal_hypertension
+
+@cw22_splenic_vein | path anat | gi.pancreas | H | Pancreatitis ends in vomited blood
+The pancreas becomes inflamed
+A clot forms in the vein that runs along the pancreas
+Blood leaving the spleen can no longer use that vein
+Pressure rises in the short gastric veins
+Varices form in the fundus of the stomach
+A varix bursts and the patient vomits blood
+> Varices in the gastric fundus with a healthy liver suggest a clot in the splenic vein. Removing the spleen treats them, because it takes away the blood that feeds them.
+~ W:Gastric_varices W:Splenic_vein
+
+@cw22_cf_pancreas | path gen | gi.pancreas | H | A faulty CFTR gene leads to greasy stools
+Duct cells of the pancreas lack a working CFTR channel
+Less chloride and bicarbonate enters the duct
+Less water flows into the duct
+Protein in the duct juice becomes concentrated
+Plugs block the ducts
+Lipase no longer reaches the duodenum
+Dietary fat goes undigested
+Stools turn greasy
+> The trapped enzymes also damage the gland, which turns to scar and cysts. That is where the name cystic fibrosis comes from.
+~ W:Ductal_cells W:Cystic_fibrosis W:Exocrine_pancreatic_insufficiency W:Steatorrhea
+
+@cw22_meckel | path anat | gi.birth | H | A leftover of the yolk stalk bleeds
+The vitelline duct links the midgut to the yolk sac
+The bowel end of the duct fails to regress
+A pouch lined partly by stomach mucosa stays on the ileum
+The stomach mucosa in the pouch secretes acid
+Acid eats an ulcer into the nearby ileum
+A toddler passes bloody stool without pain
+> A technetium-99m pertechnetate scan finds the pouch because the tracer collects in gastric mucosa.
+~ W:Meckel's_diverticulum
+
+@cw22_hirschsprung | path anat | gi.birth | H | A RET mutation leaves a newborn's belly swollen
+A RET mutation hinders neural crest cells
+The migrating cells stop short of the rectum
+The rectal wall is left without ganglion cells
+The rectum stays contracted
+Meconium is held up above the rectum
+The sigmoid colon stretches and widens
+> The wide colon has normal nerves. The narrow part below it is the diseased one, so that is where a biopsy shows no ganglion cells.
+~ W:Hirschsprung's_disease M:D006627
+
+@cw22_linaclotide | pharm physio | gi.drugs | H | Linaclotide loosens the stool
+Linaclotide binds guanylate cyclase C on an enterocyte
+Cyclic GMP rises in the enterocyte
+The CFTR channel opens
+Chloride and bicarbonate pour into the lumen
+Water follows into the lumen
+Transit through the bowel speeds up
+> The drug copies the gut's own guanylin and works from the lumen, with hardly any absorption. The heat-stable toxin of E. coli uses the same receptor.
+~ W:Linaclotide N:C81001 W:Guanylate_cyclase_2C W:Heat-stable_enterotoxin
+
+@cw22_sofosbuvir | pharm micro | gi.drugs | H | Sofosbuvir stops hepatitis C from copying itself
+The swallowed prodrug is absorbed from the gut
+The prodrug enters a liver cell
+Enzymes in the cell cut off its masking groups
+Added phosphates turn it into a triphosphate
+NS5B builds it into a new strand of viral RNA
+The RNA strand cannot grow any longer
+> NS5B is the RNA-dependent RNA polymerase of hepatitis C virus. The drug already carries its first phosphate, so it skips the slowest activation step.
+~ W:Sofosbuvir W:Ledipasvir
+
+@cw22_sulfasalazine | pharm | gi.drugs | H | Sulfasalazine calms ulcerative colitis
+The small bowel absorbs little of the swallowed drug
+Most of the dose reaches the colon
+Colon bacteria split the drug in two
+Free 5-aminosalicylic acid bathes the colon lining
+The lining makes less prostaglandin
+Inflammation of the colon eases
+> The other half, sulfapyridine, is mostly absorbed. The 5-aminosalicylic acid half (mesalamine) mostly stays in the colon.
+~ W:Sulfasalazine N:C29469 N:C29249
+
+@cw22_loperamide | pharm physio | gi.drugs | H | Loperamide helps a person with watery stools
+Loperamide binds mu receptors in the myenteric plexus
+The plexus becomes less active
+Muscle tone in the bowel wall falls
+Material stays in the intestine longer
+More water is absorbed from the feces
+Diarrhea becomes less frequent
+> At normal doses it hardly crosses the blood-brain barrier, so it slows the gut without the brain effects of other opioids. It can set off toxic megacolon.
+~ W:Loperamide W:Toxic_megacolon
+
+@cw22_misoprostol | pharm physio | gi.drugs | H | Misoprostol protects the stomach of an NSAID user
+Misoprostol binds its receptor on a parietal cell
+Adenylate cyclase in the cell is inhibited
+Cyclic AMP in the cell falls
+The proton pump slows down
+Less acid enters the stomach
+An NSAID ulcer becomes less likely
+> Histamine does the opposite in the same cell: through H2 receptors it raises cyclic AMP and drives the pump.
+~ W:Misoprostol W:Histamine_H2_receptor

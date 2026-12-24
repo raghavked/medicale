@@ -1,0 +1,131 @@
+@cw24_adpkd | path gen | renal.tumor | H | One lost gene copy fills a kidney with cysts
+A person inherits one faulty copy of PKD1
+A tubule cell loses its normal copy of the gene
+Extra cell division widens the tubule into a small sac
+Filtrate from the tubule runs into the sac
+The sac separates from its parent tubule
+Only secretion by its lining cells now fills the cyst
+Total kidney volume climbs year after year
+Kidney function fails in midlife
+> Every tubule cell carries the inherited mutation, but cysts are thought to start in the few that lose the second copy. Cyclic AMP drives fluid secretion, so tolvaptan, a V2 blocker, slows the growth.
+~ W:Autosomal_dominant_polycystic_kidney_disease W:Polycystic_kidney_disease
+
+@cw24_bladder_depth | path anat | renal.tumor | H | A bladder cancer grows outward through the wall
+Urothelium
+Basement membrane
+Lamina propria
+Inner half of the detrusor muscle
+Outer half of the detrusor muscle
+Perivesical fat
+Pelvic wall
+> Depth decides the outlook. Once the tumor reaches the detrusor it counts as muscle-invasive disease, and shaving it off through a cystoscope is no longer enough.
+~ W:Bladder_cancer W:Transitional_cell_carcinoma W:Bladder
+
+@cw24_enteric_oxalate | path physio | renal.failure | H | Bowel surgery for Crohn disease leads to kidney stones
+The terminal ileum is removed
+Too few bile acids return to the liver
+Bile runs short, so fat is poorly absorbed
+Fatty acids tie up calcium in the gut
+Oxalate is left without calcium to bind it
+The colon absorbs the free oxalate
+Oxalate passes into the urine
+Calcium oxalate stones form
+> Calcium in the gut normally holds oxalate back, so a diet low in calcium raises the risk of stones. The colon must be intact, because that is where the extra oxalate gets in.
+~ W:Crohn's_disease W:Bile_acid_malabsorption W:Kidney_stone_disease W:Steatorrhea W:Enterohepatic_circulation
+
+@cw24_ckd_anemia | path physio | renal.failure | H | A scarred kidney leaves the blood thin
+Interstitial fibroblasts fail as the kidney scars
+Erythropoietin in the blood falls
+More red cell progenitors die by apoptosis
+The marrow releases fewer reticulocytes
+Hemoglobin concentration falls
+Tissues receive less oxygen
+The heart raises its output to compensate
+> This anemia is normocytic with a low reticulocyte count. Epoetin alfa replaces the missing hormone, but pushing hemoglobin too high raises the risk of stroke and clots.
+~ W:Erythropoietin W:Chronic_kidney_disease W:Anemia W:Reticulocyte
+
+@cw24_cystinuria | path gen biochem | renal.failure | H | A teenager inherits a tendency to form stones
+Both copies of SLC3A1 carry a mutation
+The proximal tubule lacks a working cystine carrier
+Filtered cystine stays in the tubular fluid
+Cystine becomes too concentrated to stay dissolved
+Hexagonal crystals appear in the urine
+A stone builds up from the crystals
+The stone obstructs a ureter and brings flank pain
+> The same carrier takes up ornithine, lysine and arginine, but only cystine is insoluble enough to make stones. Cystine precipitates in acidic urine, so alkali helps.
+~ W:Cystinuria W:Kidney_stone_disease
+
+@cw24_rvt | path immuno | renal.flow | H | Membranous nephropathy sends a clot to the lung
+Antibodies bind PLA2R on podocytes
+Complement forms membrane attack complexes there
+The glomerular capillary wall turns leaky
+Antithrombin escapes into the urine
+Thrombin in the blood loses its brake
+A clot forms in the renal vein
+A loose piece floats up the inferior vena cava
+The clot lodges in a pulmonary artery
+> Nephrotic syndrome makes blood clot easily. Renal vein thrombosis is often silent until flank pain, blood in the urine or a pulmonary embolism gives it away.
+~ W:Membranous_glomerulonephritis W:Renal_vein_thrombosis W:Nephrotic_syndrome W:Antithrombin W:Renal_vein W:Inferior_vena_cava W:Pulmonary_embolism
+
+@cw24_overflow | path physio | renal.flow | H | Long-standing diabetes leaves a man leaking urine
+High glucose injures the small vessels that feed nerves
+Autonomic nerve fibers to the bladder are damaged
+Signals of bladder filling fade
+The bladder overfills without any urge to void
+Bladder pressure exceeds what the sphincter can hold
+Urine dribbles out
+> This is overflow incontinence: a large bladder that never empties. The same picture follows a blocked outlet, as in prostatic hyperplasia, or a drug that blocks muscarinic receptors.
+~ W:Overflow_incontinence W:Diabetic_neuropathy W:Urinary_incontinence W:Urinary_retention
+
+@cw24_horseshoe | anat path | renal.birth | H | Two kidneys become one horseshoe
+Two separate kidneys lie in the fetal pelvis
+Their lower poles fuse across the midline
+The fused kidney begins its ascent
+The inferior mesenteric artery stops the isthmus
+Urine drains slowly from the low-lying kidney
+Stones form in the stagnant urine
+> The ureters have to cross in front of the isthmus, which slows the flow of urine. Horseshoe kidney is more common in Turner syndrome.
+~ W:Horseshoe_kidney N:C98947
+
+@cw24_ectopic_ureter | anat path | renal.birth | L | A toilet-trained girl whose underwear is always damp
+An extra ureteric bud arises too high on its parent duct
+The bud grows into a second ureter for one kidney
+A long shared duct keeps that ureter off the bladder
+The second ureter comes to open into the vagina
+Its urine bypasses the bladder and the sphincter
+Urine leaks as a continuous drip between voids
+> Her other ureters fill the bladder as usual, so she voids normally and leaks as well. Complete duplication means that two ureteric buds arose; one bud that splits gives a partial duplication.
+~ W:Ectopic_ureter W:Duplicated_ureter W:Urinary_incontinence
+
+@cw24_nsaid_aki | pharm physio | renal.drugs | H | Ibuprofen during a stomach flu harms the kidneys
+Vomiting and diarrhea shrink the blood volume
+Prostaglandins step in to dilate the afferent arteriole
+Ibuprofen blocks cyclooxygenase
+Prostaglandin E2 in the kidney falls
+The afferent arteriole constricts
+Glomerular filtration rate falls
+Serum creatinine rises
+> A well-hydrated kidney barely needs prostaglandins; a dry one depends on them. An ACE inhibitor hits the other end by relaxing the efferent arteriole, so the pair is risky together.
+~ W:Nonsteroidal_anti-inflammatory_drug W:Analgesic_nephropathy W:Prostaglandin_E2 W:Creatinine W:Acute_kidney_injury
+
+@cw24_thiazide_stone | pharm physio | renal.drugs | H | Hydrochlorothiazide protects a stone former
+The drug blocks NaCl uptake in the distal convoluted tubule
+Sodium inside the tubule cell falls
+Basolateral exchange of sodium for calcium speeds up
+Calcium inside the tubule cell falls
+More calcium enters from the lumen through TRPV5
+Calcium in the urine falls
+Fewer calcium oxalate stones form
+> Thiazides save calcium and loop diuretics lose it. The same effect helps bone density but can push blood calcium too high in hyperparathyroidism.
+~ W:Distal_convoluted_tubule W:Hydrochlorothiazide W:Chlortalidone W:Idiopathic_hypercalcinuria O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics
+
+@cw24_acetazolamide | pharm physio | renal.drugs | H | Acetazolamide gets a climber ready for thin air
+Carbonic anhydrase in the proximal tubule is blocked
+Less bicarbonate is reabsorbed
+Bicarbonate leaves in the urine
+Blood pH falls
+The respiratory center is stimulated
+Breathing becomes deeper and faster
+Oxygen in arterial blood rises
+> The drug causes a mild metabolic acidosis on purpose. Without it, the alkalosis of fast breathing at altitude would hold ventilation back.
+~ W:Acetazolamide W:Altitude_sickness W:Proximal_tubule

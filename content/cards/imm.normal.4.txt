@@ -1,0 +1,258 @@
+@ C5a
+1 Makes small vessels leakier during inflammation ~W:Complement_component_5a
+1 Causes contraction of smooth muscle ~M:D015936 N:C20487
+2 Makes mast cells degranulate and release histamine ~W:Complement_component_5a
+2 Makes endothelium show more adhesion molecules, so neutrophils and monocytes stick ~W:Complement_component_5a
+2 Acts through a G-protein-coupled receptor on neutrophils and macrophages ~W:Complement_component_5a
+2 A much less potent form remains once carboxypeptidase removes its C-terminal arginine ~W:Complement_component_5a
+4 The most potent of the anaphylatoxins ~M:D015936 W:Anaphylatoxin
+4 Of the three anaphylatoxins, the strongest at drawing neutrophils to an inflamed site ~M:D015936 W:Complement_component_5a
+5 The minor of two fragments that its convertase makes; the other starts the lytic pore ~M:D015936 W:Complement_component_5a
+5 Avacopan is an antagonist of its receptor ~W:Avacopan
+5 The anaphylatoxin that eculizumab keeps from being formed ~W:Eculizumab
+! C3a, C4a, C3b, C5b, Leukotriene B4, Interleukin-8
+> C5 splits in two: C5a calls in neutrophils and triggers mast cells, while C5b starts the membrane attack complex. ~W:Complement_component_5a W:Eculizumab
+
+@ C1 esterase inhibitor
+1 Plasma glycoprotein made mostly by the liver ~M:D050718
+2 Its blood level roughly doubles during inflammation ~W:C1-inhibitor
+2 Belongs to the serpin family of protease blockers ~W:C1-inhibitor
+2 Restrains proteases of the clotting and fibrinolytic systems ~W:C1-inhibitor
+3 In about 15% of people with its deficiency, the level is normal but the protein does not work ~W:C1-inhibitor
+4 Its deficiency brings swelling of the face and airway and abdominal pain ~W:C1-inhibitor
+4 When it is lacking, plasma kallikrein runs unchecked and makes bradykinin ~W:C1-inhibitor
+4 Low levels of C4 are a key diagnostic test for its deficiency ~W:C1-inhibitor
+4 People who lack it must not take ACE inhibitors, which let bradykinin build up ~W:Hereditary_angioedema
+5 Irreversibly shuts off the r and s proteases that start the classical pathway ~W:C1-inhibitor M:D050718
+5 Its gene, on chromosome 11, is mutated in hereditary angioedema types I and II ~W:C1-inhibitor W:Hereditary_angioedema
+! Alpha-1 antitrypsin, Antithrombin, Decay-accelerating factor, Factor H, CD59, Alpha-2 antiplasmin
+> No C1 inhibitor means two things run free: C1 uses up C4, and kallikrein makes bradykinin. Bradykinin causes the swelling. ~W:C1-inhibitor W:Hereditary_angioedema
+
+@ Membrane attack complex
+1 Lets water and ions cross the membrane of a target cell until it bursts ~O:microbiology/17-2-chemical-defenses
+2 Has an oily outer face and a water-friendly inner face ~W:Complement_membrane_attack_complex
+2 Can result from the classical, the lectin or the alternative pathway ~W:Complement_membrane_attack_complex
+2 Its parts expose hydrophobic sites and slip into the lipid bilayer ~W:Complement_membrane_attack_complex
+3 Its ring protein is similar to perforin in structure and function ~W:Perforin-1
+4 Kills gram-negative bacteria but not gram-positive ones ~O:microbiology/17-2-chemical-defenses
+4 CD59 on body cells protects them from it ~W:Complement_membrane_attack_complex
+4 Bursts red cells in paroxysmal nocturnal hemoglobinuria ~W:Complement_membrane_attack_complex
+4 Lack of any of its five component proteins raises susceptibility to Neisseria infections ~W:Complement_membrane_attack_complex N:C178567
+5 A pore made of 10 to 16 copies of C9 set on C5b, C6, C7 and C8 ~N:C178567 W:Complement_membrane_attack_complex
+! C3 convertase, C5 convertase, C3b, Perforin, Granzyme B, Properdin
+> Missing C5 to C9 means Neisseria infections. Missing CD59 means the complex turns on your own red cells. ~W:Complement_membrane_attack_complex
+
+@ Opsonization
+1 Helps clear dying cells as well as microbes ~W:Opsonin
+2 Both innate and adaptive immunity make use of it ~W:Opsonin
+2 One of the protective outcomes shared by all three complement pathways ~O:microbiology/17-2-chemical-defenses
+3 Overcomes the repulsion between a phagocyte and its target, which both carry negative charge ~W:Opsonin
+3 Falls short after splenectomy, so infections with encapsulated bacteria become more severe ~W:Splenectomy
+4 C-reactive protein and serum amyloid A can do this, which helps phagocytes bind a pathogen ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+4 Staphylococcal protein A interferes with it by binding the Fc portion of antibody ~N:C17166
+4 IgG does this when its Fab grips a microbe and its Fc meets a macrophage ~W:Opsonin
+5 C3b on a microbe does this by binding CR1 on a neutrophil or macrophage ~W:Opsonin
+5 Coating of a pathogen so that white cells recognize and engulf it more easily ~O:microbiology/17-2-chemical-defenses
+! Neutralization, Agglutination, Chemotaxis, Diapedesis, Degranulation, Antigen presentation
+> The two great opsonins are IgG and C3b. Phagocytes hold Fc receptors for one and complement receptors for the other. ~W:Opsonin
+
+@ Phagocytosis
+1 Requires ATP ~O:biology-2e/5-4-bulk-transport
+2 Clears dead and dying cells as well as microbes ~M:D010587 W:Phagocyte
+2 Neutrophils, monocytes and macrophages are experts at it ~W:Phagocyte
+2 The vesicle it forms turns acidic, with a pH of 4 to 5 ~O:microbiology/17-4-pathogen-recognition-and-phagocytosis
+2 Its last stage pushes undigested remains out of the cell ~O:microbiology/17-4-pathogen-recognition-and-phagocytosis
+2 Works better when antibody or C3b sits on the target ~W:Opsonin M:D009895
+4 Mycobacterium tuberculosis survives it by keeping the new vesicle from fusing with a lysosome ~W:Mycobacterium_tuberculosis
+4 Still takes bacteria into the cell in chronic granulomatous disease, although killing them then fails ~W:Respiratory_burst
+4 A pseudopod wraps around a microbe and pinches off as a vesicle ~O:microbiology/17-4-pathogen-recognition-and-phagocytosis
+5 The cell engulfs large particles, such as whole cells ~O:biology-2e/5-4-bulk-transport
+5 Known as cell eating ~W:Opsonin
+! Pinocytosis, Receptor-mediated endocytosis, Exocytosis, Autophagy, Degranulation, Diapedesis
+> Eating is not killing: the phagosome must still fuse with a lysosome and make reactive oxygen. ~O:microbiology/17-4-pathogen-recognition-and-phagocytosis W:Respiratory_burst
+
+@ Respiratory burst
+1 Used by neutrophils and macrophages against bacteria ~W:Respiratory_burst
+2 Neutrophils do it more strongly than alveolar macrophages do ~W:Respiratory_burst
+2 Can harm the body's own tissue through its bleach-like product ~W:Myeloperoxidase
+2 Iron turns its products into hydroxyl radicals ~W:Respiratory_burst
+2 One of its products joins nitric oxide to form peroxynitrite ~O:microbiology/17-4-pathogen-recognition-and-phagocytosis
+3 The pentose phosphate pathway supplies its electron donor ~W:Pentose_phosphate_pathway W:NADPH_oxidase
+4 Tested by flow cytometry with dihydrorhodamine ~W:Chronic_granulomatous_disease
+4 A neutrophil suddenly takes up far more oxygen ~M:D016897
+5 Fails in chronic granulomatous disease ~W:Respiratory_burst M:D016897
+5 Rapid release of superoxide and hydrogen peroxide by a phagocyte ~W:Respiratory_burst
+! Phagocytosis, Degranulation, Oxidative phosphorylation, Opsonization, Chemotaxis, Glycolysis
+> Oxygen becomes superoxide, then hydrogen peroxide, then hypochlorous acid. Chronic granulomatous disease stops the first step. ~W:Respiratory_burst
+
+@ NADPH oxidase
+1 Neutrophils and macrophages need it to kill bacteria ~O:microbiology/19-4-immunodeficiency
+2 Asleep in resting cells until bacterial products or cytokines wake it ~W:NADPH_oxidase
+2 Overactivity of it can damage cells and blood vessels ~W:NADPH_oxidase
+3 Its cytosolic and membrane subunits assemble only when the cell is activated ~W:NADPH_oxidase
+3 Works in the plasma membrane and in the membrane of the phagosome ~W:NADPH_oxidase
+4 Needs the small G protein Rac to turn on ~W:NADPH_oxidase
+4 Contains cytochrome b558, made of gp91 and p22 ~W:NADPH_oxidase
+4 Its loss invites catalase-positive bacteria such as Staphylococcus aureus and Serratia ~W:Chronic_granulomatous_disease
+4 The gene for its gp91 subunit lies on the X chromosome ~W:Chronic_granulomatous_disease
+5 Passes one electron to oxygen and so makes superoxide ~W:NADPH_oxidase
+5 The enzyme that is faulty in chronic granulomatous disease ~O:microbiology/19-4-immunodeficiency
+! Myeloperoxidase, Superoxide dismutase, Catalase, Glutathione peroxidase, Nitric oxide synthase, Lysozyme
+> Without this enzyme there is no superoxide. Catalase-positive bacteria then win, because they destroy the peroxide a phagocyte could have borrowed. ~W:Chronic_granulomatous_disease
+
+@ Myeloperoxidase
+1 Enzyme that helps neutrophils kill bacteria and fungi ~W:Myeloperoxidase W:Myeloperoxidase_deficiency
+2 Stored in the azurophilic granules of neutrophils ~W:Myeloperoxidase
+2 Found on the chromatin nets that neutrophils cast out ~O:microbiology/17-3-cellular-defenses
+2 Depends on heme as its cofactor ~W:Myeloperoxidase
+3 More than 95% of people who lack it never have symptoms ~W:Myeloperoxidase_deficiency
+4 When its absence does cause symptoms, repeated Candida infection is the most common ~W:Myeloperoxidase_deficiency
+4 A stain for it helps tell acute myeloid from acute lymphoblastic leukemia ~W:Acute_myeloid_leukemia
+5 Its pigment gives pus and infected sputum their green color ~W:Phagocyte W:Myeloperoxidase
+5 Turns hydrogen peroxide and chloride into hypochlorous acid ~W:Myeloperoxidase
+5 Main target of p-ANCA in microscopic polyangiitis ~W:Microscopic_polyangiitis W:Anti-neutrophil_cytoplasmic_antibody
+! NADPH oxidase, Superoxide dismutase, Catalase, Proteinase 3, Lysozyme, Eosinophil peroxidase
+> This green enzyme makes bleach from peroxide and chloride. Lacking it is usually silent, unlike lacking NADPH oxidase. ~W:Myeloperoxidase W:Myeloperoxidase_deficiency W:Chronic_granulomatous_disease
+
+@ Perforin
+1 Helps to destroy virus-infected and tumor cells ~O:biology-2e/42-1-innate-immune-response
+2 Stored in the granules of cytotoxic T cells and natural killer cells ~W:Perforin-1
+2 Released at the contact point between a killer lymphocyte and its target ~O:biology-2e/42-1-innate-immune-response M:D054353
+2 Shares a domain with cholesterol-dependent toxins of gram-positive bacteria ~W:Perforin-1
+2 Calreticulin, a chaperone, prevents it from degrading on the way to the target ~W:Perforin-1
+4 Needs calcium to polymerize into transmembrane pores ~W:Perforin-1 M:D054353
+4 Resembles complement C9 but comes from lymphocytes ~W:Perforin-1 M:D054353
+4 Loss of both gene copies causes familial hemophagocytic lymphohistiocytosis type 2 ~W:Perforin-1
+5 Makes the opening through which granzymes enter a target cell ~O:anatomy-and-physiology-2e/21-2-barrier-defenses-and-the-innate-immune-response W:Perforin-1
+! Granzyme B, Membrane attack complex, Fas ligand, Interferon gamma, Defensin, Lysozyme
+> Perforin makes the pores, and granzyme enters through them to trigger apoptosis. ~O:anatomy-and-physiology-2e/21-2-barrier-defenses-and-the-innate-immune-response
+
+@ Toll-like receptor
+1 Found on macrophages and dendritic cells ~W:Toll-like_receptor
+2 Its signal ends with NF-kB entering the nucleus ~W:Toll-like_receptor
+2 Helps connect innate with adaptive immunity ~W:Toll-like_receptor
+3 Recognizes molecules shared by many microbes but not found on the host ~W:Toll-like_receptor
+3 Its part in immunity was first shown in fruit flies ~W:Toll-like_receptor
+4 Most of its kind signal through the adaptor MyD88 ~W:Toll-like_receptor
+4 The members inside vesicles sense viral and bacterial nucleic acids ~W:Toll-like_receptor
+4 Member number 5 responds to flagellin ~W:Toll-like_receptor
+4 The type numbered 3 senses double-stranded RNA ~W:Toll-like_receptor
+5 With CD14 and MD-2, member number 4 senses lipopolysaccharide of gram-negative bacteria ~W:Toll-like_receptor_4
+5 Imiquimod works by switching on member number 7 ~W:Toll-like_receptor
+! T-cell receptor, B-cell receptor, Fc receptor, Complement receptor 1, Interferon gamma receptor, MHC class II
+> TLR4 sees lipopolysaccharide at the cell surface, while TLR3, 7, 8 and 9 sit in vesicles and see nucleic acids. ~W:Toll-like_receptor W:Toll-like_receptor_4
+
+@ Superantigen
+1 Can lead to shock, multi-organ failure and death ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+2 Causes high fever and low blood pressure through a flood of cytokines ~O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+2 Epstein-Barr virus is among the viruses known to produce one ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+3 Staphylococcal forms cause vomiting after a tainted meal and withstand heat ~W:Superantigen O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+3 Makes T cells respond in many clones at once, not just one ~W:Superantigen
+4 The streptococcal exotoxin A of scarlet fever acts this way ~W:Scarlet_fever W:Streptococcal_pyrogenic_exotoxin
+4 Switches on T cells without any match to a specific foreign epitope ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+5 Can activate up to 20% of the body's T cells ~W:Superantigen
+5 Ties MHC II to the beta chain of the T-cell receptor outside the peptide groove ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+5 TSST-1 from Staphylococcus aureus is an example ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+! Endotoxin, Hapten, Adjuvant, Allergen, Autoantigen, T-independent antigen
+> It clamps MHC II to the T-cell receptor from the side, so T cells fire no matter which peptide is in the groove. ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+
+@ Positive selection
+1 Cells that fail this test die by apoptosis ~W:Central_tolerance
+2 One of the steps in the thymus that only about 2% of thymocytes survive ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+2 B cells with a normal working receptor pass a check of the same name ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+3 Thymocyte test that does not filter out cells that may cause autoimmunity ~W:T_cell
+4 Takes place in the thymic cortex, before cells move to the medulla ~W:Thymus W:T_cell
+4 Epithelial cells of the thymic cortex carry it out ~N:C19064 W:Cortical_thymic_epithelial_cells
+4 Thymocytes that cannot bind self-MHC here die of neglect ~N:C19317
+5 Keeps thymocytes that bind self-MHC with moderate affinity ~N:C19317
+5 Makes mature T cells MHC-restricted ~W:MHC_restriction
+5 Thymocytes that bind MHC class II here become CD4 cells, and those that bind class I become CD8 cells ~W:T_cell
+! Negative selection, Receptor editing, Clonal expansion, Affinity maturation, Anergy, Class switching
+> Cortex first: can you hold self-MHC at all? Medulla next: do you hold self too tightly? ~W:Central_tolerance W:Thymus N:C19317
+
+@ Negative selection
+1 Lowers the risk of autoimmunity ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+2 Happens to T cells in the thymus and to B cells in the bone marrow ~W:Central_tolerance
+2 Imperfect, so some self-reactive cells slip through ~W:Central_tolerance
+2 Kills lymphocytes by apoptosis before they are fully mature ~W:Clonal_deletion
+3 Thymocytes that receive a signal just too weak for it may become regulatory T cells ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+4 Dendritic cells at the corticomedullary junction of the thymus help carry it out ~N:C19064
+4 Falls short in autoimmune polyendocrine syndrome type 1 ~W:Central_tolerance
+5 AIRE makes it possible by having thymic cells show proteins of other organs ~W:Thymus W:Clonal_deletion
+5 Removes thymocytes that bind self-peptide and MHC too strongly ~W:Clonal_deletion W:T_cell
+! Positive selection, Anergy, Clonal expansion, Affinity maturation, Class switching, Somatic hypermutation
+> AIRE puts proteins such as insulin on show in the thymus, so T cells that attack them die there. ~W:Central_tolerance W:Thymus
+
+@ Anergy
+1 Helps to prevent autoimmune disease ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+2 Functional inactivation that can affect T or B lymphocytes ~M:D017635
+2 Works alongside regulatory T cells outside the thymus ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+3 The T cell cuts its output of IL-2 and tends to make IL-10 ~W:Clonal_anergy
+3 Suggested in sarcoidosis by a muted response to tuberculin ~W:Sarcoidosis
+4 Can hide tuberculosis on a skin test in a person with AIDS ~W:Mantoux_test
+4 Strong stimulation with IL-2 can undo it ~W:Clonal_anergy
+4 A B cell that has met soluble self-antigen lives on with less surface IgM ~W:Clonal_anergy
+4 NFAT pairs with itself because AP-1 is missing ~W:Clonal_anergy
+5 What happens to a T cell that sees its antigen without costimulation ~W:Clonal_anergy W:T_helper_cell
+5 The self-reactive lymphocyte is not deleted but can no longer function ~O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies
+! Negative selection, Clonal expansion, Apoptosis, Affinity maturation, Positive selection, Immunological memory
+> Signal 1 without signal 2 leaves a T cell alive but silent. ~W:T_helper_cell W:Clonal_anergy
+
+@ Immune tolerance
+1 Involves both T cells and B cells ~W:Immune_tolerance
+2 Prior contact with an antigen can bring it about ~M:D007108 W:Immune_tolerance
+2 Once achieved, it can allow a graft from another person to be accepted ~W:Immune_tolerance
+3 Lupus and type 1 diabetes are among the results when it fails ~W:Immune_tolerance
+3 An antigen given by mouth can induce it, which reduces later hypersensitivity ~W:Immune_tolerance
+4 Keeps the gut from reacting to food proteins and resident bacteria ~W:Immune_tolerance W:Peripheral_tolerance
+4 Lets a mother carry a fetus that bears the father's antigens ~W:Immune_tolerance W:Immune_tolerance_in_pregnancy
+4 The AIRE gene normally confers it ~W:Autoimmune_polyendocrine_syndrome_type_1
+4 Regulatory T cells that express FOXP3 keep it up outside the thymus ~W:Peripheral_tolerance
+5 Has a central form in thymus and marrow and a peripheral form in other tissues ~W:Immune_tolerance
+5 State of not responding to one particular antigen that would normally provoke a response ~W:Immune_tolerance M:D007108
+! Autoimmunity, Hypersensitivity, Immunodeficiency, Immunological memory, Molecular mimicry, Graft rejection
+> Central: delete self-reactive cells in thymus and marrow. Peripheral: anergy and regulatory T cells hold back those that escape. ~O:microbiology/18-3-t-lymphocytes-and-cellular-immunity W:Immune_tolerance
+
+@ HLA-B27
+1 Coded within the major histocompatibility complex on chromosome 6 ~W:HLA-B27
+2 A class I molecule that shows peptides to CD8 T cells ~W:HLA-B27 W:Ankylosing_spondylitis
+2 Only a small fraction of people with it ever develop the disease it is known for ~W:HLA-B27
+2 Common among people with HIV who stay symptom-free for years without medication ~W:HLA-B27
+3 Misfolding of it in the endoplasmic reticulum may set off inflammation ~W:HLA-B27
+3 Mimicry of it by Klebsiella surface molecules has been proposed ~W:Klebsiella_pneumoniae
+4 Linked to sudden anterior uveitis, usually in one eye ~N:C119989
+4 Shared marker of the seronegative spondyloarthropathies ~W:HLA-B27
+5 Carried by about 90% of people with ankylosing spondylitis ~W:HLA-B27
+5 Tied to arthritis that follows Chlamydia, Salmonella or Shigella infection ~W:Reactive_arthritis
+! HLA-DR4, HLA-DR3, HLA-DQ2, HLA-DQ8, HLA-B57, HLA-A3
+> Psoriatic arthritis, ankylosing spondylitis, bowel-related arthritis and reactive arthritis share this marker. Its presence alone proves nothing. ~W:HLA-B27 W:Ankylosing_spondylitis
+
+@ Beta-2 microglobulin
+1 Its blood level rises in lymphoma ~W:Beta-2_microglobulin
+2 Plasma and urine levels climb in renal failure and tubular disease ~M:D001613
+2 Part of a surface molecule on nucleated cells that red cells lack ~W:Beta-2_microglobulin
+2 A small protein of about 11 kDa ~M:D001613
+2 Its gene lies outside the MHC, on another chromosome ~W:Beta-2_microglobulin
+4 Used with albumin to stage multiple myeloma ~W:Multiple_myeloma
+4 Also pairs with CD1 and with the neonatal Fc receptor ~W:Beta-2_microglobulin
+4 HLA-A, HLA-B and HLA-C heavy chains need it to reach the cell surface ~M:D001613 W:MHC_class_I
+4 Lies beside the alpha-3 domain but does not cross the membrane ~W:Beta-2_microglobulin
+5 The small, unvarying chain of MHC class I ~W:MHC_class_I M:D001613
+5 Forms amyloid in the joints after years of hemodialysis ~W:Beta-2_microglobulin D:0080928
+! MHC class I heavy chain, Invariant chain, Transthyretin, Serum amyloid A, Immunoglobulin light chain, Cystatin C
+> It holds MHC class I together. When kidneys fail it piles up, and after years of dialysis it settles in joints as amyloid. ~W:Beta-2_microglobulin M:D001613 D:0080928
+
+@ Thoracic duct
+1 Lies close to the aorta in the chest ~W:Thoracic_aorta
+2 Passes behind the esophagus ~W:Esophagus
+2 Goes through the diaphragm at the aortic hiatus ~O:anatomy-and-physiology-2e/11-4-axial-muscles-of-the-abdominal-wall-and-thorax
+2 Lymphoma can block it ~W:Chylothorax
+3 Surgery can injure it, and milky fluid then keeps coming from the chest drain ~W:Chylothorax
+4 Empties chylomicrons from the gut into the subclavian vein ~O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look
+4 Its rupture gives a pleural effusion rich in triglycerides ~W:Chylothorax
+4 Injured above T5 it leaks into the left chest, below T5 into the right ~W:Chylothorax
+5 Drains all of the body except the right arm, right upper chest and right side of the head and neck ~N:C33768
+5 Ends where the left internal jugular and subclavian veins meet ~N:C33768
+5 Largest lymphatic vessel, starting at the cisterna chyli ~N:C33768 O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+! Right lymphatic duct, Cisterna chyli, Azygos vein, Hemiazygos vein, Lacteal, Superior vena cava
+> Lymph from the right arm, right head and neck and right upper chest goes elsewhere. All the rest goes up this duct to the left side of the neck. ~N:C33768

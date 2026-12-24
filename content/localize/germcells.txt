@@ -1,0 +1,229 @@
+%map germcells | Making eggs and sperm | Stage | Line | Chromosomes | First found in
+%levels Before the gonad | Mitosis in the gonad | Meiosis I | Between the two divisions | Meiosis II done in the testis | Reshaped into sperm | Sperm matured and stored | Sperm primed | Through the egg coat | Membranes join | Just after sperm entry | One new cell
+%site pgc | Primordial germ cell {primordial germ cells, pgc, primitive germ cell} | 1 | Both | 46 | Embryo, outside the gonad
+%site oogon | Oogonium {oogonia, egg stem cell} | 2 | Egg | 46 | Ovary
+%site spgon | Spermatogonium {spermatogonia, spermatogonial stem cell, sperm stem cell, type a spermatogonium} | 2 | Sperm | 46 | Testis
+%site priooc | Primary oocyte {primary oocytes, dictyate oocyte, oocyte in prophase i, oocyte arrested in prophase i} | 3 | Egg | 46 | Ovary
+%site prispc | Primary spermatocyte {primary spermatocytes, spermatocyte i} | 3 | Sperm | 46 | Testis
+%site secooc | Secondary oocyte {secondary oocytes, ovulated egg, metaphase ii oocyte, oocyte arrested in metaphase ii} | 4 | Egg | 23 | Ovary
+%site pb1 | First polar body {1st polar body, polar body 1, polar body i} | 4 | Egg | 23 | Ovary
+%site secspc | Secondary spermatocyte {secondary spermatocytes, spermatocyte ii} | 4 | Sperm | 23 | Testis
+%site tid | Spermatid {round spermatid, spermatids, round spermatids} | 5 | Sperm | 23 | Testis
+%site acro | Acrosome {acrosomal cap, acrosome cap, acrosomal vesicle} | 6 | Sperm | Not a cell | Testis
+%site mid | Midpiece {sperm midpiece, mid-piece, middle piece, mitochondrial sheath} | 6 | Sperm | Not a cell | Testis
+%site tail | Flagellum {tail, sperm tail, sperm flagellum, axoneme, tail of the sperm} | 6 | Sperm | Not a cell | Testis
+%site epi | Maturation in the epididymis {epididymis, epididymal maturation, epididymal storage, sperm storage in the epididymis} | 7 | Sperm | Not a cell | Male ducts
+%site cap | Capacitation {sperm capacitation, sperm priming} | 8 | Sperm | Not a cell | Uterus or tube
+%site ar | Acrosome reaction {acrosomal reaction, acrosome exocytosis} | 9 | Sperm | Not a cell | Uterus or tube
+%site fus | Gamete membrane fusion {sperm-egg fusion, sperm-egg membrane fusion, gamete fusion, membrane fusion, fusion of sperm and egg membranes} | 10 | Both | Not a cell | Uterus or tube
+%site cort | Cortical reaction {zona reaction, cortical granule release, slow block to polyspermy, block to polyspermy} | 11 | Egg | Not a cell | Uterus or tube
+%site pb2 | Second polar body {2nd polar body, polar body 2, polar body ii} | 11 | Egg | 23 | Uterus or tube
+%site fpn | Female pronucleus {maternal pronucleus, egg pronucleus} | 11 | Egg | Not a cell | Uterus or tube
+%site zyg | Zygote {fertilized egg, fertilized ovum} | 12 | Both | 46 | Uterus or tube
+
+@l_gc_germinoma | path anat | neuro.tumor | H | pgc
+A 14-year-old boy has morning headaches and vomits.
+He cannot look up, and his pupils react poorly to light.
+MRI shows a midline mass that presses on the back of his midbrain.
+Biopsy shows large round cells with clear cytoplasm among lymphocytes, just like a testicular seminoma.
+The cells it grew from lost their way in the early embryo and never reached the testis.
+> A germinoma of the pineal region is blamed on germ cells that went astray while they migrated to the gonads.
+~ W:Germinoma M:D018237 W:Pinealoma W:Parinaud's_syndrome N:C33401
+
+@l_gc_oogonia | physio histo | female.normal | L | oogon
+A pathologist studies the gonads of a 12-week female fetus.
+Some germ cells there still copy themselves by ordinary mitosis.
+Others have already begun meiosis and will soon pause.
+At birth she would have no dividing cells of this kind left, so her supply is fixed.
+The matching cell in a boy sits on the tubule wall and stays a stem cell for life.
+> Oogonia divide only in the fetus; all primary oocytes exist by about birth. Spermatogonia keep dividing in the adult.
+~ O:anatomy-and-physiology-2e/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system W:Oogenesis O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@l_gc_chemo | pharm histo | male.drugs | H | spgon
+A 26-year-old man had chemotherapy with cyclophosphamide for lymphoma.
+Three months later his semen holds no sperm.
+Two years later his count is back to normal without treatment.
+The dividing cells deeper in the tubule had died, but one resistant kind had survived.
+It rests on the basement membrane of the seminiferous tubule and renews itself by mitosis.
+> Spermatogonial stem cells resist chemotherapy and radiation better than the dividing cells above them, so sperm can return.
+~ W:Spermatocyte W:Cyclophosphamide W:Spermatogenesis O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@l_gc_achondro | gen | msk.birth | H | spgon
+A newborn has short arms and legs, a large head and a trunk of normal length.
+Both parents are of average height, and nobody in the family looks like this.
+The child has a new FGFR3 mutation on the chromosome from the father, who is 54.
+Older fathers carry more risk because one kind of cell has copied its DNA hundreds of times.
+Those copies were made by mitosis, before any meiosis began.
+> Spermatogonia divide all through adult life, so copying errors build up with the father's age. Achondroplasia is the classic result.
+~ W:Achondroplasia W:Paternal_age_effect W:Spermatogenesis
+
+@l_gc_down | gen path | multi.genetic | H | priooc
+A newborn has poor muscle tone, slanted eyes and a single crease on each palm.
+His karyotype has 47 chromosomes, and none is translocated.
+His mother is 43 years old, and the extra chromosome is hers.
+Marker studies show that two homologous chromosomes failed to part.
+The cell at fault had waited in prophase for over four decades and lost the cohesin that ties chromosomes together.
+> Most trisomy 21 comes from nondisjunction in the mother's meiosis I. The long arrest in prophase I explains the effect of age.
+~ W:Nondisjunction W:Down_syndrome W:Genetics_of_Down_syndrome W:Meiosis W:Dictyate
+
+@l_gc_turner | gen path | female.structure | H | priooc
+A 16-year-old girl has never had a period.
+She is 142 cm tall, and her neck looks webbed.
+FSH is very high, and estrogen is low.
+Her karyotype is 45,X, and ultrasound shows thin streaks in place of ovaries.
+The cells she lacks were made in normal numbers in her fetal ovary, paused in meiosis, then died off early.
+> In Turner syndrome the fetal ovary starts with a normal number of oocytes, but they vanish quickly, often before puberty.
+~ W:Turner_syndrome W:Primary_ovarian_insufficiency M:D014424 N:C26900 N:C12600 O:anatomy-and-physiology-2e/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system
+
+@l_gc_klinefelter | gen path | male.function | H | prispc
+A 29-year-old man and his wife have not conceived in two years.
+He is tall, with small firm testes, some breast growth and little body hair.
+His karyotype is 47,XXY.
+Gene markers show that both his X and his Y came from his father.
+In one of his father's cells, the X and the Y had paired up but then failed to separate.
+> An XY sperm needs a failure in the father's meiosis I, when homologous chromosomes should part. The mother's egg can also be at fault.
+~ W:Klinefelter_syndrome W:Nondisjunction W:Spermatocyte D:1921 N:C34752
+
+@l_gc_arrest | histo gen | male.function | L | prispc
+Two brothers are both infertile, and their parents are cousins.
+Each has small testes and no sperm in the semen.
+Biopsy shows normal stem cells along the wall of the tubules.
+Above them lie many large cells with 46 chromosomes, but none with 23.
+Broken DNA is never mended there, so crossing over and the first meiotic division fail.
+> Maturation arrest at the primary spermatocyte leaves no haploid cells at all, so there is no sperm to retrieve.
+~ D:0111920 W:Spermatocyte W:Spermatogenesis W:Meiosis
+
+@l_gc_ovulated | physio | female.normal | H | secooc
+A 27-year-old woman has mild pain on one side in the middle of her cycle.
+Her LH peaked yesterday.
+A single large cell with a coat of granulosa cells is swept into her uterine tube.
+It has 23 chromosomes, each still made of two sister chromatids.
+It is stuck in metaphase and will die in about a day unless a sperm gets in.
+> The LH surge ends meiosis I. The ovulated egg then waits in metaphase II, and only fertilization lets it finish.
+~ O:anatomy-and-physiology-2e/28-1-fertilization O:anatomy-and-physiology-2e/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system W:Oogenesis N:C33523 W:Zygote
+
+@l_gc_pgt | gen | female.fertile | L | pb1
+A woman carries hemophilia A and chooses in vitro fertilization.
+Her eggs are collected and tested before any sperm is added.
+The lab must not harm the egg, so it samples a tiny cell that the egg would discard anyway.
+It lies under the zona pellucida and has almost no cytoplasm.
+If it holds only the mutant X, the egg most likely kept the normal one.
+> The first polar body gets the homologous chromosomes that the egg did not keep, so it can be tested before fertilization.
+~ W:Polar_body_biopsy M:D059705 O:anatomy-and-physiology-2e/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system W:Preimplantation_genetic_diagnosis
+
+@l_gc_xyy | gen | multi.genetic | H | secspc
+A 15-year-old boy is taller than all of his classmates and has trouble learning.
+Puberty was normal, and his testes are of normal size.
+His karyotype shows 47 chromosomes, and the extra one is a Y.
+A mother has no Y to give, so the error happened in his father.
+The cell at fault failed to pull apart the two sister chromatids of one Y.
+> XYY comes from nondisjunction in the father's meiosis II, the division of the secondary spermatocyte.
+~ W:XYY_syndrome W:Nondisjunction W:Spermatocyte N:C85237
+
+@l_gc_rosi | histo | male.function | L | tid
+A 34-year-old man has no sperm in his semen, although his testosterone is normal.
+His testis biopsy shows that both meiotic divisions take place.
+The cells nearest to the lumen are small and round, and none has a tail.
+Each has 23 single chromosomes.
+A lab could inject one into an egg, but the cells cannot swim, so live ones are hard to pick out.
+> Meiosis II yields round spermatids. Spermiogenesis must then add the acrosome, midpiece and tail without any division.
+~ H:OMIM:615842 W:Intracytoplasmic_sperm_injection W:Spermiogenesis W:Spermatid N:C12604
+
+@l_gc_globo | histo path | male.function | L | acro
+A couple has tried to conceive for three years, and her tests are normal.
+He makes plenty of sperm, and his testosterone is normal.
+Under the microscope every sperm head is round, not oval.
+The Golgi apparatus never built the cap that should cover the front of the nucleus.
+Without this sac of digestive enzymes, his sperm cannot get through the zona pellucida.
+> In globozoospermia the Golgi-derived acrosome is missing, so round-headed sperm cannot get into an egg.
+~ N:C158500 D:0111156 W:Acrosome W:Spermiogenesis W:SPATA16
+
+@l_gc_mito | gen biochem | multi.genetic | H | mid
+A 31-year-old man lost the central vision of both eyes within months.
+His mother's brother had the same illness.
+He carries a mutation in a complex I gene that lies outside the nucleus.
+His children are safe, because an egg destroys the organelles that his sperm brings in.
+Find the part of the sperm where those organelles spiral around the core.
+> Sperm mitochondria sit in the midpiece and are destroyed after fertilization, so mitochondrial disease passes only from mothers.
+~ W:Leber's_hereditary_optic_neuropathy W:Mitochondrial_DNA W:Sperm W:MELAS_syndrome W:Mitochondrial_disease
+
+@l_gc_kartagener | path gen | pulm.birth | H | tail
+A 28-year-old man has coughed up thick sputum since childhood.
+He has had sinus and ear infections every winter.
+His heart sounds are loudest on the right side of his chest.
+Now he is infertile: his sperm are alive but do not move.
+Electron microscopy shows no dynein arms on the outer microtubules of the part that should beat.
+> The sperm tail is built like a cilium, so lack of dynein arms causes lung infections, situs inversus and sperm that cannot swim.
+~ W:Primary_ciliary_dyskinesia H:ORPHA:244 W:Cilium M:D013082 D:9562
+
+@l_gc_cbavd | anat path | male.function | H | epi
+A 30-year-old man has had repeated sinus infections and is now infertile.
+His testes are of normal size and make sperm, but his semen holds none.
+No vas deferens can be felt on either side, and he carries two CFTR mutations.
+A surgeon draws sperm with a needle from a coiled tube on the back of the testis.
+That is where sperm first learn to swim and wait until ejaculation.
+> Sperm gain motility in the epididymis. In cystic fibrosis the vas deferens is missing, so sperm must be taken from upstream.
+~ W:Congenital_absence_of_the_vas_deferens W:Spermatogenesis M:D004822 W:Intracytoplasmic_sperm_injection W:Cystic_fibrosis
+
+@l_gc_capacit | physio biochem | female.fertile | H | cap
+Fresh sperm from a healthy donor swim well under the microscope.
+Added to eggs right away, they cannot fertilize a single one.
+After several hours in a medium with albumin and bicarbonate, they can.
+Albumin has pulled cholesterol out of the membrane over the sperm head.
+In the body, fluids of the uterus and the uterine tubes do this job.
+> Capacitation strips cholesterol from the sperm membrane in the female tract. It comes before the acrosome reaction.
+~ W:Capacitation O:anatomy-and-physiology-2e/28-1-fertilization W:Decapacitation_factor
+
+@l_gc_zona | physio biochem | female.fertile | H | ar
+Many sperm reach the egg in the outer part of the uterine tube.
+They push through a cloud of granulosa cells.
+Each then binds to a glycoprotein coat and stops.
+A sac in the sperm head joins the cell membrane above it and spills enzymes.
+The enzymes cut a tunnel through the zona pellucida.
+> Contact with the zona pellucida sets off the acrosome reaction: enzymes are released and clear a path to the egg.
+~ O:anatomy-and-physiology-2e/28-1-fertilization W:Acrosome_reaction W:Acrosome
+
+@l_gc_juno | physio | female.fertile | L | fus
+Female mice that lack one egg surface protein are healthy but never get pregnant.
+They ovulate normally, and sperm reach their eggs.
+Sperm even get through the zona pellucida, then lie against the egg and go no further.
+The missing protein, Juno, should have held on to Izumo1 on the sperm.
+Injecting a sperm straight into the egg cell would bypass the failed step.
+> Izumo1 on sperm binds Juno on the egg before the two cell membranes merge. Injection of sperm skips this step.
+~ W:Juno_(protein) W:Acrosome_reaction W:Intracytoplasmic_sperm_injection O:anatomy-and-physiology-2e/28-1-fertilization
+
+@l_gc_dispermy | path physio | ob.complicate | H | cort
+A 25-year-old woman bleeds in week 11 of pregnancy.
+Ultrasound shows a small malformed fetus, and some of the placenta looks cystic.
+Only some of the villi are swollen, and the karyotype is 69,XXY.
+Two sperm have fertilized one normal egg.
+Calcium should have made the egg empty its granules and harden the zona after the first sperm.
+> The cortical reaction is the slow block to polyspermy. Two sperm in one egg give a triploid partial mole.
+~ W:Molar_pregnancy N:C4293 W:Cortical_reaction M:D057885 W:Triploid_syndrome W:Human_embryonic_development
+
+@l_gc_digynic | gen physio | female.fertile | L | pb2
+An embryologist injects one sperm into a mature egg.
+Within hours the egg leaves metaphase, and its sister chromatids separate.
+One set of chromatids stays, and the other is pushed out in a tiny cell.
+If that cell fails to form, the embryo has 69 chromosomes, and 46 of them come from the mother.
+Find the tiny cell that appears only after a sperm is inside.
+> Sperm entry lets the egg finish meiosis II and shed the second polar body. If the egg keeps that set, the embryo is triploid.
+~ W:Nondisjunction W:Polar_body_biopsy W:Triploid_syndrome O:anatomy-and-physiology-2e/28-1-fertilization W:Intracytoplasmic_sperm_injection W:Oogenesis M:D059705
+
+@l_gc_completemole | path gen | ob.complicate | H | fpn
+A 19-year-old woman has severe nausea and vaginal bleeding in week 10 of pregnancy.
+Her uterus is larger than expected, and her hCG is very high.
+Ultrasound shows many small cysts and no fetus, and all of the villi are swollen.
+The karyotype is 46,XX, yet every nuclear gene comes from the father.
+One sperm entered and doubled its DNA; find what was missing on the other side.
+> A complete mole forms when an egg without its own nuclear DNA is fertilized; all 46 chromosomes come from sperm.
+~ W:Molar_pregnancy N:C4871 W:Pronucleus M:D006828 H:ORPHA:99927
+
+@l_gc_twins | gen physio | dev.embryo | H | zyg
+Two sisters, both 40, have the same blood group and the same HLA type.
+One gives the other a kidney, and it is not rejected.
+Every marker on their 46 chromosomes matches.
+Fraternal twins would have come from two eggs and two sperm.
+Name the single cell from which both of these women descend.
+> Identical twins come from one zygote whose descendants split into two embryos; fraternal twins come from two zygotes.
+~ W:Zygosity O:anatomy-and-physiology-2e/28-1-fertilization M:D015053 W:Zygote W:Twin_study

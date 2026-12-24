@@ -1,0 +1,79 @@
+@t13_seizure_drug_clues | pharm | neuro.drugs | H
+Points to phenytoin: Enlarged gums | Purple glove syndrome | Zero-order at high levels | Coarse facial features
+Points to carbamazepine: SIADH with low sodium | Half-life shortens if repeated | Drug for trigeminal neuralgia | Active epoxide metabolite
+Points to valproate: Polycystic ovary syndrome | Pancreatitis | Blocks histone deacetylase | Raises lamotrigine levels
+Points to topiramate: Kidney stones | Weight loss | Blocks carbonic anhydrase | Angle closure glaucoma
+> Enzyme effects split these drugs. Carbamazepine induces liver enzymes, its own included. Valproate inhibits them, so lamotrigine builds up and rash risk climbs. Topiramate inhibits an enzyme in the kidney, hence acid blood and stones.
+~ W:Phenytoin W:Carbamazepine W:Valproate W:Topiramate W:Lamotrigine
+
+@t13_eye_drops | pharm physio | neuro.drugs | H
+Narrows the pupil: Pilocarpine | Carbachol | Echothiophate | Morphine
+Widens the pupil: Tropicamide | Atropine | Phenylephrine | Cocaine
+Cuts aqueous production, pupil spared: Timolol | Dorzolamide | Brinzolamide | Acetazolamide
+Raises aqueous outflow, pupil spared: Latanoprost | Bimatoprost | Travoprost | Netarsudil
+> Pilocarpine, carbachol and echothiophate also raise outflow and treat glaucoma, but they do it by tightening eye muscles, so the pupil shrinks. Prostaglandin analogs and netarsudil open the drains without touching the pupil.
+~ M:D010862 N:C47430 M:D004456 N:C62051 W:Morphine W:Miosis N:C47776 W:Atropine M:D010656 W:Cocaine W:Timolol W:Dorzolamide N:C47420 W:Acetazolamide N:C29151 N:C47414 N:C47766 N:C170213
+
+@t13_receptors | pharm | neuro.drugs | H
+Blocks the NMDA receptor: Ketamine | Memantine | Dextromethorphan | Amantadine
+Activates α2 receptors: Dexmedetomidine | Clonidine | Tizanidine | Brimonidine
+Binds the benzodiazepine site: Midazolam | Zolpidem | Eszopiclone | Flumazenil
+Boosts GABA-A at a different site: Propofol | Etomidate | Methohexital | Phenobarbital
+> Four drugs here can sedate a patient for a procedure, each through a different door: ketamine (NMDA), dexmedetomidine (α2), midazolam (benzodiazepine site) and propofol. Flumazenil reverses only drugs at the benzodiazepine site.
+~ W:Ketamine N:C73269 M:D003915 W:Amantadine M:D020927 W:Clonidine W:Tizanidine N:C65269 W:Midazolam W:Zolpidem W:Eszopiclone W:GABAA_receptor N:C47534 W:Propofol N:C47527 N:C66116 N:C739
+
+@t13_muscle_clues | pharm physio | neuro.drugs | H
+Points to succinylcholine: Fasciculations, then paralysis | High blood potassium in burns | Degraded by cholinesterase | Malignant hyperthermia trigger
+Points to dantrolene: Blocks the ryanodine receptor | Inhibits calcium release | Can inflame the liver | Treats malignant hyperthermia
+Points to baclofen: Activates GABA-B receptors | Given into the spinal canal | Withdrawal seizures | Used for hiccups
+Points to botulinum toxin: Cleaves SNARE proteins | Prevents chronic migraine | Stops underarm sweating | Injected for strabismus
+> All four leave muscle looser, but at different stops: baclofen in the cord, botulinum toxin in the nerve ending, succinylcholine at the end plate, dantrolene inside the fiber. That last site is why dantrolene undoes malignant hyperthermia.
+~ W:Suxamethonium_chloride W:Dantrolene W:Baclofen W:Botulinum_toxin
+
+@t13_opioid_ladder | pharm | neuro.drugs | H
+Full μ agonist given for pain: Fentanyl | Hydromorphone | Oxycodone | Methadone
+Partial or mixed opioid agonist: Buprenorphine | Butorphanol | Nalbuphine | Pentazocine
+Pure opioid receptor antagonist: Naloxone | Naltrexone | Methylnaltrexone | Alvimopan
+Used for diarrhea or cough, not pain: Loperamide | Diphenoxylate | Dextromethorphan | Benzonatate
+> Butorphanol, nalbuphine and pentazocine relieve pain largely through κ receptors. Buprenorphine only partly activates μ and blocks κ. Methylnaltrexone and alvimopan block gut receptors and leave pain relief alone.
+~ M:D005283 W:Hydromorphone N:C29309 M:D008691 N:C61656 W:Butorphanol M:D009266 M:D010423 M:D009270 N:C62055 W:Methylnaltrexone W:Alvimopan W:Loperamide W:Diphenoxylate W:Dextromethorphan W:Benzonatate
+
+@t13_migraine | pharm | neuro.drugs | H
+Activates 5-HT1B/1D receptors: Sumatriptan | Rizatriptan | Dihydroergotamine | Ergotamine
+Blocks 5-HT3 receptors: Ondansetron | Granisetron | Palonosetron | Alosetron
+Blocks CGRP or its receptor: Erenumab | Galcanezumab | Ubrogepant | Rimegepant
+Old daily pill that prevents migraine: Propranolol | Topiramate | Amitriptyline | Valproate
+> Triptans and ergots squeeze blood vessels, so coronary disease rules them out. CGRP blockers ease migraine without tightening vessels. Alosetron shares its target with ondansetron but treats irritable bowel, not nausea.
+~ W:Sumatriptan W:Rizatriptan W:Dihydroergotamine W:Triptan W:Antimigraine_drug N:C61751 N:C1119 N:C62031 N:C61874 W:Alosetron W:Erenumab N:C166816 N:C152790 W:Rimegepant W:Propranolol W:Topiramate W:Amitriptyline W:Valproate W:5-HT_receptor
+
+@t13_dopamine | pharm biochem | neuro.drugs | H
+Activates dopamine receptors: Pramipexole | Rotigotine | Apomorphine | Bromocriptine
+Blocks COMT or MAO-B: Entacapone | Tolcapone | Selegiline | Rasagiline
+Blocks muscarinic receptors: Benztropine | Trihexyphenidyl | Biperiden | Scopolamine
+Keeps dopamine out of vesicles: Tetrabenazine | Deutetrabenazine | Valbenazine | Reserpine
+> Three groups can ease parkinsonism. The fourth drains dopamine stores: it calms chorea and tardive dyskinesia but can cause parkinsonism. Apomorphine is made from morphine but does not bind opioid receptors.
+~ M:D000077487 W:Rotigotine M:D001058 M:D001971 N:C61746 M:D000077867 M:D012642 W:Rasagiline M:D001590 M:D014282 M:D001712 M:D012601 M:D013747 W:Tetrabenazine W:Parkinson's_disease W:Deutetrabenazine W:Valbenazine N:C803 W:Apomorphine
+
+@t13_hot_and_rigid | pharm path | neuro.drugs | H
+Points to malignant hyperthermia: RYR1 variant | Set off by halothane | Early masseter rigidity | End-tidal carbon dioxide rise
+Points to neuroleptic malignant syndrome: Set off by haloperidol | Follows abrupt levodopa stop | Bromocriptine can treat it | Too little dopamine signal
+Points to serotonin syndrome: Linezolid plus an SSRI | Inducible clonus | Cyproheptadine can treat it | Shivering with diarrhea
+Points to antimuscarinic poisoning: Hot, dry skin | Few bowel sounds | Physostigmine can treat it | Urinary retention
+> All four can bring fever and confusion or rigidity. Clonus and loose stools mark serotonin excess. Dry skin and a quiet belly mark muscarinic block. A recent anesthetic or an antipsychotic separates the other two.
+~ W:Malignant_hyperthermia W:Halothane W:Neuroleptic_malignant_syndrome W:Bromocriptine W:Serotonin_syndrome W:Linezolid W:Anticholinergic W:Toxidrome W:Physostigmine
+
+@t13_caines | pharm biochem | neuro.drugs | H
+Local anesthetic with an amide link: Lidocaine | Bupivacaine | Ropivacaine | Mepivacaine
+Local anesthetic with an ester link: Procaine | Tetracaine | Benzocaine | Cocaine
+General anesthetic breathed in: Sevoflurane | Desflurane | Halothane | Nitrous oxide
+Sodium blocker not used to numb: Procainamide | Flecainide | Mexiletine | Lacosamide
+> Procainamide is procaine with an amide link in place of the ester, but it treats arrhythmias, not pain. Lidocaine numbs tissue and also treats ventricular tachycardia, so it stays with the local anesthetics.
+~ W:Lidocaine N:C62011 W:Ropivacaine N:C61831 W:Procaine W:Tetracaine W:Benzocaine W:Cocaine W:Sevoflurane W:Desflurane W:Halothane W:Nitrous_oxide W:Procainamide W:Flecainide W:Mexiletine M:D000078334
+
+@t13_nerve_toxins | pharm path | neuro.drugs | H
+Best-known nervous harm is to the inner ear: Gentamicin | Amikacin | Furosemide | Aspirin overdose
+Best-known nervous harm is vision loss: Ethambutol | Hydroxychloroquine | Vigabatrin | Thioridazine
+Best-known nervous harm is numb feet: Vincristine | Paclitaxel | Thalidomide | Nitrofurantoin
+Best-known nervous harm is seizures: Bupropion | Tramadol | Meperidine | Clozapine
+> Match the drug to what needs checking: color vision on ethambutol, visual fields on vigabatrin. Vigabatrin treats seizures but can permanently narrow sight. Meperidine causes seizures through a metabolite that builds up in kidney failure.
+~ W:Gentamicin W:Amikacin W:Furosemide W:Aspirin W:Ethambutol W:Hydroxychloroquine W:Vigabatrin W:Thioridazine W:Vincristine W:Paclitaxel W:Thalidomide W:Nitrofurantoin W:Bupropion W:Tramadol W:Pethidine M:D008614 W:Drug_of_last_resort W:Clozapine

@@ -1,0 +1,118 @@
+@cw11_bppv | path physio | neuro.ear | H | Loose ear crystals make the room spin
+Otoconia break loose from the utricle
+The crystals drift into the posterior semicircular canal
+The patient changes the position of her head
+Gravity pulls the crystals along the canal
+Endolymph is dragged along and bends the cupula
+Hair cells send the brain a false signal of rotation
+Vertigo and nystagmus begin
+> Each head position moves the crystals only briefly, so attacks are short. The Epley maneuver uses gravity to roll the crystals back into the utricle.
+~ W:Benign_paroxysmal_positional_vertigo W:Otolithic_membrane W:Semicircular_canals W:Epley_maneuver
+
+@cw11_caloric | physio | neuro.ear | H | Ice water goes into the right ear of an awake person
+Cold water fills the right ear canal
+Endolymph in the right lateral semicircular canal sinks
+The right vestibular nerve fires less often
+The brainstem reads a head turn to the left
+Both eyes turn slowly toward the right ear
+A quick phase carries the eyes back to the left
+> In coma with a working brainstem, the slow drift toward the cold ear remains but the quick return is lost, because the quick phase needs the cerebrum. No movement at all suggests brainstem damage.
+~ W:Caloric_reflex_test M:D009759
+
+@cw11_schwannoma | path anat | neuro.ear | H | An untreated vestibular schwannoma keeps growing
+A Schwann cell loses its working NF2 tumor suppressor gene
+Tumor cells pile up inside the internal auditory canal
+Hearing for high frequencies is gradually lost in one ear
+Tumor pushes out into the cerebellopontine angle
+The trigeminal nerve is pressed and the midface goes numb
+Brainstem compression leads to confusion, then coma
+> It starts on the vestibular nerve, yet slow one-sided hearing loss is the usual early complaint. Tumors on both sides point to NF2-related schwannomatosis, long called neurofibromatosis type 2.
+~ W:Vestibular_schwannoma W:Cerebellopontine_angle_syndrome H:ORPHA:637
+
+@cw11_lidocaine | pharm physio | neuro.drugs | H | Lidocaine numbs a cut finger before the stitches
+Lidocaine is injected near the nerves of the finger
+Sodium channels in the axons are held inactivated
+Sodium can no longer rush into the axon
+The axon fails to fire an action potential
+No pain signal reaches the brain
+The stitches go in without pain
+> At a careful dose lidocaine blocks sensory fibers more than others, so pain can vanish while the finger still moves. In the heart the same sodium channel block treats ventricular arrhythmias.
+~ W:Lidocaine N:C614 O:anatomy-and-physiology-2e/12-4-the-action-potential
+
+@cw11_dorzolamide | pharm physio | neuro.drugs | H | Dorzolamide eye drops lower the pressure in glaucoma
+Dorzolamide drops fall on the cornea
+The drug crosses the cornea to the ciliary body
+Carbonic anhydrase is blocked
+Less bicarbonate and hydrogen ion are made
+Less sodium is exchanged for hydrogen ion
+Aqueous humor forms more slowly
+Pressure inside the eye falls
+> Carbonic anhydrase inhibitors and beta blockers cut the making of aqueous humor. Prostaglandin drops such as latanoprost speed its drainage by the uveoscleral route instead.
+~ W:Dorzolamide W:Glaucoma
+
+@cw11_sumatriptan | pharm | neuro.drugs | H | Sumatriptan stops a migraine at the trigeminal nerve
+Trigeminal nerve endings pour out CGRP
+A throbbing headache makes the patient take sumatriptan
+The drug binds 5-HT1D receptors on trigeminal nerve endings
+CGRP release drops
+Dural vessels, now short of CGRP, dilate and leak less
+The throbbing fades
+> Triptans also constrict vessels directly through 5-HT1B receptors. That is why they are avoided in coronary artery disease.
+~ W:Triptan W:Sumatriptan W:Migraine
+
+@cw11_botulinum | pharm micro | neuro.drugs | H | A botulinum toxin injection relaxes a twisted neck
+Toxin is injected into the overactive neck muscle
+Its heavy chain binds a cholinergic nerve ending
+The nerve ending takes the toxin into a vesicle
+The vesicle turns acidic
+The light chain crosses into the cytoplasm
+The light chain cuts SNAP-25
+Acetylcholine vesicles can no longer fuse and empty
+The neck muscle relaxes
+> The effect wears off over months as the nerve ending rebuilds its SNARE proteins, so injections must be repeated.
+~ W:Botulinum_toxin M:D001905 W:Dystonia
+
+@cw11_opioid_stop | pharm physio | neuro.drugs | H | Months of oxycodone, then none at all
+Daily oxycodone keeps activating mu-opioid receptors
+Adenylyl cyclase is inhibited and cAMP falls
+Neurons adapt by stepping up cAMP production
+The pills run out and the receptors go quiet
+cAMP climbs to abnormally high levels
+The locus coeruleus releases a surge of norepinephrine
+Sweating and a racing heart set in
+> Clonidine and lofexidine ease withdrawal: these alpha-2 agonists quiet the locus coeruleus and lower its norepinephrine release.
+~ W:Opioid_withdrawal W:Substance_dependence W:Opioid_overdose W:Oxycodone
+
+@cw11_mptp | pharm path | neuro.drugs | L | A tainted street opioid causes parkinsonism
+A drug containing MPTP is injected into a vein
+MPTP crosses the blood-brain barrier
+MAO-B in astrocytes turns MPTP into MPP+
+The dopamine transporter carries MPP+ into neurons
+MPP+ blocks complex I in mitochondria
+ATP runs out
+Cells of the substantia nigra die
+Movement turns slow and stiff
+> Selegiline blocks MAO-B, so it stops MPTP from becoming toxic. MPTP itself does no harm until it is converted.
+~ W:MPTP W:MPP+
+
+@cw11_phenytoin_bone | pharm physio | neuro.drugs | H | Years of phenytoin end in a broken hip
+Phenytoin induces enzymes in the liver
+Vitamin D is broken down faster than normal
+The vitamin D level in the blood falls
+The gut absorbs less calcium
+The parathyroid glands release more hormone
+Osteoclasts resorb more bone
+A minor fall breaks the weakened hip
+> Low calcium, low phosphate and high parathyroid hormone in a person on long-term antiseizure drugs point to this vitamin D loss.
+~ W:Phenytoin W:Osteoporosis W:Primidone O:anatomy-and-physiology-2e/6-6-exercise-nutrition-hormones-and-bone-tissue
+
+@cw11_propofol | pharm physio | neuro.drugs | H | One dose of propofol puts a patient to sleep, briefly
+Propofol is injected into a vein in the arm
+Blood carries the drug to the capillaries of the brain
+The fat-soluble drug crosses the blood-brain barrier
+The patient loses consciousness
+The drug diffuses out of the brain into muscle
+The patient wakes with drug still in muscle and fat
+The liver conjugates drug that seeps back out of the tissues
+> A single dose wears off mainly by redistribution. Thiopental and etomidate behave the same way. After a long infusion the tissues are full, so waking takes longer, above all with thiopental.
+~ W:Total_intravenous_anaesthesia W:General_anaesthetic W:Propofol W:Sodium_thiopental W:Etomidate

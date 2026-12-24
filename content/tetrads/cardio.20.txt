@@ -1,0 +1,127 @@
+@t20_cardio_01 | pharm physio | cardio.rhythm | H
+Lengthens the QT interval: Hypocalcemia | Hypomagnesemia | Haloperidol | Methadone
+Raises serum potassium: Spironolactone | Trimethoprim | ACE inhibitors | Cyclosporine
+Often ends AV nodal reentry: Adenosine | Carotid sinus massage | Valsalva maneuver | Verapamil
+Makes atrial fibrillation likelier: Hyperthyroidism | Mitral stenosis | Binge drinking | Sleep apnea
+> Low potassium, low magnesium and low calcium all stretch the QT. High potassium does the reverse of low: it peaks the T wave and shuts conduction down.
+~ W:QT_interval W:Drug-induced_QT_prolongation W:Long_QT_syndrome O:pharmacology/15-2-opioid-use-disorder-drugs W:Hyperkalemia W:Spironolactone O:pharmacology/35-1-urinary-anti-infectives W:AV_nodal_reentrant_tachycardia W:Atrial_fibrillation W:Holiday_heart_syndrome
+
+@t20_cardio_02 | anat path | cardio.rhythm | L
+Normal conduction pathway: Bachmann bundle | Bundle of His | Moderator band | Purkinje fibers
+Part of Wolff-Parkinson-White: Bundle of Kent | Delta wave | Short PR interval | Orthodromic reentry
+Inherited long QT: Romano-Ward syndrome | Jervell and Lange-Nielsen | Andersen-Tawil syndrome | KCNQ1 mutation
+Atrioventricular block: Wenckebach pattern | Mobitz type II | Long PR interval | Stokes-Adams attack
+> Three bundles with a name on them, but only two belong in a normal heart. The bundle of Kent skips the AV node, so its PR interval is short; AV block makes it long.
+~ W:Cardiac_conduction_system W:Heart W:Moderator_band_(heart) M:D014927 W:Wolff–Parkinson–White_syndrome W:Supraventricular_tachycardia W:Romano–Ward_syndrome W:Jervell_and_Lange-Nielsen_syndrome W:Andersen–Tawil_syndrome D:0110644 W:Second-degree_atrioventricular_block W:Atrial_septal_defect W:Syncope_(medicine) W:Isoprenaline
+
+@t20_cardio_03 | path | cardio.rhythm | H
+What the monitor shows in arrest: Ventricular fibrillation | Asystole | Pulseless V-tach | Organized beats, no pulse
+Reversible cause (Hs and Ts): Tension pneumothorax | Hypothermia | Hypovolemia | Cardiac tamponade
+Ion channel disease, normal anatomy: Brugada syndrome | Long QT syndrome | Short QT syndrome | Catecholaminergic V-tach
+Defect in heart muscle or arteries: Hypertrophic cardiomyopathy | Arrhythmogenic cardiomyopathy | Anomalous coronary artery | Dilated cardiomyopathy
+> After sudden death in a young person, a normal heart at autopsy points to a channel disease. Arrhythmogenic cardiomyopathy leaves a scar you can see, in spite of its name.
+~ W:Pulseless_electrical_activity W:Ventricular_fibrillation W:Asystole W:Cardiac_arrest W:Defibrillation W:Hs_and_Ts W:Brugada_syndrome W:Long_QT_syndrome W:Short_QT_syndrome W:Catecholaminergic_polymorphic_ventricular_tachycardia W:Hypertrophic_cardiomyopathy W:Arrhythmogenic_cardiomyopathy W:Anomalous_aortic_origin_of_a_coronary_artery W:Dilated_cardiomyopathy
+
+@t20_cardio_04 | path physio | cardio.rhythm | H
+AFib: Irregularly irregular pulse | Left atrial appendage clot | Atria at 400 to 600 a minute | Holiday heart
+Complete heart block: Cannon A waves | Independent P waves and QRS | Slow escape rhythm | Lyme carditis
+Brugada syndrome: Coved ST in V1 to V3 | Unmasked by ajmaline | Triggered by fever | Right bundle branch pattern
+Torsades de pointes: Low serum magnesium | QRS peaks that twist | Long QT before it starts | R wave lands on a T wave
+> Cannon A waves need an atrium that still squeezes, now against a shut tricuspid valve. In atrial fibrillation the atria only quiver, so the A wave is gone.
+~ O:pharmacology/17-1-introduction-to-dysrhythmias W:Atrial_fibrillation W:Atrium_(heart) W:Holiday_heart_syndrome W:Cannon_A_waves W:Jugular_venous_pressure W:Third-degree_atrioventricular_block W:Lyme_disease W:Brugada_syndrome W:Ajmaline M:D053840 W:Torsades_de_pointes W:Drug-induced_QT_prolongation W:E/A_ratio
+
+@t20_cardio_05 | path | cardio.failure | H
+Backup behind the left heart: Orthopnea | Kerley B lines | Macrophages with hemosiderin | Paroxysmal nocturnal dyspnea
+Backup behind the right heart: Nutmeg liver | Ascites | Hepatojugular reflux | Swollen ankles
+Causes cor pulmonale: COPD | Untreated sleep apnea | Kyphoscoliosis | Clots in the lungs
+Causes high-output failure: Severe chronic anemia | Large arteriovenous fistula | Wet beriberi | Paget disease of bone
+> Lung findings do not mean a lung cause. Fluid in the lungs comes from a weak left heart; cor pulmonale starts in the lungs and backs up into the liver and legs.
+~ W:Pathophysiology_of_heart_failure W:Heart_failure W:Pulmonary_edema W:Brown_induration W:Congestive_hepatopathy W:Pulmonary_hypertension W:Pulmonary_heart_disease W:High-output_heart_failure
+
+@t20_cardio_06 | physio pharm | cardio.failure | H
+Angiotensin II: Narrows efferent arterioles | Stimulates thirst | Triggers aldosterone release | Made by converting enzyme
+Natriuretic peptide: Released by cardiac stretch | Raises cGMP | Inhibits aldosterone release | Promotes sodium loss
+Norepinephrine at beta-1 receptors: Increases heart rate | Strengthens contraction | Releases renin | Blocked by metoprolol
+Vasopressin: Inserts aquaporin-2 | Can cause low serum sodium | Blocked by tolvaptan | Released by high osmolality
+> In heart failure three systems hold salt and water, and one lets go of it. Natriuretic peptide works against aldosterone, but in failure it is outnumbered.
+~ O:pharmacology/33-1-introduction-to-the-renal-system O:anatomy-and-physiology-2e/20-4-homeostatic-regulation-of-the-vascular-system N:C29165 W:Atrial_natriuretic_peptide W:Natriuretic_peptide O:anatomy-and-physiology-2e/25-8-endocrine-regulation-of-kidney-function W:Natriuresis N:C2321 O:pharmacology/17-3-class-ii-beta-adrenergic-blockers W:Macula_densa W:Vasopressin W:Tolvaptan W:Copeptin
+
+@t20_cardio_07 | path pharm | cardio.failure | H
+Fits diastolic heart failure: Concentric hypertrophy | Slow, incomplete relaxation | Preserved ejection fraction | Transthyretin amyloid
+Fits systolic heart failure: Eccentric hypertrophy | Weak contraction | Dilated left ventricle | Years of heavy drinking
+Drug that can worsen heart failure: Ibuprofen | Pioglitazone | Verapamil | Dronedarone
+Lung edema, normal left atrial load: Sepsis | High altitude | Gastric acid aspiration | Acute pancreatitis
+> Pressure load adds sarcomeres side by side and thickens the wall (concentric). Volume load adds them end to end and stretches the chamber (eccentric).
+~ W:Heart_failure_with_preserved_ejection_fraction W:Amyloidosis W:Ventricular_hypertrophy W:Ventricular_remodeling W:Heart_failure O:pharmacology/19-1-heart-failure W:Alcoholic_cardiomyopathy W:Dilated_cardiomyopathy W:Nonsteroidal_anti-inflammatory_drug W:Pioglitazone W:Verapamil W:Dronedarone W:Acute_respiratory_distress_syndrome W:Pulmonary_edema W:High-altitude_pulmonary_edema W:Pancreatitis D:11394
+
+@t20_cardio_08 | path histo | cardio.ischemia | H
+Infarct, first 24 hours: Wavy fibers at the border | Contraction band necrosis | Troponin begins to rise | Normal gross examination
+Infarct, days 1 to 3: Heavy neutrophil infiltrate | Fibrinous pericarditis | Loss of nuclei and striations | CK-MB back to normal
+Infarct, days 4 to 7: Macrophages clear dead cells | Papillary muscle rupture | Free wall rupture | Rupture of the septum
+Infarct, weeks later: Dressler syndrome | Heavy collagen scar | Ventricular aneurysm | Persistent ST elevation
+> Pericarditis comes twice: early, when a full-thickness infarct inflames the surface above it, and weeks later as an autoimmune reaction (Dressler syndrome).
+~ W:Histopathology W:Myocardial_infarction_diagnosis W:Myocardial_infarction_complications W:Myocardial_infarction W:ST_elevation W:Electrocardiography_in_myocardial_infarction
+
+@t20_cardio_09 | anat path | cardio.ischemia | H
+Left anterior descending artery: Diagonal branches | Leads V1 to V4 | Front of the septum | Beside the great cardiac vein
+Right coronary, right-dominant heart: Leads II, III and aVF | SA node in most people | Posteromedial papillary muscle | Acute marginal branch
+Left circumflex artery: Obtuse marginal branch | Leads I, aVL, V5 and V6 | Posterolateral left ventricle | Follows coronary sulcus left
+Infarct without plaque rupture: Cocaine use | Kawasaki disease | Septic embolus from a valve | Spontaneous artery dissection
+> Two marginal branches, two arteries: acute from the right coronary, obtuse from the circumflex. The posteromedial papillary muscle has one supply, so it tears more often.
+~ W:Coronary_arteries W:Papillary_muscle W:Electrocardiography W:Electrocardiography_in_myocardial_infarction W:Great_cardiac_vein N:C102313 W:Sinoatrial_node W:Left_border_of_heart W:Circumflex_branch_of_left_coronary_artery W:Left_marginal_artery W:Coronary_circulation N:C102299 W:Coronary_vasospasm W:Cardiac_arrest M:D003323 W:Kawasaki_disease W:Acute_coronary_syndrome
+
+@t20_cardio_10 | path physio | cardio.ischemia | H
+Stable angina: Comes with the same effort | Relieved by minutes of rest | Narrowed coronary artery | ST depression on a treadmill
+Vasospastic angina: Ergonovine provokes it | Attacks at night, at rest | ST rise during the pain | Few risk factors but smoking
+Builds an atherosclerotic plaque: Oxidized LDL | Foam cells | Fatty streak | Smooth muscle migration
+Raises troponin, no blocked coronary: Viral myocarditis | Pulmonary embolism | Blunt chest trauma | Takotsubo cardiomyopathy
+> Spasm shuts the whole artery, so the full wall starves and the ST segment goes up. Fixed narrowing starves only the inner layer on effort, so the ST segment goes down.
+~ W:Angina W:Acute_coronary_syndrome W:Coronary_artery_disease W:Cardiac_stress_test W:ST_depression W:Variant_angina W:Atherosclerosis W:Chronic_endothelial_injury_hypothesis W:Myocarditis W:Pulmonary_embolism W:Blunt_cardiac_injury W:Takotsubo_cardiomyopathy
+
+@t20_cardio_11 | path gen | cardio.muscle | H
+Hypertrophic cardiomyopathy: Myocyte disarray | Beta-myosin heavy chain gene | Bulging subaortic septum | Systolic anterior motion
+Arrhythmogenic cardiomyopathy: Epsilon wave | Desmosome gene mutation | Fibrofatty right ventricle | Woolly hair with keratoderma
+Cardiac amyloidosis: Low voltage in limb leads | Green birefringence | Transthyretin deposits | Carpal tunnel syndrome
+Takotsubo cardiomyopathy: Apical ballooning | Catecholamine surge | Follows a bereavement | Back to normal in weeks
+> Thick walls with a small ECG voltage mean something other than muscle fills the wall. In hypertrophic cardiomyopathy the wall is real muscle.
+~ W:Hypertrophic_cardiomyopathy W:Myosin_binding_protein_C,_cardiac W:Arrhythmogenic_cardiomyopathy W:Desmosome W:Cardiac_amyloidosis W:Familial_amyloid_cardiomyopathy W:Wild-type_transthyretin_amyloid W:Takotsubo_cardiomyopathy
+
+@t20_cardio_12 | path | cardio.muscle | H
+Typical of tamponade: Pulsus paradoxus | Electrical alternans | Right ventricular collapse | Absent y descent
+Typical of constriction: Pericardial knock | Calcified pericardium | Sharp, deep y descent | Kussmaul sign
+Typical of acute pericarditis: Diffuse ST elevation | PR segment depression | Scratchy friction rub | Relief on leaning forward
+Fills the pericardium with blood: Type A aortic dissection | Free wall rupture | Chest trauma | Invasive cardiac procedure
+> Look at the y descent. In tamponade fluid presses all through diastole, so it is lost; a stiff shell lets blood rush in early, so it is steep.
+~ W:Cardiac_tamponade W:Pericarditis W:Electrical_alternans W:Kussmaul's_sign W:Friedreich's_sign W:Constrictive_pericarditis W:CT_pulmonary_angiogram W:Acute_pericarditis W:ST_elevation W:Hemopericardium
+
+@t20_cardio_13 | path histo | cardio.muscle | L
+Atrial myxoma: Makes interleukin-6 | Diastolic plop | Carney complex | Can mimic mitral stenosis
+Cardiac rhabdomyoma: Spider cells | Tuberous sclerosis | Most common in infants | May regress completely
+Papillary fibroelastoma: Typically on a valve | Branches without vessels | Collagen under endothelium | Can occlude the left main
+Cardiac angiosarcoma: Most common primary cancer | Usually in the right atrium | CD31 on tumor cells | Spreads into the pericardium
+> Myxoma is the most common primary heart tumor in adults, rhabdomyoma in children, and angiosarcoma the most common malignant one. Metastases outnumber all of them.
+~ W:Cardiac_myxoma W:Myxoma W:Carney_complex W:Rhabdomyoma W:Papillary_fibroelastoma W:Primary_tumors_of_the_heart W:Angiosarcoma
+
+@t20_cardio_14 | path physio | cardio.valve | H
+Aortic stenosis: Murmur radiates to carotids | Slow, late carotid upstroke | Bleeding from angiodysplasia | S4 from a stiff ventricle
+Aortic regurgitation: Bobbing of the head | Water hammer pulse | High pulse pressure | Austin Flint murmur
+Mitral stenosis: Opening snap | Malar flush | Hoarse voice | Loud first heart sound
+Mitral valve prolapse: Midsystolic click | Louder murmur on standing | Myxomatous leaflets | Late systolic murmur
+> The Austin Flint murmur is a diastolic rumble at the apex, just like mitral stenosis, but the fault is a leaking aortic valve and there is no opening snap.
+~ W:Aortic_stenosis W:Cardiac_examination W:Heyde's_syndrome W:Aortic_regurgitation W:De_Musset's_sign W:Collapsing_pulse W:Mitral_stenosis W:Heart_murmur W:Ortner's_syndrome W:Mitral_valve_prolapse D:988 W:Carey_Coombs_murmur
+
+@t20_cardio_15 | path | cardio.valve | H
+Lets the LV outlet valve leak: Syphilitic aortitis | Aortic root dilation | Aortic dissection | Reactive arthritis
+Lets the right AV valve leak: Carcinoid syndrome | Ebstein anomaly | Right ventricular dilation | Injected drug use
+Lets the left AV valve leak: Papillary muscle rupture | Ruptured chordae tendineae | Left ventricular dilation | Myxomatous degeneration
+Narrows the inlet of the LV: Rheumatic commissure fusion | Left atrial myxoma | Supramitral ring | Cor triatriatum sinistrum
+> A stretched ventricle makes its own inlet valve leak; a stretched aortic root makes the aortic valve leak. Neither needs a sick leaflet.
+~ W:Aortic_regurgitation W:Reactive_arthritis W:Tricuspid_valve W:Tricuspid_regurgitation W:Mitral_regurgitation W:Myocardial_rupture W:Mitral_valve_prolapse W:Mitral_annular_calcification W:Group_A_streptococcal_infection W:Cardiac_myxoma W:Shone's_syndrome W:Cor_triatriatum
+
+@t20_cardio_16 | physio path | cardio.valve | H
+Extra sound soon after S2: Opening snap | Pericardial knock | Tumor plop | Ventricular gallop
+Paradoxical splitting of S2: Left bundle branch block | Severe aortic stenosis | Ventricular pacemaker | Hypertrophic cardiomyopathy
+Wide splitting of S2: Right bundle branch block | Pulmonic stenosis | Atrial septal defect | Ebstein anomaly
+Felt at an artery: Pulsus parvus et tardus | Pulsus bisferiens | Water hammer pulse | Pulsus paradoxus
+> Delay the right side and the normal split widens. Delay the left side and the aortic valve shuts last, so the split shows on breathing out and closes on breathing in.
+~ W:Heart_murmur W:Third_heart_sound W:Heart_sounds W:Constrictive_pericarditis N:C168024 W:Cardiac_myxoma W:Split_S2 W:Cardiac_examination W:Pulse W:Pulsus_bisferiens W:Collapsing_pulse W:Pulsus_paradoxus W:Ebstein's_anomaly

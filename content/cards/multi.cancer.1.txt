@@ -1,0 +1,299 @@
+@ TP53
+1 Its protein switches other genes on and off ~W:P53
+2 When DNA is beyond repair, its product can push the cell into apoptosis ~W:P53
+2 Lung, colorectal and bone cancers often carry a mutant or absent form ~M:D016159
+3 The gene lies on the short arm of chromosome 17 ~M:D016158 N:C52271
+3 One bad allele can do harm, because the mutant protein blocks the normal one ~W:Tumor_suppressor_gene
+3 Its loss in a colon adenoma helps turn the benign growth into invasive cancer ~W:Colorectal_cancer
+4 MDM2 keeps its level low in unstressed cells by tagging it with ubiquitin ~W:P53
+4 It raises p21, which blocks CDKs and holds a cell with damaged DNA at G1/S ~W:P53
+4 In liver cancer after heavy aflatoxin exposure, codon 249 is the typical mutation site ~W:Aflatoxin_B1
+5 The papillomavirus protein E6 binds and inactivates it ~W:P53 W:Human_papillomavirus_infection
+5 The most frequently mutated gene in human cancer, altered in more than half ~W:P53
+! RB1, PTEN, BRCA1, CDKN2A, ATM, APC
+> E6 takes out p53 and E7 takes out RB, so papillomavirus removes both brakes at G1/S. ~W:Human_papillomavirus_infection
+
+@ RB1
+1 One normal copy in a cell is enough to keep growth in check ~W:Retinoblastoma_protein
+2 The gene lies on the long arm of chromosome 13 ~N:C52102 W:Retinoblastoma_protein
+2 Its product is a nuclear phosphoprotein that restrains cell division ~M:D016160
+2 It is inactivated in most small cell lung cancers ~W:Small-cell_carcinoma
+3 In its unphosphorylated form it keeps cells out of the cycle and senescent ~W:Retinoblastoma_protein
+3 It recruits histone deacetylases to shut down genes needed for S phase ~W:Retinoblastoma_protein
+4 A family that carries a 13q14 deletion has a high risk of osteosarcoma ~W:Osteosarcoma
+4 Cyclin D with CDK4/6 phosphorylates it as a cell moves through G1 ~W:Retinoblastoma_protein W:P16
+5 It binds the transcription factor E2F and so keeps cyclin E and cyclin A genes silent ~W:Retinoblastoma_protein
+5 Papillomavirus E7 and adenovirus E1A both form complexes with it ~M:D016160
+! TP53, CDKN2A, BRCA2, WT1, APC, VHL
+> Without phosphate, RB holds E2F and the cell waits in G1. Phosphorylation frees E2F and S phase can start. ~W:Retinoblastoma_protein
+
+@ KRAS
+1 Once mutated, it sends growth signals even when no signal arrives from outside ~W:Ras_GTPase
+2 It acts downstream of growth factor receptors ~W:Ras_GTPase
+3 Its normal allele is located at 12p12 ~N:C52546
+3 Its protein is anchored to the membrane after a farnesyl group is added ~W:Ras_GTPase
+3 In lung adenocarcinoma its mutations go with smoking ~W:Adenocarcinoma_of_the_lung
+3 A hit here after APC loss often moves a colon lesion toward cancer ~W:Colorectal_cancer
+3 Most mucinous ovarian carcinomas carry a mutation in it ~W:Ovarian_cancer
+4 About 95% of pancreatic ductal adenocarcinomas carry a mutation in it ~W:Pancreatic_cancer
+4 Cetuximab is unlikely to help in colorectal cancer when this gene is mutated ~W:Cetuximab
+4 Neurofibromin turns off its protein by speeding up GTP hydrolysis ~W:Ras_GTPase
+5 A change at glycine 12 leaves its small G protein locked in the GTP-bound state ~W:Ras_GTPase
+! EGFR, MYC, ABL1, PIK3CA, ALK, RET
+> The mutation does not speed the switch on. It stops GTP from being hydrolyzed, so the signal never ends. ~W:Ras_GTPase
+
+@ BRCA1
+1 A faulty copy can come from either the mother or the father ~W:BRCA_mutation
+2 Its product helps repair double-strand DNA breaks by homologous recombination ~W:BRCA1 N:C52060
+2 It works with the protein RAD51 ~W:BRCA1
+2 Tumors that lack it depend on PARP to repair DNA, so olaparib can work ~W:Olaparib
+2 ATM and ATR phosphorylate it after DNA damage ~W:BRCA1
+2 Precancerous changes in the fallopian tube have been linked to its mutations ~W:BRCA1
+3 Its protein has a RING finger at one end and two BRCT repeats at the other ~W:BRCA1 M:D019313
+4 Mapped to 17q21, it encodes a large nuclear DNA repair protein ~M:D019398
+4 Carriers have more medullary breast carcinomas than other women ~W:Medullary_breast_carcinoma
+4 Breast cancers in carriers are often negative for estrogen, progesterone and HER2 receptors ~W:BRCA_mutation W:Triple-negative_breast_cancer
+5 Of the two classic breast and ovary genes, it brings the higher risk of ovarian cancer ~W:BRCA_mutation W:BRCA1
+! BRCA2, TP53, PTEN, CHEK2, CDH1, MLH1
+> BRCA1: chromosome 17, triple-negative tumors, more ovarian cancer. BRCA2: chromosome 13, more cancer in men. ~W:BRCA_mutation M:D019398 M:D024522
+
+@ BRCA2
+1 Each child of a carrier, son or daughter, has a 50% chance of inheriting the fault ~W:BRCA_mutation
+2 Without it, gross chromosome rearrangements build up ~M:D024682
+2 Its large nuclear product is needed to mend double-strand DNA breaks ~N:C52061 M:D024682
+2 Ovarian tumors that lack it can respond to olaparib ~W:Olaparib
+3 Carriers have a raised risk of melanoma, even of the eye ~W:BRCA_mutation
+3 Carriers have three to five times the usual risk of pancreatic cancer ~W:BRCA_mutation
+4 The gene lies at 13q12 ~M:D024522
+4 Inherited variants here raise prostate cancer risk more than those in any other known gene ~W:Prostate_cancer
+4 About 6% of men with a mutation get breast cancer by age 70; with its sister gene, 1 to 2% ~W:BRCA_mutation
+2 Breast cancer in carriers usually responds to hormone treatment ~W:BRCA_mutation
+5 Its protein is Fanconi anemia group D1; two faulty copies cause that disease ~M:D024682 W:BRCA_mutation
+! BRCA1, TP53, PTEN, CHEK2, CDH1, MLH1
+> A man with breast cancer, or a family with breast, prostate and pancreatic cancer, points to BRCA2. ~W:BRCA_mutation N:C36101
+
+@ Li-Fraumeni syndrome
+= Genetic | Young adult | Either | Months to years | Autosomal dominant
+1 Several different cancers can strike the same person over a lifetime ~W:Li–Fraumeni_syndrome
+2 Radiation therapy is avoided because it can set off second cancers ~W:Li–Fraumeni_syndrome
+2 Early breast cancer makes up about a quarter of its tumors ~W:Li–Fraumeni_syndrome
+3 About half of those affected have an invasive cancer by age 30 ~W:Li–Fraumeni_syndrome
+3 It was recognized through the families of children with rhabdomyosarcoma ~W:Li–Fraumeni_syndrome
+3 A debated variant is tied to mutations in CHEK2 ~W:Li–Fraumeni_syndrome
+4 Choroid plexus carcinoma in a child is one of its tumors ~N:C3476
+4 A child with adrenocortical carcinoma often turns out to carry its gene fault ~W:Li–Fraumeni_syndrome
+4 The usual fault is a missense change in the part of a transcription factor that grips DNA ~W:Li–Fraumeni_syndrome
+5 Sarcoma, leukemia, and breast, brain and adrenal cancers run together in one family ~W:Li–Fraumeni_syndrome D:3012
+5 The inherited fault is in the gene for p53 ~M:D016864 N:C3476
+! Cowden syndrome, Lynch syndrome, Hereditary retinoblastoma, Multiple endocrine neoplasia type 1, Neurofibromatosis type 1, Nevoid basal cell carcinoma syndrome
+> Sarcoma, breast, leukemia and adrenal: many tumors, young patients, one germline TP53 mutation. ~W:Li–Fraumeni_syndrome D:3012
++ A 3-year-old girl has had acne, pubic hair and a deep voice for four months.
++ Blood pressure is 128/84 mm Hg; serum DHEA sulfate is far above the range for her age.
++ CT shows a 7-cm adrenal mass with areas of necrosis; pathology reads adrenocortical carcinoma.
++ Her mother had breast cancer at 31 and an uncle died of osteosarcoma at 19.
++ Sequencing of the girl's blood finds a missense mutation in the DNA-binding domain of p53.
++ A 29-year-old woman finds a firm 3-cm lump in her left breast.
++ Core biopsy shows invasive ductal carcinoma.
++ At age 12 she had a rhabdomyosarcoma of the thigh; her brother was treated for leukemia at 9.
++ Her father died of a glioblastoma at 38. BRCA1 and BRCA2 are normal.
++ Her doctors prefer mastectomy so that no radiation is needed, and test the TP53 gene.
+
+@ Two-hit hypothesis
+2 A carrier has no cancer at this point because the remaining allele still functions ~W:Loss_of_heterozygosity
+2 Chance events in single cells finish what inheritance began ~W:Loss_of_heterozygosity
+3 Tumors in multiple endocrine neoplasia type 1 follow this rule ~W:Multiple_endocrine_neoplasia_type_1
+3 Tumor suppressors that fail when just half the normal protein is missing are exceptions ~W:Tumor_suppressor_gene
+2 It does not hold for oncogenes, where one activating mutation can be enough ~W:Multiple_endocrine_neoplasia_type_1 W:Tumor_suppressor_gene
+4 It grew out of the ages at which children develop an eye tumor on one side or both ~W:Tumor_suppressor_gene
+4 Loss of heterozygosity is often the second step ~W:Loss_of_heterozygosity
+5 Both alleles of a tumor suppressor gene must fail before a tumor can form ~W:Tumor_suppressor_gene
+5 It explains why inherited retinoblastoma is early and bilateral, but sporadic disease late and one-sided ~W:Tumor_suppressor_gene
+! Haploinsufficiency, Dominant negative effect, Oncogene addiction, Genomic imprinting, Genetic anticipation, Gain-of-function mutation
+> A carrier needs only one more mutation, in any cell. A person with two normal copies needs two in the same cell. ~W:Retinoblastoma_protein W:Tumor_suppressor_gene
+
+@ Tumor suppressor gene
+2 An inherited fault in one can cause a cancer syndrome ~W:Loss_of_heterozygosity W:Multiple_endocrine_neoplasia_type_1
+2 Gene therapy aims to reinstate its lost function in cancer cells ~W:Tumor_suppressor_gene
+3 Its protein gives stop signals during the cell cycle ~O:anatomy-and-physiology-2e/3-5-cell-growth-and-division
+3 Methylation of its promoter can silence it in a tumor ~W:Tumor_suppressor_gene
+3 Within a cell its mutant alleles usually act as recessive ~W:Tumor_suppressor_gene
+4 Azacitidine and decitabine can bring a silenced one back to work ~W:Tumor_suppressor_gene
+4 A normal cell fused with a cancer cell supplies it, and most hybrids form no tumors ~W:Tumor_suppressor_gene
+4 Papillomavirus E6 and E7 each disable the protein of one ~W:Human_papillomavirus_infection
+5 Caretakers of this class mend DNA; gatekeepers stop the cycle or start apoptosis ~W:Tumor_suppressor_gene
+5 Both alleles usually have to be lost before cancer results ~W:Tumor_suppressor_gene
+! Proto-oncogene, Oncogene, Homeobox gene, Housekeeping gene, Immediate early gene
+> Loss of function, both copies, recessive in the cell: tumor suppressor. Gain of function, one copy, dominant: oncogene. ~W:Tumor_suppressor_gene M:D009857
+
+@ Proto-oncogene
+2 It is a normal cellular gene involved in proliferation or differentiation ~N:C17023 M:D011519
+2 Altering one of its two copies can be enough to start a tumor ~W:Multiple_endocrine_neoplasia_type_1
+2 Its products include cell-surface receptors and signaling molecules ~O:anatomy-and-physiology-2e/3-5-cell-growth-and-division
+2 Most mutations in it only weaken its protein, and the body comes to no harm ~O:biology-2e/10-4-cancer-and-the-cell-cycle
+3 A retrovirus that inserts beside it can overdrive it with the viral promoter ~W:Oncovirus
+3 The gene for Cdk counts as one, since a Cdk active without cyclin could skip a checkpoint ~O:biology-2e/10-4-cancer-and-the-cell-cycle
+4 Unmutated KIT and MYC belong to this class ~W:KIT_(gene) W:Myc
+4 A normal gene for a positive regulator of the cell cycle ~O:biology-2e/10-4-cancer-and-the-cell-cycle
+5 The prefix c- before a gene symbol indicates this cellular homolog of a retroviral gene ~M:D009857 M:D011519
+5 Harmless until mutation, amplification or rearrangement unleashes it ~N:C17023
+! Tumor suppressor gene, Oncogene, DNA mismatch repair gene, Homeobox gene, Housekeeping gene
+> Normal gene: proto-oncogene. The same gene after an activating change: oncogene. ~O:biology-2e/10-4-cancer-and-the-cell-cycle N:C17023
+
+@ Oncogene
+1 It frees a cell from the normal limits on growth ~N:C16936
+2 It speeds up the cell cycle ~O:biology-2e/10-4-cancer-and-the-cell-cycle
+2 Too much of its product can be as harmful as an altered one ~N:C16936 O:biology-2e/16-7-cancer-and-gene-regulation
+3 With the prefix v- it is one that a retrovirus has captured ~M:D009857
+4 Papillomavirus brings in two of these, E6 and E7 ~W:Human_papillomavirus_infection
+4 The src gene of Rous sarcoma virus acts as one ~W:Retrovirus
+4 A tumor may lean on a single one so heavily that a kinase inhibitor controls it ~W:Oncogene_addiction
+4 It acts in a dominant way, so one altered allele is enough ~W:Tumor_suppressor_gene W:Multiple_endocrine_neoplasia_type_1
+5 BCR-ABL and permanently active RAS are examples ~W:Ras_GTPase
+5 It arises when a normal growth gene gains function by mutation, amplification or rearrangement ~N:C17023 M:D009857
+! Proto-oncogene, Tumor suppressor gene, DNA mismatch repair gene, Housekeeping gene, Homeobox gene
+> Oncogenes gain function and need one hit. Tumor suppressors lose function and usually need two. ~M:D009857 W:Tumor_suppressor_gene
+
+@ MYC
+2 It is often overactive in carcinomas of the cervix, colon and breast ~W:Myc
+2 Its protein recruits histone acetyltransferases to growth genes ~W:Myc
+2 It raises aerobic glycolysis to feed rapid growth ~W:Burkitt_lymphoma
+3 One of the four original factors that return adult cells to a stem-like state ~W:Myc
+3 Its transcription factor has a helix-loop-helix and a leucine zipper ~W:Myc
+4 It must pair with the protein MAX through its leucine zipper ~W:Myc
+4 The gene lies at 8q24 ~M:D016259 N:C53086
+4 A fast B-cell lymphoma has it rearranged along with BCL2 or BCL6 ~N:C125904
+4 Rarer translocations put it beside light chain genes on chromosome 2 or 22 ~W:Burkitt_lymphoma N:C53086
+5 t(8;14) puts it under the control of the immunoglobulin heavy chain gene ~W:Myc W:Burkitt_lymphoma
+! BCL2, BCL6, CCND1, KRAS, ABL1, JAK2
+> t(8;14) does not change the MYC protein's job. It drives too much of it, because B cells keep antibody genes busy. ~W:Myc W:Burkitt_lymphoma
+
+@ MYCN
+1 Its protein works in the nucleus ~W:N-Myc
+2 Its protein must pair with a partner before it can bind DNA ~W:N-Myc
+2 It is strongly expressed in the fetal brain ~W:N-Myc
+2 Its normal allele is located on 2p ~N:C53088
+3 Aurora A stabilizes its protein and protects it from degradation ~W:N-Myc
+3 Expression is high in retinoblastoma, small cell lung carcinoma and astrocytoma ~N:C53088
+4 In one childhood tumor its copy number rises either 3- to 10-fold or 100- to 300-fold ~W:Neuroblastoma
+4 At 12 to 18 months of age, neuroblastoma without its amplification is no longer classed as high risk ~W:Neuroblastoma
+5 Amplified in neuroblastoma, where it goes with advanced stage and poor outcome ~W:Neuroblastoma W:N-Myc
+! ALK, RET, RB1, PHOX2B, WT1, TP53
+> Neuroblastoma: count the copies of MYCN. Many copies mean advanced disease and a poor outcome. ~W:Neuroblastoma W:N-Myc
+
+@ BRAF
+2 It is mutated in some papillary thyroid carcinomas ~W:BRAF_(gene)
+2 The mutation that matters is usually somatic and activating ~N:C51194
+3 Its normal allele is located within 7q34 ~N:C51194
+3 In colorectal cancer, finding it mutated can spare a person a gene test for Lynch syndrome ~W:BRAF_(gene)
+3 RAS that carries GTP binds its protein directly and turns it on ~W:BRAF_(gene)
+4 It codes for a serine/threonine kinase of the MAP kinase pathway ~W:BRAF_(gene)
+4 Its fusion with KIAA1549 is typical of pilocytic astrocytoma ~N:C99843 W:Pilocytic_astrocytoma
+4 The likely driver mutation in hairy cell leukemia is found here ~W:BRAF_(gene)
+4 More than half of people with Langerhans cell histiocytosis have the same mutation in it ~W:BRAF_(gene)
+5 Glutamate replaces valine at codon 600 ~W:BRAF_(gene) W:V600E
+5 Vemurafenib and dabrafenib block its mutant protein in melanoma ~W:BRAF_(gene) W:Vemurafenib
+! KRAS, EGFR, KIT, ALK, RET, ABL1
+> One change, valine to glutamate at codon 600, links melanoma, hairy cell leukemia and papillary thyroid cancer. ~W:V600E
+
+@ RET
+1 It codes for a tyrosine kinase that spans the cell membrane ~W:RET_proto-oncogene
+2 A small share of non-small cell lung cancers carry a fusion of it ~W:RET_proto-oncogene
+3 Its normal allele is located at 10q11.2 ~N:C52204
+2 Neural crest development depends on it ~N:C18257
+3 Mice without it have poorly formed kidneys and gut nerves ~W:RET_proto-oncogene
+3 Papillary thyroid carcinoma has it fused to another gene in 10 to 20% of cases ~W:RET_proto-oncogene
+4 Activating mutations can cause both pheochromocytoma and parathyroid hyperplasia ~W:RET_proto-oncogene
+4 Its ligands belong to the family of glial cell line-derived neurotrophic factor ~W:RET_proto-oncogene
+4 A germline mutation here lies behind nearly all hereditary medullary thyroid carcinomas ~W:Medullary_thyroid_cancer
+4 Loss of function is tied to Hirschsprung disease ~W:RET_proto-oncogene
+5 Point mutations cause multiple endocrine neoplasia types 2A and 2B ~W:RET_proto-oncogene N:C6432
+! MEN1, KIT, ALK, EGFR, BRAF, VHL
+> Too much RET signal gives MEN 2. Too little gives Hirschsprung disease. ~W:RET_proto-oncogene
+
+@ EGFR
+2 When a ligand binds, two of these molecules pair and phosphorylate each other ~W:Epidermal_growth_factor_receptor
+2 It signals through the MAPK and Akt pathways ~W:Epidermal_growth_factor_receptor
+2 Mammary glands need it for ductal development ~W:Epidermal_growth_factor_receptor
+3 Its normal allele is located within 7p12 ~N:C51744
+3 Most epithelial cancers of the head and neck overexpress it ~W:Epidermal_growth_factor_receptor
+2 In lung adenocarcinoma, mutations favor women, never-smokers and people of Asian ethnicity ~W:Adenocarcinoma_of_the_lung
+4 Transforming growth factor alpha is one of its ligands ~W:Epidermal_growth_factor_receptor
+4 The classical subtype of glioblastoma carries extra copies of it ~W:Glioblastoma
+4 Drugs that block it often cause a papulopustular rash on the face and torso ~W:Epidermal_growth_factor_receptor
+5 Erlotinib, gefitinib and osimertinib inhibit its kinase in lung cancer ~W:Epidermal_growth_factor_receptor W:Lung_cancer
+5 Cetuximab and panitumumab block its outer domain ~W:Epidermal_growth_factor_receptor
+! HER2, KRAS, ALK, KIT, RET, BRAF
+> Block it from outside with an antibody such as cetuximab, or from inside with a kinase inhibitor such as erlotinib. ~W:Epidermal_growth_factor_receptor
+
+@ KIT
+2 Hematopoietic stem cells carry it on their surface ~W:KIT_(gene)
+2 Some acute myeloid leukemias carry a mutation in it ~N:C39712 N:C18609
+3 Its normal allele is located within 4q11-q12 ~N:C51741
+3 Melanocytes need its signal to survive ~W:KIT_(gene)
+3 Its signal is needed to make both sperm and eggs ~W:KIT_(gene)
+3 Seminomas often have an activating mutation in its exon 17 ~W:KIT_(gene)
+4 The ligand of this tyrosine kinase is also called steel factor ~W:KIT_(gene)
+4 Inactivating mutations cause piebaldism ~W:KIT_(gene)
+4 Interstitial cells of Cajal, the pacemakers of the gut, express it ~W:KIT_(gene) W:Gastrointestinal_stromal_tumor
+5 D816V, its best-known mutation, is present in over 90% of systemic mastocytosis ~W:Mastocytosis
+5 A mutation in it drives most gastrointestinal stromal tumors ~W:Gastrointestinal_stromal_tumor
+! RET, EGFR, ALK, MET, FLT3, HER2
+> Exon 11 mutations, common in stromal tumors of the gut, respond to imatinib; exon 17 mutations do not. ~W:KIT_(gene)
+
+@ ALK
+1 It codes for a receptor tyrosine kinase ~M:D000077548
+2 It helps the nervous system develop and is active in embryonic neurons ~W:Anaplastic_lymphoma_kinase
+2 In tumors, a fusion partner pairs up and keeps its kinase switched on ~W:Anaplastic_lymphoma_kinase
+3 Inherited mutations can cause familial neuroblastoma ~W:Anaplastic_lymphoma_kinase
+3 Its normal allele is located within 2p23 ~N:C51738
+3 Its receptor belongs to the same subgroup as the insulin receptor ~W:Anaplastic_lymphoma_kinase
+3 About 3 to 5% of non-small cell lung cancers carry a fusion of it ~W:Anaplastic_lymphoma_kinase
+2 Its lung cancers favor younger people who smoke little, and may show signet-ring cells ~W:Anaplastic_lymphoma_kinase
+4 Inflammatory myofibroblastic tumor can have it fused to a tropomyosin gene ~N:C101083 N:C101085
+4 Crizotinib blocks its kinase ~N:C74061 M:D000077547
+5 A fusion with EML4 drives some lung adenocarcinomas ~W:Anaplastic_lymphoma_kinase W:Adenocarcinoma_of_the_lung
+5 t(2;5) joins it to nucleophosmin in a large-cell lymphoma ~W:Anaplastic_lymphoma_kinase
+! EGFR, KRAS, RET, KIT, BRAF, BCL6
+> Two partners to know: nucleophosmin in large-cell lymphoma, EML4 in lung adenocarcinoma. ~W:Anaplastic_lymphoma_kinase
+
+@ CDKN2A
+2 Deletion or promoter methylation can silence it in a tumor ~W:P16
+2 Its product slows the step from G1 to S phase ~W:P16
+2 Carriers who smoke raise their risk of lung and throat cancer further ~W:P16
+3 Its expression rises with age and holds back stem cell division ~W:P16
+3 About 95% of pancreatic ductal adenocarcinomas have it altered ~W:Pancreatic_cancer
+4 The gene lies at 9p21 ~M:D019942
+4 Families with many atypical moles, melanoma and pancreatic cancer often carry a mutation in it ~W:Melanoma W:Dysplastic_nevus_syndrome
+4 Strong staining for its protein in a cervical or throat cancer suggests papillomavirus ~W:P16
+5 Its protein inhibits CDK4/6 with cyclin D, so RB is not phosphorylated and E2F is not released ~W:P16
+5 One gene, two brakes: a CDK4 inhibitor, and ARF, which protects p53 from MDM2 ~W:P16 M:D019942
+! TP53, RB1, PTEN, CDK4, BRAF, VHL
+> Losing this one gene hurts two pathways: RB through the CDK4 inhibitor and p53 through ARF. ~W:P16
+
+@ PTEN
+1 Its product slows cell division and helps abnormal cells die ~W:PTEN_(gene)
+2 Glioblastomas often inactivate it ~W:PTEN_(gene)
+3 The gene lies on the long arm of chromosome 10 ~N:C52906
+3 Its protein uses a C2 domain to hold on to the membrane ~W:PTEN_(gene)
+3 Germline mutations cause syndromes with many hamartomas ~W:PTEN_(gene)
+3 Loss of its function is found in about half of endometrioid cancers of the uterus ~W:Endometrial_cancer
+2 More than 40% of castration-resistant prostate cancers have it deleted ~W:Prostate_cancer
+4 Its loss leaves the Akt pathway running unchecked ~W:PTEN_(gene) W:Endometrial_cancer
+5 Its enzyme removes a phosphate from PIP3 to make PIP2 ~W:PTEN_(gene)
+5 Mutated in Cowden syndrome, with tumors of the breast, thyroid and uterus ~W:PTEN_(gene) M:D051059
+! TP53, RB1, PIK3CA, APC, VHL, BRCA1
+> PI3K makes PIP3 and turns Akt on; PTEN takes the phosphate off and turns it down. ~W:PTEN_(gene) W:Endometrial_cancer
+
+@ WT1
+2 The gene lies on the short arm of chromosome 11 ~M:D016162
+2 Mesothelial cells stain for its protein ~W:Adenomatoid_tumor
+2 Alternative splicing gives several versions of its protein ~M:D025721
+3 Its zinc finger protein can turn genes on or off ~M:D025721
+3 It is critical for normal development of the urogenital tract ~M:D016162
+3 Mutations can cause nephrotic syndrome with diffuse mesangial sclerosis in infancy ~H:OMIM:256370 W:Congenital_nephrotic_syndrome
+4 t(11;22) fuses it to EWSR1 in desmoplastic small round cell tumor ~N:C99213
+4 In Frasier syndrome its mutation goes with streak gonads and gonadoblastoma ~H:ORPHA:347
+5 Deleted along with PAX6, it leaves a child with no iris and a risk of kidney tumor ~W:WAGR_syndrome W:Aniridia
+5 Mutated in Denys-Drash syndrome, with nephroblastoma, nephrotic syndrome and gonadal dysgenesis ~D:3764 H:ORPHA:220
+! PAX6, RB1, NF1, MYCN, VHL, TP53
+> In WAGR, the lost WT1 explains the kidney tumor and genital anomalies, and the lost PAX6 explains the missing iris. ~W:WAGR_syndrome

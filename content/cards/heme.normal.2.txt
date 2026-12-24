@@ -1,0 +1,356 @@
+@ Factor X
+1 Made in the liver ~W:Factor_X
+1 An inborn lack may show itself with nosebleeds and bleeding into joints ~W:Factor_X
+2 Warfarin therapy leads to an inactive form of it ~W:Factor_X
+2 Its deficiency prolongs both the prothrombin time and the partial thromboplastin time ~H:OMIM:227600
+4 Can run low in amyloidosis, because it sticks to the fibrils ~W:Factor_X
+4 Low-molecular-weight heparin is more selective for it than unfractionated heparin is ~W:Factor_X
+4 Fondaparinux makes antithrombin neutralize this enzyme ~N:C73142
+4 Emicizumab holds it next to factor IXa and so stands in for factor VIII ~N:C159541
+5 Where the intrinsic and extrinsic pathways meet: either one can switch it on ~M:D005170 W:Factor_X
+5 Together with its cofactor, factor Va, it cuts prothrombin into thrombin ~W:Factor_X
+5 Apixaban and rivaroxaban block it directly ~W:Factor_X
+! Thrombin, Factor VII, Factor IX, Factor V, Factor XI, Factor VIII
+> Factor X opens the common pathway. Apixaban and rivaroxaban block Xa directly; heparins and fondaparinux do it through antithrombin. ~W:Factor_X W:Anticoagulant
+
+@ Protein C
+1 Made in the liver as an inactive precursor ~W:Protein_C
+2 Depends on vitamin K, like factors VII, IX and X ~W:Protein_C
+2 Too little of it raises the risk of clots in the veins ~W:Protein_C
+2 A baby with two faulty gene copies can have purpura fulminans ~W:Protein_C
+2 Calms inflammation and protects cells from apoptosis as well as limiting clots ~W:Protein_C
+4 A receptor on endothelial cells, EPCR, makes its switch-on about 20 times faster ~W:Protein_C
+4 The acquired deficiency behind skin necrosis soon after warfarin is started ~W:Warfarin_necrosis W:Warfarin
+5 Serine protease that destroys factors Va and VIIIa ~W:Protein_C
+5 Thrombin switches it on once thrombomodulin is there ~M:D011486 W:Coagulation
+5 Factor V Leiden resists being cut by it ~W:Factor_V_Leiden M:D020016
+5 Needs protein S as its cofactor ~W:Protein_C W:Coagulation
+! Protein S, Antithrombin, Thrombomodulin, Tissue factor pathway inhibitor, Protein Z
+> Thrombin bound to thrombomodulin turns protein C on, and with protein S it shuts down factors Va and VIIIa. Factor V Leiden escapes it. ~W:Coagulation W:Protein_C
+
+@ Plasmin
+2 Serine protease whose inactive precursor is released by the liver ~W:Plasmin
+2 Deficiency may lead to thrombosis because clots are not broken down well enough ~W:Plasmin
+2 Alpha 2-macroglobulin collapses around it and shields its active site ~W:Plasmin
+2 Cirrhosis leaves it less restrained, which adds to the bleeding risk ~W:Alpha_2-antiplasmin
+3 Weakens the wall of the Graafian follicle so that ovulation can occur ~W:Plasmin
+3 Can release bradykinin by cutting high-molecular-weight kininogen ~W:Plasmin W:Bradykinin
+3 Cuts laminin, fibronectin and von Willebrand factor ~W:Plasmin
+4 Tranexamic acid keeps it from forming by filling lysine-binding sites ~N:C47765
+5 The enzyme that alteplase brings into being from an inactive precursor ~O:pharmacology/20-4-thrombolytics O:anatomy-and-physiology-2e/18-5-hemostasis
+5 Digests cross-linked fibrin and so releases D-dimer ~W:D-dimer
+! Thrombin, Tissue plasminogen activator, Alpha 2-antiplasmin, Factor XIII, Antithrombin, Urokinase
+> tPA does not dissolve the clot itself. It turns plasminogen into plasmin, and plasmin cuts the fibrin. ~O:anatomy-and-physiology-2e/18-5-hemostasis W:Coagulation
+
+@ D-dimer
+1 Can be raised by cancer, trauma, liver disease or inflammation ~W:D-dimer
+2 Runs higher in pregnancy, after recent surgery and with advanced age ~W:D-dimer
+2 High in disseminated intravascular coagulation, while platelets are low ~W:Disseminated_intravascular_coagulation
+2 Its half-life in blood is about 6 to 8 hours ~W:D-dimer
+3 Can be falsely negative when blood is taken too soon after the clot forms ~W:D-dimer
+3 In people over 50, its cutoff may be raised in step with age ~W:D-dimer
+4 A high value calls for leg vein ultrasound or chest CT, since it does not prove a clot ~W:D-dimer
+5 If clinical probability is low, a negative result all but rules out pulmonary embolism ~W:D-dimer
+5 Two matching pieces of a digested clot that are still joined by a cross-link ~W:D-dimer
+5 Exists only because factor XIII cross-linked the clot before plasmin cut it ~W:D-dimer
+! Fibrinogen, Prothrombin time, Platelet count, Partial thromboplastin time, Thrombin time, Bleeding time
+> A negative D-dimer helps to exclude a clot when suspicion is low. A positive one proves little: pregnancy, surgery, cancer and age raise it too. ~W:D-dimer
+
+@ Vitamin K epoxide reductase
+1 Membrane protein of the endoplasmic reticulum ~N:C48681
+2 Inherited loss causes a combined deficiency of factors II, VII, IX and X ~H:OMIM:607473 D:0112174
+2 When it is inhibited, the natural anticoagulants C and S weaken too ~W:Warfarin
+3 After it is blocked, days pass until older clotting factors have worn off ~W:Warfarin
+4 Variants of its gene explain about 30 percent of dose differences for warfarin ~W:Warfarin
+4 The enzyme that coumarin rodenticides inhibit ~W:Vitamin_K_antagonist W:4-Hydroxycoumarins
+4 The side chain of cefotetan is thought to inhibit it and so lower prothrombin ~W:Cefotetan
+4 When a drug blocks it early in pregnancy, the fetal nose is small and epiphyses are stippled ~W:Fetal_warfarin_syndrome W:Warfarin
+5 The enzyme that warfarin blocks ~W:Vitamin_K_epoxide_reductase W:Warfarin
+5 Recycles the oxidized cofactor left over from carboxylation of clotting factors ~W:Vitamin_K_epoxide_reductase W:Coagulation
+! Gamma-glutamyl carboxylase, Cytochrome P450 2C9, Antithrombin, Factor VII, Dihydrofolate reductase
+> The carboxylase uses up reduced vitamin K, and this enzyme restores it. Warfarin stops the recycling, so new factors II, VII, IX and X do not work. ~W:Coagulation W:Warfarin
+
+@ ADAMTS13
+1 Enzyme that is secreted into the blood ~W:ADAMTS13
+2 Low levels go with a higher risk of myocardial infarction and cerebrovascular disease ~W:ADAMTS13 M:D000071120
+2 The inherited form of its deficiency is autosomal recessive ~H:OMIM:274150
+3 Metalloprotease that contains zinc ~W:ADAMTS13
+3 Without it, platelet microthrombi form in small blood vessels ~W:ADAMTS13
+4 Cuts its target after shear stress has partly unfolded that target ~W:ADAMTS13 W:Von_Willebrand_factor
+4 High shear at a stenotic aortic valve exposes more vWF to it, and bleeding can follow ~W:ADAMTS13
+5 Breaks large vWF multimers into smaller units ~W:ADAMTS13 W:Thrombotic_thrombocytopenic_purpura
+5 IgG antibodies against it cause most nonfamilial cases of TTP ~W:ADAMTS13
+5 Activity below 10 percent of normal is highly specific for TTP ~W:Upshaw–Schulman_syndrome
+! Von Willebrand factor, Plasmin, Thrombin, Glycoprotein Ib, Tissue plasminogen activator
+> No ADAMTS13 means giant vWF multimers, platelet clots in small vessels and TTP. In most cases an antibody blocks the enzyme. ~W:Thrombotic_thrombocytopenic_purpura W:ADAMTS13
+
+@ Prothrombin time
+1 Blood for it is drawn into citrate, which binds calcium ~W:Prothrombin_time
+2 Prolonged in disseminated intravascular coagulation ~W:Prothrombin_time
+2 Can be long in newborns, whose bowel is not yet colonized by bacteria ~W:Prothrombin_time
+2 Not prolonged in hemophilia B ~H:OMIM:306900
+3 Lengthens when the damaged liver makes too little factor VII ~W:Prothrombin_time
+4 One of the five measures in the Child-Pugh score for cirrhosis ~W:Child–Pugh_score
+4 The clotting test that becomes abnormal first when vitamin K runs out ~W:Vitamin_K_deficiency
+4 Corrected for the reagent batch in use, so that laboratories agree ~W:Prothrombin_time
+5 Clotting is started by adding tissue factor to the plasma ~W:Prothrombin_time
+5 Tests the extrinsic pathway together with the common pathway ~W:Prothrombin_time
+5 Guides the dose of warfarin ~W:Prothrombin_time N:C62656
+! Partial thromboplastin time, Thrombin time, Bleeding time, D-dimer, Platelet count
+> Factor VII has the shortest half-life of the vitamin K factors, so the PT rises before the PTT in vitamin K deficiency. ~W:Vitamin_K_deficiency
+
+@ Partial thromboplastin time
+1 Clotting test that is run on plasma at 37 °C ~W:Partial_thromboplastin_time
+2 Prolonged when sepsis uses up clotting factors ~W:Partial_thromboplastin_time
+2 If mixing with normal plasma does not correct it, an inhibitor is likely ~W:Partial_thromboplastin_time
+2 Cannot detect a lack of factor VII or factor XIII ~W:Partial_thromboplastin_time
+3 Normal range is about 25 to 35 seconds ~O:pharmacology/20-2-anticoagulants
+3 May be long in von Willebrand disease because factor VIII is low ~W:Partial_thromboplastin_time W:Von_Willebrand_disease
+4 Long in a person who lacks factor XII, yet that person does not bleed ~H:ORPHA:330 W:Factor_XII
+4 Lupus anticoagulant prolongs it, although the real danger is thrombosis ~W:Partial_thromboplastin_time
+4 Clotting starts with phospholipid and kaolin, while tissue factor is left out ~W:Partial_thromboplastin_time
+5 Prolonged in hemophilia A and hemophilia B ~H:OMIM:306700 H:OMIM:306900
+5 Tests the intrinsic pathway together with the common pathway ~W:Partial_thromboplastin_time
+5 Used to monitor the effect of heparin on clotting ~M:D010314 W:Partial_thromboplastin_time
+! Prothrombin time, Thrombin time, Bleeding time, D-dimer, Platelet count
+> A long PTT that corrects with normal plasma means a missing factor. If it stays long, think of heparin, lupus anticoagulant or a factor antibody. ~W:Partial_thromboplastin_time
+
+@ Mean corpuscular volume
+1 Part of every standard complete blood count ~W:Mean_corpuscular_volume
+2 Usually still normal in acute blood loss ~W:Mean_corpuscular_volume
+2 Falsely high when antibodies clump the red cells in the tube ~W:Complete_blood_count
+3 May drop to 60 to 70 in iron deficiency anemia ~W:Mean_corpuscular_volume
+3 Rises with zidovudine and methotrexate ~W:Anemia
+3 Often raised by alcohol use, even without anemia ~W:Anemia
+3 Low or normal in congenital sideroblastic anemia, normal or high in the acquired forms ~W:Sideroblastic_anemia
+4 Divided by the red cell count, a result below 13 favors thalassemia ~W:Mentzer_index
+4 Goes above 100 when vitamin B12 or folate is lacking ~W:Megaloblastic_anemia W:Mean_corpuscular_volume
+5 Equals the hematocrit divided by the red cell count ~W:Mean_corpuscular_volume
+5 Sorts anemia into microcytic, normocytic and macrocytic ~W:Mean_corpuscular_volume
+5 Normally 80 to 100 femtoliters ~W:Mean_corpuscular_volume
+! Red cell distribution width, Reticulocyte count, Hematocrit, Mean corpuscular hemoglobin concentration, Hemoglobin level
+> Low MCV with a normal red cell count suggests thalassemia. In iron deficiency both are low, so the Mentzer index is above 13. ~W:Mentzer_index
+
+@ ABO blood group system
+1 Inherited from both parents ~W:ABO_blood_group_system
+2 A mismatch can cause a fatal transfusion reaction ~W:ABO_blood_group_system
+2 A mismatch can also trigger an immune attack on a transplanted organ ~W:ABO_blood_group_system
+3 The most important system of all to match for transfusion ~W:ABO_blood_group_system
+4 Mismatch with the mother usually spares the baby, since IgM does not cross the placenta ~W:ABO_blood_group_system
+4 Its gene encodes a glycosyltransferase ~W:ABO_blood_group_system
+4 People of one type have less von Willebrand factor and tend to bleed ~W:ABO_blood_group_system
+4 Two alleles are codominant with each other and dominant over a third ~O:microbiology/19-1-hypersensitivities
+5 Antibodies form early in life from food and microbes, without any transfusion ~O:anatomy-and-physiology-2e/18-6-blood-typing W:ABO_blood_group_system
+5 One sugar decides the type: N-acetylgalactosamine or galactose ~W:ABO_blood_group_system
+5 Hemolytic disease from it can strike a firstborn when the mother has type O ~W:Hemolytic_disease_of_the_newborn_(ABO)
+! Rh blood group system, Kell antigen, Duffy antigen, Kidd antigen, Human leukocyte antigen
+> Anti-A and anti-B are mostly IgM and stay out of the fetus. Type O mothers can make IgG, so even a first baby may have hemolysis. ~W:ABO_blood_group_system W:Hemolytic_disease_of_the_newborn_(ABO)
+
+@ Rh blood group system
+1 Made up of proteins on the red cell surface ~W:Rh_blood_group_system
+2 Antibodies to it are IgG and arise after transfusion or pregnancy ~W:Rh_blood_group_system
+2 A mismatch between mother and fetus can lead to hydrops fetalis ~W:Rh_disease
+3 One of its proteins is thought to be part of an ammonia transporter ~W:Rh_blood_group_system
+4 About 85 percent of Americans carry the marker that matters most ~O:anatomy-and-physiology-2e/18-6-blood-typing
+4 Its D marker provokes antibodies more readily than any other outside ABO ~W:Rh_blood_group_system
+4 Second only to ABO as a source of transfusion reactions ~W:Rh_blood_group_system
+2 The first mismatched baby is usually spared, and the next one is at risk ~W:Rh_disease O:anatomy-and-physiology-2e/18-6-blood-typing
+5 Its five main markers are D, C, c, E and e ~W:Rh_blood_group_system
+5 Sensitization is prevented by an immune globulin given in pregnancy and after birth ~W:Rh_disease
+5 Written as positive or negative after a person's ABO type ~W:Rh_blood_group_system
+! ABO blood group system, Kell antigen, Duffy antigen, Kidd antigen, Human leukocyte antigen
+> Rh(D)-negative people have no anti-D until they meet the antigen. The IgG they then make crosses the placenta and attacks the next Rh-positive baby. ~W:Rh_blood_group_system W:Rh_disease
+
+@ Spectrin
+1 Structural protein found in red blood cells ~O:anatomy-and-physiology-2e/18-3-erythrocytes
+2 One of several proteins that can be faulty in hereditary spherocytosis ~W:Hereditary_spherocytosis
+2 Calpain breaks it down in axons injured by shearing ~W:Diffuse_axonal_injury
+3 A gene for one form of it is mutated in a recessive cerebellar ataxia ~H:ORPHA:352403
+4 Flexible mesh that lets a red cell fold in a capillary and then spring back ~O:anatomy-and-physiology-2e/18-3-erythrocytes
+4 Band 4.1 steadies its link to actin ~W:Hereditary_elliptocytosis
+4 Partly deficient in hereditary pyropoikilocytosis, where heat deforms red cells ~N:C98943 W:Hereditary_pyropoikilocytosis
+5 Its alpha and beta chains pair up and then join into tetramers under the membrane ~W:Hereditary_elliptocytosis M:D013049
+5 About two thirds of hereditary elliptocytosis comes from mutations in its genes ~W:Hereditary_elliptocytosis
+5 Fibrous coat on the inner surface of the red cell membrane ~M:D013049
+5 Ankyrin fastens it to band 3, the anion exchanger ~M:D017487
+! Ankyrin, Band 3, Glycophorin, Dystrophin, Protein 4.2
+> Spectrin is the net, and ankyrin ties it to band 3. A faulty net gives elliptocytes; loss of any of these proteins can give spherocytes. ~W:Hereditary_elliptocytosis W:Spherocytosis M:D017487
+
+@ Schistocyte
+1 Has a shorter lifespan than a normal red cell ~W:Schistocyte
+2 Usually small, with no area of central pallor ~W:Schistocyte
+2 Makes up less than 0.5 percent of red cells in a healthy person ~W:Schistocyte
+2 Comes with high LDH and low haptoglobin ~W:Hemolytic–uremic_syndrome
+3 May be triangular or comma-shaped with pointed edges ~W:Schistocyte
+4 Can result from a leaky prosthetic heart valve ~W:Schistocyte
+4 Seen in disseminated intravascular coagulation, though not specific for it ~W:Disseminated_intravascular_coagulation
+4 Expected on the smear in HELLP syndrome ~W:Schistocyte
+5 Left behind when fibrin strands slice through a passing red cell ~W:Schistocyte
+5 Smear finding shared by TTP and hemolytic uremic syndrome ~W:Schistocyte
+5 Marks microangiopathic hemolytic anemia ~W:Schistocyte
+! Spherocyte, Degmacyte, Sickle cell, Target cell, Acanthocyte, Teardrop cell
+> Schistocytes mean that red cells are being torn apart mechanically: by fibrin strands in small vessels or by a faulty heart valve. ~W:Schistocyte
+
+@ Spherocyte
+1 Abnormally small red cell ~N:C12525
+2 Poor at bending, so it is prone to damage ~W:Spherocytosis
+2 The spleen mistakes it for an old red cell and destroys it ~W:Spherocytosis
+2 Goes with a raised MCHC because the cell holds less water ~W:Hereditary_spherocytosis
+3 Can appear after near drowning in fresh water ~W:Spherocytosis
+4 With a positive direct Coombs test, points to immune hemolysis ~W:Spherocytosis
+4 More likely than a normal red cell to burst in water ~W:Spherocytosis
+4 Turns up in a newborn with hemolysis from an ABO mismatch ~W:Spherocytosis
+5 Inherited defects of ankyrin or protein 4.2 produce it ~W:Spherocytosis
+5 Has lost membrane but kept its contents ~N:C12525
+5 Sphere-shaped red cell without central pallor ~N:C12525
+! Schistocyte, Target cell, Elliptocyte, Degmacyte, Sickle cell, Teardrop cell
+> Spherocytes with a positive Coombs test mean immune hemolysis. With a negative test, think of hereditary spherocytosis. ~W:Spherocytosis
+
+@ Target cell
+1 Misshapen red cell that can appear in iron deficiency anemia ~W:Codocyte
+2 More numerous after splenectomy ~W:Codocyte
+2 Thinner than a normal red cell on the blood film ~W:Codocyte
+3 Accompanies cloudy corneas in inherited LCAT deficiency ~W:Lecithin_cholesterol_acyltransferase_deficiency
+4 Bell-shaped while it circulates ~W:Codocyte
+4 Resists osmotic lysis, so its osmotic fragility is decreased ~W:Codocyte
+4 Obstructive liver disease creates it by adding cholesterol to the membrane ~W:Codocyte
+4 The main cell on the smear in hemoglobin SC disease ~W:Hemoglobin_C
+2 Expected on the smear in alpha-thalassemia and beta-thalassemia ~W:Codocyte
+5 Has too much surface membrane for its volume ~W:Codocyte
+5 Dark center, pale ring and dark outer rim ~W:Codocyte
+! Spherocyte, Schistocyte, Elliptocyte, Teardrop cell, Degmacyte
+> A target cell has spare membrane: less hemoglobin inside (thalassemia, iron deficiency) or more cholesterol outside (liver disease). ~W:Codocyte
+
+@ Degmacyte
+1 Its presence signals injury to red cells and hemolysis ~W:Degmacyte
+2 Smaller, denser and more contracted than a normal red cell ~W:Degmacyte
+3 Easily confused with a helmet cell because the shapes are alike ~W:Degmacyte
+3 Can result from unstable hemoglobins ~W:Degmacyte
+4 Can form when the outer rim of a blister cell ruptures ~W:Degmacyte
+4 Dapsone or sulfasalazine in large amounts makes it more likely ~W:Degmacyte
+4 Loses denatured hemoglobin while squeezing from the splenic cords into the sinuses ~W:Degmacyte
+5 Left over after a splenic macrophage removes a Heinz body ~W:Degmacyte
+5 Fava beans can bring it out in a person with G6PD deficiency ~W:Degmacyte
+5 Red cell with a semicircular piece missing from its margin ~W:Degmacyte
+! Schistocyte, Spherocyte, Target cell, Sickle cell, Acanthocyte, Teardrop cell
+> Oxidants denature hemoglobin into Heinz bodies, and splenic macrophages take them out. The red cell that leaves the spleen is a bite cell. ~W:Degmacyte W:Heinz_body
+
+@ Howell-Jolly body
+1 Inclusion inside a circulating red cell ~W:Howell–Jolly_body
+2 Purple spot that is visible on a standard stain ~W:Howell–Jolly_body
+2 Normally filtered out by a healthy spleen ~W:Howell–Jolly_body
+2 Can be seen in megaloblastic anemia and myelodysplastic syndrome ~W:Howell–Jolly_body
+2 Can be found in premature infants ~W:Howell–Jolly_body
+2 May appear after radiation to the spleen for Hodgkin lymphoma ~W:Howell–Jolly_body
+4 In sickle cell disease, high numbers suggest that the spleen has destroyed itself ~W:Autosplenectomy W:Howell–Jolly_body
+2 Seen in congenital absence of the spleen ~W:Howell–Jolly_body H:OMIM:271400
+4 Its count serves as a measure of how well the spleen filters blood ~W:Autosplenectomy
+5 Remains when an erythroblast does not fully expel its nucleus ~W:Howell–Jolly_body
+5 Consists of DNA ~W:Howell–Jolly_body
+! Heinz body, Pappenheimer bodies, Basophilic stippling, Cabot ring, Auer rod
+> A Howell-Jolly body is leftover nucleus. If many are seen, ask about the spleen: removed, absent from birth or lost to sickle cell disease. ~W:Howell–Jolly_body W:Autosplenectomy
+
+@ Heinz body
+1 Small round inclusion inside a red cell ~W:Heinz_body
+2 Can be a feature of a damaged or absent spleen ~W:Heinz_body
+2 May be found in chronic liver disease ~W:Heinz_body
+3 Excess beta chains in alpha-thalassemia may precipitate and give this picture ~W:Heinz_body
+3 Mutations in globin genes can cause a congenital hemolytic anemia with it ~D:0111363 H:OMIM:140700
+4 Primaquine or dapsone can provoke it when an enzyme is lacking ~W:Heinz_body
+4 Oxidants create it by cross-linking sulfhydryl groups on globin chains ~W:Heinz_body
+4 Follows when low NADPH leaves glutathione peroxidase unable to clear peroxide ~W:Heinz_body
+5 Clump of denatured hemoglobin ~N:C34672 W:Heinz_body
+5 Not visible with routine stains but shows up with crystal violet ~W:Heinz_body
+5 Its removal by splenic macrophages leaves a bite cell ~W:Heinz_body
+! Howell-Jolly body, Pappenheimer bodies, Basophilic stippling, Cabot ring, Auer rod
+> Heinz bodies are denatured hemoglobin and need a supravital stain. Howell-Jolly bodies are DNA and show on a routine smear. ~W:Heinz_body W:Howell–Jolly_body
+
+@ Basophilic stippling
+1 Can be seen in anemia due to vitamin B12 or folate deficiency ~W:Lead_poisoning
+2 Indicates disturbed erythropoiesis ~W:Basophilic_stippling
+2 Can be found in some normal people ~W:Basophilic_stippling
+2 Associated with alcoholism and sideroblastic anemia ~W:Basophilic_stippling
+2 Negative with an iron stain ~W:Basophilic_stippling
+3 Arsenic and mercury poisoning are among its causes ~W:Basophilic_stippling
+4 Granules dispersed through the red cell, unlike iron granules that lie in its periphery ~W:Basophilic_stippling W:Pappenheimer_bodies
+4 Coarse granules that accompany target cells in thalassemia ~W:Microcytic_anemia
+5 Aggregates of ribosomes, so its granules contain RNA ~W:Basophilic_stippling
+5 Occurs when red cells lack pyrimidine 5'-nucleotidase from birth ~N:C131649
+5 Many coarse dots in a red cell that point to lead poisoning ~W:Sideroblastic_anemia W:Lead_poisoning
+! Howell-Jolly body, Heinz body, Pappenheimer bodies, Cabot ring, Auer rod
+> Lead inhibits pyrimidine 5'-nucleotidase in young red cells. This is believed to cause the stippling; the granules are ribosomal RNA, not iron. ~W:5'-nucleotidase W:Basophilic_stippling
+
+@ Ringed sideroblast
+1 Seen in the bone marrow ~W:Sideroblastic_anemia
+3 Typical marrow finding in a myelodysplastic syndrome with an SF3B1 mutation ~N:C198587
+2 Heavy alcohol use is a common and reversible cause ~W:Sideroblastic_anemia
+3 Chloramphenicol and linezolid can bring it about ~W:Sideroblastic_anemia
+2 Goes with high serum iron and ferritin and a low iron-binding capacity ~W:Sideroblastic_anemia
+4 Too much zinc can cause it by lowering copper ~W:Sideroblastic_anemia
+4 Points to a myelodysplastic syndrome at 15 percent or more of red cell precursors ~N:C4036
+4 Iron is available, but the cell cannot build it into heme ~W:Sideroblastic_anemia
+5 Isoniazid can cause it by interfering with pyridoxine ~W:Sideroblastic_anemia W:Isoniazid
+5 An X-linked defect of ALAS2 can cause it ~W:Sideroblastic_anemia
+5 Erythroblast with iron-laden mitochondria around its nucleus ~W:Sideroblastic_anemia
+4 Prussian blue stain of the marrow brings it out ~W:Sideroblastic_anemia N:C4036
+! Pappenheimer bodies, Basophilic stippling, Megaloblast, Howell-Jolly body, Heinz body
+> Heme synthesis starts with ALAS2 and vitamin B6. When this step fails, iron piles up in the mitochondria that surround the nucleus. ~W:Sideroblastic_anemia
+
+@ Rouleaux
+1 A nonspecific sign that some disease is present ~W:Rouleaux
+2 Occurs with infections, connective tissue disease and cancer ~W:Rouleaux
+2 Goes with a raised erythrocyte sedimentation rate ~W:Rouleaux
+2 One factor behind microvascular occlusion in diabetic retinopathy ~W:Rouleaux
+3 Can mimic agglutination and cause a false positive result in reverse blood typing ~W:Blood_compatibility_testing
+3 Albumin slows it down ~W:Rouleaux
+4 Disappears when the plasma is replaced with saline ~W:Blood_compatibility_testing
+4 Extra fibrinogen in inflammation makes red cells join in this way ~W:Rouleaux W:Erythrocyte_sedimentation_rate
+2 Smear finding in Waldenström macroglobulinemia ~W:Rouleaux
+5 Red cells stacked like a roll of coins ~O:anatomy-and-physiology-2e/18-3-erythrocytes
+5 The typical smear clue to the paraprotein of multiple myeloma ~W:Hyperviscosity_syndrome
+! Red cell agglutination, Sickling, Schistocyte, Spherocyte, Target cell, Acanthocyte
+> Rouleaux means a lot of protein in plasma, from fibrinogen or a paraprotein. Saline breaks up rouleaux but not true agglutination. ~W:Rouleaux W:Blood_compatibility_testing
+
+@ Hypersegmented neutrophil
+1 Found by looking at a stained blood smear ~W:Hypersegmented_neutrophil
+2 Can be seen in chronic myelogenous leukemia and myelofibrosis ~W:Hypersegmented_neutrophil
+2 May follow treatment with G-CSF ~W:Hypersegmented_neutrophil
+3 Persists for about 14 days after the right treatment is started ~W:Hypersegmented_neutrophil
+4 Hydroxyurea, 5-fluorouracil and methotrexate can produce it ~W:Hypersegmented_neutrophil
+4 May appear after nitrous oxide anesthesia ~W:Hypersegmented_neutrophil
+4 Together with macro-ovalocytes, it strongly suggests megaloblastosis ~W:Hypersegmented_neutrophil
+5 One of the earliest signs of megaloblastic anemia ~W:Hypersegmented_neutrophil
+5 White cell clue to a lack of vitamin B12 or folic acid ~N:C82968 W:Hypersegmented_neutrophil
+5 Granulocyte whose nucleus has six or more lobes ~W:Hypersegmented_neutrophil
+! Pelger-Huët anomaly, Band cell, Atypical lymphocyte, Toxic granulation, Smudge cell
+> Most neutrophils have three lobes. Six or more in one cell, or five in more than 3 percent of them, points to vitamin B12 or folate deficiency. ~W:Hypersegmented_neutrophil
+
+@ Auer rod
+1 Crystalline inclusion in the cytoplasm ~W:Auer_rod
+2 Rich in lysosomal enzymes ~W:Auer_rod
+3 Can also look like a comma, a diamond or a corkscrew ~W:Auer_rod
+2 Stains red with azure-eosin stains ~N:C25287
+2 Not seen in the minimally differentiated (M0) type of leukemia ~W:Minimally_differentiated_acute_myeloblastic_leukemia
+4 Formed from fused lysosomes ~W:Auer_rod
+4 Contains peroxidase ~N:C25287
+4 Its presence puts a myelodysplastic syndrome in the high-grade group ~W:Myelodysplastic_syndrome W:Auer_rod
+5 Shows that a blast is of myeloid origin ~W:White_blood_cell_differential
+5 Lies in bundles inside the cells of acute promyelocytic leukemia ~N:C27756
+5 Needle-like structure in a myeloblast ~W:Auer_rod N:C25287
+! Döhle body, Russell body, Birbeck granule, Heinz body, Howell-Jolly body
+> An Auer rod in a blast means myeloid leukemia, not lymphoid. Bundles of them suggest acute promyelocytic leukemia, t(15;17). ~W:White_blood_cell_differential N:C27756 W:Acute_promyelocytic_leukemia
+
+@ Atypical lymphocyte
+1 White cell that is larger than normal ~W:Reactive_lymphocyte
+2 Abundant cytoplasm that is gray, pale blue or deep blue ~W:Reactive_lymphocyte
+2 Its nucleus may be round, indented or folded ~W:Reactive_lymphocyte
+2 May appear after an immunization or under stress ~W:Reactive_lymphocyte
+3 Phenytoin is one of the drugs that can bring it into the blood ~W:Reactive_lymphocyte
+3 Can be a response to hepatitis C or syphilis ~W:Reactive_lymphocyte
+4 Arises from a polyclonal immune response ~W:Reactive_lymphocyte
+4 Cytomegalovirus and Toxoplasma can bring it into the blood ~W:Reactive_lymphocyte
+5 Its likeness to a monocyte gave infectious mononucleosis its name ~W:Infectious_mononucleosis
+5 CD8 T cell that enlarges while fighting infected B cells ~W:Infectious_mononucleosis W:Reactive_lymphocyte
+5 Ten percent or more of these cells on the smear supports infectious mononucleosis ~W:Infectious_mononucleosis
+! Lymphoblast, Smudge cell, Reed-Sternberg cell, Hairy cell, Myeloblast
+> In mononucleosis the virus sits in B cells, but the large odd cells on the smear are the CD8 T cells that attack them. ~W:Infectious_mononucleosis W:Reactive_lymphocyte

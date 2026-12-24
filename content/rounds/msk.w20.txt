@@ -1,0 +1,188 @@
+@rw20_plexus_muscles | anat | msk.normal | H | Name a muscle supplied by a nerve of the brachial plexus other than the median, ulnar or radial
+1: Deltoid | Biceps brachii {biceps} | Serratus anterior {boxer muscle}
+2: Supraspinatus | Infraspinatus | Teres minor | Latissimus dorsi {lats, lat} | Pectoralis major {pec major}
+3: Subscapularis | Brachialis | Coracobrachialis | Teres major | Pectoralis minor {pec minor}
+4: Rhomboid major {rhomboid, rhomboids, greater rhomboid} | Rhomboid minor {lesser rhomboid} | Levator scapulae
+5: Subclavius | Anterior scalene {scalenus anterior, scalene} | Middle scalene {scalenus medius} | Posterior scalene {scalenus posterior} | Longus colli {longus cervicis}
+> Musculocutaneous: coracobrachialis, biceps, brachialis. Axillary: deltoid, teres minor. Suprascapular: supraspinatus, infraspinatus. The trapezius is the trap here: its nerve is cranial nerve XI.
+~ W:Musculocutaneous_nerve W:Axillary_nerve W:Brachial_plexus W:Scalene_muscles W:Scapula W:Shoulder_joint W:Longus_colli_muscle
+
+@rw20_femoral_obturator | anat | msk.normal | H | Name a muscle supplied by the femoral or the obturator nerve (not psoas major, whose twigs leave the lumbar plexus directly)
+1: Rectus femoris | Sartorius {tailor's muscle, tailor muscle} | Adductor longus | Quadriceps {quadriceps femoris, quads}
+2: Vastus lateralis | Vastus medialis {vmo} | Vastus intermedius | Gracilis | Adductor magnus
+3: Adductor brevis | Pectineus | Iliacus | Iliopsoas
+4: Obturator externus {external obturator}
+5: Articularis genus {articularis genu, subcrureus} | Adductor minimus
+> Femoral nerve: bend the hip, straighten the knee. Obturator nerve: pull the thighs together. The names mislead: obturator externus has the obturator nerve, but obturator internus has its own nerve from the sacral plexus.
+~ W:Femoral_nerve W:Obturator_nerve W:Lumbar_plexus W:Human_leg
+
+@rw20_tibial_muscles | anat | msk.normal | H | Name a muscle supplied by the tibial nerve or its branches, from the thigh to the sole
+1: Gastrocnemius {gastroc} | Soleus | Tibialis posterior {posterior tibialis, tibialis posticus}
+2: Semitendinosus | Semimembranosus | Biceps femoris, long head {biceps femoris, long head of biceps femoris} | Flexor hallucis longus {fhl} | Flexor digitorum longus {fdl}
+3: Popliteus | Plantaris | Hamstrings {hamstring, hamstring muscles} | Triceps surae {calf muscle, calf muscles} | Abductor hallucis
+4: Adductor magnus, hamstring part {adductor magnus} | Flexor digitorum brevis {fdb} | Flexor hallucis brevis {fhb} | Lumbricals of the foot {lumbrical, lumbricals} | Adductor hallucis
+5: Quadratus plantae {flexor digitorum accessorius, flexor accessorius} | Abductor digiti minimi {abductor digiti minimi of the foot, abductor digiti quinti} | Flexor digiti minimi brevis {flexor digiti minimi} | Plantar interossei {interossei, interosseous muscles} | Dorsal interossei
+> The tibial nerve points the foot down, turns it in and curls the toes, so losing it leaves a person unable to stand on tiptoe. Only the short head of biceps femoris, among the hamstrings, belongs to the common fibular nerve.
+~ W:Tibial_nerve W:Medial_plantar_nerve W:Lateral_plantar_nerve W:Hamstring W:Human_leg
+
+@rw20_humerus_muscles | anat | msk.normal | H | Name a muscle that attaches to the humerus, as origin or insertion
+1: Deltoid | Supraspinatus | Pectoralis major {pec major}
+2: Infraspinatus | Teres minor | Subscapularis | Latissimus dorsi {lats, lat} | Triceps brachii {triceps} | Brachialis
+3: Teres major | Brachioradialis | Coracobrachialis | Pronator teres | Flexor carpi radialis {fcr} | Flexor carpi ulnaris {fcu}
+4: Extensor carpi radialis longus {ecrl} | Extensor carpi radialis brevis {ecrb} | Extensor carpi ulnaris {ecu} | Extensor digitorum {extensor digitorum communis, edc} | Flexor digitorum superficialis {fds, flexor digitorum sublimis} | Palmaris longus | Supinator
+5: Anconeus | Extensor digiti minimi {extensor digiti quinti, edm}
+> Medial epicondyle: the common flexor origin (golfer's elbow). Lateral epicondyle: the common extensor origin (tennis elbow). Biceps brachii skips the humerus: it runs from the scapula to the radius.
+~ W:Humerus W:Upper_limb
+
+@rw20_hip_movers | anat | msk.normal | H | Name a single muscle (not a group) that moves the thigh at the hip joint
+1: Gluteus maximus {glute max} | Gluteus medius {glute med} | Iliopsoas
+2: Psoas major {psoas} | Iliacus | Rectus femoris | Sartorius {tailor's muscle} | Gluteus minimus {glute min} | Adductor longus
+3: Piriformis | Tensor fasciae latae {tfl, tensor fascia lata} | Adductor magnus | Adductor brevis | Gracilis | Semitendinosus | Semimembranosus | Biceps femoris, long head {biceps femoris, long head of biceps femoris}
+4: Obturator internus {internal obturator} | Obturator externus {external obturator} | Pectineus | Quadratus femoris
+5: Superior gemellus {gemellus superior, gemellus} | Inferior gemellus {gemellus inferior} | Adductor minimus
+> Iliopsoas is the strongest flexor, gluteus maximus the strongest extensor. Gluteus medius and minimus keep the pelvis level on one leg; when they fail, the pelvis sags to the other side.
+~ W:Hip O:anatomy-and-physiology-2e/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs
+
+@rw20_wrist_fingers | anat | msk.normal | H | Name a muscle that moves the wrist or a finger other than the thumb
+1: Flexor digitorum profundus {fdp} | Flexor digitorum superficialis {fds, flexor digitorum sublimis} | Flexor carpi ulnaris {fcu} | Flexor carpi radialis {fcr}
+2: Extensor digitorum {extensor digitorum communis, edc} | Lumbricals {lumbrical} | Extensor carpi ulnaris {ecu} | Extensor carpi radialis longus {ecrl} | Dorsal interossei {interossei, interosseous muscles}
+3: Extensor carpi radialis brevis {ecrb} | Palmaris longus | Palmar interossei | Extensor indicis {extensor indicis proprius}
+4: Extensor digiti minimi {extensor digiti quinti, edm} | Abductor digiti minimi {abductor digiti quinti} | Flexor digiti minimi brevis {flexor digiti minimi} | Opponens digiti minimi
+5: Abductor pollicis longus {apl} | Extensor pollicis brevis {epb} | Extensor pollicis longus {epl} | Flexor pollicis longus {fpl}
+> Superficialis bends the middle joint of a finger, profundus the last one. Dorsal interossei spread the fingers, palmar ones close them. Lumbricals bend the knuckles while they straighten the fingers.
+~ O:anatomy-and-physiology-2e/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs W:Wrist
+
+@rw20_foot_bones | anat | msk.normal | H | Name a bone of the foot
+1: Calcaneus {heel bone, os calcis} | Talus {astragalus, ankle bone} | Navicular {navicular bone, tarsal navicular, scaphoid of the foot}
+2: Cuboid {cuboid bone} | Medial cuneiform {cuneiform, cuneiforms, first cuneiform} | First metatarsal {metatarsal, metatarsals, metatarsal bone} | Fifth metatarsal
+3: Intermediate cuneiform {middle cuneiform, second cuneiform} | Lateral cuneiform {third cuneiform} | Second metatarsal | Third metatarsal | Fourth metatarsal | Proximal phalanx {phalanx, phalanges, toe bones}
+4: Distal phalanx | Middle phalanx {intermediate phalanx} | Sesamoid bones of the big toe {sesamoid, sesamoids, sesamoid bone}
+5: Os trigonum | Accessory navicular {os tibiale externum, os navicularum} | Os peroneum {os sesamoideum peroneum} | Os vesalianum
+> The talus has no muscle attached and gets blood from distal to proximal, so a break of its neck can kill the body of the bone. A stress fracture likes the second metatarsal; a sudden twist pulls on the base of the fifth.
+~ W:Tarsus_(skeleton) W:Metatarsal_bones W:Accessory_bone W:Fifth_metatarsal_bone W:Carpus_and_tarsus_of_land_vertebrates O:anatomy-and-physiology-2e/8-4-bones-of-the-lower-limb H:OMIM:606835
+
+@rw20_skull_bones | anat | msk.normal | H | Name a bone of the skull, counting the braincase, the face, the middle ear and the hyoid
+1: Frontal bone {frontal} | Parietal bone {parietal} | Temporal bone {temporal} | Occipital bone {occipital} | Mandible {lower jaw, jawbone}
+2: Maxilla {upper jaw, maxillary bone} | Sphenoid bone {sphenoid} | Ethmoid bone {ethmoid} | Zygomatic bone {zygoma, zygomatic, cheekbone, malar bone} | Nasal bone {nasal}
+3: Lacrimal bone {lacrimal} | Vomer | Palatine bone {palatine} | Stapes {stirrup} | Malleus {hammer} | Incus {anvil}
+4: Hyoid bone {hyoid} | Inferior nasal concha {inferior turbinate, inferior concha}
+5: Wormian bone {sutural bone, wormian bones, intrasutural bone} | Interparietal bone {inca bone, os inca}
+> Frontal, parietal, temporal and sphenoid bones meet at the pterion, the thin spot over the middle meningeal artery. The superior and middle nasal conchae belong to the ethmoid; only the inferior concha is a bone of its own.
+~ W:Skull W:Wormian_bones W:Ossicles O:anatomy-and-physiology-2e/7-2-the-skull
+
+@rw20_humerus_landmarks | anat | msk.normal | H | Name a bony landmark of the humerus (something you could point to on a dry bone)
+1: Head {head of the humerus, humeral head} | Greater tubercle {greater tuberosity} | Surgical neck {neck} | Medial epicondyle {epicondyle}
+2: Lesser tubercle {lesser tuberosity} | Lateral epicondyle | Radial groove {spiral groove, radial sulcus, musculospiral groove} | Shaft {body, diaphysis, humeral shaft} | Trochlea | Capitulum
+3: Deltoid tuberosity | Bicipital groove {intertubercular groove, intertubercular sulcus, bicipital sulcus} | Olecranon fossa | Anatomical neck
+4: Coronoid fossa | Radial fossa | Lateral supracondylar ridge {supracondylar ridge} | Medial supracondylar ridge | Condyle {humeral condyle}
+5: Groove for the ulnar nerve {ulnar groove, groove on the posterior aspect of the medial epicondyle, sulcus for ulnar nerve, ulnar sulcus} | Crest of the greater tubercle {lateral lip of the bicipital groove} | Crest of the lesser tubercle {medial lip of the bicipital groove} | Supracondylar process {supracondylar spur, avian spur} | Supratrochlear foramen {supratrochlear aperture, septal aperture} | Nutrient foramen {nutrient canal}
+> Three breaks, three nerves: surgical neck harms the axillary nerve, the shaft at the radial groove harms the radial nerve, and the medial epicondyle harms the ulnar nerve.
+~ W:Humerus W:Condyle W:Supracondylar_process_of_the_humerus W:Cubital_fossa
+
+@rw20_hip_bone_landmarks | anat | msk.normal | H | Name a bony landmark of the hip bone (something more exact than ilium, ischium or pubis)
+1: Iliac crest | Anterior superior iliac spine {asis} | Acetabulum {hip socket} | Ischial tuberosity {sit bone, sitz bone, ischial tuber}
+2: Ischial spine {spine of the ischium} | Obturator foramen | Greater sciatic notch {sciatic notch} | Posterior superior iliac spine {psis} | Pubic symphysis {symphysis pubis, symphyseal surface} | Anterior inferior iliac spine {aiis}
+3: Pubic tubercle | Superior pubic ramus {pubic ramus, superior ramus of the pubis} | Inferior pubic ramus {inferior ramus of the pubis} | Iliac fossa | Lesser sciatic notch | Pubic crest
+4: Wing of the ilium {ala of the ilium, iliac wing, ala} | Pectineal line {pecten pubis, pecten} | Arcuate line | Ramus of the ischium {ischial ramus} | Posterior inferior iliac spine {piis} | Ischiopubic ramus {conjoint ramus} | Iliopubic eminence {iliopectineal eminence}
+5: Gluteal lines {gluteal line, anterior gluteal line, posterior gluteal line, inferior gluteal line} | Auricular surface | Acetabular notch | Acetabular fossa | Lunate surface | Iliac tuberosity | Iliac tubercle {tubercle of the iliac crest} | Iliopectineal line | Pelvic brim {linea terminalis} | Obturator groove | Pubic arch
+> Sartorius starts at the anterior superior spine, rectus femoris at the anterior inferior spine, the hamstrings at the ischial tuberosity. The ischial spine guides a pudendal nerve block.
+~ W:Hip_bone W:Ilium_(bone) W:Pubis_(bone) W:Ischium W:Acetabulum W:Wing_of_ilium W:Ischiopubic_ramus W:Iliac_tubercle W:Iliopectineal_line W:Obturator_foramen
+
+@rw20_vertebra_parts | anat | msk.normal | H | Name a bony part or landmark of a vertebra of the neck, chest or low back (atlas and axis count)
+1: Body {vertebral body, centrum} | Spinous process {spine} | Transverse process | Lamina
+2: Pedicle | Dens {odontoid process, odontoid, peg} | Vertebral foramen | Transverse foramen {foramen transversarium}
+3: Spinal canal {vertebral canal} | Superior articular process {articular process, superior articular facet, zygapophysis, articular facet} | Inferior articular process {inferior articular facet} | Vertebral arch {neural arch} | Pars interarticularis {pars, isthmus} | Endplate {vertebral endplate} | Costal facet {rib facet, demifacet, costal facets}
+4: Lateral mass | Anterior arch of the atlas {anterior arch} | Posterior arch of the atlas {posterior arch} | Intervertebral foramen {neural foramen, intervertebral foramina} | Uncinate process {uncus} | Vertebral notch {superior vertebral notch, inferior vertebral notch}
+5: Mammillary process {mamillary process} | Accessory process | Anterior tubercle | Posterior tubercle | Carotid tubercle {chassaignac tubercle} | Groove for the vertebral artery
+> Transverse foramina mark a neck vertebra, rib facets a chest one. A crack in the pars interarticularis (spondylolysis) can let L5 slide forward on the sacrum.
+~ W:Vertebra W:Atlas_(anatomy) W:Axis_(anatomy)
+
+@rw20_leg_arteries | anat | msk.normal | H | Name an artery of the lower limb that starts at or below the inguinal ligament
+1: Femoral artery {femoral} | Popliteal artery {popliteal} | Dorsalis pedis artery {dorsalis pedis, dorsal artery of the foot, dorsal pedal artery}
+2: Posterior tibial artery {posterior tibial} | Anterior tibial artery {anterior tibial} | Deep femoral artery {profunda femoris, deep artery of the thigh, deep femoral} | Medial circumflex femoral artery {medial femoral circumflex artery, medial circumflex femoral}
+3: Fibular artery {peroneal artery, fibular, peroneal} | Lateral circumflex femoral artery {lateral femoral circumflex artery, lateral circumflex femoral} | Common femoral artery | Superficial femoral artery | Genicular artery {genicular arteries, geniculate artery, geniculate arteries}
+4: Medial plantar artery | Lateral plantar artery | Plantar arch {deep plantar arch, plantar arterial arch} | Perforating arteries of the thigh {perforating artery, perforating arteries} | Arcuate artery {arcuate artery of the foot, metatarsal artery} | Descending genicular artery
+5: Superficial epigastric artery | Superficial circumflex iliac artery | Superficial external pudendal artery {external pudendal artery} | Deep external pudendal artery | Lateral tarsal artery {tarsal artery} | Medial tarsal artery {medial tarsal arteries} | First dorsal metatarsal artery {dorsal metatarsal artery, dorsal metatarsal arteries} | Plantar metatarsal arteries {plantar metatarsal artery} | Deep plantar artery | Anterior tibial recurrent artery | Posterior tibial recurrent artery | Anterior medial malleolar artery {medial malleolar artery} | Anterior lateral malleolar artery {lateral malleolar artery} | Sural arteries {sural artery} | Circumflex fibular artery {circumflex peroneal artery} | Digital arteries of the foot {digital artery, plantar digital arteries, dorsal digital arteries}
+> The medial circumflex femoral artery is the main feeder of the adult femoral head, so a broken femoral neck threatens it. The popliteal artery lies deepest behind the knee, at risk when the knee dislocates.
+~ W:Femoral_artery W:Popliteal_artery W:Anterior_tibial_artery W:Dorsalis_pedis_artery W:Deep_femoral_artery W:Posterior_tibial_artery W:Arterial_tree W:Plantar_metatarsal_arteries N:C52969 W:Circumflex_fibular_artery
+
+@rw20_limb_veins | anat | msk.normal | H | Name a vein of the upper or lower limb, superficial or deep (armpit to fingertips, groin to toes)
+1: Great saphenous vein {long saphenous vein, great saphenous, greater saphenous vein, saphenous vein} | Femoral vein {femoral, superficial femoral vein} | Cephalic vein {cephalic}
+2: Basilic vein {basilic} | Median cubital vein {median cubital} | Popliteal vein {popliteal} | Small saphenous vein {short saphenous vein, lesser saphenous vein, small saphenous}
+3: Axillary vein {axillary} | Brachial vein {brachial veins, brachial} | Posterior tibial vein {posterior tibial veins} | Anterior tibial vein {anterior tibial veins} | Deep femoral vein {profunda femoris vein, deep vein of the thigh}
+4: Fibular vein {peroneal vein, fibular veins, peroneal veins} | Radial vein {radial veins} | Ulnar vein {ulnar veins} | Median antebrachial vein {median vein of the forearm} | Dorsal venous arch of the foot {dorsal venous arch} | Perforator veins {perforating veins, perforator vein, perforating vein}
+5: Dorsal venous network of the hand {dorsal venous plexus of the hand} | Soleal veins {soleal vein, soleal sinuses} | Gastrocnemius veins {sural veins, gastrocnemius vein, gastrocnemial veins} | Accessory saphenous vein {anterior accessory saphenous vein} | Accessory cephalic vein | Vein of Giacomini {giacomini vein, cranial extension of the small saphenous vein} | Palmar venous arches {palmar venous arch, superficial palmar venous arch, deep palmar venous arch} | Dorsal metacarpal veins {dorsal metacarpal vein} | Medial circumflex femoral vein {circumflex femoral veins, medial and lateral circumflex femoral veins, lateral circumflex femoral vein} | Digital veins {digital vein, dorsal digital veins, palmar digital veins}
+> Superficial leg veins drain into deep ones through one-way perforators; failed valves give varicose veins. Clots that reach the lung usually start in deep veins at or above the knee.
+~ W:Upper_limb W:Ultrasonography_of_chronic_venous_insufficiency_of_the_legs O:anatomy-and-physiology-2e/20-5-circulatory-pathways W:Hand N:C154703 W:Small_saphenous_vein W:Accessory_cephalic_vein W:Median_antebrachial_vein W:Dorsal_metacarpal_veins W:Femoral_vein
+
+@rw20_arm_ligaments | anat | msk.normal | H | Name a ligament of the upper limb, from the collarbone to the fingers
+1: Ulnar collateral ligament of the elbow {ucl, ulnar collateral ligament, medial collateral ligament of the elbow, tommy john ligament} | Annular ligament {annular ligament of the radius, orbicular ligament} | Transverse carpal ligament {flexor retinaculum, anterior annular ligament}
+2: Coracoclavicular ligament | Acromioclavicular ligament {ac ligament} | Coracoacromial ligament | Radial collateral ligament of the elbow {radial collateral ligament, rcl, lateral collateral ligament of the elbow} | Scapholunate ligament
+3: Glenohumeral ligaments {glenohumeral ligament, superior glenohumeral ligament, middle glenohumeral ligament, inferior glenohumeral ligament} | Coracohumeral ligament | Ulnar collateral ligament of the thumb | Interosseous membrane of the forearm {interosseous membrane}
+4: Conoid ligament | Trapezoid ligament | Superior transverse scapular ligament {transverse scapular ligament, suprascapular ligament} | Transverse humeral ligament | Costoclavicular ligament {rhomboid ligament} | Extensor retinaculum {dorsal carpal ligament} | Palmar radiocarpal ligament {volar radiocarpal ligament} | Lunotriquetral ligament
+5: Palmar plate {volar plate, palmar ligament of the finger} | Interclavicular ligament | Sternoclavicular ligament {anterior sternoclavicular ligament, posterior sternoclavicular ligament} | Dorsal radiocarpal ligament | Quadrate ligament | Oblique cord | Pisohamate ligament | Pisometacarpal ligament | Deep transverse metacarpal ligament {transverse metacarpal ligament} | Superficial transverse metacarpal ligament {natatory ligament} | Palmar carpal ligament {volar carpal ligament} | Inferior transverse scapular ligament {spinoglenoid ligament, inferior transverse ligament, inferior transverse ligament of the scapula} | Annular ligaments of the fingers {annular ligaments of fingers, annular pulley, annular pulleys, finger pulleys} | Ulnar carpal collateral ligament | Radial carpal collateral ligament | Struthers' ligament {ligament of struthers}
+> A pulled elbow is a radial head that slips out of the annular ligament. A separated shoulder tears the acromioclavicular and coracoclavicular ligaments. The ulnar nerve passes over the transverse carpal ligament, not under it.
+~ W:Elbow W:Shoulder_joint W:Wrist W:Separated_shoulder W:Sternoclavicular_joint W:Interosseous_membrane_of_forearm W:Intercarpal_joints W:Transverse_Ligament_of_the_Palmar_Aponeurosis W:Ulnar_collateral_ligament_of_thumb W:Scapula W:Scapholunate_ligament W:Palmar_carpal_ligament W:Ulnar_carpal_collateral_ligament W:Radial_collateral_ligament_of_wrist_joint W:Struthers'_ligament W:Palmar_plate W:Suprascapular_artery W:Annular_ligaments_of_fingers
+
+@rw20_femoral_triangle | anat | msk.normal | H | Name a structure that lies in, borders or roofs the femoral triangle or the adductor canal
+1: Femoral artery {superficial femoral artery, common femoral artery} | Femoral vein | Femoral nerve | Inguinal ligament {poupart ligament}
+2: Sartorius {sartorius muscle} | Adductor longus | Great saphenous vein {long saphenous vein, saphenous vein} | Deep inguinal lymph nodes {inguinal lymph nodes, deep inguinal nodes, lymph nodes}
+3: Saphenous nerve | Pectineus | Iliopsoas | Femoral sheath | Femoral canal | Deep femoral artery {profunda femoris, deep artery of the thigh} | Vastus medialis
+4: Superficial inguinal lymph nodes {superficial inguinal nodes} | Adductor magnus | Nerve to vastus medialis | Lateral femoral cutaneous nerve {lateral cutaneous nerve of the thigh} | Femoral branch of the genitofemoral nerve {genitofemoral nerve} | Medial circumflex femoral artery | Lateral circumflex femoral artery | Fascia lata {deep fascia}
+5: Cloquet's node {cloquet node, rosenmuller's node, rosenmuller node} | Saphenous opening {fossa ovalis} | Cribriform fascia | Nerve to pectineus | Descending genicular artery | Superficial epigastric artery | Superficial circumflex iliac artery | External pudendal artery {superficial external pudendal artery} | Ilioinguinal nerve | Psoas major | Iliacus | Adductor hiatus | Anterior cutaneous branches of the femoral nerve
+> From the outside in: nerve, artery, vein, then the canal with its lymph nodes. The nerve lies outside the femoral sheath. A femoral hernia pushes down the canal, just inside the vein.
+~ W:Femoral_triangle W:Adductor_canal W:Femoral_artery W:Deep_femoral_artery W:Sartorius_muscle W:Lateral_cutaneous_nerve_of_thigh W:Cribriform_fascia
+
+@rw20_cartilage_places | histo anat | msk.normal | H | Name a place where hyaline or elastic cartilage is found, in a fetus, child or adult (for any one joint, answer "joint surfaces")
+1: Joint surfaces {articular cartilage, articular surfaces, synovial joints, joints, articular surface} | Outer ear {pinna, auricle, external ear, ear} | Trachea {tracheal rings, windpipe} | Nose {nasal cartilage, nasal cartilages}
+2: Epiglottis | Rib ends {costal cartilage, ribs, costal cartilages} | Growth plate {epiphyseal plate, physis} | Larynx {voice box, laryngeal cartilages}
+3: Bronchi {bronchus} | Nasal septum {septal cartilage, septal nasal cartilage} | Fetal skeleton {embryonic skeleton, cartilage model, fetal bones} | Thyroid cartilage {adam's apple} | Cricoid cartilage {cricoid}
+4: Eustachian tube {auditory tube, pharyngotympanic tube} | External auditory canal {ear canal, external acoustic meatus, external auditory meatus} | Arytenoid cartilage {arytenoid, arytenoids}
+5: Corniculate cartilage {corniculate cartilages} | Cuneiform cartilage {cuneiform cartilages} | Triradiate cartilage | Spheno-occipital synchondrosis {sphenooccipital synchondrosis} | Xiphoid process {xiphoid} | Vertebral endplate {cartilage endplate, cartilaginous endplate}
+> Elastic: outer ear, ear canal, Eustachian tube, epiglottis and the two tiny larynx cartilages. Hyaline: nearly everywhere else. Both use type II collagen and live without blood vessels, so they heal poorly.
+~ W:Hyaline_cartilage W:Elastic_cartilage W:Larynx H:ORPHA:174 W:Synchondrosis W:Acetabulum W:Nasal_septal_hematoma W:Xiphoid_process W:Epiphyseal_plate
+
+@rw20_limb_genes | anat gen | msk.normal | L | Name a gene, protein or other signal that the embryo uses to form its limbs, from bud to digits
+1: Sonic hedgehog {shh, sonic hedgehog protein} | HOX genes {hox, hox gene} | Fibroblast growth factor {fgf, fgfs}
+2: WNT proteins {wnt, wnt signaling} | WNT7A {wnt-7a} | Retinoic acid {all-trans retinoic acid} | Bone morphogenetic proteins {bmp, bmps, bone morphogenetic protein}
+3: TBX5 | SOX9 | FGF8 | FGF10 | FGF4
+4: HOXD13 | HOXA13 | FGFR3 {fibroblast growth factor receptor 3} | TGF-beta {transforming growth factor beta, tgfb} | TBX4 | LMX1B | GLI3 | RUNX2 {cbfa1} | Noggin | Indian hedgehog {ihh}
+5: PITX1 | Engrailed-1 {en1, engrailed} | Gremlin {grem1, gremlin 1} | GDF5 {growth differentiation factor 5, cdmp1} | SALL4 | p63 {tp63} | HAND2 | PAX3 | MEIS1 | SOX5 | SOX6 | FGFR2 {fibroblast growth factor receptor 2} | SALL1 | WNT5A | PTHrP {parathyroid hormone-related protein} | FGF7 {keratinocyte growth factor} | DACH1 | TWIST1 | Notch
+> The apical ridge sends FGF for length, the zone of polarizing activity sends sonic hedgehog for thumb to little finger, and WNT7A sets the back of the hand. TBX5 loss gives Holt-Oram syndrome: odd thumbs and a hole in the atrial septum.
+~ W:Limb_development W:Chondrogenesis W:Limb_bud W:Basic_helix–loop–helix W:GDF5 W:Duane-radial_ray_syndrome W:Acro–dermato–ungual–lacrimal–tooth_syndrome N:C99712 N:C97583 N:C97573 N:C118696 W:Apert_syndrome H:ORPHA:857 D:0060766
+
+@rw20_bone_markers | biochem physio | msk.normal | L | Name a substance measured in blood or urine that tracks bone building or bone breakdown (hormones and vitamins do not count)
+1: Bone alkaline phosphatase {alkaline phosphatase, alp, bone-specific alkaline phosphatase, bsap}
+2: Osteocalcin {bone gla protein, bglap} | Hydroxyproline {urinary hydroxyproline}
+3: C-terminal telopeptide {ctx, c-telopeptide, beta-crosslaps, ctx-1} | N-terminal telopeptide {ntx, n-telopeptide} | P1NP {procollagen type i n-terminal propeptide, procollagen type 1 n-terminal propeptide, pinp}
+4: Deoxypyridinoline {dpd} | Pyridinoline {pyd} | Tartrate-resistant acid phosphatase {trap, trap 5b, tracp} | Procollagen type I C-terminal propeptide {picp, p1cp}
+5: Bone sialoprotein {bsp} | Cathepsin K | Hydroxylysine {galactosyl hydroxylysine, hydroxylysine glycosides} | Sclerostin | Osteoprotegerin {opg} | RANKL {rank ligand} | Urine calcium {urinary calcium}
+> Osteoblasts show themselves by alkaline phosphatase, osteocalcin and the ends cut from new procollagen. Osteoclasts show themselves by broken collagen: hydroxyproline, telopeptides and pyridinoline cross-links.
+~ W:Bone W:Osteoporosis W:Radium-223 W:Paget's_disease_of_bone W:Deoxypyridinoline N:C116963 W:Hydroxyproline N:C116020 W:Hypercalciuria
+
+@rw20_red_marrow | histo anat | msk.normal | H | Name a bone that still holds red, blood-forming marrow in a healthy adult
+1: Sternum {breastbone} | Hip bone {pelvis, ilium, iliac crest, pelvic bone, hip} | Vertebrae {vertebra, spine, vertebral bodies}
+2: Ribs {rib} | Femur {proximal femur, thigh bone}
+3: Skull {cranium, skull bones} | Humerus {proximal humerus}
+4: Scapula {shoulder blade, scapulae} | Clavicle {collarbone}
+5: Sacrum
+> At birth nearly every bone makes blood. By adulthood red marrow has drawn back to the central skeleton and the near ends of femur and humerus; severe anemia can turn yellow marrow red again.
+~ W:Bone_marrow W:Bone N:C33508
+
+@rw20_muscle_fuel | biochem physio | msk.normal | H | Name a fuel or energy store that a skeletal muscle fiber can use to remake its ATP
+1: Creatine phosphate {phosphocreatine, creatine-phosphate, pcr} | Glycogen {muscle glycogen} | Glucose {blood glucose, blood sugar}
+2: Fatty acids {free fatty acids, fat, fats, nonesterified fatty acids} | Ketone bodies {ketones}
+3: Triglycerides {triacylglycerol, intramuscular triglyceride, intramuscular fat} | Amino acids {amino acid} | Muscle protein {protein, proteins} | Lactate {lactic acid}
+4: Branched-chain amino acids {bcaa, bcaas} | Beta-hydroxybutyrate {3-hydroxybutyrate} | Acetoacetate | Pyruvate
+5: Leucine | Isoleucine | Valine | ADP {adenosine diphosphate} | Acetyl-CoA | Glucose-6-phosphate
+> Creatine phosphate covers the first seconds of a sprint, glycogen the first minutes, fat the long haul. In McArdle disease glycogen is locked in, so hard effort cramps until blood glucose and fat arrive (second wind).
+~ O:anatomy-and-physiology-2e/10-3-muscle-fiber-contraction-and-relaxation W:Glycogen_storage_disease_type_V W:Ketone_bodies O:anatomy-and-physiology-2e/24-3-lipid-metabolism N:C137956 W:Cahill_cycle W:Second_wind W:Leucine_transaminase M:D000597 O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+
+@rw20_arm_skin_nerves | anat | msk.normal | H | Name a nerve that gives feeling to skin of the shoulder, arm, forearm or hand (branches count)
+1: Median nerve {median} | Ulnar nerve {ulnar} | Radial nerve {radial}
+2: Axillary nerve {axillary, circumflex nerve} | Musculocutaneous nerve {musculocutaneous}
+3: Lateral cutaneous nerve of the forearm {lateral antebrachial cutaneous nerve, lateral cutaneous nerve of forearm} | Medial cutaneous nerve of the forearm {medial antebrachial cutaneous nerve, medial cutaneous nerve of forearm} | Superficial radial nerve {superficial branch of the radial nerve} | Medial cutaneous nerve of the arm {medial brachial cutaneous nerve, medial cutaneous nerve of arm} | Intercostobrachial nerve
+4: Posterior cutaneous nerve of the forearm {posterior antebrachial cutaneous nerve} | Posterior cutaneous nerve of the arm {posterior brachial cutaneous nerve} | Superior lateral cutaneous nerve of the arm {superior lateral brachial cutaneous nerve, lateral brachial cutaneous nerve} | Supraclavicular nerves {supraclavicular nerve} | Superficial branch of the ulnar nerve
+5: Inferior lateral cutaneous nerve of the arm {inferior lateral brachial cutaneous nerve} | Palmar cutaneous branch of the median nerve {palmar branch of the median nerve} | Dorsal cutaneous branch of the ulnar nerve {dorsal branch of the ulnar nerve} | Palmar cutaneous branch of the ulnar nerve {palmar branch of the ulnar nerve} | Palmar digital nerves {digital nerves, digital nerve, palmar digital nerve, proper palmar digital nerves, common palmar digital nerves} | Dorsal digital nerves {dorsal digital nerve}
+> The palmar cutaneous branch of the median nerve skips the carpal tunnel, so the skin over the thumb base keeps its feeling in carpal tunnel syndrome. A numb patch over the lower deltoid points to the axillary nerve.
+~ W:Cutaneous_innervation_of_the_upper_limbs W:Musculocutaneous_nerve W:Dorsal_digital_nerves_of_ulnar_nerve W:Radial_nerve W:Superior_lateral_cutaneous_nerve_of_arm W:Superficial_branch_of_ulnar_nerve W:Inferior_lateral_cutaneous_nerve_of_arm W:Palmar_branch_of_the_median_nerve W:Palmar_branch_of_ulnar_nerve

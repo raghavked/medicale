@@ -1,0 +1,143 @@
+@t47_01 | biochem nutr | multi.biochem | H
+Needs biotin: Acetyl-CoA carboxylase | Pyruvate carboxylase | Propionyl-CoA carboxylase | Methylcrotonyl-CoA carboxylase
+Needs thiamine: Pyruvate dehydrogenase | α-Ketoglutarate dehydrogenase | Transketolase | BCKA dehydrogenase
+Needs vitamin B6: Glutamate decarboxylase | Alanine aminotransferase | ALA synthase | Cystathionine β-synthase
+Needs tetrahydrobiopterin: Phenylalanine hydroxylase | Tyrosine hydroxylase | Tryptophan hydroxylase | Nitric oxide synthase
+> The carboxylases here add a carbon with biotin. Amino acid decarboxylases that take one off use vitamin B6, and ketoacid dehydrogenases use thiamine.
+~ M:D009100 W:Acetyl-CoA_carboxylase W:Propionyl-CoA_carboxylase W:Thiamine W:Transketolase W:Wernicke–Korsakoff_syndrome M:D042942 W:Maple_syrup_urine_disease W:Oxoglutarate_dehydrogenase_complex M:D005968 N:C25293 W:Aminolevulinic_acid_synthase M:D003541 W:Tetrahydrobiopterin W:Alkylglycerol_monooxygenase
+
+@t47_02 | biochem | multi.biochem | H
+Works in the mitochondrial matrix: Carbamoyl phosphate synth. I | ALA synthase | HMG-CoA lyase | Pyruvate carboxylase
+Works free in the cytosol: Carbamoyl phosphate synth. II | ALA dehydratase | Fatty acid synthase | G6PD
+Sits in the endoplasmic reticulum: HMG-CoA reductase | Glucose-6-phosphatase | Procollagen prolyl hydroxylase | UDP-glucuronosyltransferase
+Works in the lysosome: Acid α-glucosidase | Glucocerebrosidase | Hexosaminidase A | Acid sphingomyelinase
+> Look-alike names, different rooms. Synthetase I feeds the urea cycle in mitochondria; synthetase II starts pyrimidines in the cytosol.
+~ W:Carbamoyl_phosphate_synthetase_I W:Carbamoyl_phosphate_synthase_II W:Aminolevulinic_acid_synthase W:Porphyria W:3-Hydroxy-3-methylglutaryl-CoA_lyase W:Pyruvate_carboxylase W:Delta-aminolevulinic_acid_dehydratase W:Fatty_acid_synthesis W:Glucose-6-phosphate_dehydrogenase W:HMG-CoA_reductase W:Glucose_6-phosphatase W:Procollagen-proline_dioxygenase W:Glucuronosyltransferase W:Glycogen_storage_disease_type_II W:Glucocerebrosidase W:Hexosaminidase W:Acid_sphingomyelinase
+
+@t47_03 | biochem physio | multi.biochem | H
+Chylomicron: Enters lymph in the lacteals | Carries fat from the diet | Needs apo B-48 to be secreted | Builds up in type I
+VLDL: Carries fat made in the liver | Its remnant is IDL | Raised alone in type IV | Needs MTP in the liver
+LDL: Cholesterol to the tissues | PCSK9 destroys its receptor | Oxidized, it makes foam cells | Raised alone in type IIa
+HDL: Takes cholesterol via ABCA1 | Its LCAT makes esters | Donates apo C-II and apo E | Very low in Tangier disease
+> MTP loads triglyceride onto apoB in both gut and liver. The gut's particle keeps the short apoB-48; the liver's uses the full apoB-100.
+~ W:Lipoprotein M:D053304 M:D002914 M:D053283 N:C84771 M:D008079 W:Familial_hypertriglyceridemia W:Low-density_lipoprotein W:High-density_lipoprotein W:Hyperlipidemia N:C83891 W:Scavenger_receptor_(immunology) N:C174672 N:C123416 O:organic-chemistry/27-7-biosynthesis-of-steroids W:Lomitapide W:Tangier_disease W:Reverse_cholesterol_transport W:Lacteal
+
+@t47_04 | biochem | multi.biochem | H
+Apolipoprotein: A-I | B-48 | C-II | E
+Splits triglyceride: Lipoprotein lipase | Pancreatic lipase | Hormone-sensitive lipase | Hepatic lipase
+Moves lipid, does not split it: CETP | Microsomal transfer protein | ABCA1 | NPC1L1
+Step from acetyl-CoA to cholesterol: HMG-CoA reductase | Squalene synthase | Mevalonate kinase | Cytosolic HMG-CoA synthase
+> C-II splits nothing itself. It switches on lipoprotein lipase, so missing either one gives the same picture of very high chylomicrons.
+~ M:D053304 M:D001053 M:D053283 W:Lipoprotein W:Lipoprotein_lipase W:Hepatic_lipase N:C189797 W:Hormone-sensitive_lipase W:Cholesteryl_ester_transfer_protein W:Microsomal_triglyceride_transfer_protein W:Tangier_disease O:pharmacology/21-4-cholesterol-absorption-inhibitors W:HMG-CoA_reductase N:C96287 N:C84890 W:Hydroxymethylglutaryl-CoA_synthase W:Cholesterol
+
+@t47_05 | pharm biochem | multi.biochem | H
+Slows making of purines: Mycophenolate | Mercaptopurine | Azathioprine | Ribavirin
+Slows making of pyrimidines only: Leflunomide | Teriflunomide | Fluorouracil | Capecitabine
+Given to lower uric acid: Febuxostat | Probenecid | Rasburicase | Pegloticase
+Given to lower LDL cholesterol: Rosuvastatin | Ezetimibe | Evolocumab | Cholestyramine
+> Febuxostat works on purine breakdown, not synthesis. It also blocks the xanthine oxidase that clears mercaptopurine, so the pair is toxic.
+~ N:C29272 N:C195 W:Azathioprine W:Ribavirin W:Mycophenolic_acid W:Leflunomide W:Teriflunomide W:Fluorouracil W:Capecitabine N:C65629 M:D011339 N:C2404 N:C97466 W:Rosuvastatin M:D000069438 N:C174672 W:Familial_hypercholesterolemia O:pharmacology/21-3-bile-acid-sequestrants-fibrates-and-niacin W:Febuxostat
+
+@t47_06 | biochem | multi.biochem | H
+Enzyme that builds heme: ALA synthase | Porphobilinogen deaminase | Uroporphyrinogen decarboxylase | Ferrochelatase
+Intermediate on the way to heme: δ-Aminolevulinic acid | Porphobilinogen | Coproporphyrinogen III | Protoporphyrin IX
+Left when heme is broken down: Biliverdin | Bilirubin | Urobilinogen | Stercobilin
+Protein that holds heme: Myoglobin | Catalase | Cytochrome c | Nitric oxide synthase
+> Porphobilinogen comes before heme and urobilinogen after it. Gut bacteria make urobilinogen from bilirubin.
+~ W:Aminolevulinic_acid_synthase W:Porphobilinogen_deaminase W:Uroporphyrinogen_III_decarboxylase M:D014575 M:D005294 W:Delta-aminolevulinic_acid_dehydratase M:D003304 W:Stercobilin W:Urobilin W:Bilirubin M:D009211 W:Catalase W:Cytochrome_c_family W:Nitric-oxide_synthase_(NAD(P)H-dependent)
+
+@t47_07 | biochem histo | multi.biochem | H
+Collagen step inside the fibroblast: Signal peptide is removed | Proline gets a hydroxyl | Hydroxylysine is glycosylated | Triple helix forms
+Collagen step outside the fibroblast: Procollagen peptidase acts | Lysine turns into allysine | Tropocollagen forms fibrils | Fibrils are cross-linked
+Disease of collagen: Osteogenesis imperfecta | Scurvy | Alport syndrome | Ehlers-Danlos syndrome
+Disease of the stretchy fibers: Marfan syndrome | Williams syndrome | Cutis laxa | Pseudoxanthoma elasticum
+> Two cuts, two places. The signal peptide goes inside the cell, but the end propeptides go only after secretion, so fibrils do not form too soon.
+~ W:Collagen W:Lysyl_oxidase W:Hydroxylysine W:Scurvy W:Alport_syndrome W:Osteogenesis_imperfecta W:Ehlers–Danlos_syndromes W:Marfan_syndrome W:Elastin M:D003483 N:C85036 W:Tendon
+
+@t47_08 | biochem | multi.biochem | H
+Useful product of tyrosine: Dopamine | Epinephrine | Thyroxine | Melanin
+Useful product of tryptophan: Serotonin | Melatonin | Niacin | NAD+
+Useful product of another amino acid: GABA | Histamine | Nitric oxide | Creatine
+Monoamine waste looked for in urine: Vanillylmandelic acid | Homovanillic acid | 5-HIAA | Normetanephrine
+> Melanin and melatonin share a root word only. Skin pigment starts from tyrosine; the pineal hormone starts from tryptophan by way of serotonin.
+~ W:Aromatic_amino_acid W:Tyrosine W:Tryptophan N:C2267 W:Kynurenine_pathway M:D005968 M:D006640 N:C28800 N:C122897 W:Vanillylmandelic_acid W:5-Hydroxyindoleacetic_acid M:D009647
+
+@t47_09 | biochem | multi.biochem | H
+Lost in urine with hexagonal crystals: Cystine | Ornithine | Lysine | Arginine
+Has sulfur, not lost in that disease: Methionine | Homocysteine | Cystathionine | Cysteine
+Has an aromatic ring: Phenylalanine | Tyrosine | Tryptophan | Levodopa
+Acidic side chain, or its amide: Glutamate | Aspartate | Glutamine | Asparagine
+> Cystine is two cysteines joined. It shares a kidney transporter with the basic amino acids, and in cystinuria it is the one that forms stones.
+~ M:D003555 W:Cystinuria W:Methionine W:Essential_amino_acid M:D003540 W:Aromatic_amino_acid W:Tyrosine_hydroxylase W:Monoamine_precursor W:Asparagine
+
+@t47_10 | biochem gen | multi.biochem | H
+Low sugar without ketones in a fast: MCAD deficiency | CPT I deficiency | Primary carnitine deficiency | Carnitine translocase defect
+Ammonia rises, urea cycle is blocked: OTC deficiency | Citrullinemia | Argininosuccinic aciduria | CPS I deficiency
+Lactate is the main acid that builds up: PDH deficiency | Pyruvate carboxylase defect | MELAS syndrome | Fructose bisphosphatase defect
+Ketoacidosis from amino acid parts: Maple syrup urine disease | Propionic acidemia | Methylmalonic acidemia | Isovaleric acidemia
+> CPT I and CPS I differ by one letter. CPT I lets long fats into mitochondria, so its loss starves ketone making; CPS I starts the urea cycle.
+~ W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency N:C98871 W:Carnitine_palmitoyltransferase_I_deficiency W:Systemic_primary_carnitine_deficiency D:0111585 W:Ornithine_transcarbamylase_deficiency W:Hyperammonemia W:Citrullinemia N:C84569 W:Carbamoyl_phosphate_synthetase_I_deficiency N:C103968 W:Pyruvate_dehydrogenase_deficiency N:C85040 W:MELAS_syndrome M:D015319 M:D008375 M:D056693 W:Organic_acidemia
+
+@t47_11 | biochem path | multi.biochem | H
+Blocks complex I: Rotenone | MPP+ | Metformin | Phenformin
+Blocks complex IV: Cyanide | Carbon monoxide | Azide | Hydrogen sulfide
+Uncouples; oxygen use goes up: 2,4-Dinitrophenol | Thermogenin | Aspirin overdose | FCCP
+Hits glycolysis, PDH or the TCA cycle: Fluoride | Fluoroacetate | Malonate | Arsenite
+> An uncoupler lets protons leak back, so oxygen is burned faster and the energy leaves as heat. A blocker does the reverse and slows oxygen use.
+~ W:Rotenone W:Respiratory_complex_I W:MPP+ N:C29251 W:Phenformin W:Cytochrome_c_oxidase W:ETHE1 W:Uncoupler M:D000071256 W:Salicylate_poisoning W:Aspirin M:D002259 W:Enolase W:Aconitase W:Competitive_inhibition W:Arsenic W:Arsenic_poisoning M:D018053
+
+@t47_12 | biochem | multi.biochem | H
+Makes NADH: Pyruvate dehydrogenase | α-Ketoglutarate dehydrogenase | Malate dehydrogenase | GAPDH
+Makes NADPH: G6PD | Phosphogluconate dehydrogenase | Malic enzyme | IDH1 of the cytosol
+Uses up NADPH: Fatty acid synthase | HMG-CoA reductase | Glutathione reductase | Dihydrofolate reductase
+Makes ATP or GTP: Pyruvate kinase | Phosphoglycerate kinase | Succinyl-CoA synthetase | Creatine kinase
+> Malate dehydrogenase makes NADH in the TCA cycle. Malic enzyme also starts from malate, but it gives pyruvate and NADPH for fat synthesis.
+~ W:Citric_acid_cycle W:Pyruvate_dehydrogenase_complex W:Malate_dehydrogenase W:Glyceraldehyde_3-phosphate_dehydrogenase W:Glycolysis W:Glucose-6-phosphate_dehydrogenase M:D010734 N:C127141 W:Nicotinamide_adenine_dinucleotide_phosphate W:IDH1 W:Isocitrate_dehydrogenase W:Fatty_acid_synthesis W:HMG-CoA_reductase W:Glutathione_reductase W:Dihydrofolate_reductase W:Substrate-level_phosphorylation W:Succinyl_coenzyme_A_synthetase W:Creatine_kinase
+
+@t47_13 | biochem | multi.biochem | H
+Builds the sugar store in cells: Glycogenin | Glycogen synthase | Branching enzyme | UDP-glucose pyrophosphorylase
+Breaks that store or triggers it: Glycogen phosphorylase | Debranching enzyme | Acid α-glucosidase | Phosphorylase kinase
+On the path from milk to glucose: Lactase | Galactokinase | GALT | UDP-galactose 4-epimerase
+Makes fructose or breaks it down: Fructokinase | Aldolase B | Triokinase | Sorbitol dehydrogenase
+> UDP-glucose serves two paths. A pyrophosphorylase makes it for glycogen, and the epimerase makes it from UDP-galactose.
+~ W:Glycogenesis W:Glycogen W:Glycogen_branching_enzyme W:UTP—glucose-1-phosphate_uridylyltransferase W:Glycogenolysis W:Glycogen_debranching_enzyme W:Inborn_errors_of_carbohydrate_metabolism W:Phosphorylase_kinase W:Lactase W:Galactose W:UDP-glucose_4-epimerase W:Fructose W:Fructolysis W:Triokinase W:Sorbitol_dehydrogenase
+
+@t47_14 | biochem physio | multi.biochem | H
+Red blood cell: Has no mitochondria | Uses 2,3-BPG to free oxygen | Hemolysis in G6PD deficiency | Relies on glycolysis for ATP
+Liver: Makes ketones, cannot use them | Turns ammonia into urea | Uses glucokinase after meals | Shares glycogen with the body
+Skeletal muscle: Keeps its glycogen for itself | Cahill cycle starts here | Phosphocreatine reserve | Cramps in McArdle disease
+Fat tissue: Releases fatty acids to blood | Makes leptin | Main store of triglyceride | Brown type: thermogenin
+> Liver has glucose-6-phosphatase, so it can release free glucose. Muscle lacks it, so its glycogen fuels only the muscle.
+~ W:Pyruvate_kinase_deficiency O:biology-2e/7-5-metabolism-without-oxygen W:2,3-Bisphosphoglyceric_acid W:Glucose-6-phosphate_dehydrogenase_deficiency W:Red_blood_cell W:Ketone_bodies W:Hyperammonemia W:Transient_hyperammonemia_of_the_newborn W:Glucokinase W:Glycogen W:Inborn_errors_of_carbohydrate_metabolism W:Cahill_cycle W:Alanine M:D010725 W:Phosphagen W:Exercise_physiology W:Substrate-level_phosphorylation W:Glycogen_storage_disease_type_V W:Lipolysis W:Adipose_tissue W:Adipose-derived_hormones M:D000071256
+
+@t47_15 | biochem | multi.biochem | H
+Molecule switches this enzyme on: Fructose 2,6-BP + PFK-1 | Citrate + ACC | N-Acetylglutamate + CPS I | PRPP + CPS II
+Molecule slows this enzyme down: Heme + ALA synthase | Glucose 6-P + hexokinase | Malonyl-CoA + CPT1 | UTP + CPS II
+Molecule is what this enzyme changes: Glycine + ALA synthase | Fructose 6-P + PFK-1 | Ammonia + CPS I | Glucose + hexokinase
+Cofactor used at the active site: Vitamin B6 + ALA synthase | Biotin + ACC | Vitamin C + prolyl hydroxylase | BH4 + tyrosine hydroxylase
+> ACC is acetyl-CoA carboxylase, CPS carbamoyl phosphate synthetase, CPT carnitine palmitoyltransferase. Citrate switches ACC on; biotin carries its CO2.
+~ W:Phosphofructokinase_1 W:Acetyl-CoA_carboxylase W:Carbamoyl_phosphate_synthetase_I W:Pyrimidine_metabolism W:Carbamoyl_phosphate_synthase_II W:Aminolevulinic_acid_synthase W:Hexokinase W:ACACB W:Carnitine_palmitoyltransferase_I_deficiency W:Combined_malonic_and_methylmalonic_aciduria W:Tyrosine_hydroxylase W:Tetrahydrobiopterin W:Hydroxyproline W:Procollagen-proline_dioxygenase M:D010754
+
+@t47_16 | biochem physio | multi.biochem | H
+Turned on by adding phosphate: Glycogen phosphorylase | Phosphorylase kinase | Hormone-sensitive lipase | Fructose 2,6-bisphosphatase
+Turned off by adding phosphate: Glycogen synthase | Acetyl-CoA carboxylase | HMG-CoA reductase | Liver pyruvate kinase
+Shared by glycolysis, gluconeogenesis: Aldolase | Enolase | Triose phosphate isomerase | Phosphoglucose isomerase
+Makes ketone bodies or uses them: HMG-CoA lyase | Mitochondrial HMG-CoA synthase | Thiophorase | Hydroxybutyrate dehydrogenase
+> Fasting adds phosphate. Enzymes that release fuel wake up, and enzymes that store it or burn glucose in the liver go quiet.
+~ W:Glycogenesis W:Phosphorylase_kinase W:Hormone-sensitive_lipase W:Glucagon W:Glycogen_synthase W:HMG-CoA_reductase W:Pyruvate_kinase W:Gluconeogenesis W:Glycolysis N:C129393 W:Enolase W:Triosephosphate_isomerase W:Glucose-6-phosphate_isomerase W:Ketosis W:Ketogenesis W:Ketone_bodies W:Hydroxymethylglutaryl-CoA_synthase W:3-Hydroxybutyrate_dehydrogenase
+
+@t47_17 | biochem | multi.biochem | H
+Precursor of cholesterol: HMG-CoA | Mevalonate | Squalene | Lanosterol
+Made from cholesterol: Cholic acid | Cortisol | Estradiol | Aldosterone
+Phospholipid: Cardiolipin | Lecithin | Sphingomyelin | PIP2
+Sphingolipid without phosphate: Ceramide | Ganglioside | Cerebroside | Sulfatide
+> Sphingomyelin is a sphingolipid that also counts as a phospholipid, because its head group is phosphocholine. The others carry sugar or nothing.
+~ W:Cholesterol W:Smith–Lemli–Opitz_syndrome W:Cholic_acid N:C369 W:Adrenocortical_hormone W:Estrone M:D002308 M:D010713 N:C68386 W:Sphingolipid W:Lipid N:C1192
+
+@t47_18 | biochem | multi.biochem | H
+Carries a one-carbon unit: S-Adenosylmethionine | Tetrahydrofolate | Methylcobalamin | Biotin
+Carries electrons: NAD+ | FAD | Coenzyme Q | Cytochrome c
+Carries an amino group or ammonia: Glutamine | Alanine | Pyridoxal phosphate | Aspartate
+Directly recharges ADP to ATP: Creatine phosphate | GTP | Phosphoenolpyruvate | 1,3-Bisphosphoglycerate
+> The one-carbon carriers hold different forms. Biotin moves carbon dioxide, while methylcobalamin and S-adenosylmethionine move methyl groups.
+~ N:C63661 M:D013763 W:Dihydrofolate_reductase W:Methylcobalamin W:Methionine_synthase W:Biotin W:Oxidative_phosphorylation W:Electron_transport_chain W:Flavin_adenine_dinucleotide W:Glutamine W:Alanine W:Pyridoxal_phosphate W:Transaminase W:Argininosuccinate_synthase M:D010725 W:Phosphagen W:Substrate-level_phosphorylation W:Guanosine_triphosphate W:Glycolysis W:Citric_acid_cycle

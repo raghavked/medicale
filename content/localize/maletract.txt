@@ -1,0 +1,241 @@
+%map maletract | Male reproductive tract | Stop on the way out | Kind | Comes from | Lies in
+%levels Inside the testis | Behind the testis | Scrotum and spermatic cord | Behind the bladder | Prostate and its edge | Pelvic floor | Shaft of the penis | Tip of the penis
+%site germ | Male germ cell {spermatogonium, spermatogonia, germ cell, germ cells, spermatocyte, spermatogonial stem cell} | 1 | Cell | Elsewhere | Scrotum
+%site sertoli | Sertoli cell {sertoli cells, sertoli, sustentacular cell, nurse cell} | 1 | Cell | Gonadal ridge | Scrotum
+%site leydig | Leydig cell {leydig cells, leydig, interstitial cell, interstitial cell of leydig} | 1 | Cell | Gonadal ridge | Scrotum
+%site rete | Rete testis | 1 | Tube | Gonadal ridge | Scrotum
+%site effer | Efferent ductules {efferent ducts, efferent ductule, vasa efferentia} | 2 | Tube | Wolffian system | Scrotum
+%site epid | Epididymis {epididymides, epididymal duct} | 2 | Tube | Wolffian system | Scrotum
+%site scro | Skin of the scrotum {scrotum, scrotal skin, scrotal wall} | 3 | Covering | Elsewhere | Scrotum
+%site tunvag | Tunica vaginalis {processus vaginalis, tunica vaginalis testis} | 3 | Covering | Elsewhere | Scrotum
+%site crem | Cremaster muscle {cremaster} | 3 | Muscle or nerve | Elsewhere | Scrotum
+%site pamp | Pampiniform plexus {pampiniform venous plexus, pampiniform plexus of veins} | 3 | Blood space | Elsewhere | Scrotum
+%site vas | Vas deferens {ductus deferens, vas, vasa deferentia} | 3 | Tube | Wolffian system | Scrotum and pelvis
+%site semves | Seminal vesicle {seminal vesicles, seminal gland} | 4 | Gland | Wolffian system | Pelvis
+%site ejac | Ejaculatory duct {ejaculatory ducts} | 5 | Tube | Wolffian system | Pelvis
+%site tz | Transition zone of the prostate {transition zone, transitional zone} | 5 | Gland | Urogenital sinus | Pelvis
+%site pz | Peripheral zone of the prostate {peripheral zone, posterior lobe of the prostate} | 5 | Gland | Urogenital sinus | Pelvis
+%site cavn | Cavernous nerves {cavernous nerve, neurovascular bundle of the prostate, neurovascular bundle} | 5 | Muscle or nerve | Elsewhere | Pelvis
+%site membur | Membranous urethra {intermediate urethra} | 6 | Tube | Urogenital sinus | Perineum and penis
+%site bulbo | Bulbourethral gland {bulbourethral glands, cowper gland, cowper's gland, cowper's glands} | 6 | Gland | Urogenital sinus | Perineum and penis
+%site spong | Spongy urethra {penile urethra, anterior urethra} | 7 | Tube | Urogenital sinus | Perineum and penis
+%site cavern | Corpus cavernosum {corpora cavernosa, cavernous body, corpus cavernosum penis} | 7 | Blood space | Genital tubercle | Perineum and penis
+%site tunalb | Tunica albuginea of the penis {tunica albuginea} | 7 | Covering | Genital tubercle | Perineum and penis
+%site glans | Glans penis {glans, head of the penis} | 8 | Blood space | Genital tubercle | Perineum and penis
+%site fore | Foreskin {prepuce} | 8 | Covering | Genital tubercle | Perineum and penis
+
+@l_male_seminoma | path histo | male.tumor | H | germ
+A 34-year-old man finds a lump that does not hurt.
+As a baby he had surgery because one testis had not come down.
+The tumor melts away with radiation.
+Large, even, clear cells full of glycogen lie in sheets, with lymphocytes in the walls between them.
+Find the cell that normally divides to make sperm.
+> Seminoma is a germ cell tumor. An undescended testis raises the risk, and the tumor is very sensitive to radiation.
+~ N:C9309 M:D018239 D:4440 W:Testicular_cancer W:Spermatogenesis
+
+@l_male_delcastillo | path gen | male.function | L | germ
+A 31-year-old man is seen for infertility; he looks normally virilized.
+Semen analysis shows azoospermia, although nothing blocks the way out.
+His karyotype is a normal 46,XY.
+A closer test finds a microdeletion on the long arm of the Y chromosome.
+In a biopsy of his seminiferous tubules only supporting cells are seen. Which cells are missing?
+> In Sertoli cell-only syndrome no germ cells are seen, so there are no sperm. Leydig cells still make testosterone, so the man looks normal.
+~ M:D054331 W:Sertoli_cell-only_syndrome
+
+@l_male_pmds | path gen | male.function | H | sertoli
+A 1-year-old boy is operated on for testes that never came down.
+He also has an inguinal hernia, and his penis looks normal.
+In the hernia sac the surgeon finds a small uterus and a fallopian tube.
+His karyotype is 46,XY.
+A fetal hormone that should have removed the Müllerian ducts was never made. Which cells make it?
+> Sertoli cells make anti-Müllerian hormone. Without it a boy keeps a uterus and tubes, while testosterone from Leydig cells still builds the male tract.
+~ W:Persistent_Müllerian_duct_syndrome O:anatomy-and-physiology-2e/27-3-development-of-the-male-and-female-reproductive-systems
+
+@l_male_barrier | physio histo | male.normal | H | sertoli
+A dye is injected into the blood of a lab animal.
+It stains the tissue between the tubules but never reaches their center.
+Tight junctions between tall neighboring cells hold it back.
+The same cells answer to FSH and release inhibin B.
+They also make androgen-binding protein, which keeps testosterone high inside the tubule.
+> Sertoli cells build the blood-testis barrier, answer to FSH and send back inhibin B.
+~ W:Sertoli_cell W:Follicle-stimulating_hormone
+
+@l_male_testotox | path gen | male.function | L | leydig
+A 3-year-old boy shows signs of puberty and rapid growth of his bones.
+His father had early puberty too; the condition is autosomal dominant.
+A gonadotropin-releasing hormone agonist is ineffective.
+Ketoconazole or spironolactone helps, because the trouble is testosterone made without gonadotropin.
+A mutation keeps the LH receptor switched on. Find the cell that carries it.
+> In familial male-limited precocious puberty the LH receptor on Leydig cells is stuck on, so testosterone rises without the pituitary.
+~ W:Familial_male-limited_precocious_puberty W:Leydig_cell
+
+@l_male_reinke | path histo | male.tumor | H | leydig
+A 42-year-old man has breast growth on both sides and less interest in sex.
+Ultrasound shows a small solid mass in the right testis.
+The removed tumor stains for inhibin.
+Its pink cells hold many fat droplets and much smooth endoplasmic reticulum.
+Some of them contain rod-shaped Reinke crystals.
+> Leydig cell tumors can make androgens or estrogens: early puberty in boys, breast growth in men. Reinke crystals settle the diagnosis.
+~ W:Leydig_cell_tumour W:Leydig_cell W:Reinke_crystals
+
+@l_male_chlamydia | path micro | male.infect | H | epid
+A 23-year-old man has had a sore, swollen scrotum for three days.
+It hurts when he urinates, and he has a new sexual partner.
+Stroking his inner thigh still lifts the testis.
+The pain eases when the testis is held up.
+Chlamydia climbed from the urethra to the coiled tube where sperm learn to swim.
+> Epididymitis comes on over days, and the cremasteric reflex stays. In young, sexually active men think of chlamydia and gonorrhea.
+~ W:Epididymitis W:Prehn's_sign O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@l_male_soot | path | male.tumor | L | scro
+A museum shows the records of a London surgeon from 1775.
+His patients had done the same dirty job since they were young boys.
+Soot had stayed on their bodies for years.
+They developed a ragged, painful sore that proved to be squamous cell carcinoma.
+It was the first cancer ever linked to a job, and it grew in the outer pouch around the testes.
+> Chimney sweeps got squamous cell carcinoma of the scrotum from soot, the first cancer traced to an occupation.
+~ W:Chimney_sweeps'_carcinoma W:Mule_spinners'_cancer
+
+@l_male_hydrocele | path anat | male.function | H | tunvag
+A 2-month-old boy has a swollen scrotum on one side.
+He feeds well and does not seem to be in pain.
+The swelling is smooth and soft.
+A bright light held behind it shines right through.
+Clear fluid has collected in the pouch of peritoneum that came down with the testis.
+> A hydrocele is serous fluid in the tunica vaginalis. In babies the processus vaginalis is often still open. It lets light through; a tumor does not.
+~ W:Hydrocele W:Tunica_vaginalis
+
+@l_male_torsion | anat path | male.function | H | crem
+A 14-year-old boy wakes up with sudden, severe pain in his scrotum.
+He has vomited twice.
+One testis sits high and lies sideways.
+Surgery within six hours has the best chance to save it.
+Stroking the inner thigh moves nothing. Find the part that should have pulled the testis up.
+> In testicular torsion the cremasteric reflex is usually lost. The cremaster comes from the internal oblique; the genitofemoral nerve drives it.
+~ W:Testicular_torsion W:Cremaster_muscle W:Testicular_pain
+
+@l_male_varicocele | anat path | male.function | H | pamp
+A 29-year-old man is seen because his wife has not become pregnant.
+The left side of his scrotum feels heavy.
+Soft lumps above the testis grow when he stands and bears down.
+They feel like a bag of worms.
+Blood backs up because the left side drains into the renal vein at a right angle.
+> A varicocele is a set of wide veins in the pampiniform plexus. It is mostly on the left, where the testicular vein meets the renal vein at a right angle.
+~ W:Varicocele W:Testicular_vein
+
+@l_male_cbavd | path gen | male.function | H | vas
+A 28-year-old man has no children after two years of trying.
+Testis size and testosterone are normal.
+He has had sinus infections and a cough since he was a child.
+His semen has no sperm, yet a biopsy shows that sperm are being made.
+No firm cord can be felt in either side of the scrotum, and he has two CFTR variants.
+> Nearly all men with cystic fibrosis lack the vas deferens. They make sperm that cannot get out.
+~ W:Congenital_absence_of_the_vas_deferens W:Cystic_fibrosis H:ORPHA:48
+
+@l_male_fructose | physio biochem | male.normal | H | semves
+A chemist sorts the fluids that together make up semen.
+One gland provides more than half of the volume.
+Its fluid is thick and alkaline.
+It holds prostaglandins.
+It also holds the fructose that sperm burn to swim.
+> Seminal vesicles give most of the volume of semen and its fructose, which feeds the mitochondria of sperm.
+~ W:Seminal_vesicles W:Ejaculatory_duct_obstruction O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@l_male_edo | path anat | male.function | L | ejac
+A 35-year-old man says that very little comes out at orgasm.
+He has pelvic pain afterward, and his wife has not become pregnant.
+A firm cord can be felt on both sides of his scrotum.
+His semen is thin and acidic, has no fructose and has no sperm.
+The block sits in the short tube where the fluids of vas and seminal vesicle join.
+> If the vas can be felt, low volume, low pH and no fructose put the block past the seminal vesicles. After a vasectomy the volume stays almost normal.
+~ W:Ejaculatory_duct_obstruction O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@l_male_finasteride | pharm path | male.drugs | H | tz
+A 68-year-old man wakes three times a night to urinate and strains to start.
+He begins a pill that needs months to work.
+The pill also slows the loss of hair on his scalp.
+It blocks the enzyme that turns testosterone into dihydrotestosterone.
+Find the part that forms nodules in this benign disease and now shrinks.
+> Benign prostatic hyperplasia grows in the transition zone. Finasteride blocks 5-alpha-reductase, so less dihydrotestosterone drives the growth.
+~ W:Benign_prostatic_hyperplasia W:Finasteride
+
+@l_male_prostca | path anat | male.tumor | H | pz
+A 72-year-old man has had low back pain for two months that rest does not ease.
+He urinates without trouble.
+His serum PSA is high.
+A bone scan lights up in the spine and the pelvis.
+A finger in the rectum meets a hard nodule. Find the region where most of these tumors begin.
+> Most prostate cancers start in the outer peripheral zone, which a finger in the rectum can feel. They like to spread to the spine and pelvis.
+~ W:Prostate_cancer
+
+@l_male_nervesparing | anat physio | male.function | H | cavn
+A 61-year-old man had cancer surgery four months ago.
+No tumor is left, and he does not leak urine.
+He still feels desire, and his testosterone is normal.
+Since the operation he has had no erections.
+Parasympathetic fibers from S2 to S4 were hurt where they run past the gland that was removed.
+> The cavernous nerves run beside the prostate and carry the parasympathetic signal for erection. Nerve-sparing surgery tries to save them.
+~ W:Cavernous_nerves W:Prostatectomy
+
+@l_male_cowper | anat physio | male.normal | L | bulbo
+A pair of organs, each the size of a pea, sits deep in the perineum.
+They have a twin in women that lubricates the opening of the vagina.
+They release a clear, slippery fluid during arousal, before ejaculation.
+The fluid neutralizes traces of acidic urine.
+They lie beside the membranous urethra, wrapped by the muscle of the sphincter.
+> Bulbourethral (Cowper) glands clean and grease the urethra before semen arrives. Their female twin is the Bartholin gland.
+~ W:Bulbourethral_gland W:Bartholin's_gland
+
+@l_male_gonorrhea | micro path | male.infect | H | spong
+A 21-year-old man feels burning when he urinates.
+It began four days after sex with a new partner.
+His testes and prostate are not tender.
+Thick pus drips from the tip of his penis.
+The pus holds gram-negative diplococci. Find the long stretch of tube inside the penis that is inflamed.
+> Gonorrhea in men mostly inflames the penile urethra. Gram-negative diplococci in the pus make the diagnosis.
+~ W:Gonorrhea W:Neisseria_gonorrhoeae O:microbiology/23-3-bacterial-infections-of-the-reproductive-system
+
+@l_male_sildenafil | pharm physio | male.drugs | H | cavern
+A 57-year-old man takes a pill before sex.
+He must never combine it with nitrates.
+It protects cGMP from phosphodiesterase type 5.
+Nitric oxide still has to come from the nerves, so the pill needs arousal to work.
+Find the paired columns whose smooth muscle relaxes and that fill with blood.
+> Sildenafil keeps cGMP high in the corpus cavernosum. Smooth muscle relaxes and blood fills the space.
+~ W:Sildenafil W:Corpus_cavernosum_penis
+
+@l_male_priapism | path | male.function | H | cavern
+A 19-year-old man comes in at night with pain that began five hours ago.
+He has had many pain crises in his back and legs since he was a child.
+His hemoglobin is 7.8 g/dL.
+He has a painful erection without any desire.
+Sickled cells keep blood from draining out. Find the space where it is trapped.
+> Sickle cell disease is the most common cause of ischemic priapism. Trapped blood runs out of oxygen, so it is an emergency.
+~ W:Priapism W:Sickle_cell_disease W:Corpus_cavernosum_penis
+
+@l_male_peyronie | path anat | male.function | H | tunalb
+A 55-year-old man has pain and some erectile dysfunction.
+Repeated mild injury during sex may have started the trouble.
+A hardened plaque can be felt under the skin of the shaft.
+An erection now shows an abnormal curvature.
+Scar tissue has formed in the thick sheath that surrounds the corpora cavernosa.
+> Peyronie disease is scar in the tunica albuginea. The stiff side cannot stretch, so the erect penis curves.
+~ W:Peyronie's_disease
+
+@l_male_balanitis | path micro | male.infect | L | glans
+A 63-year-old man has itching and soreness while he urinates.
+He has never been circumcised.
+Lately he is always thirsty, and his glucose is 310 mg/dL.
+There is no discharge from the urethra, and his testes are normal.
+The skin over the expanded end of the corpus spongiosum is red and has small erosions.
+> Balanitis is inflammation of the glans. Poorly controlled diabetes makes it more likely.
+~ W:Balanitis W:Glans_penis W:Diabetes
+
+@l_male_paraphimosis | path anat | male.function | H | fore
+An 81-year-old man in a nursing home is restless and in pain.
+A urinary catheter was placed yesterday, and it drains clear urine.
+The end of his penis is swollen and dusky.
+A tight ring of swollen tissue sits behind the glans.
+It was pulled back for the catheter, and no one returned it to its place.
+> In paraphimosis the foreskin is stuck behind the glans and cuts off blood flow. In phimosis it cannot be pulled back past the glans.
+~ W:Paraphimosis W:Phimosis

@@ -1,0 +1,103 @@
+@t2_imm_01 | pharm micro | imm.hiv | H
+Blocks HIV protease: Darunavir | Atazanavir | Nelfinavir | Saquinavir
+Blocks HIV integrase: Dolutegravir | Raltegravir | Bictegravir | Cabotegravir
+Keeps HIV from entering the cell: Maraviroc | Enfuvirtide | Ibalizumab | Fostemsavir
+Blocks HIV reverse transcriptase: Abacavir | Tenofovir | Rilpivirine | Emtricitabine
+> Read the whole ending: -navir hits protease and -tegravir hits integrase. Abacavir only sounds like a protease drug; it is a nucleoside analog. Fostemsavir binds gp120, so the virus cannot attach.
+~ W:Darunavir W:Atazanavir W:Nelfinavir W:Saquinavir W:Dolutegravir W:Raltegravir W:Bictegravir W:Cabotegravir W:Maraviroc W:Enfuvirtide W:Ibalizumab W:Fostemsavir W:Abacavir W:Tenofovir_disoproxil W:Rilpivirine W:Emtricitabine
+
+@t2_imm_02 | path micro | imm.hiv | H
+Toxoplasmosis of the brain: Cysts in undercooked meat | Oocysts from cat feces | Pyrimethamine and sulfadiazine | Caused by an apicomplexan
+Cryptococcal meningitis: Halo on India ink | Markedly high CSF pressure | Yeast from pigeon droppings | Amphotericin B and flucytosine
+Progressive multifocal leukoencephalopathy: JC virus reactivates | Infected oligodendrocytes die | Bizarre astrocytes | Linked to natalizumab
+Lymphoma that starts in the brain: Diffuse large B cells | Epstein-Barr virus infection | High-dose methotrexate | Treated with irradiation
+> Two latent viruses, two jobs: JC virus kills the myelin makers, while Epstein-Barr virus drives B cells to form a tumor. Bizarre astrocytes look like cancer but belong to the JC virus.
+~ W:Toxoplasmosis W:Cryptococcosis W:Cryptococcus_neoformans W:Meningitis W:Progressive_multifocal_leukoencephalopathy W:Primary_central_nervous_system_lymphoma
+
+@t2_imm_03 | immuno path | imm.react | H
+Hyperacute rejection: Preformed antibodies | ABO mismatch | Graft thrombosis within hours | Graft must be removed at once
+Acute cellular rejection: Host T cells see donor MHC | Recipient T cells enter graft | Kidney graft failure in weeks | Basiliximab helps prevent it
+Chronic rejection: Narrowed donor coronaries | Scar tissue closes lung graft | Arteries thicken over years | Tubular atrophy over years
+Graft-versus-host disease: Donor T cells attack | Follows marrow transplant | Rash on palms and soles | Blood that was not irradiated
+> Ask who attacks and how fast: old antibody in minutes, recipient T cells in weeks to months, scarring over years. In graft-versus-host disease the donor cells are the attackers.
+~ W:Transplant_rejection N:C97128 N:C114848 N:C38145 W:Chronic_allograft_nephropathy W:Cardiac_allograft_vasculopathy W:Bronchiolitis_obliterans W:Basiliximab W:Graft-versus-host_disease N:C3063
+
+@t2_imm_04 | immuno path | imm.react | H
+Stevens-Johnson syndrome: Less than 10% of skin involved | Painful raw mouth ulcers | HLA-B*1502 raises the risk | Mycoplasma can cause it
+DRESS syndrome: High eosinophils, hepatitis | Latent herpesviruses return | Begins 2 to 6 weeks after drug | Swelling, atypical lymphocytes
+Serum sickness: Low C3 level | Immune complexes in vessels | Days after animal antiserum | Rash, joint pain, proteinuria
+Anaphylaxis: High serum tryptase | Wheezing within minutes | Epinephrine into the thigh | Mast cells degranulate
+> Timing sorts drug reactions: minutes for mast cells, about a week for immune complexes, and 2 to 6 weeks for DRESS. A swollen face alone is not enough; look at the white cells.
+~ W:Stevens–Johnson_syndrome W:Toxic_epidermal_necrolysis W:Carbamazepine W:Drug_rash_with_eosinophilia_and_systemic_symptoms W:Serum_sickness W:Anaphylaxis
+
+@t2_imm_05 | immuno path | imm.react | L
+Main antibody hits a receptor: Graves disease | Myasthenia gravis | Anti-NMDA encephalitis | Primary membranous nephropathy
+Main antibody hits an enzyme: Celiac disease | Stiff-person syndrome | Primary biliary cholangitis | Acquired TTP
+Main antibody hits a structural protein: Goodpasture syndrome | Bullous pemphigoid | Pemphigus vulgaris | Acquired epidermolysis bullosa
+Main antibody hits red cells: Warm immune hemolytic anemia | Cold agglutinin disease | Hemolytic disease of newborn | Paroxysmal cold hemoglobinuria
+> Two kidney traps: Goodpasture antibody binds type IV collagen, but membranous nephropathy antibody binds the phospholipase A2 receptor. Acquired TTP breaks red cells, yet its antibody blocks ADAMTS13.
+~ W:Graves'_disease M:D006111 W:Myasthenia_gravis W:Anti-NMDA_receptor_encephalitis W:Membranous_glomerulonephritis H:ORPHA:97560 W:Coeliac_disease W:Stiff-person_syndrome W:Primary_biliary_cholangitis W:Thrombotic_thrombocytopenic_purpura W:Goodpasture_syndrome W:Bullous_pemphigoid W:Pemphigus_vulgaris W:Epidermolysis_bullosa_acquisita W:Warm_antibody_autoimmune_hemolytic_anemia W:Cold_agglutinin_disease W:Hemolytic_disease_of_the_newborn W:Cold_sensitive_antibodies
+
+@t2_imm_06 | immuno biochem | imm.react | H
+Stored in mast cell granules: Histamine | Tryptase | Heparin | Chymase
+Lipid made on demand, never stored: Leukotriene C4 | Leukotriene B4 | Prostaglandin D2 | Platelet-activating factor
+Cytokine of the type 2 response: Interleukin-4 | Interleukin-5 | Interleukin-13 | Thymic stromal lymphopoietin
+Fires mast cells without IgE: Morphine | Vancomycin | C5a | X-ray contrast
+> Stored granules explain wheeze in minutes; lipids must first be cut from the membrane. Morphine, vancomycin and contrast can empty mast cells on first exposure because no IgE is needed.
+~ W:Mast_cell W:Tryptase W:Chymase W:Heparin W:Leukotriene M:D017997 M:D007975 M:D015230 W:Platelet-activating_factor W:Interleukin_4 M:D015848 M:D018793 W:Mepolizumab W:Dupilumab W:Thymic_stromal_lymphopoietin W:Anaphylaxis W:Complement_component_5a
+
+@t2_imm_07 | pharm immuno | imm.drugs | H
+Infliximab: Neutralizes TNF | Tuberculosis reactivates | Lupus-like syndrome | Worse congestive heart failure
+Eculizumab: Binds C5 | Meningococcal infection risk | Treats atypical HUS | Protects red cells in PNH
+Rituximab: Binds CD20 | Sparing of plasma cells | Helps non-Hodgkin lymphoma | Depletes B cells
+Natalizumab: Binds alpha-4 integrin | Blocks leukocyte adhesion | Helps MS and Crohn disease | Keeps white cells out of brain
+> The infection tells you which arm was cut: no TNF frees tuberculosis, no C5 frees Neisseria, and white cells kept out of the brain let JC virus loose. Rituximab can also be followed by JC virus disease.
+~ W:Infliximab W:TNF_inhibitor W:Atypical_hemolytic_uremic_syndrome W:Eculizumab W:Paroxysmal_nocturnal_hemoglobinuria W:Rituximab W:Natalizumab
+
+@t2_imm_08 | pharm immuno | imm.drugs | L
+Blocks an integrin: Natalizumab | Vedolizumab | Abciximab | Eptifibatide
+Binds a growth factor receptor: Cetuximab | Trastuzumab | Panitumumab | Ramucirumab
+Binds a protein dissolved in plasma: Bevacizumab | Eculizumab | Mepolizumab | Belimumab
+Binds a B cell or plasma cell marker: Rituximab | Daratumumab | Blinatumomab | Obinutuzumab
+> Ligand or receptor? Bevacizumab catches VEGF itself, ramucirumab sits on its receptor. Belimumab starves B cells by binding the factor BAFF, not the cell. Glycoprotein IIb/IIIa is an integrin.
+~ W:Natalizumab W:Vedolizumab W:Abciximab W:Eptifibatide W:Tirofiban W:Cetuximab W:Trastuzumab W:Panitumumab N:C70792 N:C2039 W:Eculizumab W:Mepolizumab W:Belimumab W:Rituximab W:Daratumumab W:Blinatumomab W:Obinutuzumab
+
+@t2_imm_09 | pharm immuno | imm.drugs | L
+Used mostly for neutrophils or stem cells: Filgrastim | Pegfilgrastim | Sargramostim | Plerixafor
+Used mostly for low platelets: Romiplostim | Eltrombopag | Oprelvekin | Avatrombopag
+Used mostly for anemia: Epoetin alfa | Darbepoetin alfa | Luspatercept | Vadadustat
+Fusion protein that calms immunity: Etanercept | Abatacept | Belatacept | Rilonacept
+> The ending -cept marks a piece of a receptor, not a use. Luspatercept treats anemia in beta thalassemia, while etanercept, abatacept, belatacept and rilonacept quiet immune signals.
+~ W:Filgrastim W:Pegfilgrastim W:Sargramostim W:Plerixafor W:Romiplostim W:Eltrombopag W:Oprelvekin W:Avatrombopag W:Epoetin_alfa W:Darbepoetin_alfa W:Luspatercept N:C152811 W:Etanercept W:Abatacept W:Belatacept W:Rilonacept
+
+@t2_imm_10 | pharm biochem | imm.drugs | H
+Cyclosporine: Binds cyclophilin | Gum enlargement | Increased hair growth | Blocks calcineurin
+Sirolimus: Binds FKBP12 | Blocks mTOR | Used to coat coronary stents | For lymphangioleiomyomatosis
+Azathioprine: Turns into 6-mercaptopurine | Low TPMT makes it toxic | Allopurinol increases toxicity | Forms thioguanine nucleotides
+Mycophenolate: Blocks IMP dehydrogenase | Lymphocytes lack guanosine | Miscarriage | Auditory canal atresia
+> FKBP12 is shared: tacrolimus with it blocks calcineurin, but sirolimus with it blocks mTOR. Both azathioprine and mycophenolate hit purines; only azathioprine becomes a false one.
+~ W:Ciclosporin W:Sirolimus W:Tacrolimus W:Azathioprine W:Mycophenolic_acid H:ORPHA:268249
+
+@t2_imm_11 | immuno micro | imm.drugs | H
+Vaccine with a live, weakened germ: Rotavirus | Yellow fever | Oral typhoid | Varicella
+Vaccine with a whole, killed virus: Injected polio | Hepatitis A | Rabies | Japanese encephalitis
+Vaccine with purified protein only: Hepatitis B | Human papillomavirus | Recombinant zoster | Acellular pertussis
+Vaccine with capsule sugar on a carrier: Haemophilus influenzae type b | Pneumococcal 20-valent | Meningococcal A, C, W, Y | Typhoid conjugate
+> Same germ, different vaccine: varicella vaccine is live, but the recombinant zoster vaccine is one glycoprotein. The usual hepatitis A vaccine is a killed whole virus; hepatitis B is only its surface antigen.
+~ W:Rotavirus_vaccine W:Yellow_fever_vaccine W:Typhoid_vaccine W:Ty21a W:Varicella_vaccine W:Polio_vaccine N:C91715 N:C29090 W:Rabies_vaccine W:Japanese_encephalitis_vaccine W:Hepatitis_B_vaccine W:HPV_vaccine N:C88288 W:Zoster_vaccine W:Pertussis_vaccine W:Hib_vaccine N:C200440 W:Meningococcal_vaccine
+
+@t2_imm_12 | immuno micro | imm.drugs | L
+Added to boost the immune response: Alum | MF59 | QS-21 saponin | Monophosphoryl lipid A
+Bacterial protein that carries a sugar: CRM197 | Tetanus toxoid | Diphtheria toxoid | Outer membrane protein
+Viral protein the vaccine aims at: L1 capsid protein | Hemagglutinin | Zoster glycoprotein E | Hepatitis B surface antigen
+Stabilizer, preservative or leftover: Gelatin | Neomycin | Thimerosal | Formaldehyde
+> Monophosphoryl lipid A comes from bacteria but is an adjuvant, not a carrier. Carrier proteins pull in helper T cells, so infants can answer a capsule sugar.
+~ W:Vaccine_ingredients W:MF59 W:Zoster_vaccine N:C87754 N:C97121 W:Conjugate_vaccine W:Hib_vaccine W:HPV_vaccine W:List_of_seasonal_influenza_vaccines W:HBsAg W:Hepatitis_B_vaccine M:D013849
+
+@t2_imm_13 | immuno pharm | imm.drugs | H
+Jarisch-Herxheimer reaction: Hours after penicillin | Dying spirochetes | Treponema releases lipoprotein | Can follow Lyme treatment
+Immune reconstitution syndrome: CD4 count rapidly increases | Tuberculosis on HIV treatment | Unmasking of occult infection | Cultures are often sterile
+Cytokine release syndrome: CAR T cells set it off | Treated with tocilizumab | Muromonab-CD3 can trigger it | Seen with tisagenlecleucel
+Checkpoint inhibitor toxicity: Colitis after ipilimumab | Pituitary inflammation | Type 1 diabetes on nivolumab | Thyroiditis on pembrolizumab
+> All four can follow a treatment that works. Ask what changed: germs burst, CD4 cells came back, T cells were set off at once, or the brakes CTLA-4 and PD-1 came off.
+~ W:Jarisch–Herxheimer_reaction M:D010406 W:Immune_reconstitution_inflammatory_syndrome W:Cytokine_release_syndrome W:Tocilizumab W:Muromonab-CD3 W:Ipilimumab W:Pembrolizumab W:Nivolumab W:Checkpoint_inhibitor

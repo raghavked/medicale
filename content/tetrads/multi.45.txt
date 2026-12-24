@@ -1,0 +1,135 @@
+@t45_multi_01 | biochem nutr | multi.nutrition | H
+Needs thiamine as a cofactor: Pyruvate dehydrogenase | Transketolase | Oxoglutarate dehydrogenase | Branched-chain dehydrogenase
+Needs biotin as a cofactor: Pyruvate carboxylase | Acetyl-CoA carboxylase | Propionyl-CoA carboxylase | Methylcrotonyl-CoA carboxylase
+Needs vitamin B6 as a cofactor: Glutamate decarboxylase | ALA synthase | Cystathionine beta-synthase | Alanine aminotransferase
+Needs tetrahydrobiopterin as a cofactor: Phenylalanine hydroxylase | Tyrosine hydroxylase | Tryptophan hydroxylase | Nitric oxide synthase
+> Biotin puts a carboxyl group on. Vitamin B6 can help take one off, as when glutamate becomes GABA. Pyruvate can go either way: thiamine for acetyl-CoA, biotin for oxaloacetate.
+~ W:Thiamine W:Biotin_deficiency M:D005968 W:Aminolevulinic_acid_synthase M:D003541 W:Alanine_transaminase W:Alkylglycerol_monooxygenase
+
+@t45_multi_02 | nutr path | multi.nutrition | H
+Excess vitamin A: Hair loss | Raised intracranial pressure | Livers of polar bears | Birth defects
+Excess vitamin D or its active form: Sarcoid granulomas | Nephrocalcinosis | Soft tissue calcification | Used as a rodenticide
+High-dose niacin: Skin flushing | Hyperuricemia | Rise in HDL cholesterol | Insulin resistance
+Copper overload: Kayser-Fleischer ring | ATP7B mutation | Low ceruloplasmin | Hepatolenticular degeneration
+> Vitamin D does its harm through calcium. Vitamin A harms the liver, the skin, the fetus and the pressure around the brain. Niacin flushing comes from prostaglandins, so aspirin blunts it.
+~ D:9972 W:Papilledema W:Retinol D:9971 W:Vitamin_D_toxicity W:Hypercalcaemia W:Sarcoidosis O:pharmacology/21-3-bile-acid-sequestrants-fibrates-and-niacin W:Niacin W:Laropiprant W:Wilson's_disease M:D006527
+
+@t45_multi_03 | biochem nutr | multi.nutrition | L
+Copper enzyme: Ceruloplasmin | Tyrosinase | Lysyl oxidase | Dopamine beta-hydroxylase
+Zinc enzyme: Carbonic anhydrase | Alcohol dehydrogenase | Angiotensin-converting enzyme | Matrix metalloproteinase
+Protein that holds iron: Myoglobin | Catalase | Aconitase | Ribonucleotide reductase
+Enzyme that uses FAD from riboflavin: Monoamine oxidase | Glutathione reductase | Folate enzyme MTHFR | Acyl-CoA dehydrogenase
+> Ceruloplasmin acts on iron but is built with copper. That is why too little copper can look like too little iron.
+~ W:Ceruloplasmin W:Tyrosinase W:Lysyl_oxidase W:Dopamine_beta-hydroxylase W:Human_nutrition W:Angiotensin-converting_enzyme M:D020782 W:Aconitase W:Catalase W:Myoglobin W:Non-heme_iron_protein W:Monoamine_oxidase W:Glutathione_reductase W:Riboflavin W:Methylenetetrahydrofolate_reductase W:Copper_deficiency W:Medium-chain_acyl-CoA_dehydrogenase
+
+@t45_multi_04 | nutr pharm | multi.nutrition | H
+Can bring on vitamin B6 deficiency: Isoniazid | Hydralazine | Penicillamine | Phenelzine
+Can bring on vitamin B12 deficiency: Metformin | Nitrous oxide | Fish tapeworm | Omeprazole for years
+Lowers folate or blocks its use: Methotrexate | Trimethoprim | Sulfasalazine | Pyrimethamine
+Lowers vitamin D or its activation: Little sunlight | Dark skin | Renal 1-alpha-hydroxylase lost | Infant fed only breast milk
+> Metformin and omeprazole cut vitamin B12 absorption over years. Nitrous oxide inactivates the vitamin B12 already in the body, so harm can come faster.
+~ O:nutrition/5-1-assess-and-analyze-the-impact-of-nutrition-on-the-neurologic-system W:Vitamin_B12_deficiency W:Vitamin_B12 W:Nitrous_oxide W:Folate_deficiency W:Folinic_acid W:Pyrimethamine D:10075 W:Phenelzine W:Vitamin_D_deficiency W:Calcitriol W:Rickets
+
+@t45_multi_05 | physio pharm | multi.nutrition | H
+Natural signal that raises hunger: Ghrelin | Neuropeptide Y | Agouti-related peptide | Orexin
+Natural signal that curbs hunger: Leptin | Cholecystokinin | Peptide YY | Alpha-MSH
+Medicine for weight loss: Semaglutide | Orlistat | Phentermine | Naltrexone with bupropion
+Falls in the blood during refeeding: Phosphate | Potassium | Magnesium | Thiamine
+> Agouti-related peptide raises hunger by blocking the melanocortin receptor that alpha-MSH turns on. Ghrelin is the one gut hormone here that starts a meal rather than ends it.
+~ W:Ghrelin W:Neuropeptide_Y W:Agouti-related_peptide W:Orexin W:Hunger_(physiology) W:Alpha-Melanocyte-stimulating_hormone W:Semaglutide N:C29303 N:C61890 W:Naltrexone/bupropion W:Refeeding_syndrome
+
+@t45_multi_06 | nutr path | multi.nutrition | H
+Kwashiorkor: Pitting edema of both feet | Fatty liver | Low serum albumin | Loss of hair pigment
+Too little riboflavin: Magenta tongue | Vessels grow into the cornea | Angular stomatitis | Low red cell FAD
+Too little vitamin K: Low factor VII | Long prothrombin time | Des-gamma-carboxyprothrombin | Bruising and petechiae
+Too little vitamin E: Spinocerebellar ataxia | Loss of vibration sense | Tocopherol transfer defect | Oxidative damage to red cells
+> Bile duct disease can remove both vitamin K and vitamin E. Bleeding points to K. Ataxia with hemolysis points to E.
+~ W:Kwashiorkor M:D007732 M:D012257 W:Riboflavin W:Vitamin_K_deficiency W:Des-gamma_carboxyprothrombin W:Vitamin_E_deficiency M:D014811
+
+@t45_multi_07 | path pharm | multi.toxin | H
+Lead: Wrist drop | Basophilic stippling | Burton line | Peeling paint in an old house
+Arsenic: White bands across the nails | Long QT interval | Bangladesh groundwater | Thick, darkened skin
+Mercury: Pink, peeling skin in a child | Mad hatter disease | Minamata disease | Large predatory fish
+Cadmium: Itai-itai disease | Nickel battery factory | Rice from the Jinzu River | Main source is tobacco smoke
+> Two of these names come from outbreaks in Japan: Minamata was methylmercury in fish, itai-itai was cadmium in river water and rice.
+~ W:Lead_poisoning W:Lead_paint W:Burton's_line W:Arsenic_poisoning W:Arsenic W:Mercury_poisoning W:Erethism W:Minamata_disease W:Cadmium M:D002105 W:Four_Big_Pollution_Diseases_of_Japan
+
+@t45_multi_08 | path biochem | multi.toxin | H
+Methanol: Formic acid | Windshield washer fluid | Putamen necrosis | Optic nerve damage
+Ethylene glycol: Oxalic acid | Calcium oxalate crystals | Sweet liquid in antifreeze | Low calcium in the blood
+Salicylate poisoning: Ringing in the ears | Oil of wintergreen | Early respiratory alkalosis | Uncoupled phosphorylation
+Acetaminophen overdose: NAPQI | Glutathione runs out | Acetylcysteine | Rumack-Matthew nomogram
+> Formic acid goes for the eye, oxalic acid goes for the kidney. Of these four poisons, only salicylate speeds breathing directly before the acidosis sets in.
+~ W:Methanol_toxicity W:2020_Punjab_alcohol_poisoning W:Ethylene_glycol_poisoning W:Salicylate_poisoning W:Paracetamol_poisoning
+
+@t45_multi_09 | path physio | multi.toxin | H
+Source of carbon monoxide: Faulty furnace | Methylene chloride | Car left running in a garage | Charcoal grill in a tent
+Source of cyanide: Nitroprusside | Apricot seeds | Laetrile | Improperly processed cassava
+Turns hemoglobin into methemoglobin: Dapsone | Benzocaine | Amyl nitrite | Nitrates in well water
+Simple asphyxiant, displaces oxygen: Methane | Nitrogen | Helium | Propane
+> Amyl nitrite was once a cyanide antidote because the methemoglobin it makes traps cyanide. Methylene chloride, a paint stripper, is turned into carbon monoxide in the body.
+~ W:Carbon_monoxide_poisoning W:Carbon_monoxide W:Inhalant W:Brett's_law W:Cyanide_poisoning N:C29149 W:Methemoglobinemia W:Histotoxic_hypoxia W:Asphyxiant_gas
+
+@t45_multi_10 | pharm | multi.toxin | H
+Blocks muscarinic receptors: Atropine | Diphenhydramine | Jimson weed | Oxybutynin
+Inhibits acetylcholinesterase: Sarin | Parathion | Carbaryl | Physostigmine
+Stops the electron transport chain: Rotenone | Cyanide | Antimycin A | Carbon monoxide
+Sympathomimetic stimulant: Cocaine | Methamphetamine | Pseudoephedrine | Bath salts
+> Three tiles are pesticides: parathion and carbaryl hit acetylcholinesterase, rotenone hits complex I. In a hot, agitated patient, dry skin points to a muscarinic blocker and sweat to a stimulant.
+~ W:Atropine W:Diphenhydramine W:Deliriant N:C47647 W:Sarin W:Parathion W:Carbaryl W:Physostigmine W:Rotenone W:Antimycin_A W:Cytochrome_c_oxidase W:Cocaine M:D008694 N:C61914 W:Bath_salts_(drug)
+
+@t45_multi_11 | path | multi.toxin | H
+Black widow spider: Latrotoxin | Red hourglass | Abdominal cramping | Massive transmitter release
+Brown recluse spider: Sphingomyelinase D | Violin on its back | Ulcer with a dead center | Loxosceles
+Pit viper: Copperhead | Rattlesnake | Senses infrared heat | Venom uses up clotting factors
+Honey bee: Melittin | Barbed stinger | Venom immunotherapy works | Anaphylaxis
+> The widow poisons nerves and leaves little to see on the skin. The recluse does the reverse: its enzyme destroys cell membranes, so the skin dies.
+~ W:Latrotoxin M:D001740 W:Latrodectism W:Loxoscelism M:D063287 M:D003435 W:Infrared_sensing_in_snakes W:Snakebite W:Melittin W:Stinger W:Autotomy W:Anaphylaxis
+
+@t45_multi_12 | pharm physio | multi.toxin | L
+Keeps sodium channels open: Batrachotoxin | Veratridine | Ciguatoxin | DDT
+Blocks sodium channels: Tetrodotoxin | Saxitoxin | Lidocaine | Flecainide
+Blocks the sodium-potassium pump: Digoxin | Ouabain | Oleandrin | Lily of the valley
+Poison whose main target is the liver: Alpha-amanitin | Carbon tetrachloride | Aflatoxin B1 | Vinyl chloride
+> Three seafood toxins, two actions: tetrodotoxin (pufferfish) and saxitoxin (shellfish) shut the sodium channel, ciguatoxin (reef fish) holds it open.
+~ W:Batrachotoxin M:D014701 W:Ciguatoxin W:DDT W:Tetrodotoxin W:Saxitoxin W:Lidocaine N:C62029 W:Cardiac_glycoside W:Ouabain W:Oleandrin M:D031405 M:D053959 W:Carbon_tetrachloride W:Aflatoxin_B1 N:C936
+
+@t45_multi_13 | physio path | multi.toxin | H
+High altitude: Lung arteries constrict | Acetazolamide prevents it | Low arterial carbon dioxide | Rising erythropoietin
+Rapid ascent from a dive: Nitrogen bubbles | The bends | The chokes | Dysbaric osteonecrosis
+Hypothermia: Osborn J wave | Paradoxical undressing | Cold diuresis | Shivering stops as it worsens
+Ionizing radiation: Lymphocyte count gauges dose | Double-strand DNA breaks | Potassium iodide as shield | Bone marrow syndrome
+> Climbing and surfacing both lower the pressure around you. The climber is short of oxygen. The diver has too much dissolved nitrogen, which comes out as bubbles.
+~ W:High-altitude_pulmonary_edema W:Altitude_sickness W:Altitude_training W:Decompression_sickness D:0080018 W:Hypothermia W:Acute_radiation_syndrome W:Biological_effects_of_radiation_on_the_epigenome W:Thyroid_blocker
+
+@t45_multi_14 | physio path | multi.fluid | H
+Metabolic acidosis with a high anion gap: Methanol | Diabetic ketoacidosis | Uremia | Isoniazid overdose
+Metabolic acidosis with a normal anion gap: Severe diarrhea | Acetazolamide | Pancreatic fistula | Large saline infusion
+Metabolic alkalosis: Repeated vomiting | Hydrochlorothiazide | Bartter syndrome | Too much calcium carbonate
+Respiratory alkalosis: Pregnancy | Severe pain | Panic attack | Climbing a high mountain
+> Loss from above the pylorus takes acid, loss from below it takes bicarbonate. So vomiting and diarrhea push pH in opposite directions.
+~ W:Anion_gap W:High_anion_gap_metabolic_acidosis W:Acetazolamide W:Milk-alkali_syndrome H:OMIM:179010 H:OMIM:601678 O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics W:Maternal_physiological_changes_in_pregnancy W:Panic_attack W:Altitude_sickness W:Hypophosphatemia O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+
+@t45_multi_15 | pharm physio | multi.fluid | H
+Raises serum potassium: Amiloride | Succinylcholine | Digoxin overdose | ACE inhibitor
+Lowers serum potassium: Insulin | Albuterol | Furosemide | Theophylline
+Lowers sodium by too much ADH effect: Carbamazepine | Vincristine | Cyclophosphamide | Oxytocin
+Makes the kidney ignore ADH: Lithium | Demeclocycline | Tolvaptan | Conivaptan
+> Digoxin poisons the pump that insulin and beta-2 agonists speed up, so they move potassium in opposite directions.
+~ W:Hyperkalemia W:Hypokalemia W:Vasopressin W:Cyclophosphamide W:Demeclocycline W:Tolvaptan W:Conivaptan W:Nephrogenic_diabetes_insipidus W:Salbutamol
+
+@t45_multi_16 | physio path | multi.fluid | H
+Caused by low potassium: Prominent U wave | Decreased T wave height | ST segment depression | Paralysis after licorice
+Caused by high potassium: Peaked T wave | Sine wave on the ECG | Widened QRS | Absent P wave
+Caused by low calcium: Trousseau sign | Chvostek sign | Laryngospasm | Tingling around the mouth
+Caused by high calcium: Kidney stones | Band keratopathy | Pancreatitis | More gastrin, peptic ulcer
+> Follow the T wave: it sinks when potassium is low and peaks when it is high. Low calcium makes nerves fire too easily, so its signs are twitches, spasm and tingling.
+~ W:Hypokalemia W:U_wave W:Potassium_in_biology W:Hyperkalemia W:Trousseau_sign_of_latent_tetany H:ORPHA:36913 H:OMIM:601198 W:Tetany W:Hypercalcaemia W:Band_keratopathy H:OMIM:145980 W:Parathyroid_disease
+
+@t45_multi_17 | path pharm | multi.fluid | H
+Lowers serum phosphate: Excess FGF23 | Aluminum antacid | Fanconi syndrome | PHEX mutation
+Raises serum phosphate: Tumor lysis syndrome | Hypoparathyroidism | End-stage kidney disease | Pseudohypoparathyroidism
+Raises serum calcium: Milk-alkali syndrome | Sarcoidosis | Prolonged immobilization | Thyrotoxicosis
+Lowers serum magnesium: Omeprazole | Cetuximab | Gitelman syndrome | Cisplatin
+> Three tiles are linked to stomach acid. Aluminum binds phosphate in the gut, the calcium carbonate of milk-alkali syndrome raises calcium, and years of omeprazole lower magnesium.
+~ W:Hypophosphatemia W:Burosumab D:0050445 H:OMIM:134600 W:Hyperphosphatemia W:Hypercalcaemia W:Milk-alkali_syndrome W:Magnesium_deficiency W:Cetuximab N:C84730

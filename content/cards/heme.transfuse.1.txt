@@ -1,0 +1,337 @@
+@ Acute hemolytic transfusion reaction
+= Toxic or drug | Any age | Either | Sudden | Not single-gene
+1 Fever with shaking chills comes early ~W:Acute_hemolytic_transfusion_reaction
+1 Treatment starts with stopping the infusion, then fluids and close monitoring of vital signs ~W:Acute_hemolytic_transfusion_reaction
+2 Back, flank or chest pain is typical ~W:Acute_hemolytic_transfusion_reaction W:Blood_transfusion
+2 A direct antiglobulin test on the patient's blood turns positive ~W:Blood_transfusion W:Acute_hemolytic_transfusion_reaction
+3 Pigment from burst red cells can injure the kidneys within a day of starting a donor unit ~W:Blood_transfusion
+3 Clotting switches on through factor XII, which can lead to disseminated intravascular coagulation ~W:Acute_hemolytic_transfusion_reaction
+3 In a patient under anesthesia, red urine may be the first clue ~W:Acute_hemolytic_transfusion_reaction
+4 A clerical error at the bedside or blood bank is the usual root cause ~W:Blood_transfusion W:Acute_hemolytic_transfusion_reaction
+4 IgM made early in life fixes complement and bursts donor red cells through the membrane attack complex ~O:microbiology/19-1-hypersensitivities
+5 It is most severe when type A red cells are given to a type O patient ~W:Acute_hemolytic_transfusion_reaction
+! Delayed hemolytic transfusion reaction, Febrile nonhemolytic transfusion reaction, Transfusion-related acute lung injury, Anaphylactic transfusion reaction, Transfusion-associated circulatory overload
+> Antibodies to A and B are already there before the first unit, so complement destroys mismatched cells within hours. ~W:Acute_hemolytic_transfusion_reaction O:microbiology/19-1-hypersensitivities
++ A 46-year-old man gets red cells after a car crash and soon feels hot and shaky.
++ He has pain in his back and chest.
++ Temperature is 39.2 C, pulse 124/min and blood pressure 84/50 mm Hg.
++ His urine turns dark red, and hemoglobin is found in it.
++ A clerical check shows that he has type O blood and the bag is labeled type A.
++ A 62-year-old woman under general anesthesia is given a unit of red cells.
++ Ten minutes later her blood pressure falls and her pulse climbs.
++ Red urine appears in the catheter bag.
++ Blood oozes from her IV sites, and fibrinogen is low.
++ A direct antiglobulin test is positive, and a repeat crossmatch shows anti-B in her plasma against the donor cells.
+
+@ Transfusion-related acute lung injury
+= Toxic or drug | Any age | Either | Sudden | Not single-gene
+1 Dyspnea, tachypnea and cyanosis come on quickly ~M:D000073617 W:Transfusion-related_acute_lung_injury
+2 Fever and low blood pressure often come with the hypoxemia ~W:Transfusion-related_acute_lung_injury W:Blood_transfusion
+2 Care is supportive, with oxygen and often help from a ventilator ~W:Transfusion-related_acute_lung_injury
+2 Symptoms start within 6 hours of receiving a blood product ~W:Transfusion-related_acute_lung_injury W:Blood_transfusion
+3 Both lungs show infiltrates, yet left atrial pressure is not raised ~W:Blood_transfusion
+3 Shock, smoking or heavy alcohol use can act as the first of two hits ~W:Transfusion-related_acute_lung_injury
+4 Lungs fill with fluid although BNP is normal, and diuretics do not help ~W:Transfusion-associated_circulatory_overload W:Transfusion-related_acute_lung_injury
+4 Activated neutrophils in the lung vessels make capillaries leak hours after fresh frozen plasma is given ~W:Transfusion-related_acute_lung_injury W:Blood_transfusion
+5 Plasma from women who have had several pregnancies carries a higher risk ~W:Transfusion-related_acute_lung_injury
+5 Donor antibodies to HLA or neutrophil antigens attack the recipient ~W:Transfusion-related_acute_lung_injury W:Blood_transfusion
+! Transfusion-associated circulatory overload, Anaphylactic transfusion reaction, Febrile nonhemolytic transfusion reaction, Acute hemolytic transfusion reaction, Cardiogenic pulmonary edema
+> Low pressure, fever and a normal BNP point to leaky lung capillaries; high pressure and a raised BNP point to too much volume. ~W:Transfusion-associated_circulatory_overload W:Transfusion-related_acute_lung_injury
++ A 54-year-old man with cirrhosis is given fresh frozen plasma before a liver procedure.
++ Two hours later he is short of breath, with an oxygen saturation of 82% on room air.
++ Temperature is 38.6 C and blood pressure is 88/54 mm Hg; his neck veins are flat.
++ A chest film shows new infiltrates in both lungs, and BNP is normal.
++ The donor, a mother of four, has antibodies to HLA antigens that he carries.
++ A 37-year-old woman, a heavy smoker, receives platelets during treatment for leukemia.
++ Within an hour she is breathing 34 times a minute and turning blue.
++ Furosemide brings no relief, and she needs a ventilator.
++ Echocardiography shows normal left heart function and no sign of raised left atrial pressure.
++ Oxygen needs fall over 72 hours; the donor plasma contained antibodies to neutrophil antigens.
+
+@ Rh incompatibility
+= Unknown or mixed | Newborn | Either | Days to weeks | Not single-gene
+1 The baby has anemia with a large liver and spleen ~N:C84504 W:Rh_disease W:Hemolytic_disease_of_the_newborn
+2 Jaundice deepens within the first 24 hours of life ~W:Hemolytic_disease_of_the_newborn
+2 Bilirubin can settle in the infant's brain and cause lasting damage ~W:Rh_disease
+2 Many nucleated red cell precursors circulate in the fetus ~W:Hemolytic_disease_of_the_newborn W:Rh_disease
+3 The strained fetal liver makes less albumin, so fluid fills the tissues and body cavities ~W:Rh_disease W:Hydrops_fetalis
+3 Miscarriage, amniocentesis or belly trauma can sensitize the mother ~W:Rh_disease
+4 First-born babies are generally not affected, but those of later pregnancies are ~N:C84504 W:Rh_disease
+4 The Kleihauer-Betke test sets the size of the dose that prevents it ~W:Rh_disease W:Kleihauer–Betke_test
+5 Maternal IgG against the D antigen crosses the placenta and destroys fetal red cells ~W:Rh_disease N:C116774
+5 Antibody given to the mother at 28 weeks and soon after delivery prevents it ~O:microbiology/19-1-hypersensitivities W:Rho(D)_immune_globulin
+! ABO hemolytic disease of the newborn, Hereditary spherocytosis, Glucose-6-phosphate dehydrogenase deficiency, Physiologic jaundice of the newborn, Biliary atresia, Crigler-Najjar syndrome
+> The first pregnancy primes the mother with IgM, which stays on her side; the next one meets IgG, which crosses the placenta. ~W:Rh_disease
++ A newborn girl is pale and turns yellow in her first 12 hours of life.
++ Her older brother was healthy at birth; the family had just moved, and there was no prenatal care.
++ The liver and spleen are large, and cord bilirubin is high.
++ Her direct antiglobulin test is positive, and nucleated red cells fill the smear.
++ The mother is type O negative and the infant is type O positive.
++ A 31-year-old woman at 24 weeks of her third pregnancy has an ultrasound.
++ It shows fluid in the fetal abdomen and around the fetal heart.
++ Doppler flow in the fetus is abnormally fast, which suggests anemia.
++ After a miscarriage two years ago she received no injection.
++ Her blood type is A negative, and her anti-D titer is high.
+
+@ Asplenia
+= Unknown or mixed | Any age | Either | Months to years | Not single-gene
+1 Some people are born with it, and others acquire it ~W:Asplenia
+2 Vaccines against pneumococcus, meningococcus and Haemophilus influenzae type b are advised ~W:Asplenia W:Splenectomy W:Autosplenectomy
+2 Platelet count may climb above normal ~W:Splenectomy H:OMIM:271400
+2 Oral antibiotics may be given every day to prevent sepsis ~W:Asplenia W:Autosplenectomy
+3 Target cells build up because altered red cells are not cleared ~W:Codocyte
+3 Babesiosis runs a severe course, with parasites in as many as 85% of red cells ~W:Splenectomy
+3 IgG and C3b coat bacteria, yet the macrophages that should clear them are missing ~W:Overwhelming_post-splenectomy_infection
+4 Newborns with two right-sided atria and other heart defects may have it ~M:D059446 W:Asplenia_with_cardiovascular_anomalies
+4 Up to half of circulating red cells may show pits in their membranes ~W:Autosplenectomy
+5 Red cells keep purple dots of leftover nuclear DNA ~W:Howell–Jolly_body W:Asplenia
+5 Sickle cell disease leads to it through repeated ischemia and scarring of the organ ~W:Autosplenectomy W:Splenic_infarction
+! Hypersplenism, Selective IgA deficiency, Common variable immunodeficiency, Terminal complement deficiency, Chronic granulomatous disease, X-linked agammaglobulinemia
+> Howell-Jolly bodies on a smear mean that nobody is filtering the blood, so encapsulated bacteria are the threat. ~W:Howell–Jolly_body W:Asplenia
++ A 9-year-old boy with sickle cell disease comes for a routine visit.
++ In early childhood an enlarged organ was felt under his left ribs; now it cannot be felt.
++ Ultrasound shows only a small, scarred remnant there.
++ He takes daily penicillin and has had his pneumococcal and meningococcal vaccines.
++ His smear shows sickled cells, target cells and red cells with single purple nuclear remnants.
++ A 3-day-old girl is blue despite oxygen, and echocardiography shows a complex heart defect.
++ Both of her atria have the form of a right atrium.
++ Imaging shows a midline liver and an intestine that is not in its usual place.
++ Ultrasound finds no organ behind the stomach on the left.
++ Her blood smear shows Howell-Jolly bodies.
+
+@ Splenic rupture
+= Injury | Any age | Either | Sudden | Not single-gene
+1 Pulse is fast, skin is pale and blood pressure falls ~W:Splenic_injury W:Spleen_pain
+2 FAST ultrasound shows free blood in the peritoneum ~W:Splenic_injury
+2 Bruises from a seatbelt on the abdomen are a sign to look for ~W:Spleen_pain
+2 Stable patients can often be watched without surgery ~W:Splenic_injury
+2 The usual cause is blunt trauma in a traffic collision or sports accident ~W:Splenic_injury
+3 Blunt trauma to the left rib cage or left flank should raise suspicion ~W:Spleen_pain W:Spleen
+2 Artery embolization may be enough and avoid removal of the organ ~W:Splenic_injury
+4 Blood under the diaphragm sends pain to the left shoulder through the phrenic nerve ~W:Kehr's_sign W:Splenic_injury
+4 The neutrophil growth factor filgrastim can cause it, sometimes with a fatal outcome ~W:Filgrastim
+4 Percussion is dull in the left flank and shows shifting dullness on the right ~W:Ballance's_sign
+5 People with infectious mononucleosis are told to avoid contact sports because of it ~W:Splenic_injury W:Splenectomy
+! Splenic infarction, Splenic abscess, Liver laceration, Ruptured abdominal aortic aneurysm, Perforated peptic ulcer, Acute pancreatitis
+> Left shoulder pain with shock after a blow to the left ribs means blood is irritating the diaphragm. ~W:Kehr's_sign W:Splenic_injury W:Spleen_pain
++ A 26-year-old man is brought in after his motorcycle hits a parked car.
++ He has pain under his left ribs and a sharp pain in his left shoulder, which was not hit.
++ Blood pressure is 86/52 mm Hg and pulse is 132/min.
++ Bedside ultrasound shows free fluid in the abdomen.
++ At surgery, blood pours from a torn capsule in the left upper quadrant.
++ A 19-year-old college student has had a sore throat, fever and fatigue for two weeks.
++ While straining on the toilet she gets sudden pain in the left upper abdomen.
++ She is pale and sweaty, with a pulse of 126/min.
++ Atypical lymphocytes are seen, and a heterophile antibody test is positive.
++ CT with contrast shows an enlarged organ with a tear and blood around it.
+
+@ Febrile nonhemolytic transfusion reaction
+= Toxic or drug | Any age | Either | Sudden | Not single-gene
+1 Chills, muscle aches and nausea may occur ~W:Febrile_non-hemolytic_transfusion_reaction
+1 It is benign and short-lived ~W:Febrile_non-hemolytic_transfusion_reaction W:Blood_transfusion
+2 It begins no later than 4 hours after the donor product stops ~W:Febrile_non-hemolytic_transfusion_reaction
+2 Its frequency rises with the storage length of donated blood ~W:Febrile_non-hemolytic_transfusion_reaction
+3 An antipyretic such as acetaminophen is usually all the treatment needed ~W:Febrile_non-hemolytic_transfusion_reaction W:Blood_transfusion
+3 Hemolysis, infection and bacterial contamination of the blood must be excluded first ~W:Febrile_non-hemolytic_transfusion_reaction
+3 A temperature rise of at least 1 C from baseline may be the only finding ~W:Febrile_non-hemolytic_transfusion_reaction
+4 Filtering white cells out of donor units makes this mild reaction less common ~W:Blood_transfusion
+4 The recipient's antibodies may attack donor white cells and set it off ~W:Blood_transfusion
+5 Donor white cells break down in the stored bag and release cytokines ~W:Febrile_non-hemolytic_transfusion_reaction W:Blood_transfusion
+! Acute hemolytic transfusion reaction, Delayed hemolytic transfusion reaction, Transfusion-related acute lung injury, Anaphylactic transfusion reaction, Transfusion-associated circulatory overload
+> The bag delivers cytokines from old donor white cells, so removing those cells first lowers the risk. ~W:Febrile_non-hemolytic_transfusion_reaction W:Blood_transfusion
++ A 58-year-old woman on chemotherapy receives a unit of red cells that was stored for five weeks.
++ An hour later she has chills, and her temperature rises from 36.8 to 38.4 C.
++ Blood pressure, breathing and oxygen saturation stay normal, and she has no rash.
++ Plasma is clear, the direct antiglobulin test is negative, and cultures of the bag stay sterile.
++ She feels well after acetaminophen, and her next units are filtered to remove white cells.
++ A 33-year-old man with aplastic anemia is given platelets that were not leukoreduced.
++ Near the end he has shaking chills, muscle aches and nausea.
++ Temperature is 38.9 C; lungs are clear and blood pressure is 128/76 mm Hg.
++ LDH, bilirubin and urine are normal, and his blood type matches the label.
++ The blood bank blames cytokines released by donor leukocytes during storage.
+
+@ Anaphylactic transfusion reaction
+= Toxic or drug | Any age | Either | Sudden | Not single-gene
+1 Coughing and shortness of breath start suddenly ~W:Blood_transfusion
+2 Blood pressure can drop to the point of shock ~W:Blood_transfusion W:Allergic_transfusion_reaction
+2 Itching, flushing and hives may appear ~W:Allergic_transfusion_reaction W:Blood_transfusion
+2 Plasma-rich blood products carry more risk of this type of reaction ~W:Allergic_transfusion_reaction
+3 Lips, tongue and uvula may swell ~W:Allergic_transfusion_reaction
+3 Bronchospasm or stridor makes breathing hard while donor blood is still running ~W:Allergic_transfusion_reaction
+4 Epinephrine is the urgent treatment ~W:Blood_transfusion
+4 Washing donor red cells to remove plasma proteins helps prevent another episode ~W:Washed_red_blood_cells
+5 Patients with no IgA of their own are the classic group at risk ~W:Blood_transfusion W:Washed_red_blood_cells W:Selective_immunoglobulin_A_deficiency
+! Transfusion-related acute lung injury, Transfusion-associated circulatory overload, Acute hemolytic transfusion reaction, Febrile nonhemolytic transfusion reaction, Delayed hemolytic transfusion reaction
+> Shock and wheezing soon after blood starts, in someone prone to sinus and lung infections, should bring IgA deficiency to mind. ~W:Selective_immunoglobulin_A_deficiency W:Blood_transfusion
++ A 24-year-old woman is given red cells for heavy bleeding after childbirth.
++ Minutes later she wheezes, flushes and says that her tongue feels thick.
++ Blood pressure is 70/40 mm Hg, and hives cover her chest.
++ She has had many sinus and lung infections since childhood.
++ She recovers after epinephrine, and later tests find no IgA in her serum.
++ A 41-year-old man receives plasma before surgery.
++ He soon starts to cough and has stridor, and his lips swell.
++ Temperature is normal, pulse is 138/min and blood pressure is 76/44 mm Hg.
++ The plasma is stopped, and epinephrine opens his airway within minutes.
++ For later surgery the blood bank sends washed red cells, and nothing happens.
+
+@ Delayed hemolytic transfusion reaction
+= Toxic or drug | Any age | Either | Days to weeks | Not single-gene
+1 Fever and chills can occur ~W:Delayed_hemolytic_transfusion_reaction
+2 Mild jaundice develops as bilirubin and LDH rise ~W:Delayed_hemolytic_transfusion_reaction
+2 Spherocytes appear in the blood and are otherwise unexplained ~W:Delayed_hemolytic_transfusion_reaction
+2 Hemoglobin falls back to where it was before the patient received red cells ~W:Delayed_hemolytic_transfusion_reaction
+2 It is usually less severe than the reaction to an ABO mix-up ~W:Blood_transfusion W:Acute_hemolytic_transfusion_reaction
+4 It appears more than 24 hours and up to 4 weeks after a unit was given ~W:Blood_transfusion W:Delayed_hemolytic_transfusion_reaction
+4 Macrophages in the spleen and liver remove the donor red cells ~W:Blood_transfusion
+4 A crossmatch that was compatible beforehand is now incompatible ~W:Delayed_hemolytic_transfusion_reaction
+5 Antibodies to Kidd antigens, which fade to undetectable levels between exposures, are a notorious cause ~W:Kidd_antigen_system
+5 Earlier exposure primed an antibody response that returns days after new red cells arrive ~W:Kidd_antigen_system W:Delayed_hemolytic_transfusion_reaction
+! Acute hemolytic transfusion reaction, Febrile nonhemolytic transfusion reaction, Transfusion-related acute lung injury, Anaphylactic transfusion reaction, Transfusion-associated circulatory overload
+> The antibody screen can be clean because old antibodies have faded; new blood wakes them up again. ~W:Kidd_antigen_system W:Blood_transfusion
++ A 67-year-old woman feels tired and feverish eight days after hip surgery.
++ She received two units of red cells then; the antibody screen was negative.
++ Her eyes are slightly yellow, and hemoglobin has dropped from 10.1 to 7.6 g/dL.
++ LDH and indirect bilirubin are high, and the smear shows spherocytes.
++ A direct antiglobulin test is positive, and anti-Kidd antibody is washed off her red cells.
++ A 29-year-old man with sickle cell disease has had many units of blood over the years.
++ Six days after the latest unit he has fever, back pain and yellow eyes.
++ His hemoglobin is no higher than it was before that unit.
++ The crossmatch with the same donor, compatible last week, is now incompatible.
++ His serum contains a new antibody against the Rh antigen c.
+
+@ Overwhelming post-splenectomy infection
+= Infection | Any age | Either | Sudden | Not single-gene
+1 It may start like a mild viral illness, with fever and cough ~W:Overwhelming_post-splenectomy_infection
+2 Within a day the patient can go from feeling unwell to coma and septic shock ~W:Overwhelming_post-splenectomy_infection
+2 It usually takes the form of sepsis or meningitis ~W:Overwhelming_post-splenectomy_infection
+2 Vaccines against encapsulated bacteria lower the risk ~W:Overwhelming_post-splenectomy_infection W:Splenectomy
+3 Streptococcus pneumoniae is a leading cause, along with other bacteria that have capsules ~W:Overwhelming_post-splenectomy_infection W:Splenectomy
+3 People at risk may wear a medical bracelet and carry antibiotics ~W:Overwhelming_post-splenectomy_infection
+4 Capnocytophaga canimorsus from a dog bite can bring it on ~W:Overwhelming_post-splenectomy_infection N:C86239
+4 Risk is lifelong but highest in the first few years following an operation ~W:Overwhelming_post-splenectomy_infection
+5 Bacteria coated with IgG and C3b stay in the blood because the macrophages that remove them are gone ~W:Overwhelming_post-splenectomy_infection
+5 It strikes about 5% of people over a lifetime once an organ in the left upper abdomen is removed ~W:Overwhelming_post-splenectomy_infection
+! Toxic shock syndrome, Infective endocarditis, Rocky Mountain spotted fever, Neutropenic sepsis, Babesiosis, Waterhouse-Friderichsen syndrome
+> Opsonized bacteria need macrophages in the spleen; without them a simple fever can turn into fatal shock in a day. ~W:Overwhelming_post-splenectomy_infection
++ A 34-year-old man has fever, cough, chills and myalgia since this morning.
++ By evening he is in a coma with refractory septic shock.
++ An abdominal scar dates from surgery after a car crash four years ago.
++ His blood smear shows Howell-Jolly bodies in many red cells.
++ Blood cultures grow Streptococcus pneumoniae, an encapsulated organism.
++ A 52-year-old woman has chills, vomiting and abdominal pain.
++ Two days ago a neighbor's dog bit her hand.
++ As a child she had an operation for hereditary spherocytosis and never had the advised vaccines.
++ Within hours she is in septic shock and in a coma.
++ Blood cultures grow a thin gram-negative rod, Capnocytophaga canimorsus.
+
+@ Transfusion-associated circulatory overload
+= Toxic or drug | Older adult | Either | Sudden | Not single-gene
+1 Shortness of breath and a fast heart rate appear within hours ~W:Transfusion-associated_circulatory_overload
+2 Lung crackles and a third heart sound are heard ~W:Transfusion-associated_circulatory_overload
+2 Heart failure or kidney disease sets the stage ~W:Transfusion-associated_circulatory_overload W:Blood_transfusion
+2 Both legs may swell ~W:Transfusion-associated_circulatory_overload
+3 Children under 3 and adults over 60 are at higher risk ~W:Transfusion-associated_circulatory_overload
+3 Pulse pressure widens and neck veins are distended ~W:Transfusion-associated_circulatory_overload
+4 Blood pressure goes up and BNP is raised after a donor unit ~W:Transfusion-associated_circulatory_overload
+4 Patients respond well to diuretics and to sitting upright ~W:Transfusion-associated_circulatory_overload
+5 Smaller volumes of donor blood at a slower rate help prevent it ~W:Transfusion-associated_circulatory_overload
+! Transfusion-related acute lung injury, Anaphylactic transfusion reaction, Acute hemolytic transfusion reaction, Febrile nonhemolytic transfusion reaction, Delayed hemolytic transfusion reaction
+> High blood pressure, full neck veins, a raised BNP and relief from a diuretic separate it from TRALI. ~W:Transfusion-associated_circulatory_overload
++ A 79-year-old woman with heart failure gets two units of red cells for anemia.
++ Three hours later she cannot breathe lying flat.
++ Blood pressure is 182/96 mm Hg, pulse 112/min and temperature 36.9 C.
++ Her neck veins are distended, and crackles reach halfway up both lungs.
++ BNP is far above her baseline, and furosemide brings quick relief.
++ A 66-year-old man on dialysis receives several units of plasma in a short time.
++ He becomes breathless, and his oxygen saturation is 85%.
++ Both ankles are swollen, and a third heart sound is heard.
++ A chest film shows pulmonary edema and a wide heart shadow.
++ His fluid balance is 2.4 liters positive, and he improves once the fluid is removed.
+
+@ Hypersplenism
+= Unknown or mixed | Any age | Either | Months to years | Not single-gene
+1 Symptoms of anemia may appear ~W:Splenomegaly W:Banti's_syndrome
+2 Low platelets lead to easy bleeding ~W:Banti's_syndrome W:Gaucher's_disease
+2 Red cells, white cells and platelets can be low in any combination ~W:Splenomegaly
+3 It is a frequent finding in type 1 Gaucher disease ~H:ORPHA:77259 W:Gaucher's_disease
+3 Blocked flow in the portal vein can lead to it ~W:Banti's_syndrome W:Portal_hypertension
+2 Blood counts are low although the bone marrow is normal or overactive ~M:D006971 W:Splenomegaly
+3 Adequate transfusion has made this cause of low blood counts rarer in beta thalassemia ~W:Beta_thalassemia
+5 An overactive filter in the left upper abdomen destroys too many blood cells ~N:C34714 W:Spleen W:Splenomegaly
+5 All the low blood counts can be reversed by removing one abdominal organ ~M:D006971 W:Splenomegaly
+! Aplastic anemia, Myelodysplastic syndrome, Megaloblastic anemia, Acute myeloid leukemia, Asplenia
+> Low counts with a busy marrow and a large spleen mean that cells are made but lost; aplastic anemia has an empty marrow. ~M:D006971 W:Splenomegaly
++ A 57-year-old man with cirrhosis bruises easily and has nosebleeds.
++ Dilated veins are seen around his navel, and he has ascites.
++ Hemoglobin is 10.2 g/dL, white cells 2,600/mm3 and platelets 58,000/mm3.
++ A firm edge is felt 8 cm below the left costal margin.
++ Bone marrow biopsy shows many healthy precursors of all three cell lines.
++ A 22-year-old woman with known type 1 Gaucher disease asks why her blood counts keep falling.
++ She bruises easily and tires after one flight of stairs.
++ Hemoglobin is 9.1 g/dL, white cells 2,400/mm3 and platelets 61,000/mm3.
++ Her left upper quadrant is filled by a huge organ, while her marrow still makes plenty of cells.
++ Removal of that organ corrects her blood counts.
+
+@ Splenic infarction
+= Vascular | Any age | Either | Sudden | Not single-gene
+1 Fever and chills develop in some patients ~W:Splenic_infarction
+2 Leukocytosis and elevated LDH may be found ~W:Spleen_pain
+2 Severe pain in the left upper abdomen is typical ~W:Splenic_infarction
+2 With no complications, pain relief and care of the underlying disease are enough ~W:Splenic_infarction
+2 An abscess or a pseudocyst may form as a complication ~W:Splenic_infarction
+3 Previously healthy patients may turn out to have antiphospholipid syndrome ~W:Splenic_infarction
+4 A clot from a fibrillating left atrium lodges in a branch of the celiac trunk ~W:Splenic_infarction W:Splenic_artery
+4 CT shows a wedge with its base on the capsule in the left upper abdomen ~W:Spleen_pain W:Splenic_infarction
+4 The dead area is pale, the result of a blocked artery rather than a bleed ~W:Anemic_infarct W:Splenic_infarction
+5 Many repeats in sickle cell disease leave a shrunken organ that no longer filters blood ~W:Splenic_infarction W:Autosplenectomy
+! Splenic rupture, Splenic abscess, Acute pancreatitis, Perforated peptic ulcer, Hypersplenism
+> Left upper quadrant pain in atrial fibrillation or endocarditis suggests an embolus; look for a wedge on CT. ~W:Splenic_infarction W:Spleen_pain
++ A 71-year-old man has severe pain in the left upper quadrant of the abdomen.
++ He has atrial fibrillation and stopped his anticoagulant last month.
++ Ultrasound shows no free blood, and blood pressure is 142/84 mm Hg.
++ He has leukocytosis and an elevated LDH.
++ CT with intravenous contrast shows a wedge-shaped area behind the stomach with its base on the capsule.
++ A 36-year-old woman is in the hospital for known endocarditis of the mitral valve.
++ On the fifth day she suddenly has sharp left upper quadrant pain that spreads to the left shoulder.
++ Her pulse and blood pressure are steady, and ultrasound shows no free fluid.
++ LDH is raised, and echocardiography still shows a mobile vegetation.
++ CT shows several wedge-shaped areas without blood flow beside the stomach, bases on the capsule.
+
+@ Splenomegaly
+1 It may cause back pain or chest pain ~W:Splenomegaly
+2 Early satiety results when it crowds the stomach ~W:Splenomegaly
+2 Malaria is one of its infectious causes ~W:Splenomegaly W:Spleen
+2 Infectious mononucleosis is among its top causes in developed countries ~W:Splenomegaly
+3 A friction rub may be heard over the left upper abdomen ~W:Splenomegaly
+3 It reflects increased workload when abnormal red blood cells are being destroyed, as in hemolytic anemia ~W:Splenomegaly
+4 The organ must reach at least twice its normal size before it can be felt below the ribs ~W:Splenomegaly
+4 Its most massive forms come from chronic myelogenous leukemia, myelofibrosis or malaria ~W:Splenomegaly
+4 With rheumatoid arthritis and neutropenia it completes Felty syndrome ~M:D005258
+5 The lowest left rib space turns dull to percussion on a deep breath in ~W:Castell's_sign
+! Hepatomegaly, Ascites, Hydronephrosis, Pancreatic pseudocyst, Abdominal aortic aneurysm
+> Sort the causes by mechanism: congestion, infiltration, immune activity or extra work clearing red cells. ~W:Splenomegaly
+
+@ Transfusional iron overload
+= Toxic or drug | Any age | Either | Months to years | Not single-gene
+1 Cirrhosis can develop ~W:Hemosiderosis W:Iron_overload
+2 Arrhythmia or cardiomyopathy is often what causes death ~W:Transfusion_hemosiderosis
+2 Loss of beta cells in the pancreas brings on diabetes ~W:Hemosiderosis W:Iron_overload
+2 Growth slows and puberty comes late in affected children ~W:Hemosiderosis
+2 Free metal ions drive hydroxyl radicals that harm DNA in the heart and liver ~W:Transfusion_hemosiderosis
+2 Ferritin is high, but a liver biopsy or MRI gauges the burden better ~W:Hemosiderosis W:Transfusion_hemosiderosis
+4 Deferoxamine or deferasirox protects children with beta thalassemia major from it ~W:Beta_thalassemia M:D000077588
+4 Macrophages overfilled by short-lived donor red cells die and spill their load ~W:Transfusion_hemosiderosis
+5 Each donor unit adds about 200 to 250 mg of a metal that the body cannot excrete ~W:Beta_thalassemia W:Hemosiderosis
+5 After about 50 units of red cells, or sooner in children, the skin darkens and infections come more easily ~W:Hemosiderosis
+! Hereditary hemochromatosis, Wilson disease, Lead poisoning, Alpha-1 antitrypsin deficiency, Anemia of chronic disease, Idiopathic pulmonary hemosiderosis
+> The body has no way to excrete extra iron, so every unit counts until a chelator carries it out. ~W:Beta_thalassemia W:Hemosiderosis
++ A 15-year-old boy with beta thalassemia major is shorter than his 11-year-old brother.
++ He has had red cells every three to four weeks since infancy but often skips his infusions at home.
++ He has no signs of puberty, and his skin looks bronzed.
++ Fasting glucose is 168 mg/dL, and ferritin is 4,900 ng/mL.
++ MRI shows heavy iron deposits in his heart and liver.
++ A 69-year-old man with a myelodysplastic syndrome has swollen legs and palpitations.
++ Over four years he has needed more than 80 units of red cells.
++ Echocardiography shows a weak, dilated left ventricle.
++ Transferrin saturation is 92%, and no HFE mutation is found.
++ Liver biopsy shows macrophages packed with hemosiderin, and a chelator is started.

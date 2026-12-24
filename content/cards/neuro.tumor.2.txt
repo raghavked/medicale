@@ -1,0 +1,208 @@
+@ Diffuse astrocytoma
+= Tumor | Young adult | Either | Months to years | Not single-gene
+1 Can cause headaches, vomiting and seizures by raising pressure in the skull ~W:Glioma
+1 CT often shows the third and lateral ventricles pushed out of place ~W:Astrocytoma
+2 In adults it usually grows in the cerebrum; in the first two decades, in the cerebellum ~M:D001254
+2 A grade 2 tumor, while its pilocytic relative is grade 1 ~N:C116342 N:C4047 N:C7173
+2 Young adults are typically affected, and it tends to progress to a higher grade ~N:C7173
+2 Often carries an early mutation whose product, 2-hydroxyglutarate, alters DNA methylation ~W:IDH1 W:Glioma
+2 Its family of star-shaped-cell tumors ranks second among gliomas, after glioblastoma ~W:Astrocytoma
+4 Loss of both TP53 and ATRX marks this family of gliomas ~W:Brain_tumor
+5 Well-differentiated fibrillary glial cells with an IDH mutation spread through normal brain ~N:C129271
+! Pilocytic astrocytoma, Oligodendroglioma, Ependymoma, Meningioma, Medulloblastoma
+> A grade 2 glioma of young adults, often IDH-mutant, that infiltrates normal brain and tends to progress to a higher grade. ~N:C7173 N:C129271 W:Astrocytoma
++ A 33-year-old man has a first seizure while cooking.
++ He has had mild headaches for a year; vital signs and neurologic examination are normal.
++ MRI shows an ill-defined mass in the left frontal white matter.
++ Biopsy shows well-differentiated fibrillary glial cells among normal neurons, without necrosis or new vessels.
++ The tumor has an IDH1 mutation and loss of ATRX, and both 1p and 19q are intact.
+
+@ Perivascular pseudorosettes
+1 The tumor that shows them can block spinal fluid and cause headache and vomiting ~W:Ependymoma
+2 The tumor that shows them is most often intracranial in children but spinal in adults ~W:Ependymoma
+2 Their classic tumor is seen with neurofibromatosis type 2 ~W:Ependymoma
+2 Their classic tumor usually arises from the floor of the fourth ventricle ~W:Ependymoma
+4 GFAP-positive processes taper toward the center of each ring ~W:Neuroblastoma
+4 Seen more often in ependymoma than gland-like canals with a true lumen ~W:Ependymoma
+5 Tumor cells circle a blood vessel, not neuropil or an empty lumen ~W:Neuroblastoma W:Ependymoma
+5 A nucleus-free zone of thin ependymal processes separates tumor cells from a vessel wall ~W:Ependymoma
+! Homer Wright rosettes, Flexner-Wintersteiner rosettes, Verocay bodies, Psammoma bodies, Rosenthal fibers, Call-Exner bodies
+> Look at the center of the ring: a vessel points to ependymoma, neuropil to a Homer Wright rosette. ~W:Neuroblastoma W:Ependymoma N:C3017
+
+@ Verocay bodies
+1 Occur in a slow-growing benign tumor that seldom comes back after removal ~N:C3269 W:Verocay_body
+2 Their tumor can grow on cranial, peripheral or autonomic nerves ~M:D009442 W:Verocay_body
+2 The tumor that contains them stains for S100 in every case ~W:S100_protein W:Verocay_body
+3 Found in a tumor of the eighth cranial nerve that causes hearing loss on one side ~W:Vestibular_schwannoma W:Verocay_body
+3 Bilateral eighth-nerve tumors with this finding suggest an NF2 mutation ~W:Neurofibromatosis_type_II W:Verocay_body
+4 Lie in the dense, not the loose, areas of a schwannoma ~W:Verocay_body
+4 The eosinophilic center consists of reduplicated basement membrane and cytoplasmic processes ~W:Verocay_body
+5 Two rows of palisading nuclei face each other across a nucleus-free zone ~W:Verocay_body
+! Psammoma bodies, Homer Wright rosettes, Perivascular pseudorosettes, Rosenthal fibers, Lewy bodies, Negri bodies
+> Two palisading rows of nuclei with an anuclear zone between them mean schwannoma. ~W:Verocay_body
+
+@ Isocitrate dehydrogenase 1
+2 Each active form of this enzyme is a homodimer ~W:IDH1
+2 Mutated in some cases of acute myeloid leukemia ~W:IDH1
+2 In a glioma, a mutation here goes with longer survival ~W:Glioma
+3 Found in the cytoplasm and in peroxisomes ~W:IDH1
+3 Its normal job supplies the cytosol with NADPH ~W:IDH1
+3 Somatic mutations of its gene also occur in cholangiocarcinoma ~M:D018281
+4 Its mutation is often the first hit in a diffuse glioma, before p53 or 1p/19q changes ~W:IDH1 W:Glioma
+4 Mutations here can cause Maffucci syndrome, with enchondromas and hemangiomas ~W:Maffucci_syndrome H:ORPHA:163634
+5 When arginine 132 is replaced, it makes the oncometabolite 2-hydroxyglutarate ~N:C122678 W:IDH1
+5 Target of ivosidenib, which lets leukemic cells differentiate ~N:C114383 W:Ivosidenib
+! Succinate dehydrogenase, Fumarase, Alpha-ketoglutarate dehydrogenase, MGMT, Glutaminase, Pyruvate dehydrogenase
+> The mutant enzyme gains a new product: 2-hydroxyglutarate, which blocks demethylases and leaves DNA and histones overmethylated. ~W:IDH1
+
+@ 1p/19q codeletion
+1 The brain tumor that carries it often first shows itself with a seizure ~W:Oligodendroglioma
+2 Can be detected by fluorescence in situ hybridization ~W:Oligodendroglioma W:Virtual_karyotype
+2 Predicts a better response to chemotherapy and a better prognosis in glioma ~W:Oligodendroglioma
+3 Gliomas with this change rarely have p53 mutations ~W:Oligodendroglioma
+2 Mutually exclusive with EGFR amplification in gliomas ~W:Oligodendroglioma
+4 May arise from a translocation that joins whole arms of two chromosomes ~W:Oligodendroglioma
+4 Among IDH-mutant gliomas, picks out those with fried-egg cells and chicken-wire capillaries ~W:Oligodendroglioma
+5 Together with an IDH mutation, it is required to diagnose oligodendroglioma ~W:Oligodendroglioma N:C129318
+! IDH1 mutation, MGMT promoter methylation, H3 K27M mutation, ATRX loss, MYCN amplification
+> IDH mutation plus loss of 1p and 19q means oligodendroglioma, and it predicts a good response to chemotherapy. ~W:Oligodendroglioma N:C129318
+
+@ MGMT promoter methylation
+1 Tested in tumor DNA, and its presence goes with longer survival ~W:Glioblastoma
+2 Observed in about half or more of glioblastoma specimens ~W:Glioma
+2 Can follow from an IDH mutation, which causes widespread silencing of tumor suppressor genes ~W:Glioma
+3 An epigenetic change that turns off a DNA repair gene ~W:Temozolomide W:Glioma
+4 Cells with it are still resistant to temozolomide if mismatch repair is also lost ~W:Temozolomide
+4 Silences a suicide enzyme that can fix just one alkylated base ~W:Glioblastoma
+5 Leaves methyl groups on the O6 position of guanine unrepaired ~M:D019853 W:Temozolomide
+5 Makes glioblastoma more sensitive to temozolomide ~W:Glioblastoma
+! IDH1 mutation, 1p/19q codeletion, EGFR amplification, MYCN amplification, H3 K27M mutation
+> No repair enzyme, no rescue: when the gene is silenced, temozolomide damage at guanine O6 stays and kills the tumor cell. ~W:Temozolomide W:Glioblastoma
+
+@ Choroid plexus papilloma
+= Tumor | Child | Either | Months to years | Not single-gene
+1 Vomiting, headache and visual field defects are its most common symptoms ~W:Choroid_plexus_papilloma
+2 An affected infant may have a large head, a bulging fontanel and sunset eyes ~W:Choroid_plexus_tumor
+2 Benign, WHO grade 1, and usually cured by surgery ~N:C3698 W:Choroid_plexus_papilloma
+3 Half of patients are diagnosed by about 3.5 years of age ~W:Choroid_plexus_papilloma
+3 The most common brain tumor reported in girls with Aicardi syndrome ~W:Aicardi_syndrome
+4 Favors the lateral ventricles in children but the fourth ventricle in adults ~W:Choroid_plexus_papilloma M:D020288
+5 Causes hydrocephalus by making too much cerebrospinal fluid ~W:Hydrocephalus W:Choroid_plexus_papilloma
+5 Fibrovascular fronds inside a ventricle are covered by a single layer of bland epithelium ~N:C3698 W:Choroid_plexus_papilloma
+! Ependymoma, Medulloblastoma, Colloid cyst, Pilocytic astrocytoma, Central neurocytoma
+> It breaks the usual rule: above the tentorium in children, below it in adults. Extra spinal fluid adds to the hydrocephalus. ~W:Choroid_plexus_papilloma W:Hydrocephalus
++ A 14-month-old boy has vomited most mornings for two months.
++ His head circumference has jumped above the 97th percentile, and his eyes point downward.
++ He is irritable, with no fever.
++ MRI shows large ventricles and a lobulated mass in the left lateral ventricle that enhances brightly and evenly.
++ The removed mass has fibrovascular fronds covered by one layer of bland columnar cells, with almost no mitoses.
+
+@ Diffuse intrinsic pontine glioma
+= Tumor | Child | Either | Days to weeks | Not single-gene
+1 Unsteady gait and changes in behavior are early complaints ~W:Glioma
+2 Usually strikes children between 5 and 7 years old ~W:Glioma
+2 Facial weakness and trouble swallowing come with long-tract signs ~W:Glioma
+3 Median survival is less than a year ~W:Glioma
+2 Radiation is the main treatment ~W:Glioma
+4 Cannot be cut out because it grows between nerve cells that control breathing and eye movement ~W:Glioma
+4 Loss of a methyl mark on histone H3 switches on genes that drive this childhood tumor ~D:0080684 W:PDGFRA
+5 Lysine 27 of histone H3 is typically replaced by methionine ~N:C185368 N:C129310 D:0080684
+! Medulloblastoma, Pilocytic astrocytoma, Hemangioblastoma, Craniopharyngioma, Vestibular schwannoma, Choroid plexus papilloma
+> A school-age child with cranial nerve palsies, long-tract signs and a swollen pons; the usual driver is histone H3 K27M. ~W:Glioma N:C185368 N:C94764
++ A 6-year-old girl has become clumsy and moody over four weeks.
++ Her left face droops, and she chokes on thin liquids.
++ Both legs are spastic with upgoing toes; temperature is 36.9 C.
++ MRI shows an ill-defined mass that expands the pons, with a clear fourth ventricle.
++ Biopsy shows an infiltrating glial tumor with a histone H3 K27M mutation.
+
+@ Colloid cyst
+= Developmental | Young adult | Either | Comes and goes | Not single-gene
+1 Can cause headache, vertigo and double vision ~W:Colloid_cyst
+1 Memory loss or a change in behavior may bring the patient in ~W:Colloid_cyst
+2 A patient may stay asymptomatic when it enlarges gradually and CSF flow is not disrupted ~W:Colloid_cyst
+2 Usually found between the ages of 20 and 50, rarely in children ~W:Neuroepithelial_cell
+3 Its symptoms typically come and go ~W:Colloid_cyst
+4 A rare cause of sudden death, through acute obstructive hydrocephalus ~N:C3947 W:Colloid_cyst
+4 Usually sits between the fornices ~M:D056364
+5 Hangs from a ventricular roof just behind the foramen of Monro ~W:Colloid_cyst
+5 A thin epithelial wall surrounds gelatinous mucus-like material ~W:Colloid_cyst M:D056364
+! Choroid plexus papilloma, Subependymal giant cell astrocytoma, Central neurocytoma, Craniopharyngioma, Pilocytic astrocytoma
+> A benign mucus-filled sac at the foramen of Monro can suddenly block both lateral ventricles and kill. ~W:Colloid_cyst N:C3947
++ A 41-year-old man has sudden severe headaches that last minutes and then vanish.
++ His wife says he has grown forgetful.
++ Between attacks his examination and vital signs are normal.
++ CT shows widened lateral ventricles and a small round mass at the front of the third ventricle.
++ Endoscopic removal yields a smooth sac lined by epithelium and filled with gelatinous material.
+
+@ Malignant peripheral nerve sheath tumor
+= Tumor | Middle age | Either | Months to years | Not single-gene
+1 An uncommon, highly aggressive soft tissue cancer ~N:C3798
+2 Most patients are adults in their third to sixth decades ~N:C3798
+2 A chest primary often spreads to the lungs or pleura ~N:C6626
+2 Usually high grade, with necrosis, pleomorphism and many mitoses ~W:Biphenotypic_sinonasal_sarcoma
+3 Favors big nerve trunks of the buttock, thigh, upper arm or paraspinal region ~N:C3798
+4 About 50% are positive for S100, compared with 100% of schwannomas and neurofibromas ~W:S100_protein
+4 One variant, the triton tumor, shows rhabdomyosarcomatous differentiation ~N:C4335
+5 The cancer that arises when a plexiform neurofibroma degenerates ~W:Neurofibromatosis_type_I
+! Schwannoma, Neurofibroma, Synovial sarcoma, Rhabdomyosarcoma, Leiomyosarcoma, Liposarcoma
+> In neurofibromatosis type 1, a plexiform neurofibroma can degenerate into this aggressive sarcoma. ~W:Neurofibromatosis_type_I N:C3798
++ A 34-year-old man has a lump in the back of his thigh that has doubled in size in three months.
++ It now hurts at night, and his foot is weak.
++ He has many tan macules and axillary freckles, and his mother has the same.
++ MRI shows a large mass with a dead center along the sciatic nerve, at the site of an old plexiform neurofibroma.
++ Biopsy shows pleomorphic spindle cells with many mitoses and only patchy S100 staining.
+
+@ Subependymal giant cell astrocytoma
+= Tumor | Child | Either | Months to years | Autosomal dominant
+1 Blocked spinal fluid flow brings headache, vomiting and new or worse seizures ~W:Subependymal_giant_cell_astrocytoma
+2 Usually appears in the first two decades of life ~N:C3696
+2 Does not spread outside the brain or grow back once fully removed ~W:Subependymal_giant_cell_astrocytoma
+2 Typically sits near the foramen of Monro, where it can cause hydrocephalus ~W:Tuberous_sclerosis
+3 Children at genetic risk have brain imaging every one to three years to look for it ~W:Subependymal_giant_cell_astrocytoma
+4 Develops from a calcifying hamartoma in the ventricular wall that enhances and enlarges ~W:Tuberous_sclerosis
+5 Everolimus, an mTOR inhibitor, can shrink it ~W:Subependymal_giant_cell_astrocytoma W:Tuberous_sclerosis
+5 The most common brain tumor in patients with cortical tubers and facial angiofibromas ~N:C3696 W:Tuberous_sclerosis
+! Colloid cyst, Central neurocytoma, Ependymoma, Choroid plexus papilloma, Pilocytic astrocytoma
+> Loss of hamartin or tuberin frees mTOR, so an mTOR inhibitor shrinks the tumor. ~W:Tuberous_sclerosis W:Subependymal_giant_cell_astrocytoma
++ A 12-year-old boy with lifelong epilepsy has had more seizures for two months.
++ He now vomits in the morning and has blurry vision.
++ He has red papules over his nose and cheeks and several pale patches on his trunk.
++ MRI shows wide lateral ventricles, calcified nodules along their walls and an enhancing mass at the foramen of Monro.
++ The mass, made of large ganglion-like glial cells, shrinks on everolimus.
+
+@ Atypical teratoid rhabdoid tumor
+= Tumor | Child | Either | Days to weeks | Not single-gene
+1 Irritability, vomiting and lethargy are usual early signs ~H:ORPHA:99966 N:C6906
+2 More than half arise in the posterior fossa, often in the cerebellum ~W:Atypical_teratoid_rhabdoid_tumor
+2 Often spreads to the spine, so the whole neuraxis is imaged ~W:Atypical_teratoid_rhabdoid_tumor
+2 Makes up about 3 percent of childhood cancers of the central nervous system ~W:Atypical_teratoid_rhabdoid_tumor
+4 Tumor cells have a large off-center nucleus, a prominent nucleolus and abundant cytoplasm ~N:C6906
+4 Mixes spindle, epithelial and mesenchymal cells with primitive neuroectodermal areas ~W:Atypical_teratoid_rhabdoid_tumor
+4 Its usual gene deletion also occurs in a highly lethal kidney tumor of infants ~W:Atypical_teratoid_rhabdoid_tumor M:D018335
+5 Brain cancer driven by loss of SMARCB1 (INI1), a tumor suppressor on chromosome 22 ~W:Atypical_teratoid_rhabdoid_tumor N:C6906
+! Medulloblastoma, Ependymoma, Pilocytic astrocytoma, Choroid plexus papilloma, Neuroblastoma
+> It can look like medulloblastoma on a scan; loss of SMARCB1 (INI1) on chromosome 22 tells them apart. ~W:Atypical_teratoid_rhabdoid_tumor N:C6906
++ An 18-month-old girl has been vomiting and sleepy for ten days.
++ She no longer sits without support, and her head is large for her age.
++ One eye does not turn outward.
++ MRI shows a large cerebellar mass with deposits along the spine.
++ Tumor cells have off-center nuclei and big nucleoli, and the SMARCB1 (INI1) gene is deleted.
+
+@ Leptomeningeal carcinomatosis
+= Tumor | Older adult | Either | Days to weeks | Not single-gene
+1 Severe headache and back pain are often the first symptoms ~W:Causes_of_cancer_pain
+2 Neck stiffness and photophobia can occur without any infection ~W:Causes_of_cancer_pain W:Meningitis
+2 Tingling, bladder trouble and lower motor neuron weakness often follow ~W:Causes_of_cancer_pain
+2 One of many causes of oligoclonal bands in spinal fluid ~W:Oligoclonal_band
+3 Develops in about 10 percent of people whose cancer has spread ~W:Causes_of_cancer_pain
+4 Melanoma, breast cancer and lung cancer are its most common sources ~W:Neuro-oncology W:Carcinosis
+4 Chemotherapy can be given for it through a reservoir into a lateral ventricle ~W:Ommaya_reservoir
+5 Lumbar puncture finds cancer cells in the spinal fluid ~W:Lumbar_puncture
+5 Malignant cells have spread from their original site to the pia and arachnoid ~N:C3814 W:Meninges
+! Bacterial meningitis, Tuberculous meningitis, Subarachnoid hemorrhage, Meningioma, Neurosarcoidosis, Epidural abscess
+> In a patient with cancer, headache, back pain and a stiff neck call for a search for malignant cells in the CSF. ~W:Causes_of_cancer_pain W:Lumbar_puncture
++ A 58-year-old woman has had headache and low back pain for three weeks.
++ She has numb feet and cannot empty her bladder.
++ She is afebrile with a stiff neck; ankle reflexes are absent.
++ Breast cancer was treated two years ago.
++ MRI shows thin lines of enhancement along the brain surface and nerve roots, and spinal fluid holds adenocarcinoma cells.

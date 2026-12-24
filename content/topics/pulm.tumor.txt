@@ -1,0 +1,26 @@
+Lung cancer {bronchogenic carcinoma, lung carcinoma, bronchial carcinoma} | dx | path | H | multi.cancer | -
+Lung adenocarcinoma {adenocarcinoma of the lung, pulmonary adenocarcinoma} | dx | path histo | H | multi.cancer | -
+Squamous cell lung carcinoma {squamous cell carcinoma of the lung, squamous cell lung cancer, lung squamous cell carcinoma} | dx | path histo | H | multi.cancer endo.calcium | -
+Small cell lung carcinoma {small cell lung cancer, sclc, oat cell carcinoma, small cell carcinoma of the lung, small cell carcinoma} | dx | path histo | H | multi.cancer endo.pituitary | -
+Adenocarcinoma in situ of the lung {bronchioloalveolar carcinoma, bronchoalveolar carcinoma, lepidic adenocarcinoma} | dx | path histo | H | - | -
+Bronchial carcinoid {bronchial carcinoid tumor, lung carcinoid tumor, pulmonary carcinoid, lung carcinoid, typical carcinoid} | dx | path histo | H | gi.tumor | N:C4038 W:Typical_pulmonary_carcinoid_tumour W:Pulmonary_neuroendocrine_tumor
+Mesothelioma {malignant mesothelioma, pleural mesothelioma, malignant pleural mesothelioma} | dx | path histo | H | pulm.chest | -
+Pancoast tumor {superior sulcus tumor, pancoast tumour, pancoast's tumor, pancoast syndrome} | dx | path anat | H | neuro.nerve | -
+Superior vena cava syndrome {svc syndrome, svcs, superior vena cava obstruction, svc obstruction} | dx | path anat | H | cardio.vessel heme.tumor | -
+Solitary pulmonary nodule {coin lesion, lung nodule, spn, pulmonary nodule} | sign | path | H | - | -
+Laryngeal cancer {laryngeal carcinoma, laryngeal squamous cell carcinoma, cancer of the larynx, glottic cancer} | dx | path | H | psych.substance | -
+Nasopharyngeal carcinoma {nasopharyngeal cancer, lymphoepithelioma} | dx | path micro | H | multi.virus | -
+Laryngeal papillomatosis {recurrent respiratory papillomatosis, juvenile papillomatosis, laryngeal papilloma, juvenile laryngeal papillomatosis} | dx | path micro | H | multi.virus dev.child | -
+Hypertrophic osteoarthropathy {hpoa, hypertrophic pulmonary osteoarthropathy, pierre marie-bamberger syndrome} | dx | path | H | msk.tumor multi.cancer | M:D010005
+EML4-ALK {alk fusion, alk rearrangement, eml4-alk fusion, eml4-alk fusion protein} | mol | gen path | H | multi.cancer multi.chemo | N:C99733 N:C99724 W:ALK_positive_lung_cancer
+Large cell lung carcinoma {large cell carcinoma, large cell carcinoma of the lung, large cell lung cancer} | dx | path histo | L | multi.cancer | -
+Lung metastasis {pulmonary metastasis, lung metastases, metastatic cancer to lung, secondary lung cancer, cannonball metastases} | dx | path | L | multi.cancer | N:C3577 W:Metastasis
+Pulmonary hamartoma {lung hamartoma, chondroid hamartoma, hamartoma of the lung} | dx | path histo | L | - | -
+Oropharyngeal cancer {oropharyngeal carcinoma, hpv-positive throat cancer, tonsil cancer, oropharyngeal squamous cell carcinoma} | dx | path micro | L | multi.virus | -
+Vocal cord nodule {singer's nodule, singer nodule, vocal cord nodules, vocal fold nodule, vocal nodules} | dx | path | L | pulm.upper | -
+Vocal cord polyp {vocal fold polyp, laryngeal polyp, vocal cord polyps} | dx | path | L | pulm.upper | -
+Radon {radon gas, radon-222} | mol | path | L | multi.toxin | -
+Malignant pleural effusion {mpe, metastatic pleural effusion} | dx | path | L | pulm.chest | -
+Juvenile nasopharyngeal angiofibroma {jna, nasopharyngeal angiofibroma, angiofibroma of the nose} | dx | path | L | pulm.upper dev.teen | -
+Inverted papilloma {schneiderian papilloma, sinonasal papilloma, inverted sinonasal papilloma} | dx | path micro | L | pulm.upper | -
+TTF-1 {thyroid transcription factor 1, nkx2-1, thyroid transcription factor-1} | mol | path histo | L | endo.thyroid | -

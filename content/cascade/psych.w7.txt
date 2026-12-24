@@ -1,0 +1,75 @@
+@cw7_lithium_thiazide | pharm physio | psych.drugs | H | A new water pill pushes lithium into the toxic range
+A patient stable on lithium starts a thiazide
+The kidneys lose extra sodium and water
+The proximal tubule reabsorbs more sodium and lithium
+Less lithium leaves in the urine
+Serum lithium climbs above 1.5 mEq/L
+Nausea, tiredness and tremor appear
+Seizures and coma set in as the level passes 3.5 mEq/L
+> The proximal tubule handles lithium much like sodium. Thiazides, ACE inhibitors, NSAIDs and dehydration can all raise the lithium level.
+~ W:Lithium_(medication) W:Lithium_toxicity O:pharmacology/13-3-mood-stabilizers
+
+@cw7_lithium_goiter | pharm physio | psych.drugs | H | How lithium can swell the neck
+Lithium slows hormone release from the thyroid
+Thyroxine in the blood falls
+Negative feedback on the pituitary weakens
+The pituitary secretes more TSH
+TSH makes thyroid tissue grow
+A goiter can be felt in the neck
+> Lithium blocks thyroid hormone release, so TSH rises. Check thyroid function before lithium and during treatment.
+~ W:Goitrogen W:Hypothyroidism W:Lithium_(medication) O:pharmacology/13-3-mood-stabilizers
+
+@cw7_ssri_bleeding | pharm physio | psych.drugs | H | Why sertraline can make a small wound bleed longer
+Sertraline blocks serotonin transporters on platelets
+Platelets take up less serotonin from the plasma
+Serotonin stores inside the platelets run low
+With stores already low, a tooth is pulled
+Platelets stick in the socket and release little serotonin
+Weaker hemostasis prolongs the bleeding
+> Platelets collect serotonin from plasma with the same transporter that SSRIs block in neurons. NSAIDs, aspirin and warfarin add to the bleeding risk.
+~ W:Selective_serotonin_reuptake_inhibitor W:Escitalopram W:Serotonin W:Platelet_plug
+
+@cw7_tca_qrs | pharm physio | psych.drugs | H | Amitriptyline overdose reaches the heart
+A patient swallows a large overdose of amitriptyline
+The drug blocks fast sodium channels in heart muscle
+Phase 0 of the ventricular action potential slows
+The impulse takes longer to cross the ventricles
+The ECG shows a wide QRS complex
+Intravenous sodium bicarbonate is given
+The QRS complex narrows
+> After a tricyclic overdose, a wide QRS points to sodium channel block. Class 1 antiarrhythmics block the same channels and make the poisoning worse.
+~ W:Tricyclic_antidepressant_overdose W:Tricyclic_antidepressant W:QRS_complex W:Cardioversion
+
+@cw7_tardive | pharm path | psych.drugs | H | Tardive dyskinesia, unmasked and treated
+Haloperidol blocks D2 receptors in the striatum
+Over years, D2 receptors grow oversensitive to dopamine
+The haloperidol dose is cut
+Dopamine reaches more of the oversensitive receptors
+Lip smacking and tongue darting appear
+Valbenazine is started
+Nerve terminals load less dopamine into vesicles
+Less dopamine is released and the movements ease
+> The leading theory is D2 receptors made oversensitive by long blockade. Valbenazine blocks VMAT2, the pump that fills dopamine vesicles.
+~ W:Tardive_dyskinesia W:Valbenazine W:Antipsychotic_switching O:pharmacology/13-2-antipsychotics
+
+@cw7_serotonin_switch | pharm | psych.drugs | H | A switch from fluoxetine to phenelzine made too soon
+A patient stops long-term fluoxetine
+A few days later, phenelzine is started
+Monoamine oxidase stops breaking down serotonin
+Serotonin builds up in the central nervous system
+Clonus, fever and agitation develop
+Cyproheptadine is given
+Serotonin receptors are blocked and the clonus settles
+> Fluoxetine and its metabolite norfluoxetine linger for weeks, so about 5 weeks must pass before an MAO inhibitor is started.
+~ W:Serotonin_syndrome M:D020230 O:pharmacology/13-1-antidepressants W:Fluoxetine W:Phenelzine
+
+@cw7_clozapine_smoke | pharm | psych.drugs | H | A patient on clozapine takes up smoking
+A nonsmoker does well on a steady dose of clozapine
+The patient starts to smoke a pack a day
+Tobacco smoke induces CYP1A2 in the liver
+The liver breaks down clozapine faster
+The plasma clozapine level falls
+The voices return
+The clozapine dose is raised
+> Smokers may need up to twice the clozapine dose of nonsmokers. Ciprofloxacin and fluvoxamine do the reverse: they inhibit CYP1A2 and raise the level.
+~ W:Clozapine W:Cytochrome_P450

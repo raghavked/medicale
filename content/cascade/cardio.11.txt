@@ -1,0 +1,165 @@
+@c11_cardio_standing | physio | cardio.normal | H | Baroreflex when a person stands up
+Gravity pools blood in the leg veins
+Less blood returns to the heart and cardiac output dips
+Falling arterial pressure stretches the carotid sinus less
+The glossopharyngeal nerve fires less often
+Fewer signals excite the solitary nucleus in the medulla
+Brainstem brake on the sympathetic centers lets go
+Sympathetic nerves speed the heart and narrow vessels
+> Baroreceptors report stretch. Low pressure means fewer spikes, and that silence is what frees the sympathetic system. Carotid sinus signals use nerve IX; aortic arch signals use nerve X.
+~ W:Baroreflex W:Orthostatic_hypotension
+
+@c11_cardio_septal_blood | anat | cardio.normal | H | Blood's trip through the front of the septum
+Left aortic sinus, just above the aortic valve
+Left main coronary artery
+Left anterior descending artery
+Septal perforating branches
+Capillaries of the interventricular septum
+Great cardiac vein
+Coronary sinus
+Right atrium
+> The great cardiac vein climbs the same groove that the left anterior descending artery runs down. Most venous blood of the heart wall reaches the right atrium through the coronary sinus.
+~ W:Coronary_circulation W:Left_anterior_descending_artery W:Great_cardiac_vein W:Heart O:anatomy-and-physiology-2e/19-1-heart-anatomy
+
+@c11_cardio_layers | anat | cardio.normal | H | Needle from the outside of the heart sac inward
+Fibrous pericardium
+Parietal layer of serous pericardium
+Pericardial cavity with its thin film of fluid
+Visceral pericardium, also called epicardium
+Myocardium
+Endocardium
+Blood inside the chamber
+> Tamponade fluid lies between the parietal and visceral layers of serous pericardium. The visceral layer and the epicardium are one and the same.
+~ M:D010496 O:anatomy-and-physiology-2e/19-1-heart-anatomy W:Pericardium
+
+@c11_cardio_sa_node | physio | cardio.normal | H | One sinus node beat, from its most negative voltage
+Very negative membrane voltage opens HCN channels
+Inward funny current, mostly sodium, starts a slow rise
+T-type calcium channels open
+L-type calcium channels open and drive the upstroke
+Calcium channels shut while potassium channels open
+Potassium leaves and the voltage falls again
+> The upstroke of a sinus node cell runs on calcium, not on fast sodium channels. The slope of the slow rise sets the heart rate.
+~ W:Sinoatrial_node O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity W:Pacemaker_potential
+
+@c11_cardio_beta1 | physio pharm | cardio.normal | H | Norepinephrine makes the next beat stronger
+Norepinephrine binds the beta-1 receptor
+Gs protein switches on adenylyl cyclase
+Cyclic AMP rises
+Protein kinase A becomes active
+Phospholamban is phosphorylated
+SERCA, freed from its brake, pumps faster
+The sarcoplasmic reticulum fills with extra calcium
+A larger calcium release strengthens the next contraction
+> Phosphorylated phospholamban stops holding SERCA back. The store fills faster, so the heart relaxes sooner and then squeezes harder.
+~ W:Beta-1_adrenergic_receptor W:Cardiac_excitation-contraction_coupling
+
+@c11_cardio_jvp | physio | cardio.normal | H | Neck vein pulse, starting with atrial systole
+The right atrium contracts
+The closed tricuspid valve bulges back into the atrium
+Ejection pulls the tricuspid valve floor downward
+Returning blood raises atrial pressure behind a closed valve
+The tricuspid valve opens and the atrium empties
+> In order these make the a wave, c wave, x descent, v wave and y descent. Atrial fibrillation removes the a wave; tricuspid regurgitation gives large c-v waves.
+~ W:Jugular_venous_pressure
+
+@c11_cardio_myogenic | physio | cardio.normal | H | How an arteriole answers a rise in pressure
+Blood pressure inside the arteriole goes up
+Higher pressure stretches the smooth muscle membrane
+Stretch-activated ion channels open
+The smooth muscle cell depolarizes
+Calcium rises in the smooth muscle cell
+Smooth muscle contracts and the lumen narrows
+Blood flow through the vessel decreases to normal
+> The myogenic response needs no nerve and no hormone: the muscle itself senses stretch. It helps the kidney keep flow and filtration steady when arterial pressure changes.
+~ W:Myogenic_mechanism
+
+@c11_cardio_nitric | physio pharm | cardio.normal | H | Endothelium tells an artery to relax
+Calcium-loaded calmodulin binds endothelial NO synthase
+The enzyme makes nitric oxide from L-arginine
+Nitric oxide diffuses into the smooth muscle cell
+Soluble guanylate cyclase is switched on
+GTP is converted to cyclic GMP
+Protein kinase G becomes active
+Myosin light chains lose their phosphate
+The smooth muscle relaxes and the vessel widens
+> Nitrates enter this path by supplying nitric oxide. Sildenafil blocks the breakdown of cyclic GMP, so taking both can drop blood pressure dangerously.
+~ W:Endothelial_NOS W:Sodium_nitroprusside W:Nitric_oxide_synthase W:Nitric_oxide W:Sildenafil
+
+@c11_cardio_syphilis | path micro | cardio.infect | H | Tertiary syphilis ruins the aortic valve
+Inflammation surrounds the vasa vasorum in the adventitia
+Obliterative endarteritis narrows the vasa vasorum
+The media of the aorta becomes ischemic
+Elastic fibers and smooth muscle of the media are lost
+The aortic wall and valve ring widen
+Valve cusps no longer meet in diastole
+Leaking blood overloads the left ventricle with volume
+The left ventricle grows massive
+> The cusps can be normal at the start: the leak comes from a stretched ring. The huge left ventricle that follows is called cor bovinum.
+~ W:Syphilitic_aortitis W:Cor_bovinum
+
+@c11_cardio_torsades | physio pharm | cardio.rhythm | H | From a drug's side effect to cardiac arrest
+A drug blocks the hERG potassium channel
+Less potassium leaves the ventricular cell in phase 3
+Repolarization drags on and the QT interval lengthens
+Calcium channels reactivate before the cell has recovered
+An early afterdepolarization appears
+Polymorphic ventricular tachycardia twists on the ECG
+Ventricular fibrillation takes over
+> Early afterdepolarizations strike before repolarization is complete, so a long QT interval invites them. Low potassium and low magnesium add to the risk.
+~ W:Drug-induced_QT_prolongation W:Long_QT_syndrome W:Afterdepolarization W:Torsades_de_pointes
+
+@c11_cardio_avrt | physio | cardio.rhythm | H | One lap of orthodromic reentry in WPW syndrome
+A premature impulse arises in the atria
+The AV node conducts it toward the ventricles
+Bundle branches and Purkinje fibers spread it
+The ventricles depolarize with a narrow QRS
+The impulse climbs back through the accessory pathway
+The atria are excited again, giving an inverted P wave
+The AV node receives the returning impulse
+> In the orthodromic form the AV node is the way down, so the QRS is narrow and the delta wave is gone. Adenosine blocks the AV node and breaks the loop.
+~ W:Atrioventricular_reentrant_tachycardia W:Supraventricular_tachycardia W:Heart
+
+@c11_cardio_raas_hf | physio path | cardio.failure | H | How a weak heart makes the body hold salt
+Cardiac output drops
+Blood flow to the kidneys falls
+Juxtaglomerular cells release renin
+Angiotensinogen is cut to angiotensin I
+Angiotensin-converting enzyme makes angiotensin II
+The adrenal cortex secretes aldosterone
+Renal tubules reabsorb more sodium and water
+More blood volume raises capillary pressure, causing edema
+> The kidney reads low flow as low volume and keeps salt. The added volume and the vessel narrowing strain the heart further, which is why blocking this system helps.
+~ W:Renin–angiotensin_system W:Heart_failure W:Pathophysiology_of_heart_failure
+
+@c11_cardio_left_to_right | path physio | cardio.failure | H | Left heart failure spreads to the right side
+The left ventricle empties poorly
+End-diastolic pressure in the left ventricle rises
+Pressure backs up into the left atrium
+Pulmonary veins and capillaries become congested
+Pulmonary artery pressure climbs
+The right ventricle strains against a higher afterload
+The right ventricle fails
+Neck veins swell and the ankles become edematous
+> Left-sided failure is a common reason for right-sided failure. Lung signs come from the left side; raised jugular pressure, a large liver and ankle edema come from the right.
+~ W:Pathophysiology_of_heart_failure W:Heart_failure W:Pulmonary_hypertension
+
+@c11_cardio_stemi_ecg | path physio | cardio.ischemia | H | ECG leads over a transmural infarct, no reperfusion
+Flat ST segment, normal T wave, no pathologic Q wave
+Tall, peaked T waves while the ST segment is still flat
+ST elevation without a pathologic Q wave
+ST elevation together with a new pathologic Q wave
+Flat ST segment with a lasting pathologic Q wave
+> Tall T waves last only minutes. The ST segment returns to baseline over days, while the Q wave usually stays for life. ST elevation that persists suggests a ventricular aneurysm.
+~ W:Electrocardiography W:Electrocardiography_in_myocardial_infarction
+
+@c11_cardio_papillary | path anat | cardio.ischemia | H | Right coronary clot, then sudden breathlessness
+A clot closes the right coronary artery
+The posterior descending artery loses its inflow
+The posteromedial papillary muscle dies
+The dead muscle tears days after the infarct
+A mitral leaflet prolapses into the left atrium in systole
+Blood regurgitates and left atrial pressure jumps
+Pulmonary edema develops
+> The posteromedial papillary muscle usually has one blood supply, the posterior descending artery. The anterolateral muscle has two, so it ruptures less often.
+~ W:Papillary_muscle W:Right_coronary_artery W:Coronary_circulation W:Myocardial_infarction_complications W:Mitral_regurgitation

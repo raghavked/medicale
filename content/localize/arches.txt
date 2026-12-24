@@ -1,0 +1,243 @@
+%map arches | Pharyngeal arches, pouches and clefts | Arch number | Embryonic part | Turns into | Ends up in
+%levels First | Second | Third | Fourth | Fifth | Sixth
+%site max | Maxillary prominence {maxillary process, maxillary swelling, maxillary process of the first arch} | 1 | Arch core | Bone or cartilage | Face and jaw
+%site meckel | Meckel cartilage {meckel's cartilage, meckels cartilage, first arch cartilage} | 1 | Arch core | Bone or cartilage | Face and jaw
+%site mus1 | First arch muscles {muscles of mastication, muscles of the first arch, first pharyngeal arch muscles, first arch muscle} | 1 | Arch core | Muscle | Face and jaw
+%site art1 | First arch artery {first aortic arch, maxillary artery, artery of the first arch} | 1 | Arch artery | Blood vessel | Face and jaw
+%site pou1 | First pouch {first pharyngeal pouch, tubotympanic recess, eustachian tube, middle ear cavity} | 1 | Pouch | Lining | Ear
+%site cle1 | First cleft {first pharyngeal cleft, first pharyngeal groove, first branchial cleft, external auditory meatus, ear canal} | 1 | Cleft | Lining | Ear
+%site reich | Reichert cartilage {reichert's cartilage, reicherts cartilage, second arch cartilage, hyoid arch cartilage} | 2 | Arch core | Bone or cartilage | Ear
+%site mus2 | Second arch muscles {muscles of facial expression, facial muscles, muscles of the second arch, second pharyngeal arch muscles, second arch muscle} | 2 | Arch core | Muscle | Face and jaw
+%site art2 | Second arch artery {stapedial artery, second aortic arch, artery of the second arch} | 2 | Arch artery | Blood vessel | Ear
+%site pou2 | Second pouch {second pharyngeal pouch, palatine tonsil, tonsillar fossa} | 2 | Pouch | Gland or lymph tissue | Neck
+%site cle2 | Second cleft {second branchial cleft, second pharyngeal cleft, second pharyngeal groove, cervical sinus} | 2 | Cleft | Nothing that lasts | Neck
+%site car3 | Third arch cartilage {greater horn of the hyoid, greater cornu of the hyoid, cartilage of the third arch} | 3 | Arch core | Bone or cartilage | Neck
+%site mus3 | Third arch muscle {stylopharyngeus, muscle of the third arch, third arch muscles} | 3 | Arch core | Muscle | Neck
+%site art3 | Third arch artery {third aortic arch, common carotid artery, carotid arch, artery of the third arch} | 3 | Arch artery | Blood vessel | Neck
+%site pou3d | Third pouch, dorsal wing {dorsal wing of the third pouch, third pharyngeal pouch dorsal wing, inferior parathyroid glands, inferior parathyroid gland} | 3 | Pouch | Gland or lymph tissue | Neck
+%site pou3v | Third pouch, ventral wing {ventral wing of the third pouch, third pharyngeal pouch ventral wing, thymus} | 3 | Pouch | Gland or lymph tissue | Chest
+%site mus4 | Fourth arch muscles {cricothyroid, cricothyroid muscle, muscles of the fourth arch, fourth arch muscle} | 4 | Arch core | Muscle | Neck
+%site art4l | Left fourth arch artery {left fourth aortic arch, artery of the left fourth arch} | 4 | Arch artery | Blood vessel | Chest
+%site art4r | Right fourth arch artery {right fourth aortic arch, artery of the right fourth arch, right subclavian artery} | 4 | Arch artery | Blood vessel | Neck
+%site pou4d | Fourth pouch, dorsal wing {dorsal wing of the fourth pouch, fourth pharyngeal pouch dorsal wing, superior parathyroid glands, superior parathyroid gland} | 4 | Pouch | Gland or lymph tissue | Neck
+%site ubb | Ultimobranchial body {ultimopharyngeal body, fourth pouch ventral wing, ventral wing of the fourth pouch, fifth pouch} | 4 | Pouch | Gland or lymph tissue | Neck
+%site arch5 | Fifth arch {fifth pharyngeal arch, fifth aortic arch, fifth branchial arch} | 5 | Arch core | Nothing that lasts | Nowhere
+%site mus6 | Sixth arch muscles {intrinsic laryngeal muscles, muscles of the sixth arch, sixth arch muscle} | 6 | Arch core | Muscle | Neck
+%site art6l | Left sixth arch artery {left sixth aortic arch, artery of the left sixth arch, ductus arteriosus} | 6 | Arch artery | Blood vessel | Chest
+%site art6r | Right sixth arch artery {right sixth aortic arch, artery of the right sixth arch, right pulmonary artery} | 6 | Arch artery | Blood vessel | Chest
+
+@l_arch_cleftlip | anat path | dev.embryo | H | max
+A newborn boy cannot make a good seal around the nipple, so milk dribbles from his mouth.
+He feeds better from a special bottle until a surgeon can operate.
+A gap runs from one side of his mouth up into the nostril.
+Two swellings of the embryo's face failed to join on that side.
+One was the medial nasal process. Find its partner, which also forms the cheekbone.
+> A cleft lip forms when the maxillary prominence of the first arch does not fuse with the medial nasal process.
+~ W:Cleft_lip_and_cleft_palate W:Maxillary_prominence
+
+@l_arch_robin | path anat | dev.embryo | H | meckel
+A newborn girl struggles to breathe when she lies on her back.
+Her tongue falls back and blocks her throat.
+There is a wide, U-shaped gap in the roof of her mouth.
+All of it started with one small bone: her chin is tiny and set far back.
+Find the template along which that bone forms. Its back end becomes the malleus and incus.
+> Pierre Robin sequence: a small mandible pushes the tongue back, which blocks the airway and is often seen with a cleft palate.
+~ W:Pierre_Robin_sequence W:Pharyngeal_arch
+
+@l_arch_lockjaw | anat micro | dev.embryo | H | mus1
+A 70-year-old gardener who never had booster shots cut his hand on a rusty tool.
+Ten days later he is stiff and sweating, and loud noises set off spasms.
+A bacterial toxin stops the inhibition of his motor neurons.
+The first thing he noticed was that he could not open his mouth.
+Find the group in spasm. It is moved by the mandibular branch of the trigeminal nerve.
+> The first arch gives the muscles of mastication, and its nerve is the trigeminal. Tetanus often shows there first as lockjaw.
+~ W:Tetanus W:Pharyngeal_arch W:Trigeminal_nerve W:Face_and_neck_development_of_the_human_embryo O:microbiology/26-2-bacterial-diseases-of-the-nervous-system
+
+@l_arch_nosebleed | anat | dev.embryo | L | art1
+A 68-year-old man has a heavy nosebleed that does not stop with pinching.
+Blood runs down his throat, so the source lies far back in the nose.
+The sphenopalatine branch is tied off, and the bleeding stops.
+Its parent vessel leaves the external carotid and also feeds the dura through the foramen spinosum.
+In the embryo that parent was part of a vessel that mostly disappears early.
+> The first aortic arch mostly regresses; what is left becomes part of the maxillary artery.
+~ W:Sphenopalatine_artery W:Middle_meningeal_artery W:Aortic_arches W:Maxillary_artery
+
+@l_arch_otitis | anat path | dev.embryo | H | pou1
+A 2-year-old boy with a cold cries at night and pulls at his ear.
+He has a fever, and his eardrum is red and bulging.
+Swelling near his adenoids has shut the passage that lets air in behind the drum.
+Pus has gathered in the space around his ossicles.
+Find the endoderm that lines both that passage and that space.
+> Endoderm of the first pouch lines the Eustachian tube and middle ear. A blocked tube is the usual start of otitis media.
+~ W:Otitis_media W:Pharyngeal_pouch_(embryology) N:C34176 W:Eustachian_tube
+
+@l_arch_swimmer | anat path | dev.embryo | H | cle1
+A 16-year-old girl on the swim team has had an itchy, sore ear for two days.
+It hurts when the examiner pushes on the tragus or pulls the auricle.
+The skin of the passage outside the drum is swollen and wet.
+Behind the drum, everything looks normal.
+Find the ectoderm that forms this passage, the only groove of its row to leave a lasting structure.
+> The first cleft becomes the external auditory meatus. The other clefts are covered over and vanish.
+~ W:Otitis_externa W:Pharyngeal_groove W:Ear_canal
+
+@l_arch_otoscler | path anat | dev.embryo | H | reich
+A 32-year-old woman slowly loses hearing in both ears. Her mother had the same problem.
+She also hears ringing, and her eardrums look normal.
+Bone conduction is better than air conduction.
+New spongy bone has fixed the ossicle that sits in the oval window.
+Find what that ossicle came from. It also forms the styloid process and the lesser horn of the hyoid.
+> The stapes comes from the second arch; the malleus and incus come from the first. Otosclerosis fixes the stapes.
+~ W:Otosclerosis W:Pharyngeal_arch W:Stapes O:anatomy-and-physiology-2e/16-3-the-cranial-nerve-exam
+
+@l_arch_bell | anat path | dev.embryo | H | mus2
+A 40-year-old man wakes up with a droopy mouth and drools his coffee.
+Food tastes odd on the front of his tongue.
+He cannot close one eye or wrinkle his forehead on that side.
+Ordinary sounds seem too loud in the ear on the same side.
+Find the group that no longer moves. It includes the tiny stapedius.
+> The facial nerve belongs to the second arch and moves the face, the stapedius, the stylohyoid and the posterior digastric.
+~ W:Bell's_palsy W:Pharyngeal_arch W:Hyperacusis W:Facial_nerve
+
+@l_arch_psa | anat | dev.embryo | L | art2
+A 29-year-old man hears a whooshing in one ear, in time with his pulse.
+His blood pressure is normal, and there is no tumor in the ear.
+A surgeon opens the middle ear and finds a small beating vessel.
+It runs straight through the ring of an ossicle, between its two legs.
+Everyone has this vessel as an embryo, but in most people it is gone before birth.
+> A stapedial artery that persists is a leftover of the second aortic arch. It explains why the stapes has a hole.
+~ W:Stapes W:Aortic_arches W:Persistent_stapedial_artery
+
+@l_arch_quinsy | path anat | dev.embryo | H | pou2
+A 19-year-old student has had a sore throat for a week. Now one side is far worse.
+He speaks as if he had a hot potato in his mouth.
+He can hardly open his mouth, and his uvula is pushed to the other side.
+Pus has collected beside a lump of lymph tissue in the side wall of the throat.
+Find the endoderm that gave this lump its lining.
+> The second pouch forms the lining of the palatine tonsil and its fossa.
+~ W:Peritonsillar_abscess N:C34289 W:Face_and_neck_development_of_the_human_embryo W:Tonsil
+
+@l_arch_cyst | path anat | dev.embryo | H | cle2
+A 22-year-old woman finds a smooth lump on the side of her neck after a cold.
+It does not hurt, and it does not move when she swallows or sticks out her tongue.
+It lies along the front edge of the sternocleidomastoid, below the angle of the jaw.
+It is filled with fluid and lined by epithelium.
+A groove on the outside of the embryo's neck should have closed over, but did not.
+> A branchial cleft cyst is a lateral neck mass. A thyroglossal duct cyst is in the midline and moves with swallowing.
+~ W:Branchial_cleft_cyst N:C2908 W:Pharyngeal_groove W:Thyroglossal_cyst
+
+@l_arch_strangle | anat | dev.embryo | L | car3
+A 35-year-old woman is found dead at home, and the police suspect a crime.
+There are pinpoint bleeds in her eyes and bruises on her neck.
+Imaging shows a break in a small bone that touches no other bone.
+The fracture runs through its long horn, which points backward.
+Find the embryonic source of that horn. The short horn comes from the bar above it.
+> The second arch forms the lesser horn and upper body of the hyoid; the third forms the greater horn and lower body.
+~ W:Hyoid_bone W:Hyoid_bone_fracture W:Pharyngeal_arch
+
+@l_arch_glosso | anat | dev.embryo | H | mus3
+A 58-year-old man has had trouble swallowing since a tumor grew at the base of his skull.
+Touching the back of his throat on the left no longer makes him gag.
+He has lost taste and touch on the back third of his tongue.
+Only one muscle gets its orders from the damaged nerve.
+It runs down from the styloid process and lifts the pharynx when he swallows.
+> The third arch has one muscle, the stylopharyngeus, and one nerve, the glossopharyngeal.
+~ W:Glossopharyngeal_nerve W:Pharyngeal_arch W:Stylopharyngeus_muscle N:C33639
+
+@l_arch_carotid | anat physio | dev.embryo | H | art3
+A 70-year-old man faints while he shaves the front of his neck.
+He has also fainted when he wore a tight collar.
+Pressure at one spot slows his heart and drops his blood pressure.
+The spot is a stretch sensor at a fork level with the upper edge of the thyroid cartilage.
+Find the embryonic vessel that made the trunk and the start of the inner branch.
+> The third aortic arches form the common carotid and the first part of the internal carotid on both sides.
+~ W:Carotid_sinus W:Aortic_arches W:Common_carotid_artery W:Reflex_syncope
+
+@l_arch_lowergland | anat path | dev.embryo | H | pou3d
+A 55-year-old woman has kidney stones and a high serum calcium.
+Her parathyroid hormone is high too, and a scan suggests one overactive gland.
+The surgeon looks behind the lower pole of the thyroid but finds nothing there.
+The missing gland sits in the upper chest, next to the thymus.
+It traveled with the thymus in the embryo and went down too far.
+> The lower parathyroids share a pouch with the thymus and migrate with it, so a stray one can lie in the mediastinum.
+~ W:Development_of_the_endocrine_system W:Pharyngeal_pouch_(embryology) W:Primary_hyperparathyroidism N:C34311 W:Parathyroid_adenoma W:Cervical_thymic_cyst
+
+@l_arch_digeorge | immuno gen | dev.embryo | H | pou3v
+A 3-month-old boy has thrush that keeps coming back and a third viral pneumonia.
+He was born with a heart defect, and he has low-set ears.
+FISH shows that a piece of chromosome 22 is missing.
+His T cells are few, while his B cells are present.
+A chest film shows an empty space where a large lymphoid organ should sit in a baby.
+> In DiGeorge syndrome the third and fourth pouches fail. Without a thymus, T cells cannot mature.
+~ W:DiGeorge_syndrome W:Pharyngeal_pouch_(embryology) N:C34311 M:D004062 W:Thymus
+
+@l_arch_singer | anat | dev.embryo | H | mus4
+A 38-year-old singer had part of her thyroid removed last month.
+Her speech is clear, but her voice tires quickly and has become flat.
+She can no longer reach her high notes.
+The surgeon tied the superior thyroid artery, and a thin nerve lay just beneath it.
+Find what that nerve moves: it stretches the vocal cords to raise the pitch.
+> The superior laryngeal nerve belongs to the fourth arch. Its external branch moves the cricothyroid, which tenses the cords.
+~ W:Superior_laryngeal_nerve W:Cricothyroid_muscle W:Pharyngeal_arch W:Recurrent_laryngeal_nerve
+
+@l_arch_interrupted | path anat | dev.embryo | L | art4l
+A 6-day-old girl who fed well at first turns gray and breathes fast.
+Her femoral pulses fade as the ductus closes.
+She has a ventricular septal defect, a low calcium and a deletion on chromosome 22.
+Echo shows a gap in the aorta: its upward and downward parts are not connected.
+The missing piece lies between the left common carotid and the left subclavian.
+> The left fourth aortic arch forms the aorta between the left carotid and the left subclavian. Type B interruption is a gap there.
+~ W:Interrupted_aortic_arch W:Aortic_arches W:DiGeorge_syndrome
+
+@l_arch_lusoria | path anat | dev.embryo | L | art4r
+A 45-year-old woman feels solid food stick behind her breastbone.
+A barium swallow shows a dent in the back of her esophagus.
+CT shows a vessel that leaves the aorta last and crosses behind the esophagus.
+It goes to her right arm, and she has no brachiocephalic trunk.
+The embryonic vessel that should form the first part of this artery disappeared.
+> When the right fourth arch artery regresses, the right subclavian comes off the descending aorta and passes behind the esophagus.
+~ W:Aberrant_subclavian_artery W:Aortic_arches W:Brachiocephalic_artery
+
+@l_arch_uppergland | anat path | dev.embryo | H | pou4d
+A 60-year-old man has weak bones, constipation and a high serum calcium.
+Tests show that he makes too much parathyroid hormone.
+The surgeon finds one enlarged gland behind the upper pole of the left thyroid lobe.
+Its cells arose apart from the thymus, unlike those of the lower pair.
+They began in the endoderm just behind the arch of the superior laryngeal nerve.
+> The order flips on the way down: the third pouch makes the lower parathyroids and the fourth makes the upper pair.
+~ W:Development_of_the_endocrine_system N:C34181 W:Pharyngeal_pouch_(embryology) W:Primary_hyperparathyroidism W:Recurrent_laryngeal_nerve
+
+@l_arch_medullary | path | dev.embryo | H | ubb
+A 34-year-old man has a hard lump in his thyroid, flushing and loose stools.
+His father had the same cancer and an adrenal tumor.
+He carries a mutation in the RET gene.
+Biopsy shows sheets of cells with amyloid between them.
+The tumor makes calcitonin. Find the embryonic structure that brought its parent cells into the gland.
+> Parafollicular cells reach the thyroid through the ultimobranchial body. Medullary carcinoma grows from them and makes calcitonin.
+~ W:Medullary_thyroid_cancer W:Parafollicular_cell N:C34174 M:D014460 W:Multiple_endocrine_neoplasia_type_2 W:Ultimopharyngeal_body
+
+@l_arch_fifth | anat | dev.embryo | H | arch5
+A student matches parts of an embryo's neck with adult structures.
+She pairs one part with chewing, one with the face, one with the carotids.
+She pairs two others with the larynx and the great vessels near the heart.
+One label is left over, and no adult nerve, cartilage or vessel fits it.
+In humans it appears for a short time at most and then regresses.
+> In humans the fifth arch is only brief or never forms, so the arches that count are 1, 2, 3, 4 and 6.
+~ W:Pharyngeal_arch W:Aortic_arches W:Recurrent_laryngeal_nerve
+
+@l_arch_hoarse | anat path | dev.embryo | H | mus6
+A 66-year-old smoker has been hoarse for two months and has lost weight.
+His cough has become weak, and he chokes on thin liquids.
+A mass in his left upper lung reaches the space below the aorta.
+Scoping shows that the left vocal cord does not move.
+The trapped nerve loops around the ligamentum arteriosum. Find what it moves.
+> The recurrent laryngeal nerve belongs to the sixth arch and moves all intrinsic laryngeal muscles except the cricothyroid.
+~ W:Recurrent_laryngeal_nerve W:Vocal_cord_paresis W:Larynx W:Lung_cancer
+
+@l_arch_pda | path anat | dev.embryo | H | art6l
+A baby born at 28 weeks breathes fast and has bounding pulses.
+Her mother had a rash and a fever early in the pregnancy.
+A murmur like a machine runs through systole and diastole under the left collarbone.
+Blood flows from the aorta into the pulmonary circulation.
+Indomethacin may close the vessel, which should have become a ligament.
+> The left sixth arch artery forms the ductus arteriosus. It stays open longer in preterm babies and after congenital rubella.
+~ W:Patent_ductus_arteriosus W:Aortic_arches W:Ductus_arteriosus W:Rubella W:Congenital_rubella_syndrome

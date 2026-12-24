@@ -1,0 +1,99 @@
+TP53 {p53, p53 gene, tumor protein p53, tp53 gene} | mol | gen biochem | H | multi.cell | -
+RB1 {rb, retinoblastoma protein, rb gene, rb protein, prb, retinoblastoma gene} | mol | gen biochem | H | neuro.eye msk.tumor | -
+KRAS {ras, k-ras, ras gene, kras gene, ras oncogene} | mol | gen biochem | H | gi.tumor pulm.tumor | -
+BRCA1 {brca-1, brca1 gene} | mol | gen biochem | H | female.breast female.tumor | -
+BRCA2 {brca-2, brca2 gene} | mol | gen biochem | H | female.breast male.tumor | -
+Li-Fraumeni syndrome {sbla syndrome, li fraumeni syndrome, li-fraumeni} | dx | gen path | H | multi.genetic msk.tumor | -
+Two-hit hypothesis {knudson hypothesis, knudson two-hit hypothesis, two hit hypothesis, knudson's hypothesis} | idea | gen | H | multi.genetics neuro.eye | W:Tumor_suppressor_gene W:Loss_of_heterozygosity
+Tumor suppressor gene {anti-oncogene, tumor suppressor, antioncogene, tumour suppressor gene} | idea | gen biochem | H | multi.genetics | -
+Proto-oncogene {proto-oncogenes, protooncogene, cellular oncogene, c-onc} | idea | gen biochem | H | multi.genetics | -
+Oncogene {oncogenes, oncogene activation} | idea | gen biochem | H | multi.genetics | -
+MYC {c-myc, myc gene, c-myc gene} | mol | gen biochem | H | heme.tumor | -
+MYCN {n-myc, mycn gene, n-myc gene} | mol | gen biochem | H | endo.adrenal neuro.tumor | -
+BRAF {b-raf, braf gene, braf v600e} | mol | gen biochem | H | skin.tumor endo.thyroid | -
+RET {ret gene, ret proto-oncogene, ret receptor} | mol | gen biochem | H | endo.family endo.thyroid gi.birth | -
+EGFR {epidermal growth factor receptor, erbb1, her1, erbb-1} | mol | gen biochem | H | pulm.tumor neuro.tumor multi.chemo | -
+KIT {c-kit, cd117, kit gene, stem cell factor receptor} | mol | gen biochem | H | gi.tumor heme.tumor | -
+ALK {anaplastic lymphoma kinase, alk gene} | mol | gen biochem | H | pulm.tumor heme.tumor | -
+CDKN2A {p16, p16ink4a, cdkn2a gene, ink4a} | mol | gen biochem | H | skin.tumor gi.tumor multi.cell | -
+PTEN {pten gene, phosphatase and tensin homolog} | mol | gen biochem | H | female.tumor male.tumor | -
+WT1 {wilms tumor 1, wt1 gene, wilms tumor gene} | mol | gen | H | renal.tumor | -
+SMAD4 {dpc4, smad4 gene, deleted in pancreatic cancer 4} | mol | gen biochem | H | gi.tumor | -
+Beta-catenin {β-catenin, ctnnb1, beta catenin, catenin beta-1} | mol | biochem gen | H | gi.tumor multi.cell | -
+Mismatch repair {dna mismatch repair, mmr, mismatch repair genes} | idea | biochem gen | H | multi.genetics gi.tumor | -
+MLH1 {mlh1 gene, mutl homolog 1} | mol | gen biochem | H | gi.tumor female.tumor | -
+MSH2 {msh2 gene, muts homolog 2} | mol | gen biochem | H | gi.tumor female.tumor | -
+Telomerase {htert, tert, telomerase reverse transcriptase} | mol | biochem gen | H | multi.cell multi.genetics | -
+Warburg effect {aerobic glycolysis, warburg phenomenon} | idea | biochem | H | multi.biochem | -
+PD-L1 {programmed death ligand 1, programmed death-ligand 1, cd274, b7-h1} | mol | immuno | H | imm.normal multi.chemo | N:C154807 N:C191689 W:PD-1_and_PD-L1_inhibitors N:C96022
+Metastasis {metastases, metastatic spread, secondary tumor, cancer spread} | idea | path | H | - | -
+Carcinoma in situ {cis, in situ carcinoma, preinvasive carcinoma} | idea | path histo | H | female.breast | -
+Anaplasia {anaplastic change, undifferentiated growth} | idea | path histo | H | - | -
+Desmoplasia {desmoplastic reaction, desmoplastic stroma} | idea | path histo | H | gi.tumor female.breast | -
+Tumor grade {grade, grading, histologic grade, tumor grading, tumor differentiation} | idea | path histo | H | - | -
+TNM staging system {tnm, tnm staging, tumor stage, cancer staging, tumor staging, stage, staging} | idea | path | H | - | -
+Carcinoma {epithelial malignancy, malignant epithelial tumor} | idea | path histo | H | - | -
+Sarcoma {mesenchymal malignancy, soft tissue sarcoma} | idea | path histo | H | msk.tumor | -
+Adenocarcinoma {glandular carcinoma} | idea | path histo | H | gi.tumor pulm.tumor | -
+Hamartoma {hamartomas, hamartomatous growth} | idea | path histo | H | pulm.tumor | -
+Teratoma {teratomas, teratoma tumor} | dx | path histo | H | female.tumor male.tumor | -
+CA-125 {ca 125, cancer antigen 125, muc16, ca125, carbohydrate antigen 125} | sign | path | H | female.tumor | M:D018394 N:C325
+Chromogranin A {chromogranin, cga, parathyroid secretory protein 1} | mol | path histo | H | pulm.tumor endo.family | -
+S100 protein {s-100, s100, s-100 protein} | mol | histo path | H | skin.tumor heme.tumor | -
+Vimentin {vimentin stain} | mol | histo path | H | multi.cell | -
+Desmin {desmin stain} | mol | histo path | H | multi.cell msk.normal | -
+Lactate dehydrogenase {ldh, lactic dehydrogenase, lactic acid dehydrogenase} | mol | biochem path | H | heme.anemia male.tumor multi.biochem | -
+Aflatoxin {aflatoxin b1, aflatoxins, aspergillus toxin} | mol | path micro | H | gi.tumor multi.toxin multi.fungi | -
+Asbestos {asbestos fibers, asbestos exposure, crocidolite} | mol | path | H | pulm.restrict pulm.tumor multi.toxin | -
+Vinyl chloride {vinyl chloride monomer, chloroethene, pvc monomer} | mol | path | H | gi.tumor multi.toxin | -
+Benzene {benzol} | mol | path | H | heme.tumor multi.toxin | -
+2-Naphthylamine {beta-naphthylamine, aromatic amines, aromatic amine, naphthylamine, aniline dye} | mol | path | H | renal.tumor multi.toxin | -
+Nitrosamine {nitrosamines, n-nitroso compounds} | mol | path | H | gi.tumor multi.toxin | -
+Tobacco smoke {cigarette smoke, tobacco, smoking, cigarette smoking, tobacco smoking, cigarettes} | mol | path | H | pulm.tumor renal.tumor | -
+Ionizing radiation {ionising radiation, x-rays, gamma rays, gamma radiation} | idea | path | H | multi.toxin heme.tumor endo.thyroid | -
+HPV E6 {e6, e6 protein, e6 oncoprotein, hpv e6 protein} | mol | micro path | H | female.tumor multi.virus | W:Papillomaviridae
+HPV E7 {e7, e7 protein, e7 oncoprotein, hpv e7 protein} | mol | micro path | H | female.tumor multi.virus | W:Papillomaviridae
+Oncovirus {oncogenic virus, tumor virus, oncogenic viruses, oncoviruses, tumor viruses} | idea | micro path | H | multi.virus | -
+Paraneoplastic syndrome {paraneoplastic syndromes, paraneoplasia} | idea | path | H | pulm.tumor | -
+Cowden syndrome {pten hamartoma tumor syndrome, multiple hamartoma syndrome, cowden disease, cowden's disease} | dx | gen path | H | female.breast endo.thyroid | -
+Loss of heterozygosity {loh, allelic loss} | idea | gen | H | multi.genetics | -
+Merlin {nf2 gene, schwannomin, neurofibromin 2, merlin protein} | mol | gen biochem | L | neuro.birth | -
+Pleomorphism {nuclear pleomorphism, cellular pleomorphism} | idea | path histo | L | - | -
+Choristoma {heterotopic rest, choristomas} | idea | path histo | L | - | -
+CA 15-3 {ca15-3, ca 27-29, cancer antigen 15-3} | sign | path | L | female.breast | -
+Synaptophysin {synaptophysin stain, p38 synaptic vesicle protein} | mol | histo path | L | neuro.tumor pulm.tumor | -
+Polycyclic aromatic hydrocarbon {polycyclic aromatic hydrocarbons, polyaromatic hydrocarbons} | mol | path | L | pulm.tumor multi.toxin | -
+Benzo(a)pyrene {benzopyrene, benzo[a]pyrene} | mol | path biochem | L | pulm.tumor multi.toxin | -
+Ames test {salmonella mutagenicity test, ames assay} | sign | gen biochem | L | multi.genetics | -
+Limbic encephalitis {paraneoplastic limbic encephalitis, autoimmune limbic encephalitis} | dx | path immuno | L | neuro.infect pulm.tumor | -
+Anti-Hu antibody {anti-hu, anna-1, antineuronal nuclear antibody type 1, anti-hu antibodies} | mol | immuno path | L | pulm.tumor neuro.nerve | M:D000067778 M:D020363 H:ORPHA:208999
+Anti-Yo antibody {anti-yo, purkinje cell antibody, pca-1, anti-yo antibodies} | mol | immuno path | L | neuro.degen female.tumor | M:D020362 M:D020363
+Hereditary diffuse gastric cancer {familial diffuse gastric cancer, hdgc, cdh1 gastric cancer} | dx | gen path | L | gi.tumor female.breast | -
+Dysplastic nevus syndrome {fammm syndrome, familial atypical multiple mole melanoma syndrome, atypical mole syndrome, fammm} | dx | gen path | L | skin.tumor gi.tumor | -
+Birt-Hogg-Dube syndrome {birt-hogg-dubé syndrome, bhd syndrome} | dx | gen path | L | renal.tumor pulm.chest skin.tumor | -
+Hereditary leiomyomatosis and renal cell cancer {hlrcc, reed syndrome, fumarate hydratase deficiency syndrome} | dx | gen path | L | renal.tumor female.tumor | H:OMIM:150800 W:Hereditary_leiomyomatosis_and_renal_cell_cancer_syndrome
+Epithelial-mesenchymal transition {emt, epithelial to mesenchymal transition} | idea | path biochem | L | - | -
+Gene amplification {amplification, oncogene amplification} | idea | gen | L | multi.genetics | -
+Clonal evolution {tumor heterogeneity, clonality, monoclonality, tumor progression, clonal selection of tumor cells} | idea | path gen | L | heme.tumor | -
+Cancer stem cell {cancer stem cells, tumor stem cell, tumor-initiating cell} | body | path | L | - | -
+p21 {cdkn1a, p21cip1, p21 protein, waf1} | mol | biochem gen | L | multi.cell | -
+MDM2 {hdm2, mdm2 gene, mouse double minute 2} | mol | biochem gen | L | msk.tumor multi.cell | -
+CDK4 {cyclin-dependent kinase 4, cdk4 gene} | mol | biochem gen | L | multi.cell multi.chemo | -
+PIK3CA {pi3k, pi3k alpha, pik3ca gene} | mol | gen biochem | L | female.breast multi.chemo | -
+MET {c-met, hepatocyte growth factor receptor, hgfr, met gene} | mol | gen biochem | L | renal.tumor pulm.tumor | -
+Hypoxia-inducible factor {hif-1, hif, hif-1 alpha, hif1a, hypoxia inducible factor, hif-1α} | mol | biochem physio | L | renal.tumor heme.normal | -
+Lymphatic spread {lymphatic metastasis, lymphogenous spread, lymph node metastasis} | idea | path anat | L | female.breast | -
+Hematogenous spread {hematogenous metastasis, bloodborne metastasis} | idea | path anat | L | - | W:Metastasis
+Lymphangitic carcinomatosis {lymphangitis carcinomatosa, lymphangitic spread} | dx | path | L | pulm.tumor | -
+Field cancerization {field effect, field cancerisation, field defect} | idea | path | L | pulm.upper renal.tumor | W:Neoplasm W:Metastasis
+NRAS {n-ras, nras gene} | mol | gen biochem | L | skin.tumor heme.tumor | -
+DCC {deleted in colorectal cancer, dcc gene, netrin receptor dcc} | mol | gen biochem | L | gi.tumor | -
+LMP1 {latent membrane protein 1, lmp-1, ebv latent membrane protein 1} | mol | micro path | L | multi.virus heme.tumor | -
+Neuron-specific enolase {nse, enolase 2, gamma-enolase, neuron specific enolase} | mol | path histo | L | pulm.tumor endo.adrenal | -
+Contact inhibition {density-dependent inhibition, contact inhibition of growth} | idea | biochem path | L | multi.cell | -
+Tumor promotion {tumor promoter, promotion, tumour promotion, phorbol ester} | idea | path | L | - | -
+Thorotrast {thorium dioxide, thorium dioxide suspension} | mol | path | L | gi.tumor multi.toxin | -
+Subacute sensory neuronopathy {paraneoplastic sensory neuropathy, sensory neuronopathy, ganglionopathy, pure sensory neuropathy, dorsal root ganglionopathy} | dx | path immuno | L | neuro.nerve pulm.tumor | H:ORPHA:208999 M:D000067778 N:C5420
+Stauffer syndrome {nephrogenic hepatic dysfunction, stauffer's syndrome} | dx | path | L | renal.tumor | -
+Adenoma {adenomas, benign glandular tumor} | idea | path histo | L | gi.tumor | -
+Papilloma {papillomas, benign papillary tumor} | idea | path histo | L | skin.tumor | -

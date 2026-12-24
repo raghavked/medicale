@@ -1,0 +1,103 @@
+@t6_psych_01 | path behav | psych.psychosis | H
+Fixed false belief: Thought insertion | Thought broadcasting | Thought withdrawal | Erotomania
+Broken flow of ideas in speech: Thought blocking | Clanging | Tangentiality | Loose associations
+Sensing something that is not there: Formication | Phantosmia | Hypnagogic images | Running commentary voices
+Catatonic motor sign: Waxy flexibility | Posturing | Echopraxia | Negativism
+> Blocking is what the listener hears: speech stops dead. Withdrawal is what the patient believes: someone took the thought away. Only the second is a delusion.
+~ W:Thought_insertion W:Thought_broadcasting W:Thought_withdrawal W:Erotomania W:Thought_blocking W:Clanging W:Tangential_speech W:Derailment_(thought_disorder) W:Formication W:Phantosmia W:Hypnagogia O:psychology-2e/15-8-schizophrenia W:Catatonia
+
+@t6_psych_02 | path biochem | psych.psychosis | H
+Psychosis from Wilson disease: High urine copper | Wing-beating tremor | Brown ring in the cornea | ATP7B mutation
+Psychosis from Huntington disease: Caudate atrophy | CAG repeats | Gene on chromosome 4 | Extra-long glutamine chain
+Psychosis from anti-NMDA encephalitis: Ovarian teratoma | GluN1 antibodies | White cells in spinal fluid | Can follow herpes infection
+Psychosis from acute porphyria: Port-wine urine | Colicky abdominal pain | Barbiturates set it off | Urine porphobilinogen
+> Before you call a psychosis primary, look for the clue outside the mind: a corneal ring, a shrunken caudate, an ovarian mass or dark urine.
+~ W:Wilson's_disease W:Huntington's_disease W:Anti-NMDA_receptor_encephalitis W:Acute_intermittent_porphyria
+
+@t6_psych_03 | behav path | psych.anxiety | H
+Feared because escape would be hard: Crowded public transit | Wide open spaces | Waiting in queues | Being outside home alone
+Feared because people may judge: Eating while others watch | Meeting strangers | Speaking in public | Being seen to blush
+Shows fear of parting from a parent: Will not sleep away from home | Shadows and clings at home | Nightmares of separation | Stomachache as mother leaves
+Feared as one thing in itself: Spiders | Heights | Injections | Dogs
+> The place does not make the diagnosis; the feared outcome does. Agoraphobia fears being trapped without help, and social anxiety fears being judged.
+~ W:Agoraphobia O:psychology-2e/15-4-anxiety-disorders W:Separation_anxiety_disorder W:Social_anxiety_disorder
+
+@t6_psych_04 | behav path | psych.anxiety | H
+OCD, the unwanted thought: Dread of germs | Images of harming a loved one | Doubts the water is turned off | Need for exact symmetry
+OCD, the act that eases it: Counting to oneself | Repeated praying | Rechecking a locked door | Lining up pencils
+PTSD, living the event again: Flashbacks | Nightmares of the crash | Memories of combat intrude | Distress at trauma reminders
+PTSD, always on guard: Exaggerated startle | Hypervigilance | Prone to outbursts | Difficulty getting to sleep
+> A compulsion can happen wholly in the mind. Counting and praying in silence are acts done to calm an obsession, so they are not obsessions themselves.
+~ O:psychology-2e/15-5-obsessive-compulsive-and-related-disorders W:Obsessive–compulsive_disorder W:Post-traumatic_stress_disorder O:psychology-2e/15-6-trauma-and-stressor-related-disorders W:Psychological_trauma W:Hypervigilance
+
+@t6_psych_05 | path behav | psych.mood | H
+Melancholic depression: Mood worst in the morning | Mood does not react | Early morning awakening | Severe weight loss
+Atypical depression: Brightens at positive events | Leaden paralysis | Increased appetite | Hypersomnia
+Hypomania: Less sleep but more energy | Lasts at least four days | Talkative, still functioning | Seen in bipolar II disorder
+Postpartum blues: Peak by day four or five | Over within two weeks | Crying mixed with joy | Affects most new mothers
+> Ask what a happy event does. The mood still lifts in atypical depression, but in melancholic depression nothing lifts it.
+~ W:Melancholic_depression W:Atypical_depression W:Hypomania W:Bipolar_disorder W:Postpartum_blues
+
+@t6_psych_06 | path physio | psych.mood | H
+Test finding high in major depression: Basal cortisol | Amygdala activity | Eye movements in REM sleep | Inflammatory cytokines
+Test finding low in major depression: REM latency | Hippocampal volume | Plasma BDNF | Delta sleep
+Risk factor for taking one's life: Past attempt | Firearms in the household | Hopelessness | Family history of suicide
+Lowers the chance of taking one's life: Lithium | Clozapine | Being religious | Limited access to firearms
+> REM sleep comes early in depression, so REM latency falls while the eye movements increase. Lithium and clozapine stand out for lowering suicide risk.
+~ W:Biology_of_depression W:Sleep W:Sleep_deprivation W:Wake_therapy W:Epigenetics_of_depression W:Suicide W:Clozapine
+
+@t6_psych_07 | behav path | psych.soma | H
+Functional neurologic disorder: Hoover sign | Astasia-abasia | Seizures with a normal EEG | Sudden blindness after stress
+Illness anxiety disorder: Too afraid to see a doctor | Thinks a cough is tuberculosis | Checks own body all day | Reassurance is short-lasting
+Factitious disorder imposed on self: Secret insulin injections | Open to unnecessary surgery | Assumes the sick role | Improbable tales, many stays
+Malingering: Ends when the goal is obtained | Fake madness to avoid prison | Sick only until duty is over | Feigns pain to get medication
+> Two questions sort these: is the symptom made on purpose, and for what? Factitious disorder seeks the patient role; malingering seeks a prize outside it.
+~ W:Functional_neurologic_disorder W:Astasia-abasia W:Psychogenic_non-epileptic_seizure W:Conversion_disorder W:Hypochondriasis W:C-peptide W:Hypoglycemia W:Factitious_disorder_imposed_on_self N:C92198 W:Malingering M:D008306
+
+@t6_psych_08 | behav path | psych.soma | H
+Depersonalization: Feels like a robot | Observes own body from outside | Own thoughts feel far away | Own reflection not accepted
+Derealization: Foggy, dreamlike world | Familiar places look alien | Pane of glass before the world | Surroundings lack depth
+Dissociative amnesia: Wanders off, takes a new name | Forgets who they are | Past lost, new learning intact | Gap around one trauma
+Korsakoff syndrome: Invented memories fill gaps | New memories do not form | Mammillary body damage | Thiamine deficiency
+> Dissociative amnesia wipes out the personal past but spares new learning. Korsakoff syndrome does damage the brain, and new memories fail to form.
+~ W:Depersonalization-derealization_disorder W:Depersonalization W:Derealization O:psychology-2e/15-9-dissociative-disorders W:Dissociative_amnesia N:C94328 W:Korsakoff_syndrome
+
+@t6_psych_09 | path nutr | psych.eating | H
+From repeated self-induced vomiting: Knuckle calluses | Acid erosion of tooth enamel | Swollen salivary glands | Metabolic alkalosis
+From long starvation: Lanugo | Amenorrhea | Slow heart rate | Low bone density
+When a starved person is refed: Low serum phosphate | Insulin surge | Increased basal metabolic rate | Low diphosphoglycerate
+From eating things that are not food: Lead poisoning | Hairball blocking the gut | Toxocara infection | Toxoplasma infection
+> Food can be the danger. When eating restarts, insulin drives phosphate into cells, and too little is left to make ATP and 2,3-diphosphoglycerate.
+~ W:Vomiting W:Russell's_sign W:Bulimia_nervosa W:Anorexia_nervosa W:Refeeding_syndrome W:Pica_(disorder)
+
+@t6_psych_10 | gen path | psych.child | H
+Rett syndrome: Constant hand-wringing | MECP2 mutation | Loss of spoken language | Spells of hyperventilation
+Fragile X syndrome: Large testes | CGG repeats | Long face, large ears | Mitral valve prolapse
+Fetal alcohol syndrome: Smooth philtrum | Thin upper lip | Short eye openings | Small from before birth
+Angelman syndrome: Frequent laughter | Missing maternal UBE3A | Paternal uniparental disomy | Abnormal imprinting
+> Rett syndrome takes away skills the child already had, such as speech and hand use. Angelman syndrome shows a happy manner and a missing maternal gene copy.
+~ W:Rett_syndrome M:D015518 N:C75488 D:1206 W:Fragile_X_syndrome H:OMIM:300624 D:0050665 W:Fetal_alcohol_spectrum_disorder W:Angelman_syndrome
+
+@t6_psych_11 | behav path | psych.child | H
+At least one month for the diagnosis: Post-traumatic stress disorder | Pica | Delusional disorder | Panic disorder
+At least three months for the diagnosis: Enuresis | Encopresis | Bulimia nervosa | Binge eating disorder
+At least six months for the diagnosis: ADHD | Oppositional defiant disorder | Generalized anxiety disorder | Schizophrenia
+At least one year for the diagnosis: Tourette syndrome | Prolonged grief in an adult | Cyclothymia in a child | Disruptive mood dysregulation
+> Children get shorter clocks in some disorders: cyclothymia needs one year in a child but two in an adult.
+~ N:C3389 O:psychology-2e/15-6-trauma-and-stressor-related-disorders W:Pica_(disorder) N:C94379 O:psychology-2e/15-4-anxiety-disorders W:Enuresis W:Encopresis W:DSM-5 W:Attention_deficit_hyperactivity_disorder W:Oppositional_defiant_disorder N:C92622 W:Diagnosis_of_schizophrenia W:Tourette_syndrome W:Prolonged_grief_disorder W:Cyclothymia W:Disruptive_mood_dysregulation_disorder
+
+@t6_psych_12 | behav path | psych.person | H
+Schizoid, has no wish for friends: Solitary lifestyle | Indifferent to praise | Emotional coldness | Rich inner fantasy world
+Avoidant, wants friends but is afraid: Strong desire for intimacy | Feels inferior to everyone | Fears being ridiculed | Must be certain of being liked
+Schizotypal, odd ideas and manner: Magical thinking | Eccentric dress | Peculiar speech | Brief unusual perceptions
+Paranoid, trusts nobody: Bears grudges | Hidden threats in kind remarks | Doubts partner's fidelity | Fears that confiding will harm
+> All four may have few friends. Ask why: no interest, fear of rejection, oddness or mistrust.
+~ D:10936 M:D012557 N:C92631 W:Avoidant_personality_disorder W:Schizotypal_personality_disorder M:D012569 O:psychology-2e/15-11-personality-disorders W:Paranoid_personality_disorder
+
+@t6_psych_13 | behav path | psych.person | H
+Borderline: Chronic emptiness | Splitting | Self-harm to ease distress | Unstable self-image
+Histrionic: Uneasy unless in the center | Shallow, theatrical emotion | Seductive manner | Vague, dramatic speech
+Narcissistic: Sense of entitlement | Craves admiration | Often envious of others | Fantasies of unlimited success
+Dependent: Others run their life | Rarely expresses disagreement | Needs advice on small choices | Urgently seeks new caregiver
+> Many people here need others. Histrionic wants attention of any kind, narcissistic wants admiration, and dependent wants to be looked after.
+~ W:Borderline_personality_disorder O:psychology-2e/15-11-personality-disorders W:Histrionic_personality_disorder W:Narcissistic_personality_disorder W:Dependent_personality_disorder

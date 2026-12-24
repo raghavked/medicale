@@ -1,0 +1,243 @@
+%map skin | Layers of the skin | Layer | Kind | Compartment | Found in
+%levels Horny layer | Clear layer | Granular layer | Spinous layer | Basal layer | Basement membrane zone | Papillary dermis | Reticular dermis | Border of dermis and fat | Subcutaneous fat | Deep fascia
+%site corn | Stratum corneum {cornified layer, horny layer, keratin layer} | 1 | Cell layer | Epidermis | All skin
+%site lucid | Stratum lucidum {clear layer, translucent layer} | 2 | Cell layer | Epidermis | Palms and soles only
+%site gran | Stratum granulosum {granular layer, granular cell layer} | 3 | Cell layer | Epidermis | All skin
+%site spin | Stratum spinosum {spinous layer, prickle cell layer, spinous cell layer} | 4 | Cell layer | Epidermis | All skin
+%site desmo | Desmosome {desmosomes, macula adherens} | 4 | Attachment | Epidermis | All skin
+%site langer | Langerhans cell {langerhans cells, epidermal dendritic cell} | 4 | Single cell | Epidermis | All skin
+%site basal | Basal keratinocyte {stratum basale, basal layer, basal cell, stratum germinativum} | 5 | Cell layer | Epidermis | All skin
+%site melan | Melanocyte {melanocytes, pigment cell} | 5 | Single cell | Epidermis | All skin
+%site merkel | Merkel cell-neurite complex {merkel cell, merkel disc, merkel nerve ending} | 5 | Nerve ending | Epidermis | All skin
+%site hemi | Hemidesmosome {hemidesmosomes} | 6 | Attachment | Junction | All skin
+%site lamlu | Lamina lucida | 6 | Attachment | Junction | All skin
+%site anchor | Anchoring fibrils {anchoring fibril, type vii collagen, collagen vii, sublamina densa} | 6 | Attachment | Junction | All skin
+%site papil | Dermal papilla {dermal papillae, papillary dermis, tip of the dermal papilla} | 7 | Connective tissue | Dermis | All skin
+%site meiss | Meissner corpuscle {tactile corpuscle, meissner's corpuscle, touch corpuscle} | 7 | Nerve ending | Dermis | Mostly hairless skin
+%site retic | Collagen of the reticular dermis {reticular dermis, dermal collagen, reticular layer} | 8 | Connective tissue | Dermis | All skin
+%site elast | Elastic fibers of the dermis {elastic fibers, elastic fibres} | 8 | Connective tissue | Dermis | All skin
+%site foll | Hair follicle {hair follicles} | 8 | Hair or gland | Dermis | Not palms or soles
+%site sebac | Sebaceous gland {sebaceous glands, oil gland} | 8 | Hair or gland | Dermis | Not palms or soles
+%site arrect | Arrector pili muscle {arrector pili, hair erector muscle, arrector muscle} | 8 | Hair or gland | Dermis | Not palms or soles
+%site eccr | Eccrine sweat gland {eccrine gland, merocrine sweat gland} | 9 | Hair or gland | Dermis | All skin
+%site apocr | Apocrine sweat gland {apocrine gland, apocrine glands} | 9 | Hair or gland | Dermis | Not palms or soles
+%site pacin | Pacinian corpuscle {lamellar corpuscle, pacinian corpuscles, vater-pacini corpuscle} | 9 | Nerve ending | Dermis | All skin
+%site septa | Septa of the subcutaneous fat {fat septa, fibrous septa, subcutaneous septa, interlobular septa} | 10 | Connective tissue | Below the dermis | All skin
+%site lobul | Fat lobule {subcutaneous fat, fat lobules} | 10 | Connective tissue | Below the dermis | All skin
+%site fasc | Deep fascia {fascia, fascial plane} | 11 | Connective tissue | Below the dermis | All skin
+
+@l_skin_tinea | micro path | skin.infect | H | corn
+A 17-year-old wrestler has an itchy spot on his forearm.
+It has grown for two weeks into a ring with a raised, scaly edge and a clear center.
+A scraping in potassium hydroxide shows branching hyphae with cross walls.
+The fungus lives on keratin and spreads outward, not down into living cells.
+It stays among flat dead cells that have no nuclei.
+> Dermatophytes such as Trichophyton digest keratin, so ringworm of the body stays in the stratum corneum.
+~ D:12179 W:Dermatophyte W:Tinea_corporis W:Stratum_corneum
+
+@l_skin_scabies | micro | skin.infect | H | corn
+A nursing home resident itches so badly at night that he cannot sleep.
+Two aides who care for him now itch as well.
+Tiny wavy lines run between his fingers and across his wrists.
+A scraping shows a mite with eggs.
+The female digs her tunnel through dead cells only and never goes deeper.
+> Sarcoptes scabiei tunnels in the stratum corneum; the itch is an allergic reaction to the mites, their eggs, and their waste.
+~ W:Scabies D:8295 W:Sarcoptes_scabiei
+
+@l_skin_lucidum | histo | skin.normal | L | lucid
+Two skin samples from one person are compared under a light microscope.
+One is from the fingertip and one is from the forearm.
+The fingertip has five sheets of epidermal cells, and the forearm has four.
+The extra sheet is a pale, see-through band of flat dead cells.
+Its cells are filled with eleidin, on their way to becoming fully keratinized.
+> Only thick skin, on palms and soles, shows a stratum lucidum between the granular and the horny layer.
+~ W:Stratum_lucidum W:Epidermis O:anatomy-and-physiology-2e/5-1-layers-of-the-skin
+
+@l_skin_ssss | micro path | skin.infect | H | gran
+A 2-year-old boy has a fever and red skin that hurts to touch.
+Thin blisters break, and large sheets peel off his armpits and groin.
+His mouth and eyes are not affected.
+A toxin from Staphylococcus aureus cuts desmoglein 1.
+The split runs high in the epidermis, among cells full of keratohyalin.
+> Exfoliative toxins cleave desmoglein 1 at the stratum granulosum; the shallow split spares mucosa, unlike toxic epidermal necrolysis.
+~ W:Staphylococcal_scalded_skin_syndrome W:Stratum_granulosum
+
+@l_skin_pv | immuno path | skin.inflame | H | desmo
+A 52-year-old woman has had painful sores in her mouth for two months.
+Now limp blisters on her chest burst at a touch.
+Rubbing normal skin makes its surface slide off.
+Rounded keratinocytes float loose inside the blister, and IgG outlines every cell.
+Her antibodies hit the glue that joins one keratinocyte to the next.
+> Pemphigus vulgaris: IgG against desmoglein 3 breaks cell-to-cell junctions, so blisters are flaccid and the mouth is involved.
+~ W:Pemphigus W:Pemphigus_vulgaris W:Acantholysis W:Desmosome
+
+@l_skin_nickel | immuno path | imm.react | H | langer
+A 24-year-old woman gets an itchy, blistering rash under her new belt buckle.
+It starts about two days after each time she wears it.
+A patch test with nickel reproduces the rash.
+T cells cause the damage, but another cell first had to show them the metal.
+That cell sits among keratinocytes, holds Birbeck granules, and walks to a lymph node.
+> In contact dermatitis, Langerhans cells carry the antigen from the epidermis to naive T cells in the lymph node (type IV reaction).
+~ W:Langerhans_cell W:Nickel_allergy
+
+@l_skin_ebs | gen path | skin.injury | H | basal
+A 1-year-old boy gets blisters on his hands and feet when he crawls.
+His father had the same problem as a child.
+Even a small knock raises a new one.
+A gene for keratin 5 or keratin 14 is altered.
+The fragile cells are the ones that divide to renew the whole epidermis.
+> Epidermolysis bullosa simplex: faulty keratin 5 or 14 lets the basal keratinocytes rupture under friction.
+~ W:Epidermolysis_bullosa_simplex W:Epidermolysis_bullosa W:Stratum_basale W:Keratinocyte
+
+@l_skin_bcc | path | skin.tumor | H | basal
+A 70-year-old farmer has a small bump beside his nose that has grown for a year.
+It is pearly, and fine vessels cross its surface.
+Sunlight left thymine dimers that were not repaired.
+The tumor almost never spreads to distant organs.
+Its cells look like the single row of columnar cells that rests on the basement membrane.
+> Basal cell carcinoma is the most common skin cancer: locally destructive, rarely metastatic.
+~ W:Basal-cell_carcinoma W:Stratum_basale
+
+@l_skin_vitiligo | immuno path | skin.inflame | H | melan
+A 26-year-old woman has chalk-white patches around her mouth and on both hands.
+They do not itch or scale, and they glow under a Wood lamp.
+She also has autoimmune thyroid disease.
+In the patches one cell type is gone, but the keratinocytes are healthy.
+The lost cells came from the neural crest and used tyrosinase.
+> Vitiligo is autoimmune loss of melanocytes; in albinism the cells are present but make too little melanin.
+~ W:Vitiligo W:Melanocyte W:Neural_crest
+
+@l_skin_bp | immuno path | skin.inflame | H | hemi
+A 78-year-old man has had an itchy, red, raised rash like hives for weeks.
+Tense bullae erupt on his inner thighs and upper arms; he has no oral lesions.
+Keratinocytes still hold on to each other, so there is no acantholysis.
+Eosinophils fill the blister, and IgG and C3 form a straight line where epidermis meets dermis.
+The antibodies bind studs that rivet the lowest keratinocytes to the matrix.
+> Bullous pemphigoid: IgG against BP180 and BP230 in hemidesmosomes lifts the whole epidermis, so blisters are tense.
+~ W:Bullous_pemphigoid W:Hemidesmosome W:Acantholysis W:Dermoepidermal_junction
+
+@l_skin_jeb | gen path | skin.injury | L | lamlu
+A newborn girl has large raw areas on her skin and a hoarse cry.
+Her healthy parents are cousins.
+Her keratin 14 and type VII collagen genes are normal.
+A mutation in LAMA3 stops cells from making a protein that holds the epidermis down.
+Electron microscopy shows a split in the pale upper sheet of the basement membrane.
+> Junctional epidermolysis bullosa splits the lamina lucida: laminin 332 is usually faulty or missing, and inheritance is recessive.
+~ D:3209 W:Epidermolysis_bullosa H:ORPHA:79404 W:Junctional_epidermolysis_bullosa_(medicine)
+
+@l_skin_deb | gen path | skin.injury | L | anchor
+An 8-year-old boy has had fragile skin with severe blistering since birth.
+Open wounds heal slowly with extensive scarring, and his esophagus is obstructed.
+Chronic inflammation puts him at risk of squamous cell carcinoma.
+His COL7A1 gene is mutated.
+The split lies below the basal lamina, where loops should tie it to dermal collagen.
+> In dystrophic epidermolysis bullosa the anchoring fibrils (type VII collagen) are faulty or missing, so the split is deep and heals with scars.
+~ W:Epidermolysis_bullosa_dystrophica W:Anchoring_fibrils N:C200656
+
+@l_skin_dh | immuno path | skin.inflame | H | papil
+A 34-year-old man has clusters of tiny blisters on his elbows, knees, and buttocks.
+The itch is so strong that he scratches most of them open.
+He also has bloating and iron deficiency, and both improve without wheat.
+Biopsy beside a blister shows small heaps of neutrophils and granular IgA.
+They gather in the fingerlike tips of connective tissue that poke up into the epidermis.
+> Dermatitis herpetiformis goes with celiac disease: granular IgA and neutrophils in the dermal papillae.
+~ W:Dermatitis_herpetiformis W:Dermis
+
+@l_skin_meissner | anat physio | neuro.normal | H | meiss
+A researcher strokes a feather across a volunteer's fingertip.
+A nerve fires when the feather starts to move, then quickly falls silent.
+It responds best to slow vibration, at 10 to 50 hertz.
+The nerve ending is an oval capsule with flat cells stacked inside it.
+It sits high in the dermis, just beneath the epidermis of hairless skin.
+> Meissner corpuscles lie in dermal papillae and adapt fast to light touch; Pacinian corpuscles lie deep and prefer fast vibration.
+~ W:Tactile_corpuscle N:C13171 W:Pacinian_corpuscle
+
+@l_skin_keloid | path | skin.injury | H | retic
+A 19-year-old woman had her ears pierced a year ago.
+A firm, shiny lump has formed at one hole and keeps growing.
+It has spread far past the edges of the first wound.
+It looks like a tumor, but no cancer cells are found.
+Biopsy shows thick, disordered bundles made by fibroblasts well below the epidermis.
+> A keloid is excess collagen in the dermis that grows beyond the wound; a hypertrophic scar stays inside its borders.
+~ M:D007627 N:C3145 W:Scar W:Dermis
+
+@l_skin_pxe | gen path | skin.injury | L | elast
+A 22-year-old woman has small yellow bumps on the sides of her neck.
+The skin there and in her armpits hangs loose.
+Her eye exam shows cracks that radiate from the optic disc.
+Her ABCC6 gene is mutated, and her arteries harden early.
+Calcium has settled on the strands that let the skin spring back.
+> Pseudoxanthoma elasticum mineralizes elastic fibers in skin, Bruch membrane (angioid streaks), and arteries.
+~ W:Pseudoxanthoma_elasticum O:anatomy-and-physiology-2e/5-1-layers-of-the-skin
+
+@l_skin_areata | immuno path | skin.gland | H | foll
+A 20-year-old man finds a bald patch the size of a coin on his scalp.
+The skin there is smooth, with no scale and no scar.
+A fungal test is negative.
+Lymphocytes crowd like bees around a structure that has lost its immune privilege.
+Growth cycles through anagen, catagen, and telogen in this structure.
+> Alopecia areata is an autoimmune attack on hair follicles; the skin is not scarred, so regrowth is possible.
+~ W:Alopecia_areata W:Hair_follicle
+
+@l_skin_acne | path physio | skin.gland | H | sebac
+A 15-year-old boy has blackheads and pimples on his face and upper back.
+They began when puberty did.
+Androgens made one kind of skin structure larger and more active.
+Isotretinoin helps because it lowers the output of this structure.
+It is missing from palms and soles, and before birth it helped to make vernix.
+> Acne: androgens drive the sebaceous glands, oil and dead cells plug the follicle, and Cutibacterium acnes multiplies.
+~ W:Acne W:Sebaceous_gland W:Erythromycin/isotretinoin
+
+@l_skin_goose | pharm physio | psych.substance | H | arrect
+A 31-year-old man stopped using heroin yesterday.
+He yawns, his nose runs, and his belly cramps.
+His pupils are wide, and his pulse is fast.
+His arms are covered with goose bumps, although the room is warm.
+Sympathetic nerves are making tiny bundles of smooth muscle contract.
+> Opioid withdrawal frees sympathetic outflow, and the arrector pili muscles raise goose bumps; "cold turkey" may come from this.
+~ W:Goose_bumps W:Opioid_use_disorder W:Arrector_pili_muscle
+
+@l_skin_cf | gen physio | pulm.lower | H | eccr
+A mother says that her 5-month-old son tastes salty when she kisses him.
+He eats well but gains little weight, and his stools are large and greasy.
+Pilocarpine is applied to his forearm with a weak current.
+The fluid collected afterward has too much chloride.
+A duct that should take salt back lacks a working CFTR channel.
+> In cystic fibrosis the sweat duct cannot reabsorb chloride, so sodium stays behind too and the sweat is salty.
+~ W:Cystic_fibrosis W:Sweat_test W:Eccrine_sweat_gland
+
+@l_skin_bo | physio anat | skin.gland | H | apocr
+A 12-year-old girl has a strong armpit odor that she never had as a child.
+She is healthy and in early puberty.
+The smell appears only after skin bacteria break down an oily secretion.
+The structures that make it are also found around the nipples and in the groin.
+Their ducts open into hair follicles, not straight onto the skin.
+> Apocrine glands start work at puberty; their secretion has no odor until bacteria act on it.
+~ W:Apocrine_sweat_gland W:Body_odor
+
+@l_skin_pacini | anat physio | neuro.normal | H | pacin
+A physician holds a buzzing tuning fork against a patient's ankle.
+A fast-adapting nerve ending picks up the signal.
+It prefers rapid vibration, of a few hundred hertz.
+Under the microscope it looks like a sliced onion, with 20 to 60 rings.
+It is one of the largest touch receptors and lies in the deepest part of the skin.
+> Pacinian corpuscles: deep, layered, fast-adapting sensors of vibration; Meissner corpuscles are shallow and prefer slow flutter.
+~ W:Pacinian_corpuscle W:Tactile_corpuscle W:Subcutaneous_tissue
+
+@l_skin_en | path | skin.inflame | H | septa
+A 27-year-old woman has tender red lumps on both shins.
+She had a fever and a sore throat three weeks ago.
+The lumps can be felt better than seen, and they do not form ulcers.
+They heal without a scar in a few weeks.
+Biopsy shows inflamed, thickened partitions between groups of fat cells.
+> Erythema nodosum is a septal panniculitis; look for strep throat, sarcoidosis, or inflammatory bowel disease.
+~ W:Erythema_nodosum W:Crohn's_disease W:Panniculitis W:Subcutaneous_tissue
+
+@l_skin_necfasc | micro path | skin.infect | H | fasc
+A 58-year-old man with diabetes scraped his shin yesterday.
+Now he has a high fever and pain far worse than the skin suggests.
+The redness spreads by the hour, and dark blisters appear.
+Culture grows Streptococcus pyogenes.
+At surgery, a finger slides easily along a gray, dead sheet over the muscle.
+> Necrotizing fasciitis runs along the fascial plane; pain out of proportion to the skin is the early clue, and surgery confirms it.
+~ W:Necrotizing_fasciitis N:C84916 M:D019115

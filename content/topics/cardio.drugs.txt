@@ -1,0 +1,107 @@
+Lisinopril {prinivil, zestril} | drug | pharm | H | cardio.pressure renal.drugs | -
+Losartan {cozaar} | drug | pharm | H | cardio.pressure renal.drugs | -
+Metoprolol {lopressor, toprol} | drug | pharm | H | cardio.ischemia cardio.failure | -
+Propranolol {inderal} | drug | pharm | H | endo.thyroid neuro.degen | -
+Digoxin {digitalis, lanoxin} | drug | pharm | H | cardio.failure cardio.rhythm | -
+Amiodarone {cordarone, pacerone} | drug | pharm | H | cardio.rhythm pulm.restrict endo.thyroid | -
+Nitroglycerin {glyceryl trinitrate, gtn, ntg} | drug | pharm | H | cardio.ischemia | -
+Atorvastatin {lipitor} | drug | pharm biochem | H | cardio.vessel multi.biochem | -
+Verapamil {calan} | drug | pharm | H | cardio.rhythm cardio.pressure | -
+Amlodipine {norvasc} | drug | pharm | H | cardio.pressure | -
+Epinephrine {adrenaline, epipen} | drug | pharm | H | multi.shock imm.react pulm.drugs | -
+Norepinephrine infusion {levophed, norepinephrine drip} | drug | pharm | H | multi.shock | W:Norepinephrine_(medication) W:Septic_shock
+Phenylephrine {neo-synephrine, neosynephrine} | drug | pharm | H | multi.shock pulm.drugs | -
+Dobutamine {dobutrex} | drug | pharm | H | multi.shock cardio.failure | -
+Dopamine infusion {intropin, dopamine drip} | drug | pharm | H | multi.shock renal.drugs | W:Dopamine_therapy W:Dopamine
+Isoproterenol {isoprenaline, isuprel} | drug | pharm | H | cardio.rhythm | -
+Hydralazine {apresoline} | drug | pharm | H | cardio.pressure cardio.failure ob.drugs | -
+Diltiazem {cardizem} | drug | pharm | H | cardio.rhythm cardio.pressure | -
+Nifedipine {adalat, procardia} | drug | pharm | H | cardio.pressure ob.drugs | -
+Sacubitril {sacubitril/valsartan, sacubitril-valsartan, entresto, arni} | drug | pharm | H | cardio.failure | -
+Nitroprusside {sodium nitroprusside, nipride} | drug | pharm | H | cardio.pressure multi.toxin | -
+Procainamide {pronestyl} | drug | pharm | H | cardio.rhythm multi.immune | -
+Quinidine | drug | pharm | H | cardio.rhythm | -
+Flecainide {tambocor} | drug | pharm | H | cardio.rhythm | -
+Sotalol {betapace} | drug | pharm | H | cardio.rhythm | -
+Dofetilide {tikosyn} | drug | pharm | H | cardio.rhythm | -
+Phenoxybenzamine {dibenzyline} | drug | pharm | H | endo.adrenal | -
+Phentolamine {regitine} | drug | pharm | H | endo.adrenal cardio.pressure | -
+Prazosin {minipress} | drug | pharm | H | male.drugs psych.anxiety | -
+Clonidine {catapres} | drug | pharm | H | cardio.pressure psych.child | -
+Methyldopa {alpha-methyldopa, aldomet} | drug | pharm | H | ob.drugs heme.anemia | -
+Labetalol {trandate, normodyne} | drug | pharm | H | cardio.pressure ob.drugs | -
+Carvedilol {coreg} | drug | pharm | H | cardio.failure | -
+Esmolol {brevibloc} | drug | pharm | H | cardio.rhythm cardio.vessel | -
+Atenolol {tenormin} | drug | pharm | H | cardio.pressure | -
+Minoxidil {rogaine, loniten} | drug | pharm | H | skin.gland | -
+Aliskiren {tekturna} | drug | pharm | H | renal.drugs | -
+Captopril {capoten} | drug | pharm | H | renal.drugs | -
+Valsartan {diovan} | drug | pharm | H | cardio.failure renal.drugs | -
+Isosorbide dinitrate {isordil} | drug | pharm | H | cardio.ischemia cardio.failure | -
+Ezetimibe {zetia} | drug | pharm | H | cardio.vessel gi.drugs | -
+Niacin {nicotinic acid, vitamin b3, niaspan} | drug | pharm nutr | H | multi.nutrition | -
+Gemfibrozil {lopid} | drug | pharm | H | cardio.vessel gi.liver | -
+Fenofibrate {tricor} | drug | pharm | H | cardio.vessel | -
+Cholestyramine {colestyramine, questran} | drug | pharm | H | gi.drugs | -
+Evolocumab {repatha, pcsk9 antibody} | drug | pharm | H | cardio.vessel | -
+Milrinone {primacor} | drug | pharm | H | cardio.failure | -
+Ivabradine {corlanor} | drug | pharm | H | cardio.failure | -
+Ranolazine {ranexa} | drug | pharm | H | cardio.ischemia | -
+Fenoldopam {corlopam} | drug | pharm | H | cardio.pressure renal.drugs | -
+Digoxin immune Fab {digoxin-specific antibody fragments, digibind, digifab, anti-digoxin fab} | drug | pharm | H | multi.toxin | W:Digoxin_toxicity W:Digoxin O:pharmacology/17-6-unclassified-antidysrhythmics
+Midodrine {proamatine} | drug | pharm | H | cardio.pressure | -
+Digoxin toxicity {digitalis toxicity, digoxin poisoning, digitalis poisoning} | dx | pharm path | H | multi.toxin cardio.rhythm | -
+ACE inhibitor cough {ace inhibitor-induced cough, bradykinin cough} | dx | pharm | H | pulm.lower | W:ACE_inhibitor W:Bradykinin W:Captopril
+ACE inhibitor angioedema {ace inhibitor-induced angioedema, bradykinin-mediated angioedema} | dx | pharm immuno | H | imm.react | W:Drug-induced_angioedema W:Angioedema W:Bradykinin
+Reflex tachycardia {baroreflex tachycardia} | idea | pharm physio | H | cardio.normal | W:Baroreflex W:Fenoldopam W:Nicardipine N:C28906
+Reflex bradycardia {baroreflex bradycardia} | idea | pharm physio | H | cardio.normal | -
+Use dependence {state dependence, use-dependent block} | idea | pharm | H | cardio.rhythm | W:Quinidine W:Phenytoin W:Flecainide
+HMG-CoA reductase {hydroxymethylglutaryl-coa reductase, 3-hydroxy-3-methylglutaryl-coa reductase, hmgcr} | mol | pharm biochem | H | multi.biochem | -
+First-dose hypotension {first-dose phenomenon, first-dose effect, first dose syncope} | idea | pharm | H | male.drugs | W:First-dose_phenomenon W:Prazosin
+Rebound hypertension {clonidine withdrawal, clonidine rebound} | dx | pharm | H | cardio.pressure | W:Rebound_effect W:Clonidine W:Secondary_hypertension
+Vaughan Williams classification {vaughan-williams classification, singh-vaughan williams classification} | idea | pharm | H | cardio.rhythm | W:Antiarrhythmic_agent
+Alprostadil {prostaglandin e1, pge1, prostin vr} | drug | pharm | H | cardio.birth male.drugs | -
+Nitrate tolerance {monday disease, nitroglycerin tolerance, nitrate headache} | idea | pharm | L | multi.pharm | W:Nitrovasodilator W:Isosorbide_dinitrate W:Nitroglycerin_(medication)
+Rosuvastatin {crestor} | drug | pharm | L | - | -
+Simvastatin {zocor} | drug | pharm | L | multi.pharm | -
+Lovastatin {mevacor} | drug | pharm | L | - | -
+Pravastatin {pravachol} | drug | pharm | L | - | -
+Alirocumab {praluent} | drug | pharm | L | - | -
+Inclisiran {leqvio} | drug | pharm gen | L | multi.genetics | -
+Bempedoic acid {nexletol} | drug | pharm biochem | L | - | -
+Icosapent ethyl {eicosapentaenoic acid ethyl ester, ethyl eicosapentaenoic acid, vascepa, fish oil} | drug | pharm nutr | L | - | -
+Colesevelam {welchol} | drug | pharm | L | - | -
+Lomitapide {juxtapid} | drug | pharm | L | - | -
+Enalapril {vasotec} | drug | pharm | L | renal.drugs | -
+Ramipril {altace} | drug | pharm | L | - | -
+Candesartan {atacand} | drug | pharm | L | - | -
+Bisoprolol {zebeta} | drug | pharm | L | cardio.failure | -
+Nebivolol {bystolic} | drug | pharm | L | - | -
+Nadolol {corgard} | drug | pharm | L | gi.liver | -
+Pindolol {visken} | drug | pharm | L | - | -
+Acebutolol {sectral} | drug | pharm | L | - | -
+Reserpine | drug | pharm | L | psych.mood | -
+Disopyramide {norpace} | drug | pharm | L | cardio.rhythm cardio.muscle | -
+Mexiletine {mexitil} | drug | pharm | L | cardio.rhythm | -
+Propafenone {rythmol} | drug | pharm | L | cardio.rhythm | -
+Ibutilide {corvert} | drug | pharm | L | cardio.rhythm | -
+Dronedarone {multaq} | drug | pharm | L | cardio.rhythm | -
+Isosorbide mononitrate {imdur} | drug | pharm | L | cardio.ischemia | -
+Nicardipine {cardene} | drug | pharm | L | cardio.pressure | -
+Clevidipine {cleviprex} | drug | pharm | L | cardio.pressure | -
+Nimodipine {nimotop} | drug | pharm | L | neuro.stroke | -
+Nesiritide {natrecor} | drug | pharm | L | cardio.failure | -
+Vasopressin infusion {vasostrict, vasopressin drip} | drug | pharm | L | multi.shock | W:Vasopressin_(medication) W:Vasopressin
+Ephedrine | drug | pharm | L | - | -
+Droxidopa {northera} | drug | pharm | L | cardio.pressure neuro.degen | -
+Angiotensin II infusion {giapreza, synthetic angiotensin ii} | drug | pharm | L | multi.shock | M:D000804 W:Angiotensin W:Vasodilatory_shock
+Mavacamten {camzyos} | drug | pharm | L | cardio.muscle | -
+Tafamidis {vyndamax, vyndaqel} | drug | pharm | L | cardio.muscle | -
+Vericiguat {verquvo} | drug | pharm | L | cardio.failure | -
+Regadenoson {lexiscan} | drug | pharm | L | cardio.ischemia | -
+Metyrosine {alpha-methyltyrosine, demser, metirosine} | drug | pharm biochem | L | endo.adrenal | -
+Hexamethonium | drug | pharm | L | neuro.drugs | -
+Cinchonism {quinism} | dx | pharm | L | multi.toxin neuro.ear | -
+PCSK9 {proprotein convertase subtilisin/kexin type 9} | mol | pharm biochem | L | multi.biochem | -
+NPC1L1 {niemann-pick c1-like 1} | mol | pharm biochem | L | gi.normal | W:Ezetimibe N:C74462 N:C123926
+Pentoxifylline {trental} | drug | pharm | L | cardio.vessel | -

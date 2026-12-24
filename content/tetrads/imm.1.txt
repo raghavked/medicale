@@ -1,0 +1,135 @@
+@t1_imm_01 | anat immuno | imm.normal | H
+Part of the spleen: Red pulp | White pulp | Cords of Billroth | Periarteriolar sheath
+Part of a lymph node: Paracortex | Subcapsular sinus | Medullary cords | Afferent lymphatic vessels
+Seen in the thymus: Hassall corpuscles | Double-positive T cells | Epithelium that makes AIRE | Positive selection
+Part of mucosal lymphoid tissue: Peyer patches | M cells | Adenoids | Palatine tonsils
+> T cells gather in two zones that are easy to swap: the sheath around arteries in the spleen, and the paracortex in a lymph node.
+~ W:Red_pulp W:White_pulp W:Cords_of_Billroth W:Periarteriolar_lymphoid_sheaths W:Lymph_node N:C33642 N:C33032 W:Hassall's_corpuscles N:C19317 W:Medullary_thymic_epithelial_cells W:Microfold_cell W:Tonsil W:Lymphatic_system
+
+@t1_imm_02 | immuno | imm.normal | H
+Binds the tail of an antibody: CD16 | CD23 | CD32 | CD64
+In the B cell receptor or its coreceptor: CD19 | CD21 | CD79a | CD79b
+Grips an MHC molecule: CD4 | CD8 | T cell receptor | KIR on a natural killer cell
+Costimulation molecule on T cells: CD28 | CD40 ligand | ICOS | OX40
+> CD21 and CD23 both sit on B cells. CD21 catches complement fragments and helps the B cell receptor signal; CD23 is the low-affinity receptor for IgE.
+~ M:D017452 N:C96902 W:B_cell N:C107558 N:C97426 W:T_cell W:MHC_class_I W:MHC_class_II N:C104678 W:Co-stimulation N:C1437 N:C96040 M:D060889
+
+@t1_imm_03 | immuno | imm.normal | H
+Used only by the classical pathway: C1q | C1r | C1s | IgG bound to antigen
+Used only by the alternative pathway: Factor B | Factor D | Properdin | C3bBb convertase
+Senses microbe sugars, or helps that sensor: Mannose-binding lectin | Ficolin | MASP-1 | MASP-2
+Holds complement back: Factor H | Factor I | CD55 | C1 inhibitor
+> The lettered factors split: B and D build the alternative convertase, while H and I take it down. Properdin steadies that convertase, so it is no brake.
+~ W:Complement_system W:Complement_component_1s M:D011415 M:D011416 M:D003170 M:D011414 W:MASP1_(protein) W:Mannan-binding_lectin W:Pattern_recognition_receptor M:D018958 M:D017242 M:D017244 W:C1-inhibitor W:Atypical_hemolytic_uremic_syndrome
+
+@t1_imm_04 | immuno | imm.normal | H
+IgA: Dimer at mucosal surfaces | Main class in colostrum | Cleaved by Neisseria enzyme | Most common class deficiency
+IgM: Pentamer in blood | First class made to an antigen | Receptor on naive B cells | Ten antigen-binding sites
+IgG: Passes from mother to fetus | Most abundant in serum | Half-life extended by FcRn | Bound by CD64
+IgE: Lowest level in serum | Arms mast cells | Elevated by helminths | Blocked by omalizumab
+> A newborn gets two gifts of antibody: IgG through the placenta and IgA through milk.
+~ W:Isotype_(immunology) W:Passive_immunity W:IgA_specific_serine_endopeptidase W:Selective_immunoglobulin_A_deficiency O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies O:microbiology/18-1-overview-of-specific-adaptive-immunity O:biology-2e/42-3-antibodies W:Neonatal_Fc_receptor M:D017452 N:C29299
+
+@t1_imm_05 | immuno | imm.normal | H
+B cell development, before antigen: V(D)J recombination | Allelic exclusion | TdT adds nucleotides | Surrogate light chain
+B cell response, after antigen: Somatic hypermutation | Affinity maturation | Class switching | Memory cell forms
+Belongs to the Fab arms: Idiotype | Hypervariable loops | Light chain | Contact with the epitope
+Job of the Fc region: Binds C1q | Binds mast cell receptors | Sets the isotype | Carries IgG over the placenta
+> Class switching swaps the constant part of the heavy chain, so the Fc job changes while the antigen that the Fab arms fit stays the same.
+~ W:V(D)J_recombination W:Allelic_exclusion W:Terminal_deoxynucleotidyl_transferase M:D054444 W:Somatic_hypermutation W:Affinity_maturation W:Immunoglobulin_class_switching W:Memory_B_cell W:Idiotype W:Hypervariable_region W:Antibody N:C13246 W:Fragment_crystallizable_region W:Neonatal_Fc_receptor W:Isotype_(immunology)
+
+@t1_imm_06 | immuno | imm.normal | H
+Part of the MHC class I peptide pathway: Beta-2 microglobulin | TAP transporter | Proteasome | HLA-B27
+Part of the MHC class II peptide pathway: Invariant chain | HLA-DM | HLA-DR4 | Cathepsin S
+Gene in the MHC class III region: Tumor necrosis factor | Complement C2 | Complement C4 | Complement factor B
+Superantigen: Toxic shock syndrome toxin | Staph enterotoxin A | Staph enterotoxin B | Strep pyrogenic exotoxin A
+> Superantigens skip loading altogether. They clamp the outside of MHC class II to the T cell receptor, so no matching peptide is needed.
+~ M:D001613 W:MHC_class_I W:Antigen_processing W:HLA-B27 W:CLIP_(protein) W:MHC_class_II M:D015804 W:MHC_class_III W:Major_histocompatibility_complex W:Superantigen N:C1083 N:C1084 W:Streptococcal_pyrogenic_exotoxin O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+
+@t1_imm_07 | immuno | imm.normal | H
+Causes fever and is not a chemokine: IL-1 | IL-6 | Tumor necrosis factor | Interferon-alpha
+Signals through the common gamma chain: IL-2 | IL-4 | IL-7 | IL-15
+Colony-stimulating factor: IL-3 | G-CSF | GM-CSF | M-CSF
+Chemokine: IL-8 | CCL21 | Eotaxin | MCP-1
+> An interleukin number says nothing about family: IL-8 is a chemokine (CXCL8), and IL-3 is a colony-stimulating factor for many marrow lines.
+~ W:Fever W:Tumor_necrosis_factor W:Interferon_type_I W:Common_gamma_chain M:D003115 M:D016209 M:D054421 W:Eotaxin N:C20909
+
+@t1_imm_08 | immuno histo | imm.normal | H
+Macrophage, single or fused: Kupffer cell | Microglia | Hofbauer cell | Langhans giant cell
+Dendritic cell of blood-forming origin: Langerhans cell | Interdigitating cell | Plasmacytoid type | Conventional type
+Stromal or epithelial cell: Follicular dendritic cell | M cell | Paneth cell | Hassall corpuscle cell
+Lymphocyte not limited by classical MHC: Natural killer cell | Invariant NKT cell | MAIT cell | Gamma-delta T cell
+> Follicular dendritic cells are stromal, not from marrow, and they lack MHC class II. They hold whole antigen for B cells.
+~ N:C12564 W:Macrophage N:C12616 W:Chorionic_villi W:Langhans_giant_cell W:Dendritic_cell N:C38336 N:C123782 N:C45236 M:D000938 N:C12622 M:D020566 W:Microfold_cell W:Paneth_cell W:Hassall's_corpuscles W:Natural_killer_cell N:C115216 N:C115217 W:T_cell N:C39585 W:Major_histocompatibility_complex,_class_I-related W:Langerhans_cell
+
+@t1_imm_09 | immuno path | imm.normal | H
+Central tolerance: AIRE turns on tissue genes | Negative selection | Receptor editing | Clonal deletion in marrow
+Peripheral tolerance: Anergy without costimulation | CTLA-4 signal | Suppression by Treg cells | Immature dendritic cells
+Immune-privileged site: Eye | Testis | Placenta | Brain
+Way that tolerance breaks: Molecular mimicry | Epitope spreading | Loss of FOXP3 | Eye injury exposes antigens
+> The eye keeps its antigens away from T cells, so the body never learns to tolerate them. An injury that frees them can set off an attack on both eyes.
+~ W:Autoimmune_regulator W:Central_tolerance W:Immune_tolerance W:Receptor_editing W:Clonal_deletion W:Peripheral_tolerance M:D060908 W:Immune_privilege W:Autoimmunity W:Molecular_mimicry W:IPEX_syndrome W:Sympathetic_ophthalmia
+
+@t1_imm_10 | immuno histo | imm.normal | H
+Stored in a neutrophil: Myeloperoxidase | Elastase | Lactoferrin | Gelatinase
+Stored in an eosinophil: Major basic protein | Charcot-Leyden protein | Cationic protein | Peroxidase that uses bromide
+Stored in a mast cell: Histamine | Heparin | Tryptase | Chymase
+Kills for a cytotoxic T or NK cell: Perforin | Granzyme | Granulysin | Fas ligand
+> Neutrophils and eosinophils both carry a peroxidase. The neutrophil enzyme makes bleach from chloride; the eosinophil enzyme prefers bromide to chloride.
+~ W:Neutrophil_extracellular_traps W:Eosinophil W:Eosinophil_peroxidase W:Charcot–Leyden_crystals W:Bromide_peroxidase W:Mast_cell W:Cytotoxic_T_cell W:Fas_ligand
+
+@t1_imm_11 | immuno biochem | imm.normal | L
+Transcription factor that sets T cell fate: T-bet | GATA3 | RORγt | FOXP3
+Tyrosine kinase in antigen signaling: Lck | ZAP-70 | Syk | BTK
+Checkpoint receptor that calms T cells: CTLA-4 | PD-1 | LAG-3 | TIM-3
+Cuts, edits or extends receptor genes: RAG-1 | RAG-2 | TdT | AID
+> RAG and TdT work while lymphocytes develop. AID works later, in B cells that have met antigen, for hypermutation and class switching.
+~ W:Cell-mediated_immunity W:STAT6 W:RAR-related_orphan_receptor_gamma W:IPEX_syndrome W:Lck M:D051746 M:D000072377 W:Bruton's_tyrosine_kinase N:C81934 M:D060908 W:Programmed_cell_death_protein_1 N:C187980 N:C200483 W:Recombination-activating_gene W:Terminal_deoxynucleotidyl_transferase W:Activation-induced_cytidine_deaminase W:T_helper_cell
+
+@t1_imm_12 | immuno path | imm.normal | H
+Plasma level rises in inflammation: C-reactive protein | Hepcidin | Ferritin | Haptoglobin
+Plasma level falls in inflammation: Albumin | Transferrin | Transthyretin | Retinol-binding protein
+Antiviral enzyme or GTPase induced by IFN: Protein kinase R | RNase L | Mx protein | Oligoadenylate synthetase
+Microbe killer in tears, mucus or skin: Lysozyme | Defensin | Cathelicidin | Lactoferrin
+> Three iron proteins, three groups: ferritin goes up and transferrin goes down in inflammation, while lactoferrin starves microbes of iron in secretions.
+~ W:Acute-phase_protein W:Hepcidin W:Haptoglobin W:Ferritin W:C-reactive_protein W:Protein_kinase_R W:Ribonuclease_L M:D064547 M:D015088 O:microbiology/17-2-chemical-defenses W:Cathelicidin M:D007781 W:Iron-binding_proteins W:Lysozyme W:Defensin
+
+@t1_imm_13 | immuno | imm.normal | L
+Toll-like receptor on the cell surface: TLR2 | TLR4 | TLR5 | TLR6
+Toll-like receptor inside endosomes: TLR3 | TLR7 | TLR8 | TLR9
+Sensor that floats in the cytosol: NOD2 | RIG-I | MDA5 | NLRP3
+Sensor secreted into body fluid: Mannose-binding lectin | C-reactive protein | Serum amyloid P | Surfactant protein A
+> The Toll-like receptors in endosomes all read nucleic acid. TLR3 reads double-stranded RNA there; RIG-I and MDA5 read viral RNA in the cytosol.
+~ W:MYD88 W:Toll-like_receptor W:Pattern_recognition_receptor W:RIG-I W:MDA5 W:NLRP3 N:C113177 M:D037662 W:C-reactive_protein
+
+@t1_imm_14 | immuno gen | imm.deficiency | L
+A transcription regulator fails: IPEX syndrome | DiGeorge syndrome | Job syndrome | APECED
+An enzyme fails: ADA deficiency | X-linked agammaglobulinemia | Chronic granulomatous disease | MPO deficiency
+A surface receptor or ligand fails: X-linked SCID | X-linked hyper-IgM syndrome | LAD-1 | IFN-γ receptor deficiency
+Cytoskeleton or granule traffic fails: Wiskott-Aldrich syndrome | Chediak-Higashi syndrome | DOCK8 deficiency | Hermansky-Pudlak type 2
+> Three famous X-linked defects land in three groups: BTK is a kinase, the common gamma chain is a receptor part, and WASP arranges actin.
+~ W:IPEX_syndrome W:DiGeorge_syndrome W:Hyperimmunoglobulin_E_syndrome N:C126342 W:Autoimmune_polyendocrine_syndrome_type_1 N:C114321 N:C129727 W:Adenosine_deaminase_deficiency W:X-linked_agammaglobulinemia W:Chronic_granulomatous_disease W:Myeloperoxidase_deficiency N:C179372 W:X-linked_severe_combined_immunodeficiency W:Hyper_IgM_syndrome N:C4689 N:C176806 W:Wiskott–Aldrich_syndrome W:Chédiak–Higashi_syndrome N:C2941 W:DOCK8_deficiency D:0060540 N:C201760
+
+@t1_imm_15 | path immuno | imm.deficiency | H
+Wiskott-Aldrich syndrome: Small platelets | Bloody diarrhea | X-linked inheritance | Poor actin polymerization
+Job syndrome: Cold staph abscesses | Retained primary teeth | Lung pneumatoceles | STAT3 mutation
+Ataxia-telangiectasia: High alpha-fetoprotein | Wobbly gait in a toddler | Radiation sensitivity | ATM mutation
+DiGeorge syndrome: Low serum calcium | Cleft palate | Truncus arteriosus | 22q11.2 deletion
+> Eczema would not settle this board: it occurs in both Wiskott-Aldrich and Job syndrome. Platelets point to the first, teeth and bones to the second.
+~ W:Wiskott–Aldrich_syndrome W:Mean_platelet_volume W:Hyperimmunoglobulin_E_syndrome H:OMIM:147060 M:D001260 W:Ataxia–telangiectasia W:DiGeorge_syndrome H:OMIM:188400
+
+@t1_imm_16 | path immuno | imm.deficiency | H
+Chronic granulomatous disease: Abnormal dihydrorhodamine test | No superoxide made | Defective NADPH oxidase | Catalase-positive infections
+Leukocyte adhesion deficiency type 1: Delayed cord separation | Infection without pus | Reduced CD18 | Omphalitis
+Chediak-Higashi syndrome: Giant granules in white cells | Silvery hair | Peripheral neuropathy | LYST mutation
+X-linked agammaglobulinemia: Hypoplastic tonsils | Absent B cells in blood | BTK mutation | Healthy until 6 months
+> Ask which step fails: the B cell never matures, the neutrophil cannot leave the vessel, its granules cannot fuse properly, or it cannot make oxygen radicals.
+~ W:Chronic_granulomatous_disease W:Leukocyte_adhesion_deficiency-1 N:C4689 W:Leukocyte_extravasation W:Chédiak–Higashi_syndrome M:D002609 N:C2941 W:X-linked_agammaglobulinemia
+
+@t1_imm_17 | immuno path | imm.deficiency | H
+Early classical part, its lack favors lupus: C1q | C1r | C2 | C4
+Without it no membrane attack complex: C5 | C6 | C7 | C8
+Inherited defect can cause atypical HUS: Factor H | Factor I | CD46 | Thrombomodulin
+Lost from blood cells in nocturnal hemolysis: CD55 | CD59 | GPI anchor | PIGA enzyme
+> CD46, CD55 and CD59 all shield our own cells. A PIGA mutation takes away CD55 and CD59 together, while a faulty CD46 gene points to atypical hemolytic uremic syndrome.
+~ W:Lupus_erythematosus H:OMIM:216950 W:Complement_deficiency W:Complement_membrane_attack_complex W:Atypical_hemolytic_uremic_syndrome H:OMIM:612922 N:C126978 W:Paroxysmal_nocturnal_hemoglobinuria N:C95926 N:C119992 W:List_of_primary_immunodeficiencies

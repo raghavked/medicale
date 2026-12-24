@@ -1,0 +1,111 @@
+@t36_male_01 | histo physio | male.normal | H
+Sertoli cell: Inhibin | Blood-testis barrier | Anti-Müllerian hormone | Androgen-binding protein
+Leydig cell: Testosterone | Reinke crystals | Stimulated by LH | Between the tubules
+Epididymis: Head, body, and tail | Sperm finish maturing here | Stereocilia | Spermatocele develops here
+Mature sperm cell: Acrosome | Mitochondria in the midpiece | 23 chromosomes | Axoneme
+> Leydig cells make testosterone, but Sertoli cells make the protein that holds it inside the tubules. The epididymis has a head and a tail, just as a sperm cell does.
+~ W:Sertoli_cell W:Leydig_cell M:D004822 N:C12328 W:Stereocilia W:Spermatocele W:Sperm
+
+@t36_male_02 | anat | male.normal | H
+Runs inside the spermatic cord: Testicular artery | Pampiniform plexus | Vas deferens | Genitofemoral nerve branch
+Covering of the cord or scrotum: Dartos muscle | Cremasteric muscle | External spermatic fascia | Internal spermatic fascia
+Within the male gonad: Rete testis | Seminiferous tubules | Leydig cells | Mediastinum testis
+Inside the penis: Corpus spongiosum | Corpora cavernosa | Helicine arteries | Buck fascia
+> The coverings follow the abdominal wall: external oblique gives the external fascia, internal oblique the cremasteric layer, transversalis fascia the internal one.
+~ W:Spermatic_cord W:Dartos W:Testicle W:Penis W:Helicine_arteries_of_penis W:Corpus_cavernosum_penis W:Buck's_fascia M:D012152 W:Leydig_cell
+
+@t36_male_03 | physio anat | male.normal | H
+Erection: Pelvic splanchnic nerves | Nitric oxide release | Helicine arteries fill | Parasympathetic fibers
+Sympathetic step of ejaculation: Hypogastric nerve | Internal sphincter tightens | Uses alpha-1 receptors | Emission of semen
+Somatic expulsion of semen: Pudendal nerve | Bulbospongiosus contracts | External sphincter relaxes | Rhythmic squeezing
+Cremasteric reflex: Genitofemoral nerve | Stroke the inner thigh | Raises the testicle | Lost in testicular torsion
+> Parasympathetic nerves start the erection, sympathetic nerves move the semen, and the pudendal nerve pushes it out. The internal sphincter must shut as the external one opens.
+~ W:Pelvic_splanchnic_nerves W:Corpus_cavernosum_penis W:Helicine_arteries_of_penis W:Nocturnal_penile_tumescence W:Internal_urethral_sphincter W:Human_penis W:Premature_ejaculation W:Bulbospongiosus_muscle W:Pudendal_nerve W:Cremaster_muscle W:Genital_branch_of_genitofemoral_nerve W:Testicular_torsion
+
+@t36_male_04 | anat physio | male.normal | H
+Seminal vesicles: Fructose | Prostaglandins | Most of the semen volume | Coiled tube behind bladder
+Prostate: Zinc | Acid phosphatase | Kallikrein tested in blood | Urethra runs through it
+Bulbourethral glands: Pre-ejaculate | Homolog of Bartholin glands | In the deep perineal pouch | Neutralizes urethral acid
+Vas deferens: Ends in an ampulla | Cut for sterilization | Missing in cystic fibrosis | Peristalsis propels sperm
+> Seminal vesicles feed sperm with fructose and supply most of the volume. Most men with cystic fibrosis are infertile because the vas deferens, which carries sperm out, is missing.
+~ W:Seminal_vesicles W:Prostate W:Prostate-specific_antigen W:Bulbourethral_gland W:Vas_deferens W:Vasectomy W:Cystic_fibrosis
+
+@t36_male_05 | micro | male.infect | H
+Neisseria gonorrhoeae: Thayer-Martin agar | Grows inside neutrophils | Pili that keep changing | Gram-negative diplococci
+Chlamydia trachomatis: Reticulate body | Inclusion in the host cell | Serovars L1 through L3 | Elementary body
+Treponema pallidum: Dark field microscopy | Gumma | Tabes dorsalis | Painless chancre
+Trichomonas vaginalis: Never forms a cyst | Metronidazole | Pear-shaped on wet mount | Several flagella
+> Two of these live inside cells: gonococci survive within neutrophils, while chlamydia must enter a cell and turn into reticulate bodies to divide.
+~ W:Neisseria_gonorrhoeae W:Chlamydia_trachomatis W:Syphilis W:Chancre W:Trichomonas_vaginalis
+
+@t36_male_06 | path micro | male.infect | H
+Mumps orchitis: Starts with sore parotids | An RNA paramyxovirus | Prevented by a vaccine | Fibrosis and small testes
+Fournier gangrene: Crepitus | Emergency debridement | SGLT2 inhibitor side effect | Aerobic and anaerobic bacteria
+Acute bacterial prostatitis: Never massage the gland | Complication of biopsy | Can cause urinary retention | Warm on rectal palpation
+Epididymitis: Pain relieved by elevation | Tender behind the testis | Usually chlamydia if young | Can follow vasectomy
+> Massage of an acutely infected prostate can push bacteria into the blood. Lifting the testis tends to ease epididymitis but does not reliably rule out torsion.
+~ W:Mumps W:Fournier_gangrene W:Acute_prostatitis W:Epididymitis W:Prehn's_sign
+
+@t36_male_07 | path | male.tumor | H
+Seminoma: Very sensitive to radiation | Lymphocytes in fibrous septa | Glycogen in clear cytoplasm | Dysgerminoma in the ovary
+Yolk sac tumor: Schiller-Duval bodies | High alpha-fetoprotein | Most common under age three | Endodermal cells
+Choriocarcinoma: Syncytiotrophoblasts | Very high hCG | Early blood spread to lungs | Can cause hyperthyroidism
+Primary testicular lymphoma: Large B cells | Typical age about 60 | Often reaches both sides | Spreads to the brain
+> Age sorts testicular tumors: yolk sac tumor in toddlers, seminoma in young adults, lymphoma in older men. hCG resembles TSH, so choriocarcinoma can overdrive the thyroid.
+~ M:D018239 N:C9309 W:Dysgerminoma W:Endodermal_sinus_tumor W:Choriocarcinoma W:Scrotal_ultrasound W:Primary_testicular_diffuse_large_B-cell_lymphoma N:C162467
+
+@t36_male_08 | path | male.tumor | H
+Prostate adenocarcinoma: Peripheral zone | Osteoblastic bone lesions | Gleason grade | Invades around nerves
+Benign prostatic hyperplasia: Transition zone | Smooth, symmetric gland | Stromal and epithelial nodules | Alpha blockers relax it
+Squamous cancer of the penis: Human papillomavirus | Phimosis raises the risk | Erythroplasia of Queyrat | Inguinal nodes
+Testicular germ cell tumor: Isochromosome 12p | Cryptorchidism is a risk | Retroperitoneal nodes | Painless lump at 20 to 34
+> Lymph follows the blood supply: the testis came from the abdomen, so its cancer goes to retroperitoneal nodes, while penile skin drains to the groin.
+~ W:Prostate_cancer W:Perineural_invasion W:Benign_prostatic_hyperplasia N:C2897 W:Penile_cancer W:Testicular_cancer W:Retroperitoneal_lymph_node_dissection
+
+@t36_male_09 | path anat | male.function | H
+Testicular torsion: No cremasteric reflex | Bell-clapper deformity | Lies higher in the scrotum | Sudden severe pain, vomiting
+Varicocele: Bag of worms | Mostly on the left side | Swollen pampiniform plexus | Backflow with Valsalva
+Hydrocele: Light shines through it | Fluid in the tunica vaginalis | Goes away in the first year | Testis hard to feel within
+Indirect inguinal hernia: Enters the deep ring | Lateral to epigastric vessels | Often repaired with mesh | Small intestine becomes stuck
+> The left testicular vein meets the left renal vein at a right angle, which is why varicoceles favor the left. A solid tumor blocks light; a hydrocele lets it through.
+~ W:Testicular_torsion W:Varicocele W:Testicular_vein W:Hydrocele W:Hydrocele_testis W:Inguinal_canal W:Hernia W:Inguinal_hernia_surgery W:Lateral_umbilical_fold
+
+@t36_male_10 | path pharm | male.function | H
+Hypospadias: Opening on the underside | Hooded foreskin | Chordee | Urethral folds do not fuse
+Peyronie disease: Plaque in tunica albuginea | Goes with Dupuytren disease | Collagenase helps | More common with age
+Priapism: Sickle cell disease | Trazodone | Phenylephrine injection | Not caused by arousal
+Paraphimosis: Foreskin trapped behind glans | Can follow catheter placement | Manual reduction | Edema of the foreskin
+> Both hypospadias and Peyronie disease can bend the penis: one is present at birth with a misplaced opening, the other is scarring that comes later in life.
+~ W:Hypospadias W:Diphallia W:Peyronie's_disease W:Priapism W:Paraphimosis
+
+@t36_male_11 | path gen | male.function | H
+Klinefelter syndrome: Barr body in a male | High FSH, low testosterone | Nondisjunction in meiosis | Maternal age is a risk factor
+Kallmann syndrome: Cannot smell | Low FSH, low testosterone | GnRH neurons fail to migrate | Missing kidney
+Primary ciliary dyskinesia: Dynein arm defect | Situs inversus | Immotility of sperm | Middle ear infections
+Cystic fibrosis: No vas deferens | Faulty chloride channel | Salty sweat | Meconium blocks the bowel
+> All four cause male infertility at different levels: the testis, the hypothalamus, the sperm tail, and the duct. FSH separates the first two.
+~ W:Klinefelter_syndrome W:Kallmann_syndrome W:Primary_ciliary_dyskinesia W:Cystic_fibrosis
+
+@t36_male_12 | path gen | male.function | L
+Complete androgen insensitivity: Breasts but no uterus | X-linked receptor defect | Sparse pubic hair | High testosterone, no response
+5-alpha-reductase deficiency: SRD5A2 mutation | Low dihydrotestosterone | Virilizes at puberty | High testosterone/DHT ratio
+Persistent Müllerian duct syndrome: Mutated AMH or its receptor | Found at hernia repair | Uterus in a virilized male | Fallopian tubes in a male
+46,XY complete gonadal dysgenesis: Fibrous streaks, no hormones | SRY mutation | Uterus but no breasts | Puberty needs estrogen
+> In 46,XY patients, check the uterus and breasts together. No uterus means AMH worked; breasts without a uterus point to a failed androgen receptor, a uterus without breasts to gonadal dysgenesis.
+~ W:Complete_androgen_insensitivity_syndrome H:ORPHA:99429 W:5α-Reductase_2_deficiency W:Persistent_Müllerian_duct_syndrome W:XY_gonadal_dysgenesis D:14448 M:D006061
+
+@t36_male_13 | pharm | male.drugs | H
+Blocks phosphodiesterase 5: Sildenafil | Tadalafil | Vardenafil | Avanafil
+Blocks alpha-1 receptors: Tamsulosin | Silodosin | Alfuzosin | Doxazosin
+Activates the androgen receptor: Oxandrolone | Nandrolone | Danazol | Fluoxymesterone
+Blocks the androgen receptor: Flutamide | Enzalutamide | Spironolactone | Cyproterone
+> Similar endings mislead: oxandrolone and nandrolone act like testosterone, while spironolactone blocks its receptor and can cause gynecomastia.
+~ N:C66650 W:Sildenafil W:Tadalafil W:Vardenafil W:Avanafil W:Tamsulosin W:Silodosin W:Alfuzosin W:Doxazosin W:Oxandrolone N:C29306 W:Nandrolone N:C29279 W:Danazol N:C414 W:Fluoxymesterone N:C507 W:Flutamide W:Enzalutamide W:Spironolactone N:C407
+
+@t36_male_14 | pharm | male.drugs | H
+Phosphodiesterase 5 inhibitor: Never with nitrates | Blue-tinted vision | Treats pulmonary hypertension | Preserves cGMP
+Alpha-1 blocker: Floppy iris syndrome | Relaxes the bladder neck | Dizziness on standing | Retrograde ejaculation
+5-alpha-reductase inhibitor: Lowers DHT | Lowers PSA, may hide cancer | Shrinks the enlarged gland | Slows scalp hair loss
+Testosterone: Raises hematocrit | Suppresses sperm production | Worsens sleep apnea | Lowers HDL cholesterol
+> Alpha-1 blockers loosen muscle and leave the prostate its size; 5-alpha-reductase inhibitors shrink it by cutting DHT, and they lower PSA as they do.
+~ W:Sildenafil W:Tamsulosin W:Benign_prostatic_hyperplasia W:Retrograde_ejaculation W:Finasteride W:Dutasteride W:Discovery_and_development_of_5α-reductase_inhibitors W:Testosterone_(medication) W:Androgen_replacement_therapy W:Anabolic_steroid

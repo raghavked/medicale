@@ -1,0 +1,244 @@
+%map femaletract | Female reproductive tract | Stop on the way out | Kind | Comes from | Lymph drains to
+%levels Inside the ovary | Beside the ovary | Fallopian tube | Body of the uterus | Cervix and what holds it | Vagina and pelvic floor | Vestibule | Outer vulva
+%site oocyte | Oocyte {egg, egg cell, ovum, primary oocyte, female germ cell, germ cell, germ cells, oocytes} | 1 | Cells | Elsewhere | Para-aortic nodes
+%site granulosa | Granulosa cell {granulosa cells, granulosa} | 1 | Cells | Gonadal ridge | Para-aortic nodes
+%site theca | Theca cell {theca cells, theca, theca interna} | 1 | Cells | Gonadal ridge | Para-aortic nodes
+%site luteum | Corpus luteum {yellow body} | 1 | Gland | Gonadal ridge | Para-aortic nodes
+%site stroma | Ovarian stroma {ovary stroma, stroma of the ovary, ovarian fibroblast, stromal cells} | 1 | Cells | Gonadal ridge | Para-aortic nodes
+%site suspens | Suspensory ligament of the ovary {infundibulopelvic ligament, suspensory ligament, ip ligament} | 2 | Ligament or fold | Elsewhere | Para-aortic nodes
+%site fimbria | Fimbriae of the fallopian tube {fimbria, fimbriae, fimbriated end} | 3 | Lined tube or cavity | Müllerian duct | Para-aortic nodes
+%site ampulla | Ampulla of the fallopian tube {ampulla} | 3 | Lined tube or cavity | Müllerian duct | Para-aortic nodes
+%site isthmus | Isthmus of the fallopian tube {isthmus} | 3 | Lined tube or cavity | Müllerian duct | Para-aortic nodes
+%site functional | Functional layer of the endometrium {functionalis, stratum functionalis, functional layer} | 4 | Lined tube or cavity | Müllerian duct | Pelvic nodes
+%site basal | Basal layer of the endometrium {basalis, stratum basalis, basal layer, basal endometrium} | 4 | Lined tube or cavity | Müllerian duct | Pelvic nodes
+%site myo | Myometrium {uterine muscle, uterine smooth muscle} | 4 | Muscle | Müllerian duct | Pelvic nodes
+%site roundlig | Round ligament of the uterus {round ligament} | 4 | Ligament or fold | Elsewhere | Inguinal nodes
+%site endocervix | Endocervix {endocervical canal, cervical canal, endocervical glands} | 5 | Lined tube or cavity | Müllerian duct | Pelvic nodes
+%site tzone | Transformation zone of the cervix {transformation zone, squamocolumnar junction, transition zone} | 5 | Lined tube or cavity | Müllerian duct | Pelvic nodes
+%site cardinal | Cardinal ligament {transverse cervical ligament, mackenrodt ligament} | 5 | Ligament or fold | Elsewhere | Pelvic nodes
+%site uterosac | Uterosacral ligament {rectouterine ligament, uterosacral ligaments} | 5 | Ligament or fold | Elsewhere | Pelvic nodes
+%site pouch | Rectouterine pouch {pouch of douglas, cul-de-sac, posterior cul-de-sac, recto-uterine pouch} | 5 | Ligament or fold | Elsewhere | Pelvic nodes
+%site vagwall | Lining of the vagina {vagina, vaginal wall, vaginal epithelium, vaginal mucosa} | 6 | Lined tube or cavity | Urogenital sinus | More than one group
+%site hymen | Hymen {hymenal membrane} | 6 | Ligament or fold | Urogenital sinus | Inguinal nodes
+%site levator | Levator ani {pelvic floor, pelvic floor muscles, pelvic diaphragm} | 6 | Muscle | Elsewhere | Pelvic nodes
+%site bartholin | Bartholin gland {bartholin's gland, bartholin glands, greater vestibular gland} | 7 | Gland | Urogenital sinus | Inguinal nodes
+%site skene | Skene gland {skene's gland, skene glands, paraurethral gland, lesser vestibular gland} | 7 | Gland | Urogenital sinus | Inguinal nodes
+%site minora | Labia minora {labium minus, inner lips, inner labia} | 8 | Outer skin or tissue | Genital folds or tubercle | Inguinal nodes
+%site majora | Labia majora {labium majus, outer lips, outer labia} | 8 | Outer skin or tissue | Genital folds or tubercle | Inguinal nodes
+%site clitoris | Clitoris {glans clitoris} | 8 | Outer skin or tissue | Genital folds or tubercle | Inguinal nodes
+
+@l_fem_turner | gen path | female.fertile | H | oocyte
+A 16-year-old girl has never had a period.
+She is short, and her neck is broad with folds of skin at the sides.
+Her karyotype is 45,X.
+Before birth she had a normal number of these cells, but they were lost early.
+Find the cell that should have waited in prophase of meiosis I.
+> In Turner syndrome most oocytes are lost by birth or in early childhood. A streak ovary is left, so estrogen stays low.
+~ W:Turner_syndrome N:C12600 W:Oogenesis W:Gonadal_dysgenesis
+
+@l_fem_dysgerminoma | path histo | female.tumor | H | oocyte
+A 17-year-old girl has a solid mass in one ovary.
+Her serum lactate dehydrogenase is high.
+The cut surface of the tumor is soft, fleshy and tan.
+Under the microscope it is identical to a seminoma of the testis.
+Find the normal cell of the ovary that this tumor resembles.
+> Dysgerminoma is the ovarian twin of seminoma, a germ cell tumor of young women. Lactate dehydrogenase is its marker.
+~ W:Dysgerminoma M:D018239 D:4440
+
+@l_fem_exner | path histo | female.tumor | H | granulosa
+A 58-year-old woman bleeds again, seven years after menopause.
+Her endometrium is thick, and one ovary holds a large mass.
+Her serum estrogen and inhibin are high.
+The tumor carries a FOXL2 mutation.
+Its cells surround small spaces that look like follicles, called Call-Exner bodies.
+> Granulosa cell tumors make estrogen and inhibin. Estrogen thickens the endometrium and causes bleeding after menopause.
+~ W:Granulosa_cell_tumour N:C3070 W:Endometrial_cancer
+
+@l_fem_aromatase | physio biochem | female.normal | H | granulosa
+A researcher grows two kinds of cells from an ovarian follicle.
+The first kind makes androgens but almost no estradiol.
+The second kind makes no estradiol when it is grown alone.
+Given androgens and FSH, the second kind turns out estradiol by aromatase.
+Find the second kind, which sits right around the egg.
+> Two cells, two hormones: LH drives theca cells to make androgens, and FSH drives aromatase in granulosa cells to turn them into estradiol.
+~ W:Granulosa_cell W:Theca_of_follicle M:D006107
+
+@l_fem_pcos | path physio | female.cycle | H | theca
+A 24-year-old woman has four periods a year.
+She has acne and coarse hair on her chin.
+Ultrasound shows many small follicles in both ovaries.
+Her LH is high compared with her FSH.
+LH drives too much androgen out of one layer of the follicle.
+> In polycystic ovary syndrome, LH overdrives the theca cells. They make extra androgens, which cause acne and unwanted hair.
+~ W:Polycystic_ovary_syndrome W:Theca_of_follicle
+
+@l_fem_luteum | physio | female.normal | H | luteum
+A woman who is six weeks pregnant needs surgery for a twisted ovary.
+The surgeon has to remove a part that formed after ovulation.
+Without another hormone source she will lose the pregnancy.
+hCG from the trophoblast has kept this part alive so far.
+At 12 weeks its loss would matter much less, because the placenta makes progesterone by then.
+> hCG rescues the corpus luteum, which makes the progesterone of early pregnancy. The placenta takes over later in the first trimester.
+~ O:anatomy-and-physiology-2e/28-4-changes-during-pregnancy-labor-and-birth W:Corpus_luteum W:Miscarriage W:Mifepristone
+
+@l_fem_meigs | path | female.tumor | H | stroma
+A 53-year-old woman is short of breath, and her belly has grown.
+Fluid is found around her right lung and in her abdomen.
+No cancer cells are seen in the fluid.
+Both collections vanish once a firm white tumor is taken out of one ovary.
+The tumor is made of bundles of spindle cells that lay down collagen.
+> Meigs syndrome is a benign ovarian fibroma with ascites and a pleural effusion, usually on the right. Taking out the tumor clears the fluid.
+~ W:Meigs's_syndrome W:Ovarian_fibroma M:D008539
+
+@l_fem_torsion | anat path | female.structure | H | suspens
+A 27-year-old woman has sudden, sharp pain low on the right side.
+She is vomiting, and her pregnancy test is negative.
+A known ovarian cyst has grown to 8 cm.
+Doppler shows no blood flow on that side.
+Find the fold to the pelvic wall that twisted and that carries the ovarian artery and vein.
+> In ovarian torsion the ovary turns on its ligaments. The suspensory (infundibulopelvic) ligament holds the ovarian vessels, so flow stops.
+~ W:Ovarian_torsion W:Suspensory_ligament_of_ovary
+
+@l_fem_brca | path gen | female.tumor | H | fimbria
+A 41-year-old woman has a BRCA1 mutation.
+Her mother and an aunt died of ovarian cancer.
+She chooses to have her ovaries and tubes taken out, and her ovaries look normal.
+The pathologist still finds a tiny serous carcinoma in situ with mutant p53.
+It sits at the open end of the tube, where finger-like folds sweep up the egg.
+> Many high-grade serous "ovarian" cancers begin as serous tubal intraepithelial carcinoma, mostly at the fimbriae.
+~ N:C126449 W:Ovarian_cancer W:Fallopian_tube W:BRCA1
+
+@l_fem_ectopic | path anat | ob.complicate | H | ampulla
+A 26-year-old woman has crampy pain and light vaginal bleeding.
+Her last period was seven weeks ago.
+Years ago she had pelvic inflammatory disease from chlamydia.
+Her hCG is positive, but ultrasound shows an empty uterus.
+The embryo implanted in the widest part of the tube, where eggs are usually fertilized.
+> Most ectopic pregnancies sit in the ampulla of the fallopian tube. Scars from pelvic inflammatory disease are a main risk.
+~ W:Ectopic_pregnancy W:Fallopian_tube
+
+@l_fem_withdrawal | physio pharm | female.cycle | H | functional
+A 25-year-old woman has had no period for four months.
+She is not pregnant, and her estrogen is normal.
+She takes a progestin for ten days and then stops.
+Three days later she bleeds.
+Spiral arteries narrowed, and the tissue that they feed died and was shed.
+> When progesterone falls, spiral arteries constrict and the functional layer is shed. The basal layer stays and rebuilds it.
+~ W:Endometrium W:Menstruation W:Functional_hypothalamic_amenorrhea
+
+@l_fem_asherman | path | female.structure | H | basal
+A 33-year-old woman has had no period for eight months.
+Her last pregnancy ended in a miscarriage that needed curettage.
+Her hormone levels are normal.
+A camera in the uterus shows bands of scar between its walls.
+Find the layer with the stem cells that should have rebuilt the lining.
+> Asherman syndrome follows damage to the basal layer, usually by curettage. No basal layer means no new lining, and scar fills the cavity.
+~ W:Asherman's_syndrome W:Endometrium
+
+@l_fem_fibroid | path histo | female.tumor | H | myo
+A 38-year-old Black woman has heavy periods and is tired.
+Her hemoglobin is low.
+Her uterus is large and has a bumpy outline.
+The bumps shrink after menopause, because they need estrogen and progesterone.
+The cut surface is white and whorled, with spindle cells that have cigar-shaped nuclei.
+> Fibroids (leiomyomas) are benign tumors of uterine smooth muscle. Estrogen and progesterone make them grow.
+~ W:Uterine_fibroid N:C3434
+
+@l_fem_adenomyosis | path | female.cycle | H | myo
+A 43-year-old woman has painful, heavy periods.
+She has three children, one of them born by cesarean.
+Her uterus is evenly enlarged, without any separate mass.
+MRI shows a thick junctional zone.
+Glands and stroma of the endometrium have grown down into this layer.
+> In adenomyosis endometrial tissue lies within the myometrium, which thickens. Heavy and painful periods follow.
+~ W:Adenomyosis
+
+@l_fem_roundpain | anat | ob.prenatal | H | roundlig
+A woman who is 20 weeks pregnant feels sharp pain in her right groin.
+It comes when she coughs or stands up fast and lasts a few seconds.
+She has no fever, no bleeding and no contractions.
+The pregnancy is stretching a cord that develops from the gubernaculum.
+The cord runs through the inguinal canal to the labium majus.
+> The round ligament is what remains of the gubernaculum. It runs from the uterus through the inguinal canal to the labia majora.
+~ W:Round_ligament_pain W:Round_ligament_of_uterus W:Signs_and_symptoms_of_pregnancy
+
+@l_fem_minipill | pharm physio | female.fertile | H | endocervix
+A 30-year-old woman who breastfeeds takes a pill without estrogen.
+In about half of her cycles she still ovulates.
+Even so, the pill protects her well.
+Sperm rarely get as far as the uterus.
+Find the glands whose mucus has turned thick.
+> Low-dose progestin pills work mainly by thickening cervical mucus. At midcycle, estrogen does the reverse and makes the mucus thin.
+~ W:Progestogen-only_pill W:Cervix W:Hormonal_contraception
+
+@l_fem_cin | path micro | female.tumor | H | tzone
+A 32-year-old woman feels well and comes for a routine check.
+She smokes and has never had a vaccine against HPV.
+A test finds HPV type 16.
+Acetic acid turns a patch white, and a biopsy shows koilocytes.
+Find the border where columnar cells give way to squamous cells.
+> High-risk HPV does its harm at the squamocolumnar junction, so dysplasia and cancer of the cervix usually start there.
+~ W:Cervical_intraepithelial_neoplasia W:Colposcopy W:Cervical_cancer W:Cervix
+
+@l_fem_blumer | path anat | female.structure | L | pouch
+A 66-year-old woman has weight loss and pain in her upper abdomen.
+Biopsy shows a cancer of the stomach.
+On rectal examination a firm shelf can be felt in front.
+Tumor cells have dropped by gravity through the abdomen and formed a metastasis.
+Find the pocket of peritoneum between the rectum and the uterus.
+> Cells and fluid sink to the rectouterine pouch. A tumor deposit there can be felt through the rectum as a Blumer shelf.
+~ W:Blumer's_shelf M:D004312 W:Stomach_cancer
+
+@l_fem_des | path pharm | female.tumor | H | vagwall
+In 1972 a 20-year-old woman bleeds between her periods.
+She has never been pregnant.
+Her mother took a drug in pregnancy to prevent a miscarriage.
+The drug was diethylstilbestrol.
+Just below the cervix, where only squamous cells belong, grows a clear cell adenocarcinoma.
+> Daughters of women who took diethylstilbestrol can have adenosis and clear cell adenocarcinoma of the vagina.
+~ W:Diethylstilbestrol W:Vaginal_cancer N:C128063
+
+@l_fem_atrophic | path physio | female.cycle | H | vagwall
+A 62-year-old woman has pain during sex.
+She feels dry and itchy, and it burns when she urinates.
+Her urine culture is negative.
+The pH of the thin discharge is 6.
+Without estrogen the squamous cells here lose their glycogen, and the layer gets thin.
+> Estrogen fills vaginal epithelium with glycogen and keeps it thick. After menopause it thins, dries out, and the pH rises.
+~ W:Atrophic_vaginitis W:Vaginal_epithelium W:Vagina
+
+@l_fem_imperforate | path anat | female.structure | H | hymen
+A 14-year-old girl has never had a period.
+Every month she has cramps low in her belly.
+Her breasts and pubic hair are normal for her age.
+Today she cannot urinate, and there is a mass in her pelvis.
+A blue membrane bulges at the opening, with old blood behind it.
+> An imperforate hymen traps menstrual blood in the vagina (hematocolpos). The girl has cycles and cramps but sees no blood.
+~ W:Imperforate_hymen W:Hematocolpos
+
+@l_fem_prolapse | anat path | female.structure | H | levator
+A 67-year-old woman feels pressure and a bulge when she stands.
+She has given birth to four children vaginally.
+When she bears down, her cervix comes to the opening of the vagina.
+Kegel exercises help to strengthen the part that failed.
+Find the muscle that carries the organs like a basket.
+> The levator ani is the main support of the pelvic organs. Vaginal birth can stretch it or tear it from the bone, and the uterus drops.
+~ W:Uterine_prolapse W:Kegel_exercise W:Levator_ani W:Pelvic_organ_prolapse
+
+@l_fem_bartholin | anat micro | female.infect | H | bartholin
+A 29-year-old woman can hardly sit or walk because of pain.
+It began with a small, painless lump a month ago.
+Now there is a hot, red, tender swelling on one side of the vaginal opening.
+A small catheter is left in it for weeks so that it keeps draining.
+The blocked duct belongs to the twin of the male bulbourethral gland.
+> A blocked Bartholin duct makes a cyst, and infection turns it into an abscess. The gland makes mucus for the vagina.
+~ W:Bartholin's_cyst W:Bartholin's_gland
+
+@l_fem_cah | path gen | endo.adrenal | H | clitoris
+A newborn has genitals that are hard to assign as male or female.
+At two weeks the baby vomits; sodium is low and potassium is high.
+17-hydroxyprogesterone is very high.
+The karyotype is 46,XX, and ultrasound shows a uterus.
+Androgens have enlarged the part that comes from the genital tubercle.
+> In 21-hydroxylase deficiency the adrenal makes excess androgens. A girl is born with a large clitoris but has normal ovaries and uterus.
+~ W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency W:Clitoromegaly W:Genital_tubercle

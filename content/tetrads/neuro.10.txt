@@ -1,0 +1,119 @@
+@t10_menbugs | micro path | neuro.infect | H
+Listeria monocytogenes: Grows in the refrigerator | Tumbling motility | Contaminates soft cheeses | Polymerizes an actin tail
+Neisseria meningitidis: Petechial rash | Bleeding into both adrenals | Gram-negative diplococci | Terminal complement deficiency
+Streptococcus pneumoniae: Lancet-shaped diplococci | Bile-soluble colonies | Sensitive to optochin | Alpha-hemolytic colonies
+Cryptococcus neoformans: Halo on India ink stain | Found in bird droppings | Reproduces by budding | Treated with flucytosine
+> Two of these are diplococci. The Gram stain splits them: meningococcus is negative, pneumococcus is positive and lancet-shaped.
+~ W:Listeria_monocytogenes W:Listeria W:Listeriosis W:Meningococcal_disease W:Waterhouse–Friderichsen_syndrome W:Neisseria_meningitidis W:Complement_deficiency W:Streptococcus_pneumoniae W:Cryptococcus_neoformans W:Fungal_meningitis W:Cryptococcus_gattii
+
+@t10_neurovirus | micro | neuro.infect | H
+Reaches people through mosquito bites: West Nile virus | St. Louis encephalitis virus | Eastern equine virus | Japanese encephalitis virus
+Naked RNA virus spread by the fecal-oral route: Poliovirus | Coxsackievirus | Echovirus | Enterovirus 71
+DNA virus that stays latent for life: Epstein-Barr virus | Cytomegalovirus | Varicella-zoster virus | Herpes simplex virus 1
+Negative-strand RNA genome: Rabies virus | Measles virus | Mumps virus | Nipah virus
+> Measles and chickenpox both cause childhood rashes, but measles is a negative-strand RNA virus and varicella-zoster is a DNA herpesvirus.
+~ N:C71877 D:10845 D:10841 D:10844 W:Enterovirus W:Coxsackievirus W:Enterovirus_71 W:Herpesviridae N:C14255 N:C112405 N:C112359 W:Echovirus
+
+@t10_targets | immuno pharm | neuro.infect | L
+Antibody target at the neuromuscular junction: Acetylcholine receptor | MuSK | LRP4 | P/Q calcium channel
+Antibody target in brain, cord or optic nerve: Aquaporin-4 | NMDA receptor | MOG | LGI1
+Ganglioside attacked in Guillain-Barré: GM1 | GD1a | GQ1b | GT1a
+Target of a drug for multiple sclerosis: CD20 | CD52 | α4-integrin | S1P receptor
+> MOG is a myelin protein, but antibodies to it define their own disease, separate from multiple sclerosis.
+~ W:MuSK_protein W:Myasthenia_gravis H:ORPHA:589 H:ORPHA:43393 M:D009471 W:Anti-NMDA_receptor_encephalitis W:MOG_antibody_disease W:Anti-VGKC-complex_encephalitis W:Guillain–Barré_syndrome N:C66250 W:Natalizumab W:Alemtuzumab W:Fingolimod W:Ublituximab
+
+@t10_weakness | path immuno | neuro.infect | H
+Guillain-Barré syndrome: High CSF protein, few cells | Campylobacter infection first | Antibodies to gangliosides | Weakness climbs from the legs
+Myasthenia gravis: Thymoma | Weaker with repeated use | Antibodies to MuSK | Blocked postsynaptic receptor
+Lambert-Eaton syndrome: Small cell lung cancer | Stronger with repeated use | Dry mouth and constipation | Reduced acetylcholine release
+Multiple sclerosis: Oligoclonal bands in CSF | Lhermitte sign | Uhthoff phenomenon | Optic neuritis
+> Repeated use tires a myasthenic muscle but strengthens a Lambert-Eaton muscle, because calcium builds up in the nerve ending.
+~ W:Guillain–Barré_syndrome W:Myasthenia_gravis W:MuSK_protein W:Lambert–Eaton_myasthenic_syndrome M:D015624 W:Multiple_sclerosis W:Oligoclonal_band
+
+@t10_enceph | path micro | neuro.infect | H
+Herpes simplex encephalitis: Hemorrhagic temporal lobes | Dormant in trigeminal ganglion | Cowdry type A inclusions | Treated with acyclovir
+Rabies: Negri bodies | Fear of water | Binds acetylcholine receptors | Travels up axons from a bite
+Creutzfeldt-Jakob disease: Spongiform change | 14-3-3 protein in CSF | Rapid dementia with myoclonus | Infectious misfolded protein
+Progressive multifocal leukoencephalopathy: JC virus | Destroyed oligodendrocytes | Risk of natalizumab | Demyelination in AIDS
+> Inclusions sort by place: Negri bodies of rabies sit in the cytoplasm, Cowdry type A bodies of herpes sit in the nucleus.
+~ M:D020803 W:Herpesviral_encephalitis W:Inclusion_bodies W:Negri_body W:Rabies W:Creutzfeldt–Jakob_disease W:14-3-3_protein W:Prion W:Progressive_multifocal_leukoencephalopathy M:D007968
+
+@t10_adulttumor | path | neuro.tumor | H
+Meningioma: Psammoma bodies | Whorls of cells | Arises from arachnoid cells | Dural tail on MRI
+Vestibular schwannoma: Verocay bodies | Antoni A areas | Grows on a cranial nerve | Slow loss of hearing
+Glioblastoma: Butterfly shape on imaging | WHO grade 4 | Ring-enhancing with necrosis | Aggressive astrocyte tumor
+Oligodendroglioma: Fried-egg cells | Chicken-wire capillaries | 1p/19q codeletion | Clusters around neurons
+> Schwannoma cells line up around pink zones with no nuclei (Verocay bodies). Meningioma cells curl around each other into whorls.
+~ W:Meningioma W:Dural_tail_sign W:Verocay_body W:Vestibular_schwannoma W:Glioblastoma N:C3058 W:Oligodendroglioma
+
+@t10_childtumor | path | neuro.tumor | H
+Medulloblastoma: Homer Wright rosettes | Typically in cerebellar vermis | Sonic hedgehog subgroup | Embryonal neoplasm
+Craniopharyngioma: Derived from Rathke's pouch | Bitemporal hemianopia | Wet keratin | Cholesterol crystals in cysts
+Pilocytic astrocytoma: KIAA1549-BRAF fusion | Long hair-like processes | Bipolar cells and microcysts | Neurofibromatosis type 1
+Ependymoma: Floor of the fourth ventricle | Neurofibromatosis type 2 | Myxopapillary type | Gland-like round structures
+> Two of these can block the fourth ventricle: ependymoma grows from its floor, medulloblastoma usually starts in the cerebellar vermis.
+~ W:Medulloblastoma M:D008527 N:C54039 N:C3222 W:Craniopharyngioma N:C4726 W:Pilocytic_astrocytoma N:C4047 W:Ependymoma N:C3697 N:C6727
+
+@t10_origin | path | neuro.tumor | H
+Glioma: Glioblastoma | Ependymoma | Oligodendroglioma | Pilocytic astrocytoma
+Tumor of the pituitary or pineal region: Craniopharyngioma | Germinoma | Pineoblastoma | Prolactinoma
+Tumor of the nerve sheath: Acoustic neuroma | Neurofibroma | Perineurioma | Neurilemmoma
+Body cancer that often spreads to the brain: Melanoma | Breast cancer | Lung cancer | Kidney cancer
+> The name misleads: an acoustic neuroma grows from Schwann cells, not neurons, and usually from the vestibular part of the nerve.
+~ W:Glioma W:WHO_classification_of_tumours_of_the_central_nervous_system N:C4047 W:Craniopharyngioma W:Germinoma N:C9344 W:Prolactinoma W:Vestibular_schwannoma N:C4972 N:C4973 N:C3269 N:C140883
+
+@t10_syndromes | path anat | neuro.stroke | H
+Anterior cerebral artery stroke: Hemiparesis of the lower limb | Urinary incontinence | Grasp reflex | Medial frontal lobe damage
+Middle cerebral artery stroke: Weakness of the face and arm | Broca aphasia | Contralateral neglect | Gaze toward side of the lesion
+Posterior cerebral artery stroke: Half-field loss, macula spared | Prosopagnosia | Alexia without agraphia | Pain from thalamic damage
+Anterior inferior cerebellar artery stroke: Hearing loss and tinnitus | Ipsilateral facial paralysis | Vertigo with nystagmus | Falling to side of the lesion
+> A cortical stroke weakens the lower face on the opposite side. A stroke of the facial nucleus in the pons weakens the whole half of the face on its own side.
+~ W:Anterior_cerebral_artery_syndrome W:Middle_cerebral_artery_syndrome W:Middle_cerebral_artery W:Posterior_cerebral_artery_syndrome W:Visual_pathway_lesions W:Anterior_inferior_cerebellar_artery
+
+@t10_arteries | anat | neuro.stroke | H
+Part of the circle of Willis: Anterior cerebral | Posterior cerebral | Anterior communicating | Posterior communicating
+Internal carotid branch outside the circle: Middle cerebral | Ophthalmic | Anterior choroidal | Superior hypophyseal
+Vertebral or basilar branch outside the circle: Anterior spinal | Superior cerebellar | Anterior inferior cerebellar | Posterior inferior cerebellar
+External carotid branch: Occipital | Facial | Lingual | Superficial temporal
+> The middle cerebral artery is the largest branch of the internal carotid, yet it is not part of the circle of Willis.
+~ W:Circle_of_Willis W:Internal_carotid_artery W:Basilar_artery W:Anterior_spinal_artery W:Posterior_inferior_cerebellar_artery N:C33678 N:C12830 O:anatomy-and-physiology-2e/20-5-circulatory-pathways
+
+@t10_bleeds | path | neuro.stroke | H
+Saccular aneurysm: Anterior communicating artery | Polycystic kidney disease | Coarctation of the aorta | Round outpouching
+Charcot-Bouchard aneurysm: Lenticulostriate vessels | Bleeds into the putamen | Hemorrhage into the pons | Vessels under 300 micrometers
+Cerebral amyloid angiopathy: Lobar bleed in old age | Stains with Congo red | Associated with Alzheimer's | Cortical microhemorrhages
+Arteriovenous malformation: No capillaries in between | Nidus of tangled vessels | Hereditary telangiectasia | Pulsing noise in the head
+> Site tells the cause: a deep bleed in the putamen or thalamus suggests hypertension, a lobar bleed in an older person suggests amyloid.
+~ W:Intracranial_aneurysm W:Aneurysm W:Charcot–Bouchard_aneurysm W:Cerebral_amyloid_angiopathy W:Arteriovenous_malformation W:Vascular_anomaly W:Cerebral_arteriovenous_malformation
+
+@t10_causes | path | neuro.stroke | H
+Sends an embolus from the heart: Atrial fibrillation | Infective endocarditis | Left atrial myxoma | Left ventricular thrombus
+Disease of the artery wall: Fibromuscular dysplasia | Moyamoya disease | Carotid artery dissection | Takayasu arteritis
+Blood that clots too easily: Antiphospholipid syndrome | Protein C deficiency | Factor V Leiden | Prothrombin G20210A
+Mimics a stroke without an infarct: Hypoglycemia | Todd paresis | Conversion disorder | Hemiplegic migraine
+> Check the glucose of everyone who seems to have a stroke: low blood sugar can look the same and is quick to correct.
+~ W:Stroke W:Left_ventricular_thrombus W:Fibromuscular_dysplasia W:Moyamoya_disease W:Carotid_artery_dissection M:D013625 W:Antiphospholipid_syndrome D:0111909 W:Factor_V_Leiden W:The_great_imitator W:Todd's_paresis W:Conversion_disorder W:Hemiplegic_migraine
+
+@t10_vascular | path | neuro.stroke | L
+Cavernous sinus thrombosis: Spread from a nasal furuncle | Bulging, swollen eye | Sixth nerve palsy | Staphylococcus aureus
+Posterior reversible encephalopathy: Swollen occipital lobes | Pre-eclampsia | Tacrolimus | Seizures with hypertension
+Subclavian steal syndrome: Reversed vertebral flow | Arm pressures differ | Fainting on arm exercise | Claudication of the arm
+Carotid artery dissection: Horner syndrome and neck pain | Tear in the intima | Ehlers-Danlos syndrome | Strangulation injury
+> Both a carotid tear and a cavernous sinus clot can make the lid droop. A small pupil with neck pain points to the carotid.
+~ W:Cavernous_sinus_thrombosis M:D013349 W:Posterior_reversible_encephalopathy_syndrome W:Subclavian_steal_syndrome N:C35044 W:Syncope_(medicine) W:Carotid_artery_dissection
+
+@t10_cordpath | path | neuro.cord | H
+Syringomyelia: Cape-like loss of pain sense | Chiari malformation | Cavity within the spinal cord | Hands cannot feel hot or cold
+Vitamin B12 deficiency: Raised methylmalonic acid | Nitrous oxide exposure | Hypersegmented neutrophils | Dorsal and lateral columns
+Anterior spinal artery infarct: Paralysis, vibration spared | Aortic aneurysm surgery | Artery of Adamkiewicz thrombus | Most common spinal cord stroke
+Tabes dorsalis: Argyll Robertson pupils | Lancinating nerve root pain | Late neurosyphilis | Treated with penicillin
+> B12 lack and tabes both damage the dorsal columns. Only B12 lack also hits the lateral columns, so spasticity and a Babinski sign point to it.
+~ W:Syringomyelia W:Subacute_combined_degeneration_of_spinal_cord N:C82968 W:Vitamin_B12_deficiency W:Anterior_spinal_artery_syndrome W:Tabes_dorsalis
+
+@t10_cordsigns | path anat | neuro.cord | H
+Cauda equina syndrome: Saddle numbness | Absent anal reflex | Detrusor weakness | Achilles reflex absent
+Lumbar spinal stenosis: Leg pain on long standing | Relief on bending forward | Thick ligamentum flavum | Pseudoclaudication
+Autonomic dysreflexia: Severe hypertension | Set off by a full bladder | Cord lesion at or above T6 | Flushing above the lesion
+Brown-Séquard syndrome: Hemisection of the cord | Vibration lost on same side | Pain sense lost on other side | Horner if above T1
+> Bladder trouble works both ways: cauda equina damage makes the bladder fail to empty, and a full bladder sets off autonomic dysreflexia.
+~ W:Cauda_equina_syndrome W:Lumbar_spinal_stenosis W:Autonomic_dysreflexia W:Brown-Séquard_syndrome

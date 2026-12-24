@@ -1,0 +1,289 @@
+@ Pacemaker potential
+2 It unfolds between beats, while the heart muscle is not contracting ~W:Pacemaker_potential
+2 Heart cells that have it need no nerve signal to fire ~W:Cardiac_action_potential
+3 A net inward current of only a few picoamperes is enough to produce it ~W:Pacemaker_potential
+3 Calcium let out of the sarcoplasmic reticulum adds to it through the sodium-calcium exchanger ~W:Pacemaker_potential
+3 Working ventricular muscle lacks it and stays near −90 mV between beats ~W:Cardiac_action_potential
+4 Vagal activity flattens its slope, so the heart slows ~W:Atropine W:Diastolic_depolarization
+4 Ivabradine slows it without weakening contraction ~N:C65995
+5 It drifts up from about −60 mV to a threshold near −40 mV ~O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity
+5 Its slope sets how fast the sinoatrial node fires ~W:Pacemaker_potential
+5 Channels that open on hyperpolarization and pass sodium and potassium get it started ~W:Cardiac_action_potential N:C65995
+! Plateau phase, Resting membrane potential, Absolute refractory period, Overdrive suppression, Rapid repolarization
+> The slope of phase 4 governs heart rate: sympathetic stimuli make it steeper, and parasympathetic activation does the opposite. ~W:Diastolic_depolarization
+
+@ Funny current
+2 It is strong in the sinoatrial node, atrioventricular node and Purkinje fibers ~W:Pacemaker_current
+2 It has very slow kinetics ~W:Pacemaker_current
+2 A close relative in neurons helps control rhythmic firing ~W:Pacemaker_current
+3 Acetylcholine shifts its activation to more negative voltages, which slows the heart ~W:Pacemaker_current
+3 A mutation in its sinoatrial channel protein runs in families with sinus bradycardia ~W:Pacemaker_current
+4 Sodium and potassium both flow through its channel ~W:Pacemaker_current N:C65995
+4 It starts the slow drift toward threshold after each sinoatrial action potential ~W:Pacemaker_current
+5 Cyclic AMP binds straight to its channel, so sympathetic drive speeds the heart ~W:Pacemaker_current
+5 Hyperpolarization, not depolarization, turns it on, and it brings positive charge into the cell ~W:Pacemaker_current
+5 Ivabradine blocks it and lowers heart rate but not contractility ~N:C65995
+! Fast sodium current, L-type calcium current, T-type calcium current, Delayed rectifier potassium current, Inward rectifier potassium current
+> Two odd habits: it opens on hyperpolarization, and it carries both sodium and potassium. Ivabradine blocks it. ~W:Pacemaker_current N:C65995
+
+@ L-type calcium channel
+2 Depolarization of the membrane opens it ~W:L-type_calcium_channel
+2 The ion it lets in binds calmodulin, which then inhibits the pore ~W:L-type_calcium_channel
+2 The adrenal cortex uses it to secrete aldosterone ~W:L-type_calcium_channel
+2 Contraction of vascular smooth muscle depends on it ~M:D020746
+3 Phosphorylation makes it more permeable, so heart muscle contracts harder ~W:L-type_calcium_channel
+4 In sinoatrial node cells it carries most of the action potential upstroke ~W:Cardiac_action_potential
+4 A mutation in its cardiac form causes long QT syndrome with webbed fingers ~W:Cav1.2 W:Timothy_syndrome
+4 In skeletal muscle it opens the ryanodine receptor by physical contact ~W:Ryanodine_receptor
+5 Its inward current balances potassium loss during the ventricular plateau ~W:Cardiac_action_potential O:pharmacology/16-3-conduction-of-electrical-impulses
+5 Verapamil blocks it mostly in the heart, nifedipine mostly in blood vessels ~W:L-type_calcium_channel
+! T-type calcium channel, P/Q-type calcium channel, Ryanodine receptor, HCN channel, Fast sodium channel, SERCA
+> It has two jobs in the heart: the upstroke in nodal cells and the plateau in ventricular cells. ~W:Cardiac_action_potential
+
+@ Effective refractory period
+1 It helps protect the heart from arrhythmias ~W:Effective_refractory_period
+2 Potassium channel blockers lengthen it, which helps stop re-entry ~W:Antiarrhythmic_agent
+2 In a neuron it generally lasts about one millisecond ~W:Refractory_period_(physiology)
+2 Quinidine and amiodarone both make it longer ~N:C793 N:C62002
+3 In the AV node it limits how many atrial flutter waves reach the ventricles ~W:Atrial_flutter
+3 Slow calcium entry during the plateau stretches it out in the ventricle ~O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity
+4 About 200 ms in ventricular muscle, but only 1 to 3 ms in skeletal muscle ~O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity W:Refractory_period_(physiology)
+5 Its great length keeps heart muscle from going into tetany ~O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity
+5 From phase 0 into phase 3, it blocks a second beat however strong the stimulus is ~W:Cardiac_action_potential
+5 It lasts as long as the fast sodium channels stay locked in their inactivated state ~W:Cardiac_action_potential
+! Relative refractory period, PR interval, Phase 0 upstroke, Diastolic depolarization, Isovolumetric contraction
+> Inactivated sodium channels cannot reopen until the cell repolarizes. That long pause is why the heart cannot be tetanized. ~W:Cardiac_action_potential O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity
+
+@ Calcium-induced calcium release
+2 It ends with troponin uncovering the myosin binding sites on actin ~W:Cardiac_excitation-contraction_coupling
+2 Protein kinase A boosts it during sympathetic stimulation ~W:Cardiac_excitation-contraction_coupling
+2 It starts at the T-tubules, right beside the sarcoplasmic reticulum ~W:Cardiac_excitation-contraction_coupling
+2 It takes place during the plateau of the ventricular action potential ~W:Cardiac_action_potential
+2 Too much of its product in the cytosol shuts the channel, so the store is never fully emptied ~W:Ryanodine_receptor
+4 Its local units can be seen as brief sparks in the cytosol ~W:Cardiac_excitation-contraction_coupling W:Ryanodine_receptor
+4 Faulty channels for it cause polymorphic ventricular tachycardia under stress ~W:Ryanodine_receptor_2 W:Ryanodine_receptor
+5 Heart muscle relies on it, while skeletal muscle couples its two channels by direct contact ~W:Ryanodine_receptor
+5 A small inflow through L-type channels opens type 2 ryanodine receptors ~W:Cardiac_excitation-contraction_coupling
+5 A small amount of an ion entering the cell frees a much larger store of the same ion ~W:Cardiac_excitation-contraction_coupling
+! IP3 receptor signaling, SERCA reuptake, Sodium-calcium exchange, Cross-bridge cycling, Store-operated calcium entry
+> In the heart, calcium that enters opens the ryanodine receptor. In skeletal muscle, the voltage sensor opens it by touch. ~W:Ryanodine_receptor
+
+@ Phospholamban
+2 This small protein sits in a membrane of heart muscle cells ~W:Phospholamban
+2 Epinephrine changes heart muscle function partly by way of this protein ~W:Phospholamban
+2 Mutations in its gene cause inherited dilated cardiomyopathy ~W:Phospholamban N:C173625
+3 Once it is phosphorylated, the next beat releases more calcium and is stronger ~W:Phospholamban
+4 It is a 52-amino-acid protein found as a pentamer ~W:Phospholamban
+4 Animals bred without it have hearts that contract with extra vigor ~W:Phospholamban
+4 Its phosphorylation lets beta-agonists speed up relaxation of the heart ~W:Phospholamban
+5 Without phosphate on it, it holds back the calcium pump SERCA2 ~W:Phospholamban
+5 Protein kinase A lifts its brake on calcium uptake into the sarcoplasmic reticulum ~W:Phospholamban W:SERCA
+! SERCA, Calsequestrin, Ryanodine receptor, Troponin C, Calmodulin, Sodium-calcium exchanger
+> It is a brake on SERCA. Phosphorylation by protein kinase A releases the brake, so the heart relaxes faster and then beats harder. ~W:Phospholamban
+
+@ S1 heart sound
+1 It is heard in healthy people ~W:Heart_sounds
+2 It comes from valves snapping shut ~W:Heart_sounds
+2 For a short time after it, all four heart valves are closed ~W:Isovolumetric_contraction
+2 Its loudness varies in mitral stenosis with atrial fibrillation ~W:Mitral_stenosis
+4 It falls at about the time of the QRS complex ~W:Isovolumetric_contraction N:C167489
+4 In mitral stenosis it is loud and may be felt as a tapping apex beat ~W:Mitral_stenosis
+4 It is soft in acute aortic regurgitation, as the mitral valve shuts early in diastole ~W:Aortic_regurgitation
+4 In right bundle branch block its tricuspid part comes late and it splits ~W:Heart_sounds
+5 It is the "lub" of "lub-dub" ~W:Heart_sounds
+5 Closure of the mitral and tricuspid valves makes it ~W:Heart_sounds
+3 It marks the start of ventricular contraction ~W:Heart_sounds
+! S2 heart sound, S3 gallop, S4 gallop, Opening snap, Ejection click, Pericardial knock
+> The atrioventricular valves close as systole begins, mitral just before tricuspid. A stenotic mitral valve closes with more force and more noise. ~W:Heart_sounds W:Mitral_stenosis
+
+@ S2 heart sound
+1 Every healthy adult has it ~W:Heart_sounds
+2 Exercise makes both of its parts louder ~W:Split_S2
+3 Pulmonic valve stenosis delays its second part ~W:Split_S2
+3 In mitral stenosis an opening snap follows it, sooner as the disease gets worse ~W:Mitral_stenosis
+3 One of its two parts is soft and usually heard only at the left second interspace ~W:Split_S2
+4 It grows faint when a calcified aortic valve can barely move ~W:Aortic_stenosis W:Heart_sounds
+4 In pulmonary hypertension its second part becomes loud ~W:Heart_sounds
+4 It coincides with the dicrotic notch, as the ventricles start to relax ~O:anatomy-and-physiology-2e/19-3-cardiac-cycle
+5 It is the "dub" of "lub-dub" ~W:Heart_sounds
+5 Closure of the aortic and pulmonary valves makes it ~W:Heart_sounds
+! S1 heart sound, S3 gallop, S4 gallop, Opening snap, Ejection click, Pericardial knock
+> Aortic closure normally comes just before pulmonary closure. Loud P2 suggests pulmonary hypertension; a soft S2 suggests aortic stenosis. ~W:Heart_sounds
+
+@ S3 gallop
+2 This dull, low-pitched sound is best heard with the bell at the apex ~W:Third_heart_sound
+2 The left lateral decubitus position helps the examiner hear it ~W:Third_heart_sound
+2 A right-sided one increases in intensity with inspiration ~W:Tricuspid_regurgitation
+3 Normal in many children and sometimes in pregnancy, it usually means disease after age 40 ~W:Heart_sounds
+4 When new in an older adult, it points to heart failure with volume overload ~W:Heart_sounds
+4 Severe mitral regurgitation can cause it, because the ventricle fills too fast ~W:Third_heart_sound
+4 It goes with a dilated, poorly squeezing left ventricle ~W:Heart_sounds W:Third_heart_sound
+5 It comes about 0.12 to 0.18 seconds after S2 ~W:Third_heart_sound
+5 With the two normal sounds, it has the rhythm of the word "Kentucky" ~W:Third_heart_sound
+5 Blood rushing in during early diastole swings back and forth between the ventricular walls ~W:Heart_sounds
+! S4 gallop, S1 heart sound, Opening snap, Pericardial knock, Ejection click, Fixed splitting
+> Early diastole, too much volume: think of a dilated, failing ventricle. In a healthy young person it can be normal. ~W:Heart_sounds
+
+@ S4 gallop
+2 This low-frequency sound is best heard at the apex with the patient lying on the left side ~N:C168026 W:Fourth_heart_sound
+2 It becomes more apparent with exercise ~W:Fourth_heart_sound
+2 With a fast heart rate it can merge with another extra sound ~W:Fourth_heart_sound
+3 It may be heard in older people because their ventricles are more rigid ~W:Fourth_heart_sound
+2 Hypertrophic cardiomyopathy can produce it ~W:Heart_sounds
+4 Long-standing hypertension or aortic stenosis brings it on by thickening the left ventricle ~W:Heart_sounds
+5 It disappears in atrial fibrillation ~W:Heart_sounds
+5 It comes right before S1, at the very end of diastole ~W:Fourth_heart_sound W:Heart_sounds
+5 With the two normal sounds, it has the rhythm of the word "Tennessee" ~W:Fourth_heart_sound
+5 The atria squeeze hard to push blood into a stiff ventricle ~W:Fourth_heart_sound
+! S3 gallop, S1 heart sound, Opening snap, Pericardial knock, Ejection click, Fixed splitting
+> It needs an atrial kick against a stiff wall, so there is none in atrial fibrillation. ~W:Heart_sounds
+
+@ Physiologic splitting
+2 It is heard best at the left second intercostal space ~W:Split_S2
+2 A2 is the earlier of its two parts ~W:Split_S2
+2 More negative pressure in the chest sets it in motion ~W:Split_S2
+2 In a young person it is a harmless finding ~W:Split_S2
+4 Extra venous return keeps the pulmonary valve open longer for a moment ~W:Split_S2
+4 The left ventricle briefly gets less blood from the lungs, so the aortic valve shuts slightly early ~W:Split_S2
+4 Right bundle branch block or pulmonic stenosis exaggerates it ~W:Split_S2
+5 Two valve sounds part when the person breathes in and join when they breathe out ~W:Split_S2
+5 The gap between A2 and P2 is short and varies with breathing in a healthy heart ~N:C168070 W:Split_S2
+! Fixed splitting, Paradoxical splitting, S3 gallop, Opening snap, Ejection click
+> Breathing in fills the right heart and starves the left: P2 comes later and A2 slightly earlier. ~W:Split_S2
+
+@ Fixed splitting
+2 Mitral stenosis goes with it in Lutembacher syndrome ~W:Lutembacher's_syndrome
+2 The person may have no symptoms through early adulthood ~W:Atrial_septal_defect
+2 A systolic ejection murmur at the left upper sternal border often goes with it ~W:Heart_murmur
+2 A right ventricular heave may be felt along with it ~W:Heart_murmur
+3 In a child with Down syndrome, it can be the clue to an ostium primum defect ~W:Atrial_septal_defect W:Ostium_primum_atrial_septal_defect
+4 It is also found in anomalous pulmonary venous return with a snowman-shaped heart on x-ray ~W:Anomalous_pulmonary_venous_connection
+4 A left-to-right shunt overfills the right heart, so the pulmonary valve always closes late ~W:Split_S2
+5 The gap between A2 and P2 does not change with breathing ~N:C168068 W:Split_S2
+5 It is the classic auscultation clue to an atrial septal defect ~W:Split_S2 W:Heart_murmur
+! Physiologic splitting, Paradoxical splitting, S3 gallop, Opening snap, Ejection click
+> A septal defect sends extra blood to the right side of the heart in both inspiration and expiration, so P2 is always late. ~W:Split_S2
+
+@ Paradoxical splitting
+2 It can be heard during an acute myocardial infarction ~W:Myocardial_infarction_diagnosis
+2 It is a sign of disease, not a normal variant ~W:Split_S2
+2 The closing sounds of both semilunar valves take part in it ~N:C168071
+2 Hypertrophic cardiomyopathy can cause it ~W:Split_S2
+4 A pacemaker lead that drives the ventricle can cause it ~W:Split_S2
+4 Aortic stenosis causes it by slowing the emptying of the left ventricle ~W:Split_S2
+5 Left bundle branch block causes it by delaying aortic valve closure ~W:Split_S2
+5 The pulmonary valve closes before the aortic valve ~N:C168071 W:Split_S2
+5 The gap between A2 and P2 is wider on breathing out than on breathing in ~W:Split_S2
+! Physiologic splitting, Fixed splitting, S3 gallop, Opening snap, Ejection click
+> Anything that makes the left ventricle finish late puts A2 after P2. Breathing in then delays P2 and closes the gap. ~W:Split_S2
+
+@ Valsalva maneuver
+2 It can end an episode of supraventricular tachycardia ~W:Valsalva_maneuver O:pharmacology/17-1-introduction-to-dysrhythmias
+2 An abnormal response to it can reveal autonomic failure ~W:Valsalva_maneuver
+3 It can bring out arm pain when a cervical disc presses on a nerve root ~W:Valsalva_maneuver
+3 It can cause bleeding just in front of the retina ~W:Valsalva_maneuver
+3 In its second phase stroke volume falls and the pulse speeds up ~W:Valsalva_maneuver
+4 It opens the Eustachian tubes when a plane descends ~W:Valsalva_maneuver
+4 It moves the click of mitral valve prolapse closer to S1 ~W:Mitral_valve_prolapse
+4 When it is released, blood pressure overshoots and the heart rate drops by reflex ~W:Valsalva_maneuver
+5 The person breathes out hard against a closed glottis ~M:D014636
+5 It makes a hypertrophic cardiomyopathy murmur louder but an aortic stenosis murmur softer ~W:Valsalva_maneuver
+! Handgrip maneuver, Squatting, Carotid sinus massage, Passive leg raise, Diving reflex
+> Straining cuts venous return. Most murmurs fade, but those of hypertrophic cardiomyopathy and mitral valve prolapse grow. ~W:Valsalva_maneuver W:Mitral_valve_prolapse
+
+@ Handgrip maneuver
+2 It raises total peripheral resistance ~W:Handgrip_maneuver
+2 It makes the murmur of a ventricular septal defect louder ~W:Handgrip_maneuver W:Heart_murmur
+2 It softens the murmur of hypertrophic cardiomyopathy ~W:Handgrip_maneuver W:Heart_murmur
+2 It delays the click of mitral valve prolapse ~W:Handgrip_maneuver W:Mitral_valve_prolapse
+2 It strengthens murmurs of blood flowing backward, such as aortic regurgitation ~W:Handgrip_maneuver
+2 It increases afterload, and a complementary test for murmurs decreases preload ~W:Handgrip_maneuver
+4 Squeezing a rolled-up washcloth is one way to do it ~W:Handgrip_maneuver
+4 It softens an aortic stenosis murmur by raising afterload ~W:Handgrip_maneuver
+5 The patient clenches a fist hard until it tires ~W:Handgrip_maneuver
+5 It makes a mitral regurgitation murmur louder but an aortic stenosis murmur softer ~W:Handgrip_maneuver W:Isometric_exercise
+! Valsalva maneuver, Squatting, Carotid sinus massage, Passive leg raise, Amyl nitrite inhalation, Standing up quickly
+> More afterload pushes blood backward: leaks and septal defects get louder, and aortic stenosis and hypertrophic cardiomyopathy get softer. ~W:Handgrip_maneuver
+
+@ Squatting
+2 It delays the click of mitral valve prolapse and shortens the murmur ~W:Mitral_valve_prolapse
+2 Some women give birth in this position because gravity helps the baby come out ~O:lifespan-development/2-4-childbirth-and-perinatal-health
+2 It can bring on a dull ache around the front of the knee ~O:anatomy-and-physiology-2e/8-4-bones-of-the-lower-limb
+2 By raising afterload it holds the outflow tract open in hypertrophic cardiomyopathy ~W:Heart_murmur
+3 It raises preload and afterload together ~W:Heart_murmur
+5 The knees and hips are bent and the weight rests on the feet ~N:C192423
+4 It sends more blood to the lungs in tetralogy of Fallot by raising systemic resistance ~W:Blue_baby_syndrome W:Tetralogy_of_Fallot
+5 It makes an aortic stenosis murmur louder but a hypertrophic cardiomyopathy murmur softer ~W:Aortic_stenosis W:Heart_murmur
+5 A child with tetralogy of Fallot does it by instinct during a blue spell ~W:Tetralogy_of_Fallot
+! Valsalva maneuver, Handgrip maneuver, Carotid sinus massage, Amyl nitrite inhalation, Standing up quickly
+> Higher systemic resistance pushes back against the right-to-left shunt, so more blood reaches the lungs. ~W:Tetralogy_of_Fallot W:Blue_baby_syndrome
+
+@ Jugular venous pressure
+2 It is hard to judge in people with a lot of body fat ~W:Jugular_venous_pressure
+2 It is low in hypovolemic shock ~W:Hypovolemic_shock
+3 It is raised in right-sided heart failure ~W:Jugular_venous_pressure
+2 In cardiac tamponade it is high, while the patient is hypotensive and heart sounds are muffled ~W:Cardiac_tamponade
+4 It normally falls on breathing in; in constrictive pericarditis it rises instead ~W:Kussmaul's_sign
+4 Its pulsation cannot be felt, and gently squeezing the neck vein shut stops it ~W:Jugular_venous_pressure
+4 It shows two beats in the neck for each heartbeat ~W:Jugular_venous_pressure
+4 Reading it is a noninvasive stand-in for a central line measurement ~W:Jugular_venous_pressure
+5 It is read with the patient tilted at 45 degrees, as a height above the sternal angle ~W:Jugular_venous_pressure
+5 A height of more than 4 cm above the sternal angle counts as raised ~W:Jugular_venous_pressure
+! Carotid pulse, Pulmonary capillary wedge pressure, Pulse pressure, Pulsus paradoxus, Mean arterial pressure
+> A neck pulse that you can feel is almost always the carotid. This one can be seen but not felt. ~W:Jugular_venous_pressure
+
+@ Jugular a wave
+2 It is one of three upward deflections in the neck vein tracing ~W:Jugular_venous_pressure
+2 The x descent comes after it ~W:Jugular_venous_pressure
+3 Pulmonary hypertension can make it tall ~W:Cannon_A_waves
+4 It ends just as the carotid pulse arrives ~W:Jugular_venous_pressure
+4 In ventricular tachycardia it can be huge, because atria and ventricles beat out of step ~W:Cannon_A_waves
+4 In AV nodal reentrant tachycardia it grows and pounds in the neck ~W:AV_nodal_reentrant_tachycardia
+4 Its peak marks the end of atrial systole ~W:Jugular_venous_pressure
+5 It is missing in atrial fibrillation ~W:Jugular_venous_pressure
+5 Contraction of the right atrium makes it ~W:Jugular_venous_pressure
+5 In complete heart block it turns into a "cannon" when the tricuspid valve is shut ~W:Cannon_A_waves W:Jugular_venous_pressure
+! Jugular v wave, Jugular c wave, x descent, y descent, Dicrotic notch
+> No atrial kick, no wave: atrial fibrillation. Atrial kick against a closed tricuspid valve, giant wave: complete heart block. ~W:Jugular_venous_pressure W:Cannon_A_waves
+
+@ Jugular v wave
+2 It is one of three upward deflections in the neck vein tracing ~W:Jugular_venous_pressure
+2 It is often blamed, wrongly, on contraction of the ventricle ~W:Jugular_venous_pressure
+3 When it is giant, the liver may also be large and pulsate ~W:Tricuspid_regurgitation
+3 When it is giant, a lower left sternal murmur may get louder on breathing in ~W:Tricuspid_regurgitation
+4 Of the two beats usually seen in the neck, it is the second ~W:Jugular_venous_pressure
+4 It appears right after you feel the pulse at the wrist ~W:Jugular_venous_pressure
+4 The y descent follows it, once the tricuspid valve opens ~W:Jugular_venous_pressure
+5 It becomes giant in tricuspid regurgitation ~W:Lancisi's_sign
+5 Filling of the right atrium against a closed tricuspid valve makes it ~W:Jugular_venous_pressure
+! Jugular a wave, Jugular c wave, x descent, y descent, Dicrotic notch
+> It shows the atrium filling. A leaking tricuspid valve adds blood from the ventricle and makes it giant. ~W:Jugular_venous_pressure W:Lancisi's_sign
+
+@ Baroreceptor
+2 Its signals go to the solitary nucleus in the medulla ~W:Baroreceptor
+2 The glossopharyngeal and vagus nerves carry its signals ~W:Baroreceptor
+2 It works within a fraction of a heartbeat, as part of a negative feedback loop ~W:Baroreflex
+2 It suits short-term control, because its response fades with time ~W:Baroreceptor
+2 Its nerve endings lie in the outer coat of the artery ~W:Baroreceptor
+4 It explains the fast heart rate that hydralazine causes ~W:Hydralazine
+4 In long-standing hypertension it treats the high pressure as normal ~W:Baroreceptor
+4 When you stand up it fires less, so heart rate and sympathetic tone rise ~W:Baroreceptor W:Baroreflex
+4 The type in the great veins and right atrium senses blood volume ~W:Baroreceptor
+5 Stretch of the wall of the aortic arch or carotid sinus excites it ~W:Baroreceptor M:D011311
+5 It fires faster as arterial pressure climbs, which raises vagal tone and slows the heart ~W:Baroreflex
+! Carotid body, Aortic body, Juxtaglomerular cell, Osmoreceptor, Central chemoreceptor, Pacinian corpuscle
+> More stretch means more firing, more vagal tone and less sympathetic tone. Less stretch does the opposite. ~W:Baroreflex
+
+@ Carotid sinus
+2 It sends its signals to the solitary nucleus in the medulla ~W:Carotid_sinus
+2 A branch of the glossopharyngeal nerve supplies it ~W:Carotid_sinus_nerve
+2 It lies at the level of the upper border of the thyroid cartilage ~W:Carotid_sinus
+3 Disturbed flow and low shear stress make it a favorite site for atherosclerotic plaque ~W:Carotid_sinus
+3 Massage of it can dislodge a thrombus or plaque and cause a stroke ~W:Carotid_sinus
+4 Stimulating it can be used to lower blood pressure in resistant hypertension ~W:Carotid_sinus
+4 Pressure on it slows the heart and widens blood vessels ~M:D002346
+5 When it is oversensitive, a man may faint while shaving ~W:Carotid_sinus
+5 Massaging it can stop an acute supraventricular tachycardia ~W:Carotid_sinus
+5 This stretch-sensing swelling lies where one neck artery divides into internal and external branches ~W:Carotid_sinus M:D002346
+! Carotid body, Aortic body, Cavernous sinus, Jugular bulb, Superior cervical ganglion
+> The sinus senses stretch and the nearby carotid body senses oxygen. Both report through the glossopharyngeal nerve. ~W:Carotid_sinus_nerve M:D002344

@@ -1,0 +1,30 @@
+Polycystic ovary syndrome {pcos, polycystic ovarian syndrome, stein-leventhal syndrome, polyendocrine metabolic ovarian syndrome, pmos} | dx | path physio | H | endo.sugar female.fertile | -
+Endometriosis {ectopic endometrium, endometrial implants} | dx | path | H | female.fertile | -
+Adenomyosis {endometriosis interna, uterine adenomyosis} | dx | path histo | H | - | -
+Primary ovarian insufficiency {premature ovarian failure, poi, premature ovarian insufficiency, premature menopause, ovarian failure} | dx | path physio | H | female.fertile endo.normal | -
+Functional hypothalamic amenorrhea {hypothalamic amenorrhea, fha} | dx | physio path | H | psych.eating endo.pituitary | -
+Endometrioma {chocolate cyst, ovarian endometrioma, endometriotic cyst, endometrioid cyst} | dx | path histo | H | female.tumor | -
+Primary amenorrhea | dx | physio path | H | female.structure endo.family | W:Amenorrhea M:D000568
+Secondary amenorrhea | dx | physio path | H | ob.normal endo.pituitary | W:Amenorrhea M:D000568
+Dysmenorrhea {menstrual cramps, painful periods, painful menstruation, primary dysmenorrhea} | dx | physio path | H | female.drugs | -
+Anovulation {anovulatory cycle, anovulatory cycles, anovulatory bleeding, chronic anovulation} | dx | physio path | H | female.fertile | -
+Abnormal uterine bleeding {aub, dysfunctional uterine bleeding} | sign | path physio | H | female.tumor | -
+Heavy menstrual bleeding {menorrhagia, hypermenorrhea, heavy periods} | sign | path | H | heme.anemia heme.clot | -
+Hirsutism {excess male-pattern hair} | sign | physio path | H | endo.adrenal skin.gland | -
+Virilization {virilism, masculinization} | sign | physio path | H | endo.adrenal female.tumor | -
+Hot flash {hot flashes, hot flush, vasomotor symptoms, vasomotor symptom} | sign | physio | H | female.normal female.drugs | W:Menopause
+Atrophic vaginitis {vaginal atrophy, genitourinary syndrome of menopause, vulvovaginal atrophy, gsm} | dx | path physio | H | female.infect female.normal | -
+Postmenopausal bleeding {postmenopausal uterine bleeding} | sign | path | H | female.tumor | W:Endometrial_cancer W:Endometrial_hyperplasia N:C3867
+Mittelschmerz {ovulation pain, ovulatory pain, midcycle pain} | dx | physio | H | female.normal | -
+Premenstrual syndrome {pms, premenstrual tension} | dx | physio behav | H | psych.mood | -
+Female athlete triad {female athlete triad syndrome, relative energy deficiency in sport, red-s, athlete triad} | dx | physio nutr | H | psych.eating msk.wear | -
+Perimenopause {menopausal transition, climacteric} | idea | physio | L | female.normal | W:Menopause
+Retrograde menstruation {sampson theory, sampson's theory, retrograde menstrual flow} | idea | path physio | L | - | W:Endometriosis W:Endometriosis_and_infertility W:Thoracic_endometriosis M:D008599
+Oligomenorrhea {infrequent periods, infrequent menstruation} | sign | physio | L | - | -
+Intermenstrual bleeding {metrorrhagia, bleeding between periods, spotting} | sign | path | L | female.tumor | -
+Postcoital bleeding {bleeding after sex, contact bleeding} | sign | path | L | female.tumor female.infect | -
+Chronic pelvic pain {pelvic pain} | dx | path | L | female.infect | -
+Progestin challenge test {progesterone challenge test, progesterone challenge, progestin challenge, progestin withdrawal test, progesterone withdrawal test} | sign | physio pharm | L | female.drugs | W:Functional_hypothalamic_amenorrhea
+Ovarian hyperthecosis {hyperthecosis, stromal hyperthecosis} | dx | path | L | - | -
+Hyperandrogenism {androgen excess} | sign | physio path | L | endo.adrenal | -
+Ferriman-Gallwey score {ferriman-gallwey scale, modified ferriman-gallwey score} | sign | physio | L | - | W:Ferriman–Gallwey_score W:Hirsutism

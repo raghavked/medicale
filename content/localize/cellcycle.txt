@@ -1,0 +1,244 @@
+%map cellcycle | Cell cycle, checkpoints and drugs | Phase | Kind | Main job
+%levels G0: at rest | G1: growth | G1/S checkpoint | S: DNA copying | Late S and G2 | G2/M checkpoint | Prophase | Metaphase | Anaphase | Telophase | Cytokinesis
+%site g0 | Quiescence {g0, g0 phase, quiescent state, resting phase, g zero} | 1 | Stage | Holds division back
+%site mtor | mTOR {mtorc1, mtor kinase, mechanistic target of rapamycin, mammalian target of rapamycin} | 2 | Enzyme | Pushes division on
+%site p16 | p16 {cdkn2a, ink4a, p16ink4a, p16 inhibitor} | 2 | Regulator protein | Holds division back
+%site cdk4 | Cyclin D with CDK4/6 {cdk4, cdk6, cdk4/6, cyclin d, cyclin d1, cyclin d-cdk4 complex} | 2 | Enzyme | Pushes division on
+%site rb | Retinoblastoma protein {rb, rb protein, prb, rb1, retinoblastoma gene product} | 3 | Regulator protein | Holds division back
+%site p53 | p53 {tp53, p53 protein, tumor protein p53} | 3 | Regulator protein | Holds division back
+%site cdk2 | Cyclin E with CDK2 {cdk2, cyclin e, cyclin e-cdk2 complex} | 3 | Enzyme | Pushes division on
+%site rnr | Ribonucleotide reductase {rnr, ribonucleoside diphosphate reductase} | 4 | Enzyme | Makes or untangles DNA
+%site dhfr | Dihydrofolate reductase {dhfr, tetrahydrofolate dehydrogenase} | 4 | Enzyme | Makes or untangles DNA
+%site ts | Thymidylate synthase {thymidylate synthetase, ts enzyme, tyms} | 4 | Enzyme | Makes or untangles DNA
+%site pol | DNA polymerase {dna polymerases, dna pol} | 4 | Enzyme | Makes or untangles DNA
+%site top1 | Topoisomerase I {topoisomerase 1, dna topoisomerase i, top1, topo i} | 4 | Enzyme | Makes or untangles DNA
+%site top2 | Topoisomerase II {topoisomerase 2, dna topoisomerase ii, top2, topo ii} | 5 | Enzyme | Makes or untangles DNA
+%site g2m | G2 DNA damage checkpoint {g2/m checkpoint, g2 checkpoint, g2 arrest, g2/m arrest} | 6 | Stage | Holds division back
+%site cdk1 | Cyclin B with CDK1 {cdk1, cyclin b, maturation-promoting factor, mpf, m-phase promoting factor, cdc2} | 6 | Enzyme | Pushes division on
+%site centro | Centrosome {centrosomes, centriole, centrioles, microtubule organizing center} | 7 | Structure | Moves or holds chromosomes
+%site lam | Nuclear lamina {lamin a, lamin, lamins, lmna} | 7 | Structure | Shapes the nucleus or cell
+%site spin | Spindle microtubules {mitotic spindle, microtubule, microtubules, tubulin, spindle, spindle fibers} | 8 | Structure | Moves or holds chromosomes
+%site cen | Centromere {kinetochore, centromeres, kinetochores} | 8 | Structure | Moves or holds chromosomes
+%site sac | Spindle assembly checkpoint {mitotic checkpoint, spindle checkpoint, m checkpoint, mitotic spindle checkpoint} | 8 | Stage | Holds division back
+%site meta | Metaphase stage {metaphase, metaphase plate} | 8 | Stage | Moves or holds chromosomes
+%site coh | Cohesin {cohesin complex, cohesin ring} | 8 | Structure | Moves or holds chromosomes
+%site ana | Pulling apart of sister chromatids {anaphase, chromatid separation, sister chromatid separation, chromosome segregation, disjunction} | 9 | Stage | Moves or holds chromosomes
+%site sep | Separase {separin} | 9 | Enzyme | Moves or holds chromosomes
+%site telo | Re-forming of the nuclei {telophase, nuclear envelope re-formation, nuclear envelope reassembly} | 10 | Stage | Shapes the nucleus or cell
+%site ring | Contractile ring {actin ring, cleavage furrow, cytokinesis, actomyosin ring, actin-myosin ring} | 11 | Structure | Shapes the nucleus or cell
+
+@l_cc_liver | physio histo | gi.normal | H | g0
+A healthy woman gives half of her liver to her brother.
+Before surgery almost none of her hepatocytes are dividing.
+Within days many of them copy their DNA and divide, and lost mass comes back.
+Cardiac muscle cells and nerve cells sit in the same state but stay there for life.
+Find the state that her hepatocytes had to leave before they could enter G1.
+> Hepatocytes rest in G0 but can return to G1 after injury. Neurons and heart muscle cells stay in G0, so lost ones are not replaced.
+~ W:Liver W:Liver_regeneration O:biology-2e/10-3-control-of-the-cell-cycle O:biology-2e/10-2-the-cell-cycle
+
+@l_cc_tsc | pharm gen | multi.genetic | H | mtor
+A 9-year-old boy has seizures and small red bumps across his cheeks.
+Imaging shows a benign mass in the kidney and another beside a brain ventricle.
+He lacks a working tuberin and hamartin pair, a brake on growth factor signals.
+Everolimus shrinks the brain mass.
+Find the overactive kinase whose block stops cells in G1.
+> Tuberin and hamartin restrain mTOR. Without them cells grow too much; sirolimus and everolimus block mTOR and arrest cells in G1.
+~ W:Tuberous_sclerosis W:Everolimus W:Subependymal_giant_cell_astrocytoma W:MTOR_inhibitors W:Temsirolimus
+
+@l_cc_melanoma | path gen | skin.tumor | H | p16
+A 36-year-old man has a dark, uneven mole that has grown over three months.
+His father and an aunt had melanoma, and a cousin has pancreatic cancer.
+His skin cells repair ultraviolet damage normally.
+He inherited a fault in a gene on chromosome 9 whose product should restrain CDK4.
+Find the lost brake that works during G1.
+> CDKN2A encodes p16, which inhibits CDK4 and CDK6. Its loss runs in families with melanoma and pancreatic cancer.
+~ W:P16 W:Melanoma W:INK4 N:C49511 W:Cyclin-dependent_kinase_4 W:Cyclin_D
+
+@l_cc_palbociclib | pharm | multi.chemo | H | cdk4
+A 62-year-old woman has breast cancer that has spread to bone.
+The tumor cells carry estrogen receptors but no extra HER2.
+She takes letrozole and adds palbociclib.
+Tumor cells now fail to put phosphate on Rb, so they never pass the restriction point.
+Find the direct target of the second drug.
+> Palbociclib blocks CDK4 and CDK6. Rb stays without phosphate, and cells stay in G1.
+~ W:Palbociclib W:CDK_inhibitor N:C49176 N:C160550
+
+@l_cc_mantle | path gen | heme.tumor | H | cdk4
+A 66-year-old man has painless swollen nodes, night sweats and a large spleen.
+The tumor cells are small B cells that carry CD5.
+Their chromosomes show t(11;14).
+The translocation makes the cell overproduce a protein that drives it through G1.
+Find that protein, or the kinase that it switches on.
+> In mantle cell lymphoma, t(11;14) causes too much cyclin D1, which partners with CDK4 and CDK6 and drives cells out of G1.
+~ W:Mantle_cell_lymphoma W:Cyclin_D W:Cyclin-dependent_kinase_4
+
+@l_cc_retino | path gen | neuro.eye | H | rb
+A flash photo of a 14-month-old boy shows one white pupil.
+Now both eyes are found to hold tumors.
+He inherited one bad copy of a gene at 13q14; his tumor cells have lost the other copy too.
+The missing protein normally keeps E2F bound and silent.
+Find the lost gatekeeper of S phase.
+> Rb holds E2F until cyclin-dependent kinases add phosphate to Rb. Both gene copies must be lost for the eye tumor to form.
+~ W:Retinoblastoma M:D016161 W:Retinoblastoma_protein W:Cyclin_E
+
+@l_cc_hpv7 | micro path | female.infect | H | rb
+A 44-year-old woman bleeds after sex.
+Biopsy of her cervix shows invasive squamous cancer with DNA of HPV 16.
+Two viral proteins each switch off a human tumor suppressor.
+One of them, E6, sends p53 to be destroyed.
+The other, E7, sets E2F free. Find the protein that E7 grips.
+> E7 binds Rb and frees E2F, which starts S phase genes. E6 sends p53 to the proteasome.
+~ W:Human_papillomavirus_infection W:Cervical_cancer M:D016160 W:Papillomaviridae
+
+@l_cc_lifraumeni | path gen | multi.cancer | H | p53
+A 29-year-old woman has breast cancer.
+Her brother died of a sarcoma as a teenager, and her young son has an adrenal cancer.
+The trait passes from parent to child in an autosomal dominant way.
+After radiation her tumor cells do not halt before S phase and do not raise p21.
+Find the faulty transcription factor.
+> Li-Fraumeni syndrome: a germline TP53 mutation. Without p53, p21 does not rise and damaged DNA gets copied.
+~ M:D016864 H:ORPHA:524 W:P53 W:P21
+
+@l_cc_hydroxyurea | pharm biochem | heme.anemia | H | rnr
+A teenager with sickle cell disease has had many painful attacks this year.
+A medication taken by mouth increases her fetal hemoglobin and decreases the attacks.
+Her blood counts must be watched, because bone marrow suppression is common.
+Marrow cells stall at the start of S phase, short of deoxyribonucleotides.
+Find the enzyme that the medication inhibits.
+> Hydroxyurea blocks ribonucleotide reductase, which turns ribonucleotides into deoxyribonucleotides. It also raises hemoglobin F.
+~ W:Hydroxycarbamide W:Sickle_cell_disease N:C560 M:D006918
+
+@l_cc_mtx | pharm biochem | msk.tumor | H | dhfr
+A 15-year-old boy has a bone tumor beside the knee with a sunburst pattern.
+A high dose of his chemotherapy is followed by folinic acid a day later.
+The rescue works because folinic acid does not need the blocked enzyme.
+Without the rescue his dividing cells lack both purines and thymidine.
+Find the blocked enzyme.
+> Methotrexate inhibits dihydrofolate reductase. Folinic acid (leucovorin) enters the folate cycle beyond that step.
+~ W:Methotrexate N:C642 W:Folinic_acid W:Osteosarcoma
+
+@l_cc_5fu | pharm biochem | gi.tumor | H | ts
+A 58-year-old man gets chemotherapy after surgery for colon cancer.
+Folinic acid is given together with the drug, and here it adds to the effect.
+His palms and soles turn red and sore, and his mouth has ulcers.
+Dividing cells pile up dUMP and run out of dTMP.
+Find the enzyme that the drug blocks.
+> 5-Fluorouracil becomes FdUMP and blocks thymidylate synthase. Folinic acid strengthens this, but it rescues cells from methotrexate.
+~ N:C505 M:D005472 W:Fluorouracil W:Folinic_acid W:Thymidylate_synthase
+
+@l_cc_arac | pharm | heme.drugs | H | pol
+A 47-year-old man with acute myeloid leukemia starts chemotherapy.
+After high doses he walks with a wide, unsteady gait.
+The drug is a cytidine look-alike that carries arabinose as its sugar.
+It kills cells only during S phase, once it has gained three phosphates.
+Find the enzyme that it blocks.
+> Cytarabine triphosphate enters the new strand and inhibits DNA polymerase. High doses can harm the cerebellum.
+~ N:C408 M:D003561 W:Cytarabine
+
+@l_cc_irinotecan | pharm | multi.chemo | H | top1
+A 63-year-old woman gets chemotherapy for metastatic colon cancer.
+Severe watery diarrhea forces her doctors to lower the dose.
+The drug was made from a compound of a Chinese tree.
+In S phase it traps an enzyme on DNA after the enzyme has cut a single strand.
+Find that enzyme.
+> Irinotecan and topotecan trap topoisomerase I, which cuts one strand. Etoposide traps topoisomerase II, which cuts both.
+~ W:Irinotecan M:D000077146 N:C338 N:C62040
+
+@l_cc_etoposide | pharm | male.tumor | H | top2
+A 26-year-old man gets three drugs for testicular cancer.
+One is a platinum compound, and one comes from a Streptomyces and can harm the lungs.
+The third is made from podophyllotoxin, which comes from the mayapple.
+It leaves double-strand DNA breaks, and the cells never enter mitosis.
+Find the enzyme that the third drug traps, mostly in late S phase and G2.
+> Etoposide blocks the resealing step of topoisomerase II, so double-strand breaks pile up in S and G2.
+~ N:C491 M:D005047 W:Etoposide N:C313 W:Podophyllotoxin
+
+@l_cc_vpr | micro immuno | imm.hiv | L | g2m
+Researchers infect dividing CD4 T cells with HIV-1.
+Within two days many of the cells hold twice the DNA of a resting cell.
+Their chromosomes have not condensed, and no spindle forms.
+A virus that lacks the Vpr protein does not do this.
+Find the control point where the infected cells are stuck.
+> Vpr arrests host cells in G2: the DNA has been copied, but the cell does not pass into mitosis.
+~ W:Vpr W:Vpx W:SLX4IP M:D059565
+
+@l_cc_mpf | physio | multi.cell | L | cdk1
+Fluid from a dividing cell is injected into a cell in G2.
+The second cell enters mitosis at once, though its DNA checks were not over.
+Its nuclear envelope breaks down and its chromosomes condense.
+The active part of the fluid is a kinase that works only with a partner protein.
+Find this pair, which the kinase Wee1 normally keeps quiet until G2 ends.
+> Cyclin B with CDK1, also called maturation-promoting factor, drives cells from G2 into mitosis. Wee1 inhibits CDK1.
+~ M:D016200 M:D019926 W:Wee1 W:Cyclin-dependent_kinase_1
+
+@l_cc_vincristine | pharm | heme.drugs | H | spin
+A 6-year-old girl gets chemotherapy for acute lymphoblastic leukemia.
+Weeks later she trips over her own toes and is constipated.
+The drug was first taken from a Vinca plant.
+Leukemia cells under the microscope are stuck with condensed chromosomes.
+Find the structure that the drug keeps from being built.
+> Vincristine binds tubulin and prevents its polymerization. Mitosis halts, and long nerves suffer: foot drop, constipation.
+~ N:C933 W:Vincristine
+
+@l_cc_paclitaxel | pharm | multi.chemo | H | spin
+A 57-year-old woman gets chemotherapy for ovarian cancer.
+Her toes tingle and her hair falls out.
+The drug was first taken from the bark of a yew tree.
+Dividing cells stop because a set of fibers can no longer shorten.
+Find those fibers.
+> Taxanes stabilize microtubules and prevent their disassembly. Vinca alkaloids do the reverse and prevent assembly. Both halt mitosis.
+~ N:C1411 M:D017239 W:Paclitaxel
+
+@l_cc_crest | immuno path | msk.inflame | H | cen
+A 52-year-old woman has fingers that turn white in the cold.
+She has heartburn and hard white lumps in her fingertips.
+Her fingers are tight, but the skin of her trunk and upper arms is normal.
+She has antibodies against a part of the chromosome, not against topoisomerase I.
+Find this part, where spindle fibers take hold.
+> Anti-centromere antibodies fit limited systemic sclerosis (CREST). Anti-Scl-70, against topoisomerase I, fits the diffuse form.
+~ W:Antinuclear_antibody W:Scleroderma W:Systemic_scleroderma M:D002503 N:C13198
+
+@l_cc_mva | gen path | multi.genetics | L | sac
+A small infant with a very small head develops a Wilms tumor.
+In one blood sample some cells have an extra chromosome 7, others lack chromosome 18.
+Over a quarter of all cells have a wrong chromosome number.
+Both copies of BUB1B are faulty.
+Find the safety stop that should wait until every chromosome is attached.
+> This checkpoint holds the anaphase-promoting complex off until all kinetochores are attached. If it fails, daughters get wrong numbers.
+~ N:C128192 D:0080688 H:ORPHA:1052 N:C95593 W:Anaphase-promoting_complex O:biology-2e/10-3-control-of-the-cell-cycle
+
+@l_cc_karyotype | gen | ob.prenatal | H | meta
+A couple has lost three pregnancies, and a laboratory studies their chromosomes.
+White cells from their blood are first made to divide.
+Colchicine is added, then a Giemsa stain.
+Cells are caught when the chromosomes are most condensed, just before chromatids part.
+Find the stage at which the cells are stuck.
+> Colchicine stops spindle formation, so cells pile up in metaphase, when condensed chromosomes are easiest to see and count.
+~ W:Karyotype W:Demecolcine O:biology-2e/13-2-chromosomal-basis-of-inherited-disorders
+
+@l_cc_cdls | gen | multi.genetic | L | coh
+A newborn is small and has arched eyebrows that meet in the middle.
+The arms are short, and some fingers are missing.
+Later the child grows slowly and learns with great difficulty.
+The usual cause is a fault in NIPBL, which loads a ring onto chromosomes.
+Find the ring that keeps sister chromatids together until they separate.
+> Cornelia de Lange syndrome comes from faults in cohesin (SMC1A, SMC3, RAD21) or its loader NIPBL.
+~ W:Cornelia_de_Lange_syndrome N:C75016 D:11725 W:Cohesin
+
+@l_cc_mosaic | gen | multi.genetics | H | ana
+A 3-year-old girl has mild features of Down syndrome.
+Half of her white cells have 46 chromosomes, and half have 47.
+The egg and the sperm each had 23 chromosomes.
+The error came in a mitosis soon after conception, as one daughter cell got both copies of a 21.
+Find the step of mitosis that went wrong.
+> Nondisjunction in mitosis gives a mosaic. The usual form of Down syndrome comes from nondisjunction in meiosis, before conception.
+~ W:Genetics_of_Down_syndrome W:Nondisjunction
+
+@l_cc_cytochalasin | physio histo | multi.cell | L | ring
+A lab tests whether a chemical breaks chromosomes in white blood cells.
+It adds cytochalasin B, which prevents actin from forming filaments.
+Every chromosome set still moves to its pole, and new nuclei form.
+Yet each cell that has divided its DNA now has two nuclei.
+Find the structure that failed to form.
+> Actin and myosin pinch the cell in two. Without the ring mitosis goes on, but the cytoplasm does not split.
+~ W:Cytochalasin_B W:Cleavage_furrow

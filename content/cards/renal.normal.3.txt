@@ -1,0 +1,214 @@
+@ Inulin
+1 Eating a lot of it can cause gas, bloating and cramps ~W:Inulin
+2 Indigestible and non-absorbable in the human gut ~N:C61506
+3 Chicory root is its main commercial source ~W:Inulin
+3 Chain of fructose units joined by beta-2,1 bonds, usually ending in a glucose ~W:Inulin
+3 A carbohydrate that plants store in roots and tubers ~M:D007444
+3 Swallowed, it feeds bifidobacteria and lactobacilli in the colon ~N:C61506
+2 Given intravenously, not swallowed, when it is used to estimate kidney function ~O:anatomy-and-physiology-2e/25-5-physiology-of-urine-formation
+4 With its tubular secretion shut off, creatinine would behave just like this substance ~W:Creatinine
+5 Filtered freely, then neither reabsorbed nor secreted by the tubules ~W:Inulin
+5 Its clearance equals the true glomerular filtration rate ~M:D005919
+! Creatinine, Para-aminohippuric acid, Cystatin C, Urea, Glucose
+> Filtered, not reabsorbed, not secreted: whatever inulin appears in urine got there by filtration, so its clearance is the gold standard for GFR. ~W:Glomerular_filtration_rate
+
+@ Para-aminohippuric acid
+1 A nontoxic agent used as a diagnostic test ~N:C47392
+2 Enters the urine both by filtration and by tubular secretion ~W:PAH_clearance
+2 The tubules do not reabsorb it ~W:Inulin
+3 At high plasma levels it saturates its carriers and so tests maximal tubular secretion ~N:C47392
+3 A glycine amide of a benzoic acid derivative ~M:D010130
+4 Organic anion transporter 1 of the kidney swaps it for alpha-ketoglutarate ~M:D027362
+4 At low plasma levels, one pass through the kidney clears nearly all of it from the blood ~N:C47392
+4 The part that escapes filtration is secreted almost completely from the peritubular capillaries ~W:Inulin
+5 Its clearance measures effective renal plasma flow ~M:D010130
+5 Its renal extraction ratio is about 0.92, so the clearance falls roughly 10% short of true plasma flow ~W:PAH_clearance
+! Inulin, Creatinine, Urea, Cystatin C, Glucose
+> PAH is filtered and secreted until almost none is left, so its clearance gives renal plasma flow; inulin is only filtered, so its clearance gives GFR. ~W:Inulin
+
+@ Creatinine
+1 Leaves the body unchanged in the urine ~W:Creatinine
+2 A large meal of cooked meat can push up its blood level ~W:Creatinine
+2 Its blood level rises late, only after marked loss of working nephrons ~W:Creatinine
+3 A blood level of 1.4 mg/dL can be normal in a muscular young man and mean kidney disease in an old woman ~W:Glomerular_filtration_rate
+3 Turns alkaline picric acid a new color in the laboratory ~N:C120694
+4 Released into blood at a constant rate that depends on muscle mass ~W:Creatinine
+4 Forms when the phosphate-carrying energy store of muscle breaks down ~W:Creatinine
+4 Hardly reabsorbed and only slightly secreted by the nephron ~O:anatomy-and-physiology-2e/25-5-physiology-of-urine-formation
+5 Its clearance overestimates the true filtration rate by 10 to 20% ~W:Glomerular_filtration_rate
+5 Trimethoprim competes for its tubular secretion, so its blood level rises with no loss of filtration ~W:Trimethoprim
+! Urea, Inulin, Para-aminohippuric acid, Cystatin C, Uric acid
+> A little creatinine is secreted, so its clearance reads slightly above the true GFR. Cimetidine and trimethoprim block that secretion. ~W:Creatinine
+
+@ Urea
+1 Made in the liver and excreted by the kidneys ~W:Hyperammonemia
+2 Given as a drug, it raises plasma osmolality and draws water out of the brain and eye ~N:C29531
+3 Each molecule carries two nitrogen atoms ~W:Blood_urea_nitrogen
+3 Its blood level falls with a low-protein diet and in severe liver disease ~W:Blood_urea_nitrogen
+3 About half of the filtered amount is reabsorbed passively in the proximal tubule ~O:anatomy-and-physiology-2e/25-6-tubular-reabsorption
+4 Rises more than creatinine in prerenal kidney injury, because the proximal tubule reabsorbs more of it ~W:Urea-to-creatinine_ratio
+4 The main end product of protein breakdown, about half of all solids in urine ~M:D014508
+4 Helicobacter pylori splits it into ammonia and carbon dioxide, the basis of a rapid biopsy test ~W:Rapid_urease_test
+4 In severe kidney failure it leaves in sweat and dries to white crystals on the skin ~W:Chronic_kidney_disease
+5 With sodium, it builds the hyperosmotic medulla after leaving the collecting duct ~O:anatomy-and-physiology-2e/25-6-tubular-reabsorption
+5 Antidiuretic hormone adds transporters for it to the inner medullary collecting duct ~W:Vasopressin
+! Creatinine, Uric acid, Ammonia, Bilirubin, Glucose
+> Low flow makes the tubules take back urea but not creatinine, so a BUN-to-creatinine ratio above 20 points to a prerenal cause. ~W:Urea-to-creatinine_ratio
+
+@ SGLT2
+1 Blocked, it leaves extra solute in the tubule, and water follows into the urine ~O:pharmacology/19-4-sodium-glucose-cotransporter-2-inhibitors-sglt2is
+2 Sits in the luminal membrane of the proximal tubule ~M:D051297
+2 Works by secondary active transport, powered by the sodium gradient ~O:anatomy-and-physiology-2e/25-6-tubular-reabsorption
+2 Drugs that block it lower deaths in heart failure ~O:pharmacology/19-4-sodium-glucose-cotransporter-2-inhibitors-sglt2is
+4 Blocking it can cause ketoacidosis while blood sugar is not high ~W:SGLT2_inhibitor
+4 Genital infections are the most common side effect of drugs that block it ~W:SGLT2_inhibitor
+4 Found on cells of the first segment of the proximal tubule, where it takes sugar back from the filtrate ~W:SGLT2_inhibitor
+5 Does about 90% of the sugar reabsorption in the kidney ~N:C98083
+5 Inherited mutations in it cause urinary loss of sugar that can pass 50 g a day ~M:D006030
+5 Empagliflozin blocks it and lowers plasma sugar without the help of insulin ~N:C180533
+! SGLT1, GLUT2, GLUT4, NKCC2, Sodium-hydrogen exchanger 3
+> SGLT1 absorbs glucose in the gut; SGLT2 reclaims about 90% of filtered glucose in the proximal tubule. ~N:C119623
+
+@ NKCC2
+2 Its transport across the apical membrane is electroneutral ~W:Bartter_syndrome
+2 Works in a nephron segment that is largely impermeable to water ~W:Ascending_limb_of_loop_of_Henle
+2 A calcium-sensing receptor on the blood side of the cell can turn it down ~W:Bartter_syndrome
+3 Main route for salt out of the lumen in a segment that reclaims 25 to 30% of the sodium ~W:Ascending_limb_of_loop_of_Henle
+3 Its uptake of salt from the lumen sets up the osmotic gradient needed to concentrate urine ~W:Ascending_limb_of_loop_of_Henle
+4 Blocking it makes the kidney lose calcium as well as magnesium ~O:pharmacology/34-2-loop-diuretics
+4 The macula densa uses it to sense salt in the tubular fluid ~W:Tubuloglomerular_feedback
+4 Mutations show before birth: polyhydramnios, premature birth and marked hypercalciuria ~N:C178412
+5 Target of furosemide and bumetanide in the thick ascending limb ~M:D064466
+5 Its gene is mutated in type 1 Bartter syndrome ~D:0110142
+5 Carries one sodium, one potassium and two chloride ions into the cell ~W:Bartter_syndrome
+! Sodium-chloride cotransporter, Epithelial sodium channel, SGLT2, Sodium-potassium ATPase, Aquaporin-2
+> NKCC2 is the loop diuretic target. Losing it looks like taking furosemide: Bartter syndrome, with low potassium, alkalosis and calcium in the urine. ~M:D064466 M:D001477
+
+@ Sodium-chloride cotransporter
+1 People who lack it have cramps, thirst and salt cravings ~W:Gitelman_syndrome
+2 Handles only about 5% of the salt that is filtered ~W:Cation-chloride_cotransporter
+2 A dimer in which each partner crosses the membrane 12 times ~W:Cation-chloride_cotransporter
+2 People born without its function tend to have low or normal blood pressure ~W:Gitelman_syndrome
+3 Its mutations cause hypomagnesemia together with hypocalciuria ~N:C84730
+4 Carries one cation and one anion into the cell together, with no need for potassium ~W:Cation-chloride_cotransporter
+4 WNK4 mutations overactivate it, giving high blood pressure with high potassium ~W:Pseudohypoaldosteronism
+4 The main salt carrier in the luminal membrane of the distal convoluted tubule ~M:D064486 W:Distal_convoluted_tubule
+5 Target of thiazide diuretics ~M:D064486
+5 Defective in autosomal recessive Gitelman syndrome ~W:Gitelman_syndrome
+5 Blocking it makes the distal tubule reclaim more calcium ~W:Distal_convoluted_tubule
+! NKCC2, Epithelial sodium channel, SGLT2, Sodium-potassium ATPase, ROMK
+> Losing this carrier looks like taking a thiazide: Gitelman syndrome, with low potassium, low magnesium and little calcium in the urine. ~W:Gitelman_syndrome
+
+@ Epithelial sodium channel
+2 Found in the kidney, lung, colon and sweat glands ~M:D053503
+3 Helps the tongue detect salt ~W:Epithelial_sodium_channel O:introduction-behavioral-neuroscience/8-2-the-gustatory-system
+3 Atrial natriuretic peptide shuts it down in the kidney ~W:Epithelial_sodium_channel
+3 Loss of function causes neonatal hyperkalemia, acidosis and hypotension with increased aldosterone ~H:OMIM:620125
+4 Salt-absorbing pore built from three homologous subunits called alpha, beta and gamma ~W:Epithelial_sodium_channel
+4 Upregulated in cystic fibrosis, when functional CFTR is absent ~W:Epithelial_sodium_channel
+4 Aldosterone puts more of it into the apical membrane of principal cells, so more salt is reabsorbed ~W:Aldosterone_escape
+5 Target of amiloride and triamterene ~W:Epithelial_sodium_channel
+5 Overactive in Liddle syndrome, with high blood pressure, low potassium and low aldosterone ~W:Liddle's_syndrome
+5 Stays too long on the cell surface when the ubiquitin ligase Nedd4 cannot bind it ~W:Liddle's_syndrome
+! Sodium-chloride cotransporter, NKCC2, ROMK, CFTR, SGLT2, Sodium-potassium ATPase
+> In Liddle syndrome amiloride works but spironolactone does not: the channel is stuck on although aldosterone is low. ~W:Liddle's_syndrome
+
+@ Aquaporin-2
+1 Fasting reduces its expression ~W:Aquaporin-2
+2 Its mutations cause polydipsia, vomiting, fevers and hypernatremia in infancy ~H:OMIM:125800
+2 Crosses the membrane as six alpha helices around a narrow pore ~W:Aquaporin
+3 Made in larger amounts in pregnancy and congestive heart failure ~W:Aquaporin-2
+3 Excess copies reach the luminal membrane of the collecting duct in SIADH ~W:Syndrome_of_inappropriate_antidiuretic_hormone_secretion
+4 Lithium lowers its expression, so large volumes of dilute urine result ~W:Aquaporin-2
+4 Its mutations cause a nephrogenic diabetes insipidus that is dominant or recessive, not X-linked ~W:Aquaporin-2
+4 Cyclic AMP increases transcription of its gene in collecting duct cells ~W:Vasopressin
+5 Waits in vesicles of principal cells until antidiuretic hormone sends it to the apical membrane ~W:Aquaporin-2
+4 Antidiuretic hormone has it phosphorylated, and the collecting duct then lets more water through ~W:AVP_gene
+! V2 receptor, Aquaporin-1, Aquaporin-3, Aquaporin-4, Epithelial sodium channel
+> Regulation is short-term, with vesicles fusing with the apical membrane in minutes, and long-term, with more gene expression over days. ~W:Aquaporin-2
+
+@ Nephrin
+2 A transmembrane protein with a role in cell-to-cell adhesion ~N:C189788 W:Nephrin
+2 Carries negative charge that repels protein ~W:Nephrin
+2 Required for cardiovascular development as well as for the kidney ~W:Nephrin
+2 A newborn who lacks it swells and loses massive amounts of protein in the urine ~W:Congenital_nephrotic_syndrome
+3 A fetus who lacks it often has high alpha-fetoprotein in the amniotic fluid ~H:ORPHA:839
+4 Podocin interacts with its cytosolic tail ~W:Podocin
+4 Children born without it can form antibodies to it after a kidney transplant, and proteinuria recurs ~W:Congenital_nephrotic_syndrome
+4 Autoantibodies against it turn up in some patients with minimal change disease ~W:Minimal_change_disease
+5 Zipper-like protein that forms the slit diaphragm between podocyte foot processes ~W:Podocyte
+5 Its gene defect causes the Finnish type of massive congenital proteinuria ~W:Nephrin
+! Podocin, Type IV collagen, Agrin, Laminin, CD2AP
+> Nephrin closes the gap between podocyte foot processes like a zipper: sugar and water pass between the teeth, protein does not. ~W:Podocyte
+
+@ V2 receptor
+2 Belongs to the G-protein–coupled family ~W:Vasopressin_receptor_2
+2 Its mutations cause neonatal polyuria, fevers, vomiting and hypernatremia ~H:OMIM:304800
+3 Coupled to Gs, so its activity stimulates adenylate cyclase ~W:Vasopressin_receptor_2
+3 Lithium and demeclocycline block the signal that follows its activation ~W:Vasopressin_receptor_2
+4 On vessel lining cells, it releases von Willebrand factor and factor VIII ~W:Vasopressin_receptor_2
+4 Blocking it slows cyst growth in autosomal dominant polycystic kidney disease ~M:D000077602
+4 Sits on the basolateral side of principal cells and sends water channels to the other side ~W:Syndrome_of_inappropriate_antidiuretic_hormone_secretion
+5 Tolvaptan is a selective antagonist of it, used to treat hyponatremia ~M:D000077602
+5 Its mutation causes X-linked nephrogenic diabetes insipidus ~D:0081060
+5 Desmopressin stimulates it to treat hemophilia A and von Willebrand disease ~W:Vasopressin_receptor_2
+! V1 receptor, Aquaporin-2, Mineralocorticoid receptor, Angiotensin II type 1 receptor, Oxytocin receptor
+> V1 receptors sit on vascular smooth muscle; V2 receptors sit in the kidney and work through Gs and cyclic AMP. ~M:D017483 W:Vasopressin_receptor_2
+
+@ Red blood cell cast
+1 Forms when secreted protein sets inside a kidney tubule and traps what is there ~N:C38095
+2 Uromodulin from the tubule makes up its matrix ~W:Urine_test_strip
+2 Now and then found in acute interstitial nephritis ~W:Interstitial_nephritis
+3 Seen when urine output falls and blood pressure rises in an inflamed glomerulus ~W:Glomerulonephritis W:Nephritic_syndrome
+3 Expected in the urine of a patient with nephritic lupus ~W:Lupus_nephritis
+4 Its presence in a patient with sinus and lung lesions supports granulomatosis with polyangiitis ~W:Granulomatosis_with_polyangiitis
+4 Usual urine finding when IgA nephropathy bleeds ~W:IgA_nephropathy
+4 Expected with rapidly progressive glomerulonephritis, as kidney function falls fast ~W:Rapidly_progressive_glomerulonephritis
+5 In a patient with blood in the urine, it shows that the glomerulus is the source ~W:Hematuria
+5 Goes with dysmorphic erythrocytes in nephritic syndrome ~N:C123199
+5 Its absence, when the dipstick is positive for blood, suggests free hemoglobin or myoglobin ~W:Hemoglobinuria
+! White blood cell cast, Granular cast, Waxy cast, Hyaline cast, Fatty cast
+> A cast is a mold of a tubule, so red cells inside one must have entered the urine in the kidney, not in the bladder. ~N:C38095 W:Hematuria
+
+@ Urachus
+1 Has no function after birth, and surgeons may cut it ~W:Median_umbilical_ligament
+2 A patent one is occasionally the reason for neonatal omphalitis ~H:ORPHA:431341
+3 Lies in the space of Retzius, between transversalis fascia and peritoneum ~W:Urachus
+3 A cyst in its remnant is an extraperitoneal mass, with pain and with fever if infected ~W:Urachal_cyst
+4 Develops from the allantois ~M:D014497
+4 If it fails to close only near the bladder, a blind pouch remains and urine infections recur ~W:Urachal_diverticulum
+4 Its cancers are mostly mucinous adenocarcinomas at the dome of the bladder ~W:Urachal_cancer
+5 Canal between the fetal bladder and the umbilicus ~M:D014497
+5 When it stays open, urine leaks from the umbilicus ~M:D014497
+5 Becomes the median umbilical ligament ~W:Urachal_fistula
+! Vitelline duct, Umbilical artery, Umbilical vein, Mesonephric duct, Ureteric bud, Paramesonephric duct
+> Urine from the navel means a patent urachus. The closed urachus is the median umbilical ligament, one unpaired cord in the midline. ~W:Urachus W:Median_umbilical_ligament
+
+@ Glomerular filtration barrier
+2 Lets water, ions and small molecules pass but holds back large proteins ~W:Renal_corpuscle
+2 Antibodies to the alpha-3 chain of type IV collagen attack it ~W:Glomerular_basement_membrane
+3 Diabetic thickening can make its basement membrane 4 to 5 times thicker than normal ~W:Glomerular_basement_membrane
+3 Its pores are 50 to 100 nm wide and, unlike most capillary fenestrations, have no diaphragm ~W:Glomerulus_(kidney)
+3 Has a basement membrane 250 to 400 nm thick, more than in other tissues ~W:Glomerulus_(kidney)
+4 Negatively charged heparan sulfate helps it repel albumin ~W:Renal_corpuscle W:Glomerulus_(kidney)
+4 In Alport syndrome its central dense layer splits ~W:Glomerular_basement_membrane
+4 Its breakdown lets massive amounts of protein into the urine, as in nephrotic syndrome ~W:Podocyte
+5 Three layers: fenestrated endothelium, basement membrane and podocytes ~M:D060730
+5 Its basement membrane is the fused basal laminae of endothelium and podocytes ~W:Renal_corpuscle
+! Blood-brain barrier, Blood-air barrier, Juxtaglomerular apparatus, Mesangium, Blood-testis barrier
+> The barrier sorts by size and by charge: small or positive molecules pass more easily than large or negative ones such as albumin. ~W:Glomerulus_(kidney)
+
+@ Hematuria
+1 Hard exercise can bring it on in a healthy person ~W:Hematuria
+2 Menstruation can falsely suggest it on a dipstick ~W:Hematuria
+2 Beets and some drugs can make urine look as if it were present ~W:Hematuria
+3 Comes with waves of flank pain that spread to the groin when a stone blocks the ureter ~W:Kidney_stone_disease
+3 Sickle cell trait can cause it ~W:Hematuria W:Sickle_cell_trait
+4 Painless and visible, it is the most common symptom of bladder cancer ~W:Bladder_cancer
+4 Follows a cold by only a day or two in IgA nephropathy ~W:IgA_nephropathy
+4 May be the sole finding, for life, in thin basement membrane disease ~W:Thin_basement_membrane_disease
+5 Seen only at the start of the urine stream, it points to a low source such as the urethra ~W:Hematuria
+5 Visible clots point away from the glomerulus as its source ~W:Hematuria
+5 Confirmed by three or more erythrocytes per high-power field ~W:Hematuria
+! Hemoglobinuria, Myoglobinuria, Pyuria, Proteinuria, Bilirubinuria
+> A dipstick reacts to heme, so it is also positive with free hemoglobin and myoglobin. Only microscopy proves hematuria. ~W:Hematuria

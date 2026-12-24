@@ -1,0 +1,35 @@
+Melanoma {malignant melanoma, cutaneous melanoma, skin melanoma} | dx | path gen | H | multi.cancer | -
+Basal cell carcinoma {bcc, basal cell cancer, rodent ulcer, basal cell} | dx | path | H | multi.cancer | -
+Cutaneous squamous cell carcinoma {squamous cell carcinoma, scc, cscc, squamous cell carcinoma of the skin, squamous cell skin cancer} | dx | path | H | multi.cancer | W:Squamous-cell_carcinoma
+Actinic keratosis {solar keratosis, senile keratosis, ak, actinic keratoses} | dx | path | H | skin.injury | -
+Seborrheic keratosis {seborrhoeic keratosis, basal cell papilloma, seborrheic keratoses, sk} | dx | path | H | - | -
+Mycosis fungoides {cutaneous t-cell lymphoma, cutaneous t cell lymphoma, ctcl} | dx | path | H | heme.tumor | -
+Melanocytic nevus {mole, nevus, nevocellular nevus, common mole, acquired nevus, pigmented nevus, melanocytic naevus} | dx | path histo | H | - | -
+Dysplastic nevus {atypical mole, atypical nevus, clark nevus, dysplastic naevus} | dx | path gen | H | - | -
+Breslow depth {breslow thickness, breslow's depth, depth of invasion, tumor thickness} | sign | path | H | multi.cancer | W:Breslow's_depth
+Infantile hemangioma {strawberry hemangioma, strawberry nevus, capillary hemangioma of infancy, juvenile hemangioma} | dx | path | H | ob.newborn dev.child | -
+Cherry angioma {cherry hemangioma, senile angioma, campbell de morgan spot} | dx | path | L | dev.old | N:C4390 N:C4372 W:Angioma
+Port-wine stain {nevus flammeus, port wine stain, port-wine birthmark, firemark} | dx | path gen | H | neuro.birth ob.newborn | -
+Pyogenic granuloma {lobular capillary hemangioma, granuloma gravidarum, pregnancy tumor} | dx | path | H | cardio.vessel | -
+Keratoacanthoma {} | dx | path | H | - | -
+Bowen disease {bowen's disease, squamous cell carcinoma in situ, scc in situ} | dx | path micro | H | male.tumor | M:D001913 N:C62571 W:Carcinoma_in_situ
+Lentigo maligna {hutchinson melanotic freckle, hutchinson's melanotic freckle} | dx | path | L | - | -
+Acral lentiginous melanoma {acral melanoma, acrolentiginous melanoma} | dx | path | H | - | -
+Superficial spreading melanoma {} | dx | path | L | - | N:C204843 N:C3510
+Nodular melanoma {} | dx | path | L | - | -
+Leser-Trelat sign {leser-trélat sign, sign of leser-trelat, leser trelat, explosive onset of seborrheic keratoses} | sign | path | H | gi.tumor multi.cancer | W:Leser–Trélat_sign
+Epidermoid cyst {epidermal inclusion cyst, epidermal cyst, sebaceous cyst, infundibular cyst} | dx | path histo | H | - | -
+Lipoma {fatty tumor} | dx | path | H | msk.tumor | -
+Dermatofibroma {fibrous histiocytoma, benign fibrous histiocytoma} | dx | path | L | - | N:C6801 M:D018219 W:Histiocytoma
+Skin tag {acrochordon, fibroepithelial polyp, soft fibroma} | dx | path | L | - | -
+Xanthoma {xanthomas, tendon xanthoma, eruptive xanthoma} | sign | path biochem | H | cardio.vessel | -
+Xanthelasma {xanthelasma palpebrarum, xanthelasmas} | sign | path biochem | L | cardio.vessel neuro.eye | -
+Marjolin ulcer {marjolin's ulcer} | dx | path | L | skin.injury | W:Marjolin's_ulcer
+Merkel cell carcinoma {neuroendocrine carcinoma of the skin, mcc} | dx | path micro | L | - | -
+Nevoid basal cell carcinoma syndrome {gorlin syndrome, basal cell nevus syndrome, gorlin-goltz syndrome} | dx | gen path | L | multi.cancer | W:Nevoid_basal-cell_carcinoma_syndrome
+Spitz nevus {spitz naevus, epithelioid and spindle-cell nevus} | dx | path | L | - | -
+Blue nevus {blue naevus} | dx | path | L | - | -
+Congenital melanocytic nevus {congenital nevus, giant hairy nevus, congenital mole, congenital naevus} | dx | path | L | ob.newborn skin.injury | -
+Pautrier microabscess {pautrier microabscesses, pautrier's microabscess} | sign | histo path | L | heme.tumor | W:Mycosis_fungoides W:Sézary_disease
+Keratin pearl {keratin pearls, squamous pearl, epithelial pearl} | sign | histo path | L | multi.cancer | D:7483 N:C40284
+Dermatofibrosarcoma protuberans {dfsp} | dx | path gen | L | - | -

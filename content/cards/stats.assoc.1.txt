@@ -1,0 +1,145 @@
+@ Relative risk
+1 Equals 1 when the exposure has no effect on the outcome ~W:Relative_risk
+1 A value below 1 marks the exposure as protective ~W:Relative_risk
+2 A confounder can push it above 1, as when smoker's cough seems to bring on lung cancer ~W:Relative_risk
+2 Overstates the benefit to public health when the outcome is uncommon and no absolute figure is given ~W:Relative_risk
+2 Cumulative over an entire study rather than a measure of instantaneous risk ~W:Hazard_ratio
+2 Reported by cohort studies, but cannot be worked out from a typical case-control study ~W:Retrospective_cohort_study O:population-health/12-5-epidemiologic-measures
+4 The case-control cross-product only approximates this measure, and does so when the disease is rare ~W:Rare_disease_assumption O:population-health/12-5-epidemiologic-measures
+4 Is 0.19 when clots strike 1.7% of patients on a drug and 8.8% of those on placebo ~W:Relative_risk
+4 Is 3.6 when 90 of 100 men and 20 of 80 women drank wine last week ~W:Odds_ratio
+5 Incidence proportion in the exposed divided by incidence proportion in the unexposed ~O:population-health/12-5-epidemiologic-measures
+! Odds ratio, Hazard ratio, Attributable risk, Number needed to harm, Prevalence
+> Cohort studies start with exposure, so they can give a relative risk; case-control studies give an odds ratio. ~W:Retrospective_cohort_study W:Rare_disease_assumption
+
+@ Odds ratio
+1 A value of 1 means that the two events are independent ~W:Odds_ratio
+1 A value above 1 shows an association but does not prove which event causes the other ~W:Odds_ratio
+2 Can be pooled across the two-by-two tables of several strata by the Cochran-Mantel-Haenszel method ~W:Cochran–Mantel–Haenszel_statistics
+3 In a case-control study, it approaches the relative risk as the disease gets rarer ~W:Rare_disease_assumption
+4 The usual measure of association in case-control studies, where incidence is unknown ~W:Relative_risk W:Odds_ratio O:population-health/12-5-epidemiologic-measures
+4 Logistic regression coefficients are tied to this measure ~W:Odds_ratio
+4 Keeps the same value when exposure and outcome trade places ~W:Odds_ratio
+4 Is 27 when 90 of 100 men and 20 of 80 women drank wine last week ~W:Odds_ratio
+5 Calculated from a two-by-two table as (a x d) / (b x c) ~O:population-health/12-5-epidemiologic-measures
+! Relative risk, Hazard ratio, Attributable risk, Relative risk reduction, Number needed to harm
+> In a case-control study use ad/bc; it stands in for relative risk only when the disease is rare. ~O:population-health/12-5-epidemiologic-measures
+
+@ Number needed to treat
+1 Helps judge whether a drug is worth its side effects ~W:Number_needed_to_treat
+2 A higher value means a less effective therapy ~W:Number_needed_to_treat
+2 Changes with the length of follow-up, so trials of different duration cannot be compared by it ~W:Effect_Model_law
+2 Should not be carried over to patients whose baseline risk differs from that in the trial ~W:Effect_Model_law
+3 A large value can still be acceptable if the drug prevents death or a heart attack ~W:Number_needed_to_treat
+4 The ideal value is 1: everyone improves on the drug and no one improves on control ~W:Number_needed_to_treat
+4 Is about 98 when a statin cuts events from 2.67% to 1.65% ~W:Number_needed_to_treat
+4 Equals 1 / (baseline risk x relative risk reduction) ~W:Population_impact_measure
+5 Reciprocal of the absolute risk reduction ~W:Number_needed_to_treat W:Risk_difference
+5 Average count of patients who must get a drug to prevent one additional bad outcome ~W:Number_needed_to_treat
+! Number needed to harm, Absolute risk reduction, Relative risk reduction, Relative risk, Odds ratio
+> NNT = 1 / absolute risk reduction; the lower it is, the better the treatment, and 1 is ideal. ~W:Number_needed_to_treat
+
+@ Number needed to harm
+1 Helps a physician decide whether a risky treatment is prudent ~W:Number_needed_to_harm
+2 Refers to exposure over a specific period of time ~W:Number_needed_to_harm
+2 Hard to interpret when the study cannot exclude that the two groups do not differ at all ~W:Number_needed_to_harm
+3 A low value can be acceptable if the drug prevents death and the NNT is smaller still ~W:Number_needed_to_harm
+4 Is 22 for vomiting if one extra adult vomits for every 22 who take oseltamivir ~W:Oseltamivir
+4 A value of 1 means that every exposed person is hurt ~W:Number_needed_to_harm
+4 The lower the value, the worse the risk factor ~W:Number_needed_to_harm
+5 Reciprocal of the absolute risk increase ~W:Number_needed_to_harm W:Risk_difference
+5 Average count of exposed people for each one hurt who would otherwise have been spared ~W:Number_needed_to_harm
+! Number needed to treat, Relative risk, Odds ratio, Hazard ratio, Absolute risk reduction
+> NNH = 1 / absolute risk increase. A safe drug has a high NNH and a useful one has a low NNT. ~W:Number_needed_to_harm W:Number_needed_to_treat W:Selegiline
+
+@ Hazard ratio
+1 A value of 1 means that the two groups do not differ ~W:Hazard_ratio
+1 A 95% confidence interval that contains 1 makes it statistically insignificant ~W:Hazard_ratio
+2 A value below 1 for death favors the treatment ~W:Hazard_ratio
+2 Tells nothing about the absolute risk in either group ~W:Hazard_ratio
+3 Its P value can come from a log-rank test ~W:Hazard_ratio
+4 Sums up the gap between two Kaplan-Meier curves in a single number ~W:Hazard_ratio
+4 Becomes meaningless if the risks in the two groups do not stay proportional over time ~W:Hazard_ratio
+4 Reflects instantaneous risk during the study, not risk accumulated by its end ~W:Hazard_ratio
+5 Estimated with a Cox regression model ~W:Hazard_ratio W:Survival_analysis
+5 Is 2 when treated patients die at twice the rate per unit time of the control patients ~W:Hazard_ratio
+! Relative risk, Odds ratio, Attributable risk, Number needed to treat, Relative risk reduction
+> Think survival curves: a Cox model gives one number for the gap between two Kaplan-Meier plots. ~W:Hazard_ratio
+
+@ Attributable risk
+1 Measures how strongly an exposure and an outcome are associated ~W:Relative_risk O:population-health/12-5-epidemiologic-measures
+1 Can be estimated from a two-by-two contingency table ~W:Risk_difference
+2 An absolute measure to report alongside the relative ones in randomized trials ~W:Risk_difference
+2 Takes the incidence in unexposed people as the baseline to be expected ~O:population-health/12-5-epidemiologic-measures
+2 Does not work well when there are multiple exposures to various agents ~O:population-health/12-5-epidemiologic-measures
+3 Shows how much disease among exposed people could at most be prevented by removing the exposure ~O:population-health/12-5-epidemiologic-measures
+4 For a harmful exposure, its reciprocal is the number needed to harm ~W:Risk_difference
+4 Goes by the name absolute risk reduction when the exposure lowers the risk ~W:Risk_difference
+5 Incidence in the exposed minus incidence in the unexposed ~W:Risk_difference
+! Relative risk, Odds ratio, Hazard ratio, Population attributable risk, Relative risk reduction
+> Subtract to get attributable risk and divide to get relative risk. ~W:Risk_difference W:Relative_risk
+
+@ Absolute risk reduction
+1 Can be estimated from a two-by-two contingency table ~W:Risk_difference
+2 Calculated from the event rates in the experimental group and the control group ~W:Experimental_event_rate
+2 Best reported next to the relative measures of a randomized trial ~W:Risk_difference
+2 Case-control data usually do not allow it to be computed ~W:Odds_ratio
+2 Reflects how low the probability of the disease was in the first place ~W:Risk_difference
+4 Is 0.01% when a drug cuts colon cancer from 1 in 5000 to 1 in 10,000 ~W:Risk_difference
+4 Is 1.02% when a statin cuts events from 2.67% to 1.65% ~W:Number_needed_to_treat
+5 Its inverse is the number needed to treat ~W:Risk_difference W:Number_needed_to_treat
+5 Difference in risk between untreated and treated groups when treatment lowers the risk ~W:Risk_difference W:Number_needed_to_treat
+! Relative risk reduction, Relative risk, Odds ratio, Hazard ratio, Number needed to treat
+> A drug can cut risk by 50% yet have an absolute risk reduction of 0.01% when the disease is rare. NNT is its inverse. ~W:Risk_difference
+
+@ Relative risk reduction
+1 Used when an exposure or a drug lowers the risk of an adverse event ~W:Relative_risk_reduction W:Preventable_fraction_among_the_unexposed
+2 Calculated from the event rates in the experimental group and the control group ~W:Experimental_event_rate
+2 Reported alone, it risks making readers exaggerate a drug's effectiveness ~W:Risk_difference
+3 Another name for the preventable fraction among the unexposed ~W:Preventable_fraction_among_the_unexposed
+4 Baseline risk times this value, then inverted, gives the number needed to treat ~W:Population_impact_measure
+2 Is 50% when a drug cuts colon cancer from 1 in 5000 to 1 in 10,000 ~W:Risk_difference
+4 Was 36% in a statin trial whose absolute benefit was only 1.02% ~W:Number_needed_to_treat
+5 Fall in risk on treatment divided by the risk without treatment ~W:Relative_risk_reduction
+5 Vaccine efficacy is this measure, comparing vaccinated with unvaccinated people ~W:COVID-19_vaccine_clinical_research N:C184384 W:Relative_risk_reduction
+! Absolute risk reduction, Relative risk, Number needed to treat, Odds ratio, Attributable risk
+> It equals 1 minus the relative risk. A 50% cut can hide an absolute benefit of 0.01%, so ask for the baseline risk. ~W:Relative_risk_reduction W:Risk_difference
+
+@ Population attributable risk
+1 Used when an exposure increases the risk, as opposed to reducing it ~W:Attributable_fraction_for_the_population
+2 Its counterpart for a protective exposure is a preventable fraction ~W:Attributable_fraction_for_the_population W:Preventable_fraction_for_the_population
+2 Helps guide public health policy ~W:Attributable_fraction_for_the_population
+2 A value near 0 means that removing the risk factor would hardly change the number of cases ~W:Attributable_fraction_for_the_population
+3 Was 26% worldwide in 2008 for HPV as a cause of oropharyngeal cancer ~W:HPV-positive_oropharyngeal_cancer
+3 Was put at 56% to 92% for smoking and lung cancer in 1953, given how many people smoked ~W:Attributable_fraction_for_the_population
+4 Can be low despite a high relative risk if few people have the exposure ~W:Attributable_fraction_for_the_population
+5 Calculated from the relative risk and the proportion of all people who are exposed ~W:Attributable_fraction_for_the_population
+5 Share of disease in the whole community that is due to one risk factor ~N:C20038 W:Attributable_fraction_for_the_population
+! Attributable risk, Relative risk, Odds ratio, Hazard ratio, Absolute risk reduction
+> It rises with both the strength of a risk factor and how common it is, so it shows what removing the factor could prevent. ~W:Attributable_fraction_for_the_population
+
+@ Contingency table
+1 Lets you compare observed counts with expected counts ~O:introductory-statistics-2e/11-3-test-of-independence
+2 Makes conditional probabilities easy to calculate ~O:introductory-statistics-2e/3-4-contingency-tables
+3 The relative risk and the risk difference can both be estimated from its counts ~W:Relative_risk W:Risk_difference
+3 True and false positives and negatives fill its four cells when a diagnostic test is judged ~W:Sensitivity_and_specificity W:Evaluation_of_binary_classifiers
+4 A chi-squared test on it asks whether two categorical variables are independent ~W:Chi-squared_test
+4 Fisher's exact test analyzes it when the sample is small ~W:Fisher's_exact_test
+4 McNemar's test is applied to it when the subjects are matched pairs ~W:McNemar's_test
+4 Degrees of freedom are (rows - 1) x (columns - 1) ~O:introductory-statistics-2e/11-3-test-of-independence
+5 Rows and columns display the frequencies of two variables that may depend on each other ~O:introductory-statistics-2e/3-4-contingency-tables
+! Forest plot, Scatter plot, Histogram, Box plot, Kaplan-Meier curve, ROC curve
+> Two categorical variables in rows and columns: chi-squared for large samples, Fisher's exact for small ones. ~W:Chi-squared_test W:Fisher's_exact_test
+
+@ Dose-response relationship
+1 Supports the view that an exposure truly causes a disease ~W:Bradford_Hill_criteria O:population-health/12-5-epidemiologic-measures
+2 May be missing for a true cause if the mere presence of the factor triggers the effect ~W:Bradford_Hill_criteria
+3 Takes a U shape in hormesis, where low and high amounts have opposite effects ~W:Threshold_model
+3 For ionizing radiation, a linear no-threshold model is widely used to describe it ~W:Hormesis W:Threshold_model
+4 Usually plots as a sigmoid curve with its steepest part in the middle ~W:Dose–response_relationship
+4 A competitive antagonist shifts its curve to the right and leaves the maximum unchanged ~W:Schild_equation
+4 The concentration that gives half the maximal effect is read from its curve as a measure of potency ~W:EC50 W:Dose–response_relationship
+5 The more cigarettes smoked per day, the more lung cancer ~W:1950_Wynder_and_Graham_Study
+5 The Hill criterion that greater exposure should lead to a higher incidence of disease ~W:Bradford_Hill_criteria O:population-health/12-5-epidemiologic-measures
+! Temporality, Strength of association, Consistency, Biological plausibility, Specificity of association
+> In epidemiology it argues for cause; in pharmacology its curve shows potency (EC50) and efficacy (maximum effect). ~W:Bradford_Hill_criteria W:EC50 W:Dose–response_relationship

@@ -1,0 +1,245 @@
+%map prevention | Course of a disease and its prevention | Point in time | Kind | Level of prevention | Mostly about
+%levels Before any risk factor | At risk but healthy | Just exposed | Silent disease | First vague signs | Full illness | Recovery or remission | Chronic disease or damage | End stage
+%site primord | Primordial prevention {primordial, healthy public policy, prevention of risk factors} | 1 | Policy or rule | Primordial | Any disease
+%site vacc | Vaccination {vaccine, immunization, immunisation, vaccines} | 2 | Vaccine | Primary | Infection
+%site prep | Pre-exposure prophylaxis {prep, preexposure prophylaxis} | 2 | Drug | Primary | Infection
+%site chemo | Chemoprevention {preventive drug, tamoxifen for prevention, chemoprophylaxis} | 2 | Drug | Primary | Cancer
+%site surg | Risk-reducing surgery {prophylactic surgery, preventive surgery, prophylactic mastectomy, prophylactic oophorectomy} | 2 | Surgery | Primary | Cancer
+%site counsel | Lifestyle counseling {smoking cessation counseling, smoking cessation, health education, risk factor counseling, lifestyle advice} | 2 | Advice | Primary | Any disease
+%site gear | Protective equipment {helmet, bicycle helmet, personal protective equipment, ppe, seat belt, condom} | 2 | Equipment | Primary | Injury or infection
+%site pep | Post-exposure prophylaxis {pep, postexposure prophylaxis} | 3 | Vaccine or drug | Primary | Infection
+%site quar | Quarantine {quarantining} | 3 | Policy or rule | Primary | Infection
+%site incub | Incubation period {incubation} | 4 | Time span | None, a stage | Infection
+%site carrier | Asymptomatic carriage {asymptomatic carrier state, carrier state, chronic carrier state, carriage, asymptomatic carrier, carrier} | 4 | State of the body | None, a stage | Infection
+%site precancer | Precancerous condition {precancer, precancerous lesion, premalignant condition, premalignant lesion} | 4 | State of the body | None, a stage | Cancer
+%site lead | Lead time {lead-time, lead time interval} | 4 | Time span | None, a stage | Any disease
+%site screen | Screening test {screening, screening program} | 4 | Test | Secondary | Any disease
+%site polyp | Removal of a precancerous lesion {polypectomy, colonoscopic polypectomy, polyp removal, removal of precancer} | 4 | Surgery | Secondary | Cancer
+%site ltbi | Treatment of latent infection {latent tuberculosis treatment, treatment of latent tuberculosis, isoniazid for latent tuberculosis, latent tb treatment} | 4 | Drug | Secondary | Infection
+%site prodrome | Prodrome {prodromal stage, prodromal phase, prodromal period} | 5 | State of the body | None, a stage | Any disease
+%site clinical | Clinical stage {symptomatic stage, clinical disease, acute illness, clinical illness} | 6 | State of the body | None, a stage | Any disease
+%site isol | Isolation of the sick {isolation, patient isolation, medical isolation, airborne isolation} | 6 | Policy or rule | Secondary | Infection
+%site conv | Convalescence {recovery period, convalescent stage, convalescent period, recuperation} | 7 | State of the body | None, a stage | Any disease
+%site maint | Relapse prevention {prevention of recurrence, maintenance therapy, maintenance treatment, secondary prophylaxis} | 7 | Drug | Secondary | Any disease
+%site compl | Check for complications {diabetic foot exam, diabetic eye exam, foot exam, complication screening, complication check} | 8 | Test | Tertiary | Any disease
+%site rehab | Rehabilitation {rehab, cardiac rehabilitation, physical therapy, stroke rehabilitation} | 8 | Care | Tertiary | Any disease
+%site sequela | Sequela {sequelae, residual damage, permanent complication} | 8 | State of the body | None, a stage | Any disease
+%site transplant | Organ transplantation {transplant, liver transplantation, liver transplant, organ transplant, transplantation} | 9 | Surgery | Tertiary | Organ failure
+%site hospice | Hospice care {hospice, end-of-life care, terminal care, end of life care} | 9 | Care | Tertiary | Any disease
+
+@l_pv_primord | stats | stats.epi | H | primord
+A city wants less heart disease in 40 years' time.
+Its plan does not name a single patient.
+It pays for sports fields and safe walking routes near every school.
+The children are still lean and active, and none of them smokes.
+The aim is that obesity and smoking never take hold in the first place.
+> Stopping risk factors from appearing at all, mostly through policy for everyone, comes one step before primary prevention.
+~ O:population-health/15-2-health-promotion-and-disease-prevention-interventions O:population-health/2-5-levels-of-prevention O:population-health/28-3-family-health-nursing W:Preventive_healthcare
+
+@l_pv_hpv | micro stats | female.infect | H | vacc
+An 11-year-old girl comes in for a routine visit and feels well.
+She has never had sex.
+Her mother had a cone biopsy of the cervix at 30.
+The girl gets an injection in the arm, years before she is likely to be exposed.
+It protects against types 16 and 18 of a virus that causes cervical cancer.
+> A shot against HPV before the first exposure is primary prevention of cervical cancer. A Pap test later is secondary.
+~ W:HPV_vaccine N:C15306 O:population-health/2-5-levels-of-prevention W:Pap_test
+
+@l_pv_prep | pharm micro | imm.hiv | H | prep
+A 29-year-old man feels well and wants to stay that way.
+His partner has HIV, and the man tests negative.
+They have not had sex without a condom so far.
+He starts to take tenofovir and emtricitabine every day.
+His kidney function and his HIV test are checked at regular visits.
+> Two antiviral drugs before any contact guard an HIV-negative person at high risk. Test first, because resistance can develop if HIV is present.
+~ W:Pre-exposure_prophylaxis M:D065129
+
+@l_pv_tamoxifen | pharm path | female.breast | H | chemo
+A 48-year-old woman asks how she can avoid her sister's illness.
+Her mammogram is normal, and she has no lump.
+Her risk of breast cancer is well above average.
+She will take a pill every day that blocks estrogen receptors in the breast.
+Her doctor warns her about bleeding from the uterus and endometrial cancer.
+> Tamoxifen lowers the risk of breast cancer in healthy women at high risk. It raises the risk of endometrial cancer.
+~ W:Tamoxifen N:C15604 M:D018890
+
+@l_pv_brca | gen path | female.tumor | H | surg
+A 41-year-old woman has two children and wants no more.
+Her mother died of ovarian cancer at 52.
+A blood test shows a harmful BRCA1 mutation.
+Her ultrasound is normal, and she has no symptoms.
+Her healthy ovaries and tubes are taken out so that no tumor can start there.
+> Taking out healthy ovaries and tubes sharply lowers ovarian cancer risk in BRCA carriers. No disease exists yet, so it is primary.
+~ W:BRCA_mutation W:Prophylactic_surgery N:C94458
+
+@l_pv_smoke | behav stats | psych.substance | H | counsel
+A 35-year-old man has a normal exam and a normal chest film.
+He has a pack of cigarettes in his shirt pocket.
+He says that he has thought about stopping.
+His doctor talks with him about reasons, triggers and a date to stop.
+A risk factor is already there, but no disease is.
+> Changing an existing risk factor before disease starts is primary prevention. Talking helps, and adding a drug helps more.
+~ W:Smoking_cessation O:population-health/15-2-health-promotion-and-disease-prevention-interventions
+
+@l_pv_rabies | micro immuno | neuro.infect | H | pep
+A 9-year-old boy is bitten on the hand by a stray dog at noon.
+The dog foams at the mouth and runs away.
+The boy feels fine, and no test can show yet whether a virus got in.
+The wound is washed with soap and water.
+Today he gets ready-made antibodies and the first of several vaccine doses.
+> Rabies is nearly always fatal once symptoms start, so antibodies and vaccine are given right after the bite.
+~ W:Post-exposure_prophylaxis W:Rabies M:D056990
+
+@l_pv_quar | micro stats | stats.epi | H | quar
+A nurse comes home from a region with an Ebola outbreak.
+She has no fever, and her tests are negative.
+A week ago her glove tore while she cared for a patient.
+Health officials order her to stay at home and away from other people.
+If she falls ill, a different measure with a different name will take over.
+> Quarantine keeps exposed people apart who may not be infected. Isolation is for those with confirmed disease.
+~ W:Quarantine M:D011790 W:Isolation_(health_care) W:Ebola
+
+@l_pv_hepa | micro | gi.infect | H | incub
+A man eats raw shellfish at a beach bar on June 1.
+On June 20 he feels well and goes to work.
+A virus is already multiplying in his liver cells.
+He is already shedding it in his stool, although he does not know that he is ill.
+Nausea and jaundice will appear on June 29. Name the span that ends then.
+> Hepatitis A takes about 28 days from infection to symptoms, and shedding starts before the patient feels ill.
+~ W:Hepatitis_A W:Incubation_period M:D055256
+
+@l_pv_typhoid | micro | gi.infect | H | carrier
+Seven families that hired the same cook fall ill with fever.
+The cook feels well and had no fever this year.
+She had a similar illness long ago and thinks that she is cured.
+Her stool grows Salmonella Typhi.
+The germ lives on in her biliary tract, and she passes it on through food.
+> Typhoid can persist for years in the gallbladder of someone who feels well, and that person keeps infecting others.
+~ W:Typhoid_fever W:Asymptomatic_carrier M:D002353
+
+@l_pv_mgus | path | heme.tumor | H | precancer
+A 72-year-old man feels well; a routine blood test shows extra protein.
+Electrophoresis shows a small, narrow spike of IgG.
+He has no bone pain, his calcium is normal, and his kidneys work well.
+Few plasma cells are found in his marrow, so he gets no treatment.
+The state that he is in turns into multiple myeloma at 1% to 2% a year.
+> Monoclonal gammopathy of undetermined significance is silent, but it can progress to multiple myeloma.
+~ W:Precancerous_condition W:Monoclonal_gammopathy_of_undetermined_significance
+
+@l_pv_lead | stats | stats.test | H | lead
+A slow cancer kills its patients at 65, whatever doctors do.
+Without a scan, symptoms bring people to the doctor at 60.
+With a scan, the tumor is found at 55.
+Survival after diagnosis rises from 5 to 10 years, but nobody lives longer.
+Name the 5 years between the scan and the day when symptoms would have shown.
+> An earlier diagnosis starts the clock sooner. Survival looks longer even if death comes on the same day.
+~ W:Lead_time_bias
+
+@l_pv_pap | path stats | female.tumor | H | screen
+A 30-year-old woman has no bleeding, no pain and no worries.
+Her visit is due because of her age, not because of a complaint.
+Cells are brushed from the transformation zone of the cervix.
+An abnormal result would lead to a more exact test, not straight to a diagnosis.
+The goal is to find a change early, while it is still easy to treat.
+> Looking for hidden disease in people who feel well is the core of secondary prevention. The Pap test is the classic example.
+~ W:Pap_test W:Screening_(medicine) O:population-health/2-5-levels-of-prevention
+
+@l_pv_polyp | path | gi.tumor | H | polyp
+A 52-year-old man has a camera test of his bowel and feels well.
+The doctor sees a 9 mm growth on a stalk in the sigmoid colon.
+She slips a wire loop around the stalk and cuts it.
+Under the microscope it is an adenoma with dysplasia but no invasion.
+A change that might have become colon cancer in later years is gone.
+> Most colorectal cancers start as polyps. Taking out an adenoma halts the path to cancer while it is still silent.
+~ W:Colonic_polypectomy W:Precancerous_condition W:Preventive_healthcare
+
+@l_pv_ltbi | micro pharm | pulm.lower | H | ltbi
+A new nurse has a skin test, and a firm bump forms on her forearm.
+She does not cough and has not lost weight; her chest film is clear.
+She cannot infect anyone at present.
+Still, about one in ten people like her will fall ill at some point.
+She takes isoniazid for months to keep the sleeping germs from waking.
+> Dormant tuberculosis causes no symptoms and does not spread. Isoniazid lowers the chance that it becomes active.
+~ W:Latent_tuberculosis W:Isoniazid
+
+@l_pv_measles | micro | multi.virus | H | prodrome
+A 6-year-old boy who missed his shots is kept home from school.
+He has had fever, a runny nose and a cough since yesterday.
+His mother thinks that it is a cold, and that is a fair guess.
+His eyes are red, and his skin is still clear.
+In a few days a red rash will start on the face and make the disease plain.
+> Measles opens with fever, cough, runny nose and red eyes. The telling rash comes days later.
+~ W:Measles W:Prodrome
+
+@l_pv_isol | micro | multi.virus | H | isol
+A 40-year-old man on a cancer ward has fever and an itchy rash.
+Blisters, open sores and crusts are present side by side.
+Varicella is confirmed.
+He is moved to a private room where air flows in and not out.
+Everyone who enters wears a fitted respirator, a gown and gloves.
+> Confirmed contagious disease calls for separation of the patient. Chickenpox and measles need airborne precautions.
+~ W:Isolation_(health_care) W:Quarantine W:Chickenpox W:Transmission-based_precautions
+
+@l_pv_conv | path | pulm.lower | L | conv
+A 60-year-old man left the hospital last week after an infectious illness.
+His fever is gone, and his strength returns a little more each day.
+He still tires on the stairs, so he is not back at work.
+His doctor sees him for regular check-ups.
+He feels better but may continue to be a source of infection to others.
+> After the illness, health and strength return step by step. A person can still be contagious in this stage.
+~ W:Convalescence M:D003289
+
+
+@l_pv_rf | micro path | cardio.infect | H | maint
+A 12-year-old girl had swollen joints and a new murmur two years ago.
+A sore throat had come three weeks before that.
+She now feels well, and her joints are normal.
+She still gets penicillin by injection at regular intervals.
+Another strep throat could bring the disease back and scar her valves further.
+> After rheumatic fever, long-term antibiotics help prevent repeat attacks, because each new attack can add to valve damage.
+~ W:Rheumatic_fever M:D055502
+
+@l_pv_foot | path stats | endo.sugar | H | compl
+A 58-year-old woman has had type 2 diabetes for 15 years.
+She has no complaint today.
+Her doctor asks her to take off her shoes and socks.
+He looks for sores and presses a thin nylon thread against her soles.
+He knows the disease already; he wants to spot nerve damage before an ulcer forms.
+> Looking for early harm from a disease that is already known is tertiary prevention. It is not a search for new disease.
+~ W:Diabetic_foot W:Diabetic_neuropathy W:Preventive_healthcare O:population-health/2-5-levels-of-prevention
+
+@l_pv_rehab | path | neuro.stroke | H | rehab
+A 66-year-old man had an ischemic stroke three weeks ago.
+His blood pressure is under control, and he is medically stable.
+His right arm is weak, and he searches for words.
+Every day he works with a speech therapist and learns to button his shirt.
+The aim is to regain as much function as possible, not to find a new disease.
+> Restoring function after damage is tertiary prevention. It starts once the patient is medically stable.
+~ W:Stroke_recovery M:D012046 W:Preventive_healthcare
+
+@l_pv_sequela | path micro | neuro.infect | H | sequela
+A 4-year-old boy does not turn around when his name is called.
+A hearing test shows loss on both sides that will not improve.
+A year ago he spent two weeks in the hospital.
+He had fever and a stiff neck then, and his spinal fluid was cloudy.
+The infection is long gone, but the inner ear did not recover.
+> Hearing loss can remain after bacterial meningitis. Damage that outlasts the illness that caused it is a lasting consequence.
+~ W:Sequela W:Meningitis
+
+@l_pv_liver | path | gi.liver | H | transplant
+A 55-year-old man has had cirrhosis for years.
+He has ascites that keeps returning, and he bled from his esophagus twice.
+Now he is confused, and his hands flap when he holds them out.
+Drugs ease his symptoms but cannot make the liver work again.
+Only one operation can, and it needs a donor.
+> When cirrhosis is irreversible and the liver fails, only a new liver restores its function.
+~ W:Alcoholic_liver_disease W:Hepatic_encephalopathy M:D016377 W:Cirrhosis
+
+@l_pv_hospice | behav | social.ethics | H | hospice
+A 78-year-old woman has pancreatic cancer in her liver and lungs.
+Chemotherapy no longer helps, and she decides to stop it.
+Her doctor expects her to live less than six months.
+A nurse visits her at home to treat pain and nausea.
+A counselor supports her family, also after her death.
+> This care is for people near the end of life. Comfort care in general can start earlier, next to treatment meant to cure.
+~ M:D017051 W:Terminal_illness O:lifespan-development/17-2-end-of-life-care

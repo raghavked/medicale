@@ -1,0 +1,308 @@
+@ Glycogen phosphorylase
+1 Works as a dimer of two identical subunits ~W:Glycogen_phosphorylase
+1 Comes in separate muscle, liver and brain versions ~M:D024981
+2 Epinephrine and glucagon switch it on by way of cyclic AMP ~W:Glycogen_phosphorylase
+2 Holds a coenzyme made from vitamin B6 in its active site ~W:Glycogen_phosphorylase
+3 An increase in AMP during strenuous exercise activates its unphosphorylated b form ~W:Glycogen_phosphorylase
+3 In the liver, free glucose pushes it from its relaxed state into its inactive tense state ~W:Glycogen_phosphorylase
+3 Phosphate on serine 14 turns its b form into the active a form ~W:Glycogen_phosphorylase
+4 Stops four sugars short of a branch point and leaves the rest to another enzyme ~W:Glycogenolysis
+4 A faulty liver version causes storage disease type VI ~M:D025001
+5 A faulty muscle version causes McArdle disease ~M:D024982 W:Glycogen_phosphorylase
+5 Cuts alpha-1,4 bonds with inorganic phosphate and releases glucose-1-phosphate ~M:D024981 W:Glycogen_phosphorylase
+! Glycogen synthase, Debranching enzyme, Branching enzyme, Phosphorylase kinase, Glucose-6-phosphatase, Acid alpha-glucosidase
+> Phosphate turns glycogen phosphorylase on and glycogen synthase off, so glucagon never runs both at once. ~W:Glycogen_phosphorylase O:biology-2e/9-3-response-to-the-signal
+
+@ Glycogen synthase
+1 One version is found in the liver alone, the other in muscle and many tissues ~W:Glycogen_synthase
+1 Insulin raises its activity ~W:Glycogen_synthase
+2 Protein kinase A shuts it down by adding phosphate ~W:Glycogen_synthase
+3 Protein phosphatase 1 wakes it up by removing phosphate ~W:Glycogen_synthase
+3 Plenty of glucose-6-phosphate activates it directly ~W:Glycogen_synthase
+3 Hepatic lack causes ketotic hypoglycemia, yet hyperglycemia after meals ~H:ORPHA:2089
+3 Stays off while the kinase GSK-3 keeps adding phosphate to it ~W:Insulin_receptor W:GSK-3
+4 Requires a ready-made primer, so another protein must initiate each new chain ~W:Glycogen_synthase
+4 Faulty in storage disease type 0 ~W:Glycogen_synthase
+5 Lengthens a storage chain by adding UDP-glucose through alpha-1,4 bonds ~W:Glycogenesis W:Glycogen_synthase
+! Glycogen phosphorylase, Branching enzyme, Debranching enzyme, Glucokinase, Phosphorylase kinase, UDP-glucose pyrophosphorylase
+> Glycogen synthase works when it carries no phosphate: insulin strips phosphate off, glucagon puts it on. ~W:Glycogen_synthase
+
+@ Glucose-6-phosphate dehydrogenase
+1 Does its work in the cytosol ~W:Glucose-6-phosphate_dehydrogenase
+2 Matters most in the liver, breast glands, fat and adrenal glands, which build lipids ~W:Glucose-6-phosphate_dehydrogenase
+2 Red blood cells rely on it for protection against hydrogen peroxide ~W:Glucose-6-phosphate_dehydrogenase
+2 Its deficiency gives some protection against falciparum malaria ~W:Glucose-6-phosphate_dehydrogenase_deficiency
+3 Women with one faulty copy have both normal and fragile red cells ~W:Glucose-6-phosphate_dehydrogenase_deficiency
+3 Fresh NADP+ speeds it up, while NADPH strongly inhibits it ~W:Pentose_phosphate_pathway
+3 Its deficiency is X-linked, so most people with symptoms are male ~W:Glucose-6-phosphate_dehydrogenase_deficiency N:C98933
+4 When it is lacking, blood films show Heinz bodies and bite cells ~W:Glucose-6-phosphate_dehydrogenase_deficiency
+4 The enzyme most often deficient in humans ~O:chemistry-2e/12-7-catalysis
+5 Fava beans or primaquine can cause acute hemolysis when it is lacking ~W:Glucose-6-phosphate_dehydrogenase_deficiency
+5 Rate-controlling enzyme of the HMP shunt ~W:Pentose_phosphate_pathway
+! Pyruvate kinase, Transketolase, Transaldolase, Hexokinase, Lactate dehydrogenase, Aldolase
+> No G6PD means little NADPH, so glutathione stays oxidized and red cells burst under oxidative stress. ~W:Glutathione_reductase
+
+@ NADPH
+1 Serves as a cofactor that hands electrons to other molecules ~W:Nicotinamide_adenine_dinucleotide_phosphate
+2 Nitric oxide synthase needs it to turn arginine into citrulline ~M:D019001
+2 Liver, breast glands and adrenal cortex make a great deal of it ~W:Pentose_phosphate_pathway
+2 HMG-CoA reductase can spend it to make mevalonate ~W:HMG-CoA_reductase
+3 Cytochrome P450 enzymes draw on it to hydroxylate drugs and steroids ~W:Nicotinamide_adenine_dinucleotide_phosphate
+3 In liver cytosol, this form outnumbers its oxidized partner about 100 to 1 ~W:Pentose_phosphate_pathway
+3 Methylene blue depends on it to turn methemoglobin back into hemoglobin ~W:Blue_baby_syndrome
+4 Phagocytes take electrons from it to turn oxygen into superoxide ~M:D000074662 W:NADPH_oxidase
+4 Fatty acid synthase uses it as the reducing agent while building palmitate ~W:Fatty_acid_synthase
+4 Glutathione reductase spends it to turn oxidized glutathione back into two reduced ones ~W:Glutathione_reductase
+5 Red cells get it from G6PD and burst under oxidative stress when it runs short ~W:Glutathione_reductase W:Pentose_phosphate_pathway
+! NADH, FADH2, ATP, Coenzyme A, S-adenosylmethionine, Tetrahydrofolate
+> NADPH builds and protects (fat, steroids, glutathione, superoxide); NADH feeds the electron transport chain. ~W:Nicotinamide_adenine_dinucleotide_phosphate O:biology-2e/7-5-metabolism-without-oxygen
+
+@ NAD
+1 Shuttles electrons between enzymes in redox reactions ~M:D009243 N:C675
+2 The body builds it from niacin or from tryptophan ~W:Vitamin_B3
+2 Falls short in pellagra ~W:Pellagra W:Vitamin_B3
+3 Sirtuins split it while they remove acetyl groups from proteins ~W:Nicotinamide_adenine_dinucleotide
+3 The malate-aspartate shuttle moves its electrons into mitochondria ~W:Nicotinamide_adenine_dinucleotide
+3 Activated isoniazid binds to its reduced form inside the tuberculosis bacterium ~W:Nicotinamide_adenine_dinucleotide
+3 Each glucose that passes through glycolysis reduces two molecules of it ~W:Glycolysis
+4 PARP uses it up to tag proteins while repairing broken DNA ~W:PARP1
+4 Diphtheria toxin takes ADP-ribose from it to disable elongation factor 2 ~N:C444 W:Diphtheria_toxin
+4 Breaking down a lot of alcohol depletes it, so pyruvate is turned into lactate ~W:Lactate_dehydrogenase
+5 Making lactate restores it, so glycolysis can go on without oxygen ~O:biology-2e/7-5-metabolism-without-oxygen
+5 Complex I of the respiratory chain takes electrons from its reduced form ~W:Electron_transport_chain
+! NADPH, FAD, Coenzyme A, Coenzyme Q10, Thiamine pyrophosphate, Pyridoxal phosphate
+> Heavy drinking uses up NAD, so pyruvate goes to lactate instead of glucose: low sugar plus lactic acidosis. ~W:Lactate_dehydrogenase
+
+@ Cori cycle
+1 Runs hardest when muscles use ATP faster than oxygen can arrive ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+2 Shifts a metabolic burden from muscle to liver ~W:Cori_cycle
+2 Helps keep acid from building up in working muscle ~W:Cori_cycle
+2 Supplies more of the liver's new glucose as a fast grows longer ~W:Cori_cycle
+2 Once exercise stops, the sugar it returns can refill muscle glycogen ~W:Cori_cycle
+3 Red blood cells feed it because they have no mitochondria ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+3 Metformin blocks its liver half, which is risky when the kidneys fail ~W:Cori_cycle
+4 Yields more energy than the alanine route, which also has urea to get rid of ~W:Cahill_cycle
+4 Each full turn makes 2 ATP, spends 6 and so loses 4 ~W:Cori_cycle
+5 Muscle ferments glucose, and the liver rebuilds glucose from the product it sends ~W:Cori_cycle
+! Cahill cycle, Urea cycle, Citric acid cycle, Randle cycle, Malate-aspartate shuttle, Pentose phosphate pathway
+> Muscle earns 2 ATP, the liver pays 6: the Cori cycle buys time without oxygen at a net cost of 4 ATP. ~W:Cori_cycle
+
+@ Isocitrate dehydrogenase
+1 Releases carbon dioxide in the mitochondria ~M:D007521
+2 ADP speeds it up, while ATP and NADH slow it down ~M:D007521 O:biology-2e/7-7-regulation-of-cellular-respiration
+2 A product of its mutant form leaves DNA and histones with too many methyl groups ~W:Isocitrate_dehydrogenase
+3 Mutant versions are found in up to a fifth of acute myeloid leukemias with normal chromosomes ~W:Isocitrate_dehydrogenase
+3 Mosaic mutations in it are linked to Ollier disease and Maffucci syndrome ~W:Isocitrate_dehydrogenase
+3 Two of its versions make NADPH outside the citric acid cycle ~W:Isocitrate_dehydrogenase
+4 Mutated in most low-grade gliomas and nearly all secondary glioblastomas ~W:Glioma W:Isocitrate_dehydrogenase
+4 Ivosidenib blocks a mutant version of it ~N:C114383 W:Ivosidenib
+4 Rate-limiting step of the citric acid cycle ~M:D007521
+5 Its mutant form makes the cancer-driving molecule 2-hydroxyglutarate ~W:Citric_acid_cycle W:Ivosidenib
+5 Makes alpha-ketoglutarate in the third step of the citric acid cycle ~W:Isocitrate_dehydrogenase
+! Alpha-ketoglutarate dehydrogenase, Succinate dehydrogenase, Citrate synthase, Aconitase, Malate dehydrogenase, Pyruvate dehydrogenase
+> Healthy IDH makes alpha-ketoglutarate; the glioma mutant goes one step further to 2-hydroxyglutarate. ~W:Citric_acid_cycle
+
+@ Alpha-ketoglutarate dehydrogenase
+1 NADH, one of its products, slows it down ~W:Oxoglutarate_dehydrogenase_complex
+2 A large complex with three kinds of parts, like the enzyme that handles pyruvate ~W:Oxoglutarate_dehydrogenase_complex
+2 Calcium and ADP speed it up ~W:Oxoglutarate_dehydrogenase_complex O:biology-2e/7-7-regulation-of-cellular-respiration
+2 Works poorly in thiamine deficiency ~W:Wernicke–Korsakoff_syndrome
+2 Can be a target of autoantibodies in primary biliary cholangitis ~W:Oxoglutarate_dehydrogenase_complex
+2 Its E2 part carries lipoic acid ~W:Oxoglutarate_dehydrogenase_complex
+3 Shares its E3 component with the pyruvate and branched-chain amino acid complexes ~W:Dihydrolipoamide_dehydrogenase
+3 Its E2 part also helps break down lysine ~N:C126541
+4 Releases the second carbon dioxide of the citric acid cycle ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+4 Its own product, succinyl-CoA, shuts it down ~W:Oxoglutarate_dehydrogenase_complex
+5 Turns a five-carbon acid into succinyl-CoA in the citric acid cycle ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism W:OGDH
+! Pyruvate dehydrogenase, Isocitrate dehydrogenase, Succinate dehydrogenase, Transketolase, Succinyl-CoA synthetase, Malate dehydrogenase
+> Built like pyruvate dehydrogenase, so the lack of thiamine that stops one stops the other. ~W:Oxoglutarate_dehydrogenase_complex W:Wernicke–Korsakoff_syndrome
+
+@ Succinate dehydrogenase
+1 High levels of it in muscle show a high mitochondrial content ~W:Succinate_dehydrogenase
+2 Sits in the inner mitochondrial membrane ~N:C112049
+2 A fault in one of its subunits can cause Leigh syndrome ~W:Succinate_dehydrogenase
+2 When it fails, its substrate piles up and stabilizes HIF-1 alpha ~W:Hypoxia-inducible_factor
+2 All of its subunits are encoded by nuclear genes, none by mitochondrial DNA ~W:Succinate_dehydrogenase
+2 Holds FAD made from riboflavin ~W:SDHA
+3 Its loss can cause gastrointestinal stromal tumors and kidney cancer ~N:C48300
+3 Ragged red fibers stain strongly for it ~W:Mitochondrial_myopathy
+4 Malonate is its textbook competitive inhibitor ~W:Competitive_inhibition
+4 Passes electrons to coenzyme Q without pumping any protons ~W:Electron_transport_chain
+4 Inherited faults in its B or D subunit cause paraganglioma and pheochromocytoma ~W:Succinate_dehydrogenase
+5 The one enzyme shared by the citric acid cycle and the electron transport chain ~W:Succinate_dehydrogenase
+5 Makes fumarate and FADH2 in the citric acid cycle ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+! NADH dehydrogenase (complex I), Cytochrome c oxidase, Fumarase, ATP synthase, Isocitrate dehydrogenase, Alpha-ketoglutarate dehydrogenase
+> Complex II hands FADH2's electrons to coenzyme Q but pumps no protons, so it earns less ATP than complex I. ~W:Electron_transport_chain
+
+@ Carbamoyl phosphate synthetase I
+1 Protein avoidance can be a sign of its deficiency ~H:OMIM:237300
+2 Found in hepatic mitochondria ~M:D020165
+2 Uses up two molecules of ATP per reaction ~W:Carbamoyl_phosphate_synthetase_I
+2 Infants without it have lethargy, seizures and too much ammonia in the blood ~N:C84612
+2 Its deficiency lowers circulating citrulline ~H:OMIM:237300
+2 Its deficiency can cause respiratory alkalosis ~H:OMIM:237300
+3 Slows down in propionic acidemia because its activator runs short ~W:Propionic_acidemia W:N-Acetylglutamate_synthase
+4 Carglumic acid switches it on ~W:Carglumic_acid N:C76884
+4 Joins free ammonia to bicarbonate inside mitochondria ~W:Carbamoyl_phosphate_synthetase_I
+5 Has an obligate allosteric activator, N-acetylglutamate ~W:Carbamoyl_phosphate_synthetase_I N:C76884
+5 Catalyzes the first step of the urea cycle ~W:N-Acetylglutamate_synthase W:N-Acetylglutamate_synthase_deficiency
+! Carbamoyl phosphate synthetase II, Ornithine transcarbamylase, Argininosuccinate synthetase, Arginase, N-acetylglutamate synthase, Glutamate dehydrogenase
+> Type I: mitochondria, ammonia, urea. Type II: cytosol, glutamine, pyrimidines. ~W:Carbamoyl_phosphate_synthetase W:Carbamoyl_phosphate_synthase_II
+
+@ Carbamoyl phosphate synthetase II
+1 Works in the cytosol ~W:Carbamoyl_phosphate_synthase_II
+2 Turns two ATP into two ADP per reaction ~W:Carbamoyl_phosphate_synthase_II
+2 Hydrolyzes glutamine to glutamate during its reaction ~W:Carbamoyl_phosphate_synthase_II
+2 Uses bicarbonate but does not require biotin ~W:Carbamoyl_phosphate_synthase_II
+3 Not stable unless it is part of a larger multienzyme complex ~W:CAD_protein
+3 ATP and PRPP both speed it up ~W:Carbamoyl_phosphate_synthase_II
+4 UTP shuts it down by feedback ~W:Carbamoyl_phosphate_synthase_II W:CAD_protein
+4 Its product joins aspartate on the way to dihydroorotate ~W:CAD_protein
+5 Part of one protein with aspartate transcarbamoylase and dihydroorotase ~W:CAD_protein W:Pyrimidine_metabolism
+5 Rate-limiting enzyme for making pyrimidines ~W:Carbamoyl_phosphate_synthase_II
+! Carbamoyl phosphate synthetase I, Dihydroorotate dehydrogenase, UMP synthase, Ribonucleotide reductase, Thymidylate synthase, Glutamine-PRPP amidotransferase
+> UTP, the end product of the pathway, turns this enzyme off; PRPP turns it on. ~W:Carbamoyl_phosphate_synthase_II
+
+@ N-acetylglutamate
+1 Made mainly in the liver and small intestine ~W:N-Acetylglutamate_synthase
+2 Formed in the mitochondrial matrix ~W:N-Acetylglutamate_synthase
+2 Neonatal seizures, lethargy and hyperammonemia follow when it cannot be made ~H:OMIM:237310
+2 Bacteria use it to build ornithine and arginine ~W:N-Acetylglutamate_synthase
+3 Propionyl-CoA blocks the enzyme that makes it, so ammonia rises ~W:Propionic_acidemia
+2 Made in larger amounts when high nitrogen brings an excess of glutamate and arginine ~W:Carbamoyl_phosphate_synthetase_I
+4 Arginine activates the enzyme that makes it in humans ~W:N-Acetylglutamate_synthase
+4 Made from acetyl-CoA and glutamate ~N:C203845
+5 Carglumic acid can stand in for it when it cannot be made ~N:C76884
+5 Essential activator that starts the urea cycle ~W:N-Acetylglutamate_synthase
+! Carbamoyl phosphate, Citrulline, Ornithine, Argininosuccinate, Glutamine, Aspartate
+> Without N-acetylglutamate, CPS I is present but idle, so it looks just like CPS I deficiency. Carglumic acid replaces the missing activator. ~W:N-Acetylglutamate_synthase W:N-Acetylglutamate_synthase_deficiency
+
+@ Acetyl-CoA carboxylase
+1 Insulin switches it on after meals ~W:Fatty_acid_synthesis
+2 Depends on biotin ~W:Acetyl-CoA_carboxylase
+2 Uses ATP, with bicarbonate as its source of carbon dioxide ~W:Acetyl-CoA_carboxylase
+2 Glucagon and epinephrine switch it off through phosphorylation ~W:Fatty_acid_synthesis
+3 AMP-activated protein kinase shuts it down when the cell is low on energy ~W:Acetyl-CoA_carboxylase
+4 Citrate switches it on ~W:Acetyl-CoA_carboxylase W:Fatty_acid_synthesis
+4 Palmitoyl-CoA, the end product of its pathway, shuts it down ~W:Fatty_acid_synthesis
+4 Its product keeps long-chain fatty acids out of mitochondria ~W:Acetyl-CoA_carboxylase W:ACACB
+5 Catalyzes the rate-limiting step in making fatty acids ~W:ACACB
+5 Makes malonyl-CoA ~M:D000103
+! Pyruvate carboxylase, Propionyl-CoA carboxylase, ATP citrate lyase, Citrate synthase, Carnitine palmitoyltransferase I, HMG-CoA lyase
+> One enzyme, two effects: its malonyl-CoA builds fat and blocks fat burning at the same time. ~W:Acetyl-CoA_carboxylase
+
+@ Carnitine palmitoyltransferase I
+1 Most needed for energy during periods without food ~W:Carnitine_palmitoyltransferase_I_deficiency
+2 Its deficiency causes hypoketotic hypoglycemia on fasting ~D:0090129 N:C98871
+2 People who lack it avoid fasting and eat many carbohydrates and little fat ~W:Carnitine_palmitoyltransferase_I_deficiency
+2 Its deficiency causes hepatomegaly ~N:C98871
+2 The nuclear receptor PPAR alpha turns up its gene ~W:Carnitine
+2 Goes quiet when the liver is flooded with glucose ~W:Carnitine
+2 Sits on the outer mitochondrial membrane ~W:Combined_malonic_and_methylmalonic_aciduria
+3 Perhexiline and etomoxir block it ~W:Fatty_acid_oxidation_inhibitors
+4 Swaps the CoA on long-chain fatty acids for a shuttle molecule in the cytosol ~W:Beta_oxidation W:Fatty_acid_oxidation_inhibitors
+5 Rate-limiting step for bringing fatty acids into mitochondria to be burned ~W:ACACB
+5 Malonyl-CoA blocks it, so new fat is not burned as it is made ~W:ACACB W:Randle_cycle
+! Carnitine palmitoyltransferase II, Medium-chain acyl-CoA dehydrogenase, HMG-CoA lyase, Acetyl-CoA carboxylase, Lipoprotein lipase, HMG-CoA synthase
+> Malonyl-CoA, the building block of new fatty acids, inhibits CPT I and so keeps fatty acids out of the mitochondria. ~W:Malonyl-CoA W:ACACB
+
+@ Carnitine
+1 An amino acid derivative found in muscle and liver ~M:D002331
+2 Concentrated in heart and skeletal muscle ~W:Carnitine
+2 Premature infants have low stores of it, so formula may be enriched with it ~W:Carnitine
+2 Strict vegetarians usually make enough of it themselves ~W:Carnitine
+3 Valproic acid lowers its blood level ~W:Carnitine
+3 Lack of it can cause heart muscle disease, weakness and low blood sugar ~W:Carnitine N:C98864
+4 A faulty OCTN2 transporter lets it spill into the urine ~W:Systemic_primary_carnitine_deficiency
+4 Made from methylated lysine with the help of vitamin C and iron ~W:Carnitine
+4 Malonyl-CoA keeps fatty acids from being attached to it ~W:Malonyl-CoA
+5 Shuttles long-chain fatty acids into mitochondria ~N:C82599
+! Creatine, Taurine, Coenzyme A, Coenzyme Q10, Lipoic acid, Biotin
+> No carnitine, no long-chain fat in the mitochondria: fasting brings low sugar without ketones and a weak heart. ~W:Systemic_primary_carnitine_deficiency
+
+@ Malonyl-CoA
+1 Insulin raises its level, and glucagon lowers it ~W:Fatty_acid_synthesis
+2 Rises when the liver gets more glucose than it can burn or store ~W:Carnitine
+2 A biotin-dependent enzyme makes it ~W:Acetyl-CoA_carboxylase
+2 Bacteria can build polyketides from it ~W:Malonyl-CoA
+3 AMP-activated protein kinase lowers it by slowing its making and speeding its breakdown ~W:Ketogenesis
+2 Failure to break it down causes dilated cardiomyopathy, hypotonia and metabolic acidosis ~H:OMIM:248360
+4 Adds two carbons at a time to a growing fatty acid and sheds carbon dioxide as it does ~W:Malonyl-CoA W:Fatty-acyl-CoA_synthase
+4 Seven of these and one acetyl-CoA make a 16-carbon fatty acid ~W:Fatty-acyl-CoA_synthase
+5 Product of the first committed step in making fatty acids ~W:Fatty_acid_synthesis
+5 Blocks carnitine palmitoyltransferase I ~W:ACACB W:Randle_cycle
+! Acetyl-CoA, Citrate, HMG-CoA, Methylmalonyl-CoA, Propionyl-CoA, Succinyl-CoA
+> Malonyl-CoA feeds fatty acid synthesis and inhibits fatty acid oxidation at the same time. ~W:Malonyl-CoA
+
+@ Acetyl-CoA
+1 Carbohydrates, fats and proteins can all be broken down to it ~W:Acetyl-CoA
+2 Part of it comes from vitamin B5, pantothenic acid ~W:Acetyl-CoA
+2 Pyruvate loses carbon dioxide to form it ~W:Acetyl-CoA
+3 Histones receive a small chemical group from it, which turns genes on or off ~W:Histone_acetyltransferase
+3 Diverted to ketone bodies when the citric acid cycle cannot keep up ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+3 Every carbon of the mevalonate pathway comes from it ~W:Mevalonate_pathway
+4 Allosteric activator of pyruvate carboxylase ~W:Acetyl-CoA W:Pyruvate_carboxylase
+4 Joins choline to make a neurotransmitter ~W:Choline_acetyltransferase M:D002795
+4 Must be packed into citrate to get from mitochondria to cytosol ~W:Fatty_acid_synthesis
+5 Joins oxaloacetate to form citrate ~W:Citrate_synthase
+5 Beta-oxidation releases it, yet it cannot go back to pyruvate ~W:Fatty_acid_metabolism
+! Pyruvate, Citrate, Succinyl-CoA, Malonyl-CoA, Acetoacetate, Propionyl-CoA
+> Pyruvate to acetyl-CoA is a one-way street, so the acetyl-CoA from beta-oxidation enters the citric acid cycle instead. ~W:Fatty_acid_metabolism
+
+@ HMG-CoA synthase
+1 Kicks in when carbohydrates run out, as in fasting ~W:HMGCS2
+2 Has separate cytosolic and mitochondrial versions ~W:Hydroxymethylglutaryl-CoA_synthase
+2 Its deficiency causes nonketotic hypoglycemia with fasting or gastroenteritis ~D:0081168
+2 Overactive in untreated type 1 diabetes, where it feeds ketoacidosis ~W:Hydroxymethylglutaryl-CoA_synthase
+2 In animals, a diet high in cholesterol turns down its gene ~W:Hydroxymethylglutaryl-CoA_synthase
+2 Its deficiency raises free fatty acids in the blood and dicarboxylic acids in the urine ~H:OMIM:605911
+4 Works just before the enzyme that statins block ~W:Mevalonate_pathway W:Hydroxymethylglutaryl-CoA_synthase
+5 Its mitochondrial form sets the pace of ketone body production ~W:HMGCS2
+5 Joins acetyl-CoA to acetoacetyl-CoA ~M:D006904
+! HMG-CoA reductase, HMG-CoA lyase, Thiolase, Acetyl-CoA carboxylase, Mevalonate kinase, Citrate synthase
+> Same reaction, two places: in mitochondria it leads to ketones, in the cytosol to cholesterol. ~W:Hydroxymethylglutaryl-CoA_synthase
+
+@ Cholesterol synthesis
+1 About 80% of it takes place in the liver and intestines ~W:Cholesterol
+2 Busiest at night ~O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
+2 Starts with acetyl-CoA ~W:Mevalonate_pathway
+2 Bempedoic acid slows it by blocking ATP citrate lyase ~N:C166494
+2 Slows when ATP runs low, because AMP-activated protein kinase is switched on ~W:Cholesterol
+3 One of its side branches yields coenzyme Q10 ~W:Mevalonate_pathway
+3 Zoledronate blocks an enzyme of its pathway and so harms osteoclasts ~N:C80120 W:Mevalonate_pathway
+4 SREBP-2 moves to the nucleus and speeds it up when a cell is short of its product ~W:Cholesterol W:HMG-CoA_reductase
+4 Passes through squalene and lanosterol ~W:Squalene W:Geranyltranstransferase
+4 Faulty near its end in Smith-Lemli-Opitz syndrome ~W:Smith–Lemli–Opitz_syndrome
+5 Its rate-limiting step turns HMG-CoA into mevalonate ~W:Cholesterol
+5 Statins block it ~W:Mevalonate_pathway W:Statin
+! Fatty acid synthesis, Ketogenesis, Bile acid synthesis, Heme synthesis, Beta-oxidation, Steroid hormone synthesis
+> Block it with a statin and the cell answers with more LDL receptors, which clear LDL from the blood. ~W:HMG-CoA_reductase
+
+@ Hormone-sensitive lipase
+1 An intracellular enzyme of adipose tissue ~W:Hormone-sensitive_lipase
+2 Insulin inhibits it ~W:Hormone-sensitive_lipase
+2 ACTH and catecholamines switch it on ~W:Hormone-sensitive_lipase
+3 In the testis it frees cholesterol from its esters to make steroids ~W:Hormone-sensitive_lipase
+3 Mutations in its gene can cause a partial loss of body fat with insulin resistance ~D:0070206 H:ORPHA:435660
+3 Breaks diacylglycerol into monoacylglycerol inside fat cells ~W:Lipolysis
+4 Perilipin guards fat droplets against it ~N:C204538
+4 Low insulin unleashes it, which supplies the fatty acids behind ketoacidosis ~W:Hyperglycemia
+4 A little remaining insulin holds it back in hyperosmolar hyperglycemic state ~W:Hyperosmolar_hyperglycemic_state
+5 Protein kinase A switches it on to release stored fat from fat cells ~W:Hormone-sensitive_lipase
+! Lipoprotein lipase, Pancreatic lipase, Hepatic lipase, Lysosomal acid lipase, Fatty acid synthase, Carnitine palmitoyltransferase I
+> Fasting turns on hormone-sensitive lipase inside fat cells; feeding turns on lipoprotein lipase in their capillaries. ~W:Hormone-sensitive_lipase W:Lipoprotein_lipase
+
+@ Lipoprotein lipase
+1 Made in heart, muscle and fat tissue ~W:Lipoprotein_lipase
+2 Nephrotic syndrome lowers its level ~W:Nephrotic_syndrome
+2 Its activity is measured in plasma after a dose of heparin ~W:Lipoprotein_lipase_deficiency
+3 Fibrates raise its production to lower triglycerides ~O:pharmacology/21-3-bile-acid-sequestrants-fibrates-and-niacin
+3 During a fast it falls in fat tissue and rises in muscle ~W:Lipoprotein_lipase
+3 Its lack causes eruptive xanthomas, pancreatitis and lipemia retinalis ~W:Lipoprotein_lipase_deficiency H:ORPHA:444490
+4 Its lack leaves fasting plasma creamy with chylomicrons ~W:Lipoprotein_lipase_deficiency
+4 Missing in type I familial hyperlipoproteinemia ~D:14118 M:D008071
+4 Removes triglyceride from VLDL and so turns it into IDL ~W:Lipoprotein_lipase
+5 On capillary endothelium, it hydrolyzes the triglyceride of chylomicrons ~M:D008071
+5 Needs apoC-II as its cofactor ~W:Lipoprotein_lipase
+! Hormone-sensitive lipase, Pancreatic lipase, Hepatic lipase, LCAT, CETP, Lysosomal acid lipase
+> Insulin turns it on in fat, so a meal's chylomicrons end up stored; without it or apoC-II, triglycerides soar. ~W:Lipoprotein_lipase W:Hyperlipidemia

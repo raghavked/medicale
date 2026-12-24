@@ -1,0 +1,222 @@
+%map roots | Nerve roots and dermatomes | Spinal level | Plexus | Skin it serves | Autonomic outflow
+%levels C2 to C3 | C4 | C5 | C6 | C7 | C8 | T1 to T2 | T4 to T6 | T10 to T12 | L1 to L2 | L3 to L4 | L5 | S1 to S2 | S3 to S5
+%site c2 | C2 root {c2, c2 nerve root, c2 dermatome} | 1 | Cervical | Head and neck | None
+%site c3 | C3 root {c3, c3 nerve root, c3 dermatome} | 1 | Cervical | Head and neck | None
+%site c4 | C4 root {c4, c4 nerve root, c4 dermatome} | 2 | Cervical | Shoulder and arm | None
+%site c5 | C5 root {c5, c5 nerve root, c5 dermatome} | 3 | Brachial | Shoulder and arm | None
+%site c6 | C6 root {c6, c6 nerve root, c6 dermatome} | 4 | Brachial | Hand | None
+%site c7 | C7 root {c7, c7 nerve root, c7 dermatome} | 5 | Brachial | Hand | None
+%site c8 | C8 root {c8, c8 nerve root, c8 dermatome} | 6 | Brachial | Hand | None
+%site t1 | T1 root {t1, t1 nerve root, t1 dermatome} | 7 | Brachial | Shoulder and arm | Sympathetic
+%site t2 | T2 root {t2, t2 nerve root, t2 dermatome} | 7 | None | Shoulder and arm | Sympathetic
+%site t4 | T4 root {t4, t4 nerve root, t4 dermatome} | 8 | None | Trunk | Sympathetic
+%site t6 | T6 root {t6, t6 nerve root, t6 dermatome} | 8 | None | Trunk | Sympathetic
+%site t10 | T10 root {t10, t10 nerve root, t10 dermatome} | 9 | None | Trunk | Sympathetic
+%site t12 | T12 root {t12, t12 nerve root, t12 dermatome} | 9 | None | Trunk | Sympathetic
+%site l1 | L1 root {l1, l1 nerve root, l1 dermatome} | 10 | Lumbar | Groin and seat | Sympathetic
+%site l2 | L2 root {l2, l2 nerve root, l2 dermatome} | 10 | Lumbar | Thigh and knee | Sympathetic
+%site l3 | L3 root {l3, l3 nerve root, l3 dermatome} | 11 | Lumbar | Thigh and knee | None
+%site l4 | L4 root {l4, l4 nerve root, l4 dermatome} | 11 | Lumbar | Leg and foot | None
+%site l5 | L5 root {l5, l5 nerve root, l5 dermatome} | 12 | Sacral | Leg and foot | None
+%site s1 | S1 root {s1, s1 nerve root, s1 dermatome} | 13 | Sacral | Leg and foot | None
+%site s2 | S2 root {s2, s2 nerve root, s2 dermatome} | 13 | Sacral | Thigh and knee | Parasympathetic
+%site s3 | S3 root {s3, s3 nerve root, s3 dermatome} | 14 | Sacral | Groin and seat | Parasympathetic
+%site s45 | S4 and S5 roots {s4, s5, s4-s5, s4 root, s5 root, s4 and s5, s4 nerve root, s5 nerve root} | 14 | Sacral | Groin and seat | Parasympathetic
+
+@l_root_occipital | anat | neuro.nerve | L | c2
+A 52-year-old woman has stabbing head pains that last seconds.
+They began after a whiplash injury in a car crash.
+Each pain starts at the base of the skull and shoots up over the back of the scalp.
+Numbing the greater occipital nerve stops the attacks.
+The fibers leave between the first two vertebrae.
+> The back of the scalp belongs to the cervical nerves, not to the trigeminal nerve. The first cervical nerve has no dermatome.
+~ W:Occipital_neuralgia W:Greater_occipital_nerve W:Cervical_spinal_nerve_2 W:Dermatome_(anatomy)
+
+@l_root_kehr | anat path | gi.normal | H | c4
+A 19-year-old man takes a hard hit to the left ribs in a rugby match.
+He is pale, with a fast pulse and a tender left upper belly.
+The tip of his left shoulder hurts, but the joint is fine.
+Blood from the spleen is irritating the underside of his diaphragm.
+The phrenic nerve gets most of its fibers from the root that also feels the skin over the acromioclavicular joint.
+> Kehr sign: the diaphragm and the skin at the top of the shoulder share cord levels, so a ruptured spleen hurts at the shoulder.
+~ W:Kehr's_sign W:Phrenic_nerve W:Dermatome_(anatomy) W:Splenic_injury
+
+@l_root_c5 | anat path | neuro.nerve | H | c5
+A 50-year-old painter has neck pain that runs into his upper arm.
+Turning and tilting his head toward the sore side brings it on.
+Feeling and grip in the hand are normal.
+He cannot hold his arm out to the side; the deltoid is weak.
+The rhomboids are weak too, and their nerve usually comes from this root alone.
+> The deltoid test: shoulder abduction checks the root that also feeds the rhomboids through the dorsal scapular nerve.
+~ W:Nerve_root W:Dorsal_scapular_nerve W:Myotome W:Radiculopathy
+
+@l_root_c6 | anat path | neuro.nerve | H | c6
+A 45-year-old woman wakes with neck pain that runs down the outer forearm.
+MRI shows a disc that bulges to one side in the neck.
+Bending the wrist back against resistance is weak.
+The brachioradialis reflex is faint, but the triceps reflex is normal.
+The back of her thumb is numb.
+> A thumb that is numb and a wrist that extends poorly point to the root that leaves above the vertebra of the same number.
+~ W:Nerve_root W:Dermatome_(anatomy) W:Myotome W:Reflex W:Tetraplegia W:Spinal_disc_herniation
+
+@l_root_c6cord | anat | neuro.cord | L | c6
+A 23-year-old man broke his neck diving into a shallow lake.
+A year later he still cannot move his legs.
+His deltoids and biceps are strong.
+He cannot straighten his elbow or bend his fingers.
+The lowest muscles that still work are the ones that bend his wrist back.
+> A cord injury is named by the lowest level that still works. Wrist extension is kept here; elbow extension needs one level more.
+~ W:Tetraplegia W:Myotome
+
+@l_root_c7 | anat path | neuro.nerve | H | c7
+A 40-year-old man has pain from the neck to the back of his arm.
+In the neck, a herniated disc pinches this root more often than any other.
+Wrist flexion and finger extension are weak.
+He cannot push himself up from a chair with that arm, and the triceps reflex is gone.
+His middle finger tingles.
+> Triceps, triceps reflex and middle finger go together. This is the most common cervical radiculopathy.
+~ W:Nerve_root W:Radiculopathy W:Triceps W:Dermatome_(anatomy) W:Myotome
+
+@l_root_c8 | anat path | neuro.nerve | H | c8
+A 57-year-old woman drops cups and has pain down the inner forearm.
+Her eyelids and pupils look the same on both sides.
+She cannot curl her fingertips tightly around a pen.
+The finger jerk reflex is weak.
+The pad of her little finger is numb, and the pinched root leaves below the last neck vertebra.
+> There are eight cervical nerves but seven vertebrae, so this root leaves below the seventh. Test finger flexion and the little finger.
+~ W:Cervical_spinal_nerve_8 W:Dermatome_(anatomy) W:Radiculopathy
+
+@l_root_pancoast | path anat | pulm.tumor | H | t1
+A 64-year-old man who smokes has had deep shoulder pain for four months.
+He has lost weight, and a film shows a shadow at the top of the lung.
+The lid on that side droops, and the pupil is small.
+He cannot spread his fingers apart, though his grip and wrists are strong.
+The inner side of the arm just below the elbow is numb.
+> An apical lung cancer reaches the lowest part of the brachial plexus and the sympathetic fibers bound for the eye.
+~ W:Pancoast_tumor W:Dermatome_(anatomy) W:Myotome W:Horner's_syndrome W:Roots_of_the_ciliary_ganglion
+
+@l_root_axnodes | anat | female.breast | L | t2
+A 49-year-old woman had surgery for breast cancer three weeks ago.
+The lymph nodes in the armpit were taken out.
+Every muscle of the shoulder and arm is strong.
+The skin at the top of the armpit and upper inner arm is numb.
+The cut nerve is a side branch of the second intercostal nerve, and it can also carry heart pain to the arm.
+> The intercostobrachial nerve joins the chest wall to the inner arm. It is cut in axillary surgery and helps explain arm pain in angina.
+~ W:Intercostobrachial_nerve W:Dermatome_(anatomy)
+
+@l_root_zoster | micro anat | skin.infect | H | t4
+A 71-year-old man has burning pain on one side of his chest.
+His ECG and troponin are normal.
+Two days later, clusters of blisters appear on red skin.
+They form a belt from the spine to the breastbone and stop at the midline.
+The belt runs right across the nipple.
+> Varicella-zoster virus sleeps in a sensory ganglion and comes back in one dermatome. The nipple line is a key landmark.
+~ W:Shingles W:Dermatome_(anatomy) W:Nipple
+
+@l_root_dysreflexia | physio path | neuro.cord | H | t6
+A 34-year-old man with an old, complete cord injury has a pounding headache.
+His blood pressure is 220/120 mmHg, and his pulse is 48/min.
+His face is flushed and wet with sweat, while his legs are pale.
+A blocked catheter has let his bladder overfill.
+The last skin he can feel is at the tip of the breastbone, the lowest level that usually allows this crisis.
+> Autonomic dysreflexia: an injury above the main splanchnic outflow lets a full bladder set off sympathetic constriction that the brain cannot stop.
+~ W:Autonomic_dysreflexia W:Dermatome_(anatomy)
+
+@l_root_appendix | anat path | gi.inflame | H | t10
+A 16-year-old girl has a dull belly ache and does not want to eat.
+She cannot point to one sore spot.
+Her white cell count is up, and she has a low fever.
+Hours later the pain will move to the right lower quadrant.
+For now the swollen appendix hurts around the navel, whose skin shares its cord level.
+> Visceral pain is felt in the skin of the same cord level. Early appendicitis hurts at the umbilicus, then sharply where the peritoneum is touched.
+~ W:Appendicitis W:Dermatome_(anatomy) W:Navel W:Abdominal_pain
+
+@l_root_beevor | anat | neuro.cord | L | t10
+A 29-year-old woman has weak, stiff legs after a fall from a horse.
+Her arms and hands are normal.
+She still feels a pin over the nipples and just below the breastbone.
+When she lifts her head off the bed, the upper belly muscles pull and the lower ones do not.
+The navel slides toward her head, and pinprick turns dull just below the navel.
+> Beevor sign: the upper rectus abdominis still works and the lower part does not, so the umbilicus moves up.
+~ W:Beevor's_sign W:Dermatome_(anatomy) W:Navel
+
+@l_root_cremaster | anat | male.function | H | l1
+A 42-year-old man has numb skin in the groin after a hernia repair.
+His thigh and knee are strong.
+Stroking his upper inner thigh no longer lifts the testis on that side.
+Yet the genitofemoral nerve and the cremaster muscle work.
+The sensory limb is lost: the ilioinguinal nerve, a branch of a single root.
+> The cremasteric reflex tests the first two lumbar levels. The ilioinguinal nerve brings the touch in; the genitofemoral nerve lifts the testis.
+~ W:Cremaster_muscle W:Ilioinguinal_nerve W:Genitofemoral_nerve W:Inguinal_hernia_surgery
+
+@l_root_l2 | anat path | neuro.nerve | L | l2
+A 59-year-old man has back pain that runs into the front of his thigh.
+The pain gets worse when he lies prone and the knee is bent.
+The knee jerk is there, and he can straighten his knee against force.
+He has trouble lifting his thigh to climb a step.
+A patch halfway down the front and inner thigh is numb; the knee is not.
+> High lumbar roots flex the hip through the iliopsoas and hurt with the femoral nerve stretch test, not with a straight leg raise.
+~ W:Femoral_nerve_stretch_test W:Dermatome_(anatomy) W:Myotome W:Iliopsoas
+
+@l_root_l3 | anat path | neuro.nerve | L | l3
+A 66-year-old woman has a disc protrusion high in her lumbar spine.
+Bending her knee while she lies prone brings on pain in the thigh.
+Lifting the straight leg does not hurt.
+She has trouble straightening the knee, and it gives way on stairs.
+Skin at the inner side of the knee is numb, but the inner ankle feels normal.
+> Knee extension and the skin at the inner knee go together. One level lower, the numb skin reaches the inner ankle.
+~ W:Femoral_nerve_stretch_test W:Dermatome_(anatomy) W:Myotome W:Femoral_nerve_dysfunction
+
+@l_root_l4 | anat path | neuro.nerve | H | l4
+A 54-year-old man feels pain from the front of the thigh down over the shin.
+The pain began after he lifted a heavy box.
+His knee jerk is weak on that side, and his ankle jerk is normal.
+The quadriceps is a little weak.
+Numb skin reaches the inner ankle bone.
+> Knee jerk down and inner ankle numb: a disc pinching the lowest root that feeds the quadriceps.
+~ W:Nerve_root W:Dermatome_(anatomy) W:Reflex W:Femoral_nerve_stretch_test
+
+@l_root_l5 | anat path | neuro.nerve | H | l5
+A 38-year-old mover has back pain that shoots down the outer leg.
+Raising his straight leg brings on the pain.
+Knee and ankle jerks are both normal.
+His foot slaps when he walks, and he cannot lift his big toe.
+The top of the foot is numb, and his pelvis drops when he stands on that leg.
+> A foot drop with weak hip abduction points to the root, not to the common fibular nerve at the knee. No main reflex is lost.
+~ W:Nerve_root W:Straight_leg_raise W:Dermatome_(anatomy) W:Myotome W:Foot_drop W:Superior_gluteal_nerve W:Trendelenburg's_sign
+
+@l_root_s1 | anat path | neuro.nerve | H | s1
+A 41-year-old nurse has pain down the back of the thigh and calf.
+Raising the straight leg makes it worse.
+She cannot stand on tiptoe on that foot.
+The knee jerk is normal, but the ankle jerk is absent.
+The outer side of her heel is numb.
+> Ankle jerk, tiptoe and outer foot go together. A disc between the last lumbar vertebra and the sacrum is the usual cause.
+~ W:Nerve_root W:Dermatome_(anatomy) W:Reflex W:Straight_leg_raise W:Myotome W:Spinal_disc_herniation
+
+@l_root_s2 | anat path | neuro.nerve | L | s2
+A 62-year-old man has a slowly growing tumor in the sacrum.
+The straight leg raise is normal, and so is the skin of the foot.
+Bending the knee against force is a little weak.
+Parasympathetic fibers to the bladder start at this level and at the two below it.
+The numb patch is in the hollow behind the knee.
+> The skin behind the knee marks the first of the three sacral roots that form the pelvic splanchnic and pudendal nerves.
+~ W:Dermatome_(anatomy) W:Myotome W:Pelvic_splanchnic_nerves W:Pudendal_nerve
+
+@l_root_s3 | anat physio | renal.flow | L | s3
+A 57-year-old woman leaks urine with sudden urges, and pills have not helped.
+Her urine shows no infection, and her bladder empties fully.
+A small stimulator is placed under the skin of the buttock.
+Its wire passes through a hole in the sacrum to a nerve that helps run the bladder and pelvic floor.
+The skin of this root lies over the sitting bone.
+> Sacral neuromodulation reaches the middle of the three roots that form the pelvic splanchnic nerves.
+~ W:Sacral_nerve_stimulation W:Sacral_nerve_stimulator W:Dermatome_(anatomy) W:Pelvic_splanchnic_nerves W:Sacral_spinal_nerve_3
+
+@l_root_anal | anat path | neuro.cord | H | s45
+A 47-year-old woman has severe low back pain after a large disc herniation.
+She has not passed urine since yesterday, and her bladder is full.
+She soiled herself and did not notice.
+Her anal sphincter is slack, and stroking the skin beside it causes no wink.
+The numb skin is a ring less than one centimeter from the anus.
+> New retention, numbness in the saddle area and a lost anal wink mean cauda equina syndrome, an emergency.
+~ W:Cauda_equina_syndrome W:Dermatome_(anatomy) W:Myotome W:Sacral_spinal_nerve_4 W:Tetraplegia

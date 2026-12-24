@@ -1,0 +1,285 @@
+@ Glycolysis
+1 Runs in the cytosol ~W:Glycolysis
+2 Needs no oxygen, yet it also runs when oxygen is present ~W:Glycolysis
+2 Consumes ATP in its opening steps before it earns any back ~W:Glycolysis
+2 In the liver, glucagon slows it by lowering fructose 2,6-bisphosphate ~W:Glycolysis
+3 Ten enzyme steps turn one six-carbon sugar into two three-carbon acids ~O:biology-2e/7-2-glycolysis W:Glycolysis
+3 Three of its steps are irreversible, each run by a regulated kinase ~W:Glycolysis
+4 Mature red cells, which have no mitochondria, get their ATP from this pathway alone ~W:Pyruvate_kinase O:biology-2e/7-2-glycolysis
+4 Malignant tumors run it very fast even with oxygen around, which lights them up on an FDG-PET scan ~W:Glycolysis
+4 Arsenate lets it proceed but cancels the ATP normally made from 1,3-bisphosphoglycerate ~W:Glycolysis
+5 Net yield per glucose is 2 ATP, 2 NADH and 2 pyruvate ~O:biology-2e/7-2-glycolysis W:Glycolysis
+! Gluconeogenesis, Citric acid cycle, Pentose phosphate pathway, Glycogenolysis, Oxidative phosphorylation
+> Two ATP go in and four come out, for a net gain of two. Mature red cells depend on it because they have no mitochondria. ~W:Glycolysis O:biology-2e/7-2-glycolysis
+
+@ Phosphofructokinase-1
+1 An allosteric enzyme built from four subunits ~W:Phosphofructokinase_1
+2 A high ratio of ATP to ADP shuts it down ~W:Phosphofructokinase_1
+2 Low pH strengthens its inhibition, which protects hard-working muscle from too much acid ~W:Phosphofructokinase_1
+3 Its tetramers mix muscle, liver and platelet subunit types ~W:Phosphofructokinase_1
+3 ATP is both a substrate and an inhibitor, acting at two sites with different affinity ~W:Phosphofructokinase_1
+4 A rise in AMP reverses the block that ATP puts on this glycolytic enzyme ~W:Phosphofructokinase_1
+4 Inherited lack of it causes exercise cramps, myoglobinuria and hemolytic anemia ~W:Phosphofructokinase_deficiency
+4 Citrate, a sign that the Krebs cycle is well supplied, inhibits this kinase of glycolysis ~O:biology-2e/7-7-regulation-of-cellular-respiration W:Phosphofructokinase_1
+5 Catalyzes the committed step of glycolysis: fructose 6-phosphate to fructose 1,6-bisphosphate ~W:Phosphofructokinase_1
+5 Fructose 2,6-bisphosphate is its most potent activator ~W:Phosphofructokinase_1
+! Hexokinase, Pyruvate kinase, Phosphofructokinase-2, Fructose 1,6-bisphosphatase, Pyruvate dehydrogenase complex
+> Energy-poor signals (AMP) and fructose 2,6-bisphosphate turn it on; ATP, citrate and acid turn it off. ~W:Phosphofructokinase_1
+
+@ Citric acid cycle
+1 Takes place in the mitochondrial matrix ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+2 A rise in matrix calcium speeds up several of its enzymes ~W:Citric_acid_cycle
+2 Slows down when NADH and ATP are plentiful ~O:biology-2e/7-7-regulation-of-cellular-respiration
+3 Finishes the oxidation of acetyl units that came from glucose, fatty acids or amino acids ~M:D002952
+3 Odd-chain fatty acids can feed it through propionyl-CoA ~W:Citric_acid_cycle
+4 Provides the succinyl-CoA that gives heme most of its carbon ~W:Citric_acid_cycle
+4 Fluoroacetate poisoning halts it by blocking aconitase ~W:Aconitase
+4 All but one of its enzymes are soluble; the exception, succinate dehydrogenase, sits in the inner membrane ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+4 In some tumors a mutant isocitrate dehydrogenase makes 2-hydroxyglutarate from one of its intermediates ~W:Citric_acid_cycle
+5 One turn gives three NADH, one FADH2, one GTP and two carbon dioxide ~W:Citric_acid_cycle
+5 The oxaloacetate used in its first step is regenerated in its last ~O:organic-chemistry/29-7-the-citric-acid-cycle
+! Glycolysis, Beta-oxidation, Urea cycle, Ketogenesis, Pentose phosphate pathway, Electron transport chain
+> Isocitrate dehydrogenase and alpha-ketoglutarate dehydrogenase make its first two NADH and set its pace. ~O:biology-2e/7-7-regulation-of-cellular-respiration
+
+@ Gluconeogenesis
+2 Glucagon stimulates it and insulin inhibits it ~W:Gluconeogenesis
+2 Its final step, in the endoplasmic reticulum, strips the phosphate from glucose 6-phosphate ~W:Gluconeogenesis
+3 Occurs mainly in the liver, with a smaller share in the kidney cortex ~W:Gluconeogenesis
+3 The kidney does more of it in diabetes and in prolonged fasting ~W:Gluconeogenesis
+4 Hepatic pathway whose inhibition explains most of the glucose-lowering effect of metformin ~W:Gluconeogenesis
+4 Even-chain fatty acids cannot feed it in humans, but odd-chain ones can ~W:Gluconeogenesis
+4 High NADH from alcohol impairs it, so a fasting drinker can become hypoglycemic ~W:Lactate_dehydrogenase
+4 In the Cori cycle it costs the liver six ATP to deal with lactate sent by muscle ~W:Cori_cycle
+5 Lactate, glycerol, alanine and glutamine are its main human raw materials ~W:Gluconeogenesis
+5 Bypasses the three one-way steps of glycolysis with its own enzymes ~W:Gluconeogenesis
+! Glycogenolysis, Glycolysis, Glycogenesis, Ketogenesis, Pentose phosphate pathway
+> Acetyl-CoA from fat turns on pyruvate carboxylase, the first enzyme, but its carbons cannot become glucose. ~W:Gluconeogenesis W:Fatty_acid_synthesis
+
+@ Glycogenolysis
+1 Insulin strongly inhibits it ~W:Glycogenolysis
+2 Speeds up in the fight-or-flight response ~W:Glycogenolysis
+2 Takes place in both liver and muscle ~W:Glycogenolysis
+2 Glucagon or epinephrine starts it by way of cyclic AMP ~M:D050261 W:Glycogenesis
+3 In liver it supplies the bloodstream; in muscle it fuels only the contracting cell ~W:Glycogenolysis
+4 An injection of glucagon relies on this liver pathway to correct severe hypoglycemia ~W:Glucagon_(medication)
+4 Its main enzyme carries pyridoxal phosphate, made from vitamin B6 ~W:Glycogen_phosphorylase
+4 Fails in the muscle of people with McArdle disease ~W:Glycogen_phosphorylase
+5 Inorganic phosphate splits alpha-1,4 links and releases glucose 1-phosphate ~W:Glycogenolysis
+5 Stalls four residues short of a branch until a debranching enzyme moves three of them ~W:Glycogenolysis
+! Glycogenesis, Gluconeogenesis, Glycolysis, Lipolysis, Pentose phosphate pathway
+> Phosphorylase frees glucose 1-phosphate; only the alpha-1,6 branch point comes off as free glucose. ~W:Glycogenolysis
+
+@ Glycogenesis
+1 Insulin turns it on when blood glucose is high ~W:Glycogenesis
+2 Epinephrine and cyclic AMP switch it off ~W:Glycogenesis
+2 Phosphorylation inactivates its key enzyme, and protein phosphatase 1 restores it ~W:Glycogen_synthase
+3 Runs in liver and muscle to put glucose into storage ~W:Glycogenesis O:anatomy-and-physiology-2e/24-1-overview-of-metabolic-reactions
+3 Glucose 6-phosphate activates its key enzyme allosterically ~W:Glycogen_synthase
+4 A defect in its branching enzyme causes Andersen disease, with long, poorly soluble chains ~W:Glycogen_storage_disease_type_IV
+4 Each new alpha-1,4 link is made by a synthase that cannot start without a primer ~W:Glycogen_synthase
+4 Inborn failure in the liver leaves small sugar stores and hypoglycemia before breakfast ~W:Glycogen_storage_disease_type_0
+5 UDP-glucose is the activated donor for each unit added ~W:Glycogen_synthase W:Glycogenesis
+5 The first glucose units attach to a tyrosine on the primer protein ~W:Glycogenesis
+! Glycogenolysis, Gluconeogenesis, Glycolysis, Fatty acid synthesis, Pentose phosphate pathway
+> Phosphorylation has opposite effects: it switches glycogen synthase off and glycogen phosphorylase on. ~W:Glycogenesis
+
+@ Pentose phosphate pathway
+1 Works in the cytosol ~W:Pentose_phosphate_pathway
+2 Branches off from the first intermediate of glycolysis ~M:D010427 W:Glycolysis W:Pentose_phosphate_pathway
+2 Very active in liver, fat, adrenal cortex, testis and lactating breast ~M:D010427 W:Carbohydrate_metabolism
+3 Has an oxidative phase followed by a non-oxidative phase ~W:Pentose_phosphate_pathway
+3 Transketolase, one of its enzymes, needs thiamine ~W:Transketolase N:C874
+4 Lets red cells keep glutathione reduced, which protects them from hydrogen peroxide ~W:Pentose_phosphate_pathway
+4 When it fails in red cells, dapsone or primaquine can bring on Heinz bodies ~W:Heinz_body
+4 Partial loss of its first enzyme is linked with resistance to falciparum malaria ~W:Pentose_phosphate_pathway
+5 Supplies the ribose needed for nucleotides and nucleic acids ~W:Pentose_phosphate_pathway
+5 G6PD sets its rate; NADP+ stimulates that enzyme and NADPH inhibits it ~W:Pentose_phosphate_pathway
+! Glycolysis, Gluconeogenesis, Citric acid cycle, Glycogenesis, Beta-oxidation
+> Its two main products are NADPH for biosynthesis and glutathione, and ribose 5-phosphate for nucleotides. ~W:Pentose_phosphate_pathway
+
+@ Urea cycle
+1 Takes place mainly in the liver ~O:anatomy-and-physiology-2e/24-4-protein-metabolism
+2 Its product leaves the body through the kidneys ~O:anatomy-and-physiology-2e/24-4-protein-metabolism
+2 In cirrhosis it falters, and blood ammonia can rise ~W:Gaseous_signaling_molecules
+3 A severe inborn block gives a newborn vomiting, lethargy, seizures and respiratory alkalosis ~M:D056806
+3 Converts a toxic breakdown product of amino acids into a relatively nontoxic one ~O:anatomy-and-physiology-2e/24-4-protein-metabolism O:biology-2e/41-4-nitrogenous-wastes
+4 Two steps occur in mitochondria and the other three in the cytosol ~O:biology-2e/41-4-nitrogenous-wastes
+4 Its most common enzyme defect is X-linked and raises both ammonia and orotic acid ~W:Ornithine_transcarbamylase_deficiency
+4 One nitrogen of its product comes from ammonia, the other from aspartate ~W:Ornithine
+5 N-acetylglutamate is required to activate its first enzyme ~W:Carbamoyl_phosphate_synthetase_I W:N-Acetylglutamate_synthase_deficiency
+5 Arginase carries out the last step and regenerates ornithine ~W:Arginase
+! Citric acid cycle, Ketogenesis, Heme synthesis, Gluconeogenesis, Purine breakdown
+> Loss of ornithine transcarbamylase lets carbamoyl phosphate build up and spill into orotic acid; citrulline is low. ~W:Ornithine_transcarbamylase_deficiency
+
+@ Beta-oxidation
+1 Yields acetyl-CoA ~W:Beta_oxidation
+2 Takes place in the mitochondrial matrix ~O:biology-2e/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
+2 Mature red cells cannot do it because they lack mitochondria, and the brain hardly uses it ~W:Beta_oxidation
+2 Glucagon and epinephrine favor it, partly by lowering malonyl-CoA ~W:Fatty_acid_synthesis W:Ketogenesis
+4 Its long-chain fuel must ride the carnitine shuttle into the mitochondrion ~W:Beta_oxidation
+4 A child who cannot do it for medium chains gets hypoglycemia with few ketones after a fast ~W:Medium-chain_acyl-coenzyme_A_dehydrogenase_deficiency
+4 Peroxisomes start this process for chains longer than 22 carbons ~W:Beta_oxidation
+4 With an odd number of carbons it leaves propionyl-CoA, which becomes succinyl-CoA ~W:Citric_acid_cycle W:Beta_oxidation
+5 Every round shortens an acyl chain by two carbons and makes one FADH2 and one NADH ~W:Beta_oxidation
+! Fatty acid synthesis, Citric acid cycle, Lipolysis, Glycolysis, Cholesterol synthesis
+> Malonyl-CoA, made during fat synthesis, blocks carnitine palmitoyltransferase I, so fat is not built and burned at once. ~W:Ketogenesis W:Fatty_acid_synthesis
+
+@ Fatty acid synthesis
+1 Happens in the cytosol ~W:Fatty_acid_synthesis
+2 Uses NADPH as its reducing agent ~W:Fatty_acid_synthesis
+2 Insulin promotes it after a carbohydrate meal, and glucagon inhibits it ~W:Fatty_acid_synthesis
+2 In people it occurs mostly in liver, fat and the lactating breast ~W:Fatty_acid_synthesis
+3 Its acetyl-CoA leaves the mitochondrion disguised as citrate ~W:Fatty_acid_synthesis
+4 Citrate switches on its regulated enzyme, and palmitoyl-CoA switches that enzyme off ~W:Fatty_acid_synthesis
+4 The regulated enzyme needs biotin to turn acetyl-CoA into malonyl-CoA ~W:Acetyl-CoA_carboxylase
+4 Malonyl-CoA from this pathway keeps acyl chains from entering mitochondria to be burned ~W:Ketogenesis
+5 Repeats its cycle of reactions until a 16-carbon chain, palmitic acid, is made ~W:Fatty_acid_synthesis
+5 Formation of malonyl-CoA is its first committed step ~W:Fatty_acid_synthesis
+! Beta-oxidation, Ketogenesis, Lipolysis, Glycolysis, Glycogenesis
+> Building fat is cytosolic, uses NADPH and starts with malonyl-CoA; burning fat is mitochondrial and yields NADH and FADH2. ~W:Fatty_acid_synthesis W:Beta_oxidation
+
+@ Ketogenesis
+1 Increases during fasting, when glucose is scarce ~W:Ketogenesis
+2 Insulin is its main regulator and suppresses it ~W:Ketogenesis
+2 Occurs in mitochondria of liver cells ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+3 Takes over when acetyl-CoA piles up and oxaloacetate runs low ~W:Ketogenesis
+2 Leucine is one amino acid that feeds it ~W:Ketogenesis
+4 Gives the brain a fuel other than glucose during a long fast ~O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body W:Ketone_bodies
+4 In excess it gives untreated type 1 diabetes its low blood pH and sweet-smelling breath ~W:Ketogenesis
+4 The liver exports what it makes here because it lacks the succinyl-CoA transferase needed to burn it ~W:Ketogenesis
+5 A mitochondrial lyase splits HMG-CoA here to give acetoacetate ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase W:Ketosis
+5 Beta-hydroxybutyrate is its main product in blood ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+! Beta-oxidation, Gluconeogenesis, Cholesterol synthesis, Fatty acid synthesis, Citric acid cycle, Lipolysis
+> The liver makes ketone bodies but cannot use them: it lacks thiophorase. ~W:Ketone_bodies
+
+@ Oxidative phosphorylation
+1 In human cells it is found only inside mitochondria ~W:Oxidative_phosphorylation
+2 Depends on oxygen ~W:Oxidative_phosphorylation
+2 Inborn defects can give an infant hypotonia, seizures and high lactate ~H:OMIM:300816
+3 Makes about 90 percent of the ATP won from glucose in the presence of oxygen ~O:biology-2e/7-4-oxidative-phosphorylation
+4 Salicylate overdose uncouples it ~W:Salicylate_poisoning
+4 Dinitrophenol lets protons leak back past its ATP-making enzyme, so the energy is lost as heat ~W:2,4-Dinitrophenol O:biology-2e/7-4-oxidative-phosphorylation
+4 Brown fat uncouples it on purpose to generate heat ~W:Oxidative_phosphorylation
+5 Protons flowing down their gradient turn part of an enzyme that makes ATP ~W:Oxidative_phosphorylation
+5 Oligomycin stops it by blocking ATP synthase ~W:Oxidative_phosphorylation
+! Substrate-level phosphorylation, Glycolysis, Citric acid cycle, Pentose phosphate pathway, Fermentation
+> With an uncoupler, oxygen use goes on but ATP is not made. With oligomycin, protons cannot return and electron flow stops too. ~W:Oxidative_phosphorylation
+
+@ Electron transport chain
+2 Lies in the inner mitochondrial membrane ~W:Electron_transport_chain
+2 Accepts NADH and FADH2 made by other pathways ~W:Electron_transport_chain
+3 Leaks some superoxide, mostly at two of its large complexes ~W:Superoxide W:Electron_transport_chain
+3 Pumps protons from the matrix into the intermembrane space ~W:Electron_transport_chain
+4 Rotenone and the toxic product of MPTP both block its first complex ~W:MPTP W:Rotenone
+4 Cyanide and carbon monoxide both stop its last complex ~W:Oxidative_phosphorylation
+4 Antimycin A blocks the step between cytochromes b and c1 ~W:Oxidative_phosphorylation
+4 One of its mobile carriers triggers apoptosis if it escapes into the cytosol ~W:Cytochrome_c M:D053478
+5 Oxygen is its final acceptor and is reduced to water ~W:Electron_transport_chain
+5 Ubiquinone and cytochrome c shuttle between its four large complexes ~W:Electron_transport_chain
+! Citric acid cycle, ATP synthase, Beta-oxidation, Pyruvate dehydrogenase complex, Glycolysis
+> Block the chain with cyanide and oxygen cannot be used, even if there is plenty in the blood: histotoxic hypoxia. ~W:Cyanide_poisoning
+
+@ Pyruvate dehydrogenase complex
+1 A large assembly of three different enzymes ~W:Pyruvate_dehydrogenase_complex
+2 Arsenic inhibits it by attacking its lipoic acid cofactor ~W:Arsenic
+2 Lack of thiamine slows it down ~W:Wernicke–Korsakoff_syndrome W:Thiamine_deficiency
+2 Congenital loss of it shows as lactic acidosis with hypotonia and poor feeding ~W:Pyruvate_dehydrogenase_deficiency
+3 Its own products, acetyl-CoA and NADH, inhibit it ~M:D011768
+4 Calcium activates the phosphatase that turns it on ~W:Citric_acid_cycle
+4 A dedicated kinase turns it off and a dedicated phosphatase turns it back on ~W:Pyruvate_dehydrogenase_complex
+4 Mutations of the PDHA1 gene, which encodes its E1-alpha subunit, account for most inborn defects ~W:Pyruvate_dehydrogenase_complex
+4 Its one-way reaction is why acetyl-CoA from fat gives no net gain of carbohydrate ~W:Fatty_acid_synthesis
+5 Links glycolysis to the citric acid cycle by making acetyl-CoA ~W:Pyruvate_dehydrogenase_complex
+! Pyruvate carboxylase, Alpha-ketoglutarate dehydrogenase, Lactate dehydrogenase, Pyruvate kinase, Citrate synthase
+> Acetyl-CoA pushes pyruvate toward glucose: it inhibits this complex and activates pyruvate carboxylase. ~M:D011768 W:Gluconeogenesis
+
+@ Pyruvate carboxylase
+1 A mitochondrial enzyme ~W:Pyruvate_carboxylase
+2 Uses ATP and bicarbonate ~O:organic-chemistry/29-8-carbohydrate-biosynthesis-gluconeogenesis
+2 Carries carbon dioxide on biotin ~W:Pyruvate_carboxylase M:D011766
+2 Inherited lack of it causes lactic acidosis, and blood sugar may fall ~W:Pyruvate_carboxylase
+3 Its oxaloacetate helps form the citrate that carries acetyl units out for fat synthesis ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+4 Refills the citric acid cycle by restoring a four-carbon intermediate ~W:Pyruvate_carboxylase W:Pyruvate_carboxylase_deficiency
+4 Its product goes straight to PEP carboxykinase, the next enzyme of gluconeogenesis ~O:organic-chemistry/29-8-carbohydrate-biosynthesis-gluconeogenesis W:Pyruvate_carboxylase
+5 Acetyl-CoA from fat breakdown is its allosteric activator ~W:Gluconeogenesis W:Pyruvate_carboxylase
+5 Adds one carbon to a three-carbon acid to form oxaloacetate ~W:Pyruvate_carboxylase
+! Pyruvate dehydrogenase complex, Phosphoenolpyruvate carboxykinase, Pyruvate kinase, Lactate dehydrogenase, Citrate synthase
+> When fat is burned, acetyl-CoA rises and switches this enzyme on, sending pyruvate to oxaloacetate and glucose. ~W:Gluconeogenesis
+
+@ Pyruvate kinase
+1 A regulated enzyme of glycolysis ~W:Pyruvate_kinase
+2 ATP inhibits it ~W:Pyruvate_kinase
+2 Without enough of it, red cells run out of ATP and break down ~W:Pyruvate_kinase
+3 Its step is one-way, so gluconeogenesis needs two other enzymes to get around it ~W:Gluconeogenesis
+4 Autosomal recessive lack of it raises 2,3-bisphosphoglycerate, so the anemia is well tolerated ~W:Pyruvate_kinase_deficiency W:Pyruvate_kinase
+4 The amino acid alanine inhibits it ~W:Pyruvate_kinase O:biology-2e/7-7-regulation-of-cellular-respiration
+4 In a fast, glucagon has the liver form phosphorylated and inactive, which avoids a futile cycle ~W:Glycolysis W:Pyruvate_kinase
+5 Fructose 1,6-bisphosphate, made earlier in the same pathway, activates it ~W:Pyruvate_kinase
+5 Makes ATP in the last step of glycolysis ~W:Pyruvate_kinase N:C129392
+! Hexokinase, Phosphofructokinase-1, Pyruvate carboxylase, Phosphoenolpyruvate carboxykinase, Enolase
+> Its lack raises 2,3-bisphosphoglycerate; the oxygen curve shifts right, and patients bear the anemia surprisingly well. ~W:Pyruvate_kinase_deficiency
+
+@ Hexokinase
+1 Uses ATP to add a phosphate to a sugar ~M:D006593
+2 Its product is charged and therefore stays trapped in the cell ~O:biology-2e/7-7-regulation-of-cellular-respiration W:Hexokinase
+2 A rare recessive lack of it causes nonspherocytic hemolytic anemia ~N:C131645
+2 One of its forms, found in muscle and heart, is increased in many cancers ~W:Hexokinase
+4 The PET tracer fluorodeoxyglucose is a substrate for it in tumors ~W:Glycolysis
+4 In essential fructosuria it becomes the main enzyme that handles dietary fructose ~W:Hexokinase
+4 Types I and II bind a porin on the outer mitochondrial membrane, close to a supply of ATP ~W:Hexokinase
+5 Glucose 6-phosphate, its own product, strongly inhibits it ~W:Hexokinase
+5 High affinity (Km below 1 mM) lets it use glucose even when blood levels are low ~W:Hexokinase
+! Glucokinase, Phosphofructokinase-1, Pyruvate kinase, Glucose-6-phosphatase, Fructokinase
+> Glucokinase, the liver and beta-cell form, has low affinity for glucose and is not inhibited by glucose 6-phosphate. ~W:Hexokinase W:Glucokinase
+
+@ Fructose 2,6-bisphosphate
+1 An allosteric regulator of carbohydrate metabolism ~W:Phosphofructokinase_2 M:D025481
+2 Weakens the grip of ATP on a key enzyme of glycolysis ~W:Phosphofructokinase_1
+2 Speeds up glycolysis and slows gluconeogenesis ~W:Phosphofructokinase_2
+3 Lets eukaryotic glycolysis respond to insulin and glucagon ~W:Phosphofructokinase_1
+4 Insulin raises its level in liver by dephosphorylating the enzyme that makes it ~W:Phosphofructokinase_2
+4 Its liver level falls when protein kinase A phosphorylates the enzyme that makes it ~W:Phosphofructokinase_2
+4 TIGAR, a protein induced by p53, breaks it down and so diverts sugar to the pentose phosphate pathway ~W:Glycolysis
+5 A single bifunctional enzyme both makes and destroys it ~M:D025481 W:Phosphofructokinase_2
+5 The most potent activator of phosphofructokinase-1 ~W:Phosphofructokinase_1
+! Fructose 1,6-bisphosphate, AMP, Citrate, Glucose 6-phosphate, Acetyl-CoA
+> Fed liver: insulin, more of it, glycolysis on. Fasting liver: glucagon, less of it, gluconeogenesis on. ~W:Phosphofructokinase_2
+
+@ Phosphofructokinase-2
+1 Uses fructose 6-phosphate as a substrate ~W:Phosphofructokinase_2
+2 Found in greatest amounts in liver, kidney and heart ~W:Phosphofructokinase_2
+2 Lack of oxygen turns up its genes ~W:Phosphofructokinase_2
+3 The gene for its liver form lies on the X chromosome ~W:Phosphofructokinase_2
+3 Makes a regulator rather than an intermediate of glycolysis ~W:Phosphofructokinase_2
+4 In liver, protein kinase A phosphorylates it and changes it from a kinase to a phosphatase ~W:Phosphofructokinase_2 W:Glycolysis
+4 Insulin has the liver form dephosphorylated, which favors its kinase side ~W:Phosphofructokinase_2
+5 One protein with a kinase domain at one end and a phosphatase domain at the other ~W:Phosphofructokinase_2
+5 Makes and breaks down fructose 2,6-bisphosphate ~W:Phosphofructokinase_2
+! Phosphofructokinase-1, Fructose 1,6-bisphosphatase, Hexokinase, Pyruvate kinase, Glucokinase
+> Dephosphorylated by insulin it is a kinase and glycolysis runs; phosphorylated through glucagon it is a phosphatase and glucose is made. ~W:Phosphofructokinase_2 M:D025481
+
+@ Fructose 1,6-bisphosphatase
+1 A hydrolysis reaction lets it take a phosphate off a sugar ~O:organic-chemistry/29-8-carbohydrate-biosynthesis-gluconeogenesis M:D006597
+2 Its inherited lack causes fasting hypoglycemia with lactic acid and ketone buildup ~W:Fructose_bisphosphatase_deficiency
+2 A target for type 2 diabetes, since blocking it would cut glucose output by the liver ~W:Fructose_1,6-bisphosphatase
+3 Citrate activates it ~W:Gluconeogenesis
+4 AMP inhibits it, the opposite of what AMP does to the matching enzyme of glycolysis ~W:Fructose_1,6-bisphosphatase W:Phosphofructokinase_1
+2 Rate-limiting enzyme of gluconeogenesis that takes no part in glycogen breakdown ~W:Fructose_1,6-bisphosphatase
+4 People born without it cannot turn glycerol into glucose but handle galactose normally ~W:Fructose_bisphosphatase_deficiency
+5 The regulator made by phosphofructokinase-2 inhibits this enzyme of gluconeogenesis ~W:Phosphofructokinase_2
+5 Undoes the step catalyzed by phosphofructokinase-1 ~W:Fructose_1,6-bisphosphatase W:Phosphofructokinase_1
+! Phosphofructokinase-1, Glucose-6-phosphatase, Phosphoenolpyruvate carboxykinase, Pyruvate carboxylase, Phosphofructokinase-2
+> It undoes the phosphofructokinase-1 step, and AMP and fructose 2,6-bisphosphate push the two enzymes in opposite directions. ~W:Fructose_1,6-bisphosphatase W:Phosphofructokinase_1 W:Phosphofructokinase_2
+
+@ Phosphoenolpyruvate carboxykinase
+1 An enzyme of glucose metabolism ~W:Phosphoenolpyruvate_carboxykinase
+2 Most abundant in liver, kidney and fat tissue ~W:Phosphoenolpyruvate_carboxykinase
+2 Insulin represses its gene and overrides the signals that stimulate it ~W:Phosphoenolpyruvate_carboxykinase
+2 Inherited lack of it brings hypoglycemia, lactic acidosis and a large liver ~N:C99015 H:OMIM:261680
+3 Cortisol and glucagon together raise its transcription far more than either alone ~W:Phosphoenolpyruvate_carboxykinase
+4 Comes in a cytosolic and a mitochondrial form ~W:Phosphoenolpyruvate_carboxykinase
+4 Releases carbon dioxide as it turns a four-carbon acid into a three-carbon one ~W:Phosphoenolpyruvate_carboxykinase
+5 Acts on oxaloacetate right after pyruvate carboxylase has made it ~W:Pyruvate_carboxylase W:Gluconeogenesis
+5 Spends GTP, not ATP, in the second step of gluconeogenesis ~W:Phosphoenolpyruvate_carboxykinase
+! Pyruvate carboxylase, Pyruvate kinase, Fructose 1,6-bisphosphatase, Pyruvate dehydrogenase complex, Enolase
+> Getting around pyruvate kinase takes two enzymes: pyruvate carboxylase spends ATP, then this one spends GTP. ~W:Phosphoenolpyruvate_carboxykinase W:Pyruvate_carboxylase

@@ -1,0 +1,104 @@
+@c3_hus | path micro | heme.count | H | A bad burger to torn red cells
+A child eats undercooked beef carrying E. coli O157:H7
+The bacteria make Shiga toxin
+Toxin binds Gb3 on glomerular endothelium
+Injured endothelium turns sticky and activates platelets
+Microthrombi narrow the small vessels
+Red cells squeezing past are cut into schistocytes
+> Platelets fall because they are spent in the microthrombi, and the kidney suffers most because it is rich in Gb3, the toxin's receptor.
+~ W:Hemolytic–uremic_syndrome W:Shiga_toxin W:Escherichia_coli_O157:H7 D:12554
+
+@c3_itp | immuno path | heme.count | H | Immune thrombocytopenia, antibody to skin spots
+Plasma cells release IgG against glycoprotein IIb/IIIa
+The IgG coats circulating platelets
+Fc receptors on splenic macrophages catch the coated cells
+The macrophages take up platelets by phagocytosis
+The platelet count drops
+Petechiae appear on the skin
+> The spleen is where most of the coated platelets are eaten, which is why removing it can raise the count.
+~ W:Immune_thrombocytopenic_purpura W:Fostamatinib W:Plasma_cell
+
+@c3_dic | path | heme.clot | H | Sepsis turns into bleeding
+Endotoxin and cytokines act on monocytes and endothelium
+Tissue factor is exposed to the blood
+Tissue factor pairs with factor VIIa
+Thrombin is generated throughout the circulation
+Fibrin clots block small vessels
+Platelets and clotting factors run out
+Bleeding breaks out in skin, urine and stool
+> DIC bleeds because it has clotted too much: platelets and fibrinogen are low, PT is long and D-dimer is high.
+~ W:Disseminated_intravascular_coagulation N:C2992 M:D004211
+
+@c3_hit | immuno pharm | heme.clot | H | Heparin that causes clots
+Heparin is started after surgery
+The drug forms a complex with platelet factor 4
+IgG binds the drug-protein complex
+The IgG tail engages Fc receptors on platelets
+Platelets are activated all over the body
+Thrombosis develops in a deep vein
+> Low platelets with new clots 5 to 10 days into heparin suggest antibodies that switch platelets on rather than just clearing them.
+~ W:Anticoagulant W:CD32 N:C198268 H:ORPHA:3325 O:pharmacology/20-2-anticoagulants W:Platelet
+
+@c3_rh | immuno path | heme.transfuse | H | Rh disease across two pregnancies
+An Rh-negative woman carries an Rh-positive fetus
+Placental separation spills fetal red cells into her blood
+Her plasma cells make IgM against the D antigen
+A new Rh-positive pregnancy restimulates her memory B cells
+Anti-D IgG crosses the placenta
+Fetal red cells are coated and destroyed
+Severe anemia leads to heart failure and hydrops
+> The baby that sensitizes her is usually spared: fetal cells mostly reach her at delivery, and the first antibody is IgM, which does not cross the placenta. Rho(D) immune globulin prevents sensitization.
+~ W:Rh_disease W:Hemolytic_disease_of_the_newborn
+
+@c3_spleen | anat histo | heme.transfuse | H | A red cell travels through the spleen
+Celiac artery
+Splenic artery
+Arteriole wrapped in white pulp
+Cords of Billroth in the red pulp
+Venous sinus, entered through narrow slits
+Trabecular vein
+Splenic vein
+Portal vein
+> The slits are the test: stiff old red cells get stuck in the cords and macrophages eat them.
+~ W:Red_pulp W:Splenic_artery W:Splenic_vein O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+
+@c3_warfarin | pharm biochem | heme.drugs | H | Warfarin, from enzyme to INR
+Warfarin blocks vitamin K epoxide reductase
+Reduced vitamin K runs short
+Carboxylation of new factors II, VII, IX and X falls
+The liver releases factors that cannot bind phospholipid
+Faulty factors replace the old working ones
+The INR rises
+> The drug does not touch factors already in the blood, so its full effect takes days, until the old ones are cleared.
+~ W:Warfarin N:C1658 W:Prothrombin_time
+
+@c3_clopidogrel | pharm | heme.drugs | H | Clopidogrel, from tablet to quiet platelet
+The tablet is absorbed from the gut as a prodrug
+CYP2C19 in the liver makes the active form
+The active form bonds permanently to P2Y12
+ADP can no longer lower platelet cAMP
+Glycoprotein IIb/IIIa is not switched on
+Fibrinogen fails to bridge neighboring platelets
+> People with a weak CYP2C19 variant make less active drug, so they get less protection from clots.
+~ W:Clopidogrel W:Adenosine_diphosphate_receptor_inhibitor W:Multiple_electrode_aggregometry
+
+@c3_alteplase | pharm | heme.drugs | H | Alteplase dissolves a coronary clot
+Thrombin turns fibrinogen into fibrin in the artery
+Factor XIII cross-links the fibrin strands
+Injected alteplase binds to the fibrin
+Plasminogen held in the clot is cut into plasmin
+Plasmin cleaves the fibrin mesh
+Fragments with D-dimer wash into the blood
+> Alteplase is an activator, not the scissors: plasmin does the cutting of fibrin.
+~ W:Alteplase W:D-dimer W:Plasminogen_activator
+
+@c3_epoetin | pharm biochem | heme.drugs | H | Epoetin treats the anemia of kidney disease
+Epoetin is given to a patient on dialysis
+The drug binds receptors on erythroid progenitors
+JAK2 phosphorylates the receptor's tail
+STAT5 docks on the receptor and turns on survival genes
+Progenitors escape apoptosis and multiply
+Reticulocytes enter the blood
+Young cells mature and the hematocrit rises
+> Epoetin replaces the hormone that failing kidneys no longer make. Pushing hemoglobin too high raises the risk of clots and stroke.
+~ W:Epoetin_alfa W:Erythropoietin W:Erythropoietin_receptor W:Reticulocyte

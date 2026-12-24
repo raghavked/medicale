@@ -1,0 +1,295 @@
+@ SMAD4
+1 Tumor suppressor gene whose loss helps a cancer grow ~N:C36693 M:D051901
+1 Its protein travels to the nucleus and changes which genes are transcribed ~M:D051901
+2 Takes part in suppressing angiogenesis ~N:C18258
+2 Often mutated in cancers of the colon and pancreas ~W:SMAD_(protein)
+3 Gene mutated in Myhre syndrome: short stature, stiff joints, muscular build and deafness ~W:Myhre_syndrome
+4 Its gene lies on chromosome 18, at 18q21 ~N:C52821 W:Mothers_against_decapentaplegic_homolog_4
+4 Inactivated in roughly half of pancreatic cancers, often beside KRAS, CDKN2A and TP53 mutations ~W:SMAD_(protein) W:Pancreatic_cancer
+4 A germline mutation in it or in BMPR1A causes juvenile polyposis of the gut ~W:Juvenile_polyposis_syndrome H:OMIM:174900
+5 Its loss leaves cells deaf to TGF-beta because the signal no longer reaches the nucleus ~W:SMAD_(protein) M:D051901
+5 Gene behind juvenile colonic polyposis with epistaxis, telangiectasia and pulmonary arteriovenous malformations ~H:OMIM:175050
+! APC, KRAS, TP53, CDKN2A, PTEN, RB1
+> SMAD4 carries the TGF-beta signal into the nucleus; about half of pancreatic cancers inactivate it. ~W:SMAD_(protein) M:D051901
+
+@ Beta-catenin
+1 Works both in cell adhesion and in nuclear signaling ~M:D051176
+2 Proto-oncogene mutated in about one in ten cancer samples ~W:Catenin_beta-1
+2 Sits in the intercalated discs that couple heart muscle cells ~W:Catenin_beta-1
+3 Activating mutations of it drive adamantinomatous craniopharyngioma ~W:Craniopharyngioma
+3 Strong nuclear staining for it supports solid pseudopapillary tumor of the pancreas ~W:Solid_pseudopapillary_tumour
+3 A stabilizing mutation in its gene can give rise to pilomatricoma ~W:Pilomatricoma
+3 Hepatocellular adenomas with activating mutations of it are more likely to turn malignant ~N:C96759
+4 Helps tie the tails of cadherins to the actin cytoskeleton ~M:D051176
+4 Escapes destruction and builds up in cells when APC is inactive, as in familial adenomatous polyposis ~W:Gardner_fibroma W:Catenin_beta-1
+5 A complex of APC, axin and GSK3 marks it for destruction until a Wnt signal arrives ~N:C14104 W:Catenin_beta-1
+5 Moves into the nucleus after a Wnt signal and switches on genes with TCF/LEF ~W:Wnt_signaling_pathway W:TCF/LEF_family
+! APC, E-cadherin, KRAS, SMAD4, Axin, c-Myc
+> APC keeps beta-catenin low. Lose APC, and beta-catenin enters the nucleus and acts as if Wnt were always on. ~W:Catenin_beta-1 W:Gardner_fibroma
+
+@ Mismatch repair
+1 Keeps the genome faithful when DNA is copied ~N:C20639
+2 Excises part of one DNA strand, which is then resynthesized ~O:biology-2e/14-6-dna-repair
+2 Losing it from birth brings childhood brain tumors, blood cancers and bowel polyps ~N:C130202
+3 Solid tumors that lack it may be treated with the PD-1 blocker pembrolizumab ~W:Pembrolizumab
+2 Corrects the newly made daughter strand, taking the parent strand as right ~M:D053843 O:microbiology/11-5-mutations
+4 In E. coli, missing methyl groups show it which strand is new ~O:microbiology/11-5-mutations
+4 Catches wrong bases that DNA polymerase failed to correct while copying ~O:biology-2e/14-6-dna-repair
+4 The faulty DNA pathway in hereditary nonpolyposis colorectal cancer ~W:Hereditary_nonpolyposis_colorectal_cancer
+5 When it fails, short repeats change in length: microsatellite instability ~N:C36318 W:Hereditary_nonpolyposis_colorectal_cancer
+5 Removes the small loops left when DNA polymerase slips on a repeat ~W:Microsatellite_instability N:C20639
+5 The job of two protein pairs: MSH2 with MSH6, and MLH1 with PMS2 ~W:Hereditary_nonpolyposis_colorectal_cancer
+! Base excision repair, Nucleotide excision repair, Homologous recombination, Nonhomologous end joining, Polymerase proofreading
+> Loss of mismatch repair shows up as microsatellite instability; think of Lynch syndrome. ~N:C36318 N:C8494
+
+@ MLH1
+1 Works in the repair of errors made while DNA is copied ~N:C18482 W:Hereditary_nonpolyposis_colorectal_cancer
+2 A germline mutation in it passes cancer risk on in an autosomal dominant way ~N:C8494
+2 Inherited mutations in it lead to colorectal cancer at an early age, mostly in the proximal colon ~N:C8494
+2 Women who inherit a mutation in it also face a high risk of endometrial cancer ~N:C8494
+2 Tumors that have lost it show high-frequency microsatellite instability ~N:C8494
+2 Mutations in both copies cause childhood brain, blood and bowel cancers ~N:C130202 D:0112182
+4 Lynch syndrome gene on the short arm of chromosome 3 ~D:0070274
+4 When a tumor lacks it, the PMS2 protein becomes unstable and is lost too ~W:DNA_methylation_in_cancer
+5 Its partner is the endonuclease PMS2 ~M:D000070957 W:Hereditary_nonpolyposis_colorectal_cancer
+5 Promoter methylation silences it in sporadic colon cancers with microsatellite instability ~W:Microsatellite_instability N:C158920
+! MSH2, PMS2, APC, BRCA1, MUTYH, TP53
+> Lost MLH1 has two stories: a germline mutation in Lynch syndrome, or promoter methylation in a sporadic colon cancer. ~W:Microsatellite_instability
+
+@ MSH2
+1 A defect in it leaves copying errors in the DNA uncorrected ~W:Hereditary_nonpolyposis_colorectal_cancer N:C21466
+2 One inherited mutation is enough to raise the risk of colon and endometrial cancer ~N:C8494
+2 Inherited mutations in it often cause colon cancer in the forties, mostly in the proximal colon ~N:C8494
+2 Loss of it makes short CA repeats change in length ~W:Hereditary_nonpolyposis_colorectal_cancer
+2 Mutating both copies causes a childhood cancer syndrome with many bowel polyps ~N:C130202
+2 Also takes part in recombination during meiosis ~M:D051718
+4 Lynch syndrome gene on the short arm of chromosome 2 ~D:0070271
+4 Disrupted in over 90% of people with Muir-Torre syndrome, who get sebaceous skin tumors ~W:Muir–Torre_syndrome
+5 Forms a dimer with MSH6 that slides along DNA like a clamp and identifies mismatches ~W:Hereditary_nonpolyposis_colorectal_cancer
+5 Silenced when the end of the neighboring EPCAM gene is deleted ~D:0070270
+! MLH1, PMS2, APC, BRCA1, MUTYH, TP53
+> MSH2 with MSH6 finds the mispaired base; the MLH1 and PMS2 pair then coordinates the repair. ~W:Hereditary_nonpolyposis_colorectal_cancer
+
+@ Telomerase
+1 Nuclear enzyme that adds nucleotides to DNA ~M:D019098 W:Telomerase_reverse_transcriptase
+2 Made of both protein and RNA ~M:D019098 N:C17470
+2 Target of experimental vaccines against cancer ~W:Telomerase N:C62756
+2 Active in stimulated T and B lymphocytes, which must divide often ~W:Telomerase
+3 The gene for its catalytic subunit lies on chromosome 5 and is switched on by c-Myc ~W:Telomerase_reverse_transcriptase
+4 Defects in it cause bone marrow failure, nail dystrophy and white patches in the mouth ~W:Telomerase
+4 Active in germ cells and adult stem cells but silent in most somatic cells ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+4 Lets cancer cells pass the Hayflick limit and divide without end ~W:Telomerase_reverse_transcriptase
+5 Adds TTAGGG repeats to the ends of chromosomes ~W:Telomerase O:microbiology/11-2-dna-replication
+5 Copies DNA from an RNA template that it carries inside itself ~O:microbiology/11-2-dna-replication W:Telomerase
+! DNA polymerase, Topoisomerase II, Primase, DNA ligase, RNA polymerase II, Helicase
+> Most somatic cells lack telomerase, so their chromosome ends shorten with each division. Most cancers turn it back on. ~W:Telomerase
+
+@ Warburg effect
+1 Uses a high level of glucose ~N:C19820 W:Warburg_effect_(oncology)
+2 Takes place in the cytosol, not in the mitochondria ~W:Warburg_effect_(oncology)
+2 Mutated Ras and hypoxia-inducible factors help to drive it ~W:Tumor_metabolome
+3 Activated T cells use the same trick while they multiply ~W:Immunometabolism
+3 Poor in ATP, but it saves carbon that dividing cells can build into biomass ~W:Warburg_effect_(oncology)
+4 Leans on PKM2, a form of pyruvate kinase made in rapidly dividing cells ~W:Warburg_effect_(oncology) W:PKM2
+4 Once blamed on damaged mitochondria, now seen as a result of oncogene and suppressor gene mutations ~W:Warburg_effect_(oncology)
+5 Explains why many tumors light up on a PET scan with labeled glucose ~W:Warburg_effect_(oncology)
+5 Tumor cells turn glucose into lactate even when oxygen is plentiful ~W:Warburg_effect_(oncology) N:C19820
+! Oxidative phosphorylation, Cori cycle, Pasteur effect, Gluconeogenesis, Pentose phosphate pathway
+> Cancer cells ferment glucose to lactate with oxygen at hand. They take up so much of it that PET can find them. ~W:Warburg_effect_(oncology)
+
+@ PD-L1
+1 Protein on the cell surface that dampens an immune response ~W:PD-1_and_PD-L1_inhibitors
+2 An inhibitory B7 antigen with immunoglobulin domains ~M:D060890
+2 Helps stop bystander cells from being killed after an infection ~W:PD-1_and_PD-L1_inhibitors
+2 Takes part in tolerance of the fetus and of tissue grafts ~W:PD-1_and_PD-L1_inhibitors
+2 Drugs that block it can cause pneumonitis, colitis and thyroiditis ~W:PD-1_and_PD-L1_inhibitors
+3 Found on 40 to 50% of melanomas but on few normal organs ~W:Nivolumab
+4 Pathologists stain tumor tissue for it to predict the response to checkpoint blockade ~W:PD-1_and_PD-L1_inhibitors N:C122807
+4 Reed-Sternberg cells make it all the time because chromosome 9p24 is amplified ~W:Nivolumab
+5 Tumor cells display it to switch off the T cells that attack them ~M:D060890 W:PD-1_and_PD-L1_inhibitors
+5 Direct target of atezolizumab, avelumab and durvalumab ~W:PD-1_and_PD-L1_inhibitors W:Durvalumab
+! PD-1, CTLA-4, CD28, CD80, LAG-3, CD47
+> PD-L1 sits on the tumor and PD-1 on the T cell. Block either one and the T cell can attack again. ~W:PD-1_and_PD-L1_inhibitors
+
+@ Metastasis
+1 Makes a cancer much harder to cure ~W:Metastasis
+2 Needs enzymes that break down the extracellular matrix ~W:Metastasis
+2 Loss of the E-cadherin complex is linked to it ~W:Cadherin
+3 Something basal cell carcinoma rarely does ~W:Metastasis
+4 Ovarian cancer can do it by seeding the surface of the liver across the peritoneum ~W:Metastasis
+4 Tends to follow the flow of the veins, whose thin walls are easier to invade ~W:Metastasis
+4 Carcinomas usually start it through lymphatics, sarcomas through the blood ~W:Metastasis
+4 In bone, prostate cancer makes this lesion osteoblastic ~W:Bone_metastasis
+4 In the liver, about 20 times as common as a tumor that started there ~W:Metastatic_liver_disease
+5 Usually puts a solid cancer in stage IV ~W:Metastasis W:TNM_staging_system
+5 The new tumor in the lung is made of breast cells, not lung cells ~W:Metastasis
+5 Tumor growth in an organ remote from the primary site, which benign tumors do not do ~M:D009362 W:Metastasis
+! Local invasion, Dysplasia, Anaplasia, Angiogenesis, Carcinoma in situ, Desmoplasia
+> Lungs, liver, brain and bones are the usual landing sites; the cells still look like the organ they came from. ~W:Metastasis
+
+@ Carcinoma in situ
+1 Taking it out prevents later invasive disease ~W:Carcinoma_in_situ
+2 Not every case goes on to become invasive ~W:Carcinoma_in_situ
+2 Colon polyps often hold areas of it ~W:Carcinoma_in_situ
+2 Usually flat in the skin and cervix, not a lump ~W:Carcinoma_in_situ
+2 In the breast, it can show up as microcalcifications on a mammogram ~W:Ductal_carcinoma_in_situ
+3 Severe dysplasia of the mouth lining means the same thing ~W:Leukoplakia
+4 Bowen disease is its form in the skin ~W:Carcinoma_in_situ
+4 Can be used interchangeably with high-grade squamous intraepithelial lesion of the cervix ~W:Carcinoma_in_situ
+5 Reported as TisN0M0, which is stage 0 ~W:Carcinoma_in_situ
+5 The cells look malignant but have not crossed the basement membrane ~M:D002278
+! Invasive carcinoma, Metaplasia, Mild dysplasia, Hyperplasia, Adenoma, Metastasis
+> Tumor cells confined to the epithelium are in situ; invasion of the basement membrane makes the cancer invasive. ~M:D002278
+
+@ Anaplasia
+1 Seen in most, but not all, malignant tumors ~W:Anaplasia
+2 Nuclei vary widely in size and shape ~W:Anaplasia
+2 Chromatin is dark, coarse and clumped, and nucleoli can be huge ~W:Anaplasia
+3 Its name means "to form backward" ~W:Anaplasia
+3 Its presence tells a leiomyosarcoma from a leiomyoma ~W:Anaplasia
+4 Nucleus nearly as large as the rest of the cell, with a ratio close to 1:1 ~W:Anaplasia
+4 Giant tumor cells hold one enormous nucleus or several ~W:Anaplasia
+4 Atypical mitoses may have tripolar or quadripolar spindles ~W:Anaplasia
+4 When diffuse in a Wilms tumor, it predicts a poor outcome ~N:C6952
+5 Tumor cells have lost the structure and function of mature cells ~M:D000708 W:Anaplasia
+! Dysplasia, Metaplasia, Hyperplasia, Hypertrophy, Atrophy, Desmoplasia
+> Anaplasia is loss of differentiation: large hyperchromatic nuclei, pleomorphism and atypical mitoses. ~W:Anaplasia
+
+@ Desmoplasia
+1 Usually a sign that a lump is malignant ~W:Desmoplasia
+2 Driven by many of the same factors as wound healing ~W:Desmoplasia
+2 Tissue rich in fibrillar collagen, fibronectin and proteoglycans ~W:Desmoplasia
+3 Few cells in a sclerotic stroma with disorganized vessels ~W:Desmoplasia
+3 Adhesions after abdominal surgery are a form of it without a tumor ~W:Desmoplasia
+4 Fibroblasts turn into myofibroblasts that stain for smooth muscle actin ~W:Desmoplasia
+4 Gives an invasive ductal cancer of the breast its star-shaped outline ~W:Desmoplasia
+4 Surrounds the malignant ducts of pancreatic ductal adenocarcinoma ~N:C9120
+5 Dense fibrous tissue that the body lays down around an invading cancer ~W:Desmoplasia
+5 Tumor cells drive host fibroblasts to multiply and secrete collagen ~W:Desmoplasia
+! Anaplasia, Dysplasia, Metaplasia, Angiogenesis, Hyperplasia, Fibrinoid necrosis
+> Desmoplasia is the host's own scar around a cancer: it makes breast cancer star-shaped and fills pancreatic cancer with stroma. ~W:Desmoplasia N:C9120
+
+@ Tumor grade
+1 Helps to plan treatment and estimate outcome ~N:C18000
+2 Some systems apply it to benign tumors as well ~W:Grading_(tumors)
+3 Usually runs from 1 to 4, rising as cells lose their resemblance to normal tissue ~W:Grading_(tumors)
+3 Based on microscopic findings such as cell atypia ~N:C18000 N:C48224
+4 Mitoses, nuclear pleomorphism and necrosis all count toward it ~N:C48224
+4 Used for an astrocytoma in place of a staging system ~W:Cancer_staging
+4 The Nottingham system sets it for breast cancer from tubules, nuclei and mitoses ~W:Breast_cancer_classification N:C138986
+5 The Gleason score is its version for prostate cancer ~W:Grading_(tumors)
+5 Tells how closely cancer cells resemble the normal tissue they came from ~N:C18000 W:Grading_(tumors)
+! Tumor stage, Breslow depth, Tumor burden, Resection margin, Sentinel node status, Clark level
+> Grade is how the cells look; stage is how far the cancer has spread. ~W:Grading_(tumors)
+
+@ TNM staging system
+1 Guides the prognosis and the choice of treatment ~N:C25384
+2 Says how far a cancer has spread, not how its cells look ~W:Grading_(tumors)
+3 Not used for leukemias or brain tumors ~W:TNM_staging_system W:Cancer_staging
+4 A small p in front means that a pathologist examined the removed specimen ~W:TNM_staging_system W:Cancer_staging
+4 Carcinoma in situ is group 0 in it ~W:TNM_staging_system
+4 A small y in front means that the patient has already had chemotherapy or radiation ~W:TNM_staging_system
+5 In most solid cancers, distant spread alone is enough to place a patient in group IV ~W:TNM_staging_system
+5 One letter counts regional lymph node spread ~W:TNM_staging_system N:C25384
+5 Combines primary tumor size, regional lymph nodes and distant spread ~N:C25384 W:TNM_staging_system
+! Histologic grade, Gleason score, Ann Arbor classification, Breslow depth, Performance status, Bloom-Richardson score
+> T is the primary, N the regional nodes, M the distant spread. Any M1 usually means stage IV. ~W:TNM_staging_system
+
+@ Carcinoma
+1 Can invade local tissue and spread to distant sites ~W:Carcinoma
+2 May show abnormal mitoses, anaplasia and necrosis ~N:C2916
+2 Tends to spread first through lymphatics ~W:Metastasis
+2 Tobacco smoke damages DNA and so causes many of these in the lung ~W:Carcinoma
+3 Can come from endoderm, mesoderm or ectoderm ~W:Carcinoma
+3 Renal cell and follicular thyroid types are exceptions that prefer to spread through the blood ~W:Metastasis
+4 A positive stain for cytokeratin sets it apart from sarcoma, lymphoma and melanoma ~N:C23026
+4 Squamous type makes keratin pearls and intercellular bridges ~W:Carcinoma
+5 Subtypes are named after glandular, squamous or transitional epithelium ~N:C2916
+5 Any cancer that starts in epithelial cells ~N:C2916 W:Carcinoma
+! Sarcoma, Lymphoma, Leukemia, Melanoma, Glioma, Hamartoma
+> Carcinomas come from epithelium, stain for cytokeratin and tend to reach lymph nodes first. ~N:C2916 N:C23026 W:Metastasis
+
+@ Sarcoma
+1 Can occur in children and in adults ~N:C9118
+2 Often a firm, painless lump ~W:Sarcoma
+2 Can appear 10 to 20 years after radiation treatment ~W:Sarcoma
+2 More frequent in Li-Fraumeni syndrome ~W:Sarcoma M:D016864
+2 Makes up about 1% of adult cancers ~W:Leiomyosarcoma
+4 One type of it in bone carries the EWSR1-FLI1 fusion from t(11;22) ~N:C27214 N:C52873
+4 Solid tumors of this class usually spread through the blood and seldom to lymph nodes ~W:Metastasis W:Sarcoma
+4 A vascular type can follow long-standing arm lymphedema after breast cancer treatment ~W:Sarcoma
+5 Its subtypes are cancers of fat, smooth muscle, bone and cartilage ~N:C9118
+5 Malignant tumor that comes from mesenchymal cells ~W:Sarcoma
+! Carcinoma, Lymphoma, Melanoma, Leukemia, Hamartoma, Glioma
+> Sarcomas come from mesenchyme and usually travel by blood, so the lungs are checked. ~W:Sarcoma W:Metastasis
+
+@ Adenocarcinoma
+1 Cancer type found in many different organs ~W:Adenocarcinoma
+2 In the lung, it may be an incidental radiologic finding before any symptoms ~N:C3512
+2 In the lung, it may carry a KRAS or EGFR mutation ~M:D000077192
+3 In the cervix, it is less common than squamous cell cancer, but its share has been rising ~W:Cervical_cancer
+3 In the colon, APC loss makes a small polyp first and KRAS activation follows ~W:Adenocarcinoma
+4 Barrett esophagus is the usual precursor in the lower esophagus ~N:C2891 N:C4025
+4 The most common lung cancer in people who never smoked ~W:Adenocarcinoma M:D000077192
+4 Tends to lie at the edge of the lung, not near the large bronchi ~W:Adenocarcinoma
+4 Nearly every prostate cancer and most pancreatic cancers are of this type ~W:Adenocarcinoma
+4 Signet ring cells, with a nucleus pushed aside by mucin, belong to it ~N:C36777
+5 Malignant epithelial cells arranged in glands ~M:D000230
+5 Malignant counterpart of an adenoma ~W:Adenocarcinoma
+! Squamous cell carcinoma, Small cell carcinoma, Urothelial carcinoma, Sarcoma, Lymphoma, Basal cell carcinoma
+> Glands or mucin mean adenocarcinoma: colon, stomach, pancreas, prostate and the edge of the lung. ~W:Adenocarcinoma M:D000230
+
+@ Hamartoma
+1 Often found by chance on imaging done for another reason ~W:Hamartoma
+2 Benign and slow to grow ~W:Hamartoma
+3 Grows at the same rate as the organ whose tissue it is made of ~W:Hamartoma
+3 Lung nodule of cartilage, fat and connective tissue, usually peripheral ~W:Hamartoma
+4 Pigmented Lisch nodules of the iris are this in neurofibromatosis type 1 ~W:Neurofibromatosis_type_I
+4 Cardiac rhabdomyoma in a child with tuberous sclerosis is one ~W:Hamartoma
+4 In the hypothalamus, it can cause laughing seizures and early puberty ~W:Hamartoma
+4 The gut polyps of Peutz-Jeghers syndrome are of this kind ~W:Peutz–Jeghers_syndrome
+4 Many of them, with a PTEN mutation, point to Cowden syndrome ~D:0050657 W:Hamartoma
+5 Popcorn calcification in a benign lung nodule points to it ~W:Hamartoma
+5 Disorganized overgrowth of mature tissue in the place where it belongs ~M:D006222 N:C3075
+! Choristoma, Teratoma, Adenoma, Metastasis, Lipoma, Carcinoid tumor
+> Hamartoma: right tissue, right place, wrong arrangement. Choristoma: normal tissue in the wrong place. ~W:Hamartoma M:D002828
+
+@ Teratoma
+= Tumor | Any age | More women | Months to years | Not single-gene
+1 May cause few symptoms while it is small ~W:Teratoma
+2 Can make an ovary or a testis twist on its stalk ~W:Teratoma
+2 In a fetus, a large one can lead to hydrops ~W:Teratoma
+3 In adult men it is usually malignant; in the ovary it is usually mature and benign ~W:Teratoma
+4 The most common tumor found at birth, growing at the sacrum and coccyx ~W:Germ_cell_tumor
+4 The immature form shows primitive neuroectoderm under the microscope ~W:Teratoma
+4 Deposits of mature glial cells on the peritoneum almost always come with one in the ovary ~W:Teratoma
+4 Ovarian tumor behind an encephalitis with antibodies to the NMDA receptor ~N:C94853 W:Teratoma
+5 One rare form is mostly thyroid tissue and can cause hyperthyroidism ~W:Teratoma W:Hyperthyroidism
+5 Can hold hair, teeth and bone ~W:Teratoma
+5 Contains tissue from ectoderm, mesoderm and endoderm ~M:D013724
+! Seminoma, Yolk sac tumor, Choriocarcinoma, Embryonal carcinoma, Granulosa cell tumor, Hamartoma
+> Three germ layers in one tumor. In the ovary, mature tissue is benign; primitive neural tissue makes it immature and malignant. ~M:D013724 W:Teratoma W:Ovarian_germ_cell_tumors
++ A 22-year-old woman hears voices and has become confused over ten days.
++ She then has a generalized seizure; her temperature is 37.2 C.
++ Spinal fluid shows extra lymphocytes, and cultures stay sterile.
++ The fluid contains antibodies to the NMDA receptor.
++ Pelvic ultrasound shows a cystic ovarian mass with fat, hair and a tooth.
++ A newborn girl has a skin-covered mass between the anus and the tip of the spine.
++ Prenatal ultrasound had shown it as a mixed solid and cystic tumor at the coccyx.
++ Her heart rate is 150/min, and her legs move normally.
++ MRI shows fat, fluid and flecks of calcium inside the mass.
++ The removed tumor holds skin, cartilage and gut lining side by side.
+
+@ CA-125
+1 Blood level can rise in benign as well as malignant disease ~W:Mucin-16 N:C325
+2 Glycoprotein that lubricates and guards the surface of the eye and airways ~W:Mucin-16
+2 Not useful as a screening test for cancer ~W:Mucin-16
+2 Can be raised in endometrial cancer, where it helps to follow treatment ~W:Endometrial_cancer
+3 Can go up with endometriosis, fibroids, menstruation or pelvic inflammatory disease ~W:Ovarian_cancer
+4 Normal in about half of women with stage I ovarian cancer ~W:Ovarian_cancer
+4 Made by tissue of müllerian origin and by the lining of pleura, pericardium and peritoneum ~N:C325
+4 The largest membrane-bound mucin ~W:Mucin-16
+5 Binds mesothelin on the peritoneum, which may help ovarian cancer to spread there ~W:Mucin-16
+5 Followed over time to see how ovarian cancer responds to chemotherapy and whether it returns ~W:Mucin-16 N:C325
+! CA 19-9, Carcinoembryonic antigen, Alpha-fetoprotein, CA 15-3, Beta-hCG, Prostate-specific antigen
+> CA-125 is for following ovarian cancer, not for finding it: endometriosis raises it and early cancer may not. ~W:Ovarian_cancer W:Mucin-16

@@ -1,0 +1,30 @@
+Atherosclerosis {atherosclerotic plaque, atheroma, ascvd} | dx | path | H | cardio.vessel cardio.pressure | -
+Myocardial infarction {mi, heart attack, acute myocardial infarction, ami} | dx | path physio | H | - | -
+Stable angina {angina, angina pectoris, exertional angina, stable angina pectoris, effort angina} | dx | path physio | H | - | -
+Unstable angina {crescendo angina, preinfarction angina} | dx | path physio | H | - | -
+Vasospastic angina {prinzmetal angina, variant angina, prinzmetal, coronary vasospasm, coronary artery spasm} | dx | path physio | H | cardio.drugs | -
+Pathologic Q wave {q wave, q waves, pathologic q waves, pathological q wave} | sign | path physio | H | cardio.normal | W:QRS_complex W:Electrocardiography_in_myocardial_infarction
+STEMI {st-elevation myocardial infarction, st elevation mi, transmural infarction, transmural infarct} | dx | path physio | H | - | M:D000072657 W:Myocardial_infarction
+NSTEMI {non-st-elevation myocardial infarction, non-stemi, subendocardial infarction, subendocardial infarct} | dx | path physio | H | - | M:D000072658 W:Myocardial_infarction
+Troponin I {troponin, cardiac troponin, ctni, cardiac troponin i, troponin t} | mol | path biochem | H | - | -
+CK-MB {creatine kinase mb, ckmb, creatine kinase-mb, creatine kinase mb isoenzyme} | mol | path biochem | H | - | W:CPK-MB_test
+Papillary muscle rupture {ruptured papillary muscle} | dx | path anat | H | cardio.valve | W:Papillary_muscle W:Myocardial_infarction_complications
+Ventricular free wall rupture {free wall rupture, cardiac rupture, myocardial rupture, heart rupture} | dx | path | H | cardio.muscle | -
+Ventricular septal rupture {interventricular septal rupture, septal rupture, postinfarction vsd, post-infarction ventricular septal defect} | dx | path | H | - | W:Myocardial_infarction_complications
+Dressler syndrome {dressler, postmyocardial infarction syndrome, post-myocardial infarction syndrome} | dx | path immuno | H | cardio.muscle | -
+Ventricular aneurysm {left ventricular aneurysm, true ventricular aneurysm, cardiac aneurysm} | dx | path | H | - | -
+Mural thrombus {left ventricular thrombus, lv thrombus, ventricular thrombus} | dx | path | H | neuro.stroke heme.clot | -
+Reperfusion injury {ischemia-reperfusion injury, myocardial reperfusion injury} | idea | path biochem | H | multi.injury | -
+Foam cells {foam cell, lipid-laden macrophage, lipid-laden macrophages} | body | path histo | H | cardio.pressure | -
+Inferior wall MI {inferior mi, inferior myocardial infarction, inferior wall myocardial infarction, inferior infarct, inferior stemi} | dx | path anat | H | - | W:Electrocardiography_in_myocardial_infarction
+Anterior wall MI {anterior mi, anterior myocardial infarction, anterior wall myocardial infarction, lad infarct, anterior infarct, lad occlusion} | dx | path anat | H | - | W:Electrocardiography_in_myocardial_infarction
+Right ventricular infarction {rv infarct, right ventricular infarct, right ventricular mi, rv infarction, right ventricular myocardial infarction} | dx | path physio | H | - | N:C102594 W:Kussmaul's_sign O:pharmacology/18-7-nitrates
+Fatty streak {fatty streaks} | sign | path histo | L | - | -
+Myocardial stunning {stunned myocardium, stunned heart} | idea | path physio | L | - | -
+Hibernating myocardium {myocardial hibernation} | idea | path physio | L | - | -
+Contraction band necrosis {contraction bands} | sign | path histo | L | multi.injury | -
+Vulnerable plaque {unstable plaque, thin-cap fibroatheroma, plaque rupture} | idea | path | L | - | -
+Ventricular pseudoaneurysm {left ventricular pseudoaneurysm, false ventricular aneurysm, cardiac pseudoaneurysm} | dx | path | L | - | W:Myocardial_infarction_complications W:Ventricular_aneurysm N:C50711
+Silent myocardial infarction {silent mi, silent heart attack, silent ischemia} | dx | path | L | endo.sugar | -
+Posterior wall MI {posterior mi, posterior myocardial infarction, posterior wall myocardial infarction} | dx | path anat | L | - | N:C35399 W:Electrocardiography_in_myocardial_infarction
+Coronary artery dissection {scad, spontaneous coronary artery dissection} | dx | path | L | ob.complicate | -

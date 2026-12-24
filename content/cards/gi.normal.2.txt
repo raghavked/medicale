@@ -1,0 +1,291 @@
+@ Gastric chief cell
+2 It lives mainly in the fundus and body of the stomach ~W:Gastric_chief_cell W:Digestive_enzyme
+2 Acetylcholine from the vagus is a main trigger for its secretion ~W:Phases_of_digestion W:Gastric_chief_cell
+2 The hormone of antral G cells makes it secrete more enzyme precursor ~W:Gastrin W:Phases_of_digestion
+4 A fall in stomach pH makes it release more enzyme precursor ~W:Phases_of_digestion W:Gastric_chief_cell
+2 It sits in the basal half of the gland, deep to the mucous neck region ~M:D019872 O:anatomy-and-physiology-2e/23-4-the-stomach
+4 It also puts out a lipase that starts splitting triglycerides in acid ~W:Chief_cell W:Digestive_enzyme
+4 Its proenzyme is useless until acid from a neighboring parietal cell converts it ~W:Pepsin O:anatomy-and-physiology-2e/23-4-the-stomach
+4 When parietal cells are lost to chronic inflammation, it can turn back into a mucous neck type cell ~W:Chief_cell
+5 Abundant rough endoplasmic reticulum turns its cytoplasm basophilic on H&E ~W:Gastric_chief_cell
+5 It is the main source of the aspartic protease that starts protein digestion in the stomach ~W:Pepsin
+! Parietal cell, G cell, Enterochromaffin-like cell, D cell, Surface mucous cell
+> Blue, basal and full of rough ER: it makes pepsinogen, and the pink parietal cell makes the acid that activates it. ~W:Gastric_chief_cell W:Pepsin
+
+@ Vasoactive intestinal peptide
+2 It has 28 amino acids and belongs to the secretin and glucagon family ~W:Vasoactive_intestinal_peptide
+2 Its receptors raise cAMP and activate protein kinase A ~W:Vasoactive_intestinal_peptide
+3 Neurons of the suprachiasmatic nucleus use it to keep circadian time ~W:Vasoactive_intestinal_peptide
+3 It dilates blood vessels and lowers arterial pressure ~W:Vasoactive_intestinal_peptide M:D003969
+3 It loosens the lower esophageal sphincter, the stomach and the gallbladder ~W:Vasoactive_intestinal_peptide
+4 Achalasia upsets the balance by losing the neurons that release nitric oxide and this messenger ~W:Esophageal_achalasia
+4 Cholecystokinin relaxes the sphincter of Oddi by way of this mediator ~W:Sphincter_of_Oddi
+4 It drives the bowel to pour out water and electrolytes while gastric acid falls ~W:Vasoactive_intestinal_peptide
+4 It relaxes smooth muscle in the airway as well as in the gut ~N:C21442 W:Vasoactive_intestinal_peptide
+5 An islet tumor making it causes watery diarrhea, hypokalemia and achlorhydria ~M:D003969 W:VIPoma
+! Secretin, Somatostatin, Motilin, Gastrin, Cholecystokinin, Glucose-dependent insulinotropic peptide
+> VIP relaxes sphincters and vessels and floods the gut: too much of it gives watery diarrhea, hypokalemia and achlorhydria. ~W:VIPoma W:Vasoactive_intestinal_peptide
+
+@ Glucose-dependent insulinotropic peptide
+2 The enzyme DPP-4 inactivates it quickly ~W:Incretin
+2 It takes part in the larger insulin response to oral than to intravenous sugar ~W:Gastric_inhibitory_polypeptide W:Incretin
+2 Its receptor on beta cells is a seven-transmembrane, G protein-coupled type ~W:Gastric_inhibitory_polypeptide W:Gastric_inhibitory_polypeptide_receptor
+3 It protects beta cells from apoptosis and also promotes fat storage ~W:Gastric_inhibitory_polypeptide
+4 High osmolarity from sugar in the duodenum is its main stimulus ~W:Gastric_inhibitory_polypeptide
+4 Unlike the other main incretin, it raises glucagon secretion rather than lowering it ~W:Gastric_inhibitory_polypeptide W:Incretin
+4 In type 2 diabetes the islets respond poorly to it, while the response to GLP-1 is kept ~W:Glucagon-like_peptide-1 W:Gastric_inhibitory_polypeptide
+4 It suppresses stomach acid only at levels above the physiologic range, despite its older name ~W:Gastric_inhibitory_polypeptide
+5 K cells in the duodenum and jejunum secrete it ~W:Gastric_inhibitory_polypeptide O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines
+5 Tirzepatide is an analog of this hormone that also activates the GLP-1 receptor ~W:Tirzepatide
+! Glucagon-like peptide-1, Secretin, Cholecystokinin, Gastrin, Somatostatin, Motilin
+> K cells sense sugar in the duodenum and release GIP, so insulin starts to rise before blood glucose peaks. ~O:anatomy-and-physiology-2e/17-9-the-endocrine-pancreas W:Gastric_inhibitory_polypeptide
+
+@ Motilin
+2 It is a peptide of 22 amino acids released into the blood by the upper small bowel ~W:Motilin
+2 It raises pepsin production ~W:Motilin O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines
+3 Alkaline fluid in the duodenum seems to stimulate its release ~W:Motilin
+2 Agonists at its receptor speed a sluggish stomach, but tolerance develops within weeks ~W:Gastroparesis W:Erythromycin
+4 Mo cells in the crypts of the duodenum and jejunum make it ~W:Motilin W:Enteroendocrine_cell
+4 Its blood level peaks about every 100 minutes between meals ~W:Motilin
+4 The contractions it starts are behind the rumbling of an empty stomach ~W:Migrating_motor_complex
+4 The waves it triggers sweep indigestible debris from the stomach through to the colon ~W:Migrating_motor_complex
+5 It starts the migrating motor complex during fasting ~W:Motilin W:Migrating_motor_complex
+5 Macrolides cause cramps and diarrhea by switching on its receptor ~O:pharmacology/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs W:Erythromycin
+! Glucose-dependent insulinotropic peptide, Gastrin, Secretin, Cholecystokinin, Vasoactive intestinal peptide, Somatostatin
+> The housekeeper of the gut: motilin starts the fasting sweep, and erythromycin copies it. ~W:Motilin
+
+@ G cell
+2 It releases its hormone into the bloodstream rather than into the stomach lumen ~W:Gastric_glands
+2 It is occasionally found in the duodenum and pancreas ~W:G_cell
+3 Stretch of the antrum makes it secrete ~W:Gastrin
+3 Hypercalcemia stimulates it through calcium-sensing receptors ~W:Gastrin
+4 Achlorhydria induces its hyperplasia, and the level of its hormone in blood climbs ~W:Atrophic_gastritis
+4 Peptides and amino acids in the stomach, above all aromatic ones, make it secrete ~W:Gastrin
+4 Antral Helicobacter pylori infection drives it, so parietal cells secrete more acid ~W:Helicobacter_pylori
+4 Its hormone acts on CCK-B receptors of enterochromaffin-like cells ~W:Gastrin
+5 Its home is the pyloric glands of the antrum, where it drives acid secretion through the blood ~W:G_cell M:D019863
+5 The vagus excites it with a peptide instead of acetylcholine, so atropine does not block that signal ~W:Enterochromaffin-like_cell W:G_cell
+! Parietal cell, D cell, Enterochromaffin-like cell, Gastric chief cell, S cell, I cell
+> Low pH shuts it off through somatostatin; without acid it multiplies and gastrin climbs. ~W:Phases_of_digestion W:Atrophic_gastritis
+
+@ Enterochromaffin-like cell
+2 Somatostatin from D cells holds it back ~W:Enterochromaffin-like_cell
+2 It is a neuroendocrine cell of the stomach that also makes chromogranin ~M:D019861 W:Chromogranin_A
+2 Acetylcholine can excite it through M1 receptors ~W:Enterochromaffin-like_cell
+3 Pituitary adenylyl cyclase-activating peptide stimulates it ~W:Enterochromaffin-like_cell
+2 It lies beneath the gastric epithelium, close to the parietal cells ~W:Enterochromaffin-like_cell
+4 Its product stimulates neighboring parietal cells by a paracrine route ~M:D019861 W:Gastrin
+4 H2 blockers such as famotidine compete with the amine that it releases ~N:C29412 N:C29045
+4 Gastrin acting on its CCK-B receptors makes it release an amine ~W:Gastrin N:C87692
+5 It is the histamine source that raises acid output from the oxyntic glands ~N:C12576 M:D019861
+5 In autoimmune gastritis, high gastrin makes it multiply and can lead to a gastric carcinoid ~W:Atrophic_gastritis
+! Enterochromaffin cell, G cell, D cell, Parietal cell, Gastric chief cell, Surface mucous cell
+> Gastrin raises acid mostly through this cell: it releases histamine, and histamine acts on the parietal cell. ~W:Gastrin M:D019861
+
+@ Ileum
+2 Its blood comes from branches of the superior mesenteric artery ~W:Small_intestine
+2 Mucosal L cells here release GLP-1 and peptide YY ~M:D019858
+3 It is the narrowest part of the small intestine ~M:D007082
+4 Crohn disease affects this site more often than any other ~N:C2965
+4 In the usual childhood intussusception this segment slides into the cecum ~W:Intussusception_(medical_disorder)
+4 Resecting it lets bile acids reach the colon and cause a secretory diarrhea ~W:Colestyramine
+4 Its loss raises oxalate absorption in the colon and leads to kidney stones ~W:Crohn's_disease
+4 Yersinia enterocolitica multiplies here and mimics appendicitis ~W:Yersinia_enterocolitica
+5 Meckel diverticulum pouches out from this segment ~N:C12264 M:D008467
+5 Vitamin B12 bound to intrinsic factor is taken up here ~W:Small_intestine W:Cubam
+5 Peyer patches are concentrated in its distal wall ~O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines N:C176316
+! Jejunum, Duodenum, Cecum, Ascending colon, Sigmoid colon
+> Lose the terminal ileum and you lose two uptake systems: vitamin B12 with intrinsic factor, and bile salts. ~W:Short_bowel_syndrome W:Small_intestine
+
+@ Duodenum
+2 Secretin and cholecystokinin come from cells in its lining ~W:Duodenum
+3 Most dietary iron is absorbed here ~W:Iron_in_biology W:Iron-deficiency_anemia
+3 It is the usual site of biopsy to confirm adult celiac disease ~W:Duodenum
+4 The first part is intraperitoneal, but the rest lies behind the peritoneum ~W:Duodenum W:Retroperitoneal_space
+4 It is the shortest and widest segment of the small intestine ~M:D004386
+4 Celiac branches feed its first half and superior mesenteric branches feed the rest ~W:Duodenum W:Ampulla_of_Vater
+4 Anterior ulcers here perforate, while posterior ones bleed ~W:Duodenal_bulb
+4 The suspensory ligament marks its end and the start of the lower GI tract ~W:Suspensory_muscle_of_duodenum
+5 Bile and pancreatic juice enter at a papilla in its descending part ~W:Major_duodenal_papilla W:Duodenum
+5 Submucosal Brunner glands here secrete an alkaline mucus ~N:C13010 W:Brunner's_glands
+5 Weight loss lets the superior mesenteric artery press its third part against the aorta ~N:C85175 W:Superior_mesenteric_artery_syndrome
+5 Its atresia gives a double bubble and is linked to Down syndrome ~W:Duodenal_atresia H:ORPHA:1203
+! Jejunum, Ileum, Gastric antrum, Cecum
+> Foregut becomes midgut halfway down its second part, where bile and pancreatic juice enter. ~W:Ampulla_of_Vater
+
+@ Inguinal triangle
+2 It is a region of the lower anterior abdominal wall ~W:Inguinal_triangle
+2 Trouble here shows up in adults more than in children ~M:D006552
+3 The deep ring that carries the spermatic cord opens just lateral to it ~W:Lateral_umbilical_fold
+3 The fossa it contains lies between the medial and lateral umbilical folds ~W:Medial_umbilical_ligament W:Lateral_umbilical_fold
+4 The edge of the rectus sheath forms its medial border ~W:Inguinal_triangle
+4 The Poupart ligament forms its inferior border ~W:Inguinal_triangle
+4 A defect in the transversalis fascia here lets bowel bulge straight through the abdominal wall ~M:D006552
+5 The inferior epigastric vessels form its superolateral border ~W:Inguinal_triangle W:Inferior_epigastric_artery
+5 Direct hernias push out through it, medial to the inferior epigastric vessels ~W:Inguinal_triangle W:Lateral_umbilical_fold
+! Femoral triangle, Deep inguinal ring, Femoral ring, Lumbar triangle, Umbilical ring
+> Direct hernias come through this triangle, medial to the inferior epigastric vessels; indirect ones start lateral to them. ~W:Lateral_umbilical_fold W:Inguinal_triangle
+
+@ Splenic flexure
+2 It is one of the parts of the bowel most vulnerable to ischemia when blood flow decreases ~W:Ischemic_colitis
+2 It develops from the hindgut ~W:Hindgut
+2 A cancer here counts as a distal colon carcinoma ~N:C202634
+2 Volvulus is rarer here than in the sigmoid or the cecum ~W:Volvulus
+3 It forms part of the bed on which the stomach rests ~W:Stomach
+4 A fold of peritoneum ties it to the diaphragm opposite the tenth and eleventh ribs ~W:Phrenicocolic_ligament
+4 A branch of the inferior mesenteric artery is usually its dominant supply, meeting the middle colic nearby ~W:Left_colic_artery W:Middle_colic_artery
+4 Traction on the ligament attached to it can tear the capsule of an organ just above ~W:Phrenicocolic_ligament
+5 It is the watershed where the last branches of the superior and inferior mesenteric arteries meet ~W:Acute_abdomen W:Ischemic_colitis
+5 The transverse colon turns down here to become the descending colon ~N:C12267 O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines
+! Hepatic flexure, Ileocecal junction, Cecum, Sigmoid colon, Duodenojejunal flexure
+> A watershed area: supplied by the most distal branches of both mesenteric arteries, so low flow makes it ischemic. ~W:Acute_abdomen W:Ischemic_colitis
+
+@ SGLT1
+2 It moves its sugar uphill by secondary active transport ~W:Glucose-galactose_malabsorption O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look
+2 It is a symporter, carrying two solutes in the same direction ~W:Mediated_transport
+2 The low sodium inside the cell that it depends on is kept up by the sodium-potassium pump ~W:Cotransporter
+3 A toxic rotavirus protein, NSP4, disrupts it ~W:Rotavirus
+4 It takes up galactose as well as glucose across the brush border of the small intestine ~W:Glucose-galactose_malabsorption W:Enterocyte
+4 It does the 10% of renal glucose reabsorption that SGLT2 leaves over ~W:Canagliflozin
+4 Newborns who lack it do well on a formula based on fructose ~W:Glucose-galactose_malabsorption
+4 Sotagliflozin blocks it in the gut and so lowers glucose absorption ~N:C119623
+5 Oral rehydration works because it pulls salt in along with sugar from the gut lumen ~W:Symporter
+5 Loss of it gives life-threatening watery diarrhea with milk feeds from the first weeks of life ~W:Glucose-galactose_malabsorption D:0070563
+! SGLT2, GLUT2, GLUT5, GLUT4, GLUT1
+> The gut pulls sodium in with glucose, which is why sugar and salt water rescues a patient with cholera. ~W:Symporter W:Oral_rehydration_therapy
+
+@ Trypsin
+2 It is a serine protease with a histidine, aspartate and serine catalytic triad ~W:Trypsin
+2 Pancreatic vesicles store it in an inactive form ~O:anatomy-and-physiology-2e/24-4-protein-metabolism
+3 Cell culture labs use it to free adherent cells from the dish ~W:Trypsin
+4 A SPINK1 mutation takes away its main safeguard inside the pancreas ~W:Pancreatitis W:Trypsin
+2 It can cleave and activate more of its own precursor ~W:Trypsinogen
+4 Newborn screening for cystic fibrosis measures its precursor in blood ~W:Cystic_fibrosis W:Newborn_screening
+4 Mutation of its arginine 117 removes an off switch and causes hereditary pancreatitis ~W:Trypsin_1
+5 It cuts peptide chains on the carboxyl side of lysine and arginine ~M:D014357 O:organic-chemistry/26-6-peptide-sequencing-the-edman-degradation
+5 A brush border enzyme switches it on, and it then switches on the other pancreatic proteases ~W:Enteropeptidase W:Enterocyte
+5 PRSS1 encodes its main human form ~W:Trypsin_1 N:C113758
+! Chymotrypsin, Pepsin, Enterokinase, Pancreatic elastase, Carboxypeptidase
+> Activated in the duodenum, it activates the other pancreatic zymogens; activated inside the pancreas, it causes pancreatitis. ~W:Enteropeptidase W:Trypsin
+
+@ Enterokinase
+2 It is a serine protease ~W:Enteropeptidase
+2 It is synthesized as a zymogen that needs activation ~W:Enteropeptidase
+2 Its deficiency is autosomal recessive ~H:OMIM:226200 D:0111667
+3 A heavy chain anchors it in the cell membrane while the light chain does the cutting ~W:Enteropeptidase
+4 It is made by enterocytes of the duodenum and upper jejunum but works on a pancreatic protein ~W:Enteropeptidase
+2 It removes a short N-terminal peptide by cutting just after lysine 15 ~W:Trypsinogen M:D004765
+4 Its deficiency gives early failure to thrive, edema, hypoproteinemia and diarrhea ~D:0111667 H:OMIM:226200
+4 TMPRSS15 encodes it ~H:OMIM:226200 D:0111667
+5 This enzyme of the duodenal wall turns trypsinogen into trypsin ~M:D004765 W:Enteropeptidase
+5 This brush border enzyme takes the first step in the cascade that activates pancreatic zymogens ~W:Enteropeptidase N:C38728
+! Trypsin, Chymotrypsin, Pepsin, Carboxypeptidase, Lactase
+> The pancreas ships its proteases switched off; this enzyme of the duodenal wall starts the chain by making trypsin. ~W:Enteropeptidase
+
+@ Physiologic midgut herniation
+2 It involves a loop of gut whose artery is the superior mesenteric ~W:Midgut W:Umbilical_ring
+2 The loop involved joins the yolk sac at its apex through the vitelline duct ~W:Development_of_the_digestive_system
+2 Pain from the segments that take part is felt around the belly button in later life ~W:Midgut
+3 The bowel turns 270 degrees counterclockwise in all while this goes on ~W:Development_of_the_digestive_system
+2 The liver is enlarging at the same time and takes up abdominal space ~W:Omphalocele
+4 It should be over by the end of week 10 to 12 ~W:Umbilical_ring W:Omphalocele W:Development_of_the_digestive_system
+4 It happens because the gut lengthens faster than the abdominal cavity can grow ~W:Midgut W:Small_intestine
+5 In week 6 a loop of bowel normally slips out into the cord ~W:Development_of_the_digestive_system W:Omphalocele
+5 If this normal event does not reverse, the baby is born with an omphalocele ~W:Midgut W:Omphalocele
+! Gastroschisis, Omphalocele, Intestinal malrotation, Umbilical hernia, Meckel diverticulum
+> Out in week 6, back in week 10, with a 270 degree counterclockwise turn around the superior mesenteric artery. ~W:Development_of_the_digestive_system W:Umbilical_ring
+
+@ Submucosal plexus
+2 Its neurons come from migrating neural crest cells ~W:Hirschsprung's_disease W:Enteric_nervous_system
+2 It is missing from the narrowed bowel segment in Hirschsprung disease ~W:Hirschsprung's_disease
+2 Rectal suction biopsy in a constipated newborn looks for its ganglion cells ~W:Hirschsprung's_disease
+3 About one in seven of its neurons is sensory ~W:Submucosal_plexus
+4 Its nerve bundles are finer than those of the other gut wall network ~W:Submucosal_plexus
+4 It gets its fibers from branches that pierce the circular muscle layer ~W:Submucosal_plexus
+4 It drives the muscularis mucosae rather than the two outer muscle layers ~W:Submucosal_plexus W:Submucosa
+5 This gut wall network controls secretion and responds to food, leaving motility to its partner ~O:anatomy-and-physiology-2e/23-1-overview-of-the-digestive-system
+5 Of the two enteric networks, it is the one that regulates ion and water transport ~M:D013368
+! Myenteric plexus, Celiac ganglion, Superior mesenteric ganglion, Vagus nerve, Inferior mesenteric ganglion
+> Meissner is for secretion, Auerbach is for motility; Hirschsprung disease lacks both. ~O:anatomy-and-physiology-2e/23-1-overview-of-the-digestive-system W:Hirschsprung's_disease
+
+@ Ampulla of Vater
+2 A cancer near it can cause painless jaundice that comes and goes ~W:Periampullary_cancer
+3 The endoscopist passes a cannula through it during ERCP ~W:Endoscopic_retrograde_cholangiopancreatography
+4 It opens on the medial wall of the descending duodenum, 7 to 10 cm beyond the pylorus ~N:C13011 W:Major_duodenal_papilla
+3 The celiac territory of the gut ends here and the superior mesenteric territory begins ~W:Ampulla_of_Vater
+4 A stone stuck here backs up both bile and pancreatic juice and can set off pancreatitis ~W:Pancreatic_duct W:Ampulla_of_Vater
+4 The sphincter of Oddi encircles its opening ~W:Sphincter_of_Oddi N:C13011
+4 People with familial adenomatous polyposis are prone to adenocarcinoma at this site ~W:Familial_adenomatous_polyposis
+5 Bile and pancreatic secretions first mix at this junction ~M:D014670 N:C13011
+5 Silver stools, from blocked bile plus bleeding, point to a cancer here ~W:Ampulla_of_Vater
+! Minor duodenal papilla, Cystic duct, Common hepatic duct, Accessory pancreatic duct, Duodenal bulb
+> One small opening, two ducts: a stone here can cause jaundice and pancreatitis together. ~W:Pancreatic_duct W:Ampulla_of_Vater
+
+@ Kupffer cell
+2 Its first generation comes from the embryonic yolk sac ~W:Kupffer_cell
+2 CD68 stains it ~W:CD68
+2 The established population renews itself ~W:Kupffer_cell
+3 It destroys worn-out red cells, freeing iron and bilirubin from their heme ~W:Kupffer_cell M:D007728
+2 Its scavenger receptors bind lipid A and lipoteichoic acid ~W:Kupffer_cell
+4 Endotoxin leaking from the gut makes it release TNF in alcohol-related liver disease ~W:Alcoholic_liver_disease W:Kupffer_cell
+4 It clings to the luminal side of sinusoidal endothelium, not to the space beneath it ~M:D007728 W:Kupffer_cell
+4 It is the first immune cell to meet bacteria arriving in portal blood ~W:Kupffer_cell
+4 No other tissue-resident cell of its phagocyte lineage forms a larger population in the body ~W:Kupffer_cell
+5 It is the resident phagocyte of the hepatic sinusoids ~M:D007728 O:anatomy-and-physiology-2e/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+! Hepatic stellate cell, Hepatocyte, Sinusoidal endothelial cell, Alveolar macrophage, Microglia
+> It filters portal blood from inside the sinusoid; the stellate cell stores vitamin A just outside it. ~W:Kupffer_cell W:Hepatic_stellate_cell
+
+@ Hepatic stellate cell
+2 A similar cell in the pancreas lays down the scar of chronic inflammation there ~W:Pancreatic_stellate_cell
+2 At rest it makes up only 5 to 8% of the cells of its organ ~W:Hepatic_stellate_cell
+2 Gold chloride picks it out in tissue sections ~W:Hepatic_stellate_cell
+4 It loses its stored vitamin more and more as injury goes on ~W:Hepatic_stellate_cell
+4 It is a pericyte whose long processes wrap around the sinusoids ~W:Hepatic_stellate_cell
+4 TGF-beta drives it to lay down scar in the injured liver ~W:Cirrhosis
+4 It secretes TIMPs, which stop metalloproteinases from clearing the scar ~W:Cirrhosis
+5 Lipid droplets in its cytoplasm store vitamin A ~W:Hepatic_stellate_cell W:Liver_cytology
+5 It lives in the space of Disse, between hepatocyte and sinusoid ~W:Hepatic_stellate_cell W:Perisinusoidal_space
+5 Injury turns it into a contractile myofibroblast that lays down the collagen of cirrhosis ~M:D055166 W:Hepatic_stellate_cell W:Perisinusoidal_space
+! Kupffer cell, Hepatocyte, Sinusoidal endothelial cell, Cholangiocyte, Oval cell
+> Quiet, it stores vitamin A in the space of Disse; activated by TGF-beta, it makes the collagen of cirrhosis. ~W:Hepatic_stellate_cell W:Cirrhosis
+
+@ Paneth cell
+2 The cecum and appendix also contain some ~W:Paneth_cell
+2 It arises from the same crypt stem cells as goblet cells and enterocytes ~W:Paneth_cell
+2 It grows more numerous toward the end of the small bowel ~W:Paneth_cell
+3 It outlives the goblet cells and enterocytes around it ~W:Paneth_cell
+4 Unlike its neighbors it migrates down from the stem cell zone, not up the villus ~W:Paneth_cell
+4 Its appearance in parts of the gut that normally lack it is a metaplasia seen in Crohn disease ~W:Crohn's_disease
+4 It supplies Wnt ligands that keep intestinal stem cells dividing ~W:Paneth_cell
+3 Its secretory granules carry TLR9, and bacterial DNA makes it degranulate ~W:Paneth_cell
+5 It secretes lysozyme and alpha-defensins into the crypt lumen ~M:D019879 W:Paneth_cell
+5 Large, bright eosinophilic granules fill this cell at the base of the crypts of Lieberkühn ~W:Paneth_cell N:C12593
+! Goblet cell, Enterocyte, M cell, Intestinal stem cell, Tuft cell
+> Pink granules at the bottom of the small bowel crypt mean defensins and lysozyme. ~W:Paneth_cell M:D019879
+
+@ Common bile duct
+2 It shares the edge of the lesser omentum with the portal vein and hepatic artery ~N:C133752 W:Omental_foramen
+2 Blocking it gives dark urine, pale stools and itching ~W:Bile_duct
+2 Six millimeters is a commonly accepted upper limit for its width ~W:Common_bile_duct
+2 It normally gets slightly dilated after cholecystectomy ~W:Common_bile_duct
+4 Its lower half passes through the pancreas, so a tumor of the pancreatic head can close it ~W:Bile_duct
+4 It passes behind the first part of the duodenum, beside the gastroduodenal artery ~W:Duodenal_bulb
+4 A gallstone lodged in it favors ascending cholangitis with fever, jaundice and right upper quadrant pain ~W:Biliary_tract W:Common_bile_duct
+4 Choledocholithiasis is the presence of a gallstone in it ~M:D042883 D:11755
+5 It begins where the cystic and common hepatic channels unite ~M:D003135 W:Common_bile_duct
+5 It carries bile to the ampulla of Vater, where it meets the main pancreatic channel ~W:Common_bile_duct
+! Common hepatic duct, Cystic duct, Main pancreatic duct, Right hepatic duct, Accessory pancreatic duct
+> A stone in the cystic duct inflames the gallbladder; a stone in this duct brings jaundice and cholangitis. ~W:Cholecystitis W:Common_bile_duct_stone
+
+@ Gastroduodenal artery
+2 It belongs to the celiac side of the gut's blood supply ~W:Superior_pancreaticoduodenal_artery N:C32729
+2 It commonly branches from the common hepatic artery ~W:Superior_pancreaticoduodenal_artery N:C32729
+3 Catheters for hepatic arterial infusion are mostly threaded through it ~W:Hepatic_arterial_infusion
+2 Its branches join those of the superior mesenteric artery around the head of the pancreas ~W:Gastroduodenal_artery
+4 It feeds the pylorus, the first stretch of the duodenum and the head of the pancreas ~N:C150362
+4 One of its end branches runs from right to left along the greater curvature ~W:Right_gastroepiploic_artery
+5 A deep ulcer in the back wall of the duodenal bulb erodes this vessel ~W:Duodenal_bulb
+5 It ends as the right gastroepiploic and anterior superior pancreaticoduodenal arteries ~W:Gastroduodenal_artery
+5 It lies directly behind the first part of the duodenum ~W:Duodenal_bulb W:Peptic_ulcer_disease
+! Left gastric artery, Splenic artery, Right gastric artery, Proper hepatic artery, Inferior pancreaticoduodenal artery
+> Anterior duodenal ulcers perforate; posterior ones bleed, because this artery lies right behind the bulb. ~W:Duodenal_bulb

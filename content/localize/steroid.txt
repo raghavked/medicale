@@ -1,0 +1,244 @@
+%map steroid | Adrenal steroids: cholesterol to hormones | Step on the path | What it is | Leads to | Where in the body
+%levels Signal at the cell surface | Cholesterol enters the mitochondrion | Side chain is cut off | Double bond is moved | OH is put on carbon 17 | OH is put on carbon 21 | OH is put on carbon 11 | Carbon 18 is oxidized | End products of the adrenal | Enzymes in other tissues | Hormones made in other tissues
+%site acthr | ACTH receptor {mc2r, melanocortin 2 receptor, melanocortin-2 receptor, corticotropin receptor} | 1 | Receptor or carrier | Two branches | Inner two zones
+%site star | StAR protein {star, steroidogenic acute regulatory protein, stard1} | 2 | Receptor or carrier | All branches | More than one zone
+%site scc | Side-chain cleavage enzyme {cyp11a1, p450scc, cholesterol side-chain cleavage enzyme, cholesterol desmolase} | 3 | Enzyme | All branches | More than one zone
+%site preg | Pregnenolone | 3 | Steroid | All branches | More than one zone
+%site hsd3b | 3-beta-hydroxysteroid dehydrogenase {3β-hydroxysteroid dehydrogenase, 3-beta-hsd, 3β-hsd, hsd3b2, 3b-hsd} | 4 | Enzyme | All branches | More than one zone
+%site prog | Progesterone | 4 | Steroid | All branches | More than one zone
+%site cyp17 | 17-alpha-hydroxylase {17α-hydroxylase, 17-hydroxylase, cyp17a1, cyp17, 17,20-lyase, 17a-hydroxylase} | 5 | Enzyme | Two branches | Inner two zones
+%site ohp | 17-hydroxyprogesterone {17α-hydroxyprogesterone, 17-ohp, 17-alpha-hydroxyprogesterone, 17ohp} | 5 | Steroid | Two branches | Inner two zones
+%site cyp21 | 21-hydroxylase {cyp21a2, steroid 21-hydroxylase, p450c21, cyp21} | 6 | Enzyme | Two branches | More than one zone
+%site doc | 11-deoxycorticosterone {deoxycorticosterone, 21-hydroxyprogesterone, desoxycorticosterone} | 6 | Steroid | Aldosterone | More than one zone
+%site s11 | 11-deoxycortisol | 6 | Steroid | Cortisol | Inner two zones
+%site b1 | 11-beta-hydroxylase {11β-hydroxylase, cyp11b1, steroid 11β-hydroxylase, 11b-hydroxylase} | 7 | Enzyme | Two branches | More than one zone
+%site cortic | Corticosterone | 7 | Steroid | Aldosterone | More than one zone
+%site b2 | Aldosterone synthase {cyp11b2, 18-hydroxylase, corticosterone methyl oxidase} | 8 | Enzyme | Aldosterone | Outer zone
+%site aldo | Aldosterone | 9 | Steroid | Aldosterone | Outer zone
+%site cortisol | Cortisol {hydrocortisone} | 9 | Steroid | Cortisol | Inner two zones
+%site dhea | DHEA {dehydroepiandrosterone} | 9 | Steroid | Sex steroids | Inner two zones
+%site a4 | Androstenedione {4-androstenedione} | 9 | Steroid | Sex steroids | Inner two zones
+%site hsd2 | 11-beta-hydroxysteroid dehydrogenase type 2 {11-beta-hsd2, hsd11b2, 11β-hsd2, 11β-hydroxysteroid dehydrogenase type 2} | 10 | Enzyme | Cortisol | Outside the adrenal
+%site hsd17 | 17-beta-hydroxysteroid dehydrogenase {17β-hydroxysteroid dehydrogenase, 17-beta-hsd, hsd17b3, 17β-hsd, 17-ketosteroid reductase} | 10 | Enzyme | Sex steroids | Outside the adrenal
+%site arom | Aromatase {cyp19a1, cyp19, estrogen synthase} | 10 | Enzyme | Sex steroids | Outside the adrenal
+%site srd5a | 5-alpha-reductase {5α-reductase, srd5a2, 5-alpha-reductase type 2, 5a-reductase} | 10 | Enzyme | Sex steroids | Outside the adrenal
+%site cortisone | Cortisone | 11 | Steroid | Cortisol | Outside the adrenal
+%site test | Testosterone | 11 | Steroid | Sex steroids | Outside the adrenal
+%site e2 | Estradiol {e2, 17β-estradiol} | 11 | Steroid | Sex steroids | Outside the adrenal
+%site dht | Dihydrotestosterone {dht} | 11 | Steroid | Sex steroids | Outside the adrenal
+
+@l_ster_fgd | gen physio | endo.family | L | acthr
+A 2-year-old boy has a seizure during a mild cold; his blood glucose is 32 mg/dL.
+His skin is darker than that of anyone in his family.
+Cortisol is very low, but sodium, potassium and aldosterone are normal.
+The pituitary hormone that drives the gland is very high.
+Given as a drug, that hormone raises no cyclic AMP in his adrenal cells.
+> With a dead ACTH receptor, cortisol fails while aldosterone holds, because angiotensin II and potassium drive the outer zone.
+~ W:ACTH_receptor N:C123727 H:ORPHA:361 W:Adrenal_insufficiency W:Aldosterone D:0080620
+
+@l_ster_lipoid | gen path | endo.family | L | star
+A 3-week-old baby is limp, vomits and has low sodium and high potassium.
+The outer genitals look female, but the karyotype is 46,XY.
+Cortisol, aldosterone and all androgens are nearly absent.
+The adrenals are large and stuffed with fat droplets.
+Every enzyme works; cholesterol just cannot get from the outer to the inner mitochondrial membrane.
+> Lipoid congenital adrenal hyperplasia: without StAR, cholesterol stays outside and fills the cell. Hardly any steroid is made.
+~ W:Lipoid_congenital_adrenal_hyperplasia W:Steroidogenic_acute_regulatory_protein H:OMIM:201710 W:Congenital_adrenal_hyperplasia
+
+@l_ster_scc | biochem | endo.normal | L | scc
+Inner membranes from adrenal mitochondria are put in a tube.
+Cholesterol is already bound to them, so no transport is needed.
+NADPH and oxygen are added, and three rounds of oxidation follow.
+A 27-carbon molecule goes in, and a 21-carbon one comes out.
+Find the P450 enzyme that makes pregnenolone.
+> P450scc makes pregnenolone, the parent of all steroid hormones. It works in the mitochondrion, once StAR has brought cholesterol in.
+~ W:Cholesterol_side-chain_cleavage_enzyme M:D002786 W:Steroidogenic_acute_regulatory_protein W:Pregnenolone
+
+@l_ster_hsd3b | gen path | endo.family | L | hsd3b
+Two siblings lose salt and become very ill in their first month of life.
+The XY child has hypospadias; the XX child has a slightly enlarged clitoris.
+Few adrenal defects make the genitals of both sexes look atypical.
+DHEA and 17-hydroxypregnenolone are high, while cortisol and aldosterone are low.
+Find the only enzyme of the adrenal path to cortisol that is not a cytochrome P450.
+> Without 3-beta-HSD only weak DHEA is made: too much androgen for a girl, too little for a boy. Aldosterone and cortisol fail as well.
+~ W:Congenital_adrenal_hyperplasia_due_to_3β-hydroxysteroid_dehydrogenase_deficiency W:3β-Hydroxysteroid_dehydrogenase W:Congenital_adrenal_hyperplasia
+
+@l_ster_cyp17 | gen path | endo.family | H | cyp17
+A 16-year-old girl has had no period, no breast growth and no pubic hair.
+Her blood pressure is 160/100 mm Hg.
+Potassium and renin are low.
+Cortisol and all sex steroids are low; corticosterone is very high.
+Find the enzyme that both the cortisol path and the androgen path need.
+> 17-alpha-hydroxylase deficiency: no cortisol and no sex steroids, so everything flows to DOC. Expect high pressure, low potassium and no puberty.
+~ W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency W:Corticosterone W:Congenital_adrenal_hyperplasia
+
+@l_ster_abiraterone | pharm | male.drugs | H | cyp17
+A 71-year-old man has prostate cancer that spreads although his testes no longer make androgens.
+A new pill cuts off the last androgens, those from the adrenals and the tumor itself.
+Without a second drug, his blood pressure would climb and his potassium would fall.
+So he also takes prednisone.
+Find the enzyme that the pill blocks.
+> Abiraterone blocks 17-alpha-hydroxylase and 17,20-lyase. Prednisone replaces cortisol and holds back ACTH, which would drive mineralocorticoids up.
+~ W:Abiraterone_acetate M:D000069501 N:C68845
+
+@l_ster_nonclassic | path | endo.family | H | ohp
+A 23-year-old woman has acne, irregular periods and coarse hair on her chin.
+Her blood pressure and potassium are normal.
+Her ovaries look normal, and she has no adrenal mass.
+An injection of synthetic ACTH makes one steroid shoot up.
+Newborns are screened with the same steroid, the one just before a common block on the cortisol path.
+> 17-hydroxyprogesterone piles up when 21-hydroxylase is weak. It is the marker for newborn screening and for the mild form that mimics PCOS.
+~ W:Late_onset_congenital_adrenal_hyperplasia W:17α-Hydroxyprogesterone W:Congenital_adrenal_hyperplasia W:Newborn_screening W:ACTH_stimulation_test W:Hirsutism
+
+@l_ster_saltwaste | gen path | endo.family | H | cyp21
+A 12-day-old boy vomits and is in shock, although he looked healthy at birth.
+Sodium is 118 mEq/L, and potassium is 7.4 mEq/L.
+His sister with the same disease was born with an enlarged clitoris.
+Cortisol and aldosterone are low, while androgens are high.
+Find the weak enzyme, the cause of more than nine in ten cases of this disease.
+> 21-hydroxylase deficiency: cortisol and aldosterone fail, and precursors spill into androgens. Girls are virilized; boys may show only the salt crisis.
+~ W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency W:Congenital_adrenal_hyperplasia H:ORPHA:90794
+
+@l_ster_addison | immuno path | endo.adrenal | H | cyp21
+A 36-year-old woman with type 1 diabetes is tired and craves salty food.
+The creases of her palms have darkened, and she faints when she stands up.
+Cortisol stays low after an injection of synthetic ACTH.
+She was not born with this; her own immune system is destroying the gland.
+Find the enzyme that her antibodies most often bind.
+> In autoimmune Addison disease, antibodies against 21-hydroxylase are the usual marker. All zones of the cortex are lost, so aldosterone falls as well.
+~ O:microbiology/19-2-autoimmune-disorders W:Adrenal_insufficiency W:Addison's_disease W:ACTH_stimulation_test
+
+@l_ster_doc | physio path | endo.adrenal | L | doc
+A 9-year-old girl has high blood pressure from an inborn adrenal enzyme defect.
+Her kidneys hold on to salt, yet renin and aldosterone are both low.
+Another steroid, piled up before the block, acts on her mineralocorticoid receptors.
+It has almost no glucocorticoid effect.
+It is made straight from progesterone and has no OH on carbon 11.
+> DOC is a mineralocorticoid. It builds up in 11-beta- and 17-alpha-hydroxylase deficiency, which is why both raise blood pressure.
+~ W:11-Deoxycorticosterone W:Congenital_adrenal_hyperplasia_due_to_11β-hydroxylase_deficiency W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency
+
+@l_ster_metyrapone | pharm physio | endo.drugs | H | s11
+A 44-year-old woman takes a single dose of a test drug at midnight.
+By morning the drug has cut her cortisol, and ACTH has risen in reply.
+Her adrenals answer well, but the path to cortisol stops one step short.
+One steroid in her blood climbs, which proves that pituitary and adrenals are sound.
+Find that steroid, one step before cortisol.
+> Metyrapone blocks 11-beta-hydroxylase. With a healthy pituitary, ACTH rises and pushes up 11-deoxycortisol, the direct precursor of cortisol.
+~ W:Metyrapone N:C47619 M:D008797 N:C81114
+
+@l_ster_cyp11b1 | gen path | endo.family | H | b1
+A 5-year-old girl is tall for her age and already has pubic hair.
+Her clitoris was enlarged at birth.
+Her blood pressure is 150/95 mm Hg.
+11-deoxycortisol and DOC are both far above normal.
+Find the enzyme that should have acted on both of them.
+> 11-beta-hydroxylase deficiency virilizes girls as 21-hydroxylase deficiency does, but DOC piles up, so blood pressure is high instead of low.
+~ W:Congenital_adrenal_hyperplasia_due_to_11β-hydroxylase_deficiency W:Steroid_11β-hydroxylase W:Congenital_adrenal_hyperplasia
+
+@l_ster_etomidate | pharm | neuro.drugs | H | b1
+A 60-year-old man with sepsis needs a breathing tube.
+The drug chosen to put him under hardly changes his blood pressure.
+It works on GABA-A receptors and wears off within minutes.
+Hours later his cortisol is low, although his ACTH is not.
+Find the enzyme that the drug blocks at the final step to cortisol.
+> Etomidate is kind to the heart but blocks 11-beta-hydroxylase, so it can suppress the adrenals just when a sick patient needs cortisol.
+~ W:Etomidate W:Steroid_11β-hydroxylase M:D005045 N:C47527 W:Critical_illness–related_corticosteroid_insufficiency W:Congenital_adrenal_hyperplasia_due_to_11β-hydroxylase_deficiency
+
+@l_ster_corticosterone | physio path | endo.family | L | cortic
+A teenager with an inborn adrenal defect makes almost no cortisol.
+Even so, she has never had an adrenal crisis.
+Another steroid with a weak cortisol-like effect is up to 100 times its normal level.
+In rats and birds this steroid is the main stress hormone.
+In people it is mostly the last stop before 18-hydroxylation in the outer zone.
+> In 17-alpha-hydroxylase deficiency, huge amounts of corticosterone stand in for cortisol. In healthy people it is mainly a precursor of aldosterone.
+~ W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency W:Corticosterone W:Aldosterone_synthase M:D003345
+
+@l_ster_cmo | gen physio | endo.adrenal | L | b2
+A 2-month-old boy is not gaining weight, although he feeds well.
+Sodium is low, potassium is high, and he loses salt in his urine.
+His genitals are normal, and cortisol rises as it should with ACTH.
+Corticosterone is high, but the hormone made from it is missing.
+The faulty enzyme is found only in the outer zone of the cortex.
+> A defect in aldosterone synthase causes salt loss alone. Cortisol and androgens are normal, unlike in 21-hydroxylase deficiency.
+~ W:Aldosterone_synthase W:Corticosterone M:D015384 W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency
+
+@l_ster_potassium | physio | multi.fluid | H | aldo
+Volunteers take potassium tablets for several days.
+Cells just under the adrenal capsule depolarize, and calcium flows in.
+Cortisol does not change.
+Soon their kidneys put more potassium into the urine.
+Find the hormone that did this in the collecting ducts.
+> High potassium acts straight on the outer zone, not by way of renin. Aldosterone then makes the kidney trade sodium for potassium.
+~ W:Aldosterone M:D000450 M:D015384 W:Glucocorticoid_remediable_aldosteronism
+
+@l_ster_lung | physio pharm | ob.newborn | H | cortisol
+A 27-year-old woman goes into labor at 30 weeks.
+She is given betamethasone, though she herself is healthy.
+The drug copies a natural hormone of the fetus.
+That hormone makes type II pneumocytes secrete surfactant.
+Find it; the wide middle zone of the adrenal cortex makes most of it.
+> Cortisol matures the fetal lung. Betamethasone given to the mother does the same job early and lowers the risk of respiratory distress.
+~ W:3β-Hydroxysteroid_dehydrogenase W:Antenatal_steroid W:Betamethasone M:D015383 O:anatomy-and-physiology-2e/17-6-the-adrenal-glands
+
+@l_ster_virilized | path | endo.adrenal | H | dhea
+A 34-year-old woman grows a beard within three months, and her voice deepens.
+Her periods have stopped, but her ovaries look normal.
+A scan shows a mass above her left kidney.
+A blood test for a sulfated steroid tells the doctors that the gland, not the ovary, is the source.
+Find this weak androgen, whose sulfate was measured.
+> DHEA sulfate comes almost only from the adrenal. A very high level in a woman with new virilization points to the gland and not to the ovary.
+~ W:Dehydroepiandrosterone_sulfate W:Polycystic_ovary_syndrome W:Hirsutism M:D003687 W:Hyperandrogenism M:D015385
+
+@l_ster_endometrium | path physio | female.tumor | H | a4
+A 63-year-old woman bleeds 11 years after menopause; her BMI is 43.
+Biopsy shows endometrial cancer.
+Her ovaries are no longer the source of her estrogen.
+Fat tissue turns a weak androgen straight into estrone.
+Find that androgen; testosterone can be made from it, too.
+> Fat holds aromatase, which turns androstenedione into estrone. After menopause this feeds the endometrium and explains part of the risk of obesity.
+~ W:Endometrial_cancer W:Androstenedione W:Aromatase W:Estrogen M:D000735
+
+@l_ster_ame | gen physio | cardio.pressure | L | hsd2
+A 6-year-old girl has severe high blood pressure; her parents are cousins.
+Potassium is low, and so are renin and aldosterone.
+She eats no licorice, and spironolactone helps her.
+Her urine holds much cortisol and very little cortisone.
+Find the kidney enzyme that she lacks.
+> In apparent mineralocorticoid excess, cortisol is not turned into cortisone. It then acts on the mineralocorticoid receptor as aldosterone would.
+~ W:Apparent_mineralocorticoid_excess_syndrome D:4367
+
+@l_ster_hsd17 | gen path | male.function | L | hsd17
+A child raised as a girl grows chest and facial hair at puberty.
+The karyotype is 46,XY, and testes are found in the groin.
+Sodium, potassium and cortisol are normal.
+Testosterone is low, but the steroid just before it is high.
+Find the enzyme that should turn androstenedione into testosterone.
+> 17-beta-HSD type 3 finishes testosterone in the testis. When it fails, androstenedione is high, testosterone is low, and the adrenal is fine.
+~ W:17β-Hydroxysteroid_dehydrogenase_III_deficiency W:17β-Hydroxysteroid_dehydrogenase W:Androstenedione
+
+@l_ster_placenta | gen path | ob.complicate | H | arom
+A pregnant woman grows a beard, and her voice deepens.
+After the birth her changes fade.
+Her baby has a 46,XX karyotype and an enlarged clitoris.
+The baby makes cortisol normally, so this is not adrenal hyperplasia.
+Find the enzyme that the placenta needed to turn androgens into estrogens.
+> Without aromatase the placenta cannot use up androgens, so mother and baby are virilized. Later there is no puberty, and the patient grows tall.
+~ W:Aromatase_deficiency W:Aromatase H:OMIM:613546
+
+@l_ster_anastrozole | pharm | female.breast | H | arom
+A 66-year-old woman has had a breast tumor removed that carried estrogen receptors.
+She takes a daily pill, and now her joints ache.
+A bone scan after two years shows thinner bones.
+Her pill does not touch the receptor; it stops the hormone from being made in fat and other tissues.
+Find the enzyme that it blocks.
+> Anastrozole blocks aromatase, the main source of estrogen after menopause. The price is hot flashes, sore joints and bone loss.
+~ W:Anastrozole M:D000077384 N:C1607 O:pharmacology/8-3-hormonal-therapy
+
+@l_ster_srd5a2 | gen path | male.function | H | srd5a
+A newborn with a 46,XY karyotype has a very small penis and hypospadias.
+No uterus is present, and the testes make plenty of testosterone.
+At puberty his voice deepens, and his muscles grow.
+His prostate stays small, and his beard is thin.
+Find the enzyme that makes the more potent androgen in genital skin.
+> Outer male genitals and prostate need DHT, made by 5-alpha-reductase type 2. Voice and muscle at puberty answer to testosterone itself.
+~ W:5α-Reductase_2_deficiency W:Dihydrotestosterone W:Testosterone W:Androgen

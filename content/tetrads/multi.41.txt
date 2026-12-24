@@ -1,0 +1,127 @@
+@t41_coat | micro | multi.virus | H
+No envelope, DNA genome: Parvovirus B19 | JC virus | Adenovirus | Human papillomavirus
+No envelope, RNA genome: Rotavirus | Norovirus | Rhinovirus | Poliovirus
+Envelope, RNA genome in several pieces: Influenza A virus | Lassa virus | Sin Nombre virus | Rift Valley fever virus
+Envelope, one plus-sense RNA: Rubella virus | Dengue virus | SARS-CoV-2 | Hepatitis C virus
+> Rotavirus has a genome in 11 pieces, just as influenza has 8, but it has no envelope. Check for an envelope before you count the pieces.
+~ W:Parvovirus_B19 W:Polyomaviridae W:Adenoviridae W:Papillomaviridae W:Human_papillomavirus_infection W:Rotavirus W:Norovirus W:Rhinovirus W:Poliovirus N:C53454 W:Lassa_mammarenavirus W:Orthohantavirus W:Sin_Nombre_orthohantavirus W:Rift_Valley_fever N:C77198 N:C112036 W:SARS-CoV-2 W:Hepatitis_C W:Progressive_multifocal_leukoencephalopathy
+
+@t41_herpes | micro path | multi.virus | H
+Epstein-Barr virus: Oral hairy leukoplakia | Nasopharyngeal carcinoma | Burkitt lymphoma | Enters B cells by CD21
+Cytomegalovirus: Owl's eye nuclear inclusion | Heterophile-negative mono | Retinitis in late AIDS | Congenital hearing loss
+Herpes simplex virus: Painful blisters on a finger | Eczema herpeticum | Temporal lobe encephalitis | Dendritic corneal ulcer
+Varicella-zoster virus: Ramsay Hunt syndrome | Postherpetic neuralgia | Rash along one dermatome | Live Oka-strain vaccine
+> Two of these viruses cause mono. The heterophile test is positive with Epstein-Barr virus and negative with cytomegalovirus. Postherpetic neuralgia follows zoster, not herpes simplex.
+~ W:Epstein–Barr_virus W:Infectious_mononucleosis W:Human_betaherpesvirus_5 W:Cytomegalovirus_retinitis W:Congenital_cytomegalovirus_infection W:Cytomegalovirus_vaccine W:Herpetic_whitlow W:Eczema_herpeticum W:Herpesviral_encephalitis W:Herpes_simplex_keratitis W:Ramsay_Hunt_syndrome_type_2 W:Shingles W:Varicella_vaccine
+
+@t41_proteins | micro | multi.virus | H
+Made by HIV: gp41 | p24 | Nef | Integrase
+Made by hepatitis B virus: Surface antigen | e antigen | X protein | Pre-S1 region
+Made by human papillomavirus: E6 | E7 | L1 | E2
+Made by Epstein-Barr virus: gp350 | LMP-1 | EBNA1 | Viral capsid antigen
+> E6 and E7 are cancer proteins of papillomavirus, while the e antigen belongs to hepatitis B. HIV gp41 fuses membranes; Epstein-Barr gp350 grips CD21 on B cells.
+~ W:HIV W:Hepatitis_B W:HBx N:C17550 W:HBeAg W:HBsAg W:Hepadnaviridae W:Human_papillomavirus_infection W:Epstein–Barr_virus
+
+@t41_routes | micro | multi.virus | H
+Caught from rodents: Sin Nombre virus | Lassa virus | Junin virus | Hantaan virus
+Caught from food or water with stool in it: Hepatitis A virus | Hepatitis E virus | Norovirus | Poliovirus
+Caught from another person's cough or sneeze: Measles virus | Mumps virus | Rubella virus | Respiratory syncytial virus
+Caught mainly through blood or sex: Hepatitis B virus | Hepatitis C virus | HTLV-1 | HIV
+> Hepatitis viruses split by route: A and E travel in stool, B and C in blood. Sin Nombre and Hantaan viruses reach the lungs as dust, but the dust comes from rodents, not from sick people.
+~ W:Sin_Nombre_orthohantavirus M:D018804 W:Lassa_fever W:Argentinian_mammarenavirus M:D018063 W:Hepatitis_A W:Hepatitis_E W:Norovirus W:Poliovirus W:Measles W:Mumps W:Rubella W:Respiratory_syncytial_virus W:Hepatitis_B W:Hepatitis_C D:321 W:Human_T-lymphotropic_virus_1 W:HIV
+
+@t41_childhood | micro path | multi.virus | H
+Measles: Koplik spots | Warthin-Finkeldey giant cells | Vitamin A is part of care | Sclerosing panencephalitis
+Rubella: Forchheimer spots | Cataracts in the newborn | Patent ductus in the newborn | Congenital glaucoma
+Parvovirus B19: Slapped cheeks | Aplastic crisis | Fetal anemia with hydrops | Binds red cell P antigen
+Mumps: Swollen parotid glands | Orchitis | Oophoritis | Pancreatitis
+> Koplik spots sit on the cheek lining in measles, Forchheimer spots on the soft palate in rubella. Rubella and parvovirus both harm the fetus: one deforms, the other stops red cell making.
+~ W:Measles W:Warthin–Finkeldey_cell W:Subacute_sclerosing_panencephalitis W:Rubella W:Congenital_rubella_syndrome W:Parvovirus_B19 W:Fifth_disease W:Mumps
+
+@t41_tumor_virus | micro path | multi.virus | H
+Human herpesvirus 8: Kaposi sarcoma | Primary effusion lymphoma | Multicentric Castleman disease | LANA protein
+HTLV-1: Adult T-cell leukemia | Tropical spastic paraparesis | Tax protein | An oncogenic retrovirus
+Hepatitis B virus: Polyarteritis nodosa | Ground glass hepatocytes | Dane particle | Partially double-stranded DNA
+Hepatitis C virus: Mixed cryoglobulinemia | Porphyria cutanea tarda | Curable with sofosbuvir | Becomes chronic in about 70%
+> Both hepatitis viruses inflame vessels, but polyarteritis nodosa points to B and mixed cryoglobulinemia to C. Hepatitis B uses reverse transcriptase yet is not a retrovirus.
+~ W:Kaposi's_sarcoma-associated_herpesvirus W:LANA W:Primary_effusion_lymphoma W:Human_T-lymphotropic_virus_1 W:Adult_T-cell_leukemia/lymphoma W:Tropical_spastic_paraparesis W:Retrovirus W:Oncovirus W:Hepatitis_B W:Polyarteritis_nodosa W:Hepatitis_C W:Cryoglobulinemia W:Porphyria_cutanea_tarda
+
+@t41_prion | micro path | multi.virus | H
+Prion disease: Kuru | Fatal familial insomnia | Variant Creutzfeldt-Jakob | Gerstmann-Sträussler-Scheinker
+Clue to a prion disease on testing: 14-3-3 protein in spinal fluid | Periodic sharp waves on EEG | Vacuoles inside neurons | Protein that resists proteases
+Slow brain disease from a virus: JC virus leukoencephalopathy | Late measles panencephalitis | AIDS dementia | Rubella panencephalitis
+Brain virus carried by mosquitoes: West Nile virus | Eastern equine virus | Japanese encephalitis virus | La Crosse virus
+> Slow does not mean prion. Measles virus and JC virus can destroy the brain years after infection, and they carry nucleic acid; a prion is only a misfolded protein.
+~ W:Prion W:Creutzfeldt–Jakob_disease W:Progressive_multifocal_leukoencephalopathy W:Subacute_sclerosing_panencephalitis W:HIV-associated_neurocognitive_disorder W:Progressive_rubella_panencephalitis W:West_Nile_fever W:Eastern_equine_encephalitis W:Japanese_encephalitis W:La_Crosse_encephalitis
+
+@t41_endemic | micro path | multi.fungi | H
+Histoplasma: Yeast inside macrophages | Caves with bat droppings | Tuberculate macroconidia | Fibrosing mediastinitis
+Blastomyces: One broad-based bud | Warty skin plaques | Decaying wood and leaves | Affects dogs more than humans
+Coccidioides: Spherules in tissue | Inhaled arthroconidia | Desert rheumatism | San Joaquin Valley
+Paracoccidioides: Many buds on one yeast | Estradiol protects women | Rural Brazil | South American blastomycosis
+> South American blastomycosis is an old name for paracoccidioidomycosis. Count the buds: one on a broad base is Blastomyces, many around the yeast is Paracoccidioides.
+~ W:Histoplasma_capsulatum W:Histoplasmosis W:Blastomycosis W:Coccidioidomycosis W:Paracoccidioidomycosis W:Paracoccidioides_brasiliensis
+
+@t41_opportunist | micro path | multi.fungi | H
+Aspergillus: Septate hyphae, acute angles | Fungus ball in an old cavity | Galactomannan in blood | Allergy in asthmatic lungs
+Mucor or Rhizopus: Broad ribbon-like hyphae | Diabetic ketoacidosis | Iron overload | Moose-antler branching
+Cryptococcus: India ink of spinal fluid | Latex test for capsule antigen | Mucicarmine stain | Pigeon droppings
+Pneumocystis: Crushed ping-pong balls | Once taken for a protozoan | Trimethoprim-sulfa prevents it | Bat-wing shadow in both lungs
+> Look at angles and walls. Aspergillus has septa and branches near 45 degrees; Mucor and Rhizopus are broad, mostly lack septa and branch near 90 degrees.
+~ W:Aspergillosis W:Aspergilloma W:Mucormycosis W:Cryptococcosis W:Cryptococcus_neoformans W:Pneumocystis_pneumonia W:Pneumocystis_jirovecii W:Pneumocystosis
+
+@t41_skin_fungi | micro path | multi.fungi | H
+Dermatophyte infection: Athlete's foot | Jock itch | Kerion of the scalp | Ringworm of the trunk
+Malassezia: Tinea versicolor | Dandruff | Spaghetti and meatballs | Lipid-dependent yeast
+Sporothrix: Rose handler's disease | Bumps along lymph vessels | Cigar-shaped yeast | Oral potassium iodide
+Candida: Oral thrush | Germ tube test | Diaper rash | Vaginitis after antibiotics
+> Tinea versicolor is called a tinea, but the yeast Malassezia causes it, not a dermatophyte. Thrush and dandruff also come from yeasts, but from two different ones.
+~ W:Dermatophytosis W:Kerion W:Tinea_versicolor W:Malassezia W:Dandruff W:Sporotrichosis W:Sporothrix_schenckii W:Candidiasis W:Germ_tube W:Oral_candidiasis W:Vaginal_yeast_infection
+
+@t41_classes | micro | multi.parasite | H
+Roundworm: Toxocara | Trichinella | Strongyloides | Wuchereria
+Tapeworm: Taenia | Echinococcus | Diphyllobothrium | Hymenolepis
+Fluke: Clonorchis | Paragonimus | Fasciola | Schistosoma
+Single-celled parasite: Toxoplasma | Trichomonas | Trypanosoma | Leishmania
+> Names that sound alike mislead: Toxocara is a dog roundworm and Toxoplasma a single cell; Trichinella is a worm in meat and Trichomonas a flagellate.
+~ W:Toxocariasis W:Trichinella_spiralis W:Strongyloides_stercoralis W:Wuchereria_bancrofti W:Taenia_solium W:Echinococcus_granulosus N:C122284 M:D048189 W:Clonorchis_sinensis W:Paragonimus W:Fasciola_hepatica W:Schistosoma_mansoni W:Toxoplasma_gondii W:Trichomonas_vaginalis W:Trypanosoma_cruzi W:Leishmania
+
+@t41_tissue_protozoa | micro path | multi.parasite | H
+Chagas disease: Romaña sign | Enlarged esophagus | Dilated cardiomyopathy | Kissing bug
+African sleeping sickness: Winterbottom sign | Tsetse fly | Variant surface glycoprotein | Suramin
+Kala-azar: Sandfly bite | Leishman-Donovan bodies | Promastigotes enter the skin | Liposomal amphotericin B
+Toxoplasmosis: Cat feces | Chorioretinitis at birth | Bradyzoites in tissue cysts | Pyrimethamine and sulfadiazine
+> Two trypanosomes, two bugs, two signs: the kissing bug and a swollen eyelid for Chagas disease; the tsetse fly and nodes at the back of the neck for sleeping sickness.
+~ W:Chagas_disease W:African_trypanosomiasis W:Visceral_leishmaniasis W:Leishmaniasis W:Leishmania W:Toxoplasmosis W:Toxoplasma_gondii
+
+@t41_gut_roundworms | micro path | multi.parasite | H
+Ascaris: Mass of worms blocks the bowel | Worm in the biliary tree | Eggs with a mamillated shell | Largest roundworm of the gut
+Hookworm: Iron deficiency anemia | Necator americanus | Cutting plates in its mouth | Slow intestinal blood loss
+Pinworm: Anal itching at night | Adhesive tape test | Egg flat on one side | Enterobius vermicularis
+Strongyloides: Larvae in fresh stool | Larva currens | Autoinfection for decades | Hyperinfection on steroids
+> Stool shows eggs in most worm infections but larvae in strongyloidiasis. Its larvae mature inside the host and reinfect the same person, so steroids can turn a silent case deadly.
+~ W:Ascariasis N:C122177 W:Hookworm_infection W:Necator_americanus W:Pinworm_infection W:Pinworm_(parasite) W:Strongyloidiasis W:Strongyloides_stercoralis O:microbiology/24-6-helminthic-infections-of-the-gastrointestinal-tract
+
+@t41_flatworms | micro path | multi.parasite | H
+Schistosoma: Freshwater snails | Egg with a terminal spine | Cercariae bore through skin | Bladder cancer
+Taenia solium: Common cause of seizures | Cysticerci in muscle | Undercooked pork | Eggs cause cysts in the brain
+Echinococcus granulosus: Daughter cysts within a cyst | Anaphylactic cyst rupture | Sheep carry its cysts | Dogs shed its eggs
+Diphyllobothrium latum: Vitamin B12 deficiency | Raw freshwater fish | Largest tapeworm in humans | Attached by muscular grooves
+> Undercooked pork gives an adult worm in the gut. Brain cysts come from swallowing eggs shed in human feces, so a person who eats no pork can get them.
+~ W:Schistosomiasis W:Schistosoma_haematobium W:Taenia_solium W:Cysticercosis W:Neurocysticercosis W:Echinococcosis W:Echinococcus_granulosus W:Diphyllobothriasis N:C122284 W:Bothrium
+
+@t41_skin_parasites | micro path | multi.parasite | H
+Scabies: Burrows in the finger webs | Mites in a skin scraping | Millions of mites if crusted | Sarcoptes
+Lice: Nits on hair shafts | Spread epidemic typhus | Spread trench fever | Eggs in clothing seams
+Filarial worms: River blindness | Calabar swellings | Elephantiasis | Blood collected at night
+Dog or cat hookworm in the skin: Creeping eruption | Sandy soil | Humans are incidental hosts | Heals in weeks by itself
+> Scabies mites and dog hookworm larvae both tunnel in the skin. The mite lays eggs and spreads to others; the larva is in the wrong host and dies out.
+~ W:Scabies W:Sarcoptes_scabiei W:Head_louse W:Head_lice_infestation W:Body_louse W:Pediculosis_corporis W:Onchocerciasis W:Loa_loa W:Lymphatic_filariasis W:Cutaneous_larva_migrans
+
+@t41_mucosal_protozoa | micro path | multi.parasite | H
+Giardia: Fatty stool and weight loss | Two nuclei and a ventral disc | Beaver fever | Flattened villi
+Entamoeba histolytica: Flask-shaped ulcers | Liver abscess | Red cells inside the parasite | Bloody diarrhea
+Cryptosporidium: Acid-fast oocysts | Highly resistant to chlorine | Apicomplexan in gut cells | Watery diarrhea in AIDS
+Trichomonas: Strawberry cervix | Never forms a cyst | Frothy yellow-green discharge | Motile in vaginal secretions
+> Giardia sits on the lining of the small bowel and causes fatty stool; Entamoeba digs into the colon and causes bloody stool. Of the four, only Trichomonas has no cyst, so it spreads by direct contact, mainly sex.
+~ W:Giardiasis W:Giardia_duodenalis W:Amoebiasis W:Entamoeba_histolytica W:Cryptosporidiosis W:Cryptosporidium_parvum W:Trichomoniasis W:Trichomonas_vaginalis W:Strawberry_cervix

@@ -1,0 +1,71 @@
+@t51_stats_01 | stats | stats.infer | H
+Chi-square test: Blood type vs disease status | Smoking or not, cancer or not | Observed vs expected counts | Gender vs disease status
+Unpaired t test: Mean age, men vs women | Sports hours, boys vs girls | Mean weight, drug vs placebo | Mean age at two colleges
+Paired t test: Cholesterol before vs after | Dominant hand vs weaker hand | Each patient is own control | Same subjects tested twice
+One-way ANOVA: Mean weight by ABO blood type | Mean weight in 3 age groups | Mean age at five colleges | Uses an F ratio
+> First ask what the outcome is. Counts in categories call for chi-square; means call for a t test or ANOVA. Blood type against weight is a comparison of four means, so it is ANOVA.
+~ W:Chi-squared_test W:Categorical_variable W:Cochran–Mantel–Haenszel_statistics W:Student's_t-test W:Paired_difference_test O:introductory-statistics-2e/10-1-two-population-means-with-unknown-standard-deviations O:introductory-statistics-2e/10-4-matched-or-paired-samples O:introductory-statistics-2e/13-1-one-way-anova W:Blood_type W:One-way_analysis_of_variance
+
+@t51_stats_02 | stats | stats.infer | H
+Normal curve: 68% lie within one SD | Mean, median, and mode equal | Shape set by the mean and SD | Symmetric around one peak
+Usual in positive skew: Mean above the median | Long tail to the right | Bulk of values on the left | Mode is the smallest of three
+Usual in negative skew: Mean below the median | Long tail to the left | Bulk of values on the right | Mode is the largest of three
+Bimodal curve: Two separate peaks | Two separate sub populations | Onset age, Hodgkin lymphoma | Age at femoral shaft fracture
+> Skew is named for the tail, not the hump. The mean is pulled toward the tail, so a right-skewed curve has its bulk on the left and its mean above the median.
+~ M:D016011 N:C53322 O:introductory-statistics-2e/6-1-the-standard-normal-distribution O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode W:Skewness W:Statistical_population W:Hodgkin_lymphoma W:Femoral_fracture
+
+@t51_stats_03 | stats | stats.infer | L
+Nominal scale: Blood type | Number used only as a label | Language | Categories, no inherent order
+Ordinal scale: Class rank | Health, from poor to excellent | Income category | Ordered, differences not equal
+Interval scale: Temperature in Celsius | Temperature in Fahrenheit | Date in years AD | Differences valid, ratios not
+Ratio scale: Temperature in kelvins | Income as an amount | Body mass in kilograms | Natural zero allows division
+> The scale depends on how a thing is recorded. Income as an amount is a ratio scale, but income in categories only ranks people, and 20 degrees Celsius is not twice as hot as 10, though 20 kelvins is twice 10.
+~ W:Level_of_measurement N:C47798 N:C47797 N:C47799 N:C47800 W:Categorical_variable W:Ordinal_data O:introductory-statistics-2e/1-3-frequency-frequency-tables-and-levels-of-measurement N:C42537 M:D001835
+
+@t51_stats_04 | stats | stats.infer | H
+Type I error: Innocent defendant convicted | True null rejected | Its chance is alpha | More likely with many tests
+Type II error: Guilty person not convicted | False null not rejected | Its chance is beta | More likely in a small sample
+Power: 0.80 is the usual standard | False null rejected | Increases with sample size | Chance to detect a real effect
+P value: Below 0.05, often significant | Gives no size of the effect | Compared with alpha | Chance of data this extreme
+> Alpha is chosen before the study; the P value comes from the data. Power is 1 minus beta, so a larger sample lifts power and cuts type II errors.
+~ W:Type_I_and_type_II_errors O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors W:Power_of_a_test W:P-value W:Multiple_comparisons_problem W:Statistical_significance W:Clinical_significance
+
+@t51_stats_05 | stats | stats.infer | H
+Standard deviation: Square root of the variance | Spread of the raw data values | 68% of the data lie within one | How far data lie from the mean
+SEM: SD over the square root of n | Spread of sample means | Below the SD when n exceeds 1 | Times 1.96, margin of error
+95% confidence interval: Range of likely true values | Not significant if it has zero | Wider if set at 99% instead | Mean plus or minus 1.96 SE
+Correlation coefficient r: Runs from −1 to +1 | Zero, no linear association | Squared, variation explained | Sign gives the direction
+> SD describes the people; SEM, the standard error, describes the sample mean and shrinks as the sample grows. Zero inside an interval for a difference means not significant; r of zero means no linear link.
+~ W:Standard_deviation W:Standard_error N:C53322 N:C53323 W:Confidence_interval W:Margin_of_error W:Pearson_correlation_coefficient W:Coefficient_of_determination O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data O:introductory-statistics-2e/12-3-the-regression-equation O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+
+@t51_stats_06 | stats | stats.infer | H
+Handles confounders in the design: Randomization | Matching cases to controls | Crossover, own control | Stratified randomization
+Handles confounders in the analysis: Multiple regression | Mantel-Haenszel test | Age-adjusted rates | Results split by stratum
+Bradford Hill sign of a true cause: Temporality | Biological gradient | Specificity | Consistency
+Makes a noncausal link look causal: Reverse causation | Recall bias | Selection bias | Chance
+> Stratifying can happen twice: when people are assigned (design) or when results are split (analysis). Temporality is the Bradford Hill point that rules out reverse causation.
+~ W:Randomized_controlled_trial W:Matching_(statistics) W:Crossover_study W:Stratification_(clinical_trials) W:Cohort_study M:D012044 W:Cochran–Mantel–Haenszel_statistics W:Age_adjustment W:Bradford_Hill_criteria W:Mendelian_randomization W:Clinical_study_design M:D015983 W:Null_hypothesis N:C53352 W:Obesity_paradox
+
+@t51_stats_07 | stats behav | stats.infer | H
+Placebo effect: Sham surgery relieves symptoms | Works by power of suggestion | Sugar pill relieves pain | Relief from expecting relief
+Hawthorne effect: Workers speed up when watched | Aware of being observed | Workers slump after the study | Attention changes behavior
+Regression toward the mean: Extreme, then less extreme | Best scores fall on a retest | Worst scores improve on retest | Only the most extreme enrolled
+Observer bias: Rater knows who got the drug | Reduced by blinded assessors | Rater reports what is expected | Assessors who are not blinded
+> All four can make a useless treatment look good. Ask who changed: the patient by hope, the subject by being watched, the rater by expectation, or nobody, only chance.
+~ W:Placebo M:D015990 W:Sham_surgery W:Hawthorne_effect W:Regression_toward_the_mean W:Rating_(clinical_trials) W:Observational_methods_in_psychology W:Blinded_experiment N:C49068
+
+@t51_stats_08 | stats pharm | stats.ethics | H
+Phase 1 trial: Usually healthy volunteers | Maximum tolerated dose is set | First tests in humans | Often 20 to 100 people
+Phase 2 trial: Pilot test of efficacy | Proof of concept in patients | Most failed drugs fail here | Often 50 to 300 people
+Phase 3 trial: Definitive proof of efficacy | Often 300 to 3,000 people | Large, randomized, multicenter | Basis for regulatory approval
+Phase 4 trial: Drug is already on the market | Detects rare adverse effects | Long-term safety surveillance | Can lead to drug withdrawal
+> Safety is watched in every phase, but phase 1 finds a tolerable dose in a few people and phase 4 finds harms too rare for a trial of thousands to show.
+~ W:Phases_of_clinical_research M:D017322 M:D017326 M:D017327 W:Postmarketing_surveillance
+
+@t51_stats_09 | behav stats | stats.ethics | H
+Checked by the IRB before a trial: Consent form | Study protocol | Way of recruiting subjects | Balance of risk and benefit
+Reason to stop a trial early: Clear benefit in one arm | Serious harm in one arm | Futility | End of equipoise
+Research subjects given extra care: Prisoners | Children | Pregnant women | People with low comprehension
+Sets the ethics of human research: Nuremberg Code | Declaration of Helsinki | Belmont Report | Common Rule
+> The IRB weighs expected risk and benefit before anyone enrolls. The data monitoring committee sees the real results as they come in and can advise stopping.
+~ W:Institutional_review_board N:C16741 W:Children_in_clinical_research W:Data_monitoring_committee W:Interim_analysis W:Clinical_equipoise W:Common_Rule N:C142617 M:D006381 W:Belmont_Report

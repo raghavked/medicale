@@ -1,0 +1,314 @@
+@ Mitosis
+1 Vinca alkaloids and taxanes both disrupt it by acting on microtubules ~N:C1274 N:C2688
+2 The process by which the body grows and replaces its cells ~N:C16864
+2 The nuclear envelope vanishes and spindle microtubules reach the kinetochores ~N:C51030
+2 Sister chromatids move to opposite poles once cohesin is broken down ~O:biology-2e/10-2-the-cell-cycle
+2 Cyclin B bound to Cdk1 sets it off at the end of G2 ~W:Maturation_promoting_factor
+3 The share of cells caught in it measures how fast a tissue proliferates ~W:Mitotic_index
+4 Both the parent nucleus and its daughters are diploid and genetically identical ~O:biology-2e/11-1-the-process-of-meiosis
+4 Nondisjunction during it leaves only some cells abnormal: somatic mosaicism ~W:Nondisjunction
+5 Prophase to telophase, once, in a body cell: two nuclei with the original chromosome content ~N:C16864
+! Meiosis, Cytokinesis, S phase, G1 phase, Binary fission, Apoptosis
+> Its daughters match the parent. An error in chromosome separation here gives mosaicism, not an abnormal gamete. ~W:Nondisjunction O:biology-2e/11-1-the-process-of-meiosis
+
+@ Cyclin
+1 Helps move the cell past its checkpoints ~O:biology-2e/10-3-control-of-the-cell-cycle
+1 Both outside signals and signals from within the cell raise its concentration ~O:biology-2e/10-3-control-of-the-cell-cycle
+2 Family members differ widely but share a box of about 100 amino acids ~W:Cyclin
+3 Not an enzyme itself, yet it switches a kinase on by binding to it ~N:C17349 W:Cyclin
+3 Kaposi sarcoma herpesvirus encodes its own version, which activates Cdk6 ~W:Cyclin-dependent_kinase
+4 Its level rises and falls through the cell cycle, while that of its partner kinase hardly changes ~O:biology-2e/10-3-control-of-the-cell-cycle W:Cyclin-dependent_kinase
+4 The E type binds Cdk2 for the transition from G1 to S phase, when DNA duplication begins ~W:Cyclin_E
+4 The anaphase-promoting complex puts ubiquitin on its B type, which is then destroyed ~W:Maturation_promoting_factor
+5 The D type pairs with Cdk4 or Cdk6 to carry the cell from G1 into S ~W:Cyclin
+5 Its D1 type is overproduced in mantle cell lymphoma because of t(11;14) ~M:D020522
+! Cyclin-dependent kinase, p21, Retinoblastoma protein, E2F, p53
+> D with Cdk4 or Cdk6 and E with Cdk2 lead into S phase; B with Cdk1 leads into mitosis. ~W:Cyclin W:Maturation_promoting_factor
+
+@ Cyclin-dependent kinase
+1 Present in all known eukaryotes, from yeast to humans ~W:Cyclin-dependent_kinase
+2 A small protein that is little more than its catalytic domain ~W:Cyclin-dependent_kinase
+2 Phosphorylates other proteins and so moves the cell past a checkpoint ~O:biology-2e/10-3-control-of-the-cell-cycle
+3 Its amount stays almost level through the cell cycle, but its activity does not ~W:Cyclin-dependent_kinase
+4 Wee1 holds type 1 in check until CDC25 removes a phosphate at the G2 to M transition ~W:Maturation_promoting_factor
+4 Phosphorylates the retinoblastoma protein, which then lets go of E2F ~W:Retinoblastoma_protein
+4 p21, a major target of p53, blocks its enzyme activity ~W:P21
+4 Fully active only when bound to an oscillating partner and phosphorylated by another enzyme ~O:biology-2e/10-3-control-of-the-cell-cycle
+5 Palbociclib blocks its types 4 and 6 in some breast cancers ~W:Retinoblastoma_protein
+! Cyclin, p21, Retinoblastoma protein, E2F, Protein kinase A, Tyrosine kinase
+> The kinase is always there; the cyclin comes and goes. p21 is the brake that p53 applies. ~W:Cyclin-dependent_kinase W:P21
+
+@ Nucleosome
+2 Can slide along DNA, which helps decide whether a gene is on ~O:biology-2e/16-3-eukaryotic-epigenetic-gene-regulation
+2 The FACT complex moves and reassembles these as transcription passes by ~O:biology-2e/15-3-eukaryotic-transcription
+2 A target of the autoantibodies that damage the kidney in lupus ~W:Lupus_nephritis
+3 A human cell holds about 30 million of these ~W:Nucleosome
+3 When these lie close together, transcription factors cannot get at the DNA ~O:biology-2e/16-3-eukaryotic-epigenetic-gene-regulation
+4 Histone H1 binds where DNA enters and leaves it ~W:Solenoid_(DNA)
+4 In apoptosis DNA is cut between these units, leaving a ladder in steps of about 180 base pairs ~W:Fragmentation_(cell_biology) W:Nucleosome
+5 About 146 base pairs of DNA make 1.7 turns around its protein core ~W:Nucleosome
+5 Its core holds two copies each of H2A, H2B, H3 and H4 ~W:Nucleosome
+! Histone, Centromere, Telomere, Kinetochore, Ribosome, Spliceosome
+> Eight core histones plus DNA make the bead; H1 sits outside the core, where DNA enters and leaves. ~W:Nucleosome W:Solenoid_(DNA)
+
+@ Histone
+1 Highly conserved protein ~N:C16687
+2 Made during S phase, when new DNA needs packing ~W:Histone
+2 Found in eukaryotes and most archaea, but not in bacteria ~W:Histone
+3 Strongly basic because it is rich in lysine and arginine ~W:Histone
+3 Methyl, acetyl and phosphate groups on its long tail tune how genes are read ~W:Histone
+3 Romidepsin acts by blocking the enzyme that takes acetyl groups off it ~W:Romidepsin N:C1946
+4 Most people with drug-induced lupus have antibodies against it ~W:Antinuclear_antibody
+4 Its H1 type links neighboring beads and helps form the 30 nm fiber ~O:biology-2e/10-1-cell-division
+5 Acetylating its lysines removes positive charge, so DNA loosens and is transcribed more easily ~W:Histone
+5 Eight of these make the spool that DNA wraps around ~O:biology-2e/10-1-cell-division
+! Topoisomerase, Cohesin, Lamin, DNA polymerase, Helicase, Telomerase
+> Its positive lysines hold negative DNA. Acetylation cancels that charge and opens chromatin; deacetylation closes it. ~W:Histone
+
+@ Heterochromatin
+2 Thought to help keep chromosomes intact ~N:C13241 W:Heterochromatin
+2 Takes up stain strongly in an interphase nucleus ~W:Heterochromatin
+3 Usually found at the periphery of the nucleus ~W:Heterochromatin
+3 Found around centromeres and near telomeres ~W:Heterochromatin
+3 A gene can be shut inside it in one cell type yet active in another ~W:Heterochromatin
+3 Taking acetyl groups off histones favors it ~W:Histone_acetylation_and_deacetylation
+4 Clumps of it give the plasma cell nucleus its clock-face look ~W:Plasma_cell
+4 Linked with added methyl groups on lysine 9 of histone H3 ~W:Heterochromatin
+5 The Barr body consists of it ~W:Heterochromatin W:X-inactivation
+5 Tightly packed chromosome material that is not transcribed during interphase ~M:D006570 W:Heterochromatin
+! Euchromatin, Nucleolus, Centrosome, Kinetochore, Cohesin, Origin of replication
+> Dark, dense and silent. The inactive X chromosome, seen as the Barr body, is the example to remember. ~W:Heterochromatin W:X-inactivation
+
+@ DNA methylation
+1 Has a part in development ~O:biology-2e/16-3-eukaryotic-epigenetic-gene-regulation
+2 Quiets genes while leaving the base sequence as it was ~O:introduction-behavioral-neuroscience/11-3-sex-differences-in-brain-and-behavior-genetic-hormonal-and-environmental-mechanisms O:biology-2e/16-3-eukaryotic-epigenetic-gene-regulation
+3 Its pattern decides whether the maternal or the paternal copy of an imprinted gene is expressed ~M:D018392
+3 Tells the repair enzymes of E. coli which strand is the old one ~O:microbiology/11-5-mutations
+4 Bacteria use it to protect their genome from their own restriction enzymes ~W:DNA_methyltransferase
+4 Silences the FMR1 gene in fragile X syndrome ~W:Fragile_X_syndrome
+4 Azacitidine blocks it, which may wake up silenced tumor suppressor genes ~N:C288
+4 The protein altered in most cases of Rett syndrome recognizes this mark ~W:MECP2
+4 When it silences MGMT in glioblastoma, temozolomide works better ~W:Glioblastoma
+5 S-adenosylmethionine supplies the group that is attached to cytosine beside guanine ~M:D019175 O:biology-2e/16-3-eukaryotic-epigenetic-gene-regulation
+! Histone acetylation, Alternative splicing, RNA interference, Ubiquitination, DNA glycosylation
+> CpG islands sit in promoters. Adding methyl groups to their cytosines silences the gene. ~O:biology-2e/16-3-eukaryotic-epigenetic-gene-regulation
+
+@ Topoisomerase
+2 Without it, twisting strain would stall both replication and transcription ~W:Topoisomerase
+2 One of the targets of the anthracyclines ~N:C1594
+3 Binds ahead of the replication fork ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+3 Unlinks the interlocked circular chromosomes that bacterial replication leaves behind ~O:microbiology/11-2-dna-replication
+3 A tyrosine of this enzyme bonds for a moment to a phosphate in the DNA ~W:Topoisomerase
+4 Antibody to its type I, called Scl-70, goes with scleroderma ~N:C122770
+4 Irinotecan traps its type I on DNA ~N:C82682
+4 Etoposide locks its type II onto DNA, leaving double-strand breaks ~M:D005047
+4 Fluoroquinolones block two bacterial forms of it, one of which is gyrase ~N:C126712
+5 Cuts and reseals DNA to relieve supercoils ~O:biology-2e/14-4-dna-replication-in-prokaryotes N:C20646
+! Helicase, DNA ligase, Primase, DNA polymerase, Telomerase, Single-strand binding protein
+> Type I cuts one strand (irinotecan, topotecan). Type II cuts both (etoposide; fluoroquinolones in bacteria). ~N:C20646 W:Topoisomerase M:D005047 N:C126712
+
+@ DNA polymerase
+1 Needed every time a cell divides ~W:DNA_polymerase
+2 Extends a chain only in the 5' to 3' direction ~O:microbiology/11-2-dna-replication
+2 The active form of cytarabine appears to inhibit it ~N:C2388
+2 Releases pyrophosphate with each building block it adds ~W:DNA_polymerase
+3 A sliding clamp holds it in place as it keeps adding nucleotides ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+4 Cannot begin a new strand; it must have a free 3' hydroxyl group to build on ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+4 Foscarnet blocks the pyrophosphate site on the version made by herpesviruses ~N:C1193
+4 Acyclovir triphosphate competitively inhibits the version made by herpes simplex virus ~N:C205 N:C28235
+4 Its gamma type replicates mitochondrial DNA ~M:D000074002 N:C143071
+5 Proofreads with its 3' to 5' exonuclease and cuts out a mismatched base ~W:Proofreading_(biology)
+! RNA polymerase II, Primase, DNA ligase, Helicase, Topoisomerase, Single-strand binding protein
+> It cannot start a strand, so primase goes first. It builds 5' to 3' and proofreads 3' to 5'. ~O:biology-2e/14-4-dna-replication-in-prokaryotes W:Proofreading_(biology)
+
+@ Okazaki fragment
+2 Its RNA portion is swapped for DNA before the strand is finished ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+2 Longer in E. coli than in eukaryotes ~W:Okazaki_fragments
+2 Formed again and again as a replication fork moves along ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+3 In eukaryotes, usually 100 to 200 nucleotides long ~W:Okazaki_fragments
+3 Primase must lay down a new primer for each of these as the fork advances ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+4 Flap endonuclease 1 processes its 5' end ~N:C98122
+4 The strand made continuously toward the fork has none of these ~O:biology-2e/14-5-dna-replication-in-eukaryotes O:biology-2e/14-4-dna-replication-in-prokaryotes
+5 DNA ligase joins it to its neighbors to give one unbroken strand ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+5 Short piece of the lagging strand, built pointing away from the fork ~O:biology-2e/14-4-dna-replication-in-prokaryotes
+! RNA primer, Leading strand, Telomere, Intron, MicroRNA, Plasmid
+> The lagging strand is made in pieces because DNA can only grow 5' to 3'; ligase seals the gaps. ~O:biology-2e/14-4-dna-replication-in-prokaryotes O:biology-2e/14-5-dna-replication-in-eukaryotes
+
+@ Telomere
+2 Made of repeats that code for no gene ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+2 Oxidative stress wears it down ~W:Telomere
+3 Its length sets how often a normal cell in culture can divide ~W:Hayflick_limit W:Telomerase_reverse_transcriptase
+3 Abnormally short in some families with adult pulmonary fibrosis ~H:OMIM:616373 H:OMIM:620400
+4 Abnormally short in dyskeratosis congenita, with bone marrow failure and dystrophic nails ~H:OMIM:613988
+4 Lagging-strand synthesis cannot finish here, since the last primer cannot be replaced ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+4 Loops back on itself so that repair enzymes do not mistake it for a break ~W:Telomere
+4 A reverse transcriptase with its own RNA template lengthens it, notably in germ cells ~N:C17470 W:Telomere
+5 Repeats of TTAGGG at the tip of a human chromosome ~N:C13295
+! Centromere, Kinetochore, Origin of replication, Promoter, Centrosome, Nucleolus
+> It shortens with each somatic division. Germ cells, stem cells and most cancer cells keep telomerase active. ~W:Telomere N:C129596
+
+@ Nucleotide excision repair
+1 DNA ligase seals the strand at the end ~O:microbiology/11-5-mutations
+2 Copies the undamaged strand to fill the gap ~O:microbiology/11-5-mutations
+2 Clears many cisplatin adducts, which can make a tumor resistant ~W:Cisplatin W:Satraplatin
+4 The transcription factor TFIIH is essential to it ~W:RNA_polymerase_II_holoenzyme
+4 Detects bulky adducts that distort the helix ~N:C20213 W:Base_excision_repair
+4 Its transcription-coupled branch fails in Cockayne syndrome ~N:C173246
+4 Cuts the damaged strand on both sides, several bases away from the lesion ~N:C20213
+5 Defective in xeroderma pigmentosum, with many skin cancers at an early age ~N:C3452
+5 Takes out a stretch of about 25 to 30 bases that holds a thymine dimer ~N:C20213
+! Base excision repair, Mismatch repair, Homologous recombination, Nonhomologous end joining, Proofreading
+> Sunlight makes thymine dimers, which bend DNA. This pathway cuts them out; xeroderma pigmentosum lacks it. ~N:C20213 O:biology-2e/14-6-dna-repair
+
+@ Base excision repair
+2 Active all through the cell cycle ~W:Base_excision_repair
+3 Handles lesions too small to distort the helix ~W:Base_excision_repair
+3 In humans, polymerase beta is the main enzyme that fills its short gap ~W:Base_excision_repair
+3 PARP inhibitors keep this route from mending single-strand breaks ~N:C95201
+4 Mends bases harmed by oxidation, alkylation or deamination ~W:Base_excision_repair
+4 Inherited loss of its MUTYH enzyme leads to colon polyps and cancer ~W:MUTYH-associated_polyposis
+4 Clears the uracil left when cytosine loses its amino group ~W:DNA_glycosylase
+4 OGG1 is its enzyme for 8-oxoguanine, a product of oxidative damage ~W:Oxoguanine_glycosylase W:DNA_polymerase_IV
+5 An endonuclease cuts the strand at the AP site, where a sugar has lost its base ~W:Base_excision_repair
+5 A glycosylase starts it by freeing one damaged base from its sugar ~N:C20212 W:Base_excision_repair
+! Nucleotide excision repair, Mismatch repair, Homologous recombination, Nonhomologous end joining, Proofreading
+> Order of work: glycosylase, AP endonuclease, polymerase, ligase. It is meant for small lesions of a single base. ~W:Base_excision_repair N:C20212
+
+@ Nonhomologous end joining
+1 DNA ligase completes it ~N:C20207
+2 Cells that lack it are unusually sensitive to ionizing radiation ~N:C162695
+3 Chromosomal translocation often results from it when broken strands of two chromosomes are joined ~N:C25756
+3 The main pathway in higher eukaryotes for the most severe type of DNA damage ~W:DNA_polymerase_lambda
+4 Dominates in G1, before a sister chromatid is there to copy ~W:Homologous_recombination W:DNA_repair_protein_XRCC4
+4 Can lose DNA information where two broken ends are trimmed and rejoined without a template ~N:C20207 W:DNA_repair_protein_XRCC4
+4 Completes V(D)J recombination, so its failure can cause severe combined immunodeficiency ~N:C88514 W:Non-homologous_end-joining_factor_1
+4 Artemis plays a role in it; its deficiency is an immunodeficiency negative for T and B cells ~N:C90041 N:C162694
+5 Ku recruits a DNA-dependent protein kinase to the broken tips ~W:Ku_(protein)
+5 Mends a double-strand break by reconnecting its two tips directly, with little or no matching sequence ~M:D059766 N:C20207
+! Homologous recombination, Base excision repair, Nucleotide excision repair, Mismatch repair, Proofreading
+> It needs little or no homology, but information can be lost at the ends. V(D)J recombination uses it to build antibody diversity. ~N:C20207 W:Non-homologous_end-joining_factor_1
+
+@ Missense mutation
+2 Alters a single base within a coding region ~N:C18133
+2 A change in the third base of a codon seldom causes it ~W:Genetic_code
+2 One Asian form of Gilbert syndrome is caused by it ~W:Gilbert's_syndrome
+3 Responsible for ALS mediated by SOD1 ~W:Missense_mutation
+3 Can break a salt bridge in lamin A when leucine takes the place of arginine ~W:Missense_mutation
+4 The protein may still function normally if the new amino acid has very similar chemical properties ~W:Missense_mutation
+4 Clinically important when an amino acid changes class, such as acidic to nonpolar ~W:Genetic_code
+4 Makes glutamine replace arginine in factor V Leiden ~W:Factor_V_Leiden
+5 Valine replaces glutamic acid in beta-globin: sickle cell disease ~W:Missense_mutation
+5 The altered codon now calls for a different amino acid ~O:microbiology/11-5-mutations
+! Nonsense mutation, Frameshift mutation, Silent mutation, Splice site mutation, Trinucleotide repeat expansion
+> One base, one codon, one new amino acid. Sickle cell disease: GAG becomes GTG, so glutamic acid becomes valine. ~W:Missense_mutation
+
+@ Nonsense mutation
+1 Accounts for some cases of cystic fibrosis and Duchenne muscular dystrophy ~W:Nonsense_mutation
+2 The protein that results is usually not functional ~O:microbiology/11-5-mutations
+2 Often no short protein appears, because the faulty mRNA is destroyed first ~W:Nonsense_mutation
+2 Hurts less when it lies close to the normal end of the coding sequence ~W:Nonsense_mutation
+2 Can shorten the beta chains of hemoglobin and so cause thalassemia ~W:Yuet_Wai_Kan
+3 Makes up about 20% of single-base substitutions in coding DNA that cause human disease ~W:Nonsense_mutation
+4 A suppressor tRNA gets around it by adding an amino acid where translation would end too soon ~W:Nonsense_mutation
+4 Ataluren was designed to let ribosomes read through it in Duchenne muscular dystrophy ~W:Nonsense_mutation W:Ataluren
+5 One changed base turns the codon CGA into TGA ~W:Nonsense_mutation
+5 Swapping one base makes an amino acid codon say stop ~O:microbiology/11-5-mutations
+! Missense mutation, Frameshift mutation, Silent mutation, Splice site mutation, Trinucleotide repeat expansion
+> One base swap makes a stop codon. The mRNA is often degraded, so there is too little protein rather than a short one. ~W:Nonsense_mutation
+
+@ Frameshift mutation
+1 The protein made afterward is usually nonfunctional ~O:biology-2e/14-6-dna-repair
+2 Seldom inherited when it strikes a gene that is essential for growth ~W:Genetic_code
+2 Can follow when a thymine dimer is copied incorrectly ~O:microbiology/11-5-mutations
+2 One cause of Tay-Sachs disease ~W:Genetic_code
+3 Yields abnormal peptides in colorectal cancers with microsatellite instability ~N:C99129
+2 Polycyclic aromatic hydrocarbons, formed in combustion, can provoke it ~O:microbiology/11-5-mutations
+4 Acridine dyes cause it by wedging themselves between stacked bases ~O:microbiology/11-5-mutations
+4 Can change every amino acid after the point where it occurs ~O:microbiology/11-5-mutations
+5 From here on, the ribosome groups the bases into the wrong triplets ~M:D016368 O:microbiology/11-5-mutations
+5 The number of nucleotides inserted or deleted is not divisible by three ~M:D016368
+! Missense mutation, Nonsense mutation, Silent mutation, Gene duplication, Trinucleotide repeat expansion
+> Lose one or two bases and all later codons change; lose three and the frame survives. ~O:microbiology/11-5-mutations M:D016368
+
+@ Splice site mutation
+2 May leave the protein with extra amino acids or with some missing ~N:C19798
+2 Can change the reading frame of the message ~N:C19798
+2 One of the many kinds of HEXA defect found in Tay-Sachs disease ~W:Tay–Sachs_disease
+3 Can make the message of the MET oncogene lose exon 14 ~N:C131179
+2 One in COL2A1 yields an unstable type II procollagen in Kniest dysplasia ~W:Kniest_dysplasia
+4 Can lie in an intron and still upset processing of the pre-mRNA ~W:Point_mutation
+4 In familial dysautonomia, a change in an intron makes the mRNA lose exon 20 ~W:Familial_dysautonomia W:IKBKAP
+5 A whole exon may be skipped, though its DNA is still in the gene ~N:C189956 N:C131179
+5 Strikes the GU at the start of an intron or the AG at its end ~O:biology-2e/15-4-rna-processing-in-eukaryotes N:C19798
+! Missense mutation, Nonsense mutation, Frameshift mutation, Silent mutation, Trinucleotide repeat expansion
+> Introns start with GU and end with AG. Damage to either end can drop an exon from the mRNA. ~O:biology-2e/15-4-rna-processing-in-eukaryotes N:C189956
+
+@ Genetic code
+2 Shared by almost every species on Earth ~O:biology-2e/15-1-the-genetic-code
+2 Its redundancy softens the effect of random mutations ~O:biology-2e/15-1-the-genetic-code
+3 Lets a plant cell make an animal protein from the animal's mRNA ~O:biology-2e/15-1-the-genetic-code
+3 Aspartate and glutamate, both acidic, sit in the same block of its table ~O:biology-2e/15-1-the-genetic-code
+3 Mitochondria use a slightly different version ~W:Genetic_code
+4 With a special signal in the mRNA, UGA can mean selenocysteine in it instead of stop ~W:Genetic_code
+4 Leucine, serine and arginine each have six triplets in it ~W:Codon_degeneracy
+4 In it, only methionine and tryptophan have a single triplet each ~W:Codon_degeneracy
+5 Its 64 triplets stand for 20 amino acids and three stop signals ~O:biology-2e/15-1-the-genetic-code
+5 Redundant but not ambiguous: no triplet stands for two amino acids ~W:Genetic_code
+! Central dogma, Reading frame, Wobble, Codon usage bias, Kozak sequence, Epigenetics
+> Degenerate means several codons for one amino acid, never several amino acids for one codon. ~W:Genetic_code O:biology-2e/15-1-the-genetic-code
+
+@ Start codon
+1 Part of messenger RNA ~W:Start_codon
+2 An untranslated stretch of mRNA often comes before it ~W:Start_codon
+2 When a tRNA has paired with it, GTP is split and the large ribosomal subunit joins ~O:biology-2e/16-6-eukaryotic-translational-and-post-translational-gene-regulation
+3 Some bacterial genes use GUG or UUG for this purpose ~W:Start_codon
+4 Works best inside a Kozak sequence ~W:Translation_regulation_by_5′_transcript_leader_cis-elements W:Methionine
+4 The small ribosomal subunit slides along from the 5' cap until it finds this ~O:biology-2e/16-6-eukaryotic-translational-and-post-translational-gene-regulation O:biology-2e/15-5-ribosomes-and-protein-synthesis
+4 In bacteria it brings in formylmethionine ~W:Start_codon
+4 Its tRNA binds directly to the P site of the ribosome ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+5 Sets the reading frame for all the triplets that follow ~O:biology-2e/15-1-the-genetic-code
+5 Methionine is the first amino acid in a new eukaryotic protein because of this ~W:Start_codon W:Methionine
+! Stop codon, Promoter, TATA box, Shine-Dalgarno sequence, 5' cap, Poly-A tail
+> Promoter: where transcription begins, in DNA. AUG: where translation begins, in mRNA. ~N:C13297 O:biology-2e/15-1-the-genetic-code
+
+@ Wobble
+1 Matters for correct translation of mRNA ~W:Wobble_base_pair
+2 Helps RNA fold into its secondary structure ~W:Wobble_base_pair
+2 About as stable as an ordinary base pair ~W:Wobble_base_pair
+3 One reason why a changed last base often leaves the amino acid the same ~O:microbiology/11-4-protein-synthesis-translation
+4 The first two bases of a codon are not free to do this ~W:Wobble_base_pair
+4 Allows guanine to pair with uracil ~W:Wobble_base_pair
+4 Lets one phenylalanine tRNA read both UUU and UUC ~W:Wobble_base_pair
+4 Explains how a cell manages with fewer than 61 kinds of tRNA ~W:Transfer_RNA W:Wobble_base_pair
+5 Thanks to it, inosine in an anticodon can pair with U, C or A ~W:Wobble_base_pair W:Nucleic_acid_analogue
+5 Loose pairing between the third base of a codon and the first base of the anticodon ~W:Wobble_base_pair
+! Codon usage bias, Proofreading, Ribosomal frameshift, Alternative splicing, Nonsense-mediated decay, RNA editing
+> Only the third codon position is relaxed, so one tRNA can serve several codons for the same amino acid. ~W:Wobble_base_pair
+
+@ RNA polymerase II
+1 Does its work in the nucleus ~O:biology-2e/15-3-eukaryotic-transcription
+2 Built from 12 subunits in humans ~W:RNA_polymerase_II
+2 Cannot find its place on DNA without a set of helper proteins ~W:RNA_polymerase_II
+2 A poison from Amanita mushrooms blocks it, and liver failure can follow ~W:Amanita_bisporigera
+4 Recruited by TFIID and the other basal factors ~O:biology-2e/15-3-eukaryotic-transcription
+4 TFIIH adds phosphate to its tail, which switches it to making RNA ~W:RNA_polymerase_II_holoenzyme
+4 Makes microRNA and most small nuclear RNA ~N:C95948
+4 Its phosphorylated tail activates the enzyme that puts a 5' cap on new transcripts ~W:Capping_enzyme
+5 The most sensitive of the three nuclear enzymes of its kind to alpha-amanitin ~O:biology-2e/15-3-eukaryotic-transcription
+5 Transcribes every protein-coding gene in the nucleus ~O:biology-2e/15-3-eukaryotic-transcription
+! RNA polymerase I, RNA polymerase III, DNA polymerase, Primase, Reverse transcriptase, Telomerase
+> I makes most rRNA, II makes mRNA, III makes tRNA and 5S rRNA. Alpha-amanitin hits II the hardest. ~O:biology-2e/15-3-eukaryotic-transcription
+
+@ Promoter
+1 A regulatory stretch of DNA ~N:C13297
+2 Lies just upstream of the coding sequence ~O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+3 Its CpG islands can be methylated, which goes with gene silencing ~O:biology-2e/16-3-eukaryotic-epigenetic-gene-regulation
+3 Single-base changes here are one cause of beta-thalassemia ~W:Beta_thalassemia
+4 In the lac operon, CAP binds here when cAMP is high ~O:biology-2e/16-2-prokaryotic-gene-regulation
+4 Two extra bases, TA, at this spot in UGT1A1 are linked to Gilbert syndrome ~W:UDP_glucuronosyltransferase_1_family,_polypeptide_A1
+4 The sigma subunit recognizes it in bacteria ~O:biology-2e/15-2-prokaryotic-transcription
+5 In bacteria it has set sequences 10 and 35 bases before the starting point ~O:biology-2e/15-2-prokaryotic-transcription
+5 In many eukaryotic genes it holds a TATA box about 25 bases before transcription begins ~N:C13293
+5 RNA polymerase binds here to begin transcription ~N:C13297
+! Enhancer, Silencer, Operator, Start codon, Origin of replication, Terminator
+> Here transcription begins. Enhancers and silencers only change how often it happens. ~N:C13297 O:biology-2e/15-3-eukaryotic-transcription

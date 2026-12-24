@@ -1,0 +1,71 @@
+@tw2_imm_01 | immuno path | imm.react | H
+Autograft: Own thigh skin over a burn | Leg vein as coronary bypass | Own hip bone as a bone graft | Own pulmonary valve as aortic
+Isograft: Stem cells of identical twin | Kidney from identical twin | Skin graft, same inbred strain | Two people, one same genome
+Allograft: Kidney from a fraternal twin | Cord blood from a stranger | Heart from brain-dead donor | Valve from a human cadaver
+Xenograft: Pig aortic valve | Cow pericardium valve | Pig skin on a burn | Baboon heart in an infant
+> Ask how the genes compare. Among people, only a graft from an identical twin is an isograft; fraternal twins are no closer than other siblings, so that kidney is an allograft. In the Ross procedure the patient's own valve is moved.
+~ W:Autotransplantation W:Skin_grafting W:Great_saphenous_vein W:Ross_procedure N:C157963 W:Isograft M:D064596 N:C15465 N:C15430 W:Syngenic W:Allotransplantation W:Twin_study N:C200602 W:Heart_transplantation W:Xenotransplantation M:D001705 W:Aortic_valve_replacement W:Pericardial_heart_valves
+
+@tw2_imm_02 | immuno path | imm.react | H
+Points to a type I reaction: Skin prick test | High serum tryptase | Allergen-specific IgE | Basophil activation test
+Points to a type II reaction: Direct Coombs test | Indirect Coombs test | Linear IgG on glomeruli | Acetylcholine receptor IgG
+Points to a type III reaction: Granular IgG on glomeruli | Arthus reaction to a booster | Circulating complexes | Low C3 after antivenom
+Points to a type IV reaction: Patch test | Tuberculin skin test | Candida anergy skin test | Interferon-gamma release test
+> Four skin reactions, three clocks: a prick test turns up in minutes (type I), an Arthus reaction in hours (type III), and tuberculin and patch tests in days (type IV). On a glomerulus, linear means type II and granular means type III.
+~ N:C85396 W:Tryptase W:Radioallergosorbent_test W:Basophil W:Coombs_test N:C91372 W:Pauci-immune W:Glomerulonephritis W:Goodpasture_syndrome W:Myasthenia_gravis W:Arthus_reaction N:C127611 W:Serum_sickness W:Antivenom W:Patch_test W:Mantoux_test N:C17996 W:Tuberculosis_diagnosis O:microbiology/19-1-hypersensitivities
+
+@tw2_imm_03 | immuno path | imm.react | H
+Sets off anaphylaxis: Peanut | Insect sting | Shellfish | Red meat after a tick bite
+Causes allergic contact dermatitis: Nickel jewelry | Poison ivy | Neomycin | Hair dye
+Causes irritant contact dermatitis: Detergent | Hands wet all day | Urine and feces in a diaper | Constant friction
+Causes hypersensitivity pneumonitis: Moldy hay | Pigeon droppings | Hot tub | Contaminated humidifier
+> An irritant can harm anyone's skin directly, with no immune memory. An allergen such as nickel or urushiol acts only after T cells have been sensitized, so a patch test finds it.
+~ W:Anaphylaxis W:Food_allergy W:Amblyomma_americanum D:0040046 W:Nickel_allergy M:D011040 D:0040067 D:0040058 W:Patch_test W:Dermatitis M:D003963 N:C27151 M:D017453 D:2772 D:14453 M:D001716 D:11289 O:microbiology/19-1-hypersensitivities
+
+@tw2_imm_04 | pharm | imm.drugs | H
+Methotrexate: Folic acid limits its harm | High MCV without B12 lack | Pills weekly, never daily | Cirrhosis after years of use
+Cyclophosphamide: Blood in the urine | Hyponatremia from SIADH | Early menopause | Bladder cancer years later
+Hydroxychloroquine: Bull's-eye maculopathy | Whorls in the cornea | Long QT interval | Not harmful in pregnancy
+Thalidomide: Newborn with short limbs | Peripheral neuropathy | Blood clots | For erythema nodosum leprosum
+> Three of these four are unsafe for a fetus. Hydroxychloroquine is the exception: it is not harmful in pregnancy, but long use can scar the macula.
+~ W:Methotrexate W:Anemia H:ORPHA:565782 W:Cyclophosphamide W:Hemorrhagic_cystitis W:Hydroxychloroquine W:Chloroquine_retinopathy N:C173752 W:Thalidomide M:D013792 W:List_of_thalidomide_side_effects
+
+@tw2_imm_05 | pharm immuno | imm.drugs | L
+Helped by an IL-1 blocker: Familial Mediterranean fever | Muckle-Wells syndrome | Recurrent pericarditis | Familial cold autoinflammation
+Helped by an IL-5 blocker: Eosinophilic asthma | Hypereosinophilic syndrome | Eosinophilic vasculitis | Nasal polyposis
+Helped by an IL-6 blocker: Giant cell arteritis | Cytokine release from CAR-T | Castleman disease | Neuromyelitis optica
+Helped by an IL-17 or IL-23 blocker: Plaque psoriasis | Ankylosing spondylitis | Psoriatic arthritis | Crohn disease
+> IL-1 drives inherited fever syndromes, IL-5 feeds eosinophils, IL-6 drives the acute phase, and IL-23 and IL-17 inflame skin and spine. In Crohn disease block IL-23, not IL-17: secukinumab calls for caution in inflammatory bowel disease.
+~ W:Canakinumab W:Rilonacept W:Mepolizumab W:Type_2_inflammation W:Eosinophilic_granulomatosis_with_polyangiitis W:Tocilizumab N:C191732 W:Satralizumab W:Secukinumab W:Ustekinumab
+
+@tw2_imm_06 | immuno | imm.drugs | H
+Active, by nature: Recovery from chickenpox | Childhood hepatitis A | Cowpox from an infected cow | Recovery from measles
+Passive, by nature: IgG across the placenta | IgA in colostrum | Newborn of Tdap-boosted mother | Maternal IgG in a young infant
+Active, by medical care: Tetanus toxoid | Nasal flu spray | Oral rotavirus vaccine | HBsAg injected at birth
+Passive, by medical care: Tetanus immune globulin | Rabies immune globulin | Nirsevimab for RSV | Antivenom after a snakebite
+> Active means the person makes the antibodies and memory; passive means they arrive ready-made and fade. A Tdap shot in pregnancy is active immunity for the mother but passive immunity for her baby.
+~ O:microbiology/18-5-vaccines O:pharmacology/6-2-vaccine-preventable-diseases-vaccines-and-immunizations O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies W:Hepatitis_A W:Cowpox W:Zoonosis W:Passive_immunity W:Tetanus_vaccine W:DPT_vaccine W:Live_attenuated_influenza_vaccine W:Rotavirus_vaccine W:Hepatitis_B_vaccine W:Anti-tetanus_immunoglobulin O:microbiology/26-3-acellular-diseases-of-the-nervous-system W:Nirsevimab W:Snake_antivenom
+
+@tw2_imm_07 | immuno micro | imm.drugs | H
+DTaP protects against: Pseudomembrane in the throat | Lockjaw | Whoop after a coughing fit | Toxin-damaged heart muscle
+HPV vaccine protects against: Cervical cancer | Tonsil cancer | Anal cancer | Warts in a child's larynx
+HBV vaccine protects against: Hepatocellular carcinoma | Polyarteritis nodosa | Delta hepatitis | Membranous nephropathy
+MMR protects against: Swollen testis after parotitis | Panencephalitis years later | Koplik spots | Newborn cataract and deafness
+> Two of these vaccines prevent cancer, and the hepatitis B vaccine also stops hepatitis D, because that virus cannot spread without the hepatitis B coat. In the throat, a membrane means diphtheria; a tonsil tumor points to HPV.
+~ N:C34541 M:D004165 M:D014313 W:Diphtheria_toxin M:D014917 W:DPT_vaccine W:HPV_vaccine W:Gardasil W:Tonsil_carcinoma W:Anal_cancer W:Laryngeal_papillomatosis W:Hepatitis_B_vaccine W:Hepatitis_B N:C26847 W:Hepatitis_D W:Membranous_glomerulonephritis W:Mumps W:Subacute_sclerosing_panencephalitis W:Pathognomonic W:Congenital_rubella_syndrome M:D022542
+
+@tw2_imm_08 | pharm immuno | imm.drugs | H
+Goes up in blood on high-dose prednisone: Neutrophils | Glucose | Sodium | Triglycerides
+Goes down in blood on high-dose prednisone: Eosinophils | Lymphocytes | Potassium | ACTH
+Left behind by years of prednisone: Cataract | Dead bone in the femoral head | Collapsed vertebra | Purple stretch marks
+Follows sudden stop of prednisone: Weight loss | Drop in blood pressure | Low blood glucose | Nausea and vomiting
+> The white count climbs on steroids because neutrophils rise; eosinophils and lymphocytes fall. Because ACTH is shut off, a sudden stop leaves too little cortisol, and glucose and blood pressure drop.
+~ W:Prednisone W:Prednisolone W:Glucocorticoid W:Corticosteroid W:Dexamethasone W:Eosinopenia W:Lymphocytopenia W:Leukocytosis W:Adrenal_insufficiency W:Adrenal_crisis W:Cataract W:Avascular_necrosis W:Spinal_fracture W:Stretch_marks
+
+@tw2_imm_09 | pharm immuno | imm.drugs | H
+Interferon alfa: Treats hairy cell leukemia | Treats chronic hepatitis B | Treats AIDS Kaposi sarcoma | Can bring on depression
+Interferon gamma: Fewer infections in CGD | Delays severe osteopetrosis | Th1 signal to macrophages | Its release is a TB blood test
+Interleukin-2: Capillary leak at high dose | Production needs calcineurin | Binds CD25 on T cells | Aldesleukin is a copy of it
+BCG: Put inside the bladder | Live Mycobacterium bovis | False positive skin test | Less TB meningitis in children
+> Two tiles about tuberculosis testing split here: BCG can make the skin test falsely positive, while the blood test measures interferon gamma that T cells release.
+~ W:Interferon_type_I N:C160055 W:Peginterferon_alfa-2a W:Chronic_granulomatous_disease W:Osteopetrosis W:Interferon_gamma W:Tuberculosis_diagnosis W:Interleukin_2 N:C1498 W:Tacrolimus W:BCG_vaccine M:D001500 N:C159996 W:Mantoux_test

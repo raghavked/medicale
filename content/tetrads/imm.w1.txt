@@ -1,0 +1,127 @@
+@tw1_imm_01 | anat | imm.normal | H
+Drains to superficial inguinal nodes: Scrotal skin | Vulva | Anus below the pectinate line | Skin of the buttock
+Drains to para-aortic nodes: Testis | Ovary | Kidney | Upper ureter
+Drains to inferior mesenteric nodes: Descending colon | Sigmoid colon | Upper rectum | Last third of transverse colon
+Drains toward the celiac nodes: Stomach | Gallbladder | Spleen | Lower esophagus
+> Lymph follows the arteries of origin, not the nearest skin. The testis came down from the abdomen, so its lymph goes back to para-aortic nodes, while the scrotum around it drains to the groin.
+~ W:Inguinal_lymph_nodes W:Scrotum W:Vulva W:Large_intestine W:Testicle W:Ovarian_germ_cell_tumors O:pharmacology/33-1-introduction-to-the-renal-system W:Ureter N:C142320 W:Gallbladder W:Esophagus
+
+@tw1_imm_02 | immuno | imm.normal | H
+Marker of T cells: CD2 | CD3 | CD5 | CD7
+Marker of B cells: CD19 | CD20 | CD22 | CD79a
+Marker of natural killer cells: CD16 | CD56 | CD94 | NKG2D
+Marker of monocytes and macrophages: CD14 | CD64 | CD68 | CD163
+> CD16 sits on macrophages too, but with CD56 and no CD3 it points to a natural killer cell. CD5 marks T cells, yet a few B cells and chronic lymphocytic leukemia carry it.
+~ W:Cluster_of_differentiation W:Intraepithelial_lymphocyte N:C38934 M:D017252 W:X-linked_agammaglobulinemia W:Rituximab N:C17279 N:C114991 N:C201191 N:C26478 W:NKG2D W:Monocyte W:CD64_(biology) W:CD68 N:C104064 W:Natural_killer_cell
+
+@tw1_imm_03 | immuno gen | imm.normal | H
+Linked to HLA-B27: Ankylosing spondylitis | Reactive arthritis | Psoriatic arthritis | Acute anterior uveitis
+Linked to HLA-DR4: Rheumatoid arthritis | Type 1 diabetes | Pemphigus vulgaris | Polymyalgia rheumatica
+Linked to HLA-DR15, once called DR2: Multiple sclerosis | Goodpasture syndrome | Narcolepsy | Aplastic anemia
+HLA-B type warns of a bad reaction: Abacavir | Allopurinol | Carbamazepine | Phenytoin
+> Three joint diseases go with HLA-B27, but not rheumatoid arthritis: that one goes with HLA-DR4, a class II molecule that shows peptide to CD4 T cells.
+~ W:HLA-B27 N:C119989 W:Autoimmunity W:Rheumatoid_arthritis W:Type_1_diabetes W:Polymyalgia_rheumatica W:Multiple_sclerosis W:Goodpasture_syndrome W:Narcolepsy W:Aplastic_anemia W:Abacavir W:HLA-B58 W:HLA-B75 W:HLA_B7-DR15-DQ6
+
+@tw1_imm_04 | immuno biochem | imm.normal | H
+Signals through MyD88: Interleukin-1 | Interleukin-18 | Lipopolysaccharide | Flagellin
+Signals through JAK and STAT: Interferon-gamma | Interleukin-2 | Interleukin-4 | Interleukin-6
+Its receptor is coupled to a G protein: Interleukin-8 | C5a | Leukotriene B4 | Formylated bacterial peptide
+Belongs to the TNF family: CD40 ligand | RANK ligand | Fas ligand | BAFF
+> The number of an interleukin does not tell its pathway. IL-1 shares MyD88 with Toll-like receptors, IL-8 is a chemokine with a G protein-coupled receptor, and IL-2, IL-4 and IL-6 use JAK and STAT.
+~ W:Interleukin-1_receptor_family W:IRAK1 W:Toll-like_receptor_4 W:Toll-like_receptor_5 W:MYD88 W:Interferon-gamma_receptor W:Interleukin_2 W:STAT6 W:Interleukin_6 W:Interleukin-8_receptor M:D044087 W:Leukotriene_receptor M:D044042 M:D023201 M:D053245 M:D053222 N:C91727
+
+@tw1_imm_05 | immuno | imm.normal | H
+Active immunity, gained naturally: Recovery from measles | Childhood chickenpox | Hepatitis B core antibody | Getting over hepatitis A
+Active immunity, given on purpose: Tetanus toxoid | Hepatitis B vaccine | MMR shot | Oral poliovirus drops
+Passive immunity, gained naturally: IgA in breast milk | Colostrum | IgG crossing the placenta | Newborn whose mother had Tdap
+Passive immunity, given as medicine: HBIG after a needlestick | Botulism antitoxin | Snake antivenom | Nirsevimab
+> Ask who made the antibody. If the person's own B cells did, it is active and leaves memory. If it came ready-made, it is passive and fades. Core antibody shows real hepatitis B infection, because the vaccine has only surface antigen.
+~ O:microbiology/18-5-vaccines W:Passive_immunity W:Measles W:Varicella_vaccine W:Hepatitis_A W:Hepatitis_B W:Seroconversion W:Hepatitis_B_vaccine W:Tetanus_vaccine W:MMR_vaccine W:Polio_vaccine M:D003126 W:Neonatal_Fc_receptor W:DPT_vaccine W:Hepatitis_B_immune_globulin M:D001904 W:Snake_antivenom W:Nirsevimab W:Respiratory_syncytial_virus
+
+@tw1_imm_06 | immuno | imm.normal | H
+Stirs B cells without T cell help: Lipopolysaccharide | Pneumococcal capsule | Vi capsule of Salmonella Typhi | Unmethylated CpG DNA
+Hapten, inert until it binds protein: Penicillin | Urushiol from poison ivy | Nickel | Hydralazine
+Vaccine protein that recruits T cells: Tetanus toxoid | Diphtheria toxoid | Hepatitis B surface antigen | Influenza hemagglutinin
+Differs between people's blood cells: Rh factor D | Kell | Duffy | HPA-1a on platelets
+> Sugars and lipids cannot sit on MHC class II, so no helper T cell joins in and memory is poor. Fixing a capsule sugar to a toxoid protein brings the T cells back.
+~ W:T_independent_antigen_(TI) W:B_cell W:Vi_capsular_polysaccharide_vaccine W:Asplenia W:Hapten W:Penicilloic_acid W:Nickel_allergy W:Conjugate_vaccine O:microbiology/18-5-vaccines W:Hepatitis_B_vaccine W:Influenza_vaccine W:Tetanus_vaccine W:Diphtheria_vaccine O:microbiology/19-1-hypersensitivities W:Kell_antigen_system W:Duffy_antigen_system W:Post-transfusion_purpura
+
+@tw1_imm_07 | immuno | imm.normal | H
+MHC class I: On all nucleated cells | HLA-A, HLA-B and HLA-C | Recognized by CD8 | Peptides of 8-13 amino acids
+MHC class II: HLA-DP, HLA-DQ and HLA-DR | Recognized by CD4 | Groove open at both ends | Mainly on professional APCs
+T cell receptor: Needs CD3 to pass its signal | Recognizes peptide on MHC | Selected in the thymus | Alpha-beta or gamma-delta pair
+Antibody: Flexible hinge region | Can switch its class | Binds free, intact antigen | Somatic hypermutation
+> T cell receptors and antibodies both come from V(D)J recombination. After that only the antibody changes: hypermutation raises its affinity and class switching changes its tail.
+~ O:microbiology/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells W:Beta-2_microglobulin W:T_cell M:D006681 W:Antigen_presentation W:T-cell_receptor M:D017252 N:C13343 W:Immunoglobulin_class_switching W:Somatic_hypermutation W:Antibody W:Human_leukocyte_antigen
+
+@tw1_imm_08 | immuno pharm | imm.normal | H
+Interferon-gamma: Main Th1 macrophage activator | Release assay for tuberculosis | Given in granulomatous disease | JAK1 and JAK2, then STAT1
+Tumor necrosis factor: Wasting in chronic illness | Shock when levels surge | Bound by infliximab | Neutralized by etanercept
+Interleukin-2: Needs calcineurin to be made | Receptor contains CD25 | Given as aldesleukin | Growth factor for T cells
+Interleukin-4: Switches B cells to IgE | Turns naive T cells into Th2 | Receptor blocked by dupilumab | Signals through STAT6
+> Interferon-gamma and TNF work as a pair on macrophages, so look at the drug or the test. The TB release assay reads interferon-gamma, while infliximab and etanercept take away TNF.
+~ W:Interferon_gamma N:C128363 N:C128377 W:Mendelian_susceptibility_to_mycobacterial_disease W:Interferon-gamma_receptor W:Tumor_necrosis_factor W:Infliximab M:D000068800 W:Calcineurin W:Interleukin_2 W:IL-2_receptor N:C1498 W:Interleukin_4 N:C162455 W:STAT6
+
+@tw1_imm_09 | immuno | imm.normal | H
+Natural killer cell: Attacks cells that lack MHC I | CD56 positive, CD3 negative | CD16 triggers its killing | Inhibited by KIR
+Cytotoxic T cell: Restricted to MHC class I | CD3 and CD8 positive | Atypical lymphocyte of mono | Primed by cross-presentation
+Regulatory T cell: FOXP3 | Dysfunctional in IPEX | CD25 high at rest | CTLA-4 for suppression
+Follicular helper T cell: CXCR5 | Lives in the germinal center | Gives CD40 ligand to B cells | Makes interleukin-21
+> MHC class I has opposite effects on the two killers. A cytotoxic T cell needs it in order to see its peptide, while a natural killer cell is set free when it is missing.
+~ W:Natural_killer_cell W:Killer-cell_immunoglobulin-like_receptor W:Cytotoxic_T_cell W:CTL-mediated_cytotoxicity W:Cross-presentation W:Infectious_mononucleosis W:IPEX_syndrome N:C201568 W:Type_1_regulatory_T_cell N:C176755
+
+@tw1_imm_10 | micro immuno | imm.normal | H
+Keeps changing its surface protein: Trypanosoma brucei | Borrelia of relapsing fever | Plasmodium falciparum | Influenza A virus
+Virus that cuts MHC class I display: Cytomegalovirus | Herpes simplex virus | Adenovirus | HIV
+Wards off phagocytes with a capsule: Cryptococcus neoformans | Klebsiella pneumoniae | Bacillus anthracis | Streptococcus pneumoniae
+Lives on inside macrophages: Histoplasma capsulatum | Leishmania donovani | Mycobacterium tuberculosis | Legionella pneumophila
+> Histoplasma capsulatum has no capsule in spite of its name; it hides inside macrophages. Cryptococcus is the fungus with a true capsule.
+~ W:Antigenic_variation W:Relapsing_fever W:Universal_flu_vaccine W:Immunoevasin W:Herpes_simplex_virus M:D017503 W:HIV W:Cryptococcus_neoformans W:Overwhelming_post-splenectomy_infection W:Bacillus_anthracis W:Pneumococcal_infection W:Histoplasmosis W:Leishmania_donovani W:Phagosome W:Legionnaires'_disease
+
+@tw1_imm_11 | immuno micro | imm.normal | H
+Finds an antibody, not IgE: Indirect Coombs test | FTA-ABS for syphilis | Monospot | Lyme western blot
+Finds an antigen of the microbe: Rapid strep test | Dengue NS1 test | Galactomannan test | Latex test for Cryptococcus
+Tests what T cells remember: Tuberculin skin test | Interferon-gamma release assay | Patch test for nickel | Lepromin skin test
+Tests for IgE or mast cell release: Skin prick test | Serum tryptase | Radioallergosorbent test | Basophil activation test
+> Two skin tests, two arms of immunity. A prick test turns red within minutes because IgE is already on mast cells; a patch or tuberculin test needs days, because memory T cells must arrive.
+~ N:C91372 W:Fluorescent_treponemal_antibody_absorption_test W:Heterophile_antibody_test W:Lyme_disease W:Rapid_strep_test N:C184648 N:C154817 W:Cryptococcosis N:C17996 M:D059425 W:Patch_test W:Nickel_allergy W:Lepromin W:Allergy_test W:Tryptase M:D011852 W:Basophil_activation
+
+@tw1_imm_12 | immuno path | imm.deficiency | H
+Selective IgA deficiency: Reacts to IgA in donor blood | IgG and IgM are normal | Usually no symptoms at all | False-negative celiac test
+Common variable immunodeficiency: Mostly diagnosed in adults | Lifelong IgG infusions | High risk of lymphoma | Lung granulomas, no infection
+X-linked hyper-IgM syndrome: No CD40 ligand on T cells | Cannot switch antibody class | Pneumocystis in a baby boy | Neutropenia in a baby boy
+Severe combined immunodeficiency: No thymic shadow on x-ray | Low TREC on newborn screen | Lack of adenosine deaminase | Common gamma chain defect
+> Pneumocystis in a baby does not prove a severe combined defect. In hyper-IgM syndrome T cells are present, but without CD40 ligand they cannot wake macrophages or tell B cells to switch class.
+~ W:Selective_immunoglobulin_A_deficiency W:Coeliac_disease O:microbiology/19-4-immunodeficiency W:Common_variable_immunodeficiency W:Hyper_IgM_syndrome D:6620 W:Hyper-IgM_syndrome_type_1 W:X-linked_severe_combined_immunodeficiency N:C3962 W:Newborn_screening
+
+@tw1_imm_13 | path pharm | imm.deficiency | H
+Antibodies are lost from the body: Nephrotic syndrome | Protein-losing enteropathy | Intestinal lymphangiectasia | Plasma exchange
+The spleen is gone or barely works: Sickle cell anemia | Celiac disease | Surgery for spherocytosis | Right atrial isomerism
+Neutrophils can vanish: Clozapine | Propylthiouracil | Deferiprone | Ganciclovir
+T cells are killed or silenced: HIV infection | Tacrolimus | Antithymocyte globulin | Cyclosporine
+> Celiac disease is known for a damaged gut, but it can also shrink the spleen. Howell-Jolly bodies on the smear give that away and warn of encapsulated bacteria.
+~ W:Nephrotic_syndrome M:D011504 W:Hypogammaglobulinemia W:Plasmapheresis W:Autosplenectomy W:Howell–Jolly_body W:Asplenia W:Coeliac_disease W:Clozapine W:Propylthiouracil W:Deferiprone W:Ganciclovir W:HIV W:Calcineurin N:C80833 W:Ciclosporin
+
+@tw1_imm_14 | micro immuno | imm.deficiency | H
+Classic in chronic granulomatous disease: Serratia marcescens | Burkholderia cepacia | Nocardia | Aspergillus fumigatus
+Classic after the spleen is removed: Capnocytophaga canimorsus | Babesia microti | Streptococcus pneumoniae | Neisseria meningitidis
+Classic when all antibody is lacking: Giardia lamblia | Enterovirus in the brain | Mycoplasma pneumoniae | Oral polio vaccine strain
+Classic when CD4 cells run low: Pneumocystis jirovecii | Cryptococcus neoformans | Mycobacterium avium complex | JC virus
+> The germ names the missing defense. Catalase-positive germs suggest that the oxidative burst fails; a dog bite or tick followed by overwhelming sepsis suggests that the spleen is gone.
+~ W:Opportunistic_infection W:Mycobacterium_avium-intracellulare_infection W:Chronic_granulomatous_disease W:Overwhelming_post-splenectomy_infection W:Asplenia W:X-linked_agammaglobulinemia W:Common_variable_immunodeficiency W:HIV/AIDS W:Progressive_multifocal_leukoencephalopathy W:Cryptococcosis W:Mycobacterium_avium_complex W:Pneumocystis_pneumonia
+
+@tw1_imm_15 | micro | imm.hiv | H
+Cut from Gag: p24 | p17 | p7 | p6
+Cut from Pol: Reverse transcriptase | Integrase | Protease | RNase H
+Regulatory or accessory gene product: Tat | Rev | Nef | Vif
+Human molecule that HIV uses: CD4 | CCR5 | CXCR4 | Furin
+> Two proteases shape HIV. The virus's own protease cuts Gag and Pol, and drugs block it; the human enzyme furin cuts gp160 into gp120 and gp41.
+~ W:Lentiviral_vector_in_gene_therapy N:C21244 W:HIV W:Pol_(HIV) W:HIV-1_protease M:D054309 W:Lentivirus W:Simian_immunodeficiency_virus W:Vicriviroc W:Furin
+
+@tw1_imm_16 | path micro | imm.hiv | H
+Due to human herpesvirus 8: Kaposi sarcoma | Primary effusion lymphoma | Multicentric Castleman disease | Tumor nuclei positive for LANA
+Due to Epstein-Barr virus: Oral hairy leukoplakia | Plasmablastic lymphoma | Primary lymphoma of the brain | Monospot turns positive
+Due to human papillomavirus: Cervical cancer | Anal cancer | Condylomata acuminata | Cancer of the tonsil
+Due to cytomegalovirus: Retinitis like pizza pie | Linear ulcers in the esophagus | Colitis with low CD4 cells | Owl's eye nuclei
+> White patches on the side of the tongue that do not scrape off are Epstein-Barr virus, not Candida. Effusion lymphoma cells often carry that virus as well, but human herpesvirus 8 defines the tumor.
+~ N:C14327 W:Kaposi's_sarcoma-associated_herpesvirus W:LANA W:Primary_effusion_lymphoma N:C3952 W:Hairy_leukoplakia W:Plasmablastic_lymphoma W:AIDS-related_lymphoma W:Heterophile_antibody_test W:Cervical_cancer W:Anal_cancer W:Wart W:Human_papillomavirus_infection W:HPV-positive_oropharyngeal_cancer W:Human_betaherpesvirus_5 W:Cytomegalovirus_esophagitis W:Owl's_eye_appearance W:Cytomegalovirus_colitis

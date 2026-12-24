@@ -1,0 +1,242 @@
+%map raas | Renin, angiotensin, aldosterone and their drugs | Step | Works as | Made or found in | More activity, blood pressure
+%levels Liver makes the precursor | Blood enters the kidney | Salt sensor and renin cells | Renin cuts the precursor | Peptides are trimmed | Peptides act through the blood | Receptors and vessels respond | Adrenal cortex answers | Aldosterone in the blood | Inside the principal cell | Principal cell channels | Principal cell pump
+%site agt | Angiotensinogen {renin substrate, serpin a8, agt} | 1 | Hormone or peptide | Liver | Rises
+%site renart | Renal artery {renal arteries, kidney artery} | 2 | Cell or vessel | Kidney | Can go either way
+%site md | Macula densa {macula densa cells} | 3 | Cell or vessel | Kidney | Can go either way
+%site jg | Juxtaglomerular cells {jg cells, granular cells, juxtaglomerular cell} | 3 | Cell or vessel | Kidney | Rises
+%site b1 | Beta-1 adrenergic receptor {beta 1 receptor, beta-1 receptor, beta1, beta 1 adrenoceptor} | 3 | Receptor | Kidney | Rises
+%site renin | Renin {plasma renin, angiotensinogenase} | 4 | Enzyme | Kidney | Rises
+%site ang1 | Angiotensin I {angiotensin 1, ang i, at i} | 4 | Hormone or peptide | Blood | Rises
+%site ace | ACE {angiotensin-converting enzyme, angiotensin converting enzyme, kininase ii, ace1} | 5 | Enzyme | Vessel wall | Rises
+%site ace2 | ACE2 {angiotensin-converting enzyme 2, angiotensin converting enzyme 2} | 5 | Enzyme | Kidney | Falls
+%site nep | Neprilysin {neutral endopeptidase, cd10, atriopeptidase} | 5 | Enzyme | Kidney | Can go either way
+%site ang2 | Angiotensin II {angiotensin 2, ang ii} | 6 | Hormone or peptide | Blood | Rises
+%site brady | Bradykinin | 6 | Hormone or peptide | Blood | Falls
+%site anp | Atrial natriuretic peptide {anp, atrial natriuretic factor} | 6 | Hormone or peptide | Heart | Falls
+%site at1 | AT1 receptor {angiotensin ii receptor type 1, angiotensin ii type 1 receptor, at1} | 7 | Receptor | Vessel wall | Rises
+%site at2 | AT2 receptor {angiotensin ii receptor type 2, angiotensin ii type 2 receptor, at2} | 7 | Receptor | Vessel wall | Falls
+%site eff | Efferent arteriole {efferent glomerular arteriole, efferent} | 7 | Cell or vessel | Kidney | Rises
+%site zg | Zona glomerulosa {adrenal zona glomerulosa, glomerulosa} | 8 | Cell or vessel | Adrenal gland | Rises
+%site cyp | Aldosterone synthase {cyp11b2, 18-hydroxylase, corticosterone methyl oxidase} | 8 | Enzyme | Adrenal gland | Rises
+%site aldo | Aldosterone | 9 | Hormone or peptide | Adrenal gland | Rises
+%site mr | Mineralocorticoid receptor {aldosterone receptor, mr, nr3c2} | 10 | Receptor | Kidney | Rises
+%site hsd | 11-beta-hydroxysteroid dehydrogenase 2 {11 beta hydroxysteroid dehydrogenase type 2, 11 beta hsd2, 11beta-hsd2, hsd11b2} | 10 | Enzyme | Kidney | Falls
+%site enac | ENaC {epithelial sodium channel, amiloride-sensitive sodium channel} | 11 | Channel or pump | Kidney | Rises
+%site romk | ROMK {romk potassium channel, renal outer medullary potassium channel, kcnj1} | 11 | Channel or pump | Kidney | Can go either way
+%site pump | Sodium-potassium pump {na/k atpase, na+/k+-atpase, sodium potassium atpase} | 12 | Channel or pump | Kidney | Rises
+
+@l_raas_estrogen | physio pharm | cardio.pressure | H | agt
+A 24-year-old woman has a blood pressure of 148/94 at a yearly visit.
+It was normal last year, before she began a pill with estrogen and progestin.
+Estrogen makes her liver release more of one plasma protein.
+The protein belongs to the serpin family, although it blocks no enzyme.
+Renin cuts ten amino acids from its end.
+> Estrogen raises angiotensinogen from the liver. More raw material means more angiotensin II, so combined pills can raise blood pressure.
+~ W:Angiotensin W:Drospirenone O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions N:C113591
+
+@l_raas_fmd | path physio | renal.flow | H | renart
+A 32-year-old woman has high blood pressure that three drugs do not control.
+Renin and aldosterone are both high.
+The doctor hears a bruit over the abdomen.
+There is no plaque and no inflammation; the media of the vessel is thickened by collagen.
+An angiogram shows a string of beads just before the kidney.
+> Fibromuscular dysplasia narrows the renal artery. The kidney behind it senses low pressure and turns on renin, then aldosterone.
+~ W:Fibromuscular_dysplasia W:Renal_artery_stenosis W:Hyperaldosteronism
+
+@l_raas_md | physio | renal.normal | H | md
+A lab lowers the salt in the fluid that flows through one rat nephron.
+The arteriole that feeds its glomerulus widens.
+Renin release from nearby cells goes up.
+Prostaglandins carry the signal for both changes.
+The salt was sensed by a patch of tall, tightly packed tubule cells that touches the glomerulus.
+> The macula densa reads sodium chloride at the start of the distal tubule. Low salt means low flow, so it widens the afferent arteriole and calls for renin.
+~ W:Macula_densa W:Tubuloglomerular_feedback W:Juxtaglomerular_apparatus N:C33043 W:Distal_convoluted_tubule
+
+@l_raas_reninoma | path physio | renal.tumor | L | jg
+A 22-year-old man has severe high blood pressure that resists treatment.
+Potassium is 3.1 mEq/L.
+Renin and aldosterone are both very high, but both renal arteries are wide open.
+CT shows a small solid mass within one kidney, and removing it cures him.
+The tumor cells stain for renin, CD34 and smooth muscle actin.
+> A juxtaglomerular cell tumor makes renin. High renin with high aldosterone points upstream of the adrenal gland, to the kidney or its artery.
+~ W:Juxtaglomerular_cell_tumor N:C4162 W:Juxtaglomerular_apparatus M:D007606 W:Hyperaldosteronism
+
+@l_raas_beta | pharm physio | cardio.drugs | H | b1
+A 50-year-old man with high blood pressure starts nadolol.
+His heart rate falls from 88 to 60.
+His plasma renin falls too, although nothing has touched the renin molecule itself.
+The drug cut off a sympathetic signal at the juxtaglomerular apparatus.
+The same subtype of this Gs-coupled protein speeds the heart.
+> Sympathetic nerves release renin through beta-1 receptors. Beta blockers lower blood pressure partly by lowering renin.
+~ W:Nadolol O:pharmacology/18-4-beta-adrenergic-blockers W:Adrenergic_blocking_agent W:Juxtaglomerular_apparatus
+
+@l_raas_aliskiren | pharm | cardio.drugs | H | renin
+A 58-year-old man takes a pill for primary hypertension.
+He should not combine it with lisinopril or losartan, because he has diabetes.
+His angiotensin I and angiotensin II are both low.
+The angiotensinogen from his liver is left uncut.
+The drug, aliskiren, sits in a pocket of an aspartic protease made by the kidney.
+> Aliskiren blocks renin itself, so angiotensin I falls as well as angiotensin II. ACE inhibitors leave angiotensin I high.
+~ N:C65222 W:Aliskiren W:Renin
+
+@l_raas_ang1 | physio pharm | cardio.drugs | H | ang1
+A volunteer takes captopril while a lab follows his blood peptides.
+His plasma renin activity climbs.
+His aldosterone and the strongest vessel constrictor both fall.
+One peptide of ten amino acids builds up instead.
+It does little by itself and waits for an enzyme to clip off its last two amino acids.
+> With ACE blocked, renin and angiotensin I rise while angiotensin II and aldosterone fall. Exams like this pattern of arrows.
+~ W:ACE_inhibitor N:C340 W:Angiotensin-converting_enzyme O:anatomy-and-physiology-2e/25-4-microscopic-anatomy-of-the-kidney W:Angiotensin
+
+@l_raas_sarcoid | path immuno | pulm.restrict | H | ace
+A 34-year-old woman has a dry cough and enlarged lymph nodes at both hila.
+Her calcium is 11.2 mg/dL and her parathyroid hormone is not raised.
+Node biopsy shows granulomas without necrosis.
+Her blood holds too much of an enzyme that also helps doctors follow the disease.
+The enzyme is normally found on the lining cells of lung vessels and breaks down bradykinin.
+> Sarcoidosis often raises serum ACE. The finding supports the diagnosis but does not prove it, since other diseases raise it too.
+~ W:Sarcoidosis W:Angiotensin-converting_enzyme N:C91297 W:Bradykinin
+
+@l_raas_fetus | pharm path | ob.drugs | H | ace
+A newborn makes no urine and has small, stiff lungs.
+Ultrasound during the pregnancy showed too little amniotic fluid.
+The skull bones are poorly formed.
+The mother took a blood pressure pill that gave her a dry cough.
+Her drug stops the step that turns angiotensin I into angiotensin II.
+> ACE inhibitors harm the fetal kidney: little urine, little amniotic fluid, small lungs. Angiotensin receptor blockers and aliskiren are also avoided in pregnancy.
+~ N:C111908 W:ACE_inhibitor N:C247 W:Aliskiren W:Losartan
+
+@l_raas_covid | micro physio | pulm.lower | H | ace2
+A 70-year-old man has fever, cough and low oxygen after a family gathering.
+He soon loses his sense of smell.
+The spike protein of an RNA virus grips an enzyme on his cells to get in.
+That enzyme normally works against the pressure-raising arm of this system.
+It turns angiotensin II into angiotensin (1-7), which widens vessels.
+> SARS-CoV-2 enters through ACE2. The same enzyme turns angiotensin II into angiotensin (1-7), a vasodilator.
+~ W:Angiotensin-converting_enzyme_2 W:SARS-CoV-2 W:COVID-19 W:Angiotensin_(1-7)
+
+@l_raas_sacubitril | pharm | cardio.failure | H | nep
+A 66-year-old man with heart failure changes from enalapril to a two-drug tablet.
+He must wait 36 hours between the drugs to lower the risk of angioedema.
+The valsartan in the tablet covers a rise in angiotensin II that the partner causes.
+The partner drug also raises his natriuretic peptides.
+Its target is a zinc endopeptidase of the kidney that breaks these peptides down.
+> Sacubitril blocks neprilysin, so natriuretic peptides last longer. Angiotensin II lasts longer too, which is why valsartan is added.
+~ N:C162629 W:Sacubitril/valsartan N:C16836 W:Neprilysin
+
+@l_raas_angioedema | pharm immuno | cardio.drugs | H | brady
+A 61-year-old woman wakes with a swollen tongue and lips.
+She has no hives and no itching.
+She began lisinopril recently and has had a dry cough since.
+Antihistamines and steroids do not help.
+A small vasodilator peptide has built up, because the blocked enzyme is the one that destroys it.
+> ACE also breaks down bradykinin. Block it and bradykinin builds up: dry cough in some patients, angioedema in a few.
+~ W:Bradykinin W:Angioedema W:ACE_inhibitor
+
+@l_raas_anp | physio | cardio.normal | H | anp
+A healthy volunteer gets two liters of saline into a vein.
+Within hours his kidneys put out more sodium and water.
+Renin and aldosterone both fall.
+The signal comes from muscle cells in the heart that were stretched by the extra blood.
+It works through cyclic GMP and is broken down by neprilysin.
+> Stretched atria release ANP. It makes the kidney shed sodium and holds back renin and aldosterone, the opposite of angiotensin II.
+~ W:Atrial_natriuretic_peptide W:Natriuretic_peptide O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions O:anatomy-and-physiology-2e/25-8-endocrine-regulation-of-kidney-function
+
+@l_raas_shock | pharm physio | multi.shock | L | ang2
+A 55-year-old woman with septic shock stays at 70/40 mm Hg on norepinephrine.
+Her doctors add an infusion of a synthetic copy of a natural peptide.
+It raises calcium inside vascular smooth muscle, and the vessels tighten.
+It also makes her adrenal cortex release aldosterone.
+The natural form has eight amino acids and is made by an enzyme that ACE inhibitors block.
+> Angiotensin II is both a vasoconstrictor and a main driver of aldosterone. A synthetic form is used in septic shock.
+~ N:C142924 M:D000804 W:Septic_shock W:Angiotensin-converting_enzyme
+
+@l_raas_losartan | pharm | cardio.drugs | H | at1
+A 57-year-old man with diabetes stops lisinopril because of a dry cough.
+His new pill protects his kidneys as well, and the cough goes away.
+Bradykinin is still broken down as usual.
+Angiotensin II is still being made, yet his vessels relax and his aldosterone falls.
+The pill, losartan, sits on the protein where angiotensin II would act.
+> Angiotensin receptor blockers act after angiotensin II is made. ACE is left alone, so bradykinin does not build up and cough is rare.
+~ N:C66869 W:Losartan O:pharmacology/18-3-angiotensin-ii-receptor-blockers-arbs W:Angiotensin_II_receptor_type_1 W:Bradykinin
+
+@l_raas_at2 | physio | cardio.normal | L | at2
+Researchers stain tissue for a protein that binds angiotensin II.
+Fetal kidney and intestine are full of it; adult tissue has much less.
+In adults, the muscle of the uterus holds the most.
+Turning it on widens vessels, sheds sodium and favors apoptosis.
+Losartan does not block it.
+> AT1 does the well-known work of angiotensin II: tight vessels and aldosterone. AT2 does much the opposite and is found mostly before birth.
+~ M:D044139 W:Angiotensin_II_receptor_type_2 W:Angiotensin_II_receptor W:Losartan
+
+@l_raas_bilateral | pharm physio | renal.flow | H | eff
+A 72-year-old man with widespread atherosclerosis starts lisinopril.
+A week later his creatinine has climbed from 1.4 to 3.0 mg/dL.
+Both kidneys lie behind vessels narrowed by plaque.
+Angiotensin II had been keeping up the pressure inside his glomeruli.
+Without it, the vessel that carries blood away from the glomerulus has relaxed.
+> Angiotensin II tightens the efferent arteriole more than the afferent one and so protects filtration. ACE inhibitors undo this when both renal arteries are narrowed.
+~ W:Kidney_ischemia W:Angiotensin W:ACE_inhibitor W:Efferent_arteriole W:Hypertensive_encephalopathy
+
+@l_raas_conn | path physio | endo.adrenal | H | zg
+A 45-year-old woman has high blood pressure, muscle cramps and weakness.
+Potassium is 2.9 mEq/L and bicarbonate is 32 mEq/L.
+Aldosterone is high and renin is very low.
+CT shows a small mass in one gland above the kidney.
+The benign tumor makes the hormone that belongs to the narrow layer just under the capsule.
+> High aldosterone with low renin means the adrenal gland acts by itself. The outer layer, the zona glomerulosa, makes aldosterone.
+~ W:Primary_aldosteronism M:D015384 N:C4166 W:Hyperaldosteronism W:Aldosterone
+
+@l_raas_gra | gen physio | endo.adrenal | L | cyp
+A 16-year-old boy has severe high blood pressure, as did his mother at his age.
+Renin is low and potassium is low.
+Dexamethasone brings his pressure down.
+Two neighboring genes on chromosome 8 have fused into one that ACTH controls.
+The fused gene puts a mitochondrial enzyme of the outer cortex into the zona fasciculata.
+> In glucocorticoid-remediable aldosteronism, ACTH drives aldosterone synthase. Steroids turn off ACTH and with it the extra aldosterone.
+~ W:Glucocorticoid_remediable_aldosteronism D:14080 N:C127161 W:Aldosterone_synthase H:OMIM:103900
+
+@l_raas_addison | path physio | endo.adrenal | H | aldo
+A 38-year-old woman has lost weight and gets dizzy when she stands.
+Her palm creases and an old scar have turned dark.
+She craves salty food.
+Sodium is 128 mEq/L, potassium is 5.9 mEq/L and renin is high.
+She lacks the steroid that should hold on to sodium and shed potassium.
+> In Addison disease the whole cortex fails. Loss of aldosterone explains the high potassium; loss of cortisol frees ACTH, which darkens the skin.
+~ W:Addison's_disease W:Hypoaldosteronism M:D000450 N:C219 W:Aldosterone
+
+@l_raas_spironolactone | pharm | renal.drugs | H | mr
+A 64-year-old man with cirrhosis takes a pill to shrink his ascites.
+After some months his breasts are sore and enlarged.
+Potassium is 5.7 mEq/L.
+He changes to eplerenone, and his breasts improve.
+Both pills block a protein that switches on genes for sodium transport.
+> Spironolactone blocks the mineralocorticoid receptor but also androgen receptors, so men can grow breast tissue. Eplerenone is more selective.
+~ W:Spironolactone M:D000077545 W:Mineralocorticoid_receptor W:Potassium-sparing_diuretic O:pharmacology/37-2-feminizing-hormonal-therapy
+
+@l_raas_licorice | biochem pharm | endo.adrenal | H | hsd
+A 52-year-old man eats a bag of real black licorice every day.
+His blood pressure is 170/100 mm Hg and potassium is 2.8 mEq/L.
+Renin and aldosterone are both low.
+His cortisol now acts on kidney cells as if it were aldosterone.
+The enzyme that should turn cortisol into cortisone in those cells is blocked.
+> Cortisol fits the mineralocorticoid receptor as well as aldosterone does. The kidney is protected by 11-beta-HSD2, which licorice blocks.
+~ N:C61436 W:Enoxolone W:Apparent_mineralocorticoid_excess_syndrome M:D043209 W:Mineralocorticoid_receptor
+
+@l_raas_trimethoprim | pharm | renal.drugs | H | enac
+A 41-year-old man with HIV takes high-dose trimethoprim-sulfamethoxazole for pneumonia.
+Five days later his potassium is 6.1 mEq/L.
+Creatinine rises too, partly because the drug competes with it for secretion.
+Aldosterone and its receptor work normally.
+The drug blocks the same pore as amiloride and triamterene.
+> Trimethoprim acts like amiloride. With less sodium entering principal cells, less potassium leaves, and potassium rises.
+~ W:Trimethoprim W:Potassium-sparing_diuretic W:Hyperkalemia W:Epithelial_sodium_channel W:Trimethoprim/sulfamethoxazole
+
+@l_raas_magnesium | physio path | multi.fluid | H | romk
+A 49-year-old man with alcohol use disorder has cramps and a tremor.
+Potassium is 2.6 mEq/L and stays low after large doses of potassium.
+Magnesium is also very low.
+Only after he gets magnesium does the potassium come up.
+Magnesium normally plugs this pore, through which principal cells lose potassium into urine.
+> Low magnesium unplugs ROMK, so potassium keeps leaking into the urine. Replace magnesium first or the potassium will not stay.
+~ W:Magnesium_deficiency W:Primary_aldosteronism W:Hypokalemia

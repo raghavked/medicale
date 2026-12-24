@@ -1,0 +1,243 @@
+%map defense | Defense mechanisms by maturity | Maturity | What happens to the feeling | How it shows
+%levels Least mature: reality is refused | Immature: shown in deeds | Immature: inside the mind | Neurotic: the feeling is hidden or moved | Neurotic: the feeling is reasoned or ritualized away | Mature
+%site denial | Denial {psychotic denial, psychological denial} | 1 | Shut out | Belief
+%site delproj | Delusional projection {paranoid projection} | 1 | Put onto others | Belief
+%site distortion | Distortion {psychotic distortion} | 1 | Repainted | Belief
+%site actout | Acting out {acting-out} | 2 | Turned into action | Behavior
+%site passive | Passive aggression {passive-aggressive behavior, passive aggressive behavior, passive aggressiveness} | 2 | Turned into action | Behavior
+%site splitting | Splitting {black-and-white thinking, all-or-nothing thinking} | 3 | Repainted | Belief
+%site ideal | Idealization {idealisation} | 3 | Repainted | Belief
+%site projid | Projective identification | 3 | Put onto others | Behavior
+%site projection | Projection {psychological projection} | 3 | Put onto others | Belief
+%site fantasy | Fantasy {schizoid fantasy, autistic fantasy, daydreaming} | 3 | Repainted | Behavior
+%site identif | Identification {introjection, identification with the aggressor, internalization} | 3 | Taken in from others | Behavior
+%site repress | Repression | 4 | Shut out | Something missing
+%site displace | Displacement {displaced aggression} | 4 | Put onto others | Behavior
+%site reaction | Reaction formation {reaction-formation} | 4 | Repainted | Behavior
+%site dissoc | Dissociation {dissociative reaction} | 4 | Shut out | Something missing
+%site regress | Regression {psychological regression} | 4 | Turned into action | Behavior
+%site intellect | Intellectualization {intellectualisation} | 5 | Reasoned away | Talk
+%site isolate | Isolation of affect {isolation, isolation of emotion} | 5 | Shut out | Something missing
+%site rational | Rationalization {rationalisation, making excuses} | 5 | Reasoned away | Talk
+%site undo | Undoing | 5 | Turned into action | Behavior
+%site altruism | Altruism | 6 | Put to good use | Behavior
+%site anticip | Anticipation | 6 | Put to good use | Behavior
+%site humor | Humor {humour, joking} | 6 | Put to good use | Talk
+%site sublim | Sublimation | 6 | Put to good use | Behavior
+%site suppress | Suppression {conscious suppression} | 6 | Shut out | Something missing
+
+@l_def_denial | behav | psych.mind | H | denial
+A 58-year-old man is told that he has lung cancer.
+He leaves the hospital and makes plans for a long trip.
+A week later his family asks about treatment.
+He insists that he is healthy and that the test results are wrong.
+He does not put the fact aside for later; he refuses to accept that it is real.
+> A painful outer fact is refused. In suppression the fact is accepted, but the worry is put off on purpose. Many books file denial simply as immature.
+~ W:Defence_mechanism N:C99675 M:D003717 O:lifespan-development/17-3-coping-with-death O:lifespan-development/14-1-development-of-self-personality-and-identity-in-middle-adulthood
+
+@l_def_delproj | behav path | psych.psychosis | L | delproj
+A 24-year-old man has kept to his room for months and hears voices.
+His family says that he hates his brother, but he says that he feels no anger.
+He is certain that his brother is plotting to kill him.
+No evidence changes this belief, and he will not eat at home for fear of poison.
+His own hostile wish now stands outside him, and reality can no longer correct it.
+> The feeling is attributed to another person, and the belief is fixed. When reality still counts, it is plain projection, an immature defense.
+~ W:Defence_mechanism M:D011385 W:Persecutory_delusion
+
+@l_def_actout | behav | psych.mind | H | actout
+A 15-year-old girl's parents say that they will divorce.
+She has begun shoplifting, smoking and throwing tantrums.
+Asked about her feelings, she says that she has none.
+She does not need what she takes, and the behavior is destructive to her.
+The impulse is expressed directly in action, with no awareness of the emotion that drives it.
+> A feeling that cannot be put into words comes out as risky or destructive deeds. Tantrums and shoplifting are typical forms.
+~ W:Acting_out W:Defence_mechanism M:D000184 W:Psychological_stress
+
+@l_def_passive | behav | psych.person | H | passive
+A resident is furious about the call schedule that his chief has made.
+He smiles and tells her that he is happy to help.
+Then he hands in every report late and forgets the list she asked for.
+Asked if something is wrong, he says, "No, nothing at all."
+The hostility shows only by the indirect route.
+> Anger toward someone is shown indirectly, through delay, forgetting and sulking, and it is never spoken aloud.
+~ W:Defence_mechanism W:Passive-aggressive_behavior W:Psychological_stress W:Passive–aggressive_personality_disorder
+
+@l_def_split | behav path | psych.person | H | splitting
+A 26-year-old woman has stormy relationships and scars on her forearms.
+On Monday she tells her nurse that he is the only one who understands her.
+On Tuesday he is late, and she says that he is wicked and that she hates him.
+The therapist she admired last month is now the worst in the world.
+In her eyes nobody can be a mixture of good and bad.
+> People are all good or all bad, with nothing in between. This is typical of borderline personality disorder.
+~ W:Splitting_(psychology) W:Defence_mechanism W:Borderline_personality_disorder
+
+@l_def_ideal | behav | psych.mind | L | ideal
+A 31-year-old man began therapy three weeks ago.
+He says that his therapist is perfect and wiser than anyone.
+When she makes a mistake, he will not see it as a fault.
+He does not see other people as bad, and his view of her has not swung to contempt.
+He gives her far more fine qualities than any human being has.
+> Only the good is seen, and it is exaggerated. If the same person turned all bad the next day, it would be splitting.
+~ W:Defence_mechanism W:Idealization_and_devaluation
+
+@l_def_projid | behav | psych.person | L | projid
+A patient cannot bear his own rage, and he is not aware of it.
+He keeps telling his calm therapist that she is angry with him.
+He needles her, comes late and doubts each word she says.
+After a month she notices that she snaps at him, as she does with nobody else.
+What he could not accept in himself has now been stirred up in her.
+> The other person is led to feel or act out what was put onto them. In plain projection the other person does not change.
+~ W:Defence_mechanism W:Object_relations_theory
+
+@l_def_projection | behav | psych.mind | H | projection
+A 41-year-old man starts to check his wife's phone every night.
+For weeks he has been drawn to a woman at work, and the thought shames him.
+He tells his wife that she must be longing for an affair.
+She is faithful, and nothing in how she behaves or feels has changed.
+He sees his own unwanted wish in her, but he backs down when she proves him wrong.
+> "I want this" becomes "you want this." In displacement the feeling stays one's own and only its target changes.
+~ M:D011385 W:Defence_mechanism W:Psychological_projection O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
+
+@l_def_fantasy | behav | psych.mind | L | fantasy
+A 13-year-old boy is bullied at school and has no friends.
+He does not fight back, complain or tell anyone.
+He spends hours each day alone in an imaginary world that he has created.
+There he is a feared general, and his classmates obey him.
+He knows that none of it is real, but he settles his conflicts there and not in life.
+> Withdrawal into an imagined world settles conflict only in the mind. Reality is still known, unlike in a delusion.
+~ W:Defence_mechanism M:D005201 W:Fantasy_(psychology) W:Maladaptive_daydreaming W:Bullying
+
+@l_def_identif | behav | psych.mind | H | identif
+A 10-year-old boy is often hurt and humiliated by his stepfather.
+At home he is anxious and never fights back.
+At school he now bullies other children in the same words and voice that his stepfather uses.
+He is not aware of the likeness.
+He has unconsciously taken on the personality traits of an adult he fears.
+> Taking on the traits of a feared person is identification with the aggressor. Copying a loved parent works in the same way.
+~ M:D007062 W:Introjection W:Defence_mechanism W:Child_Identity
+
+@l_def_repress | behav | psych.mind | H | repress
+A 29-year-old woman feels sick with fear when she smells smoke, and cannot say why.
+Her sister tells her that they were both trapped in a fire when she was 7.
+She recalls that year well, but nothing at all about a fire.
+She has never made an effort to forget anything.
+An unbearable memory was pushed out of awareness without her knowing it.
+> The mind forgets without intent. In suppression a person decides to put a thought aside and can call it back.
+~ M:D012094 W:Defence_mechanism O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective W:Motivated_forgetting
+
+@l_def_displace | behav | psych.mind | H | displace
+A 45-year-old man is shouted at by his boss in front of the team.
+He does not answer back, because his boss could take away his job.
+He comes home and yells at his children about a towel on the floor.
+He knows that he is angry, but not where the anger comes from.
+The emotion is the same; it has only been redirected to a less threatening target.
+> The emotion moves from a dangerous target to a safe one. In projection the emotion itself is attributed to someone else.
+~ W:Displacement_(psychology) W:Defence_mechanism M:D004208 W:Psychological_stress
+
+@l_def_reaction | behav | psych.mind | H | reaction
+A 34-year-old woman's mother-in-law moves in and criticizes everything she does.
+She buys her flowers each week and praises her loudly to every visitor.
+Friends find the affection exaggerated and a little forced.
+Asked if she is ever annoyed, she says, "Never. I adore her."
+She shows the exact opposite of a feeling that she is not aware of.
+> A hidden feeling is turned into its opposite, often in excess. Nothing is being atoned for, as it would be in undoing.
+~ W:Defence_mechanism O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective W:Displacement_(psychology)
+
+@l_def_dissoc | behav | psych.soma | H | dissoc
+A 27-year-old woman is assaulted on her way home.
+Soon afterward she is calm and feels detached and unreal.
+She felt outside her body, as if she watched it all happen to someone else.
+She has no memory of two hours of that evening.
+For a time her sense of identity and awareness changed, and this kept the distress away.
+> Under extreme stress, identity, memory or awareness is altered for a while. In isolation of affect, self and memory stay whole.
+~ W:Defence_mechanism W:Dissociation_(psychology) W:Dissociative_disorder W:Depersonalization
+
+@l_def_regress | behav | dev.child | H | regress
+A 6-year-old girl is in hospital for two weeks with a broken femur.
+She was dry at night from the age of 3, but now she wets the bed.
+Her urine test is normal.
+She whines, acts like a baby and will drink only out of a bottle.
+Under stress she has returned to an earlier stage of development.
+> Under stress people return to an earlier stage of development. A new sibling or a stay in hospital is a common trigger in children.
+~ M:D012043 W:Regression_(psychology) O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective W:Defence_mechanism W:Nocturnal_enuresis
+
+@l_def_intellect | behav | psych.mind | H | intellect
+A 52-year-old engineer learns that she has pancreatic cancer.
+She accepts the diagnosis and comes to every visit on time.
+She brings charts of survival curves and debates the methods of each trial.
+Asked how she is coping, she explains how the KRAS gene works.
+Abstract analysis keeps her at a distance from her fear.
+> The person thinks about the threat in order not to feel it. In rationalization, reasons are made up to excuse a deed or a loss.
+~ W:Defence_mechanism W:Coping
+
+@l_def_isolate | behav | psych.anxiety | H | isolate
+A police officer describes a traumatic event in which three children died.
+He remembers it all and gives graphic details.
+He uses no abstract analysis and makes no excuses.
+His voice and face are flat, with no emotional response.
+The idea is still in his mind, but the emotion has been separated from it.
+> The facts are kept and the emotion is missing. It is often seen in obsessive-compulsive disorder and after trauma.
+~ W:Defence_mechanism W:Isolation_(psychology) W:Reduced_affect_display
+
+@l_def_rational | behav | psych.mind | H | rational
+A 23-year-old man is rejected by the only school where he wanted to study.
+He felt sure that he would get in, and the loss is hard to tolerate.
+He now says that the school is bad and that he never really wanted it.
+He has convinced himself that all is right, and he believes it.
+The reasons are apparently logical, but his real feelings are not among them.
+> A plausible reason is found after the event to spare the person pain. The speaker believes it, so it is not a lie.
+~ M:D011908 W:Defence_mechanism O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
+
+@l_def_undo | behav path | psych.anxiety | H | undo
+A 32-year-old woman has a sudden thought of stabbing her baby and is horrified.
+Each time it comes, she taps the crib four times and says a prayer.
+She knows that tapping cannot protect anyone.
+If she is interrupted, she must start again.
+The ritual is meant to cancel a thought, as if it had never been there.
+> A symbolic act takes back a forbidden thought or deed. It is typical of obsessive-compulsive disorder.
+~ W:Undoing_(psychology) W:Defence_mechanism W:Obsessive–compulsive_disorder
+
+@l_def_altruism | behav | psych.mind | H | altruism
+A 49-year-old man lost his daughter to leukemia last year.
+He still weeps on her birthday and talks about it openly.
+Every Saturday he drives sick children and their parents to the clinic.
+He takes no money for it, and no guilt drives him.
+Being of service to others gives him comfort and real pleasure.
+> Distress is met by helping others, and the helper gains from it. In sublimation the urge itself is turned into an accepted activity.
+~ W:Defence_mechanism M:D000533 W:Altruism
+
+@l_def_anticip | behav | psych.mind | L | anticip
+A 38-year-old woman will start chemotherapy in three weeks.
+She says frankly that she is afraid of losing her hair and of being sick.
+She buys a wig now and prepares meals for the days when she will have nausea.
+She asks a friend to stay with her on the worst days.
+She does not avoid the thought; she makes realistic plans for future discomfort.
+> Realistic planning for future discomfort lowers its sting. In suppression the worry would be set aside for now.
+~ W:Defence_mechanism W:Chemotherapy
+
+@l_def_humor | behav | psych.mind | H | humor
+A 61-year-old man loses his left foot to diabetes.
+He attends his rehabilitation and talks directly about his grief.
+He tells other patients that shoes should now cost him half the price.
+They laugh, and he feels some relief from his fear.
+An unpleasant fact is expressed openly in a form that gives pleasure to others.
+> A hard truth is faced and shared in a comic form, without harm to anyone. That makes it mature.
+~ W:Defence_mechanism W:Psychological_stress W:Coping W:Amputation
+
+@l_def_sublim | behav | psych.mind | H | sublim
+A 20-year-old man grew up in a violent home.
+Since his teens he has often felt a strong urge to hit people.
+He has never been arrested, and he has never hurt a classmate.
+He plays rugby, a heavy contact sport, and is the best on his team.
+An aggressive impulse has been transformed into socially acceptable action.
+> An unacceptable urge is channeled into something useful. In displacement the outlet is safer but not useful to anyone.
+~ M:D013359 W:Sublimation_(psychology) W:Defence_mechanism
+
+@l_def_suppress | behav | psych.mind | H | suppress
+A student learns the night before a test that her father is ill.
+Her mother is with him, and he is not in danger.
+She makes a conscious decision not to think about it until the test is over.
+The next day she gives the thought her full attention, cries and goes home.
+She delayed the distressing emotion on purpose and could access it later.
+> This is the shutting out of a thought by choice. Repression does the same without the person knowing it.
+~ W:Defence_mechanism W:Thought_suppression W:Motivated_forgetting

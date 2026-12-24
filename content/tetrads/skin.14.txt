@@ -1,0 +1,135 @@
+@t14_skin_01 | path histo | skin.normal | H
+Skin lesion with a pocket of fluid or pus: Vesicle | Bulla | Pustule | Furuncle
+Raised skin lesion with no pocket inside: Papule | Plaque | Nodule | Wheal
+Visible break in the skin surface: Erosion | Ulcer | Fissure | Excoriation
+Change seen only under the microscope: Acantholysis | Spongiosis | Acanthosis | Parakeratosis
+> Two watery traps: a wheal is swollen dermis with no cavity, and spongiosis is fluid between keratinocytes that only a biopsy shows.
+~ W:Blister W:Vesiculobullous_disease W:Boil W:Papule N:C3373 N:C50811 W:Hives W:Skin_fissure N:C34599 M:D012883 W:Acantholysis N:C96291 N:C34892 W:Epidermis H:ORPHA:2841
+
+@t14_skin_02 | histo anat | skin.normal | H
+Belongs to the stratum basale: Merkel cell | Melanocyte | Hemidesmosome | Keratin 14
+Made by keratinocytes above the basal layer: Keratohyalin granule | Lamellar granule | Filaggrin | Cornified envelope
+Belongs to the dermis: Meissner corpuscle | Elastin fibers | Arrector pili | Fibroblast
+Part of the nail unit: Lunula | Eponychium | Hyponychium | Nail matrix
+> Two touch receptors sit in different layers: a Merkel cell in the basal epidermis, a Meissner corpuscle in a dermal papilla.
+~ W:Stratum_basale N:C12592 W:Epidermis W:Dermoepidermal_junction D:0060735 W:Stratum_granulosum W:Filaggrin W:Lamellar_bodies M:D055233 W:Dermis W:Dermal_fibroblast O:anatomy-and-physiology-2e/5-1-layers-of-the-skin O:anatomy-and-physiology-2e/5-2-accessory-structures-of-the-skin W:Lunula_(anatomy) W:Eponychium N:C165660
+
+@t14_skin_03 | histo physio | skin.normal | H
+Eccrine sweat gland: Cooling by evaporation | Cholinergic nerve fibers | Highest density on the palms | Tested for cystic fibrosis
+Apocrine sweat gland: Inactive until puberty | Odorless until bacteria act | Ceruminous gland is one kind | Modified into mammary glands
+Sebaceous gland: Cells rupture to release it | Meibomian gland is one kind | Fetal vernix caseosa | Secretes sebum
+Melanocyte: Comes from the neural crest | Lost in vitiligo | Contains tyrosinase | Found in the stratum basale
+> Glands with special names hide here: the ear canal makes wax with apocrine glands, but the Meibomian gland of the eyelid is sebaceous.
+~ N:C32490 W:Eccrine_sweat_gland W:Sweat_gland W:Sudomotor W:Sweat_test W:Apocrine_sweat_gland N:C32294 W:Sebaceous_gland N:C33075 W:Vernix_caseosa W:Skin_appendage W:Melanocyte W:Vitiligo W:Tyrosinase W:Stratum_basale
+
+@t14_skin_04 | micro path | skin.infect | H
+Measles: White spots inside the cheeks | Children are given vitamin A | Cough, coryza, conjunctivitis | Panencephalitis years later
+Rubella: Forchheimer spots | Patent ductus in a newborn | Three-day rash | Congenital deafness
+Parvovirus B19: Slapped cheeks | Aplastic crisis | Hydrops fetalis | P antigen on red cells
+Varicella: Dormant in dorsal root ganglia | Fetal limbs with scarring | Successive crops of vesicles | Shingles decades later
+> Three of these viruses harm a fetus in different ways: parvovirus B19 by anemia, rubella by heart and ear defects, varicella by limb scars.
+~ W:Measles O:microbiology/22-3-viral-infections-of-the-respiratory-tract W:Subacute_sclerosing_panencephalitis M:D013344 W:Rubella W:Congenital_rubella_syndrome W:Fifth_disease W:Parvovirus_B19 M:D002644 N:C116800 N:C71079 W:Varicella_zoster_virus W:Shingles
+
+@t14_skin_05 | micro | skin.infect | H
+Streptococcus pyogenes: Erysipelas | Scarlet fever | M protein | Hyaluronic acid capsule
+Staphylococcus aureus: Scalded skin syndrome | Bullous impetigo | Carbuncle | Protein A
+Pseudomonas aeruginosa: Hot tub folliculitis | Ecthyma gangrenosum | Blue-green pigment | Green nail syndrome
+Bacillus anthracis: Painless black eschar | Edema factor | Poly-D-glutamate capsule | Handling wool and hides
+> Black dead skin has two sources here: painless in cutaneous anthrax, and ecthyma gangrenosum when Pseudomonas is in the blood.
+~ W:Streptococcus_pyogenes W:Erysipelas W:Scarlet_fever W:M_protein_(Streptococcus) W:Staphylococcus_aureus W:Staphylococcal_scalded_skin_syndrome W:Bullous_impetigo W:Protein_A W:Carbuncle W:Hot_tub_folliculitis W:Ecthyma_gangrenosum W:Pseudomonas_aeruginosa W:Green_nail_syndrome W:Anthrax W:Bacillus_anthracis O:microbiology/21-2-bacterial-infections-of-the-skin-and-eyes
+
+@t14_skin_06 | micro | skin.infect | H
+Microbe carried to people by an arthropod: Lyme disease | Cutaneous leishmaniasis | Epidemic typhus | Rocky Mountain spotted fever
+Animal parasite in or on the skin: Scabies | Head lice | Cutaneous larva migrans | Tungiasis
+Microbe enters by a wound from soil, plants or water: Sporotrichosis | Chromoblastomycosis | Mycetoma | Fish tank granuloma
+Fungus that feeds on keratin: Ringworm | Athlete's foot | Tinea capitis | Jock itch
+> Names mislead: ringworm is a fungus with no worm, while cutaneous larva migrans is a real hookworm larva burrowing in the epidermis.
+~ D:11729 W:Cutaneous_leishmaniasis M:D014438 M:D012373 W:Scabies W:Head_lice_infestation W:Cutaneous_larva_migrans W:Tungiasis W:Sporotrichosis W:Chromoblastomycosis W:Mycetoma W:Aquarium_granuloma M:D014005 D:8913 W:Athlete's_foot W:Tinea_cruris W:Tinea_capitis
+
+@t14_skin_07 | micro | skin.infect | H
+Human papillomavirus: Koilocytes | Plantar wart | Condylomata acuminata | E6 protein breaks down p53
+Herpes simplex virus: Whitlow of a finger | Eczema herpeticum | Latent in trigeminal ganglion | Cold sore
+Molluscum contagiosum: Poxvirus | Pearly with a dimpled center | Henderson-Patterson bodies | DNA copied in the cytoplasm
+Coxsackievirus A: Herpangina | Hand, foot, and mouth disease | Single-stranded RNA genome | Fecal-oral spread
+> Herpangina sounds like herpes, but coxsackievirus A causes it. It is also the only RNA virus on this board.
+~ O:microbiology/23-4-viral-infections-of-the-reproductive-system W:Plantar_wart M:D003218 N:C1397 W:Herpetic_whitlow D:8607 W:Eczema_herpeticum W:Cold_sore W:Herpes_simplex_virus W:Molluscum_contagiosum W:Poxviridae W:Herpangina N:C112242 W:Coxsackie_A_virus W:Enterovirus
+
+@t14_skin_08 | pharm micro | skin.infect | H
+Cuts off fungal ergosterol synthesis: Terbinafine | Tolnaftate | Clotrimazole | Ketoconazole
+Blocks bacterial protein synthesis: Mupirocin | Clindamycin | Doxycycline | Linezolid
+Blocks viral DNA polymerase: Valacyclovir | Penciclovir | Foscarnet | Cidofovir
+Kills lice or mites: Permethrin | Ivermectin | Malathion | Spinosad
+> Mupirocin does not touch the ribosome: it blocks isoleucyl-tRNA synthetase. The other three in its group bind the ribosome itself.
+~ M:D000077291 N:C48019 N:C47763 N:C381 W:Ketoconazole N:C29271 W:Clindamycin N:C457 W:Linezolid N:C28235 N:C66337 N:C71630 N:C1600 N:C29354 W:Ivermectin N:C47593 O:pharmacology/7-6-antiparasitic-and-anthelminthic-drugs
+
+@t14_skin_09 | path | skin.inflame | H
+Psoriasis: Auspitz sign | Nail pits | Silvery scale | Stratum granulosum thinned
+Lichen planus: Wickham striae | Saw-tooth epidermis | Purple polygonal papules | Civatte bodies
+Atopic dermatitis: Filaggrin mutation | Insides of elbows and knees | Dennie-Morgan fold | Treated with dupilumab
+Dermatitis herpetiformis: Granular IgA deposits | Clears without gluten | Treated with dapsone | Epidermal transglutaminase
+> Elbows and knees fit several of these. The folds point to atopic dermatitis; the outer side points to psoriasis or dermatitis herpetiformis.
+~ W:Auspitz's_sign W:Psoriasis N:C78496 M:D008010 W:Lichen_planus W:Keratinocyte W:Atopic_dermatitis W:Dennie–Morgan_fold W:Dupilumab W:Dermatitis_herpetiformis W:Dapsone
+
+@t14_skin_10 | path micro | skin.inflame | H
+Erythema nodosum: Tender lumps on both shins | Septal panniculitis | Sarcoidosis with hilar nodes | Crohn disease flare
+Erythema multiforme: Target lesions on both hands | Herpes simplex sets it off | Acyclovir prevents recurrence | Minor and major forms
+Erythema migrans: Bull's-eye at a tick bite | Caused by a spirochete | Facial palsy may follow | First stage of Lyme disease
+Erythema marginatum: Pink rings on the trunk | Jones major criterion | Comes with Sydenham chorea | Part of rheumatic fever
+> Ring shapes repeat, so use the setting: a target on the hands after herpes, one spreading ring at a tick bite, or rings on the trunk in rheumatic fever.
+~ W:Erythema_nodosum W:Crohn's_disease W:Löfgren_syndrome W:Erythema_multiforme W:Target_lesion N:C3024 W:Erythema_migrans N:C119047 N:C119037 N:C45161 W:Lyme_disease W:Erythema_marginatum W:Rheumatic_fever W:Sydenham's_chorea
+
+@t14_skin_11 | path | skin.inflame | H
+Linked to chronic hepatitis C: Lichen planus | Porphyria cutanea tarda | Necrolytic acral erythema | Mixed cryoglobulin purpura
+Skin change seen with diabetes mellitus: Necrobiosis lipoidica | Malum perforans | Atrophic lesions on the shins | Eruptive xanthomas
+Points to a cancer inside the body: Leser-Trélat sign | Necrolytic migratory erythema | Tripe palms | Florid papillomatosis
+Set off by group A streptococcus: Guttate psoriasis | Scarlet fever | Erythema marginatum | Erysipelas
+> Three names start alike: necrolytic acral erythema goes with hepatitis C, necrolytic migratory erythema with glucagonoma, necrobiosis with diabetes.
+~ W:Hepatitis_C W:Porphyria_cutanea_tarda W:Necrolytic_acral_erythema W:Cryoglobulinemia W:Cryoglobulinemic_vasculitis W:Diabetic_dermadrome W:Diabetic_dermopathy W:Malum_perforans W:Xanthoma W:Leser–Trélat_sign W:Necrolytic_migratory_erythema W:Tripe_palms W:Florid_cutaneous_papillomatosis W:Psoriasis W:Scarlet_fever W:Rheumatic_fever W:Erysipelas
+
+@t14_skin_12 | immuno path | skin.inflame | H
+Type I hypersensitivity: Hives after eating peanuts | Wheal at a skin prick test | Penicillin anaphylaxis | IgE reaction to latex
+Type II hypersensitivity: Pemphigus vulgaris | Pemphigus foliaceus | Bullous pemphigoid | Gestational pemphigoid
+Type III hypersensitivity: Serum sickness | Arthus reaction | IgA vasculitis | Cryoglobulinemic vasculitis
+Type IV hypersensitivity: Poison ivy rash | Nickel dermatitis | Tuberculin skin test | Stevens-Johnson syndrome
+> Two skin tests, two arms: a prick test wheals in minutes through IgE, while a tuberculin bump builds over days through T cells.
+~ W:Patch_test W:Skin_allergy_test W:Allergy O:microbiology/19-1-hypersensitivities W:Anaphylaxis W:Side_effects_of_penicillin W:Pemphigus_vulgaris W:Pemphigus_foliaceus W:Bullous_pemphigoid W:Gestational_pemphigoid M:D007105 W:Arthus_reaction M:D011695 W:Cryoglobulinemic_vasculitis H:ORPHA:91138 D:3819 W:Metal_allergy W:Mantoux_test W:Stevens–Johnson_syndrome
+
+@t14_skin_13 | pharm immuno | skin.inflame | H
+Binds TNF: Infliximab | Etanercept | Adalimumab | Certolizumab
+Blocks an interleukin or its receptor: Dupilumab | Ustekinumab | Secukinumab | Guselkumab
+Blocks an enzyme inside the cell: Methotrexate | Apremilast | Tofacitinib | Tacrolimus
+Switches genes through a nuclear receptor: Calcipotriene | Tazarotene | Acitretin | Hydrocortisone
+> Tacrolimus works inside the cell but on calcineurin, a phosphatase. It lowers interleukin-2 without ever binding an interleukin.
+~ M:D000069285 N:C2381 N:C65216 N:C97947 N:C162455 N:C84237 N:C152315 N:C150390 W:Methotrexate N:C147044 N:C95800 N:C1311 W:Calcipotriol N:C28900 N:C29487 N:C52101 N:C985 N:C48022 N:C17071
+
+@t14_skin_14 | path | skin.tumor | H
+Basal cell carcinoma: Nuclei palisade at the edge | Hedgehog pathway mutation | Pearly, with telangiectasia | Treated with vismodegib
+Squamous cell carcinoma: Keratin pearls | Marjolin ulcer in a burn scar | Grows from actinic keratosis | In situ form: Bowen disease
+Melanoma: BRAF V600E | Breslow depth | Germline CDKN2A mutation | Stains for S100
+Seborrheic keratosis: Stuck-on look | Horny cysts within it | Many at once: Leser-Trélat | Benign basaloid growth
+> Pearly skin is not a keratin pearl: the pearly bump with vessels is basal cell carcinoma, and keratin pearls on biopsy mean squamous cell carcinoma.
+~ W:Basal-cell_carcinoma N:C5616 W:Hedgehog_signaling_pathway W:Skin_cancer W:Vismodegib M:D001913 D:7363 W:Marjolin's_ulcer W:Cutaneous_squamous-cell_carcinoma M:D055623 N:C64768 W:Breslow's_depth N:C8498 W:S100_protein W:Seborrheic_keratosis N:C9006 W:Leser–Trélat_sign
+
+@t14_skin_15 | path histo | skin.tumor | H
+Tumor of keratinocytes: Seborrheic keratosis | Actinic keratosis | Squamous cell carcinoma | Keratoacanthoma
+Tumor of T cells: Mycosis fungoides | Sézary syndrome | Lymphomatoid papulosis | Skin lymphoma from HTLV-1
+Tumor of vessel lining cells: Kaposi sarcoma | Angiosarcoma | Cherry angioma | Strawberry mark
+Tumor of pigment cells or nerve sheath: Blue nevus | Neurofibroma | Melanoma | Spitz nevus
+> Mycosis fungoides sounds like a fungus and papulosis sounds like a rash, yet both are growths of T cells that home to skin.
+~ N:C9006 M:D055623 W:Cutaneous_squamous-cell_carcinoma W:Keratoacanthoma W:Trichohyalin N:C3246 W:Mycosis_fungoides M:D012751 N:C7199 D:0050523 W:Adult_T-cell_leukemia/lymphoma N:C9087 N:C9426 N:C4390 W:Hemangioma W:Infantile_hemangioma N:C3803 N:C3272 N:C3224 N:C27007
+
+@t14_skin_16 | path | skin.tumor | H
+Form of melanoma, in situ or invasive: Lentigo maligna | Acral lentiginous | Superficial spreading | Nodular with no radial growth
+Benign mole of pigment cells: Blue nevus | Spitz nevus | Halo nevus | Compound nevus
+Flat brown spot, neither mole nor cancer: Solar lentigo | Freckle | Melasma | Café au lait spot
+Dark raised or velvety skin, not melanocytic: Seborrheic keratosis | Dermatofibroma | Acanthosis nigricans | Pigmented basal cell cancer
+> Lentigo alone is not a diagnosis: solar lentigo is a harmless sun spot, while lentigo maligna is melanoma in situ on sun-worn skin.
+~ N:C3224 N:C3510 N:C43372 W:Café_au_lait_spot N:C40460 N:C205127 N:C3803 W:Spitz_nevus N:C7602 N:C3901 N:C26881 W:Lentigo W:Freckle N:C112824 W:Seborrheic_keratosis N:C6801 M:D018219 D:3138 N:C9359
+
+@t14_skin_17 | pharm immuno | skin.tumor | L
+Takes a brake off T cells: Ipilimumab | Nivolumab | Cemiplimab | Relatlimab
+Blocks BRAF or MEK: Vemurafenib | Dabrafenib | Trametinib | Cobimetinib
+Used for cutaneous T-cell lymphoma: Mogamulizumab | Bexarotene | Romidepsin | Vorinostat
+Put on the skin for actinic keratosis: Fluorouracil | Imiquimod | Diclofenac | Aminolevulinic acid
+> Mogamulizumab is no checkpoint drug: it binds CCR4 on the malignant T cells. Cemiplimab blocks PD-1 and treats squamous cell carcinoma of the skin.
+~ W:Ipilimumab N:C2654 W:Nivolumab W:Cemiplimab N:C111999 N:C64768 W:Dabrafenib W:Trametinib W:Cobimetinib W:Mogamulizumab N:C189666 N:C198010 W:Romidepsin W:Vorinostat W:Fluorouracil W:Imiquimod W:Actinic_keratosis

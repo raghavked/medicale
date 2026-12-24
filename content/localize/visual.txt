@@ -1,0 +1,229 @@
+%map visual | Visual pathway | Station | Lies in | Made of | Field lost if one side is hurt
+%levels Photoreceptors | Inner retina | Optic nerve head | Optic nerve | Optic chiasm | Optic tract | Hypothalamus and midbrain stations | Thalamic relay | Optic radiation | Primary visual cortex | Beyond the primary cortex
+%site rods | Rods {rod, rod cells, rod photoreceptors} | 1 | Eye | Cells | One eye only
+%site cones | Cones {cone, cone cells, cone photoreceptors} | 1 | Eye | Cells | One eye only
+%site bipolar | Bipolar cells {bipolar cell, retinal bipolar cells} | 2 | Eye | Cells | One eye only
+%site rgc | Retinal ganglion cells {ganglion cells, retinal ganglion cell, ganglion cell layer} | 2 | Eye | Cells | One eye only
+%site disc | Optic disc {optic nerve head, optic papilla, blind spot} | 3 | Eye | Axons | One eye only
+%site nerve | Optic nerve {cranial nerve ii, cn ii, cn 2, second cranial nerve} | 4 | Orbit and skull base | Axons | One eye only
+%site junction | Junction of optic nerve and chiasm {anterior chiasm, wilbrand knee, optic nerve-chiasm junction, anterior optic chiasm} | 5 | Orbit and skull base | Axons | Both eyes, unlike parts
+%site chiasm | Center of the optic chiasm {optic chiasm, chiasm, middle of the optic chiasm, body of the optic chiasm} | 5 | Orbit and skull base | Axons | Both eyes, unlike parts
+%site latchiasm | Lateral edges of the optic chiasm {lateral chiasm, lateral optic chiasm, sides of the optic chiasm} | 5 | Orbit and skull base | Axons | One eye only
+%site tract | Optic tract | 6 | Diencephalon | Axons | Same half of both eyes
+%site scn | Suprachiasmatic nucleus {scn, suprachiasmatic nuclei} | 7 | Diencephalon | Cells | None
+%site pretectal | Pretectal nuclei {pretectal nucleus, pretectum, pretectal area} | 7 | Midbrain | Cells | None
+%site ew | Edinger-Westphal nucleus {edinger westphal, accessory oculomotor nucleus, edinger-westphal nuclei} | 7 | Midbrain | Cells | None
+%site dorsal | Dorsal midbrain {superior colliculus, tectum, superior colliculi, tectal plate, vertical gaze center} | 7 | Midbrain | Cells | None
+%site lgn | Lateral geniculate nucleus {lgn, lateral geniculate body, lateral geniculate} | 8 | Diencephalon | Cells | Same half of both eyes
+%site meyer | Meyer loop {meyer's loop, temporal optic radiation, lower optic radiation, inferior optic radiation} | 9 | Cerebrum | Axons | Same quarter of both eyes
+%site parietal | Parietal optic radiation {baum loop, baum's loop, dorsal optic radiation, upper optic radiation, superior optic radiation} | 9 | Cerebrum | Axons | Same quarter of both eyes
+%site v1 | Primary visual cortex {striate cortex, v1, area 17, occipital cortex, visual cortex, occipital lobe, calcarine cortex} | 10 | Cerebrum | Cells | Same half of both eyes
+%site cuneus | Cuneus {upper bank of the calcarine sulcus, cuneus gyrus} | 10 | Cerebrum | Cells | Same quarter of both eyes
+%site lingual | Lingual gyrus {lower bank of the calcarine sulcus} | 10 | Cerebrum | Cells | Same quarter of both eyes
+%site fusiform | Fusiform gyrus {fusiform face area, occipitotemporal cortex, ventral occipitotemporal cortex} | 11 | Cerebrum | Cells | None
+%site v5 | Area V5 (MT) {v5, mt, area mt, middle temporal area, middle temporal visual area, v5/mt} | 11 | Cerebrum | Cells | None
+%site po | Parieto-occipital cortex {posterior parietal cortex, occipitoparietal cortex, parieto-occipital border zone} | 11 | Cerebrum | Cells | None
+%site splenium | Splenium of the corpus callosum {splenium, corpus callosum, posterior corpus callosum} | 11 | Cerebrum | Axons | None
+
+@l_vis_vita | path nutr | multi.nutrition | H | rods
+A 5-year-old in a region with frequent food shortages sees well at noon.
+At dusk she stumbles over things that her brothers step around.
+Foamy-looking patches of keratin sit on the conjunctiva of both eyes.
+The pigment in the affected cells needs retinal, and her vitamin A is very low.
+These cells crowd the outer edges of the retina and handle dim light, not color.
+> Without vitamin A there is little retinal for rhodopsin, so night blindness is one of the first signs of deficiency.
+~ W:Vitamin_A_deficiency W:Rod_cell O:biology-2e/36-5-vision M:D009755
+
+@l_vis_colorblind | gen physio | neuro.eye | H | cones
+A 7-year-old boy with sharp vision keeps mixing up two crayons.
+His mother sees all colors normally, but her father had the same trouble.
+The fault is in an opsin gene on the X chromosome.
+Red and green look alike to him, in both eyes, since birth.
+> Red-green color blindness is X-linked recessive: the genes for the long- and medium-wavelength opsins sit on the X chromosome.
+~ W:Congenital_red–green_color_blindness W:Color_blindness W:Photoreceptor_cell
+
+
+@l_vis_lhon | gen path | multi.genetics | H | rgc
+A 22-year-old man loses central vision in one eye without pain.
+Eight weeks later the other eye goes the same way.
+His mother's brother went blind young, but no affected man has affected children.
+The mutation is in a mitochondrial gene for complex I.
+The cell bodies hit lie in the eye next to the vitreous; their long axons waste away too.
+> Leber hereditary optic neuropathy passes only through mothers. It kills retinal ganglion cells and then their axons.
+~ W:Leber's_hereditary_optic_neuropathy W:Retinal_ganglion_cell H:ORPHA:104
+
+@l_vis_iih | path | neuro.eye | H | disc
+A 28-year-old woman with obesity has had daily headaches for two months.
+She hears whooshing in time with her pulse, and her sight dims for seconds.
+Brain imaging shows no mass, but the opening pressure at lumbar puncture is high.
+Acuity is still normal; field testing shows that the normal gap near fixation has grown in each eye.
+Through the ophthalmoscope, the margins are blurred and the veins are engorged.
+> Raised intracranial pressure swells both optic discs. In papilledema the blind spot grows while acuity often stays good until late.
+~ M:D011559 W:Papilledema W:Idiopathic_intracranial_hypertension W:Optic_disc
+
+@l_vis_ms | path | neuro.eye | H | nerve
+A 30-year-old woman has blurred sight in her left eye over two days.
+Moving that eye hurts, and red looks washed out to her.
+The right eye has a full field.
+When the light swings from the right eye to the left, both pupils widen.
+Immune attack has stripped myelin that oligodendrocytes made, behind a normal-looking fundus.
+> Retrobulbar optic neuritis in multiple sclerosis gives eye pain, color loss and a relative afferent pupillary defect on the same side.
+~ W:Optic_neuritis W:Relative_afferent_pupillary_defect W:Optic_nerve W:Visual_field
+
+@l_vis_ethambutol | pharm path | neuro.eye | H | nerve
+A 45-year-old man takes four drugs for active pulmonary tuberculosis.
+Two months later he struggles to read and to tell red from green.
+Both eyes are affected, each with a central blur.
+Eye pressure and lenses are normal, and stopping one of the drugs helps.
+The drug to blame blocks arabinosyl transferase in the mycobacterial wall.
+> Ethambutol can cause optic neuritis, so patients on it have acuity and color vision checked.
+~ W:Ethambutol M:D004977 W:Optic_neuritis M:D000081028
+
+@l_vis_junction | anat path | neuro.tumor | L | junction
+A 52-year-old woman has slowly lost sight on the right over a year.
+A meningioma arising from the sphenoid ridge shows on MRI.
+Her right eye has a central scotoma and a pale disc.
+The left eye, which she thought was healthy, has lost its upper outer field.
+> A central scotoma in one eye plus a temporal defect in the other (junctional scotoma) points to where the optic nerve meets the chiasm.
+~ W:Chiasmal_syndrome W:Visual_pathway_lesions W:Meningioma
+
+@l_vis_adenoma | anat path | endo.pituitary | H | chiasm
+A 38-year-old man keeps clipping door frames with both shoulders.
+His hands and jaw have grown over several years.
+Each eye tested alone has lost its outer half; the upper outer quarter went before the lower.
+A mass pushes up from the sella into axons from both nasal retinas.
+> A pituitary adenoma presses on the crossing fibers from below, so bitemporal loss starts in the upper quadrants.
+~ W:Chiasmal_syndrome W:Pituitary_adenoma W:Visual_pathway_lesions
+
+@l_vis_cranio | anat path | neuro.tumor | H | chiasm
+A 9-year-old boy has headaches and has stopped growing.
+He misses balls that come at him from either side, mostly low ones.
+The lower outer quarter of the field is gone in each eye.
+MRI shows a mass above the sella that came from remnants of Rathke pouch.
+> A craniopharyngioma presses from above, so the bitemporal defect begins in the lower quadrants.
+~ W:Craniopharyngioma W:Pituitary_adenoma W:Chiasmal_syndrome N:C2964 H:ORPHA:54595
+
+@l_vis_binasal | anat path | neuro.eye | L | latchiasm
+A 70-year-old man has trouble with depth when he pours tea or threads a needle.
+Both of his outer (temporal) fields are full.
+Each eye tested alone has lost the inner half of its field.
+The fibers hurt are the uncrossed ones, with an internal carotid artery next to them on each side.
+> Uncrossed fibers from the temporal retina see the nasal field, so harm to both sides of the chiasm can give a binasal hemianopia.
+~ W:Chiasmal_syndrome W:Visual_pathway_lesions
+
+@l_vis_tract | anat path | neuro.eye | H | tract
+A 48-year-old man with a suprasellar tumor drifts into people on his right.
+The right half of the field is lost in both eyes, but the two defects differ in shape.
+Swinging the light shows a relative afferent pupillary defect in his right eye.
+The damage is on the left, before the first synapse in the brain.
+> An optic tract lesion gives an incongruous homonymous hemianopia on the other side plus an afferent pupillary defect in the opposite eye.
+~ W:Visual_pathway_lesions W:Relative_afferent_pupillary_defect W:Visual_field W:Retinal_ganglion_cell
+
+@l_vis_scn | physio | neuro.normal | H | scn
+Hamsters kept in a lab run on their wheels at the same hours each day.
+After a tiny brain lesion they still run, but at random times day and night.
+A graft of the same tissue from fetal hamsters brings the daily pattern back.
+In intact animals, retinal cells with melanopsin send axons straight to this spot in the hypothalamus.
+> The suprachiasmatic nucleus is the master clock. Melanopsin ganglion cells set it to daylight through the retinohypothalamic tract.
+~ O:introduction-behavioral-neuroscience/15-2-where-are-rhythms-in-the-brain W:Suprachiasmatic_nucleus W:Melanopsin
+
+@l_vis_argyll | path anat | neuro.infect | H | pretectal
+A 55-year-old man has shooting leg pains and an unsteady gait.
+Both of his pupils are small.
+They do not shrink in bright light, yet they shrink when he looks at a near object.
+A test for syphilis in his spinal fluid is positive.
+The likely lesion is in the midbrain, where optic nerve fibers for the light reflex end.
+> Argyll Robertson pupils accommodate but do not react to light. Damage to the pretectal nuclei on both sides is the usual explanation.
+~ W:Argyll_Robertson_pupil W:Pupillary_light_reflex W:Tabes_dorsalis
+
+@l_vis_ew | anat physio | neuro.normal | H | ew
+A researcher stimulates one small paired cell group in an anesthetized animal.
+Both pupils get smaller and the lenses round up, but the eyes do not turn.
+Cutting the third cranial nerves abolishes the effect.
+The axons are preganglionic parasympathetic and end in the ciliary ganglion.
+> The Edinger-Westphal nucleus is the parasympathetic part of the third nerve complex; it drives pupil constriction and accommodation.
+~ W:Edinger–Westphal_nucleus W:Pupillary_light_reflex W:Oculomotor_nerve W:Ciliary_ganglion
+
+@l_vis_parinaud | anat path | neuro.tumor | H | dorsal
+A 14-year-old boy has headaches from hydrocephalus.
+Upward gaze is paralyzed, but downward gaze is preserved.
+When he attempts to look up, the eyes pull in and the globes retract.
+His eyelids are retracted, and his pupils react to near targets but not to light.
+A tumor of the pineal gland compresses the center for vertical gaze.
+> Pressure from a pineal tumor causes Parinaud syndrome: upgaze palsy, light-near dissociation and convergence-retraction nystagmus.
+~ W:Parinaud's_syndrome W:Pinealoma M:D010871 N:C54102
+
+@l_vis_lgn | anat path | neuro.stroke | H | lgn
+A 66-year-old man wakes up unable to see things on his left.
+Much of the left half is lost in both eyes, and the two defects match closely.
+Both pupils react briskly to light from any side.
+The anterior choroidal artery is blocked and feeds this station.
+The dead tissue is a thalamic relay with six layers of cells.
+> Pupil fibers leave the optic tract before the lateral geniculate nucleus, so a lesion there takes the opposite field but spares the light reflex.
+~ W:Visual_pathway_lesions W:Anterior_choroidal_artery O:introduction-behavioral-neuroscience/6-4-the-thalamus-and-primary-visual-cortex M:D005829
+
+@l_vis_meyer | anat path | neuro.fits | H | meyer
+A 33-year-old woman has surgery for seizures that drugs could not control.
+Afterward she is seizure-free but misses items on high shelves to her left.
+The upper left quarter of the field is gone in both eyes.
+Pupils are normal, and the surgeon had removed the front of the right temporal lobe.
+> Fibers for the opposite upper field sweep through the temporal lobe. Cutting them gives a "pie in the sky" defect.
+~ W:Visual_pathway_lesions W:Visual_field W:Hemianopsia W:Anterior_temporal_lobectomy
+
+@l_vis_parietal | anat path | neuro.stroke | H | parietal
+A 71-year-old man with atrial fibrillation trips on curbs to his right.
+The lower right quarter of the field is lost in both eyes.
+He also has new trouble with sums, writing and naming his own fingers.
+Imaging shows an infarct in deep white matter from a branch of the left middle cerebral artery.
+> Fibers for the opposite lower field run through the parietal lobe, so damage there gives an inferior quadrantanopia on the other side.
+~ W:Hemianopsia W:Visual_field W:Gerstmann_syndrome W:Visual_pathway_lesions
+
+@l_vis_pca | anat path | neuro.stroke | H | v1
+A 68-year-old woman suddenly cannot see the left side of the page.
+Strength, sensation and pupils are normal.
+The left half of the field is gone in each eye, except for a small island at the center.
+The right posterior cerebral artery is blocked, but the middle cerebral artery is open.
+> A posterior cerebral artery stroke can spare central vision, because the macular area is thought to get blood from the middle cerebral artery too.
+~ W:Macular_sparing W:Visual_pathway_lesions W:Posterior_cerebral_artery_syndrome W:Macula
+
+@l_vis_anton | path behav | neuro.stroke | H | v1
+A 74-year-old man walks into a closed door on the ward.
+Asked about it, he blames the poor lighting and says that his sight is fine.
+He describes a visitor who is not there and cannot count fingers.
+His eyes look healthy, and both pupils react to light.
+CT shows infarcts in the territory of both posterior cerebral arteries.
+> In Anton syndrome a person who is cortically blind denies it. Damage is on both sides of the occipital lobe.
+~ W:Anton_syndrome M:D019575 W:Visual_pathway_lesions W:Posterior_cerebral_artery_syndrome
+
+@l_vis_faces | path behav | neuro.stroke | H | fusiform
+After a stroke, a 60-year-old man can read and name household objects.
+His wife walks in, and he does not know who she is until she speaks.
+He can tell that she is a woman and that she is smiling.
+Lesions lie on the underside of the brain where the temporal and occipital lobes meet.
+> Prosopagnosia, the loss of face recognition, comes from damage to the ventral occipitotemporal cortex, usually on both sides.
+~ M:D020238 W:Object_recognition_(cognitive_science) W:Posterior_cerebral_artery O:introduction-behavioral-neuroscience/6-5-extrastriate-cortex D:4970
+
+@l_vis_motion | path behav | neuro.normal | L | v5
+A 43-year-old woman is afraid to cross the street after a brain injury.
+She sees parked cars, colors and faces without any trouble.
+A car coming toward her looks like a series of still frames.
+Nerve cells in the injured area each prefer one direction of movement.
+> Akinetopsia, or motion blindness, follows damage to area V5, also called MT, on the dorsal visual stream.
+~ W:Akinetopsia W:Motion_perception W:Visual_modularity O:introduction-behavioral-neuroscience/6-5-extrastriate-cortex
+
+@l_vis_balint | path behav | neuro.stroke | L | po
+A 67-year-old man wakes up confused after a long spell of severe low blood pressure.
+Shown a table set for dinner, he reports only a spoon.
+He cannot shift his gaze to a new target on purpose.
+He sees a cup, yet his hand misses it each time, though his arm is strong.
+Scans show border-zone infarcts at the back of the brain on both sides.
+> Bálint syndrome is simultanagnosia, oculomotor apraxia and optic ataxia from damage on both sides where parietal and occipital lobes meet.
+~ W:Bálint's_syndrome W:Simultanagnosia W:Eye–hand_coordination
+
+@l_vis_alexia | anat path | neuro.stroke | L | splenium
+A 62-year-old right-handed man writes a clear note to his doctor.
+A minute later he cannot read his own note.
+He has a right homonymous hemianopia from a left posterior cerebral artery stroke.
+Words seen by his healthy right occipital lobe cannot reach the language areas on the left.
+> Alexia without agraphia: a left occipital infarct that also takes the splenium cuts the language areas off from what the right side sees.
+~ W:Disconnection_syndrome W:Posterior_cerebral_artery_syndrome W:Split-brain

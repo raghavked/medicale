@@ -1,0 +1,74 @@
+@cw27_ohss | path physio | female.fertile | L | Fertility shots flood the belly with fluid
+FSH injections make many follicles grow at once
+An hCG injection sets off the last stage of egg maturation
+Luteinized ovaries pour out VEGF
+Capillary walls turn leaky
+Fluid leaves the blood and collects as ascites
+Blood volume falls and the hematocrit climbs
+Poorly perfused kidneys make little urine
+> Ovarian hyperstimulation syndrome is a capillary leak driven by VEGF. The thick blood that is left behind also clots easily. A GnRH agonist trigger in place of hCG nearly removes the risk.
+~ W:Ovarian_hyperstimulation_syndrome W:Final_maturation_induction W:Controlled_ovarian_hyperstimulation D:5425 H:ORPHA:64739
+
+@cw27_turner | path gen | female.fertile | H | Turner syndrome, from a faulty sperm to motherhood
+A sperm forms without a sex chromosome
+Fertilization gives a 45,X embryo
+Fetal ovaries hold a normal number of germ cells
+Germ cells die off quickly from mid-gestation
+A girl is born with few ovarian follicles
+At the age of puberty, FSH is high and breasts stay flat
+Estrogen treatment brings on breast growth
+An embryo from a donor egg implants in her uterus
+> The ovaries begin normally and then lose their germ cells too early. Ovarian failure gives low estrogen with high FSH and LH. The uterus still responds to estrogen, so a donor egg can lead to pregnancy.
+~ W:Turner_syndrome W:Hypergonadotropic_hypogonadism W:Gonadal_dysgenesis W:Amenorrhea
+
+@cw27_ovary_torsion | path anat | female.structure | H | An ovarian cyst costs a woman her ovary
+A growing cyst makes one ovary large and heavy
+The ovary rotates around the ligaments that hold it
+Venous flow inside the ovary fades on Doppler
+Arterial flow disappears as well
+Ovarian tissue becomes necrotic
+The surgeon has to remove the ovary
+> The ovary turns on its suspensory and ovarian ligaments. Venous flow usually goes before arterial flow, so arterial flow on Doppler does not rule out torsion. Early untwisting often saves the ovary.
+~ W:Ovarian_torsion N:C99084 W:Corpus_luteum_cyst W:Testicular_torsion
+
+@cw27_asherman | path | female.structure | H | Periods stop after a miscarriage is treated
+A miscarriage leaves tissue behind in the uterus
+Curettage cuts into the basal layer of the endometrium
+Scar bands grow between the injured uterine walls
+Adhesions fill the cavity and periods stop
+Hysteroscopy shows the adhesions
+The surgeon cuts the adhesions
+A balloon holds the walls apart while the lining heals
+> In Asherman syndrome, the basal layer that should regrow the lining is damaged. The ovaries still cycle, so hormone levels are normal even though no period comes.
+~ W:Asherman's_syndrome W:Miscarriage W:Dilation_and_curettage W:Uterus
+
+@cw27_ulipristal | pharm physio | female.drugs | H | Ulipristal outlasts the sperm
+A condom breaks shortly before ovulation is due
+Sperm enter the uterus and are carried into the tubes
+Ulipristal blocks progesterone receptors
+The day of ovulation passes and the follicle stays closed
+The last sperm die, about five days after sex
+The egg leaves the ovary and meets no living sperm
+The egg can no longer be fertilized
+> Ulipristal is a selective progesterone receptor modulator. It prevents pregnancy mainly by blocking or delaying ovulation, so it does little once the egg is out.
+~ W:Ulipristal_acetate W:Emergency_contraception O:lifespan-development/2-2-reproductive-systems-and-conception
+
+@cw27_tamoxifen | pharm biochem | female.drugs | H | Tamoxifen, from tablet to a stalled breast cancer cell
+Tamoxifen is absorbed from the intestine
+Liver CYP3A4 removes a methyl group
+CYP2D6 turns the metabolite into endoxifen
+Endoxifen takes estradiol's place on the receptor
+Co-repressor proteins join the occupied receptor
+Estrogen-driven genes are turned down
+The tumor cell stays in G1 and does not divide
+> Tamoxifen is a prodrug. Paroxetine and fluoxetine block CYP2D6, so less endoxifen forms. The drug blocks estrogen in the breast but acts like it in the uterus and bone.
+~ W:Tamoxifen W:Selective_estrogen_receptor_modulator W:Endoxifen W:CYP2D6
+
+@cw27_mifepristone | pharm physio | female.drugs | H | Mifepristone ends a six-week pregnancy
+Mifepristone blocks progesterone receptors in the uterus
+The decidua breaks down
+The trophoblast detaches from the uterine wall
+Less hCG reaches the mother's blood
+The corpus luteum cuts its progesterone output
+> Early pregnancy depends on progesterone from the corpus luteum, which hCG keeps alive. Misoprostol, a prostaglandin given after mifepristone, makes the uterus contract and empty.
+~ W:Mifepristone W:Misoprostol W:Corpus_luteum W:Miscarriage

@@ -1,0 +1,47 @@
+@t5_heme_targets | pharm | heme.drugs | H
+Inhibits thrombin itself, no antithrombin needed: Dabigatran | Argatroban | Bivalirudin | Desirudin
+Inhibits factor Xa itself, no antithrombin needed: Rivaroxaban | Apixaban | Edoxaban | Betrixaban
+Works by speeding up antithrombin: Heparin | Enoxaparin | Dalteparin | Fondaparinux
+Blocks a receptor on the platelet surface: Vorapaxar | Tirofiban | Cangrelor | Eptifibatide
+> Fondaparinux ends up stopping only factor Xa, but it does so through antithrombin. Vorapaxar blocks the thrombin receptor on platelets and leaves thrombin itself alone.
+~ N:C73224 N:C28833 N:C47415 N:C47473 N:C77995 N:C61308 N:C96539 N:C75154 N:C539 N:C1452 N:C1453 N:C73142 N:C152912 N:C76405 N:C76395 N:C47516
+
+@t5_heme_harms | pharm | heme.drugs | H
+Seen with warfarin: Skin necrosis, low protein C | Purple toes | Stippled epiphyses in a fetus | INR tracks its effect
+Seen with unfractionated heparin: Platelet factor 4 antibodies | High potassium | Thrombosis with low platelets | aPTT tracks its effect
+Seen with epoetin alfa: High blood pressure | Faster tumor growth | Pure red cell aplasia | Stroke at higher hemoglobin
+Seen with filgrastim: Bone pain | Ruptured spleen | Severe sickle cell crises | Tender neutrophilic plaques
+> Heparin and epoetin can both cause clots. A falling platelet count points to heparin; a rising hemoglobin points to epoetin. Heparin raises potassium by suppressing aldosterone.
+~ W:Warfarin W:Warfarin_necrosis W:Fetal_warfarin_syndrome W:Heparin W:Anticoagulant N:C99111 O:pharmacology/20-2-anticoagulants W:Epoetin_alfa W:Erythropoiesis-stimulating_agent W:Filgrastim W:Febrile_neutrophilic_dermatosis
+
+@t5_heme_clues | pharm | heme.drugs | H
+Fits aspirin: Acetylates an enzyme | Stops thromboxane synthesis | Reye syndrome in children | Asthma with nasal polyps
+Fits clopidogrel: Needs a liver enzyme to work | Irreversibly blocks P2Y12 | Rarely sets off TTP | Less activated with omeprazole
+Fits alteplase: Is itself an enzyme | Binds fibrin in a clot | Aminocaproic acid is antidote | Clears a blocked central line
+Fits hydroxyurea: Blocks a DNA-building enzyme | Raises fetal hemoglobin | Fewer sickle cell pain attacks | Lowers a high platelet count
+> Four tiles say enzyme: aspirin acetylates cyclooxygenase, CYP2C19 activates clopidogrel, alteplase is a protease, and hydroxyurea blocks ribonucleotide reductase.
+~ W:Aspirin W:Aspirin-exacerbated_respiratory_disease W:Clopidogrel W:Omeprazole W:Thrombotic_thrombocytopenic_purpura W:Alteplase W:Tissue_plasminogen_activator W:Hydroxycarbamide N:C560
+
+@t5_heme_reversal | pharm physio | heme.drugs | H
+Given to reverse an anticoagulant drug: Protamine sulfate | Idarucizumab | Four-factor PCC | Phytonadione
+Inhibitor of fibrinolysis: Tranexamic acid | Aminocaproic acid | PAI-1 | Alpha-2-antiplasmin
+Must be carboxylated with vitamin K in the liver: Prothrombin | Factor IX | Factor X | Protein C
+Concentrated in cryoprecipitate: Fibrinogen | Factor VIII | Factor XIII | von Willebrand factor
+> Four-factor PCC is a concentrate of factors II, VII, IX and X that reverses warfarin fast. Protein C needs vitamin K like those factors, so warfarin lowers it too.
+~ N:C84123 N:C128646 W:Prothrombin_complex_concentrate N:C29365 W:Antifibrinolytic N:C47765 N:C47391 M:D017395 W:Plasminogen_activator_inhibitor-1 M:D000979 W:Alpha_2-antiplasmin W:Gla_domain W:Protein_C N:C180873
+
+@t5_heme_iron | pharm nutr | heme.drugs | H
+Iron product given into a vein: Ferumoxytol | Ferric derisomaltose | Ferric carboxymaltose | Sodium ferric gluconate
+Chelating drug that carries metal out: Deferoxamine | Deferasirox | Deferiprone | Succimer
+Human protein that moves, stores or oxidizes iron: Ferroportin | Transferrin | Ferritin | Hephaestin
+In the gut, cuts uptake of an iron pill: Tannins in tea | Phytates in bran | Calcium supplement | Antacid
+> Names starting with fer or def mix three jobs here: ferumoxytol replaces iron, deferasirox removes it, and ferroportin lets it out of gut cells and macrophages.
+~ N:C87701 N:C171661 W:Ferric_derisomaltose N:C166915 N:C77274 M:D003676 M:D000077588 M:D000077543 M:D004113 W:Succimer W:Ferroportin W:Transferrin W:Ferritin W:Hephaestin W:Human_iron_metabolism W:Drugs_in_pregnancy
+
+@t5_heme_marrow | pharm | heme.drugs | L
+Given to raise red cells: Darbepoetin alfa | Epoetin alfa | Luspatercept | Vadadustat
+Given to raise neutrophils: Pegfilgrastim | Sargramostim | Filgrastim | Eflapegrastim
+Given to raise platelets: Romiplostim | Eltrombopag | Avatrombopag | Oprelvekin
+Given to rein in a myeloproliferative neoplasm: Anagrelide | Ruxolitinib | Hydroxyurea | Ropeginterferon alfa-2b
+> Oprelvekin is interleukin-11 and raises platelets, while anagrelide lowers them. Romiplostim ends much like sargramostim but acts at the thrombopoietin receptor.
+~ N:C1878 N:C2695 N:C104012 N:C152811 W:HIF_prolyl-hydroxylase_inhibitor N:C1854 N:C1492 W:Sargramostim N:C1474 N:C103856 N:C52183 N:C71634 N:C150559 N:C1303 W:Oprelvekin W:Anagrelide W:Ruxolitinib W:Hydroxycarbamide W:Ropeginterferon_alfa-2b

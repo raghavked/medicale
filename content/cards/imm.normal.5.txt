@@ -1,0 +1,301 @@
+@ Paracortex
+1 Swells in some viral infections and skin diseases ~W:Lymphadenopathy
+2 Dendritic cells here show antigen to naive T cells and switch them on ~W:Lymph_node W:Gut-specific_homing
+2 Its hyperplasia is polymorphous, unlike the monomorphous picture of T cell lymphoma ~W:Lymphoid_hyperplasia
+3 Langerhans cells that leave the skin with antigen gather here ~W:Skin_immunity
+4 Expands with melanin-laden macrophages in chronic inflammatory skin disease ~N:C39620
+4 CCR7 on both naive T cells and dendritic cells brings them together here ~W:Lymph_node
+4 B and T cells leave the blood here through high endothelial venules ~W:Lymph_node
+5 T cell zone of a lymph node, deep to the follicles and next to the medulla ~W:Lymph_node W:Lymphoid_hyperplasia
+! Germinal center, Mantle zone, Medullary cord, Subcapsular sinus, Medullary sinus, Splenic marginal zone
+> In a lymph node, B cells sit in the outer follicles and T cells sit in the paracortex, where the high endothelial venules open. ~W:Lymph_node
+
+@ IgD
+1 Can act as the antigen receptor on a B cell ~O:anatomy-and-physiology-2e/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies
+2 Makes up less than 1% of the immunoglobulin in plasma ~M:D007072
+2 Most people who selectively lack it have no symptoms ~N:C27144
+3 Isotype whose physiologic role is little known ~N:C566
+4 Shares one primary transcript with IgM and is made by alternative splicing ~W:Isotype_(immunology)
+4 Its heavy chain gene is the one without a switch region in front of it ~W:Immunoglobulin_class_switching
+5 Its high blood level names a periodic fever caused by mevalonate kinase mutations ~W:Mevalonate_kinase_deficiency D:0081450
+5 A mature naive B cell shows it on the membrane together with IgM ~W:Antibody N:C566
+5 Its heavy chain is called delta ~W:Antibody M:D007138
+! IgM, IgG, IgA, IgE, T cell receptor
+> A naive B cell shows both IgM and IgD, spliced from one transcript. ~W:Isotype_(immunology)
+
+@ Fab region
+1 Disulfide bonds hold its two chains together ~M:D007140
+2 Its far end differs in amino acid sequence from one antibody to the next ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+2 Fits its target by shape, with weak and reversible forces ~W:Antibody
+4 Cut free, it can still neutralize a toxin but cannot opsonize or agglutinate ~W:Papain
+4 Consists of one VH, one CH1 and an entire light chain ~W:Antibody M:D007140
+4 When raised against digoxin, this piece alone reverses life-threatening toxicity ~W:Digoxin_toxicity W:Polyclonal_antibodies
+4 Abciximab is one of these, aimed at glycoprotein IIb/IIIa on platelets ~N:C76128
+5 Papain splits IgG into two of these and one Fc piece ~W:Papain W:Snake_antivenom
+5 Either of the two arms of the Y-shaped antibody, where the epitope binds ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+! Fc region, Hinge region, J chain, Secretory component, Light chain
+> Papain cuts above the hinge and gives two separate Fab pieces; pepsin cuts below it and gives one F(ab')2. ~W:Pepsin
+
+@ J chain
+1 Small glycoprotein of about 15 kDa ~W:J_chain
+2 Made in plasma cells, even in those that secrete only monomeric antibodies ~W:J_chain
+2 There is one per IgA dimer and one per IgM pentamer ~M:D007144
+2 Helps the polymeric immunoglobulin receptor carry antibody across an epithelium ~M:D007144 W:J_chain
+3 Already present in early precursors of both B and T cells ~W:J_chain
+4 Two of its cysteines bond to the Fc tailpieces of IgA or IgM ~W:J_chain
+4 Without it, IgM tends to close up as a hexamer instead of a pentamer ~W:J_chain
+5 Links five IgM monomers into a pentamer ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+! Secretory component, Light chain, Fc region, Hinge region, Polymeric immunoglobulin receptor
+> Only the antibodies that form polymers, IgA and IgM, carry a J chain. ~W:J_chain
+
+@ Somatic hypermutation
+1 Changes the genes of single immune cells but is not passed on to offspring ~W:Somatic_hypermutation
+2 Follows antigen contact, while the B cell is dividing ~W:Somatic_hypermutation
+2 Has been linked to the development of B cell lymphomas ~W:Somatic_hypermutation
+3 Works mostly by swapping single bases, less often by insertion or deletion ~W:Somatic_hypermutation
+4 Error-prone polymerases fill the gaps left after uracil is removed from antibody genes ~W:Somatic_hypermutation
+4 Chronic lymphocytic leukemia with signs of it has a better prognosis ~N:C37202
+4 Its hotspots cluster in the hypervariable loops that touch antigen ~W:Somatic_hypermutation
+5 Raises the error rate in V regions up to a million times in the germinal center ~W:Affinity_maturation
+5 Supplies the V region variants from which affinity maturation picks the best binders ~W:Affinity_maturation W:Somatic_hypermutation
+! V(D)J recombination, Class switch recombination, Junctional diversity, Allelic exclusion, Clonal deletion
+> Hypermutation changes how tightly the antibody binds; class switching changes the heavy chain class. AID starts both. ~W:Activation-induced_cytidine_deaminase
+
+@ RAG recombinase
+1 Works on DNA inside lymphocytes ~W:Recombination-activating_gene
+2 Found only in lymphocytes that are still developing ~W:Recombination-activating_gene
+2 Helps create the wide range of antibodies and T cell receptors ~W:Recombination-activating_gene
+3 Stays on the broken DNA ends until TdT and other enzymes repair them ~W:Recombination-activating_gene
+4 Mutation causes severe combined immunodeficiency without T or B cells but with NK cells ~D:0090013
+4 Partial loss causes Omenn syndrome with red skin, eosinophilia and high IgE ~W:Omenn_syndrome
+4 Leaves a closed hairpin on the coding end of the DNA it cuts ~W:Recombination-activating_gene
+5 Nicks DNA beside the signal sequences that flank V, D and J segments ~W:Recombination-activating_gene
+5 Two-protein enzyme that begins V(D)J joining in immature B and T cells ~W:Recombination-activating_gene
+! Terminal deoxynucleotidyl transferase, Activation-induced deaminase, Uracil-DNA glycosylase, Bruton tyrosine kinase, Adenosine deaminase, JAK3
+> RAG cuts V, D and J segments before antigen is met; AID edits antibody genes after antigen is met. ~W:Recombination-activating_gene W:Activation-induced_cytidine_deaminase
+
+@ Activation-induced deaminase
+1 Enzyme that changes DNA in B cells ~W:Activation-induced_cytidine_deaminase
+2 Widens the range of antibodies but can also lead to B cell lymphoma ~W:Activation-induced_cytidine_deaminase
+2 At work in germinal center B cells ~W:Activation-induced_cytidine_deaminase
+3 Acts on single-stranded DNA and only while the gene is being transcribed ~W:Activation-induced_cytidine_deaminase
+3 Belongs to the APOBEC family of C-to-U editing enzymes ~W:Activation-induced_cytidine_deaminase W:APOBEC
+4 Its loss gives high IgM with little IgG, IgA or IgE, by autosomal recessive inheritance ~N:C129074
+5 Turns cytosine into uracil in antibody genes ~W:Activation-induced_cytidine_deaminase
+5 Starts both class switching and somatic hypermutation ~W:Activation-induced_cytidine_deaminase
+! RAG recombinase, Terminal deoxynucleotidyl transferase, DNA polymerase eta, Artemis, Bruton tyrosine kinase
+> No AID means no class switch and no hypermutation, so IgM piles up. ~W:Hypergammaglobulinemia
+
+@ CD19
+1 Found on many leukemias and lymphomas ~N:C174412 W:Follicular_lymphoma
+2 Absent from the blood in X-linked agammaglobulinemia ~W:X-linked_agammaglobulinemia
+2 Lost once a plasma cell is fully mature ~W:Plasma_cell
+2 Recessive mutations in its gene cause a common variable immunodeficiency ~D:0081146
+3 Helps pass on the signal when antigen arrives tagged with a piece of C3 ~W:B_cell
+4 Appears at the pro-B cell stage and stays until the early plasma cell ~N:C88283
+4 Tisagenlecleucel, a CAR T cell product, is aimed at it ~W:Diffuse_large_B-cell_lymphoma W:Cancer_immunotherapy
+5 Partners with CD21 and CD81 in the B cell coreceptor ~W:B_cell
+5 Blinatumomab links it to CD3 so that T cells kill the leukemic cell ~N:C62528 W:Blinatumomab
+! CD20, CD3, CD56, CD138, CD14, CD34
+> CD19 marks the B line from pro-B cell to early plasma cell, which makes it a target for CAR T cells. ~N:C88283 W:Acute_lymphoblastic_leukemia
+
+@ CD14
+1 Plays a role in clearing apoptotic cells ~N:C51111
+2 Found on monocytes and macrophages ~M:D018950
+2 Fixed to the membrane by a glycolipid anchor ~M:D018950 W:Toll-like_receptor_4
+3 High on monocytes and low on neutrophils when leukocytes are sorted ~W:CD16
+3 Its soluble form in blood is a marker of monocyte activation ~N:C191971
+4 Its fragment presepsin is a blood marker of sepsis ~W:Presepsin
+4 Bright staining for it without CD16 defines the classical monocyte ~W:Monocyte
+5 Receives endotoxin from its binding protein and passes it to MD-2 beside TLR4 ~W:Toll-like_receptor_4
+! CD16, CD19, CD3, CD56, TLR4, CD34
+> CD14 takes up endotoxin and hands it over; TLR4 sends the signal. ~W:Toll-like_receptor_4
+
+@ CD16
+1 Belongs to the immunoglobulin superfamily ~W:CD16
+2 Its engagement moves calcium and can make a neutrophil degranulate ~W:CD16
+3 Found on natural killer cells, neutrophils and macrophages ~N:C17487
+2 Measured with CD55 and CD59 in a flow panel for paroxysmal nocturnal hemoglobinuria ~N:C174194
+4 Its high level tells a mature neutrophil from an eosinophil ~W:CD16
+4 The dim CD56 cells of blood, which kill best, always carry it ~W:Natural_killer_cell
+4 One form of it is the only Fc receptor held by a GPI anchor ~W:CD16
+5 Low-affinity receptor for the tail of IgG ~N:C17487
+5 Lets a natural killer cell destroy a target coated with IgG ~W:CD16 W:Antibody-dependent_cellular_cytotoxicity
+! CD56, CD14, CD19, CD64, CD25, CD3
+> CD16 on the natural killer cell holds the Fc end of IgG and sets off the killing of the coated target. ~W:Antibody-dependent_cellular_cytotoxicity
+
+@ CD56
+1 Helps cells stick to each other ~W:Neural_cell_adhesion_molecule
+2 Present on some CD4 and CD8 T cells as well ~W:Neural_cell_adhesion_molecule
+3 Often present on myeloma cells but missing from normal plasma cells ~W:Monoclonal_gammopathy_of_undetermined_significance W:Multiple_myeloma
+3 Shows homophilic binding, like to like, between molecules on opposing cell surfaces ~W:Neural_cell_adhesion_molecule
+3 Found on neurons, glia and skeletal muscle ~W:Neural_cell_adhesion_molecule
+4 Stains small cell lung carcinoma, neuroblastoma and Ewing sarcoma ~W:Neural_cell_adhesion_molecule
+4 Acts through the fibroblast growth factor receptor to make neurites grow ~W:Neural_cell_adhesion_molecule
+5 With CD3 absent, it identifies a natural killer cell, even one that has not acquired CD16 ~W:Natural_killer_cell
+5 Its bright subset of natural killer cells makes cytokines and its dim subset kills ~W:Natural_killer_cell
+! CD16, CD19, CD25, CD34, CD138, CD14
+> CD56 present and CD3 absent means a natural killer cell. ~W:Natural_killer_cell
+
+@ CD25
+1 Part of a cytokine receptor on lymphocytes ~W:IL-2_receptor
+2 Expressed on the surface of activated T cells ~N:C52186
+3 Binds its cytokine but does not signal itself ~W:IL-2_receptor
+3 Present on hairy cell leukemia cells along with CD103 and CD11c ~W:Hairy_cell_leukemia
+3 Found on the abnormal mast cells of systemic mastocytosis ~H:ORPHA:98848
+4 Its deficiency causes an IPEX-like autoimmune syndrome plus susceptibility to infections ~W:CD25_deficiency
+5 With CD4 and FOXP3, it defines the regulatory T cell ~N:C78829
+5 Basiliximab binds it to prevent rejection of a kidney transplant ~W:Basiliximab
+5 Joins the beta and gamma chains to give high affinity for IL-2 ~M:D053645
+! CD28, CD4, CD3, CD40 ligand, CD8, Common gamma chain
+> CD25 is the alpha chain: it raises affinity for IL-2, while the beta and gamma chains send the signal. ~W:IL-2_receptor
+
+@ CD34
+1 Membrane glycoprotein that plays a role in adhesion between cells ~N:C17280
+2 Present on the agranular blasts of minimally differentiated acute myeloid leukemia ~W:Minimally_differentiated_acute_myeloblastic_leukemia
+3 Found on endothelial cells as well as in the marrow ~M:D018952
+3 Marks useful transplant cells in umbilical cord blood ~N:C200602
+4 Holds L-selectin on the high endothelial venules of lymph nodes ~W:Addressin W:Sialyl-Lewis_X
+4 Cells that carry it are the ones edited at BCL11A to treat sickle cell disease ~N:C169042 N:C199468
+5 In the blood system, only a small number of early marrow progenitors show it ~M:D018952
+5 Tells how many stem cells were collected for a transplant ~N:C175036 N:C175037
+! CD38, CD14, CD3, CD19, CD56, CD138
+> CD34 is the handle for hematopoietic stem cells: they are collected, counted and transplanted by it. ~N:C175036 N:C128249
+
+@ CD59
+1 Found on blood cells and on other cells ~M:D018957
+2 Protects the body's own cells from complement ~W:CD59
+2 Needs a GPI anchor to stay on the membrane ~W:CD59
+2 Its loss from red cells is part of paroxysmal nocturnal hemoglobinuria ~W:Paroxysmal_nocturnal_hemoglobinuria
+2 HIV and cytomegalovirus take it into their envelope to avoid lysis ~W:CD59
+4 Its inherited loss causes hemolysis with polyneuropathy in infancy ~H:OMIM:612300
+4 Restricts cytolytic activity by binding to C8 and C9 ~M:D018957
+5 Stops C9 from polymerizing into a pore ~W:CD59
+! CD55, Factor H, C1 esterase inhibitor, CD46, Factor I
+> CD55 breaks up C3 convertase; CD59 stops C9 from finishing the pore. Red cells in PNH lack both. ~W:Paroxysmal_nocturnal_hemoglobinuria
+
+@ Interleukin-3
+1 Made by activated T cells ~N:C588
+2 Astrocytes and epithelial cells can secrete it as well ~M:D007377
+2 Turns on JAK2 inside its target cells ~N:C588
+2 Makes pluripotent progenitors in the marrow divide ~N:C588
+2 Steers stem cells toward the myeloid line, as IL-7 does toward the lymphoid line ~W:Interleukin_7
+4 Shares its receptor beta chain with IL-5 and GM-CSF ~N:C26104 W:Interleukin-3_receptor
+5 Binds CD123, which is expressed on acute myeloid leukemia cells ~W:Interleukin-3_receptor M:D053650
+5 Fused to diphtheria toxin, it treats blastic plasmacytoid dendritic cell neoplasm ~W:Interleukin-3_receptor N:C173971
+! Interleukin-2, Interleukin-5, Interleukin-7, GM-CSF, Erythropoietin, G-CSF
+> IL-3 from T cells feeds early myeloid progenitors; IL-7 does the same for lymphoid ones. ~W:Interleukin_7 N:C588
+
+@ Interleukin-13
+1 Signals through JAK and STAT proteins ~W:Interleukin-13_receptor
+2 Made by Th2 cells and group 2 innate lymphoid cells ~W:Type_2_inflammation
+2 Helps bring eosinophils to inflamed tissue ~W:Type_2_inflammation
+2 Moves macrophages toward alternative activation ~W:Interleukin-4_receptor
+3 Its level tracks granuloma size in schistosomiasis ~W:Schistosoma_mansoni
+4 Shares a receptor with IL-4 but hardly acts on lymphocytes ~W:Interleukin-13_receptor
+4 Dupilumab blocks its signal along with that of IL-4 ~N:C162455
+5 Main Th2 cytokine behind mucus and smooth muscle contraction in allergic asthma ~W:Interleukin-13_receptor
+5 Lebrikizumab binds and neutralizes it ~N:C87767
+! Interleukin-4, Interleukin-5, Interleukin-10, Interleukin-17, Interferon gamma
+> IL-4 makes Th2 cells and IgE; IL-13 works on the airway itself, with mucus and smooth muscle contraction. ~W:Interleukin-13_receptor
+
+@ Interleukin-17
+1 Proinflammatory cytokine made mainly by T cells ~M:D020381
+2 Some innate lymphoid cells can make it too ~W:Innate_lymphoid_cell
+3 Raises IL-6, IL-8 and ICAM-1 in fibroblasts ~N:C1684
+3 Appears to induce osteoclastogenesis, as well as inflammation ~N:C1684
+3 Its release draws neutrophils out of the blood in uveitis ~W:Uveitis
+4 Works with IL-22 to make keratinocytes release neutrophil-attracting cytokines ~W:Psoriasis
+5 Mutations in the gene of its receptor cause chronic mucocutaneous candidiasis ~D:0111996 W:Chronic_mucocutaneous_candidiasis
+5 Secukinumab neutralizes it in psoriasis and ankylosing spondylitis ~W:Secukinumab
+! Interleukin-23, Interleukin-12, Interleukin-4, Interleukin-10, Interleukin-2, Interferon gamma
+> IL-17 calls in neutrophils: too little allows Candida on skin and mucosa, too much feeds psoriasis. ~W:Chronic_mucocutaneous_candidiasis W:Psoriasis
+
+@ Interleukin-23
+1 Made by dendritic cells and macrophages ~M:D053759
+2 Heterodimeric cytokine that acts on T cells and natural killer cells ~N:C147535
+2 Its receptor works with JAK2 and STAT3 ~W:Interleukin-23_receptor
+3 Its receptor pairs the beta-1 chain of the IL-12 receptor with a chain of its own ~W:Interleukin-23_receptor
+3 Prompts innate lymphoid cells of the throat to hold back Candida ~W:Innate_lymphoid_cell
+4 Shares its p40 subunit with IL-12, so ustekinumab blocks both ~N:C84237
+4 Some variants of its receptor gene protect against Crohn disease ~W:Interleukin-23_receptor
+5 Needed for the development and maintenance of Th17 cells ~N:C152227
+5 Its private p19 subunit is the target of guselkumab and risankizumab ~N:C150390 N:C152227
+! Interleukin-12, Interleukin-17, Interleukin-10, Interleukin-1, Interleukin-4, Tumor necrosis factor
+> p40 with p35 is IL-12 and drives Th1; p40 with p19 is IL-23 and keeps Th17 going. ~M:D053762 N:C152227
+
+@ Lectin pathway
+1 Part of innate immunity ~W:Mannan-binding_lectin
+2 Leads to splitting of C3 ~W:Complement_system
+2 Can run without antibody ~W:Complement_system
+2 The protein that sets it off is made in the liver as part of the acute-phase response ~O:microbiology/17-2-chemical-defenses
+3 About 10% of people are deficient in its main recognition protein ~W:Mannan-binding_lectin
+4 Cleaves C4 and C2 even though no antibody is bound ~W:Complement_system M:D037582
+4 Ficolins on a bacterial surface can start it ~W:Ficolin
+5 Uses MASP-1 and MASP-2 in the place of C1r and C1s ~W:Complement_system
+5 Begins when a protein made in the liver grips mannose sugars on a microbe ~W:Complement_system M:D037601 O:microbiology/17-2-chemical-defenses
+! Classical complement pathway, Alternative complement pathway, Extrinsic coagulation pathway, Antibody neutralization
+> It skips antibody and C1, then joins the classical pathway at C4 and C2. ~W:Complement_system M:D037582
+
+@ C3a
+1 Mediator of local inflammation ~M:D015926
+2 Makes mast cells release histamine ~M:D015926
+2 Causes smooth muscle to contract and small vessels to leak ~W:Anaphylatoxin
+2 Acts on a G protein-coupled receptor ~W:C3a_receptor
+2 Peptide of 77 amino acids ~M:D015926
+4 Ranks between C5a and C4a in strength as an anaphylatoxin ~M:D000706
+4 Without its terminal arginine it is also called acylation-stimulating protein ~W:Acylation_stimulating_protein
+5 Smaller fragment released when C3b is formed ~M:D015926 W:C3-convertase
+! C5a, C3b, C4a, C5b, C1q, Membrane attack complex
+> C3a inflames, C3b opsonizes. ~W:C3-convertase
+
+@ C1q
+1 Can act as an opsonin ~O:microbiology/17-2-chemical-defenses
+2 Helps clear apoptotic cells ~W:Opsonin
+2 Takes part in the pruning of synapses by microglia ~W:Synaptic_pruning
+3 C-reactive protein can bind it and so activate complement ~W:C-reactive_protein
+4 Binds IgM and most IgG subclasses but not IgG4 ~N:C78227 W:Complement-dependent_cytotoxicity
+4 Built from 18 chains, six each of three kinds ~N:C193256
+4 One pentameric IgM is enough to set it off, but it needs several IgG molecules ~W:Complement_system
+5 Nearly everyone born without it develops severe lupus at an early age ~N:C119990
+5 Docks on antigen-bound IgG or IgM to start the classical pathway ~M:D015922 W:Complement_system
+! Mannose-binding lectin, C3b, C4b, C5a, Factor B, Properdin
+> C1q reads the Fc part of bound IgG or IgM; people who lack it are prone to lupus. ~W:Complement_system N:C119990
+
+@ C3 convertase
+1 Serine protease of innate immunity ~W:C3-convertase
+2 Unstable enzyme that is lost by spontaneous dissociation ~W:C3-convertase
+2 The classical, lectin and alternative pathways each build one ~W:Complement_system
+3 A version made with cobra venom factor lasts for hours and uses up complement ~M:D051561
+4 CD55 speeds its disassembly and so blocks the membrane attack complex ~M:D018958
+4 Properdin stabilizes the alternative pathway form and protects it from inactivation ~M:D011414
+4 One form is made of C4b plus the larger piece of C2 ~W:C3-convertase
+5 Held together by an IgG autoantibody in membranoproliferative glomerulonephritis ~M:D003178 W:Glomerulonephritis
+5 Yields both an anaphylatoxin and the opsonin C3b in one cut ~M:D051574 W:C3-convertase
+! Factor D, Factor I, C1s, MASP-2, Properdin, Membrane attack complex
+> All three complement pathways meet here: C3 becomes C3a and C3b, and C3b then helps form C5 convertase. ~W:C3-convertase
+
+@ Antibody-dependent cytotoxicity
+1 One way in which humoral immunity limits an infection ~W:Antibody-dependent_cellular_cytotoxicity
+2 Runs without complement ~N:C16298
+2 Part of how rituximab removes B cells ~W:Rituximab
+2 In the lab, chromium-51 set free from lysed targets measures it ~W:Antibody-dependent_cellular_cytotoxicity
+3 Deals with pathogens that are too large to be swallowed ~O:microbiology/18-1-overview-of-specific-adaptive-immunity
+4 Decreased fucose on a monoclonal IgG enhances it by tighter binding to CD16 ~N:C136985
+5 Eosinophils use it against worms coated with IgE ~W:Antibody-dependent_cellular_cytotoxicity
+5 A natural killer cell grips bound IgG with CD16, then releases perforin and granzymes ~W:Antibody-dependent_cellular_cytotoxicity
+! Complement-dependent cytotoxicity, Opsonization, Neutralization, Agglutination, Cytotoxic T cell killing
+> The antibody finds the target and the Fc receptor of the killer cell reads the antibody; complement is not needed. ~N:C16298
+
+@ Lysozyme
+1 Belongs to the first line of innate defense ~O:microbiology/24-1-anatomy-and-normal-microbiota-of-the-digestive-system
+2 Present in tears, saliva, mucus and breast milk ~W:Lysozyme
+2 Released into the gut by Paneth cells ~M:D019879
+2 Stored in the granules of neutrophils and macrophages ~W:Lysozyme
+3 Abundant in egg white ~M:D009113
+4 Needs help to pass the outer membrane before it can act on gram-negative bacteria ~W:Spheroplast
+4 Overproduced in myelomonocytic leukemia, it can lower potassium and harm the kidneys ~W:Lysozyme
+4 Missense mutations in its gene cause a hereditary renal amyloidosis ~N:C150277
+5 Cuts the bond between NAG and NAM in peptidoglycan ~O:microbiology/24-1-anatomy-and-normal-microbiota-of-the-digestive-system
+! Lactoferrin, Alpha-defensin, Secretory IgA, Lactoperoxidase, Myeloperoxidase
+> Lysozyme in tears and saliva cuts the sugar backbone of peptidoglycan, the main part of the gram-positive wall. ~W:Lysozyme

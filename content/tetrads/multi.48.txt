@@ -1,0 +1,119 @@
+@t48_cell_01 | biochem histo | multi.cell | H
+Rough endoplasmic reticulum: Nissl bodies | Signal peptidase | N-linked glycosylation starts | Coated with ribosomes
+Smooth endoplasmic reticulum: Calcium store of muscle | Steroid hormone synthesis | Drug detoxification | Lacking ribosomes on surface
+Golgi apparatus: Adds mannose 6-phosphate label | Formation of proteoglycans | Has a cis and a trans face | Sorting and packaging proteins
+Peroxisome: Phytanic acid breakdown | Catalase | Plasmalogen synthesis starts | Very long chain fat breakdown
+> One protein is worked on in two places: its N-linked sugar chains start in the rough endoplasmic reticulum, but the mannose 6-phosphate tag for lysosomes is added in the Golgi.
+~ M:D004721 M:D018870 M:D018871 O:biology-2e/4-4-the-endomembrane-system-and-proteins W:Golgi_apparatus W:Peroxisome M:D009562 W:Sarcoplasmic_reticulum W:N-linked_glycosylation W:Signal_peptidase
+
+@t48_cell_02 | histo pharm | multi.cell | H
+Built from microtubules: Core of a motile cilium | Mitotic spindle | Centriole | Sperm tail
+Built from actin: Microvillus | Contractile ring | Filopodium | Stereocilium
+Intermediate filament protein: Vimentin | Desmin | Lamin A | Keratin
+Drug that binds tubulin: Vincristine | Colchicine | Paclitaxel | Griseofulvin
+> Two traps sit in the actin group: a stereocilium is a close relative of the microvillus, not a cilium, and the ring that pinches a cell in two is not part of the spindle.
+~ W:Cilium W:Axoneme W:Spindle_apparatus W:Centriole N:C33112 M:D008871 W:Stereocilia W:Filopodia W:Cleavage_furrow W:Intermediate_filament W:Vincristine W:Colchicine W:Paclitaxel W:Griseofulvin W:Flagellum
+
+@t48_cell_03 | histo immuno | multi.cell | H
+Tight junction: Claudin | Occludin | Blocks passage between cells | Seals the blood-brain barrier
+Gap junction: Connexin | Electrical synapse | Spreads the heartbeat | Passes ions from cell to cell
+Desmosome: Desmoglein | Desmoplakin | Attacked in pemphigus vulgaris | Spot weld between cells
+Hemidesmosome: Integrin | Type XVII collagen | Attacked in bullous pemphigoid | Adhesion to basement membrane
+> Pemphigus vulgaris parts cell from cell at desmosomes. Bullous pemphigoid lifts the whole epidermis off at hemidesmosomes.
+~ W:Tight_junction W:Gap_junction W:Connexin W:Desmosome W:Hemidesmosome W:Pemphigus_vulgaris W:Bullous_pemphigoid M:D054351 M:D062793 W:Claudin M:D051180 W:Cell_junction O:biology-2e/4-6-connections-between-cells-and-cellular-activities
+
+@t48_cell_04 | biochem | multi.cell | H
+Primase: Is a type of RNA polymerase | Works bound to helicase | Starts each Okazaki fragment | DnaG in bacteria
+Bacterial DNA polymerase I: Removes RNA primers | Fills gaps left by primers | 5' to 3' exonuclease | Source of Klenow fragment
+DNA ligase: Joining Okazaki fragments | Closes a recombinant plasmid | Uses NAD+ in bacteria | Seals a nick it did not make
+Topoisomerase: Relieves supercoils | Target of ciprofloxacin | Target of etoposide | Cutting and resealing of DNA
+> Topoisomerase makes its own cut and closes it again. Ligase only closes breaks that others left, such as those between Okazaki fragments.
+~ W:Primase W:DNA_polymerase_I M:D004256 W:DNA_ligase W:LIG1 W:Okazaki_fragments W:DNA_replication W:Topoisomerase W:Ciprofloxacin W:Etoposide W:Molecular_cloning
+
+@t48_cell_05 | biochem gen | multi.cell | H
+Nucleotide excision repair: Xeroderma pigmentosum | Thymine dimer | Cockayne syndrome | Bulky chemical adduct
+Base excision repair: Uracil in DNA | DNA glycosylase | AP endonuclease | MUTYH-linked polyposis
+Mismatch repair: Lynch syndrome | MSH2 | Microsatellite instability | Slippage of DNA polymerase
+Double-strand break repair: BRCA2 | RAD51 | Ku protein | Ataxia-telangiectasia
+> Two inherited colon cancer risks use different pathways: Lynch syndrome loses mismatch repair, while MUTYH-linked polyposis loses base excision repair.
+~ M:D053843 W:Microsatellite_instability N:C6725 N:C8494 W:Base_excision_repair W:AP_endonuclease W:DNA_glycosylase W:MUTYH-associated_polyposis N:C20213 W:Molecular_lesion W:Xeroderma_pigmentosum W:Cockayne_syndrome W:Homologous_recombination W:Ku_(protein) W:Ataxia–telangiectasia M:D064007
+
+@t48_cell_06 | biochem | multi.cell | H
+Made by RNA polymerase I: 28S rRNA | 18S rRNA | 5.8S rRNA | 45S precursor
+Made by RNA polymerase II: mRNA precursor | Most microRNAs | U1 snRNA | U5 snRNA
+Made by RNA polymerase III: 5S rRNA | Transfer RNA | U6 snRNA | 7SL RNA
+Feature of a finished human mRNA: Poly(A) tail | 7-methylguanosine cap | Kozak sequence | Untranslated region
+> Mind the exceptions: 5S is the ribosomal RNA that polymerase I does not make, and U6 is the splicing RNA that polymerase II does not make.
+~ W:RNA_polymerase_I W:RNA_polymerase_II W:RNA_polymerase_III W:RNA_polymerase M:D035683 W:Signal_recognition_particle_RNA W:Kozak_consensus_sequence W:Messenger_RNA W:Small_nuclear_RNA M:D026723
+
+@t48_cell_07 | biochem | multi.cell | H
+In bacteria, not in human cytosol: Shine-Dalgarno sequence | N-Formylmethionine | 30S subunit | 70S ribosome
+In human cytosol, not in bacteria: Kozak sequence | 40S subunit | 80S ribosome | eIF2
+Ends translation: UAA | UGA | UAG | Release factor
+Part of a transfer RNA: Anticodon | CCA tail | D arm | Wobble position
+> CCA looks like a codon next to UAA and UGA, but it is the 3' tail of transfer RNA, where the amino acid is loaded.
+~ W:Shine–Dalgarno_sequence W:N-Formylmethionine W:Kozak_consensus_sequence W:EIF2 W:Release_factor W:Stop_codon W:Transfer_RNA W:Wobble_base_pair W:Ribosome W:Eukaryotic_translation
+
+@t48_cell_08 | physio biochem | multi.cell | H
+Works mainly through cAMP: TSH | LH | ACTH | Glucagon
+Works mainly through IP3 and calcium: TRH | GnRH | Oxytocin | Angiotensin II
+Its receptor is itself a tyrosine kinase: Insulin | IGF-1 | EGF | PDGF
+Its receptor borrows JAK: Growth hormone | Prolactin | Erythropoietin | Interferon gamma
+> Growth hormone and the IGF-1 it stimulates use different receptors: the first borrows JAK, the second binds a receptor with its own kinase.
+~ W:Thyrotropin_receptor W:Thyroid-stimulating_hormone W:Luteinizing_hormone/choriogonadotropin_receptor W:Adrenocorticotropic_hormone W:ACTH_receptor W:Glucagon_receptor W:Glucagon W:Thyrotropin-releasing_hormone_receptor W:Gonadotropin-releasing_hormone_receptor W:Oxytocin_receptor W:Angiotensin_II_receptor_type_1 W:Receptor_tyrosine_kinase W:Insulin_receptor W:Insulin-like_growth_factor_1_receptor W:Insulin-like_growth_factor_1 M:D053614 W:Interferon-gamma_receptor W:Erythropoietin_receptor W:Interferon_gamma
+
+@t48_cell_09 | pharm physio | multi.cell | H
+Raises cGMP: Nitric oxide | Sildenafil | Atrial natriuretic peptide | E. coli heat-stable toxin
+Raises cAMP: Cholera toxin | Pertussis toxin | Anthrax edema factor | E. coli heat-labile toxin
+Lowers cAMP through Gi: Clonidine | Morphine | Somatostatin | Acetylcholine at M2
+Raises IP3 and calcium through Gq: Phenylephrine | Acetylcholine at M3 | Histamine at H1 | Vasopressin at V1
+> E. coli makes one toxin for each cyclic nucleotide: the heat-labile toxin acts like cholera toxin on cAMP, the heat-stable toxin raises cGMP.
+~ W:Cyclic_guanosine_monophosphate W:Nitric_oxide W:Sildenafil W:Atrial_natriuretic_peptide W:Heat-stable_enterotoxin W:Guanylate_cyclase_2C W:Linaclotide W:Heat-labile_enterotoxin_family W:Cholera_toxin W:Pertussis_toxin W:Anthrax_toxin W:Gi_alpha_subunit W:Clonidine W:Morphine N:C84853 W:Alpha-2_adrenergic_receptor W:Alpha-1_adrenergic_receptor W:Somatostatin W:Muscarinic_acetylcholine_receptor_M2 W:Muscarinic_acetylcholine_receptor_M3 W:Gq_alpha_subunit W:Phenylephrine W:Histamine_H1_receptor W:Vasopressin_receptor_1A
+
+@t48_cell_10 | biochem path | multi.cell | L
+Pushes the cell from G1 into S: Cyclin D | CDK4 | Cyclin E | E2F
+Binds a CDK or E2F to hold G1: RB | p16 | p21 | p27
+Kinase that signals DNA damage: ATM | ATR | CHK1 | CHK2
+Controls parting of sister chromatids: Cohesin | Securin | Separase | Anaphase-promoting complex
+> p21 rises when DNA is damaged, but it is a CDK inhibitor, not a kinase. ATM and ATR sense the damage; CHK1 and CHK2 pass the word on.
+~ W:Cyclin W:Cyclin_D W:Cyclin_E M:D050684 W:Cyclin-dependent_kinase_4 W:Retinoblastoma_protein W:P16 W:P21 W:CDKN1B W:ATM_serine/threonine_kinase W:Ataxia_telangiectasia_and_Rad3_related W:CHEK1 W:CHEK2 W:Cohesin W:Securin W:Separase W:Anaphase-promoting_complex
+
+@t48_cell_11 | biochem | multi.cell | H
+Finds or measures a protein: Western blot | ELISA | Immunohistochemistry | SDS-PAGE
+Finds or measures RNA: Northern blot | RT-PCR | RNA-Seq | Expression microarray
+Finds, copies or reads bare DNA: Southern blot | Sanger sequencing | PCR | RFLP analysis
+Shows that a protein binds DNA: Southwestern blot | Gel shift assay | DNA footprinting | ChIP
+> The blot names form a set: Southern finds DNA, Northern RNA, Western protein, and Southwestern a protein that binds DNA.
+~ W:Western_blot W:ELISA W:Immunohistochemistry M:D004591 W:Northern_blot W:Reverse_transcription_polymerase_chain_reaction W:RNA-Seq W:DNA_microarray W:Southern_blot W:Sanger_sequencing W:Polymerase_chain_reaction W:Restriction_fragment_length_polymorphism W:Southwestern_blot W:Electrophoretic_mobility_shift_assay W:DNA_footprinting W:Chromatin_immunoprecipitation
+
+@t48_cell_12 | physio pharm | multi.cell | H
+Pump that runs on ATP: Target of digoxin | Target of omeprazole | SERCA | P-glycoprotein
+Secondary active transport: Target of furosemide | SGLT2 | Sodium-calcium exchanger | Sodium-iodide symporter
+Carrier, downhill only: GLUT1 | GLUT2 | GLUT4 | Absorption of fructose
+Channel or pore: Target of amiloride | CFTR | Aquaporin-2 | Nicotinic receptor
+> CFTR belongs to the ATP-binding cassette family with P-glycoprotein, yet it is a channel: chloride runs downhill through it.
+~ W:Digoxin W:Omeprazole W:SERCA W:Multidrug_resistance_pump W:Zosuquidar N:C17967 W:Furosemide W:SGLT2_inhibitor M:D019831 W:Cotransporter W:Sodium/iodide_cotransporter W:Glucose_transporter W:GLUT1 M:D051273 M:D051275 O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look W:Facilitated_diffusion W:Fructose W:Small_intestine W:Amiloride W:Epithelial_sodium_channel M:D019005 W:Aquaporin-2 W:Nicotinic_acetylcholine_receptor
+
+@t48_cell_13 | biochem | multi.cell | L
+Helps a protein fold: HSP70 | Calnexin | GroEL | Protein disulfide isomerase
+Breaks a protein down or marks it for that: Ubiquitin | Proteasome | E3 ligase | Cathepsin D
+Buds, coats or fuses vesicles: Clathrin | COPI | COPII | SNARE
+Enzyme that adds a small chemical group: Protein kinase A | Prolyl hydroxylase | Gamma-glutamyl carboxylase | Histone acetyltransferase
+> An E3 ligase also attaches something to a protein, but what it attaches is ubiquitin, a whole small protein that calls in the proteasome.
+~ W:Hsp70 W:Calnexin W:GroEL W:Chaperonin W:Protein_disulfide-isomerase W:Ubiquitin W:Proteasome W:Ubiquitin_ligase W:Cathepsin_D W:Clathrin W:COPI W:COPII W:SNARE_(protein) W:Protein_kinase_A M:D064828 W:Gamma-glutamyl_carboxylase W:Histone_acetyltransferase
+
+@t48_cell_14 | biochem gen | multi.cell | H
+Turns human genes on: Histone acetylation | Enhancer | Mediator complex | TATA-binding protein
+Turns human genes off: CpG island methylation | Histone deacetylase | Xist | MicroRNA
+Needed to cut out an intron: Lariat | Branch point adenosine | U1 snRNP | GU at the 5' end
+Part of the E. coli lac system: Allolactose | Operator | Beta-galactosidase | CAP with cAMP
+> CAP with cAMP turns genes on, but in bacteria. In human cells an enhancer does a similar job, often from far away.
+~ W:Histone_acetylation_and_deacetylation M:D004742 W:Mediator_(coactivator) W:TATA-binding_protein W:CpG_site W:Histone_deacetylase W:Polycomb_recruitment_in_X_chromosome_inactivation W:Tsix M:D035683 W:Antagomir W:Split_gene_theory W:Spliceosome W:Lac_operon
+
+@t48_cell_15 | path gen | multi.cell | H
+Peroxisome disease: Zellweger syndrome | Refsum disease | Adrenoleukodystrophy | Rhizomelic chondrodysplasia
+Lysosome disease: Krabbe disease | Metachromatic leukodystrophy | Fabry disease | I-cell disease
+Mitochondrial DNA disease: MELAS | MERRF | Kearns-Sayre syndrome | Leber optic neuropathy
+Disease of cilia: Kartagener syndrome | Bardet-Biedl syndrome | Joubert syndrome | ADPKD
+> Two leukodystrophies, two organelles: in adrenoleukodystrophy the peroxisome fails, in the metachromatic form the lysosome does.
+~ W:Peroxisomal_disorder W:Zellweger_syndrome W:Refsum_disease W:Adrenoleukodystrophy W:Rhizomelic_chondrodysplasia_punctata W:Krabbe_disease W:Metachromatic_leukodystrophy W:Fabry_disease W:I-cell_disease W:MELAS_syndrome W:MERRF_syndrome W:Kearns–Sayre_syndrome W:Leber's_hereditary_optic_neuropathy W:Ciliopathy W:Primary_ciliary_dyskinesia W:Bardet–Biedl_syndrome W:Joubert_syndrome W:Autosomal_dominant_polycystic_kidney_disease

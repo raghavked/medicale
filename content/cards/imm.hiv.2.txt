@@ -1,0 +1,321 @@
+@ Integrase
+1 A viral enzyme that has its own class of antiretroviral drugs ~O:pharmacology/7-3-introduction-to-hiv-aids-and-antiretrovirals
+2 Encoded by the pol gene and about 32 kDa in size ~M:D019427 W:Integrase
+2 Mg2+ or Mn2+ cofactors make its cleavage more specific ~W:Integrase
+3 Acts on DNA in the nucleus of the host cell ~M:D019427
+3 Takes over once reverse transcriptase has finished making double-stranded DNA ~W:Integrase
+4 Trims two or three nucleotides from the 3' ends of viral DNA ~W:Integrase
+4 The host protein LEDGF guides it toward highly expressed genes ~W:Integrase
+5 Joins viral DNA to a host chromosome, leaving a provirus the cell keeps for good ~W:Integrase
+5 Raltegravir blocks its strand transfer step ~W:Raltegravir N:C73823
+! HIV reverse transcriptase, HIV protease, gp41, gp120, p24 capsid protein
+> Once integrase has built the provirus into a chromosome, the cell carries the viral genome permanently. ~W:Integrase
+
+@ HIV protease
+1 A viral enzyme whose active site is a drug target ~W:HIV-1_protease
+2 Encoded by the pol gene ~M:D016333
+2 Mutations at its active site stop drugs from binding ~W:HIV-1_protease
+3 Works only as a pair of identical 99-amino-acid chains ~W:HIV-1_protease
+3 Releases itself from its own precursor by auto-processing ~W:HIV-1_protease
+4 Finishes the virus after it has budded, turning an immature particle into an infectious one ~W:HIV
+4 Two aspartates, one from each subunit, use water to split peptide bonds ~W:HIV-1_protease
+5 Cleaves the Gag and Gag-Pol polyproteins into working parts ~M:D016333 W:HIV-1_protease
+5 Darunavir sits in its active site, so new virions stay immature ~N:C65364
+! HIV reverse transcriptase, Integrase, p24 capsid protein, gp41, Neuraminidase
+> Block HIV protease and virions still bud, but Gag stays uncut and the particles cannot infect. ~W:HIV-1_protease W:HIV
+
+@ Pol gene
+1 Found in every retrovirus ~W:Lentivirus
+2 One of the three main genes that all lentiviruses share ~W:Lentivirus
+2 Some nucleic acid tests for HIV look for its sequence ~W:Diagnosis_of_HIV/AIDS
+3 Comes right after gag in the order of the viral genome ~W:Lentivirus
+4 Out of frame with gag, so ribosomal frameshifting makes the fused product only five percent of the time ~M:D015685
+4 One product is a 66 and 51 kDa heterodimer that also has RNase H activity ~M:D054303
+5 Encodes reverse transcriptase, protease and integrase ~M:D015751
+! Gag gene, Env gene, Tat gene, Nef gene, Rev gene
+> pol makes the enzymes, gag the capsid and other core proteins, env the envelope glycoproteins. ~M:D015751 W:Lentiviral_vector_in_gene_therapy W:HIV
+
+@ HIV viral load
+1 A blood test done before treatment starts and then every few months ~W:Viral_load_monitoring_for_HIV
+2 A prognostic indicator of disease progression ~N:C19554
+3 A high, lasting rise during treatment suggests drug resistance ~W:Viral_load_monitoring_for_HIV
+3 Reverse transcription PCR on plasma is a common way to measure it ~W:Viral_load
+4 Should fall 30- to 100-fold within six weeks of effective combination therapy ~W:Viral_load_monitoring_for_HIV
+4 Transient blips to a low level do not mean that the virus is becoming resistant ~W:Viral_load_monitoring_for_HIV
+4 When it stays undetectable, the infection is not passed on through sex ~W:HIV
+5 Reported as copies of RNA per milliliter of plasma ~W:Viral_load
+! CD4 count, HIV antibody test, p24 antigen test, Western blot, CD4/CD8 ratio
+> Viral load shows how active the virus is; the CD4 count shows how much immune strength is left. ~W:Viral_load_monitoring_for_HIV O:pharmacology/7-3-introduction-to-hiv-aids-and-antiretrovirals
+
+@ Cytomegalovirus retinitis
+= Infection | Young adult | Either | Days to weeks | Not single-gene
+1 Blurred vision, blind spots or specks in the visual field ~W:Cytomegalovirus_retinitis
+2 Usually starts in one eye ~W:Cytomegalovirus_retinitis
+2 Holes in healed, thinned areas can lead to retinal detachment ~W:Cytomegalovirus_retinitis
+2 Leukemia, AIDS or chemotherapy can wake the latent virus behind it ~W:Cytomegalovirus_retinitis
+4 Valganciclovir by mouth or foscarnet injected into the vitreous treats it ~W:Cytomegalovirus_retinitis
+4 Eye screening for it depends on whether helper T cells are below 50 ~W:Cytomegalovirus_retinitis
+5 Ophthalmoscopy shows a "pizza pie" appearance ~W:Human_betaherpesvirus_5
+5 A herpesvirus with nuclear and cytoplasmic inclusions causes necrosis and bleeding at the back of the eye ~W:Cytomegalovirus_retinitis M:D017726
+! Toxoplasma chorioretinitis, Diabetic retinopathy, Central retinal vein occlusion, Candida endophthalmitis, Herpes zoster ophthalmicus
+> Hemorrhage plus necrosis in the retina of a person with very few helper T cells: think cytomegalovirus and give ganciclovir or valganciclovir. ~M:D017726 W:Cytomegalovirus_retinitis
++ A 38-year-old man has seen specks and a blind spot in his right eye for two weeks.
++ The eye is neither red nor painful, and visual acuity is 20/60 on the right.
++ He has AIDS and stopped all his medicines a year ago; helper T cells are 22 per microliter.
++ The right retina shows white necrosis, hemorrhages and sheathed vessels.
++ PCR of fluid from the eye finds DNA of a herpesvirus that makes nuclear and cytoplasmic inclusions.
+
+@ HIV-associated dementia
+= Infection | Middle age | Either | Months to years | Not single-gene
+1 Apathy, lethargy and blunted emotions ~W:HIV-associated_neurocognitive_disorder
+1 Mental slowness, poor concentration and trouble with memory ~W:HIV-associated_neurocognitive_disorder
+2 Clumsy hands, tremor and poor balance come with the mental decline ~W:HIV-associated_neurocognitive_disorder
+2 Antiretroviral drugs can prevent, delay or improve it ~W:HIV-associated_neurocognitive_disorder
+3 Damage is mainly subcortical: basal ganglia, deep white matter and hippocampus ~W:HIV-associated_neurocognitive_disorder
+2 The germ slips past the blood-brain barrier inside infected immune cells, like a Trojan horse ~W:HIV-associated_neurocognitive_disorder
+4 Infected macrophages and microglia release toxins that make neurons self-destruct ~W:HIV-associated_neurocognitive_disorder
+5 Multinucleated giant cells and foamy macrophages lie in thinned white matter ~M:D015526
+5 A retrovirus causes it directly; no opportunistic infection is needed ~W:HIV-associated_neurocognitive_disorder
+! Progressive multifocal leukoencephalopathy, Cerebral toxoplasmosis, Primary CNS lymphoma, Alzheimer disease, Cryptococcal meningitis, Neurosyphilis
+> Slow thinking, slow hands and apathy late in HIV infection: infected microglia, not infected neurons, do the harm. ~W:HIV-associated_neurocognitive_disorder
++ A 47-year-old woman has had trouble with memory, apathy and poor concentration for eight months and cannot work.
++ She is clumsy, has poor balance and a tremor, and speaks slowly.
++ She has no fever, no headache and no weakness on one side.
++ MRI shows loss of frontal white matter without any mass; spinal fluid tests find no bacteria, fungi or JC virus.
++ She has had untreated HIV for 11 years, with 90 helper T cells per microliter and a high plasma viral load.
+
+@ HIV-associated nephropathy
+= Infection | Middle age | Either | Months to years | Not single-gene
+1 Nephrotic syndrome with azotemia ~N:C26918
+2 ACE inhibitors are part of the treatment ~W:HIV-associated_nephropathy
+2 Kidneys look normal or large on ultrasound even as they fail ~N:C26918 W:HIV-associated_nephropathy
+3 Seen mostly in people of African ancestry who carry APOL1 risk variants ~W:Kidney_failure W:HIV-associated_nephropathy
+4 Tubules show microcystic dilatation that is highly echogenic ~W:HIV-associated_nephropathy
+4 Kidney tissue contains peculiar tubuloreticular structures ~M:D016263
+5 Glomerular tufts collapse while podocytes multiply over them ~W:HIV-associated_nephropathy
+5 About 80% of patients have fewer than 200 helper T cells ~W:HIV-associated_nephropathy
+! Minimal change disease, Membranous nephropathy, Diabetic nephropathy, IgA nephropathy, Amyloid nephropathy
+> Collapsing focal segmental glomerulosclerosis plus big kidneys points to HIV-associated nephropathy; antiretroviral drugs treat it. ~W:HIV-associated_nephropathy
++ A 42-year-old African American man has had swollen legs and foamy urine for six weeks.
++ Blood pressure is 128/80 mm Hg; albumin is 2.1 g/dL and creatinine 3.4 mg/dL.
++ Urine protein is 9 g per day, and ultrasound shows large, bright kidneys.
++ Biopsy shows collapsed capillary tufts, crowded podocytes and microcystic tubules.
++ A test for HIV is positive, and he has 120 helper T cells per microliter.
+
+@ Oral hairy leukoplakia
+= Infection | Young adult | More men | Months to years | Not single-gene
+1 The lesion itself causes no symptoms ~W:Hairy_leukoplakia
+2 A white patch in the mouth that cannot be wiped away ~W:Hairy_leukoplakia
+2 Becomes more common as the CD4 count falls ~W:Hairy_leukoplakia
+2 Benign, without dysplasia and not premalignant ~W:Hairy_leukoplakia
+4 High-dose acyclovir clears it, but it comes back when the drug is stopped ~W:Hairy_leukoplakia
+4 Biopsy shows balloon cells and chromatin pushed to the rim of the nucleus ~W:Hairy_leukoplakia
+5 Epstein-Barr virus multiplies unchecked in the surface cells of the tongue ~W:Hairy_leukoplakia N:C3952
+5 White, vertically ridged patches on the sides of the tongue in a person with HIV ~W:Hairy_leukoplakia
+! Oral candidiasis, Oral lichen planus, Squamous cell carcinoma, Erythroplakia, Black hairy tongue
+> Thrush wipes off; oral hairy leukoplakia does not. The first is Candida, the second Epstein-Barr virus. ~W:Hairy_leukoplakia
++ A 35-year-old man is sent by his dentist because of a white patch in his mouth.
++ It does not hurt, and he does not smoke or chew tobacco.
++ The patch is on the side of the tongue, with shaggy vertical ridges, and scraping does not remove it.
++ He tests positive for HIV and has 180 helper T cells per microliter.
++ In situ hybridization of the lesion finds Epstein-Barr virus.
+
+@ Mycobacterium avium complex infection
+= Infection | Any age | Either | Months to years | Not single-gene
+1 Fever, sweats and weight loss ~W:Mycobacterium_avium-intracellulare_infection
+1 Often begins with a cough that will not go away ~W:Mycobacterium_avium-intracellulare_infection
+2 Anemia and neutropenia appear when the bone marrow is involved ~W:Mycobacterium_avium-intracellulare_infection
+2 Diarrhea, belly pain and malabsorption show that the gut is involved ~W:Mycobacterium_avium-intracellulare_infection
+3 The germ lives in soil and water and can be inhaled from shower heads ~W:Mycobacterium_avium-intracellulare_infection
+4 Clarithromycin or azithromycin plus ethambutol and rifampin is the usual treatment ~W:Mycobacterium_avium-intracellulare_infection
+5 Azithromycin has been used to prevent it when helper T cells are below 50 ~W:Mycobacterium_avium-intracellulare_infection
+5 Older women who hold back coughs may get this acid-fast infection in the right middle lobe or lingula ~W:Mycobacterium_avium-intracellulare_infection W:Mycobacterium_avium_complex
+! Tuberculosis, Histoplasmosis, Cryptosporidiosis, Pneumocystis pneumonia, Nocardiosis
+> Fever, weight loss, diarrhea and anemia with fewer than 50 helper T cells: send blood cultures for this complex. ~W:Mycobacterium_avium-intracellulare_infection
++ A 39-year-old woman with AIDS has had fever, night sweats and watery stools for two months.
++ She has lost 9 kg, and her temperature is 38.6 C.
++ Hemoglobin is 7.8 g/dL, and helper T cells are 18 per microliter.
++ Chest film is clear, and stool studies show no parasites.
++ Blood culture grows acid-fast rods that do not react with a DNA probe for tuberculosis.
+
+@ HIV lipodystrophy
+= Toxic or drug | Middle age | Either | Months to years | Not single-gene
+1 Insulin resistance and high blood lipids ~N:C48899
+2 Visceral fat makes the belly grow ~W:Body_fat_redistribution_syndrome
+2 A fat pad builds up on the back of the neck ~W:Body_fat_redistribution_syndrome
+3 Cheeks, arms and legs lose fat while the trunk gains it ~W:Body_fat_redistribution_syndrome
+2 Cosmetic concerns may cause patients to refuse or stop treatment ~W:Body_fat_redistribution_syndrome
+4 Stavudine is one of the drugs most likely to cause it ~W:Stavudine
+4 Tesamorelin, a synthetic growth hormone-releasing hormone, is used to treat it ~W:Tesamorelin
+5 Nicknamed "Crix belly" after a protease inhibitor ~W:Protease_inhibitor_(pharmacology)
+! Cushing syndrome, Metabolic syndrome, Familial partial lipodystrophy, Obesity, HIV wasting syndrome
+> A neck pad and big belly suggest Cushing syndrome, but hollow cheeks and an antiretroviral drug list point here. ~W:Body_fat_redistribution_syndrome N:C48899
++ A 51-year-old man is upset that his face has become thin while his waist keeps growing.
++ There is a soft pad of fat on the back of his neck, and his arms and legs are thin.
++ Blood pressure is 126/78 mm Hg, skin and muscle strength are normal, and there are no purple stretch marks.
++ Fasting glucose is 131 mg/dL, and triglycerides are 480 mg/dL.
++ For years he has taken stavudine and indinavir, and his virus is well suppressed.
+
+@ Long-term nonprogressor
+1 Feels well for many years without taking any medicine ~W:HLA-B27
+2 Belongs to a small minority of people with a chronic viral infection ~W:HIV/AIDS
+3 HLA-B27 tends to slow the infection down, while HLA-B35 speeds it up ~W:HLA-B
+3 Eight patients like this had been infected by transfusion with a Nef-deleted strain ~W:Nef_(protein)
+4 HLA-B*5701 is significantly common among this group ~W:HLA-B27
+4 Some carry the virus yet keep the viral load undetectable without drugs ~W:HIV/AIDS
+5 Helper T cells stay high for more than five years although the virus is there and untreated ~W:HIV/AIDS
+! CCR5 delta-32 homozygote, Acute HIV infection, AIDS, Immune reconstitution inflammatory syndrome, Idiopathic CD4 lymphocytopenia
+> HLA class I matters: B27 and B57 go with slow HIV progression, B35 with fast progression. ~W:HLA-B
+
+@ Autograft
+1 Skin, bone, nerve, tendon or fat can be used ~W:Graft_(surgery)
+2 Is not seen as foreign, so rejection is not a concern ~O:microbiology/19-3-organ-transplantation-and-rejection
+3 When bone is needed, it usually comes from the iliac crest ~W:Graft_(surgery)
+3 Requires a second surgery site on the patient, which adds pain and risk ~W:Allotransplantation
+4 A patient's own great saphenous vein, used to bypass a coronary artery, is an example ~W:Coronary_artery_bypass_surgery N:C117818
+4 In the Ross procedure, the patient's pulmonary valve takes the place of the diseased aortic valve ~W:Ross_procedure N:C157963
+5 Thigh skin moved to a burn on the same person's arm ~O:microbiology/19-3-organ-transplantation-and-rejection
+5 Stem cells frozen before high-dose chemotherapy and then given back to the same patient ~W:Hematopoietic_stem_cell_transplantation
+! Isograft, Allograft, Xenograft, Synthetic graft
+> Auto means self: no rejection and no graft-versus-host disease, because donor and recipient are one person. ~O:microbiology/19-3-organ-transplantation-and-rejection W:Hematopoietic_stem_cell_transplantation
+
+@ Isograft
+1 Tissue moved to a new place, where it does its job without its old blood supply ~O:microbiology/19-3-organ-transplantation-and-rejection
+2 Rejection almost never happens ~W:Isograft
+2 There is virtually no graft-versus-host disease ~W:Isograft
+4 The donor is another individual who is genetically identical ~W:Isograft
+4 An early success in leukemia, in 1956, used marrow from the patient's identical twin ~W:Cell_therapy W:Regenerative_medicine
+4 Tissue swapped between two mice of the same inbred strain ~M:D064596
+5 A kidney from a monozygotic twin ~W:Isograft O:microbiology/19-3-organ-transplantation-and-rejection
+! Autograft, Allograft, Xenograft, Synthetic graft
+> Two people but one genome: an isograft is technically from a donor, yet the immune system treats it as self. ~W:Graft_(surgery) W:Isograft
+
+@ Food allergy
+= Unknown or mixed | Child | More men | Sudden | Not single-gene
+1 Vomiting, belly cramps and diarrhea ~W:Food_allergy
+2 Hives, itchy mouth and swollen lips ~W:Food_allergy
+2 People with eczema, asthma or hay fever get it more easily ~W:Food_allergy
+3 Children often outgrow it when milk, egg or soy is the cause ~W:Food_allergy
+4 Skin creams with peanut oil have been linked to it in young children ~W:Food_allergy
+4 In adults, shellfish is the most common trigger ~W:Food_allergy
+4 People who react to latex may also react to bananas, kiwis and avocados ~W:Food_allergy
+5 Something swallowed cross-links IgE on mast cells within minutes to hours ~W:Food_allergy
+! Lactose intolerance, Celiac disease, Food poisoning, Irritable bowel syndrome, Hereditary angioedema
+> Hives plus vomiting soon after eating means IgE; lactose intolerance is a missing enzyme and gives no hives. ~W:Food_allergy W:Lactose_intolerance
++ A 4-year-old boy vomits and scratches his arms 15 minutes after a birthday party snack.
++ He has eczema, and his mother has asthma.
++ Raised, itchy welts cover his chest, and his lips are swollen.
++ His blood pressure is 98/60 mm Hg and his lungs are clear; the rash fades within hours.
++ Weeks later, his blood shows IgE against a peanut protein.
+
+@ Late-phase reaction
+1 Swelling, redness, cough and wheezing ~O:microbiology/19-1-hypersensitivities
+2 White blood cells called in from the blood drive it ~W:Allergic_inflammation
+3 Recruited Th2 cells make cytokines that bring in still more mast cells ~W:Allergic_inflammation
+4 Eosinophils arrive and spill major basic protein and peroxidase into the tissue ~W:Allergic_inflammation
+4 Chemotactic factors from mast cells call in eosinophils and neutrophils ~O:microbiology/19-1-hypersensitivities
+4 Corticosteroids are given for days after anaphylaxis in the hope of preventing it ~O:microbiology/19-1-hypersensitivities
+5 Airways that opened up again after an allergen was inhaled close a second time hours later ~W:Bronchoconstriction
+5 Develops 4 to 12 hours after the first burst of an IgE-mediated attack ~O:microbiology/19-1-hypersensitivities
+! Delayed-type hypersensitivity, Arthus reaction, Serum sickness, Immediate allergic reaction, Antibody-dependent cellular cytotoxicity
+> Minutes: histamine. Hours: eosinophils, still type I. Two to three days: T cells, type IV. ~W:Allergic_inflammation
+
+@ Skin prick test
+1 Helps identify what triggers a patient's symptoms ~W:Allergy_test
+2 Epinephrine is kept at hand because, rarely, it sets off anaphylaxis ~W:Skin_allergy_test
+2 Not possible in people with extensive rashes; a blood test is used instead ~W:Allergy_test
+3 Usually done on the forearm with extracts of pollen, mites, foods or animal dander ~W:Skin_allergy_test
+4 Histamine serves as the positive control and glycerin as the negative one ~W:Skin_allergy_test
+4 Antihistamines must be stopped beforehand or the result may be falsely negative ~W:Skin_allergy_test
+5 A pale wheal with a red flare within 30 minutes is a positive result ~O:anatomy-and-physiology-2e/21-6-diseases-associated-with-depressed-or-overactive-immune-responses
+5 A drop of allergen is pushed through the surface with a needle to look for a type I reaction ~N:C85396 W:Skin_allergy_test O:anatomy-and-physiology-2e/21-6-diseases-associated-with-depressed-or-overactive-immune-responses
+! Patch test, Tuberculin skin test, Serum-specific IgE test, Methacholine challenge, Schirmer test
+> Wheal in minutes means type I and IgE; a red plaque after days of patch testing means type IV and T cells. ~O:anatomy-and-physiology-2e/21-6-diseases-associated-with-depressed-or-overactive-immune-responses W:Patch_test
+
+@ Patch test
+1 Helps explain a stubborn, itchy rash ~W:Patch_test
+2 Tiny quantities of 25 or more materials are applied at once ~W:Patch_test
+2 Memory T cells in the skin recognize the antigen and produce cytokines ~W:Patch_test
+3 Usually placed on the upper back ~W:Patch_test
+4 Allergens stay taped to the skin for about 48 hours, and a second reading follows a day or two later ~W:Patch_test
+4 Fragrance, rubber, hair dye and preservatives are typical substances to try ~W:Patch_test
+5 Nickel is the allergen that most often turns it positive ~W:Patch_test
+5 Recreates allergic contact dermatitis on a small area of skin ~W:Patch_test W:Skin_allergy_test
+! Skin prick test, Tuberculin skin test, Serum-specific IgE test, Oral food challenge, KOH preparation
+> Contact dermatitis is type IV, so the test needs days, not minutes. ~W:Patch_test
+
+@ Allergen immunotherapy
+1 Helps people with rhinitis or asthma ~W:Allergen_immunotherapy
+2 Rarely, the treatment itself sets off anaphylaxis ~W:Allergen_immunotherapy
+3 After a severe reaction to a bee or wasp, it makes a bad reaction to the next sting much less likely ~W:Anaphylaxis W:Arthropod_bites_and_stings
+3 The benefit can last for years after treatment ends ~W:Allergen_immunotherapy
+4 Regulatory T cells respond with more IL-10 and TGF-beta ~W:Allergen_immunotherapy
+4 The oral form raises IgG4 and lowers IgE against the trigger ~W:Allergen_immunotherapy
+5 Tiny, rising amounts of the trigger are injected under the skin, then continued for 3 to 5 years ~W:Allergen_immunotherapy
+5 Pollen or mite extract is given on purpose to teach the immune system tolerance ~W:Allergen_immunotherapy
+! Omalizumab, Antihistamine therapy, Inhaled corticosteroid, Epinephrine, Leukotriene receptor antagonist
+> Allergy shots shift the response from IgE toward regulatory T cells and IgG4. ~W:Allergen_immunotherapy
+
+@ Cross-matching
+1 A blood bank test done before a transfusion ~W:Cross-matching
+2 Clumped or burst red cells are bad news ~W:Cross-matching
+2 Takes about an hour, so it is not always used in emergencies ~W:Cross-matching
+3 A computer can replace it if the patient's antibody screen is negative ~W:Cross-matching
+4 The quick room-temperature spin version mainly catches an ABO mismatch ~W:Cross-matching
+4 The full version adds anti-human globulin, like an indirect Coombs test, to one donor's cells ~W:Cross-matching
+5 The recipient's plasma is mixed with red cells from the very unit to be given ~W:Cross-matching
+! ABO blood typing, Direct Coombs test, HLA typing, Panel-reactive antibody, Antibody screen
+> Major crossmatch: recipient serum meets donor red cells. The minor one, donor serum with recipient cells, is no longer required. ~W:Cross-matching
+
+@ Panel-reactive antibody
+1 A blood test for people on a transplant waiting list ~W:Panel-reactive_antibody
+2 Pregnancy, transfusion or an earlier graft can raise it ~W:Panel-reactive_antibody
+2 A measure of the risk of transplant rejection ~W:Panel-reactive_antibody
+3 Test kits differ between countries because antigen frequencies differ ~W:Panel-reactive_antibody
+4 The calculated version uses how often each unacceptable HLA antigen occurs among donors ~N:C132381
+4 A high score labels a transplant candidate as "sensitized" ~W:Panel-reactive_antibody
+5 Expressed as the percentage of the population whose antigens the patient already has antibodies against ~W:Panel-reactive_antibody
+5 One patient's serum is tested against lymphocytes from many random blood donors ~N:C116210 W:Panel-reactive_antibody
+! Cross-matching, HLA typing, Direct Coombs test, ABO blood typing, Mixed lymphocyte reaction
+> It asks how many donors would be a problem; a crossmatch asks about one donor. ~W:Panel-reactive_antibody W:Cross-matching
+
+@ Minor histocompatibility antigen
+1 Can lead to rejection of a transplanted organ ~W:Minor_histocompatibility_antigen
+2 T cells, rather than antibodies, respond to it ~W:Minor_histocompatibility_antigen
+3 Donor T cells aimed at one found only on blood cells can destroy leukemia ~W:Minor_histocompatibility_antigen
+2 A single nucleotide change in an ordinary gene can create one ~W:Minor_histocompatibility_antigen
+4 Explains slow rejection of a graft even when all HLA genes match ~W:Minor_histocompatibility_antigen
+4 A short piece of a normal but variable protein, shown in the groove of an HLA molecule ~W:Minor_histocompatibility_antigen
+5 About a third of known ones come from the Y chromosome ~W:Minor_histocompatibility_antigen
+5 One example makes graft-versus-host disease likelier when a woman donates marrow to a man ~W:Minor_histocompatibility_antigen
+! MHC class I molecule, MHC class II molecule, ABO blood group antigen, Superantigen, Beta-2 microglobulin
+> HLA-matched is not identical: peptides such as H-Y still differ, so graft-versus-host disease can follow. ~W:Minor_histocompatibility_antigen
+
+@ Direct allorecognition
+1 A way in which T cells start to reject a transplant ~W:Alloantigen_recognition
+2 The key meeting of cells takes place in the recipient's lymph nodes ~W:Alloantigen_recognition
+3 Leads to acute cellular rejection, with cytotoxic T cells in the lead ~W:Transplant_rejection
+4 Predominant in the short period after transplantation, then subsides as passenger cells are depleted ~W:Alloantigen_recognition
+4 Dendritic cells that came along inside the graft migrate out to lymph nodes ~W:Alloantigen_recognition
+5 Recipient T cells see whole foreign MHC on the donor's own antigen-presenting cells ~W:Alloantigen_recognition W:Alloimmunity
+5 Donor cells supply both the foreign MHC and the costimulation to host T cells ~W:Alloantigen_recognition
+! Indirect allorecognition, Hyperacute rejection, Graft-versus-host disease, Molecular mimicry, Cross-presentation
+> Direct: donor cells present, acute rejection. Indirect: recipient cells present donor peptides, chronic rejection. ~W:Alloantigen_recognition
+
+@ Cardiac allograft vasculopathy
+= Unknown or mixed | Any age | Either | Months to years | Not single-gene
+1 Tiredness and shortness of breath ~W:Cardiac_allograft_vasculopathy
+1 High blood pressure, high cholesterol and diabetes add to the risk ~W:Cardiac_allograft_vasculopathy
+2 Statins started early make it less common and less severe ~W:Cardiac_allograft_vasculopathy
+3 Cytomegalovirus infection raises the risk ~W:Cardiac_allograft_vasculopathy
+4 The coronary arteries narrow without chest pain because the heart has lost its nerves ~W:Cardiac_allograft_vasculopathy
+4 Sirolimus or everolimus can slow it down ~W:Cardiac_allograft_vasculopathy
+5 Coronary intima thickens evenly all around and along the whole vessel, not in patches ~W:Cardiac_allograft_vasculopathy
+5 Found in about half of heart recipients ten years after surgery ~W:Cardiac_allograft_vasculopathy
+! Atherosclerotic coronary artery disease, Hyperacute rejection, Takotsubo cardiomyopathy, Kawasaki disease, Takayasu arteritis
+> Concentric, diffuse intimal thickening years after a heart transplant; ordinary atherosclerosis is patchy and slower. ~W:Cardiac_allograft_vasculopathy
++ A 58-year-old man has been tired and short of breath on stairs for three months.
++ He has had no chest pain, fever or cough.
++ Blood pressure is 142/86 mm Hg; the ejection fraction has fallen from 60% to 42%.
++ He received a new heart seven years ago and later had a cytomegalovirus infection.
++ Intravascular ultrasound shows even, circular thickening of the intima along the full length of his coronary arteries.

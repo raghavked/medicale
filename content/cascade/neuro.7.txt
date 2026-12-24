@@ -1,0 +1,164 @@
+@c7_neurulation | anat | neuro.birth | H | The neural tube forms
+The notochord signals to the ectoderm above it
+A flat neural plate forms
+The plate bends into a groove with raised folds
+The folds meet and fuse near the fourth somite
+The opening at the head end closes
+The opening at the tail end closes
+> Closure starts near the middle and runs both ways. If the head end stays open, the result is anencephaly; if the tail end stays open, spina bifida.
+~ W:Neurulation W:Neural_plate W:Neural_fold
+
+@c7_friedreich | gen path | neuro.birth | H | From DNA repeat to Friedreich ataxia
+Both gene copies carry long GAA repeats
+Chromatin packs tightly around the repeats
+The gene is transcribed less
+Mitochondria run short of frataxin
+Too few iron-sulfur clusters are built
+Electron transport yields less ATP
+Sensory neurons of the spinal cord degenerate
+The child's walk becomes unsteady
+> The repeat sits in an intron, so the frataxin protein is normal but scarce. Mitochondria then overload with iron and lose energy.
+~ W:Friedreich's_ataxia N:C201200 W:Frataxin
+
+@c7_aqueous | anat physio | neuro.eye | H | Aqueous humor from source to vein
+Ciliary body epithelium
+Posterior chamber
+Pupil
+Anterior chamber
+Trabecular meshwork
+Schlemm canal
+Collector channels
+Episcleral veins
+> The trabecular meshwork gives the most resistance. A smaller share leaves by the uveoscleral route, the one that prostaglandin drops open up.
+~ W:Aqueous_humour W:Posterior_chamber_of_eyeball W:Schlemm's_canal
+
+@c7_rod | physio biochem | neuro.eye | H | A rod answers a photon
+11-cis-retinal flips to all-trans-retinal
+Opsin changes shape and activates transducin
+Transducin switches on phosphodiesterase
+Cyclic GMP is broken down
+Cation channels of the outer segment close
+The rod hyperpolarizes
+The rod releases less glutamate
+On-center bipolar cells depolarize
+> Photoreceptors work in reverse: they are depolarized and release glutamate in the dark, and light turns them off.
+~ W:Visual_phototransduction W:Photoreceptor_cell W:Transducin W:Rhodopsin
+
+@c7_pupilblock | path | neuro.eye | H | A swollen cataract sets off angle closure
+The bulging lens blocks flow through the pupil
+Pressure rises in the posterior chamber
+The peripheral iris bows forward
+The iris covers the trabecular meshwork
+Aqueous can no longer drain from the eye
+Sudden eye pain and halos around lights begin
+> A small laser hole in the iris lets aqueous bypass the blocked pupil, so the iris can fall back from the meshwork. Taking out the cataract is the lasting cure.
+~ W:Posterior_chamber_of_eyeball W:Glaucoma W:Phacomorphic_glaucoma
+
+@c7_nearfocus | physio anat | neuro.eye | H | The lens focuses on a near object
+Visual cortex detects that the target is near
+The Edinger-Westphal nucleus fires
+The signal runs along the oculomotor nerve
+Ciliary ganglion cells fire
+The ciliary muscle contracts
+The zonule fibers slacken
+The lens becomes rounder
+Light bends more and the near image sharpens
+> The ciliary muscle does not pull the lens rounder. It tightens like a ring, which takes tension off the zonules and lets the lens round up.
+~ W:Accommodation_reflex W:Ciliary_muscle
+
+@c7_tears | anat | neuro.eye | L | A tear drains into the nose
+Ducts of the lacrimal gland
+Surface of the eye
+Lacrimal punctum
+Lacrimal canaliculus
+Lacrimal sac
+Nasolacrimal duct
+Inferior nasal meatus
+> The puncta sit at the inner corner of the lids. Because the duct opens under the inferior turbinate, crying makes the nose run.
+~ W:Lacrimal_gland W:Lacrimal_punctum N:C175315
+
+@c7_vor | physio anat | neuro.ear | H | Eyes stay on target as the head turns
+The head begins to turn
+Endolymph lags and pushes on the cupula
+Hair cells on the side of the turn depolarize
+Cells of the vestibular ganglion fire
+The vestibular nuclei are excited
+The abducens nucleus is excited
+The eyes rotate opposite to the head
+> This reflex needs no vision and crosses only a few synapses, so it is much faster than tracking a moving object by sight.
+~ O:introduction-behavioral-neuroscience/7-4-balance-a-sense-of-where-you-are
+
+@c7_cholesteatoma | path | neuro.ear | H | How a cholesteatoma costs hearing
+The eustachian tube stops opening well
+Middle ear pressure drops below that outside
+Part of the eardrum is sucked inward
+Shed keratin gets trapped in the pocket
+A keratin mass expands into the middle ear
+The mass erodes the ossicles
+Hearing falls as the bone chain fails
+> It is not a cancer, but it destroys bone and can spread infection toward the brain, so it is removed surgically.
+~ W:Cholesteatoma W:Tympanic_membrane_retraction
+
+@c7_levodopa | pharm | neuro.drugs | H | Levodopa with carbidopa treats parkinsonism
+Both drugs are given as an oral tablet
+Carbidopa blocks decarboxylase outside the brain
+More levodopa stays intact in the blood
+Levodopa crosses the blood-brain barrier
+Brain decarboxylase turns levodopa into dopamine
+Dopamine receptors are stimulated
+Parkinson symptoms ease
+> Dopamine itself cannot cross the blood-brain barrier, and neither can carbidopa. So conversion is blocked in the body but goes on in the brain.
+~ N:C153096 N:C611 W:Carbidopa
+
+@c7_opioid | pharm physio | neuro.drugs | H | Morphine quiets a pain fiber's terminal
+Morphine binds its receptor on the terminal
+The G protein splits into its subunits
+Beta-gamma subunits block calcium channels
+Less calcium enters the terminal
+Less glutamate and substance P are released
+The next neuron in the pain pathway fires less
+> Opioid receptors are G protein-coupled. They also open potassium channels, which hyperpolarizes the neuron.
+~ W:Opioid_receptor
+
+@c7_mh | pharm path | neuro.drugs | H | Sevoflurane triggers malignant hyperthermia
+The susceptible patient inhales the gas
+Mutant ryanodine receptors open
+Calcium floods out of the sarcoplasmic reticulum
+Muscle fibers contract
+Contraction and calcium pumping drain the muscle's ATP
+Muscle cells are damaged
+Creatine kinase and potassium rise in the blood
+> A climbing end-tidal carbon dioxide and rigidity come early, while fever is often late. Dantrolene acts on the ryanodine receptor to stop calcium release.
+~ W:Malignant_hyperthermia W:Dantrolene
+
+@c7_succinylcholine | pharm physio | neuro.drugs | H | One dose of succinylcholine wears on and off
+The drug binds nicotinic receptors on muscle
+The receptor's cation channel opens
+The end plate depolarizes
+Brief fasciculations ripple across the body
+Muscles go limp as depolarization persists
+The drug diffuses away from the junction
+Muscle strength returns
+> Plasma cholinesterase destroys most of a dose before it reaches muscle. People who lack that enzyme can stay paralyzed for hours.
+~ W:Suxamethonium_chloride W:Butyrylcholinesterase W:Neuromuscular_blocking_agents
+
+@c7_neostigmine | pharm physio | neuro.drugs | H | Rocuronium is given, then reversed
+Rocuronium occupies the nicotinic receptors
+Muscles relax for surgery
+Neostigmine is injected
+Acetylcholinesterase is blocked
+Acetylcholine builds up in the junction
+Acetylcholine outcompetes rocuronium
+Muscle tone comes back
+> Reversal works because rocuronium is a competitive blocker. The extra acetylcholine also acts on muscarinic receptors, causing a slow heart rate and saliva.
+~ W:Neostigmine W:Rocuronium_bromide
+
+@c7_benzo | pharm physio | neuro.drugs | H | A benzodiazepine calms a neuron
+The drug binds between alpha and gamma subunits
+The receptor grips GABA more tightly
+The chloride channel opens more often
+More chloride flows into the neuron
+The membrane potential moves further below threshold
+The neuron fires less often
+> Benzodiazepines need GABA to be bound already. They raise how often the channel opens, not how long it stays open.
+~ W:Benzodiazepine W:GABAA_receptor N:C47699 N:C61780

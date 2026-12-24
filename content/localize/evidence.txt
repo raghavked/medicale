@@ -1,0 +1,255 @@
+%map evidence | Study designs by strength of evidence | Rung | What is studied | Researcher sets the exposure | Usual result
+%levels Dish or test tube | Living animals | Cases or opinion, no comparison | Averages of whole groups | Snapshot at one time | Cases against controls | Cohort followed over time | Trial without chance assignment | Trial with chance assignment | Many studies combined
+%site vitro | In vitro study {in vitro, test tube study, cell culture study, cell study, bench study, laboratory study} | 1 | Cells or germs | Yes | Mechanism or dose
+%site animal | Animal study {animal testing, animal experiment, in vivo animal study, animal model, preclinical animal study} | 2 | Animals | Yes | Mechanism or dose
+%site expert | Expert opinion {expert consensus, consensus statement, opinion of experts} | 3 | Experience | No | No number
+%site report | Case report {single case report} | 3 | One patient | No | No number
+%site series | Case series {clinical series} | 3 | A few patients | No | Description only
+%site ecol | Ecological study {ecologic study, ecological, correlational study, population-level study} | 4 | Whole populations | No | Correlation
+%site cross | Cross-sectional study {prevalence study, cross sectional, cross-sectional survey, transverse study} | 5 | Individual people | No | Prevalence
+%site cc | Case-control study {case control, case-referent study, case-control} | 6 | Individual people | No | Odds ratio
+%site nested | Nested case-control study {nested case control, nested study} | 6 | Members of a cohort | No | Odds ratio
+%site casecross | Case-crossover study {case crossover, case-crossover} | 6 | Each person against self | No | Odds ratio
+%site prosp | Prospective cohort study {prospective cohort, prospective study} | 7 | Individual people | No | Relative risk
+%site retro | Retrospective cohort study {historic cohort study, historical cohort study, retrospective cohort} | 7 | Old records | No | Relative risk
+%site phase1 | Phase I trial {phase 1 trial, first-in-human trial, phase i, phase 1, dose-escalation trial} | 8 | Healthy volunteers | Yes | Mechanism or dose
+%site hist | Historically controlled trial {historical control study, historically controlled study, historical control trial} | 8 | Patients now against the past | Yes | Treatment effect
+%site nonrand | Nonrandomized controlled trial {quasi-experimental study, quasi-experiment, non-randomized trial, nonrandomized trial, non-randomised controlled trial} | 8 | Individual people | Yes | Treatment effect
+%site rct | Parallel-group randomized controlled trial {randomized controlled trial, rct, double-blind randomized trial, randomized clinical trial, randomised controlled trial, parallel-group trial} | 9 | Individual people | Yes | Treatment effect
+%site xover | Crossover trial {crossover study, cross-over trial, crossover, randomized crossover trial} | 9 | Each person against self | Yes | Treatment effect
+%site cluster | Cluster-randomized trial {cluster randomized controlled trial, group-randomized trial, cluster trial, place-randomized trial} | 9 | Whole populations | Yes | Treatment effect
+%site factorial | Factorial trial {factorial study, factorial design, 2x2 factorial trial} | 9 | Individual people | Yes | Effects and interaction
+%site noninf | Non-inferiority trial {noninferiority trial, non-inferiority study, noninferiority study} | 9 | Individual people | Yes | Not worse by a set margin
+%site sr | Systematic review {systematic literature review} | 10 | Earlier studies | No | Summary in words
+%site ma | Meta-analysis {meta analysis, metaanalysis} | 10 | Earlier studies | No | One pooled effect
+%site nma | Network meta-analysis {multiple treatment comparison meta-analysis, mixed treatment meta-analysis, network meta analysis} | 10 | Earlier trials | No | Ranked treatments
+
+@l_ev_ames | pharm stats | multi.cancer | H | vitro
+A chemist wants to know whether a new hair dye might cause cancer.
+She works with Salmonella that cannot make its own histidine.
+She adds the dye, and many colonies now grow without histidine.
+The answer comes fast; the same question in mice would take two to three years.
+Neither a person nor a mouse takes part. Which kind of study is this?
+> The Ames test looks for mutations in bacteria. It is quick and cheap, but a result in a dish is only a hint about people.
+~ W:Ames_test M:D066298 W:In_vitro_toxicology
+
+@l_ev_ld50 | pharm stats | multi.pharm | H | animal
+A company has a new painkiller that no person has ever taken.
+It showed no toxic effects on cultured cells.
+Groups of mice now get rising doses for a set time.
+The test finds the dose that kills half of a group.
+After this step the company can apply to try the drug in healthy volunteers.
+> The LD50 is measured in animals before the first human trial. A lower LD50 means a more toxic substance.
+~ W:Median_lethal_dose N:C16087 W:Animal_testing W:Phases_of_clinical_research W:In_vitro_toxicology
+
+
+@l_ev_knockout | gen stats | multi.genetics | H | animal
+A gene has been sequenced, but nobody knows what its protein does.
+Researchers switch off the gene with an artificial piece of DNA.
+They compare the offspring with normal littermates.
+The offspring without the gene are deaf, so the gene probably serves hearing.
+The subjects have fur and tails. Which kind of study is this?
+> Knockout mice show what a gene does by what goes wrong without it. The finding still needs proof in people.
+~ W:Knockout_mouse M:D023421
+
+@l_ev_report | stats | stats.design | H | report
+A woman cannot taste her food a week after she starts a new drug.
+Her doctor searches the medical literature and finds no similar event.
+He describes her symptoms, signs, diagnosis, treatment and follow-up.
+With only this one woman, he cannot prove that the drug was the cause.
+Still, such a paper can be an early signal of an unknown adverse effect.
+> One patient, no comparison: near the bottom of the ladder, yet good at spotting new diseases and side effects.
+~ W:Case_report W:Hierarchy_of_evidence
+
+
+@l_ev_series | stats | stats.design | H | series
+A surgeon examines the medical records of 30 patients with the same implant.
+She gives their age, gender and ethnic origin.
+Two of the patients had an infection.
+All came from her own clinic, so selection bias is likely.
+No group without the implant is included, so cause and effect are not tested.
+> Several similar patients described together, but still no comparison group, so internal validity is very low.
+~ W:Case_series
+
+
+@l_ev_expert | stats | stats.design | L | expert
+A guideline has to say how to treat a very rare disease.
+No trial exists, and no observational study does either.
+A panel of senior specialists meets for two days.
+They agree on advice based on physiology, bench research and first principles.
+The guideline marks this advice as the weakest grade of support.
+> Advice from specialists without critical appraisal of studies sits at the bottom of most evidence ladders.
+~ W:Hierarchy_of_evidence W:Evidence-based_medicine W:Medical_consensus
+
+
+@l_ev_ecol | stats | stats.epi | H | ecol
+A researcher asks whether solar radiation reduces the risk of colon cancer.
+She compares cancer mortality rates with sunlight across the United States.
+Each point on her graph is one state, not one patient.
+Sunnier states have lower mortality rates.
+She cannot tell whether the individuals who died had little sun exposure.
+> Data on groups cannot be carried over to single persons. Doing so is the ecological fallacy.
+~ W:Ecological_study N:C127780
+
+
+@l_ev_cross | stats | stats.epi | H | cross
+Four thousand people from one city answer questions in the same week.
+They are asked about alcohol and tested once for liver cirrhosis.
+The data show that 3% of the population have cirrhosis.
+Cirrhosis is more common in those who drink a lot of alcohol.
+Nobody can tell which was the cause and which the effect, or which came first.
+> One look at one time gives prevalence. Because exposure and disease are measured together, cause cannot be shown.
+~ W:Cross-sectional_study N:C53310
+
+
+@l_ev_cc | stats path | stats.assoc | H | cc
+Doctors see a rare clear-cell cancer of the vagina in a few young women.
+They also recruit women of the same age who do not have the tumor.
+They ask which drugs the mothers took during pregnancy.
+Diethylstilbestrol comes up far more often on the side with the tumor.
+Relative risk cannot be computed here, but the odds ratio comes close.
+> Start from the disease and look back for the exposure. When the disease is rare, the odds ratio approaches the relative risk.
+~ W:Case–control_study W:Rare_disease_assumption W:Diethylstilbestrol N:C15197
+
+@l_ev_nested | stats | stats.design | L | nested
+Ninety thousand nurses gave blood and were then followed for years.
+Now 400 of them have breast cancer.
+The gene test that the team wants to run is costly, and blood is scarce.
+So it thaws samples from those 400 and from 800 matched nurses without cancer.
+The blood was drawn before anyone was ill, so memory plays no part.
+> Cases and controls both come from one cohort that is already being followed. Only their samples are tested, which saves money.
+~ W:Nested_case–control_study N:C48202 W:Cohort_study
+
+@l_ev_casecross | stats | stats.design | L | casecross
+Does a burst of anger trigger a heart attack?
+Every subject in this study has just had a heart attack.
+No treatment is given, and no healthy people are enrolled.
+The team asks about anger in the hour just before the onset.
+It compares that hour with an earlier hour in the same subject's life.
+> Each case serves as its own control at an earlier time. This suits brief triggers. It differs from a trial that swaps treatments.
+~ N:C127779 W:Myocardial_infarction
+
+
+@l_ev_framingham | stats path | cardio.ischemia | H | prosp
+Five thousand adults of one town come in for blood pressure and lipid tests.
+None of them has had a heart attack.
+The team gives no treatment and calls them back at intervals for decades.
+Some people move away, and that loss is the main worry.
+In time the team can state how often smokers and nonsmokers get heart disease.
+> Enroll people before the outcome and follow them forward. This gives incidence and relative risk, but it is slow and costly.
+~ W:Framingham_Heart_Study N:C53308 W:Cohort_study
+
+@l_ev_retro | stats path | stats.assoc | H | retro
+Did asbestos at a shipyard that closed long ago cause lung cancer?
+The researchers collect data from existing employment and medical records.
+They group the workers by exposure to asbestos, not by disease.
+Every cancer had already occurred when the study began.
+It is quick and gives a relative risk, but it depends on others' recordkeeping.
+> Groups are formed by exposure, so it is a cohort; the outcome is already on file, so it looks back. It is fast and cheap.
+~ W:Retrospective_cohort_study N:C93228 W:Cohort_study N:C284 W:Occupational_epidemiology
+
+
+@l_ev_phase1 | stats pharm | stats.ethics | H | phase1
+A drug has passed its tests on cells and on mice.
+Thirty healthy people are paid to spend a week in a clinic.
+Three of them take a tiny dose; if they stay well, the next three take more.
+Staff measure blood levels and note every side effect.
+Nobody asks yet whether the drug works against a disease.
+> The first tests in people look for safety and a tolerable dose, not for benefit. They use few people and are not built to compare treatments.
+~ W:Phases_of_clinical_research N:C199990
+
+@l_ev_hist | stats | stats.design | L | hist
+Every participant in this study receives the new intervention for sepsis.
+Not one patient is left without it, so nobody today can be compared.
+The team compares them with a similar group from five years ago.
+Fewer participants die now than did in the past group.
+Critics reply that other parts of care have improved since then, too.
+> When the comparison group comes from the past, any other change in care over the years can pass for a drug effect.
+~ M:D065386 W:Clinical_trial
+
+
+@l_ev_nonrand | stats | stats.design | H | nonrand
+A surgeon tests a new procedure against the standard treatment.
+She has two groups of participants, and both are treated in the same months.
+Those seen on Mondays get the new procedure; Thursday patients get the old.
+The investigators can guess the next participant's assignment.
+Sicker patients might be put in one group, so selection bias is a risk.
+> The researcher assigns the treatment, but not by chance. That opens the door to selection bias and confounding.
+~ M:D065228 W:Randomized_controlled_trial W:Evidence-based_medicine
+
+
+@l_ev_rct | stats | stats.design | H | rct
+Participants with high blood pressure test a new treatment.
+Chance decides who gets the drug and who gets the placebo.
+Each participant stays with one treatment for the whole study.
+Neither the participants nor the investigators know who gets which treatment.
+Known and unknown prognostic factors end up balanced between the two groups.
+> Chance assignment balances known and unknown confounders. Blinding cuts bias in how people report and measure results.
+~ W:Randomized_controlled_trial M:D004311 N:C46079
+
+
+@l_ev_xover | stats pharm | stats.design | H | xover
+Forty people with chronic migraine test a new drug.
+Everyone will take both the drug and the placebo, in random order.
+Between the two there are four weeks without any study pill.
+The gap keeps the first pill's effect from spilling into the second period.
+Each person serves as his or her own control, so fewer people are needed.
+> The washout period prevents carryover. The design suits stable chronic disease, not illness that a treatment can cure.
+~ W:Crossover_study N:C82637
+
+@l_ev_cluster | stats | stats.design | L | cluster
+A radio show about lifestyle changes is the intervention under study.
+It cannot be directed toward selected individuals within a village.
+So chance decides which villages receive the show and which do not.
+People within the same village are similar, which leads to correlated results.
+More participants are needed than if each individual had been assigned alone.
+> Whole groups are randomized when single persons cannot be separated. The likeness within a group costs statistical power.
+~ W:Cluster-randomised_controlled_trial
+
+
+@l_ev_factorial | stats pharm | stats.design | L | factorial
+Researchers want to test aspirin and vitamin E at the same time.
+Chance sorts 8,000 people into four groups.
+One group takes aspirin, one takes vitamin E, one takes both, one takes neither.
+The same people help to answer two questions.
+The four groups also show whether one pill changes the effect of the other.
+> A 2 x 2 design tests two treatments at once and can reveal an interaction between them.
+~ N:C82638 W:Factorial_experiment
+
+@l_ev_noninf | stats pharm | stats.ethics | L | noninf
+A new drug to prevent stroke is easier to use than the established one.
+A placebo group would be unethical, because an effective treatment exists.
+Patients are assigned by chance to the new treatment or the active control.
+The company does not claim that its drug is more effective.
+It must show that the drug is not less effective by more than a set amount.
+> The question here is whether a new drug is not appreciably worse than the standard, not whether it is better.
+~ N:C184386 W:Clinical_study_design W:Placebo-controlled_study
+
+
+@l_ev_sr | stats | stats.design | H | sr
+Two researchers set a question and eligibility criteria before they start.
+They try to identify all the research on the question, published or not.
+They appraise each study with explicit methods aimed at minimizing bias.
+The results are too different to combine into one number.
+So the authors synthesize the evidence in words to inform decisions.
+> Clear rules for finding and judging studies reduce bias. Combining the numbers is a further step, and it is not always possible.
+~ M:D000078202 W:Hierarchy_of_evidence
+
+
+@l_ev_ma | stats | stats.infer | H | ma
+A statistician recruits no patients at all.
+She gathers twelve small trials of one drug; only two reached significance.
+She combines their results by calculation, and big trials weigh more.
+Her main figure has a square for each trial and the overall result below them.
+A lopsided funnel plot would make her suspect that some trials went unpublished.
+> Pooling adds statistical power. A forest plot shows the result; a funnel plot looks for publication bias.
+~ M:D015201 W:Forest_plot W:Funnel_plot N:C17886
+
+@l_ev_nma | stats | psych.drugs | L | nma
+A doctor asks which of 21 antidepressants works best.
+Many pairs of them have never been tested directly against each other.
+Each one, though, was compared with a placebo or with another drug in the set.
+Researchers link hundreds of randomized trials through shared comparators.
+Two drugs that never met in a trial can now be ranked.
+> Indirect comparison through a shared comparator lets many treatments be ranked at once.
+~ M:D000071076 W:Selective_serotonin_reuptake_inhibitor

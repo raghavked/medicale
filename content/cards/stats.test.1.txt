@@ -1,0 +1,263 @@
+@ Sensitivity
+1 Describes one side of a test's performance compared with a gold standard ~N:C41394 W:Sensitivity_and_specificity
+2 Does not depend on how common the disease is in the people tested ~W:Sensitivity_and_specificity
+2 A case-control study is enough to estimate it ~W:Positive_and_negative_predictive_values
+2 Falls when more false negatives appear after the threshold is raised ~W:Receiver_operating_characteristic
+3 Especially important when failing to treat a serious condition has bad consequences ~W:Sensitivity_and_specificity
+3 Estimated too high if people with a negative result rarely go on to the gold standard ~W:Verification_bias
+4 When it is high, few sick people are missed at any prevalence, so a negative result helps rule disease out ~W:Sensitivity_and_specificity
+4 A useless kit that always reads positive would still score 100% on this measure ~W:Sensitivity_and_specificity
+4 Plotted against the false positive rate on a receiver operating characteristic graph ~W:Receiver_operating_characteristic
+4 Matches the power of a hypothesis test, 1 − β ~W:False_positives_and_false_negatives
+5 True positives divided by true positives plus false negatives ~N:C41394
+5 If 100 people known to have a disease are tested and 43 test positive, it is 43% ~W:Sensitivity_and_specificity
+! Specificity, Positive predictive value, Negative predictive value, Accuracy, Likelihood ratio, Reliability
+> A highly sensitive test has few false negatives, so a negative result helps rule the disease out. ~W:Sensitivity_and_specificity O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+@ Specificity
+1 Usually has to be traded off against another measure when a test is tuned ~W:Sensitivity_and_specificity
+2 Belongs to the test itself, whatever the prevalence in the population ~W:Sensitivity_and_specificity
+2 Nearly 100% in some studies for anti-double-stranded DNA antibodies as a marker of lupus ~W:Antinuclear_antibody
+2 Estimated too low if people with a negative result rarely go on to the gold standard ~W:Verification_bias
+3 Matters most when a positive label brings stigma, anxiety and costly further testing ~W:Sensitivity_and_specificity
+4 When it is high, few healthy people test positive, so a positive result helps rule disease in ~W:Sensitivity_and_specificity
+4 A useless kit that always reads negative would still score 100% on this measure ~W:Sensitivity_and_specificity
+4 One minus the false positive rate ~W:False_positives_and_false_negatives
+4 Subtract it from 1 to get the horizontal axis of a receiver operating characteristic graph ~W:Receiver_operating_characteristic
+5 True negatives divided by true negatives plus false positives ~N:C41395
+5 If 100 people without a disease are tested and 96 test negative, it is 96% ~W:Sensitivity_and_specificity
+! Sensitivity, Positive predictive value, Negative predictive value, Accuracy, Likelihood ratio, Reliability
+> A highly specific test has few false positives, so a positive result helps rule the disease in. ~W:Sensitivity_and_specificity O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+@ Positive predictive value
+1 Can be computed from sensitivity, specificity and prevalence ~W:Positive_and_negative_predictive_values
+2 Not intrinsic to the test, because it depends on the prevalence as well ~W:Positive_and_negative_predictive_values
+2 Needs a cross-sectional or other population-based study with a valid prevalence ~W:Positive_and_negative_predictive_values
+3 Only 10% in a worked example of stool blood testing for bowel cancer ~W:Positive_and_negative_predictive_values
+3 Low in a rare disease, because most people flagged by the test turn out healthy ~W:Base_rate_fallacy W:Classification_rule
+4 Comes out higher if the tested group includes a larger proportion of people with the disease ~W:Positive_and_negative_predictive_values
+4 Would be 100% if everybody in the tested group had the disease ~W:Positive_and_negative_predictive_values
+4 One minus the false discovery rate ~W:Positive_and_negative_predictive_values
+4 Falls from 99% to 84% when prevalence drops from 50% to 5% for a 99% sensitive and specific test ~W:Evaluation_of_binary_classifiers
+5 The probability that a person is affected when the test result is abnormal ~N:C41389
+5 Equals TP / (TP + FP) in a two-by-two table ~W:Binary_classification
+! Negative predictive value, Sensitivity, Specificity, Likelihood ratio, Cutoff value
+> Same test, more disease in the group: positive predictive value goes up and negative predictive value goes down. ~W:Positive_and_negative_predictive_values
+@ Negative predictive value
+1 Changes with the group being tested, although the test stays the same ~W:Positive_and_negative_predictive_values
+2 Should be reported only if the prevalence in the population is known ~N:C41390
+2 Reaches 100% with a perfect test that never misses a sick person ~W:Positive_and_negative_predictive_values
+2 High for coronary CT angiography, which largely rules out coronary artery disease ~W:Coronary_CT_angiography
+3 The main strength of a cheap stool blood test for bowel cancer ~W:Positive_and_negative_predictive_values
+3 Extremely high for HIV tests at most US centers, where few of the people tested are infected ~W:Diagnosis_of_HIV/AIDS
+4 Comes out lower if the tested group includes a larger proportion of people with the disease ~W:Positive_and_negative_predictive_values
+4 Would be 0% if everybody in the tested group had the disease ~W:Positive_and_negative_predictive_values
+5 Subtract it from 1 to get the risk of disease that remains after a normal result ~W:Pre-_and_post-test_probability
+5 The probability that a person is not affected when the test result is normal ~N:C41390
+5 Equals TN / (TN + FN) in a two-by-two table ~W:Binary_classification
+! Positive predictive value, Sensitivity, Specificity, Likelihood ratio, Cutoff value
+> The rarer the disease, the more a negative result can be trusted: negative predictive value falls as prevalence rises. ~W:Positive_and_negative_predictive_values
+@ Likelihood ratio
+1 Helps decide whether a diagnostic test is worth doing ~W:Likelihood_ratios_in_diagnostic_testing
+2 In its positive version, the higher it is, the better the test for that population ~W:Likelihood_ratios_in_diagnostic_testing
+3 Calculated from sensitivity and specificity, yet unaffected by prevalence ~W:Pre-_and_post-test_probability
+3 Comes in one version for positive results and another for negative results ~W:Likelihood_ratios_in_diagnostic_testing
+3 A test with several result levels gets a separate one for each level ~W:Likelihood_ratios_in_diagnostic_testing
+4 If it is close to 1, the test result barely changes the probability of disease ~W:Likelihood_ratios_in_diagnostic_testing
+4 About 2.0 for ascites when an exam finds bulging flanks ~W:Likelihood_ratios_in_diagnostic_testing
+4 Above 1, it means a positive test result is evidence that the disease is present ~W:Likelihood_ratios_in_diagnostic_testing
+5 Multiply the pretest odds by it to get the posttest odds ~W:Likelihood_ratios_in_diagnostic_testing
+5 Chance of a positive test in a sick person divided by that chance in a person without the disease ~W:Likelihood_ratios_in_diagnostic_testing
+! Relative risk, Hazard ratio, Positive predictive value, Sensitivity, Pretest probability
+> Pretest odds times the likelihood ratio gives posttest odds. A ratio near 1 means the test tells you almost nothing. ~W:Likelihood_ratios_in_diagnostic_testing
+@ ROC curve
+1 A graph that shows how well a test separates sick from healthy people ~M:D012372
+2 Its shape depends on how much the results of diseased and healthy people overlap ~W:Receiver_operating_characteristic
+2 Used in radiology, weather forecasting and machine learning as well as medicine ~W:Receiver_operating_characteristic
+3 First developed by electrical and radar engineers during World War II ~W:Receiver_operating_characteristic
+3 The c-statistic is the area beneath it ~W:Receiver_operating_characteristic
+4 Every point on it belongs to a different threshold for calling a test positive ~W:Receiver_operating_characteristic
+4 A test on its diagonal line does no better than flipping a coin ~W:Receiver_operating_characteristic
+4 A perfect test would reach its upper left corner ~W:Receiver_operating_characteristic
+4 Its greatest height above the chance line can mark the optimum cut-off point ~W:Youden's_J_statistic
+4 The area beneath is the chance that a random sick person ranks above a random healthy one ~W:Receiver_operating_characteristic
+5 Plots sensitivity against 1 − specificity ~W:Receiver_operating_characteristic
+! Kaplan-Meier curve, Forest plot, Funnel plot, Normal distribution, Scatter plot
+> Raising the threshold for a positive test means fewer false positives and more false negatives, a step to the left on the curve. ~W:Receiver_operating_characteristic
+@ Lead-time bias
+1 Can make a cancer screening program look better than it is ~W:Lead_time_bias
+2 Makes the five-year survival rate harder to interpret ~W:Five-year_survival_rate W:Lead_time_bias
+2 Comparing death rates instead of survival after diagnosis avoids being fooled by it ~W:Screening_(medicine)
+2 Even a screening test that truly works introduces the time shift behind it ~W:Lead_time_bias
+2 Patients live longer with knowledge and anxiety about the disease, but gain no life span ~W:Lead_time_bias
+4 Survival looks longer although the cancer runs the same course as in people diagnosed later ~W:Lead_time_bias
+4 A newborn gene test for Huntington disease seems to give 65 years of survival ~W:Lead_time_bias
+5 Survival after diagnosis is longer only because the clock starts sooner ~W:Lead_time_bias
+5 Disease is found at 55 instead of 60, patients still die at 65, yet survival after diagnosis is 10 years ~W:Lead_time_bias
+! Length-time bias, Recall bias, Verification bias, Attrition bias, Observer bias, Overdiagnosis
+> If screening only makes the diagnosis earlier, survival time after diagnosis is longer, but patients die at the same age. ~W:Lead_time_bias
+@ Length-time bias
+1 Can create the impression that a cancer test saves lives when it has no effect ~W:Length_time_bias
+2 Leads to an overestimate of how long patients survive ~W:Length_time_bias
+2 Comparing mortality between screened and unscreened people gets around it ~W:Screening_(medicine)
+2 Makes cancers found by screening seem less dangerous than cancers found through symptoms ~W:Length_time_bias
+3 Cancers found by screening do better because they were less likely to be fatal in the first place ~W:Length_time_bias
+4 Aggressive tumors cause symptoms in the gap between two scheduled screens and escape detection ~W:Screening_(medicine)
+4 Tumors with a long asymptomatic phase are more likely to be detected by screening ~W:Length_time_bias
+5 Screening detects more slow-growing than fast-growing tumors, even if both are equally common ~W:Length_time_bias
+5 The cases detected are weighted toward slowly progressing disease ~W:Length_time_bias
+! Lead-time bias, Recall bias, Verification bias, Attrition bias, Observer bias
+> Screening catches slow growers. Fast growers show up with symptoms, so screened cases look better even if screening does nothing. ~W:Length_time_bias
+@ False positive
+1 One of the two kinds of error that a yes-or-no test can make ~W:False_positives_and_false_negatives
+2 Can bring needless further testing, expense, stigma and anxiety ~W:Sensitivity_and_specificity
+3 An evaporation line on a home pregnancy test that is read too late can cause it ~W:Pregnancy_test
+3 Cross-reacting antibodies from an earlier infection can cause it in an ELISA ~O:microbiology/20-4-eias-and-elisas
+2 Becomes less frequent when the threshold for an abnormal result is raised ~W:Receiver_operating_characteristic
+4 Anticardiolipin antibodies in lupus cause it on a syphilis test ~W:Lupus
+4 A highly specific test rarely produces it ~O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+4 A reactive nontreponemal syphilis test needs a treponemal test because of this possibility ~W:Syphilis W:Nontreponemal_tests_for_syphilis
+4 Counterpart of a type I error in hypothesis testing ~W:False_positives_and_false_negatives
+5 A healthy person is wrongly labeled as sick ~W:Sensitivity_and_specificity
+! False negative, True positive, True negative, Type II error, Overdiagnosis
+> When a disease is rarer than the test's false positive rate, false positives outnumber true positives. ~W:Base_rate_fallacy
+@ False negative
+1 A wrong result from a test that sorts people into two groups ~W:False_positives_and_false_negatives
+2 May mislead people into not acting when action is needed ~N:C63149
+3 Does the most harm when the disease is serious and its treatment works well ~W:Sensitivity_and_specificity
+2 Becomes more frequent when the threshold for an abnormal result is raised ~W:Receiver_operating_characteristic
+3 A pregnancy test done too early, before enough hCG is present, can give one ~W:Pregnancy_test
+3 X-linked agammaglobulinemia can cause it on an HIV antibody test ~W:Diagnosis_of_HIV/AIDS
+4 An undiluted sample with a very high hCG level causes it through the hook effect ~W:Pregnancy_test
+4 The window period before seroconversion explains most of them in HIV testing ~W:Diagnosis_of_HIV/AIDS
+4 A highly sensitive test rarely produces it ~O:microbiology/20-1-polyclonal-and-monoclonal-antibody-production
+4 Counterpart of a type II error in hypothesis testing ~W:False_positives_and_false_negatives
+5 A sick person is wrongly labeled as healthy ~W:Sensitivity_and_specificity
+! False positive, True positive, True negative, Type I error, Overdiagnosis
+> An HIV antibody test can miss a new infection, because antibodies are not yet measurable in the window period. ~W:Diagnosis_of_HIV/AIDS
+@ Pretest probability
+1 Often a rough estimate by the clinician rather than an exact figure ~W:Pre-_and_post-test_probability
+2 Differs from one patient to the next even when the same test is ordered ~W:Pre-_and_post-test_probability
+3 When it is very low, even a powerful test changes the picture little ~W:Medical_test
+3 If it is low, a negative D-dimer virtually rules out thromboembolism ~W:D-dimer
+4 The Wells score and the Geneva score estimate it for pulmonary embolism ~W:Wells_score_(pulmonary_embolism) W:Geneva_score
+4 It is 40% for ascites if 2 of every 5 patients with a swollen abdomen have ascites ~W:Likelihood_ratios_in_diagnostic_testing
+4 Symptoms seen before a test is ordered raise it above the figure for the general population ~W:Likelihood_ratios_in_diagnostic_testing
+5 Equals the prevalence of the disease if nothing else is known about the person ~W:Pre-_and_post-test_probability
+5 Convert it to odds, then multiply by the likelihood ratio of the result ~W:Pre-_and_post-test_probability
+! Posttest probability, Positive predictive value, Negative predictive value, Sensitivity, Likelihood ratio
+> The same positive result means more in a patient with typical symptoms, because the pretest probability is higher. ~W:Likelihood_ratios_in_diagnostic_testing W:Pre-_and_post-test_probability
+@ Posttest probability
+1 Never exactly 0 or 100% in real patients ~W:Pre-_and_post-test_probability
+2 Depends on both the patient's own risk and the quality of the test ~W:Medical_test
+3 A good test moves it well above or below the starting estimate ~W:Likelihood_ratios_in_diagnostic_testing
+3 Hardly differs from the starting estimate if the likelihood ratio is close to 1 ~W:Likelihood_ratios_in_diagnostic_testing
+2 Close to certainty once a pathognomonic sign has been found ~W:Pre-_and_post-test_probability
+4 For blood clots, it is under 1% after a negative D-dimer in a person at low risk ~W:D-dimer
+4 After a positive test, equals the positive predictive value if the person's risk matches the study group's prevalence ~W:Pre-_and_post-test_probability
+4 Rises from 3% to 18.6% for bowel cancer after a positive stool blood test in a worked example ~W:Pre-_and_post-test_probability
+5 Multiply pretest odds by the likelihood ratio, then turn the odds back into this ~W:Likelihood_ratios_in_diagnostic_testing
+5 How likely it is that a patient has the disease after a diagnostic test has been done ~W:Pre-_and_post-test_probability
+! Pretest probability, Sensitivity, Specificity, Likelihood ratio, Cutoff value
+> The posttest probability after one test can serve as the pretest probability for the next one. ~W:Pre-_and_post-test_probability
+@ Reliability
+1 A quality that researchers look for in any instrument used to collect data ~O:psychology-2e/2-3-analyzing-findings
+2 Generally improves when the sample gets larger ~W:Accuracy_and_precision
+3 Items on a survey that measure the same thing should correlate with one another ~O:psychology-2e/2-3-analyzing-findings
+3 A small standard deviation among repeated readings shows it ~W:Accuracy_and_precision
+4 A kitchen scale that is always off by the same amount still has it ~O:psychology-2e/2-3-analyzing-findings
+4 Two observers who score the same patient alike show it, as measured by Cohen's kappa ~W:Inter-rater_reliability
+4 The same questionnaire gives a similar score when a person takes it again later ~O:psychology-2e/2-3-analyzing-findings O:psychology-2e/11-9-personality-assessment
+4 A valid measure must have it, but a measure can have it and still be wrong every time ~O:psychology-2e/2-3-analyzing-findings
+5 Removing a systematic error does not change it, because it reflects random error ~W:Accuracy_and_precision
+5 Repeated measurements lie close to each other, even if all of them miss the true value ~W:Accuracy_and_precision
+! Validity, Accuracy, Sensitivity, Specificity, Likelihood ratio
+> Reliable means the same answer every time. Valid means the right answer. A scale that is always wrong by the same amount is only reliable. ~O:psychology-2e/2-3-analyzing-findings
+@ Accuracy
+1 A quality of measurements in any laboratory ~W:Accuracy_and_precision
+2 Changes with the prevalence of the disease in the people tested ~W:Evaluation_of_binary_classifiers
+3 Statisticians call the lack of it bias ~W:Accuracy_and_precision
+3 An instrument that was not set to zero loses it, because every reading shifts in one direction ~W:Observational_error W:Accuracy_and_precision
+4 A set of readings has it if their average is close to the true value, even without precision ~W:Accuracy_and_precision
+4 Calling everyone healthy scores 90% on this measure if 90% of them are healthy ~W:Evaluation_of_binary_classifiers
+4 A larger sample does not improve it if the experiment contains a systematic error ~W:Accuracy_and_precision
+5 True positives plus true negatives, divided by everyone tested ~W:Evaluation_of_binary_classifiers
+5 How close a measurement comes to the true value ~W:Accuracy_and_precision
+! Reliability, Sensitivity, Specificity, Positive predictive value, Likelihood ratio
+> Systematic error harms accuracy. Random error harms precision. ~W:Accuracy_and_precision
+@ Validity
+1 Expected of any questionnaire or examination used in research ~O:psychology-2e/2-3-analyzing-findings
+2 Lost if different raters cannot agree on the score ~W:Inter-rater_reliability
+3 Experts in the subject review whether the items cover the content ~W:Psychological_statistics N:C78690
+3 The ecological type asks whether results carry over to the real world ~O:psychology-2e/2-3-analyzing-findings
+4 A scale that is off by the same amount every time lacks it ~O:psychology-2e/2-3-analyzing-findings
+4 Entrance exam scores that forecast later college grades show the predictive type of it ~O:psychology-2e/2-3-analyzing-findings
+4 A measurement system has it only if it is both accurate and precise ~W:Accuracy_and_precision
+4 One type is judged by the correlation between a test and an outside criterion ~W:Psychological_statistics N:C78692
+5 Face, construct, content and criterion are types of it ~O:psychology-2e/2-3-analyzing-findings W:Psychological_statistics
+5 Whether a tool really measures what it is supposed to measure ~O:psychology-2e/2-3-analyzing-findings
+! Reliability, Sensitivity, Specificity, Statistical power, Likelihood ratio
+> Any valid measure is reliable, but a reliable measure is not always valid. ~O:psychology-2e/2-3-analyzing-findings
+@ Screening
+1 Aims to reduce deaths and suffering from a disease ~W:Screening_(medicine)
+2 Makes sense only if a treatment for the condition exists ~W:Screening_(medicine)
+2 The test used has to be acceptable to the population ~W:Screening_(medicine)
+3 Calls for a test with good sensitivity and acceptable specificity ~W:Screening_(medicine)
+3 Overdiagnosis and a false sense of security are among its harms ~W:Screening_(medicine)
+4 Needs a disease with a latent stage in which it can be found early ~W:Screening_(medicine)
+4 Pap smears and mammography are used for it ~W:Screening_(medicine)
+4 A drop of blood from every newborn's heel is tested for phenylketonuria ~W:Hyperphenylalaninemia W:Newborn_screening
+4 A form of secondary prevention ~W:Natural_history_of_disease
+5 Lead-time and length-time bias can exaggerate its benefit ~W:Screening_(medicine)
+5 Tests people without symptoms to look for unrecognized disease ~W:Screening_(medicine)
+! Confirmatory test, Vaccination, Tertiary prevention, Gold standard, Primary prevention
+> Judge a screening program by mortality, not by survival after diagnosis, which rises even if nobody lives longer. ~W:Screening_(medicine)
+@ Gold standard
+1 Can change over time as new methods become available ~W:Gold_standard_(test)
+2 Often invasive, expensive or risky, so patients may be reluctant to have it ~W:Verification_bias
+3 Liver biopsy plays this role in judging liver fibrosis ~W:FibroTest
+3 For some diseases, only an autopsy would give full certainty ~W:Gold_standard_(test)
+3 Aortography once held this role for aortic dissection ~W:Gold_standard_(test)
+4 Verification bias arises if only some patients receive it, depending on an earlier test result ~W:Verification_bias
+4 In its ideal form, sensitivity and specificity are both 100% ~W:Gold_standard_(test)
+5 Decides who counts as truly diseased when the sensitivity of a new test is measured ~N:C41394 W:Positive_and_negative_predictive_values
+5 The best diagnostic test available under reasonable conditions ~W:Gold_standard_(test)
+! Screening, Cutoff value, Reference range, ROC curve, Likelihood ratio
+> Sensitivity and specificity are measured against a gold standard that is assumed to be correct. ~W:Sensitivity_and_specificity
+@ Overdiagnosis
+1 Can turn a healthy person into a patient unnecessarily ~W:Overdiagnosis
+2 A side effect of looking for early forms of disease ~W:Overdiagnosis
+3 Best known from prostate cancer after the PSA test was introduced ~W:Overdiagnosis
+3 A bigger concern in people whose remaining life expectancy is short ~W:Overdiagnosis
+3 Japan stopped testing infants for neuroblastoma because of it ~W:Screening_(medicine)
+4 New cases of thyroid cancer soared after ultrasound checks, yet deaths stayed level ~W:Screening_(medicine)
+4 The diagnosis is correct but irrelevant to the patient ~W:Overdiagnosis
+4 Certain only if an untreated person never has symptoms and dies of something else ~W:Overdiagnosis
+4 Treatment can only harm these patients, because the cancer was never going to cause symptoms ~W:Overdiagnosis
+5 Finds a true disease that would never cause symptoms or death in the person's lifetime ~W:Overdiagnosis
+5 In a randomized trial, the tested group keeps an excess of detected disease years later ~W:Overdiagnosis
+! Lead-time bias, Length-time bias, False positive, False negative, Misdiagnosis
+> More diagnoses with an unchanged death rate suggest overdiagnosis: people die with the disease, not of it. ~W:Overdiagnosis
+@ Bayes theorem
+1 Epidemiology uses it to work out the probability of disease in a group of people ~M:D001499
+2 Used in clinical decision analysis ~M:D001499
+3 Links a symptom or test result to the probability of a particular diagnosis ~M:D001499
+3 Shows that a driver stopped at random with a positive breath test may have only a 2% chance of being drunk ~W:Base_rate_fallacy
+4 Explains why most positive results can be false when a disease is rare ~W:Classification_rule
+4 Lets both predictive values be derived from sensitivity, specificity and prevalence ~W:Positive_and_negative_predictive_values
+4 The base rate fallacy ignores a number that this formula needs ~W:Base_rate_fallacy
+4 Multiplying pretest odds by a likelihood ratio is based on it ~W:Likelihood_ratios_in_diagnostic_testing
+5 Updates the probability of a hypothesis as new evidence arrives ~W:Bayesian_inference
+5 Combines a prior probability with a likelihood to give a posterior probability ~W:Bayesian_inference
+! Central limit theorem, Hardy-Weinberg principle, Multiplication rule, Regression to the mean, Law of large numbers
+> If a disease is rare, most positive results may be false, even with a fairly accurate test. ~W:Classification_rule
+@ Cutoff value
+1 Has to be chosen for any test whose result is a number ~W:Receiver_operating_characteristic
+2 Laboratories may set their own for the same test ~W:Kaolin_clotting_time
+3 On a symptom questionnaire, reaching it leads to a referral ~W:Eating_Attitudes_Test
+3 A blood pressure that separates hypertension from normal is an example ~W:Receiver_operating_characteristic
+4 Turning numbers into positive or negative with it loses how far above or below a result was ~W:Binary_classification
+4 The highest Youden index can be used to select it ~W:Youden's_J_statistic
+4 Each one gives a single point on a receiver operating characteristic graph ~W:Receiver_operating_characteristic
+5 Moving it trades sensitivity against specificity ~W:Sensitivity_and_specificity
+5 If high values mean disease, raising it gives fewer false positives but more false negatives ~W:Receiver_operating_characteristic
+! Gold standard, Likelihood ratio, Pretest probability, Prevalence, Standard deviation
+> If high results mean disease, raising the cutoff gives fewer false positives, and lowering it gives fewer false negatives. ~W:Receiver_operating_characteristic W:Sensitivity_and_specificity

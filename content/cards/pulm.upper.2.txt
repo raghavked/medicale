@@ -1,0 +1,216 @@
+@ Centor criteria
+1 It turns a few bedside findings into the likelihood of an infection ~W:Centor_criteria
+1 A history of fever adds one point ~W:Centor_criteria
+2 It is better at ruling the infection out than at proving it ~W:Centor_criteria
+3 Tender anterior cervical nodes add one point ~W:Centor_criteria
+3 Age under 15 adds a point, and age over 44 takes one away ~W:Centor_criteria
+4 Absence of a cough adds one point ~W:Centor_criteria
+4 With a total of 0 or 1, neither a throat culture nor an antibiotic is needed ~W:Centor_criteria
+5 It estimates how likely a sore throat is to come from group A streptococcus ~W:Centor_criteria
+! CURB-65, Wells score, Jones criteria, Duke criteria, Ranson criteria
+> A cough counts against strep throat: the points are for no cough, exudate, tender front neck nodes and fever, adjusted for age. ~W:Centor_criteria
+
+@ Rapid strep test
+1 The result helps to decide whether an antibiotic is worth giving ~W:Rapid_strep_test
+2 The sample is mucus from the back of the throat ~W:Rapid_strep_test
+2 A positive result does not tell a true infection from harmless carriage ~W:Rapid_strep_test
+3 Specificity is 95% or higher, but it misses more true infections than a culture does ~W:Rapid_strep_test W:Streptococcal_pharyngitis
+4 It answers within minutes, while a culture of the same swab takes about 48 hours ~W:Rapid_strep_test
+4 In a child, a negative result is backed up with a throat culture; in an adult it is usually enough ~W:Streptococcal_pharyngitis
+5 Labeled antibodies on a strip form a line when they meet group A antigen from a throat swab ~W:Rapid_strep_test
+! Throat culture, Antistreptolysin O titer, Heterophile antibody test, Gram stain, Tzanck smear
+> A positive result makes group A streptococcus very likely; a negative one does not fully exclude it, because it is less sensitive than a culture. ~W:Rapid_strep_test
+
+@ Laryngitis
+= Infection | Any age | Either | Days to weeks | Not single-gene
+1 A cough and a sore throat often come with it ~W:Laryngitis N:C26811
+1 The acute form generally clears up without specific treatment ~W:Laryngitis
+2 Rhinovirus, influenza virus and adenovirus are among its common causes ~W:Laryngitis
+2 Smoking and acid reflux are typical causes of the long-lasting form ~W:Laryngitis N:C26975
+3 It counts as chronic once symptoms go on for more than three weeks ~W:Laryngitis
+3 Hours of yelling or singing can bring it on ~W:Laryngitis
+4 Resting the voice and drinking enough fluid is the main care of the acute form ~W:Laryngitis
+5 Swollen, less pliable mucosa over the vocal cords leaves the voice hoarse or gone for days ~M:D007827 W:Laryngitis
+! Epiglottitis, Croup, Vocal cord paralysis, Laryngeal cancer, Angioedema
+> Hoarseness with a cold is usually viral and passes; hoarseness beyond three weeks calls for a look at the vocal cords. ~W:Laryngitis
++ A 31-year-old teacher has a dry cough and a scratchy throat.
++ Four days ago she came down with a runny nose; temperature is 37.4 °C.
++ She swallows without trouble, and there is no stridor or drooling.
++ She can only whisper this morning after teaching all week.
++ A mirror exam shows red, swollen vocal cords that both move normally.
+
+@ Tonsillitis
+= Infection | Child | Either | Days to weeks | Not single-gene
+1 Fever, malaise and painful swallowing are typical ~W:Tonsillitis
+1 School-aged children get it most, usually in autumn and winter ~W:Tonsillitis
+2 Viruses cause it more often than bacteria do ~W:Tonsillitis
+2 In about four of five people, symptoms are gone within a week ~W:Tonsillitis
+3 Group A streptococcus is its leading bacterial cause ~W:Tonsillitis
+4 Children with many repeat attacks may have the inflamed lymphoid tissue removed ~W:Tonsillitis O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+4 Left untreated, it is the usual forerunner of quinsy ~W:Peritonsillar_abscess
+5 Lymphoid masses on both sides of the throat are red, swollen and may show white discharge ~W:Tonsillitis M:D014066
+! Epiglottitis, Diphtheria, Bacterial tracheitis, Herpangina, Croup
+> Most cases are viral, but group A streptococcus is the germ to look for because penicillin helps to prevent rheumatic fever. ~W:Tonsillitis
++ An 8-year-old girl has had a sore throat and fever since yesterday.
++ It hurts to swallow, but she opens her mouth fully and does not drool.
++ Temperature is 38.8 °C, and she has no cough or runny nose.
++ Tender lymph nodes are felt below both angles of the jaw.
++ Two red, swollen masses with white spots bulge between the arches of the soft palate.
+
+@ Lemierre syndrome
+= Infection | Young adult | More men | Days to weeks | Not single-gene
+1 Spiking fevers, rigors and extreme lethargy are typical ~W:Lemierre's_syndrome
+2 Healthy young adults are the usual patients ~W:Lemierre's_syndrome
+2 The patient turns much sicker several days to two weeks after a sore throat ~W:Lemierre's_syndrome
+3 After the lungs, joints such as the knee and hip are the next most frequent site of spread ~W:Lemierre's_syndrome
+4 Ultrasound shows a large neck vein that will not compress ~W:Lemierre's_syndrome
+4 Septic clots from the neck reach the lungs and leave abscesses and cavities ~W:Lemierre's_syndrome
+5 Fusobacterium necrophorum, an anaerobe of the normal throat flora, causes most cases ~W:Lemierre's_syndrome W:Fusobacterium_necrophorum
+5 A throat infection spreads to the internal jugular vein and causes septic thrombophlebitis ~M:D057831 W:Lemierre's_syndrome
+! Peritonsillar abscess, Retropharyngeal abscess, Infective endocarditis, Ludwig angina, Cavernous sinus thrombosis
+> Sore throat, then a tender neck, then lung nodules: think of an infected clot in the internal jugular vein. ~W:Lemierre's_syndrome
++ A 20-year-old college student has shaking chills and pain with every deep breath.
++ His sore throat had begun nine days earlier and seemed to be getting better.
++ Temperature is 39.7 °C, pulse 124/min and blood pressure 92/54 mm Hg; the left side of his neck is swollen and tender.
++ Chest CT shows several nodules at the edges of both lungs, some with cavities.
++ Ultrasound finds a clot in the left internal jugular vein, and blood cultures grow an anaerobic gram-negative rod.
+
+@ Adenoid hypertrophy
+= Infection | Child | Either | Months to years | Not single-gene
+1 Snoring is a usual symptom ~D:0060311
+1 The patient breathes through the mouth ~D:0060311 W:Adenoid_hypertrophy
+2 The voice sounds as if the nose were stuffed up ~D:0060311 W:Adenoid_hypertrophy
+2 Long-standing blockage of the nose can alter how the teeth and face grow ~W:Adenoid_hypertrophy
+2 It can cause sleep apnea with low oxygen levels in children ~W:Nasal_congestion
+4 The tissue at fault is largest at about age 5 and then shrinks during later childhood ~W:Adenoid_hypertrophy W:Tonsil
+4 Epstein-Barr virus can make the shrunken tissue swell again in an adult ~W:Adenoid_hypertrophy
+5 A lymphoid pad on the roof of the nasopharynx, between the Eustachian tube openings, is overgrown ~W:Adenoid_hypertrophy M:D000234
+! Allergic rhinitis, Nasal polyps, Choanal atresia, Deviated nasal septum, Juvenile nasopharyngeal angiofibroma
+> A child who snores, breathes through the mouth and keeps getting middle ear fluid may have a large lymphoid pad behind the nose. ~D:0060311 W:Adenoid_hypertrophy
++ A 5-year-old boy snores loudly and sleeps with his mouth open.
++ His parents have seen him stop breathing for a few seconds at night.
++ He talks as if he had a constant cold, but he does not sneeze or have itchy eyes.
++ He has a long face, and there is fluid behind both eardrums.
++ A lateral X-ray shows a soft tissue mound on the roof of the nasopharynx that narrows the airway.
+
+@ Vasomotor rhinitis
+= Unknown or mixed | Middle age | More women | Months to years | Not single-gene
+1 A congested, running nose is the main complaint ~N:C34988 W:Rhinitis
+1 Drainage into the back of the throat (postnasal drip) is usual ~W:Nonallergic_rhinitis M:D012223
+2 It usually begins after age 20 and affects more women than men ~W:Rhinitis
+2 Symptoms last all year but may flare when the weather changes fast in spring and autumn ~W:Rhinitis
+2 Sectioning the parasympathetic fibers to the nose can control refractory rhinorrhea ~W:Nonallergic_rhinitis
+4 Cold air, perfume, smoke or spicy food sets off the runny nose, and no trigger allergen is found ~W:Rhinitis D:4730
+5 Overactive parasympathetic nerves widen the blood vessels in the nasal lining ~W:Rhinitis
+! Allergic rhinitis, Rhinitis medicamentosa, Common cold, Acute sinusitis, Atrophic rhinitis
+> Looks like hay fever, but the triggers are smells, weather and food instead of allergens. ~W:Rhinitis D:4730
++ A 44-year-old woman has had a runny, stuffy nose on most days for three years.
++ It is just as bad in January as in June, and her eyes never itch.
++ Stepping into cold air, perfume counters and hot soup set it off within minutes.
++ The nasal lining is swollen, with watery fluid and no pus, crusts or polyps.
++ Skin prick tests for pollen, dust mites, mold and pets are all negative.
+
+@ Atrophic rhinitis
+= Unknown or mixed | Young adult | More women | Months to years | Not single-gene
+1 Hearing may suffer when the Eustachian tube gets blocked ~W:Chronic_atrophic_rhinitis
+2 It is seen mostly in females and tends to start at puberty ~W:Chronic_atrophic_rhinitis
+2 The nose may bleed when dried discharge is pulled off ~W:Chronic_atrophic_rhinitis
+3 Lack of iron or of vitamin A or D is thought to play a part ~W:Chronic_atrophic_rhinitis
+3 Stratified squamous epithelium takes the place of the ciliated columnar lining ~W:Chronic_atrophic_rhinitis
+4 The nose feels blocked even though its cavity is unusually roomy ~W:Chronic_atrophic_rhinitis
+4 Removing too much of the turbinates at surgery can lead to it ~W:Chronic_atrophic_rhinitis
+5 Dark green crusts give off a stench that the patient cannot smell ~W:Chronic_atrophic_rhinitis W:Merciful_anosmia
+! Vasomotor rhinitis, Nasal polyps, Acute sinusitis, Rhinitis medicamentosa, Deviated nasal septum
+> The nasal cavity is roomy yet feels obstructed, and the patient is unaware of the foul smell. ~W:Chronic_atrophic_rhinitis W:Merciful_anosmia
++ A 23-year-old woman says her nose has felt blocked for about two years.
++ She has had small nosebleeds when she removes dry crusts.
++ Her family complains of a bad smell from her nose, but she notices none.
++ The nasal cavities are very wide, with shrunken turbinates under dark green crusts.
++ Culture of a crust grows a Klebsiella pneumoniae subspecies.
+
+@ Nasal septal perforation
+= Injury | Any age | Either | Months to years | Not single-gene
+1 Crusts, bloody discharge and a feeling of pressure in the nose are possible symptoms ~W:Nasal_septum_perforation
+1 Some people have it without any symptoms ~W:Nasal_septum_perforation
+2 Syphilis and leprosy are infectious causes ~W:Nasal_septum_perforation
+2 Granulomatosis with polyangiitis is a less common cause ~W:Nasal_septum_perforation
+3 A nose piercing or constant nose picking can bring it on ~W:Nasal_septum_perforation
+3 The closer it lies to the nostrils, the more trouble it gives ~W:Nasal_septum_perforation
+4 A silicone button can be put in to plug it ~W:Nasal_septum_perforation
+4 A small one can make the nose whistle with each breath ~W:Nasal_septum_perforation
+5 Snorting cocaine can wear a hole in the wall between the two sides of the nose ~W:Nasal_septum_perforation W:Cocaine_intoxication
+! Deviated nasal septum, Nasal polyps, Nasal septal hematoma, Atrophic rhinitis, Choanal atresia
+> A whistling nose with crusts and bleeding: ask about cocaine, and think of granulomatosis with polyangiitis if there is no clear cause. ~W:Nasal_septum_perforation
++ A 29-year-old man has crusts in his nose and small nosebleeds for five months.
++ He never had an operation or an injury to his face.
++ He has snorted cocaine most weekends for years; blood pressure is 152/94 mm Hg.
++ A faint whistle is heard each time he breathes in through his nose.
++ A light shone into one nostril can be seen from the other through a 6 mm hole in the cartilage.
+
+@ Nasal septal hematoma
+= Injury | Child | Either | Sudden | Not single-gene
+1 The nose is swollen, painful and hard to breathe through ~W:Nasal_septal_hematoma
+2 A simple fall or a scuffle with a sibling can be enough to cause it in a child ~W:Nasal_septal_hematoma
+2 Bacteria may settle in it and turn it into an abscess ~W:Nasal_septal_abscess W:Nasal_septal_hematoma
+3 In adults, it typically takes major facial trauma or a broken nose ~W:Nasal_septal_hematoma
+4 After trauma, a soft bulging swelling persists even after a vasoconstrictive agent such as oxymetazoline ~W:Nasal_septal_hematoma
+4 Without prompt drainage, cartilage may die within days and the bridge of the nose sinks in ~W:Nasal_septal_hematoma
+5 Blood collects between the cartilage in the middle of the nose and its perichondrium ~W:Nasal_septal_hematoma
+! Epistaxis, Deviated nasal septum, Nasal polyps, Nasal septal perforation, Allergic rhinitis
+> The cartilage has no vessels of its own: blood that lifts off the perichondrium starves it, so drain it at once. ~W:Nasal_septal_hematoma
++ A 6-year-old boy cannot breathe through his nose since he ran into a door yesterday.
++ The nose bled for a few minutes and then stopped on its own.
++ Temperature is 37.0 °C; the nose is tender, but the bones feel stable.
++ Oxymetazoline spray does not relieve the blockage.
++ A soft, dark red bulge on both sides of the midline cartilage dents when touched with a swab.
+
+@ Pharyngoconjunctival fever
+= Infection | Child | Either | Days to weeks | Not single-gene
+1 Headache and swollen lymph nodes in the neck may be present ~D:13801
+2 Respiratory droplets and contaminated surfaces spread it ~D:13801 W:Adenovirus_infection
+2 It usually starts suddenly, six to nine days after exposure, and mostly in children ~W:Adenovirus_infection
+2 Care is supportive, and most cases get better without treatment ~W:Adenovirus_infection
+3 Keeping enough chlorine in swimming pools helps to prevent outbreaks ~W:Adenovirus_infection
+4 One or both eyes turn red while the throat is sore and the neck nodes swell ~W:Adenovirus_infection
+5 Adenovirus types 3 and 7 are the classic causes ~D:13801
+! Streptococcal pharyngitis, Infectious mononucleosis, Allergic conjunctivitis, Herpangina, Bacterial conjunctivitis
+> Red eyes, sore throat and fever in a child, sometimes in swimming pool outbreaks, point to adenovirus. ~N:C34924 W:Adenovirus_infection
++ A 9-year-old girl has a headache and a sore throat for two days.
++ Temperature is 38.9 °C, and lymph nodes in her neck are swollen.
++ Both eyes are red and watery, and there is no rash.
++ Three other children from her swimming class have the same illness.
++ PCR of a throat swab finds adenovirus type 3.
+
+@ Sphenopalatine artery
+1 It carries blood to the nasal septum ~W:Kiesselbach's_plexus W:Nasal_septal_hematoma
+2 It is one of the vessels that meet in Kiesselbach's plexus ~W:Kiesselbach's_plexus
+2 It can be tied off when packing fails to stop a nosebleed ~W:Nosebleed W:Sphenopalatine_artery
+3 Its lateral branches spread forward over the conchae and help to supply the sinuses ~W:Posterior_lateral_nasal_arteries
+4 It enters the nasal cavity at the back part of the superior meatus ~W:Sphenopalatine_artery
+4 It is the terminal branch of the maxillary artery ~W:Maxillary_artery W:Kiesselbach's_plexus
+5 It is the usual source of serious posterior nosebleeds ~W:Sphenopalatine_artery W:Nosebleed
+! Anterior ethmoidal artery, Greater palatine artery, Superior labial artery, Facial artery, Ascending pharyngeal artery
+> Front nosebleeds come from Kiesselbach's plexus; severe ones at the back come from this end branch of the maxillary artery. ~W:Nosebleed W:Maxillary_artery
+
+@ Waldeyer ring
+1 B cells multiply in its germinal centers ~W:Tonsil
+2 M cells on its surface pick up antigens ~W:Tonsil
+2 It adds secretory IgA to the defense of mucosal surfaces ~W:Tonsil
+2 In lymphoma staging, it counts as a single lymphatic site ~N:C141150
+2 In the head and neck, mantle cell lymphoma often settles here ~N:C202925
+4 Some of its tissue lies above the soft palate and some below it ~W:Pharynx
+4 Its lymphoid tissue guards the entrance to both the airway and the food passage ~W:Pharynx
+5 The adenoid and the tubal, palatine and lingual tonsils together form this circle ~W:Tonsil N:C73468
+! Peyer patches, Spleen, Thymus, Appendix, Cervical lymph nodes
+> Four kinds of tonsils circle the pharynx: pharyngeal on the roof, tubal at the sides, then palatine and lingual below. ~W:Tonsil N:C73468
+
+@ Palatine tonsil
+1 Its germinal centers make memory B cells and IgA ~W:Tonsil
+2 The glossopharyngeal nerve carries sensation from it ~W:Glossopharyngeal_nerve
+2 It has no complete capsule, and deep crypts run into it from the surface ~O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems N:C33791
+3 It tends to be largest at puberty and shrinks slowly after that ~W:Tonsil
+4 Pus that gathers behind it can push the uvula to the opposite side ~W:Peritonsillar_abscess
+5 It lies in the side wall of the oropharynx, between the front and back pillars of the fauces ~M:D014066 W:Fauces_(throat)
+5 It develops from the second pharyngeal pouch ~N:C34289 W:Pharyngeal_pouch_(embryology)
+! Adenoid, Lingual tonsil, Tubal tonsil, Cervical lymph node, Peyer patch
+> Second pouch, between the two arches of the soft palate, sensation by cranial nerve IX. ~N:C34289 W:Pharynx W:Glossopharyngeal_nerve

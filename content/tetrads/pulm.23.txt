@@ -1,0 +1,103 @@
+@t23_pulm_01 | anat histo | pulm.normal | H
+Type I pneumocyte: Covers most alveolar surface | Thin squamous shape | Unable to replicate | Main site of gas diffusion
+Type II pneumocyte: Lamellar bodies | Secretes DPPC | Can turn into type I cells | Cuboidal alveolar cell
+Club cell: Secretes uteroglobin | Nonciliated bronchiolar cell | Can turn into ciliated cells | Detoxifies with P450 enzymes
+Alveolar macrophage: Dust cell | Heart failure cell | Engulfs carbon particles | Engulfs inhaled bacteria
+> Two cells act as stem cells: type II pneumocytes repair the alveolus, club cells repair the bronchiole. Type I cells cannot divide at all.
+~ W:Pulmonary_alveolus W:Pulmonary_surfactant W:Club_cell N:C13143 W:Alveolar_macrophage W:Brown_induration O:anatomy-and-physiology-2e/22-1-organs-and-structures-of-the-respiratory-system
+
+@t23_pulm_02 | physio | pulm.normal | H
+Simple spirometry cannot measure it: Residual volume | Functional residual capacity | Total lung capacity | Anatomic dead space
+Spirometry reads it, breath speed ignored: Tidal volume | Vital capacity | Expiratory reserve volume | Inspiratory reserve volume
+Technique beyond simple spirometry: Body plethysmography | Helium dilution | Nitrogen washout | Radiographic planimetry
+Shows how fast air leaves: FEV1 | FEV1/FVC ratio | Peak expiratory flow | Maximal midexpiratory flow
+> Any capacity that contains residual volume (FRC and TLC) needs a gas or box method, because that air never crosses the mouthpiece.
+~ W:Lung_volumes W:Spirometry W:Dead_space_(physiology) W:Nitrogen_washout W:Helium_dilution_technique W:Functional_residual_capacity M:D008450
+
+@t23_pulm_03 | physio path | pulm.normal | H
+Low arterial PO2, normal A-a gradient: High altitude | Opioid overdose | Myasthenic crisis | Guillain-Barré weakness
+Low arterial PO2, wide A-a gradient: Pulmonary embolism | Pneumonia | Pulmonary fibrosis | Right-to-left shunt
+Low oxygen content, normal arterial PO2: Carbon monoxide poisoning | Methemoglobinemia | Iron deficiency anemia | Pernicious anemia
+Normal oxygen content, cells cannot use it: Cyanide poisoning | Hydrogen sulfide poisoning | Methanol poisoning | Rotenone poisoning
+> Carbon monoxide steals hemoglobin sites, so content falls while PO2 stays normal. Cyanide leaves arterial blood normal and stops the mitochondria.
+~ W:Hypoxemia W:Hypoxia_(medical) W:Alveolar–arterial_gradient W:Respiratory_failure W:Histotoxic_hypoxia W:Cytochrome_c_oxidase N:C76087 W:Myasthenia_gravis W:Anemia W:Pernicious_anemia W:Iron-deficiency_anemia W:Pneumonia W:Opioid_overdose
+
+@t23_pulm_04 | physio | pulm.normal | H
+Greater at the apex of an upright lung: V/Q ratio | Alveolar oxygen pressure | Resting alveolar volume | Negativity of pleural pressure
+Greater at the base of an upright lung: Blood flow | Ventilation | Alveolar compliance | Pulmonary venous pressure
+True shunt, perfusion without air: Atelectasis | Consolidated pneumonia | Pulmonary contusion | Alveolar edema fluid
+Extra dead space, air meets no blood: Pulmonary embolism | Breathing through a snorkel | Zone 1 from hemorrhage | Emphysema
+> Both ventilation and blood flow rise toward the base, but flow rises more, so the V/Q ratio is lowest there and highest at the apex.
+~ W:Ventilation/perfusion_ratio W:Zones_of_the_lung W:Pulmonary_shunt W:Dead_space_(physiology) W:Atelectasis
+
+@t23_pulm_05 | physio | pulm.normal | H
+Peripheral chemoreceptor: Glomus type I cells | Glossopharyngeal afferents | At the carotid bifurcation | Main sensor of low oxygen
+Central chemoreceptor: Ventral surface of the medulla | Near 9th cranial nerve exit | Senses CSF pH | Behind the blood-brain barrier
+Pulmonary stretch receptor: Hering-Breuer reflex | In airway smooth muscle | Prevents over-inflation | Reduces the respiratory rate
+J receptor: In the alveolar walls | Vagal C fibers | Set off by pulmonary edema | Apnea, then rapid breathing
+> The central sensor lies near cranial nerves IX and X but reads CSF pH itself. The carotid body is the one that sends its news through nerve IX.
+~ W:Peripheral_chemoreceptors N:C66852 W:Central_chemoreceptors W:Pulmonary_stretch_receptors W:Hering–Breuer_reflex W:Lung W:Juxtacapillary_receptors
+
+@t23_pulm_06 | physio pharm | pulm.normal | H
+Higher in an acclimatized climber: Hematocrit | Red cell 2,3-BPG | Pulmonary artery pressure | Muscle capillary concentration
+Lower in an acclimatized climber: Plasma volume | Plasma bicarbonate | Arterial PCO2 | Inspired oxygen pressure
+Drug for altitude illness: Acetazolamide | Dexamethasone | Nifedipine | Ibuprofen
+Nerve or vessel effect of low CO2: Tetany | Paresthesia | Cerebral vasoconstriction | Chvostek sign
+> Blowing off CO2 causes alkalosis, and the kidneys answer by dumping bicarbonate. Acetazolamide speeds up that same step.
+~ W:Effects_of_high_altitude_on_humans W:Altitude_sickness W:Aerospace_physiology W:High-altitude_pulmonary_edema W:Nifedipine W:Hypocapnia W:Tetany W:Chvostek_sign W:Hyperventilation_syndrome
+
+@t23_pulm_07 | path anat | pulm.normal | H
+Sign of a consolidated lobe: Egophony | Whispered pectoriloquy | Increased tactile fremitus | Bronchial breath sounds
+Stridor from a narrowed larynx: Croup | Epiglottitis | Laryngomalacia | Vocal cord paralysis
+Wheeze from narrowed lower airways: Asthma | Viral bronchiolitis | Byssinosis | Carcinoid syndrome
+Scarred lung, fine crackles at the bases: Idiopathic pulmonary fibrosis | Asbestosis | Amiodarone toxicity | Nitrofurantoin toxicity
+> Byssinosis and asbestosis are both dust diseases, but cotton dust tightens the airways and wheezes, while asbestos scars the lung and crackles.
+~ W:Egophony W:Whispered_pectoriloquy W:Fremitus W:Pneumonia W:Lung_abscess W:Stridor W:Croup W:Epiglottitis D:0080833 W:Vocal_cord_paresis W:Asthma D:2942 M:D002095 N:C3215 W:Idiopathic_pulmonary_fibrosis W:Asbestosis W:Pulmonary_fibrosis W:Nitrofurantoin
+
+@t23_pulm_08 | anat histo | pulm.normal | H
+Only conducts air, no gas exchange: Trachea | Main bronchus | Segmental bronchus | Terminal bronchiole
+Takes part in gas exchange: Respiratory bronchiole | Alveolar duct | Alveolar sac | Alveolus
+Found on the left lung only: Lingula | Cardiac notch | Apicoposterior segment | Groove for the aortic arch
+Found on the right lung only: Middle lobe | Horizontal fissure | Eparterial bronchus | Groove for the azygos vein
+> The terminal bronchiole is the last airway without alveoli. The respiratory bronchiole after it already has a few and exchanges gas.
+~ W:Lung W:Bronchus W:Respiratory_tract W:Bronchopulmonary_segment W:Bronchiole N:C32523 N:C132399 W:Pulmonary_alveolus
+
+@t23_pulm_09 | physio anat | pulm.normal | H
+Pulls the rib cage up to inhale: Sternocleidomastoid | Scalenes | External intercostals | Serratus posterior superior
+Contracts in forced expiration: Internal oblique | External oblique | Rectus abdominis | Transversus abdominis
+Makes the lung more compliant: Emphysema | Increasing age | Surfactant | Free neutrophil elastase
+Makes the lung stiffer: Pulmonary fibrosis | Pulmonary edema | Newborn respiratory distress | Loss of type II pneumocytes
+> Quiet expiration needs no muscle, because elastic recoil does the work. In emphysema that recoil is lost, so the abdominal muscles must push.
+~ W:Sternocleidomastoid_muscle W:Scalene_muscles W:Serratus_posterior_superior_muscle W:Exhalation W:Abdomen O:anatomy-and-physiology-2e/11-4-axial-muscles-of-the-abdominal-wall-and-thorax O:anatomy-and-physiology-2e/22-3-the-process-of-breathing W:Lung_compliance W:Alpha-1_antitrypsin O:biology-2e/39-3-breathing W:Pulmonary_surfactant
+
+@t23_pulm_10 | path micro | pulm.upper | H
+Croup: Steeple sign | Barking cough | Parainfluenza virus | Subglottic narrowing
+Epiglottitis: Thumbprint sign | Tripod position | Decreased by Hib vaccine | Pain out of proportion to exam
+Pertussis: Vomiting after coughing fits | Marked lymphocytosis | Rib fracture from coughing | Apnea in young infants
+Peritonsillar abscess: Hot potato voice | Trismus | Uvula displaced | Spread from acute tonsillitis
+> Croup narrows the airway below the vocal cords (steeple on the front film). Epiglottitis swells above them (thumbprint on the side film).
+~ W:Croup W:Epiglottitis M:D004826 W:Whooping_cough W:Peritonsillar_abscess
+
+@t23_pulm_11 | anat path | pulm.upper | H
+Opens into the middle meatus: Maxillary sinus | Frontal sinus | Anterior ethmoid cells | Ethmoid bulla
+Feeds the Kiesselbach plexus: Sphenopalatine | Greater palatine | Anterior ethmoidal artery | Superior labial
+Part of the Waldeyer ring: Palatine tonsil | Lingual tonsil | Tubal tonsil | Adenoid
+Complication when paranasal infection spreads: Orbital cellulitis | Cavernous sinus thrombosis | Pott puffy tumor | Brain abscess
+> "Anterior ethmoid" names both a set of air cells that opens into the middle meatus and an artery that feeds the front of the septum, where most nosebleeds start.
+~ W:Maxillary_sinus W:Frontal_sinus N:C174318 W:Ethmoid_sinus W:Ethmoidal_labyrinth W:Nasal_concha W:Kiesselbach's_plexus W:Tonsil N:C73468 W:Sinusitis W:Cavernous_sinus_thrombosis M:D059369
+
+@t23_pulm_12 | micro | pulm.upper | H
+Streptococcus pyogenes: M protein | Streptolysin O | Hyaluronic acid capsule | Streptokinase
+Bordetella pertussis: Blocks the Gi protein | Filamentous hemagglutinin | Tracheal cytotoxin | Adenylate cyclase toxin
+Corynebacterium diphtheriae: Inactivates EF-2 | Elek's test | Metachromatic granules | Black colonies on tellurite
+Haemophilus influenzae: Polyribosyl ribitol capsule | Needs factors X and V | IgA protease | Satellite growth near staph
+> Pertussis toxin and diphtheria toxin are both A-B toxins, but one raises cAMP by disabling Gi, while the other stops protein synthesis at EF-2.
+~ W:Streptococcus_pyogenes O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract O:microbiology/21-2-bacterial-infections-of-the-skin-and-eyes W:Bordetella_pertussis W:Pertussis_toxin W:Corynebacterium_diphtheriae W:Haemophilus_influenzae W:IgA_specific_serine_endopeptidase
+
+@t23_pulm_13 | micro path | pulm.upper | H
+Rhinovirus: Main cause of the common cold | Prefers nasal temperatures | ICAM-1 is its main receptor | Some use the LDL receptor
+Adenovirus: Pharyngoconjunctival fever | DNA genome, no envelope | Hemorrhagic cystitis | Binds the CAR receptor
+Epstein-Barr virus: Binds CD21 | Heterophile antibodies | Atypical lymphocytes | Splenic rupture
+Coxsackievirus A: Herpangina | Blisters on palms and soles | Nail loss weeks later | Ulcers on the soft palate
+> CAR stands for coxsackievirus and adenovirus receptor, but its coxsackie user is group B. Group A gives herpangina and hand, foot, and mouth disease.
+~ W:Rhinovirus N:C34924 N:C104701 W:Adenoviridae W:Adenovirus_infection W:Infectious_mononucleosis W:Heterophile_antibody_test W:Sushi_domain W:Coxsackie_A_virus W:Herpangina W:Hand,_foot,_and_mouth_disease W:Onychomadesis

@@ -1,0 +1,87 @@
+@t29_gi_01 | anat | gi.pancreas | L
+Runs inside the spermatic cord: Testicular artery | Pampiniform plexus | Vas deferens | Genital genitofemoral branch
+Runs in the vascular sheath of the upper thigh: Femoral artery | Femoral vein | Cloquet node | Femoral genitofemoral branch
+Forms a side or the floor of the femoral triangle: Inguinal ligament | Sartorius | Adductor longus | Pectineus
+Nerve outside both the cord and that sheath: Femoral nerve | Ilioinguinal nerve | Iliohypogastric nerve | Obturator nerve
+> The ilioinguinal nerve is in the inguinal canal but not in the cord, and the femoral nerve is in the femoral triangle but not in the sheath. The genitofemoral nerve sends one branch into the cord and one into the sheath.
+~ W:Spermatic_cord W:Femoral_triangle W:Femoral_sheath W:Lumbar_plexus W:Inguinal_ligament
+
+@t29_gi_02 | path gen | gi.pancreas | H
+Gene linked to hereditary pancreatitis: PRSS1 | SPINK1 | CFTR | CTRC
+Drug that can cause acute pancreatitis: Azathioprine | Valproic acid | Furosemide | Liraglutide
+Nondrug cause of acute pancreatitis: Hypertriglyceridemia | Hypercalcemia | Scorpion sting | Mumps
+Complication of acute pancreatitis: Hypocalcemia | Pseudocyst | Splenic vein thrombosis | Respiratory distress syndrome
+> Calcium sits on both sides: high calcium can cause pancreatitis, and pancreatitis then lowers calcium as it binds to digested fat.
+~ H:OMIM:167800 W:Pancreatitis W:Acute_pancreatitis W:Primary_hyperparathyroidism W:Hypertriglyceridemia N:C82239
+
+@t29_gi_03 | path anat | gi.pancreas | H
+Ascites with a SAAG of 1.1 or more: Cirrhosis | Heart failure | Budd-Chiari syndrome | Constrictive pericarditis
+Ascites with a SAAG below 1.1: Nephrotic syndrome | Peritoneal carcinomatosis | Tuberculosis | Pancreatitis
+Sign that points to ascites itself: Shifting dullness | Fluid wave | Bulging flanks | Puddle sign
+Sign that points to internal bleeding: Bruised flanks | Bruising around the umbilicus | Bruise over inguinal ligament | Blue scrotum
+> A SAAG of 1.1 g/dL or more means portal hypertension. Nephrotic syndrome is the trap: serum albumin is low too, so the gap stays small. Flanks bulge with ascites and bruise with retroperitoneal blood.
+~ W:Ascites W:Serum-ascites_albumin_gradient W:Shifting_dullness W:Puddle_sign W:Fluid_wave_test W:Grey_Turner's_sign W:Cullen's_sign W:Fox's_sign W:Blue_scrotum_sign_of_Bryant
+
+@t29_gi_04 | path anat | gi.birth | H
+Omphalocele: Covered by a peritoneal sac | Comes out through the navel | Trisomy 18 | Beckwith-Wiedemann syndrome
+Gastroschisis: Hole to the right of the navel | Organs free in amniotic fluid | Umbilical cord not involved | Mother younger than 20
+Meckel diverticulum: 2 feet from ileocecal valve | Ectopic gastric mucosa | Painless rectal bleeding | Vitelline duct remnant
+Hirschsprung disease: RET mutation | No submucosal ganglion cells | No meconium within 48 hours | Waardenburg syndrome
+> Omphalocele has a sac and often comes with other defects or an abnormal chromosome number. Gastroschisis has neither a sac nor, as a rule, a syndrome.
+~ W:Omphalocele W:Gastroschisis W:Meckel's_diverticulum W:Vitelline_duct W:Hirschsprung's_disease
+
+@t29_gi_05 | anat path | gi.birth | L
+Comes from the vitelline duct: Meckel diverticulum | Meconium from the umbilicus | Fibrous cord, ileum to navel | Omphalomesenteric cyst
+Comes from the allantois: Median umbilical ligament | Urine leakage from umbilicus | Urachal cyst | Vesicourachal diverticulum
+Counts toward the VACTERL association: Imperforate anus | Tracheoesophageal fistula | Hemivertebra | Underdeveloped radius
+Imaging sign of a blocked gut in infants: Double bubble | Corkscrew duodenum | String sign at the pylorus | Whirlpool sign
+> The vitelline duct joins the midgut to the yolk sac, so its leftovers carry stool. The allantois becomes the urachus above the bladder, so its leftovers carry urine.
+~ W:Vitelline_duct W:Meckel's_diverticulum W:Omphalomesenteric_duct_cyst W:Urachus W:Median_umbilical_ligament W:VACTERL_association H:ORPHA:3412 W:Duodenal_atresia W:Intestinal_malrotation W:Pyloric_stenosis
+
+@t29_gi_06 | pharm | gi.drugs | H
+Main action is to block 5-HT3 receptors: Ondansetron | Granisetron | Palonosetron | Alosetron
+Speeds the gut through 5-HT4, without blocking D2: Cisapride | Prucalopride | Tegaserod | Mosapride
+Relieves nausea mainly by blocking D2 receptors: Metoclopramide | Domperidone | Prochlorperazine | Haloperidol
+Blocks H1 or muscarinic receptors for motion sickness: Meclizine | Scopolamine | Dimenhydrinate | Cyclizine
+> Metoclopramide also stimulates 5-HT4 receptors, but its D2 block sets it apart and explains its movement side effects. Alosetron blocks 5-HT3 yet treats diarrhea-predominant IBS, not vomiting.
+~ W:Ondansetron W:Granisetron W:Palonosetron W:Alosetron W:Cisapride W:Prucalopride W:Tegaserod W:Mosapride W:Metoclopramide W:Domperidone W:Prochlorperazine N:C537 W:Meclizine W:Scopolamine W:Dimenhydrinate W:Cyclizine
+
+@t29_gi_07 | pharm | gi.drugs | H
+Risk of long-term omeprazole: Low serum magnesium | Hip fracture | C. difficile infection | Pneumonia
+Risk of cimetidine: Gynecomastia | Blocks many CYP enzymes | Erectile dysfunction | Blocks creatinine secretion
+Risk of too much calcium carbonate: Milk-alkali syndrome | Hypercalcemia | Kidney stones | Metabolic alkalosis
+Risk of too much aluminum hydroxide: Low serum phosphate | Metal buildup in bone | Microcytic anemia | Encephalopathy on dialysis
+> Aluminum binds phosphate in the gut and, when the kidneys fail, builds up and causes bone disease, anemia and encephalopathy. Cimetidine raises creatinine without a true fall in GFR.
+~ W:Omeprazole W:Proton-pump_inhibitor W:Cimetidine W:Milk-alkali_syndrome W:Calcium_supplement O:pharmacology/31-1-antacids W:Hypophosphatemia W:Aluminium_toxicity_in_people_on_dialysis
+
+@t29_gi_08 | pharm | gi.drugs | H
+Laxative that holds water by osmosis: Lactulose | Polyethylene glycol | Sorbitol | Magnesium citrate
+Laxative that stimulates the bowel wall: Bisacodyl | Senna | Castor oil | Sodium picosulfate
+Blocks mu receptors in the gut but not the brain: Naloxegol | Alvimopan | Methylnaltrexone | Naldemedine
+Stimulates mu receptors to treat diarrhea: Loperamide | Diphenoxylate | Eluxadoline | Codeine
+> Naloxegol and methylnaltrexone undo opioid constipation and spare pain relief because they hardly reach the brain. Loperamide also stays out of the brain, but it stimulates the receptor.
+~ W:Laxative W:Lactulose O:pharmacology/30-3-laxatives-and-stool-softeners N:C80015 M:D001726 W:Senna_glycoside W:Naloxegol W:Alvimopan W:Methylnaltrexone W:Naldemedine W:Loperamide W:Diphenoxylate W:Eluxadoline W:Codeine
+
+@t29_gi_09 | pharm immuno | gi.drugs | H
+Binds TNF-alpha: Infliximab | Adalimumab | Certolizumab pegol | Golimumab
+Blocks IL-23 or Janus kinases: Ustekinumab | Risankizumab | Tofacitinib | Upadacitinib
+Keeps lymphocytes from reaching the gut wall: Vedolizumab | Natalizumab | Ozanimod | Etrasimod
+Delivers 5-aminosalicylic acid: Mesalamine | Sulfasalazine | Olsalazine | Balsalazide
+> Lymphocyte traffic can be stopped twice: S1P drugs hold the cells in lymph nodes, and integrin antibodies stop them from leaving the blood. Natalizumab also blocks entry to the brain, which raises the risk of PML.
+~ W:TNF_inhibitor W:Infliximab W:Adalimumab W:Certolizumab_pegol W:Golimumab W:Ustekinumab W:Risankizumab W:Tofacitinib W:Upadacitinib W:Vedolizumab W:Natalizumab W:Ozanimod W:Sphingosine-1-phosphate W:Mesalazine W:Sulfasalazine W:Olsalazine W:Balsalazide
+
+@t29_gi_10 | pharm | gi.drugs | H
+Azathioprine: Turns into 6-mercaptopurine | Toxic if TPMT is low | Toxic with allopurinol | Purine analog
+Methotrexate: Blocks dihydrofolate reductase | Leucovorin limits toxicity | Treats ectopic pregnancy | Stomatitis
+Sulfasalazine: Oligospermia | Broken down by gut bacteria | Metabolized to sulfapyridine | Hemolysis in G6PD deficiency
+Infliximab: Tuberculosis reactivation | Demyelinating disease | Worse heart failure | Chimeric antibody
+> Allopurinol blocks xanthine oxidase, the enzyme that clears 6-mercaptopurine, so the drug made from azathioprine builds up. Sulfasalazine can also lower folate, but only methotrexate works by blocking dihydrofolate reductase.
+~ W:Azathioprine N:C290 W:Allopurinol W:Xanthine_oxidase W:Methotrexate W:Folinic_acid W:Sulfasalazine W:Infliximab W:TNF_inhibitor
+
+@t29_gi_11 | pharm micro | gi.drugs | H
+Interferon alfa: Flu-like symptoms | Depression | Thyroid hormone imbalance | Neutropenia
+Ribavirin: Red blood cell breakdown | Birth defects | Guanosine analog | Also used for RSV
+Tenofovir: Fanconi syndrome | Bone loss | Adenosine analog | Also used for HIV
+Sofosbuvir: Blocks NS5B polymerase | Uridine analog | Slow heartbeat on amiodarone | May reactivate hepatitis B
+> Three of these drugs copy a nucleoside: ribavirin guanosine, tenofovir adenosine, sofosbuvir uridine. Ribavirin breaks down red cells, while interferon lowers white cells.
+~ W:Interferon W:Peginterferon_alfa-2b W:Ribavirin W:Tenofovir_disoproxil N:C29490 W:Sofosbuvir M:D000069474

@@ -1,0 +1,71 @@
+@t25_pulm_01 | path physio | pulm.chest | H
+Chylothorax: Thoracic duct rupture | Milky white fluid | Fluid triglycerides very high | Lymphoma is a classic cause
+Hemothorax: Damaged intercostal vessel | Hematocrit half that of blood | Flat neck veins | Dull note with clammy skin
+Tension pneumothorax: Distended neck veins | Booming percussion note | One-way valve of tissue | Obstructive shock
+Pneumomediastinum: Crunch with each heartbeat | Esophageal rupture | Air around the trachea | Voice as if on helium
+> Blood, chyle and air can all fill the pleural space; in pneumomediastinum the air surrounds the trachea and heart. Check neck veins and percuss: heavy bleeding tends to give flat veins and dullness, a tension pneumothorax full veins and a booming note.
+~ W:Chylothorax N:C79546 W:Hemothorax W:Pneumothorax W:Pneumomediastinum M:D008482
+
+@t25_pulm_02 | anat path | pulm.chest | H
+Mass typical of the anterior mediastinum: Thymoma | Teratoma | Lymphoma | Goiter behind the sternum
+Nerve tissue tumor beside the spine: Schwannoma | Neurofibroma | Neuroblastoma | Ganglioneuroma
+Normally runs behind the pericardium: Thoracic duct | Azygos vein | Descending thoracic aorta | Esophagus
+Normal, in the middle mediastinum: Ascending aorta | Pulmonary trunk | Phrenic nerves | Left ventricle
+> The aorta changes compartment: it rises inside the pericardial sac in the middle, arches back, then descends along the spine in the posterior mediastinum. Tumors in the back are mostly neural.
+~ W:Mediastinal_tumors W:Pemberton's_sign N:C6624 N:C6643 N:C6631 N:C6632 W:Thoracic_aorta W:Azygos_vein W:Human_digestive_system W:Pericardium N:C33123 W:Aorta W:Phrenic_nerve
+
+@t25_pulm_03 | path physio | pulm.chest | H
+Blocks a bronchus so the air beyond is absorbed: Mucus plug | Aspirated nuts | Tumor inside the airway | Enlarged hilar lymph node
+Presses on the lung from the pleural space: Hemothorax | Chylothorax | Empyema | Effusion of heart failure
+Test or treatment that can cause pneumothorax: Subclavian vein catheter | Needle lung biopsy | Thoracentesis | Positive pressure ventilation
+Illness that makes the lung leak air: Emphysema | Cystic fibrosis | Pneumocystis pneumonia | Lymphangioleiomyomatosis
+> An enlarged node lies outside the bronchus, but it still blocks it, so the lobe collapses by absorption. Compression collapse comes from fluid or air in the pleural space.
+~ W:Atelectasis W:Foreign_body_aspiration W:Hemothorax W:Chylothorax W:Pleural_empyema W:Pneumothorax W:Port_(medical) W:Thoracentesis W:Barotrauma W:Emphysema W:Cystic_fibrosis W:Pneumocystis_pneumonia W:Lymphangioleiomyomatosis
+
+@t25_pulm_04 | path anat | pulm.birth | H
+Risk factor for lack of surfactant: Preterm delivery | Mother with diabetes | Male infant | Cesarean before labor
+Cause of lungs that stay too small: Low amniotic fluid | Both kidneys missing | Bowel up in the chest | Blocked fetal urethra
+Esophageal atresia with a fistula: Excess amniotic fluid | Feeding tube will not pass | Choking at first feed | Drooling newborn
+Primary ciliary dyskinesia: Dynein arm defect | Organs in mirror image | Immotile sperm | Low nasal nitric oxide
+> The fetus drinks amniotic fluid and urinates it back. No swallowing means too much fluid; no urine means too little, and lungs without fluid to stretch them stay small.
+~ W:Infant_respiratory_distress_syndrome W:Caesarean_section W:Pulmonary_hypoplasia W:Oligohydramnios W:Potter_sequence W:Posterior_urethral_valve W:Esophageal_atresia W:Tracheoesophageal_fistula N:C87072 W:Primary_ciliary_dyskinesia H:OMIM:614874 H:OMIM:615294 M:D012127
+
+@t25_pulm_05 | pharm | pulm.drugs | H
+Short-acting beta-2 agonist: Albuterol | Levalbuterol | Terbutaline | Pirbuterol
+Beta-2 agonist that lasts about 12 hours or more: Salmeterol | Formoterol | Vilanterol | Olodaterol
+Blocks muscarinic receptors in the airway: Ipratropium | Tiotropium | Umeclidinium | Glycopyrrolate
+Turns on the glucocorticoid receptor: Budesonide | Fluticasone | Mometasone | Ciclesonide
+> The ending -terol tells you the receptor, not the duration: albuterol fades in a few hours, while salmeterol lasts about half a day. Inhaled drugs in -ium block acetylcholine instead.
+~ M:D000420 W:Salbutamol M:D064412 W:Terbutaline W:Pirbuterol W:Salmeterol N:C65754 W:Formoterol W:Vilanterol W:Olodaterol N:C61794 W:Ipratropium_bromide W:Tiotropium_bromide W:Umeclidinium_bromide W:Glycopyrronium_bromide N:C1027 N:C61767 N:C66181 N:C65326
+
+@t25_pulm_06 | pharm path | pulm.drugs | H
+Turns on the prostacyclin receptor: Epoprostenol | Treprostinil | Iloprost | Selexipag
+Raises cGMP in vessel muscle: Sildenafil | Tadalafil | Riociguat | Inhaled nitric oxide
+Blocks endothelin receptors: Bosentan | Ambrisentan | Macitentan | Sparsentan
+Can cause pulmonary arterial hypertension: Dasatinib | Methamphetamine | Aminorex | Fenfluramine
+> Riociguat turns on the enzyme that makes cGMP, while sildenafil blocks the one that breaks it down. Dasatinib and old appetite suppressants harm the vessels these drugs open.
+~ N:C61748 W:Treprostinil W:Iloprost W:Selexipag W:Sildenafil N:C26670 W:Tadalafil W:Soluble_guanylyl_cyclase W:Nitric_oxide W:Portopulmonary_hypertension W:Bosentan W:Ambrisentan W:Macitentan W:Sparsentan W:Dasatinib W:Pulmonary_hypertension W:Aminorex W:Fenfluramine
+
+@t25_pulm_07 | pharm | pulm.drugs | H
+First-generation H1 blocker: Hydroxyzine | Diphenhydramine | Chlorpheniramine | Promethazine
+Second-generation H1 blocker: Cetirizine | Loratadine | Fexofenadine | Desloratadine
+Blocks H2 receptors on parietal cells: Cimetidine | Famotidine | Nizatidine | Ranitidine
+Decongestant that acts through alpha receptors: Phenylephrine | Pseudoephedrine | Oxymetazoline | Xylometazoline
+> Hydroxyzine makes you sleepy, yet the body turns it into cetirizine, a second-generation drug. Among histamine blockers, the ending -tidine marks a stomach drug, not an allergy drug.
+~ W:Hydroxyzine N:C29103 N:C61728 W:Chlorphenamine W:Promethazine N:C1042 W:Diphenhydramine M:D017336 N:C61764 N:C47474 O:pharmacology/24-1-antihistamines-and-decongestants N:C374 M:D015738 N:C29295 N:C29412 N:C62067 N:C61914 N:C61871 W:Xylometazoline
+
+@t25_pulm_08 | pharm | pulm.drugs | H
+Harm from an inhaled steroid: White patches on the tongue | Hoarse voice | Slower growth in a child | Cataracts
+Beta-2 effect outside the airway: Fine hand tremor | Potassium flow into cells | Muscle cramps | Delays premature labor
+Harm from muscarinic blockade: Wide pupils | Urinary retention | Angle-closure glaucoma | Constipation
+How theophylline works or is cleared: Blocks adenosine receptors | Inhibits phosphodiesterase | Metabolized by CYP1A2 | Smoking lowers its level
+> Beta-2 receptors also sit on skeletal muscle and the uterus. In muscle they drive potassium into cells, so albuterol can lower serum potassium.
+~ W:Asthma W:Budesonide/formoterol O:pharmacology/25-2-corticosteroids W:Oral_candidiasis W:Salbutamol W:Terbutaline W:Anticholinergic W:Diphenhydramine W:Theophylline
+
+@t25_pulm_09 | pharm | pulm.drugs | H
+Acetylcysteine: Breaks disulfide bonds | Restores glutathione | Acetaminophen antidote | Loosens thick mucus
+Dextromethorphan: Blocks NMDA receptors | Raises the cough threshold | Serotonin syndrome risk | Ketamine-like high
+Montelukast: Blocks CysLT1 receptors | Suicidal thoughts | Evening tablet for asthma | Blocks leukotriene D4
+Omalizumab: Humanized antibody | Binds free IgE | IgE receptors down-regulated | Injected under the skin
+> Two of these block a receptor directly. Omalizumab does not: it soaks up free IgE, and mast cells then take down the receptors they no longer use.
+~ W:Acetylcysteine N:C200 W:Dextromethorphan N:C66189 W:Montelukast O:pharmacology/25-3-xanthines-leukotriene-modifiers-and-mast-cell-stabilizers W:Omalizumab M:D000069444

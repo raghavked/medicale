@@ -1,0 +1,153 @@
+@c29_chain | path micro | stats.epi | H | Hepatitis A travels from a cook to a diner
+Virus multiplies in an infected cook (human reservoir)
+Virus leaves the cook in stool (portal of exit)
+Unwashed hands carry it onto a salad (transmission)
+Virus enters a new host by mouth (portal of entry)
+Virus infects liver cells of this susceptible host
+Jaundice appears weeks after the meal
+> Breaking any one link stops spread: handwashing blocks transmission, and vaccination removes the susceptible host. Pathogens that pass from stool to mouth follow this same chain.
+~ O:population-health/12-3-epidemiological-approaches W:Hepatitis_A
+
+@c29_outbreak | path stats | stats.epi | H | Tracing a wave of vomiting to its source
+Illness reports are found to exceed the usual baseline
+A case definition is written: who, where, when, symptoms
+The definition is used to find and count cases
+Counted cases are plotted by date of onset
+The curve's shape suggests one shared meal as the source
+Diners with and without illness are compared by food eaten
+> A case definition must exist before cases can be counted, and counts must exist before a hypothesis can be formed and tested. Control measures do not wait for the end: they can start at any point.
+~ W:Disease_outbreak W:Epidemic_curve O:population-health/13-3-infectious-disease-prevention-and-control W:Clinical_case_definition
+
+@c29_wave | path stats | stats.epi | H | An infection with an R0 of 2 sweeps a town that never met it
+One infected traveler enters a fully susceptible town
+Each case infects two others and counts climb
+Half the town is immune, so each case infects just one
+Each case infects fewer than one other and counts shrink
+Transmission dies out with some people never infected
+Births refill the susceptible pool and an outbreak returns
+> Effective R is R0 times the susceptible fraction. Spread grows above 1 and fades below 1, so the herd immunity threshold is 1 - 1/R0: 50% for an R0 of 2, and 90% for an R0 of 10.
+~ W:Herd_immunity W:Basic_reproduction_number W:Compartmental_models_in_epidemiology
+
+@c29_itt | stats | stats.design | H | A blinded stroke-prevention trial, analyzed by intention to treat
+Patients who meet the entry criteria enroll
+A concealed random sequence assigns each one to an arm
+Blinded participants start the drug or a matching placebo
+Some participants drop out of treatment
+Blinded assessors record strokes at the final visit
+Everyone is counted in the assigned arm, treated or not
+> Randomization balances known and unknown confounders at the start. Analysis by assigned arm keeps that balance even when people quit or switch; dropping them can bring bias back in.
+~ W:Randomized_controlled_trial W:Intention-to-treat_analysis W:Clinical_trial W:Placebo-controlled_study
+
+@c29_crossover | stats pharm | stats.design | H | One patient's path through a crossover trial, drug arm to start
+Chance assigns the order: drug, then placebo
+The drug is taken for four weeks
+The outcome is measured on the drug
+A wash-out period lets the drug effect fade
+Placebo is taken for four weeks
+The outcome is measured on placebo
+Analysis uses each patient as their own control
+> Each person is their own control, so fewer subjects are needed and confounding falls. The washout prevents carryover of one treatment into the next. The design suits stable chronic disease, not curable illness.
+~ W:Crossover_study
+
+@c29_metaanalysis | stats | stats.design | H | Many small trials become one pooled answer
+Set the question and the inclusion criteria
+Search the databases for every trial on the topic
+Remove irrelevant articles by title and abstract
+Read the full text of what is left against the criteria
+Pull an effect size from each included trial
+Weight the trials and combine them into one estimate
+Draw the pooled result as a diamond on a forest plot
+> Criteria set before the search limit bias in picking studies. If the diamond touches the line of no effect, the pooled result is not significant. A lopsided funnel plot suggests publication bias.
+~ M:D000078202 M:D015201 W:Preferred_Reporting_Items_for_Systematic_Reviews_and_Meta-Analyses W:Forest_plot W:Funnel_plot
+
+@c29_nnt | stats | stats.assoc | H | From a trial's raw deaths to the number needed to treat
+Randomize 2,000 patients, 1,000 to each arm
+Count the deaths: 80 on the drug, 100 on placebo
+Turn the counts into risks: 8% and 10%
+Subtract the risks: absolute risk reduction of 0.02
+Take the reciprocal: 1 divided by 0.02
+Report that treating 50 patients prevents one death
+> NNT is 1 divided by the absolute risk reduction, never the relative one. Here the relative risk reduction is 20%, which sounds far bigger than the 2-point drop in absolute risk.
+~ W:Number_needed_to_treat W:Experimental_event_rate W:Risk_difference
+
+@c29_leadtime | stats path | stats.test | H | A screening test that adds years of survival but no years of life
+A cancer starts to grow
+It gets big enough to show on a scan but causes no symptoms
+A screening scan finds it and the survival clock starts
+The age when symptoms would have led to the diagnosis
+Death, at the same age as without screening
+> Lead time is the gap between detection by screening and the usual diagnosis from symptoms. It inflates survival after diagnosis, so judge a screening test by the death rate, not by five-year survival.
+~ W:Lead_time_bias W:Screening_(medicine) O:population-health/12-3-epidemiological-approaches
+
+@c29_lr | stats | stats.test | H | A positive test with a likelihood ratio of 8 updates a diagnosis
+Pretest probability is judged to be 20%
+That chance is rewritten as odds of 1 to 4
+The odds are multiplied by the likelihood ratio of 8
+The posttest odds come out at 2 to 1
+Those odds are turned back into a probability of 67%
+> Likelihood ratios multiply odds, not probabilities. Odds are p / (1 - p), and probability is odds / (1 + odds). The same positive result means less when the pretest probability is low.
+~ W:Likelihood_ratios_in_diagnostic_testing W:Pre-_and_post-test_probability
+
+@c29_ttest | stats | stats.infer | H | A drug that does nothing looks effective: birth of a type I error
+Set a null hypothesis of no effect, with alpha at 0.05
+Use that alpha and the desired power to set sample size
+Measure blood pressure in the drug and placebo groups
+Turn the difference in means into a t statistic
+Read the p value, 0.03, that goes with that t
+Reject the null hypothesis because p is below alpha
+Larger trials show that the drug never worked
+> Alpha is the accepted chance of a type I error: rejecting a null hypothesis that is true. Missing a real effect is a type II error, and power is 1 - beta.
+~ O:introductory-statistics-2e/9-1-null-and-alternative-hypotheses O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors O:introductory-statistics-2e/9-4-rare-events-the-sample-decision-and-conclusion O:introductory-statistics-2e/9-5-additional-information-and-full-hypothesis-test-examples
+
+@c29_ci | stats | stats.infer | H | From raw cholesterol values to a 95% confidence interval by hand
+Average the values to get the sample mean
+Subtract the mean from each value and square the results
+Add the squares and divide by n - 1 to get the variance
+Take the square root to get the standard deviation
+Divide by the square root of n to get the standard error
+Multiply by the critical t value to get the margin of error
+Add and subtract the margin around the mean
+> Standard deviation describes the spread of people; standard error describes how precise the mean is. Four times the sample size cuts the standard error, and roughly the interval's width, in half.
+~ W:Standard_deviation W:Standard_error O:introductory-statistics-2e/8-2-a-single-population-mean-using-the-student-t-distribution
+
+@c29_bellcurve | stats | stats.infer | H | Points on a normal curve, from the lowest value to the highest
+Three standard deviations below the mean
+Lower limit of the central 95% of values
+Z-score of -1
+Median
+Upper limit of the central 68% of values
+Z-score of +2.5
+Upper limit of the central 99.7% of values
+> About 68%, 95%, and 99.7% of values lie within 1, 2, and 3 standard deviations of the mean. The curve is symmetric, so the mean, median, and mode sit at the same point.
+~ W:68–95–99.7_rule O:introductory-statistics-2e/6-1-the-standard-normal-distribution W:Skewness
+
+@c29_surveil | stats path | stats.infer | L | Surveillance bias makes a cancer seem to run in families
+One brother is told that he has prostate cancer
+The diagnosis heightens his family's awareness of cancer
+Relatives without symptoms seek medical attention
+Testing detects asymptomatic tumors in them
+A study counts more cancer in such families than in others
+Inherited risk is judged to be higher than it is
+> The more closely a group is watched, the more disease is found in it. Compare groups that are tested equally often, or count an outcome that is found no matter how closely people are watched, such as death.
+~ N:C50890 W:Overdiagnosis
+
+@c29_consent | behav | stats.ethics | H | Informed consent for a study, done the right way
+Researchers write the study protocol
+The institutional review board approves the protocol
+Staff explain purpose, risks, and the right to leave
+Staff check that the volunteer understood the explanation
+The volunteer signs the consent form
+A blood sample is drawn for the study
+The volunteer withdraws, with no penalty to usual care
+> Consent needs disclosure, capacity, and free choice. It comes after review board approval and before any study procedure. A signature is not a contract: a person may leave at any time.
+~ W:Institutional_review_board W:Informed_consent W:Clinical_trial
+
+@c29_interim | stats behav | stats.ethics | H | A blinded trial is stopped early because the drug does harm
+Rules for stopping early are written into the design
+Patients are randomized and data accumulate
+Outside experts on the monitoring board see unblinded data
+Deaths in the drug arm prove to exceed the preset limit
+The board advises the sponsor to end the trial
+The trial closes before enrollment is complete
+> A data monitoring committee is independent of the sponsor and can advise stopping for harm, clear benefit, or futility. Repeated looks at the data raise type I error, so the significance level is adjusted.
+~ W:Data_monitoring_committee W:Interim_analysis

@@ -1,0 +1,55 @@
+Prevalence {point prevalence, prevalence rate, prevalence proportion} | idea | stats | H | stats.test | -
+Incidence {incidence rate, cumulative incidence, incidence proportion} | idea | stats | H | - | W:Incidence_(epidemiology) O:population-health/12-5-epidemiologic-measures
+Herd immunity {community immunity, population immunity, herd protection} | idea | stats immuno | H | - | -
+Attack rate {primary attack rate} | idea | stats | H | - | -
+Case fatality rate {case-fatality rate, cfr, case fatality ratio, fatality rate} | idea | stats | H | - | -
+Primary prevention | idea | stats behav | H | - | O:population-health/2-5-levels-of-prevention
+Secondary prevention | idea | stats behav | H | stats.test | O:population-health/2-5-levels-of-prevention
+Tertiary prevention | idea | stats behav | H | - | O:population-health/2-5-levels-of-prevention
+Quaternary prevention {prevention of overtreatment} | idea | stats behav | H | social.safety | -
+Basic reproduction number {r0, r naught, basic reproductive number, reproduction number} | idea | stats | H | - | -
+Kaplan-Meier curve {kaplan-meier, kaplan-meier estimate, survival curve, kaplan-meier plot, survival plot} | idea | stats | H | stats.assoc | M:D053208 N:C85436 W:Survival_analysis
+Infant mortality {infant mortality rate, imr, infant death rate} | idea | stats | H | ob.newborn dev.child | -
+Maternal mortality {maternal mortality ratio, maternal mortality rate, maternal death} | idea | stats | H | ob.complicate | -
+Standardized mortality ratio {smr} | idea | stats | H | - | -
+Age adjustment {age standardization, direct standardization, standardization, adjusted rate, age-adjusted rate} | idea | stats | H | - | -
+Crude death rate {crude mortality rate, death rate, crude rate, mortality rate} | idea | stats | H | - | W:Mortality_rate O:population-health/12-5-epidemiologic-measures
+Life expectancy {average lifespan, expected years of life} | idea | stats | H | dev.old | -
+Quality-adjusted life year {qaly, quality adjusted life year} | idea | stats | H | - | -
+Disability-adjusted life year {daly, disability adjusted life year} | idea | stats | H | - | M:D000071219 W:Years_of_potential_life_lost W:Global_Burden_of_Disease_Study W:Disease_burden
+Years of potential life lost {ypll, potential years of life lost, pyll, premature mortality} | idea | stats | H | - | -
+Endemic {endemic disease, endemicity} | idea | stats micro | H | - | M:D019353 O:population-health/12-5-epidemiologic-measures
+Epidemic {epidemic disease} | idea | stats micro | H | - | M:D058872
+Pandemic {global epidemic, pandemic disease} | idea | stats micro | H | - | M:D058873
+Outbreak {disease outbreak, disease cluster, cluster of cases} | idea | stats micro | H | - | M:D004196 W:Disease_outbreak
+Population pyramid {age-sex pyramid, age pyramid} | idea | stats | H | - | -
+Notifiable disease {reportable disease, mandatory reporting of disease, nationally notifiable disease} | idea | stats micro | H | social.ethics | -
+Risk factor {risk determinant} | idea | stats | H | stats.assoc | -
+Vaccine effectiveness {vaccine efficacy} | idea | stats immuno | H | stats.assoc | N:C184384
+Unintentional injury {accident, accidents, accidental injury, unintentional injuries} | idea | stats | H | multi.shock dev.child | M:D000058 W:Injury_prevention O:population-health/4-3-health-in-america
+Epidemic curve {epi curve, epidemiological curve} | idea | stats | H | - | -
+Social determinants of health {sdoh, social determinants} | idea | stats behav | H | social.safety | -
+Morbidity {illness burden} | idea | stats | L | - | -
+Perinatal mortality {perinatal mortality rate, perinatal death} | idea | stats | L | ob.newborn | -
+Neonatal mortality {neonatal mortality rate, neonatal death} | idea | stats | L | ob.newborn | W:Perinatal_mortality W:Infant_mortality
+Under-five mortality {child mortality, under-5 mortality rate, child mortality rate} | idea | stats | L | dev.child | M:D046688 W:Child_mortality
+Life table {mortality table, actuarial table} | idea | stats | L | - | -
+Healthy life expectancy {health-adjusted life expectancy, hale, disability-free life expectancy} | idea | stats | L | - | O:population-health/4-4-world-health-statistics
+Censoring {right censoring, censored data} | idea | stats | L | stats.design | W:Censoring_(statistics) N:C118962 W:Survival_analysis
+Secondary attack rate {sar} | idea | stats micro | L | - | W:Transmission_risks_and_rates W:Wells-Riley_model O:population-health/12-5-epidemiologic-measures
+Incubation period {intrinsic incubation period} | idea | stats micro | H | - | -
+Index case {patient zero, primary case, index patient} | idea | stats micro | L | - | -
+Contact tracing {partner notification, partner tracing} | idea | stats micro | L | social.ethics | -
+Quarantine | idea | stats micro | L | - | -
+Isolation {patient isolation, infection isolation} | idea | stats micro | L | social.safety | M:D010356 W:Quarantine
+Disease surveillance {public health surveillance, epidemiological surveillance, epidemiologic surveillance} | idea | stats | L | - | -
+Superspreading {superspreader, superspreading event, super-spreader} | idea | stats micro | L | - | W:Superspreading_event
+Asymptomatic carrier {healthy carrier, chronic carrier, carrier state} | idea | stats micro | L | - | -
+Natural reservoir {disease reservoir, reservoir, reservoir host} | idea | stats micro | L | - | M:D004197
+Vector {disease vector, arthropod vector} | idea | stats micro | L | - | N:C14198 W:Disease_vector M:D004199
+Fomite {fomites, contaminated object} | idea | stats micro | L | - | -
+Epidemiologic transition {epidemiological transition} | idea | stats | L | - | W:Epidemiological_transition
+Smoke-free policy {smoke-free law, smoking ban, smoking bans} | idea | stats behav | L | - | M:D061845
+Soda tax {sugary drink tax, sugar tax} | idea | stats behav | L | - | W:Sugary_drink_tax
+Food desert {food deserts} | idea | stats nutr | L | multi.nutrition | W:Social_determinants_of_obesity
+Health promotion | idea | stats behav | L | - | -

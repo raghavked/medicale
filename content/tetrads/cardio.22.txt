@@ -1,0 +1,95 @@
+@t22_cardio_01 | pharm | cardio.drugs | H
+Long-term amiodarone: Bluish skin | Corneal deposits | Thyroid trouble | Interstitial pneumonitis
+Digoxin poisoning: Yellow vision | Bidirectional tachycardia | Atrial tachycardia with block | Reversed by Fab fragments
+Hydralazine: Reflex tachycardia | Lupus-like syndrome | Anti-histone antibodies | Worse in slow acetylators
+Hydrochlorothiazide: High serum calcium | Low serum potassium | Gout attack | High blood sugar
+> Three tachycardias, two causes: digoxin overload makes the heart irritable while it blocks the AV node, but hydralazine only wakes the baroreflex by dropping pressure.
+~ W:Amiodarone W:Digoxin W:Digoxin_toxicity W:Hydralazine W:Drug-induced_lupus_erythematosus W:Hydrochlorothiazide W:Metolazone W:Hypertensive_emergency
+
+@t22_cardio_02 | pharm | cardio.drugs | H
+Blocks alpha-1 receptors: Labetalol | Carvedilol | Phentolamine | Terazosin
+Blocks beta-1 far more than beta-2: Atenolol | Metoprolol | Esmolol | Bisoprolol
+Blocks beta-1 and beta-2 but not alpha: Propranolol | Nadolol | Timolol | Pindolol
+Stimulates alpha-2 receptors: Clonidine | Guanfacine | Methyldopa | Dexmedetomidine
+> Labetalol and carvedilol look like plain beta blockers, but both also block alpha-1, so they widen vessels as well.
+~ W:Labetalol W:Carvedilol M:D010646 W:Terazosin M:D001262 W:Metoprolol W:Esmolol M:D017298 W:Propranolol M:D009248 W:Timolol M:D010869 W:Clonidine N:C61779 W:Methyldopa M:D020927
+
+@t22_cardio_03 | pharm biochem | cardio.drugs | H
+Raises cGMP: Nitroprusside | Nitroglycerin | Sildenafil | Nesiritide
+Raises cAMP: Milrinone | Isoproterenol | Fenoldopam | Epoprostenol
+Blocks L-type calcium channels: Clevidipine | Nicardipine | Diltiazem | Verapamil
+Blocks a receptor for a peptide: Bosentan | Losartan | Ambrisentan | Conivaptan
+> Milrinone and sildenafil both block a phosphodiesterase. PDE3 breaks down cAMP in heart and vessels; PDE5 breaks down cGMP. Nesiritide is a peptide that turns its receptor on.
+~ W:Sodium_nitroprusside W:Nitroglycerin_(medication) N:C61940 W:Nesiritide N:C61848 N:C65983 N:C61759 N:C61748 W:Clevidipine W:Nicardipine W:Diltiazem W:Verapamil W:Bosentan W:Losartan W:Ambrisentan W:Conivaptan
+
+@t22_cardio_04 | pharm physio | cardio.drugs | H
+Mainly beta-1: Increased heart rate | Renin release | Increased contraction force | Increased conduction velocity
+Mainly beta-2: Bronchodilation | Potassium uptake into cells | Uterine relaxation | Muscle artery dilation
+Mainly alpha-1: Skin vessel constriction | Pupil dilation | Urethral sphincter contraction | Goose bumps
+Muscarinic: Pupil constriction | Decreased heart rate | Endothelial nitric oxide | Bronchoconstriction
+> Vessels can widen by two routes here: beta-2 acts on the muscle of the artery itself, while muscarinic receptors tell the endothelium to make nitric oxide.
+~ W:Adrenergic_receptor O:pharmacology/9-3-characteristics-of-drugs-to-treat-nervous-system-disorders W:Muscarinic_acetylcholine_receptor_M3 W:Muscarinic_acetylcholine_receptor_M2 W:Alpha-1_adrenergic_receptor W:Midodrine
+
+@t22_cardio_05 | pharm | cardio.drugs | H
+Raises serum potassium: Spironolactone | Triamterene | Losartan | Aliskiren
+Lowers serum potassium: Chlorthalidone | Metolazone | Furosemide | Torsemide
+Lengthens QT by its own channel effect: Ibutilide | Dofetilide | Procainamide | Disopyramide
+Causes reflex tachycardia: Hydralazine | Nifedipine | Nitroglycerin | Phentolamine
+> Not every diuretic wastes potassium: spironolactone and triamterene hold on to it. Loop and thiazide-type drugs lose it, which makes a QT drug more dangerous.
+~ W:Spironolactone O:pharmacology/34-4-potassium-sparing-diuretics W:Losartan W:Aliskiren W:Chlortalidone W:Metolazone W:Furosemide W:Torasemide W:Ibutilide W:Torsades_de_pointes W:Procainamide N:C61730 W:Hypertensive_emergency W:Nifedipine W:Nitroglycerin_(medication) W:Phentolamine
+
+@t22_cardio_06 | pharm biochem | cardio.drugs | H
+Statin: Blocks mevalonate synthesis | Grapefruit juice raises level | Muscle breakdown | First-line to lower LDL
+Niacin: Aspirin prevents its flushing | Hyperuricemia | Is a B vitamin | Prostaglandin skin effect
+Bile acid resin: Raises triglycerides | Constipation | Blocks uptake of other drugs | Never enters the blood
+Alirocumab and evolocumab: Monoclonal antibody | Injected under the skin | LDL receptors not degraded | Binds a circulating protein
+> Statins make liver cells build more LDL receptors; PCSK9 antibodies stop the ones already there from being destroyed. Resins can push triglycerides up, so avoid them when those are high.
+~ W:Statin W:Niacin N:C689 O:pharmacology/21-3-bile-acid-sequestrants-fibrates-and-niacin W:Bile_acid_sequestrant W:Colesevelam W:Colestyramine W:Alirocumab W:Evolocumab N:C174672
+
+@t22_cardio_07 | pharm physio | cardio.drugs | H
+Adenosine: Half-life under 10 seconds | Theophylline blocks it | Increases potassium efflux | Seconds of asystole
+Digoxin: Enhances vagal stimulation | Inhibits the Na+/K+ ATPase | Worse with low potassium | Strengthens contraction
+Verapamil: Constipation | Gingival enlargement | Blocks L-type calcium channels | Raises digoxin level
+Lidocaine: Numbness around the mouth | Seizures in overdose | Blocks fast sodium channels | Doubles as a nerve block
+> Adenosine, digoxin and verapamil all slow the AV node, but by potassium efflux, vagal tone and calcium block. Lidocaine works on sodium channels and is used for ventricular rhythms.
+~ O:pharmacology/17-6-unclassified-antidysrhythmics W:Adenosine W:Digoxin W:Verapamil N:C928 W:Lidocaine
+
+@t22_cardio_08 | pharm physio | cardio.drugs | H
+ACE inhibitor: Angiotensin I up, II down | Angiotensin I not converted | Blocks kininase II | Most likely to cause cough
+Angiotensin receptor blocker: Unhindered AT2 stimulation | One member lowers uric acid | Paired with sacubitril | Used if a cough develops
+Aliskiren: Angiotensin I and II both fall | Angiotensinogen not cleaved | Inhibits the first RAAS enzyme | Low plasma renin activity
+Spironolactone: Breast growth in men | Treats primary aldosteronism | Acts in the collecting tubule | Also blocks androgens
+> Angiotensin I tells the two enzyme blockers apart: it piles up behind a blocked ACE, but is never made when renin itself is blocked.
+~ W:ACE_inhibitor M:D000806 O:pharmacology/18-3-angiotensin-ii-receptor-blockers-arbs W:Losartan W:Discovery_and_development_of_angiotensin_receptor_blockers W:Sacubitril/valsartan W:Heart_failure W:Aliskiren N:C65222 W:Renin W:Spironolactone N:C840
+
+@t22_cardio_09 | pharm | cardio.drugs | H
+Treats pheochromocytoma: Phenoxybenzamine | Metyrosine | Phentolamine | Prazosin
+Treats pulmonary artery hypertension: Bosentan | Sildenafil | Epoprostenol | Treprostinil
+Treats orthostatic hypotension: Midodrine | Droxidopa | Fludrocortisone | Pyridostigmine
+Used for a cardiac stress test: Dobutamine | Adenosine | Regadenoson | Dipyridamole
+> Metyrosine stops catecholamines from being made, while droxidopa is turned into norepinephrine. Both act on the same pathway, but they push pressure in opposite directions.
+~ M:D010643 W:Phenoxybenzamine N:C998 M:D010646 M:D011224 W:Bosentan W:Sildenafil N:C61748 M:D011464 W:Treprostinil W:Midodrine M:D015103 W:Orthostatic_hypotension W:Pyridostigmine W:Dobutamine W:Cardiac_stress_test
+
+@t22_cardio_10 | pharm physio | cardio.drugs | L
+Lasting effect is less norepinephrine release: Metyrosine | Reserpine | Guanethidine | Bretylium
+Mainly drives stored norepinephrine out: Tyramine | Amphetamine | Methamphetamine | Pseudoephedrine
+Blocks reuptake, does not empty the stores: Cocaine | Desipramine | Atomoxetine | Nortriptyline
+Mainly binds adrenergic receptors itself: Phenylephrine | Isoproterenol | Dobutamine | Epinephrine
+> Pseudoephedrine works mostly by driving stored norepinephrine out of the nerve; phenylephrine skips the nerve and acts on alpha-1 receptors directly.
+~ N:C998 W:Reserpine M:D006145 N:C47418 W:Tyramine W:Norepinephrine–dopamine_releasing_agent N:C61914 W:Cocaine M:D003891 N:C47405 W:Nortriptyline W:Adrenergic_agonist N:C62041 M:D004837
+
+@t22_cardio_11 | pharm | cardio.drugs | H
+Unsafe in bilateral renal artery stenosis: Lisinopril | Enalapril | Telmisartan | Olmesartan
+Can narrow the airways in asthma: Propranolol | Nadolol | Timolol | Adenosine
+Unsafe with nitrates: Sildenafil | Tadalafil | Vardenafil | Riociguat
+Adds to aminoglycoside ear damage: Furosemide | Bumetanide | Torsemide | Ethacrynic acid
+> Adenosine is the odd one among the beta blockers here: it can tighten the airways through its own receptors. Riociguat is not a PDE5 inhibitor, yet it also raises cGMP and must not meet a nitrate.
+~ W:ACE_inhibitor W:Telmisartan W:Olmesartan W:Propranolol W:Nadolol W:Timolol W:Adenosine O:pharmacology/18-7-nitrates O:pharmacology/22-2-cardiac-emergency-drugs W:Vardenafil W:Sildenafil W:Furosemide O:pharmacology/19-5-diuretics W:Ototoxic_medication W:Torasemide W:Etacrynic_acid
+
+@t22_cardio_12 | pharm | cardio.drugs | L
+Inactive until the body converts it: Enalapril | Sacubitril | Droxidopa | Midodrine
+Given by vein, wears off in minutes: Esmolol | Adenosine | Clevidipine | Nitroprusside
+Already active, kidneys clear the drug itself: Lisinopril | Digoxin | Sotalol | Dofetilide
+Swallowed, but largely lost to first-pass: Propranolol | Verapamil | Carvedilol | Atorvastatin
+> Names mislead here: esmolol, sotalol, propranolol and carvedilol all block beta receptors but leave by three different routes, and lisinopril, unlike enalapril, needs no activation.
+~ N:C62027 N:C152281 W:Droxidopa W:Midodrine W:Esmolol O:pharmacology/17-6-unclassified-antidysrhythmics W:Clevidipine W:Sodium_nitroprusside W:Lisinopril W:Digoxin W:Sotalol W:Dofetilide W:Propranolol W:Verapamil W:Carvedilol W:Atorvastatin

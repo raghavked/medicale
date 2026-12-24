@@ -1,0 +1,135 @@
+@t9_neuro_01 | anat | neuro.normal | H
+Passes through the superior orbital fissure: Trochlear nerve | Abducens nerve | Oculomotor nerve | Superior ophthalmic vein
+Passes through the jugular foramen: Glossopharyngeal nerve | Vagus nerve | Accessory nerve | Inferior petrosal sinus
+Passes through the foramen ovale: Mandibular nerve | Accessory meningeal artery | Lesser petrosal nerve | Motor root of trigeminal
+Enters the internal acoustic meatus: Facial nerve | Cochlear nerve | Vestibular nerve | Labyrinthine artery
+> The accessory nerve leaves by the jugular foramen, but the accessory meningeal artery enters by the foramen ovale. The two petrosal names part ways the same way.
+~ W:Superior_orbital_fissure N:C12496 W:Jugular_foramen_syndrome W:Internal_carotid_artery W:Mandibular_nerve W:Greater_wing_of_sphenoid_bone W:Accessory_meningeal_artery W:Facial_canal W:Vestibulocochlear_nerve W:Labyrinthine_artery
+
+@t9_neuro_02 | anat | neuro.normal | H
+Goes with the ciliary ganglion: Oculomotor nerve | Edinger-Westphal nucleus | Pupillary sphincter | Accommodation
+Goes with the pterygopalatine ganglion: Greater petrosal nerve | Lacrimal gland | Nasal mucosa | Maxillary nerve
+Goes with the otic ganglion: Lesser petrosal nerve | Parotid gland | Inferior salivatory nucleus | Auriculotemporal nerve
+Goes with the submandibular ganglion: Chorda tympani | Sublingual gland | Lingual nerve | Hyoglossus muscle
+> The facial nerve feeds two ganglia: greater petrosal for tears and nose, chorda tympani for the floor of the mouth. The parotid belongs to the glossopharyngeal nerve.
+~ W:Ciliary_ganglion M:D009802 W:Edinger–Westphal_nucleus W:Pterygopalatine_ganglion W:Otic_ganglion W:Submandibular_ganglion
+
+@t9_neuro_03 | anat | neuro.normal | H
+Lies in the midbrain: Red nucleus | Substantia nigra | Edinger-Westphal nucleus | Superior colliculus
+Lies in the pons: Locus coeruleus | Abducens nucleus | Superior olive | Facial motor nucleus
+Lies in the medulla: Inferior olivary nucleus | Nucleus ambiguus | Hypoglossal nucleus | Nucleus gracilis
+Lies in the diencephalon: Subthalamic nucleus | Mammillary body | Pulvinar | Medial geniculate body
+> The two olives sit at different levels and do different jobs: the superior olive (pons) locates sound, and the inferior olive (medulla) feeds the cerebellum.
+~ M:D012012 M:D013378 W:Edinger–Westphal_nucleus M:D013477 W:Midbrain W:Norepinephrine M:D065827 M:D065832 M:D065828 W:Purkinje_cell W:Nucleus_ambiguus W:Hypoglossal_nucleus O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system M:D005829 M:D020649 M:D007031 O:anatomy-and-physiology-2e/13-2-the-central-nervous-system
+
+@t9_neuro_04 | biochem | neuro.normal | H
+Enzyme in transmitter synthesis: Tyrosine hydroxylase | Glutamate decarboxylase | Choline acetyltransferase | Dopamine beta-hydroxylase
+Breakdown product of a monoamine: Homovanillic acid | Vanillylmandelic acid | 5-Hydroxyindoleacetic acid | MHPG
+Amino acid made into a transmitter: Tryptophan | Tyrosine | Histidine | Glutamate
+Cofactor in transmitter synthesis: Tetrahydrobiopterin | Pyridoxal phosphate | Ascorbate | Copper
+> Vitamin B6 lets glutamate decarboxylase make GABA, and vitamin C with copper lets dopamine beta-hydroxylase make norepinephrine.
+~ W:Tyrosine_hydroxylase W:Glutamate_decarboxylase W:Choline_acetyltransferase W:Dopamine_beta-hydroxylase W:Homovanillic_acid W:Vanillylmandelic_acid W:5-Hydroxyindoleacetic_acid W:3-Methoxy-4-hydroxyphenylglycol W:Serotonin W:Histamine
+
+@t9_neuro_05 | physio anat | neuro.normal | H
+Mainly releases GABA: Medium spiny neuron | Purkinje cell | Globus pallidus | Substantia nigra, reticulata
+Mainly releases glutamate: Subthalamic nucleus | Cerebellar granule cell | Upper motor neuron | Rod cell in the dark
+Mainly releases acetylcholine: Nucleus basalis of Meynert | Lower motor neuron | Preganglionic sympathetic | Nerve to sweat glands
+Mainly releases a catecholamine: Substantia nigra, compacta | Ventral tegmental area | Locus coeruleus | Chromaffin cell
+> The two halves of the substantia nigra speak different languages: compacta sends dopamine to the striatum, and reticulata sends GABA to the thalamus.
+~ W:Medium_spiny_neuron W:Purkinje_cell W:Basal_ganglia W:Primate_basal_ganglia W:Parafacial_zone W:Cerebellar_granule_cell W:Lower_motor_neuron W:Nucleus_basalis W:Hexamethonium N:C12624 W:Dopamine N:C97333 W:Chromaffin_cell
+
+@t9_neuro_06 | anat physio | neuro.normal | H
+Excites its target in the cerebellum: Climbing fiber | Mossy fiber | Parallel fiber | Granule cell
+Inhibits its target in the cerebellum: Purkinje cell | Stellate cell | Basket cell | Golgi cell
+Deep cerebellar nucleus: Dentate | Emboliform | Globose | Fastigial
+Sign of a cerebellar lesion: Dysmetria | Intention tremor | Dysdiadochokinesia | Hypotonia
+> Parallel fibers are the axons of granule cells, so both excite. The Purkinje cell is the only way out of the cortex, and it inhibits.
+~ W:Purkinje_cell W:Granule_cell W:Rhombic_lip W:Golgi_cell W:Stellate_cell W:Basket_cell W:White_matter W:Intention_tremor
+
+@t9_neuro_07 | anat physio | neuro.normal | H
+Dorsal column pathway: Vibration sense | Nucleus gracilis | Two-point discrimination | Internal arcuate fibers
+Spinothalamic tract: Pain | Temperature | Anterior white commissure | Substantia gelatinosa
+Lateral corticospinal tract: Precentral gyrus | Medullary pyramid | Betz cells | Babinski sign when damaged
+Dorsal spinocerebellar tract: Clarke column | Inferior cerebellar peduncle | Ipsilateral all the way | Unconscious proprioception
+> Ask where each path crosses: pain crosses in the cord at once, vibration and movement cross in the medulla, and the dorsal spinocerebellar tract does not cross.
+~ W:Spinal_cord O:anatomy-and-physiology-2e/14-2-central-processing W:Brown-Séquard_syndrome W:Brainstem W:Central_cord_syndrome W:Upper_motor_neuron W:Motor_system N:C43245 M:D011712 O:biology-2e/36-2-somatosensation
+
+@t9_neuro_08 | anat histo | neuro.normal | L
+Name on a skin touch receptor: Meissner | Pacini | Ruffini | Merkel
+Name on a neuron type: Betz | Purkinje | Renshaw | Golgi
+Name on a nucleus in brain or cord: Meynert | Edinger-Westphal | Onuf | Clarke
+Name on a passage for spinal fluid: Monro | Magendie | Luschka | Sylvius
+> Golgi cells sit in the cerebellum, and the Golgi tendon organ sits where muscle meets tendon. Neither one is a touch receptor of the skin.
+~ W:Tactile_corpuscle W:Pacinian_corpuscle W:Bulbous_corpuscle W:Merkel_nerve_ending W:Vladimir_Betz W:Purkinje_cell W:Renshaw_cell W:Golgi_cell M:D020532 W:Edinger–Westphal_nucleus W:Pudendal_nerve W:Spinal_cord M:D002552 D:2785 N:C32135
+
+@t9_neuro_09 | anat | neuro.normal | H
+In the frontal lobe: Broca area | Precentral gyrus | Premotor cortex | Pars triangularis
+In the parietal lobe: Postcentral gyrus | Angular gyrus | Precuneus | Supramarginal gyrus
+In the temporal lobe: Heschl gyrus | Hippocampus | Uncus | Amygdala
+In the occipital lobe: Cuneus | Lingual gyrus | Calcarine sulcus | Striate cortex
+> The lingual gyrus sees; it does not speak or taste. It borders the calcarine sulcus from below, and the cuneus borders it from above.
+~ M:D005625 M:D065711 M:D010296 M:D013003 M:D001303 M:D013702 M:D006624 M:D009778 M:D014793 W:Hypergraphia M:D000679 N:C12440 W:Hippocampal_sclerosis
+
+@t9_neuro_10 | histo path | neuro.normal | H
+Astrocyte: GFAP filaments | End-feet on capillaries | Takes up synaptic glutamate | Main cell of the glial scar
+Oligodendrocyte: Myelin for up to 50 axons | Destroyed in PML | Tumor with fried-egg cells | Attacked in multiple sclerosis
+Schwann cell: Myelin for only one axon | Neural crest origin | Tumor with Verocay bodies | Affected in Guillain-Barré
+Ependymal cell: Lines the ventricles | Motile cilia move spinal fluid | Lines the spinal central canal | Covers the choroid plexus
+> One oligodendrocyte serves many central axons, and one Schwann cell serves a single peripheral axon. That split sorts multiple sclerosis from Guillain-Barré syndrome.
+~ M:D001253 W:Glial_scar W:Blood–brain_barrier W:Astrogliosis W:Oligodendrocyte W:Oligodendroglioma W:Schwann_cell W:Verocay_body N:C13003 N:C13078 W:Cilium W:Cerebrospinal_fluid
+
+@t9_neuro_11 | anat | neuro.normal | L
+Lacks a blood-brain barrier: Subfornical organ | OVLT | Median eminence | Posterior pituitary
+Mark on the floor of the fourth ventricle: Facial colliculus | Hypoglossal trigone | Vagal trigone | Medullary striae
+Fold of dura: Falx cerebri | Falx cerebelli | Tentorium cerebelli | Diaphragma sellae
+Venous channel within the dura: Straight sinus | Cavernous sinus | Sigmoid sinus | Transverse sinus
+> The area postrema would fit twice, so it is not here: it lacks a blood-brain barrier, and it sits at the floor of the fourth ventricle.
+~ M:D066280 W:Vascular_organ_of_lamina_terminalis W:Blood–brain_barrier M:D013356 M:D008473 N:C32617 W:Abducens_nerve W:Brainstem W:Medullary_striae_of_fourth_ventricle N:C12890 N:C32584 N:C33749 N:C32459 M:D003392 W:Sigmoid_sinus
+
+@t9_neuro_12 | physio pharm | neuro.normal | H
+Main receptor is alpha-1: Vasoconstriction in the skin | Pupil dilation | Urethral sphincter contraction | Hair standing on end
+Main receptor is beta-1: Renin release | Faster heart rate | Stronger heartbeat | Higher conduction velocity
+Main receptor is beta-2: Bronchodilation | Uterine relaxation | Skeletal muscle vasodilation | Tremor
+Main receptor is M3: Pupil constriction | Detrusor contraction | Bronchoconstriction | Ciliary muscle contraction
+> The iris has two muscles. Norepinephrine opens the pupil through alpha-1 on the radial muscle, and acetylcholine closes it through M3 on the circular one.
+~ W:Adrenergic_receptor W:Alpha-1_adrenergic_receptor W:Beta-1_adrenergic_receptor W:Beta-2_adrenergic_receptor W:Renin W:Muscarinic_acetylcholine_receptor_M3 W:Pilocarpine W:Neurogenic_bladder_dysfunction W:Adrenaline W:Salmeterol
+
+@t9_neuro_13 | physio pharm | neuro.normal | H
+Is itself a cation channel: NMDA receptor | AMPA receptor | Nicotinic receptor | 5-HT3 receptor
+Couples to Gs: Dopamine D1 | Beta-1 adrenergic | Histamine H2 | Vasopressin V2
+Couples to Gi: Dopamine D2 | Alpha-2 adrenergic | Muscarinic M2 | 5-HT1 receptor
+Couples to Gq: Histamine H1 | Alpha-1 adrenergic | Muscarinic M3 | 5-HT2 receptor
+> Every serotonin receptor uses a G protein except 5-HT3, which is a channel. For acetylcholine, nicotinic receptors are channels and muscarinic ones use G proteins.
+~ W:Vasopressin_receptor_2 W:Gs_alpha_subunit W:Gi_alpha_subunit W:Gq_alpha_subunit W:5-HT3_receptor W:NMDA_receptor W:AMPA_receptor W:Nicotinic_acetylcholine_receptor
+
+@t9_neuro_14 | anat physio | neuro.normal | H
+Pupillary light reflex arc: Optic nerve | Pretectal nucleus | Edinger-Westphal nucleus | Iris sphincter
+Corneal reflex arc: Nasociliary nerve | Facial nerve | Orbicularis oculi | Blinking of both eyes
+Gag reflex arc: Glossopharyngeal nerve | Vagus nerve | Soft palate | Muscles of the pharynx
+Jaw jerk reflex arc: Mesencephalic nucleus | Masseter | Trigeminal motor nucleus | Mandibular nerve
+> The trigeminal nerve is only the sensory limb of the corneal reflex, but it is both limbs of the jaw jerk.
+~ W:Pupillary_light_reflex W:Edinger–Westphal_nucleus W:Nasociliary_nerve W:Facial_nerve M:D005683 W:Solitary_nucleus W:Glossopharyngeal_nerve W:Mesencephalic_nucleus_of_trigeminal_nerve W:Trigeminal_motor_nucleus W:Mandibular_nerve O:anatomy-and-physiology-2e/16-3-the-cranial-nerve-exam
+
+@t9_neuro_15 | physio | neuro.normal | H
+Muscle spindle: Ia afferent | Parallel to extrafusal fibers | Intrafusal fibers | Set by gamma motor neurons
+Golgi tendon organ: Ib afferent | In series with muscle fibers | Senses tension | Inhibits muscle contraction
+Alpha motor neuron: Drives extrafusal fibers | Cell body in the ventral horn | Inhibited by Renshaw cells | Attacked by poliovirus
+Nociceptor: C fiber | Capsaicin | Substance P | Free nerve ending
+> The spindle lies in parallel and reports length. The tendon organ lies in series and reports force, so their reflexes pull in opposite directions.
+~ N:C13824 W:Gamma_motor_neuron N:C13826 W:Golgi_tendon_organ W:Alpha_motor_neuron W:Nociceptor N:C13176 W:Group_C_nerve_fiber W:Post-polio_syndrome M:D066293 W:Renshaw_cell
+
+@t9_neuro_16 | anat | neuro.normal | H
+On the path through the ventral posterolateral nucleus: Medial lemniscus | Spinothalamic tract | Vibration in the foot | Pain from the leg
+On the path through the ventral posteromedial nucleus: Trigeminal lemniscus | Taste | Touch on the cheek | Toothache
+On the path through the lateral geniculate nucleus: Optic tract | Meyer loop | Parvocellular layers | Calcarine cortex
+On the path through the medial geniculate nucleus: Lateral lemniscus | Inferior colliculus | Heschl gyrus | Pitch of a sound
+> Lemniscus names mislead: the medial lemniscus goes to the posterolateral nucleus, while the lateral lemniscus is on its way to the medial geniculate.
+~ M:D005829 O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system W:Ventral_trigeminal_tract W:Dorsal_trigeminal_tract W:Topographic_map_(neuroanatomy) W:Trigeminal_nerve O:introduction-behavioral-neuroscience/8-2-the-gustatory-system O:introduction-behavioral-neuroscience/6-4-the-thalamus-and-primary-visual-cortex O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain W:Optic_nerve W:Tonotopy O:anatomy-and-physiology-2e/14-2-central-processing M:D001303
+
+@t9_neuro_17 | anat | neuro.normal | H
+Branch of the basilar artery: Superior cerebellar artery | AICA | Pontine arteries | Posterior cerebral artery
+Branch of the internal carotid: Ophthalmic artery | Anterior choroidal artery | Middle cerebral artery | Anterior cerebral artery
+Branch of the external carotid: Occipital artery | Maxillary artery | Superficial temporal artery | Facial artery
+Branch of the subclavian artery: Vertebral artery | Internal thoracic artery | Thyrocervical trunk | Costocervical trunk
+> The occipital artery feeds the scalp and comes off the external carotid. The occipital lobe lives on the posterior cerebral artery, from the basilar.
+~ W:Basilar_artery W:Anterior_inferior_cerebellar_artery W:Posterior_cerebral_artery W:Ophthalmic_artery W:Anterior_choroidal_artery W:Middle_cerebral_artery W:Anterior_cerebral_artery W:Occipital_artery W:Maxillary_artery W:Superficial_temporal_artery W:Facial_artery W:Subclavian_artery

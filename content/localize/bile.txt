@@ -1,0 +1,240 @@
+%map bile | From liver cell to ampulla: bile and pancreas | Step | Lies in | Fluid | Main cell
+%levels Blood side of the liver cell | Inside the liver cell | Bile side of the liver cell | First bile channels | Small ducts in the portal tracts | Large ducts inside the liver | Meeting of the hepatic ducts | Common hepatic duct | Gallbladder and its duct | Common bile duct | Pancreatic acinus | Pancreatic ducts and head | Ampulla | Bowel
+%site disse | Space of Disse {perisinusoidal space, disse space} | 1 | Liver | Blood plasma | Stellate cell
+%site sinmem | Sinusoidal membrane of the hepatocyte {sinusoidal membrane, basolateral membrane of the hepatocyte, hepatocyte basolateral membrane} | 1 | Liver | Blood plasma | Hepatocyte
+%site er | Endoplasmic reticulum of the hepatocyte {smooth endoplasmic reticulum, smooth er, hepatocyte er, endoplasmic reticulum} | 2 | Liver | None | Hepatocyte
+%site canmem | Canalicular membrane of the hepatocyte {canalicular membrane, apical membrane of the hepatocyte, hepatocyte apical membrane} | 3 | Liver | Bile | Hepatocyte
+%site canaliculus | Bile canaliculus {bile canaliculi, canaliculus} | 4 | Liver | Bile | Hepatocyte
+%site hering | Canal of Hering {canals of hering, bile ductule} | 4 | Liver | Bile | Bile duct cell
+%site interlob | Interlobular bile ducts {interlobular bile duct, small bile ducts, small intrahepatic bile ducts, portal tract bile ducts} | 5 | Liver | Bile | Bile duct cell
+%site intrahep | Large intrahepatic bile ducts {segmental bile ducts} | 6 | Liver | Bile | Bile duct cell
+%site hilum | Hepatic duct confluence {confluence of the hepatic ducts, hepatic duct bifurcation, biliary hilum} | 7 | Outside the liver | Bile | Bile duct cell
+%site chd | Common hepatic duct {chd} | 8 | Outside the liver | Bile | Bile duct cell
+%site cysticd | Cystic duct {ductus cysticus} | 9 | Outside the liver | Bile | Bile duct cell
+%site gb | Gallbladder {gallbladder lumen, gallbladder neck, neck of the gallbladder, hartmann pouch, gallbladder fundus} | 9 | Outside the liver | Bile | Gallbladder epithelium
+%site cbd | Common bile duct {cbd, choledochus} | 10 | Outside the liver | Bile | Bile duct cell
+%site acinus | Pancreatic acinus {pancreatic acini, acinar cell, pancreatic acinar cells, acinar cells} | 11 | Pancreas | Pancreatic juice | Acinar cell
+%site smallpd | Small pancreatic ducts {intercalated ducts, centroacinar cells, pancreatic ductules, intercalated duct} | 12 | Pancreas | Pancreatic juice | Pancreatic duct cell
+%site mainpd | Main pancreatic duct {duct of wirsung, wirsung duct} | 12 | Pancreas | Pancreatic juice | Pancreatic duct cell
+%site head | Head of the pancreas {pancreatic head} | 12 | Pancreas | Pancreatic juice | Acinar cell
+%site santorini | Dorsal pancreatic duct {accessory pancreatic duct, duct of santorini} | 12 | Pancreas | Pancreatic juice | Pancreatic duct cell
+%site ampulla | Ampulla of Vater {hepatopancreatic ampulla, major duodenal papilla, ampulla} | 13 | Bowel wall | Both juices | Bile duct cell
+%site oddi | Sphincter of Oddi {oddi sphincter, hepatopancreatic sphincter} | 13 | Bowel wall | Both juices | Smooth muscle
+%site duod | Duodenal brush border {duodenum, duodenal mucosa} | 14 | Bowel wall | Both juices | Enterocyte
+%site ileum | Terminal ileum {ileum, distal ileum} | 14 | Bowel wall | Both juices | Enterocyte
+
+@l_bile_stellate | path histo | gi.liver | H | disse
+A 56-year-old man with heavy alcohol use has a hard, nodular liver.
+His liver cells are trapped between bands of collagen.
+The cells that laid down this collagen used to store vitamin A in fat droplets.
+After repeated injury they turned into matrix-making cells.
+They sit in the thin gap between the leaky sinusoids and the hepatocytes.
+> Stellate cells store vitamin A in the space of Disse. Once activated by injury, they lay down the scar of cirrhosis.
+~ W:Hepatic_stellate_cell N:C32734
+
+@l_bile_rotor | gen physio | gi.liver | L | sinmem
+A 20-year-old man has had yellow eyes on and off since childhood, without itching.
+Most of the extra bilirubin in his blood is conjugated.
+His liver has a normal color, and total coproporphyrin in his urine is high.
+Two transporters, OATP1B1 and OATP1B3, are both missing.
+Bilirubin that slips back into the plasma cannot be picked up again.
+> Rotor syndrome is failed uptake and storage. Dubin-Johnson syndrome is failed export, and it turns the liver black.
+~ W:Rotor_syndrome W:Dubin–Johnson_syndrome
+
+@l_bile_hbventry | micro pharm | gi.liver | L | sinmem
+A drug company tests a peptide against hepatitis D.
+It leaves the hepatitis B polymerase and the host's RNA polymerase alone.
+Treated people show high levels of bile salts in the blood.
+The peptide copies part of pre-S1 and sits on a sodium-driven bile salt carrier.
+The virus can no longer dock on the surface that faces the portal blood.
+> NTCP takes bile salts out of portal blood. Hepatitis B and D viruses use it as their door into the liver cell, and bulevirtide shuts it.
+~ W:Bulevirtide W:Bile_acid:sodium_symporter W:Hepatitis_D
+
+@l_bile_crigler | gen biochem | gi.liver | H | er
+A 5-day-old girl is deeply yellow and feeds poorly.
+Her blood count, blood smear and Coombs test are normal.
+Direct bilirubin is hardly measurable, but indirect bilirubin keeps rising.
+Without light therapy she could develop kernicterus.
+The enzyme she lacks adds glucuronic acid to bilirubin on an inner membrane network.
+> UGT1A1 joins bilirubin to glucuronic acid. It is absent in Crigler-Najjar type I and only reduced in Gilbert syndrome.
+~ M:D003414 D:3803 H:ORPHA:205 W:Kernicterus W:Bilirubin_glucuronide W:Crigler–Najjar_syndrome
+
+@l_bile_dubin | gen path | gi.liver | H | canmem
+A 22-year-old woman has had mildly yellow eyes for years.
+She feels well, and her liver enzymes are normal.
+Her raised bilirubin is mostly the direct type.
+During an unrelated operation, the liver looks black.
+MRP2, the pump that sends conjugated bilirubin into bile, does not work.
+> Dubin-Johnson syndrome is loss of MRP2. Conjugated bilirubin cannot leave the liver cell, and a dark pigment collects.
+~ W:Dubin–Johnson_syndrome N:C34741 H:OMIM:237500 W:Cholestasis
+
+@l_bile_icp | path physio | ob.complicate | H | canmem
+A 29-year-old woman at 33 weeks has severe itching of her palms and soles.
+She has no rash, and scratch marks are the only skin finding.
+Total serum bile acids are high.
+Symptoms will fade after birth, once estrogen falls.
+Some affected women carry faulty BSEP or MDR3 pumps, which load bile with salts and phospholipid.
+> In cholestasis of pregnancy, high estrogen slows bile flow. Women with weak BSEP or MDR3 export pumps are more prone to it.
+~ W:Intrahepatic_cholestasis_of_pregnancy D:0070227 W:Cholestasis
+
+@l_bile_pbc | path immuno | gi.liver | H | interlob
+A 50-year-old woman has been tired and itchy for a year.
+She also has Sjogren syndrome.
+Alkaline phosphatase is high, but imaging shows a normal biliary tree.
+Antibodies bind the pyruvate dehydrogenase complex of mitochondria.
+Lymphocytes and granulomas destroy tiny channels that run beside the portal vein branches.
+> Primary biliary cholangitis attacks small ducts inside the liver and has antimitochondrial antibodies. Primary sclerosing cholangitis usually scars larger ducts, inside and outside the liver.
+~ W:Primary_biliary_cholangitis D:12236 W:Interlobular_bile_ducts W:Primary_sclerosing_cholangitis
+
+@l_bile_alagille | gen path | gi.birth | L | interlob
+A 2-month-old boy has pale stools and itches all the time.
+He has a broad forehead and a small pointed chin.
+A murmur comes from narrow branches of the pulmonary artery.
+He has a mutation in JAG1, a gene of the Notch pathway.
+Biopsy shows portal tracts with a vein and an artery, but the third tube is missing.
+> Alagille syndrome is a Notch pathway disorder with too few small bile ducts, pulmonary artery stenosis and typical facial features.
+~ W:Alagille_syndrome M:D016738 D:9245 N:C35139 W:Interlobular_bile_ducts
+
+@l_bile_caroli | gen path | gi.birth | L | intrahep
+A 19-year-old man has repeated fevers with right upper belly pain.
+His brother has autosomal recessive polycystic kidney disease.
+MRI shows many sacs in the liver that all connect with the biliary tree.
+The common bile duct has a normal width.
+Stones form in the widened segments and lead to bouts of cholangitis.
+> Caroli disease widens the bile ducts inside the liver. It belongs with recessive polycystic kidney disease and raises the risk of cholangiocarcinoma.
+~ W:Caroli_disease M:D016767 N:C84619
+
+@l_bile_klatskin | path anat | gi.tumor | H | hilum
+A 58-year-old man with ulcerative colitis turns yellow over six weeks.
+He has lost weight and itches, but he has no pain.
+His gallbladder is not swollen, and no stones are found.
+Bile ducts in both lobes of the liver are wide, while the common bile duct is not.
+A small adenocarcinoma blocks the Y where the right and left channels join.
+> A Klatskin tumor sits where the hepatic ducts meet. Ducts widen above the block, on both sides of the liver, but not below it.
+~ W:Klatskin_tumor M:D018285 W:Cholangiocarcinoma
+
+@l_bile_mirizzi | path anat | gi.pancreas | L | chd
+A 67-year-old woman has gallstones, right upper belly pain and jaundice.
+Scans show no stone in the duct that enters the bowel.
+A large stone is stuck in the neck of the gallbladder.
+Bile ducts in the liver are wide, but the duct below the stone is normal.
+The stone presses from outside on the tube that forms the medial side of the Calot triangle.
+> In Mirizzi syndrome a stone in the cystic duct or gallbladder neck squeezes the common hepatic duct, so cholecystitis comes with jaundice.
+~ W:Mirizzi's_syndrome W:Common_hepatic_duct W:Cystohepatic_triangle
+
+@l_bile_cholecystitis | path anat | gi.pancreas | H | cysticd
+A 44-year-old woman has had steady right upper belly pain and fever since a fatty dinner.
+Breathing in stops short when you press under her right ribs.
+Bilirubin is normal, so bile still reaches the bowel.
+On a HIDA scan the tracer enters the bowel, but the gallbladder never lights up.
+A stone is lodged in the narrow passage that holds the spiral valves.
+> Most acute cholecystitis starts when a stone blocks the cystic duct. Bile still flows past, so marked jaundice points to another site.
+~ W:Cholecystitis W:Cholescintigraphy W:Cystic_duct
+
+@l_bile_cholstone | path physio | gi.pancreas | H | gb
+A 36-year-old pregnant woman has short attacks of pain after fatty meals.
+Estrogen has raised the cholesterol content of her bile.
+Pregnancy hormones also slow the emptying of a storage sac.
+Water is absorbed there, so bile becomes up to ten times more concentrated.
+CCK makes this sac squeeze, pushing a stone against its outlet.
+> Too much cholesterol, too few bile salts and slow emptying make cholesterol stones. The gallbladder is where bile sits and thickens.
+~ W:Gallstone W:Gallbladder W:Biliary_colic W:Cholecystokinin O:anatomy-and-physiology-2e/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+
+@l_bile_cholangitis | path micro | gi.pancreas | H | cbd
+A 72-year-old man has shaking chills and is confused.
+He is yellow, and his blood pressure is 84/50 mmHg.
+His gallbladder was taken out years ago.
+Lipase is normal, so his pancreas still drains.
+Gut bacteria have climbed up behind a stone below the point where the cystic duct used to join.
+> Fever, jaundice and right upper pain mean ascending cholangitis; low blood pressure and confusion make it worse. The usual cause is a duct stone.
+~ W:Ascending_cholangitis W:Common_bile_duct N:C35372
+
+@l_bile_atresia | path anat | gi.birth | H | cbd
+A 6-week-old boy is still yellow, although he feeds well.
+His stools are pale, and his urine is dark.
+Direct bilirubin is high.
+He bruises easily because he cannot absorb enough vitamin K.
+At surgery the channel that should carry bile from the cystic duct junction to the bowel is a cord of scar.
+> Biliary atresia scars the ducts outside the liver. Physiologic jaundice raises indirect bilirubin, so a high direct value is a warning sign.
+~ M:D001656 W:Biliary_atresia N:C34421 W:Common_bile_duct
+
+@l_bile_headca | path anat | gi.tumor | H | head
+A 69-year-old smoker has lost weight and has become yellow.
+A smooth, enlarged gallbladder can be felt, and it is not tender.
+Diabetes was found three months ago, and CA 19-9 is high.
+CT shows a mass that squeezes the lower end of the common bile duct from outside.
+The mass lies in the C-shaped curve of the duodenum.
+> Cancer in the head of the pancreas blocks the bile duct early and causes jaundice. Tumors in the body or tail stay silent longer.
+~ W:Pancreatic_cancer W:Courvoisier's_law W:Pancreaticoduodenectomy
+
+@l_bile_prss1 | gen biochem | gi.pancreas | H | acinus
+A 9-year-old girl has her fourth attack of belly pain that bores through to the back.
+Her father and grandmother had the same attacks from childhood.
+She has no gallstones, and her triglycerides are normal.
+Her PRSS1 mutation makes trypsin that cannot be switched off.
+Enzymes wake up inside the cells that make them and digest the tissue around them.
+> Trypsinogen is made in acinar cells and should wait for the duodenum. In hereditary pancreatitis it becomes active too early.
+~ W:Hereditary_pancreatitis W:Trypsin_1 W:Chronic_pancreatitis W:Pancreatitis W:Cholecystokinin
+
+@l_bile_cf | gen path | gi.pancreas | H | smallpd
+A 2-year-old boy gains little weight, although he is always hungry.
+His stools are bulky and greasy, and vitamins A, D, E and K are low.
+He coughs up thick mucus, and his sweat is salty.
+Secretin should make the lining cells here release bicarbonate and water.
+Without CFTR the juice stays thick and plugs these channels just past the acini.
+> CFTR lets duct cells release bicarbonate-rich fluid. When it fails, thick plugs block the ducts and the gland is replaced by scar.
+~ W:Cystic_fibrosis W:Ductal_cells W:Centroacinar_cell W:Secretin
+
+@l_bile_ipmn | path histo | gi.tumor | L | mainpd
+A 68-year-old man has a cystic change found by chance on CT.
+He feels well, does not drink and has a normal lipase.
+Fluid drawn from it is thick with mucus and has a high CEA.
+The cells are tall, make mucin and carry KRAS and GNAS mutations.
+Papillary growth widens the central channel of the gland that makes insulin and trypsinogen.
+> An intraductal papillary mucinous neoplasm grows inside the pancreatic ducts. Disease of the main duct carries a high risk of cancer.
+~ W:Intraductal_papillary_mucinous_neoplasm W:Pancreatic_duct W:Ductal_cells
+
+@l_bile_divisum | anat | gi.birth | L | santorini
+A 26-year-old woman has repeated attacks of abdominal pain, nausea and vomiting.
+MRCP shows no gallstones, but two separate ducts drain one organ.
+In the embryo two parts fused, but their ducts failed to fuse.
+Dye put into the major papilla fills the ventral channel, which drains only a minority.
+The majority drains by another route, through a smaller opening in the duodenum.
+> In pancreas divisum the ventral and dorsal ducts do not fuse. The dorsal duct drains most of the gland through the narrow minor papilla.
+~ W:Pancreas_divisum W:Pancreatic_duct
+
+@l_bile_gspanc | path anat | gi.pancreas | H | ampulla
+A 48-year-old woman has sudden, severe upper belly pain that goes through to her back.
+Ultrasound shows many small gallstones.
+Lipase is ten times normal, and she is also becoming yellow.
+One stone has blocked bile and pancreatic juice at the same time.
+It is stuck in the short shared channel where the two ducts join.
+> A stone at the ampulla stops both bile and pancreatic juice. That is why gallstone pancreatitis can come with jaundice.
+~ W:Pancreatic_duct W:Ampulla_of_Vater W:Common_bile_duct_stone
+
+@l_bile_opioid | pharm physio | gi.drugs | H | oddi
+A 40-year-old man has upper belly pain after an injection of opiates.
+Serum amylase levels increase, but no gallstone is found.
+Bile and pancreatic juice are both held back.
+After a meal, cholecystokinin would have the opposite effect here.
+A circular muscle band around the opening into the duodenum has gone into spasm.
+> CCK squeezes the gallbladder and relaxes the sphincter of Oddi. Opioids tighten the sphincter and can raise pressure in both ducts.
+~ W:Sphincter_of_Oddi M:D009803 W:Cholecystokinin
+
+@l_bile_enteropep | biochem physio | gi.normal | H | duod
+A researcher takes juice straight from the pancreatic duct of a dog.
+The juice breaks down hardly any protein.
+A few drops of fluid from another place turn it into a strong digester.
+The added fluid contains enteropeptidase, which cuts trypsinogen.
+The enzyme is fixed to microvilli in the first stretch of small bowel.
+> Enteropeptidase turns trypsinogen into trypsin in the duodenum. Trypsin then switches on the other pancreatic proenzymes.
+~ W:Enteropeptidase N:C38728 O:anatomy-and-physiology-2e/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+
+@l_bile_bam | physio path | gi.bowel | H | ileum
+A 31-year-old woman with Crohn disease has watery stools many times a day.
+The diarrhea began after a length of bowel was removed, and there is no inflammation now.
+Bile salts reach her colon and make it secrete water.
+A resin that binds bile salts helps her.
+The missing segment also absorbs vitamin B12.
+> Over 95% of bile salts are taken back up in the terminal ileum. Without it they irritate the colon, and vitamin B12 absorption fails too.
+~ W:Bile_acid_malabsorption W:Bile_acid_sequestrant W:Small_intestine W:SeHCAT

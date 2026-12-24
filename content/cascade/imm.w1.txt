@@ -1,0 +1,154 @@
+@cw1_mhc2load | immuno | imm.normal | H | An MHC class II molecule gets its peptide
+Alpha and beta chains are made in the rough ER
+The invariant chain plugs the peptide groove
+The complex passes through the Golgi apparatus
+Its vesicle fuses with a late endosome
+Cathepsins trim the invariant chain down to CLIP
+HLA-DM pulls CLIP out of the groove
+A foreign peptide settles in the groove
+The loaded molecule is displayed on the cell surface
+> The invariant chain keeps the cell's own peptides out of class II in the endoplasmic reticulum. Class II then loads in the endosome, class I in the endoplasmic reticulum.
+~ W:MHC_class_II W:CLIP_(protein) W:CD74 W:Antigen_processing
+
+@cw1_interferon | immuno micro | imm.normal | H | An infected cell warns its neighbor
+Viral RNA activates RIG-I inside the infected cell
+RIG-I docks on MAVS at the mitochondrion
+IRF3 is activated
+The infected cell releases interferon-alpha and beta
+Interferon binds its receptor on a neighboring cell
+JAKs phosphorylate STAT1 and STAT2
+STATs switch on antiviral genes in the nucleus
+Protein kinase R shuts down translation if a virus enters
+> Interferon mainly protects the cells around the one that sends it. Protein kinase R phosphorylates eIF2, and RNase L destroys RNA.
+~ W:RIG-I-like_receptor W:Interferon W:EIF2 O:microbiology/17-2-chemical-defenses
+
+@cw1_fcrn | immuno physio | imm.normal | H | How IgG in the blood escapes breakdown
+IgG in plasma is swallowed by an endothelial cell
+The early endosome around the IgG turns slightly acidic
+The neonatal Fc receptor grips the IgG
+IgG is sorted away from the path to the lysosome
+The vesicle returns to the cell surface
+Neutral pH outside makes the receptor let go
+> The receptor holds IgG in acid and drops it at neutral pH. The same receptor saves albumin and carries maternal IgG across the placenta.
+~ W:Neonatal_Fc_receptor
+
+@cw1_classswitch | immuno gen | imm.normal | H | A B cell's DNA switches from IgM to IgG
+CD40 ligand on a T cell binds CD40 on the B cell
+AID turns cytosines in the switch regions into uracils
+Uracil-DNA glycosylase removes the uracils
+AP endonuclease cuts the strand where a base is missing
+Cuts on both strands make double-strand breaks
+End joining links the variable exon to a gamma exon
+The B cell makes IgG against the same antigen
+> Only the constant region changes, so the antibody still binds the same antigen. Loss of CD40 ligand, CD40, AID or uracil-DNA glycosylase causes hyper-IgM syndrome.
+~ W:Immunoglobulin_class_switching W:Activation-induced_cytidine_deaminase W:Hyper_IgM_syndrome W:Hypergammaglobulinemia
+
+@cw1_netosis | immuno | imm.normal | L | A neutrophil dies and leaves a sticky web
+NADPH oxidase makes reactive oxygen species
+The enzyme PAD4 is activated
+Histones are citrullinated
+Tightly packed chromatin loosens
+The nuclear envelope ruptures
+Chromatin picks up granule proteins in the cytoplasm
+The plasma membrane ruptures
+A web of DNA traps microbes outside the cell
+> This death is neither apoptosis nor necrosis. The exposed DNA and histones may feed autoimmunity in systemic lupus erythematosus.
+~ W:Neutrophil_extracellular_traps
+
+@cw1_burst | immuno biochem | imm.normal | H | A neutrophil makes its own bleach
+A bacterium is enclosed in a phagosome
+NADPH oxidase is switched on in the phagosome membrane
+Oxygen gains an electron and becomes superoxide
+Superoxide is turned into hydrogen peroxide
+Myeloperoxidase joins the peroxide with chloride
+Hypochlorous acid oxidizes the bacterium's proteins
+> Chronic granulomatous disease blocks the oxidase step. Myeloperoxidase deficiency blocks only the bleach step, so superoxide is still made.
+~ W:Respiratory_burst W:Neutrophil W:Chronic_granulomatous_disease
+
+@cw1_immunecomplex | immuno | imm.normal | H | Red cells carry immune complexes out of the blood
+Antibodies bind antigen in the blood
+C1 starts the classical complement pathway
+C3b sticks to the immune complex
+CR1 on a red cell grips the C3b
+The red cell carries the complex into a liver sinusoid
+A fixed phagocyte takes the complex off the red cell
+The red cell leaves the liver to pick up more
+> This service keeps complexes out of the glomeruli. Red cells carry less CR1 in systemic lupus erythematosus.
+~ W:Immune_adherence W:Complement_receptor_1
+
+@cw1_boost | immuno | imm.normal | H | Serum antibodies through a first dose and a booster
+Naive B cells bind the injected protein
+B cells multiply, but no antibody is detectable yet
+IgM appears in the serum
+IgM reaches its peak
+IgG reaches a modest peak while IgM is falling
+The booster dose activates memory B cells
+IgG climbs within days to a much higher level
+> IgM leads in the first response and IgG rules the second. Memory needs T-cell help, so a T-independent antigen gives no true booster response.
+~ O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+
+@cw1_flowcyto | immuno | imm.normal | H | A flow cytometer counts CD4+ T cells
+Blood cells are mixed with dye-tagged anti-CD4 antibody
+The sample is injected into the instrument
+Sheath fluid lines the cells up in single file
+A laser beam hits a cell
+The dye on the cell gives off light
+A detector turns the light into an electrical signal
+A computer plots the cell among the others
+> Scattered light tells size and graininess; fluorescence tells which markers a cell carries. In leukocyte adhesion deficiency type 1 the CD18 signal is low or absent.
+~ W:Flow_cytometry O:microbiology/20-5-fluorescent-antibody-techniques W:Leukocyte_adhesion_deficiency
+
+@cw1_eosworm | immuno micro | imm.normal | H | An eosinophil goes after a worm in the tissue
+Th2 cells release interleukin-5
+The bone marrow turns out more eosinophils
+Eosinophils circulate in the blood
+Eotaxin draws them into the infected tissue
+Their Fc receptors lock onto IgE on the worm
+They empty their granules onto the worm
+Major basic protein harms the worm
+> A worm is too big to swallow, so eosinophils attack it from outside. This is antibody-dependent cellular cytotoxicity that uses IgE instead of IgG.
+~ W:Eosinophil W:T_helper_cell W:Antibody-dependent_cellular_cytotoxicity W:Major_basic_protein
+
+@cw1_superantigen | immuno micro | imm.normal | H | A staphylococcal toxin turns T cells against their host
+Staphylococcus aureus releases TSST-1
+The toxin binds MHC class II on another immune cell
+The toxin hooks onto the T-cell receptor's beta chain
+Up to a fifth of all T cells are activated
+Interferon-gamma pours out of the T cells
+Macrophages overproduce TNF and interleukin-1
+Blood pressure falls and organs fail
+The skin peels off in survivors
+> A superantigen skips processing and ignores what the T cell is specific for. An ordinary antigen wakes up about 1 in 100,000 T cells or fewer.
+~ W:Superantigen W:Toxic_shock_syndrome O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+
+@cw1_xla | immuno gen | imm.deficiency | H | A boy without B cells, from gene to treatment
+A boy inherits a faulty BTK gene from his mother
+His pre-B cells fail to mature in the marrow
+Maternal IgG protects him in his first months
+Maternal IgG runs low
+Encapsulated bacteria infect him again and again
+Tests show very low levels of all immunoglobulins
+He receives regular infusions of pooled human antibody
+> In X-linked agammaglobulinemia the tonsils are tiny and mature B cells are missing from the blood. Infusions supply IgG but do not bring back B cells.
+~ W:X-linked_agammaglobulinemia W:Bruton's_tyrosine_kinase
+
+@cw1_hyperigm | immuno gen | imm.deficiency | H | A silent T cell leaves a boy with little but IgM
+A boy inherits a CD40LG mutation on his X chromosome
+His helper T cells lack working CD40 ligand
+CD40 on his B cells gets no signal
+His B cells cannot switch class
+IgG and IgA run low while IgM is normal or high
+Bacteria infect his sinuses and lungs again and again
+Gammaglobulin treatment gives him the IgG he lacks
+> The B cells are sound; the T cell never gives the order to switch. Macrophages miss the CD40 ligand signal too, and Pneumocystis pneumonia in the first year is a classic clue.
+~ W:Hyper_IgM_syndrome W:Hyper-IgM_syndrome_type_1 W:Hypergammaglobulinemia
+
+@cw1_digeorge | immuno gen | imm.deficiency | H | A lost piece of chromosome 22 lowers the T-cell count
+A deletion at 22q11.2 removes one copy of TBX1
+The third and fourth pharyngeal pouches develop poorly
+The thymus is missing or very small
+T-cell precursors from the marrow lack a place to mature
+Few T cells circulate in the blood
+The child has repeated infections
+> The same pouches make the parathyroid glands, so low calcium with seizures may be the earliest clue in a newborn. A thymus transplant can treat a complete lack of the thymus.
+~ W:DiGeorge_syndrome W:Thymus N:C34311

@@ -1,0 +1,95 @@
+@t35_cycle_01 | path physio | female.cycle | H
+Clue to polycystic ovary syndrome: Hirsutism | Acanthosis nigricans | High LH-to-FSH ratio | Theca cells make androgens
+Clue to primary ovarian insufficiency: High FSH with low estrogen | FMR1 premutation | Night sweats before age 40 | Past cyclophosphamide
+Clue to functional hypothalamic amenorrhea: Low energy intake | Excessive exercise | Low leptin | Psychological stress
+Clue to prolactinoma: Galactorrhea | Bitemporal visual field loss | Shrinks with cabergoline | Mass in the sella
+> All four can stop the periods, so read the gonadotropins. FSH climbs when the ovary fails and stays low or normal when the brain is the source.
+~ W:Polycystic_ovary_syndrome W:Primary_ovarian_insufficiency W:Functional_hypothalamic_amenorrhea W:Prolactinoma W:Pituitary_adenoma W:Fragile_X-associated_primary_ovarian_insufficiency
+
+@t35_cycle_02 | path | female.cycle | H
+Clue to endometriosis: Chocolate cyst | Retrograde menstruation | Powder-burn lesions | Implants on the peritoneum
+Clue to adenomyosis: Endometrium inside myometrium | Globular uterus | Thickened junctional zone | Parity increases the risk
+Clue to uterine fibroid: Whorled smooth muscle bundles | MED12 mutation | Well-circumscribed nodules | Cigar-shaped nuclei
+Clue to endometrial hyperplasia: Crowded glands in the lining | PTEN loss | Estrogen without progesterone | Atypia predicts carcinoma
+> Endometrium outside the uterus is endometriosis; endometrium buried in the muscle wall is adenomyosis. Hyperplasia stays in the lining, with too many glands.
+~ W:Endometriosis W:Adenomyosis W:Uterine_fibroid W:Leiomyoma W:Endometrial_hyperplasia W:Endometrial_cancer N:C27789
+
+@t35_cycle_03 | path physio | female.cycle | H
+No periods, main fault in the hypothalamus: Kallmann syndrome | Anorexia nervosa | Female athlete triad | Chronic emotional stress
+No periods, main fault in the anterior lobe: Sheehan syndrome | Lymphocytic hypophysitis | Lactotroph adenoma | Pituitary apoplexy
+No periods, main fault in the ovary: Turner syndrome | Autoimmune oophoritis | Fragile X premutation | Swyer syndrome
+No periods, outflow tract blocked or missing: Asherman syndrome | Imperforate hymen | Müllerian agenesis | Transverse vaginal septum
+> Turner and Swyer syndromes leave streak gonads but a uterus is present. In Müllerian agenesis the ovaries work and the uterus is missing.
+~ W:Amenorrhea W:Kallmann_syndrome W:Functional_hypothalamic_amenorrhea M:D053716 N:C35300 W:Hypopituitarism M:D015175 W:Pituitary_apoplexy W:Autoimmune_oophoritis W:Fragile_X-associated_primary_ovarian_insufficiency W:XY_gonadal_dysgenesis W:Hematometra H:ORPHA:137686
+
+@t35_fertile_01 | pharm | female.fertile | H
+Gives estrogen plus progestin: Contraceptive patch | Monthly vaginal ring | Extended-cycle pill | Combined oral pill
+Gives progestin alone: Etonogestrel implant | Levonorgestrel IUD | Depot medroxyprogesterone | Minipill
+Barrier method: Diaphragm | Cervical cap | Contraceptive sponge | Female condom
+Neither hormone nor barrier method: Copper IUD | Vasectomy | Tubal ligation | Fertility awareness
+> Shape misleads: the vaginal ring and the diaphragm look alike, but only the ring carries estrogen. The two IUDs also work differently, one by progestin and one by copper.
+~ W:Birth_control W:Hormonal_contraception W:Extended_cycle_combined_hormonal_contraceptive W:Vaginal_ring W:Etonogestrel W:Medroxyprogesterone_acetate W:Progestogen-only_pill W:Copper_IUD
+
+@t35_fertile_02 | path | female.fertile | H
+Woman, damaged oviduct: Chlamydial salpingitis | Hydrosalpinx | Pelvic inflammatory disease | Appendicitis with peritonitis
+Woman, no ovulation: Polycystic ovary syndrome | Primary ovarian insufficiency | Anorexia nervosa | Sheehan syndrome
+Man, testis makes too few sperm: Klinefelter syndrome | Mumps orchitis | Y chromosome deletion | Cryptorchidism
+Man, sperm made but not delivered: Absent vas deferens | Vasectomy | Retrograde ejaculation | Ejaculatory duct obstruction
+> Sperm can be missing from semen for two reasons. In Klinefelter syndrome the testis hardly makes them; with an absent vas deferens it makes them but they have no way out.
+~ W:Male_infertility W:Fallopian_tube_obstruction W:Salpingitis W:Congenital_absence_of_the_vas_deferens W:Mumps W:Retrograde_ejaculation W:Polycystic_ovary_syndrome W:Primary_ovarian_insufficiency W:Functional_hypothalamic_amenorrhea N:C35300
+
+@t35_fertile_03 | gen path | female.fertile | H
+Fact about Turner syndrome: Streak gonads | Webbed neck | Horseshoe kidney | Bicuspid aortic valve
+Fact about Klinefelter syndrome: Barr body in a male | Small testes, tall stature | Raised breast cancer risk | Extra X chromosome
+Fact about Kallmann syndrome: Lack of smell | Low FSH, low LH | GnRH neurons fail to migrate | ANOS1 gene defect
+Fact about complete androgen insensitivity: Female with undescended testes | Breasts but no uterus | Short vagina, no cervix | 46,XY karyotype in a girl
+> Gonadotropins sort these: high in Turner and Klinefelter syndromes, low in Kallmann syndrome. In androgen insensitivity testosterone is made but cannot act.
+~ W:Turner_syndrome W:Klinefelter_syndrome W:Kallmann_syndrome W:Complete_androgen_insensitivity_syndrome H:ORPHA:99429
+
+@t35_struct_01 | path anat | female.structure | H
+Clue to adnexal torsion: Whirlpool sign | Unilateral pain with nausea | Twisted vascular pedicle | Enlarged ovarian mass
+Clue to imperforate hymen: Bulging blue membrane | Hematocolpos | Newborn urinary retention | Cyclic pain before menarche
+Clue to Asherman syndrome: Dilation and curettage | Scars inside the uterus | Trauma to the basal layer | Front and back walls stick
+Clue to pelvic organ prolapse: Cystocele | Rectocele | Fitted with a pessary | Years of heavy lifting
+> Three of these can bring pelvic pain. Sudden and one-sided suggests torsion, monthly without a period suggests an imperforate hymen, and lost periods after curettage suggest scars.
+~ W:Ovarian_torsion W:Imperforate_hymen W:Asherman's_syndrome W:Pelvic_organ_prolapse W:Hematocolpos W:Dilation_and_curettage
+
+@t35_struct_02 | anat path | female.structure | L
+Fact about Müllerian agenesis: Missing uterus, intact ovary | Ducts fail to develop | 46,XX primary amenorrhea | Upper vagina is missing
+Fact about didelphys: Double uterus, double cervix | Ducts fail to fuse | One horn per uterus | Hematocolpos on one side
+Fact about septate uterus: Fused ducts, no resorption | Normal shape from outside | Wedge-like partition | Hysteroscopic removal helps
+Fact about cervical insufficiency: Painless dilation | Cerclage may be placed | History of conization | Funneling at internal orifice
+> Development goes in order: the ducts form, fuse, then lose the wall between them. Agenesis, didelphys and septate uterus are failures of each step in turn.
+~ W:Müllerian_agenesis W:Uterus_didelphys W:Uterine_septum W:Uterine_malformation W:Cervical_weakness
+
+@t35_drugs_01 | pharm | female.drugs | H
+Acts on the GnRH receptor: Goserelin | Ganirelix | Elagolix | Nafarelin
+Acts on the estrogen receptor: Clomiphene | Raloxifene | Fulvestrant | Ethinyl estradiol
+Acts on the progesterone receptor: Ulipristal | Mifepristone | Norethindrone | Megestrol
+Blocks a steroid-making enzyme: Anastrozole | Letrozole | Exemestane | Finasteride
+> Sort by target, not by effect: each receptor group mixes activators with blockers. Anastrozole and fulvestrant both fight estrogen, one at the enzyme and one at the receptor.
+~ W:Goserelin W:Ganirelix W:Elagolix W:Nafarelin W:Clomifene W:Raloxifene W:Fulvestrant W:Ethinylestradiol W:Ulipristal_acetate W:Mifepristone W:Norethisterone W:Megestrol_acetate W:Anastrozole W:Letrozole W:Exemestane W:Finasteride
+
+@t35_drugs_02 | pharm | female.drugs | H
+Fact about tamoxifen: Can cause endometrial cancer | Works through endoxifen | Less effect with paroxetine | Can cause fatty liver
+Fact about clomiphene: Twins are more likely | Increases GnRH pulse frequency | Can overstimulate the ovary | Used when women do not ovulate
+Fact about anastrozole: Competes for aromatase | Lowers estrogen in adipose | Blocks androgen conversion | Nonsteroidal azole
+Fact about leuprolide: Desensitizes the pituitary | For central precocious puberty | Treats prostate cancer | Stimulates, then suppresses LH
+> Clomiphene lifts estrogen's brake and GnRH pulses speed up. Leuprolide stimulates without pause, so the pituitary stops answering after a first surge.
+~ W:Tamoxifen W:Clomifene W:Ovarian_hyperstimulation_syndrome W:Anastrozole W:Aromatase_inhibitor W:Leuprorelin
+
+@t35_drugs_03 | pharm physio | female.drugs | H
+Blood level rises on oral estrogen: HDL cholesterol | Triglycerides | SHBG | Thyroxine-binding globulin
+Blood level falls on oral estrogen: LDL cholesterol | Antithrombin | Protein S | Free testosterone
+Reason not to take the combined pill: Smoker over age 35 | Migraine with aura | Past pulmonary embolism | Hepatic adenoma
+Problem the combined pill can improve: Acne | Dysmenorrhea | Menorrhagia | Hirsutism
+> Oral estrogen reaches the liver first. More SHBG binds testosterone, which calms acne and hirsutism; less antithrombin and protein S favors clots.
+~ W:Estrogen_(medication) W:Combined_oral_contraceptive_pill W:Etonogestrel W:Contraceptive_vaginal_ring N:C484 W:Ethinylestradiol
+
+@t35_drugs_04 | pharm | female.drugs | H
+Fact about mifepristone: Given with misoprostol | Blocks the cortisol receptor | Lowers sugar in Cushing | Used for medical abortion
+Fact about danazol: Deepens the voice | Prevents angioedema attacks | Treats fibrocystic breasts | Masculinizing side effects
+Fact about depot medroxyprogesterone: Shot every three months | Reversible bone loss | Delayed return of fertility | Viscous cervical mucus
+Fact about the copper IUD: Acts as a spermicide | Heavier periods | Best emergency contraception | Lasts ten years or more
+> Only the copper IUD in this set works without touching a hormone receptor. Mifepristone blocks two receptors: progesterone and glucocorticoid.
+~ W:Mifepristone W:Danazol W:Hereditary_angioedema W:Medroxyprogesterone_acetate W:Depot_injection W:Copper_IUD

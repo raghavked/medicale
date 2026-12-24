@@ -1,0 +1,122 @@
+@c27_heme | biochem | multi.biochem | H | Building heme
+Glycine joins succinyl-CoA to form aminolevulinic acid
+Porphobilinogen
+Hydroxymethylbilane
+Uroporphyrinogen III
+Coproporphyrinogen III
+Protoporphyrinogen IX
+Protoporphyrin IX
+Ferrochelatase inserts ferrous iron
+> A block at hydroxymethylbilane synthase causes acute intermittent porphyria; one at uroporphyrinogen decarboxylase causes porphyria cutanea tarda.
+~ M:D000624 M:D000623 M:D011163 M:D014576 M:D014575 M:D003304 M:D050768 M:D005294 M:D017118
+
+@c27_collagen | biochem | multi.biochem | H | Collagen, from ribosome to strong fibril
+Ribosomes make preprocollagen alpha chains
+Vitamin C helps hydroxylate prolines and lysines
+Glucose or galactose is added to hydroxylysine
+Three chains twist into a triple helix
+Procollagen leaves the cell by exocytosis
+Peptidases trim the loose ends to make tropocollagen
+Lysyl oxidase helps cross-link the molecules
+> Scurvy hits hydroxylation inside the cell; Menkes disease hits cross-linking outside it, because lysyl oxidase needs copper.
+~ W:Collagen W:Lysyl_oxidase W:Menkes_disease
+
+@c27_cholesterol | biochem pharm | multi.biochem | H | Acetyl-CoA to cholesterol
+Two acetyl-CoA condense to acetoacetyl-CoA
+HMG-CoA
+Mevalonate
+Isopentenyl pyrophosphate
+Farnesyl pyrophosphate
+Squalene
+Lanosterol
+Cholesterol
+> Statins block HMG-CoA reductase, the rate-limiting enzyme that makes mevalonate, so every later intermediate falls.
+~ W:Mevalonate_pathway W:Cholesterol W:Statin W:Low-density_lipoprotein
+
+@c27_catechol | biochem | multi.biochem | H | Phenylalanine to epinephrine
+Phenylalanine hydroxylase
+Tyrosine hydroxylase, the rate-limiting enzyme
+DOPA decarboxylase, which needs pyridoxal phosphate
+Dopamine hydroxylase, which needs copper
+Phenylethanolamine N-methyltransferase
+> Dopamine neurons stop after the decarboxylase. Only cells with the N-methyltransferase go on to epinephrine, and cortisol draining from the adrenal cortex keeps that enzyme active.
+~ W:Catecholamine W:Adrenaline
+
+@c27_purine | biochem | multi.biochem | H | Nucleic acid to uric acid, by way of adenosine
+A nuclease frees AMP from nucleic acid
+A nucleotidase creates adenosine
+Adenosine deaminase creates inosine
+Purine nucleoside phosphorylase creates hypoxanthine
+Hypoxanthine is oxidized to xanthine
+Uric acid
+> Lack of adenosine deaminase causes severe combined immunodeficiency. Allopurinol blocks xanthine oxidase, which runs both oxidation steps, so less uric acid forms.
+~ W:Purine_metabolism N:C3962 N:C224
+
+@c27_pyrimidine | biochem | multi.biochem | H | Building UTP from scratch
+Glutamine and carbon dioxide give carbamoyl phosphate
+Aspartate is added to form carbamoyl aspartate
+Ring closure forms dihydroorotate
+Dihydroorotate dehydrogenase makes orotate
+PRPP is used to make orotidine monophosphate
+Decarboxylation gives uridine monophosphate (UMP)
+Kinases add two phosphates
+> In pyrimidine synthesis the ring is closed before PRPP is used. Leflunomide blocks dihydroorotate dehydrogenase; in orotic aciduria, lack of UMP synthase stops the pathway after orotate.
+~ W:Nucleotide W:Biosynthesis W:CAD_protein M:D000077339 W:Orotic_aciduria
+
+@c27_chylo | biochem physio | multi.biochem | H | Fat from a meal reaches the liver
+Pancreatic lipase splits triglycerides
+Enterocytes rebuild triglycerides
+Lipids are packed with apolipoprotein B-48
+Chylomicrons are secreted into lacteals
+The thoracic duct drains into the bloodstream
+HDL donates apolipoproteins C-II and E
+Lipoprotein lipase releases fatty acids
+The liver takes up the remnants by apolipoprotein E
+> Chylomicrons enter lymph, so they skip the liver on the way out. Apolipoprotein C-II turns on lipoprotein lipase; apolipoprotein E gets the remnant into the liver.
+~ W:Lipoprotein
+
+@c27_statin | pharm biochem | multi.biochem | H | How a statin clears LDL from the blood
+HMG-CoA reductase is inhibited in liver cells
+Cholesterol inside the liver cell falls
+Proteases cut SREBP free from its membrane
+SREBP enters the nucleus
+LDL receptor gene transcription increases
+New LDL receptors reach the cell membrane
+More LDL is taken up from the blood
+> The extra receptors on liver cells pull LDL out of the blood, so statins do less for people who lack working LDL receptors.
+~ W:Statin W:Low-density_lipoprotein M:D051779
+
+@c27_betaox | biochem | multi.biochem | H | A long-chain fatty acid is burned for fuel
+Coenzyme A is attached in the cytosol
+Carnitine palmitoyltransferase I
+The translocase shuttles acylcarnitine inside
+Carnitine palmitoyltransferase II
+Acyl-CoA dehydrogenase makes FADH2
+Enoyl-CoA hydratase adds water
+Hydroxyacyl-CoA dehydrogenase makes NADH
+Thiolase releases acetyl-CoA
+> Carnitine palmitoyltransferase I is the gate: malonyl-CoA from fatty acid synthesis inhibits it, so a cell does not build and burn fat at the same time.
+~ W:Beta_oxidation W:ACACB W:Fatty_acid_degradation
+
+@c27_glucagon | biochem physio | multi.biochem | H | Glucagon turns liver glycogen into blood glucose
+Glucagon binds its receptor on a liver cell
+Adenylyl cyclase makes cAMP
+Protein kinase A becomes active
+Phosphorylase kinase is phosphorylated
+Glycogen phosphorylase releases glucose 1-phosphate
+Phosphoglucomutase makes glucose 6-phosphate
+Glucose-6-phosphatase removes the phosphate
+Glucose leaves the cell through GLUT2
+> Muscle lacks glucose-6-phosphatase, so its glycogen feeds only the muscle itself. Loss of the enzyme (glycogen storage disease type I) causes fasting hypoglycemia and a large liver.
+~ W:Glucagon W:Glycogenolysis W:Alpha_cell M:D005953 W:Glycogen_storage_disease_type_I
+
+@c27_gluconeo | biochem | multi.biochem | H | Alanine becomes glucose in a fasting liver
+Alanine aminotransferase makes pyruvate
+Pyruvate carboxylase makes oxaloacetate
+Malate forms so carbon can exit the mitochondrion
+Malate is oxidized in the cytosol
+PEP carboxykinase uses GTP
+Fructose 1,6-bisphosphatase removes a phosphate
+Glucose-6-phosphatase frees glucose
+> Acetyl-CoA from fat breakdown switches on pyruvate carboxylase, a biotin enzyme. That links fat burning to glucose production during a fast.
+~ W:Gluconeogenesis W:Alanine W:Pyruvate_carboxylase

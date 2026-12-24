@@ -1,0 +1,111 @@
+@tw13_benignbone | path | msk.tumor | H
+Osteochondroma: Stalk with a cartilage cap | EXT1 or EXT2 mutation | Grows on the bone surface | Commonest benign bone tumor
+Enchondroma: Small bones of the hands | Many in Ollier disease | Many in Maffucci syndrome | Hyaline cartilage in marrow
+Fibrous dysplasia: Activating GNAS mutation | Part of McCune-Albright | Ground glass appearance | Thin, irregular trabeculae
+Aneurysmal bone cyst: Blood-filled spaces, septa | Fluid levels on MRI | USP6 gene translocation | Balloons the cortex outward
+> Osteochondroma and enchondroma are both cartilage. One grows outward on a stalk, the other sits inside the marrow. Many at once: EXT genes for the first, Ollier or Maffucci for the second.
+~ M:D015831 N:C3295 H:ORPHA:321 N:C3007 W:Ollier_disease W:Maffucci_syndrome N:C34609 W:McCune–Albright_syndrome W:Fibrous_dysplasia_of_bone N:C3516 W:Aneurysmal_bone_cyst
+
+@tw13_softsarcoma | path | msk.tumor | H
+Rhabdomyosarcoma: Stains for myogenin | Grape-like vaginal mass | PAX3-FOXO1 fusion | Common sarcoma of childhood
+Synovial sarcoma: SS18-SSX fusion | Spindle plus epithelial cells | Deep soft tissue near the knee | Translocation t(X;18)
+Liposarcoma: Lipoblasts | MDM2 overexpression | FUS-DDIT3 fusion | Mass in the retroperitoneum
+Angiosarcoma: Lymphedema after mastectomy | Vinyl chloride exposure | Stains for CD31 | Scalp lesion in an older adult
+> Three of these sarcomas carry a fusion gene, so learn the partners: PAX3-FOXO1 is muscle, SS18-SSX is synovial, FUS-DDIT3 is myxoid liposarcoma. Synovial sarcoma lies near joints but does not come from synovium.
+~ W:Rhabdomyosarcoma W:Embryonal_rhabdomyosarcoma N:C99712 N:C3400 W:Synovial_sarcoma W:Liposarcoma W:Lipoblast N:C99279 W:Angiosarcoma W:Stewart–Treves_syndrome W:Liver_angiosarcoma
+
+@tw13_rickets | path nutr | msk.wear | H
+Rickets from lack of vitamin D: Breast milk, no supplement | Little sun exposure | Celiac disease | Low serum 25-hydroxyvitamin D
+X-linked hypophosphatemia: PHEX mutation | Renal phosphate wasting | Antibody to FGF23 helps | Normal calcium, low phosphate
+Hypophosphatasia: Low alkaline phosphatase | Baby teeth lost early | Seizures that need vitamin B6 | Pyrophosphate builds up
+Renal osteodystrophy: High phosphate and high PTH | Phosphate binders help | Vascular calcification | Seen in long-term dialysis
+> Alkaline phosphatase is high in most rickets, so a low value points to hypophosphatasia. Phosphate is lost by the kidney in the X-linked form and held back in chronic kidney disease.
+~ W:Rickets W:Vitamin_D_deficiency W:X-linked_hypophosphatemia W:Burosumab W:Hypophosphatasia N:C26798 W:Renal_osteodystrophy N:C114827
+
+@tw13_cervroots | anat | msk.wear | H
+C5 root alone: Shoulder abduction | Pain along lateral upper arm | Rhomboid weakness | Exits between C4 and C5
+C6 root alone: Skin of the thumb | Wrist extension | Pain along lateral forearm | Exits between C5 and C6
+C7 root alone: Skin of the middle finger | Wrist flexion | Main root of the triceps jerk | Exits between C6 and C7
+C8 root alone: Skin of the little finger | Finger flexion | Finger jerk reflex | Exits between C7 and T1
+> Cervical roots leave above the vertebra of the same number, so a C6-C7 disc hits C7. C8 has no vertebra of its own and leaves below C7.
+~ W:Nerve_root W:Myotome W:Dermatome_(anatomy) W:Cervical_spinal_nerve_5 W:Cervical_spinal_nerve_6 W:Cervical_spinal_nerve_8 W:Triceps W:Tetraplegia
+
+@tw13_spondylo | path anat | msk.wear | L
+Spondylolysis: Stress fracture of the pars | Scottie dog fracture | Defect without any slip | From repeated hyperextension
+Spondylolisthesis: Forward displaced vertebra | Graded by percent of slip | L5 displaced over S1 | Isthmic and degenerative types
+Spondylosis: Age-related wear of the spine | Osteophytes narrow the foramen | Decreased disc height | Facet joint osteoarthritis
+Diffuse idiopathic hyperostosis: Ossified anterior ligament | Melted candle wax appearance | Four contiguous bodies ossify | Bony bridges, disc height kept
+> Lysis is the break, listhesis is the slip, and osis is the wear. A pars break on both sides can let the vertebra slip, which turns the first into the second.
+~ W:Spondylolysis W:Pars_interarticularis M:D013169 W:Spondylolisthesis W:Spondylosis W:Diffuse_idiopathic_skeletal_hyperostosis
+
+@tw13_elbowhand | anat path | msk.trauma | H
+Lateral epicondylitis: Extensor carpi radialis brevis | Pain on wrist extension | Pain down the back of forearm | Pain on passive wrist flexion
+Medial epicondylitis: Common flexor tendon | Origin of pronator teres | Climbers and pitchers | Ulnar nerve may need release
+De Quervain tendinopathy: Abductor pollicis longus | Extensor pollicis brevis | Thumb in fist, wrist bent | Pain over the radial wrist
+Trigger finger: Thick A1 pulley | Catching or locking in flexion | Nodule near the palm crease | Associated with diabetes
+> Two extensors, two places: extensor carpi radialis brevis hurts at the outer elbow, extensor pollicis brevis at the thumb side of the wrist.
+~ W:Tennis_elbow W:Golfer's_elbow W:De_Quervain_syndrome W:Trigger_finger
+
+@tw13_childlimb | anat path | msk.trauma | H
+Nursemaid elbow: Annular ligament slips | Child lifted by the wrist | Forearm will not supinate | Reduction with the palm down
+Osgood-Schlatter disease: Painful bump below the knee | Tibial tuberosity fragmented | Frequent running and jumping | Growth plate under tension
+Toddler fracture: Undisplaced spiral tibia break | Limping, low-energy trauma | Initial X-ray may be normal | Refuses to walk, no bruising
+Inflicted injury: Corner fracture of metaphysis | Rib fractures in a baby | Breaks of different ages | Comes with retinal hemorrhage
+> A spiral crack low in the tibia after a small twist is a common toddler injury. Corner fractures, broken ribs in a baby and breaks of different ages are what should raise concern for abuse.
+~ W:Pulled_elbow W:Annular_ligament_of_radius W:Osgood–Schlatter_disease W:Toddler's_fracture W:Child_bone_fracture W:Shaken_baby_syndrome
+
+@tw13_anklefoot | anat path | msk.trauma | H
+Inversion ankle sprain: Anterior talofibular ligament | Calcaneofibular ligament | Foot was plantar-flexed | Tilted talus bone
+Achilles tendon rupture: Squeezed calf, no foot motion | Felt like a kick from behind | Recent fluoroquinolone | Hard to stand on the toes
+Plantar fasciitis: Pain with first steps of day | Tender inner heel | Obesity and flat feet | Pain on bending the toes up
+Morton neuroma: Click on squeezing forefoot | Like a pebble in the shoe | High heels, tight toe boxes | Fibrosis around a nerve
+> Three of these hurt in the heel or sole. A pop with no push-off is the tendon, pain with the first steps is the fascia, and burning between the toes is the nerve.
+~ W:Ankle O:anatomy-and-physiology-2e/9-6-anatomy-of-selected-synovial-joints W:Achilles_tendon_rupture W:Thompson_test W:Plantar_fasciitis W:Morton's_neuroma W:Mulder's_sign
+
+@tw13_fracheal | histo path | msk.trauma | H
+Hematoma stage of healing: Clot forms at the break | Torn vessels bleed | IL-1 and IL-6 are released | Bone cells near the break die
+Soft callus stage: Fibrocartilaginous matrix | Collar of hyaline cartilage | Fibroblasts to chondroblasts | Internal and external callus
+Hard callus stage: Endochondral ossification | Trabecular replaces cartilage | New bone on calcified matrix | Osteogenic cells divide
+Remodeling stage: Compact replaces spongy bone | Howship lacunae in new bone | May take years to complete | Slight outer swelling remains
+> Follow the tissue: clot, then cartilage, then spongy bone, then compact bone. Spongy bone is laid down in the hard callus and taken away in remodeling.
+~ W:Bone_healing O:anatomy-and-physiology-2e/6-5-fractures-bone-repair
+
+@tw13_weakchild | path gen | msk.birth | H
+Duchenne muscular dystrophy: Large calves that are weak | Wheelchair by about age 12 | Xp21 gene mutation | Exon-skipping drug
+Myotonic dystrophy type 1: Slow to relax a grip | CTG repeats in DMPK | Early cataracts | Frontal balding
+Facioscapulohumeral dystrophy: Winged scapulas | Cannot whistle | DUX4 not repressed | Sleeps with eyelids open
+Spinal muscular atrophy: Tongue fasciculations | Loss of anterior horn cells | SMN1 deletion | Hypotonia with areflexia
+> Three of these are diseases of muscle. Spinal muscular atrophy is a disease of the lower motor neuron, so the tongue twitches and the reflexes are gone.
+~ W:Duchenne_muscular_dystrophy W:Exon_skipping W:Golodirsen W:Myotonic_dystrophy M:D009223 H:OMIM:160900 W:Facioscapulohumeral_muscular_dystrophy W:Spinal_muscular_atrophy H:OMIM:253300
+
+@tw13_fuelmuscle | biochem gen | msk.birth | H
+McArdle disease: Second wind phenomenon | No rise in venous lactate | Missing muscle phosphorylase | Cramps in early exercise
+Pompe disease: Acid alpha-glucosidase lacking | Floppy baby with cardiomegaly | Glycogen in the lysosomes | Macroglossia
+CPT II deficiency: Attacks after fasting | Long-chain fat kept out | Hypoketotic hypoglycemia | High-fat diet sets it off
+Mitochondrial myopathy: Ragged red fibers | Maternal inheritance | Stroke-like episodes | Lactic acidosis
+> Lactate tells two of them apart: it stays flat with exercise in McArdle disease, where glycogen cannot be used, and runs high when mitochondria fail.
+~ W:Glycogen_storage_disease_type_V N:C84738 W:Glycogen_storage_disease_type_II N:C84734 W:Carnitine_palmitoyltransferase_II_deficiency M:D006009 W:Mitochondrial_myopathy W:MELAS_syndrome
+
+@tw13_relaxants | pharm | msk.drugs | H
+Succinylcholine: Fasciculations, then flaccid | Dangerous potassium in burns | Split by plasma cholinesterase | Depolarizes the end plate
+Rocuronium: Competes with acetylcholine | Reversed by sugammadex | Reversed by neostigmine | Aminosteroid structure
+Dantrolene: Blocks the ryanodine receptor | Treats malignant hyperthermia | Muscle calcium release falls | Can injure the liver
+Baclofen: Activates GABA-B receptors | Seizures if stopped abruptly | Given into the spinal canal | Dampens spinal reflexes
+> Go down the chain: baclofen acts in the spinal cord, succinylcholine and rocuronium at the end plate, dantrolene inside the muscle fiber.
+~ W:Suxamethonium_chloride M:D013390 W:Rocuronium_bromide W:Dantrolene N:C61697 O:pharmacology/11-4-drugs-used-in-the-treatment-of-multiple-sclerosis W:Baclofen M:D001418
+
+@tw13_dmardtox | pharm | msk.drugs | H
+Hydroxychloroquine: Bull's-eye macular damage | Raises lysosomal pH | Also treats malaria | First choice in lupus
+Leflunomide: Blocks pyrimidine synthesis | Cholestyramine for toxicity | Turns into teriflunomide | Dihydroorotate dehydrogenase
+Sulfasalazine: Metabolized by gut bacteria | Oligospermia | 5-aminosalicylic acid codrug | Can cause folate deficiency
+Tofacitinib: Janus kinases 1 and 3 | STAT signaling blocked | Boxed warning for blood clots | Boxed warning for lymphoma
+> All four are pills for rheumatoid arthritis. Match each to its one giveaway: the eye, pyrimidines, the 5-aminosalicylate part, and JAK-STAT.
+~ W:Hydroxychloroquine W:Leflunomide M:D000077339 W:Colestyramine W:Sulfasalazine W:Tofacitinib W:Janus_kinase_inhibitor
+
+@tw13_bonedrugs | pharm | msk.drugs | H
+Alendronate: Must sit or stand 30 minutes | Blocks farnesyl enzyme | Can ulcerate the esophagus | Pyrophosphate analog
+Denosumab: Antibody to RANKL | Acts like osteoprotegerin | Used in giant cell tumor | Osteoclast maturation blocked
+Teriparatide: First 34 amino acids of PTH | Once-daily, anabolic to bone | Osteosarcoma in rat studies | Avoid with open epiphyses
+Raloxifene: Leg vein clots | Reduced breast cancer risk | Hot flashes | Mixed estrogen effects
+> Alendronate and denosumab both quiet osteoclasts: one is taken up by them, the other keeps them from forming. Teriparatide is the only one here that works mainly by driving osteoblasts.
+~ W:Alendronic_acid N:C61625 W:Denosumab N:C61313 W:Teriparatide W:Raloxifene N:C1518

@@ -1,0 +1,236 @@
+%map lymphnode | Zones of lymph node and spleen | Zone | Organ | Kind of place | Filled mostly with
+%levels Node: outer wall | Node: rim beneath the wall | Node: outer cortex | Node: deep cortex | Node: medulla | Node: way out | Spleen: outer wall and its beams | Spleen: red pulp | Spleen: rim of the white pulp | Spleen: B cell nodule | Spleen: T cell sleeve | Spleen: artery in the middle
+%site cap | Lymph node capsule {capsule of the lymph node, node capsule, nodal capsule} | 1 | Lymph node | Fibrous frame | Collagen
+%site aff | Afferent lymphatic vessel {afferent lymphatic, afferent lymphatics, afferent lymphatic vessels, afferent vessel} | 1 | Lymph node | Channel | Lymph
+%site scs | Subcapsular sinus {marginal sinus of the lymph node, sinus under the capsule} | 2 | Lymph node | Channel | Lymph
+%site mantle | Mantle zone {mantle, follicular mantle, corona} | 3 | Lymph node | Packed cells | B cells
+%site gc | Germinal center {germinal centre, lymph node germinal center, secondary follicle center} | 3 | Lymph node | Packed cells | B cells
+%site para | Paracortex {t cell zone of the lymph node, deep cortex, inner cortex, paracortical zone} | 4 | Lymph node | Packed cells | T cells
+%site hev | High endothelial venule {hev, high endothelial venules, postcapillary venule} | 4 | Lymph node | Channel | Blood
+%site cords | Medullary cords {medullary cord, lymph node medullary cords} | 5 | Lymph node | Packed cells | Plasma cells
+%site msin | Medullary sinus {medullary sinuses, lymph node medullary sinus} | 5 | Lymph node | Channel | Lymph
+%site eff | Efferent lymphatic vessel {efferent lymphatic, efferent lymphatics, efferent lymphatic vessels, efferent vessel} | 6 | Lymph node | Channel | Lymph
+%site scap | Splenic capsule {capsule of the spleen, spleen capsule} | 7 | Spleen | Fibrous frame | Collagen
+%site trab | Splenic trabecula {splenic trabeculae, trabeculae of the spleen, trabecula of the spleen} | 7 | Spleen | Fibrous frame | Collagen
+%site scord | Splenic cords {cords of billroth, billroth cords, red pulp cords, splenic cord} | 8 | Spleen | Packed cells | Macrophages
+%site sinu | Splenic sinusoid {splenic sinusoids, splenic sinus, splenic sinuses, red pulp sinusoid, venous sinus of the spleen} | 8 | Spleen | Channel | Blood
+%site mz | Marginal zone {splenic marginal zone, marginal zone of the spleen} | 9 | Spleen | Packed cells | B cells
+%site sfol | Splenic follicle {splenic lymphoid follicle, white pulp follicle, splenic follicles, malpighian corpuscle, splenic nodule} | 10 | Spleen | Packed cells | B cells
+%site pals | Periarteriolar lymphoid sheath {pals, periarteriolar lymphatic sheath, periarterial lymphatic sheath, periarteriolar lymphoid sheaths} | 11 | Spleen | Packed cells | T cells
+%site cart | Central arteriole {central artery, central arteries, central artery of the spleen, central arteriole of the spleen} | 12 | Spleen | Channel | Blood
+
+@l_ln_ecs | path | multi.cancer | L | cap
+A 58-year-old man with throat cancer has a hard lump in his neck.
+A surgeon takes out the lump, a bean-shaped organ now full of tumor.
+Follicles are left in only one corner.
+At one edge, cancer cells have pushed through into the fat around the lump.
+Which layer did they break through?
+> Extranodal extension means that the tumor has grown beyond the capsule of a lymph node.
+~ N:C117309 W:Lymph_node W:HPV-positive_oropharyngeal_cancer
+
+@l_ln_aff | anat immuno | imm.normal | L | aff
+Dye placed in the skin of the foot turns up in the groin a while later.
+The spleen and the thymus have no channel of this kind.
+Several of them reach one bean-shaped organ, all on its convex side.
+Activated dendritic cells from the skin use them too.
+Name the channels that bring fluid from the tissues in.
+> Lymph reaches a node through many afferent vessels on the convex side. The spleen and thymus have only efferent ones.
+~ W:Lymph_node W:Spleen W:Lymphatic_system W:Lymph_node_stromal_cell O:microbiology/25-1-anatomy-of-the-circulatory-and-lymphatic-systems O:biology-2e/42-2-adaptive-immune-response W:C-C_chemokine_receptor_type_7
+
+@l_ln_sentinel | path anat | female.breast | H | scs
+A 49-year-old woman has a small cancer in her left breast.
+Blue dye and a tracer are injected next to the tumor.
+The surgeon removes the first axillary node that turns blue.
+The pathologist looks for tumor cells that arrived with the lymph.
+Look first in the space that the incoming lymph enters, just beneath the outer wall of the node.
+> Lymph pours in just beneath the capsule, so that is where cells carried by lymph first arrive in a node.
+~ W:Sentinel_lymph_node W:Lymph_node N:C33642 N:C18210 W:Breast_cancer_management
+
+@l_ln_mcl | path gen | heme.tumor | H | mantle
+A 66-year-old man has lost weight and sweats at night.
+His neck nodes and spleen are large, and colon biopsies show lymphoid polyps.
+The tumor cells carry CD5 and CD20.
+Cyclin D1 is overproduced because of t(11;14).
+In a healthy node, the matching cells form a ring of small lymphocytes around a pale center.
+> Mantle cell lymphoma: t(11;14) drives cyclin D1 in naive B cells of the ring around the germinal center.
+~ W:Mantle_cell_lymphoma W:Mantle_zone D:0050746 M:D019940
+
+@l_ln_castleman | path | heme.tumor | L | mantle
+A 30-year-old woman has a mass in the mediastinum, found on a chest film.
+She feels well, and the mass is a single enlarged node.
+Small blood vessels with thick pink walls run between its follicles.
+The centers of the follicles are shrunken and hyalinized.
+Small lymphocytes circle each center in rings, like the layers of an onion. Which part has widened?
+> Hyaline-vascular Castleman disease: shrunken germinal centers inside a wide, onion-skin mantle.
+~ N:C27853 W:Castleman_disease W:Mantle_zone W:Unicentric_Castleman_disease M:D005871
+
+@l_ln_fl | path gen | heme.tumor | H | gc
+A 62-year-old woman has had painless lumps in her neck and groin for a year.
+The lumps grow very slowly.
+A node is packed with round nodules of B cells.
+The cells carry t(14;18) and make too much BCL2, so they fail to die.
+They descend from centroblasts and centrocytes. Where do such cells normally live?
+> Follicular lymphoma comes from germinal center B cells; t(14;18) puts BCL2 next to the heavy chain gene.
+~ W:Follicular_lymphoma W:Follicular_hyperplasia
+
+@l_ln_higm | immuno path | imm.deficiency | H | gc
+A 2-year-old boy has had one chest and sinus infection after another.
+An uncle on his mother's side had the same trouble.
+IgG, IgA, and IgE are low.
+His T cells do not show CD40 ligand, so his B cells get no signal to switch class.
+On node biopsy, which site of rapid B cell division is poorly formed?
+> Without CD40 ligand from T cells, B cells neither switch class nor build germinal centers: hyper-IgM syndrome.
+~ W:Hyper-IgM_syndrome_type_1 O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems M:D018858
+
+@l_ln_burkitt | path micro | heme.tumor | H | gc
+A 6-year-old boy in Uganda has a swollen jaw that has grown for weeks.
+Malaria is common where he lives, and his tumor cells carry Epstein-Barr virus.
+Under low power, pale macrophages dot a dark sheet of cells like stars.
+MYC is switched on by a chromosome translocation.
+The tumor cells match B cells from which part of the lymphoid follicle?
+> Burkitt lymphoma arises from germinal center B cells. Macrophages full of dead cells make the starry sky.
+~ W:Burkitt_lymphoma W:Epstein–Barr_virus–associated_lymphoproliferative_diseases
+
+@l_ln_digeorge | immuno path | imm.deficiency | H | para
+A newborn has a seizure, and his calcium is low.
+He also has a heart defect and a cleft palate.
+A chest film shows no thymic shadow.
+Months later he has had several infections, and his T cell count is very low.
+Which region of his lymph nodes would hold far fewer cells than normal?
+> No thymus, few T cells: the paracortex, the T cell region between follicles and medulla, stays thin in DiGeorge syndrome.
+~ W:DiGeorge_syndrome W:Lymph_node W:Lymphoid_hyperplasia
+
+@l_ln_derm | path | skin.inflame | L | para
+A 70-year-old man has had red, scaling skin over his whole body for months.
+The nodes in his groin and armpits are large and soft.
+Biopsy shows no lymphoma.
+Macrophages there hold melanin that drained from the skin.
+Langerhans cells and small T cells have widened one region of the node. Which one?
+> Dermatopathic lymphadenopathy: chronic skin disease sends antigen and melanin to the paracortex, which expands.
+~ N:C39620 W:Dermatopathic_lymphadenopathy
+
+@l_ln_ccr7 | immuno | imm.normal | L | para
+Mice are bred without the chemokine receptor CCR7.
+Their skin is painted with a chemical that they have never met.
+Dendritic cells there take it up but do not reach their goal in the draining node.
+Naive T cells of these mice also fail to gather there.
+Name the region where these two cell types should have met.
+> CCR7 pulls naive T cells and dendritic cells into the paracortex, so that they can meet.
+~ W:Lymph_node W:C-C_chemokine_receptor_type_7 W:CC_chemokine_receptors W:Skin_immunity
+
+@l_ln_lsel | immuno histo | imm.normal | H | hev
+In a mouse, an antibody blocks L-selectin on all lymphocytes.
+Soon its lymph nodes hold fewer naive lymphocytes than those of untreated mice.
+Lymph still flows through the nodes as before.
+The lymphocytes can no longer tether and roll on a vessel wall.
+Name the vessel with tall, column-like lining cells where they normally leave the blood.
+> Naive lymphocytes bind the wall of high endothelial venules with L-selectin and slip from blood into the node.
+~ M:D019041 N:C106319 O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems W:L-selectin W:Lymph_node_stromal_cell
+
+@l_ln_xla | immuno path | imm.deficiency | H | cords
+An 8-month-old boy has his third ear infection and now pneumonia.
+His tonsils are tiny, and no nodes can be felt.
+All of his immunoglobulin classes are very low.
+A defect in Btk stops his B cells from maturing in the bone marrow.
+Which strands deep in his nodes lack the antibody-secreting cells that normally fill them?
+> No B cells means no plasma cells, which normally sit in the medullary cords and pour out antibody.
+~ W:X-linked_agammaglobulinemia W:Lymph_node N:C33032 O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+
+@l_ln_rdd | path | heme.tumor | L | msin
+A 19-year-old man has huge, painless lymph nodes on both sides of his neck.
+Tests for infection and lymphoma are negative.
+Swollen channels in the node are stuffed with histiocytes.
+Some of these histiocytes hold whole, living lymphocytes inside.
+Name the channels nearest the exit, where macrophages clean the lymph before it leaves.
+> Rosai-Dorfman disease fills the sinuses of a node with histiocytes. The medullary sinuses are the last ones before the exit.
+~ W:Rosai–Dorfman_disease N:C85069 N:C33032 W:Lymph_node O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+
+@l_ln_fingolimod | pharm immuno | imm.drugs | H | eff
+A 31-year-old woman with relapsing multiple sclerosis starts a daily capsule.
+Her pulse slows after the first dose, so she is watched in the clinic.
+Weeks later her lymphocyte count is low, although no cells have been killed.
+The drug makes lymphocytes pull in their sphingosine-1-phosphate receptors.
+Trapped in the nodes, they no longer appear in the lymph of which channel at the hilum?
+> Fingolimod blocks egress: lymphocytes stay in the node instead of leaving through the efferent lymphatic.
+~ W:Fingolimod N:C74202 W:Lymph_node W:Siponimod W:S1PR1
+
+@l_ln_mono | path anat | heme.infect | H | scap
+A 19-year-old man has had fever, sore throat, and swollen neck nodes for two weeks.
+He plays football against advice and is hit on the left side.
+Now his belly hurts, and so does the tip of his left shoulder.
+His pulse is 130, and ultrasound shows free fluid in the belly.
+Name the thin fibrous layer that has torn.
+> Mononucleosis swells the spleen. When its thin capsule tears, blood irritates the diaphragm and the left shoulder hurts.
+~ W:Infectious_mononucleosis W:Splenic_injury W:Kehr's_sign N:C33598 O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems
+
+@l_ln_hs | path histo | heme.anemia | H | scord
+A 14-year-old girl has anemia and jaundice, and her father had black gallstones at 25.
+Her spleen is large and a little tender.
+A membrane protein defect turns her red cells into small spheres.
+They are not flexible enough to squeeze through the bottleneck ahead of them.
+Name the place in the red pulp, rich in macrophages, where they get stuck and are eaten.
+> Spherocytes cannot pass from the splenic cords into the sinusoids, so macrophages of the cords eat them.
+~ W:Hereditary_spherocytosis W:Cords_of_Billroth
+
+@l_ln_gaucher | path biochem | multi.genetic | H | scord
+A 25-year-old man has bone pain and bruises easily.
+His belly is big because of a huge spleen.
+His platelets and red cells are low.
+He lacks the enzyme glucocerebrosidase, so lipid piles up in his macrophages.
+Name the strands between the blood-filled channels of the red pulp, where macrophages crowd.
+> Gaucher cells are macrophages full of glucocerebroside; in the spleen, macrophages crowd the cords of the red pulp.
+~ W:Gaucher's_disease W:Cords_of_Billroth W:Red_pulp
+
+@l_ln_g6pd | path biochem | heme.anemia | H | sinu
+A 22-year-old man turns yellow two days after he starts dapsone.
+His urine is dark, and his hemoglobin has dropped.
+His red cells hold clumps of oxidized hemoglobin.
+Some cells look as if a bite had been taken out of them.
+The bite is lost as a cell squeezes through slits in the wall of which vessel?
+> In G6PD deficiency, Heinz bodies are plucked out as red cells pass the slits between splenic cords and sinusoids.
+~ W:Degmacyte W:Heinz_body W:Glucose-6-phosphate_dehydrogenase_deficiency
+
+@l_ln_sickle | path histo | heme.anemia | H | sinu
+A 12-year-old boy has had attacks of bone pain since he was a baby.
+Ultrasound finds only a small scar beneath his left ribs.
+His blood smear shows sickled cells.
+Some red cells hold a purple dot of leftover DNA, which should have been filtered out.
+Which wide vessels, with gaps in their lining, once did this filtering?
+> After autosplenectomy the sinusoids no longer filter red cells, so Howell-Jolly bodies stay in the blood.
+~ W:Howell–Jolly_body W:Autosplenectomy W:Red_pulp W:Asplenia
+
+@l_ln_opsi | immuno micro | imm.normal | H | mz
+A 36-year-old woman has a scar from a splenectomy after trauma years ago.
+What seems a mild viral illness, with fever and chills, turns into septic shock within hours.
+Streptococcus pneumoniae, an encapsulated bacterium, grows from her blood.
+She lost the B cells that make fast IgM against polysaccharides without T cell help.
+Between which two pulps did those cells sit? Name the place.
+> Marginal zone B cells catch blood-borne encapsulated bacteria. Without a spleen, pneumococcus can kill within a day.
+~ W:Marginal_zone_B-cell W:Marginal_zone W:Overwhelming_post-splenectomy_infection
+
+@l_ln_smzl | path | heme.tumor | L | mz
+A 68-year-old man with hepatitis C feels full after a few bites.
+His spleen is very large, but no lymph nodes can be felt.
+Lymphocytes in his blood have short, thin projections.
+The cells are B cells that lack CD5, CD10, and cyclin D1.
+The tumor is named for a border region that traps particles from the blood. Name it.
+> Splenic marginal zone lymphoma: a big spleen, villous lymphocytes, and a link with hepatitis C.
+~ W:Splenic_marginal_zone_lymphoma W:Marginal_zone
+
+@l_ln_ritux | pharm immuno | imm.drugs | L | sfol
+A 40-year-old woman has bruises, and her platelet count is 9,000.
+She gets an antibody against CD20, but her platelets stay low.
+Two weeks later her spleen is removed.
+The sleeves of T cells around the small arteries look normal.
+Which round areas of the white pulp are now almost empty?
+> Rituximab kills cells with CD20, which are B cells. In the white pulp, B cells live in the follicles.
+~ W:Rituximab W:White_pulp W:Immune_thrombocytopenic_purpura W:Periarteriolar_lymphoid_sheaths
+
+@l_ln_nude | immuno gen | imm.deficiency | L | pals
+A strain of mice has no hair because of a defect in Foxn1.
+They accept skin grafts from any donor without rejection.
+Their thymus is missing or tiny.
+The spleen still has follicles full of B cells.
+Which cuff around each small artery of the white pulp is nearly bare?
+> Nude mice lack a thymus and so lack T cells. In the spleen, T cells surround the central arteries.
+~ W:Nude_mouse W:Periarteriolar_lymphoid_sheaths W:White_pulp

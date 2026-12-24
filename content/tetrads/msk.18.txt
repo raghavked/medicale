@@ -1,0 +1,47 @@
+@t18_01 | gen path | msk.birth | H
+Autosomal recessive disorder: McArdle disease | Pompe disease | Spinal muscular atrophy type I | Osteopetrosis from CA2 loss
+Autosomal dominant disorder: Achondroplasia | Myotonic dystrophy | Facioscapulohumeral dystrophy | Cleidocranial dysplasia
+X-linked disorder: Duchenne dystrophy | Becker dystrophy | Rickets from PHEX loss | Emerin-deficient dystrophy
+Mutation or deletion in mitochondrial DNA: MELAS | MERRF | Kearns-Sayre syndrome | Leber optic neuropathy
+> "Dystrophy" does not settle the inheritance: loss of dystrophin or emerin is X-linked, but myotonic and facioscapulohumeral dystrophy are autosomal dominant. The two muscle glycogen diseases here are recessive.
+~ N:C84738 W:Glycogen_storage_disease_type_V M:D006009 H:OMIM:253300 D:0110941 N:C34345 M:D009223 W:Myotonic_dystrophy N:C84704 N:C75020 N:C75482 D:9883 W:X-linked_hypophosphatemia N:C168730 W:MELAS_syndrome W:MERRF_syndrome D:12934 W:Leber's_hereditary_optic_neuropathy
+
+@t18_02 | path anat | msk.birth | H
+Osteogenesis imperfecta: Blue sclerae | Opalescent teeth | Defective type I collagen | Fragile, low-density bones
+Osteopetrosis: Fractures despite dense bone | Bone-in-bone vertebrae | Bone marrow is narrowed | Resorption pit not acidified
+Achondroplasia: Overactive FGFR3 | Trident hand | Narrow foramen magnum | Short upper arms and thighs
+Developmental dysplasia of the hip: Asymmetrical gluteal folds | Clunk when thigh is abducted | Breech position raises risk | Shallow acetabulum
+> Bone breaks easily when its collagen is poor and also when osteoclasts fail to remodel it, so density tells the two apart: low in osteogenesis imperfecta, high in osteopetrosis.
+~ W:Osteogenesis_imperfecta M:D010013 W:Osteopetrosis N:C98271 M:D010022 W:Malignant_infantile_osteopetrosis W:Achondroplasia M:D000130 W:Hip_dysplasia
+
+@t18_03 | pharm immuno | msk.drugs | H
+Binds TNF outside the cell: Etanercept | Infliximab | Golimumab | Certolizumab
+Blocks an interleukin or its receptor: Tocilizumab | Anakinra | Secukinumab | Canakinumab
+Conventional DMARD, a small molecule: Leflunomide | Sulfasalazine | Hydroxychloroquine | Methotrexate
+Osteoporosis drug that slows osteoclasts: Denosumab | Raloxifene | Zoledronic acid | Calcitonin
+> The ending -mab names an antibody, not its target. Denosumab binds RANKL to protect bone, tocilizumab blocks the IL-6 receptor, and etanercept is a decoy receptor that soaks up TNF.
+~ M:D000068800 M:D000069285 N:C87766 N:C97947 N:C84217 N:C38717 N:C152315 N:C80971 W:Rheumatoid_arthritis M:D000069448 N:C1518 W:Raloxifene M:D000077211 M:D002116 W:Calcitonin W:Osteoporosis
+
+@t18_04 | pharm biochem | msk.drugs | H
+Allopurinol: Xanthine and hypoxanthine rise | Raises mercaptopurine effect | HLA-B*5801 skin reactions | Less urate is made
+Colchicine: Binds tubulin | Inhibits neutrophil migration | Clarithromycin makes it toxic | Familial Mediterranean fever
+Probenecid: Raises urinary uric acid | Inhibits penicillin excretion | Avoid after urate stones | Acts in the proximal tubule
+Uricase (rasburicase, pegloticase): Turns urate into allantoin | Can cause methemoglobinemia | Intravenous only | Is itself an enzyme
+> Three interactions to keep apart: allopurinol slows mercaptopurine breakdown, probenecid holds penicillin in the blood, and macrolides that block CYP3A4 push colchicine to toxic levels.
+~ W:Allopurinol W:Colchicine N:C385 N:C772 W:Penicillin W:Gout W:Rasburicase N:C97466
+
+@t18_05 | pharm path | msk.drugs | H
+Raises serum uric acid: Pyrazinamide | Ethambutol | Hydrochlorothiazide | Low-dose aspirin
+Triggers malignant hyperthermia: Succinylcholine | Halothane | Sevoflurane | Desflurane
+Toxic myopathy with ongoing use: Simvastatin | Zidovudine | Colchicine | Hydroxychloroquine
+Long-term use lowers bone density: Heparin | Phenytoin | Anastrozole | Depot medroxyprogesterone
+> Colchicine treats gout yet belongs with the muscle toxins. Succinylcholine also harms muscle, but as a sudden crisis under anesthesia, in people with a faulty ryanodine receptor.
+~ W:Hyperuricemia W:Pyrazinamide W:Hydrochlorothiazide W:Gout D:8545 W:Malignant_hyperthermia W:Acquired_non-inflammatory_myopathy W:Simvastatin W:Zidovudine W:Colchicine W:Osteoporosis W:Anastrozole W:Medroxyprogesterone_acetate
+
+@t18_06 | pharm biochem | msk.drugs | H
+Aspirin: Acetylates cyclooxygenase | Reye syndrome risk in children | Ringing ears at high doses | Lasts a platelet's lifetime
+Acetaminophen: Toxic product is NAPQI | Rescue with acetylcysteine | Weak against inflammation | Overdose depletes glutathione
+Celecoxib: Selective COX-2 inhibitor | Has a sulfonamide group | Raises risk of heart attack | Cleared by CYP2C9
+Methotrexate: Rescue with leucovorin | Blocks dihydrofolate reductase | Taken weekly for joints | Treats ectopic pregnancy
+> Match the rescue to the toxin: acetylcysteine restores glutathione after acetaminophen, and leucovorin gives reduced folate to cells blocked by methotrexate.
+~ W:Aspirin W:Salicylate_poisoning W:NAPQI N:C200 M:D000082 W:Acetylcysteine W:Celecoxib W:Cyclooxygenase W:Discovery_and_development_of_cyclooxygenase_2_inhibitors W:Methotrexate N:C642 N:C161958 M:D002955

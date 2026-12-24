@@ -1,0 +1,163 @@
+@c21_insulin_signal | biochem physio | endo.normal | H | Insulin lets glucose into a muscle cell
+Insulin docks on the alpha subunits outside the cell
+The beta subunits put phosphate on each other's tyrosines
+The substrate IRS-1 is bound and phosphorylated
+PI3 kinase turns the membrane lipid PIP2 into PIP3
+The kinase Akt becomes active
+Vesicles carrying GLUT4 move to the cell surface
+Glucose flows in from the blood
+> Insulin's receptor is itself a tyrosine kinase. Trouble after the receptor, on the way to GLUT4, gives insulin resistance even when plenty of insulin is bound.
+~ W:Insulin_receptor W:Insulin_signal_transduction_pathway W:Protein_kinase_B W:Insulin_resistance
+
+@c21_proinsulin | biochem physio | endo.normal | H | A beta cell builds insulin
+Ribosomes build preproinsulin, a 110-amino-acid chain
+The signal peptide is cut off in the rough ER
+Disulfide bonds join the A and B ends of the folding chain
+The folded prohormone passes through the Golgi apparatus
+Proinsulin is packed into secretory granules
+Convertases inside the granule cut out the C-peptide
+Equal amounts of C-peptide and hormone enter portal blood
+> One C-peptide leaves with each insulin molecule. Injected insulin has none, so low glucose with high insulin and low C-peptide means the insulin came from a syringe.
+~ W:Insulin W:C-peptide W:Hypoglycemia
+
+@c21_vasopressin | physio | endo.normal | H | Vasopressin, from hypothalamus to saved water
+Supraoptic neurons make the hormone as a larger precursor
+Granules ride down axons through the pituitary stalk
+It is stored in nerve endings of the posterior pituitary
+Concentrated plasma triggers release into the blood
+The hormone binds V2 receptors on collecting duct cells
+Gs switches on adenylate cyclase and cAMP rises
+Aquaporin-2 vesicles fuse with the luminal membrane
+Water leaves the tubular fluid for the blood
+> The posterior pituitary stores vasopressin but does not make it. A lesion of the hypothalamus stops its supply; a faulty V2 receptor or aquaporin-2 stops its effect.
+~ W:Vasopressin W:Vasopressin_receptor_2 W:Aquaporin-2
+
+@c21_cortisol_cell | biochem physio | endo.normal | H | Cortisol changes what a cell makes
+Free hormone crosses the lipid membrane unaided
+It binds a receptor waiting in the cytosol
+Heat shock proteins let go of the receptor
+The hormone-receptor complex enters the nucleus
+The complex settles on a hormone response element in DNA
+The target gene is transcribed into mRNA
+Ribosomes in the cytosol build the new protein
+> Steroids act by changing transcription, so their full effect takes hours to days, unlike hormones that work through cAMP. Heat shock protein covers the receptor's nuclear entry signal until the hormone binds.
+~ O:anatomy-and-physiology-2e/17-2-hormones W:Steroid_hormone_receptor
+
+@c21_thyroid_axis | physio | endo.normal | H | Low thyroid hormone corrects itself
+Blood levels of T3 and T4 drift below normal
+The hypothalamus secretes more TRH
+The anterior pituitary secretes more TSH
+Thyroid follicles release mostly T4 into the blood
+Deiodinases in other tissues turn T4 into T3
+T3 binds receptors that already sit on DNA
+Transcription of target genes changes
+> The gland sends out mostly T4, but T3 is mostly made in other tissues. Rising T3 and T4 then hold back both TRH and TSH.
+~ W:Hypothalamic–pituitary–thyroid_axis W:Thyroid O:anatomy-and-physiology-2e/17-2-hormones O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
+
+@c21_adrenal_medulla | physio | endo.normal | H | A fright reaches the adrenal medulla
+The hypothalamus responds to danger
+Sympathetic neurons in the thoracic spinal cord fire
+Splanchnic nerve endings release acetylcholine
+Nicotinic receptors depolarize the chromaffin cell
+Calcium enters through voltage-gated channels
+Granules empty epinephrine into the blood
+Heart rate climbs
+> Chromaffin cells are modified postganglionic sympathetic neurons from the neural crest. That is why a preganglionic fiber drives them directly, through a nicotinic receptor.
+~ W:Adrenaline W:Chromaffin_cell O:anatomy-and-physiology-2e/17-6-the-adrenal-glands
+
+@c21_thyroid_descent | anat | endo.normal | H | The thyroid travels from tongue to neck
+Epithelium thickens in the floor of the pharynx
+A bilobed diverticulum descends, trailing a narrow duct
+The migrating gland passes in front of the hyoid bone
+The gland comes to rest in front of the trachea
+The fetal gland makes enough T4 to supply itself
+> The foramen cecum marks where the thyroid began. A piece of duct that persists can form a midline cyst that moves up when the tongue sticks out; tissue that never descends is a lingual thyroid.
+~ W:Thyroid W:Face_and_neck_development_of_the_human_embryo W:Persistent_thyroglossal_duct W:Thyroglossal_duct W:Thyroglossal_cyst
+
+@c21_dka | path physio | endo.sugar | H | Missed insulin leads to deep, gasping breaths
+Insulin runs out while glucagon climbs
+Fat cells release free fatty acids into the blood
+The liver breaks fatty acids down to acetyl-CoA
+Acetyl-CoA becomes acetoacetate and beta-hydroxybutyrate
+The new acids use up plasma bicarbonate
+Deep, fast breathing starts
+Arterial carbon dioxide falls
+> Kussmaul breathing blows off carbon dioxide to make up for a metabolic acidosis. Osmotic diuresis runs alongside and drains water, sodium and potassium from the body.
+~ W:Diabetic_ketoacidosis
+
+@c21_retinopathy | path | endo.sugar | H | Diabetes detaches a retina
+Years of high glucose damage small retinal vessels
+Capillaries close off and patches of retina lack oxygen
+The starved retina releases angiogenic growth factors
+Fragile new vessels sprout and extend into the vitreous
+The new vessels break and bleed, leaving scar tissue
+Shrinking scar pulls the retina off the back of the eye
+> New vessels mark the proliferative stage, and lack of oxygen drives them. Blocking VEGF or lasering the starved retina removes that drive.
+~ W:Diabetic_retinopathy W:Neovascularization W:Retinal_detachment
+
+@c21_graves_orbit | path immuno | endo.thyroid | H | Graves disease damages the cornea
+The immune system makes antibodies to the TSH receptor
+Antibodies switch on fibroblasts behind the eye
+Glycosaminoglycans pile up and new fat cells form
+Eye muscles and fat outgrow the bony orbit
+The globe is pushed forward
+The lids no longer close over the eye
+The exposed cornea dries out and ulcerates
+> Orbital fibroblasts carry the same TSH receptor as the thyroid. The eye disease comes from antibodies and swollen tissue, not from high thyroid hormone itself.
+~ W:Graves'_ophthalmopathy W:Graves'_disease
+
+@c21_dequervain | path | endo.thyroid | H | A tender thyroid after a viral illness
+A virus infects the upper airway
+The gland becomes inflamed, swollen and painful
+Stored thyroid hormone spills from damaged follicles
+High free T4 shuts down pituitary TSH
+The spilled supply runs out and free T4 falls below normal
+TSH climbs above normal
+The gland heals and hormone levels return to normal
+> Subacute granulomatous thyroiditis leaks old hormone and makes no extra. Radioiodine uptake is therefore low in its hyperthyroid phase, while in Graves disease it is high.
+~ W:De_Quervain's_thyroiditis W:Subacute_thyroiditis N:C35071
+
+@c21_ckd_pth | path physio | endo.calcium | H | Failing kidneys drive the parathyroids too far
+Damaged kidneys excrete too little phosphate
+Serum phosphate rises
+Phosphate ties up calcium as an insoluble salt
+Free calcium in the blood falls
+The parathyroid glands secrete more PTH and enlarge
+The enlarged glands stop responding to calcium
+Serum calcium rises above normal
+> Secondary hyperparathyroidism has low or normal calcium; once the glands act on their own it is tertiary and calcium is high. Lost calcitriol production in the kidney adds to the early fall in calcium.
+~ W:Secondary_hyperparathyroidism W:Tertiary_hyperparathyroidism N:C114821
+
+@c21_tetany | path physio | endo.calcium | H | Neck surgery ends in hand spasms
+Thyroidectomy injures the glands behind the thyroid
+PTH in the blood falls
+The kidneys let more calcium escape in the urine
+Extracellular calcium falls
+Nerve sodium channels open with less stimulation
+Motor nerves fire on their own
+Muscles of the hands go into spasm
+> Calcium outside the nerve steadies its sodium channels. When it falls, tapping the facial nerve (Chvostek) or inflating an arm cuff (Trousseau) can bring on a spasm.
+~ W:Hypoparathyroidism W:Tetany O:anatomy-and-physiology-2e/17-5-the-parathyroid-glands
+
+@c21_conn | path physio | endo.adrenal | H | An aldosterone-making adenoma turns renin off
+An adrenal adenoma secretes aldosterone nonstop
+Principal cells gain active sodium channels
+More sodium is taken back, and water follows it
+Plasma volume expands
+Blood pressure and glomerular filtration rise
+Juxtaglomerular cells release less renin
+Less angiotensin II forms, yet aldosterone stays high
+> High aldosterone with low renin points to the adrenal gland itself. When a narrowed renal artery is the cause, both are high.
+~ W:Primary_aldosteronism W:Aldosterone W:Renin–angiotensin_system W:Hyperaldosteronism
+
+@c21_addison_skin | path physio | endo.adrenal | H | Autoimmune adrenal failure darkens the skin
+The immune system reacts against 21-hydroxylase
+Cells of the adrenal cortex are destroyed
+Cortisol output falls
+The pituitary escapes negative feedback
+Corticotrophs make more proopiomelanocortin
+Cleavage yields extra ACTH and then alpha-MSH
+Melanocytes make more melanin
+Palm creases, recent scars and inner cheeks darken
+> Dark skin points to primary adrenal failure. When the pituitary itself fails, ACTH is low, so the skin does not darken.
+~ W:Addison's_disease W:Adrenal_insufficiency W:Proopiomelanocortin W:Melanocyte-stimulating_hormone

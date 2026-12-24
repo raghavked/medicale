@@ -1,0 +1,111 @@
+@tw3_globin | biochem physio | heme.normal | H
+Fetal hemoglobin: Two gamma chains | Interacts little with 2,3-BPG | Protective in sickle infants | Raised by hydroxyurea
+Myoglobin: One chain with one heme | No cooperative oxygen binding | Oxygen store in muscle | In blood after muscle injury
+Hemoglobin A1c: Beta chain bound to glucose | Unreliable after transfusion | Reflects about three months | Made without an enzyme
+Carboxyhemoglobin: Raised in smokers | Pulse oximeter not effective | Cherry-red skin | Cleared faster by pure oxygen
+> Fetal hemoglobin, myoglobin and carboxyhemoglobin all hold oxygen tightly, so look past affinity. Fetal hemoglobin has gamma chains, myoglobin has a single chain, and A1c is ordinary hemoglobin with sugar on it.
+~ W:Fetal_hemoglobin W:Dactylitis M:D009211 W:Myoglobin W:Binding_site W:Glycated_hemoglobin W:Carboxyhemoglobin W:Carbon_monoxide_poisoning
+
+@tw3_fourfactors | physio biochem | heme.normal | H
+Factor VII: Shortest half-life | Binds tissue factor | Lack of it prolongs PT only | Needs vitamin K
+Factor VIII: Gene on the X chromosome | Bound to vWF in the blood | Cofactor of factor IXa | Made by endothelial cells
+Factor XII: Lack of it causes no bleeding | Activates prekallikrein | Set off by glass or kaolin | Also called Hageman factor
+Factor XIII: Crosslinks fibrin | Umbilical stump bleeds late | Clot dissolves in urea | A transglutaminase
+> Factor XII matters in the test tube but is not needed to stop a bleed, so a long PTT without bleeding fits it. Factor XIII is the reverse: serious bleeding, yet PT and PTT stop at the first fibrin and look normal.
+~ W:Vitamin_K_deficiency W:Coagulation_factor_VII W:Prothrombin_time W:Factor_VIII W:Factor_XII W:Partial_thromboplastin_time W:Factor_XIII D:2211 H:ORPHA:331
+
+@tw3_fourproteins | physio biochem | heme.normal | H
+Thrombin: Turns fibrinogen into fibrin | Activates factors V and VIII | Protease-activated receptors | Activates protein C
+Plasmin: Digests a fibrin clot | Leaves D-dimers behind | Formed by the action of tPA | Held back by tranexamic acid
+Von Willebrand factor: Kept in Weibel-Palade bodies | Inactivated by ADAMTS13 | Binds exposed collagen | Circulates as large multimers
+Tissue factor: Partner of factor VIIa | Transmembrane glycoprotein | Normally no contact with blood | Starts the extrinsic pathway
+> Thrombin both builds clots and limits them: free, it makes fibrin; bound to thrombomodulin, it activates protein C. Plasmin only takes clots apart, and D-dimers prove that it acted on crosslinked fibrin.
+~ W:Thrombin W:Plasmin W:D-dimer W:Tissue_plasminogen_activator W:Tranexamic_acid W:Von_Willebrand_factor W:Disseminated_intravascular_coagulation N:C17197 W:Coagulation_factor_VII W:Coagulation
+
+@tw3_smearcause | path | heme.normal | H
+Classic for target cells: Hemoglobin C disease | Obstructive liver disease | Life after splenectomy | Beta-thalassemia
+Classic for schistocytes: Mechanical heart valve | Thrombotic microangiopathy | HELLP syndrome | DIC
+Classic for spherocytes: Ankyrin mutation | Warm autoimmune hemolysis | ABO disease of the newborn | Inherited band 3 defect
+Classic for rouleaux: Multiple myeloma | Waldenström macroglobulinemia | High plasma fibrinogen | Inflammatory disorder
+> Ask what changed. Too much membrane for the contents gives targets, too little membrane gives spheres, a cut cell gives fragments, and extra plasma protein makes normal cells stack.
+~ W:Codocyte W:Schistocyte W:Spherocytosis W:Hereditary_spherocytosis W:Rouleaux W:Erythrocyte_sedimentation_rate
+
+@tw3_redindex | path physio | heme.normal | H
+Mean corpuscular volume: Hematocrit over red cell count | Raised by heavy alcohol use | Low in most thalassemia | Average size of the cells
+Red cell distribution width: How unequal the cells are | High if iron and B12 are low | Often normal in thalassemia | Up in most iron deficiency
+Reticulocyte count: Uses new methylene blue stain | Low in marrow failure | High in hemolysis | Corrected for the hematocrit
+Erythrocyte sedimentation rate: Raised by fibrinogen | Low in sickle cell disease | High in temporal arteritis | Measured at the end of an hour
+> Lack of iron and lack of B12 can cancel out and leave a normal average cell size, but the spread of sizes stays wide. In small-cell anemia, a normal spread points to thalassemia rather than iron deficiency.
+~ W:Mean_corpuscular_volume W:Anemia W:Alcoholism W:Red_blood_cell_distribution_width W:Reticulocyte W:Reticulocyte_production_index W:Complete_blood_count W:Erythrocyte_sedimentation_rate
+
+@tw3_bloodsites | physio anat | heme.normal | H
+Yolk sac: Blood islands | Active from week 3 | Makes primitive red cells | Outside the embryo's body
+Liver: Main fetal site before marrow | Source of thrombopoietin | Releases hepcidin | Makes factor VII
+Red bone marrow: Main site in healthy adults | Biopsied at the iliac crest | Lies in vertebrae and sternum | Contains megakaryocytes
+Spleen: Holds a third of platelets | White pulp around arterioles | Removes old red blood cells | Howell-Jolly bodies if absent
+> Blood formation moves from yolk sac to liver and spleen, then to marrow. If the marrow scars, liver and spleen can take up the work again, which is why they swell in myelofibrosis.
+~ N:C34113 W:Yolk_sac W:Haematopoiesis W:Extramedullary_hematopoiesis W:Liver W:Thrombopoietin W:Hepcidin W:Coagulation_factor_VII W:Bone_marrow O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets W:Spleen W:Red_pulp O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems W:Howell–Jolly_body
+
+@tw3_aedesfour | micro | heme.infect | H
+Dengue: Worse with a second serotype | Breakbone fever | Pain behind the eyes | Positive tourniquet test
+Zika virus disease: Small head in the newborn | Also spread by sex | Guillain-Barré syndrome | Warning to pregnant travelers
+Chikungunya: Joint pain for months | Alphavirus in togavirus family | Contorted by joint pain | Not caused by a flavivirus
+Yellow fever: Councilman bodies | Black vomit | Jaundice in the toxic phase | Live attenuated 17D vaccine
+> One mosquito carries all four. Look for the extra clue: bleeding after a second infection in dengue, harm to the fetus in Zika, lasting joint pain in chikungunya, a failing liver in yellow fever.
+~ W:Dengue_fever W:Zika_fever W:Zika_virus W:Chikungunya W:Yellow_fever M:D022341
+
+@tw3_nodeinfect | micro path | heme.infect | H
+Infectious mononucleosis: Heterophile antibodies | Rash after amoxicillin | Spread by saliva | Atypical lymphocytes in blood
+Lymphatic filariasis: Blood examined at night | Wuchereria bancrofti | Elephantiasis | Mosquito bite
+Visceral leishmaniasis: Sandfly bite | Amastigotes in macrophages | Skin of the limbs darkens | Kala-azar
+Tuberculosis of neck nodes: Cold abscess | Caseating granulomas | Draining sinus in the skin | Scrofula
+> Swollen nodes with an insect bite can be worm or protozoan. A mosquito brings filarial worms that block lymph vessels; a sandfly brings Leishmania, which lives inside macrophages of spleen, liver and marrow.
+~ W:Infectious_mononucleosis W:Lymphatic_filariasis W:Visceral_leishmaniasis W:Mycobacterial_cervical_lymphadenitis
+
+@tw3_leukdrugs | pharm | heme.tumor | H
+Asparaginase: Enzyme made by bacteria | Breaks down an amino acid | Used mainly in ALL | Acute pancreatitis
+Cytarabine: Ataxia from cerebellar harm | Pyrimidine analog | Kills cells in S phase | Blocks DNA polymerase
+Daunorubicin: Cardiotoxicity | Blocks topoisomerase II | Dexrazoxane limits its harm | Intercalates in DNA
+Tretinoin: Vitamin A derivative | Also an acne cream | Binds a nuclear receptor | Intracranial hypertension
+> Asparaginase works because lymphoblasts cannot make enough asparagine for themselves. Tretinoin works in another way: it binds the retinoic acid receptor and lets promyelocytes mature.
+~ W:Asparaginase W:Cytarabine W:Daunorubicin W:Dexrazoxane W:Tretinoin W:Acute_promyelocytic_leukemia N:C408 N:C62091
+
+@tw3_emergency | path pharm | heme.tumor | H
+Tumor lysis syndrome: Low serum calcium | High blood uric acid | Rasburicase | Burkitt lymphoma after chemo
+Leukostasis: Blasts above 100,000 | Damage to lung vessels | Leukapheresis | More in AML than in ALL
+Hyperviscosity from a paraprotein: Plasmapheresis | Rouleaux on the smear | Waldenström macroglobulinemia | Too much IgM in the plasma
+APL differentiation syndrome: Set off by tretinoin | Weight gain with effusions | Dexamethasone | Arsenic trioxide can cause it
+> Match the fix to what thickens the blood: take off cells in leukostasis, take off plasma when IgM is the cause. In tumor lysis the danger is what dead cells spill: potassium, phosphate and uric acid.
+~ W:Tumor_lysis_syndrome W:Leukostasis W:Hyperviscosity_syndrome W:Waldenström_macroglobulinemia W:Rouleaux N:C78597 W:Retinoic_acid_syndrome
+
+@tw3_risk | path immuno | heme.tumor | H
+Exposure that can cause AML: Benzene | Alkylating drugs | Topoisomerase II inhibitors | Radiation therapy
+Blood disorder that can become AML: Myelodysplastic syndrome | Polycythemia vera | Severe congenital neutropenia | Primary myelofibrosis
+Weak immunity that favors lymphoma: AIDS | Wiskott-Aldrich syndrome | CVID | Drugs after organ transplant
+Autoimmunity that favors lymphoma: Sjögren syndrome | Hashimoto thyroiditis | Celiac disease | Rheumatoid arthritis
+> Marrow damage and marrow clones lead toward myeloid leukemia. Lymphoid tissue that is always stimulated, or no longer watched by T cells, leads toward lymphoma, often with Epstein-Barr virus when immunity is weak.
+~ W:Acute_myeloid_leukemia W:Virtual_karyotype D:0112133 W:Severe_congenital_neutropenia W:Non-Hodgkin_lymphoma W:Wiskott–Aldrich_syndrome W:Common_variable_immunodeficiency W:Post-transplant_lymphoproliferative_disorder W:Sjögren_syndrome W:Hashimoto's_thyroiditis W:Coeliac_disease W:Rheumatoid_arthritis
+
+@tw3_highcounts | path | heme.tumor | H
+Essential thrombocythemia: JAK2, CALR or MPL mutation | Large mature megakaryocytes | Burning red feet | Both clots and bleeding
+Leukemoid reaction: High leukocyte phosphatase | Response to infection | Resembles CML on a smear | White count above 50,000
+Langerhans cell histiocytosis: Eruption on a child's scalp | Osteolytic lesion of the skull | Diabetes insipidus | Exophthalmos
+Diffuse large B-cell lymphoma: Commonest adult non-Hodgkin | Richter transformation | R-CHOP | Rapidly growing mass
+> A leukemoid reaction and chronic myeloid leukemia can look the same on a smear. The reactive cells have high leukocyte alkaline phosphatase and no BCR-ABL1, and the count falls when the cause is treated.
+~ N:C3407 H:ORPHA:3318 W:Polycythemia_vera W:Leukemoid_reaction W:Langerhans_cell_histiocytosis W:Diffuse_large_B-cell_lymphoma
+
+@tw3_cellorigin | path histo | heme.tumor | H
+Cancer of mature B cells: Chronic lymphocytic leukemia | Hairy cell leukemia | Burkitt lymphoma | Splenic marginal zone lymphoma
+Cancer of mature T cells: HTLV-1 leukemia | Sézary syndrome | Hepatosplenic lymphoma | Mycosis fungoides
+Classed as an MPN: Chronic myeloid leukemia | Essential thrombocythemia | Polycythemia vera | Chronic neutrophilic leukemia
+Cancer of immature blood cells: Acute promyelocytic leukemia | Acute megakaryocytic leukemia | Acute monocytic leukemia | T-lymphoblastic lymphoma
+> The words leukemia and lymphoma tell where the cells are, not what they are. Burkitt lymphoma grows very fast, yet its cells are mature B cells that lack TdT; T-lymphoblastic lymphoma is made of TdT-positive blasts.
+~ W:Chronic_lymphocytic_leukemia W:Hairy_cell_leukemia W:Burkitt_lymphoma W:Splenic_marginal_zone_lymphoma W:Adult_T-cell_leukemia/lymphoma W:Sézary_disease N:C8459 W:Mycosis_fungoides N:C3174 N:C3407 W:Polycythemia_vera N:C3179 W:Acute_promyelocytic_leukemia N:C3170 N:C4861 N:C6919
+
+@tw3_ebvlymph | path micro | heme.tumor | H
+Classic Hodgkin lymphoma: Fever that comes in cycles | Node pain after alcohol | Two age peaks | Reed-Sternberg cells
+Primary CNS lymphoma: Ring-enhancing lesions in AIDS | Resembles toxoplasmosis | High-dose methotrexate | Tumor in deep white matter
+Primary effusion lymphoma: Infected with HHV-8 | Fluid without a tumor mass | Plasmablastic cells | Pleural or pericardial fluid
+Post-transplant lymphoproliferation: Less immunosuppression helps | EBV-negative organ recipient | EBV-positive organ donor | Tacrolimus may play a part
+> Epstein-Barr virus can be found in all four, so it does not tell them apart. HHV-8 marks effusion lymphoma, and lymphoma after a transplant may regress when immunosuppression is reduced.
+~ W:Hodgkin_lymphoma W:Reed–Sternberg_cell W:Primary_central_nervous_system_lymphoma N:C6915 W:Primary_effusion_lymphoma W:Post-transplant_lymphoproliferative_disorder

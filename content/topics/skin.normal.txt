@@ -1,0 +1,36 @@
+Stratum basale {basal layer, stratum germinativum, basal cell layer} | body | histo | H | - | W:Epidermis
+Stratum spinosum {spinous layer, prickle cell layer} | body | histo | H | - | W:Epidermis
+Stratum granulosum {granular layer, granular cell layer} | body | histo | L | - | W:Epidermis
+Stratum corneum {cornified layer, horny layer} | body | histo | H | - | -
+Stratum lucidum {clear layer} | body | histo | L | - | W:Epidermis
+Keratinocyte {keratinocytes} | body | histo | H | - | -
+Melanocyte {melanocytes, pigment cell} | body | histo | H | skin.gland skin.tumor | -
+Langerhans cell {langerhans cells, epidermal dendritic cell} | body | immuno histo | H | imm.normal | -
+Merkel cell {merkel cells, merkel disc, merkel disk, merkel nerve ending} | body | histo | L | neuro.normal | M:D015266
+Desmosome {desmosomes, macula adherens, spot desmosome} | body | histo | H | multi.cell | -
+Hemidesmosome {hemidesmosomes} | body | histo | H | multi.cell | -
+Tight junction {tight junctions, zonula occludens, occluding junction} | body | histo | H | multi.cell | -
+Adherens junction {adherens junctions, zonula adherens, belt desmosome} | body | histo | L | multi.cell | -
+Gap junction {gap junctions} | body | histo physio | H | multi.cell cardio.normal | -
+E-cadherin {cadherin-1, cdh1, epithelial cadherin, e cadherin} | mol | histo path | H | multi.cancer multi.cell | -
+Desmoglein {desmogleins, desmoglein 3, desmoglein 1, dsg3} | mol | histo immuno | H | skin.inflame | W:Desmosome W:Pemphigus_vulgaris
+Keratin {keratins, cytokeratin} | mol | histo biochem | H | multi.cell | -
+Basement membrane {basal lamina} | body | histo | L | multi.cell | -
+Melanin {eumelanin} | mol | biochem histo | L | skin.gland | -
+Eccrine gland {eccrine glands, eccrine sweat gland, merocrine sweat gland} | body | histo physio | H | skin.gland | -
+Apocrine gland {apocrine glands, apocrine sweat gland} | body | histo | L | skin.gland | -
+Sebaceous gland {sebaceous glands, oil gland, holocrine gland} | body | histo | L | skin.gland | -
+Hair follicle {hair follicles, pilosebaceous unit} | body | histo | L | skin.gland | -
+Arrector pili {arrector pili muscle, erector pili, piloerector muscle} | body | histo anat | L | - | -
+Dermis {corium, papillary dermis, reticular dermis} | body | histo | L | - | -
+Macule {macules, macular lesion} | sign | path | L | - | -
+Papule {papules, papular lesion} | sign | path | H | - | -
+Plaque {plaques, skin plaque} | sign | path | L | - | -
+Vesicle {vesicles, skin vesicle} | sign | path | H | - | -
+Bulla {bullae, blister} | sign | path | H | - | -
+Wheal {wheals, welt} | sign | path | L | skin.inflame | W:Hives
+Acantholysis {acantholytic cells} | sign | path histo | H | skin.inflame | W:Pemphigus_vulgaris W:Desmosome
+Acanthosis {epidermal hyperplasia, epidermal thickening} | sign | path histo | H | skin.inflame | W:Stratum_spinosum W:Epidermis W:Acanthosis_nigricans W:Psoriasis
+Spongiosis {epidermal intercellular edema, epidermal edema} | sign | path histo | H | skin.inflame | W:Dermatitis
+Hyperkeratosis {thickened stratum corneum} | sign | path histo | H | skin.inflame | -
+Parakeratosis | sign | path histo | H | skin.inflame | -

@@ -1,0 +1,63 @@
+Iron deficiency anemia {ida, iron deficiency} | dx | path nutr | H | multi.nutrition | -
+Sickle cell disease {sickle cell anemia, scd, hbss} | dx | path gen | H | - | -
+Beta thalassemia major {cooley anemia, thalassemia major, cooley's anemia, transfusion-dependent beta thalassemia} | dx | path gen | H | - | -
+Beta thalassemia minor {beta thalassemia trait, thalassemia minor, beta-thalassemia minor} | dx | path gen | H | - | -
+Alpha thalassemia {alpha-thalassemia, alpha thal} | dx | path gen | H | - | -
+Anemia of chronic disease {anemia of inflammation, acd, anemia of chronic inflammation} | dx | path | H | - | N:C35659
+G6PD deficiency {glucose-6-phosphate dehydrogenase deficiency, g6pd, favism} | dx | path biochem | H | multi.biochem | -
+Hereditary spherocytosis {hs, minkowski-chauffard disease} | dx | path gen | H | - | -
+Lead poisoning {plumbism, saturnism, lead toxicity} | dx | path biochem | H | multi.toxin | -
+Megaloblastic anemia {megaloblastic anaemia} | dx | path nutr | H | - | -
+Pernicious anemia {addison-biermer anemia, autoimmune gastritis anemia} | dx | path immuno | H | gi.upper multi.nutrition | -
+Vitamin B12 deficiency {b12 deficiency, cobalamin deficiency, cobalamin deficiency anemia} | dx | nutr path | H | multi.nutrition | -
+Folate deficiency {folic acid deficiency, vitamin b9 deficiency, folate deficiency anemia} | dx | nutr path | H | multi.nutrition | -
+Sideroblastic anemia {x-linked sideroblastic anemia} | dx | path biochem | H | - | -
+Pyruvate kinase deficiency {pk deficiency} | dx | path biochem | H | multi.biochem | -
+Paroxysmal nocturnal hemoglobinuria {pnh, marchiafava-micheli syndrome} | dx | path immuno | H | heme.clot | -
+Warm autoimmune hemolytic anemia {warm aiha, waiha, warm antibody hemolytic anemia} | dx | path immuno | H | - | N:C162611 W:Warm_antibody_autoimmune_hemolytic_anemia
+Cold agglutinin disease {cold aiha, cold autoimmune hemolytic anemia, cold agglutinin syndrome} | dx | path immuno | H | - | -
+Microangiopathic hemolytic anemia {maha, microangiopathic anemia} | dx | path | H | heme.count | N:C75545 W:Intravascular_hemolysis
+Acute intermittent porphyria {aip, porphobilinogen deaminase deficiency} | dx | path biochem | H | multi.biochem | -
+Porphyria cutanea tarda {pct, uroporphyrinogen decarboxylase deficiency} | dx | path biochem | H | skin.injury | -
+Methemoglobinemia {methaemoglobinemia} | dx | path physio | H | multi.toxin | -
+Hemoglobin C disease {hbc disease, hbcc, hemoglobin cc disease} | dx | path gen | H | - | -
+Sickle cell trait {hbas, sickle trait} | dx | path gen | H | - | -
+Hemoglobin H disease {hbh disease, hbh, hemoglobin h} | dx | path gen | H | - | -
+Hemoglobin Barts {hb barts, hb bart's, hemoglobin bart's hydrops fetalis, hemoglobin bart} | dx | path gen | H | ob.newborn | -
+Orotic aciduria {hereditary orotic aciduria, umps deficiency} | dx | biochem path | H | multi.biochem | -
+Aplastic crisis {transient aplastic crisis} | dx | path micro | H | - | W:Reticulocytopenia
+Vaso-occlusive crisis {vasoocclusive crisis, sickle cell pain crisis, sickle cell crisis} | dx | path | H | - | -
+Acute chest syndrome {acs} | dx | path | H | pulm.vascular | -
+Splenic sequestration {splenic sequestration crisis, sequestration crisis} | dx | path | H | - | -
+Autosplenectomy {functional asplenia, splenic autoinfarction} | dx | path | H | - | -
+Coombs test {direct coombs test, direct antiglobulin test, dat, antiglobulin test} | sign | immuno path | H | heme.transfuse | -
+Hemoglobin electrophoresis {hb electrophoresis} | sign | path | H | - | -
+Total iron-binding capacity {tibc} | sign | path | H | - | -
+Osmotic fragility test {osmotic fragility, erythrocyte osmotic fragility test} | sign | path | H | - | -
+Intravascular hemolysis {intravascular haemolysis} | idea | path | H | heme.transfuse | -
+Extravascular hemolysis {extravascular haemolysis, splenic hemolysis} | idea | path | H | heme.transfuse | M:D006461 W:Hemolysis
+Anemia of chronic kidney disease {anemia of ckd, renal anemia} | dx | path physio | H | renal.failure | N:C194995
+Diamond-Blackfan anemia {dba, congenital hypoplastic anemia} | dx | path gen | H | heme.count | -
+Dactylitis {hand-foot syndrome, sausage digit} | sign | path | L | msk.inflame | -
+Hereditary elliptocytosis {elliptocytosis, ovalocytosis} | dx | path gen | L | - | -
+Erythropoietic protoporphyria {epp, ferrochelatase deficiency} | dx | path biochem | L | skin.injury | -
+Congenital erythropoietic porphyria {cep, gunther disease} | dx | path biochem | L | - | -
+Paroxysmal cold hemoglobinuria {pch, donath-landsteiner syndrome, donath-landsteiner hemolytic anemia} | dx | path immuno | L | - | H:ORPHA:90035
+Hemoglobin E {hbe, hemoglobin e disease} | dx | path gen | L | - | -
+March hemoglobinuria {foot-strike hemolysis, runner's hemolysis} | dx | path | L | heme.count | W:Nephritis W:Hemoglobinuria
+Hemosiderinuria {urine hemosiderin} | sign | path | L | - | -
+Koilonychia {spoon nails, spoon nail} | sign | path nutr | L | skin.gland | -
+Hereditary persistence of fetal hemoglobin {hpfh} | dx | gen path | L | - | -
+Hemoglobin SC disease {hbsc, hbsc disease, sickle cell-hemoglobin c disease} | dx | path gen | L | - | -
+Sickle cell-beta thalassemia {sickle beta thalassemia, hbs-beta thalassemia, sickle beta-thal} | dx | path gen | L | - | -
+Beta thalassemia intermedia {thalassemia intermedia, non-transfusion-dependent beta thalassemia} | dx | path gen | L | - | H:ORPHA:231222
+Variegate porphyria {vp, protoporphyrinogen oxidase deficiency} | dx | path biochem | L | - | -
+Hereditary coproporphyria {hcp, coproporphyrinogen oxidase deficiency} | dx | path biochem | L | - | -
+Porphobilinogen {pbg, urinary porphobilinogen} | mol | biochem path | L | multi.biochem | -
+Hereditary stomatocytosis {hereditary xerocytosis, stomatocytosis} | dx | path gen | L | - | H:ORPHA:3202 H:ORPHA:3203
+Burton line {burton's line, blue gum line} | sign | path | L | multi.toxin | W:Burton's_line
+Myelophthisic anemia {myelophthisis, myelophthisic process} | dx | path | L | heme.tumor | -
+Congenital dyserythropoietic anemia {cda} | dx | path gen | L | - | -
+Mentzer index | sign | path | L | - | -
+Hemoglobinuria {hemoglobin in urine} | sign | path | L | renal.normal | -
+Pure red cell aplasia {prca, red cell aplasia} | dx | path | L | heme.count | -

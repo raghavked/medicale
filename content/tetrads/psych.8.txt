@@ -1,0 +1,63 @@
+@t8_crises | pharm path | psych.drugs | H
+Neuroleptic malignant syndrome: Lead-pipe rigidity | Bromocriptine can treat it | Sudden loss of levodopa | Evolves over several days
+Serotonin syndrome: Clonus | Cyproheptadine can treat it | SSRI taken with linezolid | Antidepressant plus tramadol
+Anticholinergic toxicity: Dry skin and mouth | Physostigmine is an antidote | Urinary retention | Diphenhydramine overdose
+Tyramine crisis on an MAOI: Aged cheese sets it off | Severe headache after eating | Cured meats set it off | Food releases norepinephrine
+> An MAOI can lead to two crises: with tyramine-rich food, a surge of norepinephrine; with a second serotonergic drug, clonus. Stiffness that builds over days, without clonus, points to dopamine loss.
+~ W:Neuroleptic_malignant_syndrome W:Serotonin_syndrome W:Hyperthermia W:Linezolid W:Vortioxetine W:Tramadol W:Anticholinergic M:D064807 M:D010830 W:Diphenhydramine W:Tyramine W:Phenelzine
+
+@t8_movement | pharm path | psych.drugs | H
+Acute dystonia: Neck twisted to one side | Upward deviation of the eyes | Laryngospasm | Sustained contraction, early
+Akathisia: Constant pacing | Propranolol can help | Shifts from foot to foot | Inner restlessness
+Drug-induced parkinsonism: Masked facies | Shuffling gait | Stooped posture | Bradykinesia
+Tardive dyskinesia: Lip smacking | Repetitive grimacing | Valbenazine can help | Months to years of drug use
+> Timing and type of movement sort these out: a held spasm early, restless legs, slowness, then repeated mouth movements after long use. Propranolol helps the restless form; valbenazine helps the late one.
+~ W:Extrapyramidal_symptoms W:Dyskinesia W:Oculogyric_crisis W:Torticollis W:Akathisia W:Tardive_dyskinesia W:Valbenazine
+
+@t8_antidepressants | pharm | psych.drugs | H
+Bupropion: Aids smoking cessation | Avoid in bulimia nervosa | Cathinone-type structure | Acts as an NDRI
+Fluoxetine: Approved for bulimia nervosa | Approved in depressed children | Active metabolite lasts days | Sold combined with olanzapine
+Mirtazapine: Blocks presynaptic α2 | Increased appetite and weight | Blocks 5-HT3 | Tetracyclic structure
+Trazodone: Priapism | 5-HT2A block, weak SERT block | Faintness from α1 block | Metabolized to active mCPP
+> Bulimia splits two of these drugs: fluoxetine is approved for it, while bupropion can cause seizures and is avoided. Two others split the α receptors: mirtazapine blocks α2 and trazodone blocks α1.
+~ W:Bupropion W:Fluoxetine W:Olanzapine/fluoxetine W:Mirtazapine M:D000078785 W:Trazodone
+
+@t8_antipsychotics | pharm | psych.drugs | H
+Clozapine: Regular neutrophil counts | Myocarditis | Approved to cut suicide risk | For treatment resistance
+Aripiprazole: Partial agonist at D2 | Best for reducing prolactin | For irritability in autism | Add-on for major depression
+Haloperidol: Butyrophenone | High-potency typical drug | Most extrapyramidal effects | Has a decanoate injection
+Chlorpromazine: Phenothiazine | Low-potency typical drug | First antipsychotic sold | Part of tetanus treatment
+> Among typical drugs, high potency means more movement effects, and low potency means more sedation and dry mouth. Aripiprazole partly switches D2 on, which helps to keep prolactin low.
+~ W:Clozapine W:Aripiprazole W:Haloperidol W:Chlorpromazine
+
+@t8_stabilizers | pharm path | psych.drugs | H
+Lithium: Goiter | Nephrogenic diabetes insipidus | Hyperparathyroidism | Ebstein anomaly in the fetus
+Valproate: Blocks histone deacetylases | Black box on pancreatitis | Polycystic ovary syndrome | L-carnitine for its overdose
+Carbamazepine: HLA-B*1502 predicts its rash | Trigeminal neuralgia | Hyponatremia with SIADH | Makes the pill less effective
+Lamotrigine: The pill lowers its level | Valproate raises its rash risk | Not for acute mania | Blocks dihydrofolate reductase
+> Birth control pills matter both ways: carbamazepine lowers the pill's hormones, while the pill's estrogen lowers lamotrigine. Lithium blocks ADH action in the kidney; carbamazepine can cause SIADH.
+~ W:Lithium_(medication) O:pharmacology/13-3-mood-stabilizers W:Hyperparathyroidism W:Ebstein's_anomaly W:Valproate W:Carbamazepine W:Lamotrigine
+
+@t8_receptors | pharm physio | psych.drugs | H
+Comes from blocking D2 receptors: Galactorrhea | Amenorrhea | Masked facies | Cogwheel rigidity
+Comes from blocking M receptors: Dry mouth | Constipation | Loss of accommodation | Urinary retention
+Comes from blocking α1 receptors: Fainting on standing | Priapism | Nasal congestion | Floppy iris in eye surgery
+Comes from blocking SERT: Delayed ejaculation | Easy bleeding | SIADH | Nausea and diarrhea
+> One tricyclic or low-potency antipsychotic can do several of these at once. Platelets must take up their serotonin from plasma, so blocking the transporter weakens the plug.
+~ W:Galactorrhea W:Hyperprolactinaemia W:Extrapyramidal_symptoms W:Parkinsonism W:Anticholinergic W:Prazosin W:Orthostatic_hypotension W:Trazodone W:Intraoperative_floppy_iris_syndrome W:Selective_serotonin_reuptake_inhibitor W:Vilazodone W:Vasopressin W:Serotonin
+
+@t8_stimulants | pharm | psych.drugs | H
+Monoamine releaser, or its prodrug: Amphetamine | Methamphetamine | Lisdexamfetamine | MDMA
+Blocks DAT without releasing dopamine: Methylphenidate | Cocaine | Modafinil | Solriamfetol
+α2-Adrenergic agonist: Guanfacine | Clonidine | Dexmedetomidine | Tizanidine
+Selective norepinephrine reuptake blocker: Atomoxetine | Viloxazine | Reboxetine | Maprotiline
+> ADHD drugs come from all four groups: lisdexamfetamine, methylphenidate, guanfacine and atomoxetine. Amphetamines push monoamines out of the nerve ending; methylphenidate only stops their return.
+~ W:Amphetamine W:Methamphetamine W:Lisdexamfetamine W:MDMA W:Methylphenidate W:Cocaine W:Modafinil W:Solriamfetol W:Guanfacine W:Clonidine W:Dexmedetomidine W:Tizanidine W:Atomoxetine W:Viloxazine W:Reboxetine W:Maprotiline
+
+@t8_interactions | pharm | psych.drugs | H
+Raises the lithium level: Ibuprofen | Lisinopril | Hydrochlorothiazide | Low sodium diet
+Inducer of liver P450: Carbamazepine | Phenobarbital | Phenytoin | Rifampin
+Strong inhibitor of CYP2D6: Fluoxetine | Paroxetine | Bupropion | Quinidine
+Serotonergic, but not psychiatric: Linezolid | Tramadol | Meperidine | Sumatriptan
+> Two antibiotics land in different groups: rifampin speeds up liver enzymes, while linezolid weakly blocks MAO and can cause serotonin syndrome. The kidney saves lithium along with sodium when sodium runs low.
+~ W:Lithium_carbonate W:Lithium_(medication) W:Lithium_toxicity O:pharmacology/18-6-diuretics W:Abiraterone_acetate W:Rifampicin W:Trazodone W:Paroxetine W:Linezolid W:Serotonin_syndrome W:Tramadol W:Sumatriptan

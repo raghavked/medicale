@@ -1,0 +1,231 @@
+%map bcell | B cell development and its cancers | Stage | Found mostly in | Antibody on its surface | CD20
+%levels Stem cell | Lymphoid progenitor | Pro-B cell | Pre-B cell | Immature B cell | Transitional B cell | Mature resting B cell | Newly activated B cell | Germinal center | Memory | On the way to plasma cell | Plasma cell
+%site hsc | Hematopoietic stem cell {hsc, blood stem cell, stem cell, multipotent stem cell, bone marrow stem cell} | 1 | Bone marrow | None | No
+%site clp | Common lymphoid progenitor {lymphoid progenitor cell, clp, lymphoid stem cell} | 2 | Bone marrow | None | No
+%site prob | Pro-B cell {pro b cell, progenitor b cell} | 3 | Bone marrow | None | No
+%site preb | Pre-B cell {pre b cell, precursor b cell} | 4 | Bone marrow | Heavy chain only | Yes
+%site imm | Immature B cell | 5 | Bone marrow | IgM | Yes
+%site trans | Transitional B cell {t1 b cell, t2 b cell} | 6 | Blood and spleen | IgM | Yes
+%site naive | Naive follicular B cell {naive b cell, follicular b cell, mature naive b cell, mantle zone b cell, mantle cell} | 7 | Lymph nodes | IgM and IgD | Yes
+%site mz | Marginal zone B cell {marginal zone lymphocyte} | 7 | Blood and spleen | IgM | Yes
+%site b1 | B1 cell {b-1 cell, b1 b cell, b1a cell} | 7 | Other tissues | IgM | Yes
+%site act | Newly activated B cell {activated b cell, activated naive b cell} | 8 | Lymph nodes | IgM and IgD | Yes
+%site gc | Germinal center B cell {centroblast, centrocyte, germinal center cell, follicular center cell} | 9 | Lymph nodes | Class being switched | Yes
+%site rs | Reed-Sternberg cell {hodgkin reed-sternberg cell, hodgkin cell} | 9 | Lymph nodes | None | Mostly no
+%site mem | Memory B cell | 10 | Blood and spleen | Often IgG or IgA | Yes
+%site lpl | Lymphoplasmacytic cell {lymphoplasmacytoid cell} | 11 | Bone marrow | IgM | Yes
+%site pblast | Plasmablast {immature plasma cell} | 11 | Blood and spleen | Little | Mostly no
+%site shortp | Short-lived plasma cell {lymph node plasma cell} | 12 | Lymph nodes | Little | No
+%site longp | Long-lived plasma cell {plasma cell, bone marrow plasma cell, mature plasma cell, myeloma cell} | 12 | Bone marrow | Little | No
+
+@l_bc_cml | path gen | heme.tumor | H | hsc
+A 55-year-old man feels full after small meals, and his spleen is large.
+His white count is 140,000, with neutrophils of every age and many basophils.
+Chromosome 22 is short, and an always active tyrosine kinase is made.
+If it turns acute, the blasts can even carry CD10, a marker of early lymphoid cells.
+Find the one cell whose offspring could be neutrophils, basophils and lymphoid cells.
+> CML starts in a hematopoietic stem cell, so t(9;22) reaches many lines and even a blast crisis can look lymphoid.
+~ W:Chronic_myelogenous_leukemia W:Hematopoietic_stem_cell M:D010677 W:Neprilysin W:Acute_lymphoblastic_leukemia
+
+@l_bc_pnh | path gen | heme.anemia | H | hsc
+A 34-year-old woman passes dark red urine in the morning.
+She is anemic, and a clot blocks a vein of her liver.
+Red cells, white cells and platelets all lack CD55 and CD59.
+A mutation in PIGA, acquired in one cell, removed the anchor for these proteins.
+Name the cell in which the mutation arose.
+> In PNH one stem cell gains a PIGA mutation; every line it makes lacks GPI-anchored shields against complement.
+~ W:Paroxysmal_nocturnal_hemoglobinuria W:Hematopoietic_stem_cell W:CD59
+
+@l_bc_clpdish | physio immuno | heme.normal | L | clp
+A lab sorts one rare cell type from normal marrow.
+Grown with the right signals, a single cell gives rise to T cells.
+Its sister cells turn into NK cells or into B cells.
+No red cell, neutrophil or platelet ever appears in the dish.
+> The common lymphoid progenitor makes B, T and NK cells but has lost the power to make myeloid cells.
+~ N:C13012 M:D054503 W:Haematopoietic_system
+
+@l_bc_rag | immuno gen | imm.deficiency | H | prob
+A 3-month-old girl has thrush, chronic diarrhea and pneumonia, and fails to gain weight.
+Her blood has NK cells but almost no T cells and no B cells.
+She cannot cut DNA to rearrange her antigen receptor genes.
+In her marrow, the B line stops when a D segment should join a J segment.
+No heavy chain is ever made, inside the cell or on its surface.
+> Without RAG1 or RAG2, B cells stall before a heavy chain exists. T cells fail too, and NK cells are spared.
+~ D:0090013 W:Recombination-activating_gene W:V(D)J_recombination W:Severe_combined_immunodeficiency
+
+@l_bc_xla | immuno gen | imm.deficiency | H | preb
+A 9-month-old boy has his third ear infection and now has pneumonia.
+He was well for his first six months; an uncle died young of infection.
+He has almost no tonsil tissue, no B cells in blood and very low IgG, IgA and IgM.
+His marrow does make early B-line cells, and these hold heavy chain inside.
+A tyrosine kinase that should relay their first receptor signal is broken.
+> In XLA, BTK cannot pass on the pre-B receptor signal, so cells stop at the pre-B stage. T cells are normal.
+~ W:X-linked_agammaglobulinemia W:Bruton's_tyrosine_kinase W:Immunoglobulin_heavy_chain
+
+@l_bc_ball | path immuno | heme.tumor | H | preb
+A 4-year-old boy is pale, has bruises and refuses to walk because his legs hurt.
+His blood is full of blasts with scant cytoplasm.
+The blasts carry TdT, CD10 and CD19 but no myeloperoxidase.
+Some heavy chain is found inside them, yet no light chain is made.
+> Most childhood ALL comes from B precursors: TdT marks immature lymphoid cells, and CD10 (CALLA) is found in most cases.
+~ W:Acute_lymphoblastic_leukemia W:Immunoglobulin_heavy_chain W:Lymphoma N:C8644
+
+@l_bc_editing | immuno | imm.normal | H | imm
+A mouse is bred so that all its B cells first bind a protein on its own cells.
+In the bone marrow, some of these cells die.
+Others switch their recombination genes back on and swap the light chain.
+The survivors leave with a receptor that no longer binds self.
+At this checkpoint the cells carry IgM but not yet IgD.
+> Central B cell tolerance acts on immature B cells: receptor editing, deletion or anergy before they leave the marrow.
+~ W:Receptor_editing W:B_cell W:Isotype_(immunology) W:Transitional_B_cell
+
+@l_bc_transit | immuno | imm.normal | L | trans
+Researchers track B cells that have just left the bone marrow of a volunteer.
+The cells are in the blood, but they do not yet respond like finished B cells.
+They carry much CD24, CD38 and CD10.
+Many die in a second check for self-reactive receptors.
+In the spleen the survivors gain IgD and choose one of two fates.
+> Transitional B cells finish in the spleen, where they become follicular or marginal zone B cells.
+~ W:Transitional_B_cell W:B_cell
+
+@l_bc_mcl | path gen | heme.tumor | H | naive
+A 66-year-old man has swollen nodes in many places and night sweats.
+Colonoscopy shows dozens of small polyps made of lymphocytes.
+The cells carry CD20 and CD5 but not CD23.
+A t(11;14) drives cyclin D1.
+The normal partner of this cell has not met antigen and rings the germinal center.
+> Mantle cell lymphoma arises from CD5+ B cells that have not entered the germinal center; cyclin D1 pushes G1 into S.
+~ W:Mantle_cell_lymphoma W:Mantle_zone D:0050746
+
+@l_bc_splenectomy | immuno micro | heme.normal | H | mz
+A 29-year-old man lost an abdominal organ in a car crash two years ago.
+He now has fever and chills, and hours later he is in shock.
+Gram-positive diplococci grow from his blood.
+He lacks the B cells that answer capsule sugars quickly, without T cell help.
+Those cells once sat at the border between the red and the white pulp.
+> Marginal zone B cells of the spleen make fast IgM against blood-borne encapsulated bacteria.
+~ W:Asplenia W:Marginal_zone_B-cell W:Marginal_zone W:Streptococcus_pneumoniae
+
+@l_bc_malt | path micro | gi.tumor | H | mz
+A 57-year-old woman has had dull upper belly pain for months.
+Endoscopy shows thick stomach folds, and curved bacteria are present.
+Biopsy shows sheets of small B cells that invade the glands.
+While the tumor is confined to the stomach, clearing the bacteria is the first treatment.
+Its cells match those at the outer edge of a follicle, beyond the mantle.
+> Gastric MALT lymphoma is driven by H. pylori and arises from marginal zone B cells.
+~ W:MALT_lymphoma W:Helicobacter_pylori W:Marginal_zone_B-cell_lymphoma
+
+@l_bc_b1 | immuno | imm.normal | L | b1
+A mouse has never been infected or vaccinated, yet IgM is found in its blood.
+The IgM binds weakly to sugars that many microbes share.
+The cells that make it need no T cell help.
+They first appear in the fetus and renew themselves outside the marrow.
+Many of them carry CD5.
+> B1 cells form before birth, renew themselves and pour out natural IgM without prior exposure.
+~ W:B1_cell W:B_cell
+
+@l_bc_higm1 | immuno gen | imm.deficiency | H | act
+A 10-month-old boy has pneumonia caused by Pneumocystis.
+His IgM is high, while his IgG, IgA and IgE are very low.
+His B cells are normal: they bind antigen and show its peptides to helper T cells.
+His T cells cannot send back the CD40 ligand signal.
+Find the B cell stage that waits for this signal, before a germinal center forms.
+> In X-linked hyper-IgM syndrome, B cells meet antigen but get no CD40L, so germinal centers and class switching fail.
+~ W:Hyper-IgM_syndrome_type_1 W:Hyper_IgM_syndrome W:B_cell W:Memory_B_cell
+
+@l_bc_burkitt | path micro | heme.tumor | H | gc
+A 6-year-old boy from Uganda has a fast-growing mass in his jaw.
+His tumor carries Epstein-Barr virus.
+Under the microscope, pale macrophages dot a dark sheet of dividing cells.
+A t(8;14) puts MYC beside the heavy chain gene.
+The cells carry CD10 and BCL6, like B cells that divide inside a busy follicle.
+> Burkitt lymphoma arises from germinal center B cells; MYC drives nearly every cell to divide.
+~ W:Burkitt_lymphoma W:Neprilysin W:Epstein–Barr_virus–associated_lymphoproliferative_diseases
+
+@l_bc_fl | path gen | heme.tumor | H | gc
+A 60-year-old woman has painless neck nodes that swell and shrink over years.
+A node is packed with round nodules that crowd out its normal structure.
+Most of the cells are small, with a cleft in the nucleus.
+A t(14;18) keeps BCL2 switched on.
+Cells that should die after failing the test for high affinity live on.
+> Follicular lymphoma copies the germinal center: centrocytes and centroblasts that BCL2 protects from apoptosis.
+~ W:Follicular_lymphoma W:Affinity_maturation W:Lymphoma W:B-cell_lymphoma
+
+@l_bc_aid | immuno gen | imm.deficiency | L | gc
+A 5-year-old girl has had many bacterial sinus and lung infections.
+Her IgM is high, and her IgG and IgA are very low.
+Her T cells carry working CD40 ligand.
+Her B cells lack a deaminase that turns cytosine into uracil in antibody genes.
+Find the cell that should use it to switch class and to fine-tune its receptor.
+> AID drives class switching and somatic hypermutation in germinal center B cells; losing it causes hyper-IgM type 2.
+~ W:Hyper-IgM_syndrome_type_2 W:Activation-induced_cytidine_deaminase
+
+@l_bc_hodgkin | path | heme.tumor | H | rs
+A 24-year-old woman has a painless, rubbery lump above her collarbone.
+She has lost weight and wakes at night in soaked sheets.
+Most cells in the node are normal lymphocytes, eosinophils and plasma cells.
+Among them are a few giant cells with two nuclei and large nucleoli.
+They carry CD30 and CD15; they began as B cells but no longer make antibody.
+> Reed-Sternberg cells are crippled germinal center B cells: CD30+, CD15+, and mostly without B cell proteins.
+~ W:Hodgkin_lymphoma W:Reed–Sternberg_cell
+
+@l_bc_ebv | micro immuno | multi.virus | L | mem
+A 19-year-old student recovers from fever, sore throat and swollen neck nodes.
+Years later he feels well, but his saliva still sheds the virus now and then.
+The virus infects B cells by way of CD21.
+It hides for life in a quiet, long-lived B cell that circulates in blood.
+The host cell already went through a germinal center reaction.
+> Epstein-Barr virus stays latent in memory B cells, where it makes almost no protein for T cells to see.
+~ W:Epstein–Barr_virus W:Memory_B_cell W:Infectious_mononucleosis
+
+@l_bc_booster | immuno | imm.normal | H | mem
+A 40-year-old farmer steps on a nail and gets a tetanus booster.
+He was last vaccinated 12 years ago.
+Within days his IgG climbs far faster and higher than after his first shot.
+The cells behind this rise had been resting and made no antibody in between.
+> Memory B cells rest for years, then respond faster and with better-fitting IgG on the next exposure.
+~ W:Memory_B_cell W:Naive_B_cell O:microbiology/18-4-b-lymphocytes-and-humoral-immunity W:Tetanus_vaccine
+
+@l_bc_wm | path | heme.tumor | H | lpl
+A 71-year-old man has nosebleeds, headaches and blurred vision.
+His liver, spleen and lymph nodes are enlarged.
+A large antibody made of five joined units thickens his blood.
+The marrow holds cells that look partly like small lymphocytes, partly like plasma cells.
+> Waldenström macroglobulinemia secretes IgM, so thick blood is the problem; bone lesions point to myeloma instead.
+~ W:Waldenström_macroglobulinemia N:C80307 W:Hyperviscosity_syndrome O:biology-2e/42-3-antibodies
+
+@l_bc_pel | path micro | imm.hiv | L | pblast
+A 44-year-old man with untreated HIV is short of breath.
+Fluid surrounds his lung, but scans show no solid mass.
+The fluid is full of large malignant cells that carry human herpesvirus 8.
+The cells are of B origin and divide fast.
+They have started toward antibody secretion but never reach the last stage.
+> Primary effusion lymphoma: HHV-8 drives plasmablasts that grow in body cavities of people with weak immunity.
+~ W:Primary_effusion_lymphoma
+
+@l_bc_short | immuno | imm.normal | L | shortp
+A mouse meets a protein antigen for the first time in a primary response.
+Some cells in its lymph nodes have a cartwheel nucleus and much rough ER.
+They secrete large quantities of antibody and no longer present antigen.
+They remain outside the bone marrow, unlike those made in a secondary response.
+Their lifespan is brief, so antibody from this group soon falls.
+> A first response makes plasma cells that stay in the node and soon die; later responses send long-lived ones to marrow.
+~ W:Plasma_cell W:B_cell
+
+@l_bc_myeloma | path | heme.tumor | H | longp
+A 68-year-old man has back pain, tiredness and a new rib fracture.
+His calcium and creatinine are high, and he is anemic.
+His red cells stack like coins on the smear.
+The serum shows a narrow spike of IgG, and films show punched-out holes in bone.
+The marrow is crowded with CD138-positive cells whose nuclei sit off center.
+> Multiple myeloma is a cancer of marrow plasma cells: high calcium, kidney injury, anemia and bone lesions.
+~ W:Multiple_myeloma W:Plasma_cell
+
+@l_bc_rituximab | pharm immuno | imm.drugs | H | longp
+A 38-year-old woman gets rituximab for an autoimmune disease.
+A month later no B cells can be found in her blood.
+Yet her IgG against measles, from a childhood vaccine, has not dropped.
+The cells that make this IgG lost CD20 when they matured.
+They sit in the marrow and can work there for decades.
+> Rituximab kills CD20+ B cells but spares plasma cells, so old antibody titers hold up for a long time.
+~ W:Rituximab W:Plasma_cell

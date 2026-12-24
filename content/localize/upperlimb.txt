@@ -1,0 +1,244 @@
+%map upperlimb | Nerves and muscles of the arm | Region | Kind | Nerve family | Moves mostly
+%levels Neck | Shoulder blade and chest wall | Shoulder and armpit | Upper arm | Elbow | Forearm | Wrist | Palm | Fingers
+%site accn | Accessory nerve {spinal accessory nerve, cranial nerve xi, cn xi, eleventh cranial nerve} | 1 | Nerve | Other | Shoulder
+%site uptr | Upper trunk of the brachial plexus {upper trunk, c5-c6 roots, c5 and c6 roots, c5 and c6, upper brachial plexus, erb point} | 1 | Nerve | Other | Shoulder
+%site lotr | Lower trunk of the brachial plexus {lower trunk, c8-t1 roots, c8 and t1 roots, c8 and t1, lower brachial plexus} | 1 | Nerve | Other | Thumb or fingers
+%site ltn | Long thoracic nerve {nerve to serratus anterior} | 2 | Nerve | Other | Shoulder
+%site ssn | Suprascapular nerve | 2 | Nerve | Other | Shoulder
+%site supra | Supraspinatus {supraspinatus muscle, supraspinatus tendon} | 2 | Muscle | Other | Shoulder
+%site axn | Axillary nerve {circumflex nerve} | 3 | Nerve | Other | Shoulder
+%site axrad | Radial nerve in the armpit {radial nerve in the axilla, radial nerve at the axilla, proximal radial nerve, high radial nerve} | 3 | Nerve | Radial | Elbow
+%site mcn | Musculocutaneous nerve | 4 | Nerve | Other | Elbow
+%site rad | Radial nerve in the spiral groove {radial nerve at the spiral groove, radial nerve in the radial groove, radial nerve at the midshaft of the humerus} | 4 | Nerve | Radial | Wrist
+%site bic | Biceps {biceps brachii, biceps muscle} | 4 | Muscle | Other | Elbow
+%site uln | Ulnar nerve in the cubital tunnel {ulnar nerve at the elbow, ulnar nerve at the medial epicondyle, proximal ulnar nerve} | 5 | Nerve | Ulnar | Thumb or fingers
+%site med | Median nerve at the elbow {median nerve at the pronator teres, proximal median nerve, high median nerve} | 5 | Nerve | Median | Thumb or fingers
+%site ecrb | Common extensor origin {extensor carpi radialis brevis, extensor carpi radialis brevis origin, lateral epicondyle, ecrb, common extensor tendon} | 5 | Tendon or fascia | Radial | Wrist
+%site flex | Common flexor origin {common flexor tendon, medial epicondyle, flexor-pronator origin} | 5 | Tendon or fascia | More than one | Wrist
+%site ain | Anterior interosseous nerve {ain} | 6 | Nerve | Median | Thumb or fingers
+%site pin | Posterior interosseous nerve {pin, deep branch of the radial nerve, deep radial nerve} | 6 | Nerve | Radial | Thumb or fingers
+%site ctm | Median nerve in the carpal tunnel {median nerve at the wrist, distal median nerve} | 7 | Nerve | Median | Thumb or fingers
+%site guy | Ulnar nerve in the Guyon canal {ulnar nerve at the wrist, guyon canal, ulnar tunnel, distal ulnar nerve} | 7 | Nerve | Ulnar | Thumb or fingers
+%site srn | Superficial branch of the radial nerve {superficial radial nerve} | 7 | Nerve | Radial | Nothing
+%site dq | First dorsal compartment tendons {abductor pollicis longus and extensor pollicis brevis, abductor pollicis longus, extensor pollicis brevis, first dorsal compartment} | 7 | Tendon or fascia | Radial | Thumb or fingers
+%site rec | Recurrent branch of the median nerve {recurrent median nerve, thenar branch of the median nerve, thenar branch} | 8 | Nerve | Median | Thumb or fingers
+%site int | Interossei of the hand {interossei, dorsal interossei, palmar interossei, interosseous muscles} | 8 | Muscle | Ulnar | Thumb or fingers
+%site pf | Palmar fascia {palmar aponeurosis} | 8 | Tendon or fascia | Other | Nothing
+%site fdp | Flexor digitorum profundus tendon {flexor digitorum profundus, fdp tendon, fdp, deep flexor tendon} | 9 | Tendon or fascia | More than one | Thumb or fingers
+%site ext | Terminal extensor tendon {extensor tendon, extensor digitorum tendon, extensor digitorum} | 9 | Tendon or fascia | Radial | Thumb or fingers
+
+@l_ul_accessory | anat | neuro.nerve | H | accn
+A 38-year-old woman had a lymph node taken from the posterior triangle of her neck last month.
+Now one shoulder hangs lower than the other.
+The shoulder blade sticks out more when she lifts her arm to the side.
+Turning her head against a hand is still strong.
+She cannot shrug that shoulder.
+> Beyond the sternocleidomastoid, the nerve crosses the posterior triangle to the trapezius. Cut there, shrugging fails but head turning is spared.
+~ W:Accessory_nerve_disorder W:Accessory_nerve W:Nerve_point_of_neck W:Winged_scapula
+
+@l_ul_erb | anat | ob.newborn | H | uptr
+A newborn moves only one arm after a hard delivery.
+His shoulders got stuck, and his head was pulled to one side.
+The still arm hangs at his side, rotated inward, with the palm facing back.
+The fingers grasp well, but the elbow does not bend and the shoulder does not abduct.
+Deltoid and biceps failed together: find the one spot that feeds them both.
+> Erb palsy: stretch between neck and shoulder tears the fibers of C5 and C6. The arm hangs straight, turned in and pronated.
+~ W:Erb's_palsy N:C116723 W:Brachial_plexus_injury W:Shoulder_dystocia
+
+@l_ul_klumpke | anat | msk.trauma | H | lotr
+A 24-year-old climber slips and breaks his fall by grabbing a branch overhead.
+His arm is yanked straight up as his body drops.
+Afterward his shoulder and elbow work well.
+His hand looks like a claw, and all its small muscles are weak, those of the thumb too.
+No single nerve explains it: the two last roots that serve the arm were torn.
+> Klumpke palsy: a sudden upward pull on the raised arm injures C8 and T1. All the intrinsic hand muscles suffer, not only the ulnar ones.
+~ W:Brachial_plexus_injury N:C116724 W:Ulnar_claw W:Brachial_plexus W:Recurrent_branch_of_the_median_nerve
+
+@l_ul_wing | anat | female.breast | H | ltn
+A 51-year-old woman had breast cancer surgery six weeks ago.
+The surgeon cleared the lymph nodes of her armpit.
+Sensation and shoulder shrugging are normal.
+She has trouble reaching forward to push a heavy door.
+When she leans on a wall, the inner edge of her shoulder blade lifts off the ribs.
+> The nerve to the serratus anterior runs unprotected down the side of the chest. Losing it makes the scapula wing.
+~ W:Long_thoracic_nerve W:Serratus_anterior_muscle W:Winged_scapula W:Accessory_nerve
+
+@l_ul_suprascap | anat | neuro.nerve | L | ssn
+A 29-year-old man has a deep ache at the back of one shoulder.
+Two hollows have appeared on his shoulder blade, one above its spine and one below.
+Turning his arm outward is weak, and so is starting to lift it sideways.
+Past the first 15 degrees his deltoid lifts the arm with full force.
+The trouble lies in a narrow notch at the top edge of the shoulder blade.
+> One nerve feeds both the supraspinatus and the infraspinatus. Trapped in its notch, it wastes both and spares the deltoid.
+~ W:Suprascapular_nerve W:Supraspinatus_muscle W:Infraspinatus_muscle
+
+@l_ul_cuff | anat path | msk.wear | H | supra
+A 63-year-old man has months of shoulder pain that is worst when he sleeps on that side.
+Skin sensation is normal in the whole arm.
+With his arm raised to the side at 90 degrees, he cannot lower it slowly; it drops.
+On the film the head of the humerus rides high, close to the acromion.
+Ultrasound shows a tear in the tendon that starts abduction.
+> The tendon that runs under the acromion to the greater tubercle is among the most often torn of the rotator cuff.
+~ W:Supraspinatus_muscle W:Rotator_cuff_tear W:Suprascapular_nerve W:Dislocated_shoulder
+
+@l_ul_axillary | anat | msk.trauma | H | axn
+A 20-year-old hockey player falls, and his shoulder slips out toward the front.
+It is put back, but the shoulder looks flat instead of round.
+His elbow and wrist move with full force.
+He can lift his arm a little to the side, then no further.
+A patch of skin over the lower deltoid is numb.
+> An anterior shoulder dislocation stretches the nerve that winds around the surgical neck of the humerus to the deltoid and teres minor.
+~ W:Axillary_nerve W:Dislocated_shoulder W:Axillary_nerve_palsy
+
+@l_ul_crutch | anat | neuro.nerve | H | axrad
+A 45-year-old man has used crutches for five weeks, and they are too tall for him.
+He leans on their tops when he walks.
+Now his hand hangs limp, and he cannot straighten his fingers.
+The back of his hand is numb, but his deltoid is strong.
+He cannot straighten his elbow either, so the damage lies above the branches to the triceps.
+> Crutch palsy hits the nerve before it feeds the triceps. In a fracture of the humeral shaft, elbow extension is usually spared.
+~ W:Radial_nerve W:Radial_nerve_dysfunction W:Wrist_drop W:Axillary_nerve
+
+@l_ul_musculocut | anat | neuro.nerve | H | mcn
+A 26-year-old man has a weak arm after a week of heavy curls at the gym.
+Moving his neck does not hurt, and his grip is normal.
+The skin on the thumb side of his forearm tingles, but his hand feels normal.
+Bending the elbow against resistance is weak and painful.
+The nerve that pierces the coracobrachialis is stretched.
+> It feeds the coracobrachialis, biceps and brachialis, then ends as the skin nerve of the lateral forearm.
+~ W:Musculocutaneous_nerve W:Lateral_cutaneous_nerve_of_forearm M:D009138
+
+@l_ul_humerus | anat | msk.trauma | H | rad
+A 34-year-old woman breaks the middle of her humerus in a car crash.
+The deep brachial artery runs along the bone beside the injured structure.
+She can straighten her elbow against force.
+Her hand hangs, and she cannot raise the wrist or straighten the fingers.
+The back of her hand is numb over the first web space.
+> Midshaft fractures and Saturday night palsy hit the nerve where it hugs the bone. The triceps is usually spared, because its branches leave higher up.
+~ W:Radial_nerve W:Radial_nerve_dysfunction W:Wrist_drop W:Holstein–Lewis_fracture
+
+@l_ul_cubital | anat | neuro.nerve | H | uln
+A 47-year-old man at a call center rests on his bent elbows all day.
+His little finger and half of his ring finger tingle.
+The back of the hand on that side is numb too.
+To hold a sheet of paper between thumb and index, he has to bend the tip of the thumb.
+A tap behind the medial epicondyle sends a shock to his little finger.
+> The nerve lies just under the skin behind the medial epicondyle. Froment sign shows that the adductor pollicis is weak.
+~ W:Ulnar_nerve_entrapment W:Ulnar_nerve W:Cubital_tunnel W:Froment's_sign M:D020430 W:Ulnar_claw W:Medial_epicondyle_of_the_humerus
+
+@l_ul_pronator | anat | neuro.nerve | L | med
+A 41-year-old plumber has an aching forearm and drops his tools.
+Turning the palm down against resistance is weak and brings on the pain.
+Thumb, index and middle fingers are numb.
+The skin over the base of the thumb is numb as well, which a pinch at the wrist would spare.
+When he makes a fist, the index finger stays straight.
+> High lesions also hit pronation, finger flexion and the skin of the palm. The palmar branch leaves above the wrist, so carpal tunnel syndrome spares it.
+~ W:Pronator_teres_syndrome W:Median_nerve_palsy W:Median_nerve W:Carpal_tunnel_syndrome W:Hand_of_benediction
+
+@l_ul_tennis | path anat | msk.wear | H | ecrb
+A 44-year-old office worker has had elbow pain for two months.
+It came on slowly and runs down the back of the forearm.
+No finger is numb, and the elbow moves freely.
+Pressing on the bony bump at the outer side of the elbow hurts.
+Bending the wrist back against resistance brings on the pain.
+> Tennis elbow is a degenerative, not an inflammatory, change where the extensor carpi radialis brevis attaches to the lateral epicondyle.
+~ W:Tennis_elbow W:Extensor_carpi_radialis_brevis_muscle M:D013716
+
+@l_ul_golfer | path anat | msk.wear | L | flex
+A 39-year-old rock climber has a sore elbow after months of hard training.
+The pain sits at the inner side of the elbow.
+Resisted wrist extension does not hurt.
+Bending the wrist toward the palm against a hand does hurt, and so does pronation.
+The tender spot is the bony bump where five forearm muscles share one attachment.
+> Golfer's elbow: the muscles that flex the wrist and pronate the forearm start together at the medial epicondyle.
+~ W:Golfer's_elbow W:Tennis_elbow
+
+@l_ul_ain | anat | msk.trauma | H | ain
+A 7-year-old boy falls from the monkey bars onto his outstretched hand.
+His humerus is broken just above the elbow.
+His fingers are pink and have normal feeling everywhere.
+He cannot bend the last joint of his thumb.
+When he tries to make an OK sign, he pinches with the flat pads of both fingers.
+> This branch bends the tips of the thumb and index finger and has no skin area. A supracondylar fracture can injure it.
+~ W:Supracondylar_humerus_fracture W:Anterior_interosseous_nerve W:Anterior_interosseous_syndrome
+
+@l_ul_pin | anat | msk.trauma | L | pin
+A 30-year-old man breaks his upper ulna, and the head of the radius is dislocated.
+A day later he cannot straighten his fingers or thumb.
+His elbow straightens with full force.
+He can bend his wrist back, but the hand drifts toward the thumb side.
+No skin is numb, because the injured nerve only moves muscles at this point.
+> After it passes the supinator, the deep branch is motor only: finger drop without numbness. The wrist keeps its long radial extensor.
+~ W:Posterior_interosseous_nerve W:Monteggia_fracture W:Radial_nerve_dysfunction W:Brachioradialis
+
+@l_ul_carpal | anat path | neuro.nerve | H | ctm
+A 32-year-old woman in her third trimester wakes at night with a numb hand.
+Thumb, index and middle fingers tingle; the little finger does not.
+Feeling in the middle of the palm is normal.
+Holding her wrists fully bent brings on the tingling within a minute.
+Nine flexor tendons pass through the same narrow space as the squeezed nerve.
+> Carpal tunnel syndrome spares the skin of the palm, whose nerve branch passes above the flexor retinaculum.
+~ W:Carpal_tunnel_syndrome M:D002349
+
+@l_ul_guyon | anat | neuro.nerve | H | guy
+A 36-year-old man rode his bicycle across the country in four weeks.
+His ring and little fingers tingle.
+He cannot spread his fingers with force.
+The back of his hand feels normal, and tapping behind the elbow does nothing.
+The handlebar pressed the heel of his hand, between the pisiform and the hook of the hamate.
+> Handlebar palsy: the lesion is distal, so the skin on the back of the hand is spared, and clawing can be worse than in a lesion at the elbow.
+~ W:Ulnar_tunnel_syndrome W:Ulnar_nerve_entrapment W:Deep_branch_of_ulnar_nerve W:Ulnar_claw
+
+@l_ul_handcuff | anat | neuro.nerve | L | srn
+A 28-year-old man was held in tight handcuffs for several hours.
+Since then the skin near the anatomical snuffbox burns.
+The back of his thumb and index finger is numb.
+Moving the thumb does not make the pain worse.
+Every muscle of the hand and wrist has full strength.
+> Handcuffs or a tight watchband press a nerve that only feels skin. De Quervain syndrome hurts there too, but with thumb movement.
+~ W:Cheiralgia_paresthetica W:Radial_nerve_dysfunction
+
+@l_ul_dequervain | path anat | msk.wear | H | dq
+A 33-year-old woman with a two-month-old baby has pain at the wrist.
+It is on the thumb side and shoots into the forearm when she grips.
+No skin is numb.
+Closing her fist around the thumb and bending the wrist toward the little finger hurts sharply.
+The two sore cords form the thumb-side border of the anatomical snuffbox.
+> De Quervain syndrome affects the tendons of the abductor pollicis longus and extensor pollicis brevis in their shared sheath.
+~ W:De_Quervain_syndrome W:Anatomical_snuffbox W:Extensor_pollicis_brevis_muscle
+
+@l_ul_thenar | anat | neuro.nerve | H | rec
+A 58-year-old woman had surgery for carpal tunnel syndrome this morning.
+The ligament was cut too far toward the thumb.
+All her fingers now have normal feeling.
+She can bend the tip of her thumb and pinch paper firmly.
+But she cannot swing the thumb across to touch the tip of her little finger.
+> This small motor nerve feeds the thenar muscles. Cut it, and opposition is lost without any numbness.
+~ W:Recurrent_branch_of_the_median_nerve W:Ape_hand_deformity W:Carpal_tunnel_syndrome W:Opponens_pollicis_muscle W:Anterior_interosseous_nerve W:Froment's_sign
+
+@l_ul_dupuytren | path | msk.wear | H | pf
+A 61-year-old man with diabetes and heavy alcohol use has trouble putting on gloves.
+His ring finger has slowly bent toward the palm.
+It does not hurt, and it does not click or lock.
+Neither he nor the doctor can straighten it.
+A hard cord with puckered skin runs across the palm to the base of that finger.
+> Dupuytren contracture: abnormal connective tissue thickens this layer and pulls the ring and little fingers down.
+~ W:Dupuytren's_contracture M:D004387 W:Trigger_finger
+
+@l_ul_jersey | anat | msk.trauma | L | fdp
+A 19-year-old rugby player grabs an opponent's shirt as he runs away.
+He feels a pop in his ring finger.
+The finger can be straightened, and it bends at the middle joint.
+He cannot bend the last joint of that finger.
+There is a sore lump in the palm, where the torn end has slipped back.
+> Jersey finger: the flexor digitorum profundus is torn off the distal phalanx, most often in the ring finger.
+~ W:Jersey_finger W:Flexor_digitorum_profundus_muscle
+
+@l_ul_mallet | anat | msk.trauma | L | ext
+A ball hits a 22-year-old player on the end of an outstretched finger.
+There is pain and bruising at the back of the last joint.
+The middle joint moves normally, and no skin is numb.
+The end of the finger stays bent, and it does not straighten without a push.
+The X-ray shows a bit of bone pulled off the back of the last phalanx.
+> Mallet finger: forced bending tears the tendon off the back of the distal phalanx. A splint holds the tip straight.
+~ W:Mallet_finger W:Extensor_digitorum_muscle

@@ -1,0 +1,119 @@
+@t27_virus_coat | micro | gi.infect | H
+DNA virus: Hepatitis B virus | Cytomegalovirus | Herpes simplex virus | Adenovirus
+RNA virus with a naked capsid: Hepatitis A virus | Norovirus | Rotavirus | Echovirus
+RNA virus with an envelope: Hepatitis C virus | Hepatitis D virus | Mumps virus | Yellow fever virus
+One piece of a hepatitis virus: Surface antigen (HBsAg) | Delta antigen | NS5B polymerase | NS3/4A protease
+> Viruses that pass through stomach acid and stool usually have no envelope. Only one classic hepatitis virus has a DNA genome: hepatitis B.
+~ M:D006515 W:Hepatitis_B W:Cytomegalovirus W:Herpes_simplex_virus W:Adenoviridae W:Hepatitis_A W:Norovirus W:Rotavirus W:Echovirus W:Hepatitis_C W:Hepatitis_D M:D009109 W:Yellow_fever M:D035923 N:C101263 W:Ciluprevir W:HBsAg
+
+@t27_parasite_entry | micro | gi.infect | H
+Larva bores through skin: Strongyloides stercoralis | Necator americanus | Schistosoma mansoni | Schistosoma japonicum
+Egg is swallowed: Ascaris lumbricoides | Enterobius vermicularis | Trichuris trichiura | Echinococcus granulosus
+Larva is eaten in raw meat or fish: Taenia saginata | Trichinella spiralis | Diphyllobothrium latum | Clonorchis sinensis
+Single-celled, not a worm: Giardia duodenalis | Entamoeba histolytica | Cyclospora cayetanensis | Cryptosporidium parvum
+> Ascaris larvae pass through the lungs just as hookworm larvae do, but Ascaris gets in as a swallowed egg. Schistosomes use fresh water and skin, not food.
+~ W:Strongyloides_stercoralis W:Necator_americanus W:Schistosoma_mansoni W:Schistosoma_japonicum W:Ascaris_lumbricoides W:Pinworm_(parasite) W:Trichuris_trichiura W:Echinococcus_granulosus W:Taenia_saginata W:Trichinella_spiralis N:C122284 W:Clonorchis_sinensis W:Giardia_duodenalis W:Entamoeba_histolytica N:C122278 W:Cryptosporidium_parvum
+
+@t27_hep_bcde | micro path | gi.infect | H
+Hepatitis B: Ground-glass hepatocytes | Reverse transcriptase | Polyarteritis nodosa | Partially double-stranded DNA
+Hepatitis C: Mixed cryoglobulinemia | Flavivirus family | Sofosbuvir | Porphyria cutanea tarda
+Hepatitis D: Closed circular RNA | Satellite virus | Envelope from another virus | Worst as a superinfection
+Hepatitis E: Most severe in late pregnancy | Undercooked pork | Fecal-oral spread | Chronic after organ transplant
+> Two blood vessel clues split the viruses: polyarteritis nodosa goes with hepatitis B, mixed cryoglobulinemia with hepatitis C.
+~ W:Hepatitis_B M:D006515 W:Polyarteritis_nodosa W:Hepatitis_C N:C101263 W:Hepatitis_D W:Hepatitis_E
+
+@t27_esophagitis | micro path | gi.infect | H
+Cytomegalovirus esophagitis: Owl's eye inclusions | Drug needs UL97 kinase | Linear ulcers | Retinitis in the same patient
+Herpes esophagitis: Multinucleated giant cells | Drug needs thymidine kinase | Virus latent in sensory nerves | Cold sores in the same patient
+Candida esophagitis: Pseudohyphae | Fluconazole | Thrush in the same patient | Steroid inhaler use
+Eosinophilic esophagitis: Rings and furrows | Food impaction | Asthma in the same patient | Dupilumab
+> Asthma itself points to eosinophilic esophagitis; the steroid inhaler used to treat it points to Candida.
+~ W:Owl's_eye_appearance W:Ganciclovir W:Cytomegalovirus_esophagitis W:Cytomegalovirus_retinitis W:Herpes_esophagitis W:Herpes_simplex_virus W:Tzanck_test N:C205 W:Esophageal_candidiasis W:Candidiasis W:Candida_albicans W:Eosinophilic_esophagitis W:Dupilumab
+
+@t27_gut_bugs | micro | gi.infect | H
+Campylobacter jejuni: Guillain-Barré syndrome | Undercooked chicken | Grown at 42 °C | Sea-gull shape
+Salmonella Typhi: Rose spots | Lives on in the gallbladder | Vi capsule | Infects only humans
+E. coli O157:H7: Hemolytic uremic syndrome | Undercooked ground beef | Clear on sorbitol agar | Cleaves adenine from 28S RNA
+Clostridioides difficile: Pseudomembranes | Spores spread in hospitals | Toxin that blocks Rho proteins | Recent antibiotic use
+> Two toxins, two targets: Shiga toxin stops the ribosome, while the C. difficile toxins put glucose on Rho proteins and collapse the cell skeleton.
+~ W:Campylobacter_jejuni W:Rose_spots W:Typhoid_fever W:Vi_capsular_polysaccharide_vaccine W:Escherichia_coli_O157:H7 W:Shiga_toxin W:Clostridium_difficile_toxin_A W:Clostridioides_difficile_infection
+
+@t27_gut_stain | micro | gi.infect | H
+Acid-fast: Cryptosporidium parvum | Cyclospora cayetanensis | Cystoisospora belli | Mycobacterium avium
+Curved or spiral gram-negative: Helicobacter pylori | Campylobacter jejuni | Vibrio cholerae | Vibrio parahaemolyticus
+Straight gram-negative rod: Salmonella Typhi | Shigella sonnei | Yersinia enterocolitica | Escherichia coli
+Gram-positive rod, not acid-fast: Clostridioides difficile | Bacillus cereus | Listeria monocytogenes | Clostridium perfringens
+> Three gut parasites show up on a modified acid-fast stain, so a red-stained dot in stool need not be a mycobacterium.
+~ W:Cryptosporidium_parvum W:Cyclosporiasis N:C122278 W:Isosporiasis M:D009162 W:Helicobacter_pylori W:Campylobacter_jejuni W:Vibrio_cholerae W:Vibrio_parahaemolyticus W:Salmonella W:Shigella_sonnei W:Yersinia_enterocolitica W:Escherichia_coli W:Clostridioides_difficile W:Bacillus_cereus W:Listeria_monocytogenes W:Clostridium_perfringens
+
+@t27_liver_belly | micro path | gi.infect | H
+Amebic liver abscess: Pus like anchovy paste | Flask-shaped colon ulcers | Red cells inside the parasite | Metronidazole
+Hydatid cyst: Daughter cysts | Contact with dog feces | Albendazole | Anaphylaxis if it ruptures
+Liver schistosomiasis: Freshwater snails | Adult worms live in veins | Katayama fever | Eggs trapped in the liver
+Spontaneous bacterial peritonitis: Ascitic neutrophils above 250 | Low-protein ascites | Can set off encephalopathy | Cefotaxime
+> Dogs pass Echinococcus eggs and snails release schistosome larvae. Spilled hydatid cyst fluid can set off anaphylaxis.
+~ W:Pus W:Amoebiasis W:Amoebic_liver_abscess W:Entamoeba_histolytica W:Metronidazole W:Echinococcosis W:Schistosomiasis W:Spontaneous_bacterial_peritonitis W:Paracentesis
+
+@t27_bowel_inflame | path immuno | gi.inflame | H
+Crohn disease: Skip lesions | Fistula to the skin | String sign in the ileum | Granulomas in the bowel wall
+Ulcerative colitis: Continuous from the rectum | Less common in smokers | Backwash ileitis | Cured by removing the colon
+Celiac disease: Villous atrophy | HLA-DQ2 | Dermatitis herpetiformis | T-cell lymphoma of the gut
+Microscopic colitis: Normal look at colonoscopy | Thick band under epithelium | Extra lymphocytes in the colon | Chronic watery diarrhea
+> A sick ileum does not prove Crohn disease: in ulcerative colitis that fills the whole colon, inflammation can wash back into the last part of the ileum.
+~ W:Crohn's_disease W:String_sign W:Ulcerative_colitis W:Coeliac_disease W:Dermatitis_herpetiformis M:D058527 D:0060183 M:D046729 M:D046728 N:C38504 N:C27021
+
+@t27_ibd_drugs | pharm immuno | gi.inflame | L
+Neutralizes TNF-alpha: Infliximab | Adalimumab | Golimumab | Certolizumab
+Antibody against interleukin signals: Ustekinumab | Risankizumab | Guselkumab | Dupilumab
+Stops white cells reaching the gut: Vedolizumab | Natalizumab | Ozanimod | Etrasimod
+Works on a target inside cells: Tofacitinib | Upadacitinib | Azathioprine | Mercaptopurine
+> Ozanimod and etrasimod are pills like the JAK inhibitors, but they work by trapping lymphocytes in lymph nodes. Dupilumab, the odd one among the antibodies, treats eosinophilic esophagitis.
+~ W:Infliximab W:Adalimumab W:Golimumab N:C97947 W:Ustekinumab N:C152227 N:C150390 W:Dupilumab N:C95798 N:C77862 N:C170279 W:Ulcerative_colitis W:Tofacitinib W:Upadacitinib W:Azathioprine W:Mercaptopurine
+
+@t27_tumor_genes | gen path | gi.tumor | H
+DNA mismatch repair: MLH1 | MSH2 | MSH6 | PMS2
+Tumor suppressor, not DNA repair: APC | SMAD4 | STK11 | CDH1
+Oncogene switched on: KRAS | BRAF | KIT | HER2
+Tumor marker in blood: CEA | CA 19-9 | Alpha-fetoprotein | Chromogranin A
+> Lynch syndrome comes from lost mismatch repair. In most other colon cancers APC is lost, and an active KRAS on top of that pushes the growth toward cancer.
+~ M:D053843 W:Hereditary_nonpolyposis_colorectal_cancer W:Adenomatous_polyposis_coli W:Mothers_against_decapentaplegic_homolog_4 W:STK11 W:Cadherin-1 N:C25785 W:Colorectal_cancer W:BRAF_(gene) W:Gastrointestinal_stromal_tumor W:HER2 W:Carcinoembryonic_antigen W:CA19-9 W:Alpha-fetoprotein W:Chromogranin_A
+
+@t27_polyp_syndromes | gen path | gi.tumor | H
+Familial adenomatous polyposis: APC mutation | Osteomas of the skull | Desmoid tumors | Dark spots on the retina
+Lynch syndrome: MSH2 mutation | Microsatellite instability | Sebaceous skin tumors | Colon cancer with few polyps
+Peutz-Jeghers syndrome: STK11 mutation | Dark spots on the lips | Branching muscle in polyps | Intussusception in childhood
+Cowden syndrome: PTEN mutation | Trichilemmomas | Macrocephaly | Goiter with hamartomas
+> Look where the pigment sits: lips and mouth in Peutz-Jeghers syndrome, retina in familial adenomatous polyposis.
+~ W:Familial_adenomatous_polyposis W:Gardner's_syndrome H:ORPHA:733 W:Hereditary_nonpolyposis_colorectal_cancer W:Muir–Torre_syndrome M:D055653 W:Peutz–Jeghers_syndrome N:C4733 W:Cowden_syndrome H:ORPHA:201
+
+@t27_cancer_risks | path | gi.tumor | H
+Best-known risk for liver cell cancer: Aflatoxin | Hereditary hemochromatosis | Alpha-1 antitrypsin deficiency | Chronic hepatitis B
+Best-known risk for bile duct cancer: Clonorchis sinensis | Choledochal cyst | Caroli disease | Primary sclerosing cholangitis
+Best-known risk for stomach cancer: Helicobacter pylori | Pernicious anemia | Ménétrier disease | Smoked and salted foods
+Esophageal squamous cancer risk: Achalasia | Very hot drinks | Plummer-Vinson syndrome | Tylosis of palms and soles
+> Two anemias point to two organs: iron deficiency with esophageal webs to the esophagus, pernicious anemia to the stomach.
+~ W:Hepatocellular_carcinoma W:Liver_cancer W:Klatskin_tumor W:Clonorchiasis W:Cholangiocarcinoma W:Stomach_cancer H:ORPHA:2494 W:Esophageal_cancer
+
+@t27_hormone_tumors | path physio | gi.tumor | H
+Gastrinoma: Secretin raises the hormone | Parietal cell hyperplasia | Ulcers in the jejunum | Too much stomach acid
+Glucagonoma: Blistering rash near the mouth | Venous thrombosis | Low blood amino acids | Alpha cell origin
+VIPoma: Watery stool despite fasting | Achlorhydria | Low serum potassium | Pancreatic cholera
+Carcinoid syndrome: High urinary 5-HIAA | Tricuspid valve fibrosis | Niacin deficiency | Wheezing
+> Gastrinoma and VIPoma both cause diarrhea, but stomach acid splits them: far too much in gastrinoma, almost none in VIPoma.
+~ W:Zollinger–Ellison_syndrome W:Gastrinoma W:Glucagonoma W:Pancreatic_neuroendocrine_tumor W:Necrolytic_migratory_erythema W:Glucagon W:Alpha_cell W:VIPoma N:C95599 N:C3488 W:Carcinoid_syndrome W:Neuroendocrine_tumor W:Niacin
+
+@t27_tumor_look | path | gi.tumor | H
+Salivary gland tumor: Cribriform nests along nerves | Epithelium mixed with stroma | Oncocytes in lymphoid tissue | Squamous and mucus cells
+Liver tumor: Central stellate scar | Oral contraceptive use | Fibrous bands, young adult | Blood-filled vascular spaces
+Gastrointestinal stromal tumor: Cajal cell origin | PDGFRA mutation | Imatinib | KIT mutation
+Diffuse stomach cancer: Signet ring cells | Leather-bottle organ | Inactive E-cadherin gene | Cells that do not cohere
+> Without E-cadherin, stomach cancer cells cannot hold on to each other, so they spread through the wall singly and stiffen it.
+~ N:C5905 W:Adenoid_cystic_carcinoma N:C5935 W:Pleomorphic_adenoma N:C8602 W:Warthin's_tumor W:Mucoepidermoid_carcinoma W:Focal_nodular_hyperplasia W:Hepatocellular_adenoma N:C4131 W:Cavernous_liver_hemangioma W:Liver_tumor N:C3868 N:C35778 W:Stomach_cancer W:Hereditary_diffuse_gastric_cancer W:Poorly_cohesive_gastric_carcinoma W:Linitis_plastica
+
+@t27_cancer_signs | path | gi.tumor | H
+Stomach cancer spread to a named site: Virchow node | Sister Mary Joseph nodule | Blumer shelf | Krukenberg tumor
+Pancreatic cancer: Courvoisier sign | Raised CA 19-9 | Light stool with dark urine | Migratory thrombophlebitis
+Right-sided colon cancer: Tumor in the cecum | Presents with anemia | Exophytic growth | Rarely blocks the bowel
+Left-sided colon cancer: Napkin-ring growth | Thinner stools | Tumor in the sigmoid | Can block the bowel lumen
+> A right-sided tumor grows outward from one spot and tends to show up as anemia. A left-sided tumor grows around the wall, so it narrows the stool and can block it.
+~ W:Sister_Mary_Joseph_nodule W:Lymphadenopathy W:Blumer's_shelf W:Krukenberg_tumor W:Courvoisier's_law W:Pancreatic_cancer W:CA19-9 W:Trousseau_sign_of_malignancy W:Tumor_M2-PK W:Histopathology_of_colorectal_adenocarcinoma W:Colorectal_cancer

@@ -1,0 +1,290 @@
+@ P value
+1 Ranges from 0 to 1 ~W:P-value
+1 Misread and misused in many scientific papers ~W:P-value
+2 Says nothing about the size or importance of an effect ~W:P-value
+2 Does not tell how likely it is that the study hypothesis is true ~W:P-value
+3 Needs correction in cases of multiple testing ~N:C61601
+4 The smaller it is, the stronger the evidence against the null hypothesis ~W:P-value O:introductory-statistics-2e/9-4-rare-events-the-sample-decision-and-conclusion
+4 Calculated from the data and then compared with alpha ~O:introductory-statistics-2e/9-4-rare-events-the-sample-decision-and-conclusion
+4 A result is statistically significant when this falls below alpha ~W:Statistical_significance O:population-health/12-5-epidemiologic-measures
+5 Chance of results at least as extreme as those observed if the null hypothesis is true ~W:P-value
+! Confidence interval, Power, Significance level, Type I error, Effect size
+> A tiny P value makes chance an unlikely explanation; it does not make the effect large or important. ~W:P-value
+
+@ Confounding
+1 Can lead to a wrong conclusion about what causes a disease ~O:population-health/12-5-epidemiologic-measures
+1 Has to be ruled out before an association is taken as causal ~O:population-health/12-5-epidemiologic-measures
+2 More of a problem in observational studies than in randomized trials ~O:population-health/12-5-epidemiologic-measures
+2 Randomization fights it by spreading outside exposures evenly between the groups ~O:population-health/12-5-epidemiologic-measures
+3 Crossover trials reduce it because each patient serves as their own control ~W:Crossover_study
+3 Mendelian randomization reduces it by using inherited gene variants to study an exposure ~W:Mendelian_randomization
+4 Picking controls that match the cases in age and gender limits it ~O:population-health/12-5-epidemiologic-measures
+4 Splitting participants into strata by the troublesome variable controls it ~W:Stratification_(clinical_trials)
+4 Explains why ice cream sales and crime rise together: warm weather drives both ~O:psychology-2e/2-3-analyzing-findings
+5 A third variable is a risk factor for the disease and is also associated with the exposure ~O:population-health/12-5-epidemiologic-measures
+! Selection bias, Recall bias, Observer bias, Effect modification, Lead-time bias
+> The culprit is tied to both exposure and outcome. Randomize, match or stratify to deal with it. ~O:population-health/12-5-epidemiologic-measures W:Stratification_(clinical_trials)
+
+@ Confidence interval
+1 Even professional scientists often misinterpret it ~W:Confidence_interval
+2 Gets narrower as more patients are enrolled ~W:Confidence_interval
+2 Gets wider when the measurements vary more ~W:Confidence_interval
+3 Choosing 99% instead of 95% makes it wider ~W:Confidence_interval
+4 The null hypothesis of no difference is rejected when this range leaves out zero ~W:Null_hypothesis
+4 A hazard ratio is not statistically significant if this range contains 1 ~W:Hazard_ratio
+4 In a forest plot, a study is not significant if this crosses the vertical line of no effect ~W:Forest_plot
+4 Built by adding and subtracting a margin of error around a point estimate ~O:introductory-statistics-2e/8-1-a-single-population-mean-using-the-normal-distribution
+5 Over many repeated samples, 95% of ranges built this way should hold the true value ~W:Confidence_interval O:introductory-statistics-2e/8-1-a-single-population-mean-using-the-normal-distribution
+! P value, Standard error, Standard deviation, Interquartile range, Power
+> Check for the no-effect value: 0 for a difference, 1 for a ratio. If the interval holds it, the result is not significant. ~W:Null_hypothesis W:Hazard_ratio
+
+@ Type I error
+1 Cannot be ruled out completely in a real study ~W:Type_I_and_type_II_errors
+2 The chance of it that is acceptable is fixed before the data are examined ~W:P-value W:Statistical_significance
+3 Data dredging raises the risk of it ~W:Data_dredging
+3 Can be thought of as a mistake of commission ~W:Type_I_and_type_II_errors
+4 The Bonferroni correction is used to keep it in check ~W:Bonferroni_correction N:C61594
+4 More likely when several t-tests are run in place of one ANOVA ~O:introductory-statistics-2e/13-2-the-f-distribution-and-the-f-ratio
+4 Like convicting an innocent defendant ~W:Type_I_and_type_II_errors
+4 Studies commonly accept a 5% chance of it ~W:Type_I_and_type_II_errors
+5 A useless drug seems to beat placebo by chance, and the researchers conclude that it works ~W:Type_I_and_type_II_errors
+5 Rejecting a null hypothesis that is actually true ~W:Type_I_and_type_II_errors O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+! Type II error, Power, Confounding, Selection bias, P value
+> Type I sees an effect that is not there; type II misses one that is. ~W:Type_I_and_type_II_errors
+
+@ Type II error
+1 Cannot be avoided altogether in a real experiment ~W:Type_I_and_type_II_errors
+2 Pairing similar patients makes it less likely than testing unpaired groups ~W:Student's_t-test
+3 Can be thought of as a mistake of omission ~W:Type_I_and_type_II_errors
+3 Less likely when the true effect is large ~W:Power_of_a_test
+4 The mistake to suspect when a very small trial reports no difference ~W:Randomized_controlled_trial W:Power_of_a_test
+4 Less likely when more patients are enrolled ~W:Power_of_a_test O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+4 Like letting a guilty defendant go free ~W:Type_I_and_type_II_errors
+4 If a real effect exists, a study with 80% power runs a 20% chance of it ~W:Power_of_a_test
+5 Concluding that a drug has no effect when in fact it does ~O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors W:Type_I_and_type_II_errors
+5 Failing to reject a null hypothesis that is false ~W:Type_I_and_type_II_errors O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+! Type I error, Power, Confounding, Selection bias, P value
+> Beta is the chance of missing a real effect, and power is 1 minus beta. A bigger sample lowers beta. ~O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors W:Power_of_a_test
+
+@ Power
+1 Lies between 0 and 1 ~W:Power_of_a_test
+2 Ethics boards and funders often ask for an analysis of it before a study starts ~W:Power_of_a_test
+2 With a fixed total of patients, it is best when both arms are of equal size ~W:Power_of_a_test
+3 Higher when the true difference between the groups is large ~W:Power_of_a_test
+3 Testing each patient before and after treatment raises it by removing variation between patients ~W:Student's_t-test
+4 Enrolling more patients is often the easiest way to raise it ~W:Power_of_a_test
+4 By convention, 0.80 is regarded as adequate ~W:Power_of_a_test
+4 Better in a one-tailed than a two-tailed test if the effect goes the expected way ~W:Statistical_significance
+5 One minus the type II error rate ~W:Power_of_a_test O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+5 Chance that a study detects an effect that really exists ~W:Power_of_a_test
+! P value, Type II error, Significance level, Confidence interval, Standard error
+> Larger sample, larger effect or looser alpha: each one raises power. ~W:Power_of_a_test
+
+@ Null hypothesis
+1 A claim about a whole population that is judged from a sample ~O:introductory-statistics-2e/9-1-null-and-alternative-hypotheses W:Null_hypothesis
+2 Every significance test weighs the evidence against it ~W:Null_hypothesis
+3 In an ANOVA, it says that all group means are the same ~O:introductory-statistics-2e/13-1-one-way-anova
+3 In a chi-square test, it says that the two factors are independent ~O:introductory-statistics-2e/11-3-test-of-independence
+4 Like the defendant in court, it stands until there is convincing evidence against it ~W:Type_I_and_type_II_errors W:Null_hypothesis
+4 Can be rejected but never proven ~W:Null_hypothesis
+4 Its symbol always contains an equal sign ~O:introductory-statistics-2e/9-1-null-and-alternative-hypotheses
+4 Kept when the P value is large ~O:introductory-statistics-2e/9-4-rare-events-the-sample-decision-and-conclusion
+4 Rejecting it although it is true is a type I error ~W:Type_I_and_type_II_errors O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+5 States that there is no relationship between the two variables ~W:Null_hypothesis O:introductory-statistics-2e/9-1-null-and-alternative-hypotheses
+5 Says that any difference seen between the groups is due to chance alone ~W:Null_hypothesis
+! Alternative hypothesis, Type I error, P value, Confidence interval, Power
+> You reject it or fail to reject it. A large P value never proves it true. ~W:Null_hypothesis O:introductory-statistics-2e/9-4-rare-events-the-sample-decision-and-conclusion
+
+@ Alternative hypothesis
+1 A claim about a population that sample data can support ~O:introductory-statistics-2e/9-1-null-and-alternative-hypotheses
+2 One of two mutually exclusive statements in a significance test ~W:Alternative_hypothesis
+3 May still be wrong after a significant result, because of a type I error ~W:Alternative_hypothesis
+3 Usually what the investigator is trying to prove ~O:introductory-statistics-2e/9-1-null-and-alternative-hypotheses
+4 Its symbol never contains an equal sign ~O:introductory-statistics-2e/9-1-null-and-alternative-hypotheses
+4 Plays the part of the prosecutor in the courtroom comparison ~W:Alternative_hypothesis
+4 If it names a direction, a one-tailed test can be used ~W:Statistical_significance
+4 In an ANOVA, it says that at least two of the group means differ ~O:introductory-statistics-2e/13-1-one-way-anova
+4 Gains support when the P value falls below alpha ~W:Alternative_hypothesis
+5 States that a relationship does exist between the two variables ~W:Null_hypothesis
+! Null hypothesis, Type I error, P value, Significance level, Power
+> It claims a real difference. Power is the chance of accepting it when it is true. ~W:Null_hypothesis W:Power_of_a_test
+
+@ Normal distribution
+1 The total area under its curve is one ~O:introductory-statistics-2e/6-2-using-the-normal-distribution
+1 Continuous, with no gaps between possible values ~M:D016011 O:introductory-statistics-2e/6-2-using-the-normal-distribution
+2 Symmetrical, with both tails running to infinity ~M:D016011
+3 Most IQ scores follow it ~O:introductory-statistics-2e/6-introduction
+3 The t curve looks more and more like it as the degrees of freedom increase ~O:introductory-statistics-2e/8-2-a-single-population-mean-using-the-student-t-distribution
+4 Mean, median and mode are identical ~M:D016011 N:C53215
+4 Its shape is completely set by the mean and standard deviation ~M:D016011
+4 Means of large samples roughly follow it, whatever the shape of the original data ~O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
+5 About 68% of values lie within one standard deviation of the mean ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+5 About 95% of values lie within two standard deviations of the mean, and the rest split evenly between both tails ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution M:D016011
+! Positive skew, Negative skew, Bimodal distribution, Chi-square distribution, Exponential distribution
+> Remember 68, 95 and 99.7%: the share of values within one, two and three standard deviations of the mean. ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+
+@ Standard deviation
+1 Never negative ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
+1 Small when the values sit close to the mean ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
+2 Expressed in the same units as the data ~W:Standard_deviation
+2 Of limited help in skewed data, where the two sides have different spreads ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
+3 Shows how far individual patients differ from the sample mean ~W:Standard_error
+4 The unit in which a z-score is measured ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+4 Divided by the mean, it gives the coefficient of variation ~W:Coefficient_of_variation
+3 Together with the mean, it fixes the shape of a normal curve ~M:D016011
+5 Square root of the variance ~W:Standard_deviation
+5 In a normal curve, one of these on each side of the mean takes in about 68% of the values ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+! Standard error, Mean, Range, Interquartile range, Confidence interval
+> SD shows the spread of the patients; SEM shows how precisely the mean is known. ~W:Standard_error
+
+@ Standard error
+1 Sometimes shown as the error bars of a graph ~W:Error_bar
+2 Tends to be underestimated in very small samples ~W:Standard_error
+2 Increases with the variance of the population ~W:Standard_error
+3 Shrinks toward zero as the sample size increases ~W:Standard_error
+4 Has to be based on four times as many observations to be cut in half ~W:Standard_error
+4 Shows how far a sample mean is likely to be from the population mean ~W:Standard_error
+4 About 1.96 of these on each side of the sample mean give the 95% confidence limits ~W:Standard_error
+4 The t statistic divides the difference between two sample means by it ~O:introductory-statistics-2e/10-1-two-population-means-with-unknown-standard-deviations
+5 Scatter of the means of repeated samples around the population mean ~W:Standard_error
+5 Spread of the data divided by the square root of the sample size ~N:C53323 O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
+! Standard deviation, Variance, Range, Interquartile range, Coefficient of variation
+> SEM = SD / square root of n, so it is smaller than the SD and keeps falling as n rises. ~W:Standard_error
+
+@ Mean
+1 A measure of central tendency ~N:C53319
+2 A poor choice for ordinal data ~W:Ordinal_data W:Level_of_measurement
+2 In a random sample, it estimates the population value ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+3 The most widely used measure of the center of a data set ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+3 ANOVA tests whether this value is the same in several groups ~O:introductory-statistics-2e/13-1-one-way-anova
+4 The measure of center that outliers and skewing affect most ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode W:Outlier
+4 Written as the Greek letter mu for a population ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+4 A z-score tells how many standard deviations a value lies from it ~O:introductory-statistics-2e/6-1-the-standard-normal-distribution
+4 Is 52.5 for the values 49, 50, 51 and 60 ~W:Skewness
+5 Sum of all values divided by the number of values ~N:C53319
+! Median, Mode, Range, Standard deviation, Interquartile range
+> Outliers affect the mean but not the median, so in skewed data the mean ends up on the side of the tail. ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode W:Skewness
+
+@ Median
+1 A measure of central tendency ~N:C28007
+2 Makes no sense for nominal data, which have no order ~W:Level_of_measurement
+2 The data have to be sorted before it can be found ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+3 Used in survival studies as the time by which half of the subjects have died ~W:Survival_analysis
+4 The best measure of center when a data set has extreme values ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+4 Marked by a line inside the box of a box plot ~O:introductory-statistics-2e/2-4-box-plots
+4 Is 50.5 for the values 49, 50, 51 and 60 ~W:Skewness
+4 Lies between the mean and the mode in a typical skewed data set ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+5 With an even number of ordered values, it is halfway between the two central ones ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+5 Equal numbers of values are greater and less than it ~N:C28007
+! Mean, Mode, Range, Standard deviation, Interquartile range
+> Skewed data or outliers: report the median, because the mean gets pulled toward the tail. ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+
+@ Mode
+1 A measure of central tendency ~N:C53320
+2 Coincides with the mean and the median in a normal curve ~M:D016011
+3 Shows that most dieters lost only two pounds even though the mean loss was six ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+3 Can be used for color or other qualitative data ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+4 The only measure of center allowed for nominal data ~W:Level_of_measurement
+4 A data set has none if no value is repeated ~N:C53320
+4 Smaller than both the mean and the median when the data are skewed to the right ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+4 Is 7 for the values 6, 7, 7, 7, 7, 8, 8, 8, 9 and 10 ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+4 A data set has two of these if two values tie for the highest frequency ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+5 The value that occurs most often ~N:C53320
+! Mean, Median, Range, Standard deviation, Interquartile range
+> Nominal data such as colors have no order and no sum, so only the mode can describe their center. ~W:Level_of_measurement O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+
+@ Positive skew
+1 The two halves of the curve are not mirror images ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+2 Makes the mean a misleading summary of a typical value ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode W:Outlier
+2 Can make a rank-sum test a better choice than a t-test ~W:Student's_t-test
+3 Group sizes show it: most groups are small and a few are very large ~W:Group_size_measures
+4 Typical of biological values that cannot fall below zero but have no upper limit ~W:Reference_range
+4 The shape of the chi-square and F curves ~O:introductory-statistics-2e/11-1-facts-about-the-chi-square-distribution O:introductory-statistics-2e/13-3-facts-about-the-f-distribution
+4 The left side of the histogram looks chopped off ~O:introductory-statistics-2e/2-4-box-plots
+4 Appears when the value 60 is added to 49, 50 and 51 ~W:Skewness
+5 The mean is greater than the median, and the mode is the smallest of the three ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+5 The long tail lies on the side of the high values ~W:Skewness O:introductory-statistics-2e/2-4-box-plots
+! Negative skew, Normal distribution, Bimodal distribution, Uniform distribution, t distribution
+> The skew is named after the tail, not the hump. Tail on the right: mean > median > mode. ~W:Skewness O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+
+@ Negative skew
+1 The curve is not symmetrical ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+2 Makes the median a better guide to the center than the mean ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+2 Weakens a t-test, so a rank-sum test may detect more ~W:Student's_t-test
+3 The third standardized moment is below zero ~W:Skewness
+4 The right side of the histogram looks chopped off ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode O:introductory-statistics-2e/2-4-box-plots
+4 Appears when the value 40 is added to 49, 50 and 51 ~W:Skewness
+4 The mass of the curve is concentrated on the right ~W:Skewness
+5 The mean is less than the median, and both are less than the mode ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
+5 The long tail lies on the side of the low values ~W:Skewness O:introductory-statistics-2e/2-4-box-plots
+! Positive skew, Normal distribution, Bimodal distribution, Uniform distribution, t distribution
+> A few very low values drag the mean down: mean < median < mode. ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode W:Skewness
+
+@ t-test
+1 Its null hypothesis is that there is no difference between the groups ~W:Student's_t-test
+2 Assumes that the population is approximately normal ~O:introductory-statistics-2e/9-3-probability-distribution-needed-for-hypothesis-testing
+2 Not robust when there is an outlier ~W:Student's_t-test
+3 Welch's version does not require equal variances in the two groups ~W:Student's_t-test
+4 The Mann-Whitney U test is its rank-based stand-in for skewed data ~W:Student's_t-test
+4 Its reference curve has thicker tails than the standard normal curve ~O:introductory-statistics-2e/8-2-a-single-population-mean-using-the-student-t-distribution
+4 Running it on every pair of group means, in place of one ANOVA, raises the risk of a false positive ~O:introductory-statistics-2e/13-2-the-f-distribution-and-the-f-ratio
+4 The paired form compares blood pressure readings of the same patients before and after a drug ~W:Student's_t-test
+5 Divides the difference between two sample means by its standard error ~O:introductory-statistics-2e/10-1-two-population-means-with-unknown-standard-deviations
+5 Tests whether the means of two populations are different ~W:Student's_t-test
+! ANOVA, Chi-square test, Fisher's exact test, Pearson correlation coefficient, Log-rank test
+> Two means: t-test. Three or more means: ANOVA. Categories: chi-square. ~O:introductory-statistics-2e/13-2-the-f-distribution-and-the-f-ratio W:Chi-squared_test
+
+@ ANOVA
+1 Requires samples that are random and independent ~O:introductory-statistics-2e/13-1-one-way-anova
+2 Assumes normal populations with equal standard deviations ~O:introductory-statistics-2e/13-1-one-way-anova
+2 Needs a numerical response and a categorical factor ~O:introductory-statistics-2e/13-1-one-way-anova
+3 The Kruskal-Wallis test is its rank-based counterpart ~W:Kruskal–Wallis_one-way_analysis_of_variance
+4 A significant result is often followed by Tukey's test to find which groups differ ~W:Analysis_of_variance
+4 Preferred to many pairwise t-tests because it avoids extra type I errors ~O:introductory-statistics-2e/13-2-the-f-distribution-and-the-f-ratio
+4 The two-way form examines two categorical factors at once ~W:One-way_analysis_of_variance
+5 Divides the variation between groups by the variation within groups ~O:introductory-statistics-2e/13-2-the-f-distribution-and-the-f-ratio W:One-way_analysis_of_variance
+5 Tests whether the means of three or more groups are equal ~O:introductory-statistics-2e/13-1-one-way-anova N:C53241
+! t-test, Chi-square test, Fisher's exact test, Pearson correlation coefficient, Mann-Whitney U test
+> It says that some mean differs but not which one; a post hoc test finds the pair. ~W:Post_hoc_analysis W:Analysis_of_variance
+
+@ Chi-square test
+1 Its null hypothesis is that the variables are independent ~O:introductory-statistics-2e/11-3-test-of-independence
+2 A nonparametric test ~N:C53235
+2 Its test statistic is never below zero ~O:introductory-statistics-2e/11-1-facts-about-the-chi-square-distribution
+3 McNemar's test takes its place when the subjects are matched pairs ~W:McNemar's_test W:Paired_data
+4 Not suitable when the expected count in any cell is below 5 ~W:Fisher's_exact_test O:introductory-statistics-2e/11-3-test-of-independence
+4 Fisher's exact test is used in its place when the sample is small ~W:Chi-squared_test N:C45725
+4 Can check how well data fit an expected distribution, such as rolls of a fair die ~W:Pearson's_chi-squared_test O:introductory-statistics-2e/11-2-goodness-of-fit-test
+4 Degrees of freedom are (rows - 1) x (columns - 1) ~O:introductory-statistics-2e/11-3-test-of-independence
+5 Compares the observed with the expected counts in a contingency table ~W:Chi-squared_test O:introductory-statistics-2e/11-3-test-of-independence
+5 Tests whether two categorical variables are related ~W:Chi-squared_test
+! t-test, ANOVA, Pearson correlation coefficient, Mann-Whitney U test, Log-rank test
+> Counts in a table call for chi-square; means call for a t-test or ANOVA. ~W:Chi-squared_test O:introductory-statistics-2e/13-2-the-f-distribution-and-the-f-ratio
+
+@ Pearson correlation coefficient
+1 A strong value does not prove that one variable causes the other ~O:introductory-statistics-2e/12-3-the-regression-equation
+2 Can be misleading if there are outliers ~W:Pearson_correlation_coefficient
+3 Should be read together with a scatter plot ~O:introductory-statistics-2e/12-3-the-regression-equation W:Pearson_correlation_coefficient
+3 Spearman's version works on ranks instead of the raw values ~W:Spearman's_rank_correlation_coefficient
+2 Can be 0 even though the data follow a clear curve ~O:introductory-statistics-2e/12-3-the-regression-equation
+4 Negative when one variable falls as the other rises ~O:introductory-statistics-2e/12-3-the-regression-equation
+4 Covariance divided by the product of the two standard deviations ~W:Pearson_correlation_coefficient
+4 All points lie on one straight line when it is 1 or -1 ~O:introductory-statistics-2e/12-3-the-regression-equation
+5 Its square is the share of variation in one variable that the other explains ~O:introductory-statistics-2e/12-3-the-regression-equation
+5 Measures the strength and direction of a linear relationship, from -1 to +1 ~O:introductory-statistics-2e/12-3-the-regression-equation W:Pearson_correlation_coefficient
+! Coefficient of determination, Odds ratio, Relative risk, Chi-square test, Standard deviation
+> The sign gives the direction and the size gives the strength: -0.9 is stronger than +0.3. ~O:psychology-2e/2-3-analyzing-findings
+
+@ Selection bias
+1 A systematic error, not a chance one ~O:population-health/12-5-epidemiologic-measures
+2 Can spoil even a very large survey ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+2 One of two broad categories of systematic error; the other is information bias ~O:population-health/12-5-epidemiologic-measures
+2 Unpredictable random assignment helps to prevent it ~W:Randomized_controlled_trial
+3 Threatens case series, whose patients may all come from one hospital or clinic ~W:Case_series
+4 Occurs when participants drop out before the study is complete ~O:population-health/12-5-epidemiologic-measures
+4 Shows up when volunteers for a study are healthier than people who do not volunteer ~W:Healthy_user_bias
+4 Call-in surveys suffer from it because people choose whether to respond ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
+5 Controls come from a different population than the cases ~O:population-health/12-5-epidemiologic-measures
+5 People who are in the study differ systematically from those who are not ~M:D015983
+! Recall bias, Observer bias, Confounding, Lead-time bias, Publication bias
+> Look at how participants and controls were selected, who declined to participate and who left before completion. ~O:population-health/12-5-epidemiologic-measures

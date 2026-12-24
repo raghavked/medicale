@@ -1,0 +1,245 @@
+%map complement | Complement from trigger to pore | Step | Pathway | Works as | Effect on the cascade
+%levels Trigger | First sensors and proteases | C4, C2 and factors B and D | C3 convertase | C3 is split | C3b on the target | C5 convertase | C5 is split | Late parts gather | Pore
+%site complex | Antibody bound to antigen {immune complex, antigen-antibody complex, igm bound to antigen, igg bound to antigen} | 1 | Classical | Trigger or sensor | Drives it
+%site sugar | Mannose on a microbe {mannose, microbial sugar, mannan, mannose residues} | 1 | Lectin | Trigger or sensor | Drives it
+%site c1q | C1q {complement c1q} | 2 | Classical | Trigger or sensor | Drives it
+%site c1s | C1r and C1s {c1r, c1s, activated c1s, c1 esterase, c1s protease} | 2 | Classical | Enzyme | Drives it
+%site mbl | Mannose-binding lectin {mbl, mannan-binding lectin, mannose-binding protein} | 2 | Lectin | Trigger or sensor | Drives it
+%site masp | MASP-1 and MASP-2 {masp-2, masp2, masp, masps, masp-1, masp1} | 2 | Lectin | Enzyme | Drives it
+%site c1inh | C1 inhibitor {c1 esterase inhibitor, c1-inhibitor, c1-inh, c1inh, serping1} | 2 | Classical and lectin | Regulator | Slows it
+%site c4 | C4 {c4b, c4d, complement c4, complement component 4} | 3 | Classical and lectin | Split protein or fragment | Drives it
+%site c2 | C2 {c2a, c2b, complement c2, complement component 2} | 3 | Classical and lectin | Enzyme | Drives it
+%site fb | Factor B {bb, complement factor b, cfb} | 3 | Alternative | Enzyme | Drives it
+%site fd | Factor D {adipsin, complement factor d, cfd} | 3 | Alternative | Enzyme | Drives it
+%site conv | Classical C3 convertase {c4b2b, c4b2a, c4bc2b} | 4 | Classical and lectin | Enzyme | Drives it
+%site aconv | Alternative C3 convertase {c3bbb, alternative pathway c3 convertase} | 4 | Alternative | Enzyme | Drives it
+%site prop | Properdin {factor p, complement factor p, cfp} | 4 | Alternative | Regulator | Drives it
+%site daf | Decay-accelerating factor {daf, cd55} | 4 | All | Regulator | Slows it
+%site fh | Factor H {complement factor h, cfh} | 4 | Alternative | Regulator | Slows it
+%site c3 | C3 {complement c3, complement component 3} | 5 | All | Split protein or fragment | Drives it
+%site c3b | C3b {complement c3b, opsonin c3b} | 6 | All | Split protein or fragment | Drives it
+%site fi | Factor I {complement factor i, cfi, c3b inactivator} | 6 | All | Regulator | Slows it
+%site cr1 | Complement receptor 1 {cr1, cd35, c3b receptor, c3b/c4b receptor} | 6 | All | Receptor | Slows it
+%site cr2 | Complement receptor 2 {cr2, cd21, c3d receptor} | 6 | All | Receptor | Carries its message
+%site c5conv | C5 convertase {c4b2b3b, c4b2a3b, c3bbb3b} | 7 | All | Enzyme | Drives it
+%site c5 | C5 {complement c5, complement component 5, whole c5} | 8 | All | Split protein or fragment | Drives it
+%site c5a | C5a {complement c5a} | 8 | All | Split protein or fragment | Carries its message
+%site late | C5b to C8 {c5b, c6, c7, c8, c5b-8, c5b-7, c5b6, c5b-c8} | 9 | All | Pore builder | Drives it
+%site c9 | C9 pore {c9, membrane attack complex, mac, c5b-9, poly-c9} | 10 | All | Pore builder | Drives it
+%site cd59 | CD59 {protectin, mac-inhibitory protein, mirl, membrane inhibitor of reactive lysis} | 10 | All | Regulator | Slows it
+
+@l_cp_abo | immuno path | heme.transfuse | H | complex
+A 58-year-old man with type O blood is given red cells after a hip operation.
+Minutes later he has chills, flank pain and a blood pressure of 78/40.
+His urine turns dark red, and a direct Coombs test is positive.
+A clerk finds that the bag held type A blood.
+C1 is being switched on: name the very first thing that set it off, before any complement protein.
+> Natural anti-A joins the A antigen on the donor cells, and that pair wakes C1. A few milliliters of the wrong blood are enough.
+~ W:Acute_hemolytic_transfusion_reaction W:Hemolytic_disease_of_the_newborn W:Complement_system
+
+@l_cp_c1q | immuno gen | imm.deficiency | H | c1q
+A 5-year-old girl has a malar rash, and antinuclear antibodies are positive.
+The disease in her family follows autosomal recessive inheritance.
+She also has frequent sinopulmonary infections with Streptococcus pneumoniae.
+Nearly all patients who lack this protein develop severe lupus at an early age.
+The missing protein should grip the heavy chains of IgM and IgG, then wake two protease partners.
+> Early classical defects cause lupus because immune complexes are not cleared. Lack of C1q carries the highest risk of all.
+~ N:C119990 M:D015922 H:OMIM:613652 H:OMIM:620321 W:Complement_system
+
+@l_cp_cad | pharm immuno | heme.anemia | L | c1s
+A 69-year-old woman feels tired each winter, and her fingers turn blue in the cold.
+Her red cells clump on a cool slide and separate when it is warmed.
+An IgM against red cells is destroying them.
+Infusions of sutimlimab stop the hemolysis, while her lectin and alternative pathways keep working.
+The drug blocks the protease that would cut C4 and C2.
+> Sutimlimab blocks C1s, so cold IgM can still bind but the classical pathway stops before any C3 convertase forms.
+~ N:C153093 W:Sutimlimab W:Cold_agglutinin_disease W:Complement_component_1s
+
+@l_cp_hae | immuno gen | imm.deficiency | H | c1inh
+A 16-year-old boy has swollen lips and bad belly cramps after a tooth is pulled.
+There are no hives and no itch, and epinephrine does little.
+His father once nearly choked in the same way.
+C4 is low even between attacks, while C1 is normal.
+Too much bradykinin forms because kallikrein is no longer held in check.
+> Loss of C1 inhibitor frees C1 to use up C4 and frees kallikrein to make bradykinin. That is why ACE inhibitors are dangerous here.
+~ W:C1-inhibitor W:Hereditary_angioedema W:Complement_deficiency M:D050718 W:Angioedema
+
+@l_cp_mbl | immuno | imm.deficiency | L | mbl
+A 14-month-old girl grows slowly and keeps getting infections.
+She has had skin infections, Klebsiella pneumonia and meningococcal disease.
+Her B cells, T cells and neutrophils are normal, and the classical pathway works well.
+The liver protein that she lacks is a collectin, and it works without any antibody.
+It should hold on to carbohydrates on a microbe and wake a pair of serine proteases.
+> This collectin does for the lectin pathway what C1q does for the classical one: it recognizes, and its proteases then cut C4 and C2.
+~ H:OMIM:614372 M:D037601 N:C1151 W:Mannan-binding_lectin W:Complement_system
+
+@l_cp_reject | immuno path | imm.react | H | c4
+A 44-year-old woman has a rising creatinine three weeks after a kidney transplant.
+Her blood contains new antibodies against the donor's HLA.
+Neutrophils crowd the small vessels of the graft on biopsy.
+The pathologist stains for a leftover fragment that marks complement activated by antibody.
+The parent protein is the first one that C1 cuts.
+> The stain is for C4d, a piece of C4 left behind after antibody has started the classical pathway in the graft.
+~ N:C118185 W:Transplant_rejection W:Complement_system W:Complement_component_1s
+
+@l_cp_c2 | immuno gen | imm.deficiency | H | c2
+A 24-year-old woman with lupus has had sinus infections since childhood.
+She has also had pneumococcal pneumonia twice.
+Her CH50 is almost zero, but her alternative pathway test is normal.
+C1q, C4 and C3 are present in normal amounts.
+Of all classical pathway proteins, hers is the one most often completely missing from birth.
+> C2 deficiency is the most common complete inherited deficiency in the classical pathway. Many people stay well, and some get lupus or pneumococcal infections.
+~ N:C119992 W:Complement_deficiency H:OMIM:217000 W:Total_complement_activity N:C4691
+
+@l_cp_iptacopan | pharm immuno | heme.drugs | L | fb
+A 37-year-old man passes dark urine, and his red cells lack their GPI-anchored shields.
+On eculizumab the hemolysis inside vessels stopped, but his spleen still destroys red cells coated with C3b.
+He changes to iptacopan, a small molecule that he can swallow.
+Now less C3b lands on his red cells, because C3bBb can no longer form.
+The target normally joins C3b and is then cut into a small piece and an active protease.
+> Iptacopan stops C3bBb, so it prevents C3b coating as well as the pore. Blocking C5 prevents the pore but not the coating.
+~ N:C156691 W:Iptacopan M:D011415 W:Paroxysmal_nocturnal_hemoglobinuria
+
+@l_cp_danicopan | pharm biochem | imm.drugs | L | fd
+Researchers culture fat cells and find a serine protease in the fluid.
+It has no known natural inhibitor in the blood.
+Danicopan binds the same protease and blocks it.
+Serum treated with the drug can still use the classical pathway but not the alternative one.
+The enzyme's only cascade target is a protein already sitting on C3b, which it cuts into Ba and Bb.
+> Factor D, also named adipsin, is the protease that cuts factor B once B sits on C3b.
+~ W:Factor_D M:D011416 N:C148181 M:D011415
+
+@l_cp_properdin | immuno gen | imm.deficiency | H | prop
+A 17-year-old boy dies of meningococcal sepsis within a day of falling ill.
+Two of his mother's brothers died of meningitis as teenagers.
+No woman in the family has been affected.
+His CH50 is normal, but his alternative pathway hardly works.
+The missing protein is not an enzyme: it holds C3bBb together so that it lasts longer.
+> Properdin deficiency is the X-linked one. Without this stabilizer C3bBb falls apart early, and meningococci survive.
+~ W:Properdin_deficiency M:D011414 H:OMIM:312060 W:Complement_deficiency N:C118199
+
+@l_cp_c3nef | immuno path | renal.glom | H | aconv
+A 13-year-old girl has slowly lost the fat of her face, arms and chest.
+Now she has blood and protein in her urine.
+C3 is very low, while C1 and C4 are normal.
+Electron microscopy shows very dense deposits inside the glomerular basement membrane.
+Her IgG autoantibody locks onto an enzyme and keeps it from falling apart.
+> C3 nephritic factor steadies C3bBb, so C3 is used up without pause. Think of dense deposit disease and partial lipodystrophy.
+~ M:D003178 W:Barraquer–Simons_syndrome N:C123039 H:ORPHA:329918
+
+@l_cp_chaple | immuno gen | imm.deficiency | L | daf
+A 3-year-old boy has diarrhea, a puffy face and swollen legs.
+His albumin is 1.4 g/dL because protein leaks from his gut.
+A clot has formed in the veins that drain his liver.
+Eculizumab helps him, since his own cells cannot hold back complement.
+The GPI-anchored protein that he lacks breaks up C3 convertases on cell surfaces.
+> CD55 deficiency (CHAPLE syndrome) causes protein-losing enteropathy and clots. CD55 stops the convertase, while CD59 stops the pore.
+~ W:CD55_deficiency H:OMIM:226300 W:Decay-accelerating_factor M:D018958 W:Eculizumab
+
+@l_cp_ahus | path gen | renal.flow | H | fh
+A 9-year-old girl is pale and has bruises and almost no urine, but she never had diarrhea.
+Her smear shows schistocytes, platelets are 40,000, and creatinine is 5 mg/dL.
+C3 is low, stool tests find no Shiga toxin, and an aunt had the same illness.
+Eculizumab saves her kidneys.
+She lacks a plasma protein that pushes Bb off C3b and helps another protein cut C3b.
+> Factor H guards vessel walls against the alternative pathway. Losing it gives atypical HUS; a common variant raises the risk of macular degeneration.
+~ M:D065766 H:OMIM:235400 M:D017242 N:C97210 W:Eculizumab
+
+@l_cp_amd | path gen | neuro.eye | L | fh
+A 78-year-old man sees straight lines as wavy.
+Yellow deposits lie under the center of his retina.
+He smoked for years, and his sister lost her central vision.
+Gene testing finds a variant in a regulator of the alternative complement pathway.
+This soluble regulator made in the liver binds C3b but cannot cut it.
+> Variants of the factor H gene link drusen and macular degeneration with a poorly controlled alternative pathway.
+~ N:C174215 N:C97210 M:D017242 W:Macular_degeneration W:Drusen W:Complement_control_protein
+
+@l_cp_c3def | immuno gen | imm.deficiency | H | c3
+A 4-year-old boy has had pneumonia twice and tonsillitis many times.
+Encapsulated bacteria cause most of his infections, and he has kidney inflammation too.
+Neither the classical nor the alternative pathway works in his serum.
+C1q, C4 and C5 are all present, but nothing past the point where the pathways meet is switched on.
+No other complement deficiency has a worse outlook.
+> All three pathways meet at C3. Without it there is no opsonin, little chemotaxis and no pore.
+~ N:C4691 N:C9468 H:OMIM:613779 D:8354 M:D003176 O:microbiology/17-2-chemical-defenses
+
+@l_cp_opsonin | immuno | imm.normal | H | c3b
+Bacteria are mixed with fresh serum and then washed.
+Neutrophils now swallow them far faster than bacteria that never met serum.
+Serum without C5 works just as well, so no pore is needed.
+A plasma protease that inactivates the tag on the bacterial surface ends the effect.
+The same tag can join a C3 convertase and change what that enzyme cuts.
+> C3b is the main opsonin of complement. Added to a C3 convertase, it also turns that enzyme into a C5 convertase.
+~ M:D003179 W:C3-convertase W:Opsonin M:D017244 O:anatomy-and-physiology-2e/21-2-barrier-defenses-and-the-innate-immune-response
+
+@l_cp_factori | immuno gen | imm.deficiency | L | fi
+A 10-year-old girl has had meningococcal meningitis and many ear infections.
+C3 is low, and factors B and H are low as well.
+Her genes for all of the proteins that start the cascade are normal.
+The alternative pathway runs without a brake and uses up her C3.
+She lacks the protease that cuts C3b, a job for which it needs a cofactor.
+> Factor I cuts C3b into iC3b with factor H as its helper. Without it C3 runs out, and patients look C3-deficient.
+~ H:OMIM:610984 W:Complement_factor_I M:D017244 M:D003180
+
+@l_cp_cr1 | immuno | multi.immune | L | cr1
+A 29-year-old woman with lupus has antibodies against DNA and protein in her urine.
+Clumps of antibody and antigen settle in her glomeruli instead of being cleared.
+Her red cells carry few copies of a surface protein that should ferry such clumps to the liver and spleen.
+The same protein carries the Knops blood group.
+It holds on to C3b and C4b.
+> Red cells use CR1 to carry immune complexes coated with C3b to phagocytes in the liver and spleen. Its number is low in lupus.
+~ W:Complement_receptor_1 W:Immune_adherence N:C84439 N:C84437
+
+@l_cp_mono | immuno micro | heme.infect | H | cr2
+A 19-year-old student has a sore throat, fever and great fatigue.
+Lymph nodes at the back of her neck are swollen, and her spleen is large.
+Her smear shows many large atypical lymphocytes, and a heterophile test is positive.
+The virus first enters her B cells through one surface protein.
+That protein normally helps B cells respond to antigen coated with C3d.
+> Epstein-Barr virus enters B cells through CD21, the C3d receptor, which works together with CD19 and CD81.
+~ N:C104979 M:D017464 W:Sushi_domain W:Infectious_mononucleosis W:Epstein–Barr_virus
+
+@l_cp_eculizumab | pharm immuno | heme.drugs | H | c5
+A 33-year-old man has dark morning urine, a low blood count and a clot in a liver vein.
+Flow cytometry shows red cells without CD55 and CD59.
+He is vaccinated against meningococci before his first antibody infusion.
+Soon the hemolysis inside his vessels stops, but C3b still collects on his red cells.
+The antibody keeps its target from being cut, so neither a chemotactic piece nor a pore can form.
+> Eculizumab binds C5 and prevents its cleavage. The price is a very high risk of meningococcal infection.
+~ N:C48386 W:Eculizumab W:Paroxysmal_nocturnal_hemoglobinuria M:D003182
+
+@l_cp_pus | immuno path | imm.normal | H | c5a
+Neutrophils in a dish crawl toward a well that holds activated serum.
+The active substance is a peptide of 74 amino acids.
+It also makes smooth muscle contract and mast cells release histamine.
+Among the anaphylatoxins it is the most potent.
+Its large sister fragment stays behind and starts to build the pore.
+> C5a calls neutrophils and is the strongest anaphylatoxin, ahead of C3a and C4a. Its sister C5b starts the pore.
+~ M:D015936 W:Complement_component_5a M:D000706 M:D003182 W:Neutrophil
+
+@l_cp_neisseria | immuno micro | imm.deficiency | H | late
+A 19-year-old man has meningococcal meningitis for the second time.
+Apart from these two illnesses he has rarely been sick.
+His CH50 is zero, although C3 and C4 are normal.
+C5 is present and can be cut, and purified C9 added to his serum does not help.
+Name the stage of assembly that fails in him.
+> Repeated Neisseria infection in an otherwise healthy person points to C5 to C9. Here C6, C7 or C8 must be missing.
+~ W:Complement_membrane_attack_complex H:OMIM:612446 W:Total_complement_activity M:D015938 N:C9469
+
+@l_cp_pore | immuno histo | imm.normal | H | c9
+Sheep red cells coated with antibody burst when fresh human serum is added.
+Electron microscopy shows small rings in the membranes of the dead cells.
+Water and salts rush through the middle of each ring.
+Many copies of one protein make up most of the wall of the ring.
+Perforin from cytotoxic T cells makes a similar hole.
+> C5b, C6, C7 and C8 prepare the place; many copies of C9 then join to form the hole that lyses the cell.
+~ N:C178567 W:Complement_membrane_attack_complex M:D003186 W:Total_complement_activity M:D054353
+
+@l_cp_cd59 | immuno gen | heme.anemia | H | cd59
+A 5-month-old girl is weak and floppy and has lost her reflexes after a cold.
+She also has hemolytic anemia with dark urine; her parents are cousins.
+Her white cells carry CD55 and all but one of their other GPI-anchored proteins.
+C3 convertases on her red cells are broken up normally, yet the cells still burst.
+The missing surface protein should keep the last ring from closing.
+> Lone CD59 deficiency gives hemolysis plus nerve disease in infants. In PNH a PIGA defect removes CD59 and CD55 together.
+~ H:OMIM:612300 W:CD59 M:D018957 W:Paroxysmal_nocturnal_hemoglobinuria W:Decay-accelerating_factor

@@ -1,0 +1,244 @@
+%map lowerlimb | Nerves and muscles of the leg | Region | Kind | Nerve trunk | Moves mostly
+%levels Pelvis | Buttock | Groin | Thigh | Knee | Lower leg | Ankle | Sole | Forefoot and toes
+%site ilio | Iliopsoas {psoas, psoas major, iliopsoas muscle, psoas muscle} | 1 | Muscle | More than one | Hip
+%site pud | Pudendal nerve | 1 | Nerve | Other | Pelvic floor
+%site obt | Obturator nerve | 1 | Nerve | Obturator | Hip
+%site sgn | Superior gluteal nerve | 2 | Nerve | Other | Hip
+%site ign | Inferior gluteal nerve | 2 | Nerve | Other | Hip
+%site gmed | Gluteus medius {gluteus medius muscle} | 2 | Muscle | Other | Hip
+%site sci | Sciatic nerve {sciatic nerve in the buttock} | 2 | Nerve | Sciatic | Ankle
+%site fem | Femoral nerve {femoral nerve in the groin} | 3 | Nerve | Femoral | Knee
+%site lfc | Lateral femoral cutaneous nerve {lateral cutaneous nerve of thigh, lateral cutaneous nerve of the thigh, lfcn} | 3 | Nerve | Other | Nothing
+%site ham | Hamstrings {hamstring, hamstring muscles, biceps femoris, semitendinosus, semimembranosus} | 4 | Muscle | Sciatic | Knee
+%site quad | Quadriceps {quadriceps tendon, quadriceps femoris, quadriceps muscle} | 4 | Muscle | Femoral | Knee
+%site add | Adductor longus {adductors, adductor muscles, hip adductors} | 4 | Muscle | Obturator | Hip
+%site cfn | Common fibular nerve {common peroneal nerve, common fibular nerve at the fibular neck} | 5 | Nerve | Sciatic | Ankle
+%site tib | Tibial nerve behind the knee {tibial nerve in the popliteal fossa, tibial nerve} | 5 | Nerve | Sciatic | Ankle
+%site pop | Popliteus {popliteus muscle} | 5 | Muscle | Sciatic | Knee
+%site patt | Patellar tendon {patellar ligament} | 5 | Tendon or fascia | Femoral | Knee
+%site sap | Saphenous nerve | 6 | Nerve | Femoral | Nothing
+%site dfn | Deep fibular nerve {deep peroneal nerve} | 6 | Nerve | Sciatic | Ankle
+%site sfn | Superficial fibular nerve {superficial peroneal nerve} | 6 | Nerve | Sciatic | Ankle
+%site calf | Calf muscles {gastrocnemius, soleus, calf, triceps surae} | 6 | Muscle | Sciatic | Ankle
+%site ach | Achilles tendon {calcaneal tendon} | 7 | Tendon or fascia | Sciatic | Ankle
+%site tar | Tibial nerve in the tarsal tunnel {tibial nerve at the ankle, tarsal tunnel, posterior tibial nerve} | 7 | Nerve | Sciatic | Toes
+%site tibp | Tibialis posterior tendon {posterior tibial tendon, tibialis posterior} | 7 | Tendon or fascia | Sciatic | Ankle
+%site sur | Sural nerve | 7 | Nerve | Sciatic | Nothing
+%site plf | Plantar fascia {plantar aponeurosis} | 8 | Tendon or fascia | Sciatic | Nothing
+%site mort | Interdigital nerve of the foot {interdigital nerve, intermetatarsal plantar nerve, common plantar digital nerve, plantar digital nerve} | 9 | Nerve | Sciatic | Nothing
+
+@l_ll_psoas | path anat | msk.inflame | L | ilio
+A 35-year-old man has had back pain, fevers and night sweats for two months.
+A film shows two lumbar vertebrae eaten away by tuberculosis.
+He now has belly pain when his thigh is drawn backward.
+Lifting the thigh against a hand hurts too, though the hip joint looks normal.
+Pus has tracked from the spine down the sheath of the strongest hip flexor.
+> The psoas starts on the lumbar vertebrae, so spinal infection can run down its sheath. Stretching the hip backward hurts: the psoas sign.
+~ M:D016659 W:Psoas_sign W:Iliopsoas
+
+@l_ll_pudendal | anat | ob.labor | H | pud
+A 29-year-old woman gave birth last week after a very long time of pushing.
+Her legs are strong, and she walks normally.
+Since then she cannot always hold her stool.
+The skin around the anus and perineum is numb.
+The overstretched nerve crosses the sacrospinous ligament near the ischial spine.
+> S2 to S4 carry feeling from the perineum and close the outer anal and urethral sphincters. A block is placed near the ischial spine.
+~ W:Pudendal_nerve W:Pudendal_nerve_entrapment
+
+@l_ll_obturator | anat | neuro.nerve | H | obt
+A 67-year-old man had his bladder and nearby lymph nodes removed for cancer.
+A few days later one leg feels weak.
+His knee jerk is normal, and he can straighten the knee with force.
+A patch of skin on the inner thigh is numb.
+He cannot squeeze his thighs together on that side.
+> The nerve runs along the side wall of the pelvis and feeds the adductors and the skin of the inner thigh. Pelvic surgery can hurt it.
+~ W:Cystectomy W:Obturator_nerve W:Hannington-Kiff_sign W:Groin W:Femoral_nerve
+
+@l_ll_supglut | anat | neuro.nerve | H | sgn
+A 40-year-old woman limps after a painful shot into the buttock.
+No skin is numb, and her foot and knee are strong.
+She gets up from a low chair without trouble.
+The muscles that move the thigh out to the side share one nerve, and all are weak.
+When she stands on the sore side, the other side of her pelvis drops.
+> Trendelenburg sign: the weak hip abductors, gluteus medius and minimus, are on the standing side, not on the side that drops.
+~ W:Superior_gluteal_nerve W:Trendelenburg's_sign W:Intramuscular_injection W:Inferior_gluteal_nerve
+
+@l_ll_infglut | anat | neuro.nerve | L | ign
+A 70-year-old man had a hip replaced through a cut at the back of the joint.
+His foot moves normally in every direction.
+His pelvis stays level when he stands on one leg.
+He can hardly climb stairs or get up from a chair.
+With each step his trunk lurches backward.
+> The gluteus maximus extends the hip for stairs and for rising from a chair. Without it the trunk leans back to make up for the loss.
+~ W:Inferior_gluteal_nerve W:Human_leg W:Trendelenburg's_sign W:Hip_replacement
+
+@l_ll_hipdisloc | anat | msk.trauma | H | sci
+A 31-year-old driver's knee hits the dashboard in a crash.
+His leg is short, with the hip bent and turned inward; the femur has slipped out backward.
+His knee jerk is normal.
+He can move his foot neither up nor down, and bending the knee is weak.
+The sole and the top of the foot are numb, but the inner side of the lower leg still has feeling.
+> A posterior hip dislocation can crush the nerve that feeds the back of the thigh and everything below the knee except the inner skin.
+~ W:Hip_dislocation W:Sciatic_nerve W:Saphenous_nerve W:Femoral_nerve W:Hamstring
+
+@l_ll_femoral | anat | neuro.nerve | H | fem
+A 27-year-old man is stabbed just below the crease of the groin.
+The main artery of the leg is safe, but the blade passed right beside it, on the outer side.
+His knee buckles when he tries to climb a step.
+The front of the thigh and the inner side of the lower leg are numb.
+He cannot straighten his knee, and the knee jerk is gone.
+> In the groin, from outside to inside: nerve, artery, vein. This nerve feeds the quadriceps and, through its saphenous branch, the inner leg.
+~ W:Femoral_nerve M:D020428 W:Femoral_nerve_dysfunction W:Saphenous_nerve
+
+@l_ll_meralgia | anat | neuro.nerve | H | lfc
+A 46-year-old man has gained 15 kg, and his belt is tight.
+One thigh burns and tingles, more so when he stands for long.
+His knee jerk is normal, and no muscle is weak.
+Even the light touch of his trousers on the outer thigh is unpleasant.
+A nerve is pinched under the inguinal ligament, close to the anterior superior iliac spine.
+> Meralgia paresthetica affects a nerve that only feels skin. Tight clothes, belts and weight gain are common triggers.
+~ W:Meralgia_paraesthetica W:Lateral_cutaneous_nerve_of_thigh
+
+@l_ll_hamstring | anat | msk.trauma | L | ham
+A 23-year-old man hurts his thigh while sprinting.
+It happened as his leg swung forward, with the hip bent and the knee extended.
+Squeezing his thighs together does not hurt.
+Knee flexion against a hand hurts, and so does hip extension.
+The strained muscles originate from the ischial tuberosity.
+> These muscles cross two joints: they extend the hip and flex the knee. They tear when they brake the swinging leg in a sprint.
+~ W:Hamstring
+
+@l_ll_quad | anat | msk.trauma | L | quad
+A 58-year-old man stumbles on the stairs and feels something give way in his leg.
+All the skin of the leg has normal feeling.
+He cannot straighten his knee against gravity.
+The doctor presses a finger into a soft gap at the front of the leg.
+The gap lies just above the kneecap.
+> A gap above the kneecap means a torn quadriceps tendon. When the patellar tendon tears, the kneecap slides up instead.
+~ W:Quadriceps_tendon_rupture W:Patellar_tendon_rupture
+
+@l_ll_groin | anat | msk.trauma | L | add
+A 25-year-old soccer player overstretches his leg in a wide tackle.
+The groin hurts at once, close to the pubic bone.
+Bending the hip and straightening the knee hardly hurt.
+Squeezing a ball between his knees is very painful.
+The strained muscle forms the inner wall of the femoral triangle.
+> The muscles that pull the thighs together are fed by the obturator nerve. A groin strain tears one of them near the pubis.
+~ W:Adductor_longus_muscle W:Groin W:Human_leg
+
+@l_ll_fibneck | anat | neuro.nerve | H | cfn
+A 52-year-old woman wakes after long surgery with her legs held in stirrups.
+She trips over her toes and lifts her knee high with each step.
+She can stand on tiptoe and turn the sole of the foot inward.
+Lifting the foot and turning the sole outward both fail.
+The top of the foot and the outer lower leg are numb.
+> At the neck of the fibula the nerve lies close to the skin. Foot drop with lost eversion but normal inversion points there, not to the L5 root.
+~ W:Common_fibular_nerve W:Foot_drop W:Superficial_fibular_nerve W:Tibial_nerve W:Tibialis_posterior_muscle
+
+@l_ll_popliteus | anat physio | msk.normal | L | pop
+In a gait laboratory, volunteers stand with their knees locked straight.
+Electrodes record which muscle fires as they begin to bend the knee.
+The muscle turns the femur outward on the fixed tibia.
+It runs from the lateral femoral condyle to the back of the tibia.
+In its compartment it is the only muscle that acts on the knee and not on the ankle.
+> To bend a locked knee, the femur first has to rotate a little on the tibia. One small muscle behind the joint does that.
+~ W:Popliteus_muscle
+
+@l_ll_osgood | path anat | msk.wear | H | patt
+A 13-year-old boy who does a lot of running and jumping has knee pain.
+It is worse with activity and better with rest.
+He can extend the knee, and the joint holds no fluid.
+There is a painful bump on the tibia just below the knee.
+The band between kneecap and tibia puts repeated tension on a growth plate.
+> Osgood-Schlatter disease: repeated traction by the quadriceps on the tibial tuberosity before growth has ended.
+~ W:Osgood–Schlatter_disease W:Patellar_tendon N:C34874
+
+@l_ll_saphenous | anat | neuro.nerve | H | sap
+A 65-year-old man had heart bypass surgery a month ago.
+A vein for the grafts was taken from his leg.
+All the muscles of the leg are strong, and the knee jerk is normal.
+The outer side of the foot has normal feeling.
+The skin along the inner side of the lower leg and ankle is numb.
+> The longest skin branch of the femoral nerve runs down the leg next to the great saphenous vein and is easily cut with it.
+~ W:Saphenous_nerve W:Great_saphenous_vein
+
+@l_ll_antcomp | anat path | msk.trauma | H | dfn
+A 24-year-old man breaks his tibia, and the shin becomes tense and shiny.
+The pain is far worse than expected, and strong drugs do not help.
+Bending his toes down for him makes the pain unbearable.
+Turning the sole outward is still strong, but he cannot lift the foot or the big toe.
+The only numb skin is between the first and second toes.
+> In anterior compartment syndrome, pressure starves the muscles that lift the foot and the nerve that runs with the anterior tibial artery.
+~ W:Compartment_syndrome W:Anterior_compartment_syndrome W:Deep_fibular_nerve W:Superficial_fibular_nerve
+
+@l_ll_supfib | anat | neuro.nerve | L | sfn
+A 33-year-old woman is kicked on the outer side of the lower leg.
+She can walk on her heels and on her toes.
+Most of the top of the foot is numb.
+The web between the first two toes still has normal feeling.
+She cannot turn the sole of the foot outward.
+> This nerve feeds the lateral compartment, which everts the foot, and most of the skin on top of the foot, but not the first web space.
+~ W:Superficial_fibular_nerve W:Fibularis_longus W:Deep_fibular_nerve
+
+@l_ll_becker | path gen | msk.birth | H | calf
+A 12-year-old boy has slowly become weak in the hips and thighs.
+His mother's brother has the same X-linked disease.
+His thigh muscles are wasted, but the skin has normal feeling everywhere.
+His creatine kinase is very high, and his dystrophin is shortened.
+Still, one group of muscles looks large; fat and connective tissue will replace it over time.
+> Pseudohypertrophy: in dystrophin disease the calves look large because fat and connective tissue replace the muscle.
+~ W:Becker_muscular_dystrophy W:Duchenne_muscular_dystrophy M:D020388 H:ORPHA:98895 H:ORPHA:206546 W:Gastrocnemius_muscle
+
+@l_ll_achilles | pharm anat | multi.antimicrobial | H | ach
+A 57-year-old man takes levofloxacin for a prostate infection, and also prednisone.
+Running for a bus, he hears a snap and thinks someone has kicked him.
+He can still bend his knee and lift his foot.
+He cannot stand on the toes of that leg.
+Lying face down, his foot does not move when the doctor squeezes his calf.
+> Fluoroquinolones and corticosteroids both raise the risk of a tendon tear. The strong tendon to the heel is the classic one to go.
+~ W:Achilles_tendon_rupture W:Thompson_test
+
+@l_ll_tarsal | anat | neuro.nerve | L | tar
+A 49-year-old woman has burning in one foot after long hours of standing.
+The top of the foot has normal feeling, and the foot lifts well.
+Pushing off with the calf is strong.
+The pain shoots into the arch, the heel and the first three toes.
+Tapping behind the inner ankle bone sends an electric feeling into the sole.
+> The nerve to the sole passes behind the medial malleolus, under the flexor retinaculum, with an artery and three tendons.
+~ W:Tarsal_tunnel_syndrome W:Tarsal_tunnel W:Tibial_nerve
+
+@l_ll_flatfoot | anat path | msk.wear | L | tibp
+A 60-year-old woman has pain on the inner side of the ankle.
+Over a year her foot has become flat on that side.
+Her sole and toes have normal feeling.
+Seen from behind, her heel tilts outward.
+Turning the sole inward is weak, because the cord to the navicular bone has given way.
+> Its tendon runs behind the medial malleolus and holds up the inner arch. When it fails, an adult gets a flat foot.
+~ W:Tibialis_posterior_muscle W:Flat_feet
+
+@l_ll_sural | path anat | cardio.vessel | L | sur
+A 54-year-old man has lost weight and has new high blood pressure.
+His belly hurts after meals, and he has hepatitis B.
+The skin of his outer calf and outer foot is numb.
+Doctors want tissue to prove inflamed medium-sized arteries, without causing weakness.
+They take a piece of a pure skin nerve that runs behind the lateral malleolus.
+> A nerve that only feels skin can be spared for a biopsy. It is a common place to look for polyarteritis nodosa.
+~ W:Sural_nerve W:Polyarteritis_nodosa
+
+@l_ll_heel | path | msk.wear | H | plf
+A 43-year-old nurse with obesity stands for most of her shift.
+One heel hurts, but the ankle moves freely.
+There is no tingling, and tapping behind the ankle does nothing.
+Bending her toes up toward the shin brings on the pain.
+The first steps out of bed in the morning are the worst.
+> The band that supports the arch wears out where it meets the heel bone. The first steps after rest hurt most.
+~ W:Plantar_fasciitis W:Plantar_fascia
+
+@l_ll_morton | path anat | neuro.nerve | L | mort
+A 48-year-old woman wears narrow, high-heeled shoes to work.
+She feels as if she were walking on a pebble.
+Taking off her shoes brings relief, and the heel does not hurt.
+Pain shoots into the facing sides of the third and fourth toes.
+Squeezing the front of the foot from side to side brings on the pain and a click.
+> Morton neuroma is not a true tumor but scar tissue around a small nerve between the metatarsal heads.
+~ W:Morton's_neuroma W:Mulder's_sign M:D000070607

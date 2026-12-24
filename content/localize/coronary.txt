@@ -1,0 +1,243 @@
+%map coronary | Walls, arteries and wiring of the heart | Place along the beat | What it is | Side | Usual blood source
+%levels Sinus node | Atria | AV groove and AV node | Bundle of His | Septum and bundle branches | Purkinje layer | Papillary muscles | Apex | Outer ventricular walls
+%site san | Sinoatrial node {sa node, sinus node, sinuatrial node} | 1 | Wiring | Right | Right coronary
+%site sanart | Sinoatrial nodal artery {sa nodal artery, sinus node artery, sinus nodal artery} | 1 | Vessel | Right | Right coronary
+%site isthmus | Cavotricuspid isthmus {cavo-tricuspid isthmus, cti} | 2 | Muscle | Right | Right coronary
+%site bach | Bachmann bundle {bachmann's bundle, interatrial band} | 2 | Wiring | Middle or both | Right coronary
+%site pv | Pulmonary vein openings {pulmonary veins, pulmonary vein ostia, pulmonary vein, pulmonary vein roots} | 2 | Vessel | Left | Left coronary
+%site laa | Left atrial appendage {laa, left auricle, left atrial auricle} | 2 | Muscle | Left | Left coronary
+%site avn | Atrioventricular node {av node} | 3 | Wiring | Right | Right coronary
+%site kent | Accessory pathway {bundle of kent, kent bundle, accessory atrioventricular pathway, bypass tract} | 3 | Wiring | Middle or both | Both
+%site rca | Right coronary artery {rca, right coronary} | 3 | Vessel | Right | Right coronary
+%site lcx | Left circumflex artery {circumflex, circumflex artery, lcx, circumflex branch of left coronary artery} | 3 | Vessel | Left | Left coronary
+%site csinus | Coronary sinus | 3 | Vessel | Left | Both
+%site his | Bundle of His {his bundle, atrioventricular bundle, av bundle} | 4 | Wiring | Middle or both | Both
+%site lad | Left anterior descending artery {lad, anterior interventricular artery, left anterior descending} | 5 | Vessel | Left | Left coronary
+%site pda | Posterior descending artery {pda, posterior interventricular artery} | 5 | Vessel | Middle or both | Right coronary
+%site septum | Interventricular septum {ventricular septum, septum} | 5 | Muscle | Middle or both | Both
+%site rbb | Right bundle branch {rbb} | 5 | Wiring | Right | Left coronary
+%site lbb | Left bundle branch {lbb} | 5 | Wiring | Left | Both
+%site pmpap | Posteromedial papillary muscle {posteromedial papillary} | 7 | Muscle | Left | Right coronary
+%site alpap | Anterolateral papillary muscle {anterolateral papillary} | 7 | Muscle | Left | Left coronary
+%site modband | Moderator band {septomarginal trabecula} | 5 | Muscle | Right | Left coronary
+%site rvwall | Right ventricular free wall {rv free wall, right ventricular wall} | 9 | Muscle | Right | Right coronary
+%site lvfree | Left ventricular free wall {lv free wall} | 9 | Muscle | Left | Left coronary
+%site purk | Purkinje fibers {purkinje fibres, purkinje cells} | 6 | Wiring | Middle or both | Both
+%site subendo | Left ventricular subendocardium {subendocardium, subendocardial myocardium} | 6 | Muscle | Left | Both
+%site apex | Left ventricular apex {apex, apex of the heart, cardiac apex} | 8 | Muscle | Left | Left coronary
+
+@l_cor_sicksinus | path physio | cardio.rhythm | H | san
+A 78-year-old man has had three near-fainting spells this month.
+Between spells he feels his heart race for minutes at a time.
+A monitor shows bursts of atrial fibrillation, then slow beats with long pauses.
+A drug that calms the fast spells makes the slow ones worse, so he needs a pacemaker first.
+The worn-out cells sit beside the entry of the superior vena cava.
+> When the natural pacemaker fails, fast and slow rhythms can alternate (tachycardia-bradycardia syndrome).
+~ W:Sinus_node_dysfunction W:Sinoatrial_node
+
+@l_cor_flutter | path anat | cardio.rhythm | H | isthmus
+A 62-year-old woman has palpitations and a steady pulse of 150.
+Between the QRS complexes, the baseline rises and falls like the teeth of a saw.
+The atrial waves come at 300 a minute, and the AV node lets half of them pass.
+One loop of current keeps circling the right atrium.
+A line of scar between the inferior vena cava and the tricuspid valve cures it.
+> Typical atrial flutter is one large loop; burning the narrow strip it must cross breaks it.
+~ W:Atrial_flutter
+
+@l_cor_aftrigger | path anat | cardio.rhythm | H | pv
+A 58-year-old man with high blood pressure notices an uneven heartbeat.
+His ECG has no P waves, and the gaps between beats follow no pattern.
+Drugs fail, so a catheter is passed across to the left atrium.
+The stray impulses that start each attack come from vessel roots at the back of this chamber.
+Those vessels carry blood that has just left the lungs.
+> Atrial fibrillation often starts at the roots of the pulmonary veins, so ablation cuts them off electrically.
+~ W:Atrial_fibrillation W:Catheter_ablation W:Fibrillation N:C12869
+
+@l_cor_appendage | path anat | cardio.rhythm | H | laa
+A 74-year-old woman suddenly cannot speak or move her right arm.
+Her pulse is irregular, and her valves are normal.
+The upper chambers only quiver, so blood sits still in one small pouch.
+A probe in the esophagus shows this pouch far better than one on the chest.
+With this rhythm and normal valves, over nine in ten heart clots form here.
+> Stagnant blood in this pouch clots, breaks loose and reaches the brain. A device can close it off.
+~ W:Atrial_fibrillation W:Atrial_flutter W:Left_atrial_appendage_occlusion
+
+@l_cor_avnrt | path pharm | cardio.rhythm | H | avn
+A 29-year-old woman has sudden palpitations while reading.
+The rhythm is regular and narrow at 190 a minute, and her ECG at rest is normal.
+Adenosine stops it: a few seconds with no beat, then a normal rhythm.
+The impulse runs down a slow lane and back up a fast one, all within a tiny area.
+That area lies at the low back part of the interatrial septum.
+> This is the most common regular supraventricular tachycardia. Blocking the node for a moment ends the loop.
+~ W:AV_nodal_reentrant_tachycardia W:Adenosine W:Atrioventricular_node M:D013611
+
+@l_cor_lyme | path micro | cardio.infect | H | avn
+A 24-year-old camp worker feels faint in July.
+A month ago he had a tick bite and then a spreading ring-shaped rash.
+His left face droops, and his knees ache.
+P waves march at 80 and QRS complexes at 40, with no link between them.
+The spirochete has inflamed the spot that normally delays each beat before the ventricles.
+> Lyme carditis mostly shows as atrioventricular block, which usually clears.
+~ W:Lyme_disease W:Atrioventricular_block W:Atrioventricular_node W:Third-degree_atrioventricular_block
+
+@l_cor_wpw | path physio | cardio.rhythm | H | kent
+A 19-year-old student has had brief racing heartbeats since childhood.
+Between attacks he feels well, but his ECG is not normal.
+The PR interval is short, and each QRS begins with a slur.
+Part of a ventricle fires early, because one route has no built-in delay.
+In atrial fibrillation, drugs that slow the AV node could make him worse.
+> An extra strip of muscle joins atrium to ventricle and skips the delay: short PR and a delta wave.
+~ W:Wolff–Parkinson–White_syndrome M:D014927
+
+@l_cor_inferior | path anat | cardio.ischemia | H | rca
+A 63-year-old man has chest pressure, nausea and a pulse of 42.
+The ST segments are up in leads II, III and aVF.
+Right-sided lead V4R is up too, so the right ventricle is hurt as well.
+The PR interval grows until a beat drops, because the AV node has lost its feeder.
+Find the blocked vessel, which starts above the right cusp of the aortic valve.
+> One vessel feeds the right ventricle, the inferior wall and, in most people, the AV node.
+~ W:Right_coronary_artery W:Electrocardiography_in_myocardial_infarction W:Atrioventricular_node W:Second-degree_atrioventricular_block W:Third-degree_atrioventricular_block
+
+@l_cor_lateral | path anat | cardio.ischemia | H | lcx
+A 66-year-old smoker has an hour of chest pain and a rising troponin.
+His first 12-lead ECG shows almost nothing.
+Leads V7 to V9, placed on his back, show ST elevation.
+Muscle at the back and left side of the left ventricle is dying.
+The blocked vessel winds left in the groove between atrium and ventricle.
+> Infarcts of the posterolateral wall hide from the standard 12 leads.
+~ W:Electrocardiography_in_myocardial_infarction W:Circumflex_branch_of_left_coronary_artery
+
+@l_cor_crtlead | anat | cardio.failure | L | csinus
+A 60-year-old woman with heart failure is to get a pacemaker with three leads.
+Two leads go straight into the right atrium and right ventricle.
+The third must reach the outside of the left ventricle without entering that chamber.
+It passes from the right atrium backward, against the flow of venous blood.
+The channel it enters is the largest vein of the heart.
+> The heart's largest vein opens into the right atrium, so it gives a lead a way to the left ventricle.
+~ W:Coronary_sinus W:Cardiac_resynchronization_therapy
+
+@l_cor_hispace | physio anat | cardio.normal | L | his
+A team wants to pace a heart so that both ventricles still squeeze together.
+A lead at the tip of the ventricle gives a slower and less even squeeze.
+They move the lead up the wiring, to a point before it splits left and right.
+The AV node lies just above, so node block does not matter to this lead.
+From this short trunk the beat runs down the septum in two branches.
+> Pacing the common trunk uses the normal wiring, so the ventricles contract in step.
+~ W:Bundle_of_His O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity
+
+@l_cor_anterior | path anat | cardio.ischemia | H | lad
+A 55-year-old man wakes with crushing chest pain and sweating.
+He is short of breath, and his blood pressure is falling.
+The ST segments are up in leads V1 to V4.
+The front wall, the apex and the front two thirds of the septum stop moving.
+The blocked vessel gives off septal and diagonal branches.
+> This vessel feeds about half of the left ventricle, so a block near its start is often deadly.
+~ W:Left_anterior_descending_artery W:Electrocardiography_in_myocardial_infarction W:Myocardial_infarction
+
+@l_cor_dominance | anat | cardio.normal | L | pda
+Students trace the coronary arteries in twenty donated hearts.
+One vessel runs along the underside of the heart toward the apex.
+It feeds the back third of the wall between the ventricles.
+In most hearts its parent is the right coronary; in a few it is the circumflex.
+Its parent decides whether a heart is called right or left dominant.
+> Dominance is named for the vessel that gives rise to this branch.
+~ W:Posterior_interventricular_artery W:Right_coronary_artery W:Circumflex_branch_of_left_coronary_artery N:C100086
+
+@l_cor_vsr | path physio | cardio.ischemia | H | septum
+A 70-year-old woman worsens four days after a large heart attack.
+She has a new harsh murmur all through systole.
+Blood drawn from the right ventricle holds more oxygen than blood from the right atrium.
+Dead muscle has torn, and blood now crosses from left to right.
+The sac around her heart is dry, and both mitral leaflets still hold.
+> A tear here makes a sudden left-to-right shunt, with an oxygen step-up in the right ventricle.
+~ W:Myocardial_infarction_complications W:Myocardial_rupture M:D018658 W:Ventricular_septal_defect W:Cardiac_shunt
+
+@l_cor_hocm | path gen | cardio.muscle | H | septum
+A 17-year-old basketball player faints during a game.
+An uncle died suddenly at age 30.
+His murmur gets louder when he stands up.
+Extra muscle here bulges into the path to the aorta and draws a mitral leaflet toward it.
+Surgeons can shave down this thick wall to open the outflow.
+> In obstructive hypertrophic cardiomyopathy this wall thickens most, and a smaller chamber makes the block worse.
+~ W:Hypertrophic_cardiomyopathy W:Heart_murmur
+
+@l_cor_rbbb | path physio | pulm.vascular | H | rbb
+A 48-year-old man gets short of breath a week after knee surgery.
+His pulse is 115, and one calf is swollen.
+The strained right ventricle now fires late, by way of the left one.
+The QRS is wide, with two upward peaks in lead V1.
+The second heart sound splits widely, because the pulmonic valve shuts late.
+> Sudden strain from a lung clot can block this wire; V1 then shows an extra late peak.
+~ W:Right_bundle_branch_block W:Pulmonary_embolism W:Split_S2
+
+@l_cor_lbbb | path physio | cardio.rhythm | H | lbb
+A 67-year-old man has long-standing high blood pressure and a dilated heart.
+He comes for a checkup and has no chest pain.
+The QRS lasts 160 ms, points down in V1 and is broad and upright in V6.
+His second heart sound splits when he breathes out and closes when he breathes in.
+The aortic valve shuts late, because its ventricle gets the signal late.
+> A late left ventricle delays aortic closure, so S2 splits on expiration (paradoxical splitting).
+~ W:Left_bundle_branch_block W:Split_S2
+
+@l_cor_arvc | path gen | cardio.muscle | H | rvwall
+A 22-year-old cyclist collapses in the last mile of a race.
+His coronary arteries are normal, and his mitral valve is fine.
+Between races he has runs of a fast rhythm with wide QRS complexes.
+Fat and scar tissue have replaced muscle, and one chamber has thinned and bulged.
+His ankles swell, but his lungs stay clear.
+> Arrhythmogenic cardiomyopathy usually swaps muscle for fat and scar in the right ventricle first.
+~ W:Arrhythmogenic_cardiomyopathy
+
+@l_cor_freewall | path | cardio.ischemia | H | lvfree
+A 76-year-old woman is on day four after her first heart attack.
+She suddenly loses her pulse while the monitor still shows a rhythm.
+Her neck veins bulge, and her heart sounds are faint.
+There is no new murmur.
+Dead muscle of the thicker, high-pressure chamber has split, and blood fills the sac around the heart.
+> A tear through the outer wall causes tamponade within minutes, without the murmur of the other two ruptures.
+~ W:Myocardial_rupture W:Myocardial_infarction_complications W:Cardiac_tamponade W:Hemopericardium
+
+@l_cor_papillary | path anat | cardio.ischemia | H | pmpap
+A 69-year-old man had an inferior heart attack three days ago.
+He is suddenly breathless, with crackles in both lungs.
+A new systolic murmur is heard at the apex, and one mitral leaflet flails.
+The part that tore usually has just one feeding artery.
+Its partner nearby is safer, because it gets blood from two arteries.
+> A single blood supply from the posterior descending artery makes this muscle the one that ruptures.
+~ W:Papillary_muscle W:Coronary_circulation W:Mitral_regurgitation W:Myocardial_infarction_complications
+
+@l_cor_moderator | anat | cardio.normal | L | modband
+A doctor looks at a fetal heart on ultrasound at 20 weeks.
+She must tell which ventricle is which.
+One ventricle has a bar of muscle that crosses its cavity.
+The bar runs from the septum to the base of the anterior papillary muscle.
+It carries part of the right bundle branch, a shortcut for the beat.
+> This bar marks the right ventricle on imaging and brings the impulse early to its anterior papillary muscle.
+~ W:Moderator_band_(heart) O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity
+
+@l_cor_purkinje | physio histo | cardio.normal | H | purk
+A tiny electrode moves through a heart and times the impulse in each tissue.
+It is slowest in the AV node.
+It is fastest in pale, wide cells with few myofibrils and many mitochondria.
+Cut off from above, these cells fire only 20 to 40 times a minute.
+They lie just under the inner lining of both ventricles.
+> The fastest conduction in the heart lets the ventricles contract almost at once.
+~ W:Purkinje_fibers N:C33646 W:Cardiac_action_potential O:pharmacology/16-3-conduction-of-electrical-impulses W:Atrioventricular_node
+
+@l_cor_subendo | path physio | cardio.valve | H | subendo
+A 72-year-old man gets chest pressure when he climbs stairs.
+He has a harsh murmur that spreads to his neck, and a slow, weak carotid pulse.
+His coronary arteries are open, but his heart muscle is very thick.
+On a treadmill his ST segments drop.
+This layer gets its blood in diastole, since systole squeezes its small vessels shut.
+> The innermost layer is the first to starve when demand outruns supply, even with open coronary arteries.
+~ W:Aortic_stenosis W:Coronary_circulation W:ST_depression W:Endocardium
+
+@l_cor_takotsubo | path | cardio.muscle | H | apex
+A 68-year-old woman has chest pain hours after her husband's funeral.
+Her ECG looks like an anterior heart attack.
+Her coronary arteries are open.
+The base of the left ventricle squeezes hard while the rest balloons out.
+The outline looks like a Japanese octopus trap, and it is normal again in weeks.
+> A surge of catecholamines stuns the tip of the left ventricle: takotsubo cardiomyopathy.
+~ W:Takotsubo_cardiomyopathy

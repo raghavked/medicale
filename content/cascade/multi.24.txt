@@ -1,0 +1,173 @@
+@c24_hivstops | pharm micro | multi.antimicrobial | H | HIV drugs, in the order of the viral steps they block
+Fostemsavir
+Maraviroc
+Enfuvirtide
+Zidovudine
+Raltegravir
+Darunavir
+> The order is gp120 attachment, CCR5 binding, gp41 fusion, reverse transcription, integration, then protease cutting the polyproteins of a budded virion.
+~ W:Fostemsavir W:Maraviroc W:Enfuvirtide W:Zidovudine W:Raltegravir W:Darunavir W:HIV W:Management_of_HIV/AIDS
+
+@c24_acyclovir | pharm micro | multi.antimicrobial | H | Valacyclovir stops a herpesvirus from copying its DNA
+Esterases remove valine from the swallowed drug
+Viral thymidine kinase makes the monophosphate
+Cellular guanylate kinase makes the diphosphate
+Cellular kinases make the triphosphate
+Viral DNA polymerase takes the drug into the new strand
+The viral DNA chain is terminated
+> Only infected cells carry the viral thymidine kinase, so the drug is activated mostly there. A virus that loses this enzyme is resistant.
+~ W:Valaciclovir W:Aciclovir
+
+@c24_isoniazid | pharm micro | multi.antimicrobial | H | Isoniazid strips the tubercle bacillus of its waxy coat
+Isoniazid enters the bacillus as a prodrug
+KatG, a catalase-peroxidase, acts on the drug
+An isonicotinic acyl radical appears
+The radical couples with NADH
+The adduct binds tightly to InhA
+Mycolic acid synthesis stops
+> Loss of KatG leaves the prodrug unactivated; mutations in inhA change its target. Both make tuberculosis resistant to isoniazid.
+~ W:Isoniazid W:Mycobacterium_tuberculosis
+
+@c24_wall | micro pharm | multi.antimicrobial | H | A bacterium builds peptidoglycan
+MurA joins enolpyruvate to UDP-N-acetylglucosamine
+UDP-MurNAc carries a peptide ending in D-Ala-D-Ala
+MurG completes lipid II
+A flippase moves lipid II across the membrane
+Its sugars join a long glycan chain
+Transpeptidase cross-links the peptides
+> Fosfomycin blocks MurA, cycloserine the making of D-Ala-D-Ala, vancomycin grips D-Ala-D-Ala outside the membrane, and beta-lactams block the transpeptidase.
+~ W:Fosfomycin W:Cycloserine W:Lipid_II W:Vancomycin W:Penicillin
+
+@c24_penicillin | pharm micro | multi.antimicrobial | H | Penicillin bursts a growing bacterium
+Penicillin enters the active site of a transpeptidase
+The beta-lactam ring opens and inactivates the enzyme
+New peptide cross-links stop forming
+Hydrolases cut old cross-links that are not replaced
+The weak wall no longer resists osmotic pressure
+The cell undergoes lysis
+> Penicillin looks like D-Ala-D-Ala. The cell's own wall-cutting enzymes keep working, so cells that are building wall are the ones that die.
+~ W:Penicillin O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@c24_vre | micro pharm | multi.antimicrobial | H | An enterococcus with vanA adapts to vancomycin
+Vancomycin reaches the bacterium
+Exposure induces the VanA resistance trait
+New wall precursors end in D-Ala-D-Lac
+One hydrogen bond between drug and precursor is lost
+The drug's affinity drops about a thousandfold
+Cross-linking goes on and the colony grows
+> VanA swaps one D-alanine for D-lactate. Linezolid still works because it acts on the ribosome, not on the wall.
+~ W:Vancomycin W:Vancomycin-resistant_Enterococcus W:Linezolid
+
+@c24_folate | biochem pharm | multi.antimicrobial | H | The bacterial folate pathway that TMP-SMX hits twice
+Para-aminobenzoic acid joins a pteridine
+Dihydropteroate gains glutamate
+Dihydrofolate is reduced to tetrahydrofolate
+Thymidylate synthase methylates dUMP
+Thymidine nucleotides go into new DNA
+> Sulfamethoxazole blocks dihydropteroate synthase, and trimethoprim blocks dihydrofolate reductase further on. People take in folate with food, so the sulfa drug spares human cells.
+~ W:Dihydropteroate_synthase W:Dihydrofolate_synthase W:Trimethoprim W:Thymidylate_synthase W:Sulfonamide_(medicine)
+
+@c24_ribosome | pharm micro | multi.antimicrobial | H | Gene to protein in bacteria, by the step each drug blocks
+Rifampin: RNA polymerase makes messenger RNA
+Linezolid: the ribosome assembles on the message
+Doxycycline: a charged tRNA enters the empty A site
+Chloramphenicol: the new amino acid is bonded to the chain
+Erythromycin: tRNA shifts from the A site to the P site
+> Doxycycline sits on the 30S subunit; linezolid, chloramphenicol and erythromycin sit on the 50S subunit. Rifampin acts before the ribosome is involved.
+~ W:Rifampicin W:Linezolid W:Doxycycline W:Tetracycline_antibiotics W:Chloramphenicol W:Erythromycin O:microbiology/11-4-protein-synthesis-translation
+
+@c24_fmf | immuno path | multi.immune | H | Familial Mediterranean fever, from gene to temperature
+A gain-of-function MEFV mutation is inherited
+Pyrin becomes hyperactive
+The adaptor ASC brings in pro-caspase-1
+Active caspase-1 cuts pro-interleukin-1 beta
+Interleukin-1 beta is released into the blood
+Prostaglandin E2 acts on the hypothalamus
+The body's temperature set point rises
+> This is an autoinflammatory disease: the innate inflammasome fires with no autoantibody involved. Colchicine helps prevent attacks.
+~ W:Familial_Mediterranean_fever W:Inflammasome W:Autoinflammatory_diseases N:C119050 W:Fever
+
+@c24_neolupus | immuno path | multi.immune | H | A mother's anti-Ro antibodies slow her baby's heart
+The mother makes IgG against Ro/SSA
+FcRn receptors carry the IgG across the placenta
+The antibodies bind cells of the fetal heart
+Heart cells are injured
+Scar tissue replaces conducting tissue
+Atrial impulses fail to reach the ventricles
+> The rash of neonatal lupus is transient, but complete heart block is irreversible. The mother may have lupus, Sjögren syndrome or no symptoms at all.
+~ W:Neonatal_lupus_erythematosus W:Congenital_heart_block W:Antinuclear_antibody
+
+@c24_sarcoid | path physio | multi.immune | H | Sarcoidosis raises the calcium level
+Activated T cells release interferon gamma
+Granuloma macrophages hydroxylate 25-hydroxyvitamin D
+Calcitriol in the blood rises
+Gut cells make more calcium-binding protein
+More dietary calcium is absorbed
+Serum calcium goes up
+Parathyroid hormone secretion falls
+> The macrophage enzyme makes calcitriol outside the kidney. High calcitriol with low parathyroid hormone points to a granulomatous disease or lymphoma.
+~ W:Sarcoidosis W:Calcitriol W:Parathyroid_hormone W:Hypercalcaemia
+
+@c24_apc | path gen | multi.cancer | H | Loss of APC turns a colon crypt cell into cancer
+Both APC alleles are inactivated in a crypt cell
+Beta-catenin escapes breakdown and accumulates
+Beta-catenin moves into the nucleus
+Growth-promoting genes are transcribed
+A benign adenomatous polyp forms
+The polyp turns into invasive adenocarcinoma
+> APC is a tumor suppressor that holds back Wnt signaling. In familial adenomatous polyposis one bad allele is inherited, so polyps form by the hundreds.
+~ W:Colorectal_cancer W:Familial_adenomatous_polyposis W:Tumor_suppressor_gene W:Cancer_syndrome
+
+@c24_lynch | gen path | multi.cancer | H | Lynch syndrome, from germline to tumor
+A child inherits one faulty MLH1 allele
+A colon cell loses its working MLH1 allele
+In that cell, DNA polymerase slips on a repeat
+The insertion-deletion loop goes unrepaired
+A frameshift knocks out a growth-control gene
+A colorectal cancer develops
+> Mismatch repair normally fixes slips in short repeats. Without it, repeats change length from cell to cell, which the lab reports as microsatellite instability.
+~ W:Microsatellite_instability W:Cancer_syndrome W:Hereditary_nonpolyposis_colorectal_cancer
+
+@c24_p53 | gen biochem | multi.cancer | H | Damaged DNA halts the cell cycle in G1
+Ionizing radiation damages DNA
+ATM kinase phosphorylates p53
+MDM2 can no longer bind p53
+p53 protein accumulates
+The p21 gene is transcribed
+p21 inhibits the cyclin-CDK2 complex
+The cell is held back from S phase
+> MDM2 tags p53 for the proteasome, so p53 stays low until damage frees it. Mutant p53 cannot bind DNA, p21 is not made, and damaged cells go on dividing.
+~ W:P53 W:P21
+
+@c24_pthrp | path physio | multi.cancer | H | Squamous cell lung cancer raises calcium from a distance
+The tumor secretes PTH-related protein
+Osteoblasts have their PTH receptors activated
+RANKL expression goes up
+RANK on osteoclast precursors is engaged
+Osteoclasts form and resorb bone
+Serum calcium climbs
+Secretion of parathyroid hormone falls
+> High calcium with low PTH and high PTH-related protein points to a tumor. Primary hyperparathyroidism has high calcium with high or high-normal PTH.
+~ W:Parathyroid_hormone-related_protein W:Parathyroid_hormone_1_receptor W:Parathyroid_hormone W:Hypercalcaemia
+
+@c24_aflatoxin | path biochem | multi.cancer | H | Moldy peanuts lead to liver cancer
+Aspergillus flavus grows on stored nuts
+Aflatoxin B1 is eaten
+Liver cytochrome P450 forms an epoxide
+The epoxide binds guanine in DNA
+Replication inserts a mismatched base
+Codon 249 of the p53 gene is left mutated
+Hepatocellular carcinoma arises
+> Aflatoxin is harmless to DNA until the liver's own P450 activates it. Hepatitis B infection adds to the risk.
+~ W:Aflatoxin_B1 W:Aflatoxin_B1_exo-8,9-epoxide
+
+@c24_egfr | biochem gen | multi.cancer | H | A growth signal runs from the cell surface to the nucleus
+Epidermal growth factor binds its receptor
+Receptors pair up and phosphorylate their tyrosines
+The Grb2-SOS complex is recruited
+RAS trades GDP for GTP
+Raf is activated
+MEK is activated
+ERK enters the nucleus
+> A mutant KRAS stays switched on without the receptor, so blocking EGFR with cetuximab does not stop the signal.
+~ W:Zalutumumab W:Biomarker_(medicine) W:Neurofibromin_1

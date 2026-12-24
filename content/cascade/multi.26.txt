@@ -1,0 +1,118 @@
+@c26_dka_breathing | physio path | multi.fluid | H | Missed insulin makes a patient breathe deep and fast
+Insulin runs out in type 1 diabetes
+Adipose tissue releases free fatty acids
+The liver turns fatty acids into acetyl-CoA
+Acetyl-CoA becomes ketone bodies
+Ketone acids overwhelm the bicarbonate buffer, so pH drops
+Acidosis sets off Kussmaul breathing
+Blood carbon dioxide falls below normal
+> Low bicarbonate comes from the acid itself. Low carbon dioxide is the lung's answer to it, so it pulls pH back toward normal.
+~ W:Diabetic_ketoacidosis W:Kussmaul_breathing
+@c26_osmotic_demyelination | path physio | multi.fluid | H | Low sodium is corrected too fast
+Blood sodium stays low for days
+Brain cells shed osmolytes so they do not swell
+Intravenous treatment raises sodium too fast
+High tonicity outside pulls water out of brain cells
+Myelin in the pons breaks down
+Paralysis and trouble speaking and swallowing appear
+> In chronic hyponatremia the brain has already given up its osmolytes. It cannot take them back quickly, so a fast rise in sodium shrinks its cells.
+~ W:Central_pontine_myelinolysis
+@c26_septic_shock | immuno path | multi.shock | H | From gram-negative endotoxin to failing organs
+Lipopolysaccharide binds a carrier protein in the blood
+The complex docks on CD14 on a macrophage
+Toll-like receptor 4 signals inside the cell
+NF-κB turns on proinflammatory genes
+TNF-α, IL-1 and IL-6 are released
+Vessels dilate widely and blood pressure falls
+Poorly perfused kidneys, liver and brain fail
+> The bacteria do not open the vessels directly. The host's own cytokines do most of the harm in septic shock.
+~ W:Septic_shock W:Lipopolysaccharide
+@c26_hemorrhagic_progress | path physio | multi.shock | H | Untreated blood loss ruins the small vessels
+Hemorrhage leaves too little circulating volume
+Poorly perfused cells run short of oxygen
+Pyruvate piles up and is turned into lactate
+Arterioles and precapillary sphincters relax
+Blood stays in the capillaries, raising hydrostatic pressure
+Fluid and protein leak into the tissues
+Thickened blood sludges in the microcirculation
+> Long anaerobic metabolism makes arterioles give up their tone. Pooling and leaking then cut flow further, so shock feeds itself.
+~ W:Shock_(circulatory)
+@c26_phe_breakdown | biochem gen | multi.genetic | H | Phenylalanine is broken down to fuel
+Phenylalanine
+Tyrosine
+4-Hydroxyphenylpyruvate
+Homogentisate
+Maleylacetoacetate
+Fumarylacetoacetate
+Fumarate and acetoacetate
+> A block at the start causes phenylketonuria, a block after homogentisate causes alkaptonuria, and a block at the end causes tyrosinemia type I.
+~ W:Tyrosine W:Phenylalanine_hydroxylase W:Tyrosinemia_type_I W:Alkaptonuria W:Fumarylacetoacetate_hydrolase
+@c26_methionine_cysteine | biochem gen | multi.genetic | H | Methionine gives its sulfur to cysteine
+Methionine
+S-Adenosylmethionine
+S-Adenosylhomocysteine
+Homocysteine
+Cystathionine
+Cysteine
+> Cystathionine beta-synthase uses vitamin B6 to join homocysteine to serine. When the enzyme is missing, homocysteine piles up and causes homocystinuria.
+~ W:Homocysteine W:Adenosylhomocysteinase M:D003541 W:Transsulfuration_pathway W:S-Adenosyl_methionine W:Homocystinuria N:C103149
+@c26_lysosome_mail | biochem path | multi.genetic | H | An enzyme finds its way to the lysosome
+Its mRNA exits the nucleus
+Its peptide chain enters the rough endoplasmic reticulum
+A coated vesicle takes it to the Golgi apparatus
+Mannose on it gains a phosphate tag
+The tag binds a mannose 6-phosphate receptor
+A vesicle carries it from the Golgi to a late endosome
+Acid pH frees the enzyme from its receptor
+> In I-cell disease the Golgi cannot add the phosphate tag. The enzymes are secreted into the blood and undigested material fills the lysosomes.
+~ W:Lysosome W:I-cell_disease W:Endosome
+@c26_cf_lung | path gen | multi.genetic | H | A faulty chloride channel destroys the lungs
+Both copies of the CFTR gene carry a mutation
+Chloride channels on airway cells work poorly
+The liquid layer around the cilia dries out
+Thickened mucus clogs the airways
+Bacteria such as Pseudomonas aeruginosa settle in for good
+Chronic inflammation leads to bronchiectasis
+Progressive lung disease ends in respiratory failure
+> CFTR also holds back a sodium channel. Without it, airway cells take in more sodium, and the airway surface loses water.
+~ W:Cystic_fibrosis
+@c26_down_alzheimer | gen path | multi.genetic | H | From an egg cell to early dementia in Down syndrome
+The two chromosomes 21 fail to part in meiosis I
+An egg cell carries 24 chromosomes
+Fertilization gives a cell with 47 chromosomes
+An extra APP gene is overexpressed in the brain
+Too much amyloid beta is made
+Senile plaques build up in the brain
+Dementia sets in
+> The gene for amyloid precursor protein is on chromosome 21, so a third copy means more amyloid beta and Alzheimer disease at a young age.
+~ W:Down_syndrome W:Nondisjunction W:Alzheimer's_disease
+@c26_hemochromatosis | path gen | multi.genetic | H | An HFE mutation leads to liver cancer
+Both copies of the HFE gene carry a mutation
+The liver makes too little hepcidin
+Ferroportin on gut cells is no longer held back
+Too much dietary iron enters the blood
+Iron stores build up in liver cells
+Iron damages the liver by oxidative stress
+Cirrhosis develops
+Hepatocellular carcinoma arises in the scarred liver
+> Hepcidin is the brake on iron absorption. The body has no regulated way to excrete extra iron, so a weak brake slowly overloads the organs.
+~ W:Iron_overload W:Hereditary_haemochromatosis W:Human_iron_metabolism H:OMIM:235200
+@c26_fragile_x | gen | multi.genetic | H | A silent repeat in a mother causes fragile X in her son
+A woman carries an FMR1 premutation
+The CGG repeat grows past 200 on its way to her son
+The FMR1 promoter becomes methylated
+FMR1 is silenced
+The protein FMRP is missing at synapses
+Connections between neurons develop abnormally
+> The repeat does not spoil the protein's sequence. It attracts methyl groups that switch the gene off, so no protein is made.
+~ W:Fragile_X_syndrome W:Trinucleotide_repeat_expansion
+@c26_tay_sachs | path gen | multi.genetic | H | The course of infantile Tay-Sachs disease
+A child inherits two mutated copies of the HEXA gene
+Lysosomes lack working hexosaminidase A
+GM2 ganglioside builds up in neurons
+Neurons become distended
+A baby who could sit loses that skill
+Seizures, hearing loss and paralysis follow
+Death, usually before school age
+> The baby seems healthy for the first months because the harm comes from slow storage of GM2 ganglioside, not from missing it.
+~ W:Tay–Sachs_disease

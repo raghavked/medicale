@@ -1,0 +1,231 @@
+%map nephron | Nephron | Segment | Lies in | Lined by | Water crosses freely
+%levels Glomerulus | Proximal tubule | Thin descending limb | Thick ascending limb | Macula densa | Distal convoluted tubule | Collecting duct | Renal papilla | Ureter | Bladder
+%site glom | Glomerulus {glomeruli, glomerular capillaries, glomerular tuft} | 1 | Cortex | Flat cells | Yes
+%site pct | Proximal convoluted tubule {proximal tubule, pct} | 2 | Cortex | Cuboidal or columnar cells | Yes
+%site tdl | Thin descending limb {descending limb of henle, thin descending loop of henle, descending limb, descending limb of the loop of henle} | 3 | Medulla | Flat cells | Yes
+%site tal | Thick ascending limb {thick ascending loop of henle, ascending limb, tal, thick ascending limb of the loop of henle} | 4 | Cortex and medulla | Cuboidal or columnar cells | No
+%site mac | Macula densa | 5 | Cortex | Cuboidal or columnar cells | No
+%site dct | Distal convoluted tubule {dct, distal tubule} | 6 | Cortex | Cuboidal or columnar cells | No
+%site cdp | Collecting duct, principal cell {principal cell, principal cells} | 7 | Cortex and medulla | Cuboidal or columnar cells | No
+%site cdi | Collecting duct, α-intercalated cell {alpha intercalated cell, alpha-intercalated cell, intercalated cell, a intercalated cell} | 7 | Cortex and medulla | Cuboidal or columnar cells | No
+%site papilla | Renal papilla {papilla, renal papillae} | 8 | Medulla | Cuboidal or columnar cells | No
+%site uvj | Ureterovesical junction {uvj, vesicoureteral junction, vesicoureteric junction} | 9 | Below the kidney | Urothelium | No
+%site blad | Bladder {urinary bladder} | 10 | Below the kidney | Urothelium | No
+
+@l_neph_diabetic | path | renal.glom | H | glom
+A 58-year-old woman has foamy urine and swollen ankles.
+Her blood albumin is low.
+She has had poorly controlled diabetes for 20 years.
+Extra mesangial matrix has formed Kimmelstiel-Wilson nodules.
+> Diabetic nephropathy. Angiotensin II narrows the efferent arteriole; an ACE inhibitor undoes that and lowers the pressure in the tuft.
+~ W:Diabetic_nephropathy M:D003928 W:Nephrotic_syndrome W:ACE_inhibitor W:Mesangial_cell
+
+@l_neph_filter | physio | renal.normal | H | glom
+Narrowing of the vessel that leaves it raises the pressure here.
+About a fifth of the arriving plasma crosses over.
+Red cells, white cells and platelets are kept back.
+Negatively charged foot processes repel albumin.
+Fluid passes endothelium, then basement membrane, then slit diaphragms.
+> Filtration fraction is GFR divided by renal plasma flow, normally about 20%.
+~ W:Glomerulus_(kidney) W:Filtration_fraction W:Efferent_arteriole
+
+@l_neph_antigbm | immuno path | renal.glom | H | glom
+A 26-year-old man who smokes coughs up blood.
+Days later his urine turns red and his creatinine climbs.
+His IgG binds the alpha-3 chain of type IV collagen.
+Lung capillaries share this target.
+In the kidney, staining shows a smooth line of IgG along a capillary basement membrane.
+> Goodpasture syndrome: one antibody hits the basement membranes of alveoli and glomeruli, so lungs bleed and kidneys fail.
+~ W:Goodpasture_syndrome N:C34649 W:Glomerulonephritis
+
+@l_neph_fanconi | path physio | renal.tubule | H | pct
+A child has soft bones and grows poorly.
+Urine contains glucose although blood glucose is normal.
+Phosphate, amino acids, uric acid and bicarbonate are also lost.
+Cystinosis is the most common cause at this age.
+In adults, tenofovir or expired tetracyclines can do the same damage.
+> Fanconi syndrome: the segment that reclaims most of the filtrate fails, so glucose, amino acids, phosphate and bicarbonate spill together.
+~ W:Fanconi_syndrome W:Cystinosis
+
+@l_neph_altitude | pharm physio | renal.drugs | H | pct
+A climber takes a pill before a fast ascent.
+Her blood becomes mildly acidic, and she breathes more deeply.
+Bicarbonate appears in her urine.
+The drug blocks carbonic anhydrase.
+> Acetazolamide works where about 80% of filtered bicarbonate is normally reclaimed. The acid shift drives breathing at altitude.
+~ W:Acetazolamide W:Altitude_sickness W:Proximal_tubule
+
+@l_neph_gliflozin | pharm physio | renal.drugs | H | pct
+A man with type 2 diabetes and heart failure starts a new pill.
+He loses a little weight.
+Genital yeast infections are a common nuisance.
+His urine is full of glucose, although his blood glucose has fallen.
+> SGLT2 inhibitors block glucose reabsorption. Watch for ketoacidosis even when blood glucose is not high.
+~ W:SGLT2_inhibitor W:Dapagliflozin
+
+@l_neph_clearcell | path gen | renal.tumor | H | pct
+A 66-year-old man has blood in his urine and an ache in one flank.
+A mass is felt on that side, and his red cell count is high.
+The tumor cells have clear cytoplasm and sharp borders.
+The tumor has lost part of chromosome 3p, and its VHL gene is silent.
+Name the segment whose lining gave rise to it.
+> Clear cell renal cell carcinoma grows from proximal tubule cells. Extra erythropoietin from the tumor can raise the red cell count.
+~ W:Clear-cell_renal-cell_carcinoma W:Renal_cell_carcinoma
+
+@l_neph_concentrate | physio | renal.normal | H | tdl
+Water leaves here with or without ADH.
+Most ions stay behind.
+The wall is a single layer of flat cells.
+Fluid enters at about 300 mOsm/kg and grows steadily saltier.
+It reaches about 1,200 mOsm/kg at the hairpin turn.
+> Open aquaporins let water escape into the salty medulla. The thick ascending limb does the reverse: salt leaves and water stays.
+~ O:anatomy-and-physiology-2e/25-6-tubular-reabsorption W:Loop_of_Henle W:Aquaporin-1 W:Descending_limb_of_loop_of_Henle
+
+@l_neph_furosemide | pharm physio | renal.drugs | H | tal
+A woman with fluid in her lungs breathes easier soon after an injection.
+Her potassium and magnesium fall.
+Her ears may ring if the drug is pushed too fast.
+Her urine calcium rises.
+The drug blocks a carrier that moves sodium, potassium and two chlorides together.
+> Loop diuretics block NKCC2. Potassium no longer leaks back to make the lumen positive, and that charge is what pushed calcium and magnesium in.
+~ O:pharmacology/34-2-loop-diuretics W:Furosemide W:Ascending_limb_of_loop_of_Henle W:Pulmonary_edema
+
+@l_neph_bartter | gen physio | renal.tubule | H | tal
+A young child vomits, urinates a lot and grows poorly.
+Potassium is low, with metabolic alkalosis.
+Blood pressure is normal although renin and aldosterone are high.
+The mother had excess amniotic fluid in the pregnancy.
+Urine calcium is high, as if the child took furosemide.
+> Bartter syndrome copies a loop diuretic. High urine calcium helps separate it from Gitelman syndrome, where urine calcium is low.
+~ W:Bartter_syndrome W:Gitelman_syndrome
+
+@l_neph_diluting | physio | renal.normal | H | tal
+This wall has no aquaporins, whatever the ADH level.
+Fluid leaves it at only 100 to 150 mOsm/kg.
+Potassium leaks back and makes the lumen positive.
+That charge drives calcium and magnesium between the cells.
+Its cells make uromodulin (Tamm-Horsfall protein), the matrix of urinary casts.
+> Salt out, water stays: this dilutes the urine and also builds the salty medulla that later lets the kidney concentrate it.
+~ W:Ascending_limb_of_loop_of_Henle W:Loop_of_Henle M:D058949 O:anatomy-and-physiology-2e/25-6-tubular-reabsorption W:Urine_test_strip
+
+@l_neph_reninsignal | physio | renal.normal | H | mac
+A man has lost blood, and his pressure is low.
+Less sodium chloride than usual flows past a small patch of tubule.
+The patch answers with prostaglandins.
+The afferent arteriole widens, and its granular cells release renin.
+The patch sits where a tubule touches its own glomerulus.
+> Low salt here means low GFR. The macula densa senses it, but the juxtaglomerular cells of the arteriole release the renin.
+~ W:Macula_densa W:Juxtaglomerular_apparatus
+
+@l_neph_tgf | physio | renal.normal | H | mac
+One nephron is filtering too fast.
+More sodium chloride than usual reaches the end of its loop.
+Tall, tightly packed cells sense it and release ATP, which turns into adenosine.
+The afferent arteriole next to them narrows, and filtration slows.
+> Tubuloglomerular feedback: high salt narrows the afferent arteriole, low salt widens it and calls for renin.
+~ W:Tubuloglomerular_feedback W:Macula_densa W:Juxtaglomerular_apparatus O:pharmacology/33-1-introduction-to-the-renal-system
+
+@l_neph_thiazide | pharm physio | renal.drugs | H | dct
+A man with hypertension and calcium stones takes one pill for both.
+His sodium and potassium may fall.
+His uric acid, glucose and lipids may rise.
+His urine calcium falls.
+The drug blocks a carrier that moves one sodium with one chloride.
+> Thiazides block the sodium-chloride cotransporter. Less sodium in the cell speeds sodium-calcium exchange, so more calcium returns to blood.
+~ W:Hydrochlorothiazide W:Distal_convoluted_tubule O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics
+
+@l_neph_gitelman | gen physio | renal.tubule | H | dct
+A 19-year-old has muscle cramps and craves salt.
+Blood pressure is on the low side.
+Potassium and magnesium are low, with metabolic alkalosis.
+Urine calcium is low.
+Both copies of SLC12A3, the target of thiazides, are faulty.
+> Gitelman syndrome copies a thiazide. Low urine calcium helps separate it from Bartter syndrome.
+~ W:Gitelman_syndrome
+
+@l_neph_lithium | pharm physio | renal.tubule | H | cdp
+A woman with bipolar disorder drinks and urinates 8 liters a day.
+Her urine is dilute although her plasma is concentrated.
+Desmopressin changes nothing.
+Her mood drug entered these cells through sodium channels.
+The cells now make too little aquaporin-2.
+> Nephrogenic diabetes insipidus from lithium. Amiloride blocks the sodium channel that lithium uses to get in.
+~ W:Nephrogenic_diabetes_insipidus W:Lithium_carbonate W:Aquaporin-2 W:Amiloride
+
+@l_neph_liddle | gen physio | renal.tubule | H | cdp
+A 20-year-old has high blood pressure, and so does a parent.
+Potassium is low, with metabolic alkalosis.
+Renin and aldosterone are both low.
+Amiloride works, but spironolactone does not.
+A sodium channel escapes breakdown and stays on the cell surface.
+> Liddle syndrome looks like high aldosterone with none present: ENaC stays on the surface, so sodium is kept and potassium is lost.
+~ W:Liddle's_syndrome W:Collecting_duct_system
+
+@l_neph_siadh | physio path | endo.pituitary | H | cdp
+A 64-year-old man with small cell lung cancer is confused.
+His serum sodium is 116 mEq/L.
+His urine is concentrated although his plasma is dilute.
+A hormone acts on V2 receptors of the cells in question.
+Vesicles there keep putting aquaporin-2 into the luminal membrane.
+> SIADH: too much ADH keeps the water channels in place, so free water returns to the blood and dilutes sodium.
+~ W:Syndrome_of_inappropriate_antidiuretic_hormone_secretion W:Aquaporin-2 W:Vasopressin_receptor_2 W:Collecting_duct_system
+
+@l_neph_distalrta | path physio | renal.tubule | H | cdi
+A woman with Sjögren syndrome has kidney stones.
+She has a metabolic acidosis with a normal anion gap.
+Her potassium is low.
+Her urine pH stays at 6.5 despite the acidosis.
+The faulty cell should pump hydrogen ions into the lumen.
+> Distal (type 1) renal tubular acidosis: hydrogen cannot be secreted, so urine stays alkaline and stones form.
+~ W:Distal_renal_tubular_acidosis W:Renal_tubular_acidosis N:C13146
+
+@l_neph_papnecrosis | path | renal.tubule | H | papilla
+A woman has blood in her urine and a rising creatinine.
+She has taken painkillers every day for years.
+Diabetes, pyelonephritis and sickle cell disease can do the same damage.
+The tissue died of ischemia, because only small vessels supply it.
+It is the tip of a pyramid, where urine drips into a minor calyx.
+> Renal papillary necrosis. The vasa recta are its only blood supply, and blood flows slowly there in a tissue already short of oxygen.
+~ W:Renal_papillary_necrosis W:Analgesic_nephropathy W:Sickle_cell_nephropathy N:C33460 N:C35473
+
+@l_neph_reflux | path anat | renal.flow | H | uvj
+A 3-year-old girl has had several kidney infections.
+Ultrasound shows a dilated ureter.
+Contrast runs backward while she voids.
+The tunnel through a muscular wall is too short to work as a valve.
+> Vesicoureteral reflux carries bacteria up to the kidney. Repeated infection leaves cortical scars.
+~ W:Vesicoureteral_reflux M:D014718
+
+@l_neph_stone | anat path | renal.failure | H | uvj
+Pain comes in waves and runs from flank to groin.
+The man is restless and has blood in his urine but no fever.
+CT shows a small stone that has already passed the iliac vessels.
+It is stuck at the narrowest point of the upper urinary tract.
+> Stones usually lodge at three places: where the ureter leaves the renal pelvis, where it crosses the iliac vessels, and where it enters the bladder.
+~ W:Renal_colic W:Ureter W:Kidney_stone_disease
+
+@l_neph_urothelial | path | renal.tumor | H | blad
+A 68-year-old man has blood in his urine but no pain.
+He has smoked for 40 years.
+He also worked in a dye factory.
+Cystoscopy shows a papillary growth near the trigone.
+> Urothelial (transitional cell) carcinoma. Smoking is the main risk; aromatic amines in dyes and past cyclophosphamide add to it.
+~ W:Bladder_cancer W:Transitional_cell_carcinoma W:Bladder
+
+@l_neph_acrolein | pharm path | renal.drugs | H | blad
+A woman on chemotherapy has bloody, painful urine.
+Urine cultures are negative.
+Her drug was ifosfamide.
+A breakdown product, acrolein, collects here and burns the lining.
+Mesna given with the drug would have bound the toxin.
+> Hemorrhagic cystitis from ifosfamide or cyclophosphamide. Mesna helps prevent it but does not treat it once it has begun.
+~ W:Hemorrhagic_cystitis W:Mesna W:Cyclophosphamide
+
+@l_neph_schisto | micro path | renal.tumor | H | blad
+A 50-year-old farmer from Egypt has had bloody urine on and off since youth.
+He often waded in fresh water where snails live.
+Fluke eggs in his urine are the cause.
+The wall of the organ is fibrotic and calcified.
+A tumor there is squamous, not urothelial.
+> Schistosoma haematobium lays eggs in the bladder wall. Years of inflammation can lead to squamous cell carcinoma.
+~ W:Schistosoma_haematobium W:Schistosomiasis W:Bladder_cancer

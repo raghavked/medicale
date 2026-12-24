@@ -1,0 +1,244 @@
+%map fetalflow | Fetal circulation | Stop on the loop | Kind | Blood inside | After birth
+%levels Placenta, mother's side | Placenta, baby's side | Cord, toward the baby | Liver | Great veins | Right heart | Lung path | Left heart and its door | Aorta to the head | Aorta to the body | Cord, back to the placenta
+%site spiral | Spiral artery {spiral arteries, uterine spiral artery, spiral arteriole} | 1 | Artery | Mother's | Stays
+%site interv | Intervillous space {intervillous spaces, maternal blood space} | 1 | Tissue or space | Mother's | Leaves with the placenta
+%site decid | Decidua basalis {decidua, basal decidua, decidual layer} | 1 | Tissue or space | Mother's | Leaves with the placenta
+%site syn | Syncytiotrophoblast {syncytiotrophoblasts, syncytium, syncytial trophoblast} | 2 | Tissue or space | None | Leaves with the placenta
+%site cyto | Cytotrophoblast {cytotrophoblasts, langhans layer, langhans cell} | 2 | Tissue or space | None | Leaves with the placenta
+%site villus | Chorionic villus {chorionic villi, placental villi, placental villus, villi} | 2 | Tissue or space | Baby's, picking up oxygen | Leaves with the placenta
+%site anast | Vascular anastomosis {vascular anastomoses, anastomosis, anastomoses, arteriovenous anastomosis, artery-to-vein anastomosis} | 2 | Shunt | Baby's, picking up oxygen | Leaves with the placenta
+%site wj | Wharton jelly {wharton's jelly, whartons jelly, cord jelly} | 3 | Tissue or space | None | Leaves with the placenta
+%site uv | Umbilical vein {umbilical veins, left umbilical vein} | 3 | Vein | Baby's, highest oxygen | Closes
+%site dv | Ductus venosus {duct of arantius} | 4 | Shunt | Baby's, highest oxygen | Closes
+%site liver | Fetal liver {liver, hepatic sinusoids, liver sinusoids} | 4 | Organ | Baby's, middle oxygen | Stays
+%site ivc | Inferior vena cava {ivc} | 5 | Vein | Baby's, middle oxygen | Stays
+%site svc | Superior vena cava {svc} | 5 | Vein | Baby's, lower oxygen | Stays
+%site ra | Right atrium {ra} | 6 | Chamber or valve | Baby's, middle oxygen | Stays
+%site tv | Tricuspid valve {right atrioventricular valve, right av valve} | 6 | Chamber or valve | Baby's, lower oxygen | Stays
+%site pt | Pulmonary trunk {pulmonary artery, main pulmonary artery} | 7 | Artery | Baby's, lower oxygen | Stays
+%site parter | Pulmonary arteriole {pulmonary arterioles, lung arterioles, small pulmonary arteries} | 7 | Artery | Baby's, lower oxygen | Stays
+%site pvein | Pulmonary veins {pulmonary vein} | 7 | Vein | Baby's, lower oxygen | Stays
+%site fo | Foramen ovale {oval foramen, patent foramen ovale, pfo} | 8 | Shunt | Baby's, middle oxygen | Closes
+%site lv | Left ventricle {lv} | 8 | Chamber or valve | Baby's, middle oxygen | Stays
+%site arch | Aortic arch {arch of the aorta, arch of aorta} | 9 | Artery | Baby's, middle oxygen | Stays
+%site mca | Middle cerebral artery {mca} | 9 | Artery | Baby's, middle oxygen | Stays
+%site da | Ductus arteriosus {patent ductus arteriosus, pda, arterial duct} | 10 | Shunt | Baby's, lower oxygen | Closes
+%site desc | Descending aorta | 10 | Artery | Baby's, lower oxygen | Stays
+%site kid | Fetal kidney {kidney, kidneys, fetal kidneys} | 10 | Organ | Baby's, lower oxygen | Stays
+%site ua | Umbilical artery {umbilical arteries} | 11 | Artery | Baby's, lower oxygen | Closes
+
+@l_ff_preeclampsia | path | ob.complicate | H | spiral
+A 19-year-old woman in her first pregnancy has a headache at 33 weeks.
+Her blood pressure is 164/108, and her urine holds much protein.
+Her baby is small for its age.
+Early on, trophoblast cells should have replaced the smooth muscle in certain vessels of the uterus.
+Here they did not, so these coiled feeders stayed narrow and the placenta gets too little blood.
+> In preeclampsia the trophoblast fails to widen the spiral arteries, and the starved placenta harms the mother's endothelium.
+~ W:Pre-eclampsia W:Placenta
+
+@l_ff_malaria | path micro | ob.complicate | L | interv
+A 22-year-old pregnant woman from a village in West Africa has fever and anemia.
+Her baby is born early and weighs little.
+Red cells that carry Plasmodium falciparum have stuck in the placenta.
+A surface protein, VAR2CSA, lets them hold on to chondroitin sulfate A.
+They pile up in the pool of maternal blood that bathes the baby's side.
+> Falciparum-infected red cells bind chondroitin sulfate A and fill the intervillous space, so nutrients reach the baby poorly.
+~ W:Pregnancy-associated_malaria W:Placenta
+
+@l_ff_accreta | path | ob.complicate | H | decid
+A 37-year-old woman has just given birth and starts to bleed heavily.
+She has had two cesarean sections, and this placenta lay low, over the old scar.
+The placenta will not come away from the uterus.
+Under the microscope, chorionic villi sit right on the myometrium.
+Find the maternal layer that should have lain between them but is absent.
+> In placenta accreta the decidua basalis is missing, so villi attach to muscle and the placenta cannot separate.
+~ W:Placenta_accreta_spectrum
+
+@l_ff_abruption | path | ob.complicate | H | decid
+A 29-year-old woman at 34 weeks has sudden belly pain and vaginal bleeding.
+She smokes and used cocaine this morning.
+Her uterus is very tender and does not relax.
+Her fibrinogen is low, and blood oozes from her IV site.
+Find the layer of uterine lining behind the placenta from which her own vessels have torn away.
+> In placental abruption maternal vessels tear from the decidua basalis. Cocaine, smoking and trauma raise the risk; DIC can follow.
+~ W:Placental_abruption
+
+@l_ff_gdm | physio | ob.complicate | H | syn
+A 31-year-old woman has a high glucose level on a screening test at 26 weeks.
+Her glucose was normal before she was pregnant.
+A placental hormone that resembles growth hormone makes her tissues less sensitive to insulin.
+It also breaks down her fat, so that more glucose is left for the baby.
+Find the source of this hormone, a sheet with many nuclei and no borders between cells.
+> The syncytiotrophoblast makes human placental lactogen, which raises maternal insulin resistance and helps to feed the fetus.
+~ W:Human_placental_lactogen W:Gestational_diabetes W:Trophoblast W:Syncytiotrophoblast
+
+@l_ff_chorio | path | female.tumor | H | syn
+A 27-year-old woman coughs up blood. She had a molar pregnancy last year.
+A chest film shows many round shadows in both lungs.
+A curettage sample shows sheets of trophoblast with much bleeding and no villi.
+Two cell types lie together; one is pale and has a single nucleus.
+Find the other, large and pink with many nuclei, which makes the hCG in her blood.
+> Choriocarcinoma mixes cytotrophoblast and syncytiotrophoblast without villi. The syncytiotrophoblast makes the hCG.
+~ W:Choriocarcinoma
+
+@l_ff_mole | path gen | female.tumor | H | villus
+A 24-year-old woman at 14 weeks has painless bleeding and vomits all day.
+Her uterus is larger than her dates suggest.
+Her hCG is far above the expected range.
+Ultrasound shows a snowstorm pattern and no fetus; all 46 chromosomes come from sperm.
+The swollen parts look like a bunch of grapes.
+> In a complete mole an egg without DNA is fertilized, and the chorionic villi swell into grapelike sacs.
+~ W:Molar_pregnancy
+
+@l_ff_ttts | path | ob.complicate | H | anast
+A woman is pregnant with identical twins who share one placenta.
+One twin floats in too much fluid; the other is stuck in almost none.
+The smaller twin makes little urine and has a low blood volume.
+The larger twin takes in more blood than it can handle.
+Find the links between the two circulations that let blood drift one way.
+> In twin-to-twin transfusion, unbalanced vascular anastomoses in a shared placenta pump blood from the donor to the recipient.
+~ W:Twin-to-twin_transfusion_syndrome D:13576
+
+@l_ff_previa | path anat | ob.complicate | H | wj
+A pregnant woman near term starts to bleed when her membranes rupture.
+The baby is at high risk of dying, although the mother is stable.
+The lost blood is the baby's, not hers.
+Fetal vessels ran bare through the membranes across the cervix.
+Find the soft padding of the cord that these vessels lacked.
+> In vasa previa fetal vessels cross the membranes near the cervix without Wharton jelly, so they tear when the water breaks.
+~ W:Velamentous_cord_insertion M:D055949 N:C87127 W:Wharton's_jelly
+
+@l_ff_uvc | anat physio | ob.newborn | H | uv
+A newborn is pale and limp, and nobody can find a vein in her arms.
+The doctor looks at the cut end of the cord and sees three openings.
+She passes a catheter into the largest one to give fluid and drugs.
+In the womb this vessel carried the blood richest in oxygen.
+Its remnant will be the round ligament of the liver.
+> The single umbilical vein brings oxygen-rich blood from the placenta. It stays open for about a week after birth and can take a catheter.
+~ W:Umbilical_vein W:Round_ligament_of_liver W:Single_umbilical_artery
+
+@l_ff_pdv | path anat | ob.newborn | L | dv
+A 3-month-old boy is sleepy, and his ammonia is high.
+His galactose is also high, but his galactose enzymes work.
+Blood from his gut reaches the vena cava without passing through liver tissue.
+Before birth, this bypass took placental blood past the liver.
+It should have shrunk to a ligament beneath the liver within days.
+> An open ductus venosus acts as a portosystemic shunt, so ammonia and galactose escape the liver. Its normal remnant is the ligamentum venosum.
+~ H:OMIM:601466 W:Ductus_venosus O:anatomy-and-physiology-2e/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages W:Congenital_portosystemic_shunt
+
+@l_ff_hydrops | path immuno | ob.newborn | H | liver
+A woman who is Rh negative carries her second Rh-positive baby.
+Ultrasound at 26 weeks shows fluid in the baby's belly, chest and skin.
+The baby's red cells are being destroyed, and it is very anemic.
+Red cell production has moved into an organ in the abdomen, which swells.
+This overworked organ makes too little albumin, so more fluid leaks out.
+> In Rh disease blood formation in the fetal liver crowds its other work. Low albumin and heart failure lead to hydrops.
+~ W:Hydrops_fetalis
+
+@l_ff_tricuspid | path anat | cardio.birth | L | tv
+A 2-day-old boy is blue.
+His ECG shows left axis deviation, which is unusual in a blue newborn.
+He lives only because he also has holes in his atrial and ventricular septa.
+His right ventricle is tiny.
+The door between his right atrium and right ventricle never formed.
+> Tricuspid atresia needs an atrial septal defect, plus a VSD or an open ductus, to keep blood moving.
+~ W:Tricuspid_atresia
+
+@l_ff_pphn | path physio | ob.newborn | H | parter
+A baby born at 42 weeks was covered in dark green fluid.
+She breathes fast, and her oxygen stays low even though she gets extra oxygen.
+Her heart is built normally.
+Blood still flows from right to left through the fetal shunts.
+Certain small vessels should have relaxed with the first breaths, but low oxygen keeps them tight.
+> In persistent pulmonary hypertension of the newborn, lung arterioles stay constricted. Meconium aspiration is a common trigger.
+~ W:Persistent_fetal_circulation W:Meconium_aspiration_syndrome W:Fetal_circulation
+
+@l_ff_tapvr | path anat | cardio.birth | L | pvein
+A 1-month-old girl is slightly blue and breathes fast.
+Her second heart sound has a wide, fixed split.
+Her chest film shows a heart shaped like a snowman.
+Blood with fresh oxygen ends up in her superior vena cava.
+A hole between the atria keeps her alive, since nothing else fills her left atrium.
+> In total anomalous venous return all four pulmonary veins drain into systemic veins or the right atrium.
+~ W:Anomalous_pulmonary_venous_connection
+
+@l_ff_stream | physio anat | ob.prenatal | H | fo
+A researcher tracks oxygen-rich blood from the placenta in a healthy fetus.
+Much of it never enters the lungs.
+A flap at the mouth of the inferior vena cava steers it across the right atrium.
+It then slips into the left atrium and goes on to the heart and brain.
+After the first breaths, higher pressure on the left side pushes this gate shut.
+> The eustachian valve aims placental blood at the foramen ovale. At birth left atrial pressure rises and closes it.
+~ W:Valve_of_inferior_vena_cava W:Foramen_ovale_(heart) W:Fetal_circulation
+
+@l_ff_hlhs | path anat | cardio.birth | H | lv
+A baby looks well at birth and feeds normally on the first day.
+On day 3 he is gray and cool, and all his pulses are weak.
+His symptoms began as the ductus arteriosus closed.
+Prostaglandin E1 brings his pulses back.
+Echo shows tiny mitral and aortic valves and a main pumping chamber that hardly grew.
+> In hypoplastic left heart the right ventricle feeds the body through the ductus, so its closure causes shock.
+~ W:Hypoplastic_left_heart_syndrome W:Ductus_arteriosus
+
+@l_ff_kell | path immuno | ob.prenatal | L | mca
+A pregnant woman once had a blood transfusion. She now has anti-Kell antibodies.
+Her doctors want to know whether the baby is anemic, without using a needle.
+Each week they measure blood speed with Doppler ultrasound.
+A peak speed above 1.5 times the median points to serious anemia.
+The probe is aimed at a vessel inside the baby's skull.
+> Peak systolic velocity in the fetal middle cerebral artery rises when the fetus is anemic.
+~ W:Intrauterine_transfusion W:Hemolytic_disease_of_the_newborn_(anti-Kell)
+
+@l_ff_iaa | path gen | cardio.birth | L | arch
+A 6-day-old girl stops feeding and breathes fast.
+Her calcium is low, and no thymus shadow is seen on her chest film.
+Testing shows a deletion at 22q11.
+Her legs turned cold and pale when the ductus arteriosus closed.
+Echo shows a gap between her ascending and descending aorta.
+> An interrupted aortic arch, above all type B, goes with DiGeorge syndrome. The lower body depends on the ductus.
+~ W:Interrupted_aortic_arch W:DiGeorge_syndrome
+
+@l_ff_nsaid | pharm physio | ob.prenatal | H | da
+A woman at 33 weeks takes ibuprofen every day for back pain.
+Her doctor tells her to stop because of a risk to the baby's circulation.
+The drug lowers the baby's level of prostaglandin E2.
+A muscular channel then tightens weeks too early.
+Most blood that the right ventricle pumps out needs this channel to miss the lungs.
+> Prostaglandin E2 keeps the ductus arteriosus open. NSAIDs late in pregnancy can narrow it too early.
+~ W:Ductus_arteriosus W:Nonsteroidal_anti-inflammatory_drug
+
+@l_ff_rubella | micro path | ob.newborn | H | da
+A newborn is small, and both of his lenses are cloudy.
+He fails his hearing test.
+His mother had a mild fever and a rash in her first trimester. She was never vaccinated.
+A murmur like a machine runs through systole and diastole.
+Blood flows from his aorta back into his pulmonary artery.
+> Congenital rubella gives cataracts, deafness and heart defects, most often a patent ductus arteriosus.
+~ W:Congenital_rubella_syndrome W:Rubella W:Patent_ductus_arteriosus
+
+@l_ff_acei | pharm path | ob.prenatal | H | kid
+A woman with high blood pressure learns at 24 weeks that she is pregnant.
+She has taken lisinopril the whole time.
+Ultrasound shows very little amniotic fluid.
+The baby's lungs may stay small, and the skull bones are poorly formed.
+Find the organ that needs angiotensin II to keep making most of that fluid.
+> ACE inhibitors harm the fetal kidney. Less urine means less amniotic fluid and small lungs.
+~ W:ACE_inhibitor N:C111908 W:Potter_sequence
+
+@l_ff_sua | anat gen | ob.prenatal | H | ua
+A routine scan at 20 weeks finds something odd in the cord of a healthy woman.
+The cord has two vessels when it should have three.
+Most such babies are healthy, but the doctor also checks the heart and kidneys.
+The finding is more common in trisomy 18.
+The missing vessel would have carried blood away from the baby.
+> A normal cord has two umbilical arteries and one vein. A cord with one artery calls for a search for other defects.
+~ W:Single_umbilical_artery H:ORPHA:3380 W:Percutaneous_umbilical_cord_blood_sampling
+
+@l_ff_fgr | physio path | ob.complicate | L | ua
+A baby at 30 weeks is below the third percentile for weight.
+Its belly is small, but its head has kept growing.
+There is little amniotic fluid.
+On Doppler, flow in one vessel stops at the end of each diastole.
+This vessel brings used blood to a placenta that resists flow.
+> When placental resistance is high, end-diastolic flow in the umbilical artery drops, disappears, or even reverses.
+~ W:Intrauterine_growth_restriction N:C128721 W:Umbilical_artery

@@ -1,0 +1,241 @@
+%map thyroidfol | Making thyroid hormone | Step | Kind | Deals with
+%levels Blood side of follicle cell | Rough ER of follicle cell | Colloid side of follicle cell | Colloid | Digestion in follicle cell | Carried in blood | Entry into tissue cell | Conversion in tissue cell | Nucleus of tissue cell | Tissue effect
+%site tshr | TSH receptor {thyrotropin receptor, tshr, thyroid-stimulating hormone receptor} | 1 | Receptor | TSH or its antibodies
+%site nis | Sodium-iodide symporter {nis, sodium/iodide symporter, sodium-iodide cotransporter, iodide pump, na/i symporter} | 1 | Transporter | Iodide
+%site er | Thyroglobulin synthesis {rough er, rough endoplasmic reticulum, thyroglobulin gene} | 2 | Cell part or store | Thyroglobulin
+%site pend | Pendrin {slc26a4} | 3 | Transporter | Iodide
+%site duox | Dual oxidase 2 {duox2, dual oxidase, thyroid oxidase, duox} | 3 | Enzyme | Hydrogen peroxide
+%site tpo | Thyroid peroxidase {tpo, thyroperoxidase, peroxidase} | 3 | Enzyme | Iodide
+%site meg | Megalin {lrp2} | 3 | Receptor | Thyroglobulin
+%site coll | Colloid store {colloid, follicle lumen, follicular lumen, colloid of the follicle} | 4 | Cell part or store | Thyroglobulin
+%site lyso | Lysosome {lysosomes, lysosomal proteases, thyroglobulin proteolysis} | 5 | Cell part or store | Thyroglobulin
+%site dehal | Iodotyrosine deiodinase {iodotyrosine dehalogenase, dehal1, iyd} | 5 | Enzyme | Iodide
+%site tbg | Thyroxine-binding globulin {tbg, thyroid binding globulin, serpina7} | 6 | Carrier protein | T4 and T3
+%site ttr | Transthyretin {ttr, prealbumin} | 6 | Carrier protein | T4 and T3
+%site alb | Albumin {serum albumin} | 6 | Carrier protein | T4 and T3
+%site mct | MCT8 transporter {mct8, monocarboxylate transporter 8, slc16a2} | 7 | Transporter | T4 and T3
+%site d1 | Type 1 deiodinase {d1, dio1, 5'-deiodinase type 1, deiodinase 1} | 8 | Enzyme | T4 and T3
+%site d2 | Type 2 deiodinase {d2, dio2, deiodinase 2, pituitary deiodinase} | 8 | Enzyme | T4 and T3
+%site d3 | Type 3 deiodinase {d3, dio3, deiodinase 3, inner ring deiodinase} | 8 | Enzyme | T4 and T3
+%site tra | Thyroid hormone receptor alpha {thra, tr alpha, tr-alpha} | 9 | Receptor | T4 and T3
+%site trb | Thyroid hormone receptor beta {thrb, tr beta, tr-beta} | 9 | Receptor | T4 and T3
+%site heart | Heart muscle {heart, myocardium, cardiac muscle} | 10 | Target tissue | T4 and T3
+%site liver | Liver LDL receptor {liver, ldl receptor, hepatocyte, ldl receptors} | 10 | Target tissue | T4 and T3
+%site bone | Bone {skeleton, osteoclast, osteoclasts} | 10 | Target tissue | T4 and T3
+%site brain | Developing brain {brain, fetal brain, infant brain} | 10 | Target tissue | T4 and T3
+%site orbit | Orbital fibroblasts {orbital fibroblast, orbit, retro-orbital tissue, fibroblasts behind the eye} | 10 | Target tissue | TSH or its antibodies
+%site shin | Skin of the shins {pretibial skin, shin skin, dermal fibroblasts, shins} | 10 | Target tissue | TSH or its antibodies
+
+@l_thy_graves | path immuno | endo.thyroid | H | tshr
+A 32-year-old woman loses weight though she eats more than ever.
+She sweats, trembles and cannot stand the heat.
+Her thyroid is smoothly enlarged, and a scan lights up evenly.
+Free T4 is high, and TSH is almost undetectable.
+An IgG in her blood acts just as the missing pituitary hormone would.
+> In Graves disease, antibodies switch on the TSH receptor, so T4 rises while true TSH falls.
+~ W:Graves'_disease W:Thyrotropin_receptor M:D006111 W:Hyperthyroidism
+
+@l_thy_toxicnod | path gen | endo.thyroid | H | tshr
+A 63-year-old woman has a lumpy goiter that has grown for 20 years.
+She now has palpitations and has lost weight.
+Her eyes and skin are normal, and no thyroid antibodies are found.
+A scan shows several hot areas, with little uptake in the rest of the gland.
+A mutation keeps the cAMP signal on in these areas without any hormone from the pituitary.
+> Toxic multinodular goiter: activating mutations of the TSH receptor let nodules work on their own.
+~ W:Toxic_multinodular_goitre W:Thyrotropin_receptor W:Hyperthyroidism
+
+@l_thy_perchlorate | pharm physio | endo.drugs | H | nis
+Workers at a plant that makes rocket propellant and fireworks get a thyroid check.
+Their thyroids take up much less tracer than usual.
+The salt in the dust has an anion that competes with the thyroid's raw material.
+Its victim normally pulls one ion into the cell together with two cations.
+> Perchlorate, pertechnetate and thiocyanate compete with iodide at the sodium-iodide symporter.
+~ W:Perchlorate N:C47681 W:Sodium/iodide_cotransporter W:Thyroid_hormones W:Triiodothyronine
+
+@l_thy_tgdefect | gen biochem | endo.thyroid | L | er
+A baby has hypothyroidism found on the newborn screen.
+Iodide enters her gland normally, and peroxidase works in a test tube.
+Yet the follicles have almost nothing to put iodine on.
+A gene for a large protein rich in tyrosine carries a loss-of-function mutation.
+Find the step where this protein is first put together.
+> Thyroglobulin is made in the rough ER of follicle cells, then secreted into the colloid, where its tyrosines are iodinated.
+~ N:C121749 W:Thyroglobulin W:Thyroid_hormones W:Congenital_hypothyroidism
+
+@l_thy_pendred | gen path | endo.thyroid | H | pend
+A 13-year-old boy has a goiter, and his free T4 is near normal.
+He has worn hearing aids since he was a toddler.
+His hearing got worse in a step after a minor blow to the head.
+CT shows a wide vestibular aqueduct on both sides.
+Iodide enters his follicle cells but does not pass on well to the colloid.
+> Pendred syndrome: goiter plus sensorineural deafness from a faulty iodide-chloride exchanger in thyroid and inner ear.
+~ W:Pendred_syndrome W:Pendrin N:C121745 H:OMIM:274600 W:Thyroid_peroxidase
+
+@l_thy_duox | gen biochem | endo.thyroid | L | duox
+A baby has congenital hypothyroidism with a goiter.
+Iodide gets into the gland, but it is not attached to tyrosine.
+Her peroxidase gene is normal.
+Peroxidase cannot work because its other ingredient, H2O2, is not supplied.
+The faulty protein is a cousin of gp91phox, which phagocytes use for their burst.
+> Peroxidase needs hydrogen peroxide to oxidize iodide. Dual oxidase 2 supplies it at the colloid side of the cell.
+~ N:C121748 W:Dual_oxidase_2 N:C200917 W:Thyroid_peroxidase W:Congenital_hypothyroidism
+
+@l_thy_methimazole | pharm | endo.drugs | H | tpo
+A 30-year-old woman started a pill for Graves disease two months ago.
+She now has a fever, a bad sore throat and mouth ulcers.
+Her neutrophil count is close to zero.
+The pill was meant to stop iodine from being joined to tyrosine.
+It also blocks the coupling of two iodinated tyrosines.
+> Methimazole and propylthiouracil block peroxidase. A sore throat with fever on either drug means a check for agranulocytosis.
+~ W:Carbimazole W:Propylthiouracil N:C641 O:pharmacology/27-2-thyroid-and-antithyroid-drugs M:D008713 W:Agranulocytosis
+
+@l_thy_hashimoto | path immuno | endo.thyroid | H | tpo
+A 45-year-old woman is tired, constipated and always cold.
+She has a firm goiter that does not hurt.
+TSH is high, and free T4 is low.
+Biopsy shows lymphocytes with germinal centers and large pink follicle cells.
+The usual blood test looks for antibodies against the enzyme that oxidizes iodide.
+> Hashimoto thyroiditis: antibodies to thyroid peroxidase mark the disease, while T cells do much of the damage.
+~ W:Hashimoto's_thyroiditis M:D050031 W:Thyroid_peroxidase W:Hypothyroidism
+
+@l_thy_destruct | path | endo.thyroid | H | coll
+A 41-year-old woman has a fever and a very tender thyroid.
+She is shaky, her T4 is high, and her TSH is low.
+Yet radioactive iodine uptake is close to zero, so no new hormone is being made.
+Biopsy shows giant cells around broken follicles.
+In a few weeks the leak will run dry, and she may feel slow and cold.
+> De Quervain thyroiditis spills stored hormone from damaged follicles. High T4 with low uptake means a leak, not overproduction.
+~ W:De_Quervain's_thyroiditis W:Subacute_lymphocytic_thyroiditis W:Subacute_thyroiditis M:D013968
+
+@l_thy_lugol | pharm physio | endo.drugs | H | lyso
+A 35-year-old man with severe thyrotoxicosis is about to have his thyroid removed.
+Drops of a strong iodine solution are added to his antithyroid drug.
+Within days the T4 in his blood falls, faster than a block of synthesis alone could do.
+Iodinated protein taken back into the cell is no longer cut up.
+Find the place where enzymes should set the finished hormone free.
+> High iodide stops proteolysis of thyroglobulin, so finished hormone stays in the gland. This is separate from the Wolff-Chaikoff block of organification.
+~ W:Plummer_effect W:Wolff–Chaikoff_effect W:Thyroid_storm W:Thyroid_hormones W:Thyroglobulin W:Lugol's_iodine
+
+@l_thy_salvage | gen biochem | endo.thyroid | L | dehal
+A toddler has a goiter, low T4 and slow development.
+MIT and DIT, the leftovers of hormone making, are never stripped of their iodine.
+Scarce iodine is lost instead of being used again.
+The missing enzyme works on single tyrosines, not on T4.
+It is unlike the enzymes that activate T4, because it has no selenium.
+> Digesting thyroglobulin yields far more MIT and DIT than hormone. Their iodide must be recycled for the next round.
+~ W:Iodotyrosine_deiodinase W:Iodothyronine_deiodinase
+
+@l_thy_pill | physio pharm | endo.normal | H | tbg
+A 23-year-old woman feels well and has a normal pulse.
+A routine test shows that her total T4 is high.
+Free T4 and TSH are normal, so she needs no treatment.
+She began a combined birth control pill four months ago.
+Estrogen has raised the level of a protein with a high affinity for T4.
+> Estrogen from a pill or a pregnancy raises thyroxine-binding globulin: total T4 goes up, but free T4 stays normal.
+~ W:Thyroxine-binding_globulin W:Polyestradiol_phosphate W:Thyroid_disease_in_pregnancy M:D056825
+
+@l_thy_attr | path | cardio.muscle | H | ttr
+A 79-year-old man is short of breath, and his legs swell.
+He had surgery for carpal tunnel syndrome on both hands years ago.
+His heart walls are thick, but his ECG voltage is low.
+A normal liver protein has misfolded and settled in his heart.
+In health this protein carries T4 and, with a partner, retinol.
+> Wild-type transthyretin amyloid stiffens the hearts of older men. Transthyretin is also the main T4 carrier in spinal fluid.
+~ W:Wild-type_transthyretin_amyloid W:Transthyretin W:Amyloidosis W:Cardiac_amyloidosis
+
+@l_thy_ahds | gen physio | neuro.birth | L | mct
+A 3-year-old boy cannot sit, speak or hold up his head well.
+He was a floppy baby, and his muscles are thin.
+Two of his mother's brothers were affected in the same way.
+His thyroid makes hormone, and his receptors are normal.
+The hormone cannot get into his nerve cells because its carrier in the membrane is faulty.
+> Allan-Herndon-Dudley syndrome is X-linked. T4 and T3 need a membrane transporter; they do not simply diffuse into the brain.
+~ W:Allan–Herndon–Dudley_syndrome N:C190645 H:OMIM:300523 W:Thyroid_hormones D:0050631
+
+@l_thy_ptu | pharm | endo.drugs | H | d1
+A 26-year-old woman with Graves disease has a fever of 40 C, delirium and a pulse of 160.
+Doctors choose propylthiouracil over methimazole for one extra effect.
+Both drugs block peroxidase in the thyroid.
+Only the chosen one also cuts the supply of T3 outside the gland.
+In hyperthyroidism its second target makes much of the T3 outside the thyroid.
+> In thyroid storm, propylthiouracil blocks both peroxidase and type 1 deiodinase, so less T4 becomes T3.
+~ N:C781 W:Thyroid_storm W:Propylthiouracil W:Deiodinase W:Iodothyronine_deiodinase
+
+@l_thy_fasting | physio nutr | endo.normal | L | d2
+Healthy volunteers fast for several days, and their T3 in plasma falls.
+Their T4 stays normal, and their metabolic rate drops.
+Oddly, TSH does not rise to correct the low T3.
+Inside the thyrotrophs, T3 is still made from T4 at the usual rate.
+Name the enzyme in pituitary and brain that hunger leaves alone.
+> The pituitary judges thyroid status by T3 it makes itself with type 2 deiodinase. Fasting lowers type 1, so plasma T3 falls without a TSH rise.
+~ W:Deiodinase W:Triiodothyronine W:Euthyroid_sick_syndrome
+
+@l_thy_hemangioma | path physio | endo.thyroid | L | d3
+A 3-month-old girl has a very large vascular tumor of the liver.
+She becomes hypothyroid even though her thyroid gland is healthy.
+Reverse T3 in her blood is very high.
+The tumor destroys T4 faster than her gland can make it.
+The placenta uses the same enzyme.
+> Hemangiomas can carry type 3 deiodinase, which turns T4 into inactive reverse T3.
+~ W:Triiodothyronine W:Reverse_triiodothyronine W:Iodothyronine_deiodinase W:Diffuse_neonatal_hemangiomatosis
+
+@l_thy_rthb | gen physio | endo.thyroid | H | trb
+An 11-year-old girl has a goiter and a fast pulse, and she cannot sit still at school.
+Free T4 and T3 are high, but TSH is not suppressed.
+MRI of the pituitary is normal, and her father has the same blood results.
+Her pituitary behaves as if it does not notice the hormone.
+More than 100 mutations of this one nuclear protein are known.
+> Resistance to thyroid hormone usually comes from the beta receptor. High T4 with normal or high TSH also fits a TSH-secreting adenoma.
+~ W:Thyroid_hormone_resistance W:Thyroid_hormone_receptor_beta M:D018382
+
+@l_thy_af | physio path | cardio.rhythm | H | heart
+A 72-year-old man has felt tired and lost 6 kg; he has no goiter or tremor.
+TSH is undetectable, and free T4 is high.
+His pulse is 140 and irregularly irregular.
+T3 has increased the number of beta-adrenergic receptors in this tissue.
+Propranolol slows him down long before his T4 falls.
+> In older people, atrial fibrillation may be the only clear sign of hyperthyroidism. Beta blockers treat the effect, not the cause.
+~ W:Triiodothyronine W:Hyperthyroidism W:Hashitoxicosis W:Thyroid_storm W:Atrial_fibrillation
+
+@l_thy_ldl | physio path | endo.thyroid | H | liver
+A 50-year-old woman is referred because of high LDL cholesterol.
+She has gained weight, and her skin is dry.
+Creatine kinase is slightly raised, and TSH is 48.
+On levothyroxine alone, her cholesterol returns to normal.
+T3 had stopped telling cells to put out enough of the catcher of cholesterol-rich particles.
+> Check TSH in new hypercholesterolemia: T3 raises the number of LDL receptors, so hypothyroidism raises LDL.
+~ W:Triiodothyronine W:Hypothyroidism W:Hypercholesterolemia N:C81533
+
+@l_thy_overtreat | physio path | msk.wear | H | bone
+A 68-year-old woman has taken levothyroxine since thyroid surgery years ago.
+Her dose is high, and her TSH has been close to zero for a long time.
+She feels fine and has a normal calcium and vitamin D.
+She breaks her wrist in a minor fall.
+Too much T4 has sped up resorption in this tissue.
+> Too much thyroid hormone, from the gland or from a pill, speeds bone loss and raises the risk of fracture.
+~ W:Osteoporosis W:Hyperthyroidism W:Levothyroxine
+
+@l_thy_congenital | path physio | dev.child | H | brain
+A 2-month-old boy sleeps too much, feeds poorly and is constipated.
+His cry is hoarse, his tongue is large, and he has an umbilical hernia.
+He was born at home and never had a heel-prick test.
+His TSH is very high.
+If treatment comes late, most signs will fade, but the harm to one tissue will stay.
+> Untreated congenital hypothyroidism leads to lasting intellectual disability, so newborns are screened and treated at once.
+~ W:Congenital_hypothyroidism M:D003409 W:Hypothyroidism W:Newborn_screening
+
+@l_thy_eye | path pharm | neuro.eye | H | orbit
+A 44-year-old man who smokes sees double when he looks up.
+His upper lids are pulled back, and white shows above each iris.
+He was treated for an overactive thyroid last year.
+CT shows thick eye muscles and extra fat pushing the globes forward.
+Teprotumumab helps by blocking the IGF-1 receptor on the cells that cause the swelling.
+> In thyroid eye disease, fibroblasts that carry the TSH receptor make glycosaminoglycans and turn into fat.
+~ W:Graves'_ophthalmopathy W:Teprotumumab W:Graves'_disease M:D049970
+
+@l_thy_pretibial | path | skin.inflame | L | shin
+A 50-year-old woman with bulging eyes notices a painless change below her knees.
+The area is waxy and thick, with an orange-peel look.
+Pressing a finger into it leaves no dent.
+Biopsy shows a dermis full of glycosaminoglycans made by stimulated fibroblasts.
+> Pretibial myxedema is a sign of Graves disease outside the thyroid. It does not pit, and it usually follows the eye signs.
+~ W:Pretibial_myxedema W:Graves'_disease W:Myxedema W:Graves'_ophthalmopathy

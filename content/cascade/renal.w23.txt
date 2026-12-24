@@ -1,0 +1,159 @@
+@cw23_biopsy_layers | anat | renal.normal | H | A biopsy needle enters from the back to sample glomeruli
+Muscle of the posterior abdominal wall
+Pararenal fat
+Posterior layer of the renal fascia
+Perirenal fat
+Renal capsule
+Renal cortex
+> The kidney has two coats of fat, one on each side of the renal fascia. Perirenal fat lies inside the fascia with the kidney and adrenal gland; pararenal fat lies outside it.
+~ W:Renal_fascia W:Retroperitoneal_space W:Renal_capsule W:Kidney
+
+@cw23_bladder_embryo | anat path | renal.normal | H | One shared chamber in the embryo becomes a bladder
+Hindgut and allantois open into the cloaca
+The urorectal septum divides the cloaca
+Its ventral part becomes the urogenital sinus
+The fetal bladder forms, with a urachus to the umbilicus
+After birth the urachus closes to a fibrous cord
+> That cord is the median umbilical ligament. If the urachus stays open, urine can drain from the umbilicus.
+~ W:Urorectal_septum W:Urogenital_sinus W:Allantois W:Urachus W:Development_of_the_urinary_system W:Urachal_fistula W:Bladder
+
+@cw23_ammonia | physio biochem | renal.normal | H | Lasting acidosis makes the kidney build new bicarbonate
+Acid builds up in the blood for days
+Kidney tubule cells make more glutaminase
+Glutamine is split into glutamate and ammonium
+Glutamate loses its nitrogen to become alpha-ketoglutarate
+Alpha-ketoglutarate is broken down to bicarbonate
+Bicarbonate and sodium leave the cell toward the blood
+> Each glutamine gives two ammonium ions for the urine and two new bicarbonate ions for the blood. This is how the kidney adapts to chronic acidosis.
+~ W:Glutaminase W:Proximal_tubule W:Ammonia
+
+@cw23_pah | physio | renal.normal | H | A PAH molecule that escapes filtration still ends in the urine
+Afferent arteriole
+Glomerular capillary
+Efferent arteriole
+Peritubular capillary
+OAT1 on the basolateral membrane of a tubule cell
+Cytoplasm of the tubule cell
+Lumen of the proximal tubule
+> Filtration plus secretion clears nearly all PAH in a single pass, so PAH clearance estimates renal plasma flow. Inulin is only filtered, so its clearance gives GFR.
+~ W:PAH_clearance W:Organic_anion_transporter_1 W:Inulin N:C47392 O:anatomy-and-physiology-2e/25-4-microscopic-anatomy-of-the-kidney
+
+@cw23_potassium | physio | renal.normal | H | How the body clears a surge of potassium
+Plasma potassium rises
+Cells of the zona glomerulosa depolarize
+Voltage-dependent calcium channels open in those cells
+Aldosterone enters the blood
+Aldosterone binds its receptor in principal cells
+Basolateral pumps bring more potassium into principal cells
+Potassium passes through apical channels into the urine
+> Potassium acts on the adrenal cortex directly, with no need for renin. Spironolactone blocks the aldosterone receptor, so potassium stays in the blood.
+~ W:Aldosterone W:Collecting_duct_system W:Spironolactone
+
+@cw23_glucose | physio | renal.normal | H | Filtered glucose is carried back to the blood
+Basolateral pumps push sodium out of the tubule cell
+A steep sodium gradient forms from lumen to cell
+SGLT2 lets sodium in and brings glucose with it
+Glucose piles up inside the tubule cell
+Glucose diffuses out across the basal membrane
+Glucose enters a peritubular capillary
+> The sodium pump pays for the whole trip, so this is secondary active transport. Gliflozins block SGLT2 and send glucose into the urine.
+~ W:Renal_glucose_reabsorption O:anatomy-and-physiology-2e/25-6-tubular-reabsorption
+
+@cw23_creatinine | biochem physio | renal.normal | H | Where the creatinine in a urine sample comes from
+The kidney joins arginine and glycine into guanidinoacetate
+The liver adds a methyl group to make creatine
+Creatine travels through the blood to muscle
+Creatine kinase attaches a phosphate
+Creatinine forms spontaneously in the muscle
+Creatinine is filtered at the glomerulus
+> Muscle releases creatinine at a steady rate, so a rising blood level usually means that filtration is falling. People with little muscle can hide a low GFR behind a normal value.
+~ W:Creatinine W:Creatine
+
+@cw23_nitrite | micro | renal.infect | H | A dipstick pad turns pink in E. coli cystitis
+E. coli multiplies in the bladder
+Bacterial nitrate reductase acts on nitrate in the urine
+Nitrite collects while the person holds the urine
+A test strip is dipped into the voided urine
+Nitrite and an aromatic amine form a diazonium salt
+The diazonium salt reacts on to a pink azo dye
+> Gram-positive bacteria do not reduce nitrate, so a urinary infection with a negative nitrite pad is still possible. The bacteria also need hours of contact, which makes the first morning urine best.
+~ W:Urine_test_strip O:microbiology/23-2-bacterial-infections-of-the-urinary-system W:Bacteriuria
+
+@cw23_pyonephrosis | path micro | renal.infect | H | A stuck stone turns a kidney into a bag of pus
+A stone blocks the upper ureter
+Urine backs up and its pressure rises
+The renal pelvis and calyces dilate
+Bacteria infect the urine trapped in the dilated spaces
+Pus distends the kidney
+Suppuration destroys the parenchyma
+Kidney function is lost
+> Pyonephrosis is an infected hydronephrosis. The blocked kidney needs drainage, for example through a nephrostomy tube, because the pus has no other way out.
+~ M:D053018 W:Hydronephrosis W:Kidney_stone_disease W:Nephrostomy
+
+@cw23_psgn | path immuno | renal.glom | H | From a sore throat to a child with high blood pressure
+Streptococcus pyogenes infects the throat
+The child makes antibodies against streptococcal antigens
+Immune complexes lodge in the glomeruli
+Complement is activated in the glomeruli
+Inflammation damages the glomerular capillaries
+GFR falls
+The kidneys retain sodium and water
+Edema and hypertension develop
+> This is a type III hypersensitivity reaction. It takes one to four weeks to appear, while IgA nephropathy brings blood into the urine within a day or two of a cold.
+~ W:Acute_proliferative_glomerulonephritis W:Glomerulonephritis W:Nephritic_syndrome W:IgA_nephropathy
+
+@cw23_diabetic | path physio | renal.glom | H | Type 1 diabetes wears out the glomeruli
+Diabetes begins and blood glucose stays high
+Afferent arterioles dilate and efferent arterioles constrict
+Pressure in the glomerular capillaries rises
+GFR climbs above normal
+Urine albumin reaches 30 to 299 mg a day
+Urine albumin passes 300 mg a day
+Nephrotic-range protein loss sets in
+eGFR drops below 15
+> A high GFR is an early warning here, not good news. Biopsy shows a thick basement membrane, extra mesangial matrix and Kimmelstiel-Wilson nodules.
+~ W:Diabetic_nephropathy M:D003928
+
+@cw23_alport | path gen | renal.glom | H | A collagen mutation weaves a basket in the glomerulus
+COL4A5 on the X chromosome carries a mutation
+The 345 network of type IV collagen cannot assemble
+The fetal 112 network persists in the glomerulus
+The glomerular basement membrane looks thin throughout
+Thin stretches of membrane alternate with thick ones
+The membrane splits into a basketweave pattern
+> The same collagen network supports the inner ear and the eye, so Alport syndrome joins hematuria with hearing loss and lens changes.
+~ W:Alport_syndrome N:C34842
+
+@cw23_sickle_papilla | path | renal.tubule | H | Sickle cell disease turns the urine red
+Red cells enter the slow blood flow of the vasa recta
+Hemoglobin S polymerizes in the hypoxic medulla
+Sickled cells block the vasa recta
+The renal papilla becomes ischemic
+Papillary tissue dies
+Dead tissue sloughs into the urinary space
+Blood shows up in the urine
+> The papilla has no other blood supply than the vasa recta. Sickle trait alone can cause painless hematuria and weak concentrating power in the same way.
+~ W:Sickle_cell_nephropathy W:Renal_papillary_necrosis W:Vasa_recta_(kidney)
+
+@cw23_gitelman | physio gen | renal.tubule | H | Gitelman syndrome, from gene to muscle cramps
+Both copies of SLC12A3 carry a harmful variant
+The distal convoluted tubule lacks a working NaCl carrier
+Too much sodium chloride is lost in the urine
+Body fluid volume shrinks
+Renin release rises
+Aldosterone secretion rises
+Collecting ducts waste potassium
+Low blood potassium brings weakness and cramps
+> Gitelman syndrome looks like a hidden thiazide: low potassium, low magnesium, alkalosis and low urine calcium. Bartter syndrome looks like a loop diuretic, with high urine calcium.
+~ W:Gitelman_syndrome W:Bartter_syndrome M:D053579 W:Renin–angiotensin_system W:Aldosterone
+
+@cw23_cystinosis | path gen biochem | renal.tubule | H | Trapped cystine bends a toddler's legs
+CTNS mutations knock out the lysosomal cystine carrier
+Cystine piles up inside lysosomes
+Proximal tubule cells die by apoptosis
+Phosphate, glucose and amino acids spill into the urine
+Blood phosphate falls
+Growing bone fails to mineralize
+The legs bow under body weight
+> Cystinosis is the most common inherited cause of Fanconi syndrome in children. Cystinuria is a different disease: a transport defect in the tubule that makes stones.
+~ W:Cystinosis W:Fanconi_syndrome W:Cystinuria W:Rickets

@@ -1,0 +1,169 @@
+@r19_median_muscles | anat | msk.normal | H | Name a muscle supplied by the median nerve or its branches
+1: Opponens pollicis {op, thenar muscles, opponens} | Abductor pollicis brevis {apb} | Pronator teres {pt}
+2: Flexor pollicis brevis {fpb} | Flexor carpi radialis {fcr} | Flexor digitorum superficialis {fds, superficial finger flexor, flexor digitorum sublimis} | Lumbricals, first and second {lumbricals, lateral lumbricals, first lumbrical, second lumbrical, lateral two lumbricals}
+3: Flexor digitorum profundus {fdp, deep finger flexor, lateral half of flexor digitorum profundus} | Flexor pollicis longus {fpl} | Pronator quadratus {pq}
+4: Palmaris longus {pl}
+> In the forearm the median nerve takes every flexor except flexor carpi ulnaris and the ulnar half of the deep finger flexor. In the hand it takes the thenar muscles and two lumbricals; the ulnar nerve does the rest.
+~ W:Median_nerve W:Thenar_eminence W:Pronator_teres_muscle W:Flexor_carpi_radialis_muscle W:Palmaris_longus_muscle W:Pronator_quadratus_muscle W:Lumbricals_of_the_hand
+
+@r19_scapula_muscles | anat | msk.normal | H | Name a muscle that attaches to the scapula
+1: Supraspinatus | Infraspinatus | Subscapularis | Trapezius {traps} | Deltoid {delts}
+2: Teres minor | Serratus anterior {boxer's muscle, serratus} | Biceps brachii {biceps} | Teres major | Rhomboid major {rhomboids, rhomboid}
+3: Triceps brachii {triceps, long head of triceps} | Levator scapulae {levator scapula} | Pectoralis minor {pec minor} | Rhomboid minor
+4: Coracobrachialis | Latissimus dorsi {lats, lat}
+5: Omohyoid
+> The cuff muscles leave the scapula for the humeral tubercles. Serratus anterior holds the medial border to the chest, so a long thoracic nerve injury makes it wing. Pectoralis major is a trap: it runs to the humerus and never touches the scapula.
+~ W:Scapula M:D000070597 W:Pectoralis_minor W:Latissimus_dorsi_muscle W:Coracobrachialis_muscle W:Omohyoid_muscle W:Rhomboid_minor_muscle
+
+@r19_knee_muscles | anat | msk.normal | H | Name a muscle (or muscle group) that crosses the knee joint
+1: Quadriceps femoris {quadriceps, quads} | Hamstrings {hamstring, hamstring muscles} | Biceps femoris {long head of biceps femoris, short head of biceps femoris} | Rectus femoris
+2: Gastrocnemius {gastroc, calf muscle, triceps surae} | Semitendinosus | Semimembranosus | Vastus lateralis | Vastus medialis {vmo, vastus medialis obliquus}
+3: Sartorius {tailor's muscle} | Gracilis | Popliteus | Vastus intermedius
+4: Plantaris | Tensor fasciae latae {tfl, tensor fascia lata, tensor fasciae latae through the iliotibial tract}
+5: Articularis genus {articularis genu} | Gluteus maximus {glute max, gluteus maximus through the iliotibial tract}
+> Popliteus unlocks the straight knee by turning the femur outward on the planted tibia. Gastrocnemius crosses both knee and ankle, but soleus starts below the knee, so bending the knee takes gastrocnemius out of a calf stretch.
+~ W:Quadriceps W:Hamstring W:Gastrocnemius_muscle W:Sartorius_muscle W:Gracilis_muscle W:Popliteus_muscle W:Plantaris_muscle W:Tensor_fasciae_latae_muscle W:Articularis_genus_muscle W:Gluteus_maximus W:Human_leg
+
+@r19_thumb_muscles | anat | msk.normal | H | Name a muscle that moves the thumb
+1: Opponens pollicis {op, opponens} | Adductor pollicis {adp, adductor of the thumb} | Abductor pollicis brevis {apb}
+2: Flexor pollicis longus {fpl} | Flexor pollicis brevis {fpb} | Extensor pollicis longus {epl} | Abductor pollicis longus {apl}
+3: Extensor pollicis brevis {epb}
+4: First dorsal interosseous {dorsal interosseous, dorsal interossei, first dorsal interosseous muscle}
+5: First palmar interosseous {palmar interosseous, palmar interossei, pollical palmar interosseous}
+> Three nerves share the thumb: radial extends it, median opposes it, ulnar adducts it. When adductor pollicis is weak, flexor pollicis longus bends the tip to hold a sheet of paper (Froment sign).
+~ W:Thenar_eminence W:Flexor_pollicis_longus_muscle W:Extensor_pollicis_longus_muscle W:Extensor_pollicis_brevis_muscle W:Abductor_pollicis_longus_muscle W:Adductor_pollicis_muscle W:Dorsal_interossei_of_the_hand W:Palmar_interossei_muscles W:Froment's_sign
+
+@r19_leg_muscles | anat | msk.normal | H | Name a muscle whose belly lies in the leg, between the knee and the ankle
+1: Gastrocnemius {gastroc, calf muscle} | Soleus | Tibialis anterior {ta, anterior tibialis}
+2: Tibialis posterior {posterior tibialis} | Fibularis longus {peroneus longus, fibularis, peroneus} | Fibularis brevis {peroneus brevis}
+3: Extensor hallucis longus {ehl} | Extensor digitorum longus {edl} | Flexor hallucis longus {fhl} | Flexor digitorum longus {fdl} | Popliteus
+4: Plantaris | Triceps surae {triceps surae group}
+5: Fibularis tertius {peroneus tertius}
+> Deep fibular nerve lifts the foot, superficial fibular nerve turns the sole out, tibial nerve points the toes and turns the sole in. Extensor digitorum brevis is a trap: it sits on the top of the foot.
+~ W:Human_leg W:Fibularis_tertius W:Triceps_surae_muscle W:Popliteus_muscle W:Plantaris_muscle W:Tibialis_posterior_muscle W:Flexor_hallucis_longus_muscle W:Flexor_digitorum_longus_muscle W:Extensor_digitorum_longus_muscle W:Fibularis_brevis W:Fibularis_longus
+
+@r19_lumbosacral_nerves | anat | msk.normal | H | Name a nerve that comes from the lumbar or sacral plexus (branches of its nerves count)
+1: Sciatic nerve {sciatic} | Femoral nerve {femoral} | Obturator nerve {obturator}
+2: Tibial nerve {tibial} | Common fibular nerve {common peroneal nerve, peroneal nerve, fibular nerve, common peroneal, common fibular} | Pudendal nerve {pudendal} | Superior gluteal nerve {superior gluteal} | Inferior gluteal nerve {inferior gluteal}
+3: Lateral femoral cutaneous nerve {lateral cutaneous nerve of thigh, lateral femoral cutaneous, lfcn} | Deep fibular nerve {deep peroneal nerve, deep peroneal, deep fibular} | Superficial fibular nerve {superficial peroneal nerve, superficial peroneal, superficial fibular} | Genitofemoral nerve {genitofemoral} | Ilioinguinal nerve {ilioinguinal} | Iliohypogastric nerve {iliohypogastric} | Saphenous nerve {saphenous} | Sural nerve {sural}
+4: Posterior femoral cutaneous nerve {posterior cutaneous nerve of thigh, posterior femoral cutaneous} | Medial plantar nerve {medial plantar} | Lateral plantar nerve {lateral plantar} | Pelvic splanchnic nerves {pelvic splanchnics, pelvic splanchnic nerve, nervi erigentes} | Inferior rectal nerve {inferior anal nerve, inferior rectal} | Perineal nerve | Dorsal nerve of the penis or clitoris {dorsal nerve of the penis, dorsal nerve of the clitoris}
+5: Nerve to obturator internus | Nerve to quadratus femoris | Nerve to the piriformis {nerve to piriformis, piriformis nerve} | Accessory obturator nerve | Perforating cutaneous nerve | Lumbosacral trunk | Medial sural cutaneous nerve | Lateral sural cutaneous nerve | Inferior cluneal nerves {inferior cluneal nerve} | Medial calcaneal nerve {medial calcaneal branches, medial calcaneal branches of the tibial nerve}
+> Femoral (L2-L4) straightens the knee and obturator (L2-L4) pulls the thigh in. Sciatic (L4-S3) splits into tibial and common fibular. Superior gluteal nerve keeps the pelvis level when you stand on one leg.
+~ W:Lumbar_plexus W:Sacral_plexus W:Human_leg W:Pudendal_nerve W:Nerve_to_obturator_internus W:Nerve_to_quadratus_femoris W:Piriformis_nerve W:Accessory_obturator_nerve W:Perforating_cutaneous_nerve W:Sural_nerve W:Tibial_nerve W:Common_fibular_nerve W:Pelvic_splanchnic_nerves W:Dorsal_nerve_of_the_penis W:Dorsal_nerve_of_the_clitoris W:Medial_plantar_nerve W:Lateral_plantar_nerve W:Inferior_cluneal_nerves W:Medial_calcaneal_branches_of_the_tibial_nerve W:Lateral_cutaneous_nerve_of_thigh W:Superficial_fibular_nerve W:Deep_fibular_nerve
+
+@r19_greater_sciatic | anat | msk.normal | H | Name something that passes through the greater sciatic foramen
+1: Sciatic nerve {sciatic} | Piriformis {piriformis muscle}
+2: Pudendal nerve {pudendal} | Superior gluteal nerve | Inferior gluteal nerve
+3: Superior gluteal artery | Inferior gluteal artery | Internal pudendal artery {pudendal artery}
+4: Posterior femoral cutaneous nerve {posterior cutaneous nerve of thigh} | Superior gluteal vein {superior gluteal veins} | Inferior gluteal vein {inferior gluteal veins} | Internal pudendal vein {internal pudendal veins, pudendal vein}
+5: Nerve to obturator internus | Nerve to quadratus femoris
+> Only the superior gluteal vessels and nerve leave above piriformis; the rest go below it. The pudendal nerve and internal pudendal vessels leave here, hook around the ischial spine, and re-enter by the lesser sciatic foramen.
+~ W:Greater_sciatic_foramen W:Greater_sciatic_notch W:Pudendal_nerve W:Internal_pudendal_artery W:Internal_pudendal_veins W:Nerve_to_obturator_internus W:Nerve_to_quadratus_femoris W:Superior_gluteal_artery W:Posterior_cutaneous_nerve_of_thigh W:Piriformis_muscle W:Inferior_gluteal_veins W:Lesser_sciatic_foramen
+
+@r19_entrapment_sites | anat path | msk.normal | H | Name a tunnel, canal, notch or tight spot where a nerve of a limb can be squeezed
+1: Carpal tunnel {carpal canal, flexor retinaculum} | Cubital tunnel {medial epicondyle, elbow, ulnar groove, funny bone}
+2: Guyon canal {guyon's canal, ulnar canal, ulnar tunnel, canal of guyon} | Neck of the fibula {fibular neck, fibular head, head of the fibula} | Spiral groove {radial groove, radial sulcus, spiral groove of the humerus} | Tarsal tunnel {medial malleolus, behind the medial malleolus}
+3: Thoracic outlet {scalene triangle, cervical rib, interscalene triangle} | Axilla {armpit} | Quadrangular space {quadrilateral space} | Under the inguinal ligament {inguinal ligament, asis, anterior superior iliac spine} | Intervertebral foramen {neural foramen, intervertebral foramina, neural foramina, lateral recess}
+4: Arcade of Frohse {supinator, supinator arch, radial tunnel} | Between the heads of pronator teres {pronator teres} | Piriformis {piriformis muscle, greater sciatic foramen, piriformis syndrome} | Suprascapular notch
+5: Intermetatarsal space {between the metatarsal heads, morton neuroma, intermetatarsal spaces} | Ligament of Struthers {struthers ligament} | Spinoglenoid notch
+> Match nerve to tunnel: median in the carpal tunnel, ulnar at the cubital tunnel or Guyon canal, tibial behind the medial malleolus, common fibular at the fibular neck, axillary in the quadrangular space.
+~ W:Carpal_tunnel_syndrome W:Cubital_tunnel M:D017769 M:D020425 W:Common_fibular_nerve W:Radial_nerve_dysfunction W:Tarsal_tunnel W:Thoracic_outlet_syndrome W:Quadrangular_space W:Meralgia_paraesthetica W:Posterior_interosseous_nerve W:Pronator_teres_syndrome W:Pronator_teres_muscle W:Piriformis_syndrome W:Suprascapular_nerve W:Morton's_neuroma W:Quadrilateral_space_syndrome W:Radiculopathy
+
+@r19_arm_arteries | anat | msk.normal | H | Name an artery of the upper limb, from the axilla to the fingertips
+1: Brachial artery {brachial} | Radial artery {radial} | Ulnar artery {ulnar} | Axillary artery {axillary}
+2: Deep brachial artery {profunda brachii, profunda brachii artery, deep artery of arm} | Superficial palmar arch {palmar arch, superficial palmar arterial arch} | Deep palmar arch {deep palmar arterial arch}
+3: Posterior circumflex humeral artery {posterior humeral circumflex artery, posterior circumflex humeral, circumflex humeral artery} | Anterior circumflex humeral artery {anterior humeral circumflex artery, anterior circumflex humeral} | Subscapular artery | Thoracoacromial artery {thoracoacromial trunk, acromiothoracic artery} | Lateral thoracic artery | Proper palmar digital arteries {digital arteries, digital artery, proper digital artery, proper palmar digital artery} | Common interosseous artery
+4: Anterior interosseous artery | Posterior interosseous artery | Superior thoracic artery {supreme thoracic artery} | Thoracodorsal artery | Circumflex scapular artery {scapular circumflex artery} | Common palmar digital arteries {common palmar digital artery, common digital arteries} | Princeps pollicis artery {princeps pollicis}
+5: Superior ulnar collateral artery | Inferior ulnar collateral artery {supratrochlear artery} | Radial recurrent artery | Radialis indicis artery {radialis indicis, radial artery of index finger} | Radial collateral artery | Medial collateral artery {middle collateral artery} | Anterior ulnar recurrent artery {ulnar recurrent artery} | Posterior ulnar recurrent artery | Dorsal carpal arch | Palmar carpal arch | Recurrent interosseous artery {interosseous recurrent artery} | Dorsal metacarpal arteries {dorsal metacarpal artery} | Palmar metacarpal arteries {palmar metacarpal artery} | Dorsal digital arteries {dorsal digital artery} | Median artery {persistent median artery}
+> The name changes at landmarks: axillary from the first rib, brachial from the lower edge of teres major, radial and ulnar near the elbow. The deep brachial artery shares the spiral groove with the radial nerve.
+~ W:Axillary_artery W:Brachial_artery W:Radial_artery W:Ulnar_artery W:Superficial_palmar_arch W:Deep_palmar_arch W:Subscapular_artery N:C32864 W:Thoracoacromial_artery W:Dorsal_metacarpal_arteries W:Palmar_metacarpal_arteries W:Dorsal_digital_arteries_of_hand W:Median_artery W:Common_palmar_digital_arteries W:Proper_palmar_digital_arteries W:Princeps_pollicis_artery W:Medial_collateral_artery W:Radial_collateral_artery W:Anterior_ulnar_recurrent_artery W:Posterior_ulnar_recurrent_artery W:Dorsal_carpal_arch W:Palmar_carpal_arch W:Interosseous_recurrent_artery W:Deep_artery_of_arm W:Radial_recurrent_artery W:Anterior_humeral_circumflex_artery W:Circumflex_scapular_artery
+
+@r19_leg_ligaments | anat | msk.normal | H | Name a ligament of the hip, knee, ankle or foot
+1: Anterior cruciate ligament {acl, cruciate ligament} | Posterior cruciate ligament {pcl} | Medial collateral ligament {mcl, tibial collateral ligament} | Lateral collateral ligament {lcl, fibular collateral ligament}
+2: Anterior talofibular ligament {atfl, atf, atf ligament} | Deltoid ligament {medial ligament of the ankle, medial ankle ligament} | Patellar ligament {patellar tendon} | Calcaneofibular ligament {cfl}
+3: Posterior talofibular ligament {ptfl} | Iliofemoral ligament {y ligament, ligament of bigelow, y ligament of bigelow} | Ligament of the head of the femur {ligamentum teres, round ligament of the femur, ligamentum teres femoris, ligamentum capitis femoris, round ligament} | Spring ligament {plantar calcaneonavicular ligament} | Anterior tibiofibular ligament {anterior inferior tibiofibular ligament, aitfl, tibiofibular ligament, syndesmosis}
+4: Lisfranc ligament {lisfranc} | Ischiofemoral ligament | Pubofemoral ligament | Posterior tibiofibular ligament {posterior inferior tibiofibular ligament, pitfl} | Long plantar ligament | Medial patellofemoral ligament {mpfl} | Anterolateral ligament {all}
+5: Short plantar ligament {plantar calcaneocuboid ligament} | Bifurcate ligament {bifurcated ligament} | Transverse acetabular ligament | Oblique popliteal ligament | Arcuate popliteal ligament {arcuate ligament} | Posterior meniscofemoral ligament {meniscofemoral ligament, ligament of wrisberg, wrisberg ligament} | Anterior meniscofemoral ligament {ligament of humphrey, humphrey ligament} | Transverse ligament of the knee {transverse ligament of knee, meniscomeniscal ligament} | Coronary ligament of the knee {coronary ligament, meniscotibial ligament} | Interosseous talocalcaneal ligament {talocalcaneal ligament} | Lateral talocalcaneal ligament | Transverse metatarsal ligament {deep transverse metatarsal ligament} | Popliteofibular ligament
+> Rolling the foot inward tears the anterior talofibular ligament first. A hard outward roll loads the deltoid, which may pull off the medial malleolus. The iliofemoral ligament stops the hip from bending too far back.
+~ W:Anterior_cruciate_ligament W:Posterior_cruciate_ligament W:Medial_collateral_ligament W:Medial_knee_injuries W:Fibular_collateral_ligament W:Anterior_talofibular_ligament W:Posterior_talofibular_ligament W:Calcaneofibular_ligament W:Lateral_collateral_ligament_of_ankle_joint W:Deltoid_ligament W:Patellar_tendon M:D017847 W:Iliofemoral_ligament W:Ischiofemoral_ligament W:Pubofemoral_ligament W:Plantar_calcaneonavicular_ligament W:Anterior_tibiofibular_ligament W:Posterior_tibiofibular_ligament W:Lisfranc_ligament W:Long_plantar_ligament W:Plantar_calcaneocuboid_ligament W:Bifurcated_ligament W:Medial_patellofemoral_ligament W:Anterolateral_ligament W:Transverse_acetabular_ligament W:Oblique_popliteal_ligament W:Arcuate_popliteal_ligament W:Anterior_meniscofemoral_ligament W:Posterior_meniscofemoral_ligament W:Transverse_ligament_of_knee W:Coronary_ligament_of_the_knee W:Interosseous_talocalcaneal_ligament W:Lateral_talocalcaneal_ligament W:Transverse_metatarsal_ligament W:Posterolateral_corner_injuries W:Femur W:Hip
+
+@r19_spine_ligaments | anat | msk.normal | H | Name a ligament that joins vertebrae, or ties the spine to the skull or hip bone
+1: Anterior longitudinal ligament {all} | Posterior longitudinal ligament {pll} | Ligamentum flavum {ligamenta flava, yellow ligament}
+2: Supraspinous ligament | Interspinous ligament {interspinous ligaments} | Nuchal ligament {ligamentum nuchae}
+3: Transverse ligament of the atlas {transverse ligament, transverse ligament of atlas} | Alar ligament {alar ligaments} | Sacrotuberous ligament | Sacrospinous ligament | Intertransverse ligament {intertransverse ligaments}
+4: Cruciate ligament of the atlas {cruciform ligament, cruciate ligament of atlas, cruciform ligament of the atlas} | Apical ligament of the dens {apical ligament, apical ligament of dens} | Iliolumbar ligament | Tectorial membrane | Posterior sacroiliac ligament {sacroiliac ligament, sacroiliac ligaments, dorsal sacroiliac ligament} | Anterior sacroiliac ligament {ventral sacroiliac ligament}
+5: Interosseous sacroiliac ligament | Anterior atlantooccipital membrane {anterior atlanto-occipital membrane} | Posterior atlantooccipital membrane {posterior atlanto-occipital membrane} | Sacrococcygeal ligament {sacrococcygeal ligaments, lateral sacrococcygeal ligament, anterior sacrococcygeal ligament, posterior sacrococcygeal ligament}
+> A midline lumbar puncture crosses supraspinous ligament, interspinous ligament and ligamentum flavum. The transverse ligament of the atlas holds the dens in place; if it gives way, the dens can press on the cord.
+~ W:Anterior_longitudinal_ligament W:Posterior_longitudinal_ligament W:Ligamenta_flava M:D017843 W:Supraspinous_ligament W:Interspinous_ligament W:Nuchal_ligament W:Transverse_ligament_of_atlas W:Cruciate_ligament_of_atlas W:Alar_ligament W:Apical_ligament_of_dens W:Tectorial_membrane_of_atlanto-axial_joint W:Intertransverse_ligament W:Iliolumbar_ligament W:Posterior_sacroiliac_ligament W:Interosseous_sacroiliac_ligament W:Sacrotuberous_ligament W:Sacrospinous_ligament W:Greater_sciatic_foramen W:Atlanto-occipital_joint W:Lateral_sacrococcygeal_ligament W:Anterior_sacrococcygeal_ligament
+
+@r19_femur_landmarks | anat | msk.normal | H | Name a bony landmark of the femur (something you could point to on a dry bone)
+1: Head of the femur {femoral head, head} | Neck of the femur {femoral neck, neck} | Greater trochanter {trochanter}
+2: Lesser trochanter | Shaft {diaphysis, body, femoral shaft, body of the femur} | Medial condyle {condyle, femoral condyle, condyles} | Lateral condyle | Linea aspera
+3: Medial epicondyle {epicondyle} | Lateral epicondyle | Intertrochanteric line | Intertrochanteric crest | Intercondylar fossa {intercondylar notch, intercondyloid fossa, notch} | Adductor tubercle
+4: Fovea of the head {fovea capitis, fovea} | Gluteal tuberosity | Patellar surface {trochlea, trochlear groove, patellofemoral groove} | Trochanteric fossa | Pectineal line
+5: Quadrate tubercle | Third trochanter | Intercondylar line {intercondyloid line} | Popliteal surface {popliteal plane} | Supracondylar line {medial supracondylar line, lateral supracondylar line, medial supracondylar ridge, supracondylar ridge, lateral supracondylar ridge} | Calcar femorale {calcar} | Nutrient canal {nutrient foramen} | Quadrate line {linea quadrata}
+> The greater trochanter takes gluteus medius and minimus, the lesser takes iliopsoas, and the linea aspera takes the adductors. The head lives on vessels that climb the neck, so a neck fracture can starve it.
+~ W:Femur W:Body_of_femur W:Linea_aspera W:Vastus_medialis N:C117979 W:Calcar O:anatomy-and-physiology-2e/6-3-bone-structure W:Lower_extremity_of_femur
+
+@r19_long_bone_parts | anat histo | msk.normal | H | Name a part, layer, zone or cell of a long bone, growing or full-grown
+1: Epiphysis | Diaphysis {shaft} | Growth plate {epiphyseal plate, physis, epiphyseal growth plate, epiphyseal cartilage} | Osteoblast {osteoblasts} | Osteoclast {osteoclasts} | Metaphysis
+2: Periosteum | Medullary cavity {marrow cavity} | Osteocyte {osteocytes} | Bone marrow {marrow, red marrow, yellow marrow} | Compact bone {cortex, cortical bone} | Spongy bone {cancellous bone, trabecular bone, trabeculae} | Articular cartilage {hyaline cartilage}
+3: Osteon {haversian system, osteons} | Endosteum | Central canal {haversian canal} | Chondrocyte {chondrocytes} | Proliferative zone {zone of proliferation} | Hypertrophic zone {zone of hypertrophy, zone of maturation and hypertrophy, zone of maturation} | Osteoid | Epiphyseal line {epiphyseal scar, growth plate scar}
+4: Lacuna {lacunae} | Canaliculi {canaliculus} | Osteogenic cell {osteoprogenitor cell, osteogenic cells, osteoprogenitor} | Reserve zone {resting zone, zone of reserve cartilage} | Volkmann canal {perforating canal, volkmann's canal, volkmann's canals, perforating canals} | Zone of calcification {calcification zone, zone of calcified matrix, zone of calcified cartilage} | Lamella {lamellae} | Secondary ossification center | Primary ossification center {ossification center}
+5: Nutrient foramen {nutrient canal} | Nutrient artery | Bone lining cell {lining cell, lining cells, bone lining cells} | Primary spongiosa | Sharpey fibers {sharpey's fibers, sharpey's fibres} | Cement line {cement lines} | Howship lacuna {howship's lacunae, resorption pit, resorption bay} | Perichondrium | Woven bone | Lamellar bone | Bone matrix {matrix}
+> From the end toward the shaft the growth plate rests, multiplies, swells, calcifies and turns to bone. In achondroplasia the overactive FGFR3 receptor slows the multiplying zone, so limb bones stay short.
+~ O:anatomy-and-physiology-2e/6-3-bone-structure O:anatomy-and-physiology-2e/6-4-bone-formation-and-development W:Epiphyseal_plate W:Bone W:Osteon W:Osteoclast W:Intramembranous_ossification N:C33189 W:Nutrient_canal W:Periosteum W:Fibroblast_growth_factor_receptor_3 W:Volkmann's_canals
+
+@r19_membrane_bones | anat | msk.normal | H | Name a bone that forms, wholly or in part, by intramembranous ossification (no cartilage model)
+1: Clavicle {collarbone, collar bone} | Frontal bone {frontal, forehead} | Parietal bone {parietal}
+2: Mandible {lower jaw, jaw, jawbone} | Maxilla {upper jaw}
+3: Zygomatic bone {zygoma, cheekbone, zygomatic, malar bone} | Nasal bone {nasal} | Occipital bone {occipital, interparietal bone} | Temporal bone {temporal, squamous temporal bone}
+4: Lacrimal bone {lacrimal} | Palatine bone {palatine} | Vomer
+5: Sphenoid bone {sphenoid, medial pterygoid plate} | Sutural bones {wormian bones, wormian bone, sutural bone}
+> The skull roof, the face and the clavicle form straight from mesenchyme. Limb bones, vertebrae and the skull base need cartilage first. RUNX2 loss therefore shows in the clavicles and skull (cleidocranial dysplasia).
+~ O:anatomy-and-physiology-2e/6-4-bone-formation-and-development W:Intramembranous_ossification W:Skull W:Mandible W:Maxilla W:Temporal_bone W:Frontal_bone W:Occipital_bone W:Sphenoid_bone W:Vomer D:13994
+
+@r19_fibrocartilage | histo anat | msk.normal | H | Name a joint, tissue or spot in the body where fibrocartilage is found
+1: Intervertebral disc {intervertebral disk, annulus fibrosus, disc, spinal disc, anulus fibrosus} | Meniscus of the knee {meniscus, menisci, medial meniscus, lateral meniscus, knee} | Pubic symphysis {symphysis pubis}
+2: Temporomandibular joint {tmj, articular disc of the temporomandibular joint, tmj disc, jaw joint} | Glenoid labrum {shoulder labrum, labrum} | Acetabular labrum {hip labrum}
+3: Triangular fibrocartilage of the wrist {triangular fibrocartilage, tfcc, triangular fibrocartilage complex, wrist} | Tendon insertion on bone {enthesis, tendon insertions, where tendons and ligaments attach to bone, ligament insertion, tendon attachment} | Fracture callus {soft callus, callus, healing fracture, fibrocartilage callus}
+4: Sternoclavicular joint {sternoclavicular disc, articular disc of the sternoclavicular joint} | Manubriosternal joint {sternal angle, manubriosternal symphysis} | Acromioclavicular joint {acromioclavicular disc, ac joint}
+5: Plantar plate {plantar plates} | Healed joint cartilage injury {scar, repaired articular cartilage, cartilage scar, healed articular cartilage} | Sacroiliac joint {si joint, sacroiliac}
+> Fibrocartilage sits where tissue is both squeezed and pulled. It is the cartilage with plenty of type I collagen; hyaline and elastic cartilage are built on type II. A scar in a joint surface is fibrocartilage, a poor stand-in for hyaline.
+~ W:Fibrocartilage M:D051445 W:Articular_disc W:Sternoclavicular_joint W:Acromioclavicular_joint W:Temporomandibular_joint W:Fibrocartilage_callus W:Plantar_plate W:Triangular_fibrocartilage W:Sacroiliac_joint
+
+@r19_muscle_anatomy | histo anat | msk.normal | H | Name a structure in skeletal muscle, from its outer wrapping down to the bands of the sarcomere (not a single protein)
+1: Sarcomere | Z line {z disc, z disk, z band} | A band | I band | Sarcoplasmic reticulum {sr} | T tubule {transverse tubule, t tubules, transverse tubules}
+2: H zone {h band} | M line {m band} | Myofibril {myofibrils} | Sarcolemma {muscle cell membrane} | Muscle fiber {myofiber, muscle cell, myocyte, muscle fibers} | Neuromuscular junction {motor end plate, nmj, motor endplate}
+3: Thin filament {actin filament, thin filaments} | Thick filament {myosin filament, thick filaments} | Epimysium | Perimysium | Endomysium | Fascicle {fascicles, muscle bundle} | Triad {triads} | Nucleus {nuclei, peripheral nuclei, myonuclei} | Mitochondrion {mitochondria}
+4: Terminal cisterna {terminal cisternae} | Cross-bridge {myosin head, crossbridge, cross bridge} | Muscle spindle {intrafusal fiber, muscle spindles} | Sarcoplasm | Satellite cell {satellite cells} | Capillary {capillaries, blood vessel, blood vessels} | Tendon {aponeurosis}
+5: Costamere {costameres} | Glycogen granules {glycogen, glycogen granule} | Synaptic cleft | Golgi tendon organ | Elastic filament {titin filament, elastic filaments} | Motor neuron axon {motor neuron, axon terminal, nerve, motor nerve, axon} | Fascia
+> When a muscle shortens, the H zone and I band shrink while the A band keeps its length, because filaments slide and do not shorten. In skeletal muscle a triad sits where the A and I bands meet.
+~ W:Sarcomere W:Myofibril O:anatomy-and-physiology-2e/10-2-skeletal-muscle O:anatomy-and-physiology-2e/10-3-muscle-fiber-contraction-and-relaxation W:Triad_(anatomy) W:Terminal_cisternae W:T-tubule W:Costamere M:D009470 M:D032496 W:Golgi_tendon_organ
+
+@r19_muscle_proteins | biochem physio | msk.normal | H | Name a protein that skeletal muscle uses to contract, relax or keep its fibers intact
+1: Actin | Myosin {myosin atpase, myosin ii, myosin heavy chain} | Troponin {troponin c, troponin i, troponin t} | Tropomyosin
+2: Dystrophin | Ryanodine receptor {ryr1, ryr, ryanodine receptor 1} | Titin {connectin} | SERCA {calcium atpase, calcium pump, sarcoplasmic reticulum calcium atpase, ca2+ atpase, ca atpase} | Dihydropyridine receptor {dhpr, dhp receptor, l-type calcium channel, cav1.1} | Nicotinic acetylcholine receptor {acetylcholine receptor, nicotinic receptor, achr, nachr}
+3: Creatine kinase {ck, cpk, creatine phosphokinase} | Nebulin | Alpha-actinin {actinin, α-actinin} | Desmin | Calsequestrin | Acetylcholinesterase {ache} | Voltage-gated sodium channel {sodium channel, nav1.4}
+4: Myoglobin | Sarcoglycan {sarcoglycans} | Dystroglycan {dystroglycans, alpha-dystroglycan, beta-dystroglycan} | Myosin-binding protein C {myosin binding protein c, c-protein} | Dysferlin | Chloride channel {clc-1, clcn1, chloride channel 1} | Laminin {merosin, laminin-2} | Sodium-potassium pump {na/k atpase, sodium-potassium atpase, na+/k+-atpase, na k atpase}
+5: Myomesin | Tropomodulin | CapZ | Parvalbumin | Triadin | Syntrophin {syntrophins} | Dystrobrevin | MuSK {muscle-specific kinase} | Rapsyn | Junctophilin | Sarcolipin | Integrin {integrins} | Vinculin | Talin | Sarcospan | Caveolin-3 {caveolin 3, caveolin} | Agrin | Junctin | Filamin C {filamin} | Lamin A/C {lamin a, lamin, lamin a c} | Emerin
+> Calcium binds troponin C, tropomyosin slides aside, and myosin grips actin; fresh ATP lets go. Dystrophin ties actin to the membrane, titin springs the fiber back, and SERCA pumps calcium away so the muscle relaxes.
+~ W:Sarcomere W:Myofibril W:Muscle_contraction W:Dystrophin-associated_protein_complex W:Calsequestrin W:SERCA W:Ryanodine_receptor W:Sarcoplasmic_reticulum W:Myotonia_congenita W:Dystrobrevin_beta W:Emerin W:Pre-Lamin_A/C D:0060255 N:C88954 W:Syntrophin N:C201859 M:D051348 M:D062553 M:D007797 W:Creatine_kinase W:Myoglobin M:D009211 W:Dysferlin W:CapZ W:Parvalbumin W:MuSK_protein W:Desmin W:Neuromuscular_junction W:Costamere W:Acetylcholinesterase
+
+@r19_bone_signals | physio biochem | msk.normal | H | Name a hormone, cytokine or growth factor that acts on bone or the growth plate, straight or through other cells
+1: Parathyroid hormone {pth} | Calcitonin | Vitamin D {calcitriol, 1,25-dihydroxyvitamin d, vitamin d3} | Estrogen {estradiol, oestrogen}
+2: RANK ligand {rankl, rank-l} | Growth hormone {gh, somatotropin} | Osteoprotegerin {opg} | Cortisol {glucocorticoids, glucocorticoid, steroids, corticosteroids} | Testosterone {androgens, androgen} | Insulin-like growth factor 1 {igf-1, igf1, igf-i, igf, insulin-like growth factor, somatomedin c}
+3: Thyroid hormone {thyroxine, t3, t4, triiodothyronine} | Sclerostin | Bone morphogenetic protein {bmp, bone morphogenetic proteins, bmp2, bmp-2, bmp7} | Macrophage colony-stimulating factor {m-csf, mcsf, csf-1, macrophage colony stimulating factor} | Interleukin-1 {il-1, il1, interleukin 1} | Tumor necrosis factor {tnf, tnf-alpha, tnf-α} | Interleukin-6 {il-6, il6, interleukin 6} | Fibroblast growth factor {fgf, fgfs, fibroblast growth factors} | Parathyroid hormone-related protein {pthrp, pth-related protein}
+4: Transforming growth factor beta {tgf-beta, tgf-β, tgf beta} | Wnt {wnt protein, wnts, wnt signaling} | Prostaglandin E2 {pge2, prostaglandins, prostaglandin} | Vascular endothelial growth factor {vegf} | Indian hedgehog {ihh, hedgehog} | Interferon gamma {ifn-gamma, interferon-gamma, ifn-γ} | Platelet-derived growth factor {pdgf}
+5: C-type natriuretic peptide {cnp} | Dickkopf-1 {dkk1, dkk-1, dickkopf} | Progesterone | Leptin | Interleukin-17 {il-17, il17, interleukin 17} | Prolactin | Adrenocorticotropic hormone {acth, corticotropin} | Follicle-stimulating hormone {fsh}
+> Osteoclasts have no receptor for parathyroid hormone. It binds osteoblasts, which put out RANK ligand and make less osteoprotegerin, the decoy. FGF23 is not counted: osteocytes make it, but it acts on the kidney.
+~ W:Bone_remodeling W:Osteoclast W:Osteoblast W:Bone_resorption W:Bone_growth_factor O:anatomy-and-physiology-2e/6-6-exercise-nutrition-hormones-and-bone-tissue W:Parathyroid_hormone W:Parathyroid_hormone-related_protein W:Sclerostin W:Prostaglandin_E2 W:Arthritis W:Vosoritide W:Relative_energy_deficiency_in_sport N:C80040 W:Hyperprolactinaemia W:Interferon_gamma N:C20506 O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions N:C104384
+
+@r19_bone_matrix | biochem histo | msk.normal | H | Name a substance found in the matrix of bone, organic or mineral
+1: Type I collagen {collagen, collagen type i, type 1 collagen, collagen i, ossein} | Hydroxyapatite {calcium phosphate, hydroxylapatite, calcium hydroxyapatite} | Calcium
+2: Phosphate {phosphorus} | Osteocalcin {bone gla protein} | Osteoid
+3: Osteopontin | Osteonectin {sparc} | Proteoglycans {proteoglycan} | Bone sialoprotein {sialoprotein, bsp} | Magnesium | Ground substance {glycosaminoglycans, gags, glycosaminoglycan} | Water
+4: Carbonate {bicarbonate, calcium carbonate} | Fluoride {fluorapatite} | Hyaluronic acid {hyaluronan, hyaluronate} | Chondroitin sulfate | Sodium | Bone morphogenetic protein {bmp, bone morphogenetic proteins} | Transforming growth factor beta {tgf-beta, tgf-β, tgf beta}
+5: Biglycan | Decorin | Potassium | Matrix Gla protein {mgp}
+> Collagen gives bone its give and pull strength; hydroxyapatite gives hardness and squeeze strength. Osteocalcin comes from osteoblasts, needs vitamin K, and serves as a blood marker of bone formation.
+~ W:Bone M:D001857 W:Osteoblast W:Osteoid O:anatomy-and-physiology-2e/6-3-bone-structure W:Osteonectin M:D058578 M:D058575 W:Bone_sialoprotein W:Osteocalcin W:Matrix_Gla_protein

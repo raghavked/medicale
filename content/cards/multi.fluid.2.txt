@@ -1,0 +1,248 @@
+@ Lactic acidosis
+= Metabolic | Any age | Either | Sudden | Not single-gene
+1 Nausea, vomiting and abdominal pain may be the first complaints ~W:Thiamine_deficiency
+2 One of the main causes of a high anion gap ~W:High_anion_gap_metabolic_acidosis W:Anion_gap
+2 Poor tissue perfusion in shock is a common setting ~W:Hypovolemic_shock
+3 Liver failure favors it because the liver normally clears the acid ~M:D000140 W:Cori_cycle
+4 In hospitalized patients, the most common cause of a low pH with low bicarbonate ~W:High_anion_gap_metabolic_acidosis O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+4 Cyanide causes it by blocking aerobic respiration, as after a house fire ~W:Cyanide_poisoning
+4 Older nucleoside HIV drugs such as didanosine and zidovudine can cause it ~O:pharmacology/7-3-introduction-to-hiv-aids-and-antiretrovirals
+4 Comes with muscle disease and stroke-like episodes in MELAS ~N:C84885
+5 Tissue without oxygen turns pyruvate into this acid to regenerate NAD+ ~W:Hypovolemic_shock
+5 Metformin can bring it on when the kidneys fail ~W:Cori_cycle
+5 Pyruvate dehydrogenase deficiency is a common cause in the first weeks of life ~M:D015325
+! Diabetic ketoacidosis, Uremic acidosis, Renal tubular acidosis, Respiratory acidosis, Salicylate poisoning
+> No oxygen, no working mitochondria, or no liver clearance: pyruvate becomes lactate and the anion gap widens. ~W:Cyanide_poisoning W:Hypovolemic_shock W:High_anion_gap_metabolic_acidosis
++ A 63-year-old man is confused, with fever and shaking chills since last night.
++ Blood pressure is 78/42 mm Hg, pulse 126/min, and his skin is mottled.
++ Arterial pH is 7.19 and bicarbonate is 11 mEq/L.
++ The anion gap is 24 mEq/L, with normal ketones and creatinine.
++ Blood lactate is 9 mmol/L.
++ A 58-year-old woman with type 2 diabetes has vomiting and belly pain after a CT with contrast.
++ She takes metformin, and her creatinine has risen to 4.8 mg/dL.
++ Breathing is fast and deep, but blood pressure is 124/76 mm Hg.
++ Glucose is 148 mg/dL and serum ketones are absent.
++ The anion gap is 27 mEq/L and lactate is 12 mmol/L.
+
+@ Anion gap
+1 Worked out from results on a routine metabolic panel ~W:Anion_gap
+2 Used to sort the causes of a metabolic acidosis ~W:Anion_gap
+2 Potassium is often left out of the sum because its level is so low ~W:Anion_gap
+2 Kidney failure raises it as sulfates, phosphates and urate pile up ~W:Anion_gap
+4 Stays normal in acidosis from diarrhea, because chloride replaces the lost bicarbonate ~W:Anion_gap
+4 A low serum albumin pulls it down and can hide an acidosis ~W:Anion_gap
+4 Extra IgG in multiple myeloma sometimes lowers it ~W:Anion_gap
+2 Lactate, ketoacids and aspirin all widen it ~W:Anion_gap
+5 Serum sodium minus the sum of chloride and bicarbonate ~W:Anion_gap
+5 Add about 2.5 mEq/L for each 1 g/dL that albumin has fallen ~W:Anion_gap
+! Osmolar gap, Urine anion gap, Stool osmotic gap, Delta ratio, Base excess
+> Correct the anion gap for albumin: a "normal" gap in a patient with low albumin may hide lactate. ~W:Anion_gap
+
+@ Winters formula
+1 A quick calculation used when reading an acid-base disorder ~W:Winters'_formula
+2 Evaluates how well the lungs compensate for an acid-base problem ~W:Winters'_formula
+2 Uses a number in units of mEq/L to give a value in units of mmHg ~W:Winters'_formula
+2 Applied once a metabolic acidosis has been found ~W:Winters'_formula
+4 Gives the expected PCO2 for a patient with a low bicarbonate ~W:Winters'_formula O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+4 A measured PCO2 that corresponds to its value means respiratory compensation is adequate ~W:Winters'_formula O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+5 A measured PCO2 above the value it gives means there is also a respiratory acidosis ~W:Winters'_formula O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+5 Breathing off more CO2 than it calculated points to an extra respiratory alkalosis ~W:Winters'_formula O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+! Henderson-Hasselbalch equation, Anion gap, Delta ratio, Alveolar gas equation, Osmolar gap
+> In metabolic acidosis, compare measured with expected PCO2: too high adds respiratory acidosis, too low adds respiratory alkalosis. ~W:Winters'_formula
+
+@ Osmolar gap
+1 A bedside subtraction that compares a lab result with a predicted one ~W:Plasma_osmolality W:Ethylene_glycol_poisoning
+2 Kidney failure or alcoholic ketoacidosis can raise it too ~W:Ethylene_glycol_poisoning
+2 A normal value does not rule out antifreeze poisoning ~W:Ethylene_glycol_poisoning
+2 Used to detect a particle that plasma does not normally hold ~W:Plasma_osmolality
+4 One half is calculated from sodium, glucose and urea ~W:Plasma_osmolality
+4 Its measured half comes from freezing point depression ~W:Plasma_osmolality W:Ethylene_glycol_poisoning
+2 Useful when a toxic alcohol such as methanol is suspected ~W:Plasma_osmolality W:Methanol_toxicity
+5 Rubbing alcohol widens it without causing an anion gap acidosis ~W:Isopropyl_alcohol
+5 Shrinks as ethylene glycol is broken down ~W:Ethylene_glycol_poisoning
+! Anion gap, Stool osmotic gap, Urine anion gap, Delta ratio, Base excess
+> The parent alcohol widens the osmolar gap; as it is metabolized the osmolar gap closes, so a late test can mislead. ~W:Ethylene_glycol_poisoning
+
+@ Osmotic demyelination syndrome
+= Metabolic | Any age | Either | Days to weeks | Not single-gene
+1 Difficulty speaking and difficulty swallowing ~W:Central_pontine_myelinolysis
+2 People with alcohol use disorder or malnutrition are at higher risk ~W:Central_pontine_myelinolysis
+2 MRI shows bright areas on T2 images, often days after symptoms begin ~W:Central_pontine_myelinolysis
+2 Emotions swing without control as the corticobulbar tracts are damaged ~W:Central_pontine_myelinolysis
+2 A person may end up conscious but unable to move or speak ~W:Locked-in_syndrome
+4 Brain cells had already given up inositol and glutamine to match dilute plasma ~W:Central_pontine_myelinolysis
+4 Weakness of all four limbs sets in three to five days after confusion had cleared ~W:Central_pontine_myelinolysis
+4 Destroys sheaths in the central pons while sparing axons and neurons ~M:D017590
+5 Follows chronic low serum sodium that is raised too fast ~W:Central_pontine_myelinolysis
+5 Tolvaptan can trigger it by lifting sodium too quickly ~W:Tolvaptan
+! Multiple sclerosis, Guillain-Barré syndrome, Wernicke encephalopathy, Progressive multifocal leukoencephalopathy, Basilar artery stroke
+> Raise chronic low sodium slowly: brain cells that shed their osmolytes cannot stand a sudden jump in tonicity. ~W:Central_pontine_myelinolysis
++ A 52-year-old man with alcohol use disorder comes in confused, with nausea.
++ Serum sodium is 104 mEq/L, and he gets hypertonic saline.
++ By the next morning sodium is 128 mEq/L and he is clear and talking.
++ Four days later he cannot swallow, and all four limbs are weak and spastic.
++ MRI shows a bright T2 area in the center of the pons.
++ A 38-year-old woman with schizophrenia drinks many liters of water each day.
++ She has a seizure, and her serum sodium is 108 mEq/L.
++ Sodium reaches 133 mEq/L within one day of treatment.
++ On day five she becomes mute, with slurred attempts at speech and stiff legs.
++ She dies, and her basal pons shows lost myelin around intact axons.
+
+@ Hypovolemia
+= Unknown or mixed | Any age | Either | Sudden | Not single-gene
+1 Fatigue, thirst and light-headedness come early ~W:Hypovolemia
+2 Heart rate climbs while hands and feet turn cold ~W:Hypovolemia
+2 Overuse of diuretics is a renal cause ~W:Hypovolemia
+2 Blood pressure drops when the person stands up ~W:Intravascular_volume_status
+2 The carotid sinus senses it and calls for norepinephrine ~W:Hypovolemia
+3 Pancreatitis or bowel obstruction can cause it by trapping fluid in third spaces ~W:Hypovolemia
+4 Blood donation or internal bleeding can cause it directly ~W:Hypovolemia
+2 Children can maintain blood pressure despite it, then deteriorate rapidly ~W:Hypovolemia
+5 Salt and water are lost together, so the fluid outside cells shrinks ~W:Hypovolemia W:Volume_contraction
+2 Neck veins lie low, and a fractional excretion of sodium under 1% suggests it ~W:Hypovolemic_shock
+! Dehydration, Hypervolemia, Syndrome of inappropriate antidiuretic hormone, Diabetes insipidus, Neurogenic shock
+> Loss of salt and water drains the circulation; loss of water alone is dehydration and raises sodium. ~W:Hypovolemia W:Dehydration
++ A 46-year-old man has had severe acute pancreatitis for two days.
++ Pulse is 118/min, blood pressure 98/62 mm Hg, and his hands are cool.
++ He makes little urine, and its fractional excretion of sodium is 0.4%.
++ Neck veins are flat, serum sodium is 139 mEq/L, and CT shows fluid pooled around the pancreas.
++ Isotonic fluid by vein slows his pulse and brings back his urine.
++ A 71-year-old woman on a loop diuretic is dizzy each time she gets up.
++ She has had vomiting and diarrhea for three days, with little urine.
++ Blood pressure falls from 118/70 lying to 88/58 mm Hg standing, and her pulse rises.
++ Pinched skin stays tented and the tongue is dry.
++ Serum sodium is 138 mEq/L, and her dizziness clears after isotonic fluid by vein.
+
+@ Dehydration
+= Metabolic | Any age | Either | Days to weeks | Not single-gene
+1 Tiredness, headache and poor appetite are common ~W:Dehydration
+1 Hot weather and endurance sports raise the risk ~W:Dehydration
+2 Hematocrit can rise for a while without extra red cells being made ~O:anatomy-and-physiology-2e/18-3-erythrocytes
+2 An infant may have a sunken fontanelle ~W:Bregma
+2 Glucose helps the gut take up sodium and water during treatment by mouth ~W:Oral_rehydration_therapy
+3 Older adults are prone to it because their thirst is blunted ~W:Dehydration
+3 Death comes when 15% to 25% of body water is gone ~W:Dehydration
+4 Cells may shrink as water moves out into fluid that is too concentrated ~O:pharmacology/4-2-osmolality
+4 Too rapid fluid replacement can make the brain swell ~W:Dehydration
+5 Free water leaves faster than it is taken in, so serum sodium may climb ~W:Dehydration
+5 Older adults are said to have it when serum osmolality is 295 mOsm/kg or more ~W:Dehydration
+! Hypovolemia, Hypervolemia, Syndrome of inappropriate antidiuretic hormone, Primary polydipsia
+> Dehydration is a lack of total body water; hypovolemia is a lack of plasma volume. They often overlap but are not the same. ~W:Dehydration
++ An 84-year-old man in a nursing home is drowsy and confused during a heat wave.
++ Staff say he never asks for a drink.
++ His mouth is dry, urine is scant and dark, and blood pressure is 126/74 mm Hg.
++ Serum sodium is 158 mEq/L.
++ Serum osmolality is 334 mOsm/kg.
++ A 7-month-old girl has had watery diarrhea and fever for two days.
++ She cries without tears, and her diaper has been dry since morning.
++ Her eyes and her soft spot are sunken.
++ Serum sodium is 151 mEq/L.
++ She recovers with a glucose and salt drink given in small sips.
+
+@ Hypervolemia
+= Unknown or mixed | Any age | Either | Days to weeks | Not single-gene
+1 Shortness of breath may wake the person at night ~W:Hypervolemia
+2 Both legs swell and the belly may fill with fluid ~W:Hypervolemia
+2 Cirrhosis, nephrotic syndrome and heart failure are usual causes ~W:Hypervolemia
+3 Rapid weight gain is a common manifestation ~O:pharmacology/33-2-renal-associated-fluid-volume-excess
+3 Loop diuretics are the mainstay of treatment ~W:Hypervolemia
+3 The hematocrit value decreases ~O:pharmacology/33-2-renal-associated-fluid-volume-excess
+4 Jugular veins are distended and the lungs have crackles ~O:pharmacology/33-2-renal-associated-fluid-volume-excess
+4 The stretched atria respond with a peptide that makes the kidney excrete sodium ~O:anatomy-and-physiology-2e/17-10-organs-with-secondary-endocrine-functions
+5 Total body sodium is too high, and water follows it into the vessels ~W:Hypervolemia
+3 Infusing crystalloid fluids can cause it in the critically ill ~O:pharmacology/33-2-renal-associated-fluid-volume-excess
+! Hypovolemia, Dehydration, Lymphedema, Transfusion-related acute lung injury, Anaphylaxis
+> Too much total body sodium fills the vessels, even when the serum sodium concentration is low. ~W:Hypervolemia
++ A 59-year-old woman with kidney failure missed two dialysis sessions and has trouble breathing at night.
++ Her weight has increased by 5 kg in one week.
++ Blood pressure is 186/104 mm Hg, with swelling in both legs.
++ Crackles are heard at both lung bases, and the neck veins are distended.
++ Dialysis removes 4 liters of fluid, and her breathing returns to normal.
++ A 68-year-old woman gets many liters of isotonic fluid by vein after bowel surgery.
++ By day three she weighs 7 kg more than on admission, and both legs pit.
++ Hematocrit has fallen from 38% to 30%, with no bleeding found.
++ She is short of breath, with crackles at both lung bases and distended neck veins.
++ Her heart pumps normally on ultrasound, and a loop diuretic eases her breathing.
+
+@ Bicarbonate buffer
+1 Softens swings in blood pH within seconds ~O:anatomy-and-physiology-2e/26-4-acid-base-balance
+2 Pairs a weak acid with its conjugate base ~W:Acid–base_homeostasis
+2 Diarrhea drains its base half through the gut ~O:anatomy-and-physiology-2e/26-4-acid-base-balance
+3 An enzyme in red cells quickly turns CO2 into its acid half ~O:biology-2e/39-4-transport-of-gases-in-human-bodily-fluids
+3 Handles added acid better than added base, which suits a body that makes acid wastes ~O:anatomy-and-physiology-2e/26-4-acid-base-balance
+4 Lungs control one half of the pair and kidneys control the other ~O:anatomy-and-physiology-2e/26-4-acid-base-balance
+4 The most abundant one in the fluid outside cells ~W:Acid–base_homeostasis
+4 Most of the carbon dioxide in blood is carried as part of it ~O:biology-2e/39-4-transport-of-gases-in-human-bodily-fluids
+5 Its two halves stand at a 20 to 1 ratio when blood pH is normal ~O:anatomy-and-physiology-2e/26-4-acid-base-balance
+5 Has a pKa of 6.1 in the Henderson-Hasselbalch equation for blood ~W:Acid–base_homeostasis
+! Phosphate buffer, Hemoglobin buffer, Plasma protein buffer, Ammonia buffer, Intracellular protein buffer
+> Lungs set the CO2 and kidneys set the bicarbonate; their ratio, normally 20 to 1, sets the pH. ~O:anatomy-and-physiology-2e/26-4-acid-base-balance
+
+@ Tonicity
+1 Bears on the direction of water flow across a cell membrane ~W:Tonicity
+2 Both high blood glucose and lack of body water push it up ~O:pharmacology/4-2-osmolality
+2 The posterior pituitary answers a rise in it by releasing vasopressin ~W:Vasopressin
+2 Distilled water has a very low one ~W:Tonicity
+3 Always judged relative to the cytoplasm of a cell ~O:pharmacology/4-2-osmolality
+2 When it is equal on both sides of a membrane, the cell neither swells nor shrinks ~W:Tonicity
+2 If it is far too low around an animal cell, the cell ruptures ~W:Tonicity
+4 Predicts whether a cell placed in a fluid will swell or shrink ~W:Tonicity O:pharmacology/4-2-osmolality
+5 Counts only solutes that cannot cross the cell membrane ~W:Tonicity
+5 Solutes that freely cross the membrane do not affect it ~W:Tonicity
+! Osmolality, Osmolarity, Osmolar gap, Specific gravity, Viscosity
+> Osmolality counts every particle; tonicity counts only those that cannot cross the membrane and so can move water. ~W:Tonicity O:pharmacology/4-2-osmolality
+
+@ Respiratory compensation
+1 Helps bring blood pH back toward normal ~W:Homeostasis
+2 Moves the ratio of bicarbonate to carbonic acid back toward 20 to 1 ~O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+2 Follows the chemical buffers as the second line of defense for pH ~W:Acid–base_homeostasis
+3 Starts within minutes, while the kidneys need hours to days ~O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance O:anatomy-and-physiology-2e/26-4-acid-base-balance
+2 Works by changing the rate and depth of breaths ~W:Homeostasis
+4 Lowers PCO2 when the first problem is a low bicarbonate ~O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+4 Deep, gasping breaths in severe diabetic ketoacidosis are an example ~W:Kussmaul_breathing
+5 Does less for metabolic alkalosis, because breathing can slow only so far ~O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+5 Winters formula tells whether it is adequate ~W:Winters'_formula
+! Renal compensation, Bicarbonate buffer, Respiratory acidosis, Respiratory alkalosis, Chloride shift
+> Lungs answer a metabolic problem in minutes; kidneys answer a respiratory problem over hours to days. ~O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance O:anatomy-and-physiology-2e/26-4-acid-base-balance
+
+@ Extracellular fluid
+1 Carries nutrients, gases and wastes to and from the tissues ~W:Extracellular_fluid
+2 Sodium and chloride are its chief ions ~O:anatomy-and-physiology-2e/26-1-body-fluids-and-fluid-compartments
+2 Potassium is kept near 3.8 to 5.0 mM here ~W:Extracellular_fluid
+2 First to shrink when a person bleeds ~W:Volume_contraction
+2 Aqueous humor and the liquid in joints are a small part of it ~W:Extracellular_fluid
+4 Holds about one-third of total body water ~W:Extracellular_fluid
+4 Makes up about 20% of body weight ~W:Extracellular_fluid W:Volume_contraction
+5 About 14 liters in a 70 kg man: 11 between the cells and 3 as plasma ~W:Extracellular_fluid
+5 Its whole volume can be estimated with inulin ~W:Volume_contraction
+! Intracellular fluid, Blood plasma, Interstitial fluid, Transcellular fluid, Lymph
+> Of total body water, one-third is extracellular; most of that lies between the cells and about a fifth is plasma. ~W:Extracellular_fluid O:anatomy-and-physiology-2e/26-1-body-fluids-and-fluid-compartments
+
+@ Intracellular fluid
+1 Its volume is kept very stable in health ~O:anatomy-and-physiology-2e/26-1-body-fluids-and-fluid-compartments
+2 Contains elevated amounts of protein ~O:anatomy-and-physiology-2e/26-1-body-fluids-and-fluid-compartments
+2 Infusing a hypotonic solution adds water to it ~O:pharmacology/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products
+3 A pump that burns ATP keeps its sodium low ~O:anatomy-and-physiology-2e/26-1-body-fluids-and-fluid-compartments
+3 Phosphate is its major anion ~O:pharmacology/5-2-electrolytes
+4 Makes up about 40% of body weight ~W:Volume_contraction
+4 Potassium stands near 140 mEq/L here ~O:pharmacology/5-2-electrolytes
+4 Losing body potassium shrinks this space, since water follows potassium out ~W:Volume_contraction
+5 About two-thirds of total body water sits here ~W:Fluid_compartments
+5 Consists of cytosol plus the liquid of the cell nucleus ~W:Fluid_compartments
+! Extracellular fluid, Blood plasma, Interstitial fluid, Transcellular fluid, Lymph
+> Inside: potassium, phosphate, magnesium and protein. Outside: sodium and chloride. ~O:anatomy-and-physiology-2e/26-1-body-fluids-and-fluid-compartments
+
+@ Normal saline
+= Kidney and fluid | Chemical in the body | Replaces | Injection | Kidney | Electrolytes
+1 Belongs to the crystalloids ~M:D000077330
+2 Water neither enters nor leaves cells after it is infused ~O:pharmacology/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products
+2 Large amounts can cause swelling and fluid overload ~W:Saline_(medicine)
+3 Used to irrigate wounds and to wash out the nose ~M:D000077330 W:Saline_(medicine)
+3 Has generally been the fluid of choice in diabetic ketoacidosis ~W:Diabetic_ketoacidosis
+3 Large amounts by vein help treat very high calcium in hyperparathyroidism ~W:Hyperparathyroidism
+2 Fails to correct the low sodium of inappropriate ADH secretion ~W:Syndrome_of_inappropriate_antidiuretic_hormone_secretion
+4 Its osmolarity is worked out as 308 mOsm/L ~W:Saline_(medicine)
+5 Its high chloride load can cause a non-anion gap metabolic acidosis ~W:Hypovolemic_shock
+5 Holds 154 mEq/L of sodium and the same amount of chloride ~W:Saline_(medicine)
+! Lactated Ringer's, 5% dextrose in water, Albumin solution, Half-strength sodium chloride, Plasma-Lyte
+> Much normal saline brings much chloride: expect an acidosis with a normal anion gap. ~W:Hypovolemic_shock

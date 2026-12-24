@@ -1,0 +1,178 @@
+@c25_cyclophosphamide | pharm path | multi.chemo | H | Cyclophosphamide makes the bladder bleed
+Liver cytochrome P450 oxidizes the swallowed drug
+4-hydroxycyclophosphamide shifts to aldophosphamide
+Aldophosphamide splits, releasing acrolein
+Acrolein collects in the bladder
+Toxic injury strikes the bladder epithelium
+Blood appears in the urine
+> The same split that frees acrolein also frees phosphoramide mustard, the part that alkylates DNA. Mesna binds acrolein in the bladder and prevents hemorrhagic cystitis.
+~ W:Cyclophosphamide W:Mesna
+
+@c25_capecitabine | pharm biochem | multi.chemo | H | Capecitabine, from tablet to dying cancer cell
+Liver carboxylesterase trims the absorbed prodrug
+Cytidine deaminase makes a deoxyfluorouridine
+Thymidine phosphorylase releases 5-fluorouracil
+5-fluorouracil is metabolized to FdUMP
+Thymidylate synthase is blocked
+dTMP becomes scarce
+DNA replication fails and the dividing cell dies
+> Leucovorin steadies the bond between FdUMP and thymidylate synthase, so it makes fluorouracil stronger. With methotrexate it does the opposite and rescues normal cells.
+~ N:C99629 W:Fluorouracil W:Folinic_acid W:Chemotherapy
+
+@c25_tumorlysis | path pharm | multi.chemo | H | Chemotherapy for Burkitt lymphoma shuts down the kidneys
+Cytotoxic drugs kill a large mass of tumor cells
+Dying cells spill their nucleic acids
+Purines from the nucleic acids break down to xanthine
+Xanthine oxidase makes a flood of uric acid
+Uric acid crystals precipitate in the kidney
+Acute kidney injury develops
+> Allopurinol blocks xanthine oxidase before uric acid forms; rasburicase breaks down uric acid that is already there. Potassium and phosphate also rise, and phosphate pulls calcium down.
+~ W:Tumor_lysis_syndrome W:Urate_oxidase W:Purine_metabolism W:Hyperuricemia
+
+@c25_irinotecan | pharm micro | multi.chemo | L | Irinotecan is switched off, then on again in the gut
+A carboxylesterase frees the active metabolite, SN-38
+UGT1A1 in the liver attaches glucuronic acid to SN-38
+The inactive conjugate is excreted into bile
+Gut bacteria strip off the glucuronic acid and release SN-38
+Bowel toxicity causes severe diarrhea
+> SN-38 blocks topoisomerase I. People with low UGT1A1 activity, as in Gilbert syndrome, clear it slowly and face worse diarrhea and neutropenia.
+~ W:Irinotecan W:Gut_microbiota W:Glucuronidation
+
+@c25_pembrolizumab | pharm immuno | multi.chemo | H | Pembrolizumab wakes up a T cell
+A T cell activated by tumor antigen puts PD-1 on its surface
+PD-L1 on the cancer cell binds PD-1
+The T cell is shut down, and the cancer survives
+Infused antibody covers PD-1
+PD-L1 can no longer send its signal to the T cell
+The T cell destroys the cancer cell
+> Pembrolizumab and nivolumab block PD-1 itself; atezolizumab blocks PD-L1. The released brake can also let T cells attack normal tissue, such as colon, lung or thyroid.
+~ W:Pembrolizumab W:PD-1_and_PD-L1_inhibitors W:Cancer_immunotherapy W:Checkpoint_inhibitor W:Programmed_cell_death_protein_1
+
+@c25_neutrophil | immuno path | multi.injury | H | A neutrophil leaves the blood for infected tissue
+Tissue macrophages release TNF and interleukin-1
+Selectins appear on nearby endothelium
+The neutrophil rolls along the vessel wall
+Chemokines switch its integrins to high affinity
+Integrins grip ICAM-1 and the neutrophil stops
+PECAM-1 helps it squeeze between endothelial cells
+It penetrates the basement membrane
+It follows a chemotactic gradient through the tissue
+> Selectins make the cell roll; integrins make it stop. Without the beta-2 integrin subunit CD18, neutrophils pile up in the blood and no pus forms.
+~ W:Leukocyte_extravasation W:Inflammation W:E-selectin W:Leukocyte_adhesion_deficiency
+
+@c25_wound | path | multi.injury | H | An open skin wound heals
+Platelets stick to exposed collagen
+Fibrin and fibronectin cross-link into a firm plug
+Neutrophils become the main cells in the wound
+Macrophages replace neutrophils as the main cells
+Granulation tissue rich in type III collagen fills the gap
+Type I collagen replaces most of the type III
+The scar reaches 80% of the strength of unwounded skin
+> A scar never regains full strength; it levels off near 80% at about 12 weeks.
+~ W:Wound_healing W:Granulation_tissue
+
+@c25_infarct | path histo | multi.injury | H | Dead heart muscle under the microscope, over two months
+Waviness of fibers at the border is the only sign
+Neutrophils begin to enter among bright pink fibers
+Nuclei and striations are gone; neutrophils are dense
+Macrophages begin to remove dead cells at the border
+Granulation tissue begins to form at the margins
+Collagen builds up as the tissue loses cells
+The scar is fully mature
+> Neutrophils rule days 1 to 3, macrophages come late in week 1, granulation tissue follows, and the scar is mature at about 2 months.
+~ W:Histopathology
+
+@c25_granuloma | immuno path | multi.injury | H | T cells help build a granuloma around tuberculosis
+Macrophages engulf bacilli but cannot kill them
+Macrophages present antigen and release interleukin-12
+Helper T cells become Th1 cells
+Th1 cells release interferon-gamma
+Interferon-gamma activates the macrophages
+Activated macrophages wall off the infection
+> The loop runs on interleukin-12 and interferon-gamma, with help from TNF. Drugs that block TNF can wake up latent tuberculosis.
+~ W:Interferon_gamma W:T_helper_cell W:Tuberculosis W:Macrophage W:TNF_inhibitor
+
+@c25_aa_amyloid | path | multi.injury | H | Rheumatoid arthritis ends in swollen legs, by way of amyloid
+Years of joint inflammation keep interleukin-6 high
+The liver makes more serum amyloid A
+Misfolded amyloid deposits in glomerular capillaries
+The kidney loses albumin into the urine
+Plasma oncotic pressure falls
+Fluid collects in the tissues
+> Chronic inflammation gives AA amyloid, made from serum amyloid A. Plasma cell disease gives AL amyloid, made from light chains. Both can cause nephrotic syndrome.
+~ W:Amyloidosis W:Serum_amyloid_A W:Hypoalbuminemia W:Rheumatoid_arthritis W:Nephrotic_syndrome
+
+@c25_vitamin_d | nutr physio | multi.nutrition | H | Sunlight helps the gut absorb calcium
+UVB light strikes 7-dehydrocholesterol in the epidermis
+Previtamin D3
+Cholecalciferol
+The liver adds a hydroxyl group at carbon 25
+The kidney adds a hydroxyl group at carbon 1
+Calcitriol binds its receptor in the nucleus
+Intestinal cells make more calcium-binding protein
+> Serum 25-hydroxyvitamin D shows the body's vitamin D supply. In kidney failure the last activation step is lost, so calcitriol falls even when stores are full.
+~ W:Cholecalciferol W:7-Dehydrocholesterol W:Calcitriol W:Calbindin W:Calcifediol
+
+@c25_vitamin_a | nutr biochem | multi.nutrition | H | A carrot's beta-carotene reaches a cell that needs it
+An enzyme in the gut wall cleaves beta-carotene to retinal
+Retinal is reduced to retinol
+Chylomicrons carry retinol as an ester
+The liver stores the ester
+Retinol-binding protein carries retinol through the blood
+The target cell makes retinoic acid
+Retinoic acid receptors change gene activity
+> Beta-carotene is converted only as needed, so carrots do not cause vitamin A toxicity; liver and supplements can.
+~ W:Β-Carotene W:Retinol W:Retinol-binding_protein W:Retinal_dehydrogenase
+
+@c25_starvation | nutr biochem | multi.nutrition | H | A lean adult stops eating but keeps drinking water
+Glucose from the most recent meal is used up
+Liver glycogen runs out after about a day
+Gluconeogenesis becomes the only source of blood glucose
+Ketone bodies give the brain about 30% of its energy
+Ketone bodies become the brain's main fuel
+Fat reserves are exhausted
+Protein is the only fuel left, and organs fail
+> Ketone bodies cut the brain's need for glucose, and this spares muscle protein. Fat stores set how long a lean person can survive.
+~ W:Starvation_response W:Ketone_bodies
+
+@c25_ethylene_glycol | path biochem | multi.toxin | H | Antifreeze shuts down the kidneys
+Alcohol dehydrogenase attacks ethylene glycol
+Glycolaldehyde
+Glycolic acid
+Glyoxylic acid
+Oxalic acid
+Calcium oxalate crystals
+Acute kidney injury with little or no urine
+> Glycolic acid causes most of the acidosis; oxalate crystals harm the kidney. Fomepizole blocks alcohol dehydrogenase, so the toxic acids do not build up.
+~ W:Ethylene_glycol_poisoning W:Fomepizole
+
+@c25_acetaminophen | path pharm | multi.toxin | H | One huge dose of acetaminophen destroys the liver
+Sulfate and glucuronide pathways become saturated
+Cytochrome P450 makes a surge of NAPQI
+Glutathione in the liver is depleted
+Unbound NAPQI reacts with hepatocyte molecules
+Hepatocytes die
+ALT and AST leak out and their blood levels climb
+Liver failure brings jaundice and confusion
+> Acetylcysteine restores glutathione, which binds NAPQI. A patient may feel well on day 1 while the injury builds.
+~ W:Paracetamol_poisoning W:Acetylcysteine W:Alanine_transaminase W:Elevated_transaminases
+
+@c25_organophosphate | pharm path | multi.toxin | H | An insecticide spill stops a farm worker's breathing
+Organophosphate enters through the skin
+The serine of acetylcholinesterase is phosphorylated
+Acetylcholine builds up at synapses
+Glands pour out fluid and muscles twitch
+Overstimulated muscles stop responding to acetylcholine
+Respiratory muscles are paralyzed and breathing fails
+> Atropine dries secretions but does nothing for weak muscle. Pralidoxime frees the enzyme, but only if given before the phosphorylated enzyme ages.
+~ W:Organophosphate_poisoning W:Cholinergic_crisis W:Triazofos W:Chlorethoxyfos
+
+@c25_hape | physio path | multi.toxin | H | A fast climb fills a hiker's lungs with fluid
+Air pressure falls as the hiker gains height
+Arterial oxygen pressure drops
+Pulmonary arteries constrict throughout the lungs
+Pulmonary artery pressure rises
+Overdistended capillaries grow more permeable
+Protein and cells escape into the alveoli
+> High-altitude pulmonary edema is noncardiogenic: the left heart is not the cause. Descent, oxygen and drugs that relax pulmonary arteries lower the pressure that drives the leak.
+~ W:High-altitude_pulmonary_edema W:Hypoxic_pulmonary_vasoconstriction

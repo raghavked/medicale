@@ -1,0 +1,47 @@
+Ischemic stroke {cerebral infarction, thrombotic stroke, cerebral infarct, brain infarct} | dx | path | H | - | -
+Subarachnoid hemorrhage {sah, aneurysmal subarachnoid hemorrhage} | dx | path | H | neuro.trauma | -
+Intracerebral hemorrhage {intraparenchymal hemorrhage, ich, hypertensive hemorrhage, hemorrhagic stroke} | dx | path | H | cardio.pressure | -
+Transient ischemic attack {tia, ministroke} | dx | path | H | - | -
+Middle cerebral artery stroke {mca stroke, mca infarct, middle cerebral artery syndrome, mca syndrome} | dx | anat path | H | - | -
+Anterior cerebral artery stroke {aca stroke, aca infarct, anterior cerebral artery syndrome, aca syndrome} | dx | anat path | H | - | -
+Posterior cerebral artery stroke {pca stroke, pca infarct, posterior cerebral artery syndrome, pca syndrome} | dx | anat path | H | neuro.eye | -
+Lateral medullary syndrome {wallenberg syndrome, wallenberg, pica syndrome, posterior inferior cerebellar artery syndrome} | dx | anat path | H | neuro.nerve | -
+Medial medullary syndrome {dejerine syndrome, inferior alternating syndrome} | dx | anat path | H | neuro.nerve | -
+Lateral pontine syndrome {aica syndrome, marie-foix syndrome, anterior inferior cerebellar artery syndrome} | dx | anat path | H | neuro.nerve neuro.ear | -
+Weber syndrome {weber's syndrome, ventral midbrain syndrome, superior alternating hemiplegia} | dx | anat path | H | neuro.nerve | -
+Lacunar stroke {lacunar infarct, lacune, lacunar infarction} | dx | path | H | cardio.pressure | M:D059409 W:Lipohyalinosis
+Berry aneurysm {saccular aneurysm, cerebral aneurysm, intracranial aneurysm} | dx | path anat | H | renal.birth | -
+Charcot-Bouchard microaneurysm {charcot-bouchard aneurysm, charcot-bouchard aneurysms, miliary aneurysm} | dx | path | H | cardio.pressure | W:Charcot–Bouchard_aneurysm
+Cerebral amyloid angiopathy {caa, congophilic angiopathy} | dx | path | H | neuro.degen | -
+Arteriovenous malformation {avm, cerebral avm, brain avm} | dx | path | H | cardio.vessel | -
+Watershed infarct {watershed stroke, border zone infarct, watershed infarction} | dx | path anat | H | multi.shock | W:Brain_ischemia W:Stroke
+Cerebral vasospasm {vasospasm, delayed cerebral ischemia} | dx | path physio | H | - | -
+Cerebral venous sinus thrombosis {cerebral venous thrombosis, cvst, dural sinus thrombosis, cerebral sinus thrombosis, venous sinus thrombosis} | dx | path | H | heme.clot ob.complicate | M:D012851
+Carotid artery stenosis {carotid stenosis, carotid atherosclerosis} | dx | path | H | cardio.vessel neuro.eye | -
+Embolic stroke {cardioembolic stroke, cerebral embolism} | dx | path | H | cardio.rhythm | W:Embolic_stroke_of_undetermined_source W:Stroke
+Carotid artery dissection {carotid dissection, internal carotid artery dissection} | dx | path | H | cardio.vessel | -
+Pure motor stroke {pure motor hemiparesis, pure motor lacunar stroke} | dx | anat path | H | - | W:Hemiparesis M:D059409
+Pure sensory stroke {thalamic lacunar stroke, pure sensory lacunar stroke} | dx | anat path | L | - | N:C196012 M:D059409
+Red neurons {red neuron, eosinophilic neurons, ischemic neurons} | sign | path histo | H | multi.cell | -
+Xanthochromia {xanthochromic csf, yellow csf} | sign | path | H | - | -
+Subclavian steal syndrome {subclavian steal, subclavian steal phenomenon} | dx | path anat | H | cardio.vessel | -
+Hemispatial neglect {hemineglect, unilateral neglect, spatial neglect, neglect syndrome} | sign | anat path | H | neuro.normal | -
+Hypertensive encephalopathy | dx | path | H | cardio.pressure | -
+Ischemic penumbra {penumbra} | idea | path physio | L | - | W:Penumbra_(medicine)
+Posterior reversible encephalopathy syndrome {pres, reversible posterior leukoencephalopathy syndrome, rpls} | dx | path | L | cardio.pressure ob.complicate | -
+Vertebral artery dissection {vertebral dissection} | dx | path | L | cardio.vessel | -
+Basilar artery thrombosis {basilar artery occlusion, basilar artery stroke, basilar stroke} | dx | path anat | L | - | N:C196265 W:Basilar_artery
+Medial pontine syndrome {foville syndrome, medial inferior pontine syndrome, paramedian pontine syndrome} | dx | anat path | L | neuro.nerve | -
+Millard-Gubler syndrome {ventral pontine syndrome, facial abducens hemiplegia syndrome} | dx | anat path | L | neuro.nerve | W:Millard–Gubler_syndrome
+Benedikt syndrome {paramedian midbrain syndrome, benedikt's syndrome} | dx | anat path | L | neuro.nerve | -
+Anterior choroidal artery syndrome {anterior choroidal artery stroke, anterior choroidal artery infarct, von monakow syndrome} | dx | anat path | L | - | W:Hemihypesthesia W:Anterior_choroidal_artery
+Lipohyalinosis | idea | path | L | cardio.pressure | -
+Alexia without agraphia {pure alexia, pure word blindness} | sign | anat path | L | neuro.degen | M:D020237
+Gerstmann syndrome {angular gyrus syndrome, gerstmann's syndrome} | dx | anat path | L | neuro.degen | -
+Cavernous hemangioma of brain {cerebral cavernous malformation, cavernoma, cavernous malformation, cerebral cavernoma} | dx | path | L | - | -
+Moyamoya disease {moyamoya, moyamoya syndrome} | dx | path | L | heme.anemia | -
+CADASIL {cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy} | dx | gen path | L | neuro.degen | -
+Thunderclap headache {worst headache of life} | sign | path | L | neuro.fits | W:Subarachnoid_hemorrhage W:Reversible_cerebral_vasoconstriction_syndrome
+Hemorrhagic transformation {hemorrhagic infarct, hemorrhagic conversion} | idea | path | L | - | -
+Cerebellar stroke {cerebellar stroke syndrome, cerebellar infarct, cerebellar infarction} | dx | anat path | L | neuro.ear | N:C197861 W:Cerebellar_stroke_syndrome
+Vein of Galen malformation {vein of galen aneurysm, vein of galen aneurysmal malformation} | dx | path anat | L | ob.newborn | N:C98642 W:Vein_of_Galen_aneurysmal_malformations

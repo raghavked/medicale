@@ -1,0 +1,246 @@
+%map ear | The ear from outside to the brain | Place | Serves | Made of | If one side fails
+%levels Outer ear | Eardrum | Middle ear | Windows to the inner ear | Balance organs | Cochlea | Eighth nerve | First nuclei in the brainstem | Superior olive | Midbrain | Thalamus | Cortex
+%site auricle | Auricle {pinna, outer ear flap} | 1 | Hearing | Skin and cartilage | Hearing mostly spared
+%site canal | External ear canal {ear canal, external auditory canal, external acoustic meatus, external auditory meatus, auditory canal} | 1 | Hearing | Skin, cartilage and bone | Conductive loss
+%site drum | Eardrum {tympanic membrane, tympanum, ear drum} | 2 | Hearing | Membrane | Conductive loss
+%site cavity | Tympanic cavity {middle ear, middle ear cavity, middle ear space} | 3 | Hearing | Air space | Conductive loss
+%site malleus | Malleus {hammer} | 3 | Hearing | Bone | Conductive loss
+%site stapes | Stapes {stirrup, footplate, stapes footplate} | 3 | Hearing | Bone | Conductive loss
+%site stapedius | Stapedius {stapedius muscle} | 3 | Hearing | Muscle | Sounds too loud
+%site tube | Eustachian tube {auditory tube, pharyngotympanic tube} | 3 | Hearing | Air space | Conductive loss
+%site oval | Oval window {fenestra ovalis, fenestra vestibuli, vestibular window} | 4 | Hearing | Membrane | Conductive loss
+%site round | Round window {fenestra cochleae, cochlear window, secondary tympanic membrane, round window membrane} | 4 | Hearing | Membrane | Conductive loss
+%site utricle | Utricle {macula of the utricle, utriculus} | 5 | Balance | Hair cells | Vertigo or unsteadiness
+%site saccule | Saccule {macula of the saccule, sacculus} | 5 | Balance | Hair cells | Vertigo or unsteadiness
+%site supcanal | Superior semicircular canal {anterior semicircular canal, superior canal, anterior canal} | 5 | Balance | Hair cells | Vertigo or unsteadiness
+%site postcanal | Posterior semicircular canal {posterior canal} | 5 | Balance | Hair cells | Vertigo or unsteadiness
+%site latcanal | Lateral semicircular canal {horizontal semicircular canal, horizontal canal, lateral canal} | 5 | Balance | Hair cells | Vertigo or unsteadiness
+%site stria | Stria vascularis | 6 | Hearing | Secreting cells | Sensorineural loss
+%site ohc | Outer hair cells {outer hair cell, outer auditory hair cells, ohc} | 6 | Hearing | Hair cells | Sensorineural loss
+%site ihc | Inner hair cells {inner hair cell, inner auditory hair cells, ihc} | 6 | Hearing | Hair cells | Sensorineural loss
+%site basilar | Basilar membrane {membrana basilaris} | 6 | Hearing | Membrane | Sensorineural loss
+%site ganglion | Spiral ganglion {cochlear ganglion, auditory ganglion, spiral ganglion cells} | 7 | Hearing | Nerve cells or fibers | Sensorineural loss
+%site cnerve | Cochlear nerve {auditory nerve, acoustic nerve, cochlear division of the eighth nerve, cochlear part of cn viii} | 7 | Hearing | Nerve cells or fibers | Sensorineural loss
+%site vnerve | Vestibular nerve {vestibular division of the eighth nerve, vestibular part of cn viii, vestibular branch} | 7 | Balance | Nerve cells or fibers | Vertigo or unsteadiness
+%site cnuc | Cochlear nuclei {cochlear nucleus} | 8 | Hearing | Nerve cells or fibers | Sensorineural loss
+%site vnuc | Vestibular nuclei {vestibular nucleus} | 8 | Balance | Nerve cells or fibers | Vertigo or unsteadiness
+%site soc | Superior olivary complex {superior olive, superior olivary nucleus, superior olivary nuclei, soc} | 9 | Hearing | Nerve cells or fibers | Hearing mostly spared
+%site ic | Inferior colliculus {inferior colliculi, posterior colliculus} | 10 | Hearing | Nerve cells or fibers | Hearing mostly spared
+%site mgn | Medial geniculate body {medial geniculate nucleus, medial geniculate, mgn, mgb} | 11 | Hearing | Nerve cells or fibers | Hearing mostly spared
+%site a1 | Primary auditory cortex {auditory cortex, heschl gyrus, heschl's gyrus, transverse temporal gyrus, brodmann area 41, area 41, a1} | 12 | Hearing | Nerve cells or fibers | Hearing mostly spared
+
+@l_ear_cauliflower | path anat | neuro.ear | L | auricle
+A 22-year-old wrestler took a hard knock to the side of the head yesterday.
+He has a tense, tender, fluctuant swelling, but he hears normally.
+Blood has collected between cartilage and its perichondrium.
+Cut off from its supply, the cartilage will die and be replaced by fibrous tissue.
+Left undrained, the lump will heal swollen and folded, like a vegetable.
+> Cartilage has no vessels of its own. A hematoma under the perichondrium starves it, and scar makes a cauliflower ear.
+~ W:Cauliflower_ear
+
+@l_ear_malignant_oe | path micro | neuro.ear | H | canal
+A 74-year-old man with poorly controlled diabetes has pain that keeps him awake.
+Pulling on the pinna hurts, and there is a discharge.
+Granulation tissue sits where bone meets cartilage.
+Culture grows Pseudomonas.
+Without treatment it can spread to the skull base and paralyze the facial nerve.
+> In older people with diabetes, Pseudomonas can burrow from the ear canal into the skull base: necrotizing otitis externa.
+~ W:Otitis_externa
+
+@l_ear_blast | path anat | neuro.trauma | H | drum
+A 30-year-old soldier hears poorly on the left after an explosion nearby.
+Bone conduction beats air conduction on that side.
+There is no fluid and no infection, only a hole.
+Three layers were torn: skin outside, fibrous tissue between, mucosa inside.
+On the other side it is intact, and the handle of the malleus draws its center inward.
+> A blast wave can perforate the eardrum. The loss is conductive, so bone conduction beats air conduction.
+~ W:Perforated_eardrum W:Eardrum W:Rinne_test
+
+@l_ear_cholesteatoma | path | neuro.ear | H | cavity
+A 35-year-old man has had a foul, painless discharge from one ear for a year.
+His hearing on that side has faded slowly.
+Behind a retracted pocket lies a pearly mass of keratin and squamous epithelium.
+It is not a cancer, but it eats into the ossicles next to it.
+Find the air-filled space in which it grows.
+> A cholesteatoma is skin in the wrong place. It is benign but erodes ossicles and can harm the facial nerve or break through the skull base.
+~ W:Cholesteatoma W:Middle_ear W:Tympanic_cavity
+
+@l_ear_otosclerosis | path anat | neuro.ear | H | stapes
+A 32-year-old woman has slowly lost hearing in both ears; her mother did too.
+Her eardrums look normal.
+Bone conduction beats air conduction on both sides.
+Abnormal bone has frozen one tiny part, so vibrations stop short of the cochlea.
+This part comes from the second pharyngeal arch, and surgeons can replace it with a prosthesis.
+> Otosclerosis fixes the stapes footplate in the oval window: conductive loss with a normal eardrum, often familial.
+~ W:Otosclerosis W:Stapes W:Stapedectomy W:Rinne_test
+
+@l_ear_hyperacusis | anat path | neuro.nerve | H | stapedius
+A 40-year-old woman woke up with one side of her face drooping.
+She cannot close that eye or wrinkle that half of her forehead.
+Cutlery on a plate now sounds painfully loud on that side.
+The cochlea is healthy, but nothing holds back the smallest ossicle.
+Find the tiny structure that lost its branch of the facial nerve.
+> The stapedius damps the stapes. If the facial nerve fails above its branch, ordinary sounds seem too loud: hyperacusis.
+~ W:Stapedius_muscle W:Bell's_palsy W:Middle_ear W:Facial_nerve_paralysis
+
+@l_ear_glue_ear | path anat | neuro.ear | H | tube
+A 3-year-old boy keeps getting ear infections with his colds.
+Between them he turns the television up loud.
+Fluid sits behind both eardrums, drawn in by negative pressure.
+At his age one passage is shorter and lies flatter than in an adult.
+Swallowing should open it, with the help of two muscles of the soft palate.
+> A child's Eustachian tube is short and flat. When it is blocked, middle ear pressure falls and fluid gathers.
+~ W:Eustachian_tube W:Otitis_media W:Hearing_loss
+
+@l_ear_round | physio anat | neuro.normal | L | round
+Fluid cannot be squeezed, yet the fluid in the cochlea must move.
+A researcher watches a small membrane while sound is played.
+Each time the stapes moves in, this membrane bulges out.
+Stiffen it, and about 60 dB of hearing is lost even though the ossicles work.
+It faces the middle ear, below the stapes.
+> The round window is the relief valve of the cochlea: it moves out as the stapes moves in.
+~ W:Round_window M:D010046 M:D012405
+
+@l_ear_utricle | physio anat | neuro.normal | H | utricle
+A blindfolded volunteer sits upright in a car on a straight, flat road.
+She feels it when the car speeds up, but nothing while the speed stays the same.
+Crystals of calcium carbonate lag behind and bend the hair cells under them.
+Her head did not turn, so the semicircular canals are not the answer.
+Of the two otolith organs, find the one that reads the horizontal plane.
+> Utricle: horizontal acceleration and head tilt. Saccule: vertical. The semicircular canals sense rotation.
+~ W:Utricle_(ear) W:Otolithic_membrane W:Saccule N:C33844
+
+@l_ear_dehiscence | path | neuro.ear | L | supcanal
+A 45-year-old man gets dizzy when a dog barks or a phone rings.
+He hears his own voice, his joints and even his eye movements in one ear.
+CT of the temporal bone shows a gap in the bone that should roof one structure.
+The gap acts as a third window, so sound energy leaks away from the cochlea.
+The structure at fault is the one that senses nodding.
+> Superior canal dehiscence: bone over the canal is missing, so loud sounds set off vertigo (Tullio phenomenon).
+~ W:Superior_canal_dehiscence_syndrome W:Semicircular_canals
+
+@l_ear_bppv | path anat | neuro.ear | H | postcanal
+A 62-year-old woman gets brief spells of spinning when she rolls over in bed.
+Her hearing is normal and her ears do not ring.
+The Dix-Hallpike maneuver brings on vertigo and nystagmus.
+Calcium crystals have come loose from the utricle.
+Find the place where the loose crystals most often end up.
+> In benign paroxysmal positional vertigo, otoconia drift into the posterior canal. The Epley maneuver moves them out.
+~ W:Benign_paroxysmal_positional_vertigo M:D065635
+
+@l_ear_caloric | physio anat | neuro.normal | H | latcanal
+A doctor runs ice water into one ear of a comatose patient.
+The cooled endolymph sinks, and one part of the ear fires more slowly.
+Both eyes drift toward the cold side, so the brainstem works.
+Warm water would drive the eyes the other way.
+The stimulated part normally senses turning the head from side to side, as in saying no.
+> Caloric testing acts on the lateral canal. In coma, slow drift of the eyes toward cold water means an intact brainstem.
+~ W:Caloric_reflex_test W:Semicircular_canals
+
+@l_ear_furosemide | pharm physio | renal.drugs | H | stria
+A 68-year-old man with heart failure gets a large, fast dose of a drug in a vein.
+Within the hour his ears ring and voices sound faint; by evening he hears well again.
+The drug blocks a sodium-potassium-chloride transporter in the kidney.
+A close relative of that transporter works in the lateral wall of the cochlea.
+Without it, potassium in the endolymph falls, and so does the voltage that hair cells need.
+> Loop diuretics block NKCC in the stria vascularis too, which upsets endolymph and causes hearing loss that is often reversible.
+~ W:Ototoxic_medication W:Stria_vascularis_of_cochlear_duct M:D013316 W:Endolymph W:Furosemide M:D064506
+
+@l_ear_noise | path physio | neuro.ear | H | ohc
+A 48-year-old drummer cannot follow a talk in a noisy bar.
+His audiogram has a notch at 4000 Hz.
+The cells at fault do not grow back.
+They stand in three rows and act as an amplifier for faint sounds.
+A motor protein called prestin lets them change length when stimulated.
+> Noise hits the outer hair cells first. They amplify soft sounds; the single inner row sends the signal to the brain.
+~ W:Noise-induced_hearing_loss O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain W:Organ_of_Corti
+
+@l_ear_tonotopy | physio anat | neuro.normal | H | basilar
+A student plays a very high tone, then a very low one, to an isolated cochlea.
+Each tone makes a traveling wave that peaks at its own spot.
+High tones peak near the base; low tones peak near the apex.
+The reason is a strip that is narrow and stiff at one end, wide and floppy at the other.
+Hair cells ride on top of it.
+> The basilar membrane sorts sound by place: stiff base for high tones, floppy apex for low tones.
+~ W:Basilar_membrane W:Tonotopy W:Organ_of_Corti M:D001489
+
+@l_ear_ganglion | anat physio | neuro.normal | L | ganglion
+A child was born deaf because her hair cells do not work.
+An electrode array is threaded into her cochlea, and she begins to hear.
+The device skips the hair cells and excites the next cells in line.
+These bipolar neurons are the first in the pathway to fire action potentials.
+Their cell bodies lie in the bony core of the cochlea, the modiolus.
+> Cochlear implants bypass hair cells but need living spiral ganglion neurons, whose axons form the cochlear nerve.
+~ W:Spiral_ganglion W:Cochlear_implant O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain
+
+@l_ear_schwannoma | path gen | neuro.tumor | H | vnerve
+A 24-year-old man slowly loses hearing in both ears, with ringing.
+He feels unsteady, and his father had the same trouble.
+MRI shows a mass in each internal auditory canal, growing toward the pons.
+He carries a mutation in a gene on chromosome 22 whose product is merlin.
+Hearing suffers from pressure; find the part where the Schwann cell tumors start.
+> Tumors in both ears point to neurofibromatosis type 2 (NF2-related schwannomatosis). They arise from the vestibular division, not the cochlear one.
+~ W:Vestibular_schwannoma N:C3276 W:Neurofibromatosis_type_II H:ORPHA:637
+
+@l_ear_neuritis | path | neuro.ear | H | vnerve
+A 38-year-old woman has had nausea and constant spinning for two days.
+She had a cold the week before.
+She leans to one side when she walks, but her limbs are strong and not clumsy.
+Her hearing is normal and nothing rings, so the cochlear side is spared.
+She will recover over days to weeks as one inflamed structure settles.
+> Vestibular neuritis spares hearing. Vertigo together with new hearing loss suggests labyrinthitis.
+~ M:D020338 W:Labyrinthitis W:Vertigo
+
+@l_ear_aica | anat path | neuro.stroke | H | cnuc
+A 70-year-old man suddenly vomits and cannot hear in his left ear.
+The left half of his face droops and has lost feeling.
+Pain and temperature sense are lost in his right arm and leg.
+MRI shows an infarct in the lateral pons, fed by the anterior inferior cerebellar artery.
+Find the first relay in the brain for sound, whose loss made one ear deaf.
+> A central lesion that makes one ear deaf must hit the cochlear nuclei. Above them, both ears feed both sides.
+~ W:Anterior_inferior_cerebellar_artery W:Cochlear_nucleus M:D017626 W:Auditory_system
+
+@l_ear_wallenberg | anat path | neuro.stroke | H | vnuc
+A 66-year-old man wakes up with the room spinning and falls to his right.
+He is hoarse, chokes on water, and still hears well in both ears.
+Pain and temperature sense are lost on his right face and left body.
+The posterior inferior cerebellar artery is blocked.
+Find the cells whose loss gives him nystagmus and vertigo.
+> Lateral medullary infarct: vertigo from the vestibular nuclei and hoarseness, but no deafness. Deafness suggests the AICA instead.
+~ W:Lateral_medullary_syndrome W:Vestibular_nuclei W:Anterior_inferior_cerebellar_artery
+
+@l_ear_localize_sound | physio anat | neuro.normal | H | soc
+A blindfolded child points straight at whoever in the room is speaking.
+The brain compares when a sound reaches each ear, and how loud it is there.
+For this, one group of cells must hear from both ears.
+It is the lowest station in the pathway where the two sides meet.
+It lies in the pons and is fed by fibers from the cochlear nuclei.
+> Sound localization starts in the superior olive of the pons, the first station that gets input from both ears.
+~ O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain W:Auditory_system W:Sound_localization
+
+@l_ear_ic | anat physio | neuro.normal | H | ic
+An anatomist follows the lateral lemniscus upward from the pons.
+Almost every fiber that carries sound ends in the same small bump.
+A neighbor just above it serves vision instead.
+Both sit in the tectum, on the back of the midbrain.
+From here, sound goes on to the thalamus.
+> Midbrain tectum: superior colliculus for sight, inferior colliculus for sound. Next stop is the medial geniculate body.
+~ W:Auditory_system O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain M:D007245 N:C33377 M:D003336
+
+@l_ear_mgn | anat physio | neuro.normal | H | mgn
+Every sense but smell passes through one gray mass on its way to the cortex.
+A tracer is injected into the inferior colliculus.
+It lights up one nucleus on the same side, near the relay for vision.
+From there the fibers fan out to the temporal lobe.
+It turns sound down in sleep and up in arousal.
+> The medial geniculate body relays hearing to the temporal lobe; its lateral neighbor relays sight to the occipital lobe.
+~ M:D005829 O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain M:D001303 O:anatomy-and-physiology-2e/13-2-the-central-nervous-system
+
+@l_ear_cerebral_deaf | path anat | neuro.stroke | H | a1
+A 71-year-old woman had a stroke on the right last year and heard well afterward.
+Today a second stroke struck the left side, and now she hears nothing.
+Her cochleas and brainstem responses are normal.
+Both temporal lobes are damaged at the upper edge.
+The lost areas are the ones that receive the fibers of the medial geniculate body.
+> Each side of the brain hears both ears, so deafness from the cortex takes damage to both temporal lobes.
+~ W:Auditory_agnosia W:Auditory_system W:Brodmann_area W:Auditory_brainstem_response M:D001303

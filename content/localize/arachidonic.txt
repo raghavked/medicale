@@ -1,0 +1,244 @@
+%map arachidonic | Arachidonic acid pathway and its drugs | Step | Branch | Kind | Stands out in
+%levels Fat stored in the membrane | Release from the membrane | Free fatty acid | First enzyme of a branch | Unstable go-between | Last enzyme | Finished mediator | Receptor on the target cell
+%site pl | Membrane phospholipid {phospholipid, phospholipids, membrane phospholipids} | 1 | Shared | Lipid | Most tissues
+%site pla2 | Phospholipase A2 {pla2, cytosolic phospholipase a2} | 2 | Shared | Enzyme | Most tissues
+%site anx | Annexin A1 {lipocortin, lipocortin 1, annexin 1} | 2 | Shared | Regulator protein | White blood cells
+%site aa | Arachidonic acid {arachidonate} | 3 | Shared | Lipid | Most tissues
+%site cox1 | Cyclooxygenase-1 {cox-1, cox1, ptgs1} | 4 | Cyclooxygenase | Enzyme | Most tissues
+%site cox2 | Cyclooxygenase-2 {cox-2, cox2, ptgs2} | 4 | Cyclooxygenase | Enzyme | Inflamed tissue
+%site lox5 | 5-Lipoxygenase {5-lox, 5-lo, alox5, lipoxygenase} | 4 | Lipoxygenase | Enzyme | White blood cells
+%site flap | FLAP {5-lipoxygenase-activating protein, alox5ap} | 4 | Lipoxygenase | Regulator protein | White blood cells
+%site pgh2 | Prostaglandin H2 {pgh2, prostaglandin endoperoxide} | 5 | Cyclooxygenase | Lipid | Most tissues
+%site lta4 | Leukotriene A4 {lta4} | 5 | Lipoxygenase | Lipid | White blood cells
+%site txs | Thromboxane synthase {thromboxane a synthase, thromboxane a2 synthase, txa2 synthase} | 6 | Cyclooxygenase | Enzyme | Platelets
+%site pgis | Prostacyclin synthase {prostaglandin i2 synthase, ptgis} | 6 | Cyclooxygenase | Enzyme | Vessel wall
+%site ltc4s | Leukotriene C4 synthase {ltc4 synthase} | 6 | Lipoxygenase | Enzyme | White blood cells
+%site lta4h | Leukotriene A4 hydrolase {lta4 hydrolase} | 6 | Lipoxygenase | Enzyme | White blood cells
+%site txa2 | Thromboxane A2 {txa2, thromboxane} | 7 | Cyclooxygenase | Lipid | Platelets
+%site pgi2 | Prostacyclin {pgi2, prostaglandin i2} | 7 | Cyclooxygenase | Lipid | Vessel wall
+%site pge2 | Prostaglandin E2 {pge2, prostaglandin e} | 7 | Cyclooxygenase | Lipid | Most tissues
+%site pgf2 | Prostaglandin F2 alpha {pgf2a, pgf2alpha, pgf2 alpha, pgf2, prostaglandin f2alpha, prostaglandin f} | 7 | Cyclooxygenase | Lipid | Womb and eye
+%site pgd2 | Prostaglandin D2 {pgd2} | 7 | Cyclooxygenase | Lipid | White blood cells
+%site ltb4 | Leukotriene B4 {ltb4} | 7 | Lipoxygenase | Lipid | White blood cells
+%site cyslt | Cysteinyl leukotrienes {leukotrienes c4 d4 and e4, ltc4, ltd4, lte4, leukotriene c4, leukotriene d4, leukotriene e4, cysteinyl leukotriene} | 7 | Lipoxygenase | Lipid | Airway
+%site tp | Thromboxane receptor {tp receptor, tp, txa2 receptor} | 8 | Cyclooxygenase | Receptor | Platelets
+%site ip | Prostacyclin receptor {ip receptor, pgi2 receptor, prostaglandin i2 receptor} | 8 | Cyclooxygenase | Receptor | Vessel wall
+%site ep | Prostaglandin E receptor {ep receptor, ep4 receptor, ep3 receptor, pge2 receptor, pge receptor, prostaglandin e2 receptor} | 8 | Cyclooxygenase | Receptor | Most tissues
+%site fp | Prostaglandin F receptor {fp receptor, pgf2 alpha receptor, prostaglandin f2 alpha receptor} | 8 | Cyclooxygenase | Receptor | Womb and eye
+%site cysr | Cysteinyl leukotriene receptor {cyslt1 receptor, cyslt1, cysteinyl leukotriene receptor 1, leukotriene receptor, ltd4 receptor} | 8 | Lipoxygenase | Receptor | Airway
+
+@l_aa_steroid | pharm immuno | pulm.drugs | H | pla2
+A 26-year-old man with severe asthma starts prednisone.
+Days later his airway wall holds fewer cells and less fluid.
+Both leukotrienes and prostaglandins fall, which no NSAID can do.
+His cells now make more annexin A1, a protein also called lipocortin.
+That protein silences the enzyme that would set free the fatty acid from the membrane.
+> Glucocorticoids act before the pathway splits: more annexin A1, less phospholipase A2 activity, so both branches run dry.
+~ W:Annexin_A1 W:Glucocorticoid N:C29054 M:D054513
+
+@l_aa_snake | biochem path | multi.toxin | L | pla2
+A hiker is bitten on the calf by a snake.
+Her leg swells, and the muscle under the bite begins to die.
+Her urine turns brown, and creatine kinase climbs.
+One venom enzyme tears up the plasma membrane of her muscle cells; bee venom has a version of it too.
+It cuts the fatty acid from the middle carbon of the glycerol backbone.
+> Phospholipase A2 cuts at the second carbon of glycerol, where arachidonic acid sits. Snake, bee and wasp venoms contain secreted forms.
+~ W:Snakebite W:Phospholipase_A2 W:Apitoxin M:D054467 W:Phospholipase
+
+@l_aa_linoleic | biochem nutr | multi.nutrition | H | aa
+Volunteers eat linoleic acid labeled with a tracer.
+The label turns up in the fats of cell membranes, now in a chain of 20 carbons.
+When mast cells are stimulated, the labeled chain leaves the membrane.
+Two families of enzymes compete to add oxygen to it.
+Name the molecule at the fork, before either branch begins.
+> Dietary linoleic acid (omega-6) is made into arachidonic acid, the shared parent of prostaglandins, thromboxanes and leukotrienes.
+~ M:D016718 W:Leukotriene M:D005228 M:D054513 O:organic-chemistry/27-4-prostaglandins-and-other-eicosanoids
+
+@l_aa_aspirin | pharm physio | cardio.drugs | H | cox1
+A 63-year-old man takes a small daily pill after a heart attack.
+He bruises more easily, though his platelet count is normal.
+He stops the pill, yet his platelets need more than a week to recover.
+The drug leaves an acetyl group on an enzyme, and a cell without a nucleus cannot replace it.
+Find the form of the enzyme that is always present, in platelets as in the stomach lining.
+> Low-dose aspirin permanently acetylates COX-1 in platelets. Vessel walls can make new enzyme, so prostacyclin suffers less.
+~ W:Aspirin N:C287 M:D051545 W:Cyclooxygenase
+
+@l_aa_celecoxib | pharm path | msk.drugs | H | cox2
+A 59-year-old woman has painful knees from osteoarthritis and once had a stomach ulcer.
+Her new pill eases the pain but leaves her platelets fully active.
+Her doctor warns about heart attack and stroke.
+The drug fits a side pocket of its target that the sister enzyme lacks.
+The target is made mostly when cells are inflamed.
+> Celecoxib spares COX-1, so the stomach suffers less and platelets still clot. Losing prostacyclin alone tips the balance toward clots.
+~ N:C1728 M:D051546 W:Cyclooxygenase W:Celecoxib W:Aspirin M:D000068579
+
+@l_aa_zileuton | pharm | pulm.drugs | H | lox5
+A 41-year-old woman takes pills every day to prevent asthma attacks.
+Her doctor checks liver enzymes before and during treatment.
+All of her leukotrienes fall, including the one that attracts neutrophils.
+Her prostaglandins stay the same.
+Zileuton blocks this step, the one that puts the first oxygen on the fatty acid in this branch.
+> Zileuton stops leukotriene synthesis at 5-lipoxygenase and can harm the liver. Montelukast only blocks a receptor.
+~ W:Zileuton N:C26667 M:D001094 W:Leukotriene
+
+@l_aa_flap | biochem immuno | imm.normal | L | flap
+Scientists switch off one gene in neutrophils.
+The cells still free the 20-carbon fatty acid and still make prostaglandins.
+They make no leukotrienes, although the enzyme that should start this work is present.
+The missing protein sits in the nuclear membrane and cuts nothing itself.
+Its task is to hand the fatty acid over to the enzyme.
+> FLAP anchors 5-lipoxygenase at the nuclear membrane and presents arachidonic acid to it. Without FLAP no leukotrienes form.
+~ W:5-lipoxygenase-activating_protein W:Leukotriene W:Arachidonate_5-lipoxygenase
+
+@l_aa_pgh2 | biochem | multi.biochem | L | pgh2
+Chemists follow a fatty acid through a homogenate of several tissues.
+Ibuprofen stops the first product from forming.
+Without the drug an unstable cyclic endoperoxide appears.
+Platelets turn it into one mediator, vessel walls into another, and mast cells into a third.
+Name this common parent.
+> COX makes PGH2 everywhere. The last enzyme of each tissue decides whether it becomes TXA2, prostacyclin, PGE2, PGD2 or PGF2 alpha.
+~ M:D044262 W:Ibuprofen W:Thromboxane-A_synthase W:Prostacyclin_synthase M:D015230
+
+@l_aa_furegrelate | pharm biochem | cardio.drugs | L | txs
+A test drug is added to platelets in a dish.
+Ibuprofen works too early for this study, because it also stops the vessel wall's helpful lipid.
+With the test drug, platelets still make the endoperoxide PGH2.
+They no longer turn it into the lipid that makes them clump and vessels tighten.
+The blocked enzyme belongs by its sequence to the cytochrome P450 family.
+> Thromboxane synthase turns PGH2 into TXA2 in platelets. Drugs such as furegrelate block it without touching cyclooxygenase.
+~ W:Furegrelate W:Thromboxane-A_synthase M:D013930 W:Ibuprofen
+
+@l_aa_txa2 | physio path | heme.clot | H | txa2
+Activated platelets are placed next to a strip of rabbit aorta.
+The strip tightens at once.
+Other platelets nearby begin to clump.
+The substance is unstable and soon changes into a stable relative.
+Platelets make it from PGH2, so low-dose aspirin given to the donor would have prevented it.
+> TXA2 from platelets clumps other platelets and narrows vessels. Prostacyclin from the vessel wall does the opposite.
+~ M:D013928 M:D013929 W:Aspirin W:Thromboxane_receptor W:Thromboxane-A_synthase
+
+@l_aa_tp | path gen | heme.clot | L | tp
+A 22-year-old woman has bruised easily and had long nosebleeds since childhood.
+Her platelet count and von Willebrand factor are normal, and she takes no drugs.
+Her platelets turn PGH2 into their usual clumping lipid in normal amounts.
+They fail to clump even when a stable copy of that lipid is added.
+Terutroban would cause the same defect in healthy platelets.
+> When platelets make TXA2 but ignore it, the fault lies in its receptor. A COX defect would be rescued by the added copy.
+~ W:Thromboxane_receptor W:Terutroban M:D017482 W:Platelet
+
+@l_aa_coxib | path pharm | cardio.ischemia | H | pgi2
+In a trial an arthritis drug spares the stomach but causes extra heart attacks.
+The drug does not change what platelets release.
+It does reduce one lipid from the endothelium.
+That lipid widens vessels and keeps platelets apart.
+Name the lipid whose loss leaves thromboxane without an opponent.
+> COX-2 inhibitors lower endothelial prostacyclin but spare platelet TXA2, so the balance shifts toward clotting.
+~ W:Aspirin W:Cyclooxygenase M:D011464 W:Prostacyclin_synthase
+
+@l_aa_pah | pharm | pulm.drugs | H | ip
+A 36-year-old woman gets breathless on stairs and has a loud second heart sound.
+A catheter shows high pressure in the pulmonary artery and a normal wedge pressure.
+Selexipag widens the vessels of her lungs.
+Headache and jaw pain are its common side effects.
+Its target raises cAMP in vascular smooth muscle and in platelets.
+> Epoprostenol, iloprost, treprostinil and selexipag all act on the IP receptor: vessels widen and platelets stay apart.
+~ W:Selexipag N:C61748 W:Prostacyclin_receptor W:Treprostinil W:Pulmonary_hypertension
+
+@l_aa_pda | physio pharm | cardio.birth | H | pge2
+A baby born at 28 weeks has a continuous machine-like murmur below the left collarbone.
+His pulses are bounding, and he needs more oxygen each day.
+Indomethacin is given, and the murmur fades over two days.
+The drug lowered a lipid that had kept a fetal vessel open.
+Before birth the placenta was a main source of this lipid.
+> PGE2 keeps the ductus arteriosus open. Indomethacin lowers PGE2 and closes it; prostaglandin E1 is given to hold it open.
+~ W:Patent_ductus_arteriosus W:Ductus_arteriosus W:Prostaglandin_E2 M:D007213
+
+@l_aa_fever | physio immuno | imm.normal | H | pge2
+A 7-year-old girl with influenza shivers under two blankets.
+Interleukin-1 and TNF have reached the vessels of her brain.
+Her hypothalamus now defends a temperature of 39.5 C.
+Ibuprofen brings her temperature down but does nothing to a healthy friend's.
+Name the lipid that turned up her thermostat.
+> Pyrogens such as IL-1 raise PGE2 in the hypothalamus, which lifts the set point. Blocking COX lowers PGE2 and the fever.
+~ W:Fever O:microbiology/17-5-inflammation-and-fever W:Prostaglandin_EP3_receptor N:C112043 W:Ibuprofen
+
+@l_aa_misoprostol | pharm | gi.drugs | H | ep
+A 72-year-old man must take naproxen for his joints and has had a bleeding ulcer.
+A second pill now protects his stomach but gives him cramps and diarrhea.
+It lowers cAMP inside parietal cells, so less acid leaves them.
+His pregnant granddaughter must not take this pill, because it makes the uterus contract.
+The pill stands in for a mediator that naproxen takes away from the stomach lining; find what it binds.
+> Misoprostol, a PGE1 analog, acts on PGE receptors of parietal cells through an inhibitory G protein. Diarrhea is common, and it can end a pregnancy.
+~ W:Misoprostol M:D016595 W:Prostaglandin_EP3_receptor M:D018078 W:Prostaglandin_E2_receptor
+
+@l_aa_tga | pharm physio | cardio.birth | H | ep
+A newborn is blue at 6 hours of age, and extra oxygen does not help.
+Her aorta leaves the right ventricle, and her pulmonary artery leaves the left.
+An infusion of alprostadil keeps her alive until surgery.
+The nurse watches closely, since the drug can make her stop breathing.
+Its target raises cAMP in the smooth muscle of the ductus, which then relaxes.
+> Alprostadil is PGE1. It holds the ductus open through PGE receptors, mainly EP4, so that blood can mix until surgery.
+~ W:Prostaglandin_E1 W:Prostaglandin_EP4_receptor N:C28816 W:Transposition_of_the_great_vessels W:Ductus_arteriosus
+
+@l_aa_cramps | physio path | female.cycle | H | pgf2
+A 15-year-old girl has had cramps on the first day of each period for a year.
+She also feels sick, and her pelvic exam is normal.
+Naproxen taken early prevents the pain.
+Her shedding uterine lining releases lipids that squeeze the muscle and its vessels.
+Choose the one that can also shut down the corpus luteum.
+> Primary dysmenorrhea comes from uterine prostaglandins, above all PGF2 alpha. It contracts the womb and its vessels and dissolves the corpus luteum.
+~ W:Dysmenorrhea M:D015237 N:C65413 W:Heavy_menstrual_bleeding N:C680
+
+@l_aa_latanoprost | pharm | neuro.eye | H | fp
+A 66-year-old man has raised eye pressure and a cupped optic disc.
+He uses one drop in each eye every evening.
+After a year his hazel eyes look brown, and his lashes are longer.
+The drop helps fluid leave through the uveoscleral route and does not cut its production.
+The same receptor makes the pregnant uterus contract.
+> Latanoprost acts on the FP receptor and raises uveoscleral outflow. It darkens the iris and lengthens the lashes.
+~ N:C29151 W:Latanoprost W:Prostaglandin_F_receptor W:Prostaglandin_analogue
+
+@l_aa_carboprost | pharm | ob.drugs | H | fp
+A 31-year-old woman bleeds heavily after a birth, and her uterus feels soft.
+Oxytocin has not been enough, so a second drug is injected into a muscle.
+Her uterus becomes firm, and the bleeding slows.
+The team first asked about asthma, because this drug can tighten the airways.
+The drug copies the natural lipid that dissolves the corpus luteum; find its target.
+> Carboprost is a PGF2 alpha analog for uterine atony. Avoid it in asthma; methylergonovine is the one to avoid in hypertension.
+~ N:C61662 W:Carboprost W:Prostaglandin_F_receptor W:Postpartum_bleeding W:Uterotonic W:Methylergometrine
+
+@l_aa_niacin | pharm | cardio.drugs | H | pgd2
+A 55-year-old man takes niacin in high doses for his cholesterol.
+Half an hour after each pill his face turns hot and red.
+Antihistamines do not help, but an aspirin taken first does.
+Skin cells answer the vitamin by making a lipid that widens small vessels.
+Mast cells release the same lipid in an allergic attack.
+> Niacin makes skin cells produce PGD2, which causes the flush. Aspirin before the dose prevents it, because this is not histamine.
+~ W:Laropiprant W:Niacin M:D015230 N:C87372
+
+@l_aa_ltb4 | immuno path | imm.normal | H | ltb4
+Fluid from an inflamed joint makes neutrophils crawl toward it in a dish.
+Antibodies against C5a and interleukin-8 weaken the effect but do not end it.
+The remaining attractant is a lipid, not a protein.
+Neutrophils make it themselves, so each arrival calls more of them.
+Ibuprofen does not stop its synthesis, but zileuton does.
+> LTB4 is the leukotriene that calls neutrophils. C4, D4 and E4 act on airways and vessels instead.
+~ W:Leukotriene W:Neutrophil W:Neutrophil_swarming M:D007975 W:Zileuton
+
+@l_aa_aerd | path pharm | pulm.obstruct | H | cyslt
+A 38-year-old woman has asthma and has had nasal polyps removed twice.
+An hour after taking ibuprofen for a headache she wheezes and her nose runs.
+Acetaminophen in small doses has never troubled her.
+With one branch closed, more fatty acid flows into the other.
+Her urine contains large amounts of a mediator that is built with the help of glutathione.
+> In aspirin-exacerbated respiratory disease COX-1 block lowers PGE2, a brake on 5-lipoxygenase, so leukotrienes C4, D4 and E4 surge.
+~ W:Aspirin-exacerbated_respiratory_disease M:D017997 M:D017998 W:Leukotriene
+
+@l_aa_montelukast | pharm | pulm.drugs | H | cysr
+A 9-year-old boy coughs and wheezes when he runs in cold air.
+A chewable tablet each evening prevents most attacks.
+His mother is told to report agitation, low mood or aggression.
+His white cells still make as much of the harmful lipid as before.
+The drug sits on airway muscle and keeps that glutathione-derived lipid from acting.
+> Montelukast and zafirlukast block the CysLT1 receptor. Montelukast carries a boxed warning about mood and behavior.
+~ N:C66189 W:Montelukast O:pharmacology/25-3-xanthines-leukotriene-modifiers-and-mast-cell-stabilizers W:Leukotriene W:Exercise-induced_bronchoconstriction
