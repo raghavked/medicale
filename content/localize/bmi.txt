@@ -1,0 +1,233 @@
+%map bmi | From starvation to severe obesity | BMI band where it starts | What it is | Why it sits there | What helps
+%levels Below 15 | 15 to 15.9 | 16 to 16.9 | 17 to 18.4 | 18.5 to 24.9 | 25 to 29.9 | 30 to 34.9 | 35 to 39.9 | 40 and above
+%site anx | Extreme anorexia nervosa {extreme anorexia} | 1 | Eating disorder | Definition | Feeding plan
+%site refeed | Refeeding syndrome of extreme starvation {refeeding syndrome, refeeding} | 1 | Medical illness | Typical person | Feeding plan
+%site liver | Liver failure from starvation {starvation liver failure, starvation hepatitis} | 1 | Medical illness | Typical person | Feeding plan
+%site ans | Severe anorexia nervosa {severe anorexia} | 2 | Eating disorder | Definition | Feeding plan
+%site anm | Moderate anorexia nervosa {moderate anorexia} | 3 | Eating disorder | Definition | Feeding plan
+%site ani | Mild anorexia nervosa {mild anorexia} | 4 | Eating disorder | Definition | Feeding plan
+%site under | Underweight cutoff {underweight, underweight class} | 4 | Weight class | Definition | Feeding plan
+%site normal | Normal weight {healthy weight, normal bmi} | 5 | Weight class | Definition | Nothing needed
+%site bulimia | Bulimia nervosa {bulimia} | 5 | Eating disorder | Typical person | Talk therapy
+%site menses | Regular teenage periods {regular periods, regular menses, regular menstrual cycles} | 5 | Healthy state | Typical person | Nothing needed
+%site gain | Pregnancy gain of 25 to 35 pounds {normal pregnancy weight gain} | 5 | Check-up | Guideline | Nothing needed
+%site lowest | Lowest death rate in nonsmokers {lowest mortality, lowest death rate} | 5 | Healthy state | Typical person | Nothing needed
+%site over | Overweight {overweight class} | 6 | Weight class | Definition | Weight loss
+%site dmscreen | Type 2 diabetes screening {diabetes screening, screening for diabetes} | 6 | Check-up | Guideline | Weight loss
+%site drugplus | Weight-loss drug with a related illness {weight-loss drug with comorbidity} | 6 | Drug or surgery | Guideline | Weight loss
+%site ob1 | Class 1 obesity {class i obesity, grade 1 obesity} | 7 | Weight class | Definition | Weight loss
+%site bed | Binge eating disorder {binge-eating disorder, bed} | 7 | Eating disorder | Typical person | Talk therapy
+%site ohs | Obesity hypoventilation syndrome {pickwickian syndrome, ohs} | 7 | Medical illness | Definition | Weight loss
+%site metsyn | Metabolic syndrome by BMI rule {metabolic syndrome, insulin resistance syndrome} | 7 | Medical illness | Definition | Weight loss
+%site drugalone | Weight-loss drug without other illness {weight-loss drug alone} | 7 | Drug or surgery | Guideline | Weight loss
+%site ob2 | Class 2 obesity {class ii obesity} | 8 | Weight class | Definition | Weight loss
+%site surgery | Bariatric surgery for any adult {bariatric surgery, weight-loss surgery, gastric bypass} | 8 | Drug or surgery | Guideline | Weight loss
+%site ob3 | Class 3 obesity {class iii obesity, morbid obesity, severe obesity} | 9 | Weight class | Definition | Weight loss
+%site pws | Prader-Willi syndrome with class 3 obesity {prader-willi syndrome, prader willi, prader-willi} | 9 | Medical illness | Typical person | Feeding plan
+
+@y_bmi_anx_cold | behav path | psych.eating | H | anx
+A 20-year-old student is brought in by her roommate.
+She is always cold, and her resting pulse is slow.
+She eats a few bites a day, never binges, and says that she is fat.
+She weighs 38 kg and is 1.65 m tall.
+Which grade of her disorder does a BMI of 14 give?
+> DSM-5 grades anorexia nervosa by BMI: 17 or more is mild, 16 to 16.99 moderate, 15 to 15.99 severe, and below 15 extreme.
+~ W:Anorexia_nervosa W:Eating_disorder W:Sinus_bradycardia M:D000856
+
+@y_bmi_anx_heart | behav path | psych.eating | H | anx
+A 27-year-old man who hides food at meals faints on standing up.
+He is terrified of gaining weight and takes laxatives in secret.
+Serum potassium and magnesium are low.
+His ECG shows a long QT interval, which can lead to sudden death.
+He is 1.80 m tall and weighs 47 kg, a BMI of 14.5: name the grade.
+> Purging on top of starvation empties potassium and magnesium. The QT interval lengthens, and a fatal arrhythmia can follow.
+~ W:Anorexia_nervosa W:Long_QT_syndrome W:Eating_disorder
+
+@y_bmi_ans_gnrh | behav physio | psych.eating | H | ans
+A 23-year-old ballet dancer has had no period for nine months.
+A pregnancy test is negative, and FSH and LH are both low.
+Her hypothalamus sends out too little gonadotropin releasing hormone.
+She trains four hours a day, fears any gain, and sees herself as fat.
+At 1.70 m and 45 kg her BMI is 15.6: name the grade.
+> Starvation, stress and hard exercise quiet GnRH, so LH, FSH and ovulation fall. A BMI of 15 to 15.99 is the severe grade.
+~ W:Anorexia_nervosa W:Functional_hypothalamic_amenorrhea
+
+@y_bmi_ans_ghrelin | behav physio | psych.eating | L | ans
+A 31-year-old lawyer cooks rich dinners for friends but eats none of them.
+She admits that she is hungry, and mastering the hunger pleases her.
+Her stomach hormone that drives appetite is high, not low.
+She counts every calorie and dreads becoming fat.
+At 1.60 m and 40 kg her BMI is 15.6: name the grade.
+> The name means loss of appetite, but hunger is often there. Ghrelin is high; the person overrides it.
+~ W:Anorexia_nervosa W:Ghrelin W:Appetite
+
+@y_bmi_anm_purge | behav path | psych.eating | H | anm
+A 22-year-old woman makes herself vomit after meals.
+Her potassium is low, and she thinks that she looks fat.
+A colleague suspects bulimia, but her weight speaks against it.
+She restricts food on most days, and binge episodes come in between.
+At 1.68 m and 46.5 kg her BMI is 16.5: name the disorder and its grade.
+> Binges and purging occur in both disorders. In bulimia weight is usually normal; clearly low weight makes it anorexia, binge-purge type.
+~ W:Anorexia_nervosa W:Eating_disorder W:Bulimia_nervosa
+
+@y_bmi_anm_bone | behav path | psych.eating | L | anm
+A 26-year-old male runner has a stress fracture and thin bones on a scan.
+He lives on salad, dreads any weight gain, and denies being thin.
+His growth hormone is high, yet IGF-1 is low.
+Long starvation has made his body resistant to growth hormone.
+At 1.75 m and 50 kg his BMI is 16.3: name the grade.
+> Starvation blocks the step from growth hormone to IGF-1. Bone needs IGF-1, so density falls. A BMI of 16 to 16.99 is moderate.
+~ W:Anorexia_nervosa W:Relative_energy_deficiency_in_sport
+
+@y_bmi_ani_periods | behav | psych.eating | H | ani
+A 24-year-old model has cut out meal after meal since a breakup.
+She weighs herself many times a day and is afraid of becoming fat.
+She still has periods; DSM-5 no longer asks that they stop.
+Her weight is too low, but she denies any problem with it.
+At 1.64 m and 47 kg her BMI is 17.5: name the disorder and its grade.
+> DSM-5 dropped the missed periods, which never fit men or women after menopause. A BMI of 17 or more is the mild grade.
+~ W:Anorexia_nervosa W:Eating_disorder
+
+@y_bmi_ani_orange | behav path | psych.eating | L | ani
+A 21-year-old woman comes in because her feet have turned orange.
+Her eyes are white, and fine, soft hair covers her cheeks and arms.
+She cuts food into tiny pieces and will not eat in company.
+Her identical twin had the same disorder, which is no accident.
+At 1.70 m and 51 kg her BMI is 17.6: name the grade.
+> Carotene colors the skin in anorexia nervosa. Identical twins share the disorder more often than fraternal twins, so genes play a part.
+~ W:Anorexia_nervosa W:Carotenosis
+
+@y_bmi_bulimia_hand | behav path | psych.eating | H | bulimia
+A dentist sees a 21-year-old woman whose enamel is worn away by acid.
+The glands in front of her ears are swollen.
+Calluses cover the knuckles of her right hand.
+She leaves for the bathroom soon after every meal.
+She eats huge amounts in one go, then gets rid of them, and her weight is normal.
+> Teeth scrape the knuckles when fingers bring on vomiting (Russell sign). Most people with bulimia have a normal weight, so it hides well.
+~ W:Bulimia_nervosa W:Russell's_sign W:Parotitis W:Oral_manifestations_of_systemic_disease
+
+@y_bmi_bulimia_drug | pharm behav | psych.eating | H | bulimia
+A 25-year-old man with a BMI of 23 is tired and weak.
+His blood shows low potassium, low chloride and a high pH.
+Several nights a week he loses control over food and vomits afterward.
+Bupropion is ruled out, since it could set off a seizure.
+Fluoxetine is approved for his disorder, and he starts it with talk therapy.
+> Vomiting loses acid and chloride, and the kidneys then lose potassium. Bupropion lowers the seizure threshold, so avoid it here.
+~ W:Bulimia_nervosa W:Vomiting W:Bupropion O:pharmacology/13-1-antidepressants
+
+@y_bmi_bed_guilt | behav | psych.eating | H | bed
+A 38-year-old woman asks for help with losing weight.
+Her BMI is 33, and she has felt low for months.
+About twice a week she eats far too much, fast and alone, and cannot stop.
+Guilt and disgust follow every time.
+She never vomits, fasts, takes laxatives or exercises to make up for it.
+> Loss of control and guilt, but no purging or other making up: that is what separates it from bulimia. Obesity is common.
+~ W:Binge_eating_disorder O:psychology-2e/10-2-hunger-and-eating W:Eating_disorder
+
+@y_bmi_bed_stim | pharm behav | psych.eating | L | bed
+A stimulant prodrug for attention deficit gained a second approval in 2015.
+It is for adults with moderate to severe forms of another disorder.
+They have repeated bouts of taking in far too much food without control.
+Purging does not follow, and obesity is common among them.
+Cognitive behavioral therapy remains the treatment of choice.
+> Lisdexamfetamine is approved for moderate to severe binge eating disorder in adults, but talk therapy works better than drugs.
+~ W:Binge_eating_disorder W:Lisdexamfetamine
+
+@y_bmi_liver | path | psych.eating | L | liver
+A 29-year-old woman who has restricted food for years is admitted.
+Her BMI is 12, and she is too weak and slow for talk therapy.
+Nobody has started to feed her yet, and her phosphate is normal.
+She takes no drugs or alcohol, and viral tests are negative.
+Now she is jaundiced and confused, and her clotting time is long.
+> When BMI falls below 13, starvation itself can bring down the liver and the heart. Weight must come up before talk therapy can work.
+~ W:Eating_recovery W:Acute_liver_failure W:Liver_failure
+
+@y_bmi_refeed | physio nutr | multi.nutrition | H | refeed
+A 34-year-old man with a BMI of 13 is found after weeks without food.
+In the hospital he gets full meals and a glucose drip at once.
+On day three he is confused, short of breath, and his heartbeat is irregular.
+Insulin has surged and driven phosphate, potassium and magnesium into cells.
+His red cells are now short of ATP and 2,3-diphosphoglycerate.
+> Glucose brings insulin back, and cells use up phosphate to build ATP and glycogen. Start low, go slow, and give phosphate and thiamine.
+~ W:Refeeding_syndrome W:Hypophosphatemia M:D055677 W:Anorexia_nervosa
+
+@y_bmi_over | nutr physio | multi.nutrition | H | over
+A 28-year-old rower wants to know whether his BMI is healthy.
+He is 1.90 m tall and weighs 100 kg.
+His waist is slim, and his body fat is low.
+Muscle makes the number higher than his fat would.
+His BMI is 27.7: name the weight class that the table gives him.
+> BMI cannot tell muscle from fat. A value of 25 to 29.9 is the class, but it does not prove too much fat.
+~ W:Body_mass_index M:D050177 W:Obesity N:C94250
+
+@y_bmi_ohs | path physio | multi.nutrition | H | ohs
+A 52-year-old man has daytime sleepiness and morning headaches.
+He snores, and his breathing stops many times during the night.
+His legs are swollen from strain on the right side of the heart.
+His BMI is 32, and spirometry shows a restrictive pattern.
+Awake, his arterial carbon dioxide is 54 mm Hg, and no other cause is found.
+> High carbon dioxide while awake sets it apart from plain sleep apnea. Fat stiffens the chest wall, and the drive to breathe is blunted.
+~ W:Obesity_hypoventilation_syndrome O:pharmacology/32-1-introduction-to-weight-management
+
+@y_bmi_surgery | nutr path | multi.nutrition | H | surgery
+A 41-year-old woman has no other illness, and years of diets have failed.
+She chose a treatment that changes her gut hormones of hunger and fullness.
+A year later she is 40 kg lighter but pale, with numb feet.
+Her iron, vitamin B12 and thiamine are low.
+Since 2022, expert societies advise it above a BMI of 35 even without other illness.
+> A smaller stomach and a bypassed gut absorb less iron, B12, folate, thiamine and fat-soluble vitamins, so supplements are needed for life.
+~ W:Bariatric_surgery W:Gastric_bypass_surgery
+
+@y_bmi_ob3 | nutr path | multi.nutrition | H | ob3
+A 45-year-old man is weighed at a routine visit.
+He is told to get a flu shot, since his weight raises his risk.
+About a third of people in his weight class have high CO2 in the blood.
+He is 1.70 m tall and weighs 120 kg.
+His BMI is 41.5: name his weight class.
+> The classes start at 30, 35 and 40. In the highest one, raised blood CO2 and bad influenza are more likely.
+~ W:Obesity W:Obesity_hypoventilation_syndrome W:Influenza_vaccine O:pharmacology/32-1-introduction-to-weight-management
+
+@y_bmi_dmscreen | path | endo.sugar | H | dmscreen
+A 44-year-old man feels well and comes for a routine visit.
+He has no thirst, and his urine output is normal.
+His BMI is 26, and his sister takes metformin.
+His doctor orders a hemoglobin A1c although he has no symptoms.
+For people of Asian descent the same advice starts at a BMI of 23.
+> From a BMI of 25, or 23 in Asian Americans, US advice is to test adults who are 35 or older or have another risk, such as a sibling with diabetes.
+~ W:Type_2_diabetes W:Prediabetes W:Metformin
+
+@y_bmi_metsyn | path | endo.sugar | H | metsyn
+A 50-year-old woman has velvety dark skin in the folds of her neck.
+Her blood pressure is high, and her fasting glucose is 112 mg/dL.
+Triglycerides are high, and HDL cholesterol is low.
+All of these findings hang together through insulin resistance.
+Since her BMI is above 30, no tape measure is needed for the diagnosis.
+> Belly fat, high pressure, high triglycerides, low HDL and high glucose cluster together. Above a BMI of 30, belly fat may be assumed.
+~ W:Metabolic_syndrome W:Acanthosis_nigricans
+
+@y_bmi_drugplus | pharm | endo.sugar | H | drugplus
+A 47-year-old man has type 2 diabetes, high blood pressure and a BMI of 28.
+Diet and exercise have not been enough, so a prescription is discussed.
+His father had medullary thyroid cancer, so one choice is ruled out.
+That choice copies GLP-1: more insulin, less glucagon, a slower stomach.
+Without his diabetes and high blood pressure he would have to reach a BMI of 30.
+> Semaglutide may start at a BMI of 27 if there is diabetes, high blood pressure or dyslipidemia. Otherwise the limit is 30.
+~ O:pharmacology/32-4-other-drugs-supplements-and-herbal-remedies W:Semaglutide W:Liraglutide
+
+@y_bmi_menses | physio | dev.teen | L | menses
+A 15-year-old girl comes for a sports physical two years after menarche.
+In the first year, most of her cycles passed without ovulation.
+Her weight is healthy, she eats well, and she is not under stress.
+Her gonadotropins and estrogen now rise and fall in an even rhythm.
+Her calendar shows the same event every 28 days or so.
+> At a normal weight, cycles settle to about 28 days within one to two years. A gap of more than 45 days needs a look.
+~ W:Functional_hypothalamic_amenorrhea W:Menstrual_cycle W:Menarche
+
+@y_bmi_pws | path gen | dev.teen | H | pws
+A 16-year-old boy has little pubic hair, and his testes never came down.
+He is short and has small hands and almond-shaped eyes.
+As a newborn he was floppy and sucked so poorly that he needed a tube.
+Now his BMI is 42, he is never full, and his parents lock the refrigerator.
+The copy of 15q11-q13 from his father is missing.
+> Loss of the father's 15q11-q13 brings a floppy baby, then endless hunger, severe obesity and late puberty. Loss of the mother's copy is Angelman.
+~ W:Prader–Willi_syndrome H:OMIM:176270 H:ORPHA:739

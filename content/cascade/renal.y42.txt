@@ -1,0 +1,240 @@
+@cy42_nitrofurantoin | pharm micro | renal.infect | H | A nitrofurantoin capsule clears E. coli from the bladder
+The gut absorbs the drug
+Glomeruli filter the unchanged part of the dose
+The drug concentrates in the urine
+Bacterial flavoproteins reduce it
+Reactive intermediates attack ribosomal proteins and DNA
+The bacterium dies
+> Nitrofurantoin reaches useful levels only in urine, never in kidney tissue. That is why it treats simple cystitis but not pyelonephritis, and why it fails when the kidneys filter poorly.
+~ W:Nitrofurantoin
+
+@cy42_cipro | pharm micro | renal.infect | H | Ciprofloxacin stops E. coli from copying its DNA
+Positive supercoils build up ahead of the DNA polymerase
+Gyrase cuts both strands to release the strain
+Ciprofloxacin traps the enzyme before it can rejoin the ends
+Double-strand breaks accumulate
+Replication forks stall
+The bacterium dies
+> Fluoroquinolones block two type II topoisomerases: DNA gyrase and topoisomerase IV. Resistant bacteria often carry mutated topoisomerases that the drug no longer binds.
+~ W:DNA_gyrase W:Ciprofloxacin
+
+@cy42_ibc | micro path | renal.infect | H | How E. coli cystitis can come back after treatment
+E. coli grips the surface of the bladder lining
+The bacterium invades a superficial umbrella cell
+Bacteria form a community inside the cell
+The community matures into a biofilm
+A course of antibiotics fails to clear the hidden bacteria
+The urinary infection recurs
+> Most repeat bladder infections still come from bowel bacteria that climb the urethra again. Hidden colonies in umbrella cells are another explanation for recurrence.
+~ W:Pyelonephritis W:Pathogenic_Escherichia_coli W:Urinary_tract_infection
+
+@cy42_pregnancy | physio micro | renal.infect | H | A pregnant woman skips treatment for silent bacteriuria
+Progesterone climbs to high levels
+Muscle tone in the ureters drops
+Bladder urine flows back up toward the kidneys
+Bacteria in that urine infect a kidney
+Fever and flank pain set in
+The baby is born too early
+> Bacteria in the urine without symptoms are usually left alone. Pregnancy is an exception: without treatment, up to 30% of women go on to pyelonephritis.
+~ W:Urinary_tract_infection W:Pyelonephritis W:Preterm_birth W:Bacteriuria
+
+@cy42_tb | micro path | renal.infect | H | Tuberculosis reaches the urinary tract
+Inhaled mycobacteria infect the lung
+The blood carries bacilli to a kidney
+Granulomas form in the renal tissue
+A long time passes without symptoms
+Burning, frequent urination begins
+Ordinary antibiotics bring no relief
+> Think of tuberculosis when urine holds white cells but routine culture grows nothing (sterile pyuria). Sexually transmitted infections such as gonorrhea often cause the same finding.
+~ W:Urogenital_tuberculosis W:Tuberculosis D:9733 W:Pyuria
+
+@cy42_haematobium | micro path | renal.infect | H | Schistosoma haematobium leads to bladder cancer
+Paired worms settle in the veins around the bladder
+Eggs become stuck in the bladder wall
+Their antigens provoke granulomas
+Chronic inflammation turns urothelium into squamous cells
+Mutations damage the p53 gene
+A squamous cell carcinoma grows
+> Most bladder cancers are urothelial (transitional cell), and smoking is the leading risk. Squamous cell cancer points to long irritation: this fluke or years with a catheter.
+~ W:Schistosoma_haematobium W:Bladder_cancer W:Schistosomiasis W:Squamous-cell_carcinoma
+
+@cy42_xgp | path micro | renal.infect | L | Xanthogranulomatous pyelonephritis, from its cause to its cure
+Proteus grows on a kidney stone
+The infected stone obstructs the flow of urine
+Lipid-laden macrophages crowd into the kidney
+The kidney becomes grossly enlarged and stops working
+The painful mass is mistaken for renal cell carcinoma
+A surgeon removes the whole kidney
+> The foamy macrophages color the tissue yellow, and xantho- means yellow. Microscopy tells this infection from cancer: it shows granulomas and lipid-laden macrophages.
+~ N:C123038 M:D011705 W:Pyelonephritis W:Xanthogranulomatous_inflammation
+
+@cy42_malakoplakia | path micro | renal.infect | L | A kidney recipient grows soft plaques in her bladder
+Drugs against rejection weaken her immune system
+Gram-negative bacteria cause cystitis
+Macrophages take up the invaders
+Partially digested bacteria accumulate
+Calcium and iron settle on the leftovers
+A soft yellow plaque appears on the mucosa
+> The mineral-coated leftovers are Michaelis-Gutmann bodies, round basophilic inclusions in foamy macrophages. They mark malakoplakia, a failure to finish off swallowed bacteria.
+~ W:Malakoplakia
+
+@cy42_gonococcal | micro path | renal.infect | H | Gonococcal urethritis, from contact to diagnosis
+Pili fix the gonococci to the urethral mucosa
+The bacteria pass through the epithelial cells
+They land in the submucosa
+Neutrophils promptly consume them
+Pus drips from the penis
+A Gram stain shows diplococci inside white cells
+> In a man, gram-negative diplococci inside neutrophils in urethral pus settle the diagnosis. White cells without diplococci point to nongonococcal urethritis, most often from Chlamydia trachomatis.
+~ W:Neisseria_gonorrhoeae W:Gonorrhea O:microbiology/23-3-bacterial-infections-of-the-reproductive-system W:Urethritis
+
+@cy42_stricture | path anat | renal.infect | H | Untreated gonorrhea can end in kidney failure
+Gonococci inflame the lining of the urethra
+Scar tissue narrows the lumen
+The urinary stream weakens
+The bladder can no longer empty
+Both kidneys swell with backed-up urine
+Kidney function is lost
+> A blockage below the bladder harms both kidneys, and a blocked ureter only one. A weak stream in a young man should bring a urethral stricture to mind.
+~ W:Urethral_stricture W:Urethritis W:Hydronephrosis W:Bladder_outlet_obstruction
+
+@cy42_culture | micro | renal.infect | H | E. coli in a urine sample is grown and recognized
+The patient washes the skin around the urethral opening
+A little urine is passed into the toilet
+The rest of the stream is caught in a container
+The sample is plated on MacConkey agar
+Bacteria ferment lactose and make acid
+Neutral red turns the colonies pink
+> Washing and discarding the start of the stream keep skin bacteria out. More than 100,000 colony-forming units per mL of one species counts as bacteriuria.
+~ O:microbiology/23-2-bacterial-infections-of-the-urinary-system W:MacConkey_agar W:Bacteriuria
+
+@cy42_bk | micro path immuno | renal.infect | H | BK virus threatens a transplanted kidney
+A child is infected without any clinical illness
+The virus stays latent in the body
+An adult with failing kidneys receives a transplant
+Drugs against rejection weaken T cells
+Latent infection switches to lytic infection
+Nephropathy damages the donor kidney
+> BK virus infects over 90% of children. When immunity is weak, it can also cause hemorrhagic cystitis. Its relative JC virus harms the brain instead.
+~ M:D001739 N:C160245 N:C123276 D:0040086 W:Tacrolimus W:Polyomaviridae M:D027601
+
+@cy42_wbc_cast | path histo | renal.infect | H | Pyelonephritis leaves a clue in the urine sediment
+Bacteria reach the kidney tissue
+Neutrophils gather in the interstitium and form pus
+The exudate damages and enters the tubules
+White cells clump into casts
+Urine carries the casts down the ureter
+A microscope shows them in a urine sample
+> Casts form in the kidney's tubules, so white cell casts point to the kidney and not to the bladder alone. Acute interstitial nephritis can cause them too.
+~ W:Pyelonephritis W:Interstitial_nephritis W:Kidney_stone_disease O:anatomy-and-physiology-2e/25-2-gross-anatomy-of-urine-transport
+
+@cy42_iga | immuno path | renal.glom | H | IgA nephropathy, from the gut to the urine
+A mucosal surface meets an antigen
+IgA1 molecules are made without enough galactose
+Other antibodies bind the faulty IgA1
+The complexes deposit in the mesangium
+Mesangial cells are injured and proliferate
+Red cells appear in the urine
+> Visible blood comes within a day or two of a cold in IgA nephropathy, but one to four weeks after a sore throat in poststreptococcal disease. Biopsy shows granular IgA and C3 in the mesangium.
+~ W:IgA_nephropathy W:Mesangial_proliferative_glomerulonephritis W:Glomerulonephritis
+
+@cy42_ddd | immuno path | renal.glom | H | C3 nephritic factor ruins the glomeruli
+An IgG autoantibody appears in the blood
+It binds the alternative pathway C3 convertase
+Factor H can no longer inactivate the stabilized enzyme
+Too much C3b is generated
+Dense deposits fill the glomerular basement membrane
+Hematuria and proteinuria develop
+> This is dense deposit disease. Immunofluorescence shows C3 with little or no immunoglobulin, and serum C3 is low because it is used up.
+~ M:D003178 N:C123039 W:Membranoproliferative_glomerulonephritis H:ORPHA:329918
+
+@cy42_mn_stages | path histo | renal.glom | L | Membranous nephropathy under the microscope, over the years
+Immune deposits form beneath the podocytes
+Basement membrane grows around the deposits as spikes
+The deposits are cleared and leave cavities
+Membrane-like material fills the cavities
+The glomerulus becomes sclerosed
+The scarred glomerulus turns hyaline
+> Silver stain shows the spikes, because it colors the basement membrane. Immunofluorescence is granular for IgG and complement.
+~ W:Membranous_glomerulonephritis W:Glomerulonephritis W:Silver_staining
+
+@cy42_lipid | path biochem | renal.glom | H | Nephrotic syndrome puts fat in the urine
+Leaky glomeruli lose protein
+Blood albumin falls
+The liver makes more lipoproteins
+Blood cholesterol climbs
+Lipoproteins are filtered into the urine
+Epithelial cells fill with fat droplets
+Polarized light shows Maltese crosses
+> Cells stuffed with fat droplets are called oval fat bodies. Lipoprotein lipase activity also falls in nephrotic syndrome, so lipids are cleared more slowly.
+~ W:Nephrotic_syndrome W:Lipiduria
+
+@cy42_lupus_classes | path immuno | renal.glom | H | Lupus nephritis on biopsy, from class I to class VI
+Normal light microscopy, deposits only on immunofluorescence
+Extra mesangial cells and nothing more
+Glomerulonephritis in fewer than half of the glomeruli
+Glomerulonephritis in at least half of the glomeruli
+Subepithelial deposits, as in membranous nephropathy
+Global sclerosis in at least 90% of the glomeruli
+> The class number names a pattern, not a step that each patient passes through. Class IV, diffuse lupus nephritis, is the most common and the most severe, and its deposits lie under the endothelium.
+~ N:C123115 N:C123116 N:C123117 N:C123118 N:C123121 N:C123122 M:D008181 W:Lupus_nephritis W:Diffuse_proliferative_nephritis
+
+@cy42_al | path biochem | renal.glom | H | A plasma cell clone causes nephrotic syndrome
+One clone of plasma cells expands
+Free light chains rise in the blood
+The light chains misfold
+Fibrils deposit in the glomeruli
+Albumin leaks into the urine
+A biopsy stained with Congo red glows apple green
+> This is AL amyloidosis. The green color appears under polarized light. Heart failure and carpal tunnel syndrome are other common results of the same deposits.
+~ W:Monoclonal_gammopathy_of_renal_significance W:Plasma_cell_dyscrasias N:C158963 W:Amyloidosis W:Nephrotic_syndrome
+
+@cy42_nphs1 | gen path | renal.glom | L | A baby inherits two faulty NPHS1 genes
+Podocytes make no working nephrin
+Slit diaphragms between the foot processes fail
+Massive protein loss starts before birth
+Edema spreads over the body in the early weeks of life
+The kidneys fail within a few years
+A donor kidney takes over
+> Congenital nephrotic syndrome of the Finnish type does not respond to steroids. After a transplant, some children make antibodies against nephrin, a protein new to them, and proteinuria returns.
+~ W:Congenital_nephrotic_syndrome W:Nephrin W:Podocyte D:0080390
+
+@cy42_layers | path histo | renal.glom | H | Glomerular lesions, from Bowman space in to the blood
+Crescent of rapidly progressive glomerulonephritis
+Effaced foot processes of minimal change disease
+Immune deposits of primary membranous nephropathy
+C3-rich deposits of dense deposit disease
+Wire loop deposits of diffuse lupus nephritis
+Thrombi of hemolytic uremic syndrome
+> From outside in: Bowman space, podocyte, subepithelial side, basement membrane, subendothelial side, capillary lumen.
+~ W:Rapidly_progressive_glomerulonephritis W:Minimal_change_disease W:Membranous_glomerulonephritis N:C123039 W:Diffuse_proliferative_nephritis W:Thrombotic_microangiopathy W:Glomerular_basement_membrane
+
+@cy42_alport_graft | immuno gen | renal.glom | L | A man with Alport syndrome loses his new kidney
+His own type IV collagen is faulty from birth
+His kidneys fail
+He receives a donor kidney with normal collagen
+His immune system makes antibodies to the donor collagen
+The antibodies attack the glomerular basement membrane
+The graft fails
+> This is anti-GBM disease after a transplant, and it is rare. The immune system never met the missing collagen chain, so it treats the normal protein as foreign.
+~ W:Alport_syndrome W:Goodpasture_syndrome
+
+@cy42_shunt | immuno micro | renal.glom | L | An infected brain shunt harms the kidneys
+Staphylococcus epidermidis infects a ventriculoatrial shunt
+Bacteria from the shunt seed the blood
+Antibodies form over months of infection
+Immune complexes deposit in the glomeruli
+Blood and protein appear in the urine
+The shunt is removed and antibiotics are given
+> Shunt nephritis is a type III hypersensitivity reaction, and serum C3 is low. Any lasting blood infection can do the same, including bacterial endocarditis.
+~ W:Shunt_nephritis O:microbiology/19-1-hypersensitivities
+
+@cy42_mcd | path immuno pharm | renal.glom | H | Minimal change disease in a child, from the T cell onward
+T cells release abnormal lymphokines
+Podocytes lose their foot processes
+Albumin leaks through the glomeruli
+Swelling around the eyes sends the family to a doctor
+Prednisolone brings the proteinuria to a stop
+A respiratory infection triggers a relapse
+> The T-cell trigger is the leading theory, not proven. Light microscopy looks normal and immunofluorescence shows no deposits, so only electron microscopy reveals the lost foot processes. Most children respond well to steroids.
+~ W:Minimal_change_disease W:Nephrotic_syndrome W:Glomerulonephrosis

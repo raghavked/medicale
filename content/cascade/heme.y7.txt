@@ -1,0 +1,260 @@
+@cy7_fvl | gen path | heme.clot | H | How a common F5 mutation can turn dangerous
+One changed base in F5 swaps arginine for glutamine
+Activated protein C can hardly cut the altered protein
+The cofactor of factor Xa keeps working for too long
+Extra prothrombin turns into thrombin
+A mesh of fibrin fills a deep leg vein
+A piece breaks off and lodges in a pulmonary artery
+> Factor V Leiden is the most common inherited clotting tendency in people of European descent. Some carriers never clot; surgery, pregnancy and oral contraceptives add to the risk.
+~ W:Factor_V_Leiden N:C98573 O:pharmacology/20-1-introduction-to-clotting-and-coagulation W:Pulmonary_embolism W:Deep_vein_thrombosis
+
+@cy7_vkdb | nutr path | heme.clot | H | A newborn misses a routine shot
+Only a little vitamin K crosses the placenta
+A girl is born with low stores of the vitamin
+Her parents decline the injection offered on day one
+For weeks she drinks nothing but breast milk
+Factors II, VII, IX and X can no longer be made properly
+Her prothrombin time becomes long
+Blood collects inside her skull
+> Breast milk is low in vitamin K and a newborn's gut has few bacteria to make it. Late bleeding, from day 8 to 6 months, often strikes the brain. One injection at birth prevents nearly all of it.
+~ W:Vitamin_K_deficiency_bleeding M:D006475 O:nutrition/10-1-the-impact-of-nutrition-on-hematologic-wellness-across-the-lifespan
+
+@cy7_carrier | gen path | heme.clot | H | Hemophilia A travels from a grandfather to his grandson
+A man has a faulty factor VIII gene on his only X
+He passes that chromosome to his daughter
+Her other X makes enough factor VIII to keep her well
+Her son inherits the faulty X from her
+His Y has no gene that could make up for it
+Large bruises appear as he learns to walk
+The lab finds a long PTT with a normal PT
+> An X-linked recessive trait seems to skip a generation through healthy carrier daughters. An affected man cannot give it to his sons, because they get his Y.
+~ W:Haemophilia W:Haemophilia_A W:X-linked_recessive_inheritance
+
+@cy7_inhibitor | path immuno | heme.clot | H | An unexplained long PTT, from the first result to the cause
+A man's PTT is prolonged for no known reason
+A fresh sample gives the same result
+The lab mixes his plasma with an equal part of normal plasma
+An immediate test shows a normal clotting time
+The mixture is kept at body temperature for 1 to 2 hours
+The clotting time has become prolonged
+A Bethesda assay measures antibodies against factor VIII
+> A simple factor deficiency stays corrected after mixing. An antibody against factor VIII needs time to work, so the correction fades with incubation.
+~ W:Mixing_study N:C159543 N:C197822 N:C3093
+
+@cy7_drvvt | immuno path | heme.clot | H | Lupus anticoagulant is proven with snake venom
+Dilute Russell viper venom is added to a woman's plasma
+Factor X in the sample is activated
+The clot forms too late
+Normal plasma is mixed in, but the delay remains
+Surplus phospholipid brings the clotting time back to normal
+At least 12 weeks later, the test is positive again
+> Lupus anticoagulant delays clotting in the tube but causes clots in the patient. Its antibodies block phospholipid that the test needs, so extra phospholipid overcomes them.
+~ W:Dilute_Russell's_viper_venom_time W:Antiphospholipid_syndrome N:C96696 N:C163430
+
+@cy7_hcys | biochem path | heme.clot | H | A missing enzyme for an amino acid ends in a thrombus
+A child inherits two faulty copies of the CBS gene
+Homocysteine can no longer be turned into cystathionine
+The unused amino acid builds up in the blood
+It oxidizes and reacts with reactive oxygen species
+Endothelial cells are injured
+A thrombus forms on the damaged vessel wall
+> In untreated homocystinuria, clots can kill before age 30. Vitamin B6 is the helper of cystathionine beta-synthase, and high doses help almost half of patients.
+~ W:Homocystinuria W:Hyperhomocysteinemia W:Cystathionine_beta_synthase N:C129050
+
+@cy7_purpura | gen path | heme.clot | H | Two healthy carriers of a PROC mutation have a very sick baby
+A baby inherits a mutated PROC gene from both parents
+Protein C activity is severely reduced from birth
+Factors Va and VIIIa are not switched off
+Clots block small vessels in the skin
+Red patches spread within hours or days of birth
+Black areas of necrosis form in the patches
+> This is neonatal purpura fulminans. One faulty copy mainly raises the risk of vein clots in adults, and it sets the stage for skin necrosis when warfarin is started.
+~ W:Purpura_fulminans W:Protein_C H:OMIM:612304 M:D020151
+
+@cy7_vwf | biochem histo | heme.clot | H | Von Willebrand factor, from assembly to circulation
+Monomers form dimers in the endoplasmic reticulum
+The Golgi apparatus links them into long multimers
+Clathrin-coated vesicles bud off with the product inside
+Weibel-Palade bodies ride microtubules toward the cell edge
+The granule fuses with the plasma membrane
+Long strings unfold in the bloodstream
+ADAMTS13 cleaves them into smaller multimers
+> Endothelium keeps von Willebrand factor in Weibel-Palade bodies, and platelets keep it in alpha granules. Without ADAMTS13 the strings stay too long and catch platelets, which causes TTP.
+~ W:Von_Willebrand_factor W:Weibel–Palade_body W:ADAMTS13
+
+@cy7_bss | path gen | heme.clot | H | A girl's nosebleeds are traced to her giant platelets
+A girl inherits two faulty copies of the GP9 gene
+Her platelets lack the glycoprotein Ib-IX-V complex
+The platelets cannot attach to von Willebrand factor
+Epistaxis and prolonged bleeding bring her to a doctor
+In the lab, ristocetin fails to clump her platelets
+Normal plasma is added, and the test still fails
+> In Bernard-Soulier syndrome the platelet lacks the receptor, so normal plasma cannot help. In von Willebrand disease the plasma lacks the factor, so normal plasma corrects the test.
+~ W:Bernard–Soulier_syndrome H:OMIM:231200 W:Ristocetin
+
+@cy7_inr | path physio | heme.clot | H | From a needle stick to an INR
+Blood runs into a tube that holds sodium citrate
+A centrifuge separates the cells from the plasma
+Calcium and tissue factor are added to the plasma
+The seconds until a clot forms are measured
+The result is divided by a normal control time
+The ratio is raised to the power of the reagent's ISI
+> Citrate stops clotting by binding calcium, so calcium must be put back. The ISI corrects for the strength of each batch of tissue factor, which makes results comparable between labs.
+~ W:Prothrombin_time
+
+@cy7_aav | pharm gen | heme.clot | L | One infusion of gene therapy for hemophilia B
+A harmless virus shell carrying a gene is infused
+Hepatocytes take up the vector
+A liver-specific promoter switches the F9 gene on
+The liver makes factor IX protein
+The factor IX level in the blood rises
+Bleeding episodes become less frequent
+> The vector is an adeno-associated virus that cannot copy itself. The new gene is the Padua variant, a gain-of-function form of factor IX. Liver enzymes may rise after treatment.
+~ N:C171798 W:Etranacogene_dezaparvovec
+
+@cy7_asparaginase | pharm path | heme.clot | H | How a leukemia drug tips the balance toward clotting
+Asparaginase breaks down asparagine in the blood
+Protein synthesis slows for lack of this amino acid
+The antithrombin level drops
+Thrombin and factor Xa meet too little resistance
+A clot blocks an artery in the brain
+> Asparaginase also lowers fibrinogen and other clotting proteins, so it can cause bleeding as well as clots. Allergic reactions are its most common serious harm.
+~ W:Asparaginase W:Coagulation W:Antithrombin_III_deficiency W:Stroke
+
+@cy7_emi | pharm immuno | heme.clot | H | A boy with hemophilia A outgrows his usual treatment
+A boy with severe hemophilia A gets factor VIII infusions
+His body makes antibodies against the infused protein
+The usual doses no longer replace what he is missing
+Emicizumab is started
+The drug bridges factor IXa and factor X
+Factor X is activated without help from factor VIII
+The rest of the coagulation cascade runs again
+> Emicizumab is a bispecific antibody that takes over the bridging job of factor VIII. Up to 20% of people who get clotting factor form antibodies against it.
+~ N:C159541 W:Haemophilia_A W:Haemophilia W:Bispecific_monoclonal_antibody
+
+@cy7_wrongbag | immuno path | heme.transfuse | H | A mix-up at the bedside harms the kidneys
+A patient with type B blood is given type A red cells
+Anti-A antibodies bind to the donor cells
+The classical complement pathway is activated
+Membrane attack complexes burst the donor cells
+Free hemoglobin pours into the plasma
+Hemoglobin passes the glomeruli and darkens the urine
+Kidney tubules die
+> Most ABO reactions come from human error, such as blood given to the wrong patient. Fever, flank pain and dark urine within 24 hours mean: stop the transfusion at once.
+~ O:microbiology/19-1-hypersensitivities W:Acute_hemolytic_transfusion_reaction W:Hemoglobinuria
+
+@cy7_iga | immuno path | heme.transfuse | H | A hidden immune defect shows up during a transfusion
+B cells make almost no IgA, but the person feels healthy
+Red cells with some leftover donor plasma are hung
+Wheezing and shock begin during the transfusion
+The bag is taken down and epinephrine is given
+For the next transfusion, donor cells are rinsed in saline
+Red cells almost free of plasma proteins are given safely
+> Selective IgA deficiency is common, but a severe transfusion reaction is rare. Washing removes the plasma proteins, including IgA, that can set it off.
+~ W:Selective_immunoglobulin_A_deficiency W:Blood_transfusion W:Washed_red_blood_cells W:Allergic_transfusion_reaction
+
+@cy7_fever | immuno path | heme.transfuse | H | A harmless fever after a transfusion, and how to avoid the next one
+Blood is stored with the donor's white cells still in it
+The white cells break down in the bag
+Cytokines collect in the stored unit
+The unit is transfused
+Within 4 hours the patient has chills and a fever
+Tests rule out hemolysis
+Later units for this patient are filtered of white cells
+> A febrile nonhemolytic reaction is common and mild, but fever is also an early sign of an ABO mismatch. Hemolysis has to be excluded each time.
+~ W:Febrile_non-hemolytic_transfusion_reaction W:Blood_transfusion W:Leukoreduction
+
+@cy7_taco | physio path | heme.transfuse | H | A quick transfusion for a man with a weak heart
+Blood runs in too fast for a man with heart failure
+Pressure rises throughout the circulation
+Fluid is pushed out of lung capillaries into the air sacs
+Blood oxygen falls and he becomes short of breath
+The transfusion is stopped and he is sat upright
+A diuretic removes the extra fluid
+> Circulatory overload brings high blood pressure, full neck veins and a high BNP, and it improves with a diuretic. TRALI tends to bring low blood pressure and a normal BNP.
+~ W:Transfusion-associated_circulatory_overload O:pharmacology/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products
+
+@cy7_tagvhd | immuno path | heme.transfuse | H | A sister's gift of blood turns against her brother
+Blood from a close relative is not irradiated
+Live donor lymphocytes enter the patient's blood
+His immune system fails to see them as foreign
+The newcomers engraft
+Donor T cells attack the patient's own tissues
+Rash, diarrhea and falling blood counts appear
+> Shared HLA types let a relative's T cells hide. Unlike the usual graft-versus-host disease after a marrow transplant, the marrow itself is attacked, so most patients die. Irradiating the blood prevents it.
+~ W:Transfusion-associated_graft-versus-host_disease W:Graft-versus-host_disease
+
+@cy7_mono | path anat | heme.transfuse | H | From a kiss to a painful left shoulder
+Epstein-Barr virus arrives with someone else's saliva
+Sore throat and swollen neck nodes begin
+In the second to third week the spleen enlarges
+Back at sports too early, he suffers abdominal trauma
+A rupture lets blood leak into the peritoneal cavity
+The underside of the diaphragm is irritated
+Pain signals reach the spinal cord by the phrenic nerve
+> Pain in the left shoulder from a bleeding spleen is Kehr sign. The brain blames the shoulder because its skin shares spinal levels with the diaphragm. Contact sports must wait at least 3 to 4 weeks.
+~ W:Infectious_mononucleosis W:Splenic_injury W:Kehr's_sign O:anatomy-and-physiology-2e/15-2-autonomic-reflexes-and-homeostasis
+
+@cy7_opsi | immuno micro | heme.transfuse | H | Years after a car crash, a cold becomes a catastrophe
+A surgeon removes a ruptured spleen
+IgM memory B cells of the marginal zone are gone
+Pneumococci enter the blood
+Too few antibodies settle on the bacterial capsule
+Macrophages fail to engulf the bacteria
+Fever and chills begin
+Within a day the patient is in septic shock
+> Capsules hide bacteria from phagocytes, so clearance depends on antibody and complement. Vaccines against pneumococcus, meningococcus and Haemophilus influenzae type b are best given before a planned splenectomy.
+~ W:Overwhelming_post-splenectomy_infection W:Spleen W:Asplenia W:Splenectomy
+
+@cy7_autosplen | path histo | heme.transfuse | H | A child with sickle cell disease slowly loses an organ
+Low oxygen makes red cells sickle inside the spleen
+Stiff cells stick and block blood flow
+Repeated infarcts kill splenic tissue
+Scar tissue forms and the organ shrinks
+DNA remnants are no longer removed from red cells
+A blood smear shows Howell-Jolly bodies
+> This is autosplenectomy, usually complete before the end of childhood. From then on, encapsulated bacteria are the main danger, so penicillin and vaccines are given.
+~ W:Autosplenectomy W:Sickle_cell_disease W:Splenic_infarction W:Howell–Jolly_body W:Splenic_sequestration_crisis
+
+@cy7_kb | path immuno | heme.transfuse | H | How much anti-D does this Rh-negative mother need?
+A thin smear is made from the mother's blood
+The dried smear is fixed in ethanol
+An acid bath washes out adult hemoglobin
+A dye colors the cells that kept their hemoglobin
+Pink cells are counted among pale ghosts
+The share of fetal cells gives the volume of the bleed
+The number of vials of Rho(D) immune globulin is worked out
+> The Kleihauer-Betke test works because fetal hemoglobin resists acid. One 300 microgram vial covers 30 mL of fetal blood.
+~ W:Kleihauer–Betke_test W:Rho(D)_immune_globulin
+
+@cy7_bombay | gen immuno | heme.transfuse | L | A rare blood type hides until a transfusion
+A woman inherits two h alleles
+Her red cells are left without the H antigen
+The A and B antigens cannot be made
+A routine ABO test reads her blood as type O
+She is given ordinary type O red cells
+Anti-H antibodies bind to the donor cells
+Complement destroys the donor cells in her circulation
+> In the Bombay phenotype, even a person with working A or B genes types as O. Only blood from another person with this phenotype is safe.
+~ W:Hh_blood_group
+
+@cy7_abo_hdn | immuno path | heme.transfuse | H | A type O woman's first baby turns yellow
+Bacteria and food expose a type O girl to A-like sugars
+She makes anti-A antibodies, some of them IgG
+Years later she carries a fetus with type A blood
+IgG crosses the placenta
+Some fetal red cells are destroyed
+At birth, the placenta stops clearing the baby's bilirubin
+Jaundice appears during the first week of life
+> ABO disease can strike a first baby, because the antibodies are there before any pregnancy. It is mostly mild: fetal red cells carry few A sites, and other tissues soak up much of the antibody.
+~ W:Hemolytic_disease_of_the_newborn_(ABO) W:ABO_blood_group_system W:Hemolytic_disease_of_the_newborn
+
+@cy7_cryo | path physio | heme.transfuse | H | One donation of blood becomes a source of fibrinogen
+A donor gives a unit of whole blood
+Red cells are spun down and the plasma is drawn off
+The plasma is frozen within 8 hours
+The frozen plasma thaws slowly at 1 to 6 °C
+Proteins that stay solid in the cold are collected
+The solids go into a little plasma and are stored frozen
+> Cryoprecipitate is rich in fibrinogen, factor VIII, factor XIII and von Willebrand factor. It is given when fibrinogen is low, as can happen in massive transfusion.
+~ W:Cryoprecipitate W:Fresh_frozen_plasma W:Whole_blood O:pharmacology/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products

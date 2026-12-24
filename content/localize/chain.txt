@@ -1,0 +1,235 @@
+%map chain | Breaking the chain of infection | Link | What it is | Main route | Effect on disease
+%levels Agent | Reservoir | Way out | Route | Way in | Susceptible host | One infected person | Spread in a group | Control
+%site dose | Infectious dose {infective dose, minimal infective dose, inoculum, inoculum size, minimum infectious dose, id50} | 1 | Number | Any route | Counts or names it
+%site toxin | Preformed toxin {staphylococcal enterotoxin, preformed enterotoxin, toxin in the food} | 1 | Object or substance | Swallowed | Helps it
+%site animal | Animal reservoir {zoonotic reservoir, animal host, rodent reservoir, natural animal host} | 2 | Living being | Any route | Helps it
+%site envres | Environmental reservoir {water reservoir, soil reservoir, nonliving reservoir, soil or water} | 2 | Object or substance | Any route | Helps it
+%site stool | Shedding in stool {fecal shedding, feces, stool, excretion in feces, shedding in feces} | 3 | Event | Swallowed | Helps it
+%site cough | Coughing and sneezing {cough, sneeze, coughing, sneezing} | 3 | Event | Breathed in | Helps it
+%site fomite | Fomite {fomites, contaminated object, contaminated surface, inanimate object} | 4 | Object or substance | Touch | Helps it
+%site droplet | Droplet spread {droplet transmission, droplets, respiratory droplets, large droplets} | 4 | Path | Breathed in | Helps it
+%site airborne | Airborne spread {airborne transmission, droplet nuclei, airborne, aerosol transmission} | 4 | Path | Breathed in | Helps it
+%site vector | Vector {disease vector, arthropod vector, insect vector, vectors} | 4 | Living being | Blood or body fluid | Helps it
+%site vertical | Vertical transmission {mother-to-child transmission, perinatal transmission, vertical spread, maternal-fetal transmission} | 4 | Path | Blood or body fluid | Helps it
+%site needle | Needlestick injury {needlestick, needle stick, sharps injury, percutaneous injury} | 5 | Event | Blood or body fluid | Helps it
+%site mucosa | Entry through a mucous membrane {mucous membrane, mucosa, mucous membranes, mucosal entry} | 5 | Event | Any route | Helps it
+%site acid | Low stomach acid {achlorhydria, hypochlorhydria, reduced gastric acid, low gastric acid} | 6 | Body part or state | Swallowed | Helps it
+%site spleen | Lack of a spleen {asplenia, splenectomy, no spleen, functional asplenia, asplenic state} | 6 | Body part or state | Any route | Helps it
+%site index | Index case {patient zero, index patient} | 7 | Living being | Any route | Counts or names it
+%site super | Superspreader {super-spreader, superspreading, superspreading event} | 7 | Living being | Any route | Helps it
+%site r0 | Basic reproduction number {r0, r nought, basic reproductive number, basic reproductive rate} | 8 | Number | Any route | Counts or names it
+%site attack | Attack rate {secondary attack rate, incidence proportion, food-specific attack rate} | 8 | Number | Any route | Counts or names it
+%site endemic | Endemic disease {endemic, endemicity, endemic level, endemic state} | 8 | Pattern in a population | Any route | Counts or names it
+%site pandemic | Pandemic {pandemic disease, pandemics, global epidemic} | 8 | Pattern in a population | Any route | Counts or names it
+%site herd | Herd immunity {community immunity, population immunity, herd protection} | 8 | Pattern in a population | Any route | Holds it back
+%site hands | Hand hygiene {hand washing, handwashing, hand-washing, washing hands} | 9 | Measure | Touch | Holds it back
+%site sterile | Sterilization {autoclaving, autoclave, steam sterilization, sterilisation} | 9 | Measure | Any route | Holds it back
+%site tracing | Contact tracing {partner notification, tracing contacts, partner services} | 9 | Measure | Any route | Holds it back
+%site report | Disease reporting {notifiable disease, reportable disease, mandatory reporting, notifiable disease reporting} | 9 | Measure | Any route | Holds it back
+
+@y_chain_index | stats micro | stats.epi | H | index
+An outbreak of a new disease spreads from human to human in one region.
+A 41-year-old woman is on every page of the epidemiological study.
+Her illness brought the emerging outbreak to the attention of doctors.
+A person who was infected earlier, the source of her disease, is found only later.
+Her title in the study stays, because she was the first documented patient.
+> The index case is the first one documented. The primary case is the one who brought the infection into the group. They can be two people.
+~ W:Index_case W:Disease_outbreak
+
+@y_chain_super | stats micro | stats.epi | H | super
+Fifty-one pupils in one town catch measles within weeks.
+Investigators draw a line from each case to the people that he or she infected.
+Most of the pupils have no line or only one or two.
+One child alone has 22 lines.
+Such a person can account for far more spread than the average suggests.
+> Averages hide this. In many epidemics a small share of the infected, about 20% in the rule of thumb, causes about 80% of transmissions.
+~ W:Superspreading_event W:Contact_tracing
+
+@y_chain_r0 | stats | stats.epi | H | r0
+A new virus reaches an island where nobody has ever met it.
+There is no vaccine, and no one has changed any habits yet.
+A modeler asks how contagious the virus is.
+She counts how many people one case infects on average when everyone is susceptible.
+Above 1 the infection can spread; below 1 it dies out.
+> R0 is a count of new cases per case in a fully susceptible group. It is not a rate and has no unit of time.
+~ W:Basic_reproduction_number M:D050936
+
+@y_chain_picnic | stats | stats.epi | H | attack
+Many guests fall ill on the evening after a wedding.
+A nurse asks each of them what they ate and who stayed well.
+She makes one line for every dish, with the ill and the well.
+Of 80 people who ate the potato salad, 60 were ill; of 50 who did not, 5 were.
+She divides 60 by 80 and writes 75% beside the salad.
+> Ill eaters divided by all eaters. The dish with a high value in those who ate it and a low one in those who did not is the suspect.
+~ O:population-health/12-5-epidemiologic-measures W:Attack_rate W:Botulism
+
+@y_chain_household | stats immuno | stats.epi | H | attack
+Researchers want to know how well a new vaccine works at home.
+They pick 60 families in which one child has just caught the infection.
+They follow only the other family members, who were at risk from that child.
+Among those who had not had the vaccine, 40 of 100 fall ill; among the vaccinated, 5 of 100.
+They report two percentages, 40% and 5%, and compare them.
+> New cases among contacts divided by contacts at risk is the secondary attack rate. Comparing it by vaccine status shows how well the vaccine protects.
+~ W:Transmission_risks_and_rates O:population-health/12-5-epidemiologic-measures W:Attack_rate
+
+@y_chain_endemic | stats micro | stats.epi | H | endemic
+A doctor takes a post in a river district and studies its old records.
+Malaria was there in every year for which there are records.
+The number of cases hardly changes from one year to the next.
+No travelers are needed to bring it back, for the local mosquitoes keep it going.
+The disease neither dies out nor takes off.
+> Constantly present at a predictable level, high or low. A sudden rise above that level would be an epidemic.
+~ W:Endemic_(epidemiology) M:D019353 O:microbiology/16-1-the-language-of-epidemiologists
+
+@y_chain_pandemic | stats micro | stats.epi | H | pandemic
+A new influenza A strain appears in spring after a major change in its surface proteins.
+Hardly anyone has antibodies that fit it.
+In May, one country reports far more cases than it expects.
+By July, dozens of countries do.
+The strain now passes between local people on several continents.
+> The word is about reach, not about how deadly a disease is: an epidemic that has spread over many countries, often on more than one continent.
+~ M:D058873 O:microbiology/16-1-the-language-of-epidemiologists O:population-health/13-2-types-of-infectious-disease-outbreaks
+
+@y_chain_herd | stats immuno | stats.epi | H | herd
+A 2-month-old boy is too young for the measles vaccine.
+Two older children on his street cannot have it for medical reasons.
+A traveler with measles spends a week in their town.
+More than 95% of the people there have been vaccinated, and none of the three children falls ill.
+The virus could not find enough susceptible people to keep going.
+> Enough immune people shield the few who are not. The share that is needed rises with R0: it is 1 - 1/R0, so 50% for an R0 of 2 and 90% for an R0 of 10.
+~ W:Herd_immunity M:D032521 W:Basic_reproduction_number
+
+@y_chain_tracing | stats micro | stats.epi | H | tracing
+A 24-year-old man has a painless ulcer on the penis and a positive test for syphilis.
+He is treated the same day.
+A public health worker then asks him for some names.
+She will not tell those people who he is.
+She calls each partner of the last months and offers a test and treatment.
+> Finding the people who were exposed, testing them and treating them stops further spread and keeps the first patient from being infected again.
+~ W:Contact_tracing M:D016358 W:Partner_services W:Syphilis
+
+@y_chain_report | stats behav | stats.epi | H | report
+A 20-year-old woman has gonorrhea and is treated the same day.
+She does not want anybody else to know about the infection.
+Her doctor has no choice about one thing, because the law requires it.
+He sends the case to the government health authorities.
+They monitor all such cases, which gives early warning of an outbreak.
+> The law names diseases that must be reported to health authorities. Reports let them watch the disease and give early warning of outbreaks.
+~ W:Notifiable_disease W:Notifiable_diseases_in_the_United_States
+
+@y_chain_legion | micro | multi.bacteria | H | envres
+Twelve guests of one hotel get pneumonia with high fever.
+None of their families at home falls ill, and the guests had not met.
+Gram stain shows almost nothing; a urine antigen test is positive.
+The same gram-negative rod grows from the cooling tower on the roof.
+It lives and multiplies there in amoebae, with no need for a sick person.
+> Legionella lives in warm water, not in people. Mist from cooling towers and humidifiers carries it to the lungs, and patients need no isolation from each other.
+~ O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract W:Legionnaires'_disease O:population-health/12-3-epidemiological-approaches
+
+@y_chain_spleen | micro immuno | multi.bacteria | H | spleen
+A 27-year-old man has had shaking chills since breakfast; by evening he is in shock.
+Gram-positive diplococci with a thick capsule grow from his blood.
+His brother had the same germ in his throat and stayed well.
+There is a long scar on his belly from a motorcycle crash six years ago.
+His blood has lost its main filter for bacteria coated with antibody and C3b.
+> Splenic macrophages clear opsonized bacteria. Without them, encapsulated germs such as the pneumococcus can kill within a day, so these patients are vaccinated.
+~ W:Overwhelming_post-splenectomy_infection W:Asplenia W:Splenectomy W:Streptococcus_pneumoniae
+
+@y_chain_lyme | micro | multi.bacteria | H | vector
+A 38-year-old woman has a round red rash that grows and clears in the center.
+Her husband sleeps beside her and has nothing to fear from her.
+Ten days earlier, she cleared brush behind her house in Connecticut.
+A spirochete got into her skin through the bite of a small bloodsucker.
+The animal had to stay attached for more than a day to pass it on.
+> The Ixodes tick picks up Borrelia burgdorferi from an infected animal and carries it to people. Prompt removal prevents most infections.
+~ W:Lyme_disease N:C14198 O:population-health/12-3-epidemiological-approaches M:D004197
+
+@y_chain_sterile | micro | multi.bacteria | H | sterile
+A nurse gets a set of surgical clamps ready for the next patient.
+She has washed them, but washing only lowers the number of germs.
+An ordinary liquid disinfectant would still leave endospores alive.
+She chooses pressurized steam at 121 °C.
+A vial of Geobacillus spores that went in with the clamps shows no growth afterward.
+> Disinfection spares bacterial spores; this step kills them too. Prions can survive a routine cycle.
+~ W:Autoclave W:Infection_prevention_and_control W:Moist_heat_sterilization
+
+@y_chain_measles | micro | multi.virus | H | airborne
+An unvaccinated 5-year-old boy waits in a clinic room for ten minutes.
+The child before him had fever, cough, red eyes and a rash that began behind the ears.
+That child left more than an hour before the boy came in.
+The boy touched nothing, and nobody coughed near him, yet he falls ill 11 days later.
+The virus had stayed suspended in the room.
+> Measles virus stays infective in a room for up to two hours. Large droplets, as in influenza, fall to the ground within a few feet.
+~ W:Measles O:population-health/12-3-epidemiological-approaches W:Transmission-based_precautions N:C128353
+
+@y_chain_hepb | micro | multi.virus | H | vertical
+A 6-year-old girl feels well, but a blood test shows hepatitis B surface antigen.
+She has never had a transfusion, a tattoo or an operation.
+She has carried the virus for all her life.
+Her mother also has surface antigen and e antigen in her blood.
+The virus reached the girl in the delivery room.
+> An HBeAg-positive mother infects up to 90% of babies who get no protection. About 90% of babies infected around birth develop chronic infection.
+~ W:Hepatitis_B M:D018445 W:Vertically_transmitted_infection
+
+@y_chain_hanta | micro | multi.virus | H | animal
+A 33-year-old man has fever and muscle pain, and then his lungs fill with fluid.
+Three weeks before, he swept out a cabin in New Mexico that had been shut for the winter.
+He met nobody there, and nobody he knows is sick.
+Dust from old droppings had carried the virus to his lungs.
+Between human cases, the virus lives on and multiplies in the local deer mice.
+> Sin Nombre virus lives in deer mice, and people are infected by chance. Fewer mice in the house means fewer cases.
+~ M:D018804 W:Hantavirus_pulmonary_syndrome O:microbiology/16-3-modes-of-disease-transmission O:biology-2e/46-introduction W:Natural_reservoir
+
+@y_chain_shigella | micro | gi.infect | H | dose
+Two dysentery patients and one cholera patient lie on the same ward.
+A student asks why dysentery passes so easily from hand to mouth.
+Cholera, she is told, usually takes a drink of heavily contaminated water.
+About 100 million cholera bacteria are needed in a healthy adult.
+With Shigella, 10 to 200 cells are enough.
+> Shigella survives stomach acid, so a few cells suffice and it spreads from person to person. Vibrio cholerae is sensitive to acid and needs huge numbers.
+~ W:Shigellosis W:Cholera W:Vibrio_cholerae O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract
+
+@y_chain_staph | micro | gi.infect | H | toxin
+Six people vomit three hours after an office lunch, and all are well two days later.
+They shared a ham that had stood in a warm kitchen since the day before.
+The cook had boiled the slices again just before serving.
+Cultures of the meat then grow nothing at all.
+The bacteria were dead, but a protein that they had left behind withstood the heat.
+> Staphylococcus aureus makes its enterotoxin in the food, so illness starts within one to six hours. Boiling kills the germ but not the toxin.
+~ O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract W:Staphylococcal_enteritis
+
+@y_chain_hepa | micro | gi.infect | H | stool
+Three adults who look after small children develop jaundice in the same month.
+Each has IgM antibodies against hepatitis A virus.
+None of the children has symptoms, as is common at that age.
+The adults change diapers all day long, and food is served in the same room.
+One infected child had been excreting the virus for days, and nobody knew.
+> Hepatitis A virus is in feces for up to 2 weeks before illness begins, and infected children often have no symptoms at all.
+~ W:Hepatitis_A O:population-health/12-3-epidemiological-approaches
+
+@y_chain_ppi | micro physio | gi.infect | H | acid
+Four friends drink from the same well on a journey.
+Only one, a 45-year-old woman, gets profuse watery diarrhea.
+Her stool grows a comma-shaped, gram-negative rod.
+Alone among the four, she takes omeprazole every day.
+In her friends, most of the swallowed bacteria died before they reached the small bowel.
+> Gastric acid kills most Vibrio cholerae, so far fewer bacteria cause illness when a proton pump inhibitor has raised the pH.
+~ W:Cholera W:Vibrio_cholerae W:Achlorhydria W:Omeprazole
+
+@y_chain_needle | behav micro | social.safety | H | needle
+A resident at the end of a long night shift draws blood from a patient with hepatitis C.
+The disposal box on the wall is already full.
+He tries to put the cap back on, and his glove tears.
+A drop of blood wells up on his thumb.
+Now he must be watched for three viruses: hepatitis B, hepatitis C and HIV.
+> Recapping, full disposal boxes, fatigue and night shifts all raise the risk. Of the three viruses, hepatitis B passes on most easily.
+~ W:Needlestick_injury M:D016602 W:Universal_precautions
+
+@y_chain_cdiff | micro behav | social.safety | H | hands
+A ward has five new cases of Clostridioides difficile in one month.
+A safety team watches the staff go from bed to bed.
+Everybody uses the alcohol gel at the door, but gel does not kill spores.
+The sink beside it is dry all day.
+The team moves the soap to the front and asks everyone to use the tap.
+> Soap and water rinse Clostridioides difficile spores away; alcohol rubs do not kill them. For most other contacts, alcohol rub works well.
+~ W:Hand_washing W:Clostridioides_difficile_infection W:Clostridioides_difficile W:Transmission-based_precautions W:Infection_prevention_and_control

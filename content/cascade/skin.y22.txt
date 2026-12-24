@@ -1,0 +1,203 @@
+@cy22_patch | immuno | skin.inflame | H | Patch testing, from the first visit to clear skin
+The dermatologist takes a long exposure history
+Small chambers of allergens are taped to the upper back
+The covered skin is left alone for 48 hours
+The patches come off and a pen marks each site
+The back is read at 72 to 96 hours
+A positive site is matched to something the patient uses
+The eczema improves once that chemical is avoided
+> A patch test looks for type IV hypersensitivity. T cells need two to four days to raise a rash, so the back is read late. A skin prick test looks for IgE and is read within minutes.
+~ W:Patch_test W:Skin_allergy_test
+
+@cy22_split | histo path | skin.inflame | H | Blistering diseases by where the skin splits, surface to depth
+Pemphigus foliaceus
+Pemphigus vulgaris
+Epidermolysis bullosa simplex
+Junctional epidermolysis bullosa
+Dystrophic epidermolysis bullosa
+> The splits lie just under the stratum corneum, above the basal cells, in the basal cells with faulty keratin 5 or 14, in the lamina lucida, and below the lamina densa. The simplex form heals without scars; the dystrophic form scars badly.
+~ W:Pemphigus_foliaceus W:Desmosome W:Hemidesmosome M:D053547 M:D016110 N:C90598 W:Lamina_lucida D:0060642 M:D016108
+
+@cy22_deb | gen path | skin.inflame | H | What a lost collagen does to a child's skin over the years
+Both copies of COL7A1 carry a mutation
+Too little type VII collagen is made
+The anchoring fibrils are missing or weak
+Minor rubbing lifts the epidermis off the dermis
+Open wounds heal slowly and scar heavily
+Lasting inflammation damages the DNA of skin cells
+A squamous cell carcinoma grows in young adulthood
+> This is recessive dystrophic epidermolysis bullosa. Type VII collagen ties the basement membrane to the dermis. When antibodies attack the same collagen, the disease is epidermolysis bullosa acquisita.
+~ W:Epidermolysis_bullosa_dystrophica D:0060642 W:Epidermolysis_bullosa
+
+@cy22_darier | path gen | skin.inflame | H | From a mutation to a positive Darier sign
+Codon 816 of KIT mutates
+A signal to divide is sent all the time
+Mast cells multiply and crowd the skin
+Red-brown spots show on the chest and back
+The doctor rubs one of them
+Histamine pours out
+Hives rise there, followed by severe itching
+> A hive after rubbing is Darier sign. It points to cutaneous mastocytosis (urticaria pigmentosa). Heat, alcohol, NSAIDs and morphine can also make these mast cells release histamine.
+~ W:Urticaria_pigmentosa N:C7137
+
+@cy22_eczema | immuno path | skin.inflame | H | Atopic dermatitis, from the first allergen to lasting change
+Allergens slip through a damaged epidermal barrier
+Dendritic and innate lymphoid cells in the skin react
+Th2 cells gather at the site
+IL-4, IL-13 and IL-31 are released
+C fibers in the skin fire and it itches
+The child scratches the same spots for months
+The skin grows thick
+> Dupilumab blocks the receptor subunit shared by IL-4 and IL-13. JAK inhibitors act one step further down. Thick skin with deep lines from scratching is called lichenification.
+~ W:Atopic_dermatitis W:Dupilumab W:Lichen_simplex_chronicus
+
+@cy22_nodosum | path | skin.inflame | H | Painful bumps on the shins after an infection
+Group A streptococci infect the throat
+Fat under the skin of the shins becomes inflamed
+Red, hot, firm lumps rise, sore to the touch
+The lumps soften and take on the colors of a bruise
+The lesions subside without scarring or atrophy
+> Erythema nodosum is an inflammation of subcutaneous fat. Sarcoidosis, inflammatory bowel disease, tuberculosis and drugs can also set it off. The shins are the usual site.
+~ W:Erythema_nodosum M:D004893
+
+@cy22_target | path immuno | skin.inflame | H | Erythema multiforme, from trigger to prevention
+Herpes simplex causes a cold sore on the lip
+Pink-red blotches come up on the hands
+Each blotch turns into a ring around a pale center
+The rash clears by itself in 7 to 10 days
+A new herpes flare brings back the targets
+Acyclovir is taken to keep the virus quiet
+> Herpes simplex sets off most erythema multiforme; Mycoplasma is another common trigger. Drugs are the main cause of Stevens-Johnson syndrome, which is a separate disease.
+~ W:Erythema_multiforme M:D004892 W:Herpes_simplex W:Stevens–Johnson_syndrome
+
+@cy22_gestat | immuno path | skin.inflame | L | An itchy rash of pregnancy, from trigger to recovery
+The mother becomes immune to a placental protein
+Her IgG binds BP180 in the skin and fixes complement
+Itchy hives appear around the navel
+Tense blisters rise on the red plaques a week or two later
+The rash flares after delivery
+The skin clears three to six months after the birth
+> This is gestational pemphigoid. The name herpes gestationis is misleading, since no herpesvirus takes part. A few babies are born with blisters that go away within weeks.
+~ W:Gestational_pemphigoid
+
+@cy22_cold | immuno physio | skin.inflame | L | Cold urticaria: a swimmer collapses and gets a diagnosis
+A swimmer dives into cold water
+Mast cells release a huge amount of histamine
+Fluid leaks from small vessels and blood pressure falls
+The swimmer faints and is pulled out
+An ice cube is held on the forearm in the clinic
+A hive rises where the ice was
+> In cold urticaria a chill makes mast cells release histamine. Skin contact with ice gives a local hive. Cold over the whole body can end in shock, so swimming is the most dangerous trigger.
+~ W:Hives
+
+@cy22_mohs | histo path | skin.tumor | H | Mohs surgery for a basal cell carcinoma on the nose
+The tumor is cut out with a rim of only 1 to 1.5 mm
+A map of the removed tissue is drawn
+The tissue is frozen and sliced in a cryostat
+The slices are stained with hematoxylin and eosin
+The surgeon looks for cancer under the microscope
+More skin is removed only where cancer was found
+The surgeon reconstructs the defect
+> The whole margin is examined while the patient waits. This spares healthy skin, so the method suits the face, the hands and the genitals, where every millimeter counts.
+~ W:Mohs_surgery
+
+@cy22_dfsp | gen path | skin.tumor | L | A chromosome swap makes a fibroblast feed itself
+Chromosomes 17 and 22 trade pieces in a fibroblast
+COL1A1 and the PDGF gene are joined
+The cell makes a fusion protein
+Processing sets free mature PDGF
+PDGF binds receptors on the very same cell
+The cell divides again and again
+Imatinib shuts off the receptor's tyrosine kinase
+> This is dermatofibrosarcoma protuberans. The cell means to make collagen but makes a growth factor and signals to itself: an autocrine loop. It often comes back after surgery but rarely spreads far.
+~ W:Dermatofibrosarcoma_protuberans M:D018223 N:C62035
+
+@cy22_merkel | micro path | skin.tumor | L | From a common virus to a rare skin cancer
+A child picks up a widespread polyomavirus
+Viral DNA is built into the genome of a host cell
+A shortened large T antigen ties up the RB protein
+The infected cell divides without a brake
+A firm, painless nodule grows fast on the face
+Cancer cells reach the regional lymph nodes
+> Merkel cell carcinoma is a neuroendocrine cancer. It stains for cytokeratin 20, synaptophysin and chromogranin. Old age, sun and a weak immune system raise the risk.
+~ W:Merkel_cell_polyomavirus W:Merkel-cell_carcinoma N:C9231
+
+@cy22_ecp | immuno pharm | skin.tumor | L | Photopheresis for cutaneous T-cell lymphoma
+Blood is drawn from the patient
+White cells are separated from the rest
+Methoxsalen is added to the bag
+UVA light shines through it
+The drug crosslinks DNA
+The treated cells are returned to the patient
+A cytotoxic effect on T cells follows
+> Psoralens do little until UVA activates them; then they crosslink DNA. PUVA uses the same pair on the skin itself, for example in psoriasis, and raises the risk of skin cancer.
+~ W:Photopheresis N:C643 W:Psoralen N:C44398
+
+@cy22_tvec | immuno pharm | skin.tumor | L | An engineered herpesvirus is turned against melanoma
+The virus is injected straight into a tumor
+Infected tumor cells make new virus and GM-CSF
+The cells burst
+Dendritic cells arrive and pick up tumor antigens
+Cytotoxic T cells are shown the antigens
+Tumors that were not injected regress
+> Talimogene laherparepvec is a changed herpes simplex virus 1. It kills the cells it enters, and it also works like a vaccine made inside the tumor.
+~ W:Talimogene_laherparepvec
+
+@cy22_braf | gen pharm | skin.tumor | H | One wrong codon drives a melanoma, and a drug pushes back
+Codon 600 of BRAF mutates in a melanocyte
+The mutant kinase stays on without a growth signal
+MEK is phosphorylated
+ERK enters the nucleus and changes gene expression
+Melanoma cells pile up and spread
+Dabrafenib blocks the mutant kinase
+The tumor becomes resistant after six to seven months
+> About half of melanomas carry a BRAF codon 600 mutation, mostly V600E. A MEK inhibitor such as trametinib is given along with the BRAF inhibitor to delay resistance.
+~ W:Melanoma W:BRAF_(gene) W:Dabrafenib N:C82386 M:D020935 M:D019950 W:Trametinib
+
+@cy22_pdt | pharm biochem | skin.tumor | H | Light clears an actinic keratosis
+Aminolevulinic acid is spread on the rough patch
+Skin cells turn it into protoporphyrin IX
+A lamp shines on the patch and excites the porphyrin
+Energy passes to oxygen in the tissue
+Singlet oxygen attacks lipids, proteins and DNA
+The abnormal cells die
+> Photodynamic therapy borrows the heme pathway: extra aminolevulinic acid piles up as protoporphyrin. The same pigment makes skin burn in the sun in erythropoietic protoporphyria.
+~ W:Photodynamic_therapy M:D000622 W:Aminolevulinic_acid W:Methyl_aminolevulinate W:Actinic_keratosis W:Erythropoietic_protoporphyria
+
+@cy22_kerat | path | skin.tumor | H | A keratoacanthoma comes and goes
+A bump starts at a hair follicle on sun-exposed skin
+It swells to a large dome within weeks
+Over months the dome outgrows its nourishment
+Its cells undergo necrosis
+The dead dome sloughs off
+The skin heals with scarring
+> The crater full of keratin looks like squamous cell carcinoma, even under the microscope. Many shrink without treatment, but since some turn out to be invasive cancer, they are usually cut out whole.
+~ W:Keratoacanthoma N:C3146 M:D007636
+
+@cy22_marjolin | path | skin.tumor | L | What becomes of a neglected burn
+A burn injury leaves a chronic wound
+The skin stays inflamed for 10 to 25 years
+An ulcer spreads without pain and its edge turns outward
+Biopsy of center and margin shows squamous cell carcinoma
+The ulcer is cut out with 1 cm of skin around it
+> This is a Marjolin ulcer. Venous ulcers, draining bone infections and radiation scars can turn into the same cancer. Any chronic wound that starts to grow or change needs a biopsy.
+~ W:Marjolin's_ulcer
+
+@cy22_portwine | path gen | skin.tumor | H | A port-wine stain, from its origin to adulthood
+A single cell of the embryo gains a GNAQ mutation
+Capillaries in one patch of dermis form too wide
+The baby is born with a flat pink patch
+The color deepens to dark red or purple in childhood
+The adult's patch thickens and grows small lumps
+> A port-wine stain is a malformation and stays for life. An infantile hemangioma is a tumor: it grows after birth and then fades. A stain near the eye raises the question of Sturge-Weber syndrome.
+~ W:Port-wine_stain M:D019339 N:C3840 W:Sturge–Weber_syndrome W:Infantile_hemangioma
+
+@cy22_imiq | pharm immuno | skin.tumor | H | Imiquimod cream against an actinic keratosis
+The drug soaks into the rough patch
+Toll-like receptor 7 is switched on
+Immune cells release interferon-α, IL-6 and TNF-α
+Langerhans cells move to the local lymph nodes
+T cells are activated there
+The patch is gone after 12 to 16 weeks
+> Imiquimod does not attack virus or DNA itself; it wakes up innate immunity. That is why one cream works for genital warts, superficial basal cell carcinoma and actinic keratosis.
+~ W:Imiquimod M:D000077271 W:Actinic_keratosis W:Langerhans_cell

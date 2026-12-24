@@ -1,0 +1,230 @@
+@cy3_cgd | immuno path | imm.deficiency | H | A neutrophil swallows staphylococci it cannot kill
+NADPH oxidase lacks its gp91 subunit from birth
+A neutrophil engulfs Staphylococcus aureus
+No superoxide forms around the trapped bacteria
+The only hydrogen peroxide left comes from the staphylococci
+Bacterial catalase breaks this peroxide down
+The bacteria live on and the infection drags on
+Macrophages wall off the site as a granuloma
+> Germs without catalase hand the cell the peroxide it cannot make, so chronic granulomatous disease mostly lets in catalase-positive ones: S. aureus, Serratia, Burkholderia, Nocardia and Aspergillus.
+~ W:Chronic_granulomatous_disease O:microbiology/19-4-immunodeficiency W:Granuloma W:Neutrophil
+
+@cy3_lad | immuno gen | imm.deficiency | H | A newborn's cord stump is infected but holds no pus
+An ITGB2 mutation leaves white blood cells without CD18
+Bacteria infect the baby's umbilical stump
+Chemokines from the stump call neutrophils in the blood
+Selectins slow the neutrophils to a roll
+Lacking beta-2 integrins, they cannot stop and leave
+The bacteria multiply unopposed in the tissue
+Infection spreads through the body
+> In leukocyte adhesion deficiency type 1 the neutrophils are trapped in the blood, so their count is very high while the tissue has no pus. Late separation of the cord is the classic clue.
+~ W:Leukocyte_adhesion_deficiency W:Leukocyte_adhesion_deficiency-1 N:C4689 W:Leukocyte_extravasation
+
+@cy3_chediak | immuno path | imm.deficiency | H | Chediak-Higashi syndrome, from gene to failing organs
+A child inherits two faulty copies of LYST
+Traffic of material to the lysosomes goes wrong
+Oversized lysosomes fill the neutrophils
+Phagocytosed bacteria are not destroyed
+Pyogenic infections come back again and again
+Defective white cells divide uncontrollably, invading organs
+Fever, bleeding and organ failure threaten the child's life
+> The same traffic problem in pigment cells and platelets explains partial albinism and easy bleeding; peripheral neuropathy is the other clue. The lymphoma-like late stage is called the accelerated phase.
+~ W:Chédiak–Higashi_syndrome H:OMIM:214500 W:Phagolysosome
+
+@cy3_was | immuno gen | imm.deficiency | H | Wiskott-Aldrich syndrome in a boy, from birth onward
+He is born without the actin regulator WASp
+His spleen removes his defective, undersized platelets
+Petechiae and bruises appear
+Eczema develops at a few weeks of age
+Ear and sinus infections begin at about three months
+With age, autoimmune disease or lymphoma can follow
+> Eczema, small and few platelets, and infections in a boy point to the X-linked WAS gene. T cells without WASp cannot rearrange actin to form an immune synapse. IgM is low; IgA and IgE are high.
+~ W:Wiskott–Aldrich_syndrome H:OMIM:301000
+
+@cy3_xscid | immuno gen | imm.deficiency | H | A cytokine receptor defect leaves a boy defenseless
+A carrier mother passes a faulty IL2RG gene to her son
+His cytokine receptors lack a working common gamma chain
+Interleukin-7 can no longer signal through JAK3
+T-cell precursors do not multiply and survive
+B cells wait in vain for T-cell help
+He makes hardly any antibodies of his own
+Candida and Pneumocystis infect him in infancy
+> X-linked SCID is the most common form. T and NK cells are missing while B cells are present but do not work. Live vaccines can cause the very infection they should prevent.
+~ W:X-linked_severe_combined_immunodeficiency W:Interleukin_7 O:microbiology/19-4-immunodeficiency W:Severe_combined_immunodeficiency
+
+@cy3_genetherapy | gen immuno | imm.deficiency | L | Gene therapy for X-linked SCID cures, then harms
+Stem cells are taken from an affected infant's marrow
+A retrovirus delivers a normal IL2RG gene to them
+The new DNA lands beside the LMO2 oncogene
+The corrected cells are given back to the infant
+Working T cells develop and infections stop
+Three years on, the child has T-cell leukemia
+> Retroviruses integrate at places nobody chooses. Switching on a nearby oncogene this way is called insertional mutagenesis; newer vectors are built to lower the risk.
+~ W:X-linked_severe_combined_immunodeficiency W:Viral_vector W:Severe_combined_immunodeficiency W:Gene_therapy
+
+@cy3_trec | immuno gen | imm.deficiency | H | A newborn blood spot uncovers SCID
+Blood from the baby's heel dries on filter paper
+DNA is extracted from the dried spot
+Real-time PCR amplifies T-cell receptor excision circles
+The number of circles turns out far too low
+A blood count confirms that lymphocytes are scarce
+A donor's stem cells are transplanted by three months of age
+> A T cell leaves behind a small DNA circle when it rearranges its receptor genes in the thymus. Few circles mean few new T cells, whatever the gene behind the SCID.
+~ W:X-linked_severe_combined_immunodeficiency W:Newborn_screening W:Severe_combined_immunodeficiency N:C2561
+
+@cy3_c6 | immuno micro | imm.deficiency | H | Meningococci thrive in the blood of someone without C6
+Meningococci spread from the throat into the blood
+C3b settles on the bacterial surface
+C5 convertase cuts C5 into two pieces
+No C6 is there to bind C5b
+C9 is never drawn in to build a pore
+The bacteria escape lysis and multiply
+A purpuric rash breaks out that does not blanch
+> People who lack any of C5 to C9 have repeated Neisseria infections but handle most other germs well. CH50 measurement helps find the defect; vaccines against meningococci help protect them.
+~ W:Complement_membrane_attack_complex W:Complement_system W:Complement_deficiency W:Neisseria_meningitidis O:microbiology/26-2-bacterial-diseases-of-the-nervous-system
+
+@cy3_at | gen immuno | imm.deficiency | H | Ataxia-telangiectasia, from conception to the mid-teens
+A child inherits two faulty copies of the ATM gene
+He learns to walk on time, but keeps a wobbly gait
+Widened blood vessels appear on the whites of his eyes
+He starts to use a wheelchair for long distances
+Most of his neurologic problems stop getting worse
+> Usual ages: toddler years, 5 to 8, about 10, then 12 to 15. ATM helps repair broken DNA, so lymphoma and leukemia are frequent. Low IgA and other antibody defects bring sinus and lung infections.
+~ W:Ataxia–telangiectasia D:12704 M:D001260
+
+@cy3_bls | immuno gen | imm.deficiency | L | A missing master switch leaves a child short of CD4 cells
+Both copies of the CIITA gene are defective
+MHC class II genes are not transcribed
+Thymic epithelium cannot show class II molecules
+CD4+ T cells fail positive selection
+Few helper T cells reach the blood
+B cells get little help and antibody levels are low
+Severe infections strike the child
+> In bare lymphocyte syndrome type II the MHC genes themselves are intact; a transcription factor that turns them on is missing. CD8+ T cells depend on class I and still mature.
+~ W:Bare_lymphocyte_syndrome_type_II W:Bare_lymphocyte_syndrome W:CIITA W:Central_tolerance W:Thymus W:T_helper_cell
+
+@cy3_msmd | immuno micro | imm.deficiency | L | Live BCG vaccine spreads through a child's body
+A child without working IL-12 receptors gets the vaccine
+Macrophages engulf the injected mycobacteria
+The macrophages secrete IL-12
+T cells and NK cells cannot sense this signal
+Hardly any interferon-gamma is made
+The macrophages are not stimulated to kill their prey
+The vaccine strain disseminates through the body
+> A break anywhere in the loop between IL-12 and interferon-gamma leaves people open to mycobacteria and Salmonella. If the interferon-gamma receptor is missing, the interferon level in blood is high.
+~ W:Mendelian_susceptibility_to_mycobacterial_disease N:C176601 M:D053711
+
+@cy3_layers | micro | imm.hiv | H | An HIV particle, from its surface to its core
+Knobs of gp120
+Lipid bilayer taken from a host cell
+Matrix of p17
+Cone-shaped capsid of p24
+Two RNA strands bound to p7
+> gp41 crosses the lipid bilayer and anchors gp120. The env gene codes for gp160, which is cut into gp120 and gp41. The p24 antigen is what combination HIV tests look for.
+~ W:HIV W:Gp41 N:C17431
+
+@cy3_dcsign | micro immuno | imm.hiv | H | HIV travels from the genital lining to the whole body
+Virus in semen reaches a partner's mucosa
+Its gp120 binds DC-SIGN on a dendritic cell
+The dendritic cell carries it to a lymph node
+There the virus is handed over to CD4+ T cells
+Large amounts of virus pour into the blood
+Fever, rash and sore throat appear weeks after exposure
+> Dendritic cells can hand over HIV without being infected themselves. The person is most contagious during the early burst of virus, when antibody tests may still be negative.
+~ W:DC-SIGN W:Dendritic_cell W:HIV W:HIV/AIDS O:microbiology/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+
+@cy3_pyroptosis | immuno micro | imm.hiv | L | HIV kills a T cell it cannot use
+HIV enters a resting CD4+ T cell
+Copying of its genome breaks off partway
+Fragments of viral DNA are left in the cell
+The cell senses the foreign DNA
+An inflammasome activates caspase-1
+The cell dies in a burst of inflammation
+> Most dying CD4+ T cells in lymphoid tissue are bystanders like this one, not virus factories. Pyroptosis uses caspase-1 and causes inflammation; ordinary apoptosis does not.
+~ W:T_helper_cell W:HIV M:D000069292
+
+@cy3_window | micro immuno | imm.hiv | H | Working up a person who caught HIV three weeks ago
+Serum goes into a combined p24 antigen and antibody test
+The combined test is reactive
+A differentiation assay looks for HIV-1 and HIV-2 antibodies
+No antibodies to either virus are detected
+A nucleic acid test for viral RNA is ordered
+RNA is found, which proves acute infection
+> p24 and RNA appear before antibodies do. So a reactive combined test with a negative differentiation test may mean very early HIV, and a test for viral RNA settles it.
+~ W:Seroconversion W:HIV W:Diagnosis_of_HIV/AIDS O:microbiology/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+
+@cy3_resistance | micro pharm | imm.hiv | H | Skipped pills let HIV escape its drugs
+Daily treatment makes the viral load undetectable
+The patient begins to skip doses
+HIV resumes copying itself
+Reverse transcriptase makes an error it cannot correct
+The altered enzyme no longer responds to the drug
+This strain outgrows all others under treatment
+The viral load climbs although the pills are taken again
+> Combinations work because one virus rarely carries mutations against several drugs at once. Resistance to one drug often covers others of the same class.
+~ W:HIV_drug_resistance W:Management_of_HIV/AIDS W:HIV O:microbiology/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+
+@cy3_ccr5 | gen immuno | imm.hiv | H | A donor's gene variant rids a man of HIV
+The donor inherits two CCR5 genes with a 32-base deletion
+A premature stop codon cuts the donor's receptor short
+Donor stem cells go to a man with leukemia and HIV
+New CD4+ T cells grow without CCR5 on their surface
+HIV binds CD4 but lacks its usual co-receptor
+The virus finds no cells to enter and dies out
+> CCR5 delta 32 protects only against strains that use CCR5; strains that use CXCR4 can still get in. Maraviroc copies the effect by blocking CCR5.
+~ W:CCR5 W:Hematopoietic_stem_cell_transplantation W:Gene_therapy W:Innate_resistance_to_HIV W:HIV W:Management_of_HIV/AIDS
+
+@cy3_ritonavir | pharm | imm.hiv | H | Ritonavir makes a partner drug last
+Low-dose ritonavir is swallowed along with darunavir
+It inhibits CYP3A4 in the gut wall and liver
+Darunavir is metabolized more slowly
+The blood level of darunavir stays high
+HIV protease is blocked throughout the day
+Gag polyproteins stay uncut
+New virus particles cannot infect
+> The booster dose is too low to fight HIV itself. The same enzyme block raises the levels of other drugs, such as simvastatin, sildenafil and tacrolimus. Cobicistat is another booster.
+~ W:Ritonavir W:Darunavir W:HIV-1_protease W:Protease_inhibitor_(pharmacology) W:Cobicistat
+
+@cy3_pml | micro path | imm.hiv | H | A silent virus strips the brain of its white matter
+A healthy person catches JC virus without symptoms
+The virus settles in the kidneys for years
+Untreated HIV wears down cellular immunity
+JC virus becomes active in the brain
+Oligodendrocytes are destroyed
+Axons lose their myelin
+Clumsiness, weakness and visual loss progress
+> Progressive multifocal leukoencephalopathy shows white-matter lesions without contrast enhancement or mass effect; JC virus DNA in spinal fluid supports it. Natalizumab and rituximab are other triggers.
+~ W:Progressive_multifocal_leukoencephalopathy M:D007968 W:Oligodendrocyte W:HIV/AIDS W:Rituximab
+
+@cy3_toxo | micro path | imm.hiv | H | Undercooked meat causes seizures years later in AIDS
+A man eats meat that holds tissue cysts of Toxoplasma
+Digestive enzymes dissolve the cyst walls
+Freed parasites become tachyzoites in the gut lining
+Tachyzoites spread through the bloodstream
+Immune pressure turns them into slow bradyzoites
+HIV wipes out most of his CD4+ T cells
+Rapid division starts again in his brain
+Brain tissue is damaged and seizures begin
+> Toxoplasma encephalitis is usually an old infection waking up. It gives several ring-enhancing brain lesions; primary CNS lymphoma, driven by EBV, looks similar but tends to have fewer.
+~ W:Toxoplasma_gondii W:Toxoplasmosis W:Primary_central_nervous_system_lymphoma W:HIV/AIDS
+
+@cy3_kaposi | micro path | imm.hiv | H | A herpesvirus paints purple spots on a man with AIDS
+Human herpesvirus 8 is passed on in saliva
+A sound immune system keeps the virus latent
+HIV infection depletes his CD4+ T cells
+Infected cells proliferate and take on a spindle shape
+Slit-like vessels form between the spindle cells
+Red blood cells leak out into the tissue
+A dark purple nodule stands out on the skin
+> Kaposi sarcoma needs both human herpesvirus 8 and weak immunity. Latent viral protein LANA inhibits p53 and the retinoblastoma protein. Bacillary angiomatosis looks alike but is caused by Bartonella.
+~ W:Kaposi's_sarcoma W:Kaposi's_sarcoma-associated_herpesvirus N:C9087 W:HIV/AIDS W:Bacillary_angiomatosis
+
+@cy3_hand | path micro | imm.hiv | H | HIV rides into the brain and slows the mind
+Immune cells pick up HIV in the blood
+Infected cells carry it across the blood-brain barrier
+The virus infects microglia
+The microglia release toxins
+Neurons are driven into apoptosis
+Memory, attention and fine movements fail
+> HIV rarely infects neurons; they die from what infected macrophages and microglia release. Dementia comes late, when CD4 counts are low, and antiretroviral therapy can prevent or delay it.
+~ W:HIV-associated_neurocognitive_disorder O:microbiology/26-1-anatomy-of-the-nervous-system

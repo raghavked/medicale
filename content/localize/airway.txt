@@ -26,6 +26,18 @@
 %site t2 | Type II pneumocyte {type 2 pneumocyte, type ii alveolar cell} | 14 | Cuboidal | No | Gas exchange
 %site mac | Alveolar macrophage {dust cell, alveolar macrophages} | 14 | Simple squamous | No | Gas exchange
 %site bm | Alveolar basement membrane {basement membrane, alveolar capillary basement membrane} | 14 | Simple squamous | No | Gas exchange
+%site turb | Inferior turbinate {inferior nasal concha, inferior concha, turbinate, turbinates, nasal concha, nasal turbinate} | 1 | Ciliated columnar | No | Upper airway
+%site midmeat | Middle meatus {middle nasal meatus} | 1 | Ciliated columnar | No | Upper airway
+%site ethmoid | Ethmoid sinus {ethmoid air cells, ethmoid sinuses, ethmoidal sinus} | 1 | Ciliated columnar | No | Upper airway
+%site torus | Auditory tube opening {eustachian tube, auditory tube, eustachian tube opening, torus tubarius} | 2 | Ciliated columnar | Yes | Upper airway
+%site oroph | Oropharynx {oropharyngeal mucosa, back of the throat} | 3 | Stratified squamous | No | Upper airway
+%site postcric | Postcricoid area {postcricoid region, postcricoid mucosa} | 4 | Stratified squamous | No | Upper airway
+%site rul | Right upper lobe bronchus {eparterial bronchus, right upper lobar bronchus, right superior lobar bronchus} | 10 | Ciliated columnar | Yes | Lower conducting
+%site rml | Right middle lobe bronchus {middle lobe bronchus, right middle lobar bronchus} | 10 | Ciliated columnar | Yes | Lower conducting
+%site rll | Right lower lobe bronchus {right lower lobar bronchus, right inferior lobar bronchus} | 10 | Ciliated columnar | Yes | Lower conducting
+%site smooth | Bronchial smooth muscle {airway smooth muscle, bronchial muscle} | 10 | Ciliated columnar | Yes | Lower conducting
+%site glands | Bronchial mucous glands {bronchial submucosal glands, submucosal glands, mucous glands, bronchial glands, seromucous glands} | 10 | Ciliated columnar | Yes | Lower conducting
+%site kohn | Pores of Kohn {pore of kohn, kohn pores, alveolar pores, interalveolar pores} | 14 | Simple squamous | No | Gas exchange
 
 @l_air_epistaxis | anat path | pulm.upper | H | septum
 A 6-year-old boy bleeds from one nostril every few days in winter.
@@ -241,3 +253,237 @@ The same target is found in his kidneys.
 In the lung, antibody binds the thin layer between the lining cell and the capillary.
 > Antibodies to the alpha-3 chain of type IV collagen attack the basement membranes of lung and kidney (Goodpasture syndrome).
 ~ W:Goodpasture_syndrome N:C34649 D:9808
+
+@y_airway_oxymetazoline | pharm path | pulm.drugs | H | turb
+A 29-year-old man has used a nasal spray several times a day since a cold two weeks ago.
+Each dose works for a shorter time, and then his nose blocks up worse than before.
+He does not sneeze, and his nose does not run.
+The spray, oxymetazoline, narrows vessels through alpha receptors.
+The swelling sits on the lowest and largest of three curled shelves on the side wall of his nose.
+> Decongestant sprays used for more than a few days bring rebound congestion (rhinitis medicamentosa). Lasting swelling can leave the turbinates enlarged.
+~ W:Rhinitis_medicamentosa W:Oxymetazoline W:Nasal_concha W:Inferior_nasal_concha
+
+@y_airway_azelastine | pharm immuno | pulm.drugs | H | turb
+A 17-year-old girl has an itchy, runny nose and sneezes in fits every spring.
+She has dark rings under her eyes, and both nasal passages are narrow.
+Azelastine, sprayed into each nostril, blocks H1 receptors and helps within an hour.
+It must act on the scroll-shaped shelves of bone whose swollen lining fills her nose.
+The lowest pair, bones of their own and not parts of the ethmoid, do most of the warming and moistening.
+> Allergic rhinitis swells the turbinates. Azelastine is a second-generation H1 blocker that works right there as a spray.
+~ W:Azelastine W:Allergic_rhinitis W:Nasal_concha W:Inferior_nasal_concha W:Nasal_spray
+
+@y_airway_perforation | pharm path | pulm.drugs | H | septum
+A 38-year-old woman has sprayed a decongestant into her nose every day for years.
+Lately she hears a whistle each time she breathes through her nose.
+Crusts and streaks of blood come out on her handkerchief.
+Cocaine use and granulomatosis with polyangiitis can do the same damage.
+A hole now joins the right and left sides of her nose, close to the nostrils.
+> Drugs put into the nose for a long time can wear a hole in the septum. A small hole whistles; larger ones crust and bleed.
+~ W:Nasal_septum_perforation W:Cocaine
+
+@y_airway_aerd | pharm path | pulm.drugs | H | midmeat
+A 36-year-old woman has asthma and has lost much of her sense of smell.
+An hour after an ibuprofen tablet she wheezes, and her nose blocks up.
+Zileuton or montelukast helps, because she makes too many cysteinyl leukotrienes.
+A scope in her nose shows pale, painless sacs that move when touched.
+They come out of the ethmoid sinuses through the groove where the maxillary sinus drains.
+> Asthma, nasal polyps and reactions to aspirin or other NSAIDs form one syndrome. Ethmoid polyps reach the nose through the middle meatus.
+~ W:Aspirin-exacerbated_respiratory_disease W:Nasal_polyp W:Maxillary_sinus W:Asthma
+
+@y_airway_thrush | pharm micro | pulm.drugs | H | oroph
+A 44-year-old woman takes a new inhaler every day to prevent asthma attacks.
+A month later her voice is rough and her mouth is sore, with red patches that grow a yeast.
+A spacer and rinsing her mouth after each dose would have lowered this risk.
+Much of the steroid never reached her lungs; it hit a wall on the way and stayed there.
+That wall lies behind the mouth, between the soft palate and the top of the epiglottis.
+> Inhaled steroid that lands in the oropharynx causes thrush and a hoarse voice. A spacer and rinsing keep the drug off the mucosa.
+~ W:Pulmonary_drug_delivery W:Oral_candidiasis W:Asthma N:C12762 M:D009960
+
+@y_airway_tiotropium | pharm physio | pulm.drugs | H | smooth
+A 66-year-old man with COPD inhales a drug once a day to keep his airways open.
+His mouth is dry, a common side effect.
+The drug keeps acetylcholine, released from parasympathetic fibers, off M3 receptors.
+It is tiotropium, which lasts for about 24 hours.
+Its target cells form two ribbons that spiral around the airway in opposite directions.
+> Vagal acetylcholine tightens airway smooth muscle through M3 receptors. Ipratropium blocks this for hours, tiotropium for a day.
+~ W:Tiotropium_bromide W:Bronchoconstriction W:Bronchus W:Ipratropium_bromide
+
+@y_airway_propranolol | pharm physio | pulm.drugs | H | smooth
+A 31-year-old woman with mild asthma starts propranolol to prevent migraine.
+Two days later she wheezes, and her albuterol hardly helps.
+Albuterol needs a receptor that is now blocked, one that is coupled to Gs.
+Without it, cAMP and protein kinase A no longer rise in the cells that set airway width.
+These contractile cells lie between the lining of the airway and its plates of cartilage.
+> Beta-2 receptors raise cAMP and relax airway smooth muscle. Nonselective beta blockers take that away and can set off bronchospasm in asthma.
+~ W:Propranolol W:Discovery_and_development_of_beta2_agonists O:pharmacology/19-3-beta-adrenergic-blockers W:Bronchus W:Bronchoconstriction
+
+@y_airway_nitric | pharm physio | pulm.drugs | H | alv
+A newborn who breathed in meconium stays blue in spite of a ventilator.
+Pressure in his pulmonary arteries is very high.
+He is given a gas that relaxes vascular smooth muscle; hemoglobin soon inactivates it.
+His oxygen level rises, and his systemic blood pressure does not fall.
+Blood now flows to the tiny end chambers that still fill with air, the only ones the gas can reach.
+> Inhaled nitric oxide widens only the vessels next to ventilated alveoli. That improves V/Q matching and spares the systemic pressure.
+~ W:Meconium_aspiration_syndrome W:Portopulmonary_hypertension W:Acute_respiratory_distress_syndrome W:Persistent_fetal_circulation
+
+@y_airway_betamethasone | pharm physio | pulm.drugs | H | t2
+A woman in preterm labor at 30 weeks gets betamethasone injections.
+The drug is meant for her baby, not for her.
+It speeds up the maturing of certain cells in the fetal lung.
+They make more mRNA for the proteins needed to build surfactant.
+These cells are cuboidal and share the wall of the air sac with thin, flat neighbors.
+> Steroids given to the mother before a preterm birth push type II pneumocytes to mature and make surfactant, so fewer babies get respiratory distress syndrome.
+~ W:Antenatal_steroid W:Pulmonary_alveolus M:D056809 W:Lung
+
+@y_airway_amiodarone | pharm path | pulm.drugs | H | mac
+A 71-year-old man has taken a drug for ventricular arrhythmias for a year.
+He has a dry cough and is more and more short of breath.
+CT shows lung infiltrates that look unusually dense.
+His thyroid and liver tests have also become abnormal, two known effects of amiodarone.
+A lung biopsy shows free-moving scavenger cells of the airspace that have turned foamy.
+> Foamy macrophages show that a patient has taken amiodarone, but do not prove that it did the harm. The drug can cause interstitial pneumonitis and fibrosis.
+~ W:Pulmonary_toxicity W:Amiodarone W:Alveolar_macrophage
+
+@y_airway_squamous | path | pulm.tumor | H | rul
+A 68-year-old man with 50 years of smoking coughs up blood.
+His serum calcium is high, and his parathyroid hormone is low.
+CT shows a mass near the hilum with a hollow, dead center.
+Biopsy shows keratin pearls in a tumor that grew from the lining of an airway.
+That airway branches off about 2 cm past the carina and runs above the right pulmonary artery.
+> Squamous cell carcinoma arises in the larger, central bronchi, may hollow out, and can make PTHrP. Bronchi of smokers first show squamous metaplasia.
+~ W:Squamous-cell_carcinoma_of_the_lung N:C3493 W:Squamous-cell_carcinoma W:Bronchus W:Parathyroid_hormone-related_protein
+
+@y_airway_carcinoid | path | pulm.tumor | H | lmain
+A 42-year-old woman who has never smoked coughs up blood from time to time.
+She has had pneumonia three times this year, always on the same side.
+Biopsy shows uniform cells with stippled chromatin, few mitoses and no necrosis.
+This neuroendocrine tumor is blocking a central airway.
+The blocked tube is about 5 cm long and passes under the arch of the aorta.
+> A typical carcinoid is a low-grade neuroendocrine tumor, most often in the central airways. It bleeds, and it blocks the airway, so pneumonia follows.
+~ W:Typical_pulmonary_carcinoid_tumour N:C4038 W:Neuroendocrine_tumor W:Bronchus
+
+@y_airway_hpv16 | path micro | pulm.tumor | H | tonguebase
+A 52-year-old man who has never smoked finds a painless lump in his neck.
+The node holds squamous cell carcinoma that stains strongly for p16.
+The tumor carries DNA of human papillomavirus type 16.
+Both palatine tonsils are normal, but there is more lymphoid tissue of this kind in the throat.
+The cancer sits behind the V-shaped terminal sulcus, in front of the epiglottis.
+> HPV 16 favors the lymphoid tissue of the oropharynx: the palatine tonsils and the base of the tongue. A neck node may be the first sign.
+~ W:HPV-positive_oropharyngeal_cancer N:C12228 N:C32988 W:Tongue
+
+@y_airway_plummer | path nutr | pulm.tumor | L | postcric
+A 56-year-old woman has had trouble swallowing solid food for years.
+She is pale, with a smooth red tongue and spoon-shaped nails.
+Her ferritin is low, and a thin web narrows the top of her esophagus.
+Now she has a squamous cell carcinoma, a known risk of this syndrome.
+It lies in the lowest pharynx, directly behind the larynx and in line with its ring-shaped cartilage.
+> Plummer-Vinson syndrome joins iron deficiency, an upper esophageal web and dysphagia. It raises the risk of cancer of the pharynx and esophagus.
+~ W:Plummer–Vinson_syndrome H:ORPHA:54028 N:C54221 N:C8185 W:Hypopharyngeal_cancer
+
+@y_airway_piriform | path anat | pulm.tumor | L | piriform
+A 63-year-old man who smokes and drinks heavily has had a sore throat for months.
+The pain is always at one spot and spreads to his ear.
+A firm lymph node in the neck was the first thing he noticed; his voice is still clear.
+Biopsy shows squamous cell carcinoma of the hypopharynx.
+It fills a pear-shaped pocket between the arytenoid and the lamina of the thyroid cartilage.
+> Tumors of the hypopharynx hide well. Half of patients first notice a neck node, and the voice changes late.
+~ W:Hypopharyngeal_cancer N:C33439 N:C4943 M:D056144
+
+@y_airway_curschmann | path histo | pulm.obstruct | H | glands
+A 21-year-old woman has attacks of wheezing and a tight chest.
+Between attacks she is well.
+Her sputum holds crystals that come from eosinophils.
+It also holds coiled plugs of mucus with a central core, some 2 cm long.
+They are casts of the ducts of structures in the airway wall that secrete mucus.
+> Curschmann spirals are mucus casts from the gland ducts of bronchi. In asthma they often turn up together with Charcot-Leyden crystals.
+~ W:Curschmann's_spirals W:Charcot–Leyden_crystals W:Asthma W:Bronchus
+
+@y_airway_popcorn | path | pulm.obstruct | H | bron
+A 48-year-old man makes butter flavoring in a factory and has a dry cough.
+Over months he becomes short of breath, and he wheezes.
+FEV1/FVC is low and hardly changes after a bronchodilator; his chest film is normal.
+The vapor he breathes at work contains diacetyl.
+Scar tissue is closing the small tubes that lie just beyond the last cartilage.
+> Bronchiolitis obliterans scars the bronchioles shut. Besides diacetyl, chronic rejection of a transplanted lung is a classic cause.
+~ W:Bronchiolitis_obliterans W:Occupational_lung_disease W:Lung_transplantation W:Bronchus
+
+@y_airway_abpa | path immuno | pulm.obstruct | H | seg
+A 33-year-old woman with long-standing asthma gets worse in spite of her inhalers.
+Antibiotics do not help, and she coughs up brown plugs.
+Her blood shows many eosinophils and a very high IgE.
+A mold that grows in soil has set off a hypersensitivity reaction in her airways.
+CT shows wide tubes near the hilum; they have cartilage plates, and each one serves part of a lung.
+> Allergic bronchopulmonary aspergillosis can widen the central bronchi for good. Think of it when asthma or cystic fibrosis worsens with brown plugs and high IgE.
+~ W:Allergic_bronchopulmonary_aspergillosis W:Bronchiectasis W:Bronchus
+
+@y_airway_maxillary | anat micro | pulm.upper | H | maxsinus
+A 40-year-old man has had thick green discharge from his nose for ten days.
+One cheek aches, and the pain gets worse when he bends forward.
+It began soon after an abscess at the root of an upper molar.
+Pus collects because the drain is high on the inner wall, so gravity does not help while he stands.
+The infected space lies below the orbit and is the largest of its kind.
+> The maxillary sinus drains high into the middle meatus, and the roots of the upper molars reach its floor. A dental infection can spread into it.
+~ W:Maxillary_sinus W:Sinusitis
+
+@y_airway_orbital | anat micro | pulm.upper | H | ethmoid
+A 7-year-old boy with a bad cold now has fever and a red, swollen eyelid.
+Moving the eye hurts, and it cannot move fully.
+The eye bulges forward, and his sight is getting worse.
+The infection spread sideways through a paper-thin plate of bone.
+It came from a cluster of small air cells between the upper nose and the orbit.
+> Only the thin lamina papyracea separates the ethmoid sinus from the orbit. Painful eye movement and a bulging eye mean orbital cellulitis.
+~ W:Orbital_cellulitis W:Orbital_septum W:Ethmoid_sinus W:Sinusitis
+
+@y_airway_pertussis | micro path | pulm.upper | H | trachea
+A 5-year-old girl without vaccines had a mild cold two weeks ago.
+Now she coughs in long fits, gasps in loudly at the end, and then vomits.
+Her lymphocyte count is very high.
+A gram-negative coccobacillus holds on to cilia, and its cell wall fragment kills the ciliated cells.
+That toxin is named after the large tube with C-shaped rings that leads down from the larynx.
+> Bordetella pertussis sticks to cilia; its tracheal cytotoxin then destroys the ciliated cells. Coughing is the only way left to clear mucus.
+~ W:Whooping_cough W:Bordetella_pertussis W:Tracheal_cytotoxin O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract W:Respiratory_tract W:Trachea
+
+@y_airway_tooth | anat path | pulm.chest | H | rll
+A 58-year-old man gets drunk and breaks a dental crown in a fall.
+Over the next months he has pneumonia three times, always in the same place.
+A chest film shows a small, dense object with haze beyond it.
+The object took the wider and steeper path at the point where the trachea splits.
+It then fell on down and now blocks the airway that feeds the five segments at the base of the lung.
+> In adults, inhaled objects tend to end up in the right lower lobe, because the right main bronchus is wider and steeper than the left.
+~ W:Foreign_body_aspiration W:Bronchiectasis W:Bronchus W:Bronchopulmonary_segment
+
+@y_airway_middlelobe | anat path | pulm.chest | L | rml
+A 60-year-old woman has had a cough and one slow pneumonia after another.
+Films taken a year apart show the same small wedge of collapsed lung.
+The collapsed part lies between the horizontal and the oblique fissure.
+Enlarged lymph nodes press on the airway that supplies it.
+The left lung has no airway of this name.
+> Pressure from lymph nodes can collapse the right middle lobe again and again. This is middle lobe syndrome; scarring and bronchiectasis may follow.
+~ W:Atelectasis M:D008878 D:2810 N:C12286 W:Bronchus
+
+@y_airway_kohn | anat physio | pulm.chest | L | kohn
+A plug of mucus blocks one small airway in a 25-year-old man.
+The lung beyond the plug does not collapse, because air comes in from its neighbors.
+A newborn does not have this way around; it develops at 3 to 4 years of age.
+In lobar pneumonia, bacteria and fibrin use the same route to spread.
+The route is a set of small holes in the walls between air sacs that touch.
+> Pores of Kohn join neighboring alveoli. They help to prevent collapse, but they also let pneumonia spread through a lobe.
+~ W:Pores_of_Kohn W:Collateral_ventilation W:Pulmonary_alveolus
+
+@y_airway_cleft | anat path | pulm.birth | H | torus
+A 2-year-old girl has had one middle ear infection after another.
+Her hearing is poor, and her speech is late and sounds nasal.
+She was born with a cleft palate.
+The tensor and levator veli palatini cannot do their work, so secretions stay behind her eardrum.
+The passage that they should pull open ends on the side wall behind the nose.
+> The palate muscles open the auditory tube with each swallow. In cleft palate they fail, so fluid and infection build up in the middle ear.
+~ W:Hypernasal_speech W:Cleft_lip_and_cleft_palate W:Eustachian_tube N:C12500 N:C33225
+
+@y_airway_stenosis | path anat | pulm.birth | H | subglottis
+A boy born at 26 weeks needed a breathing tube for many weeks.
+He is now 5 months old, and each breath in makes a harsh, high sound.
+He has no fever, and he has not had a cold.
+The tube injured the lining where a full ring of cartilage leaves no room for swelling.
+A scar now narrows the airway between the vocal cords and the lower edge of that ring.
+> Long intubation is the main cause of subglottic stenosis in children. The ring-shaped cricoid leaves scar and swelling no way to grow but inward.
+~ W:Subglottic_stenosis M:D003413 N:C32400 W:Larynx W:Stridor

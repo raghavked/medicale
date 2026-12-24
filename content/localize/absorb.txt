@@ -1,0 +1,271 @@
+%map absorb | Where the gut takes it up | Main place | What it is | Has to do with
+%levels Mouth and esophagus | Stomach | Duodenum | Jejunum | End of the ileum | Colon | Rectum | Blood and liver
+%site hapto | Haptocorrin {r-protein, r protein, r factor, r-factor, transcobalamin i, transcobalamin 1} | 1 | Protein | B vitamins
+%site amyl | Salivary amylase {ptyalin, salivary alpha-amylase, amylase} | 1 | Protein | Sugar and starch
+%site eoe | Eosinophilic esophagitis {eoe} | 1 | Disease | Inflammation
+%site if | Intrinsic factor {gastric intrinsic factor} | 2 | Protein | B vitamins
+%site aig | Autoimmune gastritis {autoimmune atrophic gastritis, atrophic gastritis, type a gastritis, autoimmune metaplastic atrophic gastritis, pernicious anemia} | 2 | Disease | Inflammation
+%site ppi | Proton pump inhibitor {ppi, ppis, omeprazole, esomeprazole, pantoprazole, lansoprazole, proton pump inhibitors} | 2 | Drug | Acid
+%site dmt | Divalent metal transporter 1 {dmt1, dmt-1, nramp2, slc11a2} | 3 | Protein | Iron
+%site celiac | Celiac disease {coeliac disease, celiac sprue, gluten-sensitive enteropathy} | 3 | Disease | Inflammation
+%site secretin | Secretin | 3 | Protein | Acid
+%site folate | Folate {folic acid, vitamin b9} | 4 | Small molecule | B vitamins
+%site sglt | SGLT1 {sodium-glucose cotransporter 1, sodium-glucose cotransporter, sodium-glucose transporter 1} | 4 | Protein | Sugar and starch
+%site eatl | Enteropathy-associated T-cell lymphoma {eatl, enteropathy associated t-cell lymphoma} | 4 | Disease | Inflammation
+%site cubam | Cubam {cubilin, cubam receptor, cubilin-amnionless, intrinsic factor receptor} | 5 | Protein | B vitamins
+%site asbt | Ileal bile acid transporter {asbt, ibat, slc10a2, apical sodium-dependent bile acid transporter, bile acid transporter, bile salt transporter} | 5 | Protein | Bile
+%site crohn | Crohn disease {crohn's disease, crohns disease, regional enteritis} | 5 | Disease | Inflammation
+%site lactulose | Lactulose | 6 | Drug | Gut germs
+%site sulfa | Sulfasalazine | 6 | Drug | Gut germs
+%site scfa | Short-chain fatty acids {short chain fatty acid, short-chain fatty acid, scfa, scfas, butyrate, butyric acid} | 6 | Small molecule | Gut germs
+%site vitk | Vitamin K2 from gut germs {vitamin k, vitamin k2, menaquinone, menaquinones} | 6 | Small molecule | Gut germs
+%site micro | Microscopic colitis {collagenous colitis, lymphocytic colitis} | 6 | Disease | Inflammation
+%site uc | Ulcerative colitis {uc} | 7 | Disease | Inflammation
+%site mesal | Mesalamine suppository {mesalamine, mesalazine, 5-asa, mesalazine suppository, 5-aminosalicylic acid} | 7 | Drug | Inflammation
+%site hepcidin | Hepcidin | 8 | Protein | Iron
+%site aih | Autoimmune hepatitis {aih} | 8 | Disease | Inflammation
+%site inflix | Infliximab {remicade} | 8 | Drug | Inflammation
+%site sofos | Sofosbuvir {sovaldi} | 8 | Drug | Virus
+
+@y_absorb_eoe | path immuno | gi.inflame | H | eoe
+A 24-year-old man eats slowly and washes every bite down with water.
+Tonight a piece of steak is stuck behind his breastbone.
+He has had asthma since childhood, and a trial of acid suppression did little.
+Endoscopy shows stacked rings and long furrows.
+Biopsy finds 40 white cells with bright red granules per high-power field.
+> Fifteen or more eosinophils per high-power field in the esophagus make the diagnosis. IL-13 makes the epithelium release eotaxin-3, which calls them in.
+~ W:Eosinophilic_esophagitis W:Eosinophil W:Asthma
+
+@y_absorb_aig | path immuno | gi.inflame | H | aig
+A 31-year-old woman with Hashimoto thyroiditis has an iron deficiency that pills do not correct.
+She does not bleed, and her duodenal biopsy is normal.
+Her antral G cells are overactive, yet her stomach juice holds almost no acid.
+Her blood contains antibodies against parietal cells.
+In years to come she may lose vitamin B12 too, and carcinoid tumors may grow from ECL cells.
+> Without parietal cells there is no acid and no intrinsic factor. Iron deficiency tends to show up at a younger age than the B12 deficiency.
+~ W:Atrophic_gastritis W:Pernicious_anemia W:Iron-deficiency_anemia
+
+@y_absorb_celiac | path immuno | gi.inflame | H | celiac
+A 27-year-old woman has bloating, loose stools and iron deficiency anemia.
+Itchy blisters come and go on her elbows and knees.
+She carries HLA-DQ2, and her IgA against tissue transglutaminase is high.
+Biopsy just past the stomach shows flat villi and deep crypts.
+She must give up wheat, barley and rye for life.
+> Gluten sets off T cells that flatten the villi, and iron uptake suffers. The itchy rash is dermatitis herpetiformis.
+~ W:Coeliac_disease W:Dermatitis_herpetiformis
+
+@y_absorb_eatl | path | gi.inflame | L | eatl
+A 62-year-old man has kept a strict diet without wheat, barley or rye for years.
+Now pain, diarrhea and weight loss are back, with fevers and night sweats.
+His bowel perforates, and the surgeon removes a segment with a deep ulcer.
+The villi next to the ulcer are flat.
+The ulcer is full of malignant cells that carry CD103 and came from T cells of the epithelium.
+> When a well-treated celiac patient suddenly gets worse, think of a tumor of the intraepithelial T cells. The jejunum is its usual place.
+~ W:Enteropathy-associated_T-cell_lymphoma M:D058527 N:C39610 W:Coeliac_disease
+
+@y_absorb_crohn1 | path | gi.inflame | H | crohn
+A 22-year-old smoker has had cramps in the right lower belly for six months.
+He passes loose stools without blood and has lost weight.
+Barium leaves only a thin string of contrast in a narrowed loop of bowel.
+At surgery, fat from the mesentery has crept around that loop.
+The whole wall is inflamed and holds granulomas without necrosis.
+> Transmural inflammation leads to strictures and fistulas. The terminal ileum is the most common site.
+~ W:Crohn's_disease W:String_sign W:Mesentery
+
+@y_absorb_crohn2 | path nutr | gi.inflame | H | crohn
+A 35-year-old woman has her second kidney stone, made of calcium oxalate.
+She also has cholesterol gallstones, although she is young and slim.
+Unabsorbed fat in her colon ties up calcium, so oxalate is free to be taken up.
+Too few bile acids return to her liver.
+Between two inflamed stretches of her bowel lies healthy bowel, and a fistula leads to the bladder.
+> A sick ileum loses bile acids and fat. That gives gallstones and, if the colon is intact, oxalate kidney stones.
+~ W:Crohn's_disease W:Kidney_stone_disease
+
+@y_absorb_uc | path immuno | gi.inflame | H | uc
+A 33-year-old man itches all over, and his alkaline phosphatase is high.
+Imaging shows bile ducts that are narrowed and widened by turns, like beads.
+On questioning, he admits to months of loose stools with blood and mucus.
+His serum is positive for p-ANCA, and he has never smoked.
+Removing his colon would cure the bowel disease but would not change the course of the duct disease.
+> Most people with primary sclerosing cholangitis also have ulcerative colitis. Colectomy cures only the gut part.
+~ W:Ulcerative_colitis W:Primary_sclerosing_cholangitis
+
+@y_absorb_micro | path | gi.inflame | H | micro
+A 67-year-old woman has chronic watery diarrhea of unknown origin.
+Her symptoms were first put down to irritable bowel syndrome.
+Colonoscopy looks normal from end to end.
+The doctor takes a biopsy all the same.
+Under the surface epithelium lies a thick band of collagen.
+> Normal colonoscopy, abnormal biopsy. One form has a collagen band, the other lymphocytes in the epithelium; budesonide treats both.
+~ M:D046728 M:D046729 N:C27021 W:Budesonide W:Irritable_bowel_syndrome
+
+@y_absorb_aih | path immuno | gi.inflame | H | aih
+A 45-year-old woman is tired, her small joints ache, and her periods have stopped.
+Transaminases are ten times normal, while alkaline phosphatase is normal.
+Tests for viruses are negative, and total IgG is high.
+Her serum reacts with smooth muscle and with nuclei.
+Biopsy shows many plasma cells, and prednisone helps her.
+> High IgG and antibodies to smooth muscle point here. Antibodies to mitochondria would suggest primary biliary cholangitis instead.
+~ W:Autoimmune_hepatitis N:C176731
+
+@y_absorb_ppi | pharm | gi.drugs | H | ppi
+A 58-year-old man has taken the same capsule for heartburn for eight years.
+He now has cramps, and his serum magnesium is low.
+He once had C. difficile colitis while he was on it.
+The drug turns active only in strong acid, inside one kind of cell.
+It then binds the H+/K+ ATPase for good, so its effect outlasts its level in the blood.
+> The proton pump is the last step of acid secretion, so blocking it works better than blocking histamine receptors.
+~ W:Proton-pump_inhibitor W:Omeprazole W:Magnesium_deficiency
+
+@y_absorb_lactulose | pharm | gi.drugs | H | lactulose
+A 61-year-old man with cirrhosis is confused, and his hands flap.
+He gets a sweet syrup that human enzymes cannot split.
+It passes the small bowel unabsorbed and keeps water in the lumen.
+Germs ferment it, and the contents of the bowel turn acidic.
+Ammonia becomes ammonium, which cannot diffuse back into the blood.
+> Acid in the colon traps ammonia as NH4+. The goal is a few soft stools a day and a clear head.
+~ W:Lactulose W:Hepatic_encephalopathy
+
+@y_absorb_sulfa | pharm | gi.drugs | H | sulfa
+A 34-year-old man has both rheumatoid arthritis and bloody diarrhea from an inflamed colon.
+One drug by mouth is chosen to treat both.
+A year later his red cells are large, his folate is low, and his wife cannot conceive.
+His sperm count is low, and it should recover when he stops the drug.
+The tablet does little for his bowel until bacteria split it into two active halves.
+> Colon bacteria free 5-aminosalicylic acid, which stays in the gut, and sulfapyridine, which is absorbed.
+~ W:Sulfasalazine M:D012460 W:Rheumatoid_arthritis W:Folate_deficiency
+
+@y_absorb_mesal | pharm | gi.drugs | H | mesal
+A 29-year-old woman feels a constant urge to go but passes only a little blood and mucus.
+Endoscopy finds inflammation in the last few inches of the bowel and nowhere higher.
+Her doctor wants the drug to touch the sick mucosa directly.
+A relative takes a pill that carries the same active part, joined to a sulfa drug.
+Hers has no sulfa part, needs no bacteria to free it, and is not swallowed.
+> For proctitis, 5-aminosalicylic acid works best when it is placed right where the disease is.
+~ W:Management_of_ulcerative_colitis W:Mesalazine W:Sulfasalazine W:Ulcerative_colitis
+
+@y_absorb_inflix | pharm immuno | gi.drugs | H | inflix
+A 26-year-old woman has a fistula from her bowel to her skin that will not close.
+Before the new treatment, she is tested for latent tuberculosis.
+The drug drips slowly into a vein every few weeks.
+Its tips come from a mouse and its stem from a human.
+It ties up a cytokine both free in plasma and on the outside of T cells.
+> The antibody neutralizes TNF-alpha. Without TNF, latent tuberculosis can wake up, so screening comes first.
+~ W:Infliximab W:TNF_inhibitor W:Crohn's_disease
+
+@y_absorb_sofos | pharm micro | gi.drugs | H | sofos
+A 55-year-old man learns that an RNA virus has lived in his body for 30 years.
+Interferon used to be the treatment; now he takes tablets for a few weeks.
+He is first screened for hepatitis B, which may flare.
+His amiodarone is a problem, since the pair can slow the heart dangerously.
+Inside infected cells the drug becomes a false uridine nucleotide that stops the NS5B polymerase.
+> Names that end in -buvir block the NS5B polymerase of hepatitis C. Those that end in -asvir block NS5A.
+~ W:Sofosbuvir N:C101263 M:D000069474 W:Ledipasvir
+
+@y_absorb_asbt | pharm physio | gi.drugs | L | asbt
+A girl with cholestasis suffers from severe itching.
+A new drug inhibits one membrane protein in her gut.
+Less of its load returns to her liver, serum levels fall, and more is lost in the feces.
+People who are born without the protein have watery diarrhea and fatty stools.
+It depends on sodium, and its load is just what the resin cholestyramine binds.
+> About 95% of bile acids are taken back at the end of the ileum. Block the carrier or bind its cargo, and the body loses bile acids.
+~ W:Bile_acid_malabsorption N:C177170 H:OMIM:613291 W:Colestyramine
+
+@y_absorb_if | nutr path | multi.nutrition | H | if
+A 64-year-old man lost an organ to cancer five years ago and skipped his follow-up.
+He eats meat every day, but now he is pale and his feet are numb.
+His red cells are very large, and methylmalonic acid is high.
+No antibodies are found, and his small bowel is healthy.
+Injections help; what his body can no longer make is a glycoprotein that escorts a vitamin.
+> Total gastrectomy removes the parietal cells. The liver holds B12 for years, so the deficiency comes late.
+~ W:Gastrectomy W:Intrinsic_factor W:Pernicious_anemia W:Vitamin_B12_deficiency W:Vitamin_B12
+
+@y_absorb_folate | nutr biochem | multi.nutrition | H | folate
+A 49-year-old man drinks heavily and hardly ever eats vegetables.
+He is tired, and his mouth is sore.
+His red cells are large, and some neutrophils have six lobes.
+Homocysteine is high, but methylmalonic acid is normal.
+The nutrient he lacks comes in through a carrier that needs protons.
+> Homocysteine rises in both folate and B12 deficiency. Only B12 deficiency also raises methylmalonic acid.
+~ W:Folate_deficiency W:Folate M:D058979 W:Megaloblastic_anemia W:White_blood_cell_differential
+
+@y_absorb_vitk | nutr | multi.nutrition | H | vitk
+A 70-year-old woman eats little and has been on broad antibiotics for weeks.
+Now her gums bleed, and she bruises easily.
+Her prothrombin time is long, while the PTT is almost normal.
+Her liver is healthy but turns out clotting factors that lack gamma-carboxylation.
+Newborns run short in the same way, as few bacteria live in their bowel yet.
+> Leafy greens give K1, and colon bacteria add K2. Factor VII has the shortest half-life, so the PT rises first.
+~ W:Vitamin_K_deficiency W:Vitamin_K2 W:Large_intestine N:C943 N:C1658
+
+@y_absorb_hepcidin | nutr physio | multi.nutrition | H | hepcidin
+A 52-year-old woman with active rheumatoid arthritis is anemic.
+She takes iron pills every day, but they do not help.
+Her serum iron is low, although her macrophages are full of iron.
+Interleukin-6 drives the culprit up through the JAK/STAT pathway.
+It binds ferroportin and sends it off to be destroyed.
+> Inflammation raises hepcidin. Gut cells and macrophages then keep their iron, and the red cells go without.
+~ W:Hepcidin W:Human_iron_metabolism
+
+@y_absorb_amyl | physio biochem | gi.normal | H | amyl
+A student chews a piece of plain bread for two minutes without swallowing.
+Slowly it begins to taste sweet.
+Iodine no longer turns the chewed bread as dark as it does fresh bread.
+The protein at work cuts alpha-1,4 bonds.
+Once the bite is swallowed, stomach acid will shut it down.
+> Starch digestion starts in the mouth, stops in the stomach, and goes on in the duodenum with the enzyme from the pancreas.
+~ W:Alpha-amylase W:Amylase O:anatomy-and-physiology-2e/23-3-the-mouth-pharynx-and-esophagus W:Lugol's_iodine
+
+@y_absorb_dmt | physio nutr | gi.normal | H | dmt
+Cells from the gut lining are bathed in a solution of labeled ions.
+In their 3+ form, hardly any of the ions get into the cells.
+Once they are reduced to the 2+ form, uptake climbs.
+Acid in the bath helps as well, since a proton comes in with each of the ions.
+In women who are anemic from heavy periods, the cells make more of this protein.
+> Iron must be ferrous (Fe2+) to enter through DMT1. Vitamin C helps, and most uptake happens in the duodenum.
+~ W:Human_iron_metabolism W:Natural_resistance-associated_macrophage_protein W:Iron_in_biology W:Iron-deficiency_anemia
+
+@y_absorb_sglt | physio | gi.normal | H | sglt
+A 5-year-old with cholera pours out watery stool by the liter.
+Salt water alone does not stay in him.
+With a spoonful of sugar in the drink, salt and water are taken up even while the diarrhea goes on.
+The sugar climbs into the cell against its gradient, driven by the sodium gradient that a pump on the other side keeps up.
+Babies born without this carrier get severe diarrhea from breast milk but do well on fructose.
+> Two sodium ions ride in with each glucose or galactose, and water follows. That is why rehydration salts contain sugar.
+~ W:Oral_rehydration_therapy W:Glucose-galactose_malabsorption W:Symporter W:Glucose W:Cholera
+
+@y_absorb_scfa | physio nutr | gi.normal | H | scfa
+Volunteers eat a diet rich in fiber, which no human enzyme can split.
+Their breath soon contains hydrogen, and they pass more gas.
+Their stool becomes more acidic, and the mucosa secretes bicarbonate against it.
+Part of the fiber is still turned into calories.
+The product is the main fuel of the cells that line the large bowel.
+> Bacteria turn fiber into acetate, propionate and butyrate. Butyrate feeds the colon cells.
+~ W:Large_intestine W:Butyric_acid W:Dietary_fiber W:Gut_microbiota O:anatomy-and-physiology-2e/23-5-the-small-and-large-intestines
+
+@y_absorb_hapto | path physio | gi.pancreas | L | hapto
+A 57-year-old man with chronic pancreatitis has greasy stools and numb feet.
+His vitamin B12 is low, although his stomach and ileum are healthy.
+Pancreatic enzymes with his meals ease the fatty stools.
+Without proteases, the vitamin had stayed locked to its first escort.
+That escort had shielded it from acid on the way through the stomach.
+> Haptocorrin from saliva guards B12 in the stomach. Pancreatic proteases must cut it before intrinsic factor can take over.
+~ W:Haptocorrin W:Intrinsic_factor W:Cubam W:Chronic_pancreatitis W:Exocrine_pancreatic_insufficiency
+
+@y_absorb_secretin | physio path | gi.pancreas | H | secretin
+A 50-year-old man who drinks heavily has had belly pain for years.
+CT is unclear, so the doctors test how well his pancreas can work.
+They inject a hormone and collect juice through a tube.
+The juice contains far too little bicarbonate.
+In healthy people, S cells release this hormone when acid arrives from the stomach.
+> Secretin tells pancreatic duct cells to pour out bicarbonate. A weak answer points to chronic pancreatitis.
+~ W:Secretin W:Chronic_pancreatitis W:Accessory_pancreas
+
+@y_absorb_cubam | path nutr | gi.pancreas | L | cubam
+A 72-year-old woman comes in with vomiting and a hard, red, tender lump in the groin.
+The bowel trapped in the hernia is dead, and a long piece just before the cecum is removed.
+Four years later her red cells are large, and her feet tingle.
+Her stomach still makes acid and intrinsic factor, and her pancreas works well.
+The cells that carried the receptor for the vitamin and its escort are gone.
+> Cubilin and amnionless take up B12 with intrinsic factor at the end of the ileum. B12 stores in the liver last for years.
+~ W:Cubam W:Hernia W:Imerslund–Gräsbeck_syndrome W:Pernicious_anemia W:Vitamin_B12_deficiency W:Crohn's_disease

@@ -1,0 +1,262 @@
+%map alveolus | Across the wall of the alveolus | Layer | What it is | What it does | Whom it concerns
+%levels Air space | Fluid film | Type 1 cell | Type 2 cell | Basement membrane | Interstitium | Endothelium | Capillary blood
+%site mac | Alveolar macrophage {dust cell, dust cells, pulmonary macrophage, alveolar macrophages, heart failure cell, macrophage} | 1 | Cell | Normal part | Any age
+%site pap | Pulmonary alveolar proteinosis {alveolar proteinosis, pap} | 1 | Fluid or deposit | Fills or lines the air space | Mostly adults
+%site mec | Meconium {inhaled meconium, meconium aspiration, meconium aspiration syndrome} | 1 | Fluid or deposit | Fills or lines the air space | Newborns
+%site flf | Fetal lung fluid {fetal lung liquid, retained fetal lung fluid, transient tachypnea of the newborn, ttn} | 1 | Fluid or deposit | Fills or lines the air space | Newborns
+%site edema | Alveolar edema {pulmonary edema, edema fluid, cardiogenic pulmonary edema, alveolar oedema} | 1 | Fluid or deposit | Fills or lines the air space | Any age
+%site bulla | Bulla {bullae, giant bulla, bullous emphysema, vanishing lung} | 1 | Trapped air | Breaks the wall | Mostly adults
+%site surf | Surfactant {pulmonary surfactant, lung surfactant, dppc, dipalmitoylphosphatidylcholine} | 2 | Fluid or deposit | Normal part | Any age
+%site hm | Hyaline membrane {hyaline membranes} | 2 | Fluid or deposit | Fills or lines the air space | Any age
+%site t1 | Type I pneumocyte {type 1 pneumocyte, type i alveolar cell, type 1 alveolar cell, type 1 cell, type i cell} | 3 | Cell | Normal part | Any age
+%site podo | Podoplanin {d2-40 antigen, pdpn} | 3 | Molecule or fiber | Normal part | Any age
+%site t2 | Type II pneumocyte {type 2 pneumocyte, type ii alveolar cell, type 2 alveolar cell, type 2 cell, type ii cell} | 4 | Cell | Normal part | Any age
+%site lam | Lamellar bodies {lamellar body, lamellar granules, lamellar granule} | 4 | Cell part | Normal part | Any age
+%site ais | Adenocarcinoma in situ {lepidic adenocarcinoma, lepidic growth, bronchioloalveolar carcinoma, adenocarcinoma in situ of the lung} | 4 | Tissue change | Fills or lines the air space | Mostly adults
+%site col4 | Type IV collagen {collagen iv, type 4 collagen, collagen 4, goodpasture antigen} | 5 | Molecule or fiber | Normal part | Any age
+%site gbm | Anti-GBM antibodies {anti-gbm antibody, goodpasture syndrome, anti-gbm disease, anti-glomerular basement membrane antibody} | 5 | Molecule or fiber | Breaks the wall | Mostly adults
+%site elast | Elastic fibers {elastic fiber, elastin} | 6 | Molecule or fiber | Normal part | Any age
+%site focus | Fibroblast focus {fibroblastic focus, fibroblast foci, fibroblastic foci} | 6 | Tissue change | Thickens the wall | Mostly adults
+%site silica | Silicotic nodule {silicotic nodules, silicosis} | 6 | Tissue change | Thickens the wall | Mostly adults
+%site lymph | Lymphangitic carcinomatosis {lymphangitis carcinomatosa, lymphangitic spread, lymphangitic carcinoma} | 6 | Tissue change | Thickens the wall | Mostly adults
+%site pie | Pulmonary interstitial emphysema {interstitial emphysema, pie} | 6 | Trapped air | Breaks the wall | Newborns
+%site ace | Angiotensin-converting enzyme {ace, angiotensin converting enzyme} | 7 | Molecule or fiber | Normal part | Any age
+%site et1 | Endothelin-1 {endothelin, et-1, endothelin 1} | 7 | Molecule or fiber | Cuts the blood flow | Any age
+%site acd | Alveolar capillary dysplasia {acd, missing alveolar capillaries} | 7 | Tissue change | Cuts the blood flow | Newborns
+%site rbc | Red blood cell {red blood cells, red cell, red cells, erythrocyte, erythrocytes, rbc} | 8 | Cell | Normal part | Any age
+%site hb | Hemoglobin {haemoglobin, hb, carboxyhemoglobin} | 8 | Molecule or fiber | Normal part | Any age
+%site fat | Fat embolus {fat emboli, fat embolism, fat globules, fat embolism syndrome} | 8 | Fluid or deposit | Cuts the blood flow | Any age
+
+@y_alveolus_rds | path histo | pulm.birth | H | hm
+A boy born at 27 weeks grunts and flares his nostrils within the hour.
+His chest film shows small lungs with a ground-glass haze.
+He dies on the second day.
+Many of his air sacs have collapsed, and their lining cells are damaged.
+Waxy layers coat the sacs from inside; the disease was once named after them.
+> Too little surfactant lets the sacs collapse and injures their lining. Newborn respiratory distress was long called hyaline membrane disease.
+~ W:Infant_respiratory_distress_syndrome M:D006819
+
+@y_alveolus_ards | path histo | pulm.vascular | H | hm
+A 45-year-old woman with pancreatitis becomes severely short of breath within a day.
+Fluid fills both lungs, yet her heart pumps well.
+Even pure oxygen from the ventilator hardly raises her arterial oxygen.
+Biopsy shows the acute phase of diffuse alveolar damage.
+Glassy pink sheets without cells lie along the walls of the air sacs.
+> Diffuse alveolar damage is the tissue picture of ARDS. Edema and hyaline membranes come early; scarring and growth of type II cells follow.
+~ N:C189012 W:Pathophysiology_of_acute_respiratory_distress_syndrome W:Acute_respiratory_distress_syndrome W:Hyaline
+
+@y_alveolus_mec | path | pulm.birth | H | mec
+A girl is born after her due date, following fetal distress.
+She breathes fast, and parts of her lungs are overinflated.
+The amniotic fluid was dark green.
+A sticky substance blocks her small airways and inactivates her surfactant.
+It came from her own bowel, and she inhaled it around the time of delivery.
+> Stress before birth can make the fetus pass stool. Inhaled, it plugs airways, inflames the lung and may lead to persistent pulmonary hypertension.
+~ W:Meconium_aspiration_syndrome N:C87093 H:ORPHA:70588 M:D008471
+
+@y_alveolus_pie | path | pulm.birth | L | pie
+A boy who weighs 800 g is on a ventilator for respiratory distress.
+His oxygen need rises on the third day.
+The chest film looks like salt and pepper, with thin dark lines.
+Pressure from the machine has ruptured air sacs and terminal bronchioles.
+Gas now sits in the connective tissue around vessels and between the lobules.
+> Ventilator pressure can burst a premature lung. Air then dissects into the interstitium, outside the spaces where gas exchange happens.
+~ W:Pulmonary_interstitial_emphysema N:C34571 D:10030
+
+@y_alveolus_acd | path gen | pulm.birth | L | acd
+A baby seems healthy at birth but is blue and breathing hard within hours.
+The pressure in her pulmonary arteries is very high.
+Inhaled nitric oxide helps for only a moment.
+She carries a mutation in FOXF1, and her pulmonary veins run beside the arteries.
+Few vessels or none reach the surface of her air sacs, so blood hardly meets air.
+> Without capillaries at the air sac there is no gas exchange, however well the baby is ventilated. FOXF1 mutations cause most cases.
+~ W:Alveolar_capillary_dysplasia N:C98809 H:OMIM:265380
+
+@y_alveolus_ttn | path physio | pulm.birth | H | flf
+A boy born at 38 weeks breathes 80 times a minute.
+He was delivered by cesarean before labor began.
+The film shows large lungs and a line in the horizontal fissure on the right.
+With a little oxygen he is well by the third day.
+Before birth this filled his lungs, and his ENaC channels were slow to absorb it.
+> Cesarean birth without labor may leave too little catecholamine to switch on ENaC, so the lungs clear late. Transient tachypnea of the newborn passes by itself.
+~ W:Transient_tachypnea_of_the_newborn M:D059245 N:C101037
+
+@y_alveolus_abca3 | gen histo | pulm.birth | L | lam
+A newborn girl has severe respiratory distress.
+Her healthy parents lost an earlier baby in the same way.
+Her surfactant is scarce and lacks the proteins SP-B and SP-C.
+Both copies of her gene for the lipid transporter ABCA3 are mutated.
+Electron microscopy shows poorly formed organelles where surfactant should be packed.
+> ABCA3 loads phospholipid into lamellar bodies, which type II cells empty onto the alveolar surface by exocytosis. The defect is autosomal recessive.
+~ W:Surfactant_metabolism_dysfunction N:C189759 H:OMIM:610921 W:Lamellar_bodies N:C13273
+
+@y_alveolus_ipf | path | pulm.restrict | H | focus
+A 67-year-old man has had a dry cough and worsening breathlessness for a year.
+His fingers are clubbed, and both lung bases crackle like Velcro.
+CT shows honeycombing just beneath the pleura.
+Biopsy shows scarring in a patchwork pattern.
+One telling finding is a dense knot of cells that secrete collagen under the spur of TGF-beta.
+> Usual interstitial pneumonia means patchy scar, honeycombing and fibroblast foci. The knots are myofibroblasts making fresh collagen.
+~ W:Idiopathic_pulmonary_fibrosis W:Interstitial_lung_disease
+
+@y_alveolus_silica | path | pulm.restrict | H | silica
+A 52-year-old man has cut stone for 25 years.
+His risk of tuberculosis is about three times the usual.
+Small round opacities fill his upper lungs, and hilar nodes have calcified rims.
+Macrophages swallowed the dust and released TNF and interleukin-1.
+Biopsy shows collagen wound in layers like an onion, with faint specks in polarized light.
+> Crystalline silica makes macrophages call in fibroblasts, which wrap the dust in collagen. It also weakens defense against mycobacteria.
+~ W:Silicosis D:10325
+
+@y_alveolus_pap | path immuno | pulm.restrict | L | pap
+A 41-year-old man has had cough and slowly growing breathlessness for months.
+CT shows a crazy paving pattern.
+His serum holds antibodies against GM-CSF.
+Biopsy shows air sacs stuffed with pink material that is strongly PAS-positive.
+The standard treatment of this disease is to wash out a whole lung with warm saline.
+> Macrophages need GM-CSF to clear old surfactant. Antibodies block it, and surfactant piles up in the air sacs.
+~ W:Pulmonary_alveolar_proteinosis N:C85037 M:D011649 H:OMIM:610910
+
+@y_alveolus_dip | path histo | pulm.restrict | L | mac
+A 45-year-old heavy smoker has cough and breathlessness.
+His doctors diagnose a rare idiopathic interstitial pneumonia called DIP.
+On biopsy the air sacs are packed with one kind of cell.
+These cells roam the inner surface and swallow dust and carbon.
+In long-standing left heart failure the same cells load up with hemosiderin.
+> Desquamative interstitial pneumonia is a smoker's disease in which macrophages crowd the air sacs. Loaded with hemosiderin they are heart failure cells.
+~ N:C35288 D:0050158 W:Alveolar_macrophage W:Brown_induration W:Pulmonary_alveolus
+
+@y_alveolus_t1 | histo path | pulm.restrict | H | t1
+A healthy 50-year-old man gets fever and cough and needs a ventilator two weeks later.
+No cause is found, and biopsy shows diffuse alveolar damage.
+Among the injured cells are those that normally cover over 95% of the surface.
+They are squamous, and in places only 25 nm thick.
+They cannot divide, so cuboidal neighbors have to replace them.
+> Type I cells give the lung its thin exchange surface but cannot replicate. Type II cells multiply and turn into new type I cells.
+~ W:Pulmonary_alveolus D:2800 W:Acute_interstitial_pneumonitis
+
+@y_alveolus_t2 | histo path | pulm.restrict | H | t2
+A researcher asks how idiopathic pulmonary fibrosis begins.
+She suspects repeated small injuries to the lining of the air sacs.
+After each injury one kind of cell multiplies and covers the bare basement membrane.
+In healthy repair, these cuboidal cells then spread out and become flat ones.
+The same cells make surfactant.
+> Type II cells are the repair crew of the alveolus. If TGF-beta takes over after an injury, myofibroblasts lay down scar instead.
+~ W:Idiopathic_pulmonary_fibrosis W:Pulmonary_alveolus
+
+@y_alveolus_marrow | path | pulm.vascular | H | fat
+A 22-year-old man breaks his femur in a motorcycle crash.
+The next day he is confused and short of breath.
+No clot is found in his leg veins or in the large pulmonary arteries.
+Tiny red spots appear on his chest and in his armpits.
+Droplets that escaped from his bone marrow are stuck in the lung capillaries.
+> Breathlessness, confusion and petechiae after a long bone fracture suggest fat embolism. Marrow fat enters the veins and lodges mostly in the lungs.
+~ W:Fat_embolism_syndrome
+
+@y_alveolus_froth | path physio | pulm.vascular | H | edema
+A 71-year-old man wakes at night gasping and has to sit up.
+A heart attack last year weakened his left ventricle.
+His pulmonary wedge pressure is high.
+He coughs up pink froth.
+High pressure in the capillaries has pushed water through the wall into the sacs.
+> A failing left ventricle raises pressure back into the lung capillaries, and fluid floods the air sacs. In ARDS the vessels themselves leak, and the heart is not to blame.
+~ W:Pulmonary_edema W:Mitral_stenosis W:Sputum W:Pathophysiology_of_acute_respiratory_distress_syndrome
+
+@y_alveolus_bosentan | pharm path | pulm.vascular | H | et1
+A 34-year-old woman is breathless on stairs from pulmonary arterial hypertension.
+Her new pill can harm the liver, so she has regular blood tests.
+She must not become pregnant while she takes it.
+It blocks two receptor types on the smooth muscle of the lung arteries.
+Their natural ligand is a 21-amino-acid peptide from cells that line the vessels.
+> Bosentan blocks ETA and ETB receptors. Endothelins are among the strongest vasoconstrictors known, and their peptide also makes vessel walls grow thicker.
+~ W:Bosentan W:Pulmonary_hypertension W:Endothelin W:Macitentan W:Endothelin_1
+
+@y_alveolus_a1at | path gen | pulm.obstruct | H | elast
+A 36-year-old man who never smoked is short of breath.
+Blood tests show liver disease as well.
+CT shows emphysema of whole lobules, mainly in the lower lobes.
+Both copies of his SERPINA1 gene are faulty.
+A neutrophil enzyme goes unchecked and digests what lets his lungs spring back.
+> Alpha-1 antitrypsin guards elastin from neutrophil elastase. Without it the lungs lose their recoil, and air leaves slowly.
+~ W:Alpha-1_antitrypsin_deficiency W:Alpha-1_antitrypsin W:Emphysema W:Pulmonary_alveolus H:OMIM:613490
+
+@y_alveolus_burst | path | pulm.obstruct | H | bulla
+A 60-year-old smoker has severe emphysema.
+CT shows one large dark pocket with a wall less than 1 mm thick.
+It takes up a third of the right chest and squeezes the lung beside it.
+One morning he has sudden chest pain and cannot catch his breath.
+The pocket has ruptured, and air now surrounds the right lung.
+> Destroyed walls can merge into one thin pocket. If it bursts, air escapes into the pleural space: a secondary spontaneous pneumothorax.
+~ W:Emphysema W:Pneumothorax
+
+@y_alveolus_co | physio path | pulm.obstruct | H | hb
+A 58-year-old man with COPD smokes two packs a day.
+In January he sits beside a faulty heater and gets a headache.
+A finger oximeter shows a normal oxygen saturation.
+The gas he inhaled binds its target about 240 times more tightly than oxygen does.
+The target is a protein of four subunits, each with one heme.
+> Carbon monoxide takes the oxygen sites on hemoglobin. A standard pulse oximeter cannot tell the two apart; a CO-oximeter can.
+~ W:Carbon_monoxide_poisoning W:Carboxyhemoglobin N:C16676
+
+@y_alveolus_poly | physio path | pulm.obstruct | H | rbc
+A 63-year-old woman with chronic obstructive lung disease has blue lips.
+Her arterial oxygen has been low for years.
+Her kidneys respond by releasing more of a hormone.
+Her hematocrit climbs to 58%.
+Her marrow is sending out more biconcave disks that have no nucleus.
+> Chronic hypoxia raises erythropoietin and so the red cell count. This secondary polycythemia adds oxygen-carrying capacity but thickens the blood.
+~ W:Hematocrit W:Polycythemia O:anatomy-and-physiology-2e/18-3-erythrocytes W:Hypoxia_(medical) W:Red_blood_cell
+
+@y_alveolus_lepidic | path | pulm.tumor | H | ais
+A 55-year-old woman who never smoked has a 2 cm hazy spot on CT.
+The spot is removed, and her outlook is excellent.
+The growth carries an EGFR mutation.
+Many of its cells still look like the ones that make surfactant.
+They creep along intact alveolar walls and never enter the stroma, vessels or pleura.
+> Lepidic growth means tumor cells line the alveoli without invading. In situ tumors measure 3 cm or less and can progress to invasive adenocarcinoma.
+~ W:Adenocarcinoma_in_situ_of_the_lung W:Adenocarcinoma_of_the_lung N:C55821 N:C113718 N:C136716
+
+@y_alveolus_invade | path biochem | pulm.tumor | H | col4
+A scientist compares early lung tumors that stay in place with ones that spread.
+Before spreading, tumor cells must cross the thin sheet beneath the epithelium.
+The spreading cells activate the metalloproteinases MMP-2 and MMP-9.
+These enzymes cut the main structural protein of that sheet.
+The same protein gives the blood-air barrier its strength.
+> Basement membranes are built on type IV collagen. MMP-2 and MMP-9 degrade it, which helps carcinoma cells invade.
+~ W:MMP2 W:MMP9 W:Blood–air_barrier W:Squamous-cell_carcinoma
+
+@y_alveolus_kerley | path | pulm.tumor | L | lymph
+A 46-year-old woman was treated for breast cancer two years ago.
+She has become more and more breathless, and her lungs are stiff.
+Kerley B lines are seen on her chest film, but her heart is normal.
+There are no separate round metastases.
+The tumor has spread along the thin channels that drain tissue fluid.
+> Most tumors form nodules in the lung; about 7% run along its lymph vessels. Kerley lines then come from cells in the interstitium, not from heart failure.
+~ W:Lymphangitis_carcinomatosa W:Carcinosis W:Kerley_lines
+
+@y_alveolus_d240 | path histo | pulm.tumor | L | podo
+A 70-year-old man removed asbestos for years and now has a pleural tumor.
+The cells are epithelioid and stain for calretinin.
+They also stain with the antibody D2-40.
+The same antibody marks normal lymphatic endothelium.
+In the alveolus its target, a glycoprotein, sits on the thin, flat lining cells.
+> D2-40 binds podoplanin, found on lymphatic endothelium, type I alveolar cells and epithelioid mesothelioma.
+~ N:C178238 W:Invasion_(cancer) W:Mesothelioma
+
+@y_alveolus_poractant | pharm | pulm.drugs | H | surf
+A girl born at 28 weeks needs a breathing tube.
+Her doctors put an extract of pig lung down the tube.
+Her oxygen level improves within minutes.
+The extract is nearly all phospholipid, with a little SP-B and SP-C.
+It spreads where air meets water and lowers surface tension.
+> Poractant, beractant and calfactant are given into the trachea. They replace what immature type II cells cannot make yet and keep the sacs open.
+~ N:C81353 W:Poractant_alfa W:Surfactant_therapy
+
+@y_alveolus_nintedanib | pharm path | pulm.drugs | H | focus
+A 70-year-old man takes a new pill for a scarring lung disease of unknown cause.
+Diarrhea is a common side effect.
+It slows the fall of his vital capacity but does not cure him.
+It blocks the receptor tyrosine kinases for PDGF, FGF and VEGF.
+It is aimed at the clusters of myofibroblasts that lay down his scar.
+> Nintedanib hinders the growth and collagen output of fibroblasts. Pirfenidone, the other drug for idiopathic pulmonary fibrosis, reduces growth factors and procollagen.
+~ W:Nintedanib W:Pirfenidone W:Idiopathic_pulmonary_fibrosis N:C62765

@@ -1,0 +1,244 @@
+%map bellcurve | Under the bell curve | Standard deviations from the mean | Field | How the line is set | Tail past it on a normal curve
+%levels 3 or more below | Between 3 and 2 below | About 2 below | Between 2 and 1 below | About 1 below | Around the mean | About 1 above | Between 1 and 2 above | About 2 above | Between 2 and 3 above | 3 or more above
+%site sam | Severe acute malnutrition {severe wasting, sam} | 1 | Nutrition | Standard deviations | 1% or less
+%site sevid | Severe intellectual disability {severe id, iq 20 to 34} | 1 | Mind | IQ points | 1% or less
+%site osteo | Osteoporosis {osteoporosis cutoff, t-score of -2.5} | 2 | Bone | Standard deviations | 1% or less
+%site idline | Intellectual disability cutoff {intellectual disability, iq 70, iq of 70} | 3 | Mind | IQ points | 2 to 3%
+%site micro | Microcephaly {small head} | 3 | Growth | Standard deviations | 2 to 3%
+%site stunt | Stunting {stunted growth, low height for age} | 3 | Nutrition | Standard deviations | 2 to 3%
+%site lref | Lower reference limit {lower limit of normal, lln, 2.5th percentile} | 3 | Lab test | Percentile | 2 to 3%
+%site lowz | Low bone density for age {low z-score, low bone z-score, z-score of -2} | 3 | Bone | Standard deviations | 2 to 3%
+%site border | Borderline intellectual functioning {borderline iq, borderline intelligence} | 4 | Mind | IQ points | 15 to 16%
+%site sga | Small for gestational age {sga, 10th percentile of birth weight} | 4 | Growth | Percentile | 5 to 10%
+%site tone | Lowest normal T-score {t-score of -1, start of osteopenia, osteopenia line} | 5 | Bone | Standard deviations | 15 to 16%
+%site median | Median {50th percentile, middle value} | 6 | Statistics | Percentile | About half
+%site mean | Mean {average, arithmetic mean} | 6 | Statistics | Sum or count | About half
+%site mode | Mode {most frequent value, most common value} | 6 | Statistics | Sum or count | About half
+%site p84 | 84th percentile {one standard deviation above the mean, z-score of 1, z score of 1} | 7 | Statistics | Percentile | 15 to 16%
+%site one | One-sided 5% cutoff {1.645, 1.64, one-tailed 5% cutoff, 95th percentile} | 8 | Statistics | Probability | 5 to 10%
+%site obese | US childhood obesity {childhood obesity, pediatric obesity, 95th percentile of bmi} | 8 | Nutrition | Percentile | 5 to 10%
+%site over | US childhood overweight {childhood overweight, 85th percentile of bmi} | 7 | Nutrition | Percentile | 15 to 16%
+%site two | Two-sided 5% cutoff {1.96, two-tailed 5% cutoff, 95% confidence limit} | 9 | Statistics | Probability | 2 to 3%
+%site uref | Upper reference limit {upper limit of normal, uln, 97.5th percentile} | 9 | Lab test | Percentile | 2 to 3%
+%site macro | Macrocephaly {large head, megacephaly} | 9 | Growth | Standard deviations | 2 to 3%
+%site ninenine | Two-sided 1% cutoff {2.58, 2.576, 99% confidence limit} | 10 | Statistics | Probability | 1% or less
+%site trop | Troponin cutoff {99th percentile of troponin, troponin limit} | 10 | Lab test | Percentile | 1% or less
+%site ctrl | Upper control limit {upper three-sigma limit, upper 3-sigma limit, ucl} | 11 | Lab test | Standard deviations | 1% or less
+%site giant | Gigantism {pituitary gigantism} | 11 | Growth | Standard deviations | 1% or less
+%site gws | Genome-wide significance {genome-wide threshold, gwas threshold} | 11 | Statistics | Probability | 1% or less
+
+@y_bellcurve_median | stats | stats.infer | H | median
+A hospital studies the length of stay of its patients, in days.
+Most values are small, but a few are extreme, so the data are skewed.
+The distribution is pulled out to the right by these outliers.
+The team wants a typical value that the outliers do not affect.
+This number splits the ordered data into two equal halves.
+> In skewed data with outliers, report the middle value. The mean is dragged toward the long tail.
+~ W:Length_of_stay O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+
+@y_bellcurve_mean | stats | stats.infer | H | mean
+Five patients heal in 6, 7, 7, 8 and 9 days.
+A sixth patient with a wound infection needs 90 days.
+That one outlier more than doubles this summary number.
+It is found by adding all values and dividing by how many there are.
+Standard deviations are counted from it, so its own z score is zero.
+> The mean uses every value, so one outlier can drag it away from the typical patient. The median barely moves.
+~ O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data N:C68741 W:Standard_deviation O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode W:Outlier
+
+@y_bellcurve_mode | stats | stats.infer | H | mode
+A clinic wants one measure of the center for its list of patients.
+The variable is blood type, so the data are names, not numbers.
+The values cannot be added up, and they have no rank order.
+Some data sets have two of these and are called bimodal.
+You find it by asking which value turns up most often.
+> Nominal data allow only this measure of the center. In a symmetric curve with one peak, mean, median and mode coincide.
+~ O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data W:Level_of_measurement W:Skewness
+
+@y_bellcurve_two | stats | stats.infer | H | two
+A new drug might raise blood pressure or lower it.
+The researchers will accept a difference in either direction.
+Alpha is 0.05 and is shared equally between both ends of the curve.
+Each rejection region holds 2.5% of the null distribution.
+The 95% confidence interval of a mean uses the same multiple of the standard error.
+> Splitting alpha of 0.05 leaves 2.5% per tail, and that point lies at z = 1.96. This is why 95% intervals use about two standard errors.
+~ W:Statistical_significance W:One-_and_two-tailed_tests O:introductory-statistics-2e/8-1-a-single-population-mean-using-the-normal-distribution W:Ronald_Fisher
+
+@y_bellcurve_one | stats | stats.infer | H | one
+Before a trial begins, the team fixes its hypothesis and an alpha of 0.05.
+Only a rise in hemoglobin will count; a fall would count as no effect.
+So the whole rejection region is placed at one end of the curve.
+The null hypothesis now falls with a less extreme result in that direction.
+The test statistic has to pass a z score of about 1.6, not about 2.
+> With all of alpha in one tail, z needs to pass only 1.645, not 1.96. That gives more power, but only in the direction chosen in advance.
+~ W:Statistical_significance W:One-_and_two-tailed_tests W:Jonckheere's_trend_test W:Paired_difference_test
+
+@y_bellcurve_ninenine | stats | stats.infer | L | ninenine
+A team fears a false positive claim more than a missed effect.
+It sets a stricter significance level than usual before the trial.
+Either direction counts, and 0.5% of the null curve is left in each tail.
+Type I errors become rarer, and the matching confidence interval gets wider.
+If there were no effect, 99% of such trials would stay out of both rejection regions.
+> In confidence intervals, 90% goes with 1.645, 95% with 1.96 and 99% with 2.58. From the same data, more confidence means a wider interval.
+~ W:Reference_range W:Statistical_significance W:Confidence_interval O:introductory-statistics-2e/8-1-a-single-population-mean-using-the-normal-distribution
+
+@y_bellcurve_uref | stats | stats.test | H | uref
+A healthy student has a routine blood panel before a new job.
+One result is flagged as high, yet she has no disease.
+The laboratory built its interval from the results of healthy people.
+The interval keeps the central 95% of them.
+So about 1 in 40 healthy people lands above this line by chance alone.
+> A reference range leaves out 2.5% of healthy people at each end. A result just outside it is not proof of disease.
+~ W:Reference_range W:Elevated_transaminases
+
+@y_bellcurve_lref | stats | stats.test | H | lref
+A laboratory sets up a new hemoglobin assay.
+It measures 200 healthy volunteers and assumes no particular curve shape.
+The results are sorted from the smallest to the largest.
+The 5th result in this list marks the line the laboratory needs.
+A patient whose hemoglobin is under it gets a flag on the report.
+> The 5th of 200 is the 2.5th percentile and the 195th is the 97.5th. Between them lies the central 95% of healthy people.
+~ W:Reference_range
+
+@y_bellcurve_trop | stats path | stats.test | H | trop
+A 61-year-old man has had pressure in his chest for two hours.
+One blood test decides whether heart muscle is injured.
+Its line is drawn from a healthy reference population.
+Unlike most tests, only 1% of that population lies above the line.
+His values pass the line, then rise and fall over the next hours.
+> Most upper lab limits sit at the 97.5th percentile. Troponin uses the 99th, and acute injury also needs a rise or fall.
+~ N:C191418 N:C191441 W:Reference_range
+
+@y_bellcurve_ctrl | stats | stats.test | L | ctrl
+A technician runs the same quality sample at the start of each shift.
+She plots each result on a Levey-Jennings chart, by date.
+One day a point lies so high that chance is a poor explanation.
+In a stable process, 99.7% of points stay between this line and its twin.
+The run is stopped, and the analyzer is checked before results go out.
+> Lines at 3 SD hold 99.7% of the points of a stable test. A point outside hints at a new source of error, not at a sick patient.
+~ W:Control_chart W:Laboratory_quality_control W:68–95–99.7_rule
+
+@y_bellcurve_onespec | stats | stats.test | H | one
+A new tumor marker follows a normal curve in healthy people.
+Sick people have high values, and low values mean nothing.
+The laboratory wants a specificity of 95%.
+So 5 of every 100 healthy people will get a false positive result.
+All five lie in the upper tail; none is allowed for in the lower tail.
+> If only high values count as positive, 95% specificity puts all 5% of false positives in the upper tail, at z = 1.645.
+~ W:Sensitivity_and_specificity W:Paired_difference_test W:One-_and_two-tailed_tests W:Cornish–Fisher_expansion
+
+@y_bellcurve_mom | stats | stats.test | L | median
+A woman has a serum screening test at 16 weeks of pregnancy.
+Different laboratories get very different numbers for alpha-fetoprotein.
+Each laboratory therefore divides her result by one number of its own.
+That number comes from pregnancies of the same gestational age.
+It is the middle one of the ranked results; hers is twice as high.
+> Maternal serum screening is reported in multiples of the median (MoM), so results from different laboratories can be compared.
+~ W:Multiple_of_the_median N:C179801 O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+
+@y_bellcurve_p84 | stats | stats.test | H | p84
+Scores on a licensing test follow a normal curve.
+The average is 70 points, and the standard deviation is 8 points.
+A student wants to know how many people did better than she did.
+About 68% of all test takers score between 62 points and her own result.
+Only about 16% score higher than her 78 points.
+> 68% lie within one SD, so 32% lie outside: 16% in each tail. One SD above the mean therefore beats 84% of people.
+~ O:introductory-statistics-2e/6-1-the-standard-normal-distribution W:68–95–99.7_rule O:psychology-2e/7-5-measures-of-intelligence
+
+@y_bellcurve_sevid | behav stats | psych.child | H | sevid
+A 20-year-old man is seen with his mother, who cares for him full time.
+His development was very slow from his first year of life.
+He can help with some daily tasks but cannot look after himself.
+His standard score is more than four standard deviations under the average.
+On a scale with an average of 100, he scores 28.
+> IQ 50-69 is mild, 35-49 moderate, 20-34 severe, and below 20 profound. In practice, the support a person needs matters more than the number.
+~ W:Intellectual_disability O:psychology-2e/7-5-measures-of-intelligence W:Proud_syndrome
+
+@y_bellcurve_idline | behav stats | psych.child | H | idline
+A 9-year-old girl with fragile X syndrome is falling behind at school.
+She reads simple words, dresses herself and plays with younger children.
+She needs help with money, time and safety, more than her classmates do.
+Her score lies just past a line that only about 2 of 100 people fall under.
+On a scale with an average of 100 and an SD of 15, she scores 67.
+> The line is two SD under the mean, IQ 70. The score is not enough: daily adaptive skills must be impaired too, from childhood on.
+~ W:Intellectual_disability O:psychology-2e/7-5-measures-of-intelligence W:Fragile_X_syndrome W:Disabilities_affecting_intellectual_abilities
+
+@y_bellcurve_border | behav stats | psych.child | L | border
+A 17-year-old boy has always had low grades and learns slowly.
+He cooks, travels by bus and handles his own money without help.
+He asks for a formal diagnosis, but his score is too high for one.
+His test score is under the average range of 85 to 115.
+On that scale he scores 77.
+> IQ 71-85 is below average but above the cutoff of 70 for intellectual disability.
+~ W:High-functioning_autism O:psychology-2e/7-5-measures-of-intelligence W:Intellectual_disability W:Hydrocephalus
+
+@y_bellcurve_micro | path stats | dev.child | H | micro
+A newborn is measured with a tape on his first day.
+His mother had a mild fever and a rash early in pregnancy, while in Brazil.
+His forehead slopes back, and his scalp is loose and wrinkled.
+A mosquito-borne virus has killed stem cells in his developing brain.
+The tape around his skull reads far less than expected for age and sex.
+> The usual cutoff is a head circumference more than 2 SD under the mean. Causes include Zika virus, CMV and alcohol in pregnancy.
+~ W:Microcephaly W:Zika_virus W:Zika_fever
+
+@y_bellcurve_macro | path stats | dev.child | H | macro
+A 4-year-old boy with autism comes for a routine visit.
+One curve on his growth chart runs above all the printed lines.
+His father has many hamartomas and had thyroid cancer.
+Both carry a mutation in the tumor suppressor gene PTEN.
+The boy's brain is enlarged, and so is the circumference of his skull.
+> A head circumference more than 2 SD above the mean may be harmless and familial. Look for hydrocephalus, PTEN mutations and Sotos syndrome.
+~ W:Macrocephaly W:Cowden_syndrome M:D058627
+
+@y_bellcurve_osteo | path stats | msk.wear | H | osteo
+A 71-year-old woman trips on a rug and breaks her wrist.
+She has lost 4 cm of height, and her upper back is stooped.
+Her scan is compared with that of a healthy 30-year-old woman.
+Her menopause came at 44, and she has never taken estrogen.
+Her T-score at the hip is -2.8.
+> A T-score of -2.5 or lower makes the diagnosis. The T-score compares with young adults, the Z-score with people of the same age.
+~ W:Osteoporosis W:Bone_density W:Osteopenia N:C147473
+
+@y_bellcurve_tone | path stats | msk.wear | H | tone
+A 58-year-old woman has a DXA scan six years after menopause.
+She has never broken a bone.
+Her value is a little under that of the average healthy 30-year-old.
+The report still calls her bones normal, but only just.
+With any lower value, the report would call her bone mass low.
+> Normal reaches down to a T-score of -1. Osteopenia lies between -1 and -2.5, and osteoporosis begins at -2.5.
+~ W:Bone_density W:Osteopenia W:Dual-energy_X-ray_absorptiometry
+
+@y_bellcurve_lowz | path stats | msk.wear | L | lowz
+A 27-year-old woman with regular periods has a bone scan.
+She has taken prednisone for years because of severe asthma.
+She has had no fracture, and a T-score is not the right measure for her.
+Her result is compared with women born in the same year as she was.
+It lies 2.2 standard deviations under theirs, so a cause must be sought.
+> Before menopause, and in men under 50 and children, use the Z-score. If it is under -2, look for steroids, hyperparathyroidism or alcohol.
+~ W:Bone_density W:Osteopenia N:C139217 N:C58233 W:Osteoporosis
+
+@y_bellcurve_stunt | stats nutr | stats.epi | H | stunt
+Surveyors visit villages and measure all children under five.
+Many have had years of too little food and repeated diarrhea or worms.
+The survey needs only a measuring board and each child's date of birth.
+A child counts if the result is more than 2 SD below the WHO standard.
+The children are too short, a loss that is mostly permanent.
+> Low height for age shows chronic undernutrition (stunting). Low weight for height shows acute loss (wasting).
+~ W:Stunted_growth W:Failure_to_thrive W:Health_indicator
+
+@y_bellcurve_sam | stats nutr | stats.epi | H | sam
+A relief team surveys children under five after a failed harvest.
+A tape around the upper arm reads less than 115 mm in some of them.
+Others have pitting edema of both feet.
+For the rest, weight is compared with height, not with age.
+A child counts if the result is more than 3 SD below the WHO median.
+> Weight for height under -3 SD, a very thin upper arm or edema of both feet: each one is enough. Marasmus and kwashiorkor both belong here.
+~ M:D000067011 W:Kwashiorkor O:population-health/26-2-newborn-infant-and-toddler-health
+
+@y_bellcurve_obese | stats nutr | stats.epi | H | obese
+A school nurse weighs and measures all pupils from 6 to 11 years old.
+The adult limits of 25 and 30 do not apply to them.
+Each BMI is compared with others of the same age and sex.
+The reference curves come from surveys done decades ago.
+About 1 in 5 US children now lies past a line that once cut off the top 5%.
+> In US children, BMI at or above the 95th percentile is obesity; from the 85th to the 95th is overweight. The curves are old, so about 20% now exceed the 95th.
+~ W:Obesity N:C84449 O:nutrition/6-1-the-impact-of-nutrition-on-neurological-wellness-across-the-lifespan W:Growth_chart

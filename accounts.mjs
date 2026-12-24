@@ -59,8 +59,8 @@ const codeHash = raw => sha('code ' + String(raw || '').slice(0, 100).toUpperCas
 
 /* A fresh copy that holds nothing but what the page writes. What a browser sends may be anything, and its clock may be wrong: what
    seems to come from the future happened now, and a setting made then gives way to every other. */
-const GAMES = new Set(Core.GAMES.map(g => g.key)), pairs = x => x && typeof x === 'object' && !Array.isArray(x) ? Object.entries(x) : [];
-const between = (x, lo, hi) => typeof x === 'number' && x >= lo && x <= hi, whole = (x, hi) => Number.isInteger(x) && Math.abs(x) <= hi, isId = s => /^[a-z0-9]{4,8}$/.test(s);
+const GAMES = new Set(Core.GAMES.map(g => g.key)), LISTS = new Set([...GAMES, 'calls']), pairs = x => x && typeof x === 'object' && !Array.isArray(x) ? Object.entries(x) : [];
+const between = (x, lo, hi) => typeof x === 'number' && x >= lo && x <= hi, whole = (x, hi) => Number.isInteger(x) && Math.abs(x) <= hi, isId = s => /^[a-z0-9]{4,12}$/.test(s);
 const isDay = s => /^20\d\d-\d\d-\d\d$/.test(s) && !isNaN(Date.parse(s));
 function clean(r) {
   if (!r || r.v !== 2) throw fail(400, 'bad-record');
@@ -70,7 +70,7 @@ function clean(r) {
     const one = (out.days[day] || (out.days[day] = {}))[g] = { s: Math.round(x.s), at: x.at };
     if (x.d !== undefined && JSON.stringify(x.d).length < 4000) one.d = x.d;
   }
-  for (const [g, ids] of pairs(r.seen)) if (GAMES.has(g)) for (const [id, t] of pairs(ids)) if (isId(id) && sane(t)) (out.seen[g] || (out.seen[g] = {}))[id] = when(t);
+  for (const [g, ids] of pairs(r.seen)) if (LISTS.has(g)) for (const [id, t] of pairs(ids)) if (isId(id) && sane(t)) (out.seen[g] || (out.seen[g] = {}))[id] = when(t);
   for (const [id, t] of pairs(r.topic)) if (isId(id) && Array.isArray(t) && t.length === 3 && t.every(sane)) out.topic[id] = [t[0], t[1], when(t[2])];
   const tally = x => Object.fromEntries(pairs(x).filter(([k, v]) => /^[a-z]{2,12}$/.test(k) && Array.isArray(v) && between(v[0], 0, 1e7) && between(v[1], 0, 1e7)).slice(0, 60).map(([k, v]) => [k, [v[0], v[1]]]));
   for (const [dev, s] of pairs(r.stat).slice(0, 300)) if (/^[a-z0-9]{1,12}$/.test(dev) && s && between(s.n, 0, 1e7) && between(s.pts, 0, 100 * s.n)) out.stat[dev] = { pts: s.pts, n: s.n, sys: tally(s.sys), d: tally(s.d) };

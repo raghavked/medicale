@@ -1,0 +1,271 @@
+%map vesseltree | Down the vessels: pressure, resistance and exchange | Vessel | Kind | Works through | Mostly changes
+%levels Large elastic arteries | Muscular arteries | Arterioles | Precapillary sphincters | Capillaries | Venules | Veins of limbs and organs | Large central veins | Right atrium
+%site windk | Windkessel effect {elastic recoil, elastic recoil of the aorta, aortic recoil, windkessel, aortic compliance} | 1 | Normal function | Elastic wall | Blood pressure
+%site stiff | Arterial stiffness {stiff aorta, aortic stiffness, aortic stiffening, stiff arteries, isolated systolic hypertension, loss of arterial compliance, arterial stiffening} | 1 | Disease | Elastic wall | Blood pressure
+%site baro | Aortic baroreceptors {baroreceptor reflex, baroreflex, baroreceptors, baroreceptor, aortic arch baroreceptors, arterial baroreceptors, aortic baroreceptor, aortic sinus baroreceptors} | 1 | Normal function | Nerve reflex | Blood pressure
+%site takay | Takayasu arteritis {takayasu, pulseless disease, takayasu's arteritis, takayasu disease, aortic arch syndrome} | 1 | Disease | Inflammation | Tissue blood flow
+%site taorta | Traumatic aortic rupture {aortic transection, traumatic aortic disruption, aortic rupture, aortic tear, blunt aortic injury, traumatic aortic injury} | 1 | Shock or injury | Outside force | Blood pressure
+%site mono | Monckeberg sclerosis {monckeberg, medial calcific sclerosis, monckeberg arteriosclerosis, monckeberg medial calcific sclerosis, medial calcification, monckeberg's sclerosis} | 2 | Disease | Smooth muscle | Blood pressure
+%site pan | Polyarteritis nodosa {pan, periarteritis nodosa, panarteritis nodosa} | 2 | Disease | Inflammation | Tissue blood flow
+%site myo | Myogenic autoregulation {myogenic response, autoregulation, myogenic mechanism, cerebral autoregulation, myogenic tone, bayliss effect} | 3 | Normal function | Smooth muscle | Tissue blood flow
+%site tpr | Systemic vascular resistance {total peripheral resistance, peripheral resistance, tpr, svr, vascular resistance, peripheral vascular resistance} | 3 | Normal function | Smooth muscle | Blood pressure
+%site hyal | Hyaline arteriolosclerosis {hyaline arteriosclerosis, arteriolar hyalinosis, hyalinosis, benign nephrosclerosis} | 3 | Disease | Plasma proteins | Tissue blood flow
+%site hyper | Hyperplastic arteriolosclerosis {hyperplastic arteriosclerosis, onion-skinning, onion skin arteriolosclerosis, malignant nephrosclerosis} | 3 | Disease | Smooth muscle | Tissue blood flow
+%site hydral | Hydralazine {apresoline} | 3 | Drug | Smooth muscle | Blood pressure
+%site vasopl | Vasoplegia {vasodilatory shock, distributive shock, septic vasodilation, septic shock, arteriolar vasodilation, loss of arteriolar tone} | 3 | Shock or injury | Smooth muscle | Blood pressure
+%site pcs | Precapillary sphincter {precapillary sphincters, pre-capillary sphincter} | 4 | Normal function | Smooth muscle | Tissue blood flow
+%site hydro | Capillary hydrostatic pressure {hydrostatic pressure, capillary blood pressure, capillary pressure, pulmonary capillary pressure, pulmonary capillary hydrostatic pressure} | 5 | Normal function | Fluid pressure | Crossing the wall
+%site onc | Oncotic pressure {colloid osmotic pressure, plasma oncotic pressure, capillary oncotic pressure, blood colloidal osmotic pressure} | 5 | Normal function | Plasma proteins | Crossing the wall
+%site hist | Histamine leak {histamine, histamine-induced leak, histamine-induced permeability, vascular leak, increased vascular permeability, anaphylactic leak} | 6 | Shock or injury | Inflammation | Crossing the wall
+%site lcv | Leukocytoclastic vasculitis {cutaneous small-vessel vasculitis, hypersensitivity vasculitis, cutaneous leukocytoclastic angiitis, small-vessel vasculitis} | 6 | Disease | Inflammation | Crossing the wall
+%site capac | Venous pooling {venous capacitance, pooling of blood, blood pooling, venous compliance, orthostatic pooling} | 7 | Normal function | Fluid pressure | Return to the heart
+%site venoc | Venoconstriction {venous constriction, constriction of the veins, vein constriction, increased venous tone} | 7 | Normal function | Nerve reflex | Return to the heart
+%site ntg | Nitroglycerin {glyceryl trinitrate, gtn, nitrates, organic nitrates, nitrate} | 7 | Drug | Smooth muscle | Return to the heart
+%site varic | Varicose veins {varicose vein, varicosities, varicoses, venous valve failure} | 7 | Disease | Valves | Return to the heart
+%site svc | Kinked vena cava {superior vena cava, vena cava, vena cava compression, compressed vena cava, svc, kinking of the vena cava, tension pneumothorax} | 8 | Shock or injury | Outside force | Return to the heart
+%site cvp | Central venous pressure {cvp, jugular venous pressure, jvp, raised central venous pressure, raised jugular venous pressure, jugular venous distension} | 8 | Normal function | Fluid pressure | Return to the heart
+%site bain | Bainbridge reflex {bainbridge effect, atrial reflex, bainbridge} | 9 | Normal function | Nerve reflex | Return to the heart
+%site tamp | Right atrial collapse {right atrium collapse, cardiac tamponade, tamponade, pericardial tamponade, collapse of the right atrium, right atrial diastolic collapse} | 9 | Shock or injury | Outside force | Return to the heart
+
+@y_vesseltree_windk | physio | cardio.pressure | H | windk
+The heart ejects blood in systole and then stops until the next beat.
+Even so, organs are perfused during diastole too.
+The mechanism has been compared to the air chamber of an old fire engine.
+In the body, elastic fibers in the wall of the biggest vessels do the job.
+The wall distends and stores blood in systole, then recoils and discharges it in diastole.
+> The aorta and its big branches store part of each beat and give it back in diastole. This damps the pulse pressure and keeps organs perfused.
+~ W:Windkessel_effect W:Elastic_artery
+
+@y_vesseltree_stiff | physio path | cardio.pressure | H | stiff
+A 78-year-old woman feels well at a routine visit.
+Her blood pressure is 172/68 mm Hg on several days.
+She has no murmur, no anemia and a normal thyroid test.
+The pulse wave from her heart reaches the groin faster than it does in young people.
+In her largest vessels, elastin has frayed, and sugar products have cross-linked the collagen.
+> A large vessel that no longer gives lets systolic pressure climb while diastolic stays normal or low. The result is isolated systolic hypertension.
+~ W:Arterial_stiffness W:Hypertension W:Blood_pressure
+
+@y_vesseltree_baro | physio | cardio.pressure | H | baro
+A healthy woman jumps out of bed when her alarm rings.
+Her blood pressure dips, and within seconds her heart beats faster.
+Nerve endings in the outer coat of a vessel close to her heart were stretched less.
+They now send fewer signals along the vagus nerve to the solitary nucleus.
+The brain answers by raising sympathetic output until her pressure is back to normal.
+> Less stretch means less firing, and less firing turns on the sympathetic system. The aortic arch reports through CN X, the carotid sinus through CN IX.
+~ W:Baroreceptor W:Vein O:anatomy-and-physiology-2e/20-4-homeostatic-regulation-of-the-vascular-system
+
+@y_vesseltree_mono | path | cardio.pressure | H | mono
+An elderly man with diabetes and chronic kidney disease has an X-ray of his arm.
+It shows calcium in his radial artery as an incidental finding.
+He has no symptoms from it.
+The radial artery feels like a pipestem, and his ankle-brachial index is 1.5.
+The calcium deposits lie in the tunica media, not in a plaque of the intima.
+> Calcium in the media makes muscular arteries hard, usually without symptoms of its own. The hard wall resists the cuff, so the ankle pressure reads too high.
+~ W:Monckeberg's_arteriosclerosis M:D050380 W:Ankle–brachial_pressure_index
+
+@y_vesseltree_myo | physio path | cardio.pressure | H | myo
+A 44-year-old man stops his blood pressure pills, and now he has a severe headache.
+He is confused, his optic discs are swollen, and his pressure is 230/140 mm Hg.
+His brain is getting too much blood, because a protective mechanism has given way.
+Normally, small vessels narrow by themselves when pressure rises, so that flow stays the same.
+The muscle in their wall does this when it is stretched. It needs neither nerves nor hormones.
+> Stretch opens ion channels in smooth muscle, and the muscle contracts. Very high pressure can overwhelm this and cause hypertensive encephalopathy.
+~ W:Myogenic_mechanism W:Hypertensive_encephalopathy W:Hypertensive_emergency O:anatomy-and-physiology-2e/20-4-homeostatic-regulation-of-the-vascular-system
+
+@y_vesseltree_hyal | path | cardio.pressure | H | hyal
+A 63-year-old woman has had diabetes and high blood pressure for 20 years.
+Her kidney function falls a little every year.
+A kidney biopsy shows that the smallest arteries have thick walls and a narrow lumen.
+The thickening is even, pink and glassy, without extra layers of cells.
+Plasma proteins have leaked into the wall, on both sides of the glomerulus.
+> High pressure and diabetes both let plasma leak into the arteriolar wall. Changes in afferent and efferent arterioles together point to diabetes.
+~ W:Arteriolosclerosis N:C96186
+
+@y_vesseltree_hyper | path | cardio.pressure | H | hyper
+A 39-year-old man has blurred vision and a blood pressure of 240/145 mm Hg.
+His creatinine has doubled within days.
+His blood film shows broken red cells.
+A kidney biopsy shows small vessels with almost no lumen and fibrinoid necrosis in places.
+Smooth muscle cells and doubled basement membrane lie in rings, like a sliced onion.
+> Onion-skin arterioles go with malignant hypertension. Slow, milder hypertension gives the glassy pink hyaline type instead.
+~ W:Arteriolosclerosis W:Hypertensive_kidney_disease W:Hypertensive_emergency W:Thrombotic_microangiopathy
+
+@y_vesseltree_tpr | physio | cardio.pressure | H | tpr
+A 55-year-old man has had essential hypertension for years.
+In a study, his heart is found to pump a normal amount of blood each minute.
+His mean arterial pressure is high all the same, so another value must be raised.
+It is the pressure difference across the whole body circuit divided by the flow.
+Structural narrowing of his smallest arteries accounts for most of the rise.
+> Mean arterial pressure depends on cardiac output times resistance. In established essential hypertension, output is normal and resistance is high.
+~ W:Hypertension W:Vascular_resistance O:anatomy-and-physiology-2e/20-2-blood-flow-blood-pressure-and-resistance
+
+@y_vesseltree_capac | physio | cardio.pressure | H | capac
+A healthy volunteer lies on a table that is tilted until he is upright.
+Within moments, about half a liter of blood leaves his chest.
+His heart now fills less, and his stroke volume falls.
+Under the weight of the blood column, thin-walled vessels below his diaphragm stretch.
+If reflexes did not make up for this, he would have orthostatic hypotension.
+> Standing shifts about 500 mL into the stretchy veins of the lower body. Preload drops first, and pressure follows unless reflexes step in.
+~ W:Blood_pressure W:Orthostatic_hypotension W:Vein
+
+@y_vesseltree_bain | physio | cardio.pressure | L | bain
+An anesthetized dog quickly gets a large amount of saline into a vein.
+Its arterial pressure is watched closely and does not rise.
+Its heart rate goes up all the same.
+After both vagus nerves are cut, the same infusion no longer has this effect.
+The sensors are stretched where the great veins enter the heart.
+> Extra volume that stretches the atria speeds the heart up. The arterial baroreflex does the opposite when arterial pressure rises.
+~ W:Bainbridge_reflex O:anatomy-and-physiology-2e/20-4-homeostatic-regulation-of-the-vascular-system
+
+@y_vesseltree_pcs | physio histo | cardio.pressure | L | pcs
+A resting muscle is watched under a microscope.
+Many of its tiniest vessels are empty, because blood takes a short cut to the venous side.
+When the muscle works, oxygen falls and waste products build up, and the empty vessels fill.
+The change comes from single smooth muscle cells, each at the mouth of a tiny vessel.
+Each cell forms a ring where that vessel leaves a metarteriole.
+> Tissue that needs oxygen opens the rings at its own capillaries. If all capillaries opened together, they could hold all of the body's blood.
+~ W:Metarteriole O:anatomy-and-physiology-2e/20-1-structure-and-function-of-blood-vessels O:biology-2e/40-4-blood-flow-and-blood-pressure-regulation
+
+@y_vesseltree_hydro | physio path | cardio.failure | H | hydro
+A 70-year-old man wakes at night and gasps for air.
+He had a large heart attack last year, and both lungs now crackle.
+His serum albumin is normal, and nothing has injured his lungs.
+His left ventricle cannot clear the blood that comes from the lungs, so blood backs up.
+In the thinnest vessels, the outward push of blood on the wall now beats the inward pull of plasma proteins.
+> Left heart failure raises pressure in the lung capillaries, and fluid is pushed into the alveoli. The capillary wall itself is not the problem.
+~ W:Pulmonary_edema O:anatomy-and-physiology-2e/20-3-capillary-exchange W:Edema
+
+@y_vesseltree_onc | physio path | cardio.failure | H | onc
+A 52-year-old man has swollen legs and is sent in with suspected heart failure.
+His neck veins are flat, and his heart ultrasound is normal.
+He has a swollen belly and has had cirrhosis for years.
+His serum albumin is 1.7 g/dL.
+The force that should draw water back into his smallest vessels is too weak.
+> Albumin supplies most of the pull that keeps water in the capillaries. Low albumin from liver, kidney or diet causes edema without heart failure.
+~ W:Oncotic_pressure W:Hypoalbuminemia W:Liver_function_tests W:Edema
+
+@y_vesseltree_cvp | path physio | cardio.failure | H | cvp
+A 66-year-old man with severe COPD has swollen ankles.
+His liver is enlarged, and his belly holds fluid.
+An ultrasound shows a thick, failing right ventricle and a normal left one.
+He lies propped up at 45 degrees while his doctor looks at his neck beside the sternocleidomastoid.
+A pulsating column of blood stands far above his sternal angle.
+> Cor pulmonale is right heart failure from lung disease. Blood backs up into the great veins, and the internal jugular vein shows how high the pressure is.
+~ W:Pulmonary_heart_disease W:Jugular_venous_pressure M:D002496 W:Heart_failure
+
+@y_vesseltree_avf | physio path | cardio.failure | H | tpr
+A 48-year-old man is short of breath and has swollen legs.
+His ejection fraction is normal, and his cardiac output is far above normal.
+His pulses bound, and his pressure is 135/50 mm Hg.
+A knife wound in his thigh years ago left a direct channel between an artery and a vein.
+Blood skips the vessels that normally slow it, so this calculated value is low.
+> A large arteriovenous fistula bypasses the arterioles, so resistance falls. The heart must pump more and more, which can end in high-output failure.
+~ W:Arteriovenous_fistula W:High-output_heart_failure W:Hyperdynamic_circulation
+
+@y_vesseltree_taorta | path anat | multi.shock | H | taorta
+A 32-year-old driver hits a wall at high speed.
+He has tearing chest pain, a hoarse voice and a bruise across his chest.
+His pressure is high in the arms and low in the legs.
+His chest film shows a widened mediastinum and a large left hemothorax.
+The tear lies just past the left subclavian branch, where a ligament holds the vessel in place.
+> In sudden deceleration, the aorta tears most often at the isthmus, where the ligamentum arteriosum tethers it. It is often fatal.
+~ W:Traumatic_aortic_rupture
+
+@y_vesseltree_sepsis | path physio | multi.shock | H | vasopl
+A 71-year-old woman has a urinary tract infection and is now confused.
+Her pressure is 78/40 mm Hg, and three liters of saline have not raised it.
+Her heart pumps more blood than normal, and there is no bleeding.
+Gram-negative rods grow from her blood, and cytokines and nitric oxide are high.
+Her smallest arteries have lost their tone and no longer answer her own catecholamines.
+> In sepsis, cytokines and nitric oxide relax the arterioles, so resistance falls although cardiac output is normal or high.
+~ M:D056987 W:Distributive_shock W:Septic_shock O:anatomy-and-physiology-2e/20-4-homeostatic-regulation-of-the-vascular-system
+
+@y_vesseltree_anaph | immuno path | multi.shock | H | hist
+A 25-year-old man collapses minutes after a bee sting.
+He has hives, swollen lips and a wheeze.
+His pressure is 70/35 mm Hg.
+Mast cells have emptied their granules.
+One of the contents acts on the first vessels after the capillaries, and plasma pours into the tissues.
+> Mast cell histamine widens postcapillary venules and makes them leak. Lost plasma and wide vessels together cause anaphylactic shock.
+~ W:Mast_cell W:Anaphylaxis O:anatomy-and-physiology-2e/20-4-homeostatic-regulation-of-the-vascular-system
+
+@y_vesseltree_bleed | physio | multi.shock | H | venoc
+A 22-year-old man has lost about half a liter of blood from a stab wound.
+His heart races, and his skin is cold, but his pressure is still 115/85 mm Hg.
+His sympathetic nerves fire at a high rate.
+One of their effects moves stored blood, not resistance.
+Vessels that hold about two thirds of all blood tighten and send more of it to his heart.
+> In bleeding, tight arterioles raise resistance, and tight veins raise venous return. Together they can hide a loss of up to 20 percent for a while.
+~ O:anatomy-and-physiology-2e/20-4-homeostatic-regulation-of-the-vascular-system O:anatomy-and-physiology-2e/20-1-structure-and-function-of-blood-vessels O:anatomy-and-physiology-2e/20-2-blood-flow-blood-pressure-and-resistance
+
+@y_vesseltree_tension | path anat | multi.shock | H | svc
+A 20-year-old man was stabbed on the right side of his chest and is gasping.
+His pressure is 75/50 mm Hg, and his neck veins bulge.
+His trachea has moved to the left.
+The right side of his chest sounds hollow on tapping, and no breath sounds are heard there.
+The shifted mediastinum bends a great vessel, so little blood gets back to his heart.
+> A tension pneumothorax pushes the mediastinum over and kinks the great veins. Venous return stops, and this is obstructive shock.
+~ W:Hs_and_Ts W:Obstructive_shock
+
+@y_vesseltree_tamp | path physio | multi.shock | H | tamp
+A 58-year-old woman with lung cancer is weak and lightheaded.
+Her pressure is 84/66 mm Hg, her neck veins are full, and her lungs are clear.
+Her heart sounds are faint.
+Her systolic pressure falls by 18 mm Hg whenever she breathes in.
+On ultrasound, fluid surrounds the heart, and the chamber that receives the venae cavae folds in.
+> Low pressure, full neck veins and muffled heart sounds are Beck's triad. Fluid in the pericardium squeezes the right heart, which cannot fill.
+~ W:Pericarditis W:Obstructive_shock W:Cardiac_tamponade W:Pulsus_paradoxus
+
+@y_vesseltree_takay | path | cardio.vessel | H | takay
+A 24-year-old woman has had fever, night sweats and joint pain for months.
+Now her arms ache when she brushes her hair.
+Her sedimentation rate is high, and she has new high blood pressure.
+No pulse can be felt at either wrist.
+Granulomatous inflammation has thickened the wall of the aorta and its main branches.
+> A young woman without wrist pulses: large-vessel vasculitis narrows the branches of the aortic arch. Giant cell arteritis looks alike but starts after 50.
+~ W:Takayasu's_arteritis M:D013625 M:D013700
+
+@y_vesseltree_pan | path | cardio.vessel | H | pan
+A 47-year-old man has lost weight and has had fever for two months.
+His left foot drops, and a week later his right wrist does too.
+Net-like purple marks cover his legs, and his belly hurts.
+He has chronic hepatitis B, his lungs are clear, and his ANCA test is negative.
+An angiogram of his kidneys shows small aneurysms strung like beads.
+> This vasculitis of medium-sized arteries spares the lungs and has no ANCA. About 30 percent of patients have chronic hepatitis B.
+~ W:Polyarteritis_nodosa N:C26847
+
+@y_vesseltree_lcv | path immuno | cardio.vessel | H | lcv
+A 53-year-old woman gets a rash a week after starting penicillin.
+She feels well apart from mild joint pain, and her urine is normal.
+Raised red-purple spots cover both lower legs and do not fade when pressed.
+A skin biopsy shows inflamed vessels just beyond the capillaries of the dermis, with no IgA.
+Neutrophils and fragments of their nuclei lie in and around the walls.
+> A new drug followed by palpable purpura points to small-vessel vasculitis of the skin. The broken neutrophil nuclei give it its name.
+~ W:Cutaneous_small-vessel_vasculitis W:Systemic_vasculitis N:C82863
+
+@y_vesseltree_varic | path anat | cardio.vessel | H | varic
+A 49-year-old hairdresser stands all day, and her legs feel heavy by evening.
+Her ankles swell, and her mother had the same trouble.
+The skin above her ankle is brownish, dry and itchy.
+Ultrasound shows blood that runs back toward the foot when she stands.
+Under the skin of her calf are wide, twisted, bluish cords.
+> When valves fail, blood runs backward and stretches the superficial veins. Skin changes and ulcers follow near the ankle.
+~ W:Varicose_veins W:Chronic_venous_insufficiency
+
+@y_vesseltree_hydral | pharm | cardio.drugs | H | hydral
+A 29-year-old woman, 33 weeks pregnant, has a pressure of 175/115 mm Hg.
+A drug given into a vein brings the pressure down, but her heart races and her head aches.
+It relaxes vascular smooth muscle directly, mostly in the vessels of highest resistance.
+It is often paired with a beta blocker and a diuretic to offset the reflexes it sets off.
+With long use, it can cause joint pain and a rash that resemble lupus.
+> A direct arteriolar dilator lowers afterload, and the baroreflex answers with a fast heart and fluid retention. Drug-induced lupus is the late harm.
+~ W:Hydralazine N:C62032 W:Vasodilation
+
+@y_vesseltree_ntg | pharm physio | cardio.drugs | H | ntg
+A 64-year-old man feels chest pressure when he climbs stairs, and it eases with rest.
+He puts a small tablet under his tongue, and the pain fades within minutes.
+The drug raises cyclic GMP in vascular smooth muscle.
+It widens the vessels that hold most of the blood more than it widens arterioles.
+Less blood returns, the left ventricle gets smaller, and its oxygen need falls.
+> Nitrates give off nitric oxide, which relaxes veins more than arterioles. Preload falls, and with it the oxygen demand of the heart.
+~ N:C29294 W:Nitroglycerin_(medication) W:Sodium_nitroprusside

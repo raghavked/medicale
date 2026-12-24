@@ -1,0 +1,226 @@
+%map studybias | Where the bias creeps in | Step of a study | Kind | Met mostly in | Effect looks
+%levels Planning: question, endpoint, size, timing | Choosing people | Forming the groups | Giving the treatment | Measuring: values, memory, dates | Follow-up | Analysis | Publication
+%site surrogate | Surrogate endpoint {surrogate marker, surrogate end point, surrogate outcome, surrogate} | 1 | Measurement | Trial | Either way
+%site power | Type II error from low power {low power, underpowered study, underpowered, type ii error, type 2 error, beta error, low statistical power} | 1 | Chance | Any study | Too small
+%site reverse | Reverse causation {reverse causality} | 1 | Mixed-up causes | Observational study | Either way
+%site berkson | Berkson bias {berkson's bias, berkson paradox, berkson's paradox, berkson fallacy, admission bias, admission rate bias, hospital bias} | 2 | Selection | Observational study | Either way
+%site worker | Healthy worker effect {healthy worker bias, healthy worker} | 2 | Selection | Observational study | Too small
+%site user | Healthy user bias {healthy user effect, healthy volunteer bias} | 2 | Selection | Observational study | Too large
+%site nonresp | Nonresponse bias {non-response bias, nonresponder bias, participation bias, nonresponse, non-response} | 2 | Selection | Observational study | Either way
+%site length | Length time bias {length-time bias, length bias} | 2 | Selection | Screening | Too large
+%site conf | Confounding {confounder, confounding variable, confounding bias, confounding factor} | 3 | Mixed-up causes | Observational study | Either way
+%site indic | Confounding by indication {indication bias, channeling bias, confounding by severity} | 3 | Mixed-up causes | Observational study | Either way
+%site conceal | Allocation concealment {concealed allocation, concealment of allocation} | 3 | Safeguard | Trial | Fair
+%site placebo | Placebo effect {placebo response} | 4 | Human reaction | Trial | Too large
+%site carry | Carryover effect {carry-over effect, carry over effect, carryover, carry-over} | 4 | Mixed-up causes | Trial | Either way
+%site recall | Recall bias {memory bias} | 5 | Measurement | Observational study | Either way
+%site observer | Observer bias {assessor bias, detection bias, experimenter bias, observer-expectancy effect} | 5 | Measurement | Any study | Either way
+%site hawth | Hawthorne effect {hawthorne, observer effect} | 5 | Human reaction | Any study | Either way
+%site lead | Lead time bias {lead-time bias, lead time} | 5 | Measurement | Screening | Too large
+%site regress | Regression to the mean {regression toward the mean, reversion to the mean} | 5 | Chance | Any study | Too large
+%site ltfu | Loss to follow-up {attrition bias, attrition, lost to follow-up, dropout, dropouts} | 6 | Selection | Any study | Either way
+%site interim | Stopping a trial early for benefit {early stopping, stopping early, stopping a trial early, trial stopped early, early termination} | 6 | Chance | Trial | Too large
+%site itt | Intention-to-treat analysis {intention to treat, itt, intent-to-treat, intention-to-treat, itt analysis} | 7 | Safeguard | Trial | Fair
+%site multi | Multiple comparisons {multiple testing, multiple comparisons problem, multiplicity, multiple hypothesis testing} | 7 | Chance | Any study | Too large
+%site modif | Effect modification {effect modifier, interaction, statistical interaction, subgroup effect} | 7 | True finding | Any study | Fair
+%site simpson | Simpson's paradox {simpson paradox, simpson's reversal, yule-simpson effect} | 7 | Mixed-up causes | Any study | Either way
+%site pub | Publication bias {file drawer effect, file drawer problem, file drawer bias} | 8 | Selection | Review of studies | Too large
+%site cite | Citation bias | 8 | Selection | Review of studies | Too large
+
+@y_studybias_surrogate | stats pharm | stats.design | H | surrogate
+Many patients have extra ventricular beats after a heart attack.
+A class IC drug wipes out most of these beats on the monitor.
+Its supporters present the calmer tracing as proof of benefit.
+A later trial counts deaths, and more patients die on the drug than on placebo.
+What do we call the easy reading that had stood in for survival?
+> A lab value or tracing may improve while patients do worse. In the CAST trial, flecainide suppressed extra beats and raised mortality.
+~ W:Surrogate_endpoint O:pharmacology/17-2-class-i-sodium-channel-blockers W:Moracizine W:Flecainide
+
+@y_studybias_power | stats | stats.infer | H | power
+A small randomized trial tests a new drug against placebo to prevent stroke.
+The groups were alike, everyone was blinded, and nobody was lost.
+There were 1 and 3 strokes, p = 0.60, and the report says "no effect".
+The sample was only 40 patients, because money ran out.
+Even if the drug halves the risk, a test of this size would nearly always miss it.
+> Power is 1 minus beta, the chance to detect a real effect. A small sample invites a type II error, so "not significant" is not "no effect".
+~ W:Type_I_and_type_II_errors W:Randomized_controlled_trial O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+
+@y_studybias_reverse | stats | stats.assoc | H | reverse
+A study follows adults with advanced cancer and notes their weight on entry.
+The thin patients have twice the risk of death of the heavy ones.
+A newspaper concludes that extra fat protects.
+Most of the thin patients had been heavy, and had lost weight in the months before entry.
+Being thin had not brought death closer; approaching death had made them thin.
+> The supposed outcome can come first and change the exposure. Illness that causes weight loss is one explanation for the obesity paradox.
+~ W:Obesity_paradox W:Cholesterol W:Mendelian_randomization
+
+@y_studybias_berkson | stats | stats.infer | H | berkson
+A study looks for an association between two common diseases.
+Patients with the first disease seem less likely to have the second.
+In the general population, the two have nothing to do with each other.
+Every patient in the sample was found in a bed on a hospital ward.
+Either disease is a reason to enter the hospital, so people with neither are scarce in the sample.
+> Inpatients are not a sample of the public. When two conditions each lead to admission, a false link between them, often negative, appears.
+~ W:Berkson's_paradox M:D015983
+
+@y_studybias_worker | stats | stats.epi | H | worker
+A study compares the death rate of manual laborers in a shipyard with that of the general population.
+At each age, the laborers have the lower death rate.
+The owner concludes that the fumes in the yard do no harm.
+The general population includes severely ill and disabled people, who are unlikely to have such a job.
+Compared with clerks of the same yard, the laborers die more often.
+> Severely ill people seldom hold a job, so employees look healthier than the public. Compare them with other employees instead.
+~ M:D015989 W:Healthy_user_bias
+
+@y_studybias_nonresp | stats | stats.epi | H | nonresp
+A city wants to measure how common heavy drinking is.
+It selects 10,000 adults at random from a full register and sends them questions.
+By the answers, heavy drinking is rare.
+Only one person in four took part; the rest declined or stayed silent.
+Visits to some of those who declined find three times as many heavy drinkers.
+> A perfect random draw does not help if those who answer differ from those who stay silent. Selection error then distorts the prevalence.
+~ M:D015983 O:population-health/12-5-epidemiologic-measures W:Small-world_experiment
+
+@y_studybias_length | stats path | stats.epi | H | length
+A yearly screening test looks for a cancer in people without symptoms.
+Patients found by screening live longer than those diagnosed because of symptoms.
+The difference stays after a correction for the earlier date of diagnosis.
+The tumors that caused symptoms between two tests were growing fast.
+Slow tumors stay silent for years, so the test has far more chances to detect them.
+> Screening picks up more slow, less deadly tumors. Survival then looks better even if early treatment does nothing.
+~ W:Length_time_bias W:Lead_time_bias W:Screening_(medicine) W:Overdiagnosis
+
+@y_studybias_lead | stats path | stats.epi | H | lead
+A new screening test detects a cancer before it causes symptoms.
+Patients found by the test live 9 years after diagnosis; the others live 5 years.
+The tumors of both groups are equally likely to be fatal and grow equally fast.
+Diagnosis came at age 61 with the test and at age 65 without it.
+In both groups, patients die at age 70 on average.
+> The clock of survival started sooner, but nobody lived longer. Compare death rates, not years since diagnosis.
+~ W:Lead_time_bias W:Length_time_bias W:Screening_(medicine)
+
+@y_studybias_conf | stats | stats.assoc | H | conf
+A cohort study finds twice as much lung cancer in people who drink alcohol daily.
+The records are complete, and drinking was noted years before any cancer.
+Daily drinkers in this cohort also smoke more.
+Among people who never smoked, the relative risk for alcohol is 1.0; among smokers it is 1.0 too.
+One third factor, tied to both the exposure and the disease, made the whole link.
+> The third factor must be a risk for the disease and go along with the exposure. Randomizing, matching or stratifying takes it out.
+~ O:population-health/12-5-epidemiologic-measures M:D015986 W:Alcohol_and_cancer W:Matching_(statistics)
+
+@y_studybias_indic | stats pharm | stats.assoc | H | indic
+A database compares two inhalers for asthma.
+The odds of death are three times as high with the stronger inhaler.
+No one was randomized; each doctor chose the inhaler.
+The stronger one had gone to patients whose asthma was already the worst.
+Between patients who were equally ill, the odds do not differ. Give the most exact name.
+> The reason for the prescription, not the drug, carried the risk. Doctors give stronger drugs to sicker patients, so the drug looks harmful.
+~ W:Autism_spectrum W:Propensity_score_matching W:Observational_study
+
+@y_studybias_conceal | stats | stats.design | H | conceal
+A computer makes a truly random list for a trial.
+Yet at the start, the drug group is younger and fitter than the control group.
+The list hung on the wall beside the doctor who enrolled the patients.
+When the next line said "control", she asked fit patients to come back later.
+Numbered, opaque, sealed envelopes would have supplied what was missing.
+> Random order is not enough: the person who enrolls must not know the next group. Blinding is different and starts after assignment.
+~ W:Randomized_controlled_trial W:Zelen's_design
+
+@y_studybias_carry | stats pharm | stats.design | H | carry
+In a trial, each patient receives drug A for one period and drug B for another.
+The order of the two treatments is random.
+Drug B seems to work well only in patients who took drug A before it.
+Drug A stays in the body for weeks, and B was started the day after it ended.
+A long washout period between the two would have prevented this error.
+> In a crossover trial, the first drug can still act during the second period. A long enough washout separates the two effects.
+~ W:Crossover_study N:C142409 N:C42872
+
+@y_studybias_recall | stats | stats.infer | H | recall
+A study asks whether a garden spray causes leukemia in children.
+Parents of 200 ill and 200 healthy children are interviewed about past years.
+The odds ratio for use of the spray is 2.4.
+Old shop receipts show that both sets of parents had bought it equally often.
+Parents of ill children had gone over the past again and again; the others hardly tried.
+> People with a disease search the past harder than healthy controls. Records made before the disease avoid the problem.
+~ O:population-health/12-5-epidemiologic-measures W:Clinical_study_design W:Case–control_study
+
+@y_studybias_observer | stats | stats.infer | H | observer
+A trial tests a cream for psoriasis against an identical inactive cream.
+The patients do not know which cream they have.
+A dermatologist grades the skin and finds much better results with the active cream.
+The patient list on his desk shows him who received what, and he believes in the cream.
+A colleague grades the same photographs without that list and finds no difference.
+> What an examiner expects can color what he sees. Blinding the person who grades the outcome is the remedy.
+~ W:Blinded_experiment W:Rating_(clinical_trials) O:psychology-2e/2-3-analyzing-findings M:D015588
+
+@y_studybias_hawth | stats behav | stats.infer | H | hawth
+A clinic often gives antibiotics for colds.
+The staff learn that for one month each prescription will be counted.
+They get no teaching and no reward, yet the number falls by a third.
+In a sister clinic, whose records are counted in secret, nothing changes.
+When the month is over, the first clinic goes back to its old habits.
+> People change what they do when they know that they are being watched. Unnoticed measurement or a control group shows it.
+~ W:Hawthorne_effect
+
+@y_studybias_regress | stats | stats.infer | H | regress
+At a fair, 1,000 people have their blood pressure taken once.
+Of the 100 with the highest readings, half drink a herbal tea for a month.
+Their average falls by 12 mmHg, and the seller is delighted.
+The other half, chosen by chance, got no tea; their average fell by 12 as well.
+The people with the lowest readings at the fair went up without any treatment.
+> An extreme value is partly luck, so the next one tends to be closer to average. A randomized control group shows how much is due to this.
+~ W:Regression_toward_the_mean W:Placebo
+
+@y_studybias_ltfu | stats | stats.infer | H | ltfu
+A trial compares a new program for opioid use disorder with usual care, 200 patients each.
+After a year, 80% of the new group and 50% of the other group take no opioids.
+These results rest on 90 patients of the new group and 185 of the other.
+The rest had moved away, had withdrawn or could not be reached.
+A search finds that most of the missing patients had relapsed.
+> Those who vanish often differ from those who stay. If more vanish from one group, the comparison is no longer fair.
+~ W:Lost_to_follow-up W:Intention-to-treat_analysis O:population-health/12-5-epidemiologic-measures
+
+@y_studybias_itt | stats | stats.design | H | itt
+A trial randomizes 600 patients to surgery or to a drug.
+In the surgery group, 40 patients change their minds and receive the drug instead.
+A colleague wants to exclude these 40 or to move them to the drug group.
+The statistician refuses, since that would break the balance made by random assignment.
+All 40 stay counted in the surgery group, regardless of what they received.
+> Patients are compared in the groups to which they were assigned. Per-protocol analysis keeps only those who followed the plan and can mislead.
+~ M:D057194 W:Intention-to-treat_analysis W:Analysis_of_clinical_trials W:Randomized_controlled_trial
+
+@y_studybias_multi | stats gen | stats.infer | H | multi
+A laboratory looks for gene variants that go along with migraine.
+It has no favorite and compares 1,000 variants between patients and controls.
+With a cutoff of p < 0.05, it reports 52 variants.
+In a second set of patients, none of the 52 holds up.
+Luck alone would give about 50 hits, and a cutoff divided by 1,000 would have let none pass.
+> At an alpha of 0.05, about 1 in 20 tests of a true null hypothesis is positive. The Bonferroni correction divides alpha by the number of tests.
+~ W:Multiple_comparisons_problem W:Bonferroni_correction W:Data_dredging
+
+@y_studybias_modif | stats | stats.assoc | H | modif
+A study tests whether an intervention prevents heart attacks.
+In the whole trial, the relative risk of a heart attack is 0.75.
+In smokers the relative risk is 0.5; in non-smokers it is 1.0, which means no difference.
+A second large study finds the same two results again.
+This is no error to remove: the intervention truly works in one group and not in the other.
+> If the strata differ from each other, report them apart. In confounding, the strata agree with each other but differ from the crude result.
+~ W:Subgroup_analysis M:D015987 M:D015986 W:Relative_risk
+
+@y_studybias_simpson | stats | stats.assoc | H | simpson
+Two hospitals compare how many patients die after the same treatment.
+In total, hospital A loses 4% and hospital B loses 9%.
+Of small, early cases, A loses 2% and B 1%; of severe cases, A loses 20% and B 10%.
+B treats nine severe cases for each early one; in A it is the other way round.
+What do we call it when the trend in each group reverses once the groups are combined?
+> A trend in every subgroup can flip in the total if the groups have a different mix. Look at the parts before you trust the whole.
+~ W:Simpson's_paradox
+
+@y_studybias_pub | stats | stats.infer | H | pub
+A meta-analysis pools 14 trials of a drug and finds a clear benefit.
+Each trial was well run, and the pooling was done correctly.
+All the small trials show a large benefit, and the funnel plot is lopsided.
+A registry lists nine more finished trials, all without benefit.
+None of the nine ever appeared in a journal.
+> Studies with positive results get into print more easily. An uneven funnel plot is a warning, and trial registries make missing studies visible.
+~ M:D017594 W:Funnel_plot W:AllTrials W:Data_dredging

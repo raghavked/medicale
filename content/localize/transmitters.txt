@@ -1,0 +1,253 @@
+%map transmitters | Mood and mind: where the transmitters come from and act | Place, top to bottom (a pathway sits where it ends) | What it is | Main signal it sends | Mostly serves
+%levels Prefrontal cortex | Cingulate cortex | Dorsal striatum | Basal forebrain | Medial temporal lobe | Hypothalamus and pituitary | Midbrain | Upper pons | Medulla | Spinal cord
+%site dlpfc | Dorsolateral prefrontal cortex {dlpfc, dorsolateral pfc} | 1 | Cortex | Glutamate | Thinking and memory
+%site ofc | Orbitofrontal cortex {ofc, orbital frontal cortex, orbitofrontal} | 1 | Cortex | Glutamate | Thinking and memory
+%site mpfc | Medial prefrontal cortex {mpfc, medial pfc} | 1 | Cortex | Glutamate | Mood and fear
+%site mesocort | Mesocortical pathway {mesocortical, mesocortical tract, mesocortical dopamine pathway} | 1 | Dopamine pathway | Dopamine | Thinking and memory
+%site subgen | Subgenual cingulate cortex {subgenual cingulate, brodmann area 25, area 25, subcallosal cingulate, subgenual area, ba25} | 2 | Cortex | Glutamate | Mood and fear
+%site acc | Dorsal anterior cingulate cortex {dorsal anterior cingulate, dorsal acc, dacc} | 2 | Cortex | Glutamate | Thinking and memory
+%site caudate | Caudate nucleus {caudate} | 3 | Cell group | GABA | Movement and habits
+%site nigrostri | Nigrostriatal pathway {nigrostriatal, nigrostriatal tract, nigrostriatal dopamine pathway} | 3 | Dopamine pathway | Dopamine | Movement and habits
+%site nac | Nucleus accumbens {accumbens, accumbens nucleus, nac} | 4 | Cell group | GABA | Reward
+%site mesolimb | Mesolimbic pathway {mesolimbic, mesolimbic tract, mesolimbic dopamine pathway} | 4 | Dopamine pathway | Dopamine | Reward
+%site nbm | Nucleus basalis {nucleus basalis of meynert, basal nucleus of meynert, nucleus basalis magnocellularis} | 4 | Cell group | Acetylcholine | Thinking and memory
+%site amyg | Amygdala {amygdalae, amygdaloid nucleus, amygdaloid body} | 5 | Cell group | Several | Mood and fear
+%site hippo | Hippocampus {hippocampi, hippocampal formation} | 5 | Cortex | Glutamate | Thinking and memory
+%site tida | Tuberoinfundibular pathway {tuberoinfundibular, tida neurons, tuberoinfundibular dopamine neurons, tuberoinfundibular tract} | 6 | Dopamine pathway | Dopamine | Hormones
+%site pvn | Paraventricular nucleus {pvn, paraventricular nucleus of the hypothalamus} | 6 | Cell group | Peptide | Hormones
+%site scn | Suprachiasmatic nucleus {scn, body clock, suprachiasmatic nuclei} | 6 | Cell group | GABA | Sleep and waking
+%site orexin | Orexin neurons {orexin cells, hypocretin neurons, hypocretin cells} | 6 | Cell group | Peptide | Sleep and waking
+%site tmn | Tuberomammillary nucleus {tmn, histamine neurons, tuberomamillary nucleus} | 6 | Cell group | Histamine | Sleep and waking
+%site vta | Ventral tegmental area {vta, ventral tegmental area of tsai} | 7 | Cell group | Dopamine | Reward
+%site snc | Substantia nigra {substantia nigra pars compacta, pars compacta, nigra} | 7 | Cell group | Dopamine | Movement and habits
+%site pag | Periaqueductal gray {pag, periaqueductal grey, central gray} | 7 | Cell group | Several | Pain
+%site lc | Locus ceruleus {locus coeruleus, locus caeruleus} | 8 | Cell group | Norepinephrine | Sleep and waking
+%site drn | Dorsal raphe nucleus {dorsal raphe, nucleus raphe dorsalis, drn} | 7 | Cell group | Serotonin | Mood and fear
+%site ap | Area postrema {chemoreceptor trigger zone, ctz} | 9 | Cell group | Several | Vomiting or breathing
+%site prebot | Pre-Bötzinger complex {pre-botzinger complex, prebotzinger complex, pre botzinger, prebotc} | 9 | Cell group | Glutamate | Vomiting or breathing
+%site gelat | Substantia gelatinosa {lamina ii, lamina 2, rexed lamina ii, superficial dorsal horn} | 10 | Cell group | Several | Pain
+
+@y_transmitters_voices | path pharm | psych.psychosis | H | mesolimb
+A 22-year-old student has heard two voices talk about him for eight months.
+He is sure that his neighbors can read his thoughts.
+Haloperidol calms both within weeks by blocking D2 receptors.
+Name the bundle of axons whose excess signal is blamed for his voices.
+It leaves the midbrain and ends in the nucleus accumbens and nearby limbic areas, not in the frontal lobe.
+> Too much dopamine in the limbic system goes with positive symptoms, and D2 blockers act there. Too little in the frontal lobe goes with negative symptoms.
+~ W:Dopamine_hypothesis_of_schizophrenia N:C537 O:psychology-2e/15-8-schizophrenia O:introduction-behavioral-neuroscience/14-3-neural-circuitry-of-drug-reward W:Antipsychotic
+
+@y_transmitters_negative | path physio | psych.psychosis | H | mesocort
+A 31-year-old man with schizophrenia has heard no voices since he began haloperidol.
+Yet he sits in his room all day and starts nothing.
+He answers every question with one word, and he sees no friends.
+These symptoms are blamed on too little dopamine, not too much.
+Name the bundle of axons that should bring it from the midbrain to the frontal lobe.
+> Avolition, alogia and social withdrawal are negative symptoms. They are linked to low dopamine in the prefrontal cortex, so D2 blockers help them little.
+~ O:psychology-2e/15-8-schizophrenia W:Dopamine_hypothesis_of_schizophrenia O:introduction-behavioral-neuroscience/14-3-neural-circuitry-of-drug-reward W:Haloperidol
+
+@y_transmitters_executive | path physio | psych.psychosis | L | dlpfc
+Thirty people with schizophrenia solve planning puzzles inside a scanner.
+They lose track of the rules, although their voices are quiet that day.
+Compared with healthy people, one area on both sides lights up too little.
+It keeps facts "on-line" while a person plans, reasons and switches between rules.
+It lies on the outer side of the frontal lobe, not on its inner face and not above the eye sockets.
+> Working memory and planning depend on this area. Its weak activity in schizophrenia fits the cognitive symptoms, which are apart from voices and delusions.
+~ W:Mechanisms_of_schizophrenia W:Executive_functions W:Lateral_prefrontal_cortex W:Dopamine_hypothesis_of_schizophrenia
+
+@y_transmitters_autopsy | path anat | psych.psychosis | L | hippo
+A pathologist studies the brains of people who had schizophrenia.
+She finds no gliosis and no sign of neurodegeneration.
+In one structure the pyramidal cells are small and the presynaptic terminals are few.
+It has three cortical layers instead of six and lies along the floor of the temporal horn.
+A person who loses it on both sides can no longer store new memories.
+> The brain in schizophrenia shows subtle changes in wiring, without the scars of a degenerative disease. Smaller pyramidal cells here are a fairly steady finding.
+~ W:Mechanisms_of_schizophrenia M:D006624 W:Archicortex W:Amnesia W:Limbic_system
+
+@y_transmitters_levodopa | pharm path | psych.psychosis | H | snc
+A 71-year-old man sees children in his living room who are not there.
+He is not confused, and he hears no voices.
+It began soon after his levodopa dose was raised for slowness and stiffness.
+The drug replaces a signal that his own brain makes too little of.
+Find the dark, pigmented midbrain cells that used to make it.
+> Drugs that raise dopamine ease parkinsonism but can cause psychosis. D2 blockers do the reverse: they calm psychosis and can cause parkinsonism.
+~ W:Parkinson's_disease W:Neuromelanin M:D013378 W:Braak_staging O:psychology-2e/15-8-schizophrenia W:Extrapyramidal_symptoms
+
+@y_transmitters_lewy | path pharm | psych.psychosis | L | nbm
+A 74-year-old man calmly describes small dogs on his carpet; nobody else sees them.
+His attention swings from clear to clouded within hours.
+He has become slow and stiff, and a dose of haloperidol made him far worse.
+An acetylcholinesterase inhibitor helps his thinking by sparing a scarce transmitter.
+Find the forebrain cells that make this transmitter and send it to the whole neocortex.
+> Dementia with Lewy bodies damages both dopamine and acetylcholine neurons. Antipsychotics can provoke a dangerous reaction.
+~ W:Dementia_with_Lewy_bodies W:Nucleus_basalis O:lifespan-development/15-4-brain-disorders-in-late-adulthood
+
+@y_transmitters_dbs | path anat | psych.mood | L | subgen
+A 45-year-old woman has been deeply depressed for six years.
+Talk therapy, several drugs and electroconvulsive therapy have all failed.
+A scan shows that one narrow band on the inner side of each hemisphere is overactive.
+This band is packed with serotonin transporters and takes part in normal sadness.
+Surgeons place stimulating electrodes there, just below the front end of the corpus callosum.
+> Area 25 is overactive in depression that resists treatment. Deep brain stimulation has been tried there.
+~ W:Brodmann_area_25 W:Biology_of_depression
+
+@y_transmitters_crh | physio path | psych.mood | H | pvn
+A 38-year-old man has been sad, sleepless and without appetite for two months.
+His cortisol is high, but his adrenal glands and pituitary look normal.
+His spinal fluid holds too much of a peptide with 41 amino acids.
+This peptide tells the pituitary to release ACTH.
+Find the hypothalamic cells that secrete it in response to stress.
+> Many people with major depression have an overactive stress axis: more CRH, then more ACTH and more cortisol.
+~ W:Corticotropin-releasing_hormone W:Biology_of_depression W:Cushing's_syndrome
+
+@y_transmitters_anhedonia | physio path | psych.mood | H | nac
+A 40-year-old woman with major depression no longer enjoys food, music or friends.
+In a scanner she plays a game and wins money.
+A cell group that lights up in healthy winners stays dim in her.
+Dopamine from the ventral tegmental area normally floods it when something pleasant happens.
+It is part of the ventral striatum, right beside the head of the caudate.
+> Anhedonia, a core symptom of depression, goes with a weak response of the reward system. Drugs of abuse release dopamine in the same place.
+~ W:Biology_of_depression W:Reward_system M:D009714 W:Anhedonia
+
+@y_transmitters_winter | physio | psych.mood | H | scn
+A 29-year-old woman in Alaska becomes depressed every November.
+She oversleeps, craves bread and sweets, and gains weight.
+Every spring she is well again, without any drug.
+A bright light in the morning helps her.
+Light-sensitive ganglion cells in the retina report to this small clock just above the optic chiasm.
+> Depression with a seasonal pattern responds to light therapy. Melanopsin cells of the retina carry the light signal to the body's clock.
+~ W:Seasonal_affective_disorder W:Melanopsin M:D013493 W:Melatonin
+
+@y_transmitters_helpless | behav physio | psych.mood | H | drn
+Two rats get the same mild shocks, but only one can stop them by turning a wheel.
+Later, both could escape by jumping over a low wall.
+The rat that never had control does not even try.
+In that rat one cell group had fired strongly during the shocks and stirred up the amygdala.
+Find these brainstem cells, which use tryptophan to make their transmitter.
+> Learned helplessness is a model of depression. Stress without control drives the serotonin neurons hard; a sense of control lets the frontal lobe quiet them.
+~ O:introduction-behavioral-neuroscience/12-3-interindividual-variability-and-resilience-in-response-to-stress W:Learned_helplessness M:D065847 W:Tryptophan
+
+@y_transmitters_spider | path behav | psych.anxiety | H | amyg
+A 24-year-old man will not enter a cellar, because there might be a spider.
+He knows that his fear is out of proportion.
+The mere picture of a spider makes one cell group in his brain fire.
+A woman who lost it on both sides through Urbach-Wiethe disease handles snakes without fear.
+It is shaped like an almond and lies in front of the inferior horn of the lateral ventricle.
+> This cell group learns what is dangerous and starts the fear response. Without it, people show little fear of outside threats and misread frightened faces.
+~ W:Phobia W:Amygdala M:D000679 O:introduction-behavioral-neuroscience/13-3-what-is-the-contribution-of-brain-structures-in-emotional-states
+
+@y_transmitters_exposure | behav physio | psych.anxiety | H | mpfc
+A 34-year-old woman has had nightmares and flashbacks since a car crash.
+In therapy she listens to the sound of screeching brakes again and again, and nothing bad happens.
+Week by week her heart races less.
+One area of her brain is learning to hold down the amygdala.
+It lies on the inner face of the frontal lobe, in front of the cingulate gyrus.
+> Exposure therapy works by extinction. This part of the frontal lobe inhibits the amygdala, and in PTSD that brake is too weak.
+~ W:Exposure_therapy W:Phobia W:Post-traumatic_stress_disorder
+
+@y_transmitters_ocd | path anat | psych.anxiety | H | ofc
+A 26-year-old man checks his front door 40 times before he can leave.
+He knows that this makes no sense, but the thought of a burglar keeps coming back.
+In a scanner he looks at photos of a dirty toilet and of crooked pictures.
+One part of his frontal lobe, used for learning and decisions, becomes far too active.
+It lies just above the eye sockets.
+> OCD goes with an overactive loop between the lower frontal lobe, the anterior cingulate and the caudate. It calms down when an SSRI or behavior therapy works.
+~ O:psychology-2e/15-5-obsessive-compulsive-and-related-disorders W:Cause_of_obsessive–compulsive_disorder O:introduction-behavioral-neuroscience/13-3-what-is-the-contribution-of-brain-structures-in-emotional-states
+
+@y_transmitters_cingulotomy | anat path | psych.anxiety | L | acc
+A 41-year-old man washes his hands for nine hours a day.
+Two SSRIs, clomipramine and exposure therapy have not helped.
+He agrees to surgery: a small lesion on each side of the midline.
+The cuts interrupt fibers that run inside a fold of gray matter just above the corpus callosum.
+This fold compares conflicting signals and notices errors.
+> Surgery is a last resort for severe OCD. The cut goes through the front of the cingulate gyrus, which is overactive in this disorder.
+~ W:Bilateral_cingulotomy W:Cause_of_obsessive–compulsive_disorder N:C139185 W:Ego_depletion
+
+@y_transmitters_panic | physio path | psych.anxiety | H | lc
+A 27-year-old woman has sudden attacks of terror with a pounding heart.
+She thinks that she is dying, but her ECG and thyroid tests are normal.
+Lab animals show the same picture when one tiny nucleus is stimulated.
+It is the brain's main source of the transmitter behind "fight or flight".
+Its pigmented cells look bluish on the floor of the fourth ventricle.
+> Panic disorder is linked to abnormal norepinephrine activity from this nucleus of the brainstem.
+~ O:psychology-2e/15-4-anxiety-disorders W:Panic_attack N:C97333 M:D008125
+
+@y_transmitters_tardive | pharm path | psych.drugs | H | nigrostri
+A 58-year-old woman has taken haloperidol for 14 years.
+She smacks her lips, and her tongue darts in and out.
+She cannot stop these movements, and they get in the way of eating.
+Years of D2 blockade are thought to have made the receptors oversensitive.
+Name the bundle of dopamine axons that ends at these receptors, in the caudate and putamen.
+> Tardive dyskinesia comes after months to years of D2 blockade, probably from supersensitive receptors. The same block can cause parkinsonism much earlier.
+~ W:Tardive_dyskinesia W:Extrapyramidal_symptoms W:Antipsychotic W:Levodopa-induced_dyskinesia N:C12453
+
+@y_transmitters_antiemetic | pharm physio | psych.drugs | H | ap
+A 63-year-old woman in palliative care vomits after every dose of morphine.
+Her doctor gives her haloperidol, although she has never been psychotic.
+The vomiting soon eases.
+The drug blocks D2 receptors at a spot that tastes the blood for toxins.
+This spot lies on the floor of the fourth ventricle, outside the blood-brain barrier.
+> Many antipsychotics are also antiemetics, because they block D2 receptors in the chemoreceptor trigger zone.
+~ N:C537 W:Chemoreceptor_trigger_zone W:Haloperidol M:D031608
+
+@y_transmitters_hydroxyzine | pharm | psych.drugs | H | tmn
+A 35-year-old woman has worried about everything for a year.
+She once had an alcohol use disorder, so her doctor avoids benzodiazepines.
+She gets an old allergy drug instead; it calms her but makes her sleepy.
+It blocks H1 receptors in the brain.
+Find the cells of the posterior hypothalamus whose wake-up signal it cuts off.
+> Histamine neurons fire fast in waking and fall silent in sleep. First-generation antihistamines such as hydroxyzine enter the brain and cause drowsiness.
+~ W:Hydroxyzine W:Histamine W:Generalized_anxiety_disorder W:Anxiolytic
+
+@y_transmitters_ssrilag | pharm physio | psych.drugs | H | drn
+A 33-year-old man starts sertraline for depression.
+Serotonin in his synapses rises within hours, but he feels no better for three weeks.
+At first, the extra serotonin also acts on 5-HT1A receptors of the cells that release it.
+These cells answer by firing less, until the receptors become less sensitive.
+Find these cells, which sit in the midline of the brainstem.
+> Autoreceptors on serotonin neurons slow them down at first. Their desensitization is one explanation for the delay before an SSRI works.
+~ W:Biology_of_depression M:D065847 W:5-HT1A_receptor W:Selective_serotonin_reuptake_inhibitor
+
+@y_transmitters_duloxetine | pharm physio | psych.drugs | H | gelat
+A 57-year-old man has type 2 diabetes, low mood and burning feet.
+One drug is chosen for both his depression and his pain.
+It blocks the reuptake of serotonin and norepinephrine.
+Axons from the brainstem release these amines where the pain fibers from his feet end.
+Find this gray matter, the place where pain signals are first held back.
+> SNRIs help in diabetic neuropathy. Serotonin and norepinephrine from descending fibers damp pain at its first relay in the spinal cord.
+~ O:introduction-behavioral-neuroscience/9-3-pain-and-itch O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system N:C12641 W:Group_C_nerve_fiber W:Nociceptor
+
+@y_transmitters_atomoxetine | pharm physio | psych.child | H | lc
+A 9-year-old boy leaves his seat all day and never finishes his homework.
+It is the same at home, and it began before he went to school.
+His parents want a drug with little risk of misuse, so he gets no stimulant.
+Atomoxetine blocks the reuptake of one amine, which then acts longer in his prefrontal cortex.
+Find the cells that supply this amine.
+> ADHD involves dopamine and norepinephrine in the prefrontal cortex. Atomoxetine blocks the norepinephrine transporter and has little addictive potential.
+~ W:Atomoxetine W:Attention_deficit_hyperactivity_disorder W:Amphetamine N:C97333 W:Adult_attention_deficit_hyperactivity_disorder
+
+@y_transmitters_tics | path anat | psych.child | H | caudate
+A 10-year-old boy has blinked, sniffed and grunted for two years.
+An urge builds up before each tic, and he can hold it back only for a while.
+Drugs that block dopamine receptors reduce such tics.
+In scans of people with tics, one mass of gray matter tends to be a little small.
+It is long, follows the C-shape of the cerebrum, and lies beside the lateral ventricle.
+> Tourette syndrome is blamed on loops between cortex, basal ganglia and thalamus. OCD, which often comes with it, involves the same nucleus.
+~ W:Tourette_syndrome O:anatomy-and-physiology-2e/13-2-the-central-nervous-system M:D002421 W:Cause_of_obsessive–compulsive_disorder
+
+@y_transmitters_heroin | pharm physio | psych.substance | H | vta
+A 23-year-old woman injects heroin and feels a rush of pleasure.
+The drug inhibits every neuron that carries its receptor, so why does her reward system wake up?
+The receptors sit on small GABA neurons that normally act as a brake.
+With the brake off, the dopamine neurons next to them fire faster.
+Find these dopamine neurons, which send their axons to the nucleus accumbens.
+> Opioids excite the reward system by disinhibition: they silence the GABA neurons that hold the dopamine cells back.
+~ O:introduction-behavioral-neuroscience/14-3-neural-circuitry-of-drug-reward W:Addiction-related_structural_neuroplasticity M:D017557
+
+@y_transmitters_overdose | pharm physio | psych.substance | H | prebot
+A 30-year-old man lies unconscious in a restroom.
+His pupils are tiny, and he takes four breaths a minute.
+Naloxone sprayed into his nose brings his breathing back within minutes.
+The drug that he took had acted on mu receptors in the brainstem.
+Find the cell group in the medulla that sets the rhythm of inspiration.
+> Opioids kill by slowing the brainstem's breathing rhythm. Naloxone displaces them from the mu receptors.
+~ O:introduction-behavioral-neuroscience/14-3-neural-circuitry-of-drug-reward W:Pre-Bötzinger_complex W:Naloxone W:Μ-opioid_receptor

@@ -1,0 +1,262 @@
+%map injuryclock | After the injury: the clock of dying and healing tissue | Time | Tissue | Kind | Main player
+%levels First 30 minutes | 30 minutes to 4 hours | 4 to 24 hours | 1 to 3 days | 4 to 7 days | 1 to 3 weeks | 3 weeks to 3 months | 3 to 12 months | Years
+%site plug | Platelet plug {platelet aggregation, primary hemostasis, white clot, platelet clot} | 1 | Skin | Stop the bleeding | Blood clot
+%site swell | Reversible cell swelling {cell swelling, cellular swelling, cloudy swelling, hydropic change, reversible cell injury, reversible injury} | 1 | Heart | Cell damage | Damaged cells
+%site atp | Brain runs out of ATP {atp depletion, loss of atp, brain energy failure, energy failure, atp depletion in the brain} | 1 | Brain | Cell damage | Damaged cells
+%site silent | Invisible early infarct {normal histology, no visible change, normal microscopy, no microscopic change, infarct with normal histology} | 2 | Heart | Cell damage | Damaged cells
+%site press | Start of a pressure injury {pressure injury, pressure ulcer, pressure sore, bedsore, bed sore, decubitus ulcer} | 2 | Skin | Cell damage | Damaged cells
+%site coag | Coagulative necrosis {coagulation necrosis, start of coagulative necrosis} | 3 | Heart | Cell damage | Damaged cells
+%site band | Contraction band necrosis {contraction bands, contraction band} | 3 | Heart | Cell damage | Damaged cells
+%site redn | Red neurons {red neuron, eosinophilic neurons, acidophilic neurons, eosinophilic neuron} | 3 | Brain | Cell damage | Damaged cells
+%site hema | Fracture hematoma {bone hematoma, hematoma of a fracture, hematoma at the fracture} | 3 | Bone | Stop the bleeding | Blood clot
+%site neutro | Neutrophil peak {neutrophils, neutrophil infiltration, neutrophil infiltrate, acute inflammation, pmn infiltration} | 4 | Any tissue | Inflammation | Neutrophils
+%site crp | C-reactive protein peak {crp peak, c-reactive protein, crp, peak crp, acute phase response} | 4 | Any tissue | Inflammation | Liver cells
+%site peric | Fibrinous pericarditis {early pericarditis, post-infarction fibrinous pericarditis, peri-infarction pericarditis} | 4 | Heart | Complication | Neutrophils
+%site macro | Macrophages clear an infarct {macrophages, macrophage infiltration, macrophage infiltrate, macrophage clean-up} | 5 | Heart | Inflammation | Macrophages
+%site rupture | Rupture of the heart wall {free wall rupture, myocardial rupture, ventricular rupture, cardiac rupture, ventricular free wall rupture} | 5 | Heart | Complication | Macrophages
+%site angio | Start of angiogenesis {angiogenesis, neovascularization, vascular sprouting, capillary sprouting, new vessel growth} | 5 | Skin | Repair | Vessel wall
+%site gran | Granulation tissue in an infarct {granulation tissue, granulation tissue in the heart} | 6 | Heart | Repair | Fibroblasts
+%site callus | Peak of the fracture callus {fracture callus, callus, soft callus, callus formation} | 6 | Bone | Repair | Cartilage and bone cells
+%site dress | Dressler syndrome {dressler's syndrome, postmyocardial infarction syndrome, post-myocardial infarction syndrome, autoimmune pericarditis} | 6 | Heart | Complication | Autoimmune attack
+%site col3 | Type III collagen peak {type iii collagen, type 3 collagen, collagen iii, collagen type iii, collagen 3} | 6 | Skin | Repair | Fibroblasts
+%site hscar | Hypertrophic scar {hypertrophic scarring} | 7 | Skin | Complication | Fibroblasts
+%site strength | Maximum wound strength {wound strength, tensile strength, scar strength, maximum scar strength, peak tensile strength} | 7 | Skin | Repair | Fibroblasts
+%site aneur | Ventricular aneurysm {left ventricular aneurysm, true ventricular aneurysm, cardiac aneurysm, lv aneurysm} | 7 | Heart | Complication | Fibroblasts
+%site nonunion | Nonunion of a fracture {nonunion, non-union, fracture nonunion} | 8 | Bone | Complication | Cartilage and bone cells
+%site chronicw | Chronic wound {chronic ulcer, venous ulcer, venous leg ulcer, nonhealing wound, non-healing wound, nonhealing ulcer} | 8 | Skin | Complication | Neutrophils
+%site marj | Marjolin ulcer {marjolin's ulcer, squamous cell carcinoma, squamous cell carcinoma in a scar, scar carcinoma, burn scar carcinoma} | 9 | Skin | Complication | Keratinocytes
+%site cte | Chronic traumatic encephalopathy {cte, dementia pugilistica} | 9 | Brain | Complication | Damaged cells
+
+@y_injuryclock_plug | physio path | multi.injury | H | plug
+A cook cuts his finger with a clean knife.
+The cut vessel exposes collagen that blood never touches in health.
+Von Willebrand factor lets small cells without a nucleus stick there.
+They change shape and pile up into a mass.
+The fibrin mesh that will glue this mass together is still missing.
+> Within minutes of a cut, platelets adhere through von Willebrand factor and clump. Fibrin then ties the clump together.
+~ W:Wound_healing W:Platelet_plug
+
+@y_injuryclock_swell | path physio | multi.injury | H | swell
+A 58-year-old man gets chest pressure on the stairs.
+He sits down, and it is gone within five minutes.
+During the pain, some heart muscle cells ran low on oxygen and ATP.
+Their pumps slowed, so sodium and water came in.
+Flow is back in time, so no cell dies and all return to normal size.
+> Failing ion pumps let sodium and water in. In the heart this can still be undone if flow returns within about 20 minutes.
+~ W:Cell_damage W:Ischemic_cell_death W:Hypoxia_(medical) O:pharmacology/18-1-hypertension-and-angina
+
+@y_injuryclock_atp | physio path | neuro.stroke | H | atp
+A 66-year-old man falls down in a train station.
+He has no pulse, and he lost consciousness about ten seconds after it stopped.
+Nobody starts chest compressions.
+His head has no long-term energy store and cannot switch to anaerobic metabolism.
+Within four minutes, the fuel of the ion pumps in his neurons is close to zero.
+> Without blood flow, brain ATP falls to almost nothing within about four minutes. After a few minutes the damage is usually permanent.
+~ W:Brain_ischemia W:Ischemic_cascade
+
+@y_injuryclock_silent | path | multi.injury | H | silent
+A 61-year-old man has crushing chest pain and dies two hours later.
+The autopsy finds a fresh clot in a coronary artery.
+The heart muscle behind it has the same color as the rest.
+Dying of cells there began about 20 minutes after the flow stopped.
+Yet an H&E slide of the area shows nothing wrong.
+> Heart muscle starts to die after about 20 minutes, but in the first 4 hours neither the eye nor the light microscope can tell.
+~ W:Myocardial_infarction_complications W:Myocardial_infarction
+
+@y_injuryclock_press | path physio | skin.injury | H | press
+A 24-year-old man cannot move or feel his legs after a spinal cord injury.
+His skin was healthy when he arrived on the ward.
+He lies on his back, and the nurses write down when they last moved him.
+His weight squeezes the capillaries over the sacrum shut.
+Cells can begin to die there within two hours, so he is turned on schedule.
+> Weight over a bony point stops capillary flow. Skin and deeper tissue can start to die within 2 hours, so patients are turned regularly.
+~ W:Pressure_ulcer M:D003668
+
+@y_injuryclock_coag | path | multi.injury | H | coag
+A 70-year-old man dies ten hours after his chest pain began.
+His blocked artery was never opened.
+The damaged heart muscle looks darker than its surroundings.
+Nuclei there are shrunken, broken up or gone, and only a few neutrophils are near.
+The dead cells still keep their outlines, as in infarcts of most organs but not the brain.
+> Infarcts of solid organs keep their architecture while nuclei fade. The brain is the exception: it liquefies.
+~ W:Myocardial_infarction_complications W:Histopathology W:Ghost_cell W:Anemic_infarct
+
+@y_injuryclock_band | path physio | multi.injury | H | band
+A 63-year-old woman has a heart attack, and a stent opens the artery.
+She dies of a stroke 14 hours later.
+At the edge of the infarct, the returning blood did harm of its own.
+Calcium flooded the muscle cells, and they shortened so hard that their membranes tore.
+The slide shows thick pink stripes across the short axis of the cells.
+> When blood returns to dying heart muscle, excess calcium makes it overcontract. Thick eosinophilic stripes across the cells are the trace.
+~ W:Contraction_band_necrosis W:Histopathology W:Hypoxia_(medical)
+
+@y_injuryclock_redn | path histo | neuro.stroke | H | redn
+A woman dies 18 hours after an ischemic stroke.
+Her brain tissue is stained with hematoxylin and eosin.
+Some permanent cells, very sensitive to hypoxia, have a shrunken, dense nucleus.
+Their Nissl bodies, which are normally stained blue, are gone.
+Only degraded proteins are left in them, and these take up eosin.
+> Dying nerve cells turn red on H&E 12 to 24 hours after ischemia: the nucleus shrinks and the blue Nissl substance is lost.
+~ W:Red_neuron
+
+@y_injuryclock_hema | path anat | msk.trauma | H | hema
+A 19-year-old man breaks his shin in a football game.
+The break also tears the small vessels inside the bone.
+Seven hours later, there is a swelling around the break.
+No cartilage has formed between the bone ends yet.
+The swelling is a mass of clotted blood on which repair will build.
+> A blood clot forms at the break within hours and serves as the template for the callus.
+~ O:anatomy-and-physiology-2e/6-5-fractures-bone-repair W:Bone_healing
+
+@y_injuryclock_neutro_wound | path immuno | multi.injury | H | neutro
+A volunteer has a small piece of skin removed from his forearm.
+Researchers count the cells in the wound every few hours.
+One type arrives early and is the most common until the end of day two.
+Interleukin-8, C5a and leukotriene B4 called it there.
+Its cells live for only about two days and are then eaten by macrophages.
+> Neutrophils lead for the first two days of a wound, then macrophages take over and remove them.
+~ W:Wound_healing W:Neutrophil W:Macrophage
+
+@y_injuryclock_neutro_mi | path histo | multi.injury | H | neutro
+A 68-year-old man dies two days after a heart attack.
+The dead muscle fibers have lost their nuclei and striations.
+Fibroblasts and new capillaries are not there yet.
+Between the fibers lie many cells that came out of the blood.
+They are the same cells that make up most of pus.
+> Days 1 to 3 of an infarct belong to neutrophils. Macrophages come next, then granulation tissue.
+~ W:Histopathology W:Myocardial_infarction_complications W:Neutrophil
+
+@y_injuryclock_crp | path immuno | multi.injury | H | crp
+A 71-year-old woman has a new hip and feels well two days later.
+Her wound is clean, and she has no infection.
+Interleukin-6 from her injured tissue has reached the liver.
+One blood value is now at its highest and will fall quickly in the next days.
+The protein binds phosphocholine on the surface of pneumococcus.
+> Interleukin-6 makes the liver release C-reactive protein. After an injury it peaks at about 48 hours and falls fast, unlike the ESR.
+~ W:C-reactive_protein W:Acute-phase_protein
+
+@y_injuryclock_peric | path | cardio.ischemia | H | peric
+A 64-year-old man had a large heart attack the day before yesterday.
+He now has a new chest pain.
+Troponin is falling, and his blood pressure is normal.
+The infarct went through all three layers of the ventricular wall.
+The doctor hears a scratching rub with each heartbeat.
+> A transmural infarct inflames the outer surface of the heart within days 1 to 3. The autoimmune form comes weeks later.
+~ W:Myocardial_infarction_complications W:Pericarditis W:Myocardial_infarction W:Dressler_syndrome
+
+@y_injuryclock_macro | path histo | multi.injury | H | macro
+A 72-year-old woman dies of pneumonia six days after a heart attack.
+The dead area is yellow and soft.
+The neutrophils in it are dying.
+Large cells that arrived as monocytes are eating dead muscle at the border.
+They remove more than has yet been replaced, so the wall is weak.
+> In days 4 to 7 macrophages remove dead muscle before collagen can replace it. The heart wall is weakest then.
+~ W:Myocardial_infarction_complications W:Histopathology W:Wound_healing
+
+@y_injuryclock_rupture | path | cardio.ischemia | H | rupture
+A 77-year-old woman came late with her first heart attack, and no artery was opened.
+On day five she suddenly passes out.
+Her neck veins bulge, and her heart sounds are hardly audible.
+An ultrasound shows fluid around the heart, and it squeezes the ventricles.
+The fluid is blood that came straight out of the left ventricle.
+> A soft infarct can tear in days 3 to 7. Blood fills the pericardial sac and causes tamponade.
+~ W:Myocardial_rupture W:Myocardial_infarction_complications W:Cardiac_tamponade
+
+@y_injuryclock_angio | path physio | multi.injury | H | angio
+A skin wound is now four days old.
+The center of the wound is short of oxygen.
+There, hypoxia inducible factor turns on the gene for VEGF.
+Endothelial cells leave their basement membrane and divide.
+They move toward the wound and form hollow tubes that will carry blood.
+> From about day 4, low oxygen switches on VEGF through hypoxia inducible factor, and endothelial cells sprout into the wound.
+~ W:Wound_healing
+
+@y_injuryclock_gran | path histo | multi.injury | H | gran
+A 69-year-old man dies in a car crash 16 days after a heart attack.
+Few neutrophils are left in the dead muscle.
+The margins hold many thin-walled capillaries.
+Fibroblasts lie between them and have begun to lay down collagen.
+This soft, vessel-rich filling will turn into a pale scar in the next weeks.
+> Weeks 1 to 3 of an infarct show new capillaries and fibroblasts. The mature scar follows at about 2 months.
+~ W:Histopathology W:Myocardial_infarction_complications W:Granulation_tissue
+
+@y_injuryclock_callus | path histo | msk.trauma | H | callus
+A 12-year-old boy broke his forearm two weeks ago and wears a cast.
+Cells of the periosteum have multiplied and changed.
+Some became chondroblasts and made hyaline cartilage.
+Others became osteoblasts and made woven bone.
+Together they form a lump around the break that is now at its largest.
+> Cartilage and woven bone bridge the break and peak at about 2 weeks. Lamellar bone replaces both later.
+~ W:Bone_healing O:anatomy-and-physiology-2e/6-5-fractures-bone-repair
+
+@y_injuryclock_dress | path immuno | cardio.ischemia | H | dress
+A man had a myocardial infarction 18 days ago.
+He now has a persistent low-grade fever and an elevated ESR.
+His chest pain is pleuritic and gets worse when he lies flat.
+The ECG shows diffuse ST elevation with PR segment depression.
+His immune system reacts to new antigens that formed in the damaged heart muscle.
+> Fever, pleuritic pain and a rub 2 to 3 weeks after an infarct are an autoimmune pericarditis. Aspirin is the usual treatment.
+~ W:Dressler_syndrome
+
+@y_injuryclock_col3 | path biochem | multi.injury | H | col3
+A skin biopsy is taken from a wound that is two weeks old.
+Fibroblasts are at work and fill the gap with a new matrix.
+Its main fiber protein can be made fast, but it is weak.
+It is also the main part of reticular fibers.
+During maturation, a stronger relative that also gives bone its strength takes its place.
+> Early scar holds much type III collagen, which is quick to make but weak. Type I collagen replaces it as the scar matures.
+~ W:Wound_healing W:Granulation_tissue W:Collagen W:Healing
+
+@y_injuryclock_hscar | path | skin.injury | H | hscar
+A 30-year-old woman had a mole cut from her shoulder six weeks ago.
+The wound was closed under tension.
+The site is now a firm, red lump that stands above the skin.
+Fibroblasts have laid down too much collagen.
+The lump stays inside the borders of the cut and may flatten by itself.
+> A hypertrophic scar stays within the wound and may regress. A keloid grows past the edges and keeps enlarging.
+~ W:Scar N:C26997 N:C3145 M:D007627
+
+@y_injuryclock_strength | path physio | multi.injury | H | strength
+A 45-year-old man had a belly operation 12 weeks ago.
+At three weeks, the closed cut could bear only a fifth of what normal skin can.
+Collagen has been realigned along the lines of tension since then.
+The cut now holds about four fifths as well as normal skin.
+It will not get any better than this.
+> A scar has about 20% of normal tensile strength at 3 weeks and about 80% at 3 months. It never gets back to 100%.
+~ W:Wound_healing
+
+@y_injuryclock_aneur | path | cardio.ischemia | H | aneur
+A 67-year-old man had a large anterior infarct two months ago.
+He has no pain, but the ST segments are still elevated.
+Weak scar collagen has replaced the muscle there.
+Part of the left ventricle bulges outward.
+A clot has formed in the bulge, and a piece of it could cause a stroke.
+> Scar is weaker than muscle and can balloon out. Think of it when ST elevation persists for weeks; clots form in the pouch.
+~ W:Myocardial_infarction_complications W:ST_elevation W:Ventricular_aneurysm
+
+@y_injuryclock_nonunion | path | msk.trauma | H | nonunion
+A 48-year-old smoker broke his shin eight months ago.
+It still hurts when he puts weight on it.
+He feels a click and some movement in the middle of the bone.
+The blood supply at the break was poor from the start.
+X-rays show a gap that no callus bridges, and nothing has changed for months.
+> A fracture without healing progress by about 6 months rarely heals untreated. Movement, poor blood supply, infection and smoking are causes.
+~ W:Nonunion W:Bone_healing N:C118392
+
+@y_injuryclock_chronicw | path | skin.injury | H | chronicw
+A 73-year-old woman with varicose veins has a sore above her ankle.
+It has been open for four months.
+A biopsy shows no cancer, but neutrophils are still there in large numbers.
+The fluid has too much elastase and metalloproteinase and too few growth factors.
+It is stuck in the inflammatory phase, and collagen breaks down as fast as it forms.
+> A wound still open after 3 months is often stuck in inflammation: proteases from white cells destroy new matrix and growth factors.
+~ W:Chronic_wound W:Venous_ulcer
+
+@y_injuryclock_marj | path | skin.injury | H | marj
+A man has had a burn scar on his lower leg for more than 20 years.
+It now has an open sore that grows slowly.
+The sore is painless, and its edge is everted.
+His lymph nodes are not enlarged.
+The biopsy shows a well-differentiated malignant tumor of keratinocytes.
+> Squamous cell carcinoma can arise in old burns, scars and chronic wounds, usually 10 to 25 years later. Biopsy sores that will not heal.
+~ W:Marjolin's_ulcer W:Cutaneous_squamous-cell_carcinoma

@@ -1,0 +1,262 @@
+%map oxygen | Oxygen from the air to the mitochondrion | Station | What it is | Arterial PO2, if nothing else is wrong | A–a gradient
+%levels Air outside | Airways | Alveolus | Wall between air and blood | Lung blood vessels | Arterial blood | Hemoglobin | Blood flow to the tissues | Cell | Mitochondrion
+%site altitude | High altitude {altitude, altitude sickness, mountain sickness, acute mountain sickness, thin air} | 1 | Surroundings | Low | Normal
+%site inert | Inert gas asphyxiation {nitrogen asphyxiation, nitrogen, inert gas, simple asphyxiant, asphyxiant gas, inert gas asphyxia} | 1 | Surroundings | Low | Normal
+%site osa | Obstructive sleep apnea {osa, sleep apnea, obstructive sleep apnoea} | 2 | Disorder | Low | Normal
+%site hypovent | Hypoventilation {respiratory depression, opioid overdose, alveolar hypoventilation, opioid respiratory depression} | 3 | Disorder | Low | Normal
+%site atelect | Atelectasis {collapsed lobe, lung collapse, lobar collapse, alveolar collapse} | 3 | Disorder | Low | Wide
+%site ards | Acute respiratory distress syndrome {ards, shock lung, adult respiratory distress syndrome} | 4 | Disorder | Low | Wide
+%site ipf | Idiopathic pulmonary fibrosis {ipf, usual interstitial pneumonia, uip} | 4 | Disorder | Low | Wide
+%site asbestosis | Asbestosis {asbestos, asbestos lung, asbestos exposure} | 4 | Disorder | Low | Wide
+%site bleo | Bleomycin lung injury {bleomycin, bleomycin toxicity, bleomycin lung toxicity, bleomycin-induced pulmonary fibrosis} | 4 | Poison or drug | Low | Wide
+%site pe | Pulmonary embolism {pe, pulmonary embolus, lung embolism} | 5 | Disorder | Low | Wide
+%site hps | Hepatopulmonary syndrome {hps, hepato-pulmonary syndrome} | 5 | Disorder | Low | Wide
+%site hpv | Hypoxic pulmonary vasoconstriction {hpv, euler-liljestrand mechanism, pulmonary vasoconstriction, hypoxic vasoconstriction} | 5 | Response of the body | Not tied to it | Not tied to it
+%site rlshunt | Right-to-left cardiac shunt {eisenmenger syndrome, eisenmenger, right-to-left shunt, right to left shunt, cardiac shunt, shunt reversal} | 6 | Disorder | Low | Wide
+%site carotid | Carotid body {carotid bodies, peripheral chemoreceptor, peripheral chemoreceptors, glomus caroticum} | 6 | Oxygen sensor | Not tied to it | Not tied to it
+%site anemia | Anemia {aplastic anemia, anaemia, low hemoglobin, aplastic anaemia} | 7 | Disorder | Normal | Normal
+%site co | Carbon monoxide poisoning {carbon monoxide, co poisoning, carboxyhemoglobin, carboxyhemoglobinemia} | 7 | Poison or drug | Normal | Normal
+%site methb | Methemoglobinemia {methemoglobin, methaemoglobinaemia, blue baby syndrome} | 7 | Disorder | Normal | Normal
+%site bpg | 2,3-BPG {2,3-bisphosphoglycerate, 2,3-dpg, 2,3-diphosphoglycerate, bpg, dpg, 2,3 bpg, 2,3-bisphosphoglyceric acid} | 7 | Molecule | Not tied to it | Not tied to it
+%site hbf | Fetal hemoglobin {hemoglobin f, hbf, foetal haemoglobin, hgb f} | 7 | Molecule | Not tied to it | Not tied to it
+%site bohr | Bohr effect {bohr shift} | 7 | Response of the body | Not tied to it | Not tied to it
+%site cardiogenic | Cardiogenic shock {pump failure} | 8 | Disorder | Normal | Normal
+%site hypovol | Hypovolemic shock {hypovolemia, hypovolaemic shock, volume depletion, low volume shock} | 8 | Disorder | Normal | Normal
+%site hif | Hypoxia-inducible factor {hif, hif-1, hif-1 alpha, hif-1a, hif1a, hif-2, hypoxia-inducible factor 1, hypoxia inducible factor} | 9 | Oxygen sensor | Not tied to it | Not tied to it
+%site lactate | Anaerobic glycolysis {lactic acid fermentation, lactate fermentation, anaerobic metabolism, lactic fermentation, lactate production} | 9 | Response of the body | Not tied to it | Not tied to it
+%site cyanide | Cyanide poisoning {cyanide, cyanide toxicity} | 10 | Poison or drug | Normal | Normal
+%site h2s | Hydrogen sulfide poisoning {hydrogen sulfide, h2s, hydrogen sulphide, sewer gas} | 10 | Poison or drug | Normal | Normal
+
+@l_y_oxygen_altitude | physio path | pulm.normal | H | altitude
+A healthy 27-year-old trekker has a headache, feels sick and sleeps badly.
+She breathes faster than at home, and her blood is slightly alkaline.
+Her kidneys begin to excrete bicarbonate, and acetazolamide would speed this up.
+The gas she breathes is still 21% oxygen.
+She flew yesterday from the coast to a town where barometric pressure is far lower.
+> The oxygen fraction stays at 21%, but total pressure falls, so inspired PO2 falls. The lungs are fine and the A–a gradient is normal.
+~ W:Effects_of_high_altitude_on_humans W:Altitude_sickness W:Hypoxemia W:Alveolar–arterial_gradient
+
+@l_y_oxygen_inert | path physio | multi.toxin | L | inert
+A 33-year-old technician is found unconscious in a closed basement laboratory.
+A colleague who runs in to help drops to the floor after a few breaths.
+Neither of them smelled anything or felt short of breath.
+The gas in the room does not harm hemoglobin, the heart or the mitochondria.
+A tank of liquefied gas for freezing samples has boiled off and diluted the oxygen in the room.
+> The drive to breathe comes mostly from rising carbon dioxide. A gas that only dilutes oxygen lets carbon dioxide leave, so there is no warning.
+~ W:Inert_gas_asphyxiation W:Liquid_nitrogen W:Asphyxiant_gas
+
+@l_y_oxygen_osa | path physio | pulm.vascular | H | osa
+A 52-year-old man with obesity is tired all day and nods off at the wheel.
+He wakes up with headaches, and his blood pressure has crept up.
+His neck is short and heavy, and his tongue crowds his throat.
+His wife hears loud snoring, then silence, then a gasp.
+During each silence his chest and belly still strain, but no air moves, and his saturation dips.
+> The throat closes while effort goes on. If chest effort stops as well, the pause is central. Air pressure from a CPAP mask holds the throat open.
+~ W:Obstructive_sleep_apnea N:C116337 M:D020181 W:Hypoxia_(medical)
+
+@l_y_oxygen_hypovent | path physio pharm | pulm.vascular | H | hypovent
+A 24-year-old man is found on a bathroom floor and cannot be woken.
+His chest film is clear.
+On room air his arterial PO2 is 48 mm Hg.
+His arterial PCO2 is 75 mm Hg, and the A–a gradient is normal.
+His pupils are pinpoint, and naloxone brings him round.
+> High PCO2 with a normal A–a gradient means healthy lungs that do not get enough fresh air. The stale gas in the alveoli has too little oxygen.
+~ W:Opioid_overdose W:Hypoxemia W:Naloxone W:Hypercapnia M:D007040
+
+@l_y_oxygen_atelect | path physio | pulm.vascular | H | atelect
+A 58-year-old man is short of breath two days after open abdominal surgery.
+His wound hurts, so he takes shallow breaths and does not cough.
+His saturation is 88%, and 100% oxygen does not bring it back to normal.
+Blood still flows through part of a lung that gets no air: its V/Q ratio is zero.
+On the film a lower lobe is small and dense, and nearby structures are pulled toward it.
+> Blood that passes airless alveoli stays venous. Extra oxygen never reaches it, so it helps little. Opening the alveoli again is what works.
+~ W:Atelectasis W:Pulmonary_shunt M:D001261 N:C2888
+
+@l_y_oxygen_ards | path physio | pulm.vascular | H | ards
+A 46-year-old woman has severe pancreatitis.
+On the second day she breathes 38 times a minute and turns blue.
+Both lungs are hazy on the film, but her heart works normally.
+With 100% oxygen and end-expiratory pressure, her arterial PO2 is only 90 mm Hg.
+Biopsy would show leaky capillaries, dying lining cells and pink glassy membranes.
+> Injury to the endothelium and the alveolar lining lets protein-rich fluid leak out. It is lung edema that is not caused by heart failure.
+~ W:Acute_respiratory_distress_syndrome W:Pathophysiology_of_acute_respiratory_distress_syndrome M:D012128
+
+@l_y_oxygen_pe | path physio | pulm.vascular | H | pe
+A 34-year-old woman suddenly becomes short of breath.
+It hurts on one side when she breathes in, and her pulse is 118.
+She takes an estrogen pill and flew for 14 hours last week.
+Her chest film is close to normal, but her A–a gradient is wide.
+Her left calf is swollen, and a scan shows a lung region that gets air but no blood.
+> Ventilation without blood flow is dead space: the V/Q ratio there is high. Most of the clots come from leg veins.
+~ W:Pulmonary_embolism W:Ventilation/perfusion_ratio W:Alveolar–arterial_gradient M:D011655
+
+@l_y_oxygen_hps | path physio | pulm.vascular | L | hps
+A 55-year-old man with a swollen belly and spider-like skin vessels is short of breath.
+His heart and his airways are normal.
+His saturation falls when he stands up and recovers when he lies down.
+Injected microbubbles, too big for a normal lung capillary, still reach his left atrium.
+He has cirrhosis, and only a transplant is likely to cure his breathing.
+> In advanced liver disease the lung capillaries widen, mostly at the bases. Standing sends more blood there, and it rushes past the air.
+~ W:Hepatopulmonary_syndrome M:D020065 N:C197912 W:Cirrhosis
+
+@l_y_oxygen_rlshunt | path physio | pulm.vascular | H | rlshunt
+A 25-year-old man has blue lips and clubbed fingers.
+Breathing 100% oxygen barely raises his arterial PO2.
+His lungs themselves take up oxygen well.
+As a child he was pink and had a loud murmur from a hole in the heart that was never closed.
+Over the years pressure in his lung arteries rose until blood flow through the hole turned around.
+> Venous blood that skips the lungs never meets the extra oxygen. When lung vessel disease reverses an old septal defect, it is Eisenmenger syndrome.
+~ W:Eisenmenger_syndrome M:D004541 W:Hyperoxia_test W:Hypoxemia W:Ventricular_septal_defect
+
+@l_y_oxygen_hpv | physio | pulm.normal | H | hpv
+In an experiment, one lung breathes pure nitrogen and the other breathes air.
+Within minutes, most of the blood flows through the lung that breathes air.
+Potassium channels close in smooth muscle, and calcium flows in.
+Inhaled anesthetics and nitric oxide weaken the effect.
+If all alveoli lack oxygen, as on a mountain, the same reflex raises pressure in the lung arteries.
+> Small lung arteries narrow where alveolar oxygen is low, which steers blood to aired regions and improves V/Q matching.
+~ W:Hypoxic_pulmonary_vasoconstriction
+
+@l_y_oxygen_carotid | physio anat | pulm.normal | H | carotid
+Researchers record from a branch of the glossopharyngeal nerve.
+Firing shoots up when arterial PO2 falls from 95 to 45 mm Hg.
+A rise in PCO2 or a fall in pH also adds to it.
+The brainstem answers with deeper and faster breathing.
+The sensors are glomus cells in a tiny, very well perfused organ at the fork of a neck artery.
+> These cells sense arterial PO2 and drive the breathing response to low oxygen. Their aortic partners report through the vagus nerve.
+~ W:Peripheral_chemoreceptors W:Glomus_cell M:D002344 W:Hypoxic_ventilatory_response
+
+@l_y_oxygen_bohr | physio biochem | pulm.normal | H | bohr
+A tube of blood from a healthy adult is kept at a fixed oxygen pressure and temperature.
+A student bubbles more carbon dioxide through it.
+The pH falls, and the saturation of the blood falls as well.
+Protons bind to the globin chains and favor the T state.
+In a sprinter's leg, the same change makes blood give up more oxygen just where it is burned.
+> Acid and carbon dioxide shift the dissociation curve to the right, so oxygen comes off. In the lungs carbon dioxide leaves and the curve shifts back.
+~ W:Bohr_effect O:anatomy-and-physiology-2e/22-5-transport-of-gases W:Oxygen–hemoglobin_dissociation_curve
+
+@l_y_oxygen_ipf | path physio | pulm.restrict | H | ipf
+A 69-year-old man has had a dry cough and breathlessness on effort for a year.
+His fingertips are clubbed, and his lung bases crackle like Velcro.
+His saturation is 95% at rest and 84% after a walk, and his DLCO is low.
+He has no dust exposure, no drug history and no autoimmune disease to explain it.
+CT shows rows of cysts under the pleura, like a honeycomb.
+> Scar thickens the wall that oxygen must cross. On effort blood spends less time beside the air, so saturation drops. A low DLCO may be the only early sign.
+~ W:Idiopathic_pulmonary_fibrosis M:D054990 W:Hypoxemia N:C35716
+
+@l_y_oxygen_asbestosis | path physio | pulm.restrict | H | asbestosis
+A 71-year-old man gets short of breath on stairs, a little more each year.
+Fine crackles are heard as he breathes in, and his lung volumes are small.
+The FEV1/FVC ratio is preserved, and the diffusing capacity is low.
+Films show scarring at the lung bases and plaques on the pleura.
+Decades ago he worked with fireproof insulation, and biopsy shows fibers coated with iron.
+> Macrophages cannot digest the long fibers and call in fibroblasts, so the alveolar walls thicken. Risk of lung cancer and mesothelioma rises.
+~ W:Asbestosis M:D001195 M:D001194 N:C84573
+
+@l_y_oxygen_bleo | pharm path | pulm.restrict | H | bleo
+A 28-year-old man has a dry cough and gets breathless on a slope.
+His lungs are scarred, and gas crosses into his blood poorly.
+He received three drugs for a testicular cancer that had spread.
+Doctors fear giving him high oxygen, because it may injure his lungs further.
+The drug at fault breaks DNA strands and has also darkened his skin.
+> The risk of lung fibrosis rises with the total dose. The drug makes free radicals with iron and oxygen, and it seems to sensitize the lung to oxygen.
+~ W:Bleomycin W:Testicular_cancer M:D001761
+
+@l_y_oxygen_co | path physio | multi.toxin | H | co
+In January a couple and their dog all wake up with headaches and nausea.
+The man is confused, but his skin is not blue.
+A standard pulse oximeter reads 99%.
+Their old gas furnace vents poorly.
+A CO-oximeter shows that a third of his hemoglobin carries a gas that binds it over 200 times as well as oxygen.
+> It takes up heme sites and makes the other sites hold oxygen tighter (left shift). A standard oximeter cannot tell it from oxygenated hemoglobin.
+~ W:Carbon_monoxide_poisoning W:Pulse_oximetry W:Oxygen–hemoglobin_dissociation_curve M:D002249
+
+@l_y_oxygen_cyanide | path pharm biochem | multi.toxin | H | cyanide
+A 61-year-old woman in intensive care becomes confused and then has a seizure.
+Her pulse oximeter reads 99%, and her hemoglobin is normal.
+Her lactate is 14 mmol/L, although her blood flow is good.
+Blood from her central vein is bright red and holds almost as much oxygen as arterial blood.
+She has had high-dose nitroprusside for two days, and hydroxocobalamin is the antidote.
+> Cyanide binds the ferric iron of cytochrome c oxidase (complex IV). Oxygen arrives but cannot be used, so venous oxygen stays high.
+~ W:Cyanide_poisoning W:Histotoxic_hypoxia W:Pulse_oximetry W:Sodium_nitroprusside
+
+@l_y_oxygen_h2s | path biochem | multi.toxin | L | h2s
+A 40-year-old farm worker climbs into a manure pit and collapses at once.
+A second man who follows him collapses too.
+Oxygen reaches their tissues, but their cytochromes cannot use it.
+The coins in their pockets have turned dark.
+At first the pit smelled of rotten eggs, but the smell seemed to vanish.
+> Like cyanide, this gas blocks cytochrome oxidase. It also numbs the sense of smell, so a fading odor does not mean that the air is safe.
+~ W:Hydrogen_sulfide W:Histotoxic_hypoxia M:D006862
+
+@l_y_oxygen_methb | path pharm biochem | heme.normal | H | methb
+A 3-month-old girl looks blue but does not seem very ill.
+Her heart and lungs are normal, and oxygen does not make her pink.
+The saturation worked out from her blood gas is normal, but the finger clip reads low.
+Her arterial blood is brown like chocolate.
+Her formula is mixed with well water rich in nitrates, and methylene blue helps her.
+> Nitrates, dapsone and benzocaine oxidize heme iron from ferrous to ferric. Ferric heme cannot carry oxygen, and the other hemes hold theirs tighter.
+~ W:Methemoglobinemia M:D008708 N:C34817 W:Hypoxia_(medical)
+
+@l_y_oxygen_bpg | biochem physio | heme.normal | H | bpg
+Purified adult hemoglobin holds oxygen tightly and gives up little of it.
+A small phosphate compound from red cells is added, and it lets go more easily.
+The compound is made in a side path of glycolysis, which costs one ATP.
+Red cells hold more of it in anemia, chronic lung disease and life on a mountain.
+It fits into the pocket of deoxygenated hemoglobin and holds it in the T state.
+> It shifts the dissociation curve to the right, so tissues get more oxygen. It binds beta chains far better than the gamma chains of the fetus.
+~ W:2,3-Bisphosphoglyceric_acid M:D019794 W:Fetal_hemoglobin W:Oxygen–hemoglobin_dissociation_curve
+
+@l_y_oxygen_hbf | physio biochem | heme.normal | H | hbf
+A laboratory tests an oxygen carrier taken from red cells.
+Half of it is loaded at 19 mm Hg, where the usual carrier needs about 27.
+It responds much less to 2,3-BPG than the usual carrier does.
+Its four chains are two alpha and two gamma.
+Hydroxyurea raises it in sickle cell disease, and most infants have little of it by their first birthday.
+> The gamma chains bind 2,3-BPG weakly, so the curve lies to the left. This lets the fetus draw oxygen from its mother's blood.
+~ W:Fetal_hemoglobin M:D005319 W:Oxygen–hemoglobin_dissociation_curve
+
+@l_y_oxygen_anemia | path physio | heme.count | H | anemia
+A 19-year-old man gets breathless on stairs and hears his pulse in his ears.
+His arterial PO2 is 96 mm Hg, and his saturation is 99%.
+Even so, each liter of his blood carries less than half the usual amount of oxygen.
+He also bruises easily and has had two bad infections.
+All three blood cell lines are low, and his marrow is mostly fat.
+> PO2 and saturation say how full the carrier is, not how much carrier there is. Oxygen content falls along with the red cells.
+~ W:Aplastic_anemia W:Anemia W:Pulse_oximetry W:Hypoxia_(medical) N:C2870
+
+@l_y_oxygen_hif | gen biochem physio | heme.count | H | hif
+Two sisters have had a hematocrit near 60% since childhood.
+Their lungs and saturation are normal, and their parents are healthy.
+Both of their copies of the VHL gene carry a mutation.
+So one protein is not sent to the proteasome, although oxygen is plentiful.
+It keeps switching on genes for red cell growth, new vessels and glycolysis.
+> With enough oxygen, prolines on its alpha subunit are hydroxylated and VHL marks it for breakdown. Low oxygen, or a faulty VHL, lets it build up.
+~ W:Hypoxia-inducible_factor D:0060474 W:Polycythemia W:Von_Hippel–Lindau_tumor_suppressor W:Von_Hippel–Lindau_disease
+
+@l_y_oxygen_cardiogenic | path physio | multi.shock | H | cardiogenic
+A 66-year-old man is confused, sweaty and passes hardly any urine.
+His blood pressure is 78/56, and his skin is cool and mottled.
+His hemoglobin and arterial saturation are normal, yet little oxygen reaches his organs.
+The veins in his neck are swollen.
+Crushing chest pain began this morning, and his cardiac index is 1.6 L/min/m2.
+> A large infarct weakens the pump. The tissues take what they can from the slow stream, so mixed venous saturation falls.
+~ W:Cardiogenic_shock W:Shock_(circulatory) W:Pulmonary_artery_catheter N:C50482 W:Hypoxia_(medical)
+
+@l_y_oxygen_hypovol | path physio | multi.shock | H | hypovol
+A 2-year-old boy is drowsy, and his hands are cold.
+His pulse is 180, and capillary refill is slow.
+His lungs, his heart and his saturation are normal.
+His neck veins are flat, his mouth is dry, and pinched skin stays up.
+He has had watery diarrhea for two days, and fluid into a vein revives him.
+> Too little volume means too little return to the heart and too little flow. Flat neck veins speak against a failing pump.
+~ W:Hypovolemic_shock N:C50596 W:Shock_(circulatory) W:Hypoxia_(medical)
+
+@l_y_oxygen_lactate | biochem path physio | multi.shock | H | lactate
+A 30-year-old man has lost much blood in a crash, and his blood is acidic.
+His cells still make some ATP, but only 2 molecules from each glucose.
+The respiratory chain has stalled for lack of oxygen.
+NADH piles up, and pyruvate has to take it off the cell's hands.
+Lactate dehydrogenase does this and restores the NAD+ that keeps the pathway going.
+> Without oxygen, cells turn pyruvate into lactate to win back NAD+. That is why blood lactate tracks how starved the tissues are in shock.
+~ W:Hypovolemic_shock W:Shock_(circulatory) W:Lactic_acid_fermentation W:Lactate_dehydrogenase W:Glycolysis N:C98969

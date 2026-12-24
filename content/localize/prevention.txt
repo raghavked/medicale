@@ -26,6 +26,15 @@
 %site sequela | Sequela {sequelae, residual damage, permanent complication} | 8 | State of the body | None, a stage | Any disease
 %site transplant | Organ transplantation {transplant, liver transplantation, liver transplant, organ transplant, transplantation} | 9 | Surgery | Tertiary | Organ failure
 %site hospice | Hospice care {hospice, end-of-life care, terminal care, end of life care} | 9 | Care | Tertiary | Any disease
+%site fluor | Water fluoridation {fluoridation, community water fluoridation, fluoridated water, fluoride, fluoride in drinking water} | 2 | Policy or rule | Primary | Health of children
+%site fortif | Food fortification {fortification, folic acid fortification, folate fortification, fortified food, fortified flour, enriched flour} | 2 | Policy or rule | Primary | Health of children
+%site backsleep | Back sleeping for infants {back to sleep, supine sleeping, supine sleep position, sleeping on the back, safe sleep, safe to sleep, back sleeping} | 2 | Advice | Primary | Health of children
+%site falls | Fall prevention {falls prevention, fall precautions, prevention of falls, bed alarm, fall risk program} | 2 | Care | Primary | Injury
+%site preop | Surgical antibiotic prophylaxis {antibiotic prophylaxis, preoperative antibiotics, preoperative antibiotic, perioperative antibiotics, prophylactic antibiotics} | 2 | Drug | Primary | Infection
+%site falsepos | False positive {false-positive result, false positive result, false positive test, false alarm} | 2 | Pitfall of testing | Secondary | Any disease
+%site falseneg | False negative {false-negative result, false negative result, false negative test, missed case} | 4 | Pitfall of testing | Secondary | Any disease
+%site overdx | Overdiagnosis {over-diagnosis, overdetection} | 4 | Pitfall of testing | Secondary | Any disease
+%site preclin | Preclinical phase {pre-clinical phase, preclinical stage, preclinical period, detectable preclinical phase, latent stage} | 4 | Time span | None, a stage | Any disease
 
 @l_pv_primord | stats | stats.epi | H | primord
 A city wants less heart disease in 40 years' time.
@@ -243,3 +252,165 @@ A nurse visits her at home to treat pain and nausea.
 A counselor supports her family, also after her death.
 > This care is for people near the end of life. Comfort care in general can start earlier, next to treatment meant to cure.
 ~ M:D017051 W:Terminal_illness O:lifespan-development/17-2-end-of-life-care
+
+@y_prevention_picnic | stats micro | stats.epi | H | incub
+An outbreak of diarrhea, fever and abdominal cramps hits a small town.
+All of the victims ate the same contaminated food at one lunch.
+The epidemic curve shows one steep peak 24 hours after exposure.
+Cultures grow Salmonella that causes gastroenteritis, not typhoid fever.
+Name the time from the infection to those symptoms, which leads back to the source.
+> In a point-source outbreak, everyone is exposed at about the same time, so the curve has one peak. Counting back from it by the usual delay leads to the exposure.
+~ W:Epidemic_curve W:Disease_outbreak W:Salmonellosis W:Incubation_period
+
+@y_prevention_casedef | stats micro | stats.epi | H | clinical
+A team investigates a measles outbreak in a school and decides whom to count.
+Healthy classmates who sat next to a case do not count.
+A girl with one day of fever, cough and red eyes does not count yet.
+A boy counts, because a red rash now spreads from his face down his body.
+Name the part of the course that a child must reach to be counted.
+> A strict case definition waits for telling signs. It leaves out most people who do not have the disease, but it misses early and silent cases.
+~ W:Clinical_case_definition W:Measles O:microbiology/15-1-characteristics-of-infectious-disease
+
+@y_prevention_belt | stats | stats.epi | H | gear
+A health department lists the leading cause of death for each age.
+From age 1 through 44, unintentional injury ranks above every disease.
+In this age group, many of these deaths happen on the road.
+One cheap device keeps people from being thrown forward or out in a crash.
+Its strap runs over the lap and chest, and the law tells drivers to fasten it.
+> Unintentional injury leads the causes of death from age 1 through 44. Whatever shields the body before the crash is primary prevention.
+~ W:Injury_prevention M:D012622 O:lifespan-development/13-4-maintaining-health-and-well-being-in-middle-adulthood W:Hangman's_fracture
+
+@y_prevention_teeth | stats | stats.epi | H | fluor
+A town of 50,000 starts a measure that nobody needs to remember.
+It reaches rich and poor homes through the same pipes.
+A few years later, school nurses count fewer cavities.
+A mineral in tiny amounts helps tooth enamel take up what acid has dissolved.
+Far too much of this mineral would leave white marks on growing teeth.
+> Low levels of fluoride slow the loss of minerals from enamel and speed their return. Too much during tooth growth causes fluorosis.
+~ W:Water_fluoridation W:Fluoride_therapy N:C832
+
+@y_prevention_flour | stats nutr | stats.epi | H | fortif
+A country has long told women to take a vitamin pill before pregnancy.
+Many do not know that they are pregnant in the four weeks when it matters most.
+A new law therefore moves the task from the women to the mills.
+Bread and cereal grains now carry the vitamin, whoever buys them.
+Within a few years, fewer babies are born with spina bifida.
+> The neural tube closes in the first four weeks, often before a woman knows that she is pregnant. Folic acid in flour reaches her in time.
+~ W:Folate_deficiency W:Spina_bifida M:D005527 W:Neural_tube_defect
+
+@y_prevention_crib | stats | stats.epi | H | backsleep
+A state studies deaths between one month and one year of age.
+The most common cause strikes in the crib, most often at two to four months.
+Autopsy and a search of the scene explain nothing.
+Nurses now teach one simple habit to all new parents, along with a firm mattress.
+The baby is put down face up, not on the belly or the side.
+> SIDS is the most common cause of death from one month to one year. Putting babies down on the back is the most effective way to lower the risk.
+~ W:SIDS
+
+@y_prevention_hbv | micro immuno | dev.child | H | pep
+A boy was born two hours ago and looks healthy.
+He has already been in contact with his mother's blood during delivery.
+Her blood holds hepatitis B surface antigen and e antigen.
+No one can tell yet whether the virus has entered his body.
+Within 12 hours he gets a vaccine and, in addition, ready-made antibodies.
+> A mother with HBsAg can infect her baby at birth, more so if she has HBeAg. Vaccine plus immune globulin soon after birth protects better than vaccine alone.
+~ W:Hepatitis_B W:Hepatitis W:Hepatitis_B_vaccine M:D056990
+
+@y_prevention_heel | biochem gen | dev.child | H | screen
+A 2-day-old girl drinks well, and her exam is normal.
+Nobody in the family has an inherited illness.
+All babies in the state have the same thing done, sick or not.
+A nurse pricks her heel and lets a few drops of blood soak into filter paper.
+A high phenylalanine would lead to more tests, long before the brain is harmed.
+> Babies with phenylketonuria look normal at birth. A heel prick finds them in time for a diet low in phenylalanine.
+~ W:Newborn_screening W:Phenylketonuria
+
+@y_prevention_walk | behav | dev.adult | H | counsel
+A 45-year-old accountant feels well and has never been ill.
+He drives to work, sits for nine hours, then sits at home.
+His father has type 2 diabetes; his own glucose and blood pressure are normal.
+He leaves the office with no prescription, no referral and no new test.
+He and his doctor have talked about how he could walk briskly every day.
+> Lack of exercise is a risk factor for type 2 diabetes. Talking a person at risk into moving more, before disease starts, is primary prevention.
+~ W:Type_2_diabetes W:Sedentary_lifestyle W:Preventive_healthcare O:population-health/26-4-adult-health
+
+@y_prevention_flu | micro immuno | dev.adult | H | vacc
+A healthy 67-year-old woman comes to the clinic in October.
+Nobody around her is ill yet.
+She had the same thing done last fall, and she must come back next year.
+The surface proteins of the virus change quickly, so last year's product no longer fits.
+A small injection in the arm prepares her for this winter's influenza strains.
+> Influenza viruses evolve quickly, so the vaccine is updated and given every year. Older people are at high risk of serious complications.
+~ W:Influenza_vaccine W:Influenza
+
+@y_prevention_cardiac | physio path | dev.adult | H | rehab
+A 59-year-old man had a large heart attack five weeks ago.
+His pump function is reduced, and he is afraid to climb stairs.
+He now comes to a gym at the hospital three times a week.
+Staff watch his heart rate while he exercises a little harder each time.
+A dietitian and a psychologist also see him, so that he can return to an active life.
+> Supervised exercise after a heart attack is safe, even with a weak left ventricle. It improves quality of life and lowers the number of hospital stays.
+~ W:Cardiac_rehabilitation W:Myocardial_infarction N:C101234
+
+@y_prevention_mi | pharm path | dev.adult | H | maint
+A 63-year-old woman feels well and works full time.
+She takes three kinds of pills every day, although none of them eases a symptom.
+One blocks platelets, one lowers cholesterol, and one slows the heart.
+She did not need any of them until last spring.
+They are meant to stop a second heart attack.
+> Long-term aspirin, a statin and a beta blocker are typical after a heart attack. Cardiologists call this secondary prevention, since the disease is already there.
+~ W:Myocardial_infarction W:Heart W:Cardiovascular_disease
+
+@y_prevention_bedexit | stats | social.safety | H | falls
+An 82-year-old woman is admitted with pneumonia and is confused at night.
+A nurse scores her gait, her mental state, her IV line and her past mishaps.
+An alarm will ring at the desk if her weight leaves the mattress.
+The nurse knows of a man who broke his hip on this ward beside his bed.
+Medicare paid the hospital nothing extra for that hip, because it was avoidable.
+> Falls are the most common adverse event reported in hospitals. Death or serious disability from one is a never event.
+~ W:Hospital-acquired_condition W:Morse_Fall_Scale W:Hospital_bed W:Never_event
+
+@y_prevention_cefazolin | micro pharm stats | social.safety | H | preop
+A 57-year-old man lies on the operating table for a new hip.
+He has no fever, and nothing in his body is infected.
+During the pause before the first cut, the team goes through its checklist.
+The hospital also reports how often one item is done on time, as a quality measure.
+Cefazolin must have run into his vein within the hour before the incision.
+> Even a clean operation can carry skin bacteria into the wound. The drug has to be in the tissue before the cut, and it is stopped soon after surgery.
+~ W:Surgical_Care_Improvement_Project W:Antibiotic_prophylaxis W:Cefazolin W:WHO_Surgical_Safety_Checklist
+
+@y_prevention_elisa | stats micro | stats.test | H | falsepos
+A 24-year-old woman gives blood for the first time and feels well.
+She has never had sex, a transfusion or an injected drug.
+Days later, a letter says that her HIV antibody test reacted.
+She is very anxious and hardly sleeps for a week.
+A second, more specific test finds no HIV, and neither does a later one.
+> Where a disease is rare, many first positive results come from healthy people. A more specific second test sorts them out.
+~ W:Diagnosis_of_HIV/AIDS W:Screening_(medicine) W:HIV W:Positive_and_negative_predictive_values
+
+@y_prevention_dense | stats path | stats.test | H | falseneg
+A 46-year-old woman without complaints has a mammogram.
+The letter says that all is well, and she feels safe.
+Four months later she feels a hard lump, and biopsy shows cancer.
+Experts look at the old film again: dense tissue had hidden the tumor.
+Name what the first reading was.
+> A mammogram misses at least one cancer in ten, more often in dense breasts. Such a result gives false security and can delay the diagnosis.
+~ W:Mammography W:Breast_cancer_screening W:Screening_(medicine) W:False_positives_and_false_negatives
+
+@y_prevention_psa | stats path | stats.test | H | overdx
+A 72-year-old man with severe heart failure has a PSA test.
+A biopsy shows a small, low-grade cancer, and two pathologists agree.
+He never has any trouble with his prostate.
+Four years later he dies of his heart failure, and the tumor has not grown.
+The finding was correct, yet it brought him only worry and a painful biopsy.
+> The test was right, but the cancer would never have hurt him. More men die with prostate cancer than of it.
+~ W:Overdiagnosis W:Screening_(medicine) W:Prostate_cancer W:Prostate-specific_antigen
+
+@y_prevention_window | stats path | stats.test | H | preclin
+In a computer model, the first cancer cell of a tumor appears at age 50.
+Without any test, the patient would notice a lump at 58.
+In a fast-growing type, the same span lasts only one year.
+A yearly scan therefore catches the slow type far more often.
+A scan at 55 gains three years. Name the whole span of eight, from first cell to lump.
+> The longer a cancer stays silent, the more chances a test has to find it. The part gained by the test, here three years, is the lead time.
+~ W:Overdiagnosis W:Length_time_bias W:Lead_time_bias W:Screening_(medicine)

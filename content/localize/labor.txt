@@ -1,0 +1,253 @@
+%map labor | Labor and the weeks after birth | Usual time | Whom it concerns | Kind | Where
+%levels Before labor | Early labor | Active labor | Birth of the child | Birth of the placenta | First 24 hours | Day 2 to day 13 | 2 to 6 weeks | Months later
+%site ripe | Cervical ripening {cervical softening, ripening of the cervix, cervical priming, softening of the cervix} | 1 | Mother | Normal or passing | Uterus or cervix
+%site light | Lightening in a first pregnancy {lightening, baby drops, dropping of the baby} | 1 | Mother and child | Normal or passing | Pelvis or perineum
+%site prom | Prelabor rupture of membranes {prom, premature rupture of membranes, pprom, preterm prelabor rupture of membranes} | 1 | Mother and child | Complication | Placenta, cord or membranes
+%site latent | Latent phase of labor {latent phase, early labor, latent first stage} | 2 | Mother | Normal or passing | Uterus or cervix
+%site toco | Tocolysis for preterm labor {tocolysis, tocolytic, tocolytics, labor suppressant, tocolytic therapy} | 2 | Mother | Treatment | Uterus or cervix
+%site late | Late decelerations in active labor {late decelerations, late deceleration} | 3 | Child | Complication | Placenta, cord or membranes
+%site vari | Variable decelerations in active labor {variable decelerations, variable deceleration} | 3 | Child | Complication | Placenta, cord or membranes
+%site oxy | Oxytocin for slow active labor {augmentation of labor, labor augmentation, oxytocin augmentation, oxytocin infusion, oxytocin drip, pitocin} | 3 | Mother | Treatment | Uterus or cervix
+%site rupt | Rupture of a uterine scar in active labor {uterine rupture, ruptured uterus, scar rupture} | 3 | Mother and child | Complication | Uterus or cervix
+%site shoulder | Shoulder dystocia {impacted shoulder} | 4 | Mother and child | Complication | Pelvis or perineum
+%site tear | Perineal tear {perineal laceration, obstetric tear, third-degree tear, fourth-degree tear} | 4 | Mother | Complication | Pelvis or perineum
+%site sep | Placental separation {separation of the placenta, placental expulsion, delivery of the placenta} | 5 | Mother | Normal or passing | Placenta, cord or membranes
+%site retain | Retained placenta {placental retention, trapped placenta} | 5 | Mother | Complication | Placenta, cord or membranes
+%site invert | Uterine inversion {inverted uterus, inversion of the uterus} | 5 | Mother | Complication | Uterus or cervix
+%site atony | Uterine atony {atonic uterus, atony, boggy uterus} | 6 | Mother | Complication | Uterus or cervix
+%site vitk | Vitamin K shot for the newborn {vitamin k, vitamin k injection, vitamin k prophylaxis, phytonadione, vitamin k shot} | 6 | Child | Treatment | Rest of the body
+%site milk | Milk coming in {milk comes in, onset of lactation, lactogenesis ii, secretory activation} | 7 | Mother | Normal or passing | Breast
+%site blues | Postpartum blues {baby blues, maternity blues, blues} | 7 | Mother | Normal or passing | Brain or mind
+%site psych | Postpartum psychosis {puerperal psychosis, peripartum psychosis} | 7 | Mother | Complication | Brain or mind
+%site endom | Postpartum endometritis {endometritis, puerperal endometritis, postpartum metritis, childbed fever, puerperal fever} | 7 | Mother | Complication | Uterus or cervix
+%site serosa | Lochia serosa {serous lochia} | 7 | Mother | Normal or passing | Uterus or cervix
+%site nas | Neonatal opioid withdrawal {neonatal abstinence syndrome, neonatal withdrawal, nas, nows, neonatal opioid withdrawal syndrome} | 7 | Child | Complication | Brain or mind
+%site mast | Lactational mastitis {mastitis, puerperal mastitis, lactation mastitis} | 8 | Mother | Complication | Breast
+%site ppd | Postpartum depression {ppd, postnatal depression, peripartum depression} | 8 | Mother | Complication | Brain or mind
+%site sheehan | Sheehan syndrome {postpartum pituitary necrosis, postpartum hypopituitarism, sheehan's syndrome} | 9 | Mother | Complication | Hormone gland
+%site thyroid | Postpartum thyroiditis {thyroiditis after birth} | 9 | Mother | Complication | Hormone gland
+
+@y_labor_ripe | pharm physio | ob.drugs | H | ripe
+A 30-year-old woman is past the 42nd week of her pregnancy.
+She feels no contractions.
+The opening of her uterus is still firm and closed, and her Bishop score is 3.
+Oxytocin alone would probably not work well yet.
+An insert with prostaglandin E2 in the vagina is meant to change that first.
+> A firm, closed cervix is made soft and thin first, with prostaglandins such as dinoprostone (E2) or misoprostol (an E1 analog).
+~ W:Bishop_score M:D020070 W:Misoprostol W:Labor_induction
+
+@y_labor_light | physio anat | ob.labor | L | light
+A 24-year-old woman is expecting her first child in two weeks.
+She has no regular contractions, and her waters have not broken.
+For weeks she was short of breath, but for the last few days she has breathed easily again.
+In exchange, she has to pass urine much more often.
+The child has sunk lower, and its head now lies in her pelvis.
+> When the fetus settles into the pelvis, the lungs have more room and the bladder has less.
+~ O:anatomy-and-physiology-2e/28-4-changes-during-pregnancy-labor-and-birth W:Vagina
+
+@y_labor_prom | path | ob.complicate | H | prom
+A 27-year-old woman who smokes calls from home at 33 weeks.
+She has no pain and no contractions.
+A gush of watery fluid ran down her legs, and it still leaks.
+The fluid turns nitrazine paper blue and dries in a fern pattern on a slide.
+Now she and the child are at risk of infection, and the cord can be squeezed.
+> Fluid that leaks before contractions start is alkaline and ferns. Infection, smoking and an earlier episode raise the risk.
+~ W:Prelabor_rupture_of_membranes N:C87113
+
+@y_labor_latent | physio | ob.labor | H | latent
+A healthy woman at 39 weeks has had cramps since the morning.
+They come at regular intervals and slowly get closer together.
+Rest and a large glass of water do not make them go away.
+So these are not Braxton Hicks contractions.
+Her cervix is thinning, but it is only 3 cm open and changes slowly.
+> Regular contractions that do not stop with rest are true labor. The slow part lasts until the cervix is about 5 to 6 cm open.
+~ W:Childbirth O:anatomy-and-physiology-2e/28-4-changes-during-pregnancy-labor-and-birth W:Cervical_dilation N:C92941
+
+@y_labor_toco | pharm physio | ob.drugs | H | toco
+A woman at 29 weeks has regular contractions, and her cervix starts to open.
+Her membranes are whole, and the child looks well.
+She gets a steroid so that the child's lungs make more surfactant.
+The steroid needs a day or two to work, so the birth must wait.
+Nifedipine keeps calcium out of the uterine muscle and buys that time.
+> Nifedipine, terbutaline or indomethacin delay birth by about two days. That is long enough for a steroid to help the lungs.
+~ W:Tocolytic W:Nifedipine W:Preterm_birth W:Terbutaline W:Infant_respiratory_distress_syndrome
+
+@y_labor_late | physio path | ob.labor | H | late
+A child is on its way, and its mother's cervix is 7 cm open.
+Belts on her belly record the child's heart rate and her contractions.
+With each contraction the heart rate sinks gradually and then recovers.
+Each low point comes after the peak of the contraction, not with it.
+The placenta does not deliver enough oxygen.
+> A dip that lags behind the contraction points to placental insufficiency. A dip that mirrors it comes from pressure on the head.
+~ W:Cardiotocography N:C92822 W:Childbirth
+
+@y_labor_variable | physio path | ob.labor | H | vari
+A woman with very little amniotic fluid has a cervix that is 8 cm open.
+Her child's heart rate drops again and again on the monitor.
+Each drop is abrupt and reaches its lowest point in under 30 seconds.
+Depth, length and timing differ from one contraction to the next.
+The umbilical cord is being squeezed.
+> Abrupt drops of changing shape mean cord compression. A new position of the mother or fluid put into the uterus may relieve it.
+~ W:Cardiotocography N:C92914 W:Umbilical_cord_compression W:Amnioinfusion
+
+@y_labor_oxytocin | pharm physio | ob.drugs | H | oxy
+A woman's cervix has stayed at 6 cm for hours because her contractions are weak.
+She gets a hormone of the posterior pituitary by a drip into her vein.
+Soon there are more than five contractions in 10 minutes.
+The child's heart slows, so the drip is stopped.
+Too much of the drug can also cause water intoxication with low sodium.
+> Given to speed up birth, this drug can overdrive the uterus and starve the fetus of oxygen. High doses also dilute the sodium.
+~ W:Oxytocin_(medication) O:pharmacology/36-3-uterine-motility-drugs-and-lactation-considerations W:Uterine_tachysystole N:C114132
+
+@y_labor_rupture | path anat | ob.labor | H | rupt
+A 33-year-old woman had a cesarean section three years ago.
+This time she tries for a vaginal birth, and her cervix is 7 cm open.
+At the peak of a contraction she feels something give way.
+The contractions stop, and the child's heart rate plunges.
+The head, which had come down well, has slipped back up.
+> Loss of fetal station with a sudden drop in the child's heart rate means that the old cesarean cut has torn open.
+~ W:Uterine_rupture M:D014597
+
+@y_labor_shoulder | anat path | ob.labor | H | shoulder
+A 31-year-old woman with diabetes is about to have a very large child.
+The head is out, but the rest of the body does not follow.
+The head pulls back against the mother like a turtle into its shell.
+Helpers press her thighs up toward her belly and push above the pubic bone.
+Later the child cannot lift one arm because its upper brachial plexus is hurt.
+> The anterior shoulder is caught above the pubic bone. Pulling on the head and neck can injure C5 and C6 (Erb palsy).
+~ W:Shoulder_dystocia M:D000080883 W:Erb's_palsy
+
+@y_labor_tear | anat | ob.labor | L | tear
+A 26-year-old woman pushes for the first time in her life.
+Her child is large and comes out with its face toward the front.
+It strains and stretches the soft tissue between vagina and anus.
+The skin and muscles there give way and bleed.
+The most severe wounds of this kind reach the anal sphincter or the rectal lining, and stool may leak.
+> Third-degree injuries reach the anal sphincter, and fourth-degree injuries also open the rectal lining.
+~ W:Perineal_tear N:C114106 N:C114107
+
+@y_labor_separation | physio | ob.labor | H | sep
+A healthy girl was born a few minutes ago, and all is well.
+Her mother's uterus keeps contracting, although it is now empty of the child.
+The area where a flat organ is attached shrinks, and a blood clot forms behind it.
+An injection of oxytocin and a gentle pull on the cord speed up this stage.
+When it is over, estrogen and progesterone fall, and milk can be made.
+> The third stage runs from the birth of the child to the birth of the placenta. On average it takes about 10 to 12 minutes.
+~ W:Placental_expulsion W:Childbirth N:C92895 O:anatomy-and-physiology-2e/28-6-lactation
+
+@y_labor_retained | path | ob.complicate | H | retain
+A woman gave birth 40 minutes ago, and something is still missing.
+She has a scar in her uterus from an earlier cesarean section.
+She goes on bleeding because her uterus cannot close down fully.
+Oxytocin and a steady pull on the cord do not help.
+A doctor reaches in by hand and finds the organ stuck to the uterine muscle.
+> After about 30 minutes, think of an abnormally deep attachment (accreta). A scar in the uterus together with previa raises the risk.
+~ W:Retained_placenta W:Placenta_accreta_spectrum M:D018457
+
+@y_labor_inversion | path anat | ob.labor | H | invert
+A child has just been born, and the helper is in a hurry.
+He pulls hard on the cord while the placenta is still attached.
+The mother bleeds heavily, and her blood pressure falls.
+A round mass now fills her vagina.
+It is the top of the uterus, turned inside out.
+> Strong traction on the cord or pressure on the fundus before the placenta lets go can turn the uterus inside out.
+~ W:Uterine_inversion M:D019687
+
+@y_labor_atony | path physio | ob.labor | H | atony
+A 35-year-old woman gave birth to twins two hours ago after a very long labor.
+The placenta came out whole, and there is no tear.
+Even so, she has lost far more than 500 mL of blood.
+Her uterus feels large, soft and doughy.
+Massage of the uterus and oxytocin make it firm, and the bleeding slows.
+> Contracted muscle squeezes the vessels of the placental bed shut. An overstretched or tired uterus fails to do so.
+~ W:Uterine_atony W:Postpartum_period W:Postpartum_bleeding
+
+@y_labor_uterotonic | pharm | ob.drugs | H | atony
+A woman with asthma and high blood pressure bleeds heavily an hour after birth.
+Oxytocin has not helped enough, so her doctors look for another drug.
+Methylergonovine is out because it narrows vessels and raises blood pressure.
+Carboprost is out because it can trigger bronchospasm.
+All these drugs aim to make a slack muscle contract.
+> Avoid ergot drugs in hypertension and carboprost (a PGF2-alpha analog) in asthma. Misoprostol is another choice.
+~ W:Uterine_atony W:Methylergometrine W:Carboprost W:Misoprostol
+
+@y_labor_vitk | pharm biochem | ob.drugs | H | vitk
+A healthy newborn is one hour old.
+The mother took phenytoin during pregnancy.
+The child's stores of one nutrient are low because it passes the placenta poorly.
+Levels in breast milk are low, and gut bacteria that make it are not there yet.
+One injection into a muscle prevents bleeding, even into the brain.
+> Without it, the liver cannot finish factors II, VII, IX and X. Phenytoin, warfarin and rifampin taken by the mother add to the risk.
+~ W:Vitamin_K_deficiency_bleeding M:D006475 D:11249
+
+@y_labor_blues | behav | psych.mood | H | blues
+A 28-year-old woman gave birth to a healthy girl four days ago.
+She sleeps badly and cries for no clear reason.
+An hour later she is full of joy about her daughter.
+She cares well for the child and has no thoughts of harm.
+Rest and support are enough, and it all passes within two weeks.
+> Up to 85% of new mothers go through this. If it lasts longer than two weeks or stops daily life, think of depression.
+~ W:Postpartum_blues
+
+@y_labor_endom | path micro | ob.labor | H | endom
+A 29-year-old woman had a cesarean section three days ago.
+Her membranes had been broken for a long time before it.
+She now has chills and a fever, and her breasts are soft.
+Her lower belly hurts, and her discharge smells foul.
+Clindamycin with gentamicin is started for several kinds of bacteria.
+> Fever, a tender lower belly and foul discharge after the first day point to the lining of the uterus. A cesarean raises the risk.
+~ W:Endometritis W:Postpartum_infections M:D004716
+
+@y_labor_lochia | physio histo | ob.labor | L | serosa
+A woman comes for a check one week after an uneventful birth.
+She has no fever and no pain, and her uterus is firm.
+She still needs pads and asks if that is normal.
+At first the flow was bright red, and now it is thin and pinkish brown.
+Within the next days it should turn yellowish white.
+> The flow from the healing uterus goes from red (rubra) to pinkish brown (serosa) to whitish (alba).
+~ W:Lochia N:C78742 W:Postpartum_period
+
+@y_labor_nas | pharm behav | ob.drugs | H | nas
+A newborn seemed well at first but gets irritable 60 hours after birth.
+She has tremors, fever, vomiting and diarrhea.
+Her nervous system and her gut are overactive.
+A dark room without noise lessens the signs.
+The mother used methadone during pregnancy.
+> Signs usually start 48 to 72 hours after birth, when the supply through the placenta has ended.
+~ W:Neonatal_withdrawal N:C99255
+
+@y_labor_mastitis | path micro | ob.labor | H | mast
+A 32-year-old woman feels feverish and sore all over.
+She gave birth three weeks ago, and her discharge is normal.
+She feeds her son herself and has a cracked nipple.
+One breast is swollen and painful, with redness in the shape of a wedge.
+Staphylococcus aureus got in through the skin, and she should go on nursing.
+> Cracked skin lets staphylococci in, and milk that stays behind feeds the problem. Nursing goes on during treatment.
+~ W:Mastitis W:Breastfeeding_difficulties M:D008413
+
+@y_labor_ppd | behav | psych.mood | H | ppd
+A 25-year-old woman gave birth five weeks ago.
+For more than three weeks she has been sad and exhausted nearly every day.
+She takes no pleasure in anything and feels worthless as a mother.
+She hears no voices and has no strange beliefs about her son.
+She finds it hard to bond with him and sometimes thinks of ending her life.
+> Low mood that lasts more than two weeks is no longer the blues. Always ask about suicide and about harm to the child.
+~ W:Postpartum_depression N:C92852 M:D019052
+
+@y_labor_neurosteroid | pharm behav | ob.drugs | L | ppd
+A drug was designed after a natural steroid that acts in the brain.
+The natural steroid is made from progesterone, and its level falls after birth.
+The drug strengthens the effect of GABA at the GABA-A receptor.
+It can make the woman very sleepy.
+It is given to mothers who stay hopeless and joyless weeks after delivery.
+> Zuranolone, a pill, acts like allopregnanolone and boosts GABA-A receptors. Its forerunner brexanolone had to run into a vein.
+~ W:Postpartum_depression W:Allopregnanolone W:Zuranolone
+
+@y_labor_sheehan | path physio | ob.complicate | H | sheehan
+A 34-year-old woman is tired, cold and constipated.
+Her son is now nine months old, and her periods have not returned.
+She lost so much blood at his birth that she went into shock.
+She could never nurse him because no milk came.
+A gland that had grown during pregnancy died from lack of blood flow.
+> Shock at birth can kill the enlarged pituitary. The first sign is often that no milk comes. Loss of TSH, ACTH and LH shows later.
+~ W:Sheehan's_syndrome N:C35300 H:ORPHA:91355

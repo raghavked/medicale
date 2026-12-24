@@ -1,0 +1,75 @@
+@cy8_protamine | pharm | heme.drugs | H | Clotting is switched off for open-heart surgery, then back on
+Heparin is given so blood will not clot in the tubing
+The heart-lung machine takes over the circulation
+The patient comes off the pump
+Protamine drips slowly into a vein
+Positive and negative charges hold the two drugs together
+Macrophages remove the inactive drug pair and break it down
+> Protamine is strongly positive and heparin is strongly negative, so they form a stable ion pair that cannot block clotting. Watch for low blood pressure and anaphylaxis, above all after vasectomy or use of NPH insulin.
+~ W:Protamine_sulfate W:Cardiopulmonary_bypass W:Heparin
+
+@cy8_dabigatran | pharm | heme.drugs | H | A stroke-preventing capsule needs an antidote
+Dabigatran etexilate is absorbed from the gut
+Esterases turn the prodrug into its active form
+The active site of thrombin is occupied
+Less fibrinogen is converted into fibrin
+Severe gastrointestinal bleeding begins
+Idarucizumab is given into a vein
+Antibody fragments bind the drug tighter than thrombin does
+> Idarucizumab works only for dabigatran. It holds the drug by the very part that would sit in thrombin, so clotting recovers.
+~ N:C90702 N:C128646 W:Dabigatran W:Anticoagulant
+
+@cy8_tranexamic | pharm | heme.drugs | H | Tranexamic acid after a car crash, from injury to lasting clot
+Trauma tears blood vessels open
+Thrombin builds a mesh of fibrin over the wound
+Plasminogen binds to the new clot
+Tranexamic acid is given within three hours of the injury
+The drug fills the lysine-binding sites on plasminogen
+Less plasmin is formed
+The fibrin mesh keeps its structure and blood loss falls
+> Tranexamic acid makes no new clot; it protects the one that is there. Aminocaproic acid is a weaker lysine look-alike with the same action.
+~ N:C47765 W:Tranexamic_acid W:Fibrin W:Plasmin W:Plasminogen_activator W:Antifibrinolytic
+
+@cy8_filgrastim | pharm physio | heme.drugs | H | Filgrastim treats a low neutrophil count caused by chemotherapy
+Cytotoxic drugs suppress the bone marrow
+The neutrophil count falls toward its nadir
+Filgrastim is injected under the skin
+G-CSF receptors pair up on marrow precursor cells
+JAK and STAT proteins carry the signal inward
+Precursors divide and mature into granulocytes
+The neutrophil count in the blood recovers
+> The nadir usually comes 7 to 14 days after chemotherapy. Filgrastim is recombinant G-CSF; bone pain is its most common side effect, and splenic rupture is a rare, dangerous one.
+~ W:Filgrastim W:Granulocyte_colony-stimulating_factor W:Granulocyte_colony-stimulating_factor_receptor W:Neutropenia
+
+@cy8_aspirin | pharm biochem | heme.drugs | H | Aspirin and the platelet, from binding to recovery
+A serine in cyclooxygenase-1 is acetylated for good
+Prostaglandin H2 is no longer made from arachidonic acid
+Thromboxane A2 production falls
+Neighboring platelets aggregate less
+The bleeding time gets longer
+The patient stops taking aspirin
+New platelets replace the affected ones in over a week
+> A platelet has no nucleus, so it cannot make a new enzyme. Ibuprofen blocks the same enzyme reversibly, and platelets usually recover from it within a day.
+~ W:Aspirin W:Platelet W:PTGS1 W:Ibuprofen W:Bleeding_time
+
+@cy8_deferoxamine | pharm path | heme.drugs | H | Years of transfusions for thalassemia overload the body
+A child with beta-thalassemia gets donor red cells often
+Macrophages consume the dying donor cells
+Released iron saturates transferrin in the plasma
+Unbound iron builds up in the heart and liver
+Deferoxamine is infused under the skin for hours
+Ferrioxamine forms as the drug wraps around ferric iron
+Kidneys and bile carry the iron out of the body
+> The body has no natural way to get rid of extra iron, so many transfusions overload it. Unbound iron makes hydroxyl radicals, which can cause cardiomyopathy and arrhythmia.
+~ N:C416 W:Transfusion_hemosiderosis W:Management_of_thalassemia W:Beta_thalassemia W:Deferoxamine
+
+@cy8_romiplostim | pharm physio | heme.drugs | L | Romiplostim for chronic ITP, started and later withdrawn
+Corticosteroids fail to raise the platelet count
+Weekly romiplostim injections begin
+Thrombopoietin receptors in the marrow are activated
+Megakaryocytes proliferate and differentiate
+Platelet production outpaces immune destruction
+Treatment is stopped abruptly
+The count crashes in a rebound
+> Romiplostim mimics thrombopoietin; it does not stop the antibodies. Eltrombopag acts on the same receptor and is taken by mouth. Too many platelets can cause clots.
+~ N:C52183 W:Romiplostim W:Immune_thrombocytopenic_purpura N:C71634 W:Eltrombopag

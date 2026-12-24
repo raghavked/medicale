@@ -1,0 +1,111 @@
+@ty3_antimalarials | pharm micro | heme.infect | H
+Quinine: Bark of the cinchona tree | Old treatment for leg cramps | With clindamycin for Babesia | Bitter taste of tonic water
+Chloroquine: Can damage the retina | Also used for lupus | Works in the food vacuole | Itching, often in Africans
+Primaquine: Kills dormant liver forms | G6PD test before use | With clindamycin for PCP | Rapidly kills gametocytes
+Artesunate: Comes from sweet wormwood | Contains a peroxide bridge | Kelch gene marks resistance | First line in severe malaria
+> Clindamycin has two partners. With quinine it treats Babesia in red cells; with primaquine it treats Pneumocystis in the lung.
+~ W:Quinine M:D011803 W:Babesiosis W:Clindamycin W:Chloroquine W:Primaquine W:Pneumocystis_pneumonia W:Artesunate W:Artemisinin
+
+@ty3_vhf | micro | heme.infect | H
+Ebola: Virion like a shepherd's crook | Persists in survivors' semen | A filovirus | Relative of Marburg virus
+Lassa fever: Multimammate rat | Hearing loss in survivors | Two ambisense RNA segments | An arenavirus
+Hantavirus disease: Deer mouse | Sudden pulmonary edema | Sin Nombre strain | Puumala and Seoul strains
+Crimean-Congo fever: Hyalomma tick | Slaughterhouse worker | A nairovirus | Infected livestock
+> Two of these come from rodents. The multimammate rat of West Africa points to Lassa; the deer mouse of North America points to hantavirus.
+~ W:Ebola W:Marburg_virus_disease W:Lassa_fever W:Lassa_mammarenavirus W:Hantavirus_pulmonary_syndrome M:D018778 W:Orthohantavirus W:Crimean–Congo_hemorrhagic_fever
+
+@ty3_vectors | micro | heme.infect | H
+Reaches people by way of a flea: Bubonic plague | Murine typhus | Rickettsia felis infection | Dog tapeworm in a toddler
+Reaches people by tick bite: Rocky Mountain spotted fever | Lyme disease | Anaplasmosis | Boutonneuse fever
+Reaches people by mosquito bite: Malaria | West Nile fever | Rift Valley fever | Bancroftian filariasis
+Reaches people by sandfly bite: Kala-azar | Oroya fever | Pappataci fever | Oriental sore
+> Rickettsiae do not share one carrier. Fleas bring murine typhus, ticks bring the spotted fevers, and body lice bring epidemic typhus.
+~ W:Bubonic_plague W:Murine_typhus W:Rickettsia_felis W:Dipylidium_caninum W:Rocky_Mountain_spotted_fever W:Lyme_disease W:Human_granulocytic_anaplasmosis W:Boutonneuse_fever W:Malaria D:2366 W:Rift_Valley_fever W:Lymphatic_filariasis W:Visceral_leishmaniasis W:Carrion's_disease M:D001474 W:Pappataci_fever W:Cutaneous_leishmaniasis M:D016773 W:Epidemic_typhus
+
+@ty3_compartments | micro path | heme.infect | H
+Lives inside red cells: Plasmodium malariae | Plasmodium knowlesi | Plasmodium ovale | Babesia divergens
+Lives in monocytes or macrophages: Leishmania donovani | Histoplasma capsulatum | Ehrlichia chaffeensis | Mycobacterium tuberculosis
+Lives in cells that line vessels: Rickettsia rickettsii | Rickettsia prowazekii | Rickettsia typhi | Andes hantavirus
+Stays free in plasma, outside cells: Trypanosoma brucei | Borrelia recurrentis | Loa loa microfilariae | Wuchereria microfilariae
+> Ask where the germ sits. Rickettsia in vessel walls gives a rash and leaky vessels; parasites in red cells give hemolysis.
+~ W:Malaria W:Plasmodium_knowlesi M:D041122 W:Babesia W:Babesiosis W:Leishmania_donovani W:Histoplasma_capsulatum W:Human_monocytotropic_ehrlichiosis W:Mycobacterium_tuberculosis W:Rickettsia_rickettsii D:11256 W:Epidemic_typhus W:Murine_typhus W:Andes_orthohantavirus W:Trypanosoma_brucei W:Relapsing_fever W:Loa_loa W:Wuchereria_bancrofti
+
+@ty3_plasmodium_stages | micro | heme.infect | H
+Sporozoite: Injected in mosquito saliva | Invades the hepatocyte | Target of the RTS,S vaccine | Found in salivary glands
+Merozoite: Bursts out as fever spikes | Invades red blood cells | Binds Duffy antigen in vivax | Released from schizonts
+Gametocyte: Male and female forms | Taken up in a blood meal | Reproduces in the mosquito | Crescent shape in falciparum
+Hypnozoite: Relapse months later | Dormant in the liver | Eliminated by tafenoquine | In vivax, not in falciparum
+> The mosquito gives sporozoites and takes gametocytes. Fever comes from the merozoites in between, and relapse from the hypnozoite.
+~ W:Malaria W:Plasmodium_falciparum W:Plasmodium_vivax W:Plasmodium_knowlesi W:Circumsporozoite_protein W:Duffy_binding_proteins M:D034101 M:D052940 W:Tafenoquine W:Quartan_fever O:microbiology/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems
+
+@ty3_arthropod_fevers | micro | heme.infect | H
+Relapsing fever: Spirochetes on a blood smear | Keeps changing surface protein | Body louse or soft tick | Borrelia
+Rocky Mountain spotted fever: Rash on palms and soles | Rash starts at wrists, ankles | Brown dog tick | A species of Rickettsia
+Human monocytic ehrlichiosis: Lone Star tick | Affects macrophages | White-tailed deer country | E. chaffeensis
+Carrion disease: Bite of a sandfly | Severe hemolytic anemia | Peruvian warts | Salmonella often follows
+> The blood smear can settle two of these. Spirochetes lie between the cells in relapsing fever; Bartonella sticks to the red cells in Carrion disease.
+~ W:Relapsing_fever W:Rocky_Mountain_spotted_fever W:Rickettsia_rickettsii W:Rickettsia W:Human_monocytotropic_ehrlichiosis W:Carrion's_disease W:Bartonella_bacilliformis M:D001474 D:0050398
+
+@ty3_monolike | micro immuno | heme.infect | H
+Acute HIV infection: p24 before any antibody | Destroys CCR5+ T cells | RNA test turns positive first | gp120 binds CD4 on T cells
+Cytomegalovirus infection: Owl's eye inclusions | Ganciclovir | Letermovir after transplant | A herpesvirus
+Toxoplasmosis: Undercooked pork | Oocysts from a cat | Pyrimethamine and sulfadiazine | Bradyzoites in tissue cysts
+Rubella: Three-day rash | Red papules on the soft palate | Swollen sub-occipital nodes | MMR vaccine
+> Fever and swollen nodes with a negative heterophile test do not end the search. Ask about cats and raw meat, sexual exposure and vaccines.
+~ W:HIV/AIDS W:HIV W:Diagnosis_of_HIV/AIDS W:Human_betaherpesvirus_5 W:Cytomegalovirus M:D015774 W:Letermovir W:Toxoplasmosis W:Toxoplasma_gondii W:Rubella W:Infectious_mononucleosis
+
+@ty3_counts | path immuno | heme.count | H
+Cause of high platelets: Iron deficiency | Spleen taken out | Kawasaki disease | CALR mutation
+Cause of high monocytes: Subacute endocarditis | Listeriosis | CMML | Brucellosis
+Cause of low lymphocytes: ADA deficiency | Thymus missing at birth | Fingolimod | COVID-19
+Cause of low neutrophils: Copper deficiency | Levamisole in cocaine | ELANE mutation | Felty syndrome
+> Iron and copper pull apart. Too little iron tends to raise platelets; too little copper lowers neutrophils along with hemoglobin.
+~ W:Platelet W:Splenectomy W:Kawasaki_disease H:ORPHA:3318 W:Calreticulin W:Monocytosis W:Chronic_myelomonocytic_leukemia W:Adenosine_deaminase_deficiency N:C171787 W:DiGeorge_syndrome W:Lymphocytopenia W:Fingolimod W:COVID-19 W:Copper_deficiency W:Agranulocytosis W:Neutropenia W:Felty's_syndrome
+
+@ty3_neutropenias | path gen | heme.count | L
+Severe congenital neutropenia: HAX1 mutation in Kostmann form | Abscesses in early infancy | Promyelocyte arrest | Can turn into AML
+Cyclic neutropenia: Low about every three weeks | Low for only a few days | Oral ulcers come and go | Monitor counts for six weeks
+Benign ethnic neutropenia: No extra infections | Duffy-null red cells | Commoner in African descent | Red cells resist vivax malaria
+Felty syndrome: Stiff, swollen, painful joints | Enlarged spleen | HLA-DR4 | Sores on the lower leg
+> Low neutrophils do not always mean danger. Many healthy people with Duffy-null red cells have a low count and no extra infections.
+~ W:Severe_congenital_neutropenia W:Cyclic_neutropenia H:OMIM:162800 N:C200640 W:Clozapine N:C153231 W:Duffy_antigen_system W:Felty's_syndrome
+
+@ty3_tma | path | heme.count | H
+Atypical, complement-driven HUS: Factor H mutation | Eculizumab | Graft loss after transplant | Membrane cofactor mutation
+Inherited TTP (Upshaw-Schulman): Regular plasma infusions | Ultra-large vWF multimers | No ADAMTS13 from birth | No antibody to the enzyme
+HELLP syndrome: Upper right abdominal pain | Hematoma under liver capsule | Treated by delivery | High transaminases
+Disseminated coagulation (DIC): Long prothrombin time | Low fibrinogen | Endotoxin from Gram-negatives | Retained fetal demise
+> All four can show low platelets and schistocytes. A long prothrombin time with low fibrinogen points to DIC, since clotting factors are used up.
+~ W:Atypical_hemolytic_uremic_syndrome W:Upshaw–Schulman_syndrome W:HELLP_syndrome M:D017359 W:Disseminated_intravascular_coagulation
+
+@ty3_inherited_platelets | path gen | heme.count | L
+Wiskott-Aldrich syndrome: Abnormally small platelets | Eczema in a male infant | Low IgM, high IgA and IgE | Lymphoma risk
+MYH9-related disease: Nonmuscle myosin mutation | Nephritis and deafness | Döhle-like bodies | Cataract
+TAR syndrome: No radius in the forearm | Thumbs are present | 1q21 deletion | Milk allergy
+Gray platelet syndrome: No alpha granules | NBEAL2 mutation | Myelofibrosis | Large, agranular on smear
+> Platelet size sorts the children. Tiny in Wiskott-Aldrich, giant in MYH9 disease, and large but pale in gray platelet syndrome.
+~ W:Wiskott–Aldrich_syndrome W:May–Hegglin_anomaly H:ORPHA:182050 W:TAR_syndrome H:ORPHA:3320 W:Gray_platelet_syndrome
+
+@ty3_lowplatelet_traps | path | heme.count | L
+Hemophagocytic lymphohistiocytosis: Ferritin above 10,000 | Perforin mutation | High triglycerides | Often triggered by EBV
+Evans syndrome: Positive Coombs test | Attacks the red blood cells | Two autoimmune cytopenias | Can include immune neutropenia
+Kasabach-Merritt syndrome: Vascular tumor in an infant | Tufted angioma | Hard, indurated skin lesion | Hemangioendothelioma
+Pseudothrombocytopenia: EDTA makes platelets clump | Repeat in a citrate tube | Automated count is false | In vitro problem only
+> Before you chase a low platelet count, look at the smear. Clumps mean the tube is to blame, not the patient.
+~ W:Hemophagocytic_lymphohistiocytosis W:Evans_syndrome W:Autoimmune_hemolytic_anemia W:Kasabach–Merritt_syndrome M:D059885 W:Pseudothrombocytopenia W:Complete_blood_count W:Thrombocytopenia
+
+@ty3_high_red_cells | path gen | heme.count | L
+Red cells run high from an inherited fault: VHL mutation in Chuvashia | EPO receptor mutation | High-affinity hemoglobin | Low bisphosphoglycerate mutase
+Red cells run high from a drug or doping: Testosterone replacement | EPO misuse in a cyclist | Own stored blood reinfused | Abuse of anabolic steroids
+Red cells run high in a newborn: Delayed cord clamping | Recipient twin | Mother has diabetes | Fetal growth restriction
+Complication of polycythemia vera: Hepatic vein thrombosis | Gouty arthritis | Peptic ulcer disease | Change to acute leukemia
+> Hemoglobin that will not let go of oxygen and a lack of BPG do the same thing: tissues sense too little oxygen, so the kidney makes more EPO.
+~ W:Polycythemia D:0060652 D:0060474 H:OMIM:222800 W:Testosterone_(medication) W:Anabolic_steroid W:Erythropoietin W:Blood_doping W:Exchange_transfusion W:Umbilical_cord W:Intrauterine_growth_restriction W:Polycythemia_vera
+
+@ty3_eosinophil_diseases | path immuno | heme.count | H
+Hypereosinophilic syndrome: FIP1L1-PDGFRA fusion | Imatinib response | No cause found in six months | Loeffler endocarditis
+Eosinophilic GPA (Churg-Strauss): Asthma for years beforehand | Nasal polyps | p-ANCA to myeloperoxidase | Small-vessel vasculitis
+DRESS: Weeks after a new drug | Facial edema | Carbamazepine | Allopurinol
+Toxocariasis: Contact with puppies | Pica in a young child | Retinal granuloma in one eye | Larvae migrate to the liver
+> High eosinophils call for a history first: drugs, pets, asthma. The hypereosinophilic syndrome is what remains when no cause is found.
+~ W:Hypereosinophilic_syndrome W:Clonal_hypereosinophilia M:D017681 W:Eosinophilic_granulomatosis_with_polyangiitis W:Anti-neutrophil_cytoplasmic_antibody W:Myeloperoxidase W:Drug_rash_with_eosinophilia_and_systemic_symptoms W:Toxocariasis

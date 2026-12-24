@@ -1,0 +1,270 @@
+%map cardiaccycle | One heartbeat | Phase it starts in | What it is | Side of the heart | In a healthy young adult
+%levels Atrial contraction | Isovolumetric contraction | Early ejection | Middle or late ejection | Isovolumetric relaxation | Passive filling
+%site s4 | Fourth heart sound {s4, atrial gallop, presystolic gallop, s4 gallop} | 1 | Heart sound | Left or right | No, a sign of disease
+%site awave | Jugular a wave {a wave, jvp a wave} | 1 | Neck vein wave | Right | Every beat
+%site cannon | Cannon a wave {cannon a waves, cannon wave, cannon waves, cannon atrial waves} | 1 | Neck vein wave | Right | No, a sign of disease
+%site presys | Presystolic accentuation of mitral stenosis {presystolic accentuation, presystolic murmur} | 1 | Murmur | Left | No, a sign of disease
+%site kick | Atrial kick {atrial systole, doppler a wave, late filling} | 1 | Blood flow | Both | Every beat
+%site s1 | First heart sound {s1, lub} | 2 | Heart sound | Both | Every beat
+%site cwave | Jugular c wave {c wave, jvp c wave} | 2 | Neck vein wave | Right | Every beat
+%site mr | Murmur of mitral regurgitation {mitral regurgitation, mitral insufficiency, mr murmur} | 2 | Murmur | Left | No, a sign of disease
+%site tr | Murmur of tricuspid regurgitation {tricuspid regurgitation, tricuspid insufficiency, tr murmur} | 2 | Murmur | Right | No, a sign of disease
+%site vsd | Murmur of a ventricular septal defect {ventricular septal defect, vsd, vsd murmur} | 2 | Murmur | Both | No, a sign of disease
+%site ejclick | Ejection click {ejection sound, early systolic click, aortic ejection click} | 3 | Heart sound | Left or right | No, a sign of disease
+%site as | Murmur of aortic stenosis {aortic stenosis, as murmur} | 3 | Murmur | Left | No, a sign of disease
+%site hcm | Murmur of obstructive hypertrophic cardiomyopathy {hypertrophic cardiomyopathy, hocm, hcm, hypertrophic obstructive cardiomyopathy, hocm murmur} | 3 | Murmur | Left | No, a sign of disease
+%site midclick | Midsystolic click {mid-systolic click, mitral valve prolapse click, mvp click} | 4 | Heart sound | Left | No, a sign of disease
+%site mvp | Late systolic murmur of mitral valve prolapse {late systolic murmur, mitral valve prolapse murmur, mvp murmur, mitral valve prolapse} | 4 | Murmur | Left | No, a sign of disease
+%site twave | T wave {t-wave, ecg t wave} | 4 | ECG wave | Both | Every beat
+%site s2 | Second heart sound {s2} | 5 | Heart sound | Both | Every beat
+%site fixed | Fixed split S2 {fixed split, fixed splitting, fixed splitting of s2, wide fixed split s2} | 5 | Heart sound | Both | No, a sign of disease
+%site loudp2 | Loud P2 {accentuated p2, loud pulmonic component} | 5 | Heart sound | Right | No, a sign of disease
+%site ar | Murmur of aortic regurgitation {aortic regurgitation, aortic insufficiency, ar murmur} | 5 | Murmur | Left | No, a sign of disease
+%site snap | Opening snap {mitral opening snap, os} | 6 | Heart sound | Left or right | No, a sign of disease
+%site s3 | Third heart sound {s3, ventricular gallop, protodiastolic gallop, s3 gallop} | 6 | Heart sound | Left or right | Now and then
+%site knock | Pericardial knock {knock} | 6 | Heart sound | Both | No, a sign of disease
+%site ydesc | Jugular y descent {y descent, y wave} | 6 | Neck vein wave | Right | Every beat
+%site ewave | Doppler E wave {e wave, early filling wave, early filling} | 6 | Blood flow | Left | Every beat
+%site ms | Mid-diastolic rumble of mitral stenosis {mitral stenosis, mitral stenosis murmur, mid-diastolic murmur, diastolic rumble, ms murmur} | 6 | Murmur | Left | No, a sign of disease
+
+@y_cardiaccycle_mr | path physio | cardio.valve | H | mr
+A 48-year-old woman tires easily and sleeps on three pillows.
+Her apex beat lies far to the left, and the start of S1 is soft.
+With every beat her left ventricle throws some blood backward.
+A high-pitched noise fills systole from S1 to S2.
+It is loudest at the apex and spreads to the left armpit.
+> A leaking mitral valve is heard from the moment pressure rises in the ventricle, before the aortic valve opens. So its murmur is holosystolic.
+~ W:Mitral_regurgitation W:Systolic_heart_murmur W:Heart_murmur N:C167444
+
+@y_cardiaccycle_tr | path micro | cardio.valve | H | tr
+A 27-year-old man who injects heroin has fever and chills.
+Blood cultures grow Staphylococcus aureus.
+A giant V wave is visible in his jugular vein.
+A noise at the lower left sternal border lasts from S1 to S2.
+It gets louder each time he breathes in.
+> Injected S. aureus classically lands on the tricuspid valve. A right-sided murmur grows with inspiration, which is Carvallo's sign.
+~ W:Infective_endocarditis W:Tricuspid_regurgitation W:Lancisi's_sign W:Systolic_heart_murmur
+
+@y_cardiaccycle_as | path physio | cardio.valve | H | as
+A 76-year-old man nearly faints when he climbs the stairs.
+His carotid pulse is weak and rises slowly.
+S2 is hard to hear.
+A noise swells and fades at the upper right sternal border and radiates to both carotids.
+It gets louder when he squats and softer when he stands up.
+> The noise needs flow through the narrowed valve, so it starts only when ejection starts. The tighter the valve, the later the peak.
+~ W:Aortic_stenosis W:Heart_murmur W:Systolic_heart_murmur
+
+@y_cardiaccycle_mvp | path physio | cardio.valve | H | mvp
+A slim 29-year-old woman with a sunken breastbone comes for a check-up.
+The spongiosa of one of her heart valves is thickened by dermatan sulfate.
+Blood leaks back into the left atrium for only a part of each beat.
+At the apex a click comes first, and a noise then runs up to S2.
+When she stands up, the noise starts earlier and lasts longer.
+> The leaflet holds at first and gives way once the ventricle is smaller. Less blood in the ventricle (standing, Valsalva) makes that happen sooner.
+~ W:Mitral_valve_prolapse W:Systolic_heart_murmur N:C167442 W:Heart_murmur
+
+@y_cardiaccycle_midclick | path anat | cardio.valve | H | midclick
+A 24-year-old man with Marfan syndrome feels well.
+His chordae tendineae are long and slack.
+At the apex you hear one extra, short, high-pitched sound in every beat.
+It falls between S1 and S2, not right after S1.
+It moves toward S1 on standing and toward S2 on squatting.
+> The sound is a floppy mitral leaflet that reaches the end of its chordae. A smaller ventricle leaves more slack, so it comes earlier.
+~ W:Mitral_valve_prolapse W:Mitral_regurgitation W:Heart_click N:C168028
+
+@y_cardiaccycle_arsyph | path physio | cardio.valve | H | ar
+A 66-year-old man had untreated syphilis for decades.
+His pulse pressure is wide, and his peripheral pulses bound.
+The first part of his aorta is dilated.
+A noise is best heard while he sits up, leans forward and holds his breath out.
+It starts with S2 and dies away before the next S1.
+> The leak starts as soon as pressure in the ventricle falls below that in the aorta. So the murmur starts with S2 and fades from there.
+~ W:Aortic_regurgitation W:Heart_murmur W:Diastolic_heart_murmur
+
+@y_cardiaccycle_ardissect | path physio | cardio.valve | H | ar
+A 58-year-old man with hypertension has sudden severe chest pain that goes through to his back.
+His radial pulses are unequal, and his lungs fill with fluid.
+S1 is soft, because high filling pressure shuts the mitral valve in diastole.
+The aorta empties back into a ventricle that has had no time to dilate.
+A short noise that was not there yesterday starts at S2.
+> Aortic dissection can make the aortic valve leak at once. The murmur is short, and bounding pulses are missing, because the ventricle is not yet dilated.
+~ W:Chest_pain W:Aortic_regurgitation W:Diastolic_heart_murmur
+
+@y_cardiaccycle_snap | path physio | cardio.valve | H | snap
+A 31-year-old pregnant woman becomes short of breath.
+She had rheumatic fever as a child, and S1 is loud.
+A crisp, high-pitched sound follows A2.
+It marks the moment when left atrial pressure exceeds left ventricular pressure.
+As her disease gets worse over the years, it will move closer to A2.
+> A stiff mitral valve can be heard when it opens. The higher the left atrial pressure, the sooner it opens, so a short gap after A2 means severe stenosis.
+~ W:Mitral_stenosis W:Heart_murmur N:C168023 W:Heart_click
+
+@y_cardiaccycle_ms | path physio | cardio.valve | H | ms
+A 42-year-old woman who had rheumatic fever coughs up blood.
+Her left atrium is under high pressure and has grown large.
+Turn her on her left side and put the bell on the apex.
+A long, low-pitched noise follows the sound of a stiff valve opening.
+It gets longer as the valve area shrinks, and it does not radiate.
+> Blood squeezes through a narrow mitral valve all through filling. A longer rumble means a tighter valve.
+~ W:Mitral_stenosis W:Diastolic_heart_murmur N:C168122 W:Heart_murmur
+
+@y_cardiaccycle_presys | path physio | cardio.valve | H | presys
+A 39-year-old man has a scarred, narrow heart valve but is still in sinus rhythm.
+A low noise at his apex starts soon after S2.
+Just before S1 it swells once more.
+That last crescendo is made by flow at the end of atrial systole.
+If he goes into atrial fibrillation, what makes this crescendo is lost.
+> The atrium squeezes the last blood through the tight valve, so the rumble swells just before S1. Without atrial contraction this part goes.
+~ W:Presystolic_murmur W:Mitral_stenosis W:Diastolic_heart_murmur W:Atrial_fibrillation
+
+@y_cardiaccycle_s1 | physio anat | cardio.normal | H | s1
+A volunteer lies still while a microphone on his chest records his heart.
+All four valves are shut for the next 0.05 seconds.
+The papillary muscles pull their chordae tight.
+One vibration comes from two valves, the mitral just before the tricuspid.
+Right bundle branch block would pull its two parts further apart.
+> S1 is the closing of the mitral and tricuspid valves. It marks the start of isovolumetric contraction, when all valves are shut.
+~ W:Heart_sounds W:Isovolumetric_contraction N:C167489 O:anatomy-and-physiology-2e/19-3-cardiac-cycle
+
+@y_cardiaccycle_cwave | physio | cardio.normal | H | cwave
+A student watches the internal neck vein of a healthy man who lies at 45 degrees.
+She has just seen the pulse of the right atrium contracting.
+Now the right ventricle contracts, but no blood leaves it yet.
+The closed tricuspid valve bulges up into the right atrium.
+A small upward wave runs up the vein, the second of three.
+> Jugular waves in order: a for atrial contraction, c for the closed tricuspid valve that bulges, v for venous filling.
+~ W:Jugular_venous_pressure W:Isovolumetric_contraction
+
+@y_cardiaccycle_awave | physio | cardio.normal | H | awave
+A healthy 25-year-old woman lies with her upper body at 45 degrees.
+Light falls across her sternocleidomastoid muscle.
+You see a flicker that you cannot feel with your finger.
+Of its three upward waves, this one stands for the right atrium contracting.
+It would be gone in atrial fibrillation.
+> The a wave is the right atrium's squeeze sent back up the neck. No atrial contraction, no a wave.
+~ W:Jugular_venous_pressure W:Atrial_fibrillation W:Mitral_stenosis
+
+@y_cardiaccycle_s2 | physio | cardio.normal | H | s2
+A 20-year-old runner has a normal heart.
+You listen at the upper left sternal border while she breathes slowly.
+Blood in the aorta has just turned back toward the left ventricle.
+When she breathes in, the "dub" becomes two, with the aortic part before the pulmonary part.
+When she breathes out, the two parts fuse again.
+> Breathing in brings more blood to the right ventricle, so the pulmonary valve shuts later. This split is normal.
+~ W:Split_S2 W:Heart_sounds N:C167490
+
+@y_cardiaccycle_s4 | path physio | cardio.failure | H | s4
+A 70-year-old man has had high blood pressure for 30 years.
+His left ventricle is thick and stiff, and its ejection fraction is normal.
+A low extra tone is heard at the apex when he lies on his left side.
+It comes immediately before S1.
+It cannot occur in atrial fibrillation.
+> S4 is the atrium forcing blood into a stiff ventricle. S3 comes just after S2, when blood rushes into the ventricle early in diastole.
+~ W:Fourth_heart_sound W:Heart_sounds N:C168026 W:Heart_failure_with_preserved_ejection_fraction
+
+@y_cardiaccycle_s3 | path physio | cardio.failure | H | s3
+A 61-year-old man has been breathless since a large heart attack.
+His left ventricle is dilated and empties poorly.
+A dull, low-pitched extra tone is best heard with the bell at the apex.
+It comes soon after S2, when blood from the atrium rushes in.
+In a child it could be normal, but at his age it points to heart failure.
+> S3 comes soon after S2, with rapid filling. It is often normal in children, young adults and pregnancy, and a warning sign after middle age.
+~ W:Third_heart_sound W:Heart_sounds N:C61455
+
+@y_cardiaccycle_loudp2 | path physio | cardio.failure | H | loudp2
+A 67-year-old man with COPD has swollen legs and ascites.
+His jugular venous pressure is raised, but his left ventricle works well.
+You feel a heave next to his sternum.
+High pressure in the lung arteries slams one valve shut.
+At S2 its closing sound is stronger than normal.
+> Lung disease raises pulmonary artery pressure, and the right ventricle thickens, then fails. The pulmonary valve shuts hard, so the second part of S2 is loud.
+~ W:Pulmonary_heart_disease W:Pulmonary_hypertension W:Heart_sounds N:C168069
+
+@y_cardiaccycle_ewave | path physio | cardio.failure | H | ewave
+A 73-year-old woman with long-standing hypertension gets breathless on exertion.
+Her ejection fraction is 62 percent, but her left ventricle relaxes poorly.
+Ultrasound at the mitral valve shows two peaks of inflow in each diastole.
+In a healthy young heart the peak in question is the taller of the two.
+In her it has become smaller than the one made by atrial contraction.
+> E is early filling, driven by relaxation; A is the atrium's push. When E falls below A, the ventricle does not relax well.
+~ W:E/A_ratio W:Mitral_valve W:Heart_failure_with_preserved_ejection_fraction
+
+@y_cardiaccycle_kick | path physio | cardio.failure | H | kick
+A 79-year-old woman with a stiff left ventricle has been stable for years.
+One night she has palpitations and suddenly cannot breathe.
+Her pulse is irregular, and her ECG shows no P waves.
+She has lost the push that topped up her ventricles with the last 20 to 30 percent.
+> A normal heart fills mostly without the atria. A stiff ventricle, or one behind a narrow mitral valve, needs their push, so atrial fibrillation can bring on heart failure.
+~ O:anatomy-and-physiology-2e/19-3-cardiac-cycle W:Mitral_stenosis W:Atrial_fibrillation W:Systole
+
+@y_cardiaccycle_hcm | path physio | cardio.muscle | H | hcm
+A 17-year-old basketball player collapses during a game and recovers.
+An older brother died suddenly at 22.
+A noise that swells and fades is best heard at the lower left sternal border.
+It gets louder when he stands up or strains, and softer when he squats or grips hard.
+Echocardiography shows a very thick septum below his aortic valve.
+> Less blood in the ventricle lets the thick septum block the outflow more, so the murmur grows. Aortic stenosis does the opposite.
+~ W:Heart_murmur W:Hypertrophic_cardiomyopathy W:Systolic_heart_murmur W:Valsalva_maneuver
+
+@y_cardiaccycle_knock | path physio | cardio.muscle | H | knock
+A 52-year-old man had tuberculosis years ago; now his belly and legs swell.
+His neck veins fill further when he breathes in.
+A chest film shows a rim of calcium around his heart.
+Early in diastole his filling ventricles hit a stiff shell.
+You hear one extra sound soon after S2, higher in pitch than an S3.
+> A stiff pericardium stops the ventricles short while they fill. The sound sits near S3 in time but is higher in pitch.
+~ W:Constrictive_pericarditis W:Third_heart_sound N:C168024 W:Kussmaul's_sign
+
+@y_cardiaccycle_ydesc | path physio | cardio.muscle | H | ydesc
+A 45-year-old woman with metastatic breast cancer is pale, and her blood pressure is falling.
+Her heart sounds are faint, and her neck veins are full.
+Fluid around the heart presses on it all through diastole.
+Her right atrial tracing still falls well while the ventricles contract.
+The fall that should come when the tricuspid valve opens is missing.
+> In tamponade the ventricles cannot fill quickly, so the y descent goes. In constrictive pericarditis early filling is fast, and the y descent is deep.
+~ W:Friedreich's_sign W:Kussmaul's_sign W:Jugular_venous_pressure W:Cardiac_tamponade
+
+@y_cardiaccycle_vsd | path | cardio.birth | H | vsd
+A 6-week-old boy with Down syndrome sweats and breathes fast when he feeds.
+He gains little weight.
+A thrill can be felt at the lower left sternal border.
+A noise there lasts from S1 to S2.
+Blood passes straight from his left ventricle to his right.
+> Left ventricular pressure exceeds right from the start of contraction, so flow through the hole starts with S1. A small hole is louder than a large one.
+~ W:Ventricular_septal_defect W:Heart_murmur W:Systolic_heart_murmur
+
+@y_cardiaccycle_fixed | path physio | cardio.birth | H | fixed
+A 33-year-old woman gets tired easily, and her right ventricle is large.
+A soft ejection murmur is heard at the upper left sternal border.
+The pulmonary valve shuts late in every beat.
+A2 and P2 stay equally far apart, whether she breathes in or out.
+A hole joins her two atria.
+> An atrial septal defect evens out the pressure of both atria, so breathing no longer changes the gap between A2 and P2.
+~ W:Atrial_septal_defect W:Split_S2 N:C168068 W:Heart_murmur
+
+@y_cardiaccycle_ejclick | path gen | cardio.birth | H | ejclick
+A 16-year-old girl is short and has not begun to menstruate.
+Her karyotype is 45,X.
+Two of the three cusps of one of her heart valves are fused, so it has only two.
+A sharp, short sound follows S1 so closely that S1 seems double.
+It does not change with breathing, so it comes from the aortic valve and not the pulmonary one.
+> A bicuspid aortic valve that still moves makes a sharp sound as it opens. It is common in Turner syndrome.
+~ W:Turner_syndrome W:Bicuspid_aortic_valve W:Aortic_stenosis W:Heart_murmur
+
+@y_cardiaccycle_cannon | path physio | cardio.rhythm | H | cannon
+An 81-year-old man feels weak, and his pulse is 34 per minute.
+On his ECG the P waves and QRS complexes have nothing to do with each other.
+Now and then a sudden tall pulsation shoots up his neck.
+It happens when his atria and ventricles contract at the same moment.
+His right atrium then pushes against a closed tricuspid valve.
+> When atria and ventricles beat apart, some atrial beats hit a closed tricuspid valve. Look for it in complete heart block and ventricular tachycardia. It starts with the atrial beat.
+~ W:Cannon_A_waves W:Third-degree_atrioventricular_block W:Jugular_venous_pressure
+
+@y_cardiaccycle_twave | path physio | cardio.rhythm | H | twave
+A baseball hits a healthy 14-year-old boy over the heart, and he collapses.
+His ribs and heart muscle are not injured.
+The monitor shows ventricular fibrillation.
+The ball can do this only within a window of about 40 milliseconds in each beat.
+That window lies in the wave that shows the ventricles repolarizing.
+> During the upslope of the T wave some cells can fire again and others cannot. A blow, or an early beat (R on T), can then set off ventricular fibrillation.
+~ W:Commotio_cordis W:T_wave N:C61395 W:End-systolic_volume

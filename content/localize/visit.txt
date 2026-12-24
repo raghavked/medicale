@@ -1,0 +1,243 @@
+%map visit | Course of a visit | Moment of the visit | Kind | Mostly about | Who talks most
+%levels Before entering | Greeting | The patient's story | Focused questions | Physical exam | Explaining | Deciding together | Checking understanding | Closing | After the visit
+%site interp | Professional interpreter {medical interpreter, interpreter, certified interpreter, calling an interpreter, trained interpreter} | 1 | Safeguard | Understanding | No one
+%site room | Private, quiet room {setting, private room, privacy, private setting, setting up the room, quiet room} | 1 | Safeguard | Trust | No one
+%site gown | Gown and gloves {contact precautions, ppe, personal protective equipment, gloves and gown} | 1 | Safeguard | Safety | No one
+%site intro | Introduction and preferred name {introduction, introducing yourself, preferred name, name and pronouns, asking for pronouns} | 2 | Question | Trust | Both
+%site open | Open-ended question {open question, open-ended questions, open questions} | 3 | Question | Facts | Patient
+%site reflect | Reflective listening to the story {reflective listening, reflection, paraphrasing, reflecting, restating} | 3 | Listening | Trust | Both
+%site facil | Facilitation {encouraging the patient to go on, nodding, not interrupting, letting the patient talk} | 3 | Listening | Facts | Patient
+%site closed | Closed-ended question {closed question, yes-or-no question, closed-ended questions, closed questions} | 4 | Question | Facts | Clinician
+%site leading | Leading question {suggestive question, leading questions, loaded question} | 4 | Slip | Facts | Clinician
+%site normal | Normalizing a sensitive topic {normalizing statement, normalizing, normalization, normalizing the behavior} | 4 | Statement | Trust | Clinician
+%site suicide | Direct question about suicide {asking about suicide, suicide question, suicide risk assessment, suicide screening} | 4 | Question | Safety | Both
+%site chap | Chaperone {medical chaperone, chaperones, patient chaperone} | 5 | Safeguard | Trust | No one
+%site percep | Asking what the patient already knows {perception, perception step, assessing perception} | 6 | Question | Understanding | Patient
+%site plain | Plain language for a diagnosis {plain language, avoiding jargon, simple words, no jargon, lay terms, layman's terms} | 6 | Statement | Understanding | Clinician
+%site silence | Silence after bad news {silence, staying silent, saying nothing} | 6 | Listening | Trust | No one
+%site empathic | Empathic statement after bad news {empathic statement, empathy, naming the emotion, validation, validating the feeling, acknowledging the emotion} | 6 | Statement | Trust | Clinician
+%site dismiss | Premature reassurance about a result {premature reassurance, false reassurance, dismissing the emotion, brushing off the feeling, empty reassurance} | 6 | Slip | Trust | Clinician
+%site mi | Motivational interviewing {motivational interview} | 7 | Conversation | Choice | Patient
+%site discrep | Developing discrepancy {discrepancy, showing the gap between goals and behavior} | 7 | Question | Choice | Patient
+%site argue | Arguing with the patient {arguing for change, arguing, lecturing the patient, confronting the patient, righting reflex, lecturing, direct persuasion} | 7 | Slip | Choice | Clinician
+%site sdm | Shared decision-making {shared decision, shared decision making} | 7 | Conversation | Choice | Both
+%site teach | Teach-back {teach back, teach-back method, show-me method} | 8 | Question | Understanding | Patient
+%site summary | Summary and next steps {summary, summarizing, closing summary, strategy and summary, follow-up plan} | 9 | Statement | Understanding | Clinician
+%site handoff | Handoff {sbar, sign-out, handover, patient handoff, shift handoff} | 10 | Conversation | Safety | Colleagues
+%site rca | Root cause analysis {rca, root-cause analysis} | 10 | Review | Safety | Colleagues
+
+@y_visit_interp | behav | social.talk | H | interp
+A 58-year-old woman is waiting in room 4 with abdominal pain.
+Her chart says that she speaks Vietnamese and only a little English.
+Her 11-year-old daughter offers to help her talk to the doctor.
+The doctor thanks the girl but does not start yet.
+He calls someone trained in medical terms, privacy, and both languages.
+> Relatives, and above all children, should not translate: accuracy, privacy, and conflicts of interest are at risk. During the talk, look at and speak to the patient.
+~ O:population-health/23-6-providing-culturally-and-linguistically-responsive-care O:population-health/24-1-culturally-responsive-care O:population-health/22-3-cultural-assessment
+
+@y_visit_room | behav | social.talk | H | room
+A 49-year-old man is waiting with his family for the result of a scan.
+The news is bad, and he does not know it.
+His doctor will not deliver it in a hallway or by phone.
+He has not said a word to them, but he already prepares the talk.
+He turns off the television and his cellphone, and sets the chairs so that all can sit and face each other.
+> The first S of the SPIKES protocol comes before any word about the illness: no hallway, no phone call, no distractions, and everyone seated face to face.
+~ W:SPIKES
+
+@y_visit_gown | micro behav | social.safety | H | gown
+An 80-year-old woman in a single room has had watery stools for three days.
+She took antibiotics last week, and her stool test shows C. difficile.
+A sign on her door warns everyone who comes in.
+The student only wants to listen to her abdomen, but the bed rail could carry the germ as well.
+Two items go on as he enters, and he discards them before he leaves.
+> Germs that spread by contact with the patient or her surroundings, such as C. difficile, norovirus, and VRE, call for a gown and gloves at every such contact.
+~ W:Transmission-based_precautions W:Clostridioides_difficile_infection
+
+@y_visit_intro | behav | social.talk | H | intro
+A 24-year-old transgender woman comes to a clinic for the first time.
+She has avoided doctors since a bad experience last year.
+The name on her insurance card is not the one she uses.
+Nobody has asked her about her health yet.
+The doctor says who she is and asks how the patient would like to be addressed.
+> Say who you are, then ask every patient how they want to be addressed, pronouns included. It builds trust before the first medical question.
+~ O:population-health/24-2-health-care-tools-to-identify-organizational-strengths-and-areas-for-improvement O:population-health/24-1-culturally-responsive-care W:Transgender_health_care
+
+@y_visit_open | behav | social.talk | H | open
+A 61-year-old man comes to the clinic because of chest pain.
+The student has a long checklist but leaves it in her pocket.
+She wants him to tell the story in his own words.
+Neither "yes" nor "no" could answer what she says next.
+"Tell me about your pain," she says.
+> Start wide and narrow down later. Wide questions give more valid answers; yes-or-no questions give more reliable, repeatable ones.
+~ W:Psychiatric_interview W:Chief_complaint W:Doctor–patient_relationship
+
+@y_visit_reflect | behav | social.talk | H | reflect
+A 45-year-old nurse says that she has been tired for months.
+She talks about night shifts, a sick father, and no time for herself.
+Her doctor offers no advice and asks nothing new.
+He wants her to feel understood and to correct him if he is wrong.
+"So the nights wear you out, and at home you have to care for your father," he says.
+> Giving back the patient's own message in other words shows that you listened, and it lets the patient clarify. It is a core skill of motivational interviewing.
+~ W:Motivational_interviewing O:psychology-2e/16-2-types-of-treatment
+
+@y_visit_facil | behav | social.talk | H | facil
+A patient explains his beliefs and experiences with his illness, one after the other.
+The clinician has a question ready but does not interrupt him.
+She listens, shows genuine interest, and maintains eye contact.
+She does not sum up his information or say it in other words.
+A short verbal cue such as "mm-hm" now and then is enough, and he tells her more.
+> Small cues such as a nod keep the story going. Active listening means that you do not cut in.
+~ W:Calgary–Cambridge_model O:population-health/22-3-cultural-assessment
+
+@y_visit_leading | behav | social.talk | H | leading
+A 38-year-old man has a cough, and his fingertips are stained yellow.
+The student is in a hurry and wants to complete the social history.
+"You don't smoke, do you?" he asks.
+The patient shakes his head, and the student writes "nonsmoker."
+The way the words were put had already suggested the answer.
+> A question that carries its own answer steers the reply and can even distort memory. Ask it neutrally: "Do you smoke?"
+~ W:Gudjonsson_suggestibility_scale W:Reconstructive_memory O:psychology-2e/8-3-problems-with-memory
+
+@y_visit_normal | behav | social.talk | H | normal
+A 33-year-old woman comes to the clinic with headaches.
+The doctor needs to ask about violence in her past.
+She fears that the patient could feel singled out or ashamed.
+So she puts one short sentence in front of the question.
+"Many people have been through violence, so I ask all my patients about it."
+> A brief line that shows others share the experience makes a sensitive question easier to answer. Then ask in specific words: "Has anyone hit or pushed you?"
+~ W:Trauma-_and_violence-informed_care W:Psychiatric_interview
+
+@y_visit_suicide | behav | social.talk | H | suicide
+A 52-year-old man lost his job and his wife within one year.
+He sleeps badly and says that nothing will ever get better.
+The student is afraid to put a dangerous idea into his head.
+Her teacher tells her that studies show no such effect.
+She asks him in plain words whether he has such thoughts, a plan, a time frame, and access to the means.
+> Asking plainly does not raise the risk and may lower it. Ask about thoughts, the method, access to the means, and the time frame.
+~ W:Suicide_intervention W:Assessment_of_suicide_risk W:Suicide
+
+@y_visit_chap | behav | social.talk | H | chap
+A 27-year-old woman has pelvic pain, and her history has been taken.
+Her doctor is a man, and the next step is a pelvic examination.
+He has explained each step, and she agrees.
+Before he begins, a third person joins them in the room.
+This nurse stays for the whole time, to be present for the patient and the doctor.
+> A third party is present during a sensitive exam, for example when patient and clinician are of different sexes.
+~ M:D061348 O:population-health/29-3-correctional-nursing
+
+@y_visit_percep | behav | social.talk | H | percep
+A 66-year-old woman and her son sit down in a quiet office.
+A scan was done last week, and the result is serious.
+The doctor does not begin with the result.
+He wants to find out where to start and to correct any misconceptions.
+"What do you think is going on?" he asks, and he listens.
+> The P of SPIKES comes before the news: first learn how the patient sees the situation. The next step is to ask whether she wants to hear more.
+~ W:SPIKES
+
+@y_visit_plain | behav | social.talk | H | plain
+A 63-year-old man left school at 14 and finds forms hard to read.
+His coronary artery is blocked, and he has to know what this means.
+A student begins with "acute myocardial infarction," and the man just nods.
+The attending physician takes over.
+"You had a heart attack. A pipe that brings blood to your heart is clogged," she says.
+> Low health literacy makes informed choices harder. Drop medical terms when you speak, and write handouts at a fourth- to sixth-grade level.
+~ O:population-health/24-1-culturally-responsive-care O:population-health/17-2-assessment-of-individual-and-community-needs-for-health-education O:population-health/23-5-linguistically-responsive-care M:D057220 W:Myocardial_infarction
+
+@y_visit_silence | behav | social.talk | H | silence
+A 41-year-old patient has just been given bad news by her clinician.
+She looks down, and tears come.
+A student thinks that this is the right time to discuss treatment options.
+It is not, for the patient is still processing her emotions.
+For a while no one speaks, and nobody discourages the tears.
+> People need time to process bad news. Do not fill the pause with facts; stay, wait, and speak when the moment is right.
+~ W:SPIKES
+
+@y_visit_empathic | behav | psych.mind | H | empathic
+A dying man has just been told that no treatment can help him.
+"Life is unfair, and you doctors are to blame!" he shouts.
+His doctor sees one of the five themes of grief that Kübler-Ross described.
+She does not defend herself, and she does not leave him alone with it.
+"I can see how angry you are. This news is very hard to hear," she says.
+> Anger after bad news is often grief, aimed at whoever is near. Acknowledge the feeling first; facts and plans can wait.
+~ O:lifespan-development/17-3-coping-with-death W:SPIKES W:Clinical_empathy O:population-health/22-3-cultural-assessment
+
+@y_visit_dismiss | behav | social.talk | H | dismiss
+A patient is told that her scan shows something and that she needs more tests.
+Tears come, and she says how frightened she is.
+This expression of emotion makes the physician uncomfortable, and he avoids it.
+"Don't cry, I'm sure it is nothing," he says, though he cannot know that yet.
+She is discouraged and does not open up to him again.
+> He cannot know that yet, and his words shut her down. Brushing off an emotion discourages patients from opening up; acknowledge it first.
+~ W:Doctor–patient_relationship W:SPIKES
+
+@y_visit_mi | behav | social.talk | H | mi
+A 44-year-old man drinks every evening. He would like to cut down, but he also enjoys it.
+His doctor neither warns him nor tells him what to do.
+She asks what he likes and dislikes about drinking, and she lets him do most of the talking.
+She builds the whole conversation around his mixed feelings.
+In the end he names his own reasons to change and makes his own plan.
+> This counseling style helps a person who is in two minds to find their own reasons to change. Persuasion from outside does not resolve ambivalence.
+~ W:Motivational_interviewing M:D062405 N:C157765 W:Motivational_therapy
+
+@y_visit_discrep | behav | psych.mind | H | discrep
+A 59-year-old patient has a smoking habit and is not sure that he wants to quit.
+He tells his clinician what he would like to do in the future: hike with his grandson.
+She does not argue; she uses one step of motivational interviewing.
+"How does smoking interfere with the things that you want?" she asks.
+He realizes himself that his current behavior and his goal do not go together.
+> When people see for themselves that a habit blocks what they want, they are more ready to change. The patient, not the doctor, should make the argument.
+~ W:Motivational_interviewing W:Motivational_therapy
+
+@y_visit_argue | behav | psych.mind | H | argue
+A 50-year-old woman with diabetes is not sure that she wants a new diet.
+Her doctor wants to fix the problem on the spot.
+He lists all the harms and tells her what she must do.
+For each reason he gives, she finds one against it.
+She becomes defensive and withdrawn, and the progress made so far is lost.
+> Pushing a person who is in two minds makes them defend the habit. When this happens, change your approach and let the patient voice the reasons.
+~ W:Motivational_interviewing W:Motivational_therapy
+
+@y_visit_sdm | behav | social.talk | H | sdm
+A 62-year-old woman has early breast cancer.
+Two treatments suit her about equally well, and neither is clearly best.
+Her surgeon explains the benefits and harms of each.
+The patient explains what matters to her: her work, her body, and her fears.
+Neither of them picks alone; they agree on a plan.
+> It fits best when there is more than one reasonable option. The clinician brings the evidence, the patient brings values and preferences, and both agree on the treatment.
+~ W:Shared_decision-making_in_medicine M:D000080536 W:Doctor–patient_relationship N:C155961
+
+@y_visit_teach | behav | social.talk | H | teach
+A 73-year-old man with heart failure is about to go home with a new water pill.
+The nurse has told him when to take it and why.
+He smiles and says that all is clear, but she does not rely on that.
+"I want to be sure that I explained it well," she says.
+Then he has to tell her in his own words how he will take it.
+> If the patient gets it wrong, explain it in another way and check again. The burden is on the clinician; this is no exam for the patient.
+~ M:D064871 W:Teach-back_method O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
+
+@y_visit_summary | behav | social.talk | H | summary
+A 54-year-old patient has received bad news, and she understands what it means.
+She has had time to process her emotions, and her questions are answered.
+The clinician adds no extra details now.
+He gathers the main points of the session in a few sentences.
+Then the two decide where to go from here: another meeting to discuss treatment options.
+> The last S of SPIKES stands for strategy: gather the main points and agree on where to go from here, so that the patient does not leave without a plan.
+~ W:SPIKES W:Calgary–Cambridge_model W:Motivational_therapy
+
+@y_visit_handoff | behav | social.safety | H | handoff
+A 68-year-old man was admitted at noon with pneumonia.
+It is 7 p.m., and the resident who saw him is going home.
+Another resident will care for him overnight.
+If something is left out now, the night team could make an error.
+She tells her colleague the situation, the background, her assessment, and what she recommends.
+> A fixed order such as SBAR keeps information from getting lost when care passes from one clinician to the next.
+~ W:SBAR M:D062209 O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
+
+@y_visit_rca | behav | social.safety | H | rca
+A 71-year-old woman was given another patient's blood thinner.
+She bled, but she has recovered.
+Two weeks later a team goes through the event step by step.
+They ask what happened and why, not whom to punish.
+They look for a weak point in the system, so that it cannot happen again.
+> This structured look back asks what happened, why it happened, and how to prevent it next time. It searches the system, not for a culprit.
+~ M:D060891 W:Medical_error O:pharmacology/3-2-drug-errors-and-prevention

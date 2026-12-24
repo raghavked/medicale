@@ -8,7 +8,7 @@ const need = createRequire(import.meta.url), site = new URL('../site/', import.m
 const Core = need('../site/js/core.js'), Deal = need('../site/js/deal.js'), at = process.argv.indexOf('--from');
 const from = at > 0 ? Core.weekOf(process.argv[at + 1]) : '9999', weeks = +process.argv.slice(2).find(a => /^\d+$/.test(a)) || 52;
 const files = new Map(), get = (kind, s) => { const n = `bank/${kind}-${s}`; if (!files.has(n)) files.set(n, existsSync(new URL(n + '.json', site)) ? read(n) : []); return files.get(n); };
-const ix = read('bank/index'), traits = read('bank/traits'), used = {}, take = (kind, x) => (used[kind] = used[kind] || new Set()).add(x);
+const ix = read('bank/index'), traits = read('bank/traits'), net = Deal.network(read('bank/links')), used = {}, take = (kind, x) => (used[kind] = used[kind] || new Set()).add(x);
 mkdirSync(new URL('daily/', site), { recursive: true });
 /* What the weeks that stay have used already. */
 const kept = readdirSync(new URL('daily/', site)).filter(f => /^\d{4}-\d\d-\d\d\.json$/.test(f)).map(f => f.slice(0, 10)).filter(w => w < from).sort();
@@ -17,7 +17,8 @@ for (const w of kept) for (const d of Object.values(read('daily/' + w))) {
   for (const r of d.rounds) take('rounds', r.i);
   take('cases', `${d.workup.i}:${d.workup.bits[0]}`);
   for (const x of d.crossmatch.words) take('words', `${x.i}:${x.bits[0]}`);
-  for (const k of ['tetrads', 'assay', 'localize', 'cascade']) take(k, d[k].i);
+  for (const x of d.dictation) take('dictation', x.i);
+  for (const k of ['tetrads', 'assay', 'localize', 'cascade', 'referral']) take(k, d[k].i);
 }
 let made = 0;
 for (let k = 0, monday = Core.weekOf(Core.LAUNCH); k < weeks; k++, monday = Core.addDays(monday, 7)) {
@@ -26,7 +27,7 @@ for (let k = 0, monday = Core.weekOf(Core.LAUNCH); k < weeks; k++, monday = Core
   for (let i = 0; i < 7; i++) {
     const d = Core.addDays(monday, i);
     if (d < Core.LAUNCH) continue;
-    week[d] = await Deal.day(d, ix, get, traits, used);
+    week[d] = await Deal.day(d, ix, get, traits, net, used);
     for (const g of Core.GAMES) if (!week[d][g.key]) throw new Error(`${d}: nothing to deal for ${g.key}`);
   }
   writeFileSync(new URL(`daily/${monday}.json`, site), '{\n' + Object.entries(week).map(([d, x]) => `${JSON.stringify(d)}: ${JSON.stringify(x)}`).join(',\n') + '\n}\n');

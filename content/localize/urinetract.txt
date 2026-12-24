@@ -23,6 +23,8 @@
 %site penur | Penile urethra {pendulous urethra, distal spongy urethra} | 14 | Perineum | Men only | Single
 %site meatus | Urethral meatus {external urethral meatus, urinary meatus, external urethral orifice, meatus} | 14 | Perineum | Both sexes | Single
 %site skene | Skene glands {skene gland, paraurethral glands, lesser vestibular glands} | 14 | Perineum | Women only | One per side
+%site vesvein | Vesical venous plexus {vesical veins, bladder veins, veins around the bladder, vesical plexus} | 10 | Pelvis | Both sexes | Single
+%site utricle | Prostatic utricle {utricle, utriculus prostaticus} | 11 | Pelvis | Men only | Single
 
 @l_uri_papnec | path physio | renal.tubule | H | papilla
 A 24-year-old man passes red urine and has cramping flank pain.
@@ -239,3 +241,228 @@ Weak pelvic floor muscles no longer support the passage that should stay shut.
 A sling can be placed under this 4 cm tube, which lies in the front wall of the vagina.
 > Stress incontinence is a problem of the outlet: a poorly supported urethra opens when abdominal pressure rises. Pelvic floor exercises help.
 ~ W:Stress_incontinence W:Urethra O:pharmacology/33-3-introduction-to-the-urinary-system
+
+@y_urinetract_upec | micro path | renal.infect | H | urothelium
+A 27-year-old woman has burning urination and pain above the pubic bone.
+She has no fever and no flank pain.
+The dipstick is positive for nitrite and leukocyte esterase.
+Culture grows E. coli, which uses fimbriae to hold on so that the stream cannot wash it away.
+The cells it grips face the urine in the organ that stores it.
+> Uropathogenic E. coli must stick or be flushed out. Its fimbriae grip the lining cells; an infection that stays in the bladder gives no fever or flank pain.
+~ W:Pathogenic_Escherichia_coli W:Urinary_tract_infection O:microbiology/23-2-bacterial-infections-of-the-urinary-system
+
+@y_urinetract_shortway | anat micro | renal.infect | H | femur
+A clinic counts bladder infections in healthy adults aged 18 to 35.
+Women have them many times more often than men.
+E. coli is the usual cause, and it comes from the bowel.
+Once both groups carry an indwelling catheter, the gap between them almost closes.
+The gap comes from one passage that is only 4 cm long and opens close to the anus.
+> Bowel bacteria climb to the bladder. The short urethra of women, close to the anus, makes the climb easy; a catheter removes the advantage of men.
+~ W:Urinary_tract_infection W:Urethra W:Pathogenic_Escherichia_coli W:Foley_catheter O:microbiology/23-2-bacterial-infections-of-the-urinary-system
+
+@y_urinetract_flukes | micro anat | renal.infect | H | vesvein
+A 19-year-old man who grew up beside the Nile has blood in his urine.
+He used to swim in still fresh water that was full of snails.
+Larvae went through his skin and passed through his heart and liver.
+Urine microscopy shows the eggs of a blood fluke.
+The adult worms, paired for life, live inside vessels that drain toward the internal iliac veins.
+> Adult Schistosoma haematobium lives in the veins around the bladder. The eggs, not the worms, do the harm once they pass into the bladder wall.
+~ W:Schistosoma_haematobium W:Schistosomiasis W:Vesical_venous_plexus M:D012548
+
+@y_urinetract_eggs | path micro | renal.infect | L | detrusor
+A 35-year-old farmer from Egypt has had bloody urine on and off for years.
+Film shows a rim of calcium around his bladder, and both kidneys are swollen.
+Biopsy shows granulomas with eosinophils around the eggs of a parasite.
+The lining has ulcers and patches of squamous metaplasia.
+The eggs first lodged in a deeper layer, and the tissue lying over it then ulcerated.
+> Eggs of Schistosoma haematobium lodge in the muscle layer first. Granulomas and fibrosis follow, then a calcified bladder and hydronephrosis.
+~ W:Schistosoma_haematobium W:Schistosomiasis W:Bladder
+
+@y_urinetract_drip | micro path | renal.infect | H | penur
+A 24-year-old man has burning when he urinates, four days after sex with a new partner.
+He has no fever, no flank pain and no pain above the pubis.
+His underwear is stained with pus.
+Gram stain of the pus shows gram-negative diplococci inside neutrophils.
+The inflamed stretch is the one that runs through the shaft, between the bulb and the glans.
+> Gonorrhea in men mostly inflames the penile urethra: burning and discharge. Gram-negative diplococci within neutrophils on a smear make the diagnosis.
+~ W:Gonorrhea W:Neisseria_gonorrhoeae W:Urethritis
+
+@y_urinetract_trich | micro anat | renal.infect | L | skene
+A 29-year-old woman has a frothy, yellow-green vaginal discharge and burning urination.
+Motile protozoa with flagella are seen under the microscope.
+A gel placed in the vagina helps for a week, and then the parasite is back.
+Oral metronidazole cures her.
+The parasite had hidden in paired glands whose ducts open on either side of the urinary opening.
+> Trichomonas also lives in the paraurethral glands, which a vaginal gel does not clear. That is why it is treated by mouth.
+~ W:Skene's_gland W:Trichomoniasis W:Metronidazole M:D014246
+
+@y_urinetract_gravid | physio path | renal.infect | H | brim
+A 25-year-old woman in her 28th week of pregnancy has fever, chills and flank pain.
+Culture grows E. coli.
+Ultrasound shows that the right kidney is swollen and the left is nearly normal.
+Progesterone has relaxed the walls of the tube, and the uterus leans to the right.
+The tube is wide down the psoas and narrow from where it crosses the common iliac artery.
+> In pregnancy progesterone widens the ureters and the uterus presses on them, mostly on the right. Urine stands still, and bacteria can climb.
+~ W:Hydronephrosis W:Ureter W:Pyelonephritis W:Bacteriuria W:Ovarian_vein_syndrome W:Common_iliac_artery
+
+@y_urinetract_xanthoma | path micro | renal.infect | H | rpelvis
+A 56-year-old woman has lost weight and has had fevers for months.
+CT shows a large left kidney that no longer works, and cancer is suspected.
+The kidney is removed, and no cancer is found.
+The tissue is full of macrophages stuffed with lipid, and Proteus grows.
+An infected stone had blocked the chamber where all calyces meet, before the ureter starts.
+> Xanthogranulomatous pyelonephritis follows long infection behind a stone. Foamy macrophages replace the kidney, and the mass can pass for renal cell carcinoma.
+~ N:C123038 M:D011705 W:Pyelonephritis W:Renal_pelvis
+
+@y_urinetract_pus | path | renal.infect | H | upj
+A 49-year-old man with a known kidney stone has high fever and severe flank pain.
+His blood pressure is falling, and his creatinine is rising.
+Ultrasound shows that the calyces of his right kidney are wide and filled with cloudy fluid.
+A drain put in through his back yields pus.
+The stone is wedged at the exit of the funnel, and the whole tube below it is narrow and empty.
+> Pus trapped above a blocked outlet is pyonephrosis. It can destroy the kidney, so it is drained by a stent or a nephrostomy.
+~ W:Pyonephrosis M:D053018 N:C123032 W:Kidney_stone_disease W:Hydronephrosis
+
+@y_urinetract_prostatitis | path anat | renal.infect | H | prosturethra
+A 38-year-old man has chills, fever and pain between scrotum and anus.
+He passes small amounts of urine often, and it burns.
+A gentle rectal exam finds a swollen, very tender gland.
+E. coli grows from the urine; it had climbed from the outside, against the stream.
+It entered the gland by 12 to 20 main ducts that all open into one stretch of the channel.
+> Acute bacterial prostatitis is usually caused by E. coli and other gram-negative rods. The gland's ducts open into the part of the urethra that runs through it.
+~ W:Acute_prostatitis N:C26935 W:Prostate W:Pathogenic_Escherichia_coli
+
+@y_urinetract_bellini | path | renal.tumor | L | medcd
+A 55-year-old man has a rare kidney cancer that grows and spreads quickly.
+It does not respond well to the drugs used for the common type of renal cell carcinoma.
+It lies deep inside the kidney, far from the cortex.
+Biopsy shows irregular channels lined by high-grade hobnail cells in a desmoplastic stroma.
+It arose from the last tubes that urine runs through before it drips into a minor calyx.
+> Clear cell carcinoma arises in the cortex. Collecting duct (Bellini) carcinoma starts deep in the medulla, is rare and spreads early.
+~ W:Collecting_duct_carcinoma N:C6194 D:4464 W:Collecting_duct_system
+
+@y_urinetract_t2 | path | renal.tumor | H | detrusor
+A 71-year-old man who smokes has painless blood in his urine.
+Cystoscopy shows a solid growth, and a piece is cut out through the scope.
+It is a high-grade urothelial carcinoma with mutations of p53 and RB.
+It has broken through the basement membrane and the lamina propria.
+It now lies in the next layer, so scraping it out is not enough and the organ must go.
+> Muscle invasion (T2) is the turning point in bladder cancer. Below it, resection through the scope is offered; from T2 on, cystectomy.
+~ W:Bladder_cancer W:Cystectomy W:Bladder
+
+@y_urinetract_lynch | path gen | renal.tumor | L | abdureter
+A 48-year-old man has blood in his urine and a dull ache in his right flank.
+He had colon cancer at 41, and his sister had endometrial cancer at 45.
+The family carries a mutation in MSH2.
+Cystoscopy shows a clean bladder, and the kidney with its funnel is swollen.
+Biopsy shows urothelial carcinoma in a narrow tube on the psoas, level with the third lumbar vertebra.
+> Lynch syndrome is best known for colon and endometrial cancer, but faulty mismatch repair also raises the risk of cancer of the ureter and renal pelvis.
+~ W:Hereditary_nonpolyposis_colorectal_cancer W:Ureteral_cancer W:Ureter
+
+@y_urinetract_caruncle | path | renal.tumor | L | meatus
+A postmenopausal woman has bleeding, dysuria and pain during sex.
+Her estrogen level is low, and her uterus and bladder are normal.
+A small red lesion has the appearance of a tumor.
+Biopsy shows a benign, granulomatous lesion and no carcinoma.
+Lining has turned outward at the posterior edge of the opening where urine leaves the body.
+> A urethral caruncle is a benign red growth at the opening of the urethra after menopause. Biopsy tells it from urethral carcinoma.
+~ W:Urethral_caruncle N:C39871
+
+@y_urinetract_randall | path | renal.failure | H | papilla
+A 37-year-old man has had three calcium oxalate stones in four years.
+His urine is oversaturated, but free crystals wash away before they can grow.
+To become a stone, a crystal needs a place to hold on.
+A scope passed up into his calyces shows white plaques of calcium phosphate.
+Each plaque lies on the tip of a pyramid, and one of them carries a small stone.
+> Randall plaques are calcium phosphate deposits in the interstitium of the renal papilla. Calcium oxalate stones can grow on them.
+~ W:Kidney_stone_disease W:Renal_medulla
+
+@y_urinetract_lysis | path pharm | renal.failure | H | medcd
+A 15-year-old boy starts chemotherapy for a leukemia with a huge number of blasts.
+Two days later he makes almost no urine.
+Potassium and phosphate are high, and calcium is low.
+Allopurinol or rasburicase could have prevented what now blocks his kidneys.
+Uric acid crystals plug the last and most distal tubes, which open on the tip of each pyramid.
+> Tumor lysis floods the urine with uric acid, which falls out in the tubules and collecting ducts. Fluids, allopurinol and rasburicase prevent it.
+~ W:Tumor_lysis_syndrome W:Urate_oxidase W:Collecting_duct_system W:Rasburicase
+
+@y_urinetract_radiation | path | renal.failure | L | pelvureter
+A 51-year-old woman is tired, and her creatinine is 6 mg/dL.
+Six years ago she had radiation for cervical cancer, and no tumor is left.
+A catheter finds only a little urine in her bladder.
+Ultrasound shows hydronephrosis on both sides.
+Scar tissue narrows both tubes close to the cervix, below the iliac vessels but above the bladder wall.
+> Kidney failure needs a block on both sides. An empty bladder with two swollen kidneys puts it in the ureters; radiation of the pelvis can scar them.
+~ W:Ureteric_stricture W:Hydronephrosis W:Ureter W:Uterine_artery
+
+@y_urinetract_contracture | path anat | renal.failure | L | neck
+A 66-year-old man passes only drops of urine, and his creatinine has doubled.
+He had an operation through a cystoscope four months ago and then a catheter for weeks.
+Ultrasound shows a very full bladder and two swollen kidneys.
+His prostate is small, and a scope slides up through it with ease.
+It stops at a tight ring of scar where the bladder should open, just above the prostate.
+> A block at the bladder outlet backs up into both kidneys and causes postrenal kidney injury. Scars at the bladder neck can follow catheters or cystoscopy.
+~ W:Urinary_retention W:Internal_urethral_sphincter W:Hydronephrosis
+
+@y_urinetract_wetnavel | anat path | renal.birth | H | dome
+A newborn girl has a wet umbilicus, and the leak does not stop.
+The fluid that leaks through the umbilicus is urine.
+A fetal canal that comes from the allantois has remained open.
+Normally it closes and becomes the median umbilical ligament.
+Its lower end joins the organ that stores urine at the highest point.
+> The urachus joins the top of the fetal bladder to the navel and should become the median umbilical ligament. If it stays open, urine leaks from the navel.
+~ W:Urachus N:C99005 M:D014497 W:Urachal_fistula
+
+@y_urinetract_utricle | anat path | renal.birth | L | utricle
+A boy with severe hypospadias has repeated urinary infections.
+A catheter keeps slipping into a blind pouch instead of the bladder.
+The pouch lies in the midline behind the channel of the urethra.
+It opens on the seminal colliculus, between the slits of the two ejaculatory ducts.
+It is what is left of the fused ends of the paramesonephric ducts.
+> Anti-Mullerian hormone removes the paramesonephric ducts in boys. Their fused lower end remains as the prostatic utricle, the male counterpart of the vagina.
+~ W:Seminal_colliculus N:C63862 W:Development_of_the_reproductive_system
+
+@y_urinetract_cobra | anat path | renal.birth | H | uvj
+A 2-year-old girl has fever from a urinary infection.
+Ultrasound shows that two tubes drain her left kidney.
+The one from the upper part is wide all the way down.
+Contrast urography shows a filled sac shaped like a cobra head.
+The end of the tube balloons into the bladder at the very hole through which it should empty.
+> A ureterocele is a balloon-like swelling of the lower end of the ureter. Most come with a duplicated collecting system.
+~ W:Ureterocele M:D014518 W:Duplicated_ureter
+
+@y_urinetract_mega | anat path | renal.birth | L | pelvureter
+A baby boy has a widened urinary tract on the left on a prenatal scan.
+After birth, his urethra and bladder are normal.
+A voiding study shows no reflux.
+The tube from his left kidney is 11 mm wide, yet its opening into the bladder looks normal and lets a catheter pass.
+Waves of contraction run down the psoas but die out in the last few centimeters behind the bladder.
+> In congenital megaureter the lowest part of the ureter lacks peristalsis. Nothing blocks the opening, yet urine backs up as behind a stone.
+~ W:Megaureter N:C123161 W:Ureter
+
+@y_urinetract_retrocaval | anat path | renal.birth | L | abdureter
+A 30-year-old man has a dull ache on the right that comes and goes.
+He was born with the fault, but it has only now caused trouble.
+CT shows a swollen right kidney, no stone and no tumor.
+The tube below the kidney is wide at first and then narrows.
+At the narrow point it passes behind the inferior vena cava instead of staying to its right.
+> A retrocaval ureter runs behind the inferior vena cava, which squeezes it. Normally the vein lies medial to the right ureter as both run down the abdomen.
+~ M:D064749 W:Ureter W:Hydronephrosis
+
+@y_urinetract_dribble | anat path | renal.birth | H | femur
+A 5-year-old girl has never been dry for a whole hour.
+She also goes to the toilet at normal times and passes a normal amount.
+Her spine and her bladder are normal.
+MRI shows a double collecting system on the right, and the extra tube misses the bladder.
+It empties below the bladder outlet, into the passage in the front wall of the vagina.
+> An ectopic ureter that opens below the bladder outlet causes constant dribbling in girls who otherwise void normally. It often belongs to a duplex kidney.
+~ W:Ectopic_ureter W:Duplicated_ureter W:Urethra N:C123232
+
+@y_urinetract_horseshoe | anat path | renal.birth | H | upj
+A 13-year-old girl with Turner syndrome has pain in her left flank.
+CT shows a bridge of kidney tissue that joins the two sides across the midline.
+The bridge lies just below the inferior mesenteric artery.
+The calyces and the funnel on the left are swollen, but the tube below them is narrow.
+Urine is held up at the spot where the funnel hands over to a tube that must climb over the bridge.
+> A horseshoe kidney is caught under the inferior mesenteric artery. It turns poorly, so the outlet of the renal pelvis is often blocked, and stones and infection follow.
+~ W:Horseshoe_kidney W:Hydronephrosis W:Turner_syndrome

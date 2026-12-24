@@ -1,0 +1,217 @@
+%map breast | The breast from the nipple to the chest wall | Place | What it is | How it shows
+%levels Skin and nipple | Just under the nipple | Milk ducts | Lobules | Supporting tissue | Fat | Lymph vessels | Armpit | Chest wall and beyond
+%site paget | Paget disease {paget disease of the breast, paget disease of the nipple, mammary paget disease, paget's disease of the breast} | 1 | Cancer | Skin change
+%site extra | Extra nipple {supernumerary nipple, accessory nipple, polythelia, third nipple} | 1 | Benign change | Skin change
+%site papilloma | Central papilloma {intraductal papilloma, large duct papilloma, solitary intraductal papilloma, papilloma, breast papilloma} | 2 | Benign tumor | Nipple discharge
+%site ectasia | Duct ectasia {mammary duct ectasia, plasma cell mastitis, ductal ectasia} | 2 | Benign change | Nipple discharge
+%site galactocele | Galactocele {milk cyst, lacteal cyst, lactocele} | 2 | Benign change | Lump
+%site gyneco | Gynecomastia {gynaecomastia, male breast enlargement} | 2 | Benign change | Lump
+%site dcis | Ductal carcinoma in situ {dcis, intraductal carcinoma, comedocarcinoma} | 3 | In situ lesion | Calcium on mammogram
+%site idc | Invasive ductal carcinoma {idc, infiltrating ductal carcinoma, invasive carcinoma of no special type, ductal breast cancer} | 3 | Cancer | Lump
+%site lcis | Lobular carcinoma in situ {lcis} | 4 | In situ lesion | No sign of its own
+%site ilc | Invasive lobular carcinoma {ilc, infiltrating lobular carcinoma, lobular breast cancer} | 4 | Cancer | Lump
+%site adenosis | Sclerosing adenosis {sclerosing adenosis of the breast} | 4 | Benign change | Calcium on mammogram
+%site lactocyte | Milk-making cells {lactocytes, lactocyte, alveolar cells, milk-secreting cells, alveolar epithelium} | 4 | Normal part | Milk
+%site myoep | Myoepithelial cells {myoepithelial cell, basket cells, myoepithelium} | 4 | Normal part | Milk
+%site fibroad | Fibroadenoma {breast fibroadenoma, fibroadenoma of the breast, breast mouse} | 5 | Benign tumor | Lump
+%site phyllodes | Phyllodes tumor {cystosarcoma phyllodes, phyllodes tumour, phylloides tumor} | 5 | Tumor of any grade | Lump
+%site cooper | Suspensory ligaments {cooper ligaments, cooper's ligaments, suspensory ligaments of cooper, suspensory ligament of the breast} | 5 | Normal part | No sign of its own
+%site fatnec | Fat necrosis {fat necrosis of the breast, breast fat necrosis, traumatic fat necrosis} | 6 | Benign change | Lump
+%site lipoma | Lipoma {breast lipoma, lipoma of the breast} | 6 | Benign tumor | Lump
+%site fatcell | Fat cells {adipocytes, adipocyte, fat cell, adipose cells} | 6 | Normal part | No sign of its own
+%site ibc | Inflammatory cancer {inflammatory breast cancer, ibc, inflammatory carcinoma, inflammatory carcinoma of the breast, inflammatory breast carcinoma} | 7 | Cancer | Skin change
+%site treves | Lymphangiosarcoma {stewart-treves syndrome, stewart treves syndrome, postmastectomy angiosarcoma} | 7 | Cancer | Skin change
+%site sentinel | Sentinel node {sentinel lymph node, first draining node} | 8 | Normal part | No sign of its own
+%site tail | Axillary tail {tail of spence, axillary tail of the breast, axillary process of the breast} | 8 | Normal part | No sign of its own
+%site pec | Pectoralis major {pectoralis major muscle, greater pectoral muscle, chest muscle} | 9 | Normal part | No sign of its own
+%site bone | Bone metastasis {bone metastases, bony metastasis, osseous metastasis, bone mets} | 9 | Cancer | Pain
+%site ovary | Ovaries {ovary} | 9 | Normal part | No sign of its own
+
+@y_breast_paget | path histo | female.breast | H | paget
+A 61-year-old woman has used creams for months for what looks like eczema.
+Only one breast itches and burns.
+The rash began at the center and then spread to the areola.
+Now it is scaly and weeps, and the skin does not heal.
+Biopsy of the epidermis shows large pale cells with a clear halo that stain for HER2.
+> Ordinary eczema tends to begin on the areola; this starts on the nipple. Look for a cancer in the ducts beneath: it is nearly always there.
+~ W:Paget's_disease_of_the_breast N:C47857
+
+@y_breast_papilloma | path histo | female.breast | H | papilloma
+A 44-year-old woman finds a red-brown spot in her bra.
+It comes from one breast, from one opening, without squeezing.
+Neither she nor her doctor can feel a lump, and the skin is healthy.
+A small growth sits inside a large passage close to the surface.
+It has fronds with a fibrovascular core, covered by both benign epithelial and myoepithelial cells.
+> This is a wart-like benign growth in a large duct, often too small to feel. Both cell layers over the core are benign.
+~ W:Nipple_discharge N:C36087 W:Breast_mass N:C3863
+
+@y_breast_ectasia | path | female.breast | L | ectasia
+A 54-year-old woman, who smokes, notices a stain on her nightshirt.
+She has not nursed a child for twenty years.
+The fluid is thick and green, and one nipple is pulled in.
+Biopsy shows no atypical cells and no growth with fronds.
+A milk passage is wide, with thick walls, stagnant contents and inflammation around it.
+> The widened duct under the nipple fills with stagnant fluid. Green discharge near menopause is typical, but a retracted nipple can mimic cancer.
+~ W:Duct_ectasia_of_breast N:C3522 W:Nipple_discharge
+
+@y_breast_galactocele | path | ob.labor | L | galactocele
+A 29-year-old woman is weaning her baby.
+She has found a firm mass near the areola; it feels like a cyst.
+There is no fever and no infection.
+A lactiferous duct is blocked, and epithelial cells and fluid have slowly stretched it.
+A needle aspirates white, sterile contents, and the mass is gone.
+> A blocked duct holds back milk and swells into a cyst. Without fever or redness it is neither mastitis nor an abscess.
+~ W:Galactocele N:C3515 D:10686 W:Breast_cyst
+
+@y_breast_gyneco | pharm path | female.drugs | H | gyneco
+A 74-year-old patient takes a hormone tablet for advanced cancer.
+The same drug was once given to pregnant women after repeated miscarriages.
+Both sides of the chest are now tender.
+A soft, mobile disk of tissue lies beneath each areola; no milk comes out.
+The patient is a man with prostate cancer, and the drug is diethylstilbestrol.
+> Estrogen makes breast tissue grow, and androgen holds it back. Any drug or illness that tips this balance can enlarge a man's breasts.
+~ W:Gynecomastia W:High-dose_estrogen_therapy W:Diethylstilbestrol M:D006177
+
+@y_breast_dcis | path histo | female.breast | H | dcis
+A 57-year-old woman feels well and has no lump.
+Her screening mammogram shows a tight group of tiny white specks.
+High-grade malignant cells fill several milk passages of the breast.
+Their centers are dead and look like cheese when they are pressed out.
+The basement membrane is whole everywhere.
+> Dead cells in the center of the duct calcify, so the mammogram finds it before a hand can. With the basement membrane intact, it is not yet invasive.
+~ W:Ductal_carcinoma_in_situ W:Comedocarcinoma N:C2924
+
+@y_breast_idc | path histo | female.breast | H | idc
+A 66-year-old woman feels a painless lump in her left breast.
+It is hard, irregular and does not move freely.
+Mammography shows a star-shaped mass.
+Dense scar-like tissue surrounds the malignant cells, which stain for estrogen receptor.
+The cells arose in a milk passage, broke out of it, and fit no special type; no other breast cancer is as common.
+> The commonest breast cancer. Its star shape comes from the fibrous tissue that the tumor provokes around it.
+~ W:Invasive_carcinoma_of_no_special_type W:Desmoplasia W:Breast_mass N:C4194 W:Breast_cancer
+
+@y_breast_kline | gen path | male.function | H | idc
+A tall 58-year-old patient was treated for infertility years ago.
+There is a hard, irregular lump beneath one areola.
+Both testes are small, and body hair is sparse.
+The karyotype is 47,XXY.
+Biopsy shows malignant cells that have left a milk passage and invade the tissue around it.
+> Men with Klinefelter syndrome have much more estrogen than androgen effect, and a far higher risk of breast cancer than other men. Most male breast cancers start in ducts.
+~ W:Male_breast_cancer W:Klinefelter_syndrome W:Invasive_carcinoma_of_no_special_type
+
+@y_breast_lcis | path histo | female.breast | H | lcis
+A 47-year-old woman has a core needle biopsy after a mammogram.
+The pathologist reports an incidental microscopic finding with no lump of its own.
+Small, round, almost identical cells fill and expand a group of acini.
+They have lost E-cadherin and lie detached from each other.
+None is invasive, yet she now has an increased risk of future cancer in either breast.
+> Usually a chance finding without a lump of its own. It is both a precursor and a sign of raised risk. The cells share the loss of E-cadherin with its invasive partner.
+~ W:Lobular_carcinoma_in_situ N:C4018
+
+@y_breast_ilc | path histo | female.breast | H | ilc
+A 63-year-old woman has a mass with ill-defined margins on ultrasound.
+Her mammogram had been read as benign.
+Malignant cells infiltrate the stroma; they are small, with few mitotic figures.
+They show loss of E-cadherin and lack cohesion.
+They are arranged one by one or in a linear manner, like people in a queue.
+> Without E-cadherin the cells do not hold together, so they slip through the stroma in single file.
+~ N:C7950 W:Invasive_lobular_carcinoma W:Cadherin-1
+
+@y_breast_adenosis | path histo | female.breast | L | adenosis
+A 46-year-old woman has microcalcifications on her mammogram.
+Biopsy shows a proliferation of acini and foci of apocrine metaplasia.
+Scar-like tissue distorts them, and at first sight this looks invasive.
+Yet the architectural pattern of rounded clusters is still there.
+Both the luminal epithelial and the myoepithelial cells are preserved in every acinus.
+> Crowded glands in scar tissue can look like an invasive cancer. The kept lobular outline and the kept myoepithelial layer show that it is benign.
+~ N:C5205 D:8310
+
+@y_breast_lactocyte | pharm physio | female.drugs | H | lactocyte
+A 27-year-old woman nurses her three-week-old baby.
+She starts a pill against pregnancy that a friend gave her.
+Within days the baby seems hungry after each feed.
+Her sister nursed without trouble on a pill that held only a progestin.
+The estrogen in the pill counters prolactin at its target; find that target.
+> High estrogen holds back milk production even when prolactin is high. That is one reason why progestin-only methods suit nursing mothers better.
+~ W:Lactation W:Hormonal_contraception O:anatomy-and-physiology-2e/28-6-lactation O:pharmacology/36-2-hormonal-contraception-and-infertility-drugs
+
+@y_breast_myoep | physio histo | ob.labor | H | myoep
+A woman gave birth to her second child five days ago.
+In a shop she hears a stranger's baby cry, and her blouse becomes wet.
+The milk was already made; it was only pushed forward.
+A hormone from the posterior pituitary gave the signal.
+Star-shaped cells around each alveolus squeezed.
+> Prolactin makes milk; oxytocin moves it out. The reflex can be learned, so that a cry alone sets it off.
+~ W:Lactation W:Myoepithelial_cell O:anatomy-and-physiology-2e/28-6-lactation M:D008893
+
+@y_breast_fibroad | path | female.breast | H | fibroad
+A 23-year-old student has found a lump in the shower.
+It does not hurt, and it has grown little in a year.
+It is round, rubbery and slips away under the finger.
+Biopsy shows a mix of benign glands and benign connective tissue.
+Many of these lumps carry a MED12 mutation, found only in the connective tissue part.
+> The commonest benign breast lump of young women. The glands come along, but the mutation sits in the stroma.
+~ W:Fibroadenoma N:C3744
+
+@y_breast_phyllodes | path histo | female.breast | L | phyllodes
+A middle-aged woman has a firm, mobile mass in one breast.
+Its rapid enlargement over four months has made the breast asymmetric.
+The neoplasm is circumscribed and biphasic.
+A double layer of epithelial cells lines clefts, surrounded by hypercellular spindle cell stroma.
+The stroma is organized in leaf-like structures.
+> Fast growth, an older patient and leaf-like crowded stroma set it apart from a fibroadenoma. It can come back after removal, and malignant forms can spread.
+~ M:D003557 N:C7575 N:C4274 N:C2977
+
+@y_breast_cooper | anat path | female.breast | H | cooper
+A 59-year-old woman sees a new pit in the skin of her breast.
+A hard lump lies deep beneath it.
+The skin itself looks healthy: no redness, no scales, no swelling.
+The cancer has shortened the bands that tie the skin to the fascia.
+In healthy women these bands hold up the breast.
+> A cancer that shortens these bands pulls the skin in at one spot. In inflammatory cancer the same bands tether swollen skin, which gives an orange-peel look.
+~ W:Cooper's_ligaments W:Suspensory_ligament W:Inflammatory_breast_cancer
+
+@y_breast_fatnec | path | female.breast | H | fatnec
+A 50-year-old woman has a tender mass in one breast.
+The skin above it shows dimpling, and the nipple is retracted.
+A mammogram raises the question of cancer.
+Months ago she had a seat belt injury in a car accident.
+Imaging shows an oil cyst with calcification around its edges.
+> Injury, surgery or radiation can kill breast fat. The lump, dimple and calcium can mimic cancer, so ask about trauma.
+~ W:Fat_necrosis N:C3661 D:10691
+
+@y_breast_ibc | path | female.breast | H | ibc
+A 52-year-old woman has had a red, warm, swollen breast for two weeks.
+She has never nursed a child and has no fever.
+Ten days of antibiotics have changed nothing.
+The skin is thick and pitted like the peel of an orange, and no lump can be felt.
+Skin biopsy shows tumor cells plugging the dermal lymphatics, with few white cells around them.
+> The redness is not infection: tumor cells block the lymph vessels of the skin, and fluid stays behind. A biopsy tells it from mastitis.
+~ N:C4001 W:Inflammatory_breast_cancer
+
+@y_breast_treves | path | female.breast | L | treves
+A 70-year-old woman had a breast and all her armpit nodes removed long ago.
+That cancer never came back.
+Her arm on that side has been thick and heavy for ten years.
+Now purple spots like bruises and a tender nodule appear on this arm.
+Biopsy shows a malignant tumor of the cells that line the vessels.
+> Stewart-Treves syndrome: years of lymphedema after a mastectomy can end in a vessel tumor. A new bruise on a swollen arm needs a biopsy.
+~ M:D008204 W:Stewart–Treves_syndrome W:Lymphangiosarcoma
+
+@y_breast_flare | pharm path | female.drugs | L | bone
+A 68-year-old woman takes toremifene for advanced breast cancer.
+Since then she has become thirsty, constipated and confused.
+Her serum calcium is 13.1 mg/dL.
+For months she has had a deep ache in her back and pelvis that never lets up.
+X-rays show holes in several vertebrae.
+> Toremifene, a close relative of tamoxifen, can raise blood calcium in women whose cancer has settled in the skeleton. The spine and pelvis are favorite places.
+~ W:Toremifene W:Bone_metastasis W:Osteolytic_lesion W:Metastatic_breast_cancer W:Hypercalcaemia W:Cancer
+
+@y_breast_gnrh | pharm physio | female.drugs | H | ovary
+A 36-year-old woman had a breast cancer with estrogen receptors removed.
+She still has regular periods, so an aromatase inhibitor alone would not suit her.
+She now also gets regular injections of goserelin.
+Her pituitary first releases more LH and FSH, then hardly any.
+Her periods stop and hot flashes begin: her main source of estrogen has fallen silent.
+> Constant GnRH action shuts down LH and FSH, so the ovaries stop making estrogen. After menopause fat and other tissues are the main source instead.
+~ W:Goserelin W:Exemestane W:Breast_cancer_management W:Leuprorelin W:Gonadotropin-releasing_hormone_agonist

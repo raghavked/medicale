@@ -1,0 +1,194 @@
+@cy38_clonorchis | path micro | gi.tumor | H | A liver fluke, from human stool to cancer
+A snail swallows an egg that came from a person's stool
+Cercariae swim off into fresh water
+Larvae bore into the muscle of a fish
+A person eats the fish raw
+Metacercariae lose their cysts in the small intestine
+Adult flukes live and feed in the bile ducts
+Years of inflammation make the duct epithelium overgrow
+Cholangiocarcinoma
+> Clonorchis sinensis and Opisthorchis viverrini both raise the risk of bile duct cancer. Cooking the fish through breaks the cycle.
+~ W:Clonorchis_sinensis W:Clonorchiasis W:Opisthorchis_viverrini
+
+@cy38_gist | path pharm | gi.tumor | H | A pacemaker cell of the gut starts a tumor, and two drugs fight it
+KIT mutates in an interstitial cell of Cajal
+A receptor tyrosine kinase signals without a break
+A mass grows in the wall of the stomach
+A biopsy stains positive for CD117
+Imatinib blocks the overactive enzyme
+The tumor becomes resistant
+Sunitinib is given instead
+> CD117 is the KIT protein itself, so the stain points to both the diagnosis and the drug target. Some gastrointestinal stromal tumors carry a PDGFRA mutation instead.
+~ W:Gastrointestinal_stromal_tumor N:C3868 W:Sunitinib W:Imatinib
+
+@cy38_vipoma | path physio | gi.tumor | H | A rare pancreatic tumor makes the legs weak
+Non-beta islet cells form a tumor
+Vasoactive intestinal peptide floods the blood
+The gut lining secretes water and electrolytes
+Watery diarrhea goes on even during a fast
+Potassium in the blood falls
+Skeletal muscle loses strength
+> This is a VIPoma: watery diarrhea, hypokalemia and achlorhydria (WDHA). VIP also holds back gastric acid. Octreotide slows the diarrhea.
+~ W:VIPoma W:Vasoactive_intestinal_peptide W:Hypokalemia
+
+@cy38_frey | anat path | gi.tumor | H | Surgery for a salivary tumor leaves an odd reaction to food
+A pleomorphic adenoma grows in the parotid gland
+A surgeon operates to take the lump out
+The auriculotemporal nerve is severed
+Parasympathetic fibers sprout again
+They connect to sweat glands of the skin by mistake
+The patient bites into a lemon wedge
+The cheek near the ear flushes and sweats
+> This is Frey syndrome. The auriculotemporal nerve, a branch of V3, carries parasympathetic fibers to the parotid and sympathetic fibers to sweat glands, so regrowing fibers can take the wrong road.
+~ W:Frey's_syndrome W:Parotidectomy W:Pleomorphic_adenoma D:11599
+
+@cy38_carcinoid_pellagra | biochem path | gi.tumor | H | A carcinoid tumor leaves a patient short of a vitamin
+A neuroendocrine tumor grows and metastasizes
+Much of an amino acid is diverted to make serotonin
+Tryptophan runs low
+The body makes less niacin
+Cells run short of NAD
+A day in the sun inflames the neck and hands
+Exposed skin darkens and peels
+> A carcinoid tumor may turn up to 70% of tryptophan into serotonin, against about 1% normally. Too little is left to make niacin, and pellagra follows: dermatitis, diarrhea and dementia.
+~ W:Carcinoid_syndrome W:Carcinoid W:Niacin W:Pellagra
+
+@cy38_gallolyticus | micro path | gi.tumor | H | A new heart murmur gives away a hidden colon cancer
+A cancer grows in the wall of the colon
+The barrier between lumen and blood vessels breaks down
+Gut streptococci enter the bloodstream
+Bacteria settle on a heart valve
+A vegetation forms and a murmur appears
+Blood cultures grow Streptococcus gallolyticus
+Colonoscopy uncovers the source
+> Streptococcus gallolyticus belongs to the S. bovis group. Finding it in the blood or on a valve is a reason to look for colorectal cancer.
+~ W:Infective_endocarditis W:Streptococcus_bovis W:Colorectal_cancer M:D000070099
+
+@cy38_sigmoid_liver | anat path | gi.tumor | H | A cell from a sigmoid colon cancer travels to the liver
+Sigmoid vein
+Inferior mesenteric vein
+Splenic vein
+Hepatic portal vein
+Venule in a portal triad
+Liver sinusoid
+Space of Disse, beside the hepatocytes
+> The portal vein drains most of the bowel, so the liver is the usual place for colorectal metastases carried by blood. The lower rectum also drains into systemic veins, so its cancers can reach the lung directly.
+~ W:Inferior_mesenteric_vein W:Rectal_venous_plexus O:anatomy-and-physiology-2e/20-5-circulatory-pathways W:Metastasis W:Perisinusoidal_space W:Lobules_of_liver W:Liver_sinusoid
+
+@cy38_malt | path micro | gi.tumor | H | A stomach infection gives rise to a tumor, which is then treated
+Helicobacter pylori settles in the stomach
+Chronic inflammation keeps the immune system stimulated
+A marginal zone B cell undergoes malignant transformation
+Neoplastic cells invade and destroy gastric glands
+Biopsies show lymphoepithelial lesions
+Antibiotics and a proton pump inhibitor are given
+The lymphoma regresses completely
+> Most early gastric MALT lymphomas regress when Helicobacter pylori is eradicated. The translocation t(11;18), found in about a quarter of gastric cases, keeps NF-kB switched on.
+~ W:Marginal_zone_B-cell_lymphoma W:MALT_lymphoma W:Gastric_lymphoma
+
+@cy38_breath_test | micro biochem | gi.upper | H | A urea breath test, from preparation to result
+Proton pump inhibitors are stopped for two weeks
+A baseline breath sample is taken
+The patient swallows urea labeled with carbon-13
+Helicobacter pylori breaks the compound down
+Labeled carbon dioxide is exhaled
+A mass spectrometer measures the isotope
+The change from baseline is compared with a cutoff
+> Only living Helicobacter pylori splits the urea, so the test also shows whether treatment has worked. Antibodies can stay positive after a cure. Recent antibiotics or acid blockers can hide the infection.
+~ W:Urea_breath_test W:Helicobacter_pylori W:Carbon-13
+
+@cy38_late_dumping | physio path | gi.upper | H | Stomach surgery, a sweet meal, and trouble three hours later
+Surgery leaves the pylorus unable to hold back food
+Sugar rushes into the small intestine
+Blood glucose shoots up
+The pancreas releases a surge of insulin
+Glucose drops below 70 mg/dL
+Sweating, shaking and confusion set in
+> This is late dumping, two to three hours after a meal. Early dumping comes within 10 to 30 minutes, when the concentrated meal draws fluid into the bowel and causes cramps, diarrhea and a fast heartbeat.
+~ W:Dumping_syndrome W:Hypoglycemia
+
+@cy38_lye | path | gi.upper | H | Swallowed drain cleaner harms the esophagus for decades
+A child swallows a strong alkali
+Fats in the esophageal lining are turned into soap
+Liquefaction necrosis reaches the deeper layers
+The wound heals with a scar
+The scar tightens into a stricture
+Swallowing becomes difficult
+A cancer appears 10 to 30 years after the accident
+> Alkalis cause liquefaction necrosis and sink deep. Acids cause coagulation necrosis, and the clotted protein is thought to shield deeper tissue. Trying to empty the stomach can cause further injury.
+~ W:Caustic_ingestion W:Esophageal_stricture
+
+@cy38_curling | path physio | gi.upper | H | A house fire leads to a bleeding stomach
+Flames burn more than 30% of the body surface
+Capillaries leak plasma into the tissues
+Blood volume falls
+The gastric mucosa becomes ischemic
+Surface cells die and slough off
+Shallow erosions are left behind
+The patient vomits blood
+> Curling ulcers follow severe burns, by way of low plasma volume. Cushing ulcers follow raised intracranial pressure, by way of the vagus nerve and too much acid.
+~ W:Curling's_ulcer W:Burn W:Cushing_ulcer
+
+@cy38_sialolith | path | gi.upper | H | Why one side of the jaw swells at every meal, and then fills with pus
+Saliva flows too slowly in Wharton's duct
+Calcium salts precipitate around a small nidus
+Layer upon layer builds up a stone
+The outlet is blocked and the gland swells at mealtimes
+Bacteria infect the trapped saliva
+Pus drains beneath the tongue
+> Most salivary stones form in the submandibular gland: its saliva is rich in calcium and mucus, and its long duct runs uphill. The gland swells when food makes saliva flow.
+~ W:Sialolithiasis W:Sialadenitis
+
+@cy38_coin | anat | gi.upper | H | Narrow places where a swallowed coin can get stuck, from mouth to colon
+Behind the cricoid cartilage
+Where the aortic arch crosses the esophagus
+Where the left main bronchus presses on the esophagus
+Hiatus of the diaphragm
+Pylorus
+Ileocecal valve
+> The esophagus has four narrow places. Swallowed objects lodge there and corrosive liquids do the most harm there.
+~ W:Esophagus W:Rectal_foreign_body W:Pylorus M:D007080
+
+@cy38_posterior_ulcer | anat path | gi.upper | H | A duodenal ulcer turns the stool black
+Too much gastric acid reaches the duodenal bulb
+An ulcer opens in the posterior wall
+The crater grows deeper and deeper
+The gastroduodenal artery is eroded
+Blood pours into the lumen
+Enzymes and gut bacteria alter the hemoglobin
+Tarry stool is passed
+> An ulcer of the back wall bleeds, because the gastroduodenal artery lies just behind it. An ulcer of the front wall perforates into the peritoneal cavity.
+~ W:Duodenal_bulb W:Gastroduodenal_artery W:Melena W:Peptic_ulcer_disease
+
+@cy38_gastric_gland | histo anat | gi.upper | H | A needle goes down through the mucosa of the gastric body
+Coat of thick, bicarbonate-rich mucus
+Columnar epithelium of the surface
+Gastric pit
+Mucous neck cells
+Region where parietal cells are primarily located
+Region where chief cells are primarily located
+Muscularis mucosae
+> Parietal cells make acid and intrinsic factor in the middle of the gland. Chief cells at the base make pepsinogen. An erosion stays above the muscularis mucosae, while an ulcer goes through it.
+~ O:anatomy-and-physiology-2e/23-4-the-stomach W:Gastric_mucosa W:Gastric_glands W:Peptic_ulcer_disease
+
+@cy38_gastroparesis | path physio | gi.upper | H | Diabetes leads to a lump of plant fiber
+Blood glucose stays high for years
+The vagus nerve is damaged
+Gastric contractions weaken
+Food stays in the stomach for a prolonged time
+Indigestible plant fibers clump into a bezoar
+The mass blocks the way to the duodenum
+Repeated vomiting of undigested food
+> Diabetic gastroparesis is an autonomic neuropathy. Feeling full after a few bites and swings in blood glucose are early hints. A gastric emptying scan confirms it.
+~ W:Gastroparesis W:Phytobezoar W:Bezoar W:Gastric_outlet_obstruction W:Gastric_emptying_study
+
+@cy38_tips | anat | gi.upper | H | A radiologist's route to a shunt for bleeding esophageal varices
+Internal jugular vein
+Superior vena cava
+Right atrium
+Inferior vena cava
+Hepatic vein
+Liver tissue, crossed with a needle
+Portal vein
+> A stent then joins the portal vein to the hepatic vein (TIPS) and lowers portal pressure. The price is that gut ammonia skips the liver, so hepatic encephalopathy may follow.
+~ W:Transjugular_intrahepatic_portosystemic_shunt W:Esophageal_varices W:Superior_vena_cava W:Inferior_vena_cava

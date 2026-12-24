@@ -76,23 +76,68 @@ function madeBoard(cards, unitName, rand) {
   return null;
 }
 
+/* ---------- Dictation: a fact with one word missing ---------- */
+
+/* Nerve and nerves count as one word: whoever found the first knows the second. */
+const root = w => /(ss|us|is)$/.test(w) ? w : w.replace(/s$/, '');
+/* The gaps of a topic. i: the word, by which a player's record knows it; bit: which fact; at and n: where the word stands in it. */
+const gapsOf = c => (c.g || []).map(([bit, at, n]) => ({ i: root(c.f[bit][1].slice(at, at + n).toLowerCase()), bit, at, n }));
+function toNote(c, { i, bit, at, n }) {
+  const [, text, from] = c.f[bit];
+  return { i, t: c.n, k: c.k, q: [text.slice(0, at), text.slice(at + n)], a: text.slice(at, at + n), w: c.w, d: c.d, y: c.y, u: c.u, s: from.map(k => c.s[k]) };
+}
+
+/* ---------- Referral: from one topic to another along the facts that join them ---------- */
+
+const DOORS = 8, SPARE = 4;   /* doors that stand open in one place; steps a player may take beyond the shortest way */
+/* bank/links.json made ready to walk on. near[a] maps every neighbor of a to the fact that joins the two: [whose it is, which]. */
+function network({ ids, kinds, names, near }) {
+  const all = names.map(() => new Map()), id = k => ids.slice(6 * k, 6 * k + 6);
+  near.forEach((list, a) => { for (const x of list) { const b = Math.floor(x / 24), c = x % 24, fact = [c < 12 ? a : b, c % 12]; all[a].set(b, fact); all[b].set(a, fact); } });
+  return { id, names, kinds, near: all, at: new Map(names.map((_, k) => [id(k), k])) };
+}
+/* How many steps every place is from the goal. */
+function stepsTo(net, goal) {
+  const far = new Uint8Array(net.names.length).fill(255), todo = [goal];
+  far[goal] = 0;
+  for (const a of todo) for (const b of net.near[a].keys()) if (far[b] === 255) { far[b] = far[a] + 1; todo.push(b); }
+  return far;
+}
+/* The doors of a place, the same for everyone who walks the same route: one or two that lead nearer to the goal, the rest do not.
+   back: where the player came from, which is always open and is not counted here. */
+function doors(net, here, far, seed, back) {
+  const rand = Core.rng(`${seed} ${net.id(here)}`), all = [...net.near[here].keys()].filter(b => b !== back).sort((a, b) => net.id(a) < net.id(b) ? -1 : 1);
+  const mixed = shuffle(all, rand), nearer = mixed.filter(b => far[b] < far[here]).slice(0, 2);
+  return shuffle([...nearer, ...mixed.filter(b => far[b] >= far[here]).slice(0, DOORS - nearer.length)], rand);
+}
+/* A route to a topic from one of the likely places, three or four steps away if there is such a one. */
+function route(net, c, likely, seed, rand) {
+  const goal = net.at.get(c.i), far = stepsTo(net, goal), at = d => likely.filter(k => far[k] === d);
+  const order = rand() < 0.3 ? [4, 3, 2] : [3, 4, 2], from = order.map(at).find(l => l.length) || net.names.map((_, k) => k).filter(k => far[k] === 3);
+  if (!from.length) return null;
+  const start = from[Math.floor(rand() * from.length)], f = [...c.f].sort((a, b) => b[0] - a[0])[0];
+  return { i: c.i, t: c.n, k: c.k, q: f[1], from: net.id(start), n: far[start], seed, w: c.w, ...tags(c) };
+}
+
 /* ---------- the day everyone shares ---------- */
 
+const LETTERS = [[5, 6], [7, 7], [8, 9]];   /* the three notes of a day: a short word, a middling one, a long one */
 const DECK_OF_DAY = ['bacteria', 'drug', 'virus', 'dx', 'eukaryote', 'drug'];
-/* get(kind, system) gives (or promises) a file of the bank; ix is bank/index.json; traits is bank/traits.json. used[kind] is a set of what
-   earlier days took: ids, or "id:bit" for parts of a topic. The same day always comes out the same for the same bank. */
-async function day(key, ix, get, traits, used = {}) {
+/* get(kind, system) gives (or promises) a file of the bank; ix is bank/index.json; traits is bank/traits.json; net is what network() makes
+   of bank/links.json. used[kind] is a set of what earlier days took: ids, or "id:bit" for parts of a topic. The same day always comes
+   out the same for the same bank. */
+async function day(key, ix, get, traits, net, used = {}) {
   const rand = Core.rng('medicale ' + key), n = Core.dayNumber(key), out = {}, unit = u => { const [s, k] = u.split('.'); return ix.systems.find(x => x.key === s).units.find(x => x[0] === k)[1]; };
   const took = k => used[k] || (used[k] = new Set()), free = (kind, x) => !took(kind).has(x.i), per = g => Core.GAMES.find(x => x.key === g).per,
     /* Everything of a kind was dealt: the half that was dealt first may come back. */
     renew = k => { const l = [...took(k)]; for (const x of l.slice(0, Math.ceil(l.length / 2))) took(k).delete(x); }, has = (kind, s) => ix.count[kind].some(r => r[0].some(u => ix.unit[u].startsWith(s + '.')));
   /* Systems in random order, the ones that weigh more on the exam more often first. */
   const systems = kind => ix.systems.filter(s => has(kind, s.key)).map(s => [Math.pow(rand(), 1 / s.share), s.key]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
-  const high = list => { const h = list.filter(x => x.y === 'H'); return h.length && rand() < 0.85 ? h : list; };
+  const high = list => { const h = list.filter(x => x.y === 'H'); return h.length && rand() < 0.85 ? h : list; }, any = list => list[Math.floor(rand() * list.length)];
   async function one(kind, ok = () => true) {
     for (let t = 0; t < 2; t++, renew(kind)) for (const s of systems(kind)) {
       const list = high((await get(kind, s)).filter(x => free(kind, x) && ok(x)));
-      if (list.length) { const x = list[Math.floor(rand() * list.length)]; took(kind).add(x.i); return x; }
+      if (list.length) { const x = any(list); took(kind).add(x.i); return x; }
     }
     return null;
   }
@@ -101,7 +146,7 @@ async function day(key, ix, get, traits, used = {}) {
     for (let t = 0; t < 2; t++, renew(tag)) for (const s of order) {
       const open = c => parts(c).filter(b => !took(tag).has(c.i + ':' + b)), list = high((await get('cards', s)).filter(c => open(c).length));
       if (!list.length) continue;
-      const c = list[Math.floor(rand() * list.length)], b = shuffle(open(c), rand)[0];
+      const c = any(list), b = shuffle(open(c), rand)[0];
       took(tag).add(c.i + ':' + b);
       return [c, b, s];
     }
@@ -139,6 +184,21 @@ async function day(key, ix, get, traits, used = {}) {
     }
   }
   for (const kind of ['localize', 'cascade']) { const x = await one(kind); if (x) out[kind] = x; }
+  out.dictation = [];
+  for (const [lo, hi] of LETTERS) {
+    const open = c => gapsOf(c).filter(g => g.n >= lo && g.n <= hi && c.f[g.bit][0] > 2 && !took('dictation').has(g.i)), had = out.dictation.length;
+    for (let t = 0; t < 2 && out.dictation.length === had; t++, out.dictation.length === had && renew('dictation')) for (const s of systems('cards')) {
+      const list = out.dictation.some(x => x.u.some(u => u.startsWith(s + '.'))) ? [] : high((await get('cards', s)).filter(c => open(c).length));
+      if (list.length) { const c = any(list), g = any(open(c)); took('dictation').add(g.i); out.dictation.push(toNote(c, g)); break; }
+    }
+  }
+  /* From a well-known topic of one system to a well-known one, mostly of another. */
+  const known = async s => (await get('cards', s)).filter(c => c.y === 'H' && net.at.has(c.i));
+  for (let t = 0; t < 2 && !out.referral; t++, out.referral || renew('referral')) for (const s of systems('cards')) {
+    const goals = (await known(s)).filter(c => !took('referral').has(c.i));
+    if (goals.length) out.referral = route(net, any(goals), (await known(systems('cards')[0])).map(c => net.at.get(c.i)), 'day ' + key, rand);
+    if (out.referral) { took('referral').add(out.referral.i); break; }
+  }
   return out;
 }
 
@@ -152,5 +212,5 @@ function sample(c, deck, rand) {
   return { i: c.i, bits: [Core.TRAIT], deck, n: c.n, c: out.sort((a, b) => a[0] - b[0]).map(f => f[1]), w: c.w, ...tags(c) };
 }
 
-return { day, sample, settled, fromCall, fromFact, factBits, caseBits, fromCase, ladder, crossword, wordBits, madeBoard, WHICH };
+return { day, sample, settled, fromCall, fromFact, factBits, caseBits, fromCase, ladder, crossword, wordBits, madeBoard, gapsOf, toNote, network, stepsTo, doors, route, SPARE, WHICH };
 });

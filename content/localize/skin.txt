@@ -25,6 +25,10 @@
 %site septa | Septa of the subcutaneous fat {fat septa, fibrous septa, subcutaneous septa, interlobular septa} | 10 | Connective tissue | Below the dermis | All skin
 %site lobul | Fat lobule {subcutaneous fat, fat lobules} | 10 | Connective tissue | Below the dermis | All skin
 %site fasc | Deep fascia {fascia, fascial plane} | 11 | Connective tissue | Below the dermis | All skin
+%site kerato | Keratohyalin granules {keratohyalin granule, keratohyalin, filaggrin, profilaggrin} | 3 | Part of a cell | Epidermis | All skin
+%site densa | Lamina densa {basal lamina, basement membrane, dermoepidermal basement membrane, epidermal basement membrane} | 6 | Attachment | Junction | All skin
+%site capil | Capillaries of the dermal papillae {capillary loops, dermal capillaries, papillary capillaries, capillaries, capillary loop} | 7 | Blood vessel | Dermis | All skin
+%site ruffini | Ruffini ending {bulbous corpuscle, ruffini corpuscle, ruffini endings} | 8 | Nerve ending | Dermis | All skin
 
 @l_skin_tinea | micro path | skin.infect | H | corn
 A 17-year-old wrestler has an itchy spot on his forearm.
@@ -241,3 +245,210 @@ Culture grows Streptococcus pyogenes.
 At surgery, a finger slides easily along a gray, dead sheet over the muscle.
 > Necrotizing fasciitis runs along the fascial plane; pain out of proportion to the skin is the early clue, and surgery confirms it.
 ~ W:Necrotizing_fasciitis N:C84916 M:D019115
+
+@y_skin_scc | path histo | skin.tumor | H | spin
+A 72-year-old roofer has a scaly sore on the rim of his ear.
+It has grown for months, and years of sunlight are the main cause.
+It is the second most common skin cancer and is more aggressive than the first.
+Under the microscope, bridges link the tumor cells, and whorls of keratin lie among them.
+The tumor arises from the layer that looks prickly because desmosomes hold its shrunken cells together.
+> Squamous cell carcinoma arises from keratinocytes of the stratum spinosum; basal cell carcinoma arises one layer deeper.
+~ O:anatomy-and-physiology-2e/5-4-diseases-disorders-and-injuries-of-the-integumentary-system W:Carcinoma W:Stratum_spinosum W:Cutaneous_squamous-cell_carcinoma
+
+@y_skin_mcc | path micro | skin.tumor | L | merkel
+A 76-year-old man has a firm red lump on his temple that does not hurt.
+It has doubled in size within weeks, and a lymph node in his neck is already enlarged.
+He takes drugs that suppress his immune system.
+The tumor's small round cells carry synaptophysin and cytokeratin 20, and most such tumors hold a polyomavirus.
+The cancer is named for a touch-sensing cell that it resembles.
+> Merkel cell carcinoma is a fast, neuroendocrine skin cancer of older or immunosuppressed people, usually linked to a polyomavirus.
+~ W:Merkel-cell_carcinoma N:C9231 M:D015266 W:Merkel_cell
+
+@y_skin_atypmole | path | skin.tumor | H | melan
+A 33-year-old man has more than 100 spots on his trunk.
+Several are wider than 6 mm, with blurred borders and uneven shades of brown.
+Two of his relatives have the same kind of skin.
+He is checked often, because his risk of a deadly skin cancer is raised.
+Under the microscope, the atypical cells are the ones that make pigment.
+> Dysplastic nevi are made of atypical melanocytes. Having many of them raises the risk of melanoma.
+~ N:C3694 W:Dysplastic_nevus W:Melanocytic_nevus W:Melanoma W:Melanocyte
+
+@y_skin_muirtorre | path gen | skin.tumor | L | sebac
+A 52-year-old woman has a slow-growing yellow bump on her cheek.
+She had colon cancer at 44, and her mother had cancer of the uterus.
+Her cells have lost a protein that repairs DNA mismatches.
+The bump is benign, but it hints at the inherited fault in MSH2.
+It grew from the structures that empty oil into hair follicles.
+> Muir-Torre syndrome is a form of Lynch syndrome: sebaceous tumors of the skin plus cancers of the colon, uterus or urinary tract.
+~ M:D055653 N:C84905 W:Sebaceous_adenoma W:Muir–Torre_syndrome M:D055847 W:Sebaceous_gland
+
+@y_skin_bowen | path | skin.tumor | H | densa
+A 68-year-old man has a red, scaly patch on his lower leg.
+It has spread slowly for years, and creams for eczema do not help.
+He once drank well water that contained arsenic.
+Atypical squamous cells fill the epidermis from bottom to top, but none lies in the dermis.
+It stays an in situ cancer for as long as the cells do not break through one thin sheet of matrix.
+> Bowen disease is squamous cell carcinoma in situ: the atypia is full thickness, and the basement membrane is intact.
+~ N:C62571 W:Squamous-cell_carcinoma W:Cutaneous_squamous-cell_carcinoma W:Basal_lamina
+
+@y_skin_lipoma | path | skin.tumor | H | lobul
+A 50-year-old man has had a lump on his upper back for years.
+It is soft and painless and slides under the examiner's fingers.
+The skin over it looks normal.
+This is the most common benign tumor of soft tissue.
+It is made of the same mature cells that insulate the body and store energy.
+> A lipoma is a benign tumor of fat tissue, usually just under the skin: soft, movable and painless.
+~ W:Lipoma N:C3192 W:Subcutaneous_tissue
+
+@y_skin_clark | path | skin.tumor | H | lobul
+A 61-year-old woman has a black, uneven spot on her calf that has begun to bleed.
+It is removed whole, and a pathologist measures how far down the tumor reaches.
+The deeper it reaches, the worse the outlook.
+The cells carry melanin and have crossed both layers of the dermis.
+The deepest ones now lie among adipocytes, which is Clark level V.
+> Depth of invasion drives the outlook in melanoma. Clark level I stays in the epidermis; level V reaches the subcutaneous fat.
+~ W:Clark's_level W:Breslow's_depth W:Melanoma W:Subcutaneous_tissue
+
+@y_skin_graft | path anat | skin.injury | H | foll
+A 40-year-old man gives skin from his thigh to cover a deep burn on his arm.
+The surgeon shaves off the epidermis and only the upper part of the dermis.
+The raw thigh grows a new epidermis within weeks, although its whole surface is gone.
+A wound through the full dermis could close only from its edges.
+Stem cells in the bulge of these structures help to send out the new cells.
+> Hair follicles and glands left in the dermis reseed the epidermis. Full-thickness wounds lose them, so they close from the edges only.
+~ W:Skin_grafting W:Wound_healing W:Hair_follicle
+
+@y_skin_solar | path | skin.injury | H | elast
+A 66-year-old man has driven a delivery truck for 40 years.
+The side of his face next to the window is thick, yellowish and deeply wrinkled.
+The other side looks ten years younger.
+Window glass stopped the UVB, but UVA got through.
+The strands that should make skin snap back are damaged and heaped up.
+> Solar elastosis: years of ultraviolet light damage the elastic fibers, which build up in the dermis. This is photoaging.
+~ W:Elastic_fiber W:Favre–Racouchot_syndrome W:Human_skin W:Elastin
+
+@y_skin_eds | gen path | skin.injury | H | retic
+A 14-year-old girl has had her shoulder out of joint three times.
+She bruises easily, and small cuts leave wide scars as thin as cigarette paper.
+The skin of her forearm feels soft and can be pulled far out before it slides back.
+A COL5A1 mutation is found, and her elastin gene is normal.
+The faulty bundles normally make the thick, deep part of the skin resist pulling.
+> Classic Ehlers-Danlos syndrome: faulty type V collagen gives stretchy, fragile skin, thin scars and loose joints.
+~ D:14720 H:ORPHA:287 M:D004535 W:Ehlers–Danlos_syndromes W:Dermis O:anatomy-and-physiology-2e/5-1-layers-of-the-skin
+
+@y_skin_hed | gen | skin.injury | L | eccr
+A 3-year-old boy gets a dangerously high temperature on every hot day, without any infection.
+His hair is thin and pale, and his few teeth are small and pointed.
+The mutation is in the EDA gene on his X chromosome.
+Several structures that form from ectoderm are poorly developed.
+Too few of one of them explains why he cannot cool himself by evaporation.
+> Hypohidrotic ectodermal dysplasia: few or no sweat glands, sparse hair and missing teeth. Overheating is the danger.
+~ W:Hypohidrotic_ectodermal_dysplasia H:OMIM:305100 D:14793 W:Eccrine_sweat_gland
+
+@y_skin_friction | path | skin.injury | L | spin
+A 20-year-old healthy hiker walks 15 miles in new boots.
+That evening he has a bubble of clear fluid on his heel.
+Nobody in his family has fragile skin, and he has no autoimmune disease.
+Shear between the surface and the deeper tissue tore the epidermis apart from within.
+The gap lies above the basal cells and below the granular cells.
+> A friction blister splits the epidermis mechanically at the stratum spinosum; the cause is shear, not disease.
+~ W:Blister W:Coma_blister W:Stratum_spinosum
+
+@y_skin_scrape | path histo | skin.injury | H | densa
+Two children fall on the playground.
+One has a shallow scrape that is covered by new epidermis in three days and leaves no mark.
+The other has a cut that needs weeks and leaves a scar.
+In the shallow scrape, basal cells simply divided and moved up, as they do in healthy skin.
+They could do so because the thin matrix sheet that they rest on was never breached.
+> If the basement membrane stays whole, the epidermis is renewed fast and without a scar. If it is broken, cells must crawl in from edges and appendages.
+~ W:Wound_healing W:Basal_lamina W:Stratum_basale
+
+@y_skin_edges | histo physio | skin.normal | H | merkel
+A blindfolded volunteer runs a fingertip along the edge of a coin.
+She holds still, and one kind of nerve fiber keeps firing for as long as she presses.
+These fibers resolve shapes, edges and fine detail, because each serves a very small area.
+Unlike the other main touch receptors, theirs has no capsule around it.
+An oval cell in the lowest epidermal row makes contact with the nerve.
+> Merkel cells lie in the stratum basale and serve slowly adapting fibers for shape and edges. Meissner corpuscles adapt fast.
+~ W:Merkel_cell O:biology-2e/36-2-somatosensation O:anatomy-and-physiology-2e/5-1-layers-of-the-skin
+
+@y_skin_grip | histo physio | skin.normal | L | ruffini
+A potter holds a wet clay bowl that starts to slip.
+She tightens her fingers just enough to hold it.
+One kind of receptor has sensed that the skin beside her nails is being stretched.
+It is spindle-shaped, has a capsule, and adapts very little to steady pressure.
+It lies between the dermal papillae and the fat, and it also reports the angle of joints.
+> Ruffini endings adapt slowly and sense skin stretch. Merkel cells also adapt slowly, but they sit in the epidermis and sense edges.
+~ W:Bulbous_corpuscle O:biology-2e/36-2-somatosensation O:anatomy-and-physiology-2e/14-1-sensory-perception W:Merkel_cell
+
+@y_skin_feed | histo | skin.normal | H | capil
+A student searches a slide of the epidermis for red blood cells and finds none.
+Even so, the cells of the stratum basale divide all the time.
+Oxygen and glucose must reach them by diffusion from below.
+The wavy border between epidermis and dermis enlarges the area for this exchange.
+The supply comes from tiny networks inside the fingerlike projections of the dermis.
+> The epidermis has no vessels. It lives on diffusion from capillaries in the dermal papillae.
+~ O:anatomy-and-physiology-2e/5-1-layers-of-the-skin W:Dermis W:List_of_skin_conditions
+
+@y_skin_calcium | histo physio | skin.normal | H | desmo
+A researcher grows a sheet of keratinocytes in a dish.
+She removes calcium from the fluid, and the sheet falls apart into single cells.
+Spot-like junctions between neighboring cells have come apart.
+Their outer parts are cadherins, which are stiff only when calcium is bound.
+On the inner side, plakoglobin and desmoplakin should connect them to keratin filaments.
+> Desmosomes join cell to cell: desmoglein and desmocollin outside, keratin inside. Hemidesmosomes use integrins to hold the cell to its base.
+~ W:Desmosome W:Hemidesmosome
+
+@y_skin_racket | histo immuno | skin.normal | H | langer
+An electron microscopist studies a piece of healthy epidermis.
+Among the keratinocytes she finds a cell that can pick up microbes and carry them to a lymph node.
+It is rich in class II MHC molecules.
+Its forerunners left the yolk sac before birth.
+Its cytoplasm holds rods that look like tennis rackets.
+> Langerhans cells patrol the epidermis. Their Birbeck granules, shaped like tennis rackets, are found in no other cell.
+~ W:Langerhans_cell M:D007801 W:Birbeck_granules
+
+@y_skin_lichen | path | skin.inflame | H | gran
+A 45-year-old woman has very itchy bumps on the inside of both wrists.
+They are purple, flat-topped and many-sided.
+She has white, lacy streaks inside her cheeks.
+Fine white lines also cross the bumps on her wrists.
+The lines are explained by thickening of the layer just above the spiny cells.
+> Lichen planus: itchy, purple, flat-topped papules with Wickham striae, which reflect a thicker granular layer. In psoriasis that layer is thin or missing.
+~ W:Lichen_planus N:C3189 W:Stratum_granulosum W:Psoriasis
+
+@y_skin_auspitz | path | skin.inflame | H | capil
+A 30-year-old man has thick, silvery plaques on both elbows and knees.
+Small pits dot his fingernails, and new plaques have formed along a scratch.
+The granular layer is nearly gone in the plaques.
+When a scale is picked off, tiny points of blood appear.
+The bleeding comes from dilated, twisted vessels under a very thin roof of epidermis.
+> Auspitz sign: in psoriasis the epidermis is thin over the tips of the dermal papillae, so their dilated capillaries bleed when scale is removed.
+~ W:Auspitz's_sign W:Psoriasis W:Dermis
+
+@y_skin_eczema | gen path | skin.inflame | H | kerato
+A 2-year-old girl scratches the creases of her elbows and knees all night.
+Her skin is dry all over, and her older brother has asthma.
+Staphylococcus aureus grows from the raw areas.
+A faulty barrier lets water out and allergens in.
+Her FLG mutation affects a protein whose large precursor is stored in the grainy cells below the horny layer.
+> Many people with atopic dermatitis carry filaggrin mutations. The precursor sits in keratohyalin granules, and its loss weakens the skin barrier.
+~ W:Atopic_dermatitis W:Filaggrin W:Stratum_granulosum
+
+@y_skin_eba | immuno path | skin.inflame | L | anchor
+A 53-year-old man has had fragile skin for a year, and small knocks raise blisters.
+They heal with thin scars and tiny white cysts, and his nails are damaged.
+His urine porphyrins are normal, and no relative has fragile skin.
+IgG lies in a line where epidermis meets dermis, but BP180 and BP230 are not the target.
+The antibodies attack loops that run from the basal lamina around the collagen below it.
+> Epidermolysis bullosa acquisita is autoimmune: antibodies against type VII collagen. In the dystrophic form, the gene for the same protein is mutated.
+~ D:4313 W:Epidermolysis_bullosa_acquisita W:Epidermolysis_bullosa_dystrophica W:Anchoring_fibrils W:Pemphigoid
+
+@y_skin_ten | pharm path | skin.inflame | H | papil
+A 38-year-old woman started lamotrigine two weeks ago.
+She has a fever, sore eyes and raw lips.
+Dusky skin peels off in sheets over 40 percent of her body.
+Killer T cells have made keratinocytes die through the full thickness of the epidermis.
+A gentle push slides the whole epidermis off and bares the uppermost connective tissue.
+> Toxic epidermal necrolysis splits below the dead epidermis, and the mucosa is nearly always involved. Staphylococcal scalded skin splits high, in the granular layer.
+~ W:Toxic_epidermal_necrolysis W:Dermis W:Staphylococcal_scalded_skin_syndrome N:C79777
