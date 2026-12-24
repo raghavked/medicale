@@ -23,20 +23,20 @@ Pyrazinamide: Works at acidic pH | Converted to an active acid | M. bovis is res
 ~ W:Isoniazid W:Drug-induced_lupus_erythematosus W:Rifampicin W:Ethambutol W:Pyrazinamide
 
 @t42_multi_04 | pharm | multi.antimicrobial | H
-Alcohol causes flushing and vomiting: Metronidazole | Tinidazole | Cefotetan | Griseofulvin
+Can cause flushing with alcohol: Cefoperazone | Tinidazole | Cefotetan | Griseofulvin
 Bursts red cells that lack G6PD: Primaquine | Tafenoquine | Dapsone | Nitrofurantoin
 Kidney damage often limits its use: Amphotericin B | Cidofovir | Gentamicin | Polymyxin B
 Slows the bone marrow: Flucytosine | Ganciclovir | Zidovudine | Linezolid
 > Amphotericin B and flucytosine are given as a pair, and each has its own harm: kidney for the first, marrow for the second. Cidofovir and ganciclovir split the same way.
-~ W:Disulfiram-like_drug W:Metronidazole W:Tinidazole W:Cefotetan W:Griseofulvin W:Glucose-6-phosphate_dehydrogenase_deficiency W:Primaquine W:Tafenoquine W:Dapsone W:Nitrofurantoin W:Amphotericin_B W:Cidofovir W:Gentamicin W:Polymyxin_B W:Flucytosine W:Ganciclovir W:Zidovudine W:Linezolid
+~ W:Disulfiram-like_drug W:Tinidazole W:Cefotetan W:Griseofulvin W:Glucose-6-phosphate_dehydrogenase_deficiency W:Primaquine W:Tafenoquine W:Dapsone W:Nitrofurantoin W:Amphotericin_B W:Cidofovir W:Gentamicin W:Polymyxin_B W:Flucytosine W:Ganciclovir W:Zidovudine W:Linezolid
 
 @t42_multi_05 | pharm micro | multi.antimicrobial | H
-Stops worms from building microtubules: Albendazole | Mebendazole | Triclabendazole | Thiabendazole
+Benzimidazole worm drug: Albendazole | Mebendazole | Triclabendazole | Thiabendazole
 Nitroimidazole: Metronidazole | Tinidazole | Secnidazole | Benznidazole
 Treats African sleeping sickness: Suramin | Melarsoprol | Eflornithine | Pentamidine
 Treats or prevents malaria: Mefloquine | Artemether | Atovaquone | Chloroquine
-> The ending -bendazole marks a drug that binds worm tubulin. A plain -nidazole is a nitro drug that makes radicals, and benznidazole is one of those: it treats Chagas disease, not worms.
-~ W:Albendazole W:Mebendazole W:Triclabendazole N:C873 W:Metronidazole W:Tinidazole W:Secnidazole W:Benznidazole W:Suramin W:Melarsoprol W:Eflornithine W:Pentamidine W:Mefloquine W:Artemether W:Atovaquone/proguanil W:Chloroquine
+> The ending -bendazole marks a worm drug, and most of them bind worm tubulin. A plain -nidazole is a nitro drug that makes radicals, and benznidazole is one of those: it treats Chagas disease, not worms.
+~ W:Albendazole W:Mebendazole W:Triclabendazole N:C873 M:D013827 W:Metronidazole W:Tinidazole W:Secnidazole W:Benznidazole W:Suramin W:Melarsoprol W:Eflornithine W:Pentamidine W:Mefloquine W:Artemether W:Atovaquone/proguanil W:Chloroquine
 
 @t42_multi_06 | pharm micro | multi.antimicrobial | H
 Blocks fungal glucan synthase: Caspofungin | Micafungin | Anidulafungin | Ibrexafungerp
@@ -57,10 +57,10 @@ Cephalosporin that kills Pseudomonas: Ceftazidime | Cefepime | Ceftolozane | Cef
 @t42_multi_08 | pharm micro | multi.antimicrobial | H
 Usual first drug is a penicillin: Syphilis | Strep throat | Actinomycosis | Preventing rheumatic fever
 Usual first drug is doxycycline: Rocky Mountain spotted fever | Ehrlichiosis | Scrub typhus | Early Lyme disease
-Usual first drug is TMP-SMX: Nocardiosis | Pneumocystis pneumonia | Stenotrophomonas infection | Cystoisosporiasis
+Usual first drug is TMP-SMX: Nocardiosis | Pneumocystis pneumonia | Cyclosporiasis | Cystoisosporiasis
 Usual first drug is metronidazole: Trichomoniasis | Bacterial vaginosis | Amebic liver abscess | Tetanus
 > Actinomyces and Nocardia are both branching gram-positive rods, but penicillin treats the first and a sulfa drug the second.
-~ W:Syphilis W:Streptococcal_pharyngitis W:Actinomycosis W:Rheumatic_fever W:Benzathine_benzylpenicillin W:Rocky_Mountain_spotted_fever W:Ehrlichiosis W:Scrub_typhus W:Lyme_disease W:Nocardiosis W:Pneumocystis_pneumonia W:Stenotrophomonas_maltophilia W:Isosporiasis W:Trichomoniasis W:Bacterial_vaginosis W:Amoebiasis W:Entamoeba_histolytica W:Tetanus
+~ W:Syphilis W:Streptococcal_pharyngitis W:Actinomycosis W:Rheumatic_fever W:Benzathine_benzylpenicillin W:Rocky_Mountain_spotted_fever W:Ehrlichiosis W:Scrub_typhus W:Lyme_disease W:Nocardiosis W:Pneumocystis_pneumonia W:Cyclosporiasis W:Isosporiasis W:Trichomoniasis W:Bacterial_vaginosis W:Amoebiasis W:Entamoeba_histolytica W:Tetanus
 
 @t42_multi_09 | pharm micro | multi.antimicrobial | H
 Switched on by herpes thymidine kinase: Acyclovir | Valacyclovir | Famciclovir | Penciclovir

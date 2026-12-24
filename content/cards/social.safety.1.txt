@@ -62,9 +62,9 @@
 4 A patient dies after being given a drug meant for someone else ~O:pharmacology/3-2-drug-errors-and-prevention
 4 Hospitals accredited by the Joint Commission need a policy to investigate and respond to it ~O:pharmacology/3-2-drug-errors-and-prevention
 4 Calls for a prompt root cause analysis and then monitoring of the fixes ~W:Patient_safety_organization O:pharmacology/3-2-drug-errors-and-prevention
-5 Unexpected occurrence in care that ends in death, permanent harm or severe temporary harm ~O:pharmacology/3-2-drug-errors-and-prevention
-! Near miss, Latent error, Medical malpractice, Anchoring bias, Incident report
-> Death, permanent harm or severe temporary harm should set off an immediate root cause analysis. ~O:pharmacology/3-2-drug-errors-and-prevention
+5 Unexpected occurrence in care that ends in death, permanent harm or severe harm, even if temporary ~O:pharmacology/3-2-drug-errors-and-prevention
+! Near miss, Latent error, Diagnostic error, Anchoring bias, Incident report
+> Death, permanent harm or severe harm, even if temporary, should set off an immediate root cause analysis. ~O:pharmacology/3-2-drug-errors-and-prevention
 
 @ Active error
 1 Can occur when two patients deteriorate at the same time as a new admission comes in ~O:pharmacology/3-3-documentation-and-informatics
@@ -96,7 +96,7 @@
 2 Recommended for use alongside a Pareto chart of the main causes ~W:Pareto_analysis
 3 Helps decide which known risks deserve priority ~W:Futures_techniques
 3 Guides the choice of fixes that limit the impact of a system fault ~W:Futures_techniques
-4 Can be used on a process before any actual breakdown has occurred ~W:Problem_solving
+4 Predicts a possible problem in a process so it can be fixed before any actual failure ~W:Problem_solving
 4 Prospective tool for assessing potential risks and their impact in a hospital ~M:D000067495
 5 Before a new process goes live, a team lists the ways it could break down and the impact of each ~M:D000067495 W:Futures_techniques W:Problem_solving
 ! Root cause analysis, Incident report, Swiss cheese model, Plan-do-study-act, Surgical time-out
@@ -130,13 +130,13 @@
 > Situation, background, assessment, recommendation: finish by saying exactly what you need and how urgently. ~W:SBAR
 
 @ Medication reconciliation
-1 Is among the Joint Commission's National Patient Safety Goals ~O:pharmacology/3-3-documentation-and-informatics
+1 Was long one of the Joint Commission's National Patient Safety Goals ~O:pharmacology/3-3-documentation-and-informatics
 2 Patients can help by carrying an up-to-date list ~O:pharmacology/3-3-documentation-and-informatics
 2 Combined with phone follow-up, it helps keep older adults from being readmitted ~O:population-health/30-3-role-of-the-community-health-nurse
 3 Belongs at admission, transfer and discharge ~O:pharmacology/3-3-documentation-and-informatics M:D059065
 3 Its quality at admission largely decides how accurate the discharge list will be ~O:population-health/30-3-role-of-the-community-health-nurse
 3 Differences found are settled with the patient or family, the prescriber and the pharmacist ~O:pharmacology/3-3-documentation-and-informatics
-4 Uncovers the same drug ordered twice, once by generic and once by brand name ~O:pharmacology/3-3-documentation-and-informatics
+4 Comparing lists uncovers the same drug twice, once under its generic and once under its brand name ~O:pharmacology/3-3-documentation-and-informatics
 4 Reveals that a drug taken at home was left out of the new hospital orders ~O:pharmacology/3-3-documentation-and-informatics M:D059065
 5 Compares a full list of the drugs a patient takes at home with the new orders ~M:D059065 O:population-health/30-1-the-effects-of-care-coordination-and-care-transitions-on-outcomes
 ! Computerized physician order entry, Order read-back, Barcode scanning, Surgical time-out, Drug monitoring
@@ -148,7 +148,7 @@
 2 The Joint Commission made it part of a set of perioperative checks in 2004 ~W:WHO_Surgical_Safety_Checklist W:Operating_room_management
 3 The surgeon must be present for it ~W:WHO_Surgical_Safety_Checklist
 3 Normal workflow stops while key procedural details are reviewed ~M:D000067494
-4 Follows preoperative verification and marking of the operative site ~W:Operating_room_management
+4 Third step, after preoperative verification and marking of the operative site ~W:Operating_room_management
 4 Middle phase of the WHO safety check, after anesthesia begins and before the skin is cut ~W:WHO_Surgical_Safety_Checklist
 4 Last chance to catch a wrong person, wrong procedure or wrong site before the first cut ~W:WHO_Surgical_Safety_Checklist W:Operating_room_management
 5 Just before incision, the team confirms aloud who the patient is and what will be done ~W:Operating_room_management W:WHO_Surgical_Safety_Checklist
@@ -216,7 +216,7 @@
 4 Treats human error, at-risk behavior and reckless behavior differently ~O:pharmacology/3-3-documentation-and-informatics
 5 After a nurse reports a dosing mistake, the hospital fixes the process instead of firing the nurse ~O:pharmacology/3-2-drug-errors-and-prevention O:pharmacology/3-3-documentation-and-informatics
 ! Strict liability, Medical malpractice, Clinical peer review, Informed consent, Pay for performance
-> Not free of accountability: the organization answers for its systems and for behavior, and reckless acts are still discouraged. ~O:pharmacology/3-2-drug-errors-and-prevention
+> Not free of accountability: staff and organization share it. The aim is to fix systems and reduce at-risk and reckless behavior, not to punish. ~O:pharmacology/3-2-drug-errors-and-prevention
 
 @ Error disclosure
 1 Openness of this kind helps keep public trust ~W:Emergency_medicine

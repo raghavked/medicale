@@ -22,7 +22,7 @@
 3 Hepatic lack causes ketotic hypoglycemia, yet hyperglycemia after meals ~H:ORPHA:2089
 3 Stays off while the kinase GSK-3 keeps adding phosphate to it ~W:Insulin_receptor W:GSK-3
 4 Requires a ready-made primer, so another protein must initiate each new chain ~W:Glycogen_synthase
-4 Faulty in storage disease type 0 ~W:Glycogen_synthase
+4 Faulty in storage disease type 0 ~W:Glycogen_storage_disease_type_0 W:Glycogen_synthase
 5 Lengthens a storage chain by adding UDP-glucose through alpha-1,4 bonds ~W:Glycogenesis W:Glycogen_synthase
 ! Glycogen phosphorylase, Branching enzyme, Debranching enzyme, Glucokinase, Phosphorylase kinase, UDP-glucose pyrophosphorylase
 > Glycogen synthase works when it carries no phosphate: insulin strips phosphate off, glucagon puts it on. ~W:Glycogen_synthase
@@ -154,7 +154,6 @@
 2 Turns two ATP into two ADP per reaction ~W:Carbamoyl_phosphate_synthase_II
 2 Hydrolyzes glutamine to glutamate during its reaction ~W:Carbamoyl_phosphate_synthase_II
 2 Uses bicarbonate but does not require biotin ~W:Carbamoyl_phosphate_synthase_II
-3 Not stable unless it is part of a larger multienzyme complex ~W:CAD_protein
 3 ATP and PRPP both speed it up ~W:Carbamoyl_phosphate_synthase_II
 4 UTP shuts it down by feedback ~W:Carbamoyl_phosphate_synthase_II W:CAD_protein
 4 Its product joins aspartate on the way to dihydroorotate ~W:CAD_protein
@@ -198,7 +197,7 @@
 2 Its deficiency causes hepatomegaly ~N:C98871
 2 The nuclear receptor PPAR alpha turns up its gene ~W:Carnitine
 2 Goes quiet when the liver is flooded with glucose ~W:Carnitine
-2 Sits on the outer mitochondrial membrane ~W:Combined_malonic_and_methylmalonic_aciduria
+2 Sits on the outer mitochondrial membrane ~W:Carnitine_palmitoyltransferase_II_deficiency
 3 Perhexiline and etomoxir block it ~W:Fatty_acid_oxidation_inhibitors
 4 Swaps the CoA on long-chain fatty acids for a shuttle molecule in the cytosol ~W:Beta_oxidation W:Fatty_acid_oxidation_inhibitors
 5 Rate-limiting step for bringing fatty acids into mitochondria to be burned ~W:ACACB
@@ -211,7 +210,7 @@
 2 Concentrated in heart and skeletal muscle ~W:Carnitine
 2 Premature infants have low stores of it, so formula may be enriched with it ~W:Carnitine
 2 Strict vegetarians usually make enough of it themselves ~W:Carnitine
-3 Valproic acid lowers its blood level ~W:Carnitine
+3 Given as a supplement after an acute valproate overdose ~W:Valproate
 3 Lack of it can cause heart muscle disease, weakness and low blood sugar ~W:Carnitine N:C98864
 4 A faulty OCTN2 transporter lets it spill into the urine ~W:Systemic_primary_carnitine_deficiency
 4 Made from methylated lysine with the help of vitamin C and iron ~W:Carnitine
@@ -254,7 +253,7 @@
 2 Has separate cytosolic and mitochondrial versions ~W:Hydroxymethylglutaryl-CoA_synthase
 2 Its deficiency causes nonketotic hypoglycemia with fasting or gastroenteritis ~D:0081168
 2 Overactive in untreated type 1 diabetes, where it feeds ketoacidosis ~W:Hydroxymethylglutaryl-CoA_synthase
-2 In animals, a diet high in cholesterol turns down its gene ~W:Hydroxymethylglutaryl-CoA_synthase
+2 Its cytosolic form starts the mevalonate pathway toward sterols ~W:Hydroxymethylglutaryl-CoA_synthase
 2 Its deficiency raises free fatty acids in the blood and dicarboxylic acids in the urine ~H:OMIM:605911
 4 Works just before the enzyme that statins block ~W:Mevalonate_pathway W:Hydroxymethylglutaryl-CoA_synthase
 5 Its mitochondrial form sets the pace of ketone body production ~W:HMGCS2

@@ -31,9 +31,9 @@ P value: Below 0.05, often significant | Gives no size of the effect | Compared 
 ~ W:Type_I_and_type_II_errors O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors W:Power_of_a_test W:P-value W:Multiple_comparisons_problem W:Statistical_significance W:Clinical_significance
 
 @t51_stats_05 | stats | stats.infer | H
-Standard deviation: Square root of the variance | Spread of the raw data values | 68% of the data lie within one | How far data lie from the mean
+Standard deviation: Square root of the variance | Spread of the raw data values | 68% within one if bell-shaped | How far data lie from the mean
 SEM: SD over the square root of n | Spread of sample means | Below the SD when n exceeds 1 | Times 1.96, margin of error
-95% confidence interval: Range of likely true values | Not significant if it has zero | Wider if set at 99% instead | Mean plus or minus 1.96 SE
+95% confidence interval: Range of likely true values | 0 within, no clear difference | Wider if set at 99% instead | Mean plus or minus 1.96 SE
 Correlation coefficient r: Runs from −1 to +1 | Zero, no linear association | Squared, variation explained | Sign gives the direction
 > SD describes the people; SEM, the standard error, describes the sample mean and shrinks as the sample grows. Zero inside an interval for a difference means not significant; r of zero means no linear link.
 ~ W:Standard_deviation W:Standard_error N:C53322 N:C53323 W:Confidence_interval W:Margin_of_error W:Pearson_correlation_coefficient W:Coefficient_of_determination O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data O:introductory-statistics-2e/12-3-the-regression-equation O:introductory-statistics-2e/6-1-the-standard-normal-distribution
@@ -55,9 +55,9 @@ Observer bias: Rater knows who got the drug | Reduced by blinded assessors | Rat
 ~ W:Placebo M:D015990 W:Sham_surgery W:Hawthorne_effect W:Regression_toward_the_mean W:Rating_(clinical_trials) W:Observational_methods_in_psychology W:Blinded_experiment N:C49068
 
 @t51_stats_08 | stats pharm | stats.ethics | H
-Phase 1 trial: Usually healthy volunteers | Maximum tolerated dose is set | First tests in humans | Often 20 to 100 people
-Phase 2 trial: Pilot test of efficacy | Proof of concept in patients | Most failed drugs fail here | Often 50 to 300 people
-Phase 3 trial: Definitive proof of efficacy | Often 300 to 3,000 people | Large, randomized, multicenter | Basis for regulatory approval
+Phase 1 trial: Usually healthy volunteers | Maximum tolerated dose is set | First tests in humans | Up to about 100 people
+Phase 2 trial: Pilot test of efficacy | Proof of concept in patients | Most failed drugs fail here | Up to several hundred people
+Phase 3 trial: Definitive proof of efficacy | Can need thousands of people | Large, randomized, multicenter | Basis for regulatory approval
 Phase 4 trial: Drug is already on the market | Detects rare adverse effects | Long-term safety surveillance | Can lead to drug withdrawal
 > Safety is watched in every phase, but phase 1 finds a tolerable dose in a few people and phase 4 finds harms too rare for a trial of thousands to show.
 ~ W:Phases_of_clinical_research M:D017322 M:D017326 M:D017327 W:Postmarketing_surveillance
@@ -65,7 +65,7 @@ Phase 4 trial: Drug is already on the market | Detects rare adverse effects | Lo
 @t51_stats_09 | behav stats | stats.ethics | H
 Checked by the IRB before a trial: Consent form | Study protocol | Way of recruiting subjects | Balance of risk and benefit
 Reason to stop a trial early: Clear benefit in one arm | Serious harm in one arm | Futility | End of equipoise
-Research subjects given extra care: Prisoners | Children | Pregnant women | People with low comprehension
+Research subjects given extra care: Prisoners | Children | Pregnant women | Adults unable to consent
 Sets the ethics of human research: Nuremberg Code | Declaration of Helsinki | Belmont Report | Common Rule
 > The IRB weighs expected risk and benefit before anyone enrolls. The data monitoring committee sees the real results as they come in and can advise stopping.
 ~ W:Institutional_review_board N:C16741 W:Children_in_clinical_research W:Data_monitoring_committee W:Interim_analysis W:Clinical_equipoise W:Common_Rule N:C142617 M:D006381 W:Belmont_Report

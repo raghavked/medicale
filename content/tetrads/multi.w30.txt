@@ -3,15 +3,15 @@ Adds ADP-ribose to a host protein: Cholera toxin | Diphtheria toxin | Pertussis 
 Protease that cuts a host protein: Tetanospasmin | Botulinum toxin | Exfoliative toxin | Anthrax lethal factor
 Enzyme that digests sugar, lipid or DNA: Hyaluronidase | Lecithinase | DNase B | Bacterial neuraminidase
 Works by binding, is no enzyme itself: Streptokinase | Coagulase | Protein A | TSST-1
-> Streptokinase and coagulase sound like enzymes, but each only grips a human clotting protein (plasminogen, prothrombin) and lets that protein do the cutting.
+> Streptokinase and coagulase sound like enzymes, but each only grips a human blood protein (plasminogen, prothrombin) and lets that protein do the cutting.
 ~ W:Cholera_toxin W:Diphtheria_toxin W:Pertussis_toxin W:Pseudomonas_exotoxin W:Tetanospasmin W:Botulinum_toxin W:Synaptic_vesicle W:Exfoliatin W:Staphylococcus_aureus W:Anthrax_toxin O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens W:Lecithinase W:Anti-DNase_B W:Bacterial_neuraminidase W:Streptokinase W:Coagulase M:D003030 W:Protein_A W:Toxic_shock_syndrome_toxin-1
 
 @tw30_cocci | micro | multi.bacteria | H
 Streptococcus agalactiae: Positive CAMP test | Hydrolyzes hippurate | Newborn meningitis | Sialic acid in its capsule
-Enterococcus faecalis: vanA gene | Resistant to cephalosporins | Tolerates bile and high salt | Urinary infection in hospital
+Enterococcus: vanA gene | Resistant to cephalosporins | Tolerates bile and high salt | Urinary infection in hospital
 Viridans streptococci: Dextran made from sugar | Tooth decay | Green zone, resists optochin | Subacute endocarditis
 Staphylococcus epidermidis: Biofilms on catheters | Frequent culture contaminant | Makes catalase, no coagulase | Normal flora of the skin
-> Three of these can infect a heart valve. Dextran helps viridans streptococci stick to a damaged valve, while biofilm helps S. epidermidis stick to plastic.
+> Three of these are classic causes of endocarditis. Dextran helps viridans streptococci stick to a damaged valve, while biofilm helps S. epidermidis stick to plastic.
 ~ W:Streptococcus_agalactiae W:CAMP_test W:Group_B_streptococcal_infection W:Enterococcus W:Enterococcus_faecalis W:Vancomycin-resistant_Enterococcus W:Viridans_streptococci W:Streptococcus_mutans W:Infective_endocarditis W:Staphylococcus_epidermidis
 
 @tw30_rickettsia | micro path | multi.bacteria | H
@@ -131,5 +131,5 @@ Finds the genome of the virus: HIV viral load | Hybrid capture test for HPV | He
 Finds a protein of the virus: p24 test | Hepatitis B surface antigen | Rotavirus stool immunoassay | Rabies test on brain tissue
 Finds an antibody the patient made: Monospot | HIV Western blot | Hepatitis A IgM | Hepatitis B core IgM
 Looks at cells for a change: Tzanck smear | Pap smear | Viral culture | Atypical lymphocyte count
-> A Western blot looks for a protein, but in the HIV test that protein is the patient's antibody. Viral load and p24 turn positive earlier, because antibodies take weeks.
-~ W:Viral_load N:C92544 N:C122035 W:Hepatitis_C W:Influenza W:Diagnosis_of_HIV/AIDS N:C178930 W:Rotavirus W:Rabies W:Heterophile_antibody_test N:C95524 N:C92271 N:C96661 W:Tzanck_test W:Pap_test W:Viral_culture N:C64818
+> The HIV Western blot catches the patient's antibody on viral proteins. US labs now use an antibody differentiation immunoassay in its place. Viral load and p24 turn positive earlier, because antibodies take weeks.
+~ W:Viral_load N:C92544 N:C122035 W:Hepatitis_C W:Influenza W:Diagnosis_of_HIV/AIDS W:HIV N:C178930 W:Rotavirus W:Rabies W:Heterophile_antibody_test N:C95524 N:C92271 N:C96661 W:Tzanck_test W:Pap_test W:Viral_culture N:C64818

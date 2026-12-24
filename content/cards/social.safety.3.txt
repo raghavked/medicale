@@ -55,7 +55,7 @@
 3 The later Medicare version also weighs severity of illness ~N:C154527
 4 Forms the cornerstone of Medicare's prospective payment to hospitals ~M:D003953 W:Diagnosis-related_group
 4 An unusually long or costly stay is called an outlier in this system ~M:D016311
-4 A new hospital-acquired condition no longer moves the stay into a better-paid one ~W:Hospital-acquired_condition
+4 Certain hospital-acquired conditions no longer move the stay into a better-paid one ~W:Hospital-acquired_condition
 5 Sorts inpatient stays that are alike clinically and in resource use, to set what Medicare pays ~W:Diagnosis-related_group N:C201980
 ! Capitation, Fee-for-service, ICD-10-CM code, Current Procedural Terminology code, Copayment
 > The case category sets the hospital's payment before the bill is known. ~M:D003953 M:D011445
@@ -88,9 +88,9 @@
 1 Glucocorticoids and other immunosuppressive drugs raise the risk ~W:Hospital-acquired_infection
 2 Often resists several antibiotics ~W:Hospital-acquired_infection
 2 Intensive care patients bear most of the burden ~W:Hospital-acquired_infection
-3 The urinary tract, surgical wounds and lungs are its most common sites ~W:Hospital-acquired_infection
-3 Methicillin-resistant Staphylococcus aureus and Acinetobacter baumannii are leading causes ~W:Hospital-acquired_infection
-3 About one third of cases are thought to be preventable ~W:Hospital-acquired_infection
+3 The urinary tract, surgical wounds and lungs are common sites ~W:Hospital-acquired_infection
+3 Methicillin-resistant Staphylococcus aureus and Clostridioides difficile are frequent causes ~W:Hospital-acquired_infection
+3 Often preventable when the staff follow guidelines for safe care ~W:Infection_rate
 4 Often tied to a device: urinary catheter, central line or ventilator ~W:Hospital-acquired_infection W:Complication_(medicine)
 4 Clinicians who clean their hands before and after each patient help to prevent it ~W:Hospital-acquired_infection
 5 Pneumonia that first appears 48 hours or more after admission is one type ~W:Hospital-acquired_pneumonia
@@ -134,13 +134,13 @@
 + The organism is coagulase-negative, and the fever stops once the catheter is removed.
 
 @ Catheter-associated urinary tract infection
-= Infection | Older adult | Either | Days to weeks | Not single-gene
+= Infection | Older adult | Varies | Days to weeks | Not single-gene
 1 Can lead to gram-negative bacteremia ~W:Catheter-associated_urinary_tract_infection
 2 In men can spread to the prostate, epididymis or testis ~W:Catheter-associated_urinary_tract_infection
 2 Bacteria and yeast grow in a biofilm on a plastic surface ~W:Catheter-associated_urinary_tract_infection
 3 Prophylactic antibiotics do not lower the rate of symptomatic cases ~W:Urinary_tract_infection
-3 The usual excess risk in females is reduced or even absent ~W:Foley_catheter
-3 Pseudomonas, Candida albicans and Enterococcus join Escherichia coli as causes ~W:Urinary_tract_infection
+2 Older people and those with impaired immunity are at higher risk ~W:Catheter-associated_urinary_tract_infection
+3 Klebsiella, Pseudomonas and Enterococcus join Escherichia coli as causes ~W:Urinary_tract_infection
 4 Proteus mirabilis can swarm over the device that causes it ~W:Proteus_mirabilis
 4 Keeping a closed, unobstructed drainage system helps to prevent it ~W:Urinary_tract_infection
 4 Bacteria in the urine do not prove it, because everyone with a long-term device has them ~W:Bacteriuria
@@ -156,7 +156,7 @@
 + He cannot empty his bladder and wears an indwelling drainage tube.
 + Temperature is 39.2 C and there is tenderness at the right costovertebral angle.
 + Urine pH is 8.5 and the tubing is coated with biofilm and crystals.
-+ Culture grows a swarming, urease-positive gram-negative rod.
++ Culture grows Proteus mirabilis, and ultrasound shows no kidney stone.
 
 @ Surgical site infection
 = Infection | Any age | Either | Days to weeks | Not single-gene
@@ -184,11 +184,11 @@
 + CT shows fluid and gas in the mediastinum behind the sternum.
 
 @ Hand hygiene
-1 In one ICU, physicians followed the rule anywhere from 19% to 85% of the time ~W:Medical_error
+1 How well ICU physicians comply with it varied widely in studies ~W:Medical_error
 2 Done very often, can cause contact dermatitis in health care workers ~W:Hand_washing
 2 Prevents both infectious diarrhea and respiratory infections ~W:Hand_washing
 3 Rated by the CDC as the most important measure against the spread of pathogens ~W:Infection_prevention_and_control
-4 Due before touching a patient, after touching one, and again when gloves come off ~W:Infection_prevention_and_control
+4 Due before and after each patient contact, and again when gloves come off ~W:Hospital-acquired_infection O:pharmacology/2-3-drug-administration-routes-preparation-and-administration
 4 Semmelweis used a chlorinated lime version of it to cut deaths from childbed fever ~W:Contemporary_reaction_to_Ignaz_Semmelweis O:population-health/12-2-historical-perspective
 5 Needs soap and water after Clostridioides difficile, because alcohol does not kill spores ~W:Clostridioides_difficile_infection W:Hand_sanitizer
 5 An alcohol gel should be at least 60% and rubbed in until dry ~W:Hand_washing
@@ -202,7 +202,7 @@
 2 A never event that hospitals should report and analyze ~W:Never_event
 2 Symptoms may not appear for months or years after an operation ~W:Gossypiboma
 2 Found most often in the abdomen ~W:Gossypiboma
-3 An emergency, or an unforeseen change in the procedure, makes it more likely ~W:Retained_surgical_instruments
+3 More likely when an emergency or an unforeseen change throws off the nurses' count ~W:Retained_surgical_instruments
 3 The body may wall it off without bacteria, forming adhesions and a foreign body granuloma ~W:Gossypiboma
 4 Many cases come to light although the final count was recorded as correct ~W:Retained_surgical_instruments
 4 Bar codes read by a hand scanner have been used to prevent it ~W:Retained_surgical_instruments
@@ -230,13 +230,13 @@
 4 Marking the skin where the incision is planned is meant to prevent it ~W:Complication_(medicine)
 4 The Joint Commission wrote its Universal Protocol for operations to stop it ~W:WHO_Surgical_Safety_Checklist
 5 The team time-out that confirms person, procedure and body part is aimed at it ~W:WHO_Surgical_Safety_Checklist W:Proceduralist
-5 A procedure performed on a body part other than the planned one, such as the left knee ~W:Never_event
+5 A procedure performed on the left knee when the right one was meant ~W:Never_event
 ! Retained surgical item, Medication error, Surgical site infection, Delayed diagnosis, Patient fall
 > Verify the patient, mark the site and take a time-out before the incision. ~W:Complication_(medicine) W:WHO_Surgical_Safety_Checklist
 
 @ Alert fatigue
 1 A safety problem that new hospital technology can create ~W:Computerized_physician_order_entry
-2 Constant interruptions of the workflow feed it ~W:Computerized_physician_order_entry O:pharmacology/3-3-documentation-and-informatics
+2 Goes hand in hand with interruptions of the workflow ~W:Computerized_physician_order_entry O:pharmacology/3-3-documentation-and-informatics
 2 Nurses who answer many patient calls a day are prone to it ~W:Nurse_call_button
 3 A drawback of clinical decision support software that produces too many messages ~W:Clinical_decision_support_system
 4 Grows with the number of warnings that call for no real action ~W:Clinical_decision_support_system

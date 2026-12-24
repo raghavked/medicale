@@ -93,6 +93,17 @@ const tests = {
     const p = await open('workup win'), it = plan.workup; await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', it.a.slice(0, 5)); await p.waitForSelector('.suggest li'); await p.wide('typing'); await p.shot('workup-typing');
     await p.fill('#dx', it.a); await p.press('#dx', 'Enter'); await p.result('workup', 100); await p.shot('workup-result');
   },
+  async 'workup, a finger scrolls the suggestions and a tap picks one'() {
+    if (kind !== 'phone') return;
+    const p = await open('workup touch'); await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', 'a'); await p.waitForSelector('.suggest li');
+    const cdp = await p.context().newCDPSession(p), b = await p.locator('.suggest').boundingBox(), x = Math.round(b.x + 60), y = Math.round(b.y + b.height - 24), at = n => ({ touchPoints: n === null ? [] : [{ x, y: y - n }] });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', ...at(0) }); for (const n of [20, 50, 80, 110]) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', ...at(n) }); await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', ...at(null) });
+    await p.waitForFunction(() => document.querySelector('.suggest').scrollTop > 20); assert.equal(await p.inputValue('#dx'), 'a'); assert.ok(await p.isVisible('.suggest'));
+    const last = p.locator('.suggest li').last(), name = await last.evaluate(li => li.firstChild.textContent); await last.tap(); assert.equal(await p.inputValue('#dx'), name); assert.ok(!await p.isVisible('.suggest'));
+    /* A hit in another name says which one. */
+    const n = names.find(n => n[3] === plan.workup.k && n[2].some(a => a.length > 8 && names.filter(m => m[3] === n[3] && C.norm([m[1], ...m[2]].join(' ')).includes(C.norm(a))).length === 1 && !C.norm(n[1]).includes(C.norm(a)))), other = n[2].find(a => a.length > 8 && names.filter(m => m[3] === n[3] && C.norm([m[1], ...m[2]].join(' ')).includes(C.norm(a))).length === 1 && !C.norm(n[1]).includes(C.norm(a)));
+    await p.fill('#dx', other); await p.waitForSelector('.suggest li'); assert.equal(await p.locator('.suggest li').first().evaluate(li => li.firstChild.textContent), n[1]); assert.equal(await p.textContent('.suggest li small'), other); await p.shot('workup-other-name');
+  },
   async 'workup, wrong guesses then right'() {
     const p = await open('workup late'), it = plan.workup, sys = it.u.map(u => u.split('.')[0]), of = n => n[4].map(i => ix.unit[i]), same = names.filter(n => n[3] === it.k && n[0] !== it.i);
     const kin = same.find(n => of(n).some(u => sys.includes(u.split('.')[0]))), far = same.find(n => !of(n).some(u => sys.includes(u.split('.')[0])));

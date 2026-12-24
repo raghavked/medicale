@@ -24,7 +24,7 @@ The range is 5: 1, 1, 3, 6 | 6, 6, 7, 11 | 3, 3, 4, 5, 8 | 5, 6, 6, 10
 
 @tw39_tests_04 | stats | stats.infer | L
 Compares means: Paired t test | One-way ANOVA | Repeated-measures ANOVA | Welch t test
-Works on ranks, not raw values: Mann-Whitney U test | Wilcoxon signed-rank test | Kruskal-Wallis test | Spearman correlation
+Uses the order of values, not size: Mann-Whitney U test | Wilcoxon signed-rank test | Kruskal-Wallis test | Spearman correlation
 Compares counts in categories: Chi-square test | Fisher exact test | McNemar test | Mantel-Haenszel test
 Models an outcome from predictors: Logistic regression | Multiple linear regression | Cox proportional hazards | Simple linear regression
 > Rank tests are stand-ins when data are far from normal: Mann-Whitney for the unpaired t test, Wilcoxon signed-rank for the paired t test, Kruskal-Wallis for one-way ANOVA. McNemar is the paired partner of chi-square.
@@ -42,14 +42,14 @@ Reverse causation: Imminent death lowers the BMI | Illness lowers cholesterol | 
 Publication bias: Negative trial not reported | Asymmetric funnel plot | Checked for in meta-analyses | The file drawer problem
 Social desirability bias: Drug use not reported | Doses taken are inflated | Charity is inflated | Answers others will favor
 Data dredging: Number of tests not reported | Searching many subgroups | Hypothesis made after results | Countered by Bonferroni
-Loss to follow-up: Missing patients not reported | Patients moved away | Incomplete study results | Patients become unreachable
+Loss to follow-up: Missing patients not reported | Patients moved away | Withdrew without informing | Patients become unreachable
 > Four things can go unreported: a whole study, a habit, the number of tests that were run, or the fate of a participant. Ask who stayed silent, and at which stage of the research.
 ~ W:Funnel_plot W:Data_dredging W:Social-desirability_bias W:Lost_to_follow-up W:Antidepressant W:Bonferroni_correction
 
 @tw39_fda_07 | pharm behav | stats.ethics | L
-Off-label use: Approved drug, new disease | Adult-only drug given to child | Legal for doctors to prescribe | Makers may not advertise it
+Off-label use: Approved drug, new disease | Adult-only drug given to child | Legal for an unapproved use | Makers may not market this use
 Expanded access: Unapproved drug, outside trial | Does not meet trial criteria | Also called compassionate use | Company must agree to supply
-Accelerated approval: Relies on surrogate endpoints | Judged by smaller tumor size | Needs a phase 4 confirmation | Withdrawn if no benefit shown
+Accelerated approval: Relies on surrogate endpoints | Judged by smaller tumor size | Needs a phase 4 confirmation | Can be withdrawn if no benefit
 Generic drug: Same active ingredient | Bioequivalent to the brand | Equal in strength and safety | Name has no trademark
 > Ask what the FDA has approved. Off-label: the drug, but not this use. Expanded access: nothing yet. Accelerated approval: the drug, on early evidence that must be confirmed. Generic: a copy of a drug already proven.
 ~ M:D056687 W:Prescription_drug W:Pediatric_Trials_Network W:Expanded_access W:Accelerated_approval_(FDA) N:C1312 M:D016568 W:Bioequivalence

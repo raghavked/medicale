@@ -275,31 +275,32 @@ function lexiconOf(lists, texts = [], synonyms) {
 /* The same, worked out beforehand by tools/words.mjs. */
 function lexiconFrom({ keys, words, same, kinds }) { const set = new Set(keys); set.words = new Set(words); set.more = thesaurus({ same, kinds }); return set; }
 
-/* Suggestions while typing. options: [{id, names:[...]}]. Each name is read once, not on every key press. */
+/* Suggestions while typing. options: [{id, names:[...]}]. Each name is read once, not on every key press. A hit in the name itself comes
+   before a hit in another name for it; then the suggestion says which one in `by`. */
 const forms = new WeakMap();
 function suggest(options, text, limit = 6) {
   const q = norm(text);
   if (!q) return [];
   const qf = full(text), out = [];
   for (const o of options) {
-    let best = 0;
+    let best = 0, by = 0;
     if (!forms.has(o)) forms.set(o, o.names.map(n => [norm(n), full(n)]));
     for (const [i, [n, nf]] of forms.get(o).entries()) {
       let s = 0;
       if (n === q || nf === qf) s = 100;
-      else if (n.startsWith(q)) s = 80;
-      else if (` ${n}`.includes(` ${q}`)) s = 60;
+      else if (n.startsWith(q)) s = i ? 65 : 80;
+      else if (` ${n}`.includes(` ${q}`)) s = i ? 60 : 70;
       else if (q.length > 2 && n.includes(q)) s = 40;
       else if (q.length > 4) {
         const c = closeEnough(qf, nf.slice(0, qf.length + 1)) || closeEnough(qf, nf.slice(0, qf.length));
         if (c) s = 20 + c;
       }
       if (s && i) s -= 1;
-      if (s > best) best = s;
+      if (s > best) [best, by] = [s, i];
     }
-    if (best) out.push([best, o]);
+    if (best) out.push([best, o, by]);
   }
-  return out.sort((a, b) => b[0] - a[0] || a[1].names[0].localeCompare(b[1].names[0])).slice(0, limit).map(x => x[1]);
+  return out.sort((a, b) => b[0] - a[0] || a[1].names[0].localeCompare(b[1].names[0])).slice(0, limit).map(([, o, i]) => ({ ...o, by: i ? o.names[i] : '' }));
 }
 
 /* ---------- rarity: what an answer in Grand Rounds is worth ---------- */

@@ -18,9 +18,9 @@ Paroxysmal nocturnal hemoglobinuria: PIGA mutation | Loss of GPI anchors | Clot 
 Sickle cell trait: Hematuria without anemia | Hyposthenuria | Renal medullary carcinoma | Splenic infarct at altitude
 Beta-thalassemia minor: High hemoglobin A2 | Heterozygous HBB mutation | Hemoglobin F may rise slightly | Borderline microcytic anemia
 Hemoglobin H disease: Three alpha genes affected | Tetramers of beta chains | Cresyl blue inclusions | Chronic hemolytic anemia
-Hemoglobin Barts disease: Four alpha genes deleted | Tetramers of gamma chains | Hydrops fetalis | Preeclampsia in pregnancy
+Hemoglobin Barts disease: Four alpha genes deleted | Tetramers of gamma chains | Hydrops fetalis | Usually fatal around birth
 > Without alpha chains, leftover chains pair with themselves: gamma tetramers (Barts) before birth, beta tetramers (H) later.
-~ W:Sickle_cell_trait W:Beta_thalassemia W:Hemoglobin_electrophoresis W:Alpha-thalassemia N:C95504 H:OMIM:613978 N:C103920 H:ORPHA:163596
+~ W:Sickle_cell_trait W:Beta_thalassemia W:Hemoglobin_electrophoresis W:Alpha-thalassemia N:C95504 H:OMIM:613978 N:C103920 N:C103920
 
 @tw4_ironroute | path physio | heme.anemia | H
 Iron leaves the body with blood: Hookworm infection | Colon cancer | Meckel diverticulum | Uterine fibroids
@@ -36,7 +36,7 @@ Turns hemoglobin into methemoglobin: Benzocaine spray | Nitrates in well water |
 Can shut down red cell making alone: Thymoma | Epoetin | Parvovirus B19 | RPS19 mutation
 Over time, runs the body short of vitamin B12: Fish tapeworm | Removal of the ileum | Strict vegan diet | Long-term metformin
 > Fasting and drugs that induce liver enzymes drive heme synthesis in the liver, which brings on attacks. A vegan diet harms slowly, by lack of B12.
-~ W:Porphyria W:Acute_intermittent_porphyria W:Methemoglobinemia D:3282 W:Research_on_Adverse_Drug_Events_and_Reports W:Aplastic_anemia W:Diamond–Blackfan_anemia N:C128391 W:Crohn's_disease W:Vitamin_B12 W:Vitamin_B12_deficiency
+~ W:Porphyria W:Acute_intermittent_porphyria W:Methemoglobinemia D:3282 W:Immunogenicity W:Research_on_Adverse_Drug_Events_and_Reports N:C70548 W:Aplastic_anemia W:Diamond–Blackfan_anemia N:C128391 W:Crohn's_disease W:Vitamin_B12 W:Vitamin_B12_deficiency
 
 @tw4_marrowfail | path gen | heme.count | L
 Fanconi anemia: Chromosomal breaks | Absent radii | Café-au-lait spots | Sensitive to mitomycin C
@@ -108,7 +108,7 @@ Speeds up the breakdown of warfarin: Rifampin | Carbamazepine | St. John's wort 
 Supplies vitamin K and offsets warfarin: Phytonadione | Kale | Spinach | Collard greens
 Adds bleeding risk by weakening platelets: Aspirin | Clopidogrel | Ibuprofen | Sertraline
 > A patient on warfarin can bleed with an unchanged INR: aspirin, NSAIDs and SSRIs weaken platelets, which the INR does not measure.
-~ W:Warfarin W:Amiodarone W:Metronidazole W:Fluconazole W:Erythromycin W:Rifampicin W:Carbamazepine W:Phenobarbital W:Primidone O:pharmacology/12-1-epilepsy-and-anticonvulsant-drugs W:Phytomenadione O:nutrition/18-3-treatments-and-nutrition W:Bleeding W:Clopidogrel W:Sertraline W:Ibuprofen
+~ W:Warfarin W:Amiodarone W:Metronidazole W:Fluconazole W:Erythromycin W:Rifampicin W:Carbamazepine W:Phenobarbital W:Corvalol O:pharmacology/12-1-epilepsy-and-anticonvulsant-drugs W:Phytomenadione O:nutrition/18-3-treatments-and-nutrition W:Bleeding W:Clopidogrel W:Sertraline W:Ibuprofen
 
 @tw4_anticoagfit | pharm | heme.drugs | H
 Fits dabigatran: Reversed by idarucizumab | Oral direct thrombin inhibitor | Given as a prodrug | Tartaric acid and dyspepsia

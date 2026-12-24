@@ -14,8 +14,8 @@
 1 One of the things checked when evidence is critically appraised ~W:Evidence-based_medicine
 2 Selection bias and information bias both damage it ~W:Evidence-based_medicine
 2 A US task force considers it, along with study design, when it judges the quality of evidence ~W:Randomized_controlled_trial
-3 A trial that cannot tell an effective drug from an ineffective one lacks it ~W:Assay_sensitivity
-3 Field experiments may lose it through confounding even as they gain realism ~W:Observational_methods_in_psychology
+3 A trial without assay sensitivity does not have it ~W:Assay_sensitivity
+3 Field experiments may lose it through confounding even as their results generalize better ~W:Observational_methods_in_psychology
 4 Usually very low in a case series, because there is no comparison group ~W:Case_series
 4 The top design in the evidence hierarchy has the most of it: the most freedom from systematic bias ~W:Hierarchy_of_evidence
 ! External validity, Inter-rater reliability, Test-retest reliability, Content validity, Criterion validity
@@ -25,7 +25,7 @@
 1 A typing or transmission error can produce one ~W:Outlier
 1 Some occur by chance alone in any distribution ~W:Outlier
 2 Heavy-tailed distributions produce more of them than the normal distribution does ~W:Outlier
-3 Can change the mean a lot, while the median is not affected ~W:Outlier O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
+3 Can change the mean a lot, while the median barely moves ~W:Outlier O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
 3 Should be examined for its cause before it is dropped from the analysis ~O:introductory-statistics-2e/12-6-outliers
 4 Shown as a single dot beyond the whiskers of a box plot ~W:Box_plot
 4 Suspected when a value lies more than 1.5 interquartile ranges beyond a quartile ~O:introductory-statistics-2e/2-3-measures-of-the-location-of-the-data
@@ -35,7 +35,7 @@
 
 @ Spearman correlation
 1 Its sign shows the direction of an association ~W:Spearman's_rank_correlation_coefficient
-2 A value near zero means little association between the two variables ~W:Spearman's_rank_correlation_coefficient
+2 A value of zero means that Y shows no tendency to rise or fall as X rises ~W:Spearman's_rank_correlation_coefficient
 2 Written with a Greek letter ~W:Spearman's_rank_correlation_coefficient
 3 A nonparametric method, so no particular distribution is assumed ~W:Spearman's_rank_correlation_coefficient N:C65171
 3 Suits two variables that are both ordinal ~W:Ordinal_data
@@ -74,7 +74,7 @@
 2 Fitted with likelihood functions ~M:D012044
 3 The Hosmer-Lemeshow test checks how well this model fits ~W:Hosmer–Lemeshow_test
 3 Underlies EuroSCORE, which predicts death after heart surgery ~W:EuroSCORE
-4 Its coefficients are read as odds ratios ~W:Relative_risk W:Odds_ratio
+4 Its results have to be read as odds ratios, not as relative risks ~W:Relative_risk W:Odds_ratio
 4 Works with the log of the odds ~W:Relative_risk
 5 The model to choose when the outcome is yes or no, such as disease present or absent ~M:D016015 W:Randomized_controlled_trial
 ! Linear regression, Cox regression, ANOVA, Pearson correlation coefficient, Kaplan-Meier curve, t-test
@@ -100,7 +100,7 @@
 4 A squared measure, so its units are not the same as those of the data ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
 4 Average of the squared deviations from the mean ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data N:C48918
 4 In a sample, the sum of squared deviations is divided by n - 1 to get this ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data N:C48918
-5 Standard deviation squared ~W:Variance O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
+5 Its square root is the standard deviation ~W:Variance O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
 ! Interquartile range, Median, Mean, Mode, Confidence interval
 > Variance is in squared units; its square root, the standard deviation, is in the same units as the data. ~O:introductory-statistics-2e/2-7-measures-of-the-spread-of-the-data
 
@@ -118,9 +118,9 @@
 @ Bimodal distribution
 1 One of the shapes a histogram can take ~W:Histogram
 2 Can appear when two different groups of people are measured as if they were one ~W:Statistical_population
-3 Adrenocortical carcinoma shows it by age: under 5 years, then 30 to 40 years ~W:Adrenocortical_carcinoma
+3 Adrenocortical carcinoma shows it by age: cases cluster in children under 5 and again in adults ~W:Adrenocortical_carcinoma
 3 Femoral shaft fractures show it: young men in high-energy trauma, then older women with osteoporosis ~W:Femoral_fracture
-4 Two peaks, one in young adulthood and one after 55, describe the age at onset of Hodgkin lymphoma ~W:Hodgkin_lymphoma
+4 Age at onset of Hodgkin lymphoma shows it: often in young adulthood, and again after 55 ~W:Hodgkin_lymphoma
 4 Even when it is symmetrical, its peaks do not sit at the mean and median ~O:introductory-statistics-2e/2-6-skewness-and-the-mean-median-and-mode
 5 The scores 430, 430, 480, 480 and 495 form one, since two values tie as the most frequent ~O:introductory-statistics-2e/2-5-measures-of-the-center-of-the-data
 ! Normal distribution, Positive skew, Negative skew, Uniform distribution, Standard normal distribution
@@ -142,7 +142,7 @@
 2 Often displayed with a histogram ~W:Histogram
 2 Temperature and time are of this kind, so a bar chart suits them poorly ~W:Bar_chart
 3 The change in blood lipid levels after atorvastatin is an outcome of this type ~W:Randomized_controlled_trial
-3 Each axis of a typical scatter plot shows one of these ~W:Scatter_plot
+2 Each axis of a typical scatter plot shows one of these ~W:Scatter_plot
 4 The result of measuring rather than counting or naming ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
 5 Its values may include fractions and decimals, as in a phone call of 7.5 minutes ~O:introductory-statistics-2e/1-2-data-sampling-and-variation-in-data-and-sampling
 ! Nominal variable, Ordinal variable, Binary variable, Discrete variable
@@ -151,7 +151,7 @@
 @ Mann-Whitney U test
 1 Its null hypothesis is that two groups come from the same population ~N:C53247
 2 For large samples its statistic is close to normally distributed ~W:Mann–Whitney_U_test
-2 Outliers are less likely to give it a false positive result ~W:Mann–Whitney_U_test
+2 Outliers are less likely to mislead it than to mislead the t-test ~W:Mann–Whitney_U_test
 2 Reports usually give medians, not means, alongside its result ~W:Mann–Whitney_U_test
 4 Preferred to the t-test for comparing two separate groups on an ordinal scale ~W:Mann–Whitney_U_test
 4 Its statistic is equivalent to the area under a ROC curve ~W:Mann–Whitney_U_test
@@ -165,7 +165,7 @@
 2 Works for the sums of samples too, not only for their means ~O:introductory-statistics-2e/7-2-the-central-limit-theorem-for-sums
 3 Makes many test statistics approximately normal in large samples, so Z-tests can be used ~W:Z-test
 4 Lets you use a normal curve for large samples even if the original population is not normal ~O:introductory-statistics-2e/7-2-the-central-limit-theorem-for-sums
-4 Gives the sampling distribution a spread equal to the standard deviation over the square root of n ~O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
+4 Gives the sampling distribution of the mean a spread equal to the standard deviation over the square root of n ~O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
 5 As samples get larger, the distribution of their means approaches a bell curve ~O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
 ! Bayes theorem, Law of large numbers, Regression to the mean, Hardy-Weinberg principle, Null hypothesis
 > The raw data may be skewed; the means of large samples still follow a normal distribution. ~O:introductory-statistics-2e/7-2-the-central-limit-theorem-for-sums O:introductory-statistics-2e/7-1-the-central-limit-theorem-for-sample-means-averages
@@ -220,7 +220,7 @@
 2 Tends to be exaggerated in published studies with low power ~W:Effect_size
 3 Pooled across studies in a meta-analysis ~W:Effect_size
 3 Even a weak one can be statistically significant ~W:Statistical_significance
-4 Cohen's labels small, medium and large describe it ~O:introductory-statistics-2e/10-1-two-population-means-with-unknown-standard-deviations W:Effect_size
+4 Values of 0.2, 0.5 and 0.8 are labeled small, medium and large ~O:introductory-statistics-2e/10-1-two-population-means-with-unknown-standard-deviations W:Effect_size
 4 Speaks to practical rather than statistical significance ~W:Statistical_significance
 5 Tells how strong a relationship is, not whether chance could explain it ~W:Effect_size
 ! P value, Power, Alpha, Type II error, Standard error, Confidence level

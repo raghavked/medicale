@@ -48,7 +48,7 @@
 3 Its loss can also cause cholecystitis ~H:OMIM:250100
 4 Saposin B must activate it before it can work ~W:Metachromatic_leukodystrophy
 5 Without it, glial cells hold granules that stain metachromatically ~M:D007966
-5 Takes the sulfate off sulfatide ~M:D002553
+5 Breaks down the myelin lipid that piles up in metachromatic leukodystrophy ~M:D002553 M:D007966
 ! Galactocerebrosidase, Sphingomyelinase, Hexosaminidase A, Glucocerebrosidase, Alpha-L-iduronidase
 > No arylsulfatase A, so sulfatide builds up and destroys myelin: metachromatic leukodystrophy. ~W:Metachromatic_leukodystrophy
 @ Galactose-1-phosphate uridylyltransferase
@@ -57,9 +57,9 @@
 2 Its deficiency may cause cataracts ~M:D005693
 3 Infants who lack it vomit, turn yellow and fail to thrive on milk ~M:D005693 W:Galactose-1-phosphate_uridylyltransferase
 4 Women born without it often have early ovarian failure ~M:D005693 H:ORPHA:79239
-4 A newborn without it can die unless lactose is taken out of the diet ~W:Galactose-1-phosphate_uridylyltransferase
+4 A newborn without it risks liver failure and sepsis unless lactose is taken out of the diet ~W:Galactosemia W:Galactose-1-phosphate_uridylyltransferase
 5 The Duarte variant lowers its activity without abolishing it ~W:Galactose-1-phosphate_uridylyltransferase
-5 Runs the second step of the Leloir pathway ~W:Galactose-1-phosphate_uridylyltransferase
+5 In the Leloir pathway it acts right after the kinase and just before the epimerase ~W:Leloir_pathway
 ! Galactokinase, Fructokinase, Aldolase B, Lactase, Glucokinase
 > GALT turns galactose 1-phosphate and UDP-glucose into glucose 1-phosphate and UDP-galactose; losing it causes classic galactosemia. ~W:Galactose-1-phosphate_uridylyltransferase
 @ Branched-chain ketoacid dehydrogenase
@@ -77,7 +77,7 @@
 1 Seizures and slow development when nothing is done ~H:OMIM:261630
 2 Found by a routine heel prick in newborns ~W:Hyperphenylalaninemia
 2 Eczema or irritated skin may come with it ~W:Hyperphenylalaninemia W:Phenylketonuria
-3 Blood concentrations are about 60 µM in unaffected persons and 600 µM or more when untreated ~W:Hyperphenylalaninemia
+3 Blood levels, about 60 µM in unaffected persons, may pass 600 µM when untreated ~W:Hyperphenylalaninemia
 4 Skin, hair and eyes are pale because little tyrosine is made ~W:Hyperphenylalaninemia
 4 In an untreated pregnant woman, it can give the fetus a small head and a heart defect ~M:D017042
 4 Sweat and urine may smell musty ~W:Phenylketonuria
@@ -86,7 +86,7 @@
 ! Hyperammonemia, Hyperglycinemia, Hyperhomocysteinemia, Hyperbilirubinemia, Hypertyrosinemia
 > Usually the hydroxylase is at fault; if its cofactor tetrahydrobiopterin is missing, dopamine falls too and prolactin rises. ~W:Phenylketonuria
 @ Leigh syndrome
-= Genetic | Child | Either | Months to years | Autosomal recessive
+= Genetic | Child | Either | Months to years | Varies
 1 Low muscle tone, vomiting and failure to thrive in infancy ~W:Leigh_syndrome
 1 Loss of motor abilities and poor sucking in infancy ~N:C84814
 2 Dystonia and ataxia ~W:Leigh_syndrome
@@ -122,7 +122,7 @@
 + The retina looks like retinitis pigmentosa.
 + Plasma levels of phytanic acid are far above average.
 @ Loeys-Dietz syndrome
-= Genetic | Child | Either | Months to years | Autosomal dominant
+= Genetic | Varies | Either | Months to years | Autosomal dominant
 1 Scoliosis and very loose joints ~N:C75006
 2 Long limbs and fingers ~W:Loeys–Dietz_syndrome
 2 Aortic root aneurysms occur, often in children, and can rupture early ~W:Loeys–Dietz_syndrome
@@ -146,7 +146,7 @@
 2 Hepatosplenomegaly ~H:OMIM:232500
 2 Dilated cardiomyopathy may develop ~W:Glycogen_storage_disease_type_IV
 3 Cirrhosis with ascites in the first years of life ~W:Glycogen_storage_disease_type_IV
-4 In the most severe form the fetus barely moves and is born with stiff joints ~W:Glycogen_storage_disease_type_IV
+4 In the most severe form the fetus barely moves and is born with stiff joints ~W:Glycogen_storage_disease_type_IV H:OMIM:208150
 4 A milder adult form is known as polyglucosan body disease ~W:Glycogen_storage_disease_type_IV
 5 Very long glucose chains settle out in the liver because they dissolve poorly ~W:Glycogen_storage_disease_type_IV
 5 The missing enzyme moves a piece of a glucose chain from a 1,4 to a 1,6 position ~W:Glycogen_storage_disease_type_IV W:Glycogen_branching_enzyme
@@ -165,7 +165,7 @@
 2 Hypertriglyceridemia and hypercholesterolemia ~H:OMIM:232700
 3 Blood ketones rise with moderately low sugar ~D:2754
 3 Mild enough that frequent meals are often the whole treatment ~W:Glycogen_storage_disease_type_VI
-4 The liver swells, but lactate and uric acid can be normal ~W:Glycogen_storage_disease_type_VI
+4 The liver swells and ketones can rise, but lactate and uric acid may be normal ~W:Glycogen_storage_disease_type_VI
 5 The liver form of the enzyme that frees glucose 1-phosphate from stores is missing ~M:D006013 N:C204917
 5 PYGL is mutated ~N:C126875
 ! Von Gierke disease, Andersen disease, McArdle disease, Pompe disease
@@ -183,7 +183,7 @@
 2 Oroticaciduria ~H:OMIM:215700
 2 Arginine and sodium benzoate are part of treatment ~W:Citrullinemia
 4 Adults with the second type may have had neonatal cholestasis ~W:Citrullinemia
-4 A late form brings confusion and aggression, set off by alcohol, drugs or infection ~W:Citrullinemia
+4 An adult form, seen mostly in Japan, brings confusion after alcohol, drugs or infection ~W:Citrullinemia
 5 ASS1 is mutated, and aspartate cannot join the urea cycle ~N:C84639 D:9273
 ! Ornithine transcarbamylase deficiency, Argininosuccinic aciduria, Argininemia, CPS1 deficiency, Isovaleric acidemia
 > Block at argininosuccinate synthase: citrulline and ammonia rise. ~M:D020159
@@ -265,7 +265,7 @@
 1 Failure to thrive in infancy ~W:Tyrosinemia_type_I
 2 Large liver, jaundice and bleeding ~W:Tyrosinemia_type_I N:C98641
 2 Phosphate lost in urine leads to rickets ~W:Tyrosinemia_type_I
-3 Untreated, about 37% develop hepatocellular carcinoma ~W:Tyrosinemia_type_I
+2 The risk of hepatocellular carcinoma is increased ~W:Tyrosinemia_type_I
 4 Urine smells of cabbage or rancid butter ~W:Tyrosinemia_type_I
 4 Attacks of belly pain and paresthesia occur because 5-ALA dehydratase is inhibited ~W:Tyrosinemia_type_I
 5 Nitisinone helps by blocking an earlier step of the same pathway ~W:Tyrosinemia_type_I
@@ -278,7 +278,7 @@
 + INR is 2.9, phosphate is low, and alpha-fetoprotein is very high.
 + Urine contains succinylacetone.
 @ Isovaleric acidemia
-= Genetic | Newborn | Either | Days to weeks | Autosomal recessive
+= Genetic | Newborn | Either | Varies | Autosomal recessive
 1 Vomiting, seizures and drowsiness that can end in coma ~N:C98964
 2 Ketoacidosis ~H:OMIM:243500
 2 Leukocytes and platelets may fall, even to pancytopenia ~H:OMIM:243500
@@ -310,7 +310,7 @@
 + He is floppy and does not turn to sounds.
 + He has a scaly rash around the eyes and mouth and is losing his hair.
 + Blood shows ketoacidosis with raised lactate.
-+ Seizures and rash clear within days of starting free biotin.
++ His serum cannot free a vitamin from its link to lysine, and doses of that vitamin stop the seizures.
 @ Glycine encephalopathy
 = Genetic | Newborn | Either | Days to weeks | Autosomal recessive
 1 Lethargy and hypotonia in a newborn ~W:Glycine_encephalopathy
@@ -320,7 +320,7 @@
 3 The corpus callosum may be absent ~H:OMIM:605899
 4 Sodium benzoate and dextromethorphan are used in milder cases ~W:Glycine_encephalopathy
 5 Pronounced, sustained hiccups, which some mothers noticed during pregnancy ~W:Glycine_encephalopathy
-5 The simplest amino acid is much higher in spinal fluid relative to plasma ~W:Glycine_encephalopathy
+5 The spinal fluid to plasma ratio of the simplest amino acid is raised ~W:Glycine_encephalopathy
 ! Propionic acidemia, Phenylketonuria, Maple syrup urine disease, Ornithine transcarbamylase deficiency, Hypoxic-ischemic encephalopathy
 > The glycine cleavage system fails, so glycine floods the brain; hiccups and seizures come without acidosis or high ammonia. ~W:Glycine_encephalopathy
 + A 2-day-old girl is limp and has stopped feeding.
@@ -336,7 +336,7 @@
 2 Macrocephaly ~N:C85052
 2 GM2 ganglioside builds up in neurons ~D:3323
 4 Globoside collects in the internal organs ~W:Sandhoff_disease
-5 Like Tay-Sachs disease, but the liver and spleen enlarge ~W:Sandhoff_disease W:Tay–Sachs_disease
+5 Stores the same ganglioside as Tay-Sachs disease, but the liver and spleen enlarge ~W:Sandhoff_disease W:Tay–Sachs_disease
 5 The common beta subunit is mutated, so both the A and B enzymes are missing ~M:D012497
 ! Tay-Sachs disease, GM1 gangliosidosis, Krabbe disease, Niemann-Pick disease, Gaucher disease
 > HEXB encodes the beta subunit of hexosaminidases A and B, so both are lost; liver and spleen can enlarge, unlike in Tay-Sachs disease. ~M:D012497 W:Tay–Sachs_disease
@@ -369,8 +369,8 @@
 2 Seizures and trouble swallowing in the last stage ~W:Sanfilippo_syndrome
 3 Sleeps only a few hours at a time ~W:Mucopolysaccharidosis
 3 Bruises and ear infections go unnoticed because pain is felt less ~W:Sanfilippo_syndrome
-4 Of its group of lysosomal diseases, it changes the body least ~W:Sanfilippo_syndrome
-5 Heparan sulfate is the sugar chain that cannot be broken down ~D:12801
+4 Of the diseases that store glycosaminoglycans, it causes the fewest physical anomalies ~W:Sanfilippo_syndrome
+5 Heparan sulfate is the only long sugar chain that cannot be broken down ~D:12801 M:D009084
 5 Four different enzyme defects cause the same clinical picture ~M:D009084
 ! Hurler syndrome, Hunter syndrome, Morquio syndrome, Metachromatic leukodystrophy, Sly syndrome
 > Wild behavior, poor sleep and dementia with few body changes: only heparan sulfate is stored. ~W:Sanfilippo_syndrome D:12801
@@ -386,7 +386,7 @@
 2 Knock-knees and a protruding breastbone ~W:Morquio_syndrome
 2 Respiratory failure is the most frequent cause of death ~W:Morquio_syndrome
 3 Joint hypermobility ~H:ORPHA:582 M:D009085
-4 The odontoid is too small, so the neck is unstable and the cord at risk ~W:Morquio_syndrome M:D009085
+4 Loose joints and a small odontoid make the neck unstable and put the cord at risk ~W:Morquio_syndrome M:D009085
 4 The skeleton is badly deformed while intelligence is usually normal ~W:Morquio_syndrome
 5 Excess keratan sulfate in urine ~M:D009085
 5 GALNS is mutated in type A ~W:Morquio_syndrome

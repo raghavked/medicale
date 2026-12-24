@@ -28,7 +28,7 @@ Lumen side, secretes into the urine: ROMK | Proton ATPase | MATE1 | P-glycoprote
 Lumen side, reabsorbs without sodium: URAT1 | TRPV5 | Aquaporin-2 | Cubilin
 Blood side of the tubule cell: Sodium-potassium ATPase | Aquaporin-3 | Organic anion transporter 1 | Band 3 (AE1)
 > The pump on the blood side keeps cell sodium low, and that pulls sodium in from the lumen. NHE-3 does two jobs at once, but its hydrogen leaves only because sodium comes in, so it sits with the sodium carriers.
-~ M:D000074083 W:Renal_glucose_reabsorption W:Tubuloglomerular_feedback W:Primary_aldosteronism W:Epithelial_sodium_channel N:C113565 W:Efflux_(microbiology) W:Organic_anion_transporter_1 W:Losartan W:Gout W:Distal_convoluted_tubule W:Aquaporin-2 W:Aquaporin-3 W:Sickle_cell_nephropathy W:Band_3_anion_transport_protein
+~ M:D000074083 W:Renal_glucose_reabsorption W:Tubuloglomerular_feedback W:Primary_aldosteronism W:Epithelial_sodium_channel N:C113565 W:Efflux_(microbiology) N:C17967 W:Digoxin W:Organic_anion_transporter_1 W:Losartan W:Gout W:Distal_convoluted_tubule W:Aquaporin-2 W:Aquaporin-3 W:Sickle_cell_nephropathy W:Band_3_anion_transport_protein
 
 @tw22_renal_05 | physio path | renal.normal | H
 Low sodium, body short of fluid: Addison disease | Cerebral salt wasting | Salt-wasting kidney disease | Congenital adrenal hyperplasia
@@ -73,10 +73,10 @@ Fosfomycin: Inactivates MurA | Usually one oral dose | Blocks cell wall synthesi
 @tw22_renal_10 | path immuno | renal.glom | H
 Deposits mainly subepithelial: PLA2R antibody disease | Class V lupus nephritis | Heymann nephritis | Gold salt nephropathy
 Deposits mainly subendothelial: Class III lupus nephritis | Class IV lupus nephritis | Type I MPGN | Mixed cryoglobulinemia
-Deposits mainly in the mesangium: Class II lupus nephritis | IgA nephropathy | IgA vasculitis | IgM nephropathy
+Deposits mainly in the mesangium: Class II lupus nephritis | IgA nephropathy | IgA vasculitis | Class I lupus nephritis
 No immune complex deposits: Minimal change disease | Alport syndrome | ANCA-associated crescents | Diabetic nephropathy
-> Lupus can appear in three of these groups. The class tells you where the complexes sit: class II in the mesangium, III and IV under the endothelium, V under the podocytes.
-~ W:Membranous_glomerulonephritis W:Nephrotoxicity M:D015433 N:C123121 N:C123117 N:C123118 N:C123116 W:Membranoproliferative_glomerulonephritis W:Cryoglobulinemia W:IgA_nephropathy W:Henoch–Schönlein_purpura N:C123022 W:Mesangial_proliferative_glomerulonephritis W:Minimal_change_disease W:Alport_syndrome W:Rapidly_progressive_glomerulonephritis W:Diabetic_nephropathy
+> Lupus can appear in three of these groups. The class tells you where the complexes sit: classes I and II in the mesangium, III and IV under the endothelium, V under the podocytes.
+~ W:Membranous_glomerulonephritis W:Nephrotoxicity M:D015433 N:C123121 N:C123117 N:C123118 N:C123116 W:Membranoproliferative_glomerulonephritis W:Cryoglobulinemia W:Cryoglobulinemic_vasculitis W:IgA_nephropathy W:Henoch–Schönlein_purpura N:C123115 W:Minimal_change_disease W:Alport_syndrome W:Rapidly_progressive_glomerulonephritis W:Diabetic_nephropathy
 
 @tw22_renal_11 | path | renal.glom | H
 Biopsy, light microscopy: Crescents | Wire loops | Kimmelstiel-Wilson nodules | Spiked basement membrane

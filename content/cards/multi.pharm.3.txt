@@ -19,7 +19,7 @@
 4 Aspirin and sulfonamides compete with bilirubin for it, which can lead to kernicterus in newborns ~W:Kernicterus
 4 Basic drugs rely on alpha-1 acid glycoprotein for it ~W:Plasma_protein_binding W:Orosomucoid
 4 High salicylate levels saturate it, so more of the drug is free and toxic ~W:Aspirin
-5 For warfarin it is 97%, so just 3% of the drug in blood is active ~W:Plasma_protein_binding
+5 More than 95% of the warfarin in blood is held this way, so only a small free part is active ~W:Plasma_protein_binding
 5 Only drug that escapes it can reach receptors, be metabolized or be excreted ~W:Plasma_protein_binding O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
 ! Volume of distribution, Bioavailability, First-pass metabolism, Drug clearance, Half-life, Enterohepatic circulation
 > Only unbound drug is active. Low albumin or a second drug competing for the same sites increases the free fraction. ~W:Plasma_protein_binding W:Human_serum_albumin
@@ -29,7 +29,7 @@
 2 Rifampin speeds it up ~W:Rifampicin
 2 Amiodarone inhibits it ~O:pharmacology/17-4-class-iii-potassium-channel-blockers
 3 It has specificity for acidic drugs, such as nonsteroidal anti-inflammatory and hypoglycemic agents ~M:D065729
-3 Slow variants raise the risk of gut bleeding from naproxen ~W:Naproxen
+3 Slow variants may raise the risk of gut bleeding from anti-inflammatory drugs that it clears ~W:Naproxen W:Epoxygenase
 4 Low activity lets phenytoin build up to toxic levels, since it is the main enzyme that inactivates it ~W:Phenytoin
 4 People with two *3 copies must not take siponimod for multiple sclerosis ~O:pharmacology/11-4-drugs-used-in-the-treatment-of-multiple-sclerosis
 4 It is the main enzyme that breaks down celecoxib ~W:Discovery_and_development_of_cyclooxygenase_2_inhibitors
@@ -40,7 +40,7 @@
 @ Drug tolerance
 2 It can carry over between alcohol, barbiturates and benzodiazepines ~W:Barbiturate_dependence
 2 Opioid users notice it as fading euphoria and pain relief ~O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
-3 A break from the drug can reverse it ~W:Drug_tolerance
+2 A break from the drug can reverse it ~W:Drug_tolerance
 3 Constant exposure to an agonist can cause it by lowering the number of receptors ~W:Drug_tolerance
 3 Heavy ethanol use can cause it by inducing the enzymes that break the drug down ~W:Drug_tolerance
 4 Explosives workers lose it over the weekend, so headache and a fast pulse return on Monday ~W:Nitroglycerin
@@ -55,7 +55,7 @@
 2 It enhances lipolysis in adipose tissue ~W:Beta-3_adrenergic_receptor N:C126973
 2 Drugs that stimulate it can raise blood pressure ~W:Mirabegron
 2 It is present in the gallbladder, where its role is unknown ~W:Beta-3_adrenergic_receptor
-4 It is the main adrenergic receptor of its class on white and brown fat cells ~M:D022702
+4 It is found mainly in adipose tissue, on both white and brown fat cells ~W:Beta-3_adrenergic_receptor M:D022702
 4 It helps brown fat make heat ~W:Beta-3_adrenergic_receptor M:D022702
 4 Nebivolol stimulates it while blocking the main receptor of the same class in the heart ~W:Beta-3_adrenergic_receptor
 4 Its activation relaxes the bladder and holds off urination ~W:Beta-3_adrenergic_receptor
@@ -69,7 +69,7 @@
 2 It is common in exocrine glands and in the brain ~W:Muscarinic_acetylcholine_receptor_M1
 3 In the cortex and hippocampus it serves memory and learning ~M:D043643
 3 Blocking it in the brain can cause delirium and hallucinations ~W:Muscarinic_acetylcholine_receptor_M1
-4 Trihexyphenidyl, a drug for parkinsonism, binds to it ~W:Trihexyphenidyl
+2 Trihexyphenidyl, a drug for parkinsonism, binds to it ~W:Trihexyphenidyl
 4 Xanomeline stimulates it together with M4 in the brain, an approach to schizophrenia ~W:Xanomeline W:KarXT
 5 Pirenzepine blocks it selectively and so cuts gastric acid ~W:Pirenzepine
 5 It gives autonomic ganglia their slow excitatory potential, after the fast nicotinic one ~W:Muscarinic_acetylcholine_receptor
@@ -80,8 +80,8 @@
 2 It couples to Gs and raises cAMP ~W:Dopamine_receptor
 2 It is plentiful in the caudate and putamen ~W:Dopamine_receptor_D1
 3 Its stimulation promotes sodium loss along the nephron ~W:Fenoldopam
-3 It depolarizes neurons, while the best-known receptor for the same transmitter hyperpolarizes them ~O:anatomy-and-physiology-2e/12-5-communication-between-neurons
-3 A drug that stimulates it can raise eye pressure, so caution is needed in glaucoma ~W:Fenoldopam
+3 It excites neurons, while the other main receptor family for the same transmitter inhibits them ~O:anatomy-and-physiology-2e/12-5-communication-between-neurons
+3 An intravenous vasodilator that stimulates it can raise eye pressure, so caution is needed in glaucoma ~W:Fenoldopam
 4 Its stimulation widens renal, mesenteric and coronary arteries ~W:Fenoldopam
 5 It drives the direct pathway of the basal ganglia, which frees the thalamus to excite the cortex ~O:anatomy-and-physiology-2e/13-2-the-central-nervous-system W:Basal_ganglia
 5 Fenoldopam stimulates it to lower blood pressure in a hypertensive crisis ~W:Fenoldopam
@@ -92,7 +92,7 @@
 2 It couples to Gq and works through phospholipase C and IP3 ~W:Histamine_H1_receptor
 2 It is found on smooth muscle, vascular endothelium and nerve endings ~O:pharmacology/24-1-antihistamines-and-decongestants W:Histamine_H1_receptor
 3 Blocking it helps prevent motion sickness ~M:D006634
-3 Its block by quetiapine or chlorpromazine helps explain weight gain ~W:Chlorpromazine W:Quetiapine
+2 Its block by quetiapine or chlorpromazine helps explain weight gain ~W:Chlorpromazine W:Quetiapine
 4 It makes vessels leaky and skin itchy during an allergic reaction ~O:pharmacology/24-1-antihistamines-and-decongestants
 4 Neurons of the tuberomammillary nucleus act on it to keep the brain awake ~W:Histamine_H1_receptor
 4 Older allergy pills that block it in the brain cause drowsiness ~W:Histamine
@@ -103,7 +103,6 @@
 @ V1 receptor
 2 Its stimulation raises calcium in vascular smooth muscle and constricts vessels ~W:Vasopressin_receptor
 2 Liver cells carry it, and it plays a part in glycogen breakdown ~N:C51408 W:Vasopressin_receptor
-2 It probably narrows the efferent but not the afferent arteriole ~W:Vasopressin_receptor
 2 On platelets it raises calcium and favors clumping ~W:Vasopressin_receptor
 4 Through it, blood flow to the inner medulla of the kidney falls but outer medullary flow does not ~W:Vasopressin_receptor
 4 Felypressin, a vasoconstrictor added to the local anesthetic prilocaine, is an agonist at it ~W:Felypressin
@@ -115,8 +114,8 @@
 @ CYP1A2
 1 It takes part in turning procarcinogens into active forms ~N:C26519
 2 It can help turn acetaminophen into its toxic metabolite NAPQI ~W:Cimetidine
-3 Omeprazole induces it to a moderate degree ~W:Pirfenidone
-3 It metabolizes up to half of a dose of pirfenidone, a drug for lung fibrosis ~W:Pirfenidone
+3 Omeprazole, a blocker of stomach acid, induces it ~W:Pirfenidone W:Omeprazole
+3 It turns pirfenidone, a drug for lung fibrosis, into an inactive metabolite ~W:Pirfenidone
 4 Ciprofloxacin inhibits it, so theophylline can build up ~W:Ciprofloxacin
 4 Fluvoxamine inhibits it, which raises tizanidine exposure 33-fold ~W:Tizanidine
 5 Caffeine is the test drug used to measure its activity ~W:Cooperstown_cocktail M:D019388
@@ -128,7 +127,7 @@
 1 It is a liver enzyme that rifampin induces ~W:Rifampicin
 2 Fluvoxamine strongly inhibits it ~W:Fluvoxamine
 2 It oxidizes many proton pump inhibitors and anticonvulsants ~M:D065731
-3 More than 20% of Asian people but about 2% of white Americans metabolize poorly through it ~W:Omeprazole
+3 Poor metabolizers of its substrates are far more common among Asian people than among white Americans ~W:Omeprazole
 4 It does most of the metabolism of citalopram ~W:Citalopram
 4 Omeprazole is the test drug used to measure its activity ~W:Cooperstown_cocktail
 4 When a person has low levels of it, carisoprodol concentrations can be up to four-fold higher ~W:Carisoprodol
@@ -143,7 +142,7 @@
 3 Agouti-related peptide is a natural one at a melanocortin receptor ~W:Inverse_agonist
 4 Certain beta-carbolines are this type of ligand at the GABA-A receptor and cause anxiety and convulsions ~W:Inverse_agonist
 4 Pimavanserin is one at the 5-HT2A receptor and treats psychosis in Parkinson disease ~W:Pimavanserin
-4 It holds the receptor in its inactive state ~W:Inverse_agonist
+4 It shifts a receptor from its active state to its inactive state ~W:Inverse_agonist
 5 It has an effect only if the receptor is partly active without any ligand ~W:Inverse_agonist
 5 Its efficacy is below zero ~W:Inverse_agonist
 ! Neutral antagonist, Partial agonist, Full agonist, Positive allosteric modulator, Irreversible antagonist
@@ -204,19 +203,19 @@
 3 It is a general guide to acute toxicity and is usually found by testing mice ~W:Median_lethal_dose
 4 For botulinum toxin it is about 1 ng/kg ~W:Median_lethal_dose
 4 Dividing it by the ED50 gives the therapeutic index ~W:Median_lethal_dose
-4 For radiation it is often stated for survival at 30 or 60 days ~W:Median_lethal_dose
+4 For radiation it is often tied to untreated death within 30 or 60 days ~W:Median_lethal_dose
 5 It kills half of the animals tested ~M:D007928 W:Median_lethal_dose
 ! Median effective dose, Median infectious dose, Maximum tolerated dose, Minimum inhibitory concentration, Loading dose
 > The lower the LD50, the more toxic the substance. LD50 divided by ED50 is the therapeutic index. ~W:Median_lethal_dose
 
 @ Therapeutic drug monitoring
 2 It can be done by immunoassay ~W:Enzyme_multiplied_immunoassay_technique
-2 It is used to limit damage to the kidneys and ears from vancomycin ~W:Vancomycin
+2 It is used to limit side effects such as kidney damage from vancomycin ~W:Vancomycin
 3 Theophylline must be followed by it to avoid toxicity, since the safe range is narrow ~W:Theophylline
 2 It guides tacrolimus dosing after a transplant ~W:Tacrolimus
 4 For digoxin, it is useful only more than six hours after the last dose ~W:Digoxin_toxicity
 4 It aims to keep lithium between about 0.6 and 1.2 mEq/L ~O:pharmacology/13-3-mood-stabilizers
-5 For vancomycin, the concentration measured just before a dose is the best guide to toxicity ~W:Busulfan W:Vancomycin
+4 For aminoglycosides, blood samples must be timed in relation to the dose ~O:pharmacology/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs
 5 The dose is adjusted to the concentration measured in the patient's blood ~W:Vancomycin W:Phenytoin
 ! Pharmacogenetic testing, Urine drug screening, Pharmacovigilance, Susceptibility testing, Renal function testing
 > Measure drug levels when the gap between helpful and harmful is small: lithium, digoxin, theophylline, vancomycin, tacrolimus. ~W:Enzyme_multiplied_immunoassay_technique W:Theophylline O:pharmacology/13-3-mood-stabilizers
@@ -253,7 +252,7 @@
 2 Hypertension and tachycardia ~W:Toxidrome
 2 Overheating may destroy muscle, and myoglobin then harms the kidneys ~W:Cocaine_intoxication
 3 Mydriasis, hyperreflexia and piloerection ~W:Toxidrome
-4 Too much salbutamol, a bronchodilator, can cause it ~W:Toxidrome
+4 Too much albuterol (salbutamol), a bronchodilator, can cause it ~W:Toxidrome
 4 An overdose of the decongestant pseudoephedrine can cause it ~W:Toxidrome
 4 It mimics atropine poisoning, but the skin is sweaty and bowel sounds are hyperactive ~W:Toxidrome
 5 Cocaine and methamphetamine are typical causes ~W:Toxidrome

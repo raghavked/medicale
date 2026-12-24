@@ -91,8 +91,9 @@ function picker({ id, label, options, onguess, placeholder, used = new Set(), ac
     at = Math.min(at, shown.length - 1);
     mount(list, shown.map((o, i) => h('li', {
       id: `${id}-o${i}`, role: 'option', 'aria-selected': String(i === at), class: used.has(o.id) ? 'used' : '',
-      onpointerdown: e => { e.preventDefault(); choose(i); },
-    }, o.names[0])));
+      /* A tap picks, a finger that scrolls the list does not. The box keeps the focus. */
+      onmousedown: e => e.preventDefault(), onclick: () => choose(i),
+    }, o.names[0], o.by ? h('small', o.by) : null)));
     list.hidden = false;
     input.setAttribute('aria-expanded', 'true');
     if (at >= 0) { input.setAttribute('aria-activedescendant', `${id}-o${at}`); list.children[at].scrollIntoView({ block: 'nearest' }); }

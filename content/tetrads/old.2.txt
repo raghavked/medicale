@@ -90,9 +90,9 @@ Type IV: Poison ivy | Tuberculin skin test | Stevens-Johnson syndrome | Nickel c
 Th1: T-bet | IL-12 drives it | Interferon-γ | Tuberculous granulomas
 Th2: GATA3 | IL-5 activates eosinophils | Switches B cells to IgE | Fights helminths
 Th17: RORγt | Recruits neutrophils | Fights Candida | Needs STAT3
-Regulatory T cell: FOXP3 | High CD25 | Overexpresses CTLA-4 | Lost in IPEX syndrome
+Regulatory T cell: FOXP3 | High CD25 | Suppresses self-reactive cells | Lost in IPEX syndrome
 > Each family has a master switch: T-bet, GATA3, RORγt or FOXP3. A broken FOXP3 gene removes the calming family, and the gut, skin and glands come under attack.
-~ W:T_helper_cell W:NFAT W:Interferon_gamma W:Type_2_inflammation W:RAR-related_orphan_receptor_gamma N:C113815 W:Interleukin-17_receptor W:STAT3 N:C78829 N:C157494 W:IPEX_syndrome W:T_cell
+~ W:T_helper_cell W:NFAT W:Interferon_gamma W:Type_2_inflammation W:RAR-related_orphan_receptor_gamma N:C113815 W:Interleukin-17_receptor W:STAT3 N:C78829 W:IPEX_syndrome W:T_cell
 
 @tv2_cancer_genes | gen path | multi.cancer | H
 Overactivity drives cell division: MYC | KRAS | HER2 | BRAF

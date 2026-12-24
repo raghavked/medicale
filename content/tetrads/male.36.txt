@@ -97,10 +97,10 @@ Persistent Müllerian duct syndrome: Mutated AMH or its receptor | Found at hern
 @t36_male_13 | pharm | male.drugs | H
 Blocks phosphodiesterase 5: Sildenafil | Tadalafil | Vardenafil | Avanafil
 Blocks alpha-1 receptors: Tamsulosin | Silodosin | Alfuzosin | Doxazosin
-Activates the androgen receptor: Oxandrolone | Nandrolone | Danazol | Fluoxymesterone
-Blocks the androgen receptor: Flutamide | Enzalutamide | Spironolactone | Cyproterone
-> Similar endings mislead: oxandrolone and nandrolone act like testosterone, while spironolactone blocks its receptor and can cause gynecomastia.
-~ N:C66650 W:Sildenafil W:Tadalafil W:Vardenafil W:Avanafil W:Tamsulosin W:Silodosin W:Alfuzosin W:Doxazosin W:Oxandrolone N:C29306 W:Nandrolone N:C29279 W:Danazol N:C414 W:Fluoxymesterone N:C507 W:Flutamide W:Enzalutamide W:Spironolactone N:C407
+Activates the androgen receptor: Methyltestosterone | Nandrolone | Danazol | Dihydrotestosterone
+Blocks the androgen receptor: Flutamide | Enzalutamide | Spironolactone | Bicalutamide
+> Similar endings mislead: nandrolone acts like testosterone, while spironolactone blocks its receptor and can cause gynecomastia.
+~ N:C66650 W:Sildenafil W:Tadalafil W:Vardenafil W:Avanafil W:Tamsulosin W:Silodosin W:Alfuzosin W:Doxazosin W:Methyltestosterone W:Nandrolone N:C29279 W:Danazol N:C414 W:Dihydrotestosterone W:Flutamide W:Enzalutamide W:Spironolactone W:Bicalutamide
 
 @t36_male_14 | pharm | male.drugs | H
 Phosphodiesterase 5 inhibitor: Never with nitrates | Blue-tinted vision | Treats pulmonary hypertension | Preserves cGMP
@@ -108,4 +108,4 @@ Alpha-1 blocker: Floppy iris syndrome | Relaxes the bladder neck | Dizziness on 
 5-alpha-reductase inhibitor: Lowers DHT | Lowers PSA, may hide cancer | Shrinks the enlarged gland | Slows scalp hair loss
 Testosterone: Raises hematocrit | Suppresses sperm production | Worsens sleep apnea | Lowers HDL cholesterol
 > Alpha-1 blockers loosen muscle and leave the prostate its size; 5-alpha-reductase inhibitors shrink it by cutting DHT, and they lower PSA as they do.
-~ W:Sildenafil W:Tamsulosin W:Benign_prostatic_hyperplasia W:Retrograde_ejaculation W:Finasteride W:Dutasteride W:Discovery_and_development_of_5α-reductase_inhibitors W:Testosterone_(medication) W:Androgen_replacement_therapy W:Anabolic_steroid
+~ W:Sildenafil W:Tamsulosin W:Benign_prostatic_hyperplasia W:Retrograde_ejaculation W:Finasteride O:pharmacology/36-8-alpha-blockers-and-5-alpha-reductase-inhibitors W:Dutasteride W:Discovery_and_development_of_5α-reductase_inhibitors W:Testosterone_(medication) W:Androgen_replacement_therapy W:Anabolic_steroid

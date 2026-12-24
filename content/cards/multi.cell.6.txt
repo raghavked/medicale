@@ -36,8 +36,8 @@
 @ Enhancer
 1 It is a stretch of DNA that specific transcription factors bind ~O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
 2 A library built from cDNA holds no information about it ~W:CDNA_library
-2 This DNA sequence is about 50-150bp in size ~N:C13296
-3 On its own it is not enough to cause expression of a gene ~N:C13296
+3 It can sit thousands of nucleotides away from the gene it controls ~O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+2 On its own it is not enough to cause expression of a gene ~N:C13296
 4 The DNA must bend so that proteins bound here can touch those at a distant promoter ~O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
 4 In Burkitt lymphoma, MYC comes under the control of one that belongs to an immunoglobulin gene ~W:Burkitt_lymphoma
 4 A mutation in the one that drives SHH in the limb can cause an extra digit ~W:Chromosome_conformation_capture W:Polydactyl_cat
@@ -72,7 +72,7 @@
 1 It is a way for eukaryotic cells to regulate their genes ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
 2 It partly explains why humans have many more proteins than protein-coding genes ~W:Human_genome
 2 Its outcome can differ between tissues and between stages of development ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
-3 By one estimate, 70 percent of human genes make several proteins through it ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
+3 Most human genes make several different proteins through it ~O:biology-2e/16-5-eukaryotic-post-transcriptional-gene-regulation
 4 The soluble decoy form of VEGF receptor 1 arises through it ~W:VEGF_receptor
 4 It lets a naive B cell make IgM and IgD from the same transcript ~W:Isotype_(immunology)
 5 It turns one gene into either calcitonin or calcitonin gene-related peptide ~W:Calcitonin_gene-related_peptide W:Calcitonin
@@ -86,7 +86,7 @@
 2 Motor proteins move it within neurons that are stimulated ~W:P-bodies
 2 It forms by phase separation ~W:P-bodies
 2 Nonsense-mediated decay and microRNA silencing have both been linked to this structure ~W:P-bodies
-4 Loss of the scaffold protein GW182 disrupts its formation ~W:P-bodies
+4 Holds some mRNAs that are not destroyed and can later return to translation ~W:P-bodies
 5 This cytoplasmic focus is packed with decapping enzymes and other proteins of mRNA turnover ~W:P-bodies
 ! Ribosome, Proteasome, Spliceosome, Nucleolus, Lysosome, Peroxisome
 > Not every mRNA that enters is destroyed. Some leave again and return to translation. ~W:P-bodies
@@ -119,7 +119,7 @@
 2 It is rich in purines ~W:Shine–Dalgarno_sequence
 2 Some chloroplast and mitochondrial transcripts have it too ~W:Shine–Dalgarno_sequence
 3 Each of the three genes in the lac message has its own copy ~W:Lac_operon
-4 In eukaryotes the 5' cap does this job instead ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+4 Eukaryotic ribosomes have no use for it and find the 5' cap instead ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
 4 Its consensus is AGGAGG ~W:Shine–Dalgarno_sequence
 5 It pairs with the 3' end of 16S ribosomal RNA ~W:Shine–Dalgarno_sequence
 5 The bacterial ribosome binds to it, about 8 bases before the AUG ~W:Shine–Dalgarno_sequence
@@ -134,7 +134,7 @@
 4 Its donor is often an activated nucleotide sugar ~W:Glycosylation
 4 Tunicamycin blocks the form that acts on nitrogen atoms ~W:Tunicamycin
 5 A 14-sugar chain is moved from dolichol to asparagine in the protein ~W:Oligosaccharyltransferase W:Dolichol
-5 The nitrogen-linked type occurs in the endoplasmic reticulum, the oxygen-linked type in the Golgi ~W:Glycosylation
+5 The nitrogen-linked type starts in the endoplasmic reticulum, the oxygen-linked type mostly in the Golgi ~W:Glycosylation
 ! Glycation, Phosphorylation, Ubiquitination, Prenylation, Acetylation, Hydroxylation
 > Glycosylation needs enzymes. Glycation does not. ~W:Glycosylation
 
@@ -183,7 +183,7 @@
 4 PTEN keeps this kinase in check by removing the lipid that draws it to the membrane ~W:Protein_kinase_B
 5 Its pleckstrin homology domain binds PIP3, then PDK1 and mTORC2 phosphorylate it ~W:Phosphoinositide_3-kinase W:Protein_kinase_B
 5 Once PDK1 has activated this kinase, it sends GLUT4 to the cell membrane ~W:Insulin_receptor W:Protein_kinase_B
-! PI3K, PTEN, GSK-3, Protein kinase A, AMPK, JAK2
+! PI3K, PTEN, GSK-3, mTOR, AMPK, JAK2
 > PI3K makes PIP3, PIP3 recruits AKT, and PTEN takes PIP3 away. ~W:Protein_kinase_B
 
 @ Hedgehog pathway
@@ -339,7 +339,7 @@
 3 Its making starts with embryonic stem cells that are put back into a blastocyst ~W:Knockout_mouse
 4 Lack of p53 in one of these gives a model related to Li-Fraumeni syndrome ~W:Knockout_mouse
 4 Homologous recombination swaps in a disrupted copy of a gene to create it ~N:C22491 W:Knockout_mouse
-5 A mutant animal in which the function of one particular gene is completely eliminated ~N:C14339
+5 A genetically modified animal in which researchers have inactivated one existing gene ~W:Knockout_mouse N:C14339
 ! Nude mouse, Cloned animal, Humanized mouse, Xenograft model, Inbred mouse strain
 > Remove the gene and see what goes wrong: that points to what the gene normally does. ~W:Knockout_mouse
 
@@ -357,7 +357,7 @@
 @ Electron microscopy
 1 It provides information about the structure of a specimen ~N:C16854
 2 It showed viruses for the first time ~W:Virology
-3 The specimen must be very thin, dehydrated and in a vacuum ~O:microbiology/2-3-instruments-of-microscopy
+3 In its transmission form the specimen must be very thin, dehydrated and in a vacuum ~O:microbiology/2-3-instruments-of-microscopy
 4 It is stained with heavy metals such as lead or uranium for contrast ~W:Electron_microscope
 4 It reveals the loss of foot processes in minimal change disease ~W:Minimal_change_disease
 4 It separates the lamina lucida from the lamina densa of a basement membrane ~W:Basement_membrane

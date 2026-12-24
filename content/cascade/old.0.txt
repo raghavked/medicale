@@ -55,15 +55,6 @@ Ferrochelatase
 > Lead blocks aminolevulinic acid dehydratase and ferrochelatase. Porphobilinogen deaminase fails in acute intermittent porphyria, uroporphyrinogen decarboxylase in porphyria cutanea tarda.
 ~ M:D000624 M:D000623 M:D011163 M:D014576 M:D014575 M:D003304 M:D050768 M:D005294 W:Porphobilinogen_deaminase W:Lead_poisoning
 
-@cv0_catechol_enzymes | biochem | endo.normal | H | Enzymes on the road from phenylalanine to epinephrine
-Phenylalanine hydroxylase
-Tyrosine hydroxylase
-Aromatic L-amino acid decarboxylase
-Dopamine beta-hydroxylase
-Phenylethanolamine N-methyltransferase
-> Both amino acid hydroxylases need tetrahydrobiopterin. The decarboxylase needs vitamin B6, dopamine beta-hydroxylase needs vitamin C and copper, and the methyltransferase needs SAM and is boosted by cortisol.
-~ M:D010651 M:D014446 W:Catecholamine W:Tetrahydrobiopterin W:Aromatic_L-amino_acid_decarboxylase W:Dopamine_beta-hydroxylase W:Phenylethanolamine_N-methyltransferase W:Adrenaline
-
 @cv0_aldosterone | biochem physio | endo.normal | H | Cholesterol becomes aldosterone
 Cholesterol
 Pregnenolone
@@ -159,8 +150,8 @@ Neutrophils enter from the margin
 Macrophages eat the debris
 Granulation tissue grows into the dead area
 A collagen scar replaces the muscle
-> The dead wall typically ruptures, if it does, 3 to 5 days after the infarct, long before the scar matures at about 2 months. Wavy fibers are one of the first signs under a light microscope.
-~ W:Myocardial_infarction W:Myocardial_infarction_diagnosis W:Histopathology W:Myocardial_rupture
+> The dead wall is most likely to rupture 3 to 7 days after the infarct, while macrophages clear the muscle and long before the scar matures at about 2 months. Wavy fibers are one of the first signs under a light microscope.
+~ W:Myocardial_infarction W:Myocardial_infarction_diagnosis W:Histopathology W:Myocardial_rupture W:Myocardial_infarction_complications
 
 @cv0_plaque | path | cardio.ischemia | H | From injured endothelium to a blocked coronary artery
 Endothelium is injured and becomes more permeable

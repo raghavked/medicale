@@ -8,7 +8,7 @@
 ~ W:Alcohol_withdrawal_syndrome W:Delirium_tremens M:D000430 M:D020270 O:pharmacology/15-3-alcohol-use-disorder-drugs W:Alcohol_dependence W:Alcoholic_hallucinosis W:Drug_withdrawal W:Formication W:Hypophosphatemia W:Harris_Isbell W:Restless_legs_syndrome W:Catatonia W:Derealization
 
 @rv15_top_deaths | stats behav | stats.epi | H | Name one of the 13 leading causes of death among US adults in 2021 (give the official group, not one form of the disease)
-1: Heart disease {diseases of the heart, diseases of heart, cardiac disease, cardiovascular disease, cvd} | Cancer {malignant neoplasms, malignancy, cancers, malignant tumors}
+1: Heart disease {diseases of the heart, diseases of heart, cardiac disease} | Cancer {malignant neoplasms, malignancy, cancers, malignant tumors}
 2: Accidents {accident, unintentional injuries, unintentional injury, accidental injury, accidental injuries, accidental death} | Stroke {cerebrovascular disease, cerebrovascular diseases, cva, strokes, cerebrovascular accident} | COVID-19 {covid, coronavirus disease 2019, sars-cov-2}
 3: Diabetes {diabetes mellitus, dm} | Chronic lower respiratory disease {chronic lower respiratory diseases, copd, chronic obstructive pulmonary disease, clrd} | Alzheimer disease {alzheimer's disease, alzheimers, alzheimer, alzheimer's, alzheimers disease, alzheimer's dementia} | Suicide {intentional self-harm, self-harm}
 4: Influenza and pneumonia {influenza, pneumonia, flu, flu and pneumonia, the flu} | Kidney disease {nephritis, nephrotic syndrome, nephrosis, renal disease, kidney failure, renal failure, chronic kidney disease, ckd}

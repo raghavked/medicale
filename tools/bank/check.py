@@ -37,7 +37,13 @@ TRAITS['multi.fungi'] = TRAITS['multi.parasite'] = [('Kind', 'Protozoan|Roundwor
     ('Treatment', 'Azole or amphotericin|Albendazole or mebendazole|Metronidazole or tinidazole|Albendazole or praziquantel|Praziquantel|Other antiparasitic|Antimalarial|Ivermectin|Diethylcarbamazine|Permethrin|Trimethoprim-sulfamethoxazole|Terbinafine|Nitazoxanide|Sulfadiazine and pyrimethamine|Atovaquone and azithromycin')]
 
 
+# Filed as organisms, but no value of the parasite or virus columns is true of them.
+PLAIN = {'Kissing bug', 'Tsetse fly', 'Anopheles', 'Sandfly', 'Bacteriophage'}
+
+
 def traits_for(t):
+    if t.get('n') in PLAIN:
+        return None
     return TRAITS.get(t['k']) if t['k'] != 'bug' else TRAITS.get(t.get('u', [''])[0])
 
 
@@ -215,8 +221,8 @@ def cards(path, known=None):
                 bad(w, f'{len(cur["v"])} traits, need {len(cols)}: {", ".join(c for c, _ in cols)}')
             else:
                 for (c, vals), v in zip(cols, cur['v']):
-                    if v not in vals.split('|'):
-                        bad(w, f'{c} cannot be "{v}": {vals}')
+                    if v not in vals.split('|') and v != 'Varies':
+                        bad(w, f'{c} cannot be "{v}": {vals}|Varies')
         elif line.startswith('! '):
             cur['x'] = [x.strip() for x in line[2:].split(',') if x.strip()]
             mine = {norm(n) for n in [cur['t']['n']] + cur['t']['al']}
@@ -537,6 +543,7 @@ if __name__ == '__main__':
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     if sys.argv[1] == '--traits':
+        print('Varies is allowed everywhere: when it truly varies, or when no source settles it. A topic with two of them is never the sample itself.')
         for k, cols in TRAITS.items():
             print(k)
             for c, v in cols:

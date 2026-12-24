@@ -65,7 +65,7 @@ For a structure: position, supply, function, origin in the embryo, what its inju
 interaction. No two facts may say the same thing. Every fact is also shown as one of four statements to choose from, so it must read well alone and
 must not be true "of nearly everything". The `!` line names four to six look-alikes: real things of the same kind that a student could mix
 up with this one. They are the wrong choices when a fact at 3 to 5 is asked, so none of those facts may be true of any of them. `>` is one line worth remembering, at most 200 letters; it may use the name.
-The `=` line is needed for dx, drug and bug topics only. Take each value from the list the checker prints when one is wrong:
+The `=` line is needed for dx, drug and bug topics only. Write `Varies` where no source settles a value or where it truly varies. Take each other value from the list the checker prints when one is wrong:
 - dx: Cause | Usual age | Sex | Pace | Inheritance
 - drug: Used for | Acts on | Effect | Given by | Leaves by | Harm to know
 - bacteria: Gram stain | Shape | Oxygen | Lives | Spread        - virus: Genome | Strand | Envelope | Capsid | Spread | US vaccine

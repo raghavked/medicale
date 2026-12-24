@@ -11,16 +11,16 @@ Vemurafenib: Melanoma with V600E | Hairy cell leukemia | Photosensitivity | Erdh
 Trastuzumab: Reduced ejection fraction | HER2-positive stomach cancer | Antibody-dependent toxicity | Binds outside the cell
 Ibrutinib: Atrial fibrillation | Bruising and bleeding | Graft-versus-host disease | Waldenström macroglobulinemia
 Everolimus: Prevents transplant rejection | Tumors of tuberous sclerosis | Binds FKBP12 | Fasting hyperglycemia
-> Two of these reach the heart: trastuzumab weakens the pump, ibrutinib upsets the rhythm. Transplants are a trap too: everolimus protects the graft from the host, ibrutinib treats a host attacked by the graft.
+> Two of these are best known for harming the heart: trastuzumab weakens the pump, ibrutinib upsets the rhythm. Transplants are a trap too: everolimus protects the graft from the host, ibrutinib treats a host attacked by the graft.
 ~ W:Vemurafenib N:C160140 W:Trastuzumab W:HER2 N:C60766 W:Trastuzumab_deruxtecan W:Ibrutinib W:Waldenström_macroglobulinemia W:Graft-versus-host_disease W:Everolimus
 
 @tw33_03 | pharm gen | multi.chemo | H
 Tumor change that points to imatinib: BCR-ABL fusion | FIP1L1-PDGFRA fusion | COL1A1-PDGFB fusion | KIT mutation in a gut tumor
 Points to a PARP inhibitor: BRCA1 lost | BRCA2 lost | PALB2 lost | Homologous recombination lost
 Points to pembrolizumab: Mismatch repair lost | Microsatellite instability | High tumor mutational burden | PD-L1 on tumor cells
-Points to crizotinib: EML4-ALK fusion | ROS1 rearrangement | MET exon 14 deletion | NPM1-ALK fusion
+Target of crizotinib: EML4-ALK fusion | ROS1 rearrangement | MET receptor tyrosine kinase | NPM1-ALK fusion
 > Both lost repair systems are useful, in different ways. Without homologous recombination, blocking PARP kills the cell. Without mismatch repair, many odd proteins appear for freed T cells to attack.
-~ W:Imatinib W:Hypereosinophilic_syndrome W:PDGFRA N:C99196 N:C36520 W:Dermatofibrosarcoma_protuberans W:Gastrointestinal_stromal_tumor W:PALB2 W:Homologous_recombination W:Niraparib W:Synthetic_lethality W:Pembrolizumab W:Tumor_mutational_burden W:Microsatellite_instability W:Crizotinib W:ROS1 N:C172995 W:Anaplastic_large-cell_lymphoma N:C160013
+~ W:Imatinib W:Hypereosinophilic_syndrome W:PDGFRA N:C99196 N:C36520 W:Dermatofibrosarcoma_protuberans W:Gastrointestinal_stromal_tumor W:PALB2 W:Homologous_recombination W:Niraparib W:Synthetic_lethality W:Pembrolizumab W:Tumor_mutational_burden W:Microsatellite_instability W:Crizotinib W:ROS1 W:C-Met W:Anaplastic_large-cell_lymphoma N:C160013 N:C176691
 
 @tw33_04 | pharm | multi.chemo | L
 Blocks Bruton tyrosine kinase: Ibrutinib | Acalabrutinib | Zanubrutinib | Pirtobrutinib
@@ -33,7 +33,7 @@ Blocks the VEGF receptor: Sunitinib | Axitinib | Pazopanib | Lenvatinib
 @tw33_05 | pharm | multi.chemo | H
 Bleomycin: Flagellate skin pigmentation | Broken down by a hydrolase | Iron complex that breaks DNA | Raynaud phenomenon
 Fluorouracil: Hand-foot syndrome | Cream for actinic keratosis | Coronary artery spasm | Blocks thymidylate synthase
-Irinotecan: Worked on by UGT1A1 | Atropine for acute diarrhea | Active form is SN-38 | Blocks topoisomerase I
+Irinotecan: Cleared through UGT1A1 | Atropine for acute diarrhea | Active form is SN-38 | Blocks topoisomerase I
 Busulfan: Hepatic veno-occlusive disease | Phenytoin to prevent seizures | Clears marrow for a transplant | Alkyl sulfonate
 > Two of these spasm arteries: fluorouracil in the heart, bleomycin in the fingers. Irinotecan is most toxic in people whose UGT1A1 is weak, the same enzyme that is weak in Gilbert syndrome.
 ~ W:Bleomycin W:Bleomycin_hydrolase N:C313 W:List_of_skin_conditions W:Fluorouracil W:Irinotecan W:Atropine W:SN-38 N:C1381 W:Busulfan N:C126792 O:pharmacology/8-2-chemotherapeutic-drugs
@@ -64,7 +64,7 @@ Autophagy: Double-membrane vesicle | Fuses with a lysosome | Starvation activate
 
 @tw33_09 | path biochem | multi.injury | L
 Apoptosis through mitochondria: Cytochrome c | BAK | Caspase-9 | Smac/DIABLO
-Apoptosis through the Fas receptor: Fas ligand | FADD | Caspase-8 | Defective in ALPS
+Apoptosis from a death receptor: Fas ligand | FADD | Caspase-8 | Defective in ALPS
 Necroptosis: RIPK1 | RIPK3 | MLKL | Needs no caspase
 Pyroptosis: Gasdermin D | Caspase-1 | Inflammasome | Activates IL-18
 > Caspase numbers sort the paths: 9 for mitochondria, 8 for death receptors, 1 for pyroptosis. Necroptosis needs no caspase and kills by MLKL holes; gasdermin D makes the holes in pyroptosis.
@@ -83,13 +83,13 @@ Endogenous signal that brings fever: IL-1 | IL-6 | TNF | Prostaglandin E2
 Lets fluid leak from small vessels: Histamine | Bradykinin | Leukotriene D4 | C3a
 Coats microbes for phagocytes: IgG | C3b | Mannose-binding lectin | C-reactive protein
 Calms inflammation down: IL-10 | Lipoxin A4 | Resolvins | Annexin A1
-> C3 splits into two parts with different jobs: C3a opens vessels, C3b coats microbes. Arachidonic acid also goes both ways, to leukotrienes that inflame and to lipoxins that calm.
+> C3 splits into two parts with different jobs: C3a makes vessels leak, C3b coats microbes. Arachidonic acid also goes both ways, to leukotrienes that inflame and to lipoxins that calm.
 ~ W:Fever O:microbiology/17-5-inflammation-and-fever W:Tumor_necrosis_factor M:D017998 N:C180700 M:D001920 W:Histamine W:Anaphylatoxin W:Complement_system W:Opsonin O:microbiology/17-2-chemical-defenses W:Antibody_opsonization W:C-reactive_protein W:Proteins_produced_and_secreted_by_the_liver N:C1320 N:C175296 M:D044045 N:C175293 W:Annexin_A1
 
 @tw33_12 | histo path | multi.injury | H
 Shown by Prussian blue: Ring sideroblast | Heart failure cell | Pappenheimer body | Liver in hemochromatosis
 Shown by Congo red: Cardiac amyloid | Vessel wall in lobar bleeds | Medullary thyroid carcinoma | Islets in type 2 diabetes
-Shown by a fat stain such as Sudan: Fatty liver of pregnancy | Steatorrhea stool | Lipid-laden lung macrophage | Liver steatosis from alcohol
+Shown by oil red O or Sudan: Fatty liver of pregnancy | Steatorrhea stool | Lipid-laden lung macrophage | Liver steatosis from alcohol
 Shown by PAS: Ewing sarcoma glycogen | Whipple disease macrophage | Alveolar proteinosis | Liver in A1AT deficiency
 > Three lung clues, three stains: iron in heart failure cells, fat in lipid-laden macrophages, and PAS-positive surfactant filling alveoli in alveolar proteinosis.
 ~ W:Sideroblastic_anemia W:Perls_Prussian_blue W:Brown_induration W:Hemosiderin W:Pappenheimer_bodies W:Cardiac_amyloidosis W:Cerebral_amyloid_angiopathy W:Amyloid W:Amyloidosis W:Acute_fatty_liver_of_pregnancy W:Fecal_fat_test W:Steatosis W:Alcoholic_liver_disease W:Lipid-laden_alveolar_macrophage W:Ewing_sarcoma W:Whipple's_disease N:C85037 W:Alpha-1_antitrypsin_deficiency
@@ -111,11 +111,11 @@ Grows because a hormone drives it: Uterus in pregnancy | Breasts at puberty | Ma
 ~ M:D002349 D:4952 M:D009133 W:Post-polio_syndrome H:OMIM:205100 W:Split_hand_syndrome H:OMIM:253550 W:Atrophy W:Muscle_atrophy W:Physiological_effects_in_space W:Continuous_mandatory_ventilation W:Mechanical_ventilation W:Glucocorticoid W:Testicular_atrophy W:Vaginal_epithelium W:Atrophic_vaginitis W:Breast_atrophy W:Hypertrophy W:Breast_development W:Gynecomastia W:Toxic_multinodular_goitre O:anatomy-and-physiology-2e/17-4-the-thyroid-gland
 
 @tw33_15 | nutr path | multi.nutrition | H
-Too little selenium: Keshan cardiomyopathy | Weak glutathione peroxidase | Slow change of T4 to T3 | Kashin-Beck joint disease
+Linked to too little selenium: Keshan cardiomyopathy | Weak glutathione peroxidase | Slow change of T4 to T3 | Kashin-Beck joint disease
 Too little copper: Menkes kinky hair | Taking too much zinc | Anemia with neutropenia | Spastic gait and ataxia
 Too little iodine: Endemic goiter | Brain damage in the newborn | High TSH with low T4 | Prevented by fortified salt
 Too much iron: Bronze skin with diabetes | Vibrio vulnificus infection | HFE mutation | Regular phlebotomy
-> Two trace minerals serve the thyroid: iodine builds the hormone, selenium runs the enzyme that turns T4 into T3. Excess zinc blocks copper uptake, so a zinc pill can end in anemia and an unsteady gait.
+> Two trace minerals serve the thyroid: iodine builds the hormone, selenium runs the enzyme that turns T4 into T3. Excess zinc blocks copper uptake, so long use of high-dose zinc can end in anemia and an unsteady gait.
 ~ W:Keshan_disease D:0050083 M:D012643 W:Deiodinase W:Iodothyronine_deiodinase W:Kashin–Beck_disease W:Menkes_disease W:Copper_deficiency D:5112 W:Thyroid W:Congenital_iodine_deficiency_syndrome W:Goitre W:Iodised_salt O:anatomy-and-physiology-2e/17-4-the-thyroid-gland W:Iron_overload W:Hereditary_haemochromatosis N:C84764
 
 @tw33_16 | biochem nutr | multi.nutrition | H

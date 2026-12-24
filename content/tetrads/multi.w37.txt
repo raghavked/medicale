@@ -15,7 +15,7 @@ Belongs to S phase: DNA content doubles | Sister chromatids first arise | The ce
 @tw37_turnover | histo path | multi.cell | H
 Divides throughout life: Intestinal crypt stem cell | Bone marrow stem cell | Basal cell of the epidermis | Cell of the hair matrix
 Rests in G0, divides if needed: Hepatocyte | Proximal tubule cell | Endocrine gland cell | Memory B cell
-Has a nucleus but never divides again: Neuron | Cochlear hair cell | Cardiac muscle cell | Plasma cell
+Has a nucleus, almost never divides again: Neuron | Cochlear hair cell | Cardiac muscle cell | Plasma cell
 Has no nucleus in its mature form: Red blood cell | Platelet | Lens fiber | Corneocyte
 > Chemotherapy hits the first group hardest, so hair, gut lining and marrow suffer. The liver and the kidney tubule sit in the second group, which is why they can recover after an injury.
 ~ W:Labile_cell W:Stable_cell W:Intestinal_gland W:Epidermis O:anatomy-and-physiology-2e/5-2-accessory-structures-of-the-skin W:Hepatocyte W:Liver_regeneration W:Mitogen W:Neuron W:Organ_of_Corti W:Cardiomyocyte_proliferation O:anatomy-and-physiology-2e/19-2-cardiac-muscle-and-electrical-activity W:Plasma_cell W:Red_blood_cell W:Platelet W:Lens_(vertebrate_anatomy) W:Corneocyte
@@ -24,15 +24,15 @@ Blocks an RNA polymerase: Alpha-amanitin | Rifampin | Fidaxomicin | Rifaximin
 Blocks a step of translation: Diphtheria toxin | Ricin | Doxycycline | Erythromycin
 Stops new DNA from being made: Acyclovir | Cytarabine | Hydroxyurea | Foscarnet
 Blocks an enzyme that cuts peptides: Bortezomib | Captopril | Sitagliptin | Saquinavir
-> Fidaxomicin sounds like a macrolide such as erythromycin, and both treat bacteria, but fidaxomicin stops RNA polymerase while erythromycin stops the ribosome.
+> Fidaxomicin and erythromycin are both large ring molecules, and both treat bacteria, but fidaxomicin stops RNA polymerase while erythromycin stops the ribosome.
 ~ M:D053959 W:Rifampicin W:Fidaxomicin W:Rifaximin W:Diphtheria_toxin W:Ricin W:Doxycycline W:Erythromycin W:Aciclovir W:Cytarabine W:Hydroxycarbamide W:Foscarnet W:Bortezomib W:Captopril W:Sitagliptin W:Saquinavir M:D012293
 @tw37_receptors | physio biochem | multi.cell | H
 Steroid with a receptor in the cytosol: Cortisol | Aldosterone | Testosterone | Dexamethasone
 Its receptor pairs with RXR: Calcitriol | Triiodothyronine | Retinoic acid | Pioglitazone
 Its receptor is a serine-threonine kinase: Activin | Bone morphogenetic protein | TGF-beta | Antimüllerian hormone
 Its surface receptor makes cyclic GMP: Atrial natriuretic peptide | BNP | Guanylin | Linaclotide
-> Calcitriol starts out as a steroid precursor, yet its receptor behaves like the thyroid receptor: it needs RXR as a partner on DNA. The testis uses two routes at once, testosterone inside the cell and antimüllerian hormone at the surface.
-~ M:D011965 M:D018161 W:Androgen_receptor W:Testosterone W:Dexamethasone W:Retinoid_X_receptor W:Vitamin_D_receptor M:D018167 W:Triiodothyronine W:Retinoic_acid_receptor W:Pioglitazone W:Activin_and_inhibin W:Bone_morphogenetic_protein W:Anti-Müllerian_hormone W:Atrial_natriuretic_peptide M:D020097 W:Guanylin W:Linaclotide
+> Calcitriol is built from a steroid, 7-dehydrocholesterol, yet its receptor behaves like the thyroid receptor: it needs RXR as a partner on DNA. The testis uses two routes at once, testosterone inside the cell and antimüllerian hormone at the surface.
+~ M:D011965 M:D018161 W:Androgen_receptor W:Testosterone W:Dexamethasone W:Retinoid_X_receptor W:Vitamin_D_receptor M:D018167 W:Triiodothyronine W:Retinoic_acid_receptor W:Pioglitazone W:Activin_and_inhibin W:Bone_morphogenetic_protein W:Anti-Müllerian_hormone W:Atrial_natriuretic_peptide M:D020097 W:Guanylin W:Linaclotide W:Cholecalciferol
 @tw37_pathways | biochem gen | multi.cell | L
 Wnt pathway: Frizzled | Beta-catenin | APC | LRP5
 Hedgehog pathway: Patched | Smoothened | GLI1 | Target of vismodegib
@@ -59,7 +59,7 @@ Kinesin: Walks to the plus end | From cell body to axon tip | Anterograde transp
 Dynein: Walks to the minus end | Carries rabies virus to soma | Makes cilia beat | Arms lost in Kartagener
 Myosin: Pulls on actin | Pinches a dividing cell in two | MYH7 in cardiomyopathy | MYO7A in Usher syndrome
 Tubulin: Alpha and beta dimer | Gamma form starts the polymer | Growing end has a GTP cap | Wall of the microtubule
-> In an axon each of these motors runs one way. Kinesin carries supplies out to the synapse; dynein carries used parts home, and rabies virus takes the same ride toward the brain.
+> In an axon the two microtubule motors run opposite ways. Kinesin carries supplies out to the synapse; dynein carries used parts home, and rabies virus takes the same ride toward the brain.
 ~ W:Kinesin W:Axonal_transport W:KIF1A W:Dynein W:Rabies W:Primary_ciliary_dyskinesia W:Myosin W:Cleavage_furrow W:Actomyosin_ring W:MYH7 W:Usher_syndrome W:Microtubule W:Catastrophin N:C17219 N:C32650
 @tw37_adhesion | histo immuno | multi.cell | H
 Cadherin: Loss in lobular carcinoma | Desmoglein 3 | Holds beta-catenin | Adherens junction
@@ -71,7 +71,7 @@ Immunoglobulin superfamily: ICAM-1 | VCAM-1 | PECAM-1 | NCAM
 @tw37_chromatin | gen biochem | multi.cell | H
 Nucleosome: Octamer of histones | 146 base pairs of DNA | Bead on a string | Joined to the next by a linker
 Centromere: Kinetochore forms here | Divides p arm from q arm | Target in limited scleroderma | Near one end if acrocentric
-Barr body: Has a coating of Xist RNA | Two of them in 47,XXX | One silent X chromosome | At the rim of a neutrophil
+Barr body: Has a coating of Xist RNA | Two of them in 47,XXX | One silent X chromosome | Rim of a neutrophil nucleus
 Euchromatin: Light under the microscope | Lightly packed | Full of active genes | Favored by acetylated histones
 > Count Barr bodies as X chromosomes minus one: none in 46,XY or 45,X, one in 46,XX and in 47,XXY, two in 47,XXX. A Barr body is dense and silent, the opposite of euchromatin.
 ~ W:Nucleosome O:biology-2e/10-1-cell-division O:biology-2e/16-3-eukaryotic-epigenetic-gene-regulation N:C13198 W:Kinetochore W:Locus_(genetics) W:CREST_syndrome W:Barr_body W:Euchromatin W:Histone_acetylation_and_deacetylation
@@ -104,7 +104,7 @@ Mix of mitochondrial DNA (heteroplasmy): Mother passes on a mixed load | Must re
 > A new dominant mutation should strike a family once. When healthy parents have two affected children, think of a parent whose egg or sperm line is mosaic.
 ~ W:McCune–Albright_syndrome W:Sturge–Weber_syndrome W:Proteus_syndrome W:Turner_syndrome W:Mosaic_(genetics) W:Germline_mosaicism W:Osteogenesis_imperfecta W:X-inactivation W:Cat_coat_genetics W:Sex_linkage W:Haemophilia W:Barr_body W:Heteroplasmy W:MELAS_syndrome W:Mitochondrial_disease
 @tw37_gene_hunting | gen stats | multi.genetics | L
-Linkage analysis in families: LOD score above 3 | Centimorgan | Recombinant fraction | Cosegregation with disease
+Linkage analysis in families: LOD score above 3 | Centimorgan | Recombination fraction | Cosegregation with disease
 Genome-wide association study: Manhattan plot | Unrelated cases and controls | Common SNPs, small effects | Very strict P value threshold
 Twin study: Concordance | Heritability estimate | Monozygotic against dizygotic | Weighs genes and environment
 Linkage disequilibrium: Haplotype block | HLA A1, B8 and DR3 | One tag SNP stands for many | Non-random allele association
@@ -118,9 +118,9 @@ Usually a new mutation: Thanatophoric dysplasia | Achondroplasia | Rett syndrome
 > A dominant negative product does more than go missing: it joins the normal copies and spoils the whole assembly. That is why proteins that work as pairs or fours, such as p53, are the usual victims.
 ~ W:ABO_blood_group_system W:Dominance_(genetics) W:Major_histocompatibility_complex W:MNS_antigen_system W:HFE_(gene) W:Compound_heterozygosity W:Phenylketonuria W:P53 W:Osteogenesis_imperfecta W:Marfan_syndrome W:Muller's_morphs W:Hans_D._Ochs W:Hyperimmunoglobulin_E_syndrome W:Thanatophoric_dysplasia W:Achondroplasia W:Rett_syndrome W:Apert_syndrome
 @tw37_kinetics | pharm | multi.pharm | H
-Bioavailability: Cut by first-pass metabolism | Zero for oral gentamicin | 100% for an intravenous dose | Low for oral propranolol
+Bioavailability: Cut by first-pass metabolism | Zero for oral gentamicin | 100% for an intravenous dose | Reduced for oral propranolol
 Volume of distribution: Very high for chloroquine | Drug assumed uniform in body | If large, dialysis fails | High if drug enters tissues
-Clearance: Volume cleaned per unit time | For inulin, equals the GFR | For PAH, plasma flow | Done by kidney and liver
+Clearance: Volume cleaned per unit time | For inulin, equals the GFR | For PAH, renal plasma flow | Done by kidney and liver
 Half-life: 4 to 5 give a steady state | About 58 days for amiodarone | Time to fall by 50% | Found from clearance and VD
 > Half-life is not independent: it grows with the volume of distribution and shrinks as clearance rises. After 4 to 5 half-lives a drug is close to steady state, whatever the dose.
 ~ O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics W:Propranolol W:Chloroquine N:C70917 W:Tricyclic_antidepressant_overdose W:Plasma_protein_binding M:D008657 W:Inulin W:PAH_clearance W:Biological_half-life W:Amiodarone W:Elimination_(pharmacology)
@@ -128,16 +128,16 @@ Half-life: 4 to 5 give a steady state | About 58 days for amiodarone | Time to f
 Potency: EC50 | Fentanyl far above morphine | Smaller dose, same effect | Place along the dose axis
 Efficacy: Largest effect at any dose | Partial agonist has less | Buprenorphine has a ceiling | Height of the plateau
 Therapeutic index: TD50 over ED50 | Narrow for digoxin | Narrow for lithium | Margin of safety
-Tolerance: Tachyphylaxis | Nitroglycerin patch every day | Receptors are downregulated | Same dose does less over time
+Tolerance: Tachyphylaxis | 24-hour nitroglycerin patch | Receptors are downregulated | Same dose does less over time
 > Fentanyl needs a far smaller dose than morphine, so it is more potent. That alone says nothing about efficacy, which is how strong the effect can become.
 ~ W:EC50 W:Agonist W:Fentanyl W:Efficacy W:Buprenorphine W:Schild_equation W:Digoxin W:Lithium_(medication) W:Drug_tolerance W:Nitroglycerin_(medication) W:Downregulation_and_upregulation W:Receptor_(biochemistry)
 @tw37_interactions | pharm | multi.pharm | H
 Less of the first drug is absorbed: Tetracycline with milk | Levothyroxine with iron | Ciprofloxacin with antacid | Warfarin and cholestyramine
 Breakdown of the first drug is blocked: Warfarin with fluconazole | Theophylline and ciprofloxacin | Mercaptopurine and allopurinol | Simvastatin and grapefruit
 Breakdown of the first drug speeds up: Warfarin with rifampin | The pill with carbamazepine | Theophylline and cigarettes | Apixaban with phenytoin
-Effects add up, not the levels: Sildenafil with nitroglycerin | Diazepam with an opioid | Phenelzine with an SSRI | Spironolactone with potassium
+The two share a harmful effect that adds up: Sildenafil with nitroglycerin | Diazepam with an opioid | Phenelzine with an SSRI | Spironolactone with potassium
 > Warfarin shows three routes: a resin holds it in the gut, fluconazole blocks its breakdown and raises the INR, and rifampin speeds its breakdown and lowers the INR.
-~ W:Tetracycline W:Levothyroxine W:Ciprofloxacin W:Drug_interaction W:Tecarfarin W:Theophylline W:Mercaptopurine W:Simvastatin W:Rifampicin W:Combined_oral_contraceptive_pill W:Direct_factor_Xa_inhibitors W:Sildenafil W:Benzodiazepine W:Phenelzine W:Spironolactone
+~ W:Tetracycline W:Levothyroxine W:Ciprofloxacin W:Drug_interaction W:Warfarin W:Fluconazole W:Theophylline W:Mercaptopurine W:Simvastatin W:Rifampicin W:Combined_oral_contraceptive_pill W:Direct_factor_Xa_inhibitors W:Sildenafil W:Benzodiazepine W:Phenelzine W:Spironolactone
 @tw37_clearing_enzyme | pharm biochem | multi.pharm | L
 Broken down by plasma cholinesterase: Succinylcholine | Mivacurium | Procaine | Cocaine
 Acetylated by N-acetyltransferase: Isoniazid | Procainamide | Hydralazine | Dapsone
@@ -150,5 +150,5 @@ Blocks a carrier protein: Furosemide | Empagliflozin | Sertraline | Metolazone
 Blocks an enzyme: Acetazolamide | Allopurinol | Finasteride | Atorvastatin
 Blocks an ion channel: Amiloride | Lidocaine | Nifedipine | Glyburide
 Acts without any protein target: Mannitol | Lactulose | Cholestyramine | Aluminum hydroxide
-> These drugs raise urine output in four ways: furosemide and metolazone block cotransporters, acetazolamide an enzyme, amiloride a sodium channel, and mannitol just holds water by osmosis.
+> Five tiles are diuretics that work in four ways: furosemide and metolazone block cotransporters, acetazolamide an enzyme, amiloride a sodium channel, and mannitol just holds water by osmosis.
 ~ W:Furosemide W:Empagliflozin W:Sertraline N:C650 W:Metolazone W:Acetazolamide W:Allopurinol W:Finasteride W:Atorvastatin W:Amiloride W:Lidocaine W:Nifedipine W:Glibenclamide W:Mannitol W:Lactulose W:Colestyramine N:C1149

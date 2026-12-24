@@ -132,7 +132,7 @@ async function day(key, ix, get, traits, used = {}) {
   const turn = [...DECK_OF_DAY.slice(n % DECK_OF_DAY.length), ...DECK_OF_DAY];
   for (let t = 0; t < 2 && !out.assay; t++, renew('assay')) for (const deck of turn) {
     if (out.assay) break;
-    for (const i of shuffle(traits[deck].rows.map(r => r[0]).filter(i => !took('assay').has(i)), rand).slice(0, 60)) {
+    for (const i of shuffle(settled(traits[deck]).map(r => r[0]).filter(i => !took('assay').has(i)), rand).slice(0, 60)) {
       const c = (await get('cards', ix.systems[parseInt(i[0], 36)].key)).find(x => x.i === i);
       if (c && (c.y === 'H' || t)) { took('assay').add(i); out.assay = sample(c, deck, rand); break; }
     }
@@ -143,11 +143,13 @@ async function day(key, ix, get, traits, used = {}) {
 
 /* ---------- Assay: guess by traits, with a clue after every miss ---------- */
 
+/* What can be the sample: at most one of its traits varies. */
+const settled = t => t.rows.filter(r => r.slice(1).filter((v, c) => t.vals[c][v] === 'Varies').length < 2);
 function sample(c, deck, rand) {
   const hints = [2, 2, 3, 4, 4], left = shuffle(c.f.filter(f => f[1].length < 110), rand), out = [];
   for (const h of hints) { left.sort((a, b) => Math.abs(a[0] - h) - Math.abs(b[0] - h)); if (left.length) out.push(left.shift()); }
   return { i: c.i, bits: [Core.TRAIT], deck, n: c.n, c: out.sort((a, b) => a[0] - b[0]).map(f => f[1]), w: c.w, ...tags(c) };
 }
 
-return { day, sample, fromCall, fromFact, factBits, caseBits, fromCase, ladder, crossword, wordBits, madeBoard, WHICH };
+return { day, sample, settled, fromCall, fromFact, factBits, caseBits, fromCase, ladder, crossword, wordBits, madeBoard, WHICH };
 });

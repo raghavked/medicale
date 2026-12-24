@@ -4,6 +4,7 @@
     fix.py content/cards/heme.anemia.1.txt <<'END'
     14: 3 The whole new text of line 14 ~W:Source_entry
     27: DELETE
+    28- first words of a line to delete, which must match
     31~ old words => new words
     40+ a line to put in after line 40
     52$  | Words to add at the end of line 52
@@ -22,7 +23,7 @@ new, after = {}, {}
 for raw in sys.stdin.read().split('\n'):
     if not raw.strip():
         continue
-    m = re.match(r'^\s*(\d+)([:~+$]) ?(.*)$', raw)
+    m = re.match(r'^\s*(\d+)([:~+$-]) ?(.*)$', raw)
     if not m or not 1 <= int(m[1]) <= len(lines):
         sys.exit(f'cannot read "{raw[:80]}", nothing changed')
     n, how, text = int(m[1]), m[2], m[3].rstrip()
@@ -31,6 +32,10 @@ for raw in sys.stdin.read().split('\n'):
         new[n] = text
     elif how == '$':
         new[n] = now + (text if text.startswith(' ') else ' ' + text)
+    elif how == '-':
+        if not text or not lines[n - 1].startswith(text):
+            sys.exit(f'line {n} does not start with "{text[:60]}" but with "{lines[n - 1][:60]}"; nothing changed')
+        new[n] = 'DELETE'
     elif how == '+':
         after.setdefault(n, []).append(text)
     else:

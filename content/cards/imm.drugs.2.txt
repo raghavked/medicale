@@ -101,7 +101,7 @@
 4 Gives partial protection against leprosy ~W:BCG_vaccine
 5 Can turn a tuberculin skin test falsely positive for years ~W:Mantoux_test
 5 Put into the bladder through a catheter to keep superficial cancer from returning ~W:BCG_vaccine
-5 Protects about 80% of children from the miliary and meningeal forms of its target disease ~W:Mantoux_test
+5 Protects best against the miliary and meningeal forms of its target disease ~W:BCG_vaccine W:Mantoux_test
 ! Hib vaccine, Pneumococcal conjugate vaccine, Meningococcal vaccine, Tdap vaccine, Hepatitis B vaccine
 > A live strain of Mycobacterium bovis. After it, use an interferon-gamma release assay to look for tuberculosis, since the skin test may mislead. ~N:C298 O:population-health/13-2-types-of-infectious-disease-outbreaks
 
@@ -248,13 +248,13 @@
 2 A humanized monoclonal antibody given into muscle ~W:Passive_antibody_therapy
 2 Gives passive protection and does not help once the infection has started ~W:Passive_antibody_therapy
 2 Does not interfere with other immunizations ~N:C2625
-3 Reserved for infants born very early or with chronic lung or congenital heart disease ~W:Respiratory_syncytial_virus
+3 Was reserved for infants born very early or with chronic lung or congenital heart disease ~W:Respiratory_syncytial_virus
 4 Repeated every month through the winter season ~W:Bronchiolitis W:Respiratory_syncytial_virus
 4 Prevents syncytia by blocking cell-to-cell fusion ~N:C2625
 5 Binds the fusion protein of respiratory syncytial virus ~N:C2625
 5 Prevents bronchiolitis in high-risk infants ~W:Bronchiolitis
 ! Ribavirin, Oseltamivir, Omalizumab, Infliximab, Bezlotoxumab
-> An antibody against the RSV F protein that prevents but does not treat. No F protein, no fusion, no syncytia. A newer antibody, nirsevimab, needs only one dose a season. ~N:C2625 W:Passive_antibody_therapy W:Respiratory_syncytial_virus
+> It binds the RSV F protein, so it prevents but does not treat. No fusion, no syncytia. In the US, nirsevimab, one dose a season, has taken its place. ~N:C2625 W:Passive_antibody_therapy W:Respiratory_syncytial_virus W:Nirsevimab
 
 @ Tocilizumab
 = Immune and joints | Receptor | Blocks | Injection | Breakdown in blood or tissue | Infection
@@ -324,7 +324,7 @@
 2 A slow infusion with antihistamines or steroids beforehand helps to prevent it ~W:Cytokine_release_syndrome
 4 Struck healthy volunteers who were given an antibody that activates CD28 ~W:Theralizumab
 4 Blood levels of IL-6 and interferon gamma rise after an infusion of engineered T cells ~H:ORPHA:542323 W:Cytokine_release_syndrome
-5 Most people treated with CAR T cells develop it to some degree ~W:CAR_T_cell
+5 The most common problem after treatment with CAR T cells ~W:CAR_T_cell
 5 Tocilizumab is the antibody used to calm it ~W:Cytokine_release_syndrome W:CAR_T_cell
 4 After CAR T cells, its fever and low blood pressure are worse when more tumor is present ~W:CAR_T_cell
 ! Sepsis, Anaphylaxis, Tumor lysis syndrome, Serum sickness, Neuroleptic malignant syndrome

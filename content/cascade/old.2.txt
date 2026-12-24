@@ -78,16 +78,6 @@ A vesicle fuses with the cell membrane
 > The signal sequence sends a ribosome to the ER; without it the protein is finished in the cytosol. Alpha-amanitin from Amanita mushrooms stops the pathway at the top by blocking RNA polymerase II.
 ~ O:biology-2e/15-4-rna-processing-in-eukaryotes O:biology-2e/15-3-eukaryotic-transcription W:Mature_messenger_RNA W:Secretory_protein W:Signal_peptide
 
-@cv2_collagen | biochem path | msk.normal | H | A collagen fibril is built, one enzyme after another
-Ribosomes on the rough ER make preprocollagen
-Proline and lysine are hydroxylated
-Three chains twist into a triple helix
-Procollagen is secreted from the cell
-Peptidases cut off the loose ends
-Lysyl oxidase cross-links the molecules
-> Four steps with a disease: scurvy at hydroxylation, osteogenesis imperfecta when a bulky residue replaces glycine in the helix, dermatosparaxis Ehlers-Danlos at the cutting, Menkes disease at cross-linking.
-~ W:Collagen W:Lysyl_oxidase W:Osteogenesis_imperfecta D:0080733 W:Menkes_disease
-
 @cv2_apoptosis | path biochem | multi.injury | H | A cell with damaged DNA dies by the intrinsic pathway
 p53 accumulates
 BAX and BAK make the outer mitochondrial membrane leaky
@@ -134,17 +124,6 @@ Primary auditory cortex
 > The base of the basilar membrane answers to high notes, the apex to low ones. Above the cochlear nucleus each side carries sound from both ears, so a stroke there on one side rarely makes an ear deaf.
 ~ O:introduction-behavioral-neuroscience/7-2-how-does-acoustic-information-enter-the-brain O:anatomy-and-physiology-2e/14-2-central-processing W:Auditory_system
 
-@cv2_nmj | physio pharm | neuro.nerve | H | A nerve impulse makes a muscle fiber contract
-An action potential reaches the motor nerve terminal
-Voltage-gated calcium channels open in the terminal
-Vesicles fuse with the presynaptic membrane
-Acetylcholine binds nicotinic receptors
-Sodium enters and depolarizes the endplate
-An action potential runs down the T-tubules
-Calcium leaves the sarcoplasmic reticulum
-> Lambert-Eaton antibodies hit the calcium channels of the terminal, botulinum toxin cuts the SNARE proteins that fuse vesicles, and myasthenia gravis antibodies hit the nicotinic receptors.
-~ W:Neuromuscular_junction W:Lambert–Eaton_myasthenic_syndrome W:Botulinum_toxin W:Myasthenia_gravis
-
 @cv2_csf | anat physio | neuro.normal | H | Cerebrospinal fluid flows from its source to the blood
 Choroid plexus of a lateral ventricle
 Interventricular foramen
@@ -167,16 +146,6 @@ Ventral posterolateral nucleus of the thalamus
 Primary somatosensory cortex
 > Pain crosses in the cord near the level where it enters; touch and position sense cross in the brainstem. So a cut through half the cord takes pain on the opposite side and position sense on the same side.
 ~ W:Pain W:Nociceptor O:anatomy-and-physiology-2e/14-2-central-processing O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system W:Brown-Séquard_syndrome
-
-@cv2_sleep | physio | neuro.fits | H | Falling asleep: when each pattern on the EEG first shows
-Beta waves
-Alpha waves
-Theta waves without spindles
-Sleep spindles and K-complexes
-Delta waves
-REM sleep
-> Sleep terrors come out of deep delta sleep, early in the night. Nightmares come out of REM sleep, and the person remembers them.
-~ O:psychology-2e/4-3-stages-of-sleep W:Night_terror W:Nightmare_disorder W:Sleep_cycle
 
 @cv2_infarct | path histo | neuro.stroke | H | A patch of brain after its artery is blocked for good
 Lack of oxygen stops the making of ATP

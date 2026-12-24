@@ -1,0 +1,135 @@
+@ White blood cell cast
+1 Found by looking at urine under the microscope ~W:Kidney
+1 Secreted protein sets inside a tubule and traps what is there ~N:C38095
+2 Uromodulin from the tubule forms its matrix ~W:Urine_test_strip
+2 Seen in fewer than one in five patients with acute interstitial nephritis, so its absence excludes little ~W:Interstitial_nephritis
+3 With pus in the urine, it suggests acute tubulointerstitial nephritis in phosphate nephropathy ~W:Phosphate_nephropathy
+4 Shows that the pus in a patient's urine comes from the kidney, not the bladder ~N:C38095 W:Pyelonephritis
+5 Neutrophils molded in the shape of a tubule in acute pyelonephritis ~W:Pyelonephritis N:C38095
+! Red blood cell cast, Granular cast, Waxy cast, Hyaline cast, Fatty cast
+> Neutrophils caught in a tubular mold must have come from the kidney: think pyelonephritis or interstitial nephritis. ~N:C38095 W:Pyelonephritis W:Interstitial_nephritis
+
+@ Granular cast
+1 Found by looking at urine under the microscope ~W:Kidney
+1 Takes the shape of the tubule in which secreted protein hardened ~N:C38095
+2 Uromodulin from the tubule forms its matrix ~W:Urine_test_strip
+3 Coarse and fine forms of it are measured in the urine sediment ~N:C74765 N:C74769
+4 In cirrhosis with failing kidneys, it favors tubular damage over hepatorenal syndrome ~W:Hepatorenal_syndrome
+4 Looks pigmented when muscle breakdown has injured the kidney ~W:Rhabdomyolysis
+5 The typical urine sediment finding of acute tubular necrosis ~W:Hepatorenal_syndrome
+! Red blood cell cast, White blood cell cast, Waxy cast, Fatty cast
+> Muddy brown granular casts mean injured tubules: acute tubular necrosis. In hepatorenal syndrome the urine is typically bland. ~W:Hepatorenal_syndrome
+
+@ Titratable acid
+1 Counts toward the acid load that the kidney handles ~W:Low-protein_diet
+2 In general chemistry, the term covers any acid that can lose one or more protons ~W:Titratable_acid
+2 Intercalated cells of the collecting duct pump out the hydrogen ions that end up in it ~O:anatomy-and-physiology-2e/25-9-regulation-of-fluid-volume-and-composition
+3 One of the terms used to calculate net acid excretion ~W:Titratable_acid
+4 Phosphoric acid in the urine is an example of it ~W:Titratable_acid
+4 By definition, it leaves out the acid that is excreted as ammonium ~W:Titratable_acid
+5 Its quantity in urine is estimated by adding the base NaOH ~W:Titratable_acid
+! Ammonium, Net acid excretion, Bicarbonate, Urine anion gap, Carbonic acid
+> The kidney excretes acid in two forms: titratable acid, such as that on phosphate, and ammonium, which is counted separately. ~W:Titratable_acid O:anatomy-and-physiology-2e/25-9-regulation-of-fluid-volume-and-composition
+
+@ Red hepatization
+1 The chest expands less on the affected side ~W:Pulmonary_consolidation
+2 The affected area of lung looks white on a standard x-ray ~W:Pulmonary_consolidation
+2 Breath sounds over the affected lobe are bronchial ~W:Pulmonary_consolidation
+2 Streptococcus pneumoniae is often behind the infection that causes it ~W:Classification_of_pneumonia W:Hepatization_of_lungs
+2 The exudate behind it can make a patient cough up bloody sputum ~O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract
+4 Intact red cells, neutrophils and fibrin pack the alveoli ~W:Hepatization_of_lungs
+5 The liver-like stage of lobar pneumonia that comes before the red cells break down ~W:Hepatization_of_lungs
+! Gray hepatization, Atelectasis, Pulmonary edema, Diffuse alveolar damage, Honeycomb lung
+> Red comes first, with intact red cells in the alveoli. Gray follows once they have broken down and fibrin and pus remain. ~W:Hepatization_of_lungs
+
+@ Gray hepatization
+1 Percussion over the affected lobe is dull ~W:Pulmonary_consolidation
+2 Vocal fremitus is increased over the affected lobe ~W:Pulmonary_consolidation
+2 The affected part of the lung no longer lets air in ~W:Hepatization_of_lungs
+2 Its main cause is a pneumonia that fills a single lobe ~W:Hepatization_of_lungs W:Classification_of_pneumonia
+3 Fibrin spreads from alveolus to alveolus through the pores of Kohn in this phase ~W:Pores_of_Kohn
+4 Red cells have broken down, but fibrin and pus still fill the alveoli ~W:Hepatization_of_lungs
+5 The liver-like stage of lobar pneumonia that follows the one with intact red cells ~W:Hepatization_of_lungs
+! Red hepatization, Atelectasis, Pulmonary edema, Diffuse alveolar damage, Honeycomb lung
+> The color changes from red to gray because the red cells break down while fibrin and pus stay in the alveoli. ~W:Hepatization_of_lungs
+
+@ Karyolysis
+1 Seen in heart muscle within a day of an infarct ~W:Myocardial_infarction_complications
+2 Goes along with cell swelling and a ruined plasma membrane ~W:Cell_damage
+2 The cell that shows it leaks its contents and can set off inflammation ~W:Cell_damage
+2 One of the nuclear changes of coagulative necrosis ~W:Myocardial_infarction_complications
+4 It leaves hematoxylin no nucleus to stain blue ~W:Histopathology W:Cell_damage
+4 Explains why dead heart fibers have no nuclei 1 to 3 days after an infarct ~W:Histopathology W:Cell_damage
+5 The nucleus of a necrotic cell dissolves ~W:Cell_damage
+! Pyknosis, Karyorrhexis, Chromatolysis, Cellular swelling, Steatosis
+> Pyknosis shrinks the nucleus, karyorrhexis breaks it up, karyolysis dissolves it. ~W:Cell_damage
+
+@ Non-ossifying fibroma
+= Tumor | Child | Varies | Varies | Not single-gene
+1 This benign bone tumor can occur in childhood ~N:C189031
+2 Lies in the metaphysis, as many other bone tumors do ~W:Metaphysis
+2 Osteofibrous dysplasia of the tibia has to be told apart from it ~W:Osteofibrous_dysplasia
+2 Some tumors that cause osteomalacia by secreting FGF23 resemble it ~N:C67235
+3 Foam cells, giant cells and hemosiderin lie among its spindle cells ~N:C53963 N:C121929
+4 Many of these in the long bones and jaw, with café au lait spots, suggest Jaffe–Campanacci syndrome ~W:Jaffe–Campanacci_syndrome
+5 Its tissue looks the same as benign histiocytoma of bone, but the lesion is larger ~N:C121929
+! Osteofibrous dysplasia, Osteoid osteoma, Enchondroma, Osteochondroma, Osteosarcoma, Simple bone cyst
+> A benign lesion of spindle cells and foam cells in the metaphysis. Many at once with café au lait spots: Jaffe–Campanacci syndrome. ~N:C53963 N:C121929 W:Metaphysis W:Jaffe–Campanacci_syndrome
++ An 11-year-old boy with several café au lait spots has an x-ray after a fall.
++ He has an intellectual disability, and one testis has not descended.
++ The films show benign-looking lesions in the metaphyses of several long bones.
++ The jaw has a similar lesion.
++ Biopsy shows spindle cells in a storiform pattern with foam cells, giant cells and hemosiderin.
+
+@ Cherry angioma
+= Tumor | Older adult | Varies | Varies | Not single-gene
+1 If it is removed, the reason is usually cosmetic ~W:Angioma
+2 A benign growth of the cells that line vessels ~W:Angioma
+2 May appear on the lip as well as on the skin ~N:C4372 N:C4390
+2 Can be a skin finding in multicentric Castleman disease ~W:Idiopathic_multicentric_Castleman_disease W:HHV-8-associated_MCD
+3 Chronic bromide poisoning can bring it out, along with acne-like rashes ~W:Bromism
+4 Capillary growth that becomes more frequent with age, unlike the one of infancy that shrinks by itself ~W:Angioma W:Infantile_hemangioma
+5 Harmless red papule made of capillaries on the skin of an aging adult ~N:C4390 W:Angioma
+! Spider angioma, Pyogenic granuloma, Infantile hemangioma, Kaposi sarcoma, Bacillary angiomatosis, Petechiae
+> A small red papule of capillaries in an older adult is benign and needs removal only for looks. ~N:C4390 W:Angioma
++ A 67-year-old man asks about small red spots on his skin.
++ They have become more frequent as he has aged, and they do not bother him.
++ He has no liver disease and takes no medicines.
++ Each spot is a small red papule on the surface of the skin.
++ Biopsy of one shows a benign growth of capillaries.
+
+@ Foramen of Luschka
+1 Cerebrospinal fluid passes through it ~W:Cerebrospinal_fluid
+2 The fluid that reaches it has already come through the cerebral aqueduct ~W:Cerebrospinal_fluid
+2 Its blockage is one way in which mumps can cause hydrocephalus ~W:Mumps
+2 It drains fluid from a ventricle toward the cisterna magna ~W:Human_brain
+4 There is one on each side, while its partner in the roof of the fourth ventricle is single ~N:C32625 N:C32626
+4 Poor development of it and of its midline partner was once blamed for Dandy-Walker syndrome ~W:Dandy–Walker_malformation
+5 It opens from the lateral surface of the fourth ventricle into the subarachnoid space ~N:C32625
+! Foramen of Magendie, Foramen of Monro, Cerebral aqueduct, Central canal, Arachnoid granulations
+> Luschka is Lateral and paired, Magendie is Midline and single. Both drain the fourth ventricle into the subarachnoid space. ~N:C32625 N:C32626
+
+@ Bacteriophage
+1 Attaches to specific surface receptors and usually has a narrow host range ~O:microbiology/6-2-the-viral-life-cycle
+2 Restriction enzymes protect a cell by cutting up its DNA ~W:Restriction_modification_system
+2 CRISPR gives a cell a kind of acquired immunity against it ~W:CRISPR
+3 Its genome can lie dormant in a host chromosome until ultraviolet light wakes it ~W:Prophage
+4 Brings in the toxin genes that make diphtheria and cholera bacteria dangerous ~O:microbiology/11-6-how-asexual-prokaryotes-achieve-genetic-diversity
+4 Can serve as a treatment that kills bacteria resistant to antibiotics ~W:Multidrug-resistant_bacteria
+5 Its tail sheath contracts and injects DNA through a bacterial cell wall ~O:microbiology/6-2-the-viral-life-cycle
+5 Packs host DNA by mistake and carries it to the next bacterium in transduction ~O:microbiology/6-2-the-viral-life-cycle
+5 Multiplies inside a bacterium and then bursts it with lysozyme ~O:microbiology/6-2-the-viral-life-cycle
+! Plasmid, Transposon, Viroid, Prion, Poxvirus, Mycoplasma
+> A virulent phage lyses its host. A temperate phage can join the chromosome as a prophage and give the bacterium a toxin gene. ~O:microbiology/6-2-the-viral-life-cycle
+
+@ Estrone
+1 The body makes this steroid from cholesterol ~W:Estrone
+2 It acts on the same two nuclear receptors as estradiol, but far more weakly ~W:Estrone
+2 A person who lacks aromatase cannot make it ~W:Aromatase_deficiency
+3 Obesity raises its level, which adds to the risk of endometrial cancer ~W:Endometrial_cancer
+3 Its sulfate is the main hormone in the conjugated tablets used for menopausal symptoms ~W:Estrone_sulfate_(medication)
+4 After menopause, it takes over from estradiol as the main circulating hormone of its class ~W:Estrogen N:C2294
+5 Aromatase in fat tissue makes it directly from androstenedione ~W:Estrone
+5 17β-hydroxysteroid dehydrogenase turns it into the more potent estradiol and back ~W:Estrone W:Estradiol
+! Estradiol, Estriol, Progesterone, Androstenedione, DHEA, Testosterone
+> Estradiol rules the reproductive years, estriol pregnancy, and estrone the years after menopause, when fat tissue makes it. ~W:Estrogen M:D004970
