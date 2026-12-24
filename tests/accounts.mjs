@@ -1,7 +1,8 @@
-/* Accounts from end to end: the real server and the real pages against a real Postgres, all on this machine.
-     node tests/accounts.mjs [server|pages] [part of a test's name]      needs Postgres, and Playwright for the pages */
+/* Accounts and group rounds from end to end: the real server and the real pages against a real Postgres, all on this machine.
+     node tests/accounts.mjs [server|pages] [part of a test's name, or 1/2 and 2/2 to share the work]      needs Postgres, and Playwright for the pages */
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
+import { readdirSync } from 'node:fs';
 import { createServer, request } from 'node:http';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
@@ -61,6 +62,27 @@ function record(days, { device = 'dev1', pts, marks = [] } = {}) {
   return r;
 }
 const mark = (i, ok = 1) => ({ game: 'oncall', i, u: ['heme.anemia'], d: ['path'], ok });
+
+/* Somebody who plays in a group. open() and sit() take a seat, and from then on every request shows its key. */
+function doctor(base, name) {
+  const v = visitor(base), p = { name, v }, key = () => ({ 'x-seat': p.seat || '' }), sat = r => { if (r.status === 200) Object.assign(p, { code: r.code, seat: r.seat, id: r.seat.slice(0, 6) }); return r; };
+  return Object.assign(p, {
+    open: async more => sat(await v.post('open', { name, rank: 2, look: { skin: 1, hair: '<b>' }, ...more })), sit: async (code, as = name) => sat(await v.post('sit', { name: as, code })),
+    look: (seen = '') => v.ask(`api/room?code=${p.code}&v=${seen}`, { headers: key() }), do: (what, body) => v.post(what, { code: p.code, ...body }, key()),
+  });
+}
+const prompts = new Map(readdirSync(new URL('../site/bank/', import.meta.url)).filter(f => /^rounds-/.test(f)).flatMap(f => require('../site/bank/' + f)).map(x => [x.i, x]));
+/* Look into a room behind the server's back, or change something there. The server remembers a room for a third of a second. */
+const inside = async (w, code) => JSON.parse((await w.sql('select state from rooms where code = $1', [code]))[0].state);
+async function meddle(w, code, f) { const s = await inside(w, code); f(s); await w.sql('update rooms set state = $2, v = v + 1 where code = $1', [code, JSON.stringify(s)]); await wait(320); }
+const seen = (w, seat, ago) => w.sql('update seats set seen = now() - make_interval(secs => $2) where seat = $1', [seat, ago]).then(() => wait(320));
+/* A room with these doctors in it, and the match has begun: everybody sees the first prompt. */
+async function table(w, names, filter) {
+  const all = names.map(n => doctor(w.base, n)), { code } = await all[0].open(), who = id => all.find(p => p.id === id);
+  for (const p of all.slice(1)) assert.equal((await p.sit(code)).status, 200, p.name);
+  assert.equal((await all[0].do('start', { filter })).phase, 'pause'); await meddle(w, code, s => { s.next = 0; }); assert.equal((await all[0].look()).phase, 'play');
+  return { all, code, who, now: async () => { const s = await inside(w, code), it = prompts.get(s.q); return { s, it, holder: who(s.turn), names: it && it.a.map(a => a[1]) }; } };
+}
 
 /* ---------- the server ---------- */
 
@@ -208,8 +230,85 @@ const server = {
     refused(await v.post('save', '"' + 'x'.repeat(2.1e6) + '"'), 413, 'too-big'); refused(await v.post('report', { item: 'abcdef', text: 'x'.repeat(3e4) }), 413, 'too-big'); refused(await visitor(w.base).post('save', '{'), 401, 'signed-out'); assert.equal((await v.ask('', { method: 'POST', body: '{}' })).status, 405);
     assert.equal((await v.get('me')).name, 'Careful');
     const page = await v.ask(''); assert.match(page.headers['content-security-policy'], /default-src 'self'.*frame-ancestors 'self'/); assert.equal((await v.ask('config.js')).text, 'window.MEDICALE = { accounts: true };\n');
-    for (const [p, how] of [['', 'no-cache'], ['js/core.js', 'no-cache'], ['style.css', 'no-cache'], [`daily/${Core.weekOf(today)}.json`, 'public, max-age=300, stale-while-revalidate=86400']]) { const r = await v.ask(p); assert.deepEqual([r.status, r.headers['cache-control']], [200, how], p); assert.equal((await v.ask(p, { headers: { 'if-none-match': r.headers.etag } })).status, 304); }
+    for (const [p, how] of [['', 'no-cache'], ['js/core.js', 'no-cache'], ['style.css', 'no-cache'], [`daily/${Core.weekOf(today)}.json`, 'no-cache'], ['bank/index.json', 'no-cache']]) { const r = await v.ask(p); assert.deepEqual([r.status, r.headers['cache-control']], [200, how], p); assert.equal((await v.ask(p, { headers: { 'if-none-match': r.headers.etag } })).status, 304); }
     for (const p of ['accounts.mjs', '../accounts.mjs', '%2e%2e/tables.sql', '..%2f.replit', '.env', 'js/', 'js/core.js/x.js', 'x'.repeat(300) + '.js', 'a%00.js', '%E0%A4%A']) assert.equal((await v.ask(p)).status, 404, p);
+  },
+  async 'what a player has met in every game is kept'(w) {
+    const v = visitor(w.base), r = record({}); await v.join('Collector');
+    for (const g of [...Core.GAMES.map(g => g.key), 'calls']) r.seen[g] = { abc123: 700, hepatitis: -701, abcdefghijkl: 702 };
+    await v.post('save', { rev: 0, record: r }); assert.deepEqual((await v.get('me')).record.seen, r.seen);
+  },
+  async 'a group match, from the first seat to the last cup'(w) {
+    const [ann, ben, cy] = ['Ann', 'Ben', 'Cy'].map(n => doctor(w.base, n)), all = [ann, ben, cy], { code } = await ann.open(), eve = doctor(w.base, 'ANN');
+    assert.match(code, /^[B-Z]{4}$/); assert.doesNotMatch(code, /[EIOU]/); assert.equal((await ben.sit(code.toLowerCase())).status, 200); await cy.sit(` ${code} `);
+    refused(await eve.sit(code), 409, 'name-here'); refused(await eve.sit(code, '<b>'), 400, 'bad-name'); refused(await eve.sit('ZZZZZ'), 404, 'no-room'); refused(await eve.sit(code === 'BBBB' ? 'CCCC' : 'BBBB'), 404, 'no-room');
+    let r = await cy.look(); assert.deepEqual([r.phase, r.you, r.host, r.seats.map(p => [p.name, p.here])], ['lobby', cy.id, ann.id, [['Ann', true], ['Ben', true], ['Cy', true]]]); assert.deepEqual(r.seats[0].look, { skin: 1 }); assert.ok(!all.some(p => r.text.includes(p.seat.slice(7))));
+    assert.deepEqual((({ v, here, phase }) => ({ v, here, phase }))(await cy.look(r.v)), { v: r.v, here: all.map(p => p.id), phase: undefined }, 'nothing new is a short answer');
+    refused(await ben.do('start'), 403, 'not-host'); r = await ann.do('start', { filter: { deck: ['fa', 'nonsense', '__proto__'], u: ['heme'], d: 'path', more: 1 } });
+    assert.deepEqual([r.phase, r.last.what, r.match, r.filter, r.seats.map(p => p.cups)], ['pause', 'start', 1, { deck: ['fa'], u: ['heme'], d: [], y: [] }, [3, 3, 3]]); assert.ok(r.wait > 5000); assert.equal((await ben.look()).ask, '');
+    await meddle(w, code, s => { s.next = 0; }); r = await ben.look(); let s = await inside(w, code), it = prompts.get(s.q); const who = () => all.find(p => p.id === s.turn), next = () => all[(all.indexOf(who()) + 1) % 3], rare = it.a.length - 1;
+    assert.deepEqual([r.phase, r.ask, r.round, r.used], ['play', it.q, 1, []]); assert.ok(it.u.some(u => u.startsWith('heme.'))); assert.ok(it.a[rare][0] === 5 && s.ring - Date.now() < 46000 && s.ring - Date.now() > 15000);
+    assert.ok(!/"ring"/.test(r.text) && !it.a.some(a => r.text.includes(`"${a[1]}"`)), 'neither the time nor an answer is given away');
+    /* Whoever holds the pager answers, nobody else. */
+    assert.equal((await next().do('say', { text: it.a[0][1] })).got, 'late'); assert.equal((await who().do('say', { text: 'qqq nonsense' })).got, 'miss'); assert.equal((await inside(w, code)).used.length, 0);
+    const [first, second] = [who(), next()]; r = await first.do('say', { text: it.a[0][1] }); assert.equal(r.got, 'hit'); assert.deepEqual(r.room.used, [{ name: it.a[0][1], pts: Core.TIERS[it.a[0][0] - 1].pts, who: first.id }]); assert.equal(r.room.turn, second.id);
+    assert.equal((await second.do('say', { text: it.a[0][2][0] || it.a[0][1] })).got, 'taken'); r = await second.do('say', { text: it.a[rare][1] }); assert.equal(r.got, 'hit'); assert.deepEqual((({ beans, pts, said }) => [beans, pts, said])(r.room.seats.find(p => p.id === second.id)), [1, 100, 1]);
+    /* It rings: one cup less, and everybody sees what else would have been right. */
+    s = await inside(w, code); const third = who(); await meddle(w, code, s => { s.ring = 0; }); r = await first.look(); assert.deepEqual([r.phase, r.last.what, r.last.who, r.last.q, r.last.w, r.last.used.length], ['pause', 'ring', third.id, it.q, it.w, 2]); assert.equal(r.seats.find(p => p.id === third.id).cups, 2);
+    assert.ok(r.last.more.length && !r.last.more.includes(it.a[0][1])); assert.equal(r.last.more.length + r.last.left, it.a.length - 2); assert.equal((await third.do('say', { text: it.a[1][1] })).got, 'late');
+    /* On until one is left. Nobody sees a prompt twice. */
+    for (let k = 0; k < 9 && r.phase !== 'over'; k++) { await meddle(w, code, s => { s.next = 0; }); assert.equal((await ben.look()).phase, 'play'); await meddle(w, code, s => { s.ring = 0; }); r = await ben.look(); }
+    s = await inside(w, code); assert.equal(r.phase, 'over'); assert.equal(new Set(s.asked).size, s.round); assert.deepEqual(s.seats.map(p => [p.id === r.winner, p.cups > 0, p.out > 0]).sort(), [[false, false, true], [false, false, true], [true, true, false]]);
+    r = await ann.do('start'); assert.deepEqual([r.match, r.filter.u, r.seats.map(p => [p.cups, p.beans, p.pts, p.out])], [2, ['heme'], Array(3).fill([3, 0, 0, 0])]);
+    /* Whoever leaves hands on what they hold, the host too. */
+    await meddle(w, code, s => { s.next = 0; s.turn = ann.id; }); await ben.look(); assert.equal((await ann.do('stand')).status, 200); r = await ben.look(); assert.deepEqual([r.phase, r.host, r.turn, r.seats.length], ['play', ben.id, ben.id, 2]); refused(await ann.look(), 404, 'no-room');
+    await cy.do('stand'); r = await ben.look(); assert.deepEqual([r.phase, r.winner, r.last.what], ['over', ben.id, 'left']); refused(await ben.do('start'), 409, 'too-few'); await ben.do('stand'); assert.deepEqual(await w.sql('select * from rooms'), []); assert.deepEqual(await w.sql('select * from seats'), []);
+  },
+  async 'three beans make a cup'(w) {
+    const { code, now } = await table(w, ['Ann', 'Ben']); let { s, it, holder, names } = await now(); const me = r => r.seats.find(p => p.id === holder.id), rarest = k => names[names.length - 1 - k];
+    await meddle(w, code, s => { Object.assign(s.seats.find(p => p.id === s.turn), { cups: 2, beans: 2 }); }); let r = (await holder.do('say', { text: rarest(0) })).room; assert.deepEqual([me(r).cups, me(r).beans], [3, 0], 'at once if a cup is missing');
+    await meddle(w, code, s => { s.turn = holder.id; Object.assign(s.seats.find(p => p.id === holder.id), { cups: 3, beans: 2 }); }); assert.equal(it.a[names.length - 2][0], 5); r = (await holder.do('say', { text: rarest(1) })).room; assert.deepEqual([me(r).cups, me(r).beans], [3, 3], 'kept while there is no room for one');
+    await meddle(w, code, s => { s.turn = holder.id; s.ring = 0; }); r = await holder.look(); assert.deepEqual([r.last.what, r.last.saved, me(r).cups, me(r).beans], ['ring', true, 3, 0]);
+    /* Every answer found: nobody loses anything. */
+    await meddle(w, code, s => { s.next = 0; }); await holder.look(); ({ s, it, holder, names } = await now()); await meddle(w, code, s => { s.used = names.slice(1).map((_, i) => [i + 1, holder.id]); }); r = (await holder.do('say', { text: names[0] })).room; assert.deepEqual([r.phase, r.last.what, r.last.more, r.seats.map(p => p.cups)], ['pause', 'empty', [], [3, 3]]);
+  },
+  async 'away for a moment, away for good'(w) {
+    const { all, code, who, now } = await table(w, ['Ann', 'Ben', 'Cy']), { s: { turn } } = await now(), holder = who(turn), [next, last] = [1, 2].map(k => all[(all.indexOf(holder) + k) % 3]);
+    await seen(w, holder.id, 20); let r = await next.look(); assert.equal(r.turn, next.id, 'handed on'); assert.deepEqual(r.seats.map(p => p.cups), [3, 3, 3]); assert.ok(!r.seats.find(p => p.id === holder.id).here);
+    /* The same name gets the same seat back, and the old key is worth nothing. */
+    const old = holder.seat, id = holder.id; refused(await doctor(w.base, 'x').sit(code, next.name), 409, 'name-here'); await holder.sit(code, holder.name.toUpperCase()); assert.equal(holder.id, id); assert.notEqual(holder.seat, old); assert.equal((await holder.look()).seats.find(p => p.id === id).cups, 3); refused(await holder.v.ask(`api/room?code=${code}`, { headers: { 'x-seat': old } }), 404, 'no-room');
+    /* Whoever comes during a match watches. If only they are left, the pager does not run in circles. */
+    const dee = doctor(w.base, 'Dee'); await dee.sit(code); assert.equal((await dee.look()).seats[3].plays, false); await meddle(w, code, s => { s.turn = holder.id; }); for (const p of all) await seen(w, p.id, 20);
+    const { v } = await dee.look(); await wait(320); assert.equal((await dee.look()).v, v); assert.equal((await dee.look()).turn, holder.id);
+    /* A minute is too long: out. */
+    await seen(w, holder.id, 70); r = await dee.look(); assert.equal(r.seats.find(p => p.id === holder.id).cups, 0); assert.equal(r.phase, 'play'); assert.notEqual(r.turn, holder.id); assert.ok((await now()).s.ring > Date.now() + 5000, 'and the next one has time');
+    await seen(w, next.id, 70); r = await dee.look(); assert.deepEqual([r.phase, r.winner, r.last.what], ['over', last.id, 'left']);
+    /* As long as the host is there, nobody else starts. When the host is away, anybody may, and only those who are there play. */
+    const there = [next, last].find(p => p !== all[0]); await seen(w, all[0].id, 1); await seen(w, there.id, 1); refused(await dee.do('start'), 403, 'not-host'); await seen(w, all[0].id, 20);
+    refused(await dee.do('start', { code: 'BCDF' }), 404, 'no-room'); r = await dee.do('start'); assert.deepEqual([r.host, r.phase], [dee.id, 'pause']); assert.deepEqual(r.seats.map(p => p.id).sort(), [there.id, dee.id].sort());
+  },
+  async 'one answer counts once'(w) {
+    const { now, code } = await table(w, ['Ann', 'Ben']), { holder, names } = await now(), got = (await Promise.all(Array.from({ length: 8 }, () => holder.do('say', { text: names[0] })))).map(r => r.got);
+    assert.equal(got.filter(g => g === 'hit').length, 1); const { s } = await now(); assert.deepEqual([s.used.length, s.seats.find(p => p.id === holder.id).said], [1, 1]);
+    let n = 8; while (n < 40 && (await holder.do('say', { text: 'x' })).status === 200) n++; assert.equal(n, 20, 'nobody types that fast'); assert.equal((await inside(w, code)).used.length, 1);
+  },
+  async 'the prompts of a room are new, and not the daily ones'(w) {
+    const { all: [ann], code, now } = await table(w, ['Ann', 'Ben']), daily = new Set([-1, 0, 7].flatMap(n => { try { return Object.values(require(`../site/daily/${Core.weekOf(Core.addDays(today, n))}.json`)); } catch { return []; } }).flatMap(d => d.rounds.map(x => x.i)));
+    const one = prompts.get(require(`../site/daily/${Core.weekOf(today)}.json`)[today].rounds[0].i), filter = { deck: [], u: [one.u[0].split('.')[0]], d: [], y: [] }, fit = [...prompts.values()].filter(x => Core.passes(x, filter)), fresh = fit.find(x => !daily.has(x.i) && x.a.length < 20) || fit.find(x => !daily.has(x.i));
+    const deal = async asked => { await meddle(w, code, s => Object.assign(s, { filter, asked, phase: 'pause', next: 0 })); assert.equal((await ann.look()).phase, 'play'); return (await now()).s; };
+    assert.ok(daily.size > 30); assert.equal((await deal(fit.map(x => x.i).filter(i => i !== one.i && i !== fresh.i))).q, fresh.i, 'today’s prompt comes last'); assert.equal((await deal(fit.map(x => x.i).filter(i => i !== one.i))).q, one.i);
+    const s = await deal(fit.map(x => x.i)); assert.ok(!daily.has(s.q)); assert.deepEqual(s.asked, [fit[fit.length - 1].i, s.q], 'when all have been had, they start over');
+  },
+  async 'twelve at a table, and no way to guess a room'(w) {
+    const all = Array.from({ length: 13 }, (_, i) => doctor(w.base, 'Doctor ' + (i + 1))), { code } = await all[0].open(); for (const p of all.slice(1, 12)) assert.equal((await p.sit(code)).status, 200); refused(await all[12].sit(code), 409, 'room-full');
+    assert.deepEqual((await all[0].do('start')).seats.map(p => p.cups), Array(12).fill(2)); await seen(w, all[5].id, 70); assert.equal((await all[12].sit(code)).status, 409, 'whoever plays keeps the seat');
+    /* A made-up seat hears the same of every code, and wrong codes run out. */
+    const eve = visitor(w.base), fake = { 'x-seat': 'abcdef.' + 'x'.repeat(24) }, other = code === 'BBBB' ? 'CCCC' : 'BBBB', plain = r => [r.status, r.error];
+    for (const c of [code, other]) { refused(await eve.ask('api/room?code=' + c, { headers: fake }), 404, 'no-room'); for (const what of ['start', 'say', 'stand']) assert.deepEqual(plain(await eve.post(what, { code: c, text: 'x' }, fake)), [404, 'no-room']); refused(await eve.get('room?code=' + c), 404, 'no-room'); }
+    for (let i = 0; i < 300; i += 25) for (const r of await Promise.all(Array.from({ length: 25 }, () => eve.post('sit', { name: 'Eve', code: other })))) refused(r, 404, 'no-room');
+    refused(await eve.post('sit', { name: 'Eve', code }), 429, 'too-many'); refused(await all[12].sit(code), 409, 'room-full');
+    /* Rooms that nobody has touched for hours go when the next one opens. */
+    await w.sql('update rooms set at = now() - interval \'7 hours\''); await all[12].open(); assert.deepEqual((await w.sql('select code from rooms')).map(r => r.code), [all[12].code]); refused(await all[0].look(), 404, 'no-room');
   },
   async 'the database takes a break'(w) {
     const v = visitor(w.base); await v.join('Patient');
@@ -229,6 +328,10 @@ const server = {
     /* Published after that. */
     await live.again(); assert.equal((await v.get('board?period=all')).status, 200);
     await v.post('enter', { name: 'Editor', password: PASS }, { 'x-forwarded-proto': 'https' }); assert.match(v.set, /Secure; SameSite=Lax$/); await live.stop();
+    /* Published before there were group rounds: the accounts go on, and the rooms wait for the next Run. */
+    const early = db.make(), pool = new pg.Pool({ connectionString: early, max: 1 }), made = await site({ DATABASE_URL: early }); pool.on('error', () => {}); while (!/Accounts are on/.test(made.said())) await wait(50); await made.stop(); await pool.query('drop table seats, rooms');
+    const was = await site({ DATABASE_URL: early, REPLIT_DEPLOYMENT: '1' }), kay = doctor(was.base, 'Kay'); await kay.v.join('Kay'); assert.match(was.said(), /Group rounds are off.*Press Run once/); refused(await kay.open(), 503, 'no-rooms'); refused(await kay.sit('BCDF'), 503, 'no-rooms');
+    const run = await site({ DATABASE_URL: early, REPLIT_DEV_DOMAIN: 'x.replit.dev' }); while (!/made the tables/.test(run.said())) await wait(50); assert.equal((await pool.query('select name from players')).rows[0].name, 'Kay'); await run.stop(); await was.stop(); await was.again(); assert.equal((await kay.open()).status, 200); assert.doesNotMatch(was.said(), /Group rounds are off/); await was.stop(); await pool.end();
     /* No database at all. */
     const none = await site(); assert.equal((await visitor(none.base).ask('config.js')).text, 'window.MEDICALE = { accounts: false };\n'); assert.equal((await visitor(none.base).ask('api/me')).status, 404); await none.stop();
   },
@@ -333,15 +436,49 @@ const pages = {
     await p.finish('oncall', 10); await p.is('synced'); await p.click('#erase'); await p.fill('#erase-form-password', 'third password'); await p.click('#erase-form-go'); await p.waitForSelector('#signin');
     assert.deepEqual(await w.sql('select * from players'), []); assert.deepEqual(await p.scores(), {});
   },
+  async 'a group match in three browsers'(w) {
+    const [ann, ben, cy] = [await device(w), await device(w, { phone: true }), await device(w)], all = [ann, ben, cy], shot = async (p, n) => { if (process.env.SHOTS) await p.screenshot({ path: `${process.env.SHOTS}/group-${n}.png`, fullPage: true }); };
+    /* Ann comes from the front page, Ben has an account and gets the link, Cy types the code. */
+    await ann.go(''); await ann.click('#go-group'); await ann.waitForSelector('#group-name'); await ann.click('#group-open'); assert.match(await ann.textContent('#group-note'), /Type a name/); await ann.fill('#group-name', 'Ann'); await ann.click('#group-open'); await ann.waitForSelector('#room-code');
+    const code = await ann.textContent('#room-code'); assert.equal(await ann.evaluate(() => location.hash), '#group-' + code); await ann.click('#copy-link'); assert.equal(await ann.evaluate(() => navigator.clipboard.readText()), w.base + '#group-' + code); assert.ok(await ann.isDisabled('#group-start'));
+    await ben.join('Dr Rao'); await ben.click('#code-done'); await ben.go('group-' + code); await ben.reload(); await ben.waitForSelector('#group-name'); await ben.waitForFunction(() => document.getElementById('group-name').value === 'Dr Rao'); await ben.fits('the invitation'); await shot(ben, 'invited'); await ben.click('#group-join'); await ben.waitForSelector('#room-code'); await ben.fits('the lobby');
+    await cy.go('group'); await cy.waitForSelector('#group-name'); await cy.fill('#group-name', 'Ann'); await cy.fill('#group-code', code.toLowerCase()); await cy.click('#group-join'); await cy.waitForFunction(() => /has this name/.test(document.getElementById('group-note').textContent)); await cy.fill('#group-name', 'Cy'); await cy.click('#group-join'); await cy.waitForSelector('#room-code');
+    await ann.waitForFunction(() => document.querySelectorAll('.seats li').length === 3); assert.equal(await cy.locator('#group-start').count(), 0); assert.match(await cy.textContent('.stage'), /Ann chooses the questions/); await shot(ann, 'lobby');
+    /* The host chooses, and the choice is remembered. */
+    await ann.click('#group-choose'); await ann.click('#f-u-heme'); assert.match(await ann.textContent('.fits'), /Blood and lymph\. 109 prompts fit/); await ann.click('#group-start'); await ben.waitForSelector('#rang'); assert.match(await ben.textContent('.turnline'), /3 doctors at the table, 3 cups each\. Questions: Blood and lymph/); await meddle(w, code, s => { s.next = 0; });
+    await Promise.all(all.map(p => p.waitForSelector('#group-ask'))); let s = await inside(w, code), it = prompts.get(s.q); for (const p of all) { assert.equal(await p.textContent('#group-ask'), it.q); await p.fits('a prompt'); }
+    const who = id => ({ Ann: ann, 'Dr Rao': ben, Cy: cy })[s.seats.find(p => p.id === id).name], holder = who(s.turn), others = all.filter(p => p !== holder), second = who(s.seats[(s.seats.findIndex(p => p.id === s.turn) + 1) % 3].id);
+    /* What is typed while waiting is still there when the pager comes. */
+    assert.match(await holder.textContent('#turn'), /Your turn/); assert.match(await second.textContent('.turnline'), /You are next/); await second.fill('#group-answer', it.a[1][1]); await second.press('#group-answer', 'Enter'); assert.match(await second.textContent('.answer .note'), /Keep it ready/); await holder.fill('#group-answer', 'qqq nonsense'); await holder.press('#group-answer', 'Enter'); await holder.waitForFunction(() => /not on the list/.test(document.querySelector('.answer .note').textContent)); await shot(holder, 'turn');
+    await holder.fill('#group-answer', it.a[0][1]); await holder.click('#group-go'); await second.waitForSelector('.turnline.mine'); assert.equal(await second.inputValue('#group-answer'), it.a[1][1]); await second.press('#group-answer', 'Enter'); for (const p of all) await p.waitForFunction(() => document.querySelectorAll('.heard li').length === 2); assert.deepEqual(await ben.locator('.heard b').allTextContents(), [it.a[1][1], it.a[0][1]]);
+    /* A reload keeps the seat. Then it rings. */
+    await ben.reload(); await ben.waitForSelector('#group-ask'); assert.equal((await inside(w, code)).seats.length, 3); s = await inside(w, code); const third = who(s.turn); await meddle(w, code, s => { s.ring = 0; }); for (const p of all) await p.waitForSelector('#rang'); assert.match(await third.textContent('.turnline'), /went off on you.*You have 2 cups left/); assert.match(await holder.textContent('.turnline'), /went off on .* has 2 cups left/); assert.match(await ann.textContent('.looked'), /Nobody said:/); await ben.fits('between two prompts'); await shot(ben, 'rang');
+    /* The end, and what stays when the winner gets up. */
+    const last = s.seats.map(p => p.id).filter(id => id !== s.host)[0], won = who(last), lost = all.filter(p => p !== won);
+    for (const id of s.seats.map(p => p.id).filter(id => id !== last)) { await meddle(w, code, s => { s.next = 0; }); await won.waitForSelector('#group-ask'); await meddle(w, code, s => { s.turn = id; s.ring = 0; s.seats.find(p => p.id === id).cups = 1; }); await won.waitForSelector('#rang,#won'); }
+    for (const p of all) { await p.waitForSelector('#won'); await p.fits('the end'); } assert.match(await won.textContent('.won'), /You stayed awake/); assert.match(await lost[0].textContent('.won'), /stayed awake.*The last of 3 doctors, after 3 prompts/); assert.equal(await lost[1].locator('.results li').count(), 3); await shot(lost[0], 'over'); await shot(ben, 'over-phone');
+    await won.click('#group-leave'); await won.waitForSelector('#group-open'); assert.equal(await won.evaluate(() => location.hash), '#group'); assert.equal(await ann.locator('.results li').count(), 3); assert.equal(await ann.locator('#group-start').textContent(), 'Play again');
+    const rest = lost.find(p => p !== ann); await ann.click('#group-leave'); await rest.waitForSelector('#group-start'); assert.equal(await rest.locator('.results li').count(), 3, 'whoever has left stays on the list'); assert.match(await rest.textContent('.won'), /stayed awake/); assert.ok(await rest.isDisabled('#group-start'));
+    /* The choice of the last time is there again. */
+    await ann.waitForSelector('#group-open'); assert.equal(await ann.inputValue('#group-name'), 'Ann'); await ann.click('#group-open'); await ann.waitForSelector('#room-code'); assert.match(await ann.textContent('.fits'), /Blood and lymph/); assert.deepEqual(await ben.scores(), {}, 'it does not count anywhere');
+  },
+  async 'a room that is gone, and a server that is away'(w) {
+    const p = await device(w), q = doctor(w.base, 'Guest'); await p.go('group'); await p.waitForSelector('#group-name'); await p.fill('#group-name', 'Ann'); await p.click('#group-open'); await p.waitForSelector('#room-code'); const code = await p.textContent('#room-code'); await q.sit(code); await p.waitForFunction(() => document.querySelectorAll('.seats li').length === 2);
+    await w.stop(); await p.waitForFunction(() => /connection is lost/.test(document.getElementById('group-lost').textContent)); assert.equal(await p.locator('.seats li').count(), 2, 'the table stays on show'); await w.again(); await p.waitForFunction(() => document.getElementById('group-lost').textContent === '');
+    await w.sql('delete from rooms'); await p.waitForSelector('#group-open'); assert.match(await p.textContent('#group-note'), /closed, or you were away too long/); assert.equal(await p.inputValue('#group-code'), code); await p.click('#group-join'); await p.waitForFunction(() => /no room with that code/.test(document.getElementById('group-note').textContent));
+    /* Off to another page and back: the seat is still there. */
+    await p.click('#group-open'); await p.waitForSelector('#room-code'); const next = await p.textContent('#room-code'); await p.click('#mode-daily'); await p.waitForSelector('#rounds-start'); await p.click('#mode-group'); await p.waitForFunction(c => (document.getElementById('room-code') || {}).textContent === c, next); assert.equal((await inside(w, next)).seats.length, 1);
+  },
 };
 
 /* ---------- run ---------- */
 
 let bad = 0, n = 0;
+const share = /^(\d)\/(\d)$/.exec(only);
 for (const [kind, tests] of [['server', server], ['pages', pages]]) {
   if (part && part !== kind) continue;
-  for (const [name, f] of Object.entries(tests)) {
-    if (!name.includes(only)) continue;
+  for (const [i, [name, f]] of Object.entries(tests).entries()) {
+    if (share ? i % share[2] !== share[1] - 1 : !name.includes(only)) continue;
     n++;
     const url = db.make(), pool = new pg.Pool({ connectionString: url, max: 1 }), w = { url, sql: async (q, v) => (await pool.query(q, v)).rows };
     pool.on('error', () => {});

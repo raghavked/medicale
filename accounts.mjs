@@ -4,6 +4,7 @@
      GET  board?period=      a leaderboard: of a day (d-2026-12-24), of a week (w- and its Monday) or of all time (all)
      GET  counts?of=a,b      how often players gave each answer to these Grand Rounds questions
      POST join, enter, recover, leave, save, rename, password, code, remove, vote, report      JSON in, JSON out
+     and the group rounds, which are in rooms.mjs
 
    A player signs in with a name and a password. The site has no way to send mail, so nobody is asked for an address, and a
    recovery code, shown once, stands in for the usual "forgot my password" mail. */
@@ -12,9 +13,10 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { promisify } from 'node:util';
 import { gzip } from 'node:zlib';
+import { rooms } from './rooms.mjs';
 const Core = createRequire(import.meta.url)('./site/js/core.js');
 
-const STAY = 180, TOP = 50, LONGEST = 1.5e6, MOST = 60000, TABLES = ['players', 'sessions', 'scores', 'votes', 'reports', 'tries', 'about'];
+const STAY = 180, TOP = 50, LONGEST = 1.5e6, MOST = 60000, TABLES = ['players', 'sessions', 'scores', 'votes', 'reports', 'tries', 'about'], NEWER = ['rooms', 'seats'];
 const fail = (status, code) => Object.assign(new Error(code), { status, code });
 const sha = s => createHash('sha256').update(s).digest('base64url');
 
@@ -59,8 +61,8 @@ const codeHash = raw => sha('code ' + String(raw || '').slice(0, 100).toUpperCas
 
 /* A fresh copy that holds nothing but what the page writes. What a browser sends may be anything, and its clock may be wrong: what
    seems to come from the future happened now, and a setting made then gives way to every other. */
-const GAMES = new Set(Core.GAMES.map(g => g.key)), pairs = x => x && typeof x === 'object' && !Array.isArray(x) ? Object.entries(x) : [];
-const between = (x, lo, hi) => typeof x === 'number' && x >= lo && x <= hi, whole = (x, hi) => Number.isInteger(x) && Math.abs(x) <= hi, isId = s => /^[a-z0-9]{4,8}$/.test(s);
+const GAMES = new Set(Core.GAMES.map(g => g.key)), LISTS = new Set([...GAMES, 'calls']), pairs = x => x && typeof x === 'object' && !Array.isArray(x) ? Object.entries(x) : [];
+const between = (x, lo, hi) => typeof x === 'number' && x >= lo && x <= hi, whole = (x, hi) => Number.isInteger(x) && Math.abs(x) <= hi, isId = s => /^[a-z0-9]{4,12}$/.test(s);
 const isDay = s => /^20\d\d-\d\d-\d\d$/.test(s) && !isNaN(Date.parse(s));
 function clean(r) {
   if (!r || r.v !== 2) throw fail(400, 'bad-record');
@@ -70,7 +72,7 @@ function clean(r) {
     const one = (out.days[day] || (out.days[day] = {}))[g] = { s: Math.round(x.s), at: x.at };
     if (x.d !== undefined && JSON.stringify(x.d).length < 4000) one.d = x.d;
   }
-  for (const [g, ids] of pairs(r.seen)) if (GAMES.has(g)) for (const [id, t] of pairs(ids)) if (isId(id) && sane(t)) (out.seen[g] || (out.seen[g] = {}))[id] = when(t);
+  for (const [g, ids] of pairs(r.seen)) if (LISTS.has(g)) for (const [id, t] of pairs(ids)) if (isId(id) && sane(t)) (out.seen[g] || (out.seen[g] = {}))[id] = when(t);
   for (const [id, t] of pairs(r.topic)) if (isId(id) && Array.isArray(t) && t.length === 3 && t.every(sane)) out.topic[id] = [t[0], t[1], when(t[2])];
   const tally = x => Object.fromEntries(pairs(x).filter(([k, v]) => /^[a-z]{2,12}$/.test(k) && Array.isArray(v) && between(v[0], 0, 1e7) && between(v[1], 0, 1e7)).slice(0, 60).map(([k, v]) => [k, [v[0], v[1]]]));
   for (const [dev, s] of pairs(r.stat).slice(0, 300)) if (/^[a-z0-9]{1,12}$/.test(dev) && s && between(s.n, 0, 1e7) && between(s.pts, 0, 100 * s.n)) out.stat[dev] = { pts: s.pts, n: s.n, sys: tally(s.sys), d: tally(s.d) };
@@ -104,8 +106,10 @@ export function accounts({ url, published = false, preview = false, log = consol
     const { default: pg } = await import('pg'), made = new pg.Pool({ connectionString: url, max: 5, idleTimeoutMillis: 20000, connectionTimeoutMillis: 8000, query_timeout: 8000 });
     made.on('error', () => {}); made.on('connect', c => c.on('error', () => {}));
     try {
-      const there = async () => (await made.query('select count(*)::int as n from information_schema.tables where table_schema = \'public\' and table_name = any($1)', [TABLES])).rows[0].n === TABLES.length;
-      if (!await twice(there)) {
+      const { rows } = await twice(() => made.query('select table_name as name from information_schema.tables where table_schema = \'public\''));
+      const without = list => list.some(t => !rows.some(r => r.name === t));
+      if (published && !without(TABLES)) { if (without(NEWER)) log.error('Group rounds are off: the live database has not got their tables yet. Press Run once in the Replit workspace, then publish again'); }
+      else if (without([...TABLES, ...NEWER])) {
         if (published) throw Object.assign(new Error('the live database has no tables yet. Press Run once in the Replit workspace, then publish again'), { lasting: true });
         await made.query(readFileSync(new URL('./tables.sql', import.meta.url), 'utf8'));
         log.log('Accounts: made the tables');
@@ -348,6 +352,9 @@ export function accounts({ url, published = false, preview = false, log = consol
     ballot = { day: now, prompts: list };
     return list;
   }
+
+  const group = rooms({ ask, together, limited, from, fail, nameOf, face });
+  Object.assign(GET, group.GET); Object.assign(POST, group.POST);
 
   /* ---------- one request ---------- */
 

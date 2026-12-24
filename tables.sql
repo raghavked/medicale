@@ -1,5 +1,6 @@
--- Accounts, scores and answer counts. accounts.mjs runs this file when the database is still empty.
--- On Replit that happens in the workspace, on the first Run. Publishing then gives the live database the same tables.
+-- The whole database: accounts, scores, answer counts and group rounds. accounts.mjs runs this file when a table is missing.
+-- On Replit that happens in the workspace, on Run. Publishing then gives the live database the same tables.
+-- It can be run by hand as often as you like: whatever is there already stays as it is.
 
 create table if not exists players (
   id text primary key,
@@ -45,6 +46,19 @@ create table if not exists reports (       -- "this should count": answers that 
   text text not null,
   at timestamptz not null default now(),
   primary key (player, item)
+);
+
+create table if not exists rooms (         -- group rounds: friends who play Grand Rounds together (rooms.mjs). A room is gone after six quiet hours
+  code text primary key,                   -- four letters that friends pass on
+  state text not null,                     -- the seats, the question, what has been said and who holds the pager
+  v integer not null default 1,            -- goes up whenever the state changes
+  at timestamptz not null default now()
+);
+create table if not exists seats (         -- whose page is open. It is written every few seconds, so it is not part of the state
+  room text not null references rooms (code) on delete cascade,
+  seat text not null,
+  seen timestamptz not null default now(),
+  primary key (room, seat)
 );
 
 create table if not exists tries (         -- slows down guessing; every row lives for a quarter of an hour

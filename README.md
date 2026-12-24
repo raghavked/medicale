@@ -1,14 +1,16 @@
 # Medicale
 
-Eight short USMLE Step 1 puzzles a day in a pixel-art hospital. Everyone gets the same eight, and every game also has free, endless practice by deck, organ system, unit, subject and yield.
+Ten short USMLE Step 1 puzzles a day in a pixel-art hospital. Everyone gets the same ten, and every game also has free, endless practice by deck, organ system, unit, subject and yield. Grand Rounds can also be played live with friends.
 
 | Game | What you do |
 | --- | --- |
 | On Call | Ten quick questions from the ward |
 | Grand Rounds | Name the correct answer that the fewest players will think of |
 | Workup | Reach the diagnosis with as few clues as possible |
+| Dictation | Find the missing word of a note, letter by letter |
 | Tetrads | Sort sixteen terms into four groups |
 | Crossmatch | A small medical crossword |
+| Referral | Get from one topic to another through the facts they share, in as few steps as possible |
 | Assay | Find the hidden drug, microbe or disease by comparing its traits |
 | Localize | Put the lesion where the findings point |
 | Cascade | Put the steps in order |
@@ -21,7 +23,13 @@ Eight short USMLE Step 1 puzzles a day in a pixel-art hospital. Everyone gets th
 
 There is nothing to configure and no key to paste. The site reads the address of Replit's Postgres database from `DATABASE_URL`, which Replit sets by itself. If the log says `There is no DATABASE_URL`, open the Database tool once and press Run again.
 
-After changes on GitHub, pull them in Replit's Git tool and publish again. The development database and the live one hold separate players.
+After changes on GitHub, pull them in Replit's Git tool, press **Run** once, and then publish again. Run comes first because it adds new tables to the development database, and publishing passes them on to the live one. The two databases hold separate players.
+
+## Group rounds
+
+Under Grand Rounds, **Group** opens a private room for 2 to 12 players. Friends come in with a link or a four-letter code, and nobody needs an account. The host picks the deck, system or unit. Whoever holds the pager names an answer that nobody has said yet and passes it on. When it goes off, its holder loses a cup of coffee, and the last one awake wins.
+
+Rooms live in the database and are deleted after six quiet hours. They do not count toward ranks or the leaderboard. To try a match alone, open the site in two tabs: each tab is a player of its own.
 
 ## Accounts
 
@@ -34,11 +42,15 @@ A player signs in with a name and a password. The site sends no mail and asks fo
 | `scores` | one row per player for every day and week, and one for all time |
 | `votes` | which answers players gave in Grand Rounds |
 | `reports` | answers that players think should count. Read them in Replit's Database tool |
-| `tries` | failed sign-ins of the last quarter of an hour |
+| `rooms`, `seats` | the open group rounds, and who is at the table |
+| `tries` | failed sign-ins and wrong room codes of the last quarter of an hour |
+| `about` | the version of these tables |
+
+`tables.sql` holds the SQL for all of them. The site runs it by itself on the first Run, so there is nothing to do. To make the tables by hand, paste the file into the Database tool under **My Data**, **SQL console**.
 
 Scores are counted in the browser. The server checks that they are possible, not that they were earned.
 
-Without a database everything still works, and each record stays in the player's own browser.
+Without a database everything but the group rounds still works, and each record stays in the player's own browser.
 
 ## Run it on your own computer
 
@@ -50,7 +62,7 @@ npm install
 npm start
 ```
 
-The site is then on http://localhost:5000. Set `DATABASE_URL` to a Postgres database to have accounts.
+The site is then on http://localhost:5000. Set `DATABASE_URL` to a Postgres database to have accounts and group rounds.
 
 ## Change the questions
 
@@ -74,11 +86,13 @@ fills the calendar of shared puzzles (`site/daily/`) for a year. Weeks that exis
 npm test
 ```
 
-checks that no question comes back within the calendar, tries every part of the accounts against a throwaway Postgres, and plays every game in a browser at desktop and phone size. It needs Playwright and the Postgres programs.
+checks that no question comes back within the calendar, tries every part of the accounts and the group rounds against a throwaway Postgres, and plays every game in a browser at desktop and phone size. It needs Playwright and the Postgres programs.
 
 ## Sources
 
 The list of topics follows the public USMLE Step 1 content outline. Facts were written from, and cite, OpenStax textbooks (CC BY-NC-SA 4.0), Wikipedia (CC BY-SA 4.0), MeSH (National Library of Medicine), the NCI Thesaurus (CC BY 4.0), the Disease Ontology (CC0) and the Human Phenotype Ontology. The wording is the site's own. Nothing was copied from First Aid, Boards & Beyond, Pathoma, Sketchy, UWorld, AnKing or official practice questions; their names only label study filters.
+
+The words that Dictation accepts come from SCOWL, the Spell Checker Oriented Word Lists by Kevin Atkinson. Its copyright notice is in `site/english-copyright.txt`.
 
 Questions were written and checked by AI. No doctor has reviewed them, so treat the site as practice and not as medical advice.
 

@@ -6,7 +6,7 @@
 Needs the source index (tools/bank/index_sources.py), against which every fact is checked and which names the sources."""
 import collections, glob, json, multiprocessing, os, re, subprocess, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bank'))
-import check
+import check, mentions
 from check import norm, ROOT
 
 OUT = f'{ROOT}/site/bank'
@@ -131,6 +131,13 @@ for kind, items in bank.items():
         first.setdefault(x['i'], x)
     bank[kind] = list(first.values())
 
+# What the facts of a topic say of others: the words that Dictation leaves out, and the ways from topic to topic of Referral.
+links, gaps = mentions.scan(bank['cards'])
+net = mentions.network(links)
+for c in bank['cards']:
+    if c['i'] in gaps:
+        c['g'] = gaps[c['i']]
+
 # One file per kind and system. An item filed under two systems is in both files, so that a filter needs only the files of its systems.
 for f in glob.glob(f'{OUT}/*.json'):
     os.remove(f)
@@ -145,10 +152,10 @@ for kind, items in bank.items():
     rows = {}
     for x in items:
         k = (tuple(sorted(unit_no[u] for u in x['u'])), sum(1 << subj.index(d) for d in x['d']), x['y'])
-        n = rows.setdefault(k, [0, 0, 0, 0, 0])
-        for j, v in enumerate([1, len(x['f']), len(x.get('c', [])), len(x['f']) if 'z' in x else 0, int(x.get('v', ['Varies'] * 2).count('Varies') < 2)] if kind == 'cards' else [1, 0, 0, 0, 0]):
+        n = rows.setdefault(k, [0] * 7)
+        for j, v in enumerate([1, len(x['f']), len(x.get('c', [])), len(x['f']) if 'z' in x else 0, int(x.get('v', ['Varies'] * 2).count('Varies') < 2), len(x.get('g', [])), int(x['i'] in net)] if kind == 'cards' else [1]):
             n[j] += v
-    # [units, subjects as bits, yield, entries, facts, cases, crossword clues, trait lines]
+    # [units, subjects as bits, yield, entries, facts, cases, crossword clues, trait lines, facts with a gap, topics on the net of links]
     count[kind] = [[list(k[0]), k[1], k[2], *(n if kind == 'cards' else n[:1])] for k, n in rows.items()]
 
 names = [[c['i'], c['n'], c['a'], c['k'], [unit_no[u] for u in c['u']]] for c in bank['cards']]
@@ -174,6 +181,31 @@ for key, (label, kind) in decks.items():
 write('traits', traits)
 write('maps', MAPS)
 
+# The net of links: near[a] holds 24 * b + the number of the fact, and 12 more if that fact is b's, for every b after a. The facts
+# themselves are split over sixteen small files by the topic they belong to, because a player needs only a handful of them:
+# [text, sources, {the other topic: where the text names it}].
+order = {c['i']: k for k, c in enumerate(c for c in bank['cards'] if c['i'] in net)}
+near, lines = [[] for _ in order], [{} for _ in range(16)]
+for c in bank['cards']:
+    a = order.get(c['i'])
+    for i, (whose, bit, _, start, end) in links.get(c['i'], {}).items() if a is not None else ():
+        if order.get(i, -1) > a:
+            mine = whose == c['i']
+            near[a].append(24 * order[i] + bit + (0 if mine else 12))
+            _, text, from_ = seen[whose]['f'][bit]
+            lines[order[whose] % 16].setdefault(f'{order[whose]}:{bit}', [text, [seen[whose]['s'][k] for k in from_], {}])[2][order[i] if mine else a] = [start, end]
+KINDS = ['dx', 'drug', 'bug', 'body', 'mol', 'sign', 'idea']
+write('links', {'ids': ''.join(order), 'kinds': ''.join(str(KINDS.index(seen[i]['k'])) for i in order), 'names': [seen[i]['n'] for i in order], 'near': near})
+for k, part in enumerate(lines):
+    write(f'lines-{k}', part)
+
+# What may be typed as a guess in Dictation: everyday words and every word of the bank, by length.
+said = ' '.join(x for kind in bank for r in bank[kind] for x in [r['w'], r.get('n', ''), r.get('q', ''), *r.get('a', []), *r.get('o', [])] + [f[1] for f in r.get('f', [])] if isinstance(x, str))
+said += ' '.join(x for r in bank['rounds'] for _, n, al in r['a'] for x in [n, *al])
+said += ' '.join(l for l in open(f'{ROOT}/content/english.txt', encoding='utf8') if l[0] != '#')
+spelled = {w for w in re.findall(r"[^\W\d_]+", said.lower()) if re.fullmatch('[a-z]{%d,%d}' % (mentions.SHORT, mentions.LONG), w)}
+write('spell', {n: ' '.join(sorted(w for w in spelled if len(w) == n)) for n in range(mentions.SHORT, mentions.LONG + 1)})
+
 # Every real term in the bank: a real word is never "corrected" into another when an answer is typed.
 terms = {norm(x) for r in bank['rounds'] for _, n, al in r['a'] for x in [n, *al]} | {norm(x) for _, n, al, *_ in names for x in [n, *al]}
 same, kinds = [], []
@@ -198,7 +230,7 @@ write('words', {'terms': sorted(t for t in terms if t), 'words': sorted(loose - 
 facts = sum(len(c['f']) for c in bank['cards'])
 totals = {'topics': len(bank['cards']), 'facts': facts, 'cases': sum(len(c.get('c', [])) for c in bank['cards']), 'lessons': sum(len(v) for v in bank.values()), 'calls': len(bank['calls']),
           'prompts': len(bank['rounds']), 'answers': sum(len(r['a']) for r in bank['rounds']), 'boards': len(bank['tetrads']), 'groups': 4 * len(bank['tetrads']), 'sequences': len(bank['cascade']), 'steps': sum(len(r['o']) for r in bank['cascade']),
-          'lesions': len(bank['localize']), 'maps': len(MAPS), 'traits': sum(len(t['rows']) * len(t['cols']) for t in traits.values()), 'read': share}
+          'lesions': len(bank['localize']), 'maps': len(MAPS), 'traits': sum(len(t['rows']) * len(t['cols']) for t in traits.values()), 'gaps': sum(map(len, gaps.values())), 'links': sum(map(len, near)), 'read': share}
 write('index', {'systems': [{'key': s['key'], 'name': s['name'], 'share': s['share'], 'units': [[u['key'], u['name']] for u in s['units']]} for s in outline['systems']], 'unit': list(unit_no), 'subjects': subj, 'count': count, 'totals': totals})
 subprocess.run(['node', f'{ROOT}/tools/words.mjs'], check=True)
 weight = sum(os.path.getsize(f) for f in glob.glob(f'{OUT}/*.json'))

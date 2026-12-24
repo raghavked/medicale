@@ -1,4 +1,4 @@
-/* Medicale: the eight games.
+/* Medicale: the ten games.
 
    Each game is {how, play(el, round), recap(round, detail)}.
      round.items        what to play
@@ -618,5 +618,133 @@ const cascade = {
   },
 };
 
-return { oncall, rounds, workup, tetrads, crossmatch, assay, localize, cascade };
+/* ================= Dictation ================= */
+
+const READ = [100, 90, 75, 60, 45, 30], KEYS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'], MARKS = ['gone', 'ring', 'stamp'], SPOKEN = ['not in it', 'elsewhere', 'in place'];
+/* How each letter of a guess stands: 2 in its place, 1 elsewhere in the word, 0 not in it. A letter the word holds once is marked once. */
+function proof(guess, word) {
+  const out = [...guess].map((l, i) => l === word[i] ? 2 : 0), spare = [...word].filter((_, i) => !out[i]);
+  return out.map((m, i) => { const k = m ? -1 : spare.indexOf(guess[i]); if (k < 0) return m; spare.splice(k, 1); return 1; });
+}
+const aloud = (guess, word) => proof(guess, word).map((m, i) => `${guess[i].toUpperCase()} ${SPOKEN[m]}`).join(', ');
+const proofs = (tries, word) => h('ol.proofs', { 'aria-label': 'Your tries' }, tries.map(t => { const m = proof(t, word); return h('li', { 'aria-label': aloud(t, word) }, [...t].map((l, i) => h('span', { class: MARKS[m[i]], 'aria-hidden': 'true' }, l))); }));
+const heard = n => n ? `Read on the ${['first', 'second', 'third', 'fourth', 'fifth', 'last'][n - 1]} try.` : 'This word stayed unread.';
+const dictation = {
+  how: ['Each note is a fact about its topic with one word missing. Type a word of that length.', 'A stamped letter is in its place, a ringed one belongs elsewhere in the word, a struck one is not in it.', 'You have six tries for a word. The fewer you need, the more it scores.'],
+  play(el, r) {
+    const st = r.saved || { i: 0, tries: [], done: [] };
+    const cur = () => r.items[st.i], word = () => cur().a.toLowerCase(), over = () => st.done.length > st.i;
+    let typed = '', gap, note;
+    const keys = e => {
+      if (over() || e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+      if (/^[a-z]$/i.test(e.key)) put(e.key.toLowerCase());
+      else if (e.key === 'Backspace') put('');
+      else if (e.key === 'Enter' && !e.target.closest('button,a,summary')) send();
+      else return;
+      e.preventDefault();
+    };
+    document.addEventListener('keydown', keys);
+    r.leave = () => document.removeEventListener('keydown', keys);
+    draw(false);
+    function draw(fresh) {
+      const it = cur(), w = word(), done = over(), best = {};
+      for (const t of st.tries) proof(t, w).forEach((m, k) => { best[t[k]] = Math.max(best[t[k]] || 0, m); });
+      gap = h('span.gap'); note = h('p.note', { 'aria-live': 'polite' });
+      /* The keys never take the focus, so that Enter on a real keyboard always sends the word. */
+      const press = (id, act, label, cls, text) => h('button.key', { id: 'key-' + id, class: cls, 'aria-label': label, onpointerdown: e => e.preventDefault(), onmousedown: e => e.preventDefault(), onclick: act }, text);
+      const key = l => press(l, () => put(l), l.toUpperCase() + (l in best ? ', ' + SPOKEN[best[l]] : ''), l in best ? MARKS[best[l]] : '', l);
+      mount(el, r.items.length > 1 ? pips(r, { picks: st.done, i: st.i }, 'Notes so far', ([n]) => ({ class: n ? n < 4 ? 'good' : 'half' : 'bad', 'aria-label': heard(n) })) : null,
+        h('div.memo', { class: fresh ? 'fresh' : '' }, h('h2#memo-topic', it.t), h('p', it.q[0], done ? h('mark', it.a) : gap, it.q[1])),
+        st.tries.length ? proofs(st.tries, w) : null,
+        done ? h('div.after-answer', h('p.verdict', { class: st.done[st.i][0] ? 'good' : 'bad' }, heard(st.done[st.i][0])), why(it), h('button.big#memo-next', { onclick: next }, 'Next note'))
+          : [note, h('div.row', lives(READ.length - st.tries.length, 'tries left', READ.length), h('button.quiet#memo-quit', { onclick: () => finish(0) }, 'Give up on this word')),
+            h('div.dock', h('div.keypad', KEYS.map((row, n) => h('div', n === 2 ? press('send', send, 'Check the word', 'end', 'Check') : null, [...row].map(key), n === 2 ? press('erase', () => put(''), 'Erase the last letter', 'end', icon('left')) : null))))]);
+      if (done) el.querySelector('#memo-next').focus({ preventScroll: true }); else fill();
+    }
+    /* The gap in the sentence shows what is being typed, and what is known already where nothing is typed yet. */
+    function fill() {
+      const w = word(), known = [...w].map((l, i) => st.tries.some(t => t[i] === l) ? l : '');
+      gap.setAttribute('role', 'img'); gap.setAttribute('aria-label', `missing word of ${w.length} letters${known.some(Boolean) ? ', known so far: ' + known.map(l => l || 'blank').join(' ') : ''}${typed ? '. Typed: ' + [...typed].join(' ') : ''}`);
+      mount(gap, known.map((l, i) => h('span', { class: typed[i] ? 'typed' : l ? 'known' : i === typed.length ? 'next' : '' }, typed[i] || l)));
+    }
+    function put(l) {
+      typed = l ? (typed + l).slice(0, word().length) : typed.slice(0, -1); note.textContent = ''; fill();
+      /* On a phone the keys can lie over the note. Whoever types wants to see it. */
+      const g = gap.getBoundingClientRect(); if (g.top < 0 || g.bottom > Math.min(innerHeight, el.querySelector('.dock').getBoundingClientRect().top)) toStage(el);
+    }
+    function send() {
+      const w = word(), t = typed, no = text => { note.textContent = text; shake(gap); };
+      if (t.length < w.length) return no(`The word has ${w.length} letters.`);
+      if (st.tries.includes(t)) return no('You tried that word already.');
+      if (t !== w && !r.words[w.length].has(t)) return no('That is not in the word list. It does not count as a try.');
+      st.tries.push(t); typed = '';
+      if (t === w) return finish(st.tries.length);
+      if (st.tries.length === READ.length) return finish(0);
+      r.save(st); r.react('think'); draw(false);
+      say(aloud(t, w));
+    }
+    function finish(n) {
+      st.done.push([n, st.tries]); r.react(n ? 'cheer' : 'oops');
+      if (st.i < r.items.length - 1) { r.save(st); say(`${heard(n)} The word is ${cur().a}.`); draw(false); return intoView(el.querySelector('.after-answer')); }
+      r.leave();
+      const got = st.done.map(([k]) => k ? READ[k - 1] : 0);
+      r.done(Math.round(got.reduce((a, b) => a + b, 0) / got.length), st.done, r.items.map((it, i) => mark(it, got[i] / 100, 'dictation')));
+    }
+    function next() { st.i++; st.tries = []; typed = ''; r.save(st); r.react('idle'); draw(true); focusOn(el.querySelector('#memo-topic')); toStage(el); }
+  },
+  recap(r, d) {
+    return h('div.recap.memos', r.items.map((it, i) => { const [n, tries] = d[i] || [0, []]; return h('section', h('div.memo', h('h2', it.t), h('p', it.q[0], h('mark', it.a), it.q[1])), h('p.found', heard(n)), tries.length ? proofs(tries, it.a.toLowerCase()) : null, why(it)); }));
+  },
+};
+
+/* ================= Referral ================= */
+
+const KIND = ['Disease', 'Drug', 'Organism', 'Structure', 'Molecule', 'Finding', 'Term'], DETOUR = 15;
+/* The fact that joins two places, with the words that lead over marked in it. It is fetched when it is needed. */
+function joint(r, a, b, open) {
+  const [whose, bit] = r.net.near[a].get(b), box = h('div.joint', h('p', '…'));
+  r.line(whose, bit).then(([text, from, spots]) => { const [x, y] = spots[whose === a ? b : a] || [0, 0]; mount(box, h('p', h('b', r.net.names[whose] + ': '), text.slice(0, x), y ? h('mark', text.slice(x, y)) : null, text.slice(y)), open ? sources(from) : null); })
+    .catch(() => mount(box, h('p', 'This fact did not load. The way counts all the same.')));
+  return box;
+}
+const trail = (r, places) => h('ol.trail', places.map((a, k) => h('li', h('b', r.net.names[a]), k < places.length - 1 ? joint(r, a, places[k + 1], true) : null)));
+const referral = {
+  how: ['Every door leads to a topic that shares a fact with the one you are in. Go through and you read that fact.', 'Reach the goal in as few steps as you can. At every place at least one way leads nearer.', `The shortest way scores 100, each step more costs ${DETOUR}. Going back is a step too. After ${Deal.SPARE} steps too many it is over.`],
+  play(el, r) {
+    const it = one(r), { net } = r, goal = net.at.get(it.i), far = Deal.stepsTo(net, goal), best = far[net.at.get(it.from)], most = best + Deal.SPARE;
+    const st = r.saved && r.saved.path.every(i => net.at.has(i)) ? r.saved : { path: [it.from], log: [] }, place = k => net.at.get(st.path[st.path.length - k]);
+    let ways = [];
+    const keys = e => { const b = ways['12345678'.indexOf(e.key)]; if (b && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); b.click(); } };
+    document.addEventListener('keydown', keys);
+    r.leave = () => document.removeEventListener('keydown', keys);
+    draw(false);
+    function draw(moved) {
+      const here = place(1), back = st.path.length > 1 ? place(2) : null, left = far[here], last = st.log[st.log.length - 1];
+      ways = Deal.doors(net, here, far, it.seed, back).map((b, k) => h('button.way', { id: 'way-' + (k + 1), class: `k${net.kinds[b]}${b === goal ? ' goal' : ''}`, onclick: () => go(b) }, h('kbd', { 'aria-hidden': 'true' }, String(k + 1)), h('span', h('b', net.names[b]), h('small', b === goal ? 'The goal' : KIND[net.kinds[b]]))));
+      mount(el, h('div.aim', h('span', 'Goal'), h('b', it.t), h('p', it.q)),
+        h('ol.pips', { 'aria-label': `${st.log.length} of ${most} steps used` }, Array.from({ length: most }, (_, i) => h('li', { class: i < st.log.length ? st.log[i] > 0 ? 'good' : st.log[i] ? 'bad' : 'half' : i === st.log.length ? 'now' : '' }))),
+        h('div.spot', { class: moved ? 'fresh' : '' }, back === null ? h('p.lead-in', 'You start at') : [joint(r, back, here), h('p.lead-in', 'Now you are at')], h('h2#here', net.names[here]),
+          h('p.left-to-go', back === null ? '' : last > 0 ? 'Nearer. ' : last ? 'Farther away. ' : 'No nearer. ', `The goal is ${plural(left, 'step')} from here.`)),
+        h('div.ways', { role: 'group', 'aria-labelledby': 'here' }, ways),
+        back === null ? null : h('button.quiet#way-back', { onclick: () => go(back) }, icon('left'), `Back to ${net.names[back]}`));
+    }
+    function go(b) {
+      const step = Math.sign(far[place(1)] - far[b]);
+      st.path.push(net.id(b)); st.log.push(step);
+      if (b === goal) return over(100 - DETOUR * (st.log.length - best));
+      if (most - st.log.length < far[b]) return over(0);
+      r.save(st); r.react(step > 0 ? 'idle' : 'think'); draw(true);
+      say(`${net.names[b]}. ${step > 0 ? 'Nearer.' : step ? 'Farther away.' : 'No nearer.'}`); focusOn(el.querySelector('#here')); toStage(el);
+    }
+    function over(s) { r.leave(); r.react(s ? 'cheer' : 'oops'); r.done(s, [s ? 1 : 0, st.path, st.log], [mark(it, s / 100, 'referral')]); }
+  },
+  recap(r, [won, path, log]) {
+    const it = one(r), { net } = r, goal = net.at.get(it.i), far = Deal.stepsTo(net, goal), way = [net.at.get(it.from)], mine = path.map(i => net.at.get(i)).filter(a => a !== undefined), best = far[way[0]];
+    while (way[way.length - 1] !== goal) { const a = way[way.length - 1]; way.push(Deal.doors(net, a, far, it.seed).find(b => far[b] < far[a])); }
+    return h('div.recap', h('h2.answer-line', it.t), h('p.found', !won ? 'Not reached this time.' : log.length > best ? `Reached in ${log.length} steps. The shortest way takes ${best}.` : `Reached in ${plural(best, 'step')}. There is no shorter way.`), why(it),
+      h('h2', 'Your way'), trail(r, mine), won && log.length === best ? null : [h('h2', 'A shortest way'), trail(r, way)]);
+  },
+};
+
+return { oncall, rounds, workup, dictation, tetrads, crossmatch, referral, assay, localize, cascade };
 })();

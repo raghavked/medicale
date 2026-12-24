@@ -11,8 +11,10 @@ const GAMES = [
   { key: 'oncall', name: 'On Call', line: 'Ten quick pages from the ward.', unit: 'question', per: 10 },
   { key: 'rounds', name: 'Grand Rounds', line: 'Name one. The rarer your answer, the higher it ranks.', unit: 'prompt', per: 5 },
   { key: 'workup', name: 'Workup', line: 'One patient, one clue at a time.', unit: 'case', per: 1 },
+  { key: 'dictation', name: 'Dictation', line: 'A word of the note is unreadable. Find it letter by letter.', unit: 'note', per: 3 },
   { key: 'tetrads', name: 'Tetrads', line: 'Sort sixteen tiles into four groups.', unit: 'board', per: 1 },
   { key: 'crossmatch', name: 'Crossmatch', line: 'A small medical crossword.', unit: 'clue', per: 10 },
+  { key: 'referral', name: 'Referral', line: 'From one topic to another, in as few steps as you can.', unit: 'route', per: 1 },
   { key: 'assay', name: 'Assay', line: 'Test a guess and see which traits match.', unit: 'sample', per: 1 },
   { key: 'localize', name: 'Localize', line: 'Where is the lesion? Higher or lower.', unit: 'lesion', per: 1 },
   { key: 'cascade', name: 'Cascade', line: 'Put the steps in order.', unit: 'sequence', per: 1 },
@@ -215,10 +217,14 @@ function thesaurus({ same = [], kinds = [] } = {}) {
 
 /* names: [[name, alias, ...], ...]. lexicon: every known term, so a real word is never "corrected" into another. */
 function matcher(names, lexicon) {
-  const exact = new Map(), known = [];
+  const whole = new Map(), exact = new Map(), known = [];
+  /* A name typed just as it is listed means that answer, whatever else its words may lead to: Cushing disease is not Cushing syndrome.
+     What an answer is called goes before what another one is also called. */
+  const write = (n, i) => { const at = norm(n); if (at && !whole.has(at)) whole.set(at, i); };
+  names.forEach((list, i) => write(list[0], i)); names.forEach((list, i) => list.forEach(n => write(n, i)));
   const learn = (n, i, listed) => {
     const w = words(n), key = squash(w), kept = core(w), brief = squash(kept.filter(x => !SOFT.has(x)));
-    if (key && !exact.has(key)) exact.set(key, i);
+    if (key && !exact.has(key) && !/^syndrome [a-z]$/.test(norm(n))) exact.set(key, i);   /* "x" alone is not syndrome X */
     else if (!listed) return;
     known.push({ i, w, key, brief, listed, kept: new Set(kept), bag: bagOf(kept), ones: ones(w) });
   };
@@ -229,6 +235,7 @@ function matcher(names, lexicon) {
   return function match(text) {
     const w = words(text);
     if (!w.length) return { kind: 'empty' };
+    if (whole.has(norm(text))) return { kind: 'hit', i: whole.get(norm(text)) };
     const typed = squash(w), kept = core(w), bare = squash(kept), when = course(w);
     if (exact.has(typed)) return { kind: 'hit', i: exact.get(typed) };
     if (bare && exact.has(bare) && agree(when, runs[exact.get(bare)])) return { kind: 'hit', i: exact.get(bare) };
@@ -524,6 +531,7 @@ function trim(state, today) {
 }
 const pref = (state, key) => (state.prefs[key] || [])[1];
 const dayTotal = games => Object.values(games || {}).reduce((a, r) => a + r.s, 0);
+const figure = n => n.toLocaleString('en-US');
 const played = (days, k) => days[k] && Object.keys(days[k]).length > 0;
 function streak(days, today) {
   let k = played(days, today) ? today : addDays(today, -1), n = 0;
@@ -549,12 +557,14 @@ const SQUARES = {
   assay: d => d[2].map(n => n >= 1 ? GOOD : n >= 0.5 ? SOSO : BAD).join(''),
   localize: d => d[2].map(w => w > 0 ? '\u2B07\uFE0F' : w < 0 ? '\u2B06\uFE0F' : '\u2194\uFE0F').join('') + (d[0] ? GOOD : BAD),
   cascade: d => d[2].map(x => x >= 1 ? GOOD : x >= 0.5 ? SOSO : BAD).join(''),
+  dictation: d => d.map(([won, tries]) => !won ? BAD : tries.length < 4 ? GOOD : SOSO).join(''),
+  referral: d => d[2].map(x => x > 0 ? GOOD : x ? BAD : SOSO).join(''),
 };
 function squares(game, r) { try { return r.d ? SQUARES[game](r.d) : ''; } catch { return ''; } }
 function shareText(day, games, { site = '', rank = '' } = {}) {
   const done = GAMES.filter(g => games[g.key]);
   if (done.length === 1) return shareOne(done[0].key, day, games[done[0].key], { site });
-  return [`Medicale #${dayNumber(day)}: ${dayTotal(games)} of ${GAMES.length * 100}${rank ? ', ' + rank : ''}`, ...done.map(g => `${g.name} ${games[g.key].s} ${squares(g.key, games[g.key])}`.trim()), site].filter(Boolean).join('\n');
+  return [`Medicale #${dayNumber(day)}: ${figure(dayTotal(games))} of ${figure(GAMES.length * 100)}${rank ? ', ' + rank : ''}`, ...done.map(g => `${g.name} ${games[g.key].s} ${squares(g.key, games[g.key])}`.trim()), site].filter(Boolean).join('\n');
 }
 function shareOne(game, day, r, { site = '' } = {}) {
   const g = GAMES.find(x => x.key === game);
@@ -564,6 +574,6 @@ function shareOne(game, day, r, { site = '' } = {}) {
 return {
   GAMES, SUBJECTS, DECKS, RANKS, TIERS, LAUNCH, TRAIT, CASE, rankOf, career, dayKey, dayNumber, addDays, weekOf, tickOf, hash, rng, shuffle,
   norm, full, distance, matcher, lexiconOf, lexiconFrom, thesaurus, suggest, shareOf, points, average, layout, packGrid, unpackGrid,
-  passes, systemsOf, draw, drawParts, freshIn, emptyState, addMarks, totals, merge, newsIn, trim, pref, dayTotal, streak, bestStreak, squares, shareText, shareOne,
+  passes, systemsOf, draw, drawParts, freshIn, emptyState, addMarks, totals, merge, newsIn, trim, pref, dayTotal, figure, streak, bestStreak, squares, shareText, shareOne,
 };
 });
