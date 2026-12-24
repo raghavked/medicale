@@ -12,7 +12,7 @@ const results = day => Store.state.days[day] || {};
 const nextUp = () => G.find(g => !results(today)[g.key]);
 const underWay = key => Store.progress(today, key);
 const go = (to, label, cls = 'big', id) => h('a.' + cls, { href: '#' + to, id: id || 'go-' + to }, label);
-const me = (pose = 'idle') => ({ rank: Store.career().rank, look: Store.state.prefs.look || {}, pose });
+const me = (pose = 'idle') => ({ rank: Store.career().rank, look: Store.pref('look') || {}, pose });
 const top = (title, sub, extra) => h('section.top', h('div.wide', h('h1', title), sub ? h('p', sub) : null, extra));
 const sheet = (...kids) => h('section.sheet', h('div.wide', kids));
 const share = text => [h('button.quiet#share', { onclick: e => copy(text, e.currentTarget) }, 'Copy my result'),
@@ -68,13 +68,13 @@ async function equip(r) {
   if (r.game === 'rounds') {
     const w = await Bank.load('bank/words');
     lexicon = lexicon || Core.lexiconFrom(w);
-    Object.assign(r, { lexicon, code, clock: !!r.day || !Store.state.prefs.noclock, counts: {}, report: Store.canSave ? Store.report : null });
+    Object.assign(r, { lexicon, code, clock: !!r.day || !Store.pref('noclock'), counts: {}, report: Store.canSave ? Store.report : null });
     if (r.items.length) r.counts = await Promise.race([Store.counts(r.items.map(x => x.i)), new Promise(ok => setTimeout(ok, 2500, {}))]);
   }
   if (r.game === 'workup' || r.game === 'assay') {
     if (!names) {
       const [rows, ix] = await Promise.all([Bank.load('bank/names'), Bank.index()]);
-      names = rows.map(([id, n, al, k, u]) => ({ id, k, names: [n, ...al], u: u.map(i => ix.unit[i]) }));
+      names = rows.map(([id, n, al, k, u, see]) => ({ id, k, names: [n, ...al], see, u: u.map(i => ix.unit[i]) }));
       names.by = new Map(names.map(x => [x.id, x]));
     }
     r.options = (kind, rows) => names.filter(x => rows ? rows.has(x.id) : x.k === kind);
@@ -125,8 +125,8 @@ function score(r, s, d, stage, f, just) {
 
 /* ---------- practice ---------- */
 
-const saved = key => ({ deck: [], u: [], d: [], y: [], miss: false, ...((Store.state.prefs.f || {})[key] || {}) });
-const keep = (key, f) => Store.setPrefs({ f: { ...Store.state.prefs.f, [key]: f } });
+const saved = key => ({ deck: [], u: [], d: [], y: [], miss: false, ...Store.pref('f.' + key) });
+const keep = (key, f) => Store.setPref('f.' + key, f || null);
 function practice() {
   mount(main, top('Practice', 'Free and endless. Each game remembers its own choice of deck, system and unit.'),
     sheet(h('ol.lobby-list', G.map(g => { const f = saved(g.key); return h('li', h('a', { href: '#practice-' + g.key, id: 'practice-' + g.key }, pic('room-' + g.key), h('span', h('b', g.name), h('span', g.line), h('span.chosen', h('span', { 'data-chosen': g.key }, chosen(f)))))); }))));
@@ -157,7 +157,7 @@ async function practiceGame(key, mine) {
     const flip = (list, val) => list.includes(val) ? list.filter(v => v !== val) : [...list, val];
     const chip = (k, val, label, sub) => h('button.chip', { id: `f-${k}-${val}`, 'aria-pressed': String(f[k].includes(val)), onclick: e => { f[k] = flip(f[k], val); e.currentTarget.setAttribute('aria-pressed', String(f[k].includes(val))); set(); } }, label, sub ? h('small', sub) : null);
     const clear = h('button.quiet#f-clear', { onclick: () => { keep(key, undefined); setup(); } }, 'Clear the choices');
-    const toggles = key === 'rounds' ? h('fieldset', h('legend', 'Clock'), h('div.chips', h('button.chip#clock', { 'aria-pressed': String(!Store.state.prefs.noclock), onclick: e => { Store.setPrefs({ noclock: !Store.state.prefs.noclock }); e.currentTarget.setAttribute('aria-pressed', String(!Store.state.prefs.noclock)); } }, '25 seconds for each prompt'))) : null;
+    const toggles = key === 'rounds' ? h('fieldset', h('legend', 'Clock'), h('div.chips', h('button.chip#clock', { 'aria-pressed': String(!Store.pref('noclock')), onclick: e => { Store.setPref('noclock', !Store.pref('noclock')); e.currentTarget.setAttribute('aria-pressed', String(!Store.pref('noclock'))); } }, '25 seconds for each prompt'))) : null;
     mount(stage, h('div.go-line', line, h('div.row', start, clear)),
       h('fieldset', h('legend', 'Deck'), h('div.chips', Object.entries(Core.DECKS).map(([k, d]) => chip('deck', k, d.name, d.line)))),
       h('fieldset', h('legend', 'Organ system and unit'), h('div.systems', ix.systems.map(s => system(s, f, set, flip)))),
@@ -290,8 +290,8 @@ function account() {
 }
 /* Dress the doctor. */
 function wardrobe() {
-  const L = Art.LOOKS || {}, look = { ...L.start, ...Store.state.prefs.look }, big = pic('doctor', me('idle'), 'model');
-  const set = (k, v) => { look[k] = v; Store.setPrefs({ look: { ...look } }); Art.draw(big, me('cheer')); setTimeout(() => Art.draw(big, me()), 1200); };
+  const L = Art.LOOKS || {}, look = { ...L.start, ...Store.pref('look') }, big = pic('doctor', me('idle'), 'model');
+  const set = (k, v) => { look[k] = v; Store.setPref('look', { ...look }); Art.draw(big, me('cheer')); setTimeout(() => Art.draw(big, me()), 1200); };
   const row = (k, label, list) => list && list.length ? h('fieldset', h('legend', label), h('div.swatches', { role: 'group', 'aria-label': label }, list.map((x, i) => h('button.swatch', { id: `look-${k}-${i}`, 'aria-label': x.name || `${label} ${i + 1}`, 'aria-pressed': String((look[k] || 0) === i), onclick: e => { for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); set(k, i); } }, x.colour ? h('i', { style: { background: x.colour } }) : pic('face', { ...me(), look: { ...look, [k]: i } }))))) : null;
   const flag = (k, label) => h('button.chip', { id: 'look-' + k, 'aria-pressed': String(!!look[k]), onclick: e => { e.currentTarget.setAttribute('aria-pressed', String(!look[k])); set(k, !look[k]); } }, label);
   return h('div.wardrobe', h('div.stand', big, h('p', Core.RANKS[Store.career().rank].name)), h('div', row('skin', 'Skin', L.skin), row('hair', 'Hair color', L.hair), row('style', 'Hair style', L.style), h('div.chips', flag('glasses', 'Glasses'), flag('beard', 'Beard'))));
@@ -310,9 +310,9 @@ const NAME = label => ['name', label, { type: 'text', autocomplete: 'username', 
 const PASS = (label, chosen, name = 'password') => [name, label, { type: 'password', autocomplete: chosen ? 'new-password' : 'current-password', minlength: chosen ? 8 : 1, maxlength: 200 }];
 const WRONG = {
   'no-match': 'That name and password do not match.', 'wrong-password': 'That is not your password.', 'no-code': 'That name and recovery code do not match.',
-  'name-taken': 'Someone already has that name, or one that looks just like it. Choose another.', 'bad-name': 'A name needs 2 to 24 letters or digits. Spaces and . _ \' - may go between them.',
+  'name-taken': 'Someone already has that name, or one that looks just like it. Choose another.', 'bad-name': 'A name needs 2 to 24 letters or digits, all from one alphabet. Spaces and . _ \' - may go between them.',
   'weak-password': 'That password is too easy to guess. Choose a longer or less common one.', 'too-many': 'Too many tries. Wait a quarter of an hour, then try again.',
-  'signed-out': 'You were signed out. Sign in again.', unavailable: 'The server cannot be reached. Check your connection and try again.',
+  'signed-out': 'You were signed out. Sign in again.', unsaved: 'Your last results are not saved yet, and signing out would delete them. Check your connection and try again.', unavailable: 'The server cannot be reached. Check your connection and try again.',
 };
 const plain = e => WRONG[e && e.code] || 'That did not work. Check what you typed and try again.';
 let fresh = '';   /* a new recovery code, until the player has put it away */

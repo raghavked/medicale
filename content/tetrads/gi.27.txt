@@ -6,14 +6,6 @@ One piece of a hepatitis virus: Surface antigen (HBsAg) | Delta antigen | NS5B p
 > Viruses that pass through stomach acid and stool usually have no envelope. Only one classic hepatitis virus has a DNA genome: hepatitis B.
 ~ M:D006515 W:Hepatitis_B W:Cytomegalovirus W:Herpes_simplex_virus W:Adenoviridae W:Hepatitis_A W:Norovirus W:Rotavirus W:Echovirus W:Hepatitis_C W:Hepatitis_D M:D009109 W:Yellow_fever M:D035923 N:C101263 W:Ciluprevir W:HBsAg
 
-@t27_parasite_entry | micro | gi.infect | H
-Larva bores through skin: Strongyloides stercoralis | Necator americanus | Schistosoma mansoni | Schistosoma japonicum
-Egg is swallowed: Ascaris lumbricoides | Enterobius vermicularis | Trichuris trichiura | Echinococcus granulosus
-Larva is eaten in raw meat or fish: Taenia saginata | Trichinella spiralis | Diphyllobothrium latum | Clonorchis sinensis
-Single-celled, not a worm: Giardia duodenalis | Entamoeba histolytica | Cyclospora cayetanensis | Cryptosporidium parvum
-> Ascaris larvae pass through the lungs just as hookworm larvae do, but Ascaris gets in as a swallowed egg. Schistosomes use fresh water and skin, not food.
-~ W:Strongyloides_stercoralis W:Necator_americanus W:Schistosoma_mansoni W:Schistosoma_japonicum W:Ascaris_lumbricoides W:Pinworm_(parasite) W:Trichuris_trichiura W:Echinococcus_granulosus W:Taenia_saginata W:Trichinella_spiralis N:C122284 W:Clonorchis_sinensis W:Giardia_duodenalis W:Entamoeba_histolytica N:C122278 W:Cryptosporidium_parvum
-
 @t27_hep_bcde | micro path | gi.infect | H
 Hepatitis B: Ground-glass hepatocytes | Reverse transcriptase | Polyarteritis nodosa | Partially double-stranded DNA
 Hepatitis C: Mixed cryoglobulinemia | Flavivirus family | Sofosbuvir | Porphyria cutanea tarda
@@ -61,14 +53,6 @@ Celiac disease: Villous atrophy | HLA-DQ2 | Dermatitis herpetiformis | T-cell ly
 Microscopic colitis: Normal look at colonoscopy | Thick band under epithelium | Extra lymphocytes in the colon | Chronic watery diarrhea
 > A sick ileum does not prove Crohn disease: in ulcerative colitis that fills the whole colon, inflammation can wash back into the last part of the ileum.
 ~ W:Crohn's_disease W:String_sign W:Ulcerative_colitis W:Coeliac_disease W:Dermatitis_herpetiformis M:D058527 D:0060183 M:D046729 M:D046728 N:C38504 N:C27021
-
-@t27_ibd_drugs | pharm immuno | gi.inflame | L
-Neutralizes TNF-alpha: Infliximab | Adalimumab | Golimumab | Certolizumab
-Antibody against interleukin signals: Ustekinumab | Risankizumab | Guselkumab | Dupilumab
-Stops white cells reaching the gut: Vedolizumab | Natalizumab | Ozanimod | Etrasimod
-Works on a target inside cells: Tofacitinib | Upadacitinib | Azathioprine | Mercaptopurine
-> Ozanimod and etrasimod are pills like the JAK inhibitors, but they work by trapping lymphocytes in lymph nodes. Dupilumab, the odd one among the antibodies, treats eosinophilic esophagitis.
-~ W:Infliximab W:Adalimumab W:Golimumab N:C97947 W:Ustekinumab N:C152227 N:C150390 W:Dupilumab N:C95798 N:C77862 N:C170279 W:Ulcerative_colitis W:Tofacitinib W:Upadacitinib W:Azathioprine W:Mercaptopurine
 
 @t27_tumor_genes | gen path | gi.tumor | H
 DNA mismatch repair: MLH1 | MSH2 | MSH6 | PMS2

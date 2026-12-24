@@ -1,24 +1,24 @@
-Alzheimer disease {alzheimer's disease, alzheimer dementia, alzheimers} | dx | path | H | - | -
-Parkinson disease {parkinson's disease, idiopathic parkinsonism, paralysis agitans, parkinsons} | dx | path | H | - | -
-Huntington disease {huntington's disease, huntington chorea, huntingtons} | dx | path gen | H | multi.genetic | -
+Alzheimer disease {alzheimer's disease, alzheimer dementia, alzheimers, ad} | dx | path | H | - | -
+Parkinson disease {parkinson's disease, idiopathic parkinsonism, paralysis agitans, parkinsons, pd} | dx | path | H | - | -
+Huntington disease {huntington's disease, huntington chorea, huntingtons, hd} | dx | path gen | H | multi.genetic | -
 Amyotrophic lateral sclerosis {als, lou gehrig disease, motor neuron disease, lou gehrig's disease} | dx | path | H | - | -
 Dementia with Lewy bodies {lewy body dementia, lewy body disease, dlb, lbd} | dx | path | H | - | -
 Frontotemporal dementia {ftd, pick disease, pick's disease, frontotemporal lobar degeneration} | dx | path | H | - | -
-Vascular dementia {multi-infarct dementia, vascular cognitive impairment} | dx | path | H | neuro.stroke | -
+Vascular dementia {multi-infarct dementia} | dx | path | H | neuro.stroke | -
 Normal pressure hydrocephalus {nph, normal-pressure hydrocephalus} | dx | path | H | neuro.trauma | -
-Spinal muscular atrophy {sma, werdnig-hoffmann disease, infantile spinal muscular atrophy} | dx | path gen | H | msk.birth neuro.cord | -
-Delirium {acute confusional state, acute encephalopathy} | dx | path behav | H | dev.old | -
+Spinal muscular atrophy {sma, werdnig-hoffmann disease} | dx | path gen | H | msk.birth neuro.cord | -
+Delirium {acute confusional state} | dx | path behav | H | dev.old | -
 Essential tremor {benign essential tremor, familial tremor} | dx | path | H | - | -
-Broca aphasia {expressive aphasia, motor aphasia, nonfluent aphasia, broca's aphasia} | dx | anat | H | neuro.stroke | -
-Wernicke aphasia {receptive aphasia, sensory aphasia, fluent aphasia, wernicke's aphasia} | dx | anat | H | neuro.stroke | -
+Broca aphasia {expressive aphasia, motor aphasia, broca's aphasia} | dx | anat | H | neuro.stroke | -
+Wernicke aphasia {receptive aphasia, sensory aphasia, wernicke's aphasia} | dx | anat | H | neuro.stroke | -
 Conduction aphasia {associative aphasia} | dx | anat | H | neuro.stroke | M:D018886
 Progressive supranuclear palsy {psp, steele-richardson-olszewski syndrome} | dx | path | H | - | -
 Hemiballismus {hemiballism, ballism, ballismus} | dx | anat path | H | neuro.stroke | -
 Chorea {choreiform movements} | sign | path anat | H | - | -
-Dystonia {torsion dystonia, focal dystonia} | sign | path anat | H | - | -
+Dystonia | sign | path anat | H | - | -
 Myoclonus {myoclonic jerks} | sign | path | H | neuro.fits | -
 Asterixis {flapping tremor} | sign | path | H | gi.liver | -
-Intention tremor {cerebellar tremor, kinetic tremor} | sign | anat path | H | - | -
+Intention tremor {cerebellar tremor} | sign | anat path | H | - | -
 Resting tremor {pill-rolling tremor, rest tremor, parkinsonian tremor} | sign | path anat | H | - | -
 Lewy body {lewy bodies} | sign | histo path | H | - | -
 Alpha-synuclein {snca, α-synuclein, alpha synuclein} | mol | path biochem | H | - | -
@@ -27,24 +27,24 @@ Neurofibrillary tangle {neurofibrillary tangles, nft, tangles} | sign | histo pa
 Senile plaque {amyloid plaque, neuritic plaque, senile plaques, amyloid plaques} | sign | histo path | H | - | M:D058225
 Amyloid beta {abeta, beta-amyloid, a-beta, aβ, amyloid-beta} | mol | path biochem | H | multi.injury | -
 Apolipoprotein E4 {apoe4, apoe ε4, apo e4, apoe e4} | mol | gen biochem | H | - | -
-Korsakoff syndrome {korsakoff psychosis, korsakoff's syndrome, wernicke-korsakoff syndrome, korsakoff amnesia} | dx | path nutr | H | psych.substance multi.nutrition | -
+Korsakoff syndrome {korsakoff psychosis, korsakoff's syndrome, korsakoff amnesia} | dx | path nutr | H | psych.substance multi.nutrition | -
 Fasciculation {fasciculations, muscle twitch} | sign | path physio | H | - | -
 Global aphasia {total aphasia} | dx | anat | L | neuro.stroke | W:Aphasia W:Aphasiology
 Transcortical motor aphasia {transcortical motor} | dx | anat | L | neuro.stroke | W:Aphasia
 Transcortical sensory aphasia {transcortical sensory} | dx | anat | L | neuro.stroke | W:Aphasia W:Echolalia
 Mild cognitive impairment {mci, mild neurocognitive disorder} | dx | path behav | L | dev.old | -
-Multiple system atrophy {msa, shy-drager syndrome, olivopontocerebellar atrophy, striatonigral degeneration} | dx | path | L | - | -
+Multiple system atrophy {msa, shy-drager syndrome} | dx | path | L | - | -
 Corticobasal degeneration {cbd, corticobasal syndrome} | dx | path | L | - | -
 Athetosis {athetoid movements} | sign | path anat | L | - | -
-Bradykinesia {akinesia, slowness of movement, hypokinesia} | sign | path anat | L | - | -
+Bradykinesia {slowness of movement, hypokinesia} | sign | path anat | L | - | -
 Cogwheel rigidity {cogwheeling} | sign | path anat | L | - | -
 Amyloid precursor protein {app} | mol | gen biochem | L | multi.genetic | M:D016564 N:C16285 W:Amyloid-beta_precursor_protein
-Presenilin {presenilin-1, presenilin-2, psen1, presenilin 1} | mol | gen path | L | - | -
-Superoxide dismutase 1 {sod1, superoxide dismutase} | mol | gen biochem | L | multi.injury | -
+Presenilin | mol | gen path | L | - | -
+Superoxide dismutase 1 {sod1} | mol | gen biochem | L | multi.injury | -
 SMN1 {survival motor neuron 1, survival motor neuron protein, smn} | mol | gen | L | - | -
 TDP-43 {tdp43, tar dna-binding protein 43, tardbp} | mol | path gen | L | - | -
 Huntingtin {htt, huntingtin protein, huntington gene} | mol | gen path | L | - | -
 MPTP | mol | path pharm | L | multi.toxin | -
-Hypokalemic periodic paralysis {hypokalaemic periodic paralysis, periodic paralysis} | dx | path gen | L | msk.birth multi.fluid | -
-Metabolic encephalopathy {toxic metabolic encephalopathy, toxic encephalopathy} | dx | path | L | gi.liver | -
+Hypokalemic periodic paralysis {hypokalaemic periodic paralysis} | dx | path gen | L | msk.birth multi.fluid | -
+Metabolic encephalopathy {toxic metabolic encephalopathy} | dx | path | L | gi.liver | -
 C9orf72 {c9orf72 repeat expansion} | mol | gen | L | - | -

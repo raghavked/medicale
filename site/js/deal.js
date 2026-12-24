@@ -130,8 +130,9 @@ async function day(key, ix, get, traits, used = {}) {
   }
   /* The kinds of sample take turns; a kind that is used up passes its turn on. */
   const turn = [...DECK_OF_DAY.slice(n % DECK_OF_DAY.length), ...DECK_OF_DAY];
-  for (let t = 0; t < 2 && !out.assay; t++, renew('assay')) for (const deck of turn) {
+  for (const t of [0, 1]) for (const deck of out.assay ? [] : turn) {
     if (out.assay) break;
+    if (t && deck === turn[0]) renew('assay');   /* there is not one left */
     for (const i of shuffle(settled(traits[deck]).map(r => r[0]).filter(i => !took('assay').has(i)), rand).slice(0, 60)) {
       const c = (await get('cards', ix.systems[parseInt(i[0], 36)].key)).find(x => x.i === i);
       if (c && (c.y === 'H' || t)) { took('assay').add(i); out.assay = sample(c, deck, rand); break; }

@@ -93,7 +93,8 @@ function trim(today) {
 }
 const progress = (day, game) => S.prog[`${day}:${game}`] || null;
 function setProgress(day, game, data) { S.prog[`${day}:${game}`] = data; write(); }
-function setPrefs(p) { S.state.prefs = { ...S.state.prefs, ...p, at: Date.now() }; write(); tell('prefs'); clearTimeout(soon); soon = setTimeout(push, 3000); }
+const pref = key => Core.pref(S.state, key);
+function setPref(key, value) { S.state.prefs = { ...S.state.prefs, [key]: [Date.now(), value] }; write(); tell('prefs'); clearTimeout(soon); soon = setTimeout(push, 3000); }
 
 const career = () => Core.career(Core.totals(S.state).pts);
 /* What strangers may see of a player: a name, a rank, a face and three totals. */
@@ -101,7 +102,7 @@ function card(today = Core.dayKey()) {
   const days = S.state.days, week = Core.weekOf(today), sum = keys => ({ s: keys.reduce((a, d) => a + Core.dayTotal(days[d]), 0), g: keys.reduce((a, d) => a + Object.keys(days[d] || {}).length, 0) });
   const boards = { ['d-' + today]: sum([today]), ['w-' + week]: sum(Array.from({ length: 7 }, (_, i) => Core.addDays(week, i))), all: { s: Core.totals(S.state).pts, g: sum(Object.keys(days)).g } };
   for (const k of Object.keys(boards)) if (!boards[k].g && !boards[k].s) delete boards[k];
-  return { name: (S.user && S.user.name) || 'Player', rank: career().rank, look: S.state.prefs.look || {}, boards };
+  return { name: (S.user && S.user.name) || 'Player', rank: career().rank, look: pref('look') || {}, boards };
 }
 /* span: day | week | all. Rows come best first: {id, me, name, rank, look, total, games, place}. */
 async function board(span) {
@@ -185,9 +186,12 @@ async function claudeHome() {
 
 /* ---------- signing in and out ---------- */
 
+const newDevice = () => Math.random().toString(36).slice(2, 10);
+/* With a new device name, because a tally that starts from nothing must not pass for the old one. */
+function startOver() { S.state = Core.emptyState(); S.prog = {}; S.device = newDevice(); }
 /* One browser, several people: a record that belongs to someone else is never mixed into this account. */
 function signedIn(home) {
-  if (S.owner && S.owner !== home.user.id) { S.state = Core.emptyState(); S.prog = {}; }
+  if (S.owner && S.owner !== home.user.id) startOver();
   S.owner = home.user.id;
   remote = home; S.kind = home.kind; S.user = home.user; S.canSave = false;
   setStatus('connecting');
@@ -199,7 +203,7 @@ function signedIn(home) {
 function signedOut() {
   if (!S.user) return;
   remote = null; S.user = null; S.owner = null; S.canSave = false;
-  S.state = Core.emptyState(); S.prog = {};
+  startOver();
   clearTimeout(retry); clearTimeout(soon);
   write(); setStatus('local'); tell('user');
 }
@@ -214,13 +218,13 @@ function lost() {
 async function init(hot) {
   adopt(read());
   if (hot && hot.device) adopt(hot);
-  S.device = S.device || Math.random().toString(36).slice(2, 10);
+  S.device = S.device || newDevice();
   write();
   if (window.claude && window.claude.hot) window.claude.hot.snapshot(snapshot);
   try {
     if (window.MEDICALE && window.MEDICALE.accounts) {
       if (S.owner) setStatus('connecting');
-      const own = ServerHome.open({ signedIn, signedOut, lost, flush: push, tell: what => { if (what !== 'offline') tell(what); else if (S.owner) setStatus('offline'); }, receive: copy => { S.canSave = true; receive(copy); } });
+      const own = ServerHome.open({ signedIn, signedOut, lost, flush: push, saved: () => S.status === 'synced', tell: what => { if (what !== 'offline') tell(what); else if (S.owner) setStatus('offline'); }, receive: copy => { S.canSave = true; receive(copy); } });
       auth = own.auth; tell('user');
       own.ready.then(() => { if (!S.user && S.owner) { setStatus('lost'); tell('user'); } });
     } else {
@@ -229,13 +233,23 @@ async function init(hot) {
     }
   } catch (e) { console.warn('Medicale: running without an account', e && (e.code || e.message)); setStatus('local'); }
 }
+/* Another tab of this browser may have written its copy meanwhile. The same player's is taken in. Somebody else's means that this page is out of date. */
+function catchUp() {
+  const copy = read(), was = JSON.stringify(S.state);
+  if (!copy) return;
+  if ((copy.owner || null) !== S.owner) return location.reload();
+  adopt(copy);
+  if (JSON.stringify(S.state) !== was) tell('state');
+}
+addEventListener('storage', e => { if (e.key === KEY) catchUp(); });
+addEventListener('pageshow', e => { if (e.persisted) catchUp(); });
 addEventListener('online', () => { if (S.status === 'offline') push(); });
 /* Leaving with practice not yet sent: send it now. */
-document.addEventListener('visibilitychange', () => { if (document.hidden && soon) { clearTimeout(soon); soon = 0; push(); } });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) catchUp(); else if (soon) { clearTimeout(soon); soon = 0; push(); } });
 
 Object.defineProperty(S, 'auth', { get: () => auth });   // null where the site has no accounts
 return Object.assign(S, {
-  init, finish, practiced, progress, setProgress, setPrefs, career, card, board, counts, vote, report,
+  init, finish, practiced, progress, setProgress, pref, setPref, career, card, board, counts, vote, report,
   on: f => { heard.add(f); return () => heard.delete(f); },
 });
 })();

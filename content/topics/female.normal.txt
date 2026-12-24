@@ -6,7 +6,7 @@ Progesterone {p4} | mol | physio | H | endo.normal ob.normal female.cycle | -
 Follicular phase {proliferative phase, preovulatory phase} | idea | physio histo | H | female.cycle | -
 Luteal phase {secretory phase, postovulatory phase} | idea | physio histo | H | female.cycle | -
 Menstruation {menses, menstrual phase, period, monthly bleeding, menstrual bleeding} | idea | physio | H | female.cycle | -
-Granulosa cell {granulosa cells, follicular cell, follicular cells} | body | histo physio | H | female.tumor | -
+Granulosa cell {granulosa cells} | body | histo physio | H | female.tumor | -
 Theca cell {theca cells, theca interna, theca interna cell, thecal cell} | body | histo physio | H | female.cycle female.tumor | -
 Aromatase {cyp19a1, estrogen synthase, estrogen synthetase, cyp19} | mol | physio biochem | H | endo.normal female.drugs female.breast | -
 Menopause {cessation of menses} | idea | physio | H | dev.old dev.adult female.cycle | -
@@ -32,26 +32,26 @@ Secondary oocyte {metaphase ii oocyte} | body | physio gen | H | dev.embryo | -
 Polar body {polar bodies, polocyte} | body | physio gen | L | dev.embryo | -
 Primordial follicle {primordial follicles} | body | histo | L | - | -
 Graafian follicle {tertiary follicle, mature follicle, preovulatory follicle, dominant follicle, vesicular ovarian follicle} | body | histo physio | H | female.cycle | -
-Zona pellucida {oolemma, egg coat} | body | histo | H | dev.embryo | -
+Zona pellucida {egg coat} | body | histo | H | dev.embryo | -
 Corpus albicans {white body} | body | histo | L | - | -
 Follicular atresia {atretic follicle, follicle atresia} | idea | physio histo | L | - | -
 Inhibin B {inhibin} | mol | physio | H | endo.normal male.normal female.tumor | -
-Anti-Mullerian hormone {amh, mullerian inhibiting substance, mullerian inhibiting factor, mif, anti-müllerian hormone} | mol | physio | H | female.fertile male.normal dev.embryo | -
+Anti-Mullerian hormone {amh, mullerian inhibiting substance, mis, mullerian inhibiting factor, mif, anti-müllerian hormone} | mol | physio | H | female.fertile male.normal dev.embryo | -
 Estrone {e1, oestrone} | mol | physio | L | endo.normal female.cycle | -
 Spiral artery {spiral arteries, spiral arteriole, coiled artery} | body | histo physio | L | female.cycle ob.complicate | -
 Stratum functionalis {functional layer, functionalis, functional layer of the endometrium} | body | histo | L | female.cycle | -
 Stratum basalis {basal layer of the endometrium, basalis} | body | histo | L | female.structure | -
-Cervical mucus {cervical mucus plug} | body | physio | L | female.fertile | -
+Cervical mucus {cervix mucus} | body | physio | L | female.fertile | -
 Bartholin gland {greater vestibular gland, bartholin's gland, bartholin glands} | body | anat | L | female.infect male.normal | -
 Skene gland {paraurethral gland, lesser vestibular gland, skene's gland, skene glands, female prostate} | body | anat | L | female.infect male.normal | -
-Clitoris {glans clitoris} | body | anat | L | male.normal | -
+Clitoris | body | anat | L | male.normal | -
 Labia majora {labium majus} | body | anat | L | male.normal | -
 Labia minora {labium minus} | body | anat | L | male.normal | -
 Mammary gland {breast, breast tissue} | body | anat histo | H | female.breast | -
 Lactiferous duct {milk duct, mammary duct, galactophorous duct} | body | histo anat | L | female.breast | -
-Terminal duct lobular unit {tdlu, breast lobule} | body | histo | L | female.breast | -
+Terminal duct lobular unit {tdlu, terminal ductal lobular unit} | body | histo | L | female.breast | -
 Cooper ligaments {suspensory ligaments of the breast, cooper's ligaments, suspensory ligaments of cooper} | body | anat | H | female.breast | -
 Myoepithelial cell {myoepithelial cells, myoepithelium, basket cell of the breast} | body | histo | L | female.breast | -
-Levator ani {levator ani muscle, pelvic floor muscle, pubococcygeus, pelvic diaphragm} | body | anat | H | female.structure ob.labor gi.normal renal.normal | -
+Levator ani {levator ani muscle, pelvic floor muscle} | body | anat | H | female.structure ob.labor gi.normal renal.normal | -
 Perineal body {central tendon of the perineum, central perineal tendon} | body | anat | L | ob.labor female.structure | W:Perineum W:Vaginal_support_structures
 Fimbriae {fimbria, fimbriae of the fallopian tube, fimbriae of uterine tube} | body | anat | L | female.fertile | W:Fallopian_tube M:D005187

@@ -1,6 +1,6 @@
 Epidural hematoma {extradural hematoma, edh, epidural hemorrhage, extradural hemorrhage} | dx | path anat | H | neuro.stroke | -
 Subdural hematoma {sdh, subdural hemorrhage} | dx | path anat | H | neuro.stroke | -
-Uncal herniation {transtentorial herniation, uncal transtentorial herniation} | dx | path anat | H | - | W:Brain_herniation W:Oculomotor_nerve
+Uncal herniation {uncal transtentorial herniation} | dx | path anat | H | - | W:Brain_herniation W:Oculomotor_nerve
 Subfalcine herniation {cingulate herniation, cingulate gyrus herniation} | dx | path anat | H | - | W:Brain_herniation
 Tonsillar herniation {cerebellar tonsillar herniation, coning, downward cerebellar herniation} | dx | path anat | H | - | W:Brain_herniation
 Normal pressure hydrocephalus {nph, normal-pressure hydrocephalus} | dx | path | H | neuro.degen dev.old | -
@@ -16,8 +16,8 @@ Brain death {death by neurologic criteria, brain dead} | dx | path behav | H | s
 Cerebral edema {brain edema, brain swelling, cerebral oedema} | dx | path physio | H | neuro.stroke | -
 Decorticate posturing {decorticate posture, decorticate rigidity, abnormal flexion} | sign | anat physio | L | - | W:Abnormal_posturing
 Decerebrate posturing {decerebrate posture, decerebrate rigidity, abnormal extension} | sign | anat physio | H | - | W:Abnormal_posturing
-Hypoxic-ischemic encephalopathy {anoxic brain injury, cerebral hypoxia, anoxic brain damage, hie, global cerebral ischemia} | dx | path | H | neuro.stroke ob.newborn | N:C35549 N:C154945
-Glasgow Coma Scale {gcs} | sign | anat | L | - | -
+Hypoxic-ischemic encephalopathy {anoxic brain injury, anoxic brain damage, hie, global cerebral ischemia} | dx | path | H | neuro.stroke ob.newborn | N:C35549 N:C154945
+Glasgow Coma Scale {gcs, glasgow coma score} | sign | anat | L | - | -
 Chronic traumatic encephalopathy {cte, dementia pugilistica, punch-drunk syndrome} | dx | path | L | neuro.degen | -
 Basilar skull fracture {basal skull fracture, skull base fracture, basilar fracture} | dx | anat path | L | neuro.ear | -
 Middle meningeal artery {mma} | body | anat | L | neuro.normal | -

@@ -90,6 +90,8 @@ Two cases of one topic show different patients and different clues. For concepts
 The digit is how many students would say it: 1 the answer everyone gives, 5 the one almost nobody thinks of. At least 8 answers
 in three or more tiers, at least one in tier 1. **Completeness matters most**: list every answer a knowledgeable player could fairly
 give, because a right answer that is missing gets marked wrong. Aliases are lower case. Each answer must be named in a cited entry.
+Where the entry words it differently, quote its words behind a `=`: `No pacifier {=pacifier}`. They prove the answer to the checker and are never accepted
+as one. A bare word that could mean the opposite ("calcium" for "Low calcium intake") is no alias.
 Pick prompts with 10 to 40 fair answers. Avoid vague ones ("a symptom of flu"). When a fair answer that you know is not in your entries,
 look for one that says it (grep) before you leave it out; if several fair answers cannot be sourced, choose another prompt.
 

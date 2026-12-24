@@ -1,5 +1,5 @@
-Acute pancreatitis {pancreatitis} | dx | path | H | - | -
-Ascites {hydroperitoneum} | sign | path physio | H | gi.liver | -
+Acute pancreatitis | dx | path | H | - | -
+Ascites {hydroperitoneum, fluid in the abdomen} | sign | path physio | H | gi.liver | -
 Chronic pancreatitis | dx | path | H | - | -
 Indirect inguinal hernia {indirect hernia} | dx | anat path | H | male.function | -
 Direct inguinal hernia {direct hernia} | dx | anat path | H | - | -
@@ -8,13 +8,13 @@ Pancreatic pseudocyst {pseudocyst} | dx | path | H | - | -
 Peritonitis | dx | path micro | H | gi.infect | -
 Serum-ascites albumin gradient {saag, serum ascites albumin gradient} | sign | path physio | H | gi.liver | -
 Exocrine pancreatic insufficiency {pancreatic insufficiency, epi} | dx | path physio | H | gi.bowel | -
-Umbilical hernia | dx | anat path | H | gi.birth | -
+Umbilical hernia {belly button hernia} | dx | anat path | H | gi.birth | -
 Strangulated hernia {hernia strangulation} | dx | path anat | H | gi.bowel | W:Hernia W:Inguinal_hernia_surgery
 Cullen sign {cullen's sign} | sign | path anat | H | ob.complicate | -
 Grey Turner sign {grey turner's sign, grey-turner sign, turner sign} | sign | path anat | H | - | -
 Rebound tenderness {blumberg sign, blumberg's sign} | sign | path anat | H | gi.bowel | -
 Retroperitoneal hemorrhage {retroperitoneal bleeding, retroperitoneal hematoma, retroperitoneal haemorrhage} | dx | path anat | H | multi.injury | -
-Liver laceration {liver injury, hepatic laceration, liver trauma} | dx | anat path | H | multi.injury | W:Liver_injury
+Liver laceration {hepatic laceration, liver trauma} | dx | anat path | H | multi.injury | W:Liver_injury
 Necrotizing pancreatitis {pancreatic necrosis, hemorrhagic pancreatitis} | dx | path | L | - | D:0080998 M:D019283
 Hereditary pancreatitis | dx | gen path | L | - | H:OMIM:167800 N:C95436
 Autoimmune pancreatitis {igg4-related pancreatitis} | dx | path immuno | L | - | -
@@ -23,7 +23,7 @@ SPINK1 {pancreatic secretory trypsin inhibitor, spink1 gene} | mol | gen biochem
 Incisional hernia {ventral incisional hernia} | dx | anat path | L | - | M:D000069290 W:Hernia
 Obturator hernia | dx | anat path | L | - | M:D006553 W:Hernia
 Shifting dullness | sign | path anat | L | - | W:Shifting_dullness W:Ascites
-Paracentesis {abdominal paracentesis, peritoneal tap} | sign | anat path | L | gi.liver | -
+Paracentesis {abdominal paracentesis, peritoneal tap, ascitic tap} | sign | anat path | L | gi.liver | -
 Hemoperitoneum {intraperitoneal bleeding, haemoperitoneum} | dx | path anat | L | multi.injury ob.complicate | -
-Splenic vein thrombosis {left-sided portal hypertension, sinistral portal hypertension} | dx | path anat | L | gi.upper | W:Splenic_vein W:Gastric_varices W:Portal_hypertension
-Abdominal compartment syndrome {intra-abdominal hypertension} | dx | path physio | L | renal.failure | -
+Splenic vein thrombosis | dx | path anat | L | gi.upper | W:Splenic_vein W:Gastric_varices W:Portal_hypertension
+Abdominal compartment syndrome | dx | path physio | L | renal.failure | -

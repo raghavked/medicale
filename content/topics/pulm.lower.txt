@@ -1,4 +1,4 @@
-Lobar pneumonia {croupous pneumonia, pneumococcal lobar pneumonia, lobar consolidation} | dx | path micro | H | multi.bacteria | M:D011014 W:Classification_of_pneumonia W:Pulmonary_consolidation W:Hepatization_of_lungs
+Lobar pneumonia {croupous pneumonia} | dx | path micro | H | multi.bacteria | M:D011014 W:Classification_of_pneumonia W:Pulmonary_consolidation W:Hepatization_of_lungs
 Bronchopneumonia {lobular pneumonia, bronchial pneumonia} | dx | path micro | H | multi.bacteria | -
 Atypical pneumonia {walking pneumonia, primary atypical pneumonia} | dx | micro path | H | multi.bacteria | -
 Community-acquired pneumonia {cap, community acquired pneumonia} | dx | micro path | H | multi.bacteria | -
@@ -11,13 +11,13 @@ Mycoplasma pneumonia {mycoplasmal pneumonia, mycoplasma pneumoniae pneumonia} | 
 Legionnaires disease {legionnaires' disease, legionnaire disease, legionnaire's disease, legionella pneumonia, legionellosis} | dx | micro path | H | multi.bacteria | -
 Klebsiella pneumonia {friedlander pneumonia, friedländer pneumonia, klebsiella pneumoniae pneumonia} | dx | micro path | H | multi.bacteria psych.substance | -
 Staphylococcal pneumonia {staph pneumonia, staphylococcus aureus pneumonia, mrsa pneumonia, staph aureus pneumonia} | dx | micro path | H | multi.bacteria | M:D011023
-Aspiration pneumonia {anaerobic pneumonia} | dx | path micro | H | psych.substance neuro.stroke | -
+Aspiration pneumonia | dx | path micro | H | psych.substance neuro.stroke | -
 Aspiration pneumonitis {mendelson syndrome, mendelson's syndrome, chemical pneumonitis} | dx | path | H | ob.labor | -
 Lung abscess {pulmonary abscess} | dx | path micro | H | multi.bacteria | -
 Hospital-acquired pneumonia {hap, nosocomial pneumonia, hospital acquired pneumonia} | dx | micro path | H | multi.bacteria social.safety | -
-Bronchiolitis {acute bronchiolitis, rsv bronchiolitis, viral bronchiolitis} | dx | micro path | H | multi.virus dev.child | -
+Bronchiolitis {acute bronchiolitis, viral bronchiolitis} | dx | micro path | H | multi.virus dev.child | -
 COVID-19 {covid, coronavirus disease 2019, sars-cov-2 infection, covid 19} | dx | micro path | H | multi.virus | -
-Histoplasmosis {pulmonary histoplasmosis, darling disease, ohio valley disease, cave disease} | dx | micro path | H | multi.fungi imm.hiv | -
+Histoplasmosis {darling disease, ohio valley disease, cave disease} | dx | micro path | H | multi.fungi imm.hiv | -
 Coccidioidomycosis {valley fever, san joaquin valley fever, desert rheumatism} | dx | micro path | H | multi.fungi imm.hiv | -
 Blastomycosis {north american blastomycosis, gilchrist disease} | dx | micro path | H | multi.fungi skin.infect | -
 Invasive aspergillosis {invasive pulmonary aspergillosis, angioinvasive aspergillosis} | dx | micro path | H | multi.fungi heme.count | -
@@ -26,27 +26,27 @@ Q fever {query fever, coxiella burnetii infection, coxiella infection} | dx | mi
 Inhalational anthrax {pulmonary anthrax, inhalation anthrax, woolsorter's disease, woolsorter disease, woolsorters disease} | dx | micro path | H | multi.bacteria pulm.chest | -
 Cryptogenic organizing pneumonia {cop, boop, bronchiolitis obliterans organizing pneumonia, organizing pneumonia} | dx | path | H | pulm.restrict | -
 Ghon complex {ghon's complex, primary complex} | sign | path micro | H | multi.bacteria | -
-Caseating granuloma {caseous granuloma, necrotizing granuloma, caseating granulomas} | sign | path histo | H | multi.cell multi.immune | -
+Caseating granuloma {caseous granuloma, caseating granulomas, necrotizing granuloma} | sign | path histo | H | multi.cell multi.immune | -
 Interferon-gamma release assay {igra, quantiferon, quantiferon gold, interferon gamma release assay, t-spot} | sign | immuno micro | H | multi.bacteria imm.drugs | -
 Primary tuberculosis {primary tb, primary pulmonary tuberculosis} | dx | path micro | L | multi.bacteria | W:Ghon's_complex W:Tuberculosis
 Pseudomonas pneumonia {pseudomonal pneumonia, pseudomonas aeruginosa pneumonia} | dx | micro path | L | multi.bacteria pulm.birth | W:Pseudomonas_infection W:Pseudomonas_aeruginosa
 Ventilator-associated pneumonia {vap, ventilator associated pneumonia, ventilator pneumonia} | dx | micro path | L | multi.bacteria social.safety | -
-Acute bronchitis {chest cold, bronchitis} | dx | micro path | L | multi.virus | -
-Viral pneumonia {viral pneumonitis, influenza pneumonia} | dx | micro path | L | multi.virus | -
+Acute bronchitis {chest cold} | dx | micro path | L | multi.virus | -
+Viral pneumonia {viral pneumonitis} | dx | micro path | L | multi.virus | -
 Psittacosis {parrot fever, ornithosis, chlamydia psittaci pneumonia} | dx | micro | L | multi.bacteria | -
 Red hepatization {red hepatisation} | sign | path histo | L | - | W:Hepatization_of_lungs
 Gray hepatization {grey hepatization, grey hepatisation} | sign | path histo | L | - | W:Hepatization_of_lungs
 Air bronchogram {air bronchograms, air bronchogram sign} | sign | path anat | L | - | -
 Cytomegalovirus pneumonia {cmv pneumonia, cmv pneumonitis, cytomegalovirus pneumonitis} | dx | micro path | L | multi.virus imm.drugs | -
-Hantavirus pulmonary syndrome {hcps, hantavirus cardiopulmonary syndrome, sin nombre virus disease} | dx | micro path | L | multi.virus | -
+Hantavirus pulmonary syndrome {hcps, hantavirus cardiopulmonary syndrome, sin nombre virus disease, hps} | dx | micro path | L | multi.virus | -
 Severe acute respiratory syndrome {sars} | dx | micro path | L | multi.virus | -
 Avian influenza {bird flu, h5n1 influenza, h5n1, avian flu} | dx | micro | L | multi.virus | -
-Nocardiosis {pulmonary nocardiosis, nocardia infection} | dx | micro path | L | multi.bacteria neuro.infect | -
-Pulmonary MAC infection {lady windermere syndrome, nontuberculous mycobacterial lung disease, mac lung disease, mac pneumonia, pulmonary mac} | dx | micro path | L | multi.bacteria imm.hiv | W:Mycobacterium_avium-intracellulare_infection M:D015270
+Nocardiosis {nocardia infection} | dx | micro path | L | multi.bacteria neuro.infect | -
+Pulmonary MAC infection {mac lung disease, mac pneumonia, pulmonary mac} | dx | micro path | L | multi.bacteria imm.hiv | W:Mycobacterium_avium-intracellulare_infection M:D015270
 Paracoccidioidomycosis {south american blastomycosis, brazilian blastomycosis} | dx | micro path | L | multi.fungi | -
 Melioidosis {whitmore disease, whitmore's disease, burkholderia pseudomallei infection} | dx | micro | L | multi.bacteria endo.sugar | -
 Pneumonic plague {pulmonary plague, pneumonic yersinia pestis infection} | dx | micro | L | multi.bacteria | -
 Pontiac fever {pontiac disease} | dx | micro | L | multi.bacteria | -
-Lipoid pneumonia {lipid pneumonia, golden pneumonia, cholesterol pneumonia} | dx | path histo | L | pulm.tumor | -
+Lipoid pneumonia {lipid pneumonia} | dx | path histo | L | pulm.tumor | -
 Middle East respiratory syndrome {mers} | dx | micro | L | multi.virus | -
-Paragonimiasis {lung fluke infection, lung fluke disease, pulmonary paragonimiasis} | dx | micro | L | multi.parasite | -
+Paragonimiasis {lung fluke infection, lung fluke disease} | dx | micro | L | multi.parasite | -

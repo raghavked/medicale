@@ -1,5 +1,5 @@
-Autosomal dominant inheritance {autosomal dominant, dominant inheritance} | idea | gen | H | - | D:0050736 N:C98829 W:Dominance_(genetics) O:biology-2e/12-2-characteristics-and-traits
-Autosomal recessive inheritance {autosomal recessive, recessive inheritance} | idea | gen | H | - | D:0050737 N:C85866 W:Dominance_(genetics) O:biology-2e/12-2-characteristics-and-traits
+Autosomal dominant inheritance {autosomal dominant} | idea | gen | H | - | D:0050736 N:C98829 W:Dominance_(genetics) O:biology-2e/12-2-characteristics-and-traits
+Autosomal recessive inheritance {autosomal recessive} | idea | gen | H | - | D:0050737 N:C85866 W:Dominance_(genetics) O:biology-2e/12-2-characteristics-and-traits
 X-linked recessive inheritance {x-linked recessive, x linked recessive, sex-linked recessive} | idea | gen | H | - | -
 X-linked dominant inheritance {x-linked dominant, x linked dominant} | idea | gen | H | - | D:0080009 W:Sex_linkage
 Mitochondrial inheritance {maternal inheritance, mitochondrial, mtdna inheritance} | idea | gen | H | - | M:D000072741
@@ -9,7 +9,7 @@ Pleiotropy {genetic pleiotropy, pleiotropic effect} | idea | gen | H | - | -
 Genetic anticipation {anticipation} | idea | gen | H | neuro.degen | M:D020132 W:Anticipation_(genetics)
 Genomic imprinting {imprinting, parental imprinting} | idea | gen | H | - | -
 X-inactivation {lyonization, x inactivation, x chromosome inactivation} | idea | gen | H | multi.cell | -
-Mosaicism {genetic mosaicism, somatic mosaicism, mosaic} | idea | gen | H | - | -
+Mosaicism {genetic mosaicism, mosaic} | idea | gen | H | - | -
 Germline mosaicism {gonadal mosaicism, germ line mosaicism} | idea | gen | H | - | -
 Heteroplasmy {mitochondrial heteroplasmy} | idea | gen | H | - | -
 Hardy-Weinberg equilibrium {hardy-weinberg, hardy weinberg, hardy-weinberg principle, hardy-weinberg law} | idea | gen stats | H | - | W:Hardy–Weinberg_principle N:C62197
@@ -20,13 +20,13 @@ Compound heterozygote {compound heterozygosity, compound heterozygous} | idea | 
 Haploinsufficiency | idea | gen | H | - | -
 Dominant-negative mutation {dominant negative, dominant negative effect} | idea | gen biochem | H | - | -
 Gain-of-function mutation {gain of function, activating mutation} | idea | gen biochem | H | multi.cancer | M:D000073659 N:C178120
-Loss-of-function mutation {loss of function, inactivating mutation, null mutation} | idea | gen biochem | H | multi.cancer | M:D000073658 N:C178119
+Loss-of-function mutation {loss of function, inactivating mutation} | idea | gen biochem | H | multi.cancer | M:D000073658 N:C178119
 Linkage disequilibrium | idea | gen stats | H | - | -
 Genetic linkage {linkage} | idea | gen | H | - | -
 Chromosomal crossover {crossing over, crossing-over} | idea | gen | H | multi.cell | -
-Meiosis {reductional division} | idea | gen | H | multi.cell male.normal female.normal | -
-Balanced translocation {reciprocal translocation, balanced reciprocal translocation, chromosomal translocation, unbalanced translocation} | idea | gen | H | multi.genetic ob.prenatal multi.cancer | -
-Heterozygote advantage {overdominance, balanced polymorphism, heterosis} | idea | gen | H | - | -
+Meiosis | idea | gen | H | multi.cell male.normal female.normal | -
+Balanced translocation {reciprocal translocation, balanced reciprocal translocation} | idea | gen | H | multi.genetic ob.prenatal multi.cancer | -
+Heterozygote advantage {overdominance} | idea | gen | H | - | -
 Founder effect | idea | gen | H | - | -
 Consanguinity {consanguineous mating, inbreeding} | idea | gen | H | - | -
 De novo mutation {new mutation, spontaneous mutation, sporadic mutation} | idea | gen | H | - | -
@@ -40,12 +40,12 @@ Heritability | idea | gen stats | H | psych.mind | -
 Concordance {concordance rate, twin concordance} | idea | gen stats | H | psych.psychosis | W:Concordance_(genetics)
 Genetic drift | idea | gen | L | - | -
 Population bottleneck {bottleneck effect, genetic bottleneck, bottleneck} | idea | gen | L | - | -
-Natural selection {selection} | idea | gen | L | - | O:biology-2e/19-3-adaptive-evolution N:C16565
+Natural selection | idea | gen | L | - | O:biology-2e/19-3-adaptive-evolution N:C16565
 XIST {xist gene, xist rna, x-inactive specific transcript} | mol | gen biochem | L | multi.cell | N:C75594
-Skewed X-inactivation {skewed lyonization, nonrandom x-inactivation, unfavorable lyonization, manifesting heterozygote} | idea | gen | L | - | N:C158134 W:X-inactivation
+Skewed X-inactivation {skewed lyonization, nonrandom x-inactivation, unfavorable lyonization} | idea | gen | L | - | N:C158134 W:X-inactivation
 Chimerism {chimera} | idea | gen | L | heme.transfuse | -
 Phenocopy | idea | gen | L | - | -
-Epistasis {gene interaction} | idea | gen | L | - | -
+Epistasis | idea | gen | L | - | -
 Y-linked inheritance {holandric inheritance, y linkage, y-linked} | idea | gen | L | - | -
 Incomplete dominance {semidominance, partial dominance, intermediate dominance} | idea | gen | L | - | W:Dominance_(genetics) W:Mendelian_traits_in_humans
 Independent assortment {mendel's second law, law of independent assortment, mendel second law} | idea | gen | L | - | O:biology-2e/12-3-laws-of-inheritance W:Mendelian_inheritance
@@ -53,11 +53,11 @@ Law of segregation {mendel's first law, segregation, mendel first law} | idea | 
 LOD score {logarithm of the odds score, lod} | idea | gen stats | L | - | -
 Haplotype | idea | gen immuno | L | heme.transfuse | -
 Proband {propositus, proposita} | idea | gen | L | - | -
-Pedigree {pedigree chart, family tree, genogram} | idea | gen | L | - | -
+Pedigree {pedigree chart, family tree} | idea | gen | L | - | -
 Allele frequency {gene frequency} | idea | gen stats | L | - | -
 Single-nucleotide polymorphism {snp, single nucleotide polymorphism} | idea | gen | L | multi.cell | -
 Genome-wide association study {gwas, genome wide association study} | idea | gen stats | L | stats.design | -
 Copy number variation {copy number variant, cnv} | idea | gen | L | - | -
-Isochromosome {isochromosome xq} | idea | gen | L | female.cycle | -
-Chromosomal inversion {pericentric inversion, paracentric inversion, inversion} | idea | gen | L | - | -
+Isochromosome | idea | gen | L | female.cycle | -
+Chromosomal inversion {inversion} | idea | gen | L | - | -
 Ring chromosome {ring chromosomes} | idea | gen | L | - | -

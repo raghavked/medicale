@@ -8,25 +8,28 @@
    A player signs in with a name and a password. The site has no way to send mail, so nobody is asked for an address, and a
    recovery code, shown once, stands in for the usual "forgot my password" mail. */
 import { createHash, randomBytes, randomInt, scrypt, timingSafeEqual } from 'node:crypto';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { promisify } from 'node:util';
 import { gzip } from 'node:zlib';
 const Core = createRequire(import.meta.url)('./site/js/core.js');
 
-const STAY = 180, TOP = 50, LONGEST = 3e6, TABLES = ['players', 'sessions', 'scores', 'votes', 'reports', 'tries', 'about'];
+const STAY = 180, TOP = 50, LONGEST = 1.5e6, MOST = 60000, TABLES = ['players', 'sessions', 'scores', 'votes', 'reports', 'tries', 'about'];
 const fail = (status, code) => Object.assign(new Error(code), { status, code });
 const sha = s => createHash('sha256').update(s).digest('base64url');
 
 /* ---------- names, passwords, recovery codes ---------- */
 
-/* Letters of any script, digits, spaces and . _ ' - are allowed. Slips that are easy to mend are mended. */
+/* Letters of any script, digits, spaces and . _ ' - are allowed. Slips that are easy to mend are mended. Signs nobody can see are not
+   allowed, nor a Greek or Cyrillic letter among Latin ones: both would make a second name that looks just like somebody else's. */
 function nameOf(raw) {
-  const s = (typeof raw === 'string' ? raw.slice(0, 200) : '').normalize('NFC').replace(/[\u2018\u2019\u02BC\u00B4`]/g, '\'').replace(/[\u2010-\u2015\u2212]/g, '-').replace(/\s+/g, ' ').trim();
-  if (s.length > 24 || !/^(\p{L}\p{M}{0,3}|[\p{Nd} ._'-])+$/u.test(s) || /[\u115F\u1160\u3164\uFFA0]/.test(s) || [...handleOf(s)].length < 2) throw fail(400, 'bad-name');
+  const s = (typeof raw === 'string' ? raw.slice(0, 200) : '').normalize('NFC').replace(/[\u2018\u2019\u02B9-\u02BD\u00B4`]/g, '\'').replace(/[\u2010-\u2015\u2212]/g, '-').replace(/\s+/g, ' ').trim();
+  const mixed = /\p{Script=Latin}/u.test(s) && /[\p{Script=Greek}\p{Script=Cyrillic}]/u.test(s);
+  if (s.length > 24 || mixed || !/^(\p{L}\p{M}{0,3}|[\p{Nd} ._'-])+$/u.test(s) || /\p{DI}/u.test(s) || [...handleOf(s)].length < 2) throw fail(400, 'bad-name');
   return s;
 }
-const handleOf = name => (typeof name === 'string' ? name : '').slice(0, 100).normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{M}\p{Nd}]|[\u0300-\u036f]/gu, '');
+/* Two names with the same handle are the same name. */
+const handleOf = name => (typeof name === 'string' ? name : '').slice(0, 100).normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{M}\p{Nd}]|[\u02B0-\u036F]/gu, '');
 
 const COMMON = new Set('password password1 password12 password123 passw0rd 12345678 123456789 1234567890 87654321 11111111 00000000 12341234 qwertyui qwertyuiop qwerty12 qwerty123 1q2w3e4r iloveyou abcdefgh abcd1234 abc12345 baseball football sunshine princess superman letmein1 welcome1 admin123 trustno1 medicale medicine'.split(' '));
 function passwordOf(raw, name) {
@@ -54,33 +57,38 @@ const codeHash = raw => sha('code ' + String(raw || '').slice(0, 100).toUpperCas
 
 /* ---------- a player's record ---------- */
 
-/* A fresh copy that holds nothing but what the page writes. What a browser sends may be anything. */
+/* A fresh copy that holds nothing but what the page writes. What a browser sends may be anything, and its clock may be wrong: what
+   seems to come from the future happened now, and a setting made then gives way to every other. */
 const GAMES = new Set(Core.GAMES.map(g => g.key)), pairs = x => x && typeof x === 'object' && !Array.isArray(x) ? Object.entries(x) : [];
 const between = (x, lo, hi) => typeof x === 'number' && x >= lo && x <= hi, whole = (x, hi) => Number.isInteger(x) && Math.abs(x) <= hi, isId = s => /^[a-z0-9]{4,8}$/.test(s);
 const isDay = s => /^20\d\d-\d\d-\d\d$/.test(s) && !isNaN(Date.parse(s));
 function clean(r) {
   if (!r || r.v !== 2) throw fail(400, 'bad-record');
-  const out = Core.emptyState(), tick = Core.tickOf(Date.now()) + 2880;
+  if (size(r) > MOST) throw fail(413, 'too-big');
+  const out = Core.emptyState(), now = Core.tickOf(Date.now()), when = t => Math.abs(t) > now + 2880 ? Math.sign(t) * now : t, sane = t => whole(t, 2 ** 31);
   for (const [day, games] of pairs(r.days)) if (isDay(day)) for (const [g, x] of pairs(games)) if (GAMES.has(g) && x && between(x.s, 0, 100) && between(x.at, 1, 1e14)) {
     const one = (out.days[day] || (out.days[day] = {}))[g] = { s: Math.round(x.s), at: x.at };
-    if (x.d !== undefined && JSON.stringify(x.d).length < 20000) one.d = x.d;
+    if (x.d !== undefined && JSON.stringify(x.d).length < 4000) one.d = x.d;
   }
-  for (const [g, ids] of pairs(r.seen)) if (GAMES.has(g)) for (const [id, t] of pairs(ids)) if (isId(id) && whole(t, tick)) (out.seen[g] || (out.seen[g] = {}))[id] = t;
-  for (const [id, t] of pairs(r.topic)) if (isId(id) && Array.isArray(t) && t.length === 3 && whole(t[0], 2 ** 31) && whole(t[1], 2 ** 31) && whole(t[2], tick)) out.topic[id] = t;
+  for (const [g, ids] of pairs(r.seen)) if (GAMES.has(g)) for (const [id, t] of pairs(ids)) if (isId(id) && sane(t)) (out.seen[g] || (out.seen[g] = {}))[id] = when(t);
+  for (const [id, t] of pairs(r.topic)) if (isId(id) && Array.isArray(t) && t.length === 3 && t.every(sane)) out.topic[id] = [t[0], t[1], when(t[2])];
   const tally = x => Object.fromEntries(pairs(x).filter(([k, v]) => /^[a-z]{2,12}$/.test(k) && Array.isArray(v) && between(v[0], 0, 1e7) && between(v[1], 0, 1e7)).slice(0, 60).map(([k, v]) => [k, [v[0], v[1]]]));
   for (const [dev, s] of pairs(r.stat).slice(0, 300)) if (/^[a-z0-9]{1,12}$/.test(dev) && s && between(s.n, 0, 1e7) && between(s.pts, 0, 100 * s.n)) out.stat[dev] = { pts: s.pts, n: s.n, sys: tally(s.sys), d: tally(s.d) };
-  if (r.prefs && between(r.prefs.at, 1, 1e14) && JSON.stringify(r.prefs).length < 20000) out.prefs = r.prefs;
+  for (const [k, p] of pairs(r.prefs).slice(0, 40)) if (/^[a-z.]{1,20}$/.test(k) && Array.isArray(p) && p.length === 2 && between(p[0], 1, 1e14) && JSON.stringify(p).length < 4000) out.prefs[k] = [p[0] > Date.now() + 1728e5 ? 1 : p[0], p[1]];
   return out;
 }
+/* How many questions a record remembers. */
+const size = r => pairs(r.topic).length + pairs(r.seen).reduce((a, [, x]) => a + pairs(x).length, 0);
 const face = look => Object.fromEntries(['skin', 'hair', 'style', 'glasses', 'beard'].map(k => [k, (look || {})[k]]).filter(([, v]) => typeof v === 'boolean' || (Number.isInteger(v) && v >= 0 && v < 100)));
-/* The rows a record earns. Days that are over keep the row they had: only what came in for the last week can still change one. */
+/* The rows a record earns. Days that are over keep the row they had: only what came in for the last week can still change one. Days to
+   come do not count yet, and nobody earns more than 100,000 points a day. */
 function rowsOf(record, days) {
-  const now = new Date().toISOString().slice(0, 10), open = days.filter(d => d >= Core.addDays(now, -8) && d <= Core.addDays(now, 1)), rows = [];
-  const add = (period, list) => { const had = list.filter(d => record.days[d]); rows.push([period, had.reduce((a, d) => a + Core.dayTotal(record.days[d]), 0), had.reduce((a, d) => a + Object.keys(record.days[d]).length, 0)]); };
+  const now = new Date().toISOString().slice(0, 10), last = Core.addDays(now, 1), open = days.filter(d => d >= Core.addDays(now, -8) && d <= last), rows = [];
+  const add = (period, list) => { const had = list.filter(d => record.days[d] && d <= last); rows.push([period, had.reduce((a, d) => a + Core.dayTotal(record.days[d]), 0), had.reduce((a, d) => a + Object.keys(record.days[d]).length, 0)]); };
   for (const d of open) add('d-' + d, [d]);
   for (const w of new Set(open.map(Core.weekOf))) add('w-' + w, Array.from({ length: 7 }, (_, i) => Core.addDays(w, i)));
-  add('all', Object.keys(record.days)); rows[rows.length - 1][1] = Math.round(Core.totals(record).pts);
-  return rows.filter(r => r[1] || r[2]).map(([period, points, games]) => [period, Math.min(points, 1e9), games]);
+  add('all', Object.keys(record.days)); rows[rows.length - 1][1] = Math.min(Math.round(Core.totals(record).pts), 1e5 * Math.max(1, Core.dayNumber(last)), 2e9);
+  return rows.filter(r => r[1] || r[2]);
 }
 
 /* ---------- the server's side ---------- */
@@ -93,25 +101,26 @@ export function accounts({ url, published = false, preview = false, log = consol
   const cut = e => !e.status && (/^(57P0\d|08\w{3}|ECONN\w+|EPIPE|ETIMEDOUT)$/.test(e.code) || /terminated|timeout|closed/i.test(e.message));
   const twice = async f => { try { return await f(); } catch (e) { if (!cut(e)) throw e; return f(); } };
   async function connect() {
-    const { default: pg } = await import('pg');
-    pool = new pg.Pool({ connectionString: url, max: 5, idleTimeoutMillis: 20000, connectionTimeoutMillis: 15000 });
-    pool.on('error', () => {}); pool.on('connect', c => c.on('error', () => {}));
-    const there = async () => (await pool.query('select count(*)::int as n from information_schema.tables where table_schema = \'public\' and table_name = any($1)', [TABLES])).rows[0].n === TABLES.length;
-    if (!await twice(there)) {
-      if (published) throw Object.assign(new Error('the live database has no tables yet. Press Run once in the Replit workspace, then publish again'), { lasting: true });
-      await pool.query(readFileSync(new URL('./tables.sql', import.meta.url), 'utf8'));
-      log.log('Accounts: made the tables');
-    }
-    await pool.query('delete from sessions where until < now()');
+    const { default: pg } = await import('pg'), made = new pg.Pool({ connectionString: url, max: 5, idleTimeoutMillis: 20000, connectionTimeoutMillis: 8000, query_timeout: 8000 });
+    made.on('error', () => {}); made.on('connect', c => c.on('error', () => {}));
+    try {
+      const there = async () => (await made.query('select count(*)::int as n from information_schema.tables where table_schema = \'public\' and table_name = any($1)', [TABLES])).rows[0].n === TABLES.length;
+      if (!await twice(there)) {
+        if (published) throw Object.assign(new Error('the live database has no tables yet. Press Run once in the Replit workspace, then publish again'), { lasting: true });
+        await made.query(readFileSync(new URL('./tables.sql', import.meta.url), 'utf8'));
+        log.log('Accounts: made the tables');
+      }
+      await made.query('delete from sessions where until < now()');
+    } catch (e) { made.end().catch(() => {}); throw e; }
+    return made;
   }
-  /* The first request that needs the database opens it, so that visitors without an account never wake it up. */
+  /* The first request that needs the database opens it, so that visitors without an account never wake it up. After a failure there is one new attempt every ten seconds. */
   function ready() {
-    if (broken && Date.now() - broken.at > 10000) opening = null;
-    return opening = opening || connect().then(() => { broken = null; }, async e => {
-      const alone = e.code === 'ERR_MODULE_NOT_FOUND', old = pool;
-      broken = { at: Date.now(), lasting: alone || !!e.lasting }; pool = null;
+    if (broken && Date.now() - broken.at > 10000) { opening = null; broken.at = Date.now(); }
+    return opening = opening || connect().then(made => { pool = made; broken = null; }, e => {
+      const alone = e.code === 'ERR_MODULE_NOT_FOUND';
+      broken = { at: Date.now(), lasting: alone || !!e.lasting };
       log.error(`Accounts are off: ${alone ? 'the database client is missing. Run npm install' : e.message || e.code}`);
-      if (old) old.end().catch(() => {});
       throw fail(503, 'unavailable');
     });
   }
@@ -146,6 +155,8 @@ export function accounts({ url, published = false, preview = false, log = consol
   async function player(req) {
     const token = tokenOf(req), [p] = token ? await ask('select p.id, p.name, p.handle, p.password, p.rev, extract(epoch from s.until - now())::int as secs from sessions s join players p on p.id = s.player where s.token = $1 and s.until > now()', [sha(token)]) : [];
     if (!p) throw fail(401, 'signed-out');
+    /* A tab that was left open may still show the player who was here before. */
+    if ((req.headers['x-player'] || p.id) !== p.id) throw fail(409, 'other-player');
     return p;
   }
   async function welcome(req, res, id, more) {
@@ -158,17 +169,44 @@ export function accounts({ url, published = false, preview = false, log = consol
   /* The record goes out as it is stored: no need to read half a megabyte only to write it again. */
   const full = (p, more) => ({ raw: `${JSON.stringify({ id: p.id, name: p.name, rev: p.rev, ...more }).slice(0, -1)},"record":${p.record}}` });
 
-  /* Every try is counted before it is looked at. Too many in a quarter of an hour, and the next ones are turned away. */
-  const from = req => sha('from ' + ((req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress)).slice(0, 24);
-  async function limited(limits, f) {
-    const keys = Object.keys(limits);
-    await ask('delete from tries where until < now()');
-    const rows = await ask('insert into tries (who, n, until) select w, 1, now() + interval \'15 minutes\' from unnest($1::text[]) w on conflict (who) do update set n = tries.n + 1 returning who, n', [keys]);
-    if (rows.some(r => r.n > limits[r.who])) throw fail(429, 'too-many');
-    return f(() => ask('delete from tries where who = $1', [keys[0]]));
+  /* Where a request comes from. The host's proxies write that at the end of x-forwarded-for, and a visitor can only put something in
+     front of it. How many entries are the host's own shows in the shortest list that has come in for this site name. Of an IPv6
+     address the first half counts: the rest is free to choose. */
+  const hops = new Map();
+  function address(req) {
+    const list = (req.headers['x-forwarded-for'] || '').split(',').map(x => x.trim()).filter(Boolean), site = req.headers.host || '';
+    if (!list.length) return req.socket.remoteAddress || '';
+    if (hops.size > 200) hops.clear();
+    hops.set(site, Math.min(list.length, hops.get(site) || 99));
+    const at = list[Math.max(0, list.length - hops.get(site))], [head, tail] = at.split('::');
+    if (!at.includes(':') || at.includes('.')) return at;
+    const parts = head.split(':').filter(Boolean), end = (tail || '').split(':').filter(Boolean);
+    return [...parts, ...tail === undefined ? [] : Array(Math.max(0, 8 - parts.length - end.length)).fill('0'), ...end].slice(0, 4).join(':');
   }
-  const guesses = (req, handle) => ({ [`${sha(handle).slice(0, 24)} ${from(req)}`]: 10, [sha(handle).slice(0, 24)]: 60, [from(req)]: 100 });
-  const again = (req, p, password) => limited(guesses(req, p.handle), async forget => { if (!await matches(password, p.password)) throw fail(403, 'wrong-password'); await forget(); });
+  const from = req => sha('from ' + address(req)).slice(0, 24);
+
+  /* Every try is counted before it is looked at, and taken back if it was right. Too many in a quarter of an hour, and the next ones are
+     turned away. limits: [who, how many], the widest net last. The first one that is full ends it, so that a try that was turned
+     away does not count for the others. */
+  async function limited(limits, f) {
+    await ask('delete from tries where until < now()');
+    for (const [who, most] of limits) if ((await ask('insert into tries (who, n, until) values ($1, 1, now() + interval \'15 minutes\') on conflict (who) do update set n = tries.n + 1 returning n', [who]))[0].n > most) throw fail(429, 'too-many');
+    return f(() => ask('update tries set n = greatest(0, n - 1) where who = any($1)', [limits.map(l => l[0])]));
+  }
+  /* A stranger may try ten times for one name, a hundred times for all names together, and all strangers together sixty times for one
+     name. Who is signed in already is never held up by what strangers do. */
+  const guesses = (req, handle, known) => [[from(req), 100], [`${sha(handle).slice(0, 24)} ${from(req)}`, 10], ...known ? [] : [[sha(handle).slice(0, 24), 60]]];
+  const again = (req, p, password) => limited(guesses(req, p.handle, true), async right => { if (!await matches(password, p.password)) throw fail(403, 'wrong-password'); await right(); });
+
+  /* One player's saves wait for each other, and there is an end to them: each one reads and writes the whole record. */
+  const turns = new Map();
+  function inTurn(id, f) {
+    let t = turns.get(id);
+    if (!t || Date.now() - t.from > 9e5) { if (turns.size > 5000) turns.clear(); turns.set(id, t = { from: Date.now(), n: 0, waiting: 0, last: null }); }
+    if (t.waiting > 30 || ++t.n > 120) throw fail(429, 'too-many');
+    t.waiting++;
+    return t.last = Promise.resolve(t.last).catch(() => {}).then(f).finally(() => { t.waiting--; });
+  }
   const taken = e => { throw e.code === '23505' ? fail(409, 'name-taken') : e; };
 
   /* ---------- what can be asked ---------- */
@@ -208,7 +246,7 @@ export function accounts({ url, published = false, preview = false, log = consol
   const POST = {
     async join(req, res, b) {
       const name = nameOf(b.name), password = passwordOf(b.password, name), code = newCode(), id = randomBytes(9).toString('base64url');
-      await limited({ ['join ' + from(req)]: 60 }, async () => {
+      await limited([['join ' + from(req), 200]], async () => {   /* a whole lecture hall may share one address */
         if ((await ask('select 1 from players where handle = $1', [handleOf(name)])).length) throw fail(409, 'name-taken');
         await ask('insert into players (id, name, handle, password, recovery) values ($1, $2, $3, $4, $5)', [id, name, handleOf(name), await hashed(password), codeHash(code)]).catch(taken);
       });
@@ -216,49 +254,48 @@ export function accounts({ url, published = false, preview = false, log = consol
     },
     async enter(req, res, b) {
       const handle = handleOf(b.name);
-      return limited(guesses(req, handle), async forget => {
+      return limited(guesses(req, handle), async right => {
         const [p] = await ask('select id, password from players where handle = $1', [handle]);
         if (!p || !await matches(b.password, p.password)) throw fail(403, 'no-match');
-        await forget();
+        await right();
         return welcome(req, res, p.id);
       });
     },
     async recover(req, res, b) {
       const handle = handleOf(b.name), next = passwordOf(b.password, b.name);
-      return limited(guesses(req, 'code ' + handle), async forget => {
+      return limited(guesses(req, 'code ' + handle), async right => {
         const [p] = await ask('select id, recovery from players where handle = $1', [handle]);
         if (!p || !timingSafeEqual(Buffer.from(codeHash(b.code)), Buffer.from(p.recovery))) throw fail(403, 'no-code');
         const code = newCode(), password = await hashed(next);
         await together(async q => { await q('update players set password = $2, recovery = $3 where id = $1', [p.id, password, codeHash(code)]); await q('delete from sessions where player = $1', [p.id]); });
-        await forget();
+        await right();
         return welcome(req, res, p.id, { code });
       });
     },
     async leave(req, res) {
-      const token = tokenOf(req);
-      if (token) await ask('delete from sessions where token = $1', [sha(token)]);
+      await player(req);
+      await ask('delete from sessions where token = $1', [sha(tokenOf(req))]);
       res.setHeader('Set-Cookie', cookie(req, '', 0));
       return {};
     },
     /* rev: the last state of the account this browser knows. record: what it has done since. If other devices added something meanwhile, it gets everything back. */
-    async save(req, res, b) {
-      const p = await player(req), news = clean(b.record);
-      const out = await together(async q => {
+    async save(req, res, b, p) {
+      const news = clean(b.record);
+      return inTurn(p.id, () => together(async q => {
         const [had] = await q('select rev, record from players where id = $1 for update', [p.id]);
         if (!had) throw fail(401, 'signed-out');
         const old = JSON.parse(had.record), both = Core.merge(old.v ? old : null, news);
         Core.trim(both, new Date().toISOString().slice(0, 10));
         const text = JSON.stringify(both), changed = text !== had.record;
-        if (text.length > LONGEST) throw fail(413, 'too-big');
+        if (text.length > LONGEST || size(both) > MOST) throw fail(413, 'too-big');
         if (changed) {
           const rows = rowsOf(both, Object.keys(news.days));
-          await q('update players set record = $2, rev = rev + 1, rank = $3, look = $4 where id = $1', [p.id, text, Core.career(Core.totals(both).pts).rank, JSON.stringify(face(both.prefs.look))]);
+          await q('update players set record = $2, rev = rev + 1, rank = $3, look = $4 where id = $1', [p.id, text, Core.career(Core.totals(both).pts).rank, JSON.stringify(face(Core.pref(both, 'look')))]);
           await q('insert into scores (period, player, points, games) select x.period, $1, x.points, x.games from unnest($2::text[], $3::int[], $4::int[]) as x (period, points, games) on conflict (period, player) do update set points = excluded.points, games = excluded.games', [p.id, ...[0, 1, 2].map(i => rows.map(r => r[i]))]);
           for (const [period] of rows) kept.delete('board ' + period);
         }
         return { rev: had.rev + (changed ? 1 : 0), ...(b.rev === had.rev ? {} : { record: both }) };
-      });
-      return out;
+      }));
     },
     async rename(req, res, b) {
       const p = await player(req), name = nameOf(b.name);
@@ -300,21 +337,23 @@ export function accounts({ url, published = false, preview = false, log = consol
       return {};
     },
   };
-  /* Which answers a question has, so that nobody can fill the table with nonsense. */
-  let known = null;
+  /* The questions that may be voted on are those of the daily puzzles of these days, wherever on earth it is, each with its answers. So
+     nobody can fill the table with nonsense or make up the numbers of a puzzle to come. */
+  let ballot = { day: '', prompts: new Map() };
   function prompts() {
-    if (known) return known;
-    const dir = new URL('./site/bank/', import.meta.url);
-    known = new Map();
-    for (const f of readdirSync(dir)) if (/^rounds-.*\.json$/.test(f)) for (const x of JSON.parse(readFileSync(new URL(f, dir), 'utf8'))) known.set(x.i, new Set(x.a.map(a => Core.hash(Core.norm(a[1])).toString(36))));
-    return known;
+    const now = new Date().toISOString().slice(0, 10);
+    if (ballot.day === now) return ballot.prompts;
+    const list = new Map(), json = path => JSON.parse(readFileSync(new URL('./site/' + path, import.meta.url), 'utf8'));
+    for (const day of [-1, 0, 1].map(n => Core.addDays(now, n))) try { for (const x of json(`daily/${Core.weekOf(day)}.json`)[day].rounds) list.set(x.i, new Set(x.a.map(a => Core.hash(Core.norm(a[1])).toString(36)))); } catch { /* past the end of the calendar */ }
+    ballot = { day: now, prompts: list };
+    return list;
   }
 
   /* ---------- one request ---------- */
 
-  async function body(req) {
+  async function body(req, most) {
     let size = 0; const parts = [];
-    for await (const part of req) { size += part.length; if (size > 2e6) throw fail(413, 'too-big'); parts.push(part); }
+    for await (const part of req) { size += part.length; if (size > most) throw fail(413, 'too-big'); parts.push(part); }
     try { const b = JSON.parse(Buffer.concat(parts).toString('utf8')); if (b && typeof b === 'object') return b; } catch { /* below */ }
     throw fail(400, 'bad-request');
   }
@@ -327,7 +366,9 @@ export function accounts({ url, published = false, preview = false, log = consol
       else {
         /* A form or script on another site can send neither of these. */
         if (!/^application\/json\b/.test(req.headers['content-type'] || '') || !['same-origin', undefined].includes(req.headers['sec-fetch-site'])) throw fail(403, 'wrong-origin');
-        out = await POST[name](req, res, await body(req));
+        /* Only a player's record is long, and nobody sends one without being signed in. */
+        const long = name === 'save', p = long ? await player(req) : null;
+        out = await POST[name](req, res, await body(req, long ? 2e6 : 20000), p);
       }
     } catch (e) {
       if (!e.status) log.error(`${at.pathname}:`, e.code || '', e.message);

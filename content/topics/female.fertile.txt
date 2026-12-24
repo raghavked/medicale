@@ -1,9 +1,9 @@
 Turner syndrome {45,x, 45,xo, monosomy x, ullrich-turner syndrome, xo syndrome} | dx | gen path | H | multi.genetic cardio.birth female.cycle | -
 Combined oral contraceptive {combined oral contraceptive pill, birth control pill, oral contraceptive, oral contraceptives, ocp, coc, the pill} | drug | pharm physio | H | female.drugs heme.clot | -
 Copper IUD {copper intrauterine device, copper-t iud, paragard, copper t} | drug | pharm | H | female.drugs | -
-Hormonal IUD {levonorgestrel iud, levonorgestrel intrauterine device, progestin iud, hormonal intrauterine device} | drug | pharm | H | female.drugs female.cycle | -
-Female infertility {infertility, subfertility} | dx | path physio | H | female.cycle | -
-Tubal factor infertility {tubal infertility, tubal factor, tubal occlusion, fallopian tube obstruction} | dx | path micro | H | female.infect | -
+Hormonal IUD {levonorgestrel iud, lng-iud, mirena, levonorgestrel intrauterine device, progestin iud, hormonal intrauterine device} | drug | pharm | H | female.drugs female.cycle | -
+Female infertility {infertility in women} | dx | path physio | H | female.cycle | -
+Tubal factor infertility {tubal infertility, tubal factor} | dx | path micro | H | female.infect | -
 Streak gonad {streak ovary, streak ovaries, streak gonads, gonadal streak} | sign | path histo | H | multi.genetic | W:Gonadal_dysgenesis W:Turner_syndrome W:XY_gonadal_dysgenesis M:D023961
 Emergency contraception {morning-after pill, emergency contraceptive, postcoital contraception} | idea | pharm | H | female.drugs | -
 Ovarian hyperstimulation syndrome {ohss} | dx | path pharm | H | female.drugs | -
@@ -12,14 +12,14 @@ Hysterosalpingography {hysterosalpingogram, hsg} | sign | anat | H | female.stru
 Male condom {condom, condoms, latex condom} | idea | micro | H | imm.hiv female.infect | -
 Tubal ligation {female sterilization, tubal sterilization, tubes tied, bilateral tubal ligation} | idea | anat | H | female.normal | M:D013246
 Lactational amenorrhea {lactational amenorrhea method, breastfeeding amenorrhea, lactational infertility} | idea | physio | H | ob.normal | W:Amenorrhea W:Lactation W:Menstruation W:Birth_spacing
-Contraceptive implant {etonogestrel implant, subdermal implant} | drug | pharm | H | female.drugs | -
+Contraceptive implant {birth control implant, etonogestrel implant, subdermal implant} | drug | pharm | H | female.drugs | -
 Intracytoplasmic sperm injection {icsi} | idea | physio | L | male.function | -
-Artificial insemination {intrauterine insemination, iui, donor insemination} | idea | physio | L | male.function | -
-Ovulation induction {controlled ovarian hyperstimulation, ovarian stimulation} | idea | pharm physio | L | female.drugs | -
-Fertility awareness {rhythm method, calendar method, natural family planning, periodic abstinence, basal body temperature method} | idea | physio | L | female.normal | M:D012252 W:Basal_body_temperature W:Birth_control
-Withdrawal method {coitus interruptus, pulling out} | idea | physio | L | - | W:Birth_control
+Artificial insemination {intrauterine insemination, iui} | idea | physio | L | male.function | -
+Ovulation induction {ovarian stimulation} | idea | pharm physio | L | female.drugs | -
+Fertility awareness {natural family planning, rhythm method, periodic abstinence} | idea | physio | L | female.normal | M:D012252 W:Basal_body_temperature W:Birth_control
+Withdrawal method {coitus interruptus, pulling out, pull out method} | idea | physio | L | - | W:Birth_control
 Contraceptive diaphragm {vaginal diaphragm} | idea | anat | L | renal.infect | W:Diaphragm_(birth_control)
-Spermicide {nonoxynol-9, spermicidal agent, nonoxynol 9} | drug | pharm | L | renal.infect | -
+Spermicide {spermicidal agent} | drug | pharm | L | renal.infect | -
 Female condom {internal condom} | idea | micro | L | - | M:D019111 W:Condom W:Birth_control
 Cervical cap {contraceptive cervical cap} | idea | anat | L | - | M:D003274 W:Womb_veil W:Nonoxynol-9 W:Birth_control
 Contraceptive sponge {cervical sponge, vaginal sponge} | idea | pharm | L | - | W:Nonoxynol-9 W:Birth_control W:Toxic_shock_syndrome W:Spermicide

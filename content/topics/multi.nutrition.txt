@@ -6,10 +6,10 @@ Bitot spot {bitot spots, bitot's spots, bitot's spot} | sign | nutr | L | neuro.
 Keratomalacia | dx | nutr path | L | neuro.eye | -
 Carotenemia {carotenosis, carotenoderma, hypercarotenemia} | dx | nutr | L | skin.normal | -
 Thiamine {vitamin b1, vit b1, thiamin, thiamine pyrophosphate, tpp, b1} | mol | nutr biochem | H | multi.biochem | -
-Beriberi {thiamine deficiency, vitamin b1 deficiency, dry beriberi} | dx | nutr path | H | neuro.nerve | -
+Beriberi {thiamine deficiency, vitamin b1 deficiency} | dx | nutr path | H | neuro.nerve | -
 Wet beriberi {cardiac beriberi, cardiovascular beriberi} | dx | nutr path | H | cardio.failure cardio.muscle | -
 Wernicke encephalopathy {wernicke's encephalopathy, wernicke disease} | dx | nutr path | H | psych.substance neuro.degen | -
-Transketolase {erythrocyte transketolase, red cell transketolase} | mol | biochem nutr | L | multi.biochem | -
+Transketolase | mol | biochem nutr | L | multi.biochem | -
 Riboflavin {vitamin b2, vit b2, b2} | mol | nutr biochem | H | multi.biochem | -
 Riboflavin deficiency {ariboflavinosis, vitamin b2 deficiency} | dx | nutr path | L | - | -
 Pellagra {niacin deficiency, vitamin b3 deficiency} | dx | nutr path | H | skin.inflame | -
@@ -20,7 +20,7 @@ Vitamin B6 deficiency {pyridoxine deficiency} | dx | nutr path | L | heme.anemia
 Vitamin B6 toxicity {pyridoxine toxicity, megavitamin-b6 syndrome, vitamin b6 excess} | dx | nutr path | L | neuro.nerve | -
 Biotin {vitamin b7, vit b7, vitamin h} | mol | nutr biochem | L | multi.biochem | -
 Biotin deficiency {vitamin b7 deficiency} | dx | nutr path | L | - | -
-Avidin {egg white protein} | mol | nutr biochem | L | - | -
+Avidin | mol | nutr biochem | L | - | -
 Folate {folic acid, vitamin b9, vit b9, b9} | mol | nutr biochem | H | heme.anemia neuro.birth | -
 Vitamin B12 {cobalamin, cyanocobalamin, vit b12, b12} | mol | nutr biochem | H | heme.anemia | -
 Methylmalonic acid {methylmalonate} | sign | biochem nutr | H | heme.anemia | -
@@ -28,28 +28,28 @@ Homocysteine {hcy} | mol | biochem nutr | H | heme.anemia cardio.vessel | -
 Vitamin C {ascorbic acid, ascorbate, vit c} | mol | nutr biochem | H | multi.biochem | -
 Scurvy {vitamin c deficiency, scorbutus} | dx | nutr path | H | msk.birth heme.count | -
 Corkscrew hair {corkscrew hairs, coiled hair} | sign | nutr path | L | skin.normal | D:13724 W:Vitamin_C
-Vitamin D {vit d, cholecalciferol, vitamin d3, ergocalciferol} | mol | nutr physio | H | endo.calcium | -
-Rickets {rachitis, nutritional rickets} | dx | nutr path | H | msk.birth endo.calcium | -
+Vitamin D {vit d, cholecalciferol, vitamin d3} | mol | nutr physio | H | endo.calcium | -
+Rickets {rachitis} | dx | nutr path | H | msk.birth endo.calcium | -
 Hypervitaminosis D {vitamin d toxicity, vitamin d excess, vitamin d intoxication} | dx | nutr path | L | endo.calcium | -
 Vitamin E {tocopherol, alpha-tocopherol, vit e} | mol | nutr biochem | H | - | -
 Vitamin E deficiency {tocopherol deficiency} | dx | nutr path | H | neuro.cord heme.anemia | -
-Vitamin K {vit k, menaquinone, vitamin k2} | mol | nutr biochem | H | heme.clot | -
+Vitamin K {vit k} | mol | nutr biochem | H | heme.clot | -
 Zinc {zn} | mol | nutr biochem | H | - | -
 Zinc deficiency {hypozincemia} | dx | nutr path | H | skin.inflame | N:C97099 H:OMIM:201100 N:C128802
 Acrodermatitis enteropathica | dx | nutr gen | L | skin.inflame | -
 Copper {cu} | mol | nutr biochem | H | gi.liver | -
 Copper deficiency {hypocupremia} | dx | nutr path | L | heme.anemia neuro.cord | -
 Menkes disease {menkes syndrome, kinky hair disease, menkes kinky hair disease} | dx | gen nutr | H | multi.genetic | -
-Iron {fe, ferrous iron} | mol | nutr physio | H | heme.normal | -
+Iron {fe} | mol | nutr physio | H | heme.normal | -
 Selenium {se} | mol | nutr biochem | H | - | -
 Selenium deficiency {keshan disease} | dx | nutr path | L | cardio.muscle | -
 Fluoride {fluorine} | mol | nutr | L | - | -
-Fluorosis {dental fluorosis, skeletal fluorosis} | dx | nutr path | L | gi.upper | -
+Fluorosis {dental fluorosis} | dx | nutr path | L | gi.upper | -
 Chromium | mol | nutr | L | endo.sugar | -
 Kwashiorkor {protein malnutrition, edematous malnutrition} | dx | nutr path | H | dev.child | -
 Marasmus {total calorie malnutrition, severe wasting} | dx | nutr path | H | dev.child | -
-Refeeding syndrome {refeeding hypophosphatemia} | dx | nutr path | H | psych.eating multi.fluid | -
-Cachexia {cancer cachexia} | dx | nutr path | H | multi.cancer | -
+Refeeding syndrome | dx | nutr path | H | psych.eating multi.fluid | -
+Cachexia | dx | nutr path | H | multi.cancer | -
 Obesity {obese} | dx | nutr path | H | endo.sugar | -
 Total parenteral nutrition {tpn, parenteral nutrition, intravenous feeding} | idea | nutr | H | gi.bowel | -
-Essential fatty acid {linoleic acid, essential fatty acids, omega-6} | mol | nutr biochem | L | multi.biochem | -
+Essential fatty acid {essential_fatty_acid, essential fatty acids, efa} | mol | nutr biochem | L | multi.biochem | -

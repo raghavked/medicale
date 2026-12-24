@@ -5,7 +5,7 @@ Neutrophil {neutrophils, polymorphonuclear leukocyte, pmn, neutrophilic granuloc
 Eosinophil {eosinophils, eosinophilic granulocyte} | body | histo immuno | H | imm.normal | -
 Basophil {basophils, basophilic granulocyte} | body | histo immuno | L | imm.normal | -
 Monocyte {monocytes} | body | histo immuno | H | imm.normal | -
-Reticulocyte {reticulocytes, immature red blood cell} | body | histo path | H | - | -
+Reticulocyte {reticulocytes, immature red blood cell, retic} | body | histo path | H | - | -
 Megakaryocyte {megakaryocytes} | body | histo | L | - | -
 Bone marrow {marrow, red marrow, red bone marrow} | body | histo anat | L | imm.normal | -
 Hematopoietic stem cell {hsc, blood stem cell, cd34 cell, hemocytoblast} | body | histo | L | imm.normal | -
@@ -41,7 +41,7 @@ Protein S | mol | physio | L | - | -
 Antithrombin {antithrombin iii, at iii, atiii} | mol | physio pharm | L | - | -
 Plasmin {fibrinolysin} | mol | physio pharm | H | - | -
 Tissue plasminogen activator {tpa, t-pa} | mol | physio | L | - | -
-D-dimer {d dimer, fibrin degradation fragment} | sign | path physio | H | pulm.vascular | -
+D-dimer {d dimer} | sign | path physio | H | pulm.vascular | -
 Vitamin K epoxide reductase {vkor, vkorc1, epoxide reductase} | mol | biochem pharm | H | multi.nutrition | -
 ADAMTS13 {vwf-cleaving protease, von willebrand factor cleaving protease} | mol | biochem path | H | - | -
 Bradykinin {bk} | mol | physio | L | imm.normal | -
@@ -50,7 +50,7 @@ Partial thromboplastin time {ptt, aptt, activated partial thromboplastin time} |
 Bleeding time | sign | path physio | L | - | -
 Mean corpuscular volume {mcv, mean cell volume} | sign | path | H | - | -
 Red cell distribution width {rdw, red blood cell distribution width} | sign | path | L | - | -
-Hematocrit {hct, packed cell volume, pcv, erythrocyte volume fraction} | sign | physio | L | - | -
+Hematocrit {hct, crit, packed cell volume, pcv, erythrocyte volume fraction} | sign | physio | L | - | -
 Erythrocyte sedimentation rate {esr, sed rate, blood sedimentation} | sign | path | L | multi.immune | -
 ABO blood group system {abo, abo antigens, abo blood group, abo system} | mol | immuno physio | H | heme.transfuse | -
 Rh blood group system {rhesus factor, rh factor, rhd antigen, d antigen, rh antigen, rh system} | mol | immuno physio | H | heme.transfuse ob.newborn | -
@@ -73,5 +73,5 @@ Auer rod {auer rods, auer body, auer bodies} | sign | path histo | H | heme.tumo
 Atypical lymphocyte {reactive lymphocyte, downey cell, atypical lymphocytes, reactive lymphocytes} | sign | path histo | H | heme.infect | -
 Smudge cell {smudge cells, gumprecht shadow} | sign | path histo | L | heme.tumor | N:C74627 W:Chronic_lymphocytic_leukemia
 Dohle body {dohle bodies, doehle body} | sign | path histo | L | heme.count | W:Döhle_bodies
-Pelger-Huet anomaly {pseudo-pelger-huet cell, pelger-huet cell, pelger huet} | sign | path histo | L | heme.tumor | -
+Pelger-Huet anomaly {pelger-huet cell, pelger huet} | sign | path histo | L | heme.tumor | -
 Extramedullary hematopoiesis {emh, myeloid metaplasia} | idea | path | L | heme.anemia heme.tumor | -

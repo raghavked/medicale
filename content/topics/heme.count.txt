@@ -4,7 +4,7 @@ Hemolytic uremic syndrome {hus, shiga toxin hus, typical hus} | dx | path micro 
 Aplastic anemia {bone marrow aplasia, marrow aplasia} | dx | path | H | heme.anemia | -
 Polycythemia vera {pv, primary polycythemia, polycythemia rubra vera} | dx | path gen | H | heme.tumor | -
 Neutropenia {low neutrophil count} | dx | path | H | - | -
-Agranulocytosis {severe drug-induced neutropenia} | dx | path pharm | H | - | -
+Agranulocytosis {severe neutropenia} | dx | path pharm | H | - | -
 Thrombocytopenia {low platelets, low platelet count} | dx | path | H | heme.clot | -
 Pancytopenia {low counts of all cells} | dx | path | H | - | -
 Secondary polycythemia {secondary erythrocytosis} | dx | physio path | H | renal.tumor pulm.normal | W:Polycythemia
@@ -13,14 +13,14 @@ Left shift {bandemia, shift to the left, increased band cells} | sign | path | H
 Eosinophilia {high eosinophil count} | sign | path immuno | H | imm.react multi.parasite | -
 Lymphopenia {lymphocytopenia, low lymphocyte count} | sign | path immuno | H | imm.deficiency | -
 Fanconi anemia {fanconi pancytopenia} | dx | gen path | H | heme.anemia multi.genetics | -
-Febrile neutropenia {neutropenic fever, neutropenic sepsis} | dx | path micro | H | heme.infect | -
+Febrile neutropenia {neutropenic fever} | dx | path micro | H | heme.infect | -
 Thrombotic microangiopathy {tma} | dx | path | H | renal.glom heme.clot | -
 Atypical hemolytic uremic syndrome {atypical hus, ahus, complement-mediated hus} | dx | path immuno gen | L | renal.glom | -
-Thrombocytosis {high platelet count, reactive thrombocytosis, secondary thrombocytosis} | sign | path | L | heme.tumor | -
+Thrombocytosis {high platelet count, high platelets} | sign | path | L | heme.tumor | -
 Neutrophilia {high neutrophil count, neutrophilic leukocytosis} | sign | path | H | heme.infect | -
 Lymphocytosis {high lymphocyte count} | sign | path | L | heme.infect | -
 Cyclic neutropenia {cyclic hematopoiesis} | dx | gen path | L | imm.deficiency | -
-Relative polycythemia {gaisbock syndrome, stress polycythemia, spurious polycythemia, hemoconcentration} | dx | path physio | L | multi.fluid | W:Polycythemia
+Relative polycythemia {spurious polycythemia, hemoconcentration} | dx | path physio | L | multi.fluid | W:Polycythemia
 Evans syndrome | dx | immuno path | L | imm.react | -
 Aquagenic pruritus {itching after a hot shower, itching after bathing} | sign | path | L | skin.inflame | -
 Severe congenital neutropenia {kostmann syndrome, kostmann disease} | dx | gen path | L | imm.deficiency | -

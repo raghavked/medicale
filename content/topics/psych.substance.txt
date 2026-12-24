@@ -1,33 +1,33 @@
-Opioid overdose {opioid intoxication, heroin overdose, opioid toxicity, opiate overdose, heroin intoxication} | dx | behav pharm | H | multi.toxin | -
-Opioid withdrawal {heroin withdrawal, opiate withdrawal} | dx | behav pharm | H | - | -
+Opioid overdose {opioid intoxication, opioid toxicity, opiate overdose} | dx | behav pharm | H | multi.toxin | -
+Opioid withdrawal {opiate withdrawal} | dx | behav pharm | H | - | -
 Alcohol withdrawal {alcohol withdrawal syndrome, ethanol withdrawal} | dx | behav pharm | H | neuro.fits | -
 Delirium tremens {dts, the dts, dt} | dx | behav path | H | neuro.degen | -
 Alcoholic hallucinosis {alcohol hallucinosis} | dx | behav | H | psych.psychosis | -
 Alcohol intoxication {drunkenness, ethanol intoxication, alcohol poisoning, drunk} | dx | behav pharm | H | multi.toxin | -
 Alcohol use disorder {alcoholism, alcohol dependence, alcohol abuse, aud} | dx | behav | H | gi.liver | -
 Cocaine intoxication {cocaine toxicity, cocaine overdose} | dx | behav pharm | H | cardio.ischemia multi.toxin | W:Cocaine
-Amphetamine intoxication {methamphetamine intoxication, amphetamine overdose, amphetamine toxicity, meth intoxication} | dx | behav pharm | H | multi.toxin | W:Amphetamine W:Methamphetamine W:Stimulant_psychosis
-Stimulant withdrawal {cocaine withdrawal, amphetamine withdrawal, cocaine crash, crash} | dx | behav pharm | H | psych.mood | W:Cocaine_dependence W:Cocaine_intoxication W:Methamphetamine W:Drug_withdrawal
+Amphetamine intoxication {amphetamine overdose, amphetamine toxicity} | dx | behav pharm | H | multi.toxin | W:Amphetamine W:Methamphetamine W:Stimulant_psychosis
+Stimulant withdrawal {crash} | dx | behav pharm | H | psych.mood | W:Cocaine_dependence W:Cocaine_intoxication W:Methamphetamine W:Drug_withdrawal
 Phencyclidine intoxication {pcp intoxication, pcp, angel dust, phencyclidine} | dx | behav pharm | H | neuro.eye multi.toxin | -
-LSD intoxication {lsd, acid, hallucinogen intoxication, lysergic acid diethylamide, psilocybin intoxication} | dx | behav pharm | H | psych.psychosis | -
+LSD intoxication {lsd, acid, lysergic acid diethylamide} | dx | behav pharm | H | psych.psychosis | -
 MDMA intoxication {mdma, ecstasy, molly, ecstasy intoxication} | dx | behav pharm | H | multi.toxin multi.fluid | -
 Cannabis intoxication {marijuana intoxication, cannabis, marijuana, weed} | dx | behav pharm | H | - | W:Cannabis_(drug) W:Effects_of_cannabis
 Benzodiazepine overdose {benzodiazepine intoxication, benzo overdose, benzodiazepine toxicity} | dx | behav pharm | H | multi.toxin | -
-Benzodiazepine withdrawal {benzo withdrawal, sedative withdrawal, benzodiazepine withdrawal syndrome} | dx | behav pharm | H | neuro.fits | -
+Benzodiazepine withdrawal {benzo withdrawal, benzodiazepine withdrawal syndrome} | dx | behav pharm | H | neuro.fits | -
 Barbiturate overdose {barbiturate intoxication, barbiturate toxicity} | dx | behav pharm | H | multi.toxin | W:Barbiturate
 Nicotine withdrawal {tobacco withdrawal, smoking cessation symptoms} | dx | behav pharm | H | - | -
 Tobacco use disorder {nicotine dependence, nicotine addiction, tobacco dependence, tobacco use} | dx | behav | H | pulm.tumor pulm.obstruct | W:Nicotine
-Opioid use disorder {oud, opioid addiction, heroin addiction, opioid dependence} | dx | behav | H | - | -
+Opioid use disorder {oud, opioid addiction, opioid dependence} | dx | behav | H | - | -
 Substance use disorder {addiction, drug addiction, sud, substance abuse} | dx | behav | H | - | -
 Physical dependence {physiologic dependence, dependence} | idea | pharm behav | H | multi.pharm | -
 CAGE questionnaire {cage, cage questions} | sign | behav | L | social.talk | W:Alcoholism
-Alcoholics Anonymous {aa, twelve-step program, 12-step program} | idea | behav | L | - | -
-Inhalant misuse {inhalant abuse, inhalant intoxication, glue sniffing, huffing, toluene intoxication, solvent abuse} | dx | behav pharm | L | multi.toxin renal.tubule | W:Inhalant W:Toluene
+Alcoholics Anonymous {aa} | idea | behav | L | - | -
+Inhalant misuse {inhalant abuse, inhalant intoxication, glue sniffing, huffing, solvent abuse} | dx | behav pharm | L | multi.toxin renal.tubule | W:Inhalant W:Toluene
 Cannabinoid hyperemesis syndrome {cannabis hyperemesis, chs, cannabis hyperemesis syndrome} | dx | behav path | L | gi.upper | -
 Cannabis withdrawal {marijuana withdrawal, cannabis withdrawal syndrome} | dx | behav | L | - | W:Cannabis_use_disorder N:C195616
 Caffeine intoxication {caffeine overdose, caffeinism, caffeine toxicity} | dx | behav pharm | L | multi.toxin | W:Caffeine W:Caffeine_dependence
-Bath salts intoxication {bath salts, synthetic cathinones, mephedrone, mdpv, synthetic cathinone} | dx | behav pharm | L | multi.toxin | W:Substituted_cathinone
-Hallucinogen persisting perception disorder {hppd} | dx | behav | L | - | -
-Urine drug screen {urine toxicology, uds, urine drug test, urine tox screen, drug test} | sign | behav pharm | L | multi.toxin | -
+Bath salts intoxication {bath salts, synthetic cathinones, synthetic cathinone} | dx | behav pharm | L | multi.toxin | W:Substituted_cathinone
+Hallucinogen persisting perception disorder {hppd, acid flashbacks} | dx | behav | L | - | -
+Urine drug screen {urine toxicology, uds, urine drug test, urine tox screen, drug test, utox} | sign | behav pharm | L | multi.toxin | -
 Contingency management | idea | behav | L | - | -
 Disulfiram-like reaction {disulfiram reaction, antabuse reaction} | dx | pharm biochem | L | multi.toxin multi.antimicrobial | W:Disulfiram-like_drug W:Disulfiram W:Tinidazole

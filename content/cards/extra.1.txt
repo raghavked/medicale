@@ -3,7 +3,7 @@
 1 Secreted protein sets inside a tubule and traps what is there ~N:C38095
 2 Uromodulin from the tubule forms its matrix ~W:Urine_test_strip
 2 Seen in fewer than one in five patients with acute interstitial nephritis, so its absence excludes little ~W:Interstitial_nephritis
-3 With pus in the urine, it suggests acute tubulointerstitial nephritis in phosphate nephropathy ~W:Phosphate_nephropathy
+3 With pus in the urine, it suggests acute inflammation of the tubules and interstitium ~W:Phosphate_nephropathy W:Interstitial_nephritis
 4 Shows that the pus in a patient's urine comes from the kidney, not the bladder ~N:C38095 W:Pyelonephritis
 5 Neutrophils molded in the shape of a tubule in acute pyelonephritis ~W:Pyelonephritis N:C38095
 ! Red blood cell cast, Granular cast, Waxy cast, Hyaline cast, Fatty cast
@@ -24,7 +24,7 @@
 1 Counts toward the acid load that the kidney handles ~W:Low-protein_diet
 2 In general chemistry, the term covers any acid that can lose one or more protons ~W:Titratable_acid
 2 Intercalated cells of the collecting duct pump out the hydrogen ions that end up in it ~O:anatomy-and-physiology-2e/25-9-regulation-of-fluid-volume-and-composition
-3 One of the terms used to calculate net acid excretion ~W:Titratable_acid
+2 One of the terms used to calculate net acid excretion ~W:Titratable_acid
 4 Phosphoric acid in the urine is an example of it ~W:Titratable_acid
 4 By definition, it leaves out the acid that is excreted as ammonium ~W:Titratable_acid
 5 Its quantity in urine is estimated by adding the base NaOH ~W:Titratable_acid
@@ -54,7 +54,7 @@
 > The color changes from red to gray because the red cells break down while fibrin and pus stay in the alveoli. ~W:Hepatization_of_lungs
 
 @ Karyolysis
-1 Seen in heart muscle within a day of an infarct ~W:Myocardial_infarction_complications
+1 Seen in heart muscle in the first days after an infarct ~W:Myocardial_infarction_complications W:Histopathology
 2 Goes along with cell swelling and a ruined plasma membrane ~W:Cell_damage
 2 The cell that shows it leaks its contents and can set off inflammation ~W:Cell_damage
 2 One of the nuclear changes of coagulative necrosis ~W:Myocardial_infarction_complications
@@ -72,7 +72,7 @@
 2 Some tumors that cause osteomalacia by secreting FGF23 resemble it ~N:C67235
 3 Foam cells, giant cells and hemosiderin lie among its spindle cells ~N:C53963 N:C121929
 4 Many of these in the long bones and jaw, with café au lait spots, suggest Jaffe–Campanacci syndrome ~W:Jaffe–Campanacci_syndrome
-5 Its tissue looks the same as benign histiocytoma of bone, but the lesion is larger ~N:C121929
+5 Its tissue looks the same as benign histiocytoma of bone, but it lies in the metaphysis ~N:C121929 N:C53963 W:Metaphysis
 ! Osteofibrous dysplasia, Osteoid osteoma, Enchondroma, Osteochondroma, Osteosarcoma, Simple bone cyst
 > A benign lesion of spindle cells and foam cells in the metaphysis. Many at once with café au lait spots: Jaffe–Campanacci syndrome. ~N:C53963 N:C121929 W:Metaphysis W:Jaffe–Campanacci_syndrome
 + An 11-year-old boy with several café au lait spots has an x-ray after a fall.
@@ -126,7 +126,7 @@
 1 The body makes this steroid from cholesterol ~W:Estrone
 2 It acts on the same two nuclear receptors as estradiol, but far more weakly ~W:Estrone
 2 A person who lacks aromatase cannot make it ~W:Aromatase_deficiency
-3 Obesity raises its level, which adds to the risk of endometrial cancer ~W:Endometrial_cancer
+2 Obesity raises its level, which adds to the risk of endometrial cancer ~W:Endometrial_cancer
 3 Its sulfate is the main hormone in the conjugated tablets used for menopausal symptoms ~W:Estrone_sulfate_(medication)
 4 After menopause, it takes over from estradiol as the main circulating hormone of its class ~W:Estrogen N:C2294
 5 Aromatase in fat tissue makes it directly from androstenedione ~W:Estrone

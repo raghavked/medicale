@@ -1,6 +1,6 @@
-Glycolysis {embden-meyerhof pathway, emp pathway, anaerobic glycolysis} | idea | biochem | H | - | O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism O:biology-2e/7-2-glycolysis
+Glycolysis {embden-meyerhof pathway, emp pathway} | idea | biochem | H | - | O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism O:biology-2e/7-2-glycolysis
 Phosphofructokinase-1 {pfk-1, pfk1, phosphofructokinase, pfk, 6-phosphofructokinase} | mol | biochem | H | - | W:Phosphofructokinase_1
-Citric acid cycle {krebs cycle, tca cycle, tricarboxylic acid cycle} | idea | biochem | H | - | O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism O:microbiology/8-2-catabolism-of-carbohydrates
+Citric acid cycle {krebs cycle, tca cycle, tricarboxylic acid cycle, krebs} | idea | biochem | H | - | O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism O:microbiology/8-2-catabolism-of-carbohydrates
 Gluconeogenesis {glucose synthesis} | idea | biochem | H | endo.sugar | O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
 Glycogenolysis {glycogen breakdown} | idea | biochem | H | endo.sugar | -
 Glycogenesis {glycogen synthesis} | idea | biochem | H | endo.sugar | -
@@ -12,32 +12,32 @@ Ketogenesis {ketone body synthesis} | idea | biochem | H | endo.sugar | O:anatom
 Oxidative phosphorylation {oxphos} | idea | biochem | H | multi.cell | -
 Electron transport chain {etc, respiratory chain, electron transport} | idea | biochem | H | multi.cell | O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
 Pyruvate dehydrogenase complex {pyruvate dehydrogenase, pdh, pdc, pdh complex} | mol | biochem | H | - | -
-Pyruvate carboxylase {pc enzyme} | mol | biochem | H | - | -
+Pyruvate carboxylase | mol | biochem | H | - | -
 Pyruvate kinase | mol | biochem | H | heme.anemia | -
-Hexokinase {hexokinase i} | mol | biochem | H | - | -
+Hexokinase | mol | biochem | H | - | -
 Fructose 2,6-bisphosphate {f26bp, f2 6bp, f-2-6-bp, fructose 2 6 bisphosphate, fructose 2-6-bisphosphate} | mol | biochem | H | - | M:D025481 M:D025221 W:Phosphofructokinase_2 W:Phosphofructokinase_1
 Phosphofructokinase-2 {pfk-2, pfk2, 6-phosphofructo-2-kinase, fbpase-2, fructose bisphosphatase-2} | mol | biochem | H | - | W:Phosphofructokinase_2
 Fructose 1,6-bisphosphatase {fructose 1 6 bisphosphatase, fbpase-1, fbpase, fructose bisphosphatase} | mol | biochem | H | - | M:D006597 N:C117102
 Phosphoenolpyruvate carboxykinase {pepck, pep carboxykinase} | mol | biochem | H | endo.sugar | -
 Glycogen phosphorylase {phosphorylase} | mol | biochem | H | - | -
 Glycogen synthase | mol | biochem | H | - | -
-Glucose-6-phosphate dehydrogenase {g6pdh, glucose 6-phosphate dehydrogenase, g6pd enzyme} | mol | biochem | H | heme.anemia | -
-NADPH {nicotinamide adenine dinucleotide phosphate, nadp, nadp+} | mol | biochem | H | - | -
-NAD {nadh, nad+, nicotinamide adenine dinucleotide} | mol | biochem nutr | H | multi.nutrition | -
+Glucose-6-phosphate dehydrogenase {g6pdh, glucose 6-phosphate dehydrogenase, g6pd enzyme, g6pd} | mol | biochem | H | heme.anemia | -
+NADPH {nicotinamide adenine dinucleotide phosphate} | mol | biochem | H | - | -
+NAD {nad+, nicotinamide adenine dinucleotide} | mol | biochem nutr | H | multi.nutrition | -
 Cori cycle {lactic acid cycle, lactate cycle} | idea | biochem | H | - | -
-Isocitrate dehydrogenase | mol | biochem | H | neuro.tumor | -
-Alpha-ketoglutarate dehydrogenase {a-ketoglutarate dehydrogenase, oxoglutarate dehydrogenase, alpha-ketoglutarate dehydrogenase complex} | mol | biochem | H | - | W:Oxoglutarate_dehydrogenase_complex N:C126541
+Isocitrate dehydrogenase {idh} | mol | biochem | H | neuro.tumor | -
+Alpha-ketoglutarate dehydrogenase {a-ketoglutarate dehydrogenase, oxoglutarate dehydrogenase, alpha-ketoglutarate dehydrogenase complex, alpha-kgdh} | mol | biochem | H | - | W:Oxoglutarate_dehydrogenase_complex N:C126541
 Succinate dehydrogenase {complex ii, succinate-coenzyme q reductase} | mol | biochem | H | endo.adrenal | -
 Carbamoyl phosphate synthetase I {cps1, cps i, cps-1, carbamoyl phosphate synthetase 1, carbamoyl phosphate synthase i} | mol | biochem | H | gi.liver | M:D002222
-Carbamoyl phosphate synthetase II {cps2, cps ii, cps-2, carbamoyl phosphate synthetase 2, cad protein} | mol | biochem | H | - | W:Carbamoyl_phosphate_synthase_II
+Carbamoyl phosphate synthetase II {cps2, cps ii, cps-2, carbamoyl phosphate synthetase 2} | mol | biochem | H | - | W:Carbamoyl_phosphate_synthase_II
 N-acetylglutamate {nag, n-acetylglutamic acid} | mol | biochem | H | - | W:N-Acetylglutamate_synthase N:C203845
 Acetyl-CoA carboxylase {acc, acetyl coa carboxylase} | mol | biochem | H | - | -
-Carnitine palmitoyltransferase I {cpt1, cpt-1, cpt i, carnitine acyltransferase, carnitine acyltransferase i, carnitine palmitoyltransferase 1} | mol | biochem | H | - | M:D002334 N:C98871 W:Carnitine_palmitoyltransferase_I_deficiency
+Carnitine palmitoyltransferase I {cpt1, cpt-1, cpt i, carnitine acyltransferase i, carnitine palmitoyltransferase 1} | mol | biochem | H | - | M:D002334 N:C98871 W:Carnitine_palmitoyltransferase_I_deficiency
 Carnitine {l-carnitine} | mol | biochem | H | - | -
 Malonyl-CoA {malonyl coa} | mol | biochem | H | - | -
 Acetyl-CoA {acetyl coa, acetyl coenzyme a} | mol | biochem | H | - | -
 HMG-CoA synthase {3-hydroxy-3-methylglutaryl-coa synthase, hydroxymethylglutaryl-coa synthase} | mol | biochem | H | - | -
-Cholesterol synthesis {mevalonate pathway, cholesterol biosynthesis, isoprenoid pathway} | idea | biochem | H | cardio.vessel | -
+Cholesterol synthesis {mevalonate pathway, cholesterol biosynthesis} | idea | biochem | H | cardio.vessel | -
 Hormone-sensitive lipase {hsl, hormone sensitive lipase} | mol | biochem | H | endo.sugar | -
 Lipoprotein lipase {lpl} | mol | biochem | H | cardio.pressure | -
 LCAT {lecithin-cholesterol acyltransferase, lecithin cholesterol acyltransferase} | mol | biochem | H | - | W:Lecithin–cholesterol_acyltransferase M:D007862 N:C202873
@@ -58,22 +58,22 @@ Fructose {fruit sugar, levulose} | mol | biochem | H | multi.genetic | -
 Fructokinase {ketohexokinase, khk} | mol | biochem | H | multi.genetic | -
 Aldolase B {fructose-1-phosphate aldolase} | mol | biochem | H | multi.genetic | -
 ATP synthase {complex v, f0f1 atpase, mitochondrial atp synthase} | mol | biochem | H | multi.cell | -
-Cytochrome c oxidase {complex iv, cytochrome oxidase, cytochrome a3} | mol | biochem | H | multi.toxin | -
+Cytochrome c oxidase {complex iv, cytochrome oxidase} | mol | biochem | H | multi.toxin | -
 2,4-Dinitrophenol {dinitrophenol, dnp} | mol | biochem | H | multi.toxin | -
 Thermogenin {ucp1, ucp-1, uncoupling protein 1, uncoupling protein} | mol | biochem physio | H | ob.newborn | -
 ATP {adenosine triphosphate} | mol | biochem | H | multi.cell | -
 S-adenosylmethionine {sam, adomet, s-adenosyl methionine} | mol | biochem | H | - | -
-Transaminase {aminotransferase, transaminases, transamination} | mol | biochem | H | gi.liver | -
+Transaminase {aminotransferase, transaminases} | mol | biochem | H | gi.liver | -
 Ammonia {nh3, ammonium} | mol | biochem | H | gi.liver | -
-DOPA decarboxylase {aromatic l-amino acid decarboxylase, aromatic amino acid decarboxylase, dopa carboxylase} | mol | biochem pharm | H | neuro.drugs | -
+DOPA decarboxylase {aromatic l-amino acid decarboxylase, aromatic amino acid decarboxylase} | mol | biochem pharm | H | neuro.drugs | -
 Branched-chain amino acids {bcaa, branched chain amino acid, branched-chain amino acid, branched chain amino acids} | mol | biochem | H | multi.genetic | M:D000597 N:C120121
 Methionine synthase {homocysteine methyltransferase, mtr} | mol | biochem nutr | H | heme.anemia | -
 Methylmalonyl-CoA mutase {methylmalonyl coa mutase, mcm} | mol | biochem nutr | H | heme.anemia | -
-ALA synthase {aminolevulinic acid synthase, delta-aminolevulinate synthase, 5-aminolevulinate synthase, alas, alas2, delta-ala synthase} | mol | biochem | H | heme.anemia | -
+ALA synthase {aminolevulinic acid synthase, delta-aminolevulinate synthase, 5-aminolevulinate synthase, alas, delta-ala synthase} | mol | biochem | H | heme.anemia | -
 ALA dehydratase {aminolevulinic acid dehydratase, delta-aminolevulinic acid dehydratase, porphobilinogen synthase, alad} | mol | biochem | H | heme.anemia multi.toxin | -
 Ferrochelatase {heme synthase} | mol | biochem | H | heme.anemia | -
-Porphobilinogen deaminase {hydroxymethylbilane synthase, uroporphyrinogen i synthase} | mol | biochem | H | heme.anemia | -
-Heme oxygenase {haem oxygenase, heme oxygenase-1} | mol | biochem | H | heme.normal | -
+Porphobilinogen deaminase {hydroxymethylbilane synthase, uroporphyrinogen i synthase, pbg deaminase} | mol | biochem | H | heme.anemia | -
+Heme oxygenase {haem oxygenase} | mol | biochem | H | heme.normal | -
 Collagen | mol | biochem histo | H | msk.normal skin.normal | -
 Prolyl hydroxylase {prolyl 4-hydroxylase, procollagen-proline dioxygenase} | mol | biochem nutr | H | multi.nutrition | -
 Procollagen | mol | biochem | H | msk.birth | -
@@ -91,13 +91,13 @@ Ribonucleotide reductase {rnr, ribonucleoside-diphosphate reductase} | mol | bio
 Thymidylate synthase {thymidylate synthetase, tyms} | mol | biochem pharm | H | multi.chemo | -
 Dihydrofolate reductase {dhfr} | mol | biochem pharm | H | multi.chemo multi.antimicrobial | -
 Fed state {postprandial state, absorptive state, well-fed state} | idea | biochem | H | endo.sugar | O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body M:D019518
-Starvation {fasting, fasting state, starvation state} | idea | biochem nutr | H | multi.nutrition | O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
+Starvation {starvation state} | idea | biochem nutr | H | multi.nutrition | O:anatomy-and-physiology-2e/24-5-metabolic-states-of-the-body
 MCAD {medium-chain acyl-coa dehydrogenase, medium chain acyl-coa dehydrogenase, acadm} | mol | biochem | H | multi.genetic | -
 Michaelis constant {km, michaelis-menten constant} | idea | biochem | H | multi.pharm | W:Michaelis–Menten_kinetics
 Vmax {maximal velocity, maximum velocity} | idea | biochem | H | multi.pharm | W:Michaelis–Menten_kinetics
 Competitive inhibition {competitive inhibitor} | idea | biochem pharm | H | multi.pharm | -
 Noncompetitive inhibition {noncompetitive inhibitor, non-competitive inhibition} | idea | biochem pharm | H | multi.pharm | -
-Alcohol dehydrogenase {adh enzyme} | mol | biochem pharm | H | multi.toxin psych.substance | -
+Alcohol dehydrogenase {adh} | mol | biochem pharm | H | multi.toxin psych.substance | -
 Aldehyde dehydrogenase {aldh, aldh2, acetaldehyde dehydrogenase} | mol | biochem pharm | H | psych.substance | -
 Pyruvate {pyruvic acid} | mol | biochem | H | - | -
 Citrate synthase | mol | biochem | L | - | -
@@ -130,7 +130,7 @@ Tryptophan | mol | biochem | L | multi.nutrition | -
 Histidine | mol | biochem | L | - | -
 Histidine decarboxylase | mol | biochem | L | - | -
 Arginine {l-arginine} | mol | biochem | L | - | -
-Nitric oxide synthase {nos, enos} | mol | biochem physio | L | cardio.normal | -
+Nitric oxide synthase {nos} | mol | biochem physio | L | cardio.normal | -
 Methionine | mol | biochem | L | - | -
 Cysteine | mol | biochem | L | renal.birth | -
 Proline | mol | biochem | L | - | -
@@ -145,11 +145,11 @@ Protoporphyrin IX {protoporphyrin} | mol | biochem | L | heme.anemia | M:D011524
 Biliverdin | mol | biochem | L | heme.normal gi.normal | M:D001664 W:Biliverdin_reductase
 Hydroxyproline {4-hydroxyproline} | mol | biochem | L | - | -
 Procollagen peptidase {procollagen n-endopeptidase, adamts2, procollagen n-proteinase} | mol | biochem | L | msk.birth | -
-Purine salvage {purine salvage pathway, salvage pathway, nucleotide salvage} | idea | biochem | L | - | W:Purine_metabolism
+Purine salvage {purine salvage pathway, salvage pathway} | idea | biochem | L | - | W:Purine_metabolism
 PRPP synthetase {phosphoribosylpyrophosphate synthetase, ribose-phosphate diphosphokinase, ribose-phosphate pyrophosphokinase} | mol | biochem | L | msk.wear | -
 IMP dehydrogenase {inosine monophosphate dehydrogenase, impdh, inosine-5'-monophosphate dehydrogenase} | mol | biochem pharm | L | imm.drugs | -
 Dihydroorotate dehydrogenase {dhodh, dhodase} | mol | biochem pharm | L | msk.drugs | -
-UMP synthase {uridine monophosphate synthase, umps, orotate phosphoribosyltransferase} | mol | biochem | L | heme.anemia | -
+UMP synthase {uridine monophosphate synthase, umps} | mol | biochem | L | heme.anemia | -
 Acetoacetate {acetoacetic acid} | mol | biochem | L | endo.sugar | -
 Thiophorase {succinyl-coa transferase, scot, 3-oxoacid coa-transferase, succinyl-coa-3-ketoacid coa transferase} | mol | biochem | L | - | -
 Allosteric regulation {allostery, allosteric control} | idea | biochem | L | - | -

@@ -6,18 +6,18 @@ Type IV hypersensitivity {type 4 hypersensitivity, delayed-type hypersensitivity
 Serum sickness {serum sickness disease} | dx | immuno path | H | - | -
 Arthus reaction {arthus, arthus phenomenon} | dx | immuno path | H | - | -
 Hyperacute rejection {hyperacute graft rejection, hyperacute allograft rejection, hyperacute transplant rejection} | dx | immuno path | H | renal.failure | N:C114848 W:Transplant_rejection
-Acute rejection {acute graft rejection, acute transplant rejection, acute cellular rejection, acute allograft rejection} | dx | immuno path | H | renal.failure | W:Transplant_rejection
+Acute rejection {acute graft rejection, acute transplant rejection, acute allograft rejection} | dx | immuno path | H | renal.failure | W:Transplant_rejection
 Chronic rejection {chronic graft rejection, chronic transplant rejection, chronic allograft rejection} | dx | immuno path | H | renal.failure | W:Transplant_rejection
 Graft-versus-host disease {gvhd, graft versus host disease, graft vs host disease, gvh} | dx | immuno path | H | heme.transfuse skin.inflame | -
 Graft-versus-tumor effect {graft-versus-leukemia effect, graft versus leukemia, graft versus tumor, gvl, gvt} | idea | immuno | H | heme.tumor | -
-Allergic contact dermatitis {contact dermatitis, poison ivy dermatitis, contact allergy} | dx | immuno path | H | skin.inflame | -
-Tuberculin skin test {ppd, ppd test, mantoux test, tuberculin test, tst, mantoux} | sign | immuno micro | H | pulm.lower multi.bacteria | -
+Allergic contact dermatitis {contact allergy} | dx | immuno path | H | skin.inflame | -
+Tuberculin skin test {tb skin test, ppd, ppd test, mantoux test, tuberculin test, tst, mantoux} | sign | immuno micro | H | pulm.lower multi.bacteria | -
 Histamine {histamines} | mol | immuno physio | H | imm.normal multi.injury | -
 Tryptase {mast cell tryptase, serum tryptase, tryptases} | sign | immuno | H | - | -
-Mast cell degranulation {degranulation, mast cell activation, ige cross-linking, ige crosslinking} | idea | immuno | H | imm.normal | -
-Atopy {atopic triad, atopic march, atopic} | idea | immuno path | H | skin.inflame pulm.obstruct | -
+Mast cell degranulation {degranulation, mast cell activation} | idea | immuno | H | imm.normal | -
+Atopy {atopic} | idea | immuno path | H | skin.inflame pulm.obstruct | -
 Immune complex {antigen-antibody complex, immune complexes, antigen antibody complex} | mol | immuno path | H | renal.glom multi.immune | -
-Penicillin allergy {beta-lactam allergy, penicillin hypersensitivity} | dx | immuno pharm | H | multi.antimicrobial | -
+Penicillin allergy {penicillin hypersensitivity} | dx | immuno pharm | H | multi.antimicrobial | -
 Anaphylactoid reaction {pseudoallergy, non-ige anaphylaxis, nonallergic anaphylaxis, non-immunologic anaphylaxis, pseudoanaphylaxis} | idea | immuno pharm | H | multi.pharm | M:D000707 N:C193466
 DRESS syndrome {dress, drug reaction with eosinophilia and systemic symptoms, drug-induced hypersensitivity syndrome} | dx | immuno pharm | H | skin.inflame multi.pharm | H:ORPHA:139402
 Allograft {allografts, allogeneic graft, homograft} | idea | immuno | H | - | -
@@ -25,13 +25,13 @@ Autograft {autografts, autologous graft} | idea | immuno | L | - | -
 Xenograft {xenografts, heterograft, xenogeneic graft, xenotransplant} | idea | immuno | H | cardio.valve | -
 Isograft {isografts, syngeneic graft, syngraft} | idea | immuno | L | - | -
 Angioedema {angioneurotic edema, quincke edema} | dx | immuno path | H | skin.inflame | -
-Food allergy {peanut allergy, food hypersensitivity} | dx | immuno | L | gi.inflame dev.child | -
+Food allergy {food hypersensitivity} | dx | immuno | L | gi.inflame dev.child | -
 Late-phase reaction {late phase reaction, late-phase allergic reaction, late phase} | idea | immuno | L | pulm.obstruct | W:Allergic_inflammation O:microbiology/19-1-hypersensitivities
 Skin prick test {allergy skin test, prick test, skin prick, scratch test} | sign | immuno | L | - | -
 Patch test {patch testing, patch tests} | sign | immuno | L | skin.inflame | -
-Allergen immunotherapy {desensitization, allergy shots, allergen desensitization} | idea | immuno pharm | L | imm.drugs | -
+Allergen immunotherapy {allergy shots, allergen desensitization} | idea | immuno pharm | L | imm.drugs | -
 Cross-matching {crossmatch, crossmatching, cross-match, cross match, blood crossmatch} | sign | immuno | L | heme.transfuse | -
 Panel-reactive antibody {pra, panel reactive antibody} | sign | immuno | L | - | -
-Minor histocompatibility antigen {minor histocompatibility antigens, mhag, h-y antigen} | mol | immuno | L | - | M:D015778
-Direct allorecognition {direct pathway of allorecognition, alloantigen recognition, allorecognition} | idea | immuno | L | - | W:Alloantigen_recognition
-Cardiac allograft vasculopathy {transplant vasculopathy, graft arteriosclerosis, transplant arteriosclerosis} | dx | path immuno | L | cardio.vessel cardio.ischemia | -
+Minor histocompatibility antigen {minor histocompatibility antigens, mhag} | mol | immuno | L | - | M:D015778
+Direct allorecognition {direct pathway of allorecognition} | idea | immuno | L | - | W:Alloantigen_recognition
+Cardiac allograft vasculopathy {cav, transplant vasculopathy, graft arteriosclerosis, transplant arteriosclerosis} | dx | path immuno | L | cardio.vessel cardio.ischemia | -

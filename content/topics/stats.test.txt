@@ -2,7 +2,7 @@ Sensitivity {true positive rate} | idea | stats | H | - | W:Sensitivity_and_spec
 Specificity {true negative rate, tnr} | idea | stats | H | - | W:Sensitivity_and_specificity M:D012680
 Positive predictive value {ppv} | idea | stats | H | - | W:Positive_and_negative_predictive_values N:C41389 M:D011237
 Negative predictive value {npv} | idea | stats | H | - | W:Positive_and_negative_predictive_values N:C41390 M:D011237
-Likelihood ratio {positive likelihood ratio, negative likelihood ratio, lr+, lr-, lr} | idea | stats | H | - | W:Likelihood_ratios_in_diagnostic_testing
+Likelihood ratio {lr} | idea | stats | H | - | W:Likelihood_ratios_in_diagnostic_testing
 ROC curve {receiver operating characteristic curve, roc, receiver operating characteristic} | idea | stats | H | - | W:Receiver_operating_characteristic
 Lead-time bias {lead time bias, lead time} | idea | stats | H | stats.infer | W:Lead_time_bias
 Length-time bias {length time bias, length bias} | idea | stats | H | stats.infer | W:Length_time_bias
@@ -19,14 +19,14 @@ Overdiagnosis | idea | stats | H | stats.infer | -
 Bayes theorem {bayes' theorem, bayes rule, bayes' rule} | idea | stats | H | multi.genetics | -
 Cutoff value {cut-off value, cutoff point, cutoff, test threshold} | idea | stats | H | - | W:Receiver_operating_characteristic W:Sensitivity_and_specificity
 Area under the ROC curve {auc, auroc, c-statistic, area under the curve} | idea | stats | L | - | W:Receiver_operating_characteristic
-Confirmatory test {confirmatory testing, follow-up test} | idea | stats | L | - | -
+Confirmatory test {confirmatory testing} | idea | stats | L | - | -
 Inter-rater reliability {interrater reliability, interobserver agreement, inter-observer reliability} | idea | stats | L | - | -
 Cohen kappa {cohen's kappa, kappa statistic, kappa} | idea | stats | L | - | W:Inter-rater_reliability
 Test-retest reliability {test-retest, retest reliability} | idea | stats behav | L | - | -
 Construct validity | idea | stats behav | L | - | -
 Content validity | idea | stats behav | L | - | -
-Criterion validity | idea | stats behav | L | - | -
-Reference range {normal range, reference interval, normal values} | idea | stats | L | stats.infer | -
-Decision tree {decision analysis, decision trees} | idea | stats | L | - | M:D003663
-Independent events {independence, statistical independence, product rule, multiplication rule} | idea | stats | L | multi.genetics | O:introductory-statistics-2e/3-2-independent-and-mutually-exclusive-events O:introductory-statistics-2e/3-3-two-basic-rules-of-probability
+Criterion validity {criterion-related validity} | idea | stats behav | L | - | -
+Reference range {normal range, reference interval, normal values, reference values} | idea | stats | L | stats.infer | -
+Decision tree {decision trees} | idea | stats | L | - | M:D003663
+Independent events {independence, statistical independence} | idea | stats | L | multi.genetics | O:introductory-statistics-2e/3-2-independent-and-mutually-exclusive-events O:introductory-statistics-2e/3-3-two-basic-rules-of-probability
 Youden index {youden's j statistic, youden's j, youden's index} | idea | stats | L | - | W:Youden's_J_statistic

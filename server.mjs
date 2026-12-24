@@ -27,7 +27,8 @@ async function file(path) {
   kept.set(path, one);
   return one;
 }
-createServer(async (req, res) => {
+/* Nobody may take longer than 25 seconds to send a request. Lines to the host's proxy stay open for longer than the proxy keeps them, so that it never uses one that is just being closed. */
+createServer({ requestTimeout: 25000, connectionsCheckingInterval: 5000, keepAliveTimeout: 620000 }, async (req, res) => {
   const head = { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin' };
   try {
     const at = new URL(req.url, 'http://x');
@@ -39,7 +40,7 @@ createServer(async (req, res) => {
     const path = join(root, name), type = TYPE[extname(path)];
     if (!path.startsWith(root) || !type || name.split(sep).some(p => p.startsWith('.'))) throw Object.assign(new Error('not here'), { code: 'ENOENT' });
     const f = await file(path), long = extname(path) === '.woff2';
-    Object.assign(head, { 'Content-Type': type, ETag: f.etag, Vary: 'Accept-Encoding', 'Cache-Control': long ? 'public, max-age=31536000, immutable' : 'public, max-age=300, stale-while-revalidate=86400' });
+    Object.assign(head, { 'Content-Type': type, ETag: f.etag, Vary: 'Accept-Encoding', 'Cache-Control': long ? 'public, max-age=31536000, immutable' : /html|css|javascript/.test(type) ? 'no-cache' : 'public, max-age=300, stale-while-revalidate=86400' });   /* a page never runs with the scripts of the version before */
     if (type === TYPE['.html']) head['Content-Security-Policy'] = POLICY;
     if (req.headers['if-none-match'] === f.etag) return res.writeHead(304, head).end();
     const how = /woff2|png/.test(type) || f.plain.length < 1000 ? null : ['br', 'gzip'].find(k => (req.headers['accept-encoding'] || '').includes(k));
@@ -47,7 +48,7 @@ createServer(async (req, res) => {
     const body = how ? await f[how] : f.plain;
     res.writeHead(200, { ...head, 'Content-Length': body.length }).end(req.method === 'HEAD' ? undefined : body);
   } catch (e) {
-    const gone = e.code === 'ENOENT' || e.code === 'EISDIR' || e instanceof URIError || e.code === 'ERR_INVALID_URL';
+    const gone = ['ENOENT', 'EISDIR', 'ENOTDIR', 'ENAMETOOLONG', 'ERR_INVALID_ARG_VALUE', 'ERR_INVALID_URL'].includes(e.code) || e instanceof URIError;
     if (!gone) console.error(e);
     res.writeHead(gone ? 404 : 500, { ...head, 'Content-Type': 'text/plain; charset=utf-8' }).end(gone ? 'Not found' : 'Something went wrong');
   }

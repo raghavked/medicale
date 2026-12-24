@@ -1,15 +1,15 @@
 Psoriasis {plaque psoriasis, psoriasis vulgaris} | dx | path immuno | H | msk.inflame | -
 Atopic dermatitis {eczema, atopic eczema} | dx | path immuno | H | imm.react | -
-Lichen planus {oral lichen planus} | dx | path immuno | H | - | -
+Lichen planus | dx | path immuno | H | - | -
 Pemphigus vulgaris {pemphigus} | dx | path immuno | H | - | -
 Bullous pemphigoid {pemphigoid} | dx | path immuno | H | - | -
 Dermatitis herpetiformis {duhring disease} | dx | path immuno | H | gi.bowel | -
-Erythema multiforme {erythema multiforme minor} | dx | path immuno | H | - | -
+Erythema multiforme | dx | path immuno | H | - | -
 Stevens-Johnson syndrome {sjs, stevens johnson syndrome} | dx | path immuno | H | skin.injury | -
 Toxic epidermal necrolysis {ten, lyell syndrome} | dx | path immuno | H | skin.injury | -
 Erythema nodosum {nodose erythema} | dx | path immuno | H | multi.immune | -
 Urticaria {hives, nettle rash} | dx | path immuno | H | imm.react | -
-Vitiligo {leukoderma} | dx | path immuno | H | skin.gland | -
+Vitiligo | dx | path immuno | H | skin.gland | -
 Pyoderma gangrenosum | dx | path immuno | H | gi.inflame | -
 Pityriasis rosea | dx | path | H | - | -
 Epidermolysis bullosa {eb, mechanobullous disease} | dx | path gen | H | skin.injury | -
@@ -19,27 +19,27 @@ Auspitz sign {auspitz's sign} | sign | path | H | - | W:Psoriasis
 Koebner phenomenon {koebner, isomorphic response, koebnerization, kobner phenomenon} | sign | path | H | - | W:Psoriasis
 Nikolsky sign {nikolsky, nikolsky's sign} | sign | path | H | - | W:Pemphigus_vulgaris
 Wickham striae {wickham's striae, wickham striations} | sign | path | H | - | M:D017676 W:Lichen_planus
-Target lesion {target lesions, iris lesion, targetoid lesion, bull's-eye lesion} | sign | path | H | - | W:Erythema_multiforme
+Target lesion {target lesions, iris lesion, targetoid lesion} | sign | path | H | - | W:Erythema_multiforme
 Herald patch {mother patch, herald plaque} | sign | path | H | - | W:Pityriasis_rosea D:8892 N:C26855
-Filaggrin {flg, filaggrin gene, profilaggrin} | mol | path gen | H | skin.normal | -
+Filaggrin {flg, filaggrin gene} | mol | path gen | H | skin.normal | -
 BP180 {collagen xvii, bpag2, type xvii collagen, bp180 antigen} | mol | immuno path | L | skin.normal | N:C182139 W:Hemidesmosome W:Pemphigoid W:Bullous_pemphigoid
 Pemphigus foliaceus {superficial pemphigus} | dx | path immuno | L | - | -
-Mucous membrane pemphigoid {cicatricial pemphigoid, ocular cicatricial pemphigoid} | dx | path immuno | L | - | -
+Mucous membrane pemphigoid {cicatricial pemphigoid} | dx | path immuno | L | - | -
 Paraneoplastic pemphigus {paraneoplastic autoimmune multiorgan syndrome} | dx | path immuno | L | multi.cancer | -
-Linear IgA disease {linear iga bullous dermatosis, linear iga dermatosis} | dx | path immuno | L | - | H:ORPHA:46488
+Linear IgA disease {linear iga bullous dermatosis, linear iga dermatosis, linear iga bullous disease} | dx | path immuno | L | - | H:ORPHA:46488
 Epidermolysis bullosa acquisita {eba} | dx | path immuno | L | - | -
 Pemphigoid gestationis {herpes gestationis, gestational pemphigoid} | dx | path immuno | L | ob.complicate | -
 Irritant contact dermatitis {irritant dermatitis} | dx | path | H | - | W:Dermatitis
-Urushiol {poison ivy oil, poison ivy, poison oak} | mol | immuno path | H | imm.react | M:D011040 D:3819 N:C3668
+Urushiol {poison ivy oil} | mol | immuno path | H | imm.react | M:D011040 D:3819 N:C3668
 Stasis dermatitis {venous eczema, gravitational eczema, varicose eczema, venous stasis dermatitis} | dx | path | H | cardio.vessel | -
 Dyshidrotic eczema {pompholyx, dyshidrosis} | dx | path | L | - | -
-Lichen simplex chronicus {neurodermatitis} | dx | path | H | - | -
+Lichen simplex chronicus {neurodermatitis, lsc} | dx | path | H | - | -
 Prurigo nodularis {nodular prurigo} | dx | path | L | - | -
-Pustular psoriasis {generalized pustular psoriasis, von zumbusch psoriasis} | dx | path immuno | L | - | W:Psoriasis H:ORPHA:247353
+Pustular psoriasis | dx | path immuno | L | - | W:Psoriasis H:ORPHA:247353
 Erythroderma {exfoliative dermatitis} | dx | path | L | - | -
 Dermatographism {dermographism, dermatographic urticaria, skin writing} | sign | path immuno | L | - | W:Hives
 Darier sign {darier's sign} | sign | path immuno | L | - | W:Mastocytosis
-Cutaneous mastocytosis {urticaria pigmentosa, maculopapular cutaneous mastocytosis} | dx | path immuno | H | heme.tumor | -
+Cutaneous mastocytosis {urticaria pigmentosa} | dx | path immuno | H | heme.tumor | -
 Granuloma annulare | dx | path | L | - | -
 Necrobiosis lipoidica {necrobiosis lipoidica diabeticorum} | dx | path | L | endo.sugar | -
 Sweet syndrome {acute febrile neutrophilic dermatosis, sweet's syndrome} | dx | path | L | - | H:ORPHA:3243

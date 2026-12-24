@@ -1,11 +1,11 @@
 Rheumatoid arthritis {ra, rheumatoid} | dx | path immuno | H | multi.immune | -
-Ankylosing spondylitis {bekhterev disease, bechterew disease, radiographic axial spondyloarthritis} | dx | path immuno | H | - | -
+Ankylosing spondylitis {ank spond, bekhterev disease, bechterew disease, radiographic axial spondyloarthritis} | dx | path immuno | H | - | -
 Psoriatic arthritis {psa, psoriatic arthropathy} | dx | path immuno | H | skin.inflame | -
 Reactive arthritis {reiter syndrome, reiter's syndrome} | dx | path immuno | H | - | -
-Septic arthritis {infectious arthritis, bacterial arthritis, suppurative arthritis} | dx | micro path | H | - | -
+Septic arthritis {septic joint, infectious arthritis, bacterial arthritis, suppurative arthritis} | dx | micro path | H | - | -
 Gonococcal arthritis {disseminated gonococcal infection, dgi, gonorrheal arthritis} | dx | micro path | H | multi.bacteria female.infect male.infect | W:Gonorrhea W:Septic_arthritis
 Osteomyelitis {bone infection} | dx | micro path | H | - | -
-Pott disease {pott's disease, tuberculous spondylitis, spinal tuberculosis, tuberculosis of the spine, vertebral tuberculosis} | dx | micro path | H | pulm.lower | -
+Pott disease {spinal tb, pott's disease, tuberculous spondylitis, spinal tuberculosis, tuberculosis of the spine, vertebral tuberculosis} | dx | micro path | H | pulm.lower | -
 Gas gangrene {clostridial myonecrosis, myonecrosis} | dx | micro path | H | multi.bacteria skin.infect | -
 Dermatomyositis | dx | path immuno | H | multi.immune skin.inflame multi.cancer | -
 Polymyositis | dx | path immuno | H | multi.immune | -
@@ -16,7 +16,7 @@ Felty syndrome {felty's syndrome, felty} | dx | path immuno | H | heme.count | -
 Gottron papules {gottron's papules, gottron papule, gottron sign} | sign | path | H | skin.inflame multi.immune | W:Dermatomyositis W:Inflammatory_myopathy
 Heliotrope rash {heliotrope eruption, heliotrope sign} | sign | path | H | skin.inflame multi.immune | W:Dermatomyositis W:Juvenile_dermatomyositis
 Pannus {rheumatoid pannus, synovial pannus} | idea | path histo | H | - | N:C50686
-Rheumatoid nodule {rheumatoid nodules, rheumatoid nodulosis} | sign | path histo | H | skin.inflame | W:Rheumatoid_arthritis
+Rheumatoid nodule {rheumatoid nodules} | sign | path histo | H | skin.inflame | W:Rheumatoid_arthritis
 Baker cyst {baker's cyst, popliteal cyst} | dx | anat path | H | msk.trauma | -
 Swan neck deformity {swan-neck deformity, swan neck} | sign | anat path | H | - | -
 Boutonniere deformity {boutonniere, buttonhole deformity} | sign | anat path | H | msk.trauma | W:Rheumatoid_arthritis W:Tenosynovitis
@@ -24,7 +24,7 @@ Ulnar deviation {ulnar drift} | sign | anat path | L | - | W:Rheumatoid_arthriti
 Atlantoaxial subluxation {atlantoaxial instability, c1-c2 subluxation, atlantoaxial dislocation} | dx | anat path | L | neuro.cord msk.trauma | W:Rheumatoid_disease_of_the_spine
 Sacroiliitis {sacroiliac joint inflammation} | sign | path anat | H | - | -
 Bamboo spine | sign | path | H | - | W:Ankylosing_spondylitis W:Axial_spondyloarthritis
-Enthesitis {enthesopathy, enthesis inflammation} | sign | path | H | - | -
+Enthesitis {enthesis inflammation} | sign | path | H | - | -
 Dactylitis {sausage digit, sausage finger, sausage toe} | sign | path | H | heme.anemia | -
 Pencil-in-cup deformity {pencil in cup, pencil-in-cup} | sign | path | L | skin.inflame | W:Psoriatic_arthritis
 Enteropathic arthritis {enteropathic arthropathy, ibd-associated arthritis} | dx | path immuno | L | gi.bowel | -
@@ -32,18 +32,18 @@ Adult-onset Still disease {adult still disease, still disease, still's disease, 
 Lyme arthritis | dx | micro path | L | skin.infect multi.bacteria | W:Lyme_disease
 Synovial fluid analysis {arthrocentesis, joint aspiration, synovial fluid examination, joint tap} | sign | path | H | msk.wear | W:Synovial_fluid
 Discitis {diskitis, spondylodiscitis, disc space infection} | dx | micro path | L | neuro.cord | -
-Pyomyositis {tropical pyomyositis, muscle abscess, infective myositis, bacterial myositis} | dx | micro path | L | - | -
+Pyomyositis {tropical pyomyositis, muscle abscess, bacterial myositis} | dx | micro path | L | - | -
 Antisynthetase syndrome {anti-synthetase syndrome, anti-jo-1 syndrome} | dx | immuno path | L | multi.immune pulm.restrict | -
 Bursitis {inflamed bursa} | dx | path anat | H | - | -
 Prepatellar bursitis {housemaid's knee, housemaid knee} | dx | anat path | L | - | -
 Adhesive capsulitis {frozen shoulder, frozen shoulder syndrome} | dx | path anat | L | endo.sugar | W:Adhesive_capsulitis_of_the_shoulder
 Tennis elbow {lateral epicondylitis, lateral epicondylalgia, lateral elbow tendinopathy} | dx | anat path | H | msk.trauma | -
 Golfer's elbow {medial epicondylitis, golfer elbow, medial epicondylalgia} | dx | anat path | L | msk.trauma | -
-De Quervain tenosynovitis {de quervain syndrome, de quervain's tenosynovitis, de quervain disease} | dx | anat path | H | msk.trauma ob.complicate | -
+De Quervain tenosynovitis {de quervain, de quervain syndrome, de quervain's tenosynovitis, de quervain disease} | dx | anat path | H | msk.trauma ob.complicate | -
 Plantar fasciitis {plantar heel pain, plantar fasciopathy} | dx | anat path | H | msk.trauma | -
-Ganglion cyst {synovial cyst} | dx | path anat | H | - | -
-Trigger finger {stenosing tenosynovitis, trigger digit} | dx | anat path | L | - | -
+Ganglion cyst {wrist ganglion, bible cyst} | dx | path anat | H | - | -
+Trigger finger {stenosing flexor tenosynovitis, trigger digit} | dx | anat path | L | - | -
 Transient synovitis {toxic synovitis, transient synovitis of the hip, irritable hip} | dx | path | L | dev.child | -
-Osteochondritis dissecans {ocd of the knee} | dx | path anat | L | msk.trauma | -
+Osteochondritis dissecans {ocd} | dx | path anat | L | msk.trauma | -
 Costochondritis {costosternal syndrome} | dx | path anat | L | pulm.chest | -
 Temporomandibular joint disorder {tmj, tmd, tmj disorder, temporomandibular joint dysfunction, tmj syndrome} | dx | anat path | L | neuro.fits | -

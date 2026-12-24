@@ -154,6 +154,15 @@ for kind, items in bank.items():
 names = [[c['i'], c['n'], c['a'], c['k'], [unit_no[u] for u in c['u']]] for c in bank['cards']]
 have = {norm(c['n']) for c in bank['cards']}
 names += [[tag(t['u'], t['n']), t['n'], t['al'], t['k'], [unit_no[u] for u in t['u']]] for t in topics.values() if norm(t['n']) not in have]
+# Words that are no name of a topic but lead to it in the list of suggestions: content/see.txt.
+known, see = {norm(n): i for i, (_, n, *_) in enumerate(names)}, collections.defaultdict(list)
+for line in open(f'{ROOT}/content/see.txt', encoding='utf8'):
+    if line.strip() and not line.startswith('#'):
+        word, tops = line.strip().split(' > ')
+        for t in tops.split(' | '):
+            see[known[norm(t)]].append(word)
+for i, words in see.items():
+    names[i].append(words)
 write('names', names, True)
 decks = collections.OrderedDict([('bacteria', ('Bacterium', 'multi.bacteria')), ('virus', ('Virus', 'multi.virus')), ('eukaryote', ('Fungus or parasite', 'multi.fungi')), ('drug', ('Drug', 'drug')), ('dx', ('Disease', 'dx'))])
 traits = {}

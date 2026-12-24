@@ -1,30 +1,30 @@
-Aortic stenosis {aortic valve stenosis, calcific aortic stenosis, senile calcific aortic stenosis} | dx | path physio | H | dev.old | -
+Aortic stenosis {aortic valve stenosis, as} | dx | path physio | H | dev.old | -
 Mitral regurgitation {mr, mitral insufficiency, mitral valve regurgitation, mitral valve insufficiency, mitral incompetence} | dx | path physio | H | cardio.ischemia | -
-Aortic regurgitation {aortic insufficiency, aortic valve regurgitation, aortic valve insufficiency, aortic incompetence} | dx | path physio | H | cardio.vessel | -
-Mitral stenosis {mitral valve stenosis, rheumatic mitral stenosis} | dx | path physio | H | cardio.infect | -
-Mitral valve prolapse {mvp, barlow syndrome, floppy mitral valve, barlow disease} | dx | path | H | multi.genetic | -
+Aortic regurgitation {aortic insufficiency, aortic valve regurgitation, aortic valve insufficiency, aortic incompetence, ar} | dx | path physio | H | cardio.vessel | -
+Mitral stenosis {mitral valve stenosis} | dx | path physio | H | cardio.infect | -
+Mitral valve prolapse {mvp, barlow syndrome, floppy mitral valve, barlow disease, click-murmur syndrome} | dx | path | H | multi.genetic | -
 Rheumatic heart disease {chronic rheumatic heart disease, rhd, rheumatic valve disease} | dx | path immuno | H | cardio.infect | -
 Bicuspid aortic valve {bav, bicuspid aortic valve disease} | dx | path anat | H | cardio.birth cardio.vessel multi.genetic | -
-Tricuspid regurgitation {tricuspid insufficiency, tricuspid valve regurgitation, tricuspid valve insufficiency} | dx | path physio | H | cardio.failure cardio.infect | -
+Tricuspid regurgitation {tricuspid insufficiency, tricuspid valve regurgitation, tricuspid valve insufficiency, tr} | dx | path physio | H | cardio.failure cardio.infect | -
 Pulmonic stenosis {pulmonary stenosis, pulmonary valve stenosis, pulmonic valve stenosis} | dx | path | H | cardio.birth | -
 Myxomatous degeneration {myxomatous valve degeneration, myxomatous change, myxoid degeneration} | idea | path | H | multi.genetic | W:Mitral_valve_prolapse W:Mitral_regurgitation
 Carcinoid heart disease {carcinoid valve disease, hedinger syndrome} | dx | path | H | gi.tumor | -
-Midsystolic click {mid-systolic click, systolic click, nonejection click} | sign | path physio | H | cardio.normal | W:Heart_click W:Mitral_valve_prolapse
+Midsystolic click {mid-systolic click, nonejection click} | sign | path physio | H | cardio.normal | W:Heart_click W:Mitral_valve_prolapse
 Holosystolic murmur {pansystolic murmur} | sign | physio path | H | cardio.normal cardio.birth | N:C167444 W:Heart_murmur
 Systolic ejection murmur {crescendo-decrescendo murmur, ejection murmur, midsystolic murmur, mid-systolic murmur, ejection systolic murmur} | sign | physio path | H | cardio.normal | N:C167441 W:Systolic_heart_murmur
 Pulsus parvus et tardus {pulsus tardus, pulsus tardus et parvus, parvus et tardus, slow rising pulse} | sign | path physio | H | - | W:Aortic_stenosis W:Pulse
-Water hammer pulse {collapsing pulse, corrigan pulse, watson's water hammer pulse, bounding pulse} | sign | path physio | H | cardio.failure | W:Collapsing_pulse
+Water hammer pulse {collapsing pulse, corrigan pulse, watson's water hammer pulse} | sign | path physio | H | cardio.failure | W:Collapsing_pulse
 De Musset sign {de musset's sign, head bobbing} | sign | path | H | - | -
 Austin Flint murmur | sign | path physio | L | - | -
 Graham Steell murmur {graham steell's murmur} | sign | path | L | pulm.vascular | -
 Pulmonic regurgitation {pulmonary regurgitation, pulmonary insufficiency, pulmonic insufficiency, pulmonary valve insufficiency} | dx | path physio | L | cardio.birth | -
 Tricuspid stenosis {tricuspid valve stenosis} | dx | path | L | cardio.infect | N:C50783 N:C196085
 Mitral annular calcification {mitral annulus calcification} | dx | path | L | dev.old | -
-Mechanical heart valve {mechanical valve, mechanical prosthetic valve, prosthetic heart valve} | idea | path pharm | H | heme.drugs | W:Artificial_heart_valve
-Bioprosthetic valve {tissue valve, bioprosthetic heart valve, bioprosthesis, porcine valve} | idea | path | L | imm.react | W:Artificial_heart_valve N:C50816
+Mechanical heart valve {mechanical valve, mechanical prosthetic valve} | idea | path pharm | H | heme.drugs | W:Artificial_heart_valve
+Bioprosthetic valve {tissue valve, bioprosthetic heart valve, bioprosthesis} | idea | path | L | imm.react | W:Artificial_heart_valve N:C50816
 Prosthetic valve thrombosis {valve thrombosis, prosthetic heart valve thrombosis} | dx | path | L | heme.clot | -
 Paravalvular leak {paravalvular regurgitation, perivalvular leak} | dx | path | L | heme.anemia | W:Aortic_valve_replacement W:Percutaneous_aortic_valve_replacement
-Left atrial enlargement {left atrial dilation, left atrial dilatation} | sign | path anat | L | cardio.failure | -
+Left atrial enlargement {left atrial dilation, left atrial dilatation, lae} | sign | path anat | L | cardio.failure | -
 Ortner syndrome {ortner's syndrome, cardiovocal syndrome} | dx | anat path | L | pulm.upper | -
 Pulsus bisferiens {bisferiens pulse, biphasic pulse} | sign | physio path | L | cardio.muscle | -
 Duroziez sign {duroziez's sign, duroziez murmur} | sign | path | L | - | W:Duroziez's_sign

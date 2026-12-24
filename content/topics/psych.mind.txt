@@ -1,25 +1,25 @@
 Projection {psychological projection} | idea | behav | H | psych.person | W:Psychological_projection O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
-Displacement {displaced aggression} | idea | behav | H | - | W:Displacement_(psychology) M:D004208 O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
+Displacement | idea | behav | H | - | W:Displacement_(psychology) M:D004208 O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
 Reaction formation {reaction-formation} | idea | behav | H | - | W:Defence_mechanism O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
 Denial | idea | behav | H | social.talk | M:D003717 W:Defence_mechanism O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
-Repression {repressing, motivated forgetting} | idea | behav | H | - | M:D012094 O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective W:Defence_mechanism
+Repression {repressing} | idea | behav | H | - | M:D012094 O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective W:Defence_mechanism
 Suppression {thought suppression, conscious suppression} | idea | behav | H | - | W:Defence_mechanism
 Rationalization {rationalizing, making excuses} | idea | behav | H | - | W:Defence_mechanism O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
 Intellectualization {intellectualizing, intellectualisation} | idea | behav | H | - | W:Defence_mechanism W:Intellect
 Sublimation {sublimating} | idea | behav | H | - | W:Sublimation_(psychology) M:D013359 O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
 Splitting {black-and-white thinking, all-or-nothing thinking, split} | idea | behav | H | psych.person | W:Splitting_(psychology)
 Regression {regressing, psychological regression} | idea | behav | H | psych.child | W:Regression_(psychology) M:D012043 O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
-Isolation of affect {isolation, isolation of emotion, emotional isolation} | idea | behav | H | psych.anxiety | W:Defence_mechanism W:Psychoanalytic_theory
+Isolation of affect {isolation, isolation of emotion} | idea | behav | H | psych.anxiety | W:Defence_mechanism W:Psychoanalytic_theory
 Dissociation {dissociating} | idea | behav | H | psych.soma | W:Dissociation_(psychology)
 Acting out {act out} | idea | behav | H | psych.child | -
-Identification {identifying, identification with the aggressor} | idea | behav | H | - | M:D007062 W:Defence_mechanism
+Identification {identifying} | idea | behav | H | - | M:D007062 W:Defence_mechanism
 Undoing | idea | behav | L | psych.anxiety | W:Undoing_(psychology) W:Defence_mechanism
 Idealization {idealizing} | idea | behav | L | psych.person | W:Idealization_and_devaluation
 Passive aggression {passive-aggressive behavior, passive aggressive, passive aggressive behavior} | idea | behav | H | - | -
 Fixation {psychological fixation} | idea | behav | L | - | W:Fixation_(psychology)
 Altruism {altruistic behavior} | idea | behav | L | - | W:Defence_mechanism
 Humor {humour, joking} | idea | behav | L | - | W:Defence_mechanism W:Coping
-Introjection {introject, internalization} | idea | behav | L | - | -
+Introjection {introject} | idea | behav | L | - | -
 Projective identification | idea | behav | L | psych.person | W:Defence_mechanism W:Object_relations_theory W:Psychological_projection
 Transference | idea | behav | H | social.talk | M:D014167 W:Transference_neurosis W:Transference_focused_psychotherapy
 Countertransference {counter-transference} | idea | behav | H | social.talk | M:D003379 W:Body-centred_countertransference
@@ -27,13 +27,13 @@ Classical conditioning {pavlovian conditioning, respondent conditioning} | idea 
 Operant conditioning {instrumental conditioning, skinnerian conditioning} | idea | behav | H | - | O:psychology-2e/6-3-operant-conditioning
 Positive reinforcement {reward, positive reinforcer} | idea | behav | H | psych.child | O:psychology-2e/6-3-operant-conditioning W:Operant_conditioning
 Negative reinforcement {negative reinforcer} | idea | behav | H | psych.substance psych.anxiety | O:psychology-2e/6-3-operant-conditioning W:Operant_conditioning
-Punishment {positive punishment} | idea | behav | H | psych.child | O:psychology-2e/6-3-operant-conditioning
+Punishment | idea | behav | H | psych.child | O:psychology-2e/6-3-operant-conditioning
 Extinction {extinguishing, behavioral extinction} | idea | behav | H | - | M:D005108 O:psychology-2e/6-2-classical-conditioning W:Classical_conditioning
 Variable ratio schedule {variable ratio, variable-ratio schedule, variable ratio reinforcement} | idea | behav | H | psych.eating | O:psychology-2e/6-3-operant-conditioning W:Operant_conditioning M:D012055
 Habituation {habituate} | idea | behav physio | L | - | M:D006185 O:psychology-2e/6-2-classical-conditioning
 Stimulus generalization {generalization, stimulus generalisation} | idea | behav | L | psych.anxiety | O:psychology-2e/6-2-classical-conditioning
-Learned helplessness {helplessness} | idea | behav | L | psych.mood | -
-Observational learning {modeling, social learning, vicarious learning, imitation} | idea | behav | L | dev.child | O:psychology-2e/6-4-observational-learning-modeling
+Learned helplessness | idea | behav | L | psych.mood | -
+Observational learning {modeling, social learning, vicarious learning} | idea | behav | L | dev.child | O:psychology-2e/6-4-observational-learning-modeling
 Shaping {successive approximation, successive approximations} | idea | behav | L | - | O:psychology-2e/6-3-operant-conditioning W:Operant_conditioning
 Token economy {token system, token economies} | idea | behav | L | psych.child | M:D014040 W:Contingency_management O:psychology-2e/6-3-operant-conditioning
 Precontemplation {precontemplation stage, pre-contemplation, precontemplative stage} | idea | behav | H | psych.substance social.talk | W:Transtheoretical_model O:population-health/10-2-theories-and-models-of-health-behavior
@@ -41,29 +41,29 @@ Contemplation {contemplation stage, contemplative stage} | idea | behav | H | ps
 Preparation stage {preparation, determination stage} | idea | behav | H | psych.substance social.talk | W:Transtheoretical_model O:population-health/10-2-theories-and-models-of-health-behavior
 Action stage {action} | idea | behav | L | psych.substance social.talk | W:Transtheoretical_model O:population-health/10-2-theories-and-models-of-health-behavior
 Maintenance stage {maintenance} | idea | behav | L | psych.substance social.talk | W:Transtheoretical_model O:population-health/10-2-theories-and-models-of-health-behavior
-Five stages of grief {kubler-ross stages, stages of grief, kubler-ross model, kübler-ross model} | idea | behav | H | psych.mood social.talk | O:lifespan-development/17-3-coping-with-death
+Five stages of grief {kubler-ross stages, stages of grief, kubler-ross model, kübler-ross model, dabda, kubler-ross} | idea | behav | H | psych.mood social.talk | O:lifespan-development/17-3-coping-with-death
 Bargaining {bargaining stage} | idea | behav | L | psych.mood | W:Five_stages_of_grief O:lifespan-development/17-3-coping-with-death
 Id | idea | behav | L | - | W:Id,_ego_and_super-ego O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
 Superego {super-ego} | idea | behav | L | - | W:Id,_ego_and_super-ego O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
 Ego | idea | behav | L | - | W:Id,_ego_and_super-ego O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
 Moral development {kohlberg stages, kohlberg's stages of moral development, kohlberg's theory} | idea | behav | L | dev.child dev.teen | -
-Hierarchy of needs {maslow's hierarchy of needs, maslow hierarchy, maslow's pyramid} | idea | behav | L | - | -
+Hierarchy of needs {maslow's hierarchy of needs, maslow hierarchy, maslow's pyramid, maslow's hierarchy} | idea | behav | L | - | -
 Working memory {short-term memory, immediate memory} | idea | behav physio | H | neuro.normal | O:psychology-2e/8-1-how-memory-functions
-Procedural memory {implicit memory, nondeclarative memory, non-declarative memory, muscle memory} | idea | behav physio | H | neuro.normal | O:psychology-2e/8-1-how-memory-functions
-Episodic memory {autobiographical memory} | idea | behav physio | H | neuro.normal neuro.degen | M:D061212 O:introduction-behavioral-neuroscience/18-3-explicit-memories-episodic-and-semantic-memories O:psychology-2e/8-1-how-memory-functions
+Procedural memory {muscle memory} | idea | behav physio | H | neuro.normal | O:psychology-2e/8-1-how-memory-functions
+Episodic memory | idea | behav physio | H | neuro.normal neuro.degen | M:D061212 O:introduction-behavioral-neuroscience/18-3-explicit-memories-episodic-and-semantic-memories O:psychology-2e/8-1-how-memory-functions
 Semantic memory | idea | behav physio | L | neuro.normal neuro.degen | O:introduction-behavioral-neuroscience/18-3-explicit-memories-episodic-and-semantic-memories O:psychology-2e/8-1-how-memory-functions
 Anterograde amnesia {inability to form new memories} | sign | behav physio | H | neuro.normal neuro.trauma | M:D020324 W:Amnesia
 Retrograde amnesia {loss of past memories} | sign | behav physio | H | neuro.trauma | M:D000648 W:Amnesia
-Secure attachment {attachment, attachment theory, bonding, infant attachment} | idea | behav | H | dev.child | O:lifespan-development/4-4-social-development-in-infants-and-toddlers W:Attachment_in_children
+Secure attachment | idea | behav | H | dev.child | O:lifespan-development/4-4-social-development-in-infants-and-toddlers W:Attachment_in_children
 Strange situation {strange situation procedure, strange situation test, ainsworth strange situation} | sign | behav | L | dev.child | W:Attachment_in_children O:lifespan-development/4-4-social-development-in-infants-and-toddlers W:Attachment_measures
-Fight-or-flight response {fight or flight, fight-or-flight} | idea | behav physio | H | neuro.normal endo.normal | -
+Fight-or-flight response {fight or flight, fight-or-flight, acute stress response} | idea | behav physio | H | neuro.normal endo.normal | -
 General adaptation syndrome {alarm resistance exhaustion, selye syndrome} | idea | behav physio | L | endo.normal | W:Stress_(biology) O:psychology-2e/14-1-what-is-stress
-Burnout {physician burnout, occupational burnout, burn-out} | idea | behav | L | social.safety | M:D002055 M:D000077062
+Burnout {occupational burnout, burn-out} | idea | behav | L | social.safety | M:D002055 M:D000077062
 Cognitive behavioral therapy {cbt, cognitive therapy, cognitive behavior therapy, cognitive-behavioral therapy} | idea | behav | H | psych.anxiety psych.mood | -
 Dialectical behavior therapy {dbt, dialectical behavioral therapy} | idea | behav | H | psych.person | -
 Systematic desensitization {graduated exposure therapy} | idea | behav | H | psych.anxiety | -
-Exposure therapy {exposure and response prevention, erp, prolonged exposure, exposure} | idea | behav | H | psych.anxiety | -
-Psychodynamic psychotherapy {psychodynamic therapy, psychoanalysis, insight-oriented therapy, psychoanalytic therapy} | idea | behav | H | psych.person | M:D011572 W:Psychoanalytic_theory
+Exposure therapy {exposure} | idea | behav | H | psych.anxiety | -
+Psychodynamic psychotherapy {psychodynamic therapy, insight-oriented therapy, psychoanalytic therapy} | idea | behav | H | psych.person | M:D011572 W:Psychoanalytic_theory
 Interpersonal psychotherapy {ipt, interpersonal therapy} | idea | behav | L | psych.mood | -
 Aversion therapy {aversive conditioning, aversive therapy} | idea | behav | L | psych.substance | -
-Biofeedback {neurofeedback} | idea | behav | L | - | -
+Biofeedback | idea | behav | L | - | -

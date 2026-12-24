@@ -5,25 +5,25 @@ Mycophenolate {mycophenolate mofetil, mycophenolic acid, mmf, cellcept} | drug |
 Azathioprine {imuran, aza} | drug | pharm immuno | H | gi.drugs msk.drugs | -
 Infliximab {remicade} | drug | pharm immuno | H | gi.drugs msk.drugs | -
 Adalimumab {humira} | drug | pharm immuno | H | gi.drugs msk.drugs | -
-Rituximab {rituxan, anti-cd20 antibody} | drug | pharm immuno | H | multi.chemo msk.drugs | -
+Rituximab {rituxan} | drug | pharm immuno | H | multi.chemo msk.drugs | -
 Omalizumab {xolair, anti-ige antibody} | drug | pharm immuno | H | pulm.drugs | -
 Basiliximab {simulect} | drug | pharm immuno | H | renal.drugs | -
 Live attenuated vaccine {live vaccine, attenuated vaccine, live-attenuated vaccine} | idea | immuno micro | H | multi.virus dev.child | M:D014613 N:C97116 O:microbiology/18-5-vaccines O:pharmacology/6-2-vaccine-preventable-diseases-vaccines-and-immunizations
 Inactivated vaccine {killed vaccine, whole-cell killed vaccine} | idea | immuno micro | H | multi.virus dev.child | M:D015164 O:microbiology/18-5-vaccines O:pharmacology/6-2-vaccine-preventable-diseases-vaccines-and-immunizations
 Conjugate vaccine {polysaccharide conjugate vaccine, protein conjugate vaccine, polysaccharide-protein conjugate vaccine} | idea | immuno micro | H | multi.bacteria dev.child | M:D018074 O:microbiology/18-5-vaccines
 Toxoid vaccine {toxoid, toxoids} | idea | immuno micro | H | multi.bacteria | M:D014121 O:microbiology/18-5-vaccines
-Subunit vaccine {protein subunit vaccine, component vaccine, acellular vaccine} | idea | immuno micro | H | - | M:D022223 O:microbiology/18-5-vaccines
+Subunit vaccine {protein subunit vaccine, component vaccine} | idea | immuno micro | H | - | M:D022223 O:microbiology/18-5-vaccines
 mRNA vaccine {messenger rna vaccine, rna vaccine, mrna vaccines} | idea | immuno micro | H | multi.virus | W:Genetic_vaccine
 Passive immunization {passive immunity, passive immunisation, passive antibody transfer} | idea | immuno | H | imm.normal | M:D007116 O:microbiology/18-5-vaccines
 Adjuvant {vaccine adjuvant, immunologic adjuvant, immunological adjuvant} | idea | immuno pharm | H | imm.normal | -
-Monoclonal antibody {mab, monoclonal antibodies, humanized antibody, chimeric antibody} | mol | immuno pharm | H | multi.chemo | M:D000911 M:D061067
-Eculizumab {soliris, anti-c5 antibody} | drug | pharm immuno | H | heme.drugs | -
+Monoclonal antibody {mab, monoclonal antibodies} | mol | immuno pharm | H | multi.chemo | M:D000911 M:D061067
+Eculizumab {soliris} | drug | pharm immuno | H | heme.drugs | -
 Natalizumab {tysabri} | drug | pharm immuno | H | neuro.drugs gi.drugs | -
-MMR vaccine {mmr, measles-mumps-rubella vaccine, measles mumps rubella vaccine, measles vaccine} | drug | immuno micro | H | multi.virus dev.child | -
+MMR vaccine {mmr, measles-mumps-rubella vaccine, measles mumps rubella vaccine} | drug | immuno micro | H | multi.virus dev.child | -
 Hepatitis B vaccine {hbv vaccine, hep b vaccine, recombinant hepatitis b vaccine} | drug | immuno micro | H | multi.virus dev.child | M:D017325
 HPV vaccine {gardasil, human papillomavirus vaccine} | drug | immuno micro | H | female.infect dev.teen | -
 Hib vaccine {haemophilus influenzae type b vaccine, haemophilus b vaccine, h influenzae type b vaccine} | drug | immuno micro | H | multi.bacteria dev.child | N:C1126
-Tdap vaccine {dtap, tdap, dtap vaccine, dpt vaccine, dtp vaccine, diphtheria-tetanus-pertussis vaccine} | drug | immuno micro | H | multi.bacteria dev.child | -
+Tdap vaccine {tdap, boostrix, adacel, diphtheria-tetanus-pertussis vaccine} | drug | immuno micro | H | multi.bacteria dev.child | -
 Influenza vaccine {flu shot, flu vaccine} | drug | immuno micro | H | multi.virus | M:D007252
 Rotavirus vaccine {rotarix, rotateq} | drug | immuno micro | H | multi.virus dev.child | M:D022243
 Oral polio vaccine {sabin vaccine, opv, live polio vaccine} | drug | immuno micro | H | multi.virus | M:D011055 W:Polio_vaccine
@@ -31,7 +31,7 @@ Inactivated polio vaccine {salk vaccine, ipv, inactivated poliovirus vaccine, ki
 BCG vaccine {bcg, bacillus calmette-guerin, bacille calmette-guerin} | drug | immuno micro | H | multi.bacteria multi.chemo | -
 Pneumococcal conjugate vaccine {pcv, pcv13, pcv20, prevnar} | drug | immuno micro | H | multi.bacteria dev.child | W:Pneumococcal_vaccine M:D022242
 Pneumococcal polysaccharide vaccine {ppsv23, pneumovax, ppsv, 23-valent pneumococcal vaccine} | drug | immuno micro | H | multi.bacteria dev.old | W:Pneumococcal_vaccine M:D022242
-Meningococcal vaccine {menacwy, menb vaccine, meningococcal conjugate vaccine, neisseria meningitidis vaccine} | drug | immuno micro | H | multi.bacteria dev.teen | -
+Meningococcal vaccine {menacwy, meningococcal conjugate vaccine, neisseria meningitidis vaccine} | drug | immuno micro | H | multi.bacteria dev.teen | -
 Varicella vaccine {chickenpox vaccine, varivax} | drug | immuno micro | H | multi.virus dev.child | -
 Intravenous immunoglobulin {ivig, iv immunoglobulin, pooled immunoglobulin, immunoglobulin therapy, intravenous immune globulin} | drug | pharm immuno | H | heme.drugs imm.deficiency | -
 Interferon alfa {interferon alpha, ifn-alpha, peginterferon alfa, pegylated interferon} | drug | pharm immuno | H | multi.antimicrobial multi.chemo | -
@@ -40,9 +40,9 @@ Aldesleukin {recombinant interleukin-2, recombinant il-2, proleukin} | drug | ph
 Calcineurin {protein phosphatase 2b, pp2b, calcium-dependent phosphatase} | mol | biochem immuno | H | imm.normal multi.cell | -
 Cytokine release syndrome {cytokine storm, cytokine-release syndrome} | dx | immuno path | H | imm.react multi.chemo | -
 Palivizumab {synagis} | drug | pharm immuno | H | multi.antimicrobial pulm.drugs | -
-Tocilizumab {actemra, il-6 receptor antibody} | drug | pharm immuno | H | msk.drugs | -
+Tocilizumab {actemra} | drug | pharm immuno | H | msk.drugs | -
 Ustekinumab {stelara} | drug | pharm immuno | H | gi.drugs msk.drugs | -
-Secukinumab {cosentyx, il-17a antibody} | drug | pharm immuno | H | msk.drugs | -
+Secukinumab {cosentyx} | drug | pharm immuno | H | msk.drugs | -
 Interferon gamma-1b {recombinant interferon gamma, actimmune} | drug | pharm immuno | L | imm.deficiency | -
 Antithymocyte globulin {atg, anti-thymocyte globulin, thymoglobulin} | drug | pharm immuno | L | heme.drugs renal.drugs | -
 Belatacept {nulojix} | drug | pharm immuno | L | renal.drugs | -
@@ -50,7 +50,7 @@ Alemtuzumab {campath, lemtrada, anti-cd52 antibody} | drug | pharm immuno | L | 
 Fingolimod {gilenya} | drug | pharm immuno | L | neuro.drugs | -
 Glatiramer {glatiramer acetate, copaxone} | drug | pharm immuno | L | neuro.drugs | -
 Dupilumab {dupixent} | drug | pharm immuno | L | pulm.drugs | -
-Mepolizumab {nucala, il-5 antibody} | drug | pharm immuno | L | pulm.drugs | -
+Mepolizumab {nucala} | drug | pharm immuno | L | pulm.drugs | -
 Belimumab {benlysta} | drug | pharm immuno | L | msk.drugs | -
 Canakinumab {ilaris} | drug | pharm immuno | L | msk.drugs | -
 Imiquimod {aldara} | drug | pharm immuno | L | multi.chemo | -
@@ -58,13 +58,13 @@ Zoster vaccine {shingles vaccine, shingrix, recombinant zoster vaccine} | drug |
 Rabies vaccine {human diploid cell rabies vaccine} | drug | immuno micro | L | multi.virus | -
 Hepatitis A vaccine {hav vaccine, hep a vaccine} | drug | immuno micro | L | multi.virus dev.child | -
 Yellow fever vaccine {17d vaccine} | drug | immuno micro | L | multi.virus | -
-Typhoid vaccine {ty21a, typhoid vi vaccine} | drug | immuno micro | L | multi.bacteria | -
+Typhoid vaccine | drug | immuno micro | L | multi.bacteria | -
 Smallpox vaccine {vaccinia vaccine, vaccinia virus vaccine} | drug | immuno micro | L | multi.virus | -
-Viral vector vaccine {adenovirus vector vaccine, vectored vaccine} | idea | immuno micro | L | multi.virus | W:Viral_vector W:Genetic_vaccine
+Viral vector vaccine {vectored vaccine} | idea | immuno micro | L | multi.virus | W:Viral_vector W:Genetic_vaccine
 Virus-like particle {vlp, virus like particle, virus-like particles} | idea | immuno micro | L | multi.virus | -
 Rabies immune globulin {rabies immunoglobulin, hrig, human rabies immune globulin} | drug | immuno pharm | L | multi.virus | -
 Tetanus immune globulin {tetanus immunoglobulin, tig, human tetanus immune globulin, tetanus antitoxin} | drug | immuno pharm | L | multi.bacteria | W:Anti-tetanus_immunoglobulin
 Hepatitis B immune globulin {hbig, hepatitis b immunoglobulin} | drug | immuno pharm | L | gi.drugs ob.newborn | -
 Hybridoma {hybridoma technology, hybridoma cell} | idea | immuno | L | - | -
-Antidrug antibody {anti-drug antibody, human anti-mouse antibody, hama, neutralizing antidrug antibody} | mol | immuno pharm | L | - | -
+Antidrug antibody {anti-drug antibody} | mol | immuno pharm | L | - | -
 Thiopurine methyltransferase {tpmt, thiopurine s-methyltransferase} | mol | pharm gen | L | multi.pharm multi.chemo | -

@@ -1,11 +1,3 @@
-@t2_imm_01 | pharm micro | imm.hiv | H
-Blocks HIV protease: Darunavir | Atazanavir | Nelfinavir | Saquinavir
-Blocks HIV integrase: Dolutegravir | Raltegravir | Bictegravir | Cabotegravir
-Keeps HIV from entering the cell: Maraviroc | Enfuvirtide | Ibalizumab | Fostemsavir
-Blocks HIV reverse transcriptase: Abacavir | Tenofovir | Rilpivirine | Emtricitabine
-> Read the whole ending: -navir hits protease and -tegravir hits integrase. Abacavir only sounds like a protease drug; it is a nucleoside analog. Fostemsavir binds gp120, so the virus cannot attach.
-~ W:Darunavir W:Atazanavir W:Nelfinavir W:Saquinavir W:Dolutegravir W:Raltegravir W:Bictegravir W:Cabotegravir W:Maraviroc W:Enfuvirtide W:Ibalizumab W:Fostemsavir W:Abacavir W:Tenofovir_disoproxil W:Rilpivirine W:Emtricitabine
-
 @t2_imm_02 | path micro | imm.hiv | H
 Toxoplasmosis of the brain: Cysts in undercooked meat | Oocysts from cat feces | Pyrimethamine and sulfadiazine | Caused by an apicomplexan
 Cryptococcal meningitis: Halo on India ink | Markedly high CSF pressure | Yeast from pigeon droppings | Amphotericin B and flucytosine
@@ -61,14 +53,6 @@ Binds a protein dissolved in plasma: Bevacizumab | Eculizumab | Mepolizumab | Be
 Binds a B cell or plasma cell marker: Rituximab | Daratumumab | Blinatumomab | Obinutuzumab
 > Ligand or receptor? Bevacizumab catches VEGF itself, ramucirumab sits on its receptor. Belimumab starves B cells by binding the factor BAFF, not the cell. Glycoprotein IIb/IIIa is an integrin.
 ~ W:Natalizumab W:Vedolizumab W:Abciximab W:Eptifibatide W:Tirofiban W:Cetuximab W:Trastuzumab W:Panitumumab N:C70792 N:C2039 W:Eculizumab W:Mepolizumab W:Belimumab W:Rituximab W:Daratumumab W:Blinatumomab W:Obinutuzumab
-
-@t2_imm_09 | pharm immuno | imm.drugs | L
-Used mostly for neutrophils or stem cells: Filgrastim | Pegfilgrastim | Sargramostim | Plerixafor
-Used mostly for low platelets: Romiplostim | Eltrombopag | Lusutrombopag | Avatrombopag
-Used mostly for anemia: Epoetin alfa | Darbepoetin alfa | Luspatercept | Vadadustat
-Fusion protein that calms immunity: Etanercept | Abatacept | Belatacept | Rilonacept
-> The ending -cept marks a piece of a receptor, not a use. Luspatercept treats anemia in beta thalassemia, while etanercept, abatacept, belatacept and rilonacept quiet immune signals.
-~ W:Filgrastim W:Pegfilgrastim W:Sargramostim W:Plerixafor W:Romiplostim W:Eltrombopag W:Lusutrombopag W:Avatrombopag W:Epoetin_alfa W:Darbepoetin_alfa W:Luspatercept N:C152811 W:Etanercept W:Abatacept W:Belatacept W:Rilonacept
 
 @t2_imm_10 | pharm biochem | imm.drugs | H
 Cyclosporine: Binds cyclophilin | Gum enlargement | Increased hair growth | Blocks calcineurin

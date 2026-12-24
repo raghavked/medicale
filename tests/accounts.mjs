@@ -83,10 +83,10 @@ const server = {
   },
   async 'names and passwords that will not do'(w) {
     const v = visitor(w.base);
-    for (const name of ['', 'K', '..', '<b>Kay</b>', 'x'.repeat(25), 'a\u202Eb', '\u3164\u3164', 'Kay\u0000', null, ['Kay']]) refused(await v.post('join', { name, password: PASS }), 400, 'bad-name');
+    for (const name of ['', 'K', '..', '<b>Kay</b>', 'x'.repeat(25), 'a\u202Eb', '\u3164\u3164', 'Kay\u0000', 'K\u00ADay', 'Ka\uFE0Fy', 'D\u0430ve', '\u039Annie', null, ['Kay']]) refused(await v.post('join', { name, password: PASS }), 400, 'bad-name');
     for (const password of ['short', 'password', 'PASSWORD123', 'aaaaaaaaaaaa', 'Dr Kay Kay', undefined, 12345678, 'x'.repeat(300)]) { const r = await v.post('join', { name: 'Dr Kay Kay', password }); assert.equal(r.status, 400, String(password)); assert.match(r.error, /password/); }
     for (const name of ['Zoë O’Neil', 'डॉ. राव', '王小明', 'Nguyễn Văn An']) assert.equal((await visitor(w.base).join(name)).name, name.replace('’', '\''));
-    refused(await v.post('join', { name: 'Zoe ONeil', password: PASS }), 409, 'name-taken');
+    refused(await v.post('join', { name: 'Zoe ONeil', password: PASS }), 409, 'name-taken'); assert.equal((await v.post('enter', { name: 'zoë o\u02BCneil', password: PASS })).name, 'Zoë O\'Neil', 'whatever apostrophe the keyboard has');
   },
   async 'one record on two devices'(w) {
     const a = visitor(w.base), b = visitor(w.base);
@@ -103,15 +103,16 @@ const server = {
   async 'a record holds only what belongs there'(w) {
     const v = visitor(w.base); await v.join('Mallory');
     const bad = `{"rev":0,"record":{"v":2,"days":{"__proto__":{"oncall":{"s":1,"at":1}},"${today}":{"oncall":{"s":100,"at":5},"workup":{"s":101,"at":5},"poker":{"s":50,"at":5},"assay":{"s":-1,"at":5},"tetrads":{"s":"9","at":5},"cascade":null},"2026-99-99":{"oncall":{"s":1,"at":1}}},
-      "seen":{"__proto__":{"polluted":5},"oncall":{"good01":7,"__proto__":3,"<script>":1,"good02":1e12}},"topic":{"__proto__":[1,2,3],"good03":[1,0,5],"good04":[1,2],"good05":"x"},"stat":{"__proto__":{"pts":1,"n":1},"dev1":{"pts":50,"n":1,"sys":{"__proto__":[1,1],"heme":[1,1]},"d":[]},"dev2":{"pts":1e9,"n":1}},"prefs":{"at":1,"look":{"skin":3,"hair":"<b>","beard":true}},"more":1}}`;
+      "seen":{"__proto__":{"polluted":5},"oncall":{"good01":7,"__proto__":3,"<script>":1,"good02":1e12,"good06":-2e9}},"topic":{"__proto__":[1,2,3],"good03":[1,0,5],"good04":[1,2],"good05":"x"},"stat":{"__proto__":{"pts":1,"n":1},"dev1":{"pts":50,"n":1,"sys":{"__proto__":[1,1],"heme":[1,1]},"d":[]},"dev2":{"pts":1e9,"n":1}},"prefs":{"at":1,"__proto__":[1,2],"look":[7,{"skin":3,"hair":"<b>","beard":true}],"noclock":[9e13,true],"f.oncall":[8,"${'x'.repeat(5000)}"]},"more":1}}`;
     const local = accounts({ url: w.url, log: { log() {}, error() {} } }), here = createServer((q, s) => local.handle(q, s, new URL(q.url, 'http://x'))).listen(0);
     v.ask2 = visitor(`http://127.0.0.1:${here.address().port}/`); v.ask2.cookie = v.cookie;
     assert.equal((await v.ask2.post('save', bad)).rev, 1); assert.equal({}.polluted, undefined); assert.equal({}.oncall, undefined); assert.deepEqual(Object.keys(Object.prototype), []);
     here.close(); await local.close();
-    const { record: r } = await v.get('me');
-    assert.deepEqual(r, { v: 2, days: { [today]: { oncall: { s: 100, at: 5 } } }, seen: { oncall: { good01: 7 } }, topic: { good03: [1, 0, 5] }, stat: { dev1: { pts: 50, n: 1, sys: { heme: [1, 1] }, d: {} } }, prefs: { at: 1, look: { skin: 3, hair: '<b>', beard: true } } });
+    const { record: r } = await v.get('me'), tick = r.seen.oncall.good06; assert.ok(tick < 0 && Math.abs(Math.abs(tick) - Core.tickOf(Date.now())) < 2, 'nothing was answered in the future');
+    assert.deepEqual(r, { v: 2, days: { [today]: { oncall: { s: 100, at: 5 } } }, seen: { oncall: { good01: 7, good06: tick } }, topic: { good03: [1, 0, 5] }, stat: { dev1: { pts: 50, n: 1, sys: { heme: [1, 1] }, d: {} } }, prefs: { look: [7, { skin: 3, hair: '<b>', beard: true }], noclock: [1, true] } });
     assert.deepEqual((await v.get('board?period=all')).rows, [{ me: true, name: 'Mallory', rank: 0, look: { skin: 3, beard: true }, total: 50, games: 1, place: 1 }]);
     for (const x of [null, {}, { v: 1 }, 'x']) refused(await v.post('save', { rev: 0, record: x }), 400, 'bad-record');
+    refused(await v.post('save', { rev: 0, record: { v: 2, topic: Object.fromEntries(Array.from({ length: 60001 }, (_, i) => ['t' + (10000 + i), 1])) } }), 413, 'too-big');
     const long = record({ '2026-01-05': { oncall: 10 }, [today]: { oncall: 100 } }); await v.post('save', { rev: 0, record: long });
     const after = (await v.get('me')).record; assert.deepEqual([after.days['2026-01-05'].oncall.d, after.days['2026-01-05'].oncall.s], [undefined, 10], 'old answers go, scores stay');
   },
@@ -129,12 +130,16 @@ const server = {
     await w.sql(`insert into players (id, name, handle, password, recovery) select 'x' || n, 'Many ' || n, 'many' || n, '', '' from generate_series(1, 70) n`); await w.sql(`insert into scores select 'd-${today}', 'x' || n, 600 + n, 8 from generate_series(1, 70) n`);
     await people[1].post('save', { rev: 1, record: record({ [today]: { cascade: 1 } }, { device: 'dev8' }) });
     const all = (await people[1].get('board?period=d-' + today)).rows; assert.equal(all.length, 51); assert.deepEqual([all[50].name, all[50].place, all[50].me], ['Ben', 73, true], 'your own place, however far down');
+    /* Nobody gets ahead by making things up. */
+    const eve = visitor(w.base), soon = Core.addDays(today, 3); await eve.join('Eve'); await eve.post('save', { rev: 0, record: record({ [soon]: { oncall: 100 }, [today]: { oncall: 1 } }, { pts: 4e8 }) });
+    assert.deepEqual((await w.sql(`select period, points, games from scores s join players p on p.id = s.player where p.name = 'Eve' order by 1`)), [{ period: 'all', points: 1e5 * Core.dayNumber(Core.addDays(today, 1)), games: 1 }, { period: 'd-' + today, points: 1, games: 1 }, { period: week, points: 1, games: 1 }]);
     for (const p of ['', 'x', 'd-', 'd-2026-13-40', 'all;drop table players']) refused(await people[0].get('board?period=' + encodeURIComponent(p)), 400, 'bad-period');
   },
   async 'how often each answer was given'(w) {
-    const bank = require('../site/bank/rounds-heme.json'), [q] = bank, code = n => Core.hash(Core.norm(n)).toString(36), [x, y] = q.a.map(a => code(a[1]));
+    const bank = require(`../site/daily/${Core.weekOf(today)}.json`)[today].rounds, [q] = bank, [other] = require('../site/bank/rounds-heme.json').filter(x => !bank.some(y => y.i === x.i)), code = n => Core.hash(Core.norm(n)).toString(36), [x, y] = q.a.map(a => code(a[1]));
     const a = visitor(w.base), b = visitor(w.base); await a.join('Voter One'); await b.join('Voter Two');
     await a.post('vote', { picks: { [q.i]: x, nonsuch: x, [bank[1].i]: 'zzzzzz' } }); await a.post('vote', { picks: { [q.i]: y } }); await b.post('vote', { picks: { [q.i]: x } });
+    await a.post('vote', { picks: { [other.i]: code(other.a[0][1]) } }); assert.equal((await w.sql('select * from votes')).length, 2, 'only the puzzles of these days are open');
     assert.deepEqual((await visitor(w.base).get(`counts?of=${q.i},${bank[1].i},nonsuch`)).counts, { [q.i]: { n: 2, by: { [x]: 2 } } });
     refused(await visitor(w.base).post('vote', { picks: { [q.i]: x } }), 401, 'signed-out');
     await a.post('report', { item: q.i, text: ' Should\ncount ' }); await a.post('report', { item: q.i, text: 'This should' }); refused(await a.post('report', { item: '../x', text: 'x' }), 400, 'bad-report');
@@ -146,6 +151,35 @@ const server = {
     refused(await v.post('enter', { name: 'Target', password: PASS }), 429, 'too-many');
     const other = visitor(w.base); assert.equal((await other.post('enter', { name: 'Target', password: PASS })).name, 'Target', 'the player is not locked out elsewhere');
     await w.sql('update tries set until = now() - interval \'1 second\''); assert.equal((await v.post('enter', { name: 'Target', password: PASS })).name, 'Target');
+    /* Whoever knows the password may come as often as they like. */
+    for (let i = 0; i < 12; i++) assert.equal((await v.post('enter', { name: 'Target', password: PASS })).status, 200);
+  },
+  async 'strangers cannot shut a player out'(w) {
+    const owner = visitor(w.base); await owner.join('Popular'); const strangers = Array.from({ length: 7 }, () => visitor(w.base));
+    let last; for (let i = 0; i < 61; i++) last = await strangers[i % 7].post('enter', { name: 'Popular', password: 'guess number ' + i });
+    refused(last, 429, 'too-many'); assert.equal((await owner.post('password', { password: PASS, next: 'the next password' })).status, 200, 'signed in is signed in');
+  },
+  async 'an address made up in front of the real one'(w) {
+    const via = (real, ...more) => { const v = visitor(w.base); v.from = [...more, real, '203.0.113.9'].join(', '); return v; }, owner = via('198.51.100.1'); await owner.join('Quarry');
+    for (let i = 0; i < 10; i++) refused(await via('198.51.100.7', '9.9.9.' + i).post('enter', { name: 'Quarry', password: 'guess number ' + i }), 403, 'no-match');
+    refused(await via('198.51.100.7', '8.8.8.8', '7.7.7.7').post('enter', { name: 'Quarry', password: PASS }), 429, 'too-many');
+    assert.equal((await via('198.51.100.8').post('enter', { name: 'Quarry', password: PASS })).name, 'Quarry');
+    /* Whoever has one IPv6 address has a whole street of them. */
+    for (let i = 0; i < 10; i++) refused(await via(`2001:db8:1:2::${i + 1}`).post('enter', { name: 'Quarry', password: 'guess number ' + i }), 403, 'no-match');
+    refused(await via('2001:db8:1:2:ffff::9').post('enter', { name: 'Quarry', password: PASS }), 429, 'too-many'); assert.equal((await via('2001:db8:1:3::1').post('enter', { name: 'Quarry', password: PASS })).name, 'Quarry');
+  },
+  async 'a page that was left open'(w) {
+    /* Ann's tab is still there when Ben signs in, in the same browser. */
+    const v = visitor(w.base), ann = await v.join('Ann'), ben = await v.join('Ben'), hers = { 'x-player': ann.id }, news = { rev: 0, record: record({ [today]: { oncall: 90 } }) };
+    refused(await v.post('save', news, hers), 409, 'other-player'); refused(await v.post('leave', {}, hers), 409, 'other-player'); refused(await v.post('remove', { password: PASS }, hers), 409, 'other-player');
+    assert.equal((await v.get('me')).name, 'Ben'); assert.equal((await v.post('save', news, { 'x-player': ben.id })).rev, 1);
+    assert.deepEqual(await w.sql('select distinct p.name from scores s join players p on p.id = s.player'), [{ name: 'Ben' }]);
+  },
+  async 'one player cannot keep the server busy'(w) {
+    const v = visitor(w.base); await v.join('Eager');
+    const all = await Promise.all(Array.from({ length: 30 }, () => v.post('save', { rev: 0, record: record({ [today]: { oncall: 5 } }) }))); assert.ok(all.every(r => r.status === 200 && r.rev === 1));
+    let n = 30; while (n < 200 && (await v.post('save', { rev: 1, record: record({ [today]: { oncall: 5 } }) })).status === 200) n++; assert.equal(n, 120);
+    assert.equal((await v.get('me')).name, 'Eager');
   },
   async 'the recovery code'(w) {
     const a = visitor(w.base), b = visitor(w.base), { code } = await a.join('Forgetful');
@@ -171,10 +205,11 @@ const server = {
     const v = visitor(w.base); await v.join('Careful');
     refused(await v.post('leave', {}, { 'content-type': 'text/plain' }), 403, 'wrong-origin'); refused(await v.post('leave', {}, { 'sec-fetch-site': 'cross-site' }), 403, 'wrong-origin'); refused(await v.post('leave', {}, { 'sec-fetch-site': 'same-site' }), 403, 'wrong-origin');
     refused(await v.get('leave'), 404, 'not-here'); refused(await v.get('constructor'), 404, 'not-here'); refused(await v.post('save', '{'), 400, 'bad-request'); refused(await v.post('save', '[]'), 400, 'bad-record');
-    refused(await v.post('save', '"' + 'x'.repeat(2.1e6) + '"'), 413, 'too-big'); assert.equal((await v.ask('', { method: 'POST', body: '{}' })).status, 405);
+    refused(await v.post('save', '"' + 'x'.repeat(2.1e6) + '"'), 413, 'too-big'); refused(await v.post('report', { item: 'abcdef', text: 'x'.repeat(3e4) }), 413, 'too-big'); refused(await visitor(w.base).post('save', '{'), 401, 'signed-out'); assert.equal((await v.ask('', { method: 'POST', body: '{}' })).status, 405);
     assert.equal((await v.get('me')).name, 'Careful');
     const page = await v.ask(''); assert.match(page.headers['content-security-policy'], /default-src 'self'.*frame-ancestors 'self'/); assert.equal((await v.ask('config.js')).text, 'window.MEDICALE = { accounts: true };\n');
-    for (const p of ['accounts.mjs', '../accounts.mjs', '%2e%2e/tables.sql', '..%2f.replit', '.env', 'js/']) assert.equal((await v.ask(p)).status, 404, p);
+    for (const [p, how] of [['', 'no-cache'], ['js/core.js', 'no-cache'], ['style.css', 'no-cache'], [`daily/${Core.weekOf(today)}.json`, 'public, max-age=300, stale-while-revalidate=86400']]) { const r = await v.ask(p); assert.deepEqual([r.status, r.headers['cache-control']], [200, how], p); assert.equal((await v.ask(p, { headers: { 'if-none-match': r.headers.etag } })).status, 304); }
+    for (const p of ['accounts.mjs', '../accounts.mjs', '%2e%2e/tables.sql', '..%2f.replit', '.env', 'js/', 'js/core.js/x.js', 'x'.repeat(300) + '.js', 'a%00.js', '%E0%A4%A']) assert.equal((await v.ask(p)).status, 404, p);
   },
   async 'the database takes a break'(w) {
     const v = visitor(w.base); await v.join('Patient');
@@ -203,12 +238,12 @@ const server = {
 
 let browser = null;
 const problems = [];
-async function device(w, { phone = false } = {}) {
+async function device(w, { phone = false, beside } = {}) {
   const { chromium, devices } = require('playwright');
   browser = browser || await chromium.launch();
-  const { defaultBrowserType, ...small } = devices['iPhone 13'], ctx = await browser.newContext({ ...(phone ? small : { viewport: { width: 1200, height: 900 } }), reducedMotion: 'reduce', permissions: ['clipboard-read', 'clipboard-write'], extraHTTPHeaders: { 'x-forwarded-for': `10.1.0.${++address}` } });
+  const { defaultBrowserType, ...small } = devices['iPhone 13'], ctx = beside ? beside.context() : await browser.newContext({ ...(phone ? small : { viewport: { width: 1200, height: 900 } }), reducedMotion: 'reduce', permissions: ['clipboard-read', 'clipboard-write'], extraHTTPHeaders: { 'x-forwarded-for': `10.1.0.${++address}` } });
   const p = await ctx.newPage();
-  p.setDefaultTimeout(12000); await p.clock.install();
+  p.setDefaultTimeout(12000); if (!beside) await p.clock.install();
   p.on('pageerror', e => problems.push(e.stack || e.message));
   p.on('console', m => { if (m.type() === 'error' && !/api\/|daily\//.test(m.location().url)) problems.push(`${m.text()} ${m.location().url}`); });
   Object.assign(p, {
@@ -243,6 +278,32 @@ const pages = {
     await b.waitForFunction(() => (Store.state.days[Core.dayKey()] || {}).cascade); assert.deepEqual(await b.scores(), { oncall: 40, workup: 77, assay: 66, cascade: 55 });
     /* Someone else on the same browser starts with a clean sheet. */
     await b.go('account'); await b.click('#signout'); await b.waitForSelector('#signin'); assert.deepEqual(await b.scores(), {}); await b.join('Other Person'); assert.deepEqual(await b.scores(), {});
+  },
+  async 'settings of two devices come together'(w) {
+    const a = await device(w), b = await device(w); await a.join('Tidy'); await b.signIn('Tidy'); await a.is('synced'); await b.is('synced');
+    await a.evaluate(() => Store.setPref('f.oncall', { deck: ['fa'] })); await b.evaluate(() => { Store.setPref('look', { skin: 3 }); Store.setPref('f.rounds', { deck: ['sk'] }); });
+    for (const p of [a, b]) { await p.finish(p === a ? 'oncall' : 'workup', 50); await p.is('synced'); }
+    await a.finish('assay', 50); await a.waitForFunction(() => Store.status === 'synced' && Store.pref('look'));
+    assert.deepEqual(await a.evaluate(() => [Store.pref('f.oncall'), Store.pref('look'), Store.pref('f.rounds')]), [{ deck: ['fa'] }, { skin: 3 }, { deck: ['sk'] }]);
+  },
+  async 'two tabs of one browser'(w) {
+    const a = await device(w), b = await device(w, { beside: a }), name = (p, x) => p.waitForFunction(x => (Store.user ? Store.user.name : '') === x, x); await a.go(''); await b.go('');
+    await a.finish('oncall', 40); await b.waitForFunction(() => Store.state.days[Core.dayKey()]); assert.deepEqual(await b.scores(), { oncall: 40 }, 'what one tab knows, the other knows');
+    await a.join('First Tab'); await a.is('synced'); await name(b, 'First Tab'); await b.is('synced');
+    await b.finish('workup', 60); await b.is('synced'); await a.waitForFunction(() => Object.keys(Store.state.days[Core.dayKey()]).length === 2); await a.finish('assay', 70); await a.is('synced');
+    assert.equal((await w.sql('select points from scores where period = $1', ['d-' + today]))[0].points, 170);
+    /* The next player at this computer. The first one's tab does not mix the two. */
+    await a.go('account'); await a.click('#signout'); await a.waitForSelector('#signin'); await name(b, ''); assert.deepEqual(await b.scores(), {});
+    await a.join('Second Tab'); await a.is('synced'); await name(b, 'Second Tab'); await b.is('synced'); await b.finish('oncall', 9); await b.is('synced');
+    assert.deepEqual(await w.sql('select p.name, s.points from scores s join players p on p.id = s.player where period = $1 order by 1', ['d-' + today]), [{ name: 'First Tab', points: 170 }, { name: 'Second Tab', points: 9 }]);
+  },
+  async 'signing out loses nothing'(w) {
+    const p = await device(w); await p.join('Careful'); await p.click('#code-done'); await p.is('synced'); await p.finish('oncall', 40); await p.is('synced');
+    await w.stop(); await p.finish('workup', 50); await p.is('offline'); await p.click('#signout'); await p.waitForFunction(() => /not saved yet/.test(document.querySelector('main').textContent)); assert.deepEqual(await p.scores(), { oncall: 40, workup: 50 });
+    await w.again(); await p.click('#signout'); await p.waitForSelector('#signin'); assert.deepEqual(await p.scores(), {});
+    /* What is played before signing in again counts as well. */
+    await p.finish('assay', 60); await p.signIn('Careful'); await p.is('synced'); assert.deepEqual(await p.scores(), { oncall: 40, workup: 50, assay: 60 });
+    assert.equal((await w.sql('select points from scores where period = \'all\''))[0].points, 150);
   },
   async 'signed out from afar'(w) {
     const p = await device(w); await p.join('Far Away'); await p.click('#code-done'); await p.finish('oncall', 30); await p.is('synced');

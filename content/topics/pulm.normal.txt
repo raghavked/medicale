@@ -47,16 +47,16 @@ Wheeze {wheezing, wheezes} | sign | path physio | H | pulm.obstruct | -
 Stridor | sign | path anat | H | pulm.upper | -
 Tactile fremitus {vocal fremitus, tactile vocal fremitus, fremitus} | sign | path | H | pulm.lower pulm.chest | -
 Egophony {aegophony, e to a change} | sign | path | H | pulm.lower pulm.chest | -
-Cyanosis {central cyanosis, peripheral cyanosis} | sign | physio path | H | cardio.birth | -
-Spirometry {pulmonary function test} | sign | physio | H | pulm.obstruct pulm.restrict | -
-Pulse oximetry {pulse oximeter, spo2} | sign | physio | H | multi.toxin | -
+Cyanosis {blue skin} | sign | physio path | H | cardio.birth | -
+Spirometry | sign | physio | H | pulm.obstruct pulm.restrict | -
+Pulse oximetry {pulse oximeter, spo2, pulse ox} | sign | physio | H | multi.toxin | -
 Kussmaul breathing {kussmaul respiration, kussmaul respirations} | sign | physio path | H | endo.sugar multi.fluid | -
 Cheyne-Stokes respiration {cheyne-stokes breathing} | sign | physio path | H | cardio.failure neuro.normal | -
 High-altitude pulmonary edema {hape, high altitude pulmonary oedema} | dx | path physio | H | multi.injury | -
-Cricothyrotomy {cricothyroidotomy, cricothyrotomy airway} | idea | anat | H | pulm.upper | -
+Cricothyrotomy {cricothyroidotomy, cric} | idea | anat | H | pulm.upper | -
 Posterior cricoarytenoid muscle {posterior cricoarytenoid} | body | anat | H | endo.thyroid | -
 Lecithin {phosphatidylcholine, dppc, dipalmitoylphosphatidylcholine, dipalmitoyl phosphatidylcholine} | mol | biochem physio | H | pulm.birth ob.newborn | W:Pulmonary_surfactant
-Carbonic anhydrase {ca ii, carbonate dehydratase, carbonic anhydrase ii} | mol | physio biochem | H | renal.normal | -
+Carbonic anhydrase {carbonate dehydratase} | mol | physio biochem | H | renal.normal | -
 Minute ventilation {minute volume, respiratory minute volume, expired minute volume} | idea | physio | H | - | -
 P50 {p-50, half-saturation pressure} | idea | physio | H | heme.normal | W:P50_(pressure) N:C102279
 Expiratory reserve volume {erv} | idea | physio | L | - | -
@@ -64,7 +64,7 @@ Inspiratory reserve volume {irv} | idea | physio | L | - | -
 Inspiratory capacity {ic} | idea | physio | L | - | -
 Flow-volume loop {flow volume loop, flow-volume curve} | sign | physio | L | pulm.obstruct pulm.restrict | W:Spirometry M:D008449
 Airway resistance {raw} | idea | physio | L | pulm.obstruct | -
-Dynamic airway compression {dynamic compression of airways, airway collapse in forced expiration, equal pressure point} | idea | physio | L | pulm.obstruct | W:Dynamic_compression_of_the_airways
+Dynamic airway compression {dynamic compression of airways, airway collapse in forced expiration} | idea | physio | L | pulm.obstruct | W:Dynamic_compression_of_the_airways
 Zones of the lung {west zones, lung zones, zones of west} | idea | physio | L | - | -
 Respiratory quotient {rq, respiratory exchange ratio, rer} | idea | physio biochem | L | multi.biochem | -
 Carbaminohemoglobin {carbaminohaemoglobin, carbhemoglobin} | mol | physio biochem | L | heme.normal | O:anatomy-and-physiology-2e/22-5-transport-of-gases W:Haldane_effect
@@ -77,7 +77,7 @@ Blood-air barrier {air-blood barrier, alveolar-capillary membrane, blood-gas bar
 Pores of Kohn {pore of kohn, interalveolar pores, alveolar pores} | body | histo | L | pulm.lower pulm.chest | -
 Lingula {lingula of the lung, lingula of left lung} | body | anat | L | - | -
 Oblique fissure {major fissure} | body | anat | L | - | W:Lung N:C33021 N:C33020 N:C33022
-Parietal pleura {costal pleura} | body | anat | L | pulm.chest | -
+Parietal pleura | body | anat | L | pulm.chest | -
 Bronchial artery {bronchial arteries} | body | anat | L | pulm.vascular | -
 External intercostal muscles {external intercostals, external intercostal muscle} | body | anat physio | L | msk.normal | -
 Epiglottis | body | anat histo | L | pulm.upper | -

@@ -22,14 +22,6 @@ Can hold psammoma bodies: Papillary thyroid cancer | Meningioma | Ovarian serous
 > Two throat cancers part ways: the nasopharynx goes with Epstein-Barr virus, the oropharynx with papillomavirus. Kaposi sarcoma needs HHV-8, adult T-cell leukemia HTLV-1, and Merkel cell carcinoma usually a polyomavirus.
 ~ W:Burkitt_lymphoma W:Nasopharyngeal_carcinoma D:0060315 N:C3722 W:Post-transplant_lymphoproliferative_disorder W:Cervical_cancer W:Anal_cancer W:HPV-positive_oropharyngeal_cancer W:Human_papillomavirus_infection W:Genital_wart W:Kaposi's_sarcoma W:Adult_T-cell_leukemia/lymphoma W:Merkel-cell_carcinoma W:Hepatocellular_carcinoma W:Papillary_thyroid_cancer W:Meningioma N:C7978 W:Endometrial_cancer
 
-@tv0_signals | physio biochem | endo.normal | H
-Acts mainly by raising cAMP: Glucagon | ACTH | TSH | CRH
-Acts mainly through IP3 and calcium: Oxytocin | GnRH | TRH | Angiotensin II
-Its receptor must borrow JAK2: Growth hormone | Prolactin | Erythropoietin | Leptin
-Its receptor is itself a tyrosine kinase: Insulin | IGF-1 | EGF | PDGF
-> Growth hormone and the IGF-1 it calls up use different receptors: the growth hormone receptor has no kinase and borrows JAK2, while the IGF-1 receptor is a kinase. Three hypothalamic hormones also split: CRH uses cAMP, TRH and GnRH use IP3.
-~ W:Glucagon W:Adrenocorticotropic_hormone W:ACTH_receptor W:Thyrotropin_receptor W:Corticotropin-releasing_hormone_receptor_1 W:Oxytocin_receptor W:Vesicle_fusion W:G_protein-coupled_receptor W:Thyrotropin-releasing_hormone_receptor W:Angiotensin_II_receptor_type_1 M:D053614 W:Erythropoietin_receptor W:Leptin W:Teleost_leptins W:Insulin_receptor W:Insulin-like_growth_factor_1_receptor W:Epidermal_growth_factor_receptor W:Platelet-derived_growth_factor_receptor W:Receptor_tyrosine_kinase
-
 @tv0_heart | path physio | cardio.muscle | H
 Cyanotic heart defect: Tetralogy of Fallot | Transposed great arteries | Truncus arteriosus | Tricuspid atresia
 Murmur in diastole: Aortic regurgitation | Mitral stenosis | Tricuspid stenosis | Pulmonary regurgitation
@@ -69,14 +61,6 @@ Radial nerve: Abductor pollicis longus | Extensor carpi ulnaris | Brachioradiali
 Musculocutaneous or axillary nerve: Biceps brachii | Coracobrachialis | Deltoid | Teres minor
 > In a forearm muscle, "radialis" or "ulnaris" names the side of the wrist, not the nerve. Flexor carpi radialis is median and extensor carpi ulnaris is radial. The thumb needs three nerves: median to oppose, ulnar to adduct, radial for the long abductor.
 ~ W:Ulnar_nerve W:Opponens_pollicis_muscle W:Flexor_carpi_radialis_muscle W:Pronator_teres_muscle W:Palmaris_longus_muscle W:Adductor_pollicis_muscle W:Flexor_carpi_ulnaris_muscle W:Dorsal_interossei_of_the_hand W:Abductor_digiti_minimi_muscle_of_hand W:Abductor_pollicis_longus_muscle W:Extensor_carpi_ulnaris_muscle W:Brachioradialis W:Supinator_muscle W:Musculocutaneous_nerve W:Axillary_nerve
-
-@tv0_head_muscles | anat | neuro.normal | H
-Trigeminal nerve (V): Tensor tympani | Tensor veli palatini | Mylohyoid | Masseter
-Facial nerve (VII): Stapedius | Stylohyoid | Buccinator | Platysma
-Vagus nerve (X): Palatoglossus | Levator veli palatini | Cricothyroid | Palatopharyngeus
-Hypoglossal nerve (XII): Genioglossus | Hyoglossus | Styloglossus | Intrinsic tongue muscles
-> Palate and tongue each have one rebel. In the palate, the tensor is trigeminal while the rest are vagal. In the tongue, palatoglossus is vagal while the rest are hypoglossal. The two ear muscles split: tensor trigeminal, stapedius facial.
-~ W:Tensor_tympani_muscle W:Tensor_veli_palatini_muscle W:Mylohyoid_muscle W:Mandibular_nerve W:Stapedius_muscle W:Stylohyoid_muscle W:Buccinator_muscle W:Platysma_muscle W:Vagus_nerve W:Palatoglossus_muscle W:Levator_veli_palatini W:Cricothyroid_muscle W:Hypoglossal_nerve W:Genioglossus W:Tongue
 
 @tv0_genetic | gen | multi.genetic | H
 A trinucleotide repeat expands: Huntington disease | Friedreich ataxia | Fragile X syndrome | Myotonic dystrophy type 1

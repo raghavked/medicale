@@ -25,24 +25,6 @@
 > The receptor explains the target. Parvovirus B19 needs P antigen on red cell precursors, EBV needs CD21 on B cells, and people who lack CCR5 resist most strains of HIV.
 ~ W:CCR5 W:Angiotensin-converting_enzyme_2 N:C104979 W:Lipid_raft N:C17304 W:Parvovirus_B19 W:Rabies W:Integrin W:Envelope_glycoprotein_GP120 W:Measles N:C118556 W:SCARB1 W:Bulevirtide N:C118614 N:C104701 W:Zaire_ebolavirus W:Rhinovirus W:Orthohantavirus W:Decay-accelerating_factor W:MERS-related_coronavirus W:Lassa_mammarenavirus M:D053240 W:Epstein–Barr_virus W:Alanine_aminopeptidase W:Neural_cell_adhesion_molecule W:Nipah_virus W:Neuropilin_1 W:Norovirus W:Enterovirus_71 W:Nucleolin W:Major_capsid_protein_VP1 W:Respiratory_syncytial_virus W:HIV W:Basigin W:AXL_receptor_tyrosine_kinase W:Dengue_fever W:Mastadenovirus W:Polyomaviridae M:D062445 M:D062793 W:Ribosomal_protein_SA W:Furin W:Lloviu_virus W:Herpes_simplex_virus
 
-@r45_hiv_parts | micro immuno | multi.virus | H | Name an HIV gene, or a protein that HIV makes
-1: gp120 {surface glycoprotein, gp 120, glycoprotein 120} | gp41 {transmembrane glycoprotein, gp 41, glycoprotein 41} | Reverse transcriptase {rt, rna-dependent dna polymerase, p66, p51} | p24 {capsid protein, capsid, p24 antigen, ca} | Protease {hiv protease, pr}
-2: Integrase {in, hiv integrase, p31, p32} | Env {envelope, envelope gene, envelope protein, envelope glycoprotein} | Gag {gag gene, group-specific antigen} | Pol {polymerase, polymerase gene} | gp160 {gp 160, envelope precursor}
-3: Tat {transactivator, trans-activator of transcription} | Nef {negative regulatory factor, negative factor} | Rev {regulator of expression of virion proteins, regulator of virion expression} | p17 {matrix protein, matrix, ma}
-4: Vif {viral infectivity factor} | Vpr {viral protein r} | Vpu {viral protein u} | RNase H {ribonuclease h, ribonuclease}
-5: Nucleocapsid protein {p7, nc, nucleocapsid} | Vpx {viral protein x} | p55 {gag polyprotein, pr55} | Gag-Pol {gag-pol polyprotein, p160} | Tev | p6
-> Gag gives the inner proteins such as p24, pol gives the enzymes, env gives gp160. A host protease cuts gp160 into gp120, which docks on CD4, and gp41, which fuses the membranes.
-~ W:HIV W:Lentivirus M:D054309 N:C199867 M:D019427 W:Discovery_and_development_of_non-nucleoside_reverse-transcriptase_inhibitors
-
-@r45_prion_disease | path micro | multi.virus | H | Name a prion disease of people or animals
-1: Creutzfeldt-Jakob disease {cjd, sporadic cjd, creutzfeldt jakob} | Mad cow disease {bovine spongiform encephalopathy, bse} | Kuru
-2: Variant Creutzfeldt-Jakob disease {variant cjd, vcjd, new variant cjd} | Fatal familial insomnia {ffi, fatal insomnia, familial insomnia} | Scrapie
-3: Gerstmann-Straussler-Scheinker disease {gss, gerstmann-straussler-scheinker syndrome, gerstmann straussler scheinker} | Chronic wasting disease {cwd}
-4: Iatrogenic Creutzfeldt-Jakob disease {iatrogenic cjd, icjd, acquired cjd} | Familial Creutzfeldt-Jakob disease {familial cjd, genetic cjd, fcjd, inherited cjd} | Sporadic fatal insomnia {sfi}
-5: Feline spongiform encephalopathy {fse, mad cat disease} | Transmissible mink encephalopathy {tme, mink encephalopathy} | Variably protease-sensitive prionopathy {vpspr} | Huntington disease-like 1 {hdl1, huntington's disease-like 1} | Ungulate spongiform encephalopathy {exotic ungulate encephalopathy, exotic ungulate spongiform encephalopathy}
-> Normal prion protein is rich in alpha helix. The disease form is rich in beta sheet, resists proteases and bends normal copies into its own shape, so the brain fills with tiny holes.
-~ O:microbiology/6-4-viroids-virusoids-and-prions W:Pathogen W:Creutzfeldt–Jakob_disease W:Fatal_insomnia W:Variably_protease-sensitive_prionopathy W:Feline_spongiform_encephalopathy W:Transmissible_mink_encephalopathy D:0090103
-
 @r45_ebv_diseases | micro path | multi.virus | H | Name a disease, cancer or complication linked to Epstein-Barr virus
 1: Infectious mononucleosis {mono, mononucleosis, glandular fever, kissing disease} | Burkitt lymphoma {burkitt's lymphoma} | Nasopharyngeal carcinoma {nasopharyngeal cancer, npc, lymphoepithelioma}
 2: Hodgkin lymphoma {hodgkin's lymphoma, hodgkin disease} | Oral hairy leukoplakia {hairy leukoplakia} | Splenic rupture {ruptured spleen, spleen rupture, rupture of the spleen}
@@ -96,15 +78,6 @@
 5: Midge {biting midge, culicoides, midges, no-see-um, no-see-ums, gnat} | House mouse mite {liponyssoides sanguineus, mouse mite} | Rodent mite {tropical rat mite, rat mite} | Brown dog tick {rhipicephalus, rhipicephalus sanguineus} | Chigoe flea {tunga penetrans, jigger, sand flea} | Cat flea {ctenocephalides felis, ctenocephalides} | Haemagogus mosquito {haemagogus} | Mansonia mosquito {mansonia} | Sabethes mosquito {sabethes} | Tumbu fly {cordylobia anthropophaga} | Screwworm fly {screwworm, cochliomyia hominivorax, screw-worm} | Hyalomma tick {hyalomma} | Haemaphysalis tick {haemaphysalis, asian longhorned tick} | House fly {housefly, musca domestica, fly, flies} | Stable fly {stable flies} | Cockroach {cockroaches} | Gulf Coast tick {amblyomma maculatum} | Human flea {pulex irritans, pulex} | Dog flea {ctenocephalides canis} | Eye gnat {liohippelates, hippelates} | Flesh fly {sarcophaga} | Blowfly {blow fly, bottle fly, green bottle fly, lucilia, calliphora} | Chicken mite {bird mite, dermanyssus gallinae, dermanyssus, red mite} | Grain beetle {flour beetle, beetle, tribolium}
 > One bite can carry several germs. The Ixodes tick spreads Lyme disease, anaplasmosis and babesiosis, so a patient with one of them may have another.
 ~ W:Medical_entomology W:Tick D:5513 W:Body_louse N:C128401 W:Flea W:Oriental_rat_flea W:Botfly M:D015004 D:9682 D:11678 D:11103 D:0050052 M:D026861 D:12287 W:Rhipicephalus_sanguineus W:Rodent_mite_dermatitis M:D008925 W:Scabies W:Mites_of_domestic_animals W:Myiasis M:D008924 M:D008118 D:0050051 D:0050026 W:Human_flea W:Dog_flea W:Brazilian_purpuric_fever W:Dermanyssus_gallinae W:Arthropod_bites_and_stings W:Hymenolepis_(tapeworm)
-
-@r45_worm_drugs | pharm micro | multi.parasite | H | Name a drug given to people to kill or clear parasitic worms
-1: Albendazole {albenza} | Ivermectin {stromectol, mectizan} | Praziquantel {biltricide} | Mebendazole {vermox, emverm}
-2: Pyrantel pamoate {pyrantel, pin-x, antiminth} | Diethylcarbamazine {dec, hetrazan}
-3: Niclosamide | Thiabendazole {tiabendazole, mintezol} | Nitazoxanide {alinia}
-4: Triclabendazole {egaten} | Doxycycline | Levamisole | Piperazine | Oxamniquine | Moxidectin
-5: Bithionol | Metrifonate {trichlorfon, metriphonate} | Suramin | Flubendazole | Tribendimidine | Artemether {artesunate, artemisinin} | Mefloquine | Pyrvinium {pyrvinium pamoate, viprynium} | Lucanthone | Hycanthone | Niridazole | Antimony potassium tartrate {tartar emetic, antimony} | Bephenium {bephenium hydroxynaphthoate} | Paromomycin | Hexylresorcinol | Santonin | Quinacrine {mepacrine, atabrine} | Tetrachloroethylene | Thymol | Oil of chenopodium {chenopodium oil} | Ciclobendazole {cyclobendazole} | Betanaphthol {2-naphthol, beta-naphthol}
-> Benzimidazoles (-bendazole) stop worm microtubules. Pyrantel over-stimulates nicotinic receptors and ivermectin opens chloride channels, and both paralyze. Praziquantel lets calcium flood in.
-~ W:Ascariasis O:microbiology/14-4-mechanisms-of-other-antimicrobial-drugs W:Onchocerciasis W:Lymphatic_filariasis W:Fasciolosis M:D000966 W:Flubendazole W:Metrifonate W:Schistosomiasis W:Bephenium_hydroxynaphthoate W:Pyrvinium W:Suramin W:Paromomycin W:Lucanthone M:D009560 W:Artemether W:Nitazoxanide W:Fasciolopsiasis W:Mepacrine W:Ancylostomiasis W:Ciclobendazole
 
 @r45_brain_parasites | micro path | multi.parasite | H | Name a parasite that can infect the brain or meninges
 1: Toxoplasma gondii {toxoplasma, toxoplasmosis, t gondii, toxo} | Taenia solium {pork tapeworm, neurocysticercosis, cysticercosis, t solium, taenia} | Naegleria fowleri {naegleria, brain-eating amoeba, brain-eating ameba, n fowleri, primary amebic meningoencephalitis, pam}

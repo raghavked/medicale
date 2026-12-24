@@ -1,24 +1,24 @@
-Quad screen {quadruple test, quadruple screen, quad test, maternal serum screen} | sign | gen | H | multi.genetic | W:Triple_test
+Quad screen {quadruple test, quadruple screen, quad test} | sign | gen | H | multi.genetic | W:Triple_test
 Inhibin A {dimeric inhibin a, dia} | mol | physio gen | H | multi.genetic | -
 Estriol {e3, unconjugated estriol, ue3} | mol | physio biochem | H | ob.normal endo.normal | -
 Pregnancy-associated plasma protein A {papp-a, pappa, papp a} | mol | gen physio | L | multi.genetic | M:D011266 N:C82031
-Nuchal translucency {nuchal translucency measurement, nuchal fold, nuchal lucency} | sign | gen | H | multi.genetic | M:D048208 N:C92837
-Cell-free fetal DNA {cffdna, nipt, noninvasive prenatal testing, cell-free dna, cell free fetal dna} | sign | gen | H | multi.genetics | -
-Amniocentesis {amniotic fluid test} | sign | gen | H | multi.genetic | -
+Nuchal translucency {nuchal translucency measurement, nuchal lucency} | sign | gen | H | multi.genetic | M:D048208 N:C92837
+Cell-free fetal DNA {cffdna, nipt, noninvasive prenatal testing, cell-free dna, cfdna, cell free fetal dna} | sign | gen | H | multi.genetics | -
+Amniocentesis {amniotic fluid test, amnio} | sign | gen | H | multi.genetic | -
 Chorionic villus sampling {cvs, chorionic villous sampling, chorionic villi sampling} | sign | gen | H | multi.genetic | -
 Gestational diabetes {gdm, gestational diabetes mellitus, diabetes of pregnancy} | dx | path physio | H | endo.sugar ob.complicate | -
 Kleihauer-Betke test {kleihauer betke, kb test, acid elution test, kleihauer test} | sign | immuno path | H | heme.transfuse | N:C161409
 Indirect Coombs test {indirect antiglobulin test, iat, indirect coombs, antibody screen} | sign | immuno | H | heme.transfuse | W:Coombs_test
 Group B streptococcus screening {gbs screening, gbs culture, group b strep screening, rectovaginal culture} | sign | micro | H | multi.bacteria ob.newborn | N:C92805 W:Group_B_streptococcal_infection
-Naegele rule {naegele's rule, estimated date of delivery, due date, estimated due date, edd} | idea | physio | H | - | -
+Naegele rule {naegele's rule, estimated date of delivery} | idea | physio | H | - | -
 Crown-rump length {crl, crown rump length} | sign | anat | H | - | -
 Fundal height {symphysis-fundal height, mcdonald's rule, uterine height} | sign | anat | L | - | -
 Glucose challenge test {oral glucose challenge test, o'sullivan test, one-hour glucose test} | sign | physio | H | endo.sugar | W:Glucose_tolerance_test W:Gestational_diabetes
 Nonstress test {nst, non-stress test, fetal nonstress test} | sign | physio | L | ob.labor | -
 Biophysical profile {bpp, fetal biophysical profile, manning score} | sign | physio | L | - | -
-Contraction stress test {oxytocin challenge test, stress test in pregnancy} | sign | physio | L | - | -
+Contraction stress test {cst, oxytocin challenge test, stress test in pregnancy} | sign | physio | L | - | -
 Gestational age {menstrual age, weeks of gestation} | idea | physio | H | dev.embryo ob.newborn | -
 Anomaly scan {anatomy scan, fetal anatomy ultrasound, 20-week scan, level 2 ultrasound} | sign | anat | L | dev.embryo | -
-Cordocentesis {percutaneous umbilical blood sampling, pubs, fetal blood sampling} | sign | gen path | L | ob.newborn | -
+Cordocentesis {percutaneous umbilical blood sampling, pubs} | sign | gen path | L | ob.newborn | -
 Amniotic fluid index {afi} | sign | physio | L | ob.complicate | -
 Teenage pregnancy {adolescent pregnancy, teen pregnancy} | idea | behav | L | dev.teen | -

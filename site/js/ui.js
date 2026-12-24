@@ -72,7 +72,7 @@ function sources(codes) {
 }
 
 /* A text box that suggests names as you type. Picking fills the box; the button sends it.
-   options: [{id, names: [shown, other spellings...]}]. onguess(option) */
+   options: [{id, names: [shown, other spellings...], see: [words that only lead to it]}]. onguess(option) */
 function picker({ id, label, options, onguess, placeholder, used = new Set(), action = 'Guess' }) {
   let shown = [], at = -1;
   const list = h('ul.suggest', { id: id + '-list', role: 'listbox', 'aria-label': label, hidden: true });
@@ -93,7 +93,7 @@ function picker({ id, label, options, onguess, placeholder, used = new Set(), ac
       id: `${id}-o${i}`, role: 'option', 'aria-selected': String(i === at), class: used.has(o.id) ? 'used' : '',
       /* A tap picks, a finger that scrolls the list does not. The box keeps the focus. */
       onmousedown: e => e.preventDefault(), onclick: () => choose(i),
-    }, o.names[0], o.by ? h('small', o.by) : null)));
+    }, o.names[0], o.by ? h('small', o.near ? 'closest to ' + o.by : o.by) : null)));
     list.hidden = false;
     input.setAttribute('aria-expanded', 'true');
     if (at >= 0) { input.setAttribute('aria-activedescendant', `${id}-o${at}`); list.children[at].scrollIntoView({ block: 'nearest' }); }
@@ -115,7 +115,7 @@ function picker({ id, label, options, onguess, placeholder, used = new Set(), ac
     let hit = options.filter(o => Core.norm(o.names[0]) === key);
     if (hit.length !== 1) hit = options.filter(o => o.names.some(n => Core.norm(n) === key));
     if (!hit.length) hit = options.filter(o => o.names.some(n => Core.full(n) === wide));
-    if (!hit.length) { const s = Core.suggest(options, text, 3); if (s.length === 1) hit = s; }
+    if (!hit.length) { const s = Core.suggest(options, text, 3); if (s.length === 1 && !s[0].near) hit = s; }
     if (hit.length !== 1) { draw(); note.textContent = shown.length ? 'Pick one from the list.' : 'That is not one of the choices. Try another name for it.'; return; }
     if (used.has(hit[0].id)) { note.textContent = 'You already tried that.'; return; }
     input.value = ''; close();

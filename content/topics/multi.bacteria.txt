@@ -1,7 +1,7 @@
 Staphylococcus aureus {s aureus, s. aureus, staph aureus} | bug | micro | H | skin.infect msk.inflame cardio.infect | -
-Streptococcus pyogenes {s pyogenes, s. pyogenes, group a strep, group a streptococcus} | bug | micro | H | skin.infect pulm.upper | -
+Streptococcus pyogenes {s pyogenes, s. pyogenes, group a strep, group a streptococcus, strep pyogenes, gas} | bug | micro | H | skin.infect pulm.upper | -
 Streptococcus pneumoniae {s pneumoniae, s. pneumoniae, pneumococcus, strep pneumo} | bug | micro | H | pulm.lower neuro.infect | -
-Streptococcus agalactiae {s agalactiae, s. agalactiae, group b strep, group b streptococcus} | bug | micro | H | ob.newborn | -
+Streptococcus agalactiae {s agalactiae, s. agalactiae, group b strep, group b streptococcus, strep agalactiae, gbs} | bug | micro | H | ob.newborn | -
 Escherichia coli {e coli, e. coli} | bug | micro | H | renal.infect gi.infect | -
 Mycobacterium tuberculosis {m tuberculosis, m. tuberculosis, tubercle bacillus, mtb} | bug | micro | H | pulm.lower | -
 Neisseria gonorrhoeae {n gonorrhoeae, n. gonorrhoeae, gonococcus} | bug | micro | H | female.infect male.infect | -
@@ -9,23 +9,23 @@ Neisseria meningitidis {n meningitidis, n. meningitidis, meningococcus} | bug | 
 Pseudomonas aeruginosa {p aeruginosa, p. aeruginosa, pseudomonas} | bug | micro | H | pulm.lower | -
 Haemophilus influenzae {h influenzae, h. influenzae, h flu, h. flu} | bug | micro | H | pulm.upper | -
 Listeria monocytogenes {listeria, l monocytogenes, l. monocytogenes} | bug | micro | H | neuro.infect ob.newborn | -
-Clostridioides difficile {c difficile, c. difficile, clostridium difficile} | bug | micro | H | gi.infect | -
+Clostridioides difficile {c difficile, c. difficile, clostridium difficile, c diff} | bug | micro | H | gi.infect | -
 Clostridium tetani {c tetani, c. tetani} | bug | micro | H | neuro.infect | -
 Clostridium botulinum {c botulinum, c. botulinum} | bug | micro | H | neuro.infect | -
 Clostridium perfringens {c perfringens, c. perfringens} | bug | micro | H | skin.infect gi.infect | -
 Corynebacterium diphtheriae {c diphtheriae, c. diphtheriae} | bug | micro | H | pulm.upper | -
 Bacillus anthracis {b anthracis, b. anthracis} | bug | micro | H | skin.infect | -
 Bacillus cereus {b cereus, b. cereus} | bug | micro | H | gi.infect | -
-Staphylococcus epidermidis {s epidermidis, s. epidermidis, staph epidermidis} | bug | micro | H | cardio.infect | -
+Staphylococcus epidermidis {s epidermidis, s. epidermidis, staph epidermidis, staph epi} | bug | micro | H | cardio.infect | -
 Staphylococcus saprophyticus {s saprophyticus, s. saprophyticus, staph saprophyticus} | bug | micro | H | renal.infect | -
-Viridans streptococci {viridans strep, viridans group streptococci, streptococcus viridans, viridans group strep} | bug | micro | H | cardio.infect | -
+Viridans streptococci {viridans strep, viridans group streptococci, streptococcus viridans, viridans group strep, strep viridans} | bug | micro | H | cardio.infect | -
 Enterococcus faecalis {enterococcus, e faecalis, e. faecalis, enterococci} | bug | micro | H | cardio.infect renal.infect | -
 Streptococcus gallolyticus {streptococcus bovis, s bovis, s. bovis, strep bovis, s gallolyticus, s. gallolyticus} | bug | micro | H | cardio.infect gi.tumor | -
 Klebsiella pneumoniae {klebsiella, k pneumoniae, k. pneumoniae} | bug | micro | H | pulm.lower renal.infect | -
 Proteus mirabilis {proteus, p mirabilis, p. mirabilis} | bug | micro | H | renal.infect renal.flow | -
-Shigella {shigella dysenteriae, shigella sonnei, shigella flexneri} | bug | micro | H | gi.infect | -
+Shigella | bug | micro | H | gi.infect | -
 Salmonella Typhi {salmonella enterica serotype typhi, s typhi, s. typhi, typhoid bacillus} | bug | micro | H | gi.infect | W:Salmonella_enterica_subsp._enterica W:Typhoid_fever
-Nontyphoidal Salmonella {salmonella enteritidis, salmonella typhimurium, non-typhoidal salmonella} | bug | micro | H | gi.infect | -
+Nontyphoidal Salmonella {non-typhoidal salmonella, salmonella} | bug | micro | H | gi.infect | -
 Campylobacter jejuni {campylobacter, c jejuni, c. jejuni} | bug | micro | H | gi.infect neuro.nerve | -
 Vibrio cholerae {v cholerae, v. cholerae} | bug | micro | H | gi.infect | -
 Helicobacter pylori {h pylori, h. pylori} | bug | micro | H | gi.upper gi.tumor | -
@@ -44,13 +44,13 @@ Leptospira interrogans {leptospira, l interrogans, l. interrogans} | bug | micro
 Rickettsia rickettsii {r rickettsii, r. rickettsii} | bug | micro | H | skin.infect | -
 Coxiella burnetii {coxiella, c burnetii, c. burnetii} | bug | micro | H | pulm.lower cardio.infect | -
 Francisella tularensis {francisella, f tularensis, f. tularensis} | bug | micro | H | heme.infect | -
-Brucella {brucella melitensis, brucella abortus, brucella species} | bug | micro | H | heme.infect msk.inflame | -
+Brucella {brucella species} | bug | micro | H | heme.infect msk.inflame | -
 Pasteurella multocida {pasteurella, p multocida, p. multocida} | bug | micro | H | skin.infect | -
-Bartonella henselae {b henselae, b. henselae, bartonella} | bug | micro | H | heme.infect skin.infect | -
+Bartonella henselae {b henselae, b. henselae} | bug | micro | H | heme.infect skin.infect | -
 Mycobacterium leprae {m leprae, m. leprae, hansen bacillus} | bug | micro | H | skin.infect neuro.nerve | -
 Mycobacterium avium complex {mac, mycobacterium avium-intracellulare, mai, m avium, mycobacterium avium} | bug | micro | H | imm.hiv pulm.lower | -
 Actinomyces israelii {actinomyces, a israelii, a. israelii} | bug | micro | H | skin.infect | -
-Nocardia {nocardia asteroides, nocardia species} | bug | micro | H | pulm.lower neuro.infect | -
+Nocardia {nocardia species} | bug | micro | H | pulm.lower neuro.infect | -
 Gardnerella vaginalis {gardnerella, g vaginalis, g. vaginalis} | bug | micro | H | female.infect | -
 Moraxella catarrhalis {moraxella, m catarrhalis, m. catarrhalis} | bug | micro | L | pulm.upper neuro.ear | -
 Haemophilus ducreyi {h ducreyi, h. ducreyi} | bug | micro | L | female.infect male.infect | -
@@ -74,26 +74,26 @@ Rickettsia typhi {r typhi, r. typhi} | bug | micro | L | - | -
 Ehrlichia chaffeensis {ehrlichia, e chaffeensis, e. chaffeensis} | bug | micro | L | heme.infect | -
 Anaplasma phagocytophilum {anaplasma, a phagocytophilum, a. phagocytophilum} | bug | micro | L | heme.infect | -
 Bartonella quintana {b quintana, b. quintana} | bug | micro | L | cardio.infect | -
-Tropheryma whipplei {t whipplei, t. whipplei} | bug | micro | L | gi.bowel | -
-Toxic shock syndrome {tss, staphylococcal toxic shock syndrome} | dx | micro immuno | H | multi.shock | -
-Leptospirosis {weil disease, weil's disease, swamp fever, icteric leptospirosis} | dx | micro path | L | gi.liver renal.failure | -
+Tropheryma whipplei {t whipplei, t. whipplei, whipple bacillus} | bug | micro | L | gi.bowel | -
+Toxic shock syndrome {tss} | dx | micro immuno | H | multi.shock | -
+Leptospirosis {swamp fever} | dx | micro path | L | gi.liver renal.failure | -
 Epidemic typhus {louse-borne typhus, camp fever} | dx | micro path | L | heme.infect | -
-Actinomycosis {cervicofacial actinomycosis, lumpy jaw} | dx | micro path | L | skin.infect | -
+Actinomycosis {lumpy jaw} | dx | micro path | L | skin.infect | -
 Jarisch-Herxheimer reaction {herxheimer reaction, jarisch herxheimer reaction, jhr} | dx | micro immuno | L | female.infect multi.antimicrobial | W:Jarisch–Herxheimer_reaction
-Endotoxin {lipopolysaccharide, lps, lipid a, bacterial endotoxin} | mol | micro immuno | H | multi.shock | -
+Endotoxin {lipopolysaccharide, lps, bacterial endotoxin} | mol | micro immuno | H | multi.shock | -
 TSST-1 {toxic shock syndrome toxin-1, toxic shock syndrome toxin, toxic shock syndrome toxin 1} | mol | micro immuno | H | multi.shock | -
 Protein A {staphylococcal protein a} | mol | micro immuno | H | - | W:Protein_A
 Streptococcal M protein {strep m protein, group a streptococcal m protein} | mol | micro immuno | H | cardio.infect | W:M_protein_(Streptococcus)
 Exfoliative toxin {exfoliatin, epidermolytic toxin, exfoliative toxins} | mol | micro | L | skin.infect | -
 Panton-Valentine leukocidin {pvl, panton valentine leukocidin} | mol | micro | L | skin.infect pulm.lower | W:Panton–Valentine_leukocidin
 Streptolysin O {slo} | mol | micro | H | cardio.infect | N:C187775 W:Streptolysin
-Streptococcal pyrogenic exotoxin {erythrogenic toxin, spea, streptococcal pyrogenic exotoxin a} | mol | micro | L | skin.infect pulm.upper | -
+Streptococcal pyrogenic exotoxin {erythrogenic toxin, spe} | mol | micro | L | skin.infect pulm.upper | -
 Shiga toxin {shiga-like toxin, verotoxin, stx} | mol | micro | H | gi.infect heme.count | -
 Cholera toxin {choleragen} | mol | micro | H | gi.infect multi.pharm | -
 Heat-labile enterotoxin {heat-labile toxin, labile toxin} | mol | micro | H | gi.infect | W:Heat-labile_enterotoxin_family M:D054307
 Heat-stable enterotoxin {heat-stable toxin, stable toxin} | mol | micro | L | gi.infect | M:D054307
 Pertussis toxin {ptx} | mol | micro | H | pulm.upper multi.pharm | -
-Diphtheria toxin {dt toxin} | mol | micro | H | pulm.upper | -
+Diphtheria toxin | mol | micro | H | pulm.upper | -
 Exotoxin A {pseudomonas exotoxin a, pseudomonas exotoxin} | mol | micro | L | - | -
 Tetanospasmin {tetanus toxin, tetanus neurotoxin} | mol | micro | H | neuro.infect | -
 Clostridium perfringens alpha toxin {alpha toxin, alpha-toxin, lecithinase, phospholipase c toxin} | mol | micro | H | skin.infect | -
@@ -103,16 +103,16 @@ Listeriolysin O {listeriolysin, llo} | mol | micro | L | - | -
 IgA protease {iga1 protease, immunoglobulin a protease} | mol | micro immuno | H | - | W:IgA_specific_serine_endopeptidase W:IgA-specific_metalloendopeptidase
 Cord factor {trehalose dimycolate} | mol | micro | L | pulm.lower | M:D003311 W:Mycobacterium_tuberculosis
 Mycolic acid {mycolic acids} | mol | micro biochem | L | - | -
-Peptidoglycan {murein, bacterial cell wall} | mol | micro | H | multi.antimicrobial | -
+Peptidoglycan {murein} | mol | micro | H | multi.antimicrobial | -
 Bacterial capsule {capsule, polysaccharide capsule} | body | micro immuno | H | - | O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
 Endospore {spore, bacterial spore, spores, endospores} | body | micro | H | - | M:D013171
-Pilus {pili, bacterial pilus, bacterial fimbriae, sex pilus} | body | micro | L | - | -
-Biofilm {biofilms, slime layer} | idea | micro | H | cardio.infect | -
+Pilus {pili, bacterial pilus, bacterial fimbriae} | body | micro | L | - | -
+Biofilm {biofilms} | idea | micro | H | cardio.infect | -
 Gram stain {gram staining, gram's stain} | sign | micro | H | - | N:C23014
 Acid-fast stain {ziehl-neelsen stain, ziehl-neelsen, carbolfuchsin stain, acid fast stain, afb stain} | sign | micro | H | pulm.lower | N:C23015 N:C85831 W:Acid-fastness
 Darkfield microscopy {dark-field microscopy, darkfield, dark field microscopy} | sign | micro | L | female.infect | -
-VDRL {vdrl test, venereal disease research laboratory test, rpr, rapid plasma reagin, nontreponemal test} | sign | micro immuno | H | female.infect | -
-FTA-ABS {fluorescent treponemal antibody absorption, treponemal test, fta-abs test} | sign | micro immuno | H | female.infect | -
+VDRL {vdrl test, venereal disease research laboratory test} | sign | micro immuno | H | female.infect | -
+FTA-ABS {fluorescent treponemal antibody absorption, fta-abs test} | sign | micro immuno | H | female.infect | -
 Coagulase {coagulase test, staphylocoagulase} | mol | micro | H | - | -
 Catalase test {catalase} | sign | micro | H | - | -
 Urease {bacterial urease} | mol | micro | H | gi.upper renal.flow | -
@@ -124,10 +124,10 @@ MacConkey agar {macconkey, macconkey's agar} | sign | micro | L | - | -
 Chocolate agar {factor v and x agar} | sign | micro | L | - | W:Haemophilus
 Thayer-Martin agar {thayer martin agar, thayer-martin medium, modified thayer-martin agar} | sign | micro | L | - | W:Neisseria_gonorrhoeae W:Francisella
 Lowenstein-Jensen medium {lowenstein-jensen agar, löwenstein–jensen medium} | sign | micro | L | pulm.lower | -
-Obligate intracellular bacteria {obligate intracellular, obligate intracellular parasite} | idea | micro | H | - | W:Intracellular_bacteria
+Obligate intracellular bacteria {obligate intracellular} | idea | micro | H | - | W:Intracellular_bacteria
 Elementary body {elementary bodies, chlamydial elementary body} | body | micro | H | female.infect | W:Chlamydia_trachomatis
 Obligate anaerobe {obligate anaerobes, anaerobe, strict anaerobe} | idea | micro | H | - | M:D001421 N:C119321
-Transduction {bacterial transduction, specialized transduction, generalized transduction} | idea | micro gen | H | multi.cell | M:D014161
-Transformation {bacterial transformation, natural competence, competence} | idea | micro gen | H | multi.cell | M:D014170 M:D014169
+Transduction {bacterial transduction} | idea | micro gen | H | multi.cell | M:D014161
+Transformation {bacterial transformation} | idea | micro gen | H | multi.cell | M:D014170 M:D014169
 Conjugation {bacterial conjugation} | idea | micro gen | H | multi.cell | M:D003227
 Lysogenic conversion {phage conversion, lysogeny} | idea | micro gen | L | multi.virus | -

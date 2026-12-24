@@ -2,30 +2,30 @@ Open-angle glaucoma {primary open-angle glaucoma, open angle glaucoma, poag} | d
 Angle-closure glaucoma {acute angle-closure glaucoma, closed-angle glaucoma, narrow-angle glaucoma, angle closure glaucoma} | dx | path anat | H | - | W:Glaucoma
 Cataract {cataracts, lens opacity} | dx | path | H | dev.old | -
 Age-related macular degeneration {macular degeneration, amd, armd} | dx | path | H | dev.old | -
-Diabetic retinopathy {proliferative diabetic retinopathy} | dx | path | H | endo.sugar | -
+Diabetic retinopathy | dx | path | H | endo.sugar | -
 Central retinal artery occlusion {crao, retinal artery occlusion} | dx | path anat | H | neuro.stroke | -
 Central retinal vein occlusion {crvo, retinal vein occlusion} | dx | path | H | - | -
-Retinal detachment {detached retina, rhegmatogenous retinal detachment} | dx | path | H | - | -
+Retinal detachment {detached retina} | dx | path | H | - | -
 Retinitis pigmentosa {rp, rod-cone dystrophy} | dx | path gen | H | - | -
-Hypertensive retinopathy {hypertensive eye disease} | dx | path | H | cardio.pressure | -
+Hypertensive retinopathy | dx | path | H | cardio.pressure | -
 Retinoblastoma | dx | path gen | H | multi.cancer | -
-Uveitis {iritis, iridocyclitis, anterior uveitis, uveal inflammation} | dx | path immuno | H | msk.inflame | -
+Uveitis {uveal inflammation} | dx | path immuno | H | msk.inflame | -
 Conjunctivitis {pink eye, pinkeye} | dx | path micro | H | - | -
-Optic neuritis {retrobulbar neuritis, inflammation of the optic nerve} | dx | path immuno | H | neuro.infect | -
+Optic neuritis {inflammation of the optic nerve} | dx | path immuno | H | neuro.infect | -
 Myopia {nearsightedness, near-sightedness, shortsightedness} | dx | physio anat | H | - | -
 Hyperopia {farsightedness, hypermetropia, far-sightedness} | dx | physio anat | H | - | -
 Presbyopia {age-related farsightedness, loss of accommodation with age} | dx | physio | H | dev.old | -
 Astigmatism | dx | physio anat | H | - | -
 Bitemporal hemianopia {bitemporal hemianopsia, bitemporal field loss} | sign | anat | H | endo.pituitary | M:D006423 W:Hemianopsia
 Homonymous hemianopia {homonymous hemianopsia} | sign | anat | H | neuro.stroke | M:D006423 W:Hemianopsia W:Visual_pathway_lesions
-Quadrantanopia {pie in the sky, quadrantanopsia, superior quadrantanopia, homonymous quadrantanopia, pie on the floor} | sign | anat | H | neuro.stroke | M:D006423 W:Hemianopsia W:Visual_pathway_lesions
+Quadrantanopia {quadrantanopsia} | sign | anat | H | neuro.stroke | M:D006423 W:Hemianopsia W:Visual_pathway_lesions
 Relative afferent pupillary defect {marcus gunn pupil, rapd, afferent pupillary defect} | sign | anat physio | H | neuro.nerve | -
 Amaurosis fugax {transient monocular blindness, transient monocular vision loss} | sign | path | H | neuro.stroke cardio.vessel | -
-Pupillary light reflex {light reflex, pupillary reflex} | idea | anat physio | H | neuro.normal | -
+Pupillary light reflex {light reflex, pupillary reflex, plr} | idea | anat physio | H | neuro.normal | -
 Accommodation {accommodation reflex, near reflex} | idea | physio anat | H | neuro.normal | -
 Aqueous humor {aqueous humour, aqueous} | body | anat physio | H | - | -
-Ciliary body {ciliary muscle, ciliary epithelium, ciliary processes} | body | anat physio | H | - | -
-Trabecular meshwork {canal of schlemm, schlemm canal, schlemm's canal} | body | anat physio | H | - | -
+Ciliary body | body | anat physio | H | - | -
+Trabecular meshwork | body | anat physio | H | - | -
 Fovea {fovea centralis, central fovea} | body | anat | H | - | -
 Optic chiasm {optic chiasma, chiasm} | body | anat | H | neuro.normal endo.pituitary | -
 Meyer loop {meyer's loop, temporal optic radiation} | body | anat | H | neuro.normal | W:Hemianopsia W:Optic_nerve W:Visual_pathway_lesions
@@ -37,7 +37,7 @@ Amblyopia {lazy eye} | dx | physio | H | dev.child | -
 Orbital cellulitis {postseptal cellulitis} | dx | path micro | H | pulm.upper | -
 Leukocoria {white pupil, white reflex, cat eye reflex} | sign | path | H | - | -
 Cherry-red spot {cherry red spot, cherry-red macula} | sign | path | H | multi.genetic | -
-Keratitis {corneal inflammation, infectious keratitis} | dx | path micro | H | - | -
+Keratitis {corneal inflammation} | dx | path micro | H | - | -
 Ectopia lentis {lens dislocation, dislocated lens, lens subluxation} | dx | path gen | H | msk.birth | -
 Cotton wool spots {cotton-wool spot, soft exudates, cotton wool spot} | sign | path | L | cardio.pressure endo.sugar | -
 Drusen {retinal drusen} | sign | path | L | - | -
@@ -50,7 +50,7 @@ Retinal pigment epithelium {rpe, pigment epithelium} | body | anat | L | - | -
 Superior tarsal muscle {muller muscle, müller's muscle, mueller muscle} | body | anat | L | neuro.nerve | -
 Levator palpebrae superioris {levator palpebrae, lps} | body | anat | L | neuro.nerve | W:Levator_palpebrae_superioris_muscle
 Endophthalmitis {intraocular infection} | dx | path micro | L | - | -
-Chorioretinitis {choroidoretinitis, posterior uveitis} | dx | path micro | L | ob.newborn | -
+Chorioretinitis {choroidoretinitis} | dx | path micro | L | ob.newborn | -
 Hordeolum {stye, sty} | dx | path micro | L | - | -
 Chalazion {meibomian cyst, meibomian gland lipogranuloma} | dx | path | L | - | -
 Blepharitis {eyelid inflammation} | dx | path | L | - | -
@@ -59,14 +59,14 @@ Pterygium {surfer's eye} | dx | path | L | - | W:Pterygium_(eye)
 Subconjunctival hemorrhage {conjunctival hemorrhage} | dx | path | L | - | W:Subconjunctival_bleeding
 Hyphema {blood in the anterior chamber} | dx | path anat | L | - | -
 Corneal abrasion {scratched cornea} | dx | path | L | - | -
-Orbital blowout fracture {blowout fracture, orbital floor fracture, blow-out fracture, orbital fracture} | dx | anat | L | msk.trauma | -
-Uveal melanoma {ocular melanoma, choroidal melanoma, intraocular melanoma} | dx | path gen | L | skin.tumor | -
+Orbital blowout fracture {blowout fracture, orbital floor fracture, blow-out fracture} | dx | anat | L | msk.trauma | -
+Uveal melanoma {ocular melanoma, intraocular melanoma} | dx | path gen | L | skin.tumor | -
 Vitreous hemorrhage {vitreous haemorrhage, bleeding into the vitreous} | dx | path | L | endo.sugar | -
 Leber hereditary optic neuropathy {lhon, leber optic atrophy, leber's hereditary optic neuropathy} | dx | gen path | L | multi.genetic | -
 Night blindness {nyctalopia} | sign | nutr physio | L | multi.nutrition | -
-Color blindness {color vision deficiency, daltonism, red-green color blindness} | dx | gen physio | L | multi.genetics | -
+Color blindness {color vision deficiency, daltonism} | dx | gen physio | L | multi.genetics | -
 Argyll Robertson pupil {argyll-robertson pupil} | sign | path micro | L | neuro.infect | -
 Adie tonic pupil {adie pupil, tonic pupil, adie syndrome, holmes-adie syndrome} | sign | anat path | L | neuro.nerve | -
-Coloboma {iris coloboma, keyhole pupil} | dx | anat gen | L | dev.embryo | -
+Coloboma | dx | anat gen | L | dev.embryo | -
 Tonometry {intraocular pressure measurement} | sign | physio | L | - | M:D014065 W:Ocular_tonometry
 Kayser-Fleischer ring {kayser-fleischer rings, kf ring} | sign | path | L | gi.liver | W:Kayser–Fleischer_ring

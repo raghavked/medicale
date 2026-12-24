@@ -6,15 +6,15 @@ Wilson disease {wilson's disease, hepatolenticular degeneration} | dx | path gen
 Primary biliary cholangitis {pbc, primary biliary cirrhosis} | dx | path immuno | H | - | -
 Primary sclerosing cholangitis {psc} | dx | path immuno | H | gi.inflame | -
 Gallstones {cholelithiasis, gallstone, gallstone disease, biliary calculi} | dx | path | H | - | -
-Acute cholecystitis {cholecystitis, gallbladder inflammation} | dx | path | H | - | W:Cholecystitis N:C35579
+Acute cholecystitis {cholecystitis} | dx | path | H | - | W:Cholecystitis N:C35579
 Choledocholithiasis {common bile duct stone, bile duct stone} | dx | path anat | H | gi.pancreas | -
 Ascending cholangitis {acute cholangitis, cholangitis, bacterial cholangitis} | dx | path micro | H | gi.infect | -
-MASLD {metabolic dysfunction-associated steatotic liver disease, nafld, nonalcoholic fatty liver disease, non-alcoholic fatty liver disease, fatty liver disease, fatty liver} | dx | path | H | endo.sugar | -
+MASLD {metabolic dysfunction-associated steatotic liver disease, nafld, nonalcoholic fatty liver disease, non-alcoholic fatty liver disease} | dx | path | H | endo.sugar | -
 Alcoholic hepatitis {alcohol-associated hepatitis, alcohol-related hepatitis} | dx | path | H | psych.substance | -
 Gilbert syndrome {gilbert's syndrome, gilbert disease} | dx | path gen | H | - | -
 Crigler-Najjar syndrome {crigler najjar} | dx | path gen | H | ob.newborn | -
 Dubin-Johnson syndrome {dubin johnson} | dx | path gen | H | - | -
-Jaundice {icterus, hyperbilirubinemia} | sign | path physio | H | ob.newborn heme.anemia | -
+Jaundice {icterus} | sign | path physio | H | ob.newborn heme.anemia | -
 Hepatorenal syndrome {hrs} | dx | path physio | H | renal.failure | -
 Budd-Chiari syndrome {hepatic vein thrombosis, hepatic venous outflow obstruction} | dx | path anat | H | heme.clot | -
 Reye syndrome {reye's syndrome} | dx | path pharm | H | msk.drugs | -
@@ -26,7 +26,7 @@ Gamma-glutamyl transferase {ggt, gamma-glutamyltransferase, gamma-glutamyl trans
 Antimitochondrial antibody {ama, anti-mitochondrial antibody, antimitochondrial antibodies} | mol | immuno path | H | - | N:C27167 N:C81975 W:Primary_biliary_cholangitis
 Ceruloplasmin {caeruloplasmin} | mol | biochem path | H | - | -
 ATP7B {atp7b gene, wilson disease protein, copper-transporting atpase 2} | mol | gen biochem | H | - | W:Wilson's_disease
-HFE gene {hfe, c282y, c282y mutation} | mol | gen biochem | H | - | -
+HFE gene {hfe} | mol | gen biochem | H | - | -
 Mallory body {mallory-denk body, mallory bodies, mallory hyaline, mallory-denk bodies} | sign | histo path | H | - | -
 Murphy sign {murphy's sign} | sign | path anat | H | - | -
 Charcot cholangitis triad {charcot triad, charcot's triad, charcot's cholangitis triad} | sign | path | H | - | -
@@ -34,7 +34,7 @@ Caput medusae {dilated periumbilical veins} | sign | anat path | H | - | -
 Spider angioma {spider angiomas, spider nevus, spider naevus, spider telangiectasia} | sign | path | H | skin.tumor | -
 Palmar erythema {liver palms} | sign | path | H | - | N:C82996 W:Chronic_liver_disease W:Portal_vein
 Gallstone ileus | dx | path anat | H | gi.bowel | -
-Pigment gallstone {pigment stone, pigment stones, pigment gallstones, bilirubin stone, black pigment stone, brown pigment stone} | dx | path | H | heme.anemia | W:Gallstone
+Pigment gallstone {pigment stone, pigment stones, pigment gallstones, bilirubin stone} | dx | path | H | heme.anemia | W:Gallstone
 Cholesterol gallstone {cholesterol stone, cholesterol stones, cholesterol gallstones} | dx | path biochem | H | - | W:Gallstone
 MASH {metabolic dysfunction-associated steatohepatitis, nash, nonalcoholic steatohepatitis, non-alcoholic steatohepatitis} | dx | path histo | L | - | -
 Alcoholic fatty liver {alcohol-associated steatosis, alcoholic steatosis} | dx | path | L | - | -
@@ -47,7 +47,7 @@ Cholesterolosis of gallbladder {strawberry gallbladder, cholesterolosis, gallbla
 Mirizzi syndrome {mirizzi's syndrome} | dx | path anat | L | - | -
 Biliary sludge {gallbladder sludge} | dx | path | L | multi.nutrition | -
 Portal vein thrombosis {pvt} | dx | path anat | L | heme.clot | -
-Sinusoidal obstruction syndrome {veno-occlusive disease, hepatic veno-occlusive disease} | dx | path | L | multi.chemo | -
+Sinusoidal obstruction syndrome {veno-occlusive disease, hepatic veno-occlusive disease, vod} | dx | path | L | multi.chemo | -
 Ischemic hepatitis {shock liver, hypoxic hepatitis} | dx | path | L | multi.shock | -
 Peliosis hepatis | dx | path histo | L | gi.infect | -
 Drug-induced liver injury {dili, hepatotoxicity, drug-induced hepatitis, toxic hepatitis} | dx | path pharm | L | multi.toxin | M:D056486 N:C84427

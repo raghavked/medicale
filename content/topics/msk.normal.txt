@@ -1,10 +1,10 @@
 Sarcomere {sarcomeres} | body | physio histo | H | cardio.normal multi.cell | -
 Cross-bridge cycle {cross-bridge cycling, crossbridge cycle, cross bridge cycle, sliding filament theory, sliding filament model} | idea | physio biochem | H | cardio.normal | W:Sliding_filament_theory W:Sarcomere O:anatomy-and-physiology-2e/10-3-muscle-fiber-contraction-and-relaxation
-Actin {f-actin, thin filament, thin filaments} | mol | physio biochem | H | multi.cell cardio.normal | -
-Myosin {thick filament, thick filaments, myosin ii} | mol | physio biochem | H | multi.cell cardio.normal | -
+Actin | mol | physio biochem | H | multi.cell cardio.normal | -
+Myosin {myosin ii} | mol | physio biochem | H | multi.cell cardio.normal | -
 Troponin C {tnc, troponin-c} | mol | physio biochem | H | cardio.normal | -
 Tropomyosin | mol | physio biochem | H | cardio.normal | -
-Sarcoplasmic reticulum {sr, terminal cisterna, terminal cisternae} | body | physio histo | H | cardio.normal multi.cell | -
+Sarcoplasmic reticulum {sr} | body | physio histo | H | cardio.normal multi.cell | -
 Ryanodine receptor {ryr, ryr1, ryanodine receptors, calcium release channel} | mol | physio pharm | H | cardio.normal msk.drugs | -
 SERCA {serca pump, sarcoplasmic reticulum calcium atpase} | mol | physio biochem | H | cardio.normal | -
 T-tubule {t tubule, transverse tubule, t-tubules, transverse tubules} | body | physio histo | H | cardio.normal | -
@@ -25,12 +25,12 @@ Smooth muscle {smooth muscle cell, smooth muscle cells} | body | histo physio | 
 Dystrophin | mol | gen biochem | H | msk.birth | -
 Osteoblast {osteoblasts, bone-forming cell} | body | histo physio | H | endo.calcium | -
 Osteoclast {osteoclasts, bone-resorbing cell} | body | histo physio | H | endo.calcium msk.birth | -
-Osteocyte {osteocytes, bone cell} | body | histo physio | H | - | -
+Osteocyte {osteocytes} | body | histo physio | H | - | -
 Chondrocyte {chondrocytes, cartilage cell} | body | histo | H | msk.birth | -
 RANKL {rank ligand, receptor activator of nf-kb ligand, tnfsf11} | mol | physio biochem | H | endo.calcium msk.wear | -
 Osteoprotegerin {opg, tnfrsf11b} | mol | physio biochem | H | endo.calcium msk.wear | -
 Hydroxyapatite {hydroxylapatite} | mol | biochem histo | H | endo.calcium | M:D006882
-Osteoid {bone matrix, unmineralized bone} | body | histo path | H | msk.wear msk.tumor | -
+Osteoid {unmineralized bone} | body | histo path | H | msk.wear msk.tumor | -
 Alkaline phosphatase {alp, alk phos} | mol | biochem path | H | msk.wear gi.liver | -
 Endochondral ossification {enchondral ossification, endochondral bone formation} | idea | histo physio | H | msk.birth dev.embryo | -
 Intramembranous ossification {membranous ossification, intramembranous bone formation} | idea | histo physio | H | dev.embryo | -
@@ -63,7 +63,7 @@ Dorsal interossei {dorsal interossei of the hand, dorsal interosseous muscles, d
 Palmar interossei {palmar interosseous muscles, palmar interossei muscles, palmar interosseous} | body | anat | H | neuro.nerve | W:Palmar_interossei_muscles
 Thenar eminence {thenar muscles, thenar} | body | anat | H | neuro.nerve | -
 Adductor pollicis {adductor pollicis muscle} | body | anat | H | neuro.nerve | -
-Iliopsoas {iliopsoas muscle, psoas, psoas major, iliacus} | body | anat | H | msk.inflame gi.normal | -
+Iliopsoas {iliopsoas muscle, psoas} | body | anat | H | msk.inflame gi.normal | -
 Gluteus maximus {gluteus maximus muscle} | body | anat | H | neuro.nerve | -
 Gluteus medius {gluteus medius muscle} | body | anat | H | neuro.nerve | -
 Quadriceps femoris {quadriceps, quads, quadriceps muscle} | body | anat | H | neuro.nerve | -
@@ -78,7 +78,7 @@ Humerus {arm bone} | body | anat | H | msk.trauma | -
 Radial groove {spiral groove, radial sulcus, musculospiral groove} | body | anat | H | neuro.nerve msk.trauma | -
 Scaphoid {scaphoid bone, carpal navicular} | body | anat | H | msk.trauma msk.wear | -
 Lunate {lunate bone, semilunar bone} | body | anat | H | msk.trauma neuro.nerve | -
-Hamate {hamate bone, hook of hamate} | body | anat | H | neuro.nerve msk.trauma | -
+Hamate {hamate bone} | body | anat | H | neuro.nerve msk.trauma | -
 Femur {thigh bone, femoral bone} | body | anat | H | msk.trauma | -
 Femoral head {head of femur, head of the femur, femur head} | body | anat | H | msk.wear msk.trauma | -
 Tibia {shin bone, shinbone} | body | anat | H | msk.trauma | -
@@ -93,8 +93,8 @@ Glenohumeral joint {shoulder joint} | body | anat | H | msk.trauma | -
 Acetabulum {hip socket} | body | anat | H | msk.birth msk.trauma | -
 Sacroiliac joint {si joint} | body | anat | H | msk.inflame | -
 Anterior cruciate ligament {acl} | body | anat | H | msk.trauma | -
-Posterior cruciate ligament | body | anat | H | msk.trauma | -
-Medial collateral ligament {tibial collateral ligament} | body | anat | H | msk.trauma | -
+Posterior cruciate ligament {pcl} | body | anat | H | msk.trauma | -
+Medial collateral ligament {mcl, tibial collateral ligament} | body | anat | H | msk.trauma | -
 Lateral collateral ligament {lcl, fibular collateral ligament} | body | anat | H | msk.trauma | -
 Medial meniscus | body | anat | H | msk.trauma | N:C33098 M:D008592 W:Coronary_ligament_of_the_knee
 Patellar ligament {patellar tendon} | body | anat | H | msk.wear neuro.cord | -
@@ -106,13 +106,13 @@ Anatomical snuffbox {anatomic snuffbox, snuffbox} | body | anat | H | msk.trauma
 Femoral triangle {scarpa triangle, scarpa's triangle} | body | anat | H | cardio.normal | -
 Lumbar plexus | body | anat | H | neuro.normal | -
 Sacral plexus | body | anat | H | neuro.normal ob.labor | -
-Deep fibular nerve {deep peroneal nerve} | body | anat | H | neuro.normal neuro.nerve | -
+Deep fibular nerve {deep peroneal, deep peroneal nerve} | body | anat | H | neuro.normal neuro.nerve | -
 Medial circumflex femoral artery {medial femoral circumflex artery, mcfa} | body | anat | H | msk.wear msk.trauma cardio.normal | -
 Deep brachial artery {profunda brachii artery, profunda brachii, deep artery of arm} | body | anat | H | msk.trauma cardio.normal | -
 Phosphocreatine {creatine phosphate, pcr} | mol | biochem physio | L | multi.biochem | -
 Myosin light-chain kinase {mlck, myosin light chain kinase} | mol | physio biochem | L | cardio.normal | -
 Cortical bone {compact bone} | body | histo anat | L | msk.wear | -
-Trabecular bone {cancellous bone, spongy bone, cancellous tissue} | body | histo anat | L | msk.wear | -
+Trabecular bone {cancellous bone, spongy bone} | body | histo anat | L | msk.wear | -
 Periosteum | body | histo anat | L | msk.tumor msk.inflame | -
 Epiphysis {epiphyses} | body | anat histo | L | msk.tumor | -
 Diaphysis {diaphyses, bone shaft} | body | anat histo | L | msk.tumor | -
@@ -139,7 +139,7 @@ Aggrecan {cspg1} | mol | biochem histo | L | multi.biochem | -
 Bursa {synovial bursa, bursae} | body | anat | L | msk.inflame | -
 Teres major {teres major muscle} | body | anat | L | - | -
 Pectoralis minor {pectoralis minor muscle, pec minor} | body | anat | L | neuro.nerve | -
-Rhomboid muscles {rhomboids, rhomboid major, rhomboid minor, rhomboid} | body | anat | L | neuro.nerve | -
+Rhomboid muscles {rhomboids, rhomboid} | body | anat | L | neuro.nerve | -
 Brachialis {brachialis muscle} | body | anat | L | neuro.nerve | -
 Brachioradialis {brachioradialis muscle} | body | anat | L | neuro.nerve | -
 Supinator {supinator muscle} | body | anat | L | neuro.nerve | -
@@ -161,13 +161,13 @@ Tibial tuberosity {tibial tubercle, tuberosity of the tibia} | body | anat | L |
 Calcaneus {heel bone, os calcis} | body | anat | L | msk.trauma | -
 Hyoid bone {hyoid} | body | anat | L | dev.embryo endo.thyroid | -
 Annulus fibrosus {anulus fibrosus} | body | anat histo | L | neuro.cord msk.wear | -
-Temporomandibular joint {tm joint, jaw joint, temporomandibular} | body | anat | L | msk.inflame | -
+Temporomandibular joint {tmj, tm joint, jaw joint} | body | anat | L | msk.inflame | -
 Lateral meniscus | body | anat | L | msk.trauma | -
 Pes anserinus {goose foot, pes anserine} | body | anat | L | msk.inflame | W:Pes_anserinus_(leg) W:Pes_anserine_bursitis
 Iliotibial band {it band, iliotibial tract, itb} | body | anat | L | msk.inflame | -
 Deltoid ligament {medial ligament of talocrural joint, medial ligament of the ankle} | body | anat | L | msk.trauma | -
 Plantar fascia {plantar aponeurosis} | body | anat | L | msk.inflame | -
-Ulnar collateral ligament {ucl, medial collateral ligament of elbow} | body | anat | L | msk.trauma | M:D000070637 W:Ulnar_collateral_ligament_of_elbow_joint
+Ulnar collateral ligament {ucl, tommy john ligament, medial collateral ligament of elbow} | body | anat | L | msk.trauma | M:D000070637 W:Ulnar_collateral_ligament_of_elbow_joint
 Palmar aponeurosis {palmar fascia} | body | anat | L | msk.wear | -
 Greater sciatic foramen | body | anat | L | neuro.nerve | -
 Tarsal tunnel | body | anat | L | neuro.nerve | -
@@ -180,4 +180,4 @@ Posterior interosseous nerve {pin, dorsal interosseous nerve, deep branch of rad
 Suprascapular nerve | body | anat | L | neuro.nerve | -
 Thoracodorsal nerve {long subscapular nerve, middle subscapular nerve} | body | anat | L | female.breast neuro.nerve | -
 Length-tension relationship {length tension relationship, length-tension curve} | idea | physio | L | cardio.normal | W:Sarcomere O:anatomy-and-physiology-2e/10-4-nervous-system-control-of-muscle-tension
-Titin {ttn} | mol | physio gen | L | cardio.muscle | -
+Titin {ttn, connectin} | mol | physio gen | L | cardio.muscle | -

@@ -34,6 +34,7 @@ async function open(name, opts = {}) {
     await p.waitForSelector('.score');
     const r = (await p.saved()).state.days[day][game];
     assert.equal(r.s, want, `${name}: score`);
+    assert.ok(JSON.stringify(r.d).length < 2000, `${name}: the server refuses details of 4000 letters`);
     assert.equal(await p.textContent('.figure b'), String(want));
     assert.equal(await p.textContent('.earned'), C.RANKS[C.rankOf(want)].name);
     await p.wide('result');
@@ -103,6 +104,12 @@ const tests = {
     /* A hit in another name says which one. */
     const n = names.find(n => n[3] === plan.workup.k && n[2].some(a => a.length > 8 && names.filter(m => m[3] === n[3] && C.norm([m[1], ...m[2]].join(' ')).includes(C.norm(a))).length === 1 && !C.norm(n[1]).includes(C.norm(a)))), other = n[2].find(a => a.length > 8 && names.filter(m => m[3] === n[3] && C.norm([m[1], ...m[2]].join(' ')).includes(C.norm(a))).length === 1 && !C.norm(n[1]).includes(C.norm(a)));
     await p.fill('#dx', other); await p.waitForSelector('.suggest li'); assert.equal(await p.locator('.suggest li').first().evaluate(li => li.firstChild.textContent), n[1]); assert.equal(await p.textContent('.suggest li small'), other); await p.shot('workup-other-name');
+  },
+  async 'workup, a related word only points to the name'() {
+    const p = await open('workup see'), all = new Set(names.flatMap(n => [n[1], ...n[2]]).map(C.norm)), n = names.find(n => n[3] === plan.workup.k && n[0] !== plan.workup.i && (n[5] || []).some(w => w.length > 8 && ![...all].some(x => x.includes(C.norm(w))))), word = n[5].find(w => w.length > 8 && ![...all].some(x => x.includes(C.norm(w))));
+    await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', word); await p.waitForSelector('.suggest li'); assert.equal(await p.locator('.suggest li').first().evaluate(li => li.firstChild.textContent), n[1]); assert.equal(await p.locator('.suggest li small').first().textContent(), 'closest to ' + word); await p.shot('workup-related');
+    /* It is not taken for the player's answer until they choose it. */
+    await p.press('#dx', 'Enter'); assert.match(await p.textContent('#dx-note'), /Pick one from the list/); assert.equal(await p.locator('.tried li').count(), 0); await p.locator('.suggest li').first().click(); assert.equal(await p.inputValue('#dx'), n[1]); await p.press('#dx', 'Enter'); await p.waitForSelector('.tried li');
   },
   async 'workup, wrong guesses then right'() {
     const p = await open('workup late'), it = plan.workup, sys = it.u.map(u => u.split('.')[0]), of = n => n[4].map(i => ix.unit[i]), same = names.filter(n => n[3] === it.k && n[0] !== it.i);
@@ -195,7 +202,7 @@ const tests = {
     await p.reload(); await p.waitForSelector('.streak'); assert.match(await p.textContent('.hello'), /1 puzzle to go/); assert.match(await p.textContent('.streak'), /2 days/); assert.match(await p.textContent('#start'), /On Call/); await p.wide('home'); await p.shot('home-played');
     await p.goto(base + '#board'); await p.waitForSelector('.table .me'); await p.wide('scores'); await p.shot('board'); await p.click('#span-week'); assert.match(await p.textContent('.table .me'), /14 puzzles/);
     await p.goto(base + '#progress'); await p.waitForSelector('.bars li'); assert.equal(await p.locator('.career li').count(), 11); assert.match(await p.textContent('.career .now'), new RegExp(C.RANKS[C.career(5200).rank].name)); await p.wide('career'); await p.shot('career'); await p.click('#weak'); await p.waitForSelector('#f-u-neuro'); assert.equal(await p.getAttribute('#f-u-neuro', 'aria-pressed'), 'true');
-    await p.goto(base + '#account'); await p.waitForSelector('#look-skin-3'); await p.click('#look-skin-3'); await p.click('#look-glasses'); assert.match(await p.textContent('#status'), /this browser/); await p.wide('doctor'); await p.shot('doctor'); const look = (await p.saved()).state.prefs.look; assert.equal(look.skin, 3); assert.equal(look.glasses, false);
+    await p.goto(base + '#account'); await p.waitForSelector('#look-skin-3'); await p.click('#look-skin-3'); await p.click('#look-glasses'); assert.match(await p.textContent('#status'), /this browser/); await p.wide('doctor'); await p.shot('doctor'); const [, look] = (await p.saved()).state.prefs.look; assert.equal(look.skin, 3); assert.equal(look.glasses, false);
     await p.goto(base + '#sources'); await p.waitForSelector('.licences li'); await p.wide('sources'); await p.shot('sources');
   },
 };

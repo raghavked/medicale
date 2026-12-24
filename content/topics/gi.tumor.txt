@@ -2,22 +2,22 @@ Colorectal cancer {colon cancer, colorectal carcinoma, colorectal adenocarcinoma
 Familial adenomatous polyposis {fap, adenomatous polyposis coli, familial polyposis coli} | dx | path gen | H | multi.genetic | -
 Lynch syndrome {hnpcc, hereditary nonpolyposis colorectal cancer, hereditary nonpolyposis colon cancer} | dx | path gen | H | multi.genetic female.tumor | -
 Pancreatic cancer {pancreatic adenocarcinoma, pancreatic ductal adenocarcinoma, pancreatic carcinoma, pdac} | dx | path | H | gi.pancreas | -
-Hepatocellular carcinoma {hcc, hepatoma, primary liver cancer} | dx | path | H | gi.liver multi.cancer | -
+Hepatocellular carcinoma {hcc, hepatoma, primary liver cancer, liver cancer} | dx | path | H | gi.liver multi.cancer | -
 Stomach cancer {gastric cancer, gastric adenocarcinoma, gastric carcinoma} | dx | path | H | gi.upper | -
 Esophageal adenocarcinoma {adenocarcinoma of the esophagus} | dx | path | H | gi.upper | -
 Esophageal squamous cell carcinoma {squamous cell carcinoma of the esophagus, esophageal scc, squamous esophageal cancer} | dx | path | H | gi.upper | -
 Barrett esophagus {barrett's esophagus, barretts esophagus, barrett's, barrett} | dx | path histo | H | gi.upper | -
-Adenomatous polyp {colorectal adenoma, tubular adenoma, colonic adenoma, adenomatous polyps} | dx | path histo | H | - | -
+Adenomatous polyp {colorectal adenoma, colonic adenoma, adenomatous polyps} | dx | path histo | H | - | -
 Villous adenoma {villous polyp, villous adenomas} | dx | path histo | H | - | -
 Hyperplastic polyp {hyperplastic polyps, hyperplastic colon polyp} | dx | path histo | L | - | -
-Sessile serrated lesion {sessile serrated adenoma, sessile serrated polyp, serrated polyp, serrated adenoma, ssl} | dx | path gen | L | - | -
+Sessile serrated lesion {sessile serrated adenoma, sessile serrated polyp, ssl} | dx | path gen | L | - | -
 Adenoma-carcinoma sequence {chromosomal instability pathway, adenoma carcinoma sequence, vogelstein model} | idea | path gen | H | multi.cancer | W:Colorectal_cancer
 Microsatellite instability {msi, microsatellite instability pathway, msi-h} | idea | gen path | H | multi.cancer multi.genetics | -
 APC {apc gene, adenomatous polyposis coli gene, apc tumor suppressor} | mol | gen path | H | multi.cancer | -
 Peutz-Jeghers syndrome {peutz jeghers, pjs, hereditary intestinal polyposis syndrome} | dx | path gen | H | multi.genetic | -
 Juvenile polyposis syndrome {juvenile polyposis, jps} | dx | path gen | L | dev.child | -
 Gardner syndrome {gardner's syndrome} | dx | path gen | H | msk.tumor | -
-Turcot syndrome {turcot's syndrome, mismatch repair cancer syndrome, brain tumor-polyposis syndrome} | dx | path gen | L | neuro.tumor | -
+Turcot syndrome {turcot's syndrome, brain tumor-polyposis syndrome} | dx | path gen | L | neuro.tumor | -
 MUTYH-associated polyposis {map syndrome, myh-associated polyposis, mutyh polyposis} | dx | gen path | L | multi.genetic | -
 Carcinoid tumor {gastrointestinal carcinoid, carcinoid, well-differentiated neuroendocrine tumor, intestinal carcinoid} | dx | path | H | endo.family | -
 Carcinoid syndrome {malignant carcinoid syndrome} | dx | path physio | H | endo.family cardio.valve | -
@@ -28,7 +28,7 @@ Signet ring cell {signet-ring cell, signet ring cells} | sign | histo path | H |
 Linitis plastica {leather bottle stomach, diffuse gastric cancer, diffuse stomach cancer, brinton disease} | dx | path | L | - | -
 Krukenberg tumor {krukenberg's tumor, krukenberg tumour} | dx | path | H | female.tumor | -
 Sister Mary Joseph nodule {sister mary joseph sign, sister mary joseph node, umbilical metastasis} | sign | path | L | - | -
-Intestinal metaplasia {gastric intestinal metaplasia, intestinal-type metaplasia} | sign | histo path | H | gi.upper | -
+Intestinal metaplasia {intestinal-type metaplasia} | sign | histo path | H | gi.upper | -
 Cholangiocarcinoma {bile duct cancer, bile duct carcinoma} | dx | path | H | gi.liver | -
 Klatskin tumor {perihilar cholangiocarcinoma, hilar cholangiocarcinoma} | dx | path anat | L | gi.liver | -
 Gallbladder cancer {gallbladder carcinoma, gallbladder adenocarcinoma} | dx | path | L | gi.liver | -
@@ -48,7 +48,7 @@ Pleomorphic adenoma {benign mixed tumor, benign mixed tumor of salivary gland} |
 Warthin tumor {papillary cystadenoma lymphomatosum, warthin's tumor} | dx | path histo | L | gi.upper | -
 Mucoepidermoid carcinoma {mec} | dx | path histo | L | gi.upper | -
 Adenoid cystic carcinoma | dx | path histo | L | gi.upper | -
-Oral squamous cell carcinoma {oral cancer, mouth cancer, squamous cell carcinoma of the mouth, oral cavity cancer, tongue cancer} | dx | path | H | gi.upper | -
+Oral squamous cell carcinoma {oral cancer, mouth cancer, squamous cell carcinoma of the mouth, oral cavity cancer} | dx | path | H | gi.upper | -
 Anal cancer {anal carcinoma, anal squamous cell carcinoma, squamous cell carcinoma of the anus} | dx | path micro | L | gi.bowel | -
 Enteropathy-associated T-cell lymphoma {eatl, enteropathy associated t-cell lymphoma, enteropathy-type t-cell lymphoma} | dx | path immuno | L | gi.inflame heme.tumor | -
 Pseudomyxoma peritonei {jelly belly} | dx | path | L | gi.pancreas female.tumor | -

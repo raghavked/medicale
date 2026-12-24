@@ -3,20 +3,21 @@
 const ServerHome = (() => {
 'use strict';
 
+let shown = '';   /* the player this page shows. It goes along with every change, so that an old tab never writes into the account of whoever signed in after them */
 const fail = code => Object.assign(new Error(code), { code });
 async function call(what, body) {
   const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 20000);
   try {
-    const r = await fetch('api/' + what, { signal: stop.signal, cache: 'no-store', ...(body && { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }) });
+    const r = await fetch('api/' + what, { signal: stop.signal, cache: 'no-store', ...(body && { method: 'POST', headers: { 'Content-Type': 'application/json', ...(shown && { 'X-Player': shown }) }, body: JSON.stringify(body) }) });
     const x = await r.json().catch(() => ({}));
     if (!r.ok) throw fail(x.error || 'unavailable');
     return x;
   } catch (e) { throw typeof e.code === 'string' ? e : fail('unavailable'); } finally { clearTimeout(timer); }
 }
 
-/* page: {signedIn(home), signedOut(), lost(), receive(copy or null), tell(what), flush()} */
+/* page: {signedIn(home), signedOut(), lost(), receive(copy or null), tell(what), flush(), saved()} */
 function open(page) {
-  let mine = null, base = null, rev = 0, left = 0;   /* base: what the account is known to hold, as of rev */
+  let mine = null, base = null, rev = 0, away = 0;   /* base: what the account is known to hold, as of rev */
   const usable = r => r && r.v ? r : null;
   function enter(x) {
     const home = mine = {
@@ -35,11 +36,15 @@ function open(page) {
       vote: picks => call('vote', { picks }),
       report: (item, text) => call('report', { item, text }),
     };
-    rev = x.rev; base = usable(x.record);
+    rev = x.rev; base = usable(x.record); shown = x.id;
     page.signedIn(home);
   }
+  function left() { mine = base = null; shown = ''; }
   /* The server does not know this browser any more: the password was changed on another device, or half a year has gone by. */
-  function check(e) { if (e.code === 'signed-out' && mine) { mine = null; page.lost(); } }
+  function check(e) {
+    if (e.code === 'other-player') location.reload();
+    if (e.code === 'signed-out' && mine) { left(); page.lost(); }
+  }
 
   /* Who is signed in here? Asks until there is an answer. */
   const ready = (async () => {
@@ -51,13 +56,13 @@ function open(page) {
   })();
   /* Back after a while: another device may have played meanwhile. */
   document.addEventListener('visibilitychange', async () => {
-    if (document.hidden) { left = Date.now(); return; }
-    if (!mine || Date.now() - left < 60000) return;
+    if (document.hidden) { away = Date.now(); return; }
+    if (!mine || Date.now() - away < 60000) return;
     const home = mine, before = rev;
     try {
       const x = await call('me?rev=' + before);
       if (mine !== home) return;
-      if (!x.id) check(fail('signed-out'));
+      if (x.id !== home.user.id) check(fail(x.id ? 'other-player' : 'signed-out'));
       else if (rev === before) { if (x.name !== home.user.name) { home.user.name = x.name; page.tell('user'); } if (x.record) { rev = x.rev; base = usable(x.record); page.receive(base); } }
     } catch { /* the next save tells */ }
   });
@@ -72,8 +77,9 @@ function open(page) {
     async rename(name) { const x = await safe(call('rename', { name })); if (mine) { mine.user.name = x.name; page.tell('name'); } },
     password: (password, next) => safe(call('password', { password, next })),
     code: async password => (await safe(call('code', { password }))).code,
-    async signOut() { await page.flush(); await call('leave', {}); mine = base = null; page.signedOut(); },
-    async remove(password) { await safe(call('remove', { password })); mine = base = null; page.signedOut(); },
+    /* Signing out clears this browser, so it has to wait until everything is saved. */
+    async signOut() { await page.flush(); if (!mine) return; if (!page.saved()) throw fail('unsaved'); await safe(call('leave', {})); left(); page.signedOut(); },
+    async remove(password) { await safe(call('remove', { password })); left(); page.signedOut(); },
   } };
 }
 return { open };
