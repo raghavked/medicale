@@ -4,7 +4,8 @@ const Bank = (() => {
 const files = new Map();
 function load(name) {
   if (!files.has(name)) {
-    const p = fetch(`${name}.json`).then(r => { if (!r.ok) throw new Error(`${name}: ${r.status}`); return r.json(); });
+    /* no-cache: the browser asks whether its copy still holds. After an update it must not mix this page with the questions of the version before. */
+    const p = fetch(`${name}.json`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(`${name}: ${r.status}`); return r.json(); });
     p.catch(() => files.delete(name));
     files.set(name, p);
   }

@@ -230,7 +230,7 @@ const server = {
     refused(await v.post('save', '"' + 'x'.repeat(2.1e6) + '"'), 413, 'too-big'); refused(await v.post('report', { item: 'abcdef', text: 'x'.repeat(3e4) }), 413, 'too-big'); refused(await visitor(w.base).post('save', '{'), 401, 'signed-out'); assert.equal((await v.ask('', { method: 'POST', body: '{}' })).status, 405);
     assert.equal((await v.get('me')).name, 'Careful');
     const page = await v.ask(''); assert.match(page.headers['content-security-policy'], /default-src 'self'.*frame-ancestors 'self'/); assert.equal((await v.ask('config.js')).text, 'window.MEDICALE = { accounts: true };\n');
-    for (const [p, how] of [['', 'no-cache'], ['js/core.js', 'no-cache'], ['style.css', 'no-cache'], [`daily/${Core.weekOf(today)}.json`, 'public, max-age=300, stale-while-revalidate=86400']]) { const r = await v.ask(p); assert.deepEqual([r.status, r.headers['cache-control']], [200, how], p); assert.equal((await v.ask(p, { headers: { 'if-none-match': r.headers.etag } })).status, 304); }
+    for (const [p, how] of [['', 'no-cache'], ['js/core.js', 'no-cache'], ['style.css', 'no-cache'], [`daily/${Core.weekOf(today)}.json`, 'no-cache'], ['bank/index.json', 'no-cache']]) { const r = await v.ask(p); assert.deepEqual([r.status, r.headers['cache-control']], [200, how], p); assert.equal((await v.ask(p, { headers: { 'if-none-match': r.headers.etag } })).status, 304); }
     for (const p of ['accounts.mjs', '../accounts.mjs', '%2e%2e/tables.sql', '..%2f.replit', '.env', 'js/', 'js/core.js/x.js', 'x'.repeat(300) + '.js', 'a%00.js', '%E0%A4%A']) assert.equal((await v.ask(p)).status, 404, p);
   },
   async 'what a player has met in every game is kept'(w) {
@@ -283,8 +283,9 @@ const server = {
     /* A minute is too long: out. */
     await seen(w, holder.id, 70); r = await dee.look(); assert.equal(r.seats.find(p => p.id === holder.id).cups, 0); assert.equal(r.phase, 'play'); assert.notEqual(r.turn, holder.id); assert.ok((await now()).s.ring > Date.now() + 5000, 'and the next one has time');
     await seen(w, next.id, 70); r = await dee.look(); assert.deepEqual([r.phase, r.winner, r.last.what], ['over', last.id, 'left']);
-    /* The host is away: anybody may start, and only those who are there play. */
-    await seen(w, all[0].id, 70); await seen(w, last.id, 1); refused(await dee.do('start', { code: 'BCDF' }), 404, 'no-room'); r = await dee.do('start'); assert.deepEqual([r.host, r.phase], [dee.id, 'pause']); assert.ok(r.seats.length >= 2 && !r.seats.some(p => p.id === holder.id || p.id === next.id));
+    /* As long as the host is there, nobody else starts. When the host is away, anybody may, and only those who are there play. */
+    const there = [next, last].find(p => p !== all[0]); await seen(w, all[0].id, 1); await seen(w, there.id, 1); refused(await dee.do('start'), 403, 'not-host'); await seen(w, all[0].id, 20);
+    refused(await dee.do('start', { code: 'BCDF' }), 404, 'no-room'); r = await dee.do('start'); assert.deepEqual([r.host, r.phase], [dee.id, 'pause']); assert.deepEqual(r.seats.map(p => p.id).sort(), [there.id, dee.id].sort());
   },
   async 'one answer counts once'(w) {
     const { now, code } = await table(w, ['Ann', 'Ben']), { holder, names } = await now(), got = (await Promise.all(Array.from({ length: 8 }, () => holder.do('say', { text: names[0] })))).map(r => r.got);

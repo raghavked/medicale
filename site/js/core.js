@@ -217,10 +217,14 @@ function thesaurus({ same = [], kinds = [] } = {}) {
 
 /* names: [[name, alias, ...], ...]. lexicon: every known term, so a real word is never "corrected" into another. */
 function matcher(names, lexicon) {
-  const exact = new Map(), known = [];
+  const whole = new Map(), exact = new Map(), known = [];
+  /* A name typed just as it is listed means that answer, whatever else its words may lead to: Cushing disease is not Cushing syndrome.
+     What an answer is called goes before what another one is also called. */
+  const write = (n, i) => { const at = norm(n); if (at && !whole.has(at)) whole.set(at, i); };
+  names.forEach((list, i) => write(list[0], i)); names.forEach((list, i) => list.forEach(n => write(n, i)));
   const learn = (n, i, listed) => {
     const w = words(n), key = squash(w), kept = core(w), brief = squash(kept.filter(x => !SOFT.has(x)));
-    if (key && !exact.has(key)) exact.set(key, i);
+    if (key && !exact.has(key) && !/^syndrome [a-z]$/.test(norm(n))) exact.set(key, i);   /* "x" alone is not syndrome X */
     else if (!listed) return;
     known.push({ i, w, key, brief, listed, kept: new Set(kept), bag: bagOf(kept), ones: ones(w) });
   };
@@ -231,6 +235,7 @@ function matcher(names, lexicon) {
   return function match(text) {
     const w = words(text);
     if (!w.length) return { kind: 'empty' };
+    if (whole.has(norm(text))) return { kind: 'hit', i: whole.get(norm(text)) };
     const typed = squash(w), kept = core(w), bare = squash(kept), when = course(w);
     if (exact.has(typed)) return { kind: 'hit', i: exact.get(typed) };
     if (bare && exact.has(bare) && agree(when, runs[exact.get(bare)])) return { kind: 'hit', i: exact.get(bare) };

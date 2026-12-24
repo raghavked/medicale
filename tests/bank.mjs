@@ -60,6 +60,15 @@ await test('the calendar says what the bank says', () => {
     const g = cards.get(x.referral.i); assert.equal(x.referral.t, g.n); assert.ok(g.f.some(f => f[1] === x.referral.q), `${d}: referral, ${x.referral.q}`);
   }
 });
+await test('Grand Rounds: every name on the list, typed as it stands, means the answer it is listed for', () => {
+  const lexicon = Core.lexiconFrom(read('bank/words')), all = ix.systems.flatMap(s => get('rounds', s.key)), wrong = []; let n = 0;
+  for (const x of new Map(all.map(x => [x.i, x])).values()) {
+    const names = x.a.map(a => [a[1], ...a[2]]), match = Core.matcher(names, lexicon), own = names.map(l => new Set(l.map(Core.norm)));
+    names.forEach(l => l.forEach((name, k) => { const r = match(name); n++; if (r.kind !== 'hit' || !own[r.i].has(Core.norm(name)) || !k && names[r.i] !== l && Core.norm(names[r.i][0]) !== Core.norm(name)) wrong.push(`${x.q}: ${name} -> ${r.i === undefined ? r.kind : names[r.i][0]}`); }));
+    const sx = names.findIndex(l => l.some(y => Core.norm(y) === 'syndrome x')); if (sx >= 0 && !own.some(o => o.has('x'))) { assert.equal(match('Syndrome X').i, sx); assert.notEqual(match('x').kind, 'hit', x.q); }
+  }
+  console.log(`     ${n} names`); assert.deepEqual(wrong, []);
+});
 await test('Referral: wherever a player goes, a way leads nearer, and the doors stay the same', () => {
   for (const [d, { referral: it }] of calendar) {
     const goal = net.at.get(it.i), far = Deal.stepsTo(net, goal), rand = Core.rng('walk ' + d);

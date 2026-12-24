@@ -40,7 +40,7 @@ createServer({ requestTimeout: 25000, connectionsCheckingInterval: 5000, keepAli
     const path = join(root, name), type = TYPE[extname(path)];
     if (!path.startsWith(root) || !type || name.split(sep).some(p => p.startsWith('.'))) throw Object.assign(new Error('not here'), { code: 'ENOENT' });
     const f = await file(path), long = extname(path) === '.woff2';
-    Object.assign(head, { 'Content-Type': type, ETag: f.etag, Vary: 'Accept-Encoding', 'Cache-Control': long ? 'public, max-age=31536000, immutable' : /html|css|javascript/.test(type) ? 'no-cache' : 'public, max-age=300, stale-while-revalidate=86400' });   /* a page never runs with the scripts of the version before */
+    Object.assign(head, { 'Content-Type': type, ETag: f.etag, Vary: 'Accept-Encoding', 'Cache-Control': long ? 'public, max-age=31536000, immutable' : 'no-cache' });   /* a browser asks whether its copy still holds, so a page never runs with the scripts or the questions of the version before */
     if (type === TYPE['.html']) head['Content-Security-Policy'] = POLICY;
     if (req.headers['if-none-match'] === f.etag) return res.writeHead(304, head).end();
     const how = /woff2|png/.test(type) || f.plain.length < 1000 ? null : ['br', 'gzip'].find(k => (req.headers['accept-encoding'] || '').includes(k));
