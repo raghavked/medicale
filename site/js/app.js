@@ -112,11 +112,7 @@ async function equip(r) {
     if (r.items.length) r.counts = await Promise.race([Store.counts(r.items.map(x => x.i)), new Promise(ok => setTimeout(ok, 2500, {}))]);
   }
   if (r.game === 'workup' || r.game === 'assay') {
-    if (!names) {
-      const [rows, ix] = await Promise.all([Bank.load('bank/names'), Bank.index()]);
-      names = rows.map(([id, n, al, k, u, see]) => ({ id, k, names: [n, ...al], see, u: u.map(i => ix.unit[i]) }));
-      names.by = new Map(names.map(x => [x.id, x]));
-    }
+    await allNames();
     r.options = (kind, rows) => names.filter(x => rows ? rows.has(x.id) : x.k === kind);
     r.nameOf = id => names.by.has(id) ? names.by.get(id).names[0] : id;
   }
@@ -125,6 +121,12 @@ async function equip(r) {
   if (r.game === 'dictation') { spell = spell || Object.fromEntries(Object.entries(await Bank.load('bank/spell')).map(([n, words]) => [n, new Set(words.split(' '))])); r.words = spell; }
   if (r.game === 'referral') { r.net = await Bank.net(); r.line = Bank.line; }
   return r;
+}
+async function allNames() {
+  if (names) return;
+  const [rows, ix] = await Promise.all([Bank.load('bank/names'), Bank.index()]);
+  names = rows.map(([id, n, al, k, u, see]) => ({ id, k, names: [n, ...al], see, u: u.map(i => ix.unit[i]) }));
+  names.by = new Map(names.map(x => [x.id, x]));
 }
 const wait = stage => mount(stage, h('p.wait', 'Fetching the chart…'));
 const broken = (stage, e) => { console.error(e); mount(stage, h('div.empty', h('p', 'The puzzle did not load. Check your connection, then try again.'), h('button.big#again', { onclick: show }, 'Try again'))); };
@@ -290,21 +292,36 @@ function system(s, f, set, flip) {
 
 /* ---------- choosing a unit for the day ---------- */
 
+/* What students call the organ systems, and what they call some things in the names of units. */
+const ALSO = { dev: 'pediatrics peds geriatrics', imm: 'immunology', heme: 'hematology oncology', psych: 'psychiatry', neuro: 'neurology brain', skin: 'dermatology', msk: 'musculoskeletal rheumatology orthopedics', cardio: 'cardiology cardiovascular',
+  pulm: 'pulmonology respiratory', gi: 'gastroenterology gastrointestinal', renal: 'nephrology urology', ob: 'obstetrics', female: 'gynecology', male: 'urology', endo: 'endocrinology', stats: 'biostats',
+  normal: 'physiology anatomy', tumors: 'cancer oncology', drug: 'pharmacology', drugs: 'pharmacology', antimicrobials: 'pharmacology microbiology antibiotics', infection: 'microbiology', infections: 'microbiology', bacteria: 'microbiology', viruses: 'microbiology', fungi: 'microbiology', parasites: 'microbiology' };
 /* first: the page the choice leads to, '' for the day itself. */
 function unitsPage(first) {
-  const list = h('div.systems.all-units', h('p.wait', 'Fetching the list…')), find = h('input#find-unit', { type: 'search', placeholder: 'Heart failure, anemia, virus…', autocomplete: 'off', oninput: draw }), open = new Set();
+  const list = h('div.systems.all-units', h('p.wait', 'Fetching the list…')), find = h('input#find-unit', { type: 'search', placeholder: 'Renal, anemia, asthma…', autocomplete: 'off', oninput: () => { draw(); topics(); } }), open = new Set();
+  let searching = false;
   mount(main, top('Choose a unit', 'Each unit has puzzles of its own every day, the same for everyone who picks it, with its own scores.'), sheet(h('label.finder', 'Find a unit', find), list));
   Bank.index().then(x => { ix = x; draw(); }).catch(e => { console.error(e); mount(list, h('p.empty', 'The list did not load. Check your connection and try again.')); });
-  const chip = (unit, name) => h('a.chip', { href: '#' + to({ unit }, first), id: 'pick-' + unit.replace('.', '-') }, name, Object.keys(results({ unit })).length ? h('small', `${plural(points({ unit }), 'point')} today`) : null);
+  const chip = (unit, name, small) => h('a.chip', { href: '#' + to({ unit }, first), id: 'pick-' + unit.replace('.', '-') }, name, small || Object.keys(results({ unit })).length ? h('small', small || `${plural(points({ unit }), 'point')} today`) : null);
+  /* The names of all topics are fetched when somebody starts to type. */
+  function topics() { if (names || searching) return; searching = true; allNames().catch(() => {}).then(() => { searching = false; if (list.isConnected) draw(); }); }
   function draw() {
     if (!ix) return;
-    const words = Core.norm(find.value).split(' ').filter(Boolean), fits = name => words.every(w => ` ${Core.norm(name)}`.includes(' ' + w));
-    const rows = ix.systems.map(s => ({ s, all: fits(s.name), units: s.units.filter(([, n]) => fits(`${s.name} ${n}`)) })).filter(x => x.units.length);
-    mount(list, rows.length ? rows.map(({ s, all, units }) => {
+    /* Two letters mean something short, like MI: they have to start a name of the outline or be the whole name of a topic. */
+    const typed = Core.norm(find.value), words = typed.split(' ').filter(Boolean), short = typed.length < 3, there = new Set(), by = new Map();
+    const fits = (...all) => { const text = ' ' + Core.norm(all.join(' ')).split(' ').map(w => !short && ALSO[w] ? `${w} ${ALSO[w]}` : w).join(' '); return words.every(w => text.includes(' ' + w)); };
+    const rows = ix.systems.map(s => ({ s, all: fits(s.key, s.name), units: s.units.filter(([, n]) => fits(s.key, s.name, n)) })).filter(x => x.units.length);
+    for (const { s, units } of rows) for (const [k] of units) there.add(`${s.key}.${k}`);
+    if (names && typed.length > 1 && !rows.some(x => x.all)) {
+      const said = (x, like) => [...x.names, ...x.see || []].some(n => like(Core.norm(n))), got = Core.suggest(names, typed, 12), close = got.filter(x => said(x, n => short ? n === typed : ` ${n}`.includes(' ' + typed)));
+      for (const x of short || close.length ? close : got) for (const u of x.u.slice(0, 2)) if (!there.has(u) && !by.has(u) && by.size < 8) by.set(u, x.names[0]);
+    }
+    mount(list, rows.map(({ s, all, units }) => {
       const shown = words.length > 0 || open.has(s.key), more = h('div.units', { hidden: !shown }, all ? chip(s.key, 'All of it') : null, units.map(([k, n]) => chip(`${s.key}.${k}`, n)));
       const fold = h('button.chip.fold', { id: 'units-' + s.key, type: 'button', 'aria-expanded': String(shown), onclick: () => { more.hidden = !more.hidden; open[more.hidden ? 'delete' : 'add'](s.key); fold.setAttribute('aria-expanded', String(!more.hidden)); } }, h('span', s.name, h('small', plural(s.units.length, 'unit'))), icon('down'));
       return h('div.system', fold, more);
-    }) : h('p.empty', 'No unit has that in its name.'));
+    }), by.size ? h('div.by-topic', h('h2', rows.length ? 'Also by topic' : 'By topic'), h('div.units', [...by].map(([u, topic]) => chip(u, nameOf(u).name, `${nameOf(u).of}: ${topic}`)))) : null,
+      rows.length || by.size ? null : h('p.empty', searching ? 'Looking through the topics…' : 'No unit and no topic has that name.'));
   }
 }
 
