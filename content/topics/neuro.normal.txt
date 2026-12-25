@@ -215,3 +215,8 @@ Falx cerebri {cerebral falx} | body | anat | L | neuro.trauma neuro.tumor | W:Fa
 Tentorium cerebelli {cerebellar tentorium} | body | anat | L | neuro.trauma neuro.tumor | W:Cerebellar_tentorium W:Brain_herniation
 Stellate ganglion {cervicothoracic ganglion} | body | anat | L | neuro.nerve | W:Stellate_ganglion W:Pancoast_tumor
 Sympathetic trunk {sympathetic chain} | body | anat | L | neuro.nerve | W:Sympathetic_trunk
+Neuron {neurons, nerve cell, nerve cells} | body | histo physio | H | - | W:Neuron M:D009474
+Axon {axons, nerve fiber} | body | histo physio | H | neuro.nerve | W:Axon M:D001369 W:Axonal_transport W:Wallerian_degeneration
+Dendrite {dendrites} | body | histo physio | L | - | W:Dendrite M:D003712 W:Dendritic_spine
+Synapse {synapses, chemical synapse} | body | histo physio | H | - | W:Synapse M:D013569 W:Axon_terminal W:Neurotransmission W:Active_zone
+Synaptic vesicle {synaptic vesicles} | body | histo physio | L | multi.cell | W:Synaptic_vesicle W:Axon_terminal
