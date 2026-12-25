@@ -131,3 +131,20 @@ Vasa vasorum {vasa vasora} | body | histo anat | L | cardio.vessel cardio.infect
 Tunica media {media of a vessel, medial layer} | body | histo | L | cardio.vessel | -
 Transesophageal echocardiography {tee, transesophageal echocardiogram, transoesophageal echocardiogram} | sign | anat | L | cardio.infect | -
 Mixed venous oxygen saturation {svo2, mixed venous saturation} | sign | physio | L | multi.shock | W:Pulmonary_artery_catheter N:C191583
+Subclavian artery {subclavian arteries, left subclavian artery, right subclavian artery} | body | anat | H | cardio.vessel msk.normal | W:Subclavian_artery W:Subclavian_steal_syndrome W:Recurrent_laryngeal_nerve
+Axillary artery | body | anat | L | msk.normal | W:Axillary_artery
+Brachial artery | body | anat | H | msk.normal msk.trauma | W:Brachial_artery W:Supracondylar_humerus_fracture W:Volkmann's_contracture
+Radial artery | body | anat | L | msk.normal | W:Radial_artery W:Scaphoid_fracture
+Ulnar artery | body | anat | L | msk.normal | W:Ulnar_artery W:Allen's_test
+Common carotid artery {common carotid, common carotid arteries} | body | anat | L | neuro.stroke | W:Common_carotid_artery W:Carotid_artery_stenosis
+Internal carotid artery {internal carotid, internal carotid arteries, ica} | body | anat | H | neuro.stroke neuro.normal | W:Internal_carotid_artery W:Cavernous_sinus W:Carotid_artery_dissection
+External carotid artery {external carotid, external carotid arteries, eca} | body | anat | L | neuro.normal | W:External_carotid_artery
+Brachiocephalic artery {brachiocephalic trunk, innominate artery} | body | anat | L | - | W:Brachiocephalic_artery
+Internal thoracic artery {internal mammary artery, left internal mammary artery} | body | anat | H | cardio.ischemia female.normal | W:Internal_thoracic_artery W:Coronary_artery_bypass_surgery
+Femoral artery {common femoral artery} | body | anat | H | msk.normal cardio.vessel | W:Femoral_artery W:Femoral_triangle
+Internal jugular vein {internal jugular, internal jugular veins} | body | anat | H | cardio.failure | W:Internal_jugular_vein W:Jugular_venous_pressure W:Lemierre's_syndrome W:Sigmoid_sinus
+Superior vena cava | body | anat | H | pulm.tumor cardio.vessel | W:Superior_vena_cava W:Superior_vena_cava_syndrome W:Anterior_cardinal_vein W:Sinoatrial_node
+Aortic arch {arch of the aorta} | body | anat | H | cardio.vessel cardio.birth | W:Aortic_arch W:Aortic_arches W:Recurrent_laryngeal_nerve
+Right atrium | body | anat | H | cardio.rhythm | W:Atrium_(heart) W:Heart W:Sinus_venosus W:Sinoatrial_node
+Crista terminalis {terminal crest} | body | anat | L | - | W:Crista_terminalis
+Cardiac cycle | idea | physio | H | - | W:Cardiac_cycle
