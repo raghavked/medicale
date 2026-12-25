@@ -1,0 +1,225 @@
+%map meninges | From the scalp to the brain | Layer | What it is | Usual setting | Typical age
+%levels Skin and fat of the scalp | Under the galea | Under the periosteum | Skull bone | Epidural space | Dura and its sinuses | Subdural space | Arachnoid | Subarachnoid space | Cortex | White matter | Ventricles and aqueduct
+%site caput | Caput succedaneum {caput} | 1 | Fluid build-up | Birth | Newborn
+%site subgaleal | Subgaleal hemorrhage {subgaleal hematoma, subgaleal bleed, subgaleal haemorrhage} | 2 | Blood | Birth | Newborn
+%site cephal | Cephalohematoma {cephalhematoma, cephalohaematoma} | 3 | Blood | Birth | Newborn
+%site pott | Pott puffy tumor {pott's puffy tumor, subperiosteal abscess, frontal subperiosteal abscess} | 3 | Infection | Germs | Teen or young adult
+%site basilar | Basilar skull fracture {basal skull fracture, skull base fracture, basilar fracture, skull fracture} | 4 | Broken tissue | Head injury | Any age
+%site synost | Craniosynostosis {premature suture closure, premature fusion of the sutures, craniostenosis} | 4 | Growth fault | Arises on its own | Newborn
+%site edh | Epidural hematoma {extradural hematoma, edh, epidural hemorrhage, epidural bleed} | 5 | Blood | Head injury | Teen or young adult
+%site eabscess | Cranial epidural abscess {epidural abscess, extradural abscess, intracranial epidural abscess} | 5 | Infection | Germs | Any age
+%site cvst | Dural venous sinus thrombosis {venous sinus thrombosis, cerebral venous sinus thrombosis, cvst, sagittal sinus thrombosis, dural sinus thrombosis} | 6 | Blood | Arises on its own | Any age
+%site tent | Tentorium cerebelli {tentorium, cerebellar tentorium} | 6 | Normal part | Healthy body | Any age
+%site bridging | Bridging veins {bridging vein} | 7 | Normal part | Healthy body | Any age
+%site sdh | Chronic subdural hematoma {subdural hematoma, sdh, subdural hemorrhage, subdural bleed} | 7 | Blood | Head injury | Older adult
+%site empyema | Subdural empyema {subdural abscess} | 7 | Infection | Germs | Any age
+%site gran | Arachnoid granulations {arachnoid granulation, arachnoid villi, pacchionian bodies, pacchionian granulations} | 8 | Normal part | Healthy body | Any age
+%site mening | Meningioma {meningeal tumor} | 8 | Tumor | Arises on its own | Adult
+%site berry | Ruptured berry aneurysm {aneurysmal subarachnoid hemorrhage, subarachnoid hemorrhage, sah, ruptured aneurysm, saccular aneurysm rupture, berry aneurysm} | 9 | Blood | Arises on its own | Adult
+%site bacmen | Bacterial meningitis {meningitis, meningococcal meningitis} | 9 | Infection | Germs | Any age
+%site contus | Cerebral contusion {brain contusion, contusion, brain bruise, contrecoup contusion} | 10 | Broken tissue | Head injury | Any age
+%site dai | Diffuse axonal injury {dai, traumatic axonal injury} | 11 | Broken tissue | Head injury | Any age
+%site gbm | Glioblastoma {glioblastoma multiforme, gbm, butterfly glioma} | 11 | Tumor | Arises on its own | Older adult
+%site ependym | Ependymoma {posterior fossa ependymoma} | 12 | Tumor | Arises on its own | Child
+%site cpp | Choroid plexus papilloma {papilloma of the choroid plexus} | 12 | Tumor | Arises on its own | Child
+%site ivh | Intraventricular hemorrhage of prematurity {intraventricular hemorrhage, ivh, germinal matrix hemorrhage} | 12 | Blood | Birth | Newborn
+%site aqued | Aqueductal stenosis {aqueduct stenosis, stenosis of the cerebral aqueduct} | 12 | Fluid build-up | Arises on its own | Any age
+%site nph | Normal pressure hydrocephalus {nph} | 12 | Fluid build-up | Arises on its own | Older adult
+
+@y_meninges_caput | path anat | ob.newborn | H | caput
+A newborn has a swelling on the head after a long delivery.
+The scalp over it is discolored with bruising.
+Its margins are poorly defined.
+It extends across the midline.
+Blood-tinged fluid lies in the subcutaneous layer, where the cervix pressed on the scalp.
+> Pressure from the cervix squeezes blood-tinged fluid into the tissue under the skin. It lies above the periosteum, so sutures and midline do not stop it.
+~ W:Caput_succedaneum N:C87067
+
+@y_meninges_subgaleal | path anat | ob.newborn | H | subgaleal
+A boy is born by vacuum after a hard second stage of labor.
+Hours later he is pale, and his heart is racing.
+A boggy swelling spreads over his whole scalp, and a wave runs through it when it is tapped.
+It crosses the sutures, and the head keeps growing while the hematocrit falls.
+The suction cup tore emissary veins above the periosteum.
+> This loose space can hold up to 40% of a newborn's blood, so the danger is shock. Most cases follow a vacuum delivery.
+~ W:Subgaleal_hemorrhage W:Emissary_veins W:Vacuum_extraction
+
+@y_meninges_cephal | path anat | ob.newborn | H | cephal
+A day-old girl has a lump on the side of her head after a hard birth.
+She is well, with a normal pulse.
+Her skin turns yellow sooner than expected as old blood breaks down.
+The lump covers one parietal bone and stops sharply at the sutures.
+The blood has lifted the membrane that hugs the outer face of that bone.
+> The periosteum is fixed at the sutures, so blood under it stays on one bone. As the red cells break down, the baby may turn yellow.
+~ N:C50484 W:Subgaleal_hemorrhage W:Neonatal_jaundice N:C99246
+
+@y_meninges_ivh | path | ob.newborn | H | ivh
+A boy is born at 26 weeks and weighs 800 g.
+On his second day he turns limp and breathes irregularly.
+He had no injury; his brain vessels cannot adjust to swings in blood pressure.
+Thin-walled vessels above the caudate nucleus have burst.
+Head ultrasound shows blood inside the enlarged lateral chambers.
+> The germinal matrix of a preterm baby is full of fragile vessels. Blood from it breaks into the ventricles, and clots can block CSF.
+~ W:Germinal_matrix_hemorrhage W:Intraventricular_hemorrhage
+
+@y_meninges_basilar | path anat | neuro.trauma | H | basilar
+A 38-year-old man is brought in after a motorcycle crash.
+He hears poorly on the left.
+There is blood behind the left eardrum.
+Clear fluid runs from that ear and proves to be CSF.
+The next day a bruise shows over the mastoid behind the ear.
+> Bruising behind the ear, blood behind the drum and CSF from the ear or nose point to a break in the floor of the skull, most often in the temporal bone.
+~ W:Basilar_skull_fracture W:Skull_fracture
+
+@y_meninges_edh | path anat | neuro.trauma | H | edh
+A 19-year-old man is hit on the side of the head by a baseball.
+He is out for a minute, then wakes and jokes with his team.
+An hour later he vomits and can hardly be woken.
+CT shows a bright lens-shaped mass under a broken temporal bone.
+The mass stops at the sutures, where the outermost meninx is fixed to the skull.
+> Arterial blood, usually from the middle meningeal artery, peels the dura off the bone. The sutures hold it, so it bulges inward like a lens.
+~ W:Epidural_hematoma W:Intracranial_hemorrhage N:C116588
+
+@y_meninges_sdh | path anat | neuro.trauma | H | sdh
+A 79-year-old man has grown confused and sleepy over two weeks.
+He has a dull headache and a slightly weak right arm.
+His daughter recalls that he bumped his head on a shelf over a month ago.
+His brain has shrunk with age, which left its surface veins stretched.
+CT shows a dark crescent over the left hemisphere that crosses the suture lines.
+> Low-pressure venous blood collects slowly. It crosses sutures but not the falx, and it turns dark on CT as it ages.
+~ W:Subdural_hematoma W:Intracranial_hemorrhage N:C50759
+
+@y_meninges_tent | anat path | neuro.trauma | H | tent
+A 58-year-old man with a right temporal lobe mass becomes drowsy.
+His right pupil is wide and does not react to light.
+His right arm and leg are weak too, on the same side as the mass.
+The left cerebral peduncle has been pressed against a hard edge, which notched it.
+The edge is a fold of dura under the occipital lobes; the uncus has slipped past it.
+> The uncus slides past this fold of dura and squeezes CN III. If the opposite peduncle hits the edge, the weakness is on the side of the mass.
+~ W:Brain_herniation W:Kernohan's_notch N:C33749
+
+@y_meninges_contus | path | neuro.trauma | H | contus
+A 47-year-old man slips on ice and lands on the back of his head.
+He is confused, and later he has a seizure.
+The back of his brain looks almost normal on CT.
+Patchy bleeding and swelling sit at the undersides of the frontal lobes.
+The gray matter there was bruised against the rough skull floor, opposite the blow.
+> A bruise of the crests of the brain can lie under the blow or opposite to it. Frontal and temporal lobes suffer most, near bony ridges.
+~ W:Cerebral_contusion M:D056886 W:Intracranial_hemorrhage W:Coup_contrecoup_injury
+
+@y_meninges_dai | path | neuro.trauma | H | dai
+A 24-year-old woman is in a coma from the moment of a high-speed car crash.
+CT shows no large hematoma that would explain it.
+MRI shows small lesions in the corpus callosum and the brainstem.
+The sudden stop sheared long nerve fibers.
+Under the microscope, torn fibers end in swollen bulbs.
+> Rapid deceleration shears long fibers. Transport piles up at the breaks and forms retraction balls. Coma with little on CT is the clue.
+~ W:Diffuse_axonal_injury W:Intracranial_hemorrhage
+
+@y_meninges_nph | path | neuro.trauma | H | nph
+A 74-year-old man walks as if his feet were stuck to the floor.
+Over the next year he becomes forgetful and slow in his thinking.
+Lately he does not reach the toilet in time.
+MRI shows large lateral chambers with no block to the flow of CSF.
+CSF opens at 17 cm of water, the upper end of normal.
+> Gait trouble comes first, then dementia and incontinence. The wide ventricles stretch nearby fibers, and a shunt can help.
+~ W:Normal_pressure_hydrocephalus W:Hydrocephalus M:D006850
+
+@y_meninges_gran | anat physio | neuro.trauma | H | gran
+Weeks after a large bleed around the brain, a woman has headaches and vomits.
+All four ventricles are wide, and dye injected into them flows out freely.
+The choroid plexus makes a normal amount of CSF.
+The fluid reaches the surface of the brain but does not get back into the blood.
+Tufts that poke through the dura into the superior sagittal sinus are scarred.
+> CSF returns to venous blood through these outpouchings. Blood or meningitis can damage them, which gives communicating hydrocephalus.
+~ N:C34501 W:Hydrocephalus W:Intraventricular_hemorrhage W:Cerebrospinal_fluid O:anatomy-and-physiology-2e/13-3-circulation-and-the-central-nervous-system W:Superior_sagittal_sinus
+
+@y_meninges_berry | path | neuro.stroke | H | berry
+A 44-year-old woman gets a violent headache within seconds.
+Her neck is stiff, but she has no fever and had no injury.
+Her father has kidneys full of cysts.
+CSF taken 14 hours later is yellow even after it has been spun.
+CT shows blood in the cisterns at the base of the brain and in the sulci.
+> A thunderclap headache with blood in the cisterns means that an artery at the brain's base has burst. Yellow CSF is bilirubin from old red cells.
+~ W:Subarachnoid_hemorrhage W:Intracranial_hemorrhage W:Intracranial_aneurysm W:Head_injury
+
+@y_meninges_spasm | path pharm | neuro.stroke | H | berry
+A 52-year-old man in the neurology ward wakes with a new weak left arm.
+It is his sixth day there; CT shows no new bleeding.
+Angiography shows that arteries at the base of his brain have narrowed.
+Oxyhemoglobin in the CSF around them has made their muscle contract.
+He was already taking nimodipine because of the sudden headache that brought him in.
+> Blood around the arteries sets off spasm from about day 3, with a peak on days 5 to 7. Nimodipine is given to improve outcome.
+~ W:Subarachnoid_hemorrhage W:Intracranial_aneurysm
+
+@y_meninges_cvst | path | neuro.stroke | H | cvst
+A 27-year-old woman has had a worsening headache for five days.
+She takes a combined birth control pill and carries a clotting tendency.
+Her optic discs are swollen, and she has a seizure.
+There is a hemorrhagic infarct, yet all arteries of the brain are open.
+After contrast, a dark triangle with bright walls shows at the back of the midline.
+> A clot blocks the outflow of blood and CSF, so pressure rises. Contrast lights up the dural walls around the clot: the empty delta sign.
+~ M:D012851 W:Empty_delta_sign W:Combined_oral_contraceptive_pill W:Dural_venous_sinuses W:Superior_sagittal_sinus W:Intracranial_hemorrhage M:D020225 W:Papilledema
+
+@y_meninges_bacmen | path micro | neuro.infect | H | bacmen
+An 18-year-old student has had fever and a severe headache since morning.
+Light hurts her eyes, and she is confused.
+Purple spots on her legs do not fade under a glass.
+Her neck resists when it is bent forward.
+CSF is cloudy with neutrophils, its glucose is low, and gram-negative diplococci grow.
+> Bacteria multiply in the CSF between arachnoid and pia. Neutrophils and low glucose point to bacteria, lymphocytes to a virus.
+~ W:Meningitis M:D016920 D:9471 W:Neisseria_meningitidis
+
+@y_meninges_eabscess | path micro | neuro.infect | H | eabscess
+A 40-year-old man has had an ear infection for weeks, and pus drains from the ear.
+Now he has a fever and constant pain behind the ear.
+The spot is tender, but he is awake, and his strength is normal.
+CT shows infected temporal bone with a pocket of pus on its inner side.
+The dura is intact and is pushed away from the bone; Staphylococcus aureus grows.
+> Pus from an infected ear or sinus eats through bone and collects outside the dura. Staphylococcus aureus is the most common cause.
+~ W:Epidural_abscess M:D020802 D:11387
+
+@y_meninges_empyema | path | neuro.infect | L | empyema
+A 15-year-old boy with sinusitis gets a fever and headache.
+Untreated, he has a stiff neck, then focal signs and lethargy.
+The infection spread inward from an air sinus, and pus now has a mass effect.
+At surgery the pus lies inside the dura, and the arachnoid below is unaffected.
+Veins that cross the pus-filled space are clotted, with infarction of the brain.
+> Sinus infection can spread between dura and arachnoid. The bridging veins there may clot, and the brain they drain is infarcted.
+~ W:Subdural_empyema D:11389
+
+@y_meninges_mening | path | neuro.tumor | H | mening
+A 56-year-old woman has a first focal seizure.
+As a child she had radiation to the scalp.
+MRI shows a round, bright mass beside the falx that presses on the brain from outside.
+Its edge tapers off along the dura like a tail.
+The removed tumor shows whorls of cells and layered balls of calcium.
+> It grows from cap cells of the arachnoid and sticks to the dura. Women get it about twice as often as men; NF2 is the gene to know.
+~ W:Meningioma M:D008579 N:C3230 D:3565
+
+@y_meninges_gbm | path | neuro.tumor | H | gbm
+A 66-year-old man has had headaches and a changed personality for six weeks.
+He now has trouble finding words and vomits in the morning.
+MRI shows a mass in both frontal lobes, joined across the corpus callosum.
+Biopsy shows bizarre astrocytes with many mitoses.
+There are new small vessels and areas of dead tumor.
+> The most common primary brain cancer of adults spreads along fiber tracts. When it crosses the corpus callosum, it looks like a butterfly.
+~ W:Glioblastoma N:C3058 H:ORPHA:360
+
+@y_meninges_ependym | path | neuro.tumor | H | ependym
+A 5-year-old girl has had severe headache and vomiting for a month.
+She has papilledema, and her gait has changed.
+Hydrocephalus has developed because the flow of CSF is blocked.
+The tumor arises from the floor of the fourth ventricle.
+Its cells surround vessels and send thin processes to the vessel wall.
+> In children this tumor sits in the fourth ventricle and blocks CSF; in adults it is usually spinal. Look for perivascular pseudorosettes.
+~ W:Ependymoma N:C3017
+
+@y_meninges_cpp | path | neuro.tumor | L | cpp
+An 18-month-old boy has a head that grows too fast.
+His eyes seem forced downward, and his fontanelle bulges.
+He has too much CSF, although nothing blocks its way.
+A lobed mass that takes up much contrast sits in one lateral ventricle.
+It is made of delicate fronds with one layer of cuboidal cells and few mitoses.
+> This tumor copies the tissue that makes CSF and can make too much of it. Children have it in a lateral ventricle, adults in the fourth.
+~ W:Choroid_plexus_papilloma M:D020288 N:C3698 W:Choroid_plexus_tumor

@@ -1,0 +1,262 @@
+%map signal | From hormone to response: the road inside a cell | Step | Pathway | What it is
+%levels Messenger from outside | Receptor at the cell surface | G protein, large or small | Enzyme that makes the second messenger | Second messenger | Kinase inside the cell | Target protein | Receptor in the nucleus | Off switch
+%site no | Nitric oxide {nitrogen monoxide, endothelium-derived relaxing factor, edrf} | 1 | cGMP | Small molecule
+%site glucagon | Glucagon | 1 | cAMP | Peptide hormone
+%site anp | Atrial natriuretic peptide {anp, atrial natriuretic factor} | 1 | cGMP | Peptide hormone
+%site v2r | V2 receptor {vasopressin receptor 2, vasopressin v2 receptor, v2 vasopressin receptor, adh receptor, avpr2} | 2 | cAMP | Receptor
+%site glp1r | GLP-1 receptor {glucagon-like peptide-1 receptor, glp1r, glp1 receptor} | 2 | cAMP | Receptor
+%site casr | Calcium-sensing receptor {casr, calcium sensing receptor, calcium receptor} | 2 | IP3 and DAG | Receptor
+%site insr | Insulin receptor {insr} | 2 | Tyrosine kinase receptor | Receptor
+%site ghr | Growth hormone receptor {ghr, gh receptor, somatotropin receptor} | 2 | JAK-STAT | Receptor
+%site gs | Gs protein {gs, stimulatory g protein, gs alpha subunit, gs alpha, gnas} | 3 | cAMP | GTP switch
+%site gi | Gi protein {gi, inhibitory g protein, gi alpha subunit, gi alpha} | 3 | cAMP | GTP switch
+%site gq | Gq protein {gq, gq alpha subunit, gq alpha, gnaq} | 3 | IP3 and DAG | GTP switch
+%site ras | RAS {ras protein, ras gtpase, kras, hras, nras} | 3 | Tyrosine kinase receptor | GTP switch
+%site ac | Adenylyl cyclase {adenylate cyclase, adenyl cyclase} | 4 | cAMP | Enzyme
+%site sgc | Soluble guanylyl cyclase {soluble guanylate cyclase, sgc, guanylyl cyclase, guanylate cyclase} | 4 | cGMP | Enzyme
+%site camp | cAMP {cyclic amp, cyclic adenosine monophosphate} | 5 | cAMP | Small molecule
+%site ip3 | IP3 {inositol trisphosphate, inositol triphosphate, inositol 1,4,5-trisphosphate} | 5 | IP3 and DAG | Small molecule
+%site dag | Diacylglycerol {dag, diglyceride} | 5 | IP3 and DAG | Small molecule
+%site pka | Protein kinase A {pka, camp-dependent protein kinase} | 6 | cAMP | Enzyme
+%site jak2 | JAK2 {janus kinase 2, jak, janus kinase} | 6 | JAK-STAT | Enzyme
+%site aqp2 | Aquaporin-2 {aqp2, aquaporin, aquaporin 2} | 7 | cAMP | Channel
+%site hsl | Hormone-sensitive lipase {hsl} | 7 | cAMP | Enzyme
+%site tr | Thyroid hormone receptor {t3 receptor, thyroid receptor, triiodothyronine receptor} | 8 | Nuclear receptor | Receptor
+%site pparg | PPAR-gamma {ppar gamma, pparg, peroxisome proliferator-activated receptor gamma} | 8 | Nuclear receptor | Receptor
+%site pde5 | Phosphodiesterase 5 {pde5, phosphodiesterase, pde, phosphodiesterase type 5, phosphodiesterase-5} | 9 | cGMP | Enzyme
+%site arrestin | Beta-arrestin {arrestin, arrestins, beta arrestin} | 9 | cAMP | Binding protein
+%site pten | PTEN {phosphatase and tensin homolog} | 9 | Tyrosine kinase receptor | Enzyme
+
+@y_signal_no | physio biochem | multi.cell | H | no
+Healthy endothelium keeps a small artery open and blood flowing.
+It does so with a messenger that its cells make from arginine.
+The messenger also keeps platelets from sticking to the vessel wall.
+It is a free radical and a gas, so it passes to the muscle next door.
+There it raises cyclic GMP, and the muscle relaxes.
+> Nitric oxide is made from arginine by nitric oxide synthase. It switches on guanylyl cyclase in the cytosol of smooth muscle.
+~ M:D009569 W:Nitric_oxide
+
+@y_signal_glucagonoma | path physio | endo.normal | H | glucagon
+A 58-year-old woman has lost weight and has mild diabetes.
+A red, blistering rash spreads around her mouth, groin and legs.
+Imaging shows a tumor of the pancreas.
+The tumor cells belong to the alpha cells of the islets.
+They flood the liver with a peptide that turns glycogen into glucose.
+> Glucagonoma: necrolytic migratory erythema, weight loss, mild diabetes. In the liver, glucagon acts through adenylyl cyclase and cAMP.
+~ W:Glucagonoma W:Necrolytic_migratory_erythema W:Glucagon W:Glucagon_receptor
+
+@y_signal_v2r | physio pharm | endo.normal | H | v2r
+A man with mild hemophilia A needs a tooth pulled.
+He is given a drug instead of clotting factor.
+Factor VIII and von Willebrand factor in his plasma rise.
+His kidneys also hold back water, and he is told not to drink too much.
+Vessel lining and collecting duct answer through the same surface protein, which signals by Gs.
+> Desmopressin acts on V2 receptors: water is saved in the kidney, and endothelium lets go of von Willebrand factor. Low sodium is the risk.
+~ W:Vasopressin_receptor_2 W:Desmopressin
+
+@y_signal_glp1r | pharm physio | endo.drugs | H | glp1r
+A 52-year-old man with type 2 diabetes takes metformin.
+A second drug is added, which he injects under the skin.
+He feels sick at first, eats less and loses weight.
+His stomach empties more slowly, and his beta cells release more insulin after meals.
+The drug is exenatide, and it copies a hormone from the gut.
+> Exenatide and semaglutide switch on the GLP-1 receptor. In beta cells it raises cAMP, so more insulin is made and released.
+~ W:Exenatide W:Glucagon-like_peptide-1_receptor M:D000067757
+
+@y_signal_fhh | gen physio | endo.normal | H | casr
+A 34-year-old man has a high serum Ca on a routine test, but no symptoms.
+The trait is autosomal dominant, and his mother has it too.
+Excretion of the mineral in his urine is decreased.
+The mutation weakens a receptor of the parathyroid gland and the kidney tubules.
+A rising level of the mineral outside the cell should make it hold back parathyroid hormone.
+> Familial hypocalciuric hypercalcemia: a weak calcium-sensing receptor in parathyroid and kidney. Cinacalcet does the opposite and makes it more sensitive.
+~ W:Calcium-sensing_receptor D:0060699 D:0060700 N:C123262 N:C47450
+
+@y_signal_cinacalcet | pharm physio | endo.drugs | H | casr
+A 61-year-old woman has been on dialysis for years.
+Her parathyroid hormone is very high.
+She starts a pill that often causes nausea and vomiting.
+Parathyroid hormone falls, and serum Ca falls with it.
+The drug, cinacalcet, makes one protein on her chief cells easier to switch on.
+> Cinacalcet is a calcimimetic: it binds to another site on the calcium-sensing receptor and makes it more sensitive, so less PTH is released.
+~ W:Cinacalcet M:D000069449 N:C47450 W:Calcium-sensing_receptor
+
+@y_signal_insr | gen physio | endo.normal | H | insr
+A 17-year-old girl has dark, velvety skin in her armpits.
+She has excess body hair and high androgens, but no loss of fat tissue.
+The hormone from her beta cells is far above normal.
+Yet her tissues hardly respond to it, whether it is her own or injected.
+The faulty protein should add phosphate to its own tyrosines when the hormone binds.
+> Type A insulin resistance: mutated insulin receptors, high insulin, acanthosis nigricans, high androgens. The receptor is a tyrosine kinase itself.
+~ N:C131836 W:Insulin_receptor H:ORPHA:2297 W:Donohue_syndrome
+
+@y_signal_ghr | pharm physio | endo.normal | H | ghr
+A 45-year-old man has large hands and a pituitary tumor.
+Surgery has not cured him, and he now injects a drug every day.
+The tumor goes on secreting, yet his IGF-1 falls to normal.
+The drug, pegvisomant, sits on a surface protein and keeps the pituitary hormone off it.
+That protein works in pairs and signals through JAK2.
+> Pegvisomant blocks the growth hormone receptor. Growth hormone stays high, but the JAK-STAT signal that makes IGF-1 is cut.
+~ N:C61881 W:Acromegaly W:Kowarski_syndrome M:D053614 W:Growth_hormone O:pharmacology/26-2-growth-hormones-and-suppressants
+
+@y_signal_php | gen physio | endo.normal | H | gs
+A 9-year-old boy has cramps, a round face and short fourth and fifth metacarpals.
+Calcium is low and phosphate is high, although parathyroid hormone is high.
+An infusion of parathyroid hormone brings no rise of cyclic AMP in his urine.
+His thyroid is also deaf to TSH, a hormone with a receptor of its own.
+Both receptors pass their message to the same partner under the membrane.
+> Pseudohypoparathyroidism type 1a: a GNAS mutation weakens Gs, so PTH and TSH call and the cells do not answer.
+~ W:Pseudohypoparathyroidism H:OMIM:103580 W:Gs_alpha_subunit
+
+@y_signal_cholera | micro biochem | multi.bacteria | H | gs
+A man passes liters of watery stool within hours, and it looks like rice water.
+Comma-shaped gram-negative rods grow from it.
+Their toxin binds GM1 ganglioside, and one piece of it gets into the cytosol.
+There it puts ADP-ribose on a protein, which can no longer split its GTP.
+Stuck in the "on" state, that protein drives cyclic AMP up, and chloride and water pour out.
+> Cholera toxin locks Gs in the "on" state. Pertussis toxin locks Gi in the "off" state. Both raise cAMP.
+~ W:Cholera_toxin W:Vibrio_cholerae W:ADP-ribosylation
+
+@y_signal_pertussis | micro biochem | multi.bacteria | H | gi
+A 2-month-old infant has fits of coughing.
+The white cell count is very high, and most of the cells are lymphocytes.
+A toxin of the bacterium keeps lymphocytes from entering lymph nodes.
+In host cells it puts ADP-ribose on a protein, which stays locked with GDP.
+Cyclic AMP rises because the brake on the enzyme that makes it has gone.
+> Pertussis toxin disables Gi. Without this brake, adenylyl cyclase makes more cAMP. Trapped in the blood, lymphocytes pile up.
+~ W:Pertussis_toxin W:Bordetella_pertussis W:Whooping_cough W:Gi_alpha_subunit
+
+@y_signal_sturge | gen path | multi.cell | H | gq
+An infant has a port-wine stain on the forehead and eyelid.
+She has seizures, and the pressure in one eye is high.
+CT shows calcium deposits that look like tram tracks.
+Only some of her cells carry the mutation, so it was not inherited.
+The altered protein sits next to receptors and turns on phospholipase C.
+> Sturge-Weber syndrome comes from a mosaic activating mutation of GNAQ. Its protein, Gq, turns on phospholipase C, which makes IP3 and DAG.
+~ W:Sturge–Weber_syndrome D:0111563 W:Gq_alpha_subunit M:D043802 W:Port-wine_stain
+
+@y_signal_nf1 | gen path | multi.cell | H | ras
+A 14-year-old boy has many light brown patches and soft lumps in the skin.
+MRI shows a glioma of the optic nerve.
+He lacks a working copy of a tumor suppressor gene on chromosome 17.
+Its product should speed up the splitting of GTP by a partner protein.
+Without that help the partner stays on and drives the MAP kinase pathway.
+> Neurofibromin is a GTPase-activating protein: it helps RAS to switch itself off. In neurofibromatosis type 1, RAS stays loaded with GTP.
+~ W:Neurofibromin_1 W:Ras_GTPase
+
+@y_signal_forskolin | biochem pharm | multi.cell | L | ac
+A student adds a plant compound, forskolin, to cells in a dish.
+She adds no hormone, so no receptor is busy.
+Even so, protein kinase A becomes active within the cells.
+The compound works directly on an enzyme on the inner side of the cell membrane.
+The enzyme turns ATP into a cyclic nucleotide.
+> Forskolin skips the receptor and the G protein and turns on adenylyl cyclase directly. Normally Gs speeds this enzyme up and Gi slows it.
+~ W:Forskolin W:Adenylyl_cyclase W:Cyclic_adenosine_monophosphate
+
+@y_signal_riociguat | pharm physio | multi.pharm | L | sgc
+A 57-year-old woman is short of breath long after a clot in her lung.
+The pressure in her pulmonary arteries is high, and surgery is not possible.
+A drug called riociguat relaxes the vessels.
+Its target floats in the cytosol of smooth muscle and carries heme.
+A gas from the endothelium is what normally turns this target on, and it uses GTP to make its product.
+> Riociguat stimulates soluble guanylyl cyclase, the receptor for nitric oxide inside the cell. More cGMP is made, and pulmonary vessels relax.
+~ W:Soluble_guanylyl_cyclase W:Chronic_thromboembolic_pulmonary_hypertension M:D000071756
+
+@y_signal_camp | biochem physio | endo.normal | H | camp
+Glucagon and adrenaline act on cells but never pass through the membrane.
+Something inside has to carry their message onward.
+The carrier is a small molecule that is made from ATP.
+Theophylline lets it pile up by slowing its breakdown.
+It binds to the regulatory halves of a kinase and so sets the kinase to work.
+> cAMP is the second messenger of glucagon, of adrenaline at beta receptors and of vasopressin at V2. Phosphodiesterase breaks it down.
+~ W:Cyclic_adenosine_monophosphate W:Theophylline W:Protein_kinase_A W:Vasopressin_receptor_2 W:Glucagon_receptor N:C16479
+
+@y_signal_ip3 | biochem physio | multi.cell | H | ip3
+Norepinephrine binds to alpha-1 receptors, and an artery narrows.
+Inside the muscle cell a membrane lipid is cut in two.
+One piece stays behind in the membrane.
+The other piece drifts off through the cytosol.
+It opens channels in the endoplasmic reticulum, and stored calcium streams out.
+> Phospholipase C cuts PIP2 into two messengers. IP3 travels and frees calcium; DAG stays in the membrane and turns on protein kinase C.
+~ W:Alpha-1_adrenergic_receptor M:D015544 W:Phospholipase_C W:Diglyceride O:biology-2e/9-2-propagation-of-the-signal
+
+@y_signal_dag | biochem | multi.cell | H | dag
+Phorbol esters from croton oil make tumors grow in laboratory models.
+They do so because they look like one of the cell's own messengers.
+The true messenger comes from PIP2, together with a partner that floats away.
+Being fatty, it cannot leave the plasma membrane.
+From there it calls protein kinase C to its side and turns it on.
+> Diacylglycerol stays in the membrane and activates protein kinase C. Phorbol esters copy it, which is how they promote tumors.
+~ M:D010703 W:Phorbol_esters W:Diglyceride W:Protein_kinase_C W:Phospholipase_C
+
+@y_signal_carney | gen path | multi.cell | L | pka
+A 29-year-old woman has dark freckles on her lips and eyelids.
+A myxoma was once removed from her heart, and her father had one too.
+She now has Cushing syndrome that does not depend on ACTH.
+The family lacks a regulatory subunit that should hold a partner in check.
+The partner puts phosphate on serine and threonine when cyclic AMP rises.
+> Carney complex: loss of PRKAR1A, a regulatory subunit of protein kinase A. Look for myxomas, lentigines and an overactive adrenal.
+~ W:Carney_complex W:Protein_kinase_A N:C16479 W:Cyclic_adenosine_monophosphate
+
+@y_signal_pv | path gen | multi.cell | H | jak2
+A 63-year-old man itches all over after a hot bath.
+His hematocrit is 58 percent, and his big toe is red with gout.
+His erythropoietin is low, yet the marrow goes on making red cells.
+A mutation keeps an enzyme in the erythropoietin pathway switched on.
+The enzyme puts phosphate on tyrosine, and ruxolitinib blocks it.
+> Polycythemia vera: JAK2 V617F signals as if erythropoietin were always bound. The receptor for erythropoietin relies on this kinase.
+~ W:Polycythemia_vera M:D053614 W:Ruxolitinib W:Tyrosine_kinase
+
+@y_signal_aqp2 | physio biochem | endo.normal | H | aqp2
+Principal cells from a collecting duct are watched under the microscope.
+At rest, one protein sits idle in vesicles inside the cells.
+Minutes after vasopressin is added, the vesicles fuse with the apical membrane.
+After days of vasopressin, the cells also make more of this protein.
+It lets water through and nothing else.
+> Vasopressin raises cAMP. Within minutes aquaporin-2 moves to the luminal membrane, and over days more of it is made.
+~ W:Aquaporin-2 M:D051399 W:Vasopressin_receptor_2
+
+@y_signal_tr | physio biochem | endo.normal | H | tr
+A hormone made with iodine enters a liver cell.
+An enzyme in the cell removes one iodine, and the product moves on inward.
+It meets a protein that is already sitting on the DNA.
+Until then this protein, with its corepressors, has kept the genes silent.
+With T3 bound, it brings in coactivators, and transcription begins.
+> Thyroid hormone receptors wait on the DNA. T3 swaps corepressors for coactivators, so genes that were blocked are now read.
+~ W:Thyroid_hormones N:C907 M:D011988 W:Hormone_receptor
+
+@y_signal_pparg | pharm | endo.drugs | H | pparg
+A 60-year-old woman with type 2 diabetes starts a tablet.
+Her glucose falls because her tissues respond better to insulin.
+Some weeks later her ankles swell and she has gained weight.
+Her doctor stops the drug, pioglitazone, for fear of heart failure.
+Its target sits in the nucleus and governs how fat cells develop.
+> Glitazones switch on PPAR-gamma, a nuclear receptor that is plentiful in fat. They raise insulin sensitivity and can cause edema and heart failure.
+~ W:Pioglitazone M:D000077205 W:Peroxisome_proliferator-activated_receptor_gamma W:Rosiglitazone
+
+@y_signal_pde5 | pharm physio | multi.pharm | H | pde5
+A 66-year-old man with angina faints after taking nitroglycerin.
+Two hours before, he had taken a tablet for erectile dysfunction.
+One drug makes his vessels produce more cyclic GMP.
+The other keeps cyclic GMP from being destroyed.
+Name the target of that other drug, sildenafil.
+> Nitrates raise the production of cGMP; sildenafil blocks its breakdown by phosphodiesterase 5. Together they can drop the pressure dangerously.
+~ W:Sildenafil W:Nitrovasodilator W:CGMP-specific_phosphodiesterase_type_5 W:Nitroglycerin_(medication)
+
+@y_signal_arrestin | pharm biochem | multi.pharm | L | arrestin
+A cell is bathed in a beta agonist for a long time.
+Its response fades, although the drug is still there.
+Kinases have put phosphate on the receptors that were in use.
+A protein then binds to these receptors and keeps the G protein away.
+It also helps clathrin to pull them into the cell.
+> Desensitization has two steps: a receptor kinase marks the active receptor, then beta-arrestin binds, blocks the G protein and draws it inside.
+~ W:Arrestin W:Arrestin_beta_2 W:Homologous_desensitization W:G_protein-coupled_receptor
+
+@y_signal_cowden | gen path | multi.cell | H | pten
+A 38-year-old woman has breast cancer, and her mother had cancer of the uterus.
+She has many small warty bumps around the mouth and a large head.
+Skin and bowel show benign overgrowths called hamartomas.
+The family lacks one copy of a tumor suppressor.
+Its product takes a phosphate off PIP3, which quiets the AKT pathway.
+> Cowden syndrome: PTEN turns PIP3 back into PIP2. Without it, AKT and mTOR keep driving growth, with hamartomas and cancers of breast, thyroid and uterus.
+~ W:Cowden_syndrome W:PTEN_(gene) H:ORPHA:201

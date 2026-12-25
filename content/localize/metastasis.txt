@@ -1,0 +1,262 @@
+%map metastasis | From the first mutation to distant spread | Step | Kind | Classic place | Found by
+%levels Normal or adapted tissue | First mutation (initiation) | Clone pushed to grow (promotion) | Dysplasia | Cancer in situ | Through the basement membrane | New vessels, and into them | In the blood | Landing in a new place | Growing far away
+%site barrett | Barrett esophagus {intestinal metaplasia, metaplasia, barrett metaplasia, barrett's esophagus} | 1 | Tissue change | Gut | Microscope
+%site mesna | Mesna {mesna rescue, sodium 2-mercaptoethane sulfonate} | 1 | Drug | Pelvis | History
+%site aflatoxin | Aflatoxin B1 {aflatoxin, aflatoxins} | 2 | Carcinogen | Liver | History
+%site uv | Ultraviolet light {uv light, uv radiation, uvb, uv, sunlight, ultraviolet radiation} | 2 | Carcinogen | Skin | History
+%site bap | Benzopyrene {benzo[a]pyrene, benzo(a)pyrene, polycyclic aromatic hydrocarbon, polycyclic aromatic hydrocarbons, pah} | 2 | Carcinogen | Lung | History
+%site alkyl | Alkylating agent {alkylator, alkylating agents, alkylators, cyclophosphamide, melphalan} | 2 | Carcinogen | Bone and marrow | History
+%site apc | APC mutation {apc, loss of apc, apc gene, adenomatous polyposis coli gene} | 2 | Gene change | Gut | Gene test
+%site bcrabl | BCR-ABL fusion {bcr-abl, bcr-abl1, philadelphia chromosome, t(9;22), bcr-abl fusion gene} | 2 | Gene change | Bone and marrow | Gene test
+%site phorbol | Phorbol ester {phorbol esters, tpa, tetradecanoylphorbol acetate, pma} | 3 | Growth signal | Skin | History
+%site estrogen | Estrogen {estradiol, estrogens, oestrogen} | 3 | Growth signal | Breast | Blood test
+%site ak | Actinic keratosis {actinic keratoses, solar keratosis, senile keratosis} | 4 | Tissue change | Skin | Microscope
+%site cin | Low-grade cervical lesion (CIN 1) {cin 1, cin1, cin, lsil, low-grade squamous intraepithelial lesion, cervical intraepithelial neoplasia, mild cervical dysplasia, cervical dysplasia} | 4 | Tissue change | Pelvis | Microscope
+%site dcis | Ductal carcinoma in situ {dcis, intraductal carcinoma, comedocarcinoma} | 5 | Tissue change | Breast | Microscope
+%site bowen | Bowen disease {bowen's disease, squamous cell carcinoma in situ, squamous cell carcinoma in situ of the skin} | 5 | Tissue change | Skin | Microscope
+%site ais | Adenocarcinoma in situ of the lung {adenocarcinoma in situ, lung adenocarcinoma in situ, bronchioloalveolar carcinoma, ais} | 5 | Tissue change | Lung | Microscope
+%site mmp | Matrix metalloproteinase {mmp, mmps, matrix metalloproteinases, metalloproteinase, type iv collagenase, mmp-2, mmp-9, gelatinase} | 6 | Molecule | Many organs | Microscope
+%site breslow | Breslow thickness {breslow depth, breslow, breslow's depth} | 6 | Spread | Skin | Microscope
+%site angio | Angiogenic switch {angiogenesis, tumor angiogenesis, neovascularization, vegf, vegf-a} | 7 | Growth signal | Many organs | Microscope
+%site dermal | Dermal lymphatic invasion {inflammatory breast cancer, inflammatory breast carcinoma, lymphatic invasion, invasion of dermal lymphatics} | 7 | Spread | Breast | Microscope
+%site ctc | Circulating tumor cell {circulating tumor cells, ctc, ctcs} | 8 | Spread | Many organs | Blood test
+%site pthrp | Parathyroid hormone-related protein {pthrp, pth-related protein, pthrp secretion, parathyroid hormone-related peptide} | 8 | Molecule | Lung | Blood test
+%site afp | Alpha-fetoprotein {afp, alpha fetoprotein} | 8 | Molecule | Liver | Blood test
+%site sentinel | Sentinel lymph node {sentinel node, sln} | 9 | Spread | Many organs | Microscope
+%site extrav | Extravasation {tumor cell extravasation, transendothelial migration} | 9 | Spread | Many organs | Microscope
+%site lytic | Osteolytic metastasis {osteolytic metastases, lytic metastasis, lytic bone metastasis, osteolytic bone metastasis, osteolytic lesion, bone metastasis} | 10 | Spread | Bone and marrow | X-ray film
+%site krukenberg | Krukenberg tumor {krukenberg, krukenberg tumour, krukenberg neoplasm} | 10 | Spread | Pelvis | Microscope
+
+@y_metastasis_barrett | path | multi.cancer | H | barrett
+A 55-year-old man has had heartburn for fifteen years.
+Endoscopy shows a change in the lining just above his stomach.
+Biopsy shows columnar cells where flat, layered cells belong.
+Goblet cells lie among them, though they are normally found only in the bowel.
+The cells look orderly, but the risk of adenocarcinoma is raised.
+> Acid reflux makes one mature lining replace another: metaplasia. Dysplasia and then adenocarcinoma can follow.
+~ W:Barrett's_esophagus W:Intestinal_metaplasia
+
+@y_metastasis_mesna | pharm | multi.chemo | H | mesna
+A 24-year-old man gets ifosfamide for a sarcoma.
+Without a second drug his urine might turn red.
+The danger is acrolein, which gathers in his bladder.
+The second drug has a sulfhydryl group that reacts with acrolein.
+It does not attack the cancer; it shields a healthy lining.
+> Cyclophosphamide and ifosfamide yield acrolein, which causes hemorrhagic cystitis. Mesna binds acrolein in the urine.
+~ W:Mesna W:Cyclophosphamide W:Ifosfamide W:Hemorrhagic_cystitis
+
+@y_metastasis_aflatoxin | path biochem | multi.cancer | H | aflatoxin
+A 46-year-old farmer has lost weight and has pain under his right ribs.
+He has chronic hepatitis B, which adds to his danger.
+For years he ate maize and peanuts that had grown moldy in storage.
+Cytochrome P450 turned a poison of Aspergillus into a reactive epoxide.
+His liver tumor has a G-to-T change in codon 249 of p53.
+> Aflatoxin B1 becomes an epoxide that binds guanine in DNA. The usual scar is a codon 249 mutation of p53 in liver cancer.
+~ W:Aflatoxin_B1
+
+@y_metastasis_apc | gen path | multi.cancer | H | apc
+A 19-year-old man has streaks of blood in his stool.
+His mother died of colon cancer at 41.
+Colonoscopy shows hundreds of small polyps.
+Beta-catenin piles up in the polyp cells and moves into the nucleus.
+Find the event that starts most colon cancers and that he partly inherited.
+> APC holds beta-catenin down. Losing it is usually the first event in colon cancer; one lost copy is inherited in familial polyposis.
+~ W:Familial_adenomatous_polyposis W:Colorectal_cancer W:Adenomatous_polyposis_coli W:HPG80
+
+@y_metastasis_phorbol | biochem path | multi.cancer | L | phorbol
+Mice get one tiny dose of a mutagen on the skin, too little to cause tumors.
+A second substance is then painted on the same spot, and tumors grow.
+The second substance is no carcinogen by itself.
+It comes from croton oil and imitates diacylglycerol.
+It switches on protein kinase C and so drives the marked cells to divide.
+> An initiator changes the DNA; a promoter makes the changed cells multiply. Phorbol esters promote through protein kinase C.
+~ W:Phorbol M:D010703 M:D013755 N:C18129 N:C914
+
+@y_metastasis_cin | path micro | multi.cancer | H | cin
+A 27-year-old woman feels well and comes for a routine Pap test.
+The result is mildly abnormal, and she has a biopsy.
+A few abnormal squamous cells and koilocytes lie near the squamocolumnar junction.
+Her virus makes E6 and E7, proteins that disable p53 and Rb.
+Her doctor only watches, because most changes this mild vanish within two years.
+> CIN 1 is mild dysplasia from HPV, and about 90% regresses within two years. Few cases go on to invasive cancer.
+~ W:Cervical_intraepithelial_neoplasia N:C40196 W:Bethesda_system W:Human_papillomavirus_infection
+
+@y_metastasis_mmp | biochem path | multi.cancer | H | mmp
+Cancer cells are placed on a gel that contains type IV collagen.
+The cells put out small protrusions and dissolve holes in the gel.
+A chelator that takes away zinc stops them.
+So does TIMP, a natural inhibitor in human tissue.
+Find the enzyme family that lets a carcinoma leave its epithelium.
+> Matrix metalloproteinases need zinc. They cut type IV collagen, the main frame of the basement membrane, and open the way for invasion.
+~ W:Matrix_metalloproteinase W:MMP2 W:MMP9 W:Tissue_inhibitor_of_metalloproteinase N:C49732 N:C1652
+
+@y_metastasis_ctc | path | multi.cancer | L | ctc
+A 58-year-old woman had a breast tumor removed two years ago.
+A laboratory passes a tube of her blood over magnetic beads.
+Antibodies on the beads grip EpCAM, a marker of epithelium.
+The beads hold a few large objects with cytokeratin but without CD45.
+They survive afloat although they are attached to nothing.
+> Carcinoma cells in blood carry EpCAM and cytokeratin; white cells carry CD45. They resist anoikis, the death of detached cells.
+~ W:Circulating_tumor_cell
+
+@y_metastasis_afp | path | multi.cancer | H | afp
+A 61-year-old man with cirrhosis has an ultrasound every six months.
+A new 3 cm mass appears, and a protein in his serum is very high.
+After birth its level falls fast, so an adult should have little of it.
+A fetus makes it in the liver and yolk sac, as its version of albumin.
+It is also high in boys with a yolk sac tumor of the testis.
+> Liver cancer and yolk sac tumors return to a fetal habit and release alpha-fetoprotein into the blood.
+~ W:Alpha-fetoprotein W:Hepatocellular_carcinoma W:Elevated_alpha-fetoprotein
+
+@y_metastasis_extrav | path immuno | multi.cancer | L | extrav
+A colon cancer cell drifts through a small vessel of the liver.
+It rolls along endothelium that shows E-selectin, and then it stops.
+Leukocytes use the same first moves to reach an infection.
+The cell now squeezes out between the endothelial cells.
+Name this step, the opposite of the way it got into the blood.
+> Tumor cells enter vessels by intravasation and leave them by extravasation. E-selectin helps them roll and stop, as it does for leukocytes.
+~ W:E-selectin W:Extravasation W:Selectin W:Leukocyte_extravasation W:Intravasation
+
+@y_metastasis_krukenberg | path | multi.cancer | H | krukenberg
+A 45-year-old woman has bloating and pain in her pelvis.
+Ultrasound shows solid masses in both ovaries.
+Biopsy shows cells full of mucin, each with its nucleus pushed aside.
+The same signet-ring cells turn up near her pylorus.
+The masses did not start where they were found.
+> Signet-ring cells in both ovaries point to a tumor from elsewhere, most often a stomach cancer.
+~ W:Krukenberg_tumor N:C3153 M:D007725 N:C12487
+
+@y_metastasis_alkyl | pharm path | multi.chemo | H | alkyl
+A 60-year-old woman is tired and bruises easily.
+Her marrow is full of blasts, and they lack part of chromosome 5 and of 7.
+Six years ago she was cured of a lymphoma.
+One drug of that time attached carbon groups to guanine and cross-linked DNA.
+Find the drug class that caused the new disease.
+> Alkylating agents damage DNA in marrow too. Years later, myelodysplasia or AML can appear, often with losses of chromosome 5 or 7.
+~ N:C27913 W:Myelodysplastic_syndrome W:Alkylating_antineoplastic_agent W:Cyclophosphamide
+
+@y_metastasis_imatinib | pharm gen | multi.chemo | H | bcrabl
+A 52-year-old man has night sweats and a large spleen.
+His blood is full of neutrophils at every stage, and basophils are raised.
+One small chromosome 22 is seen in his marrow cells.
+Imatinib brings his counts back to normal.
+Find the gene error whose tyrosine kinase the drug blocks.
+> A swap between chromosomes 9 and 22 makes a kinase that never rests. Imatinib occupies its active site and treats CML.
+~ W:Imatinib W:Chronic_myelogenous_leukemia N:C62035 N:C3174
+
+@y_metastasis_fulvestrant | pharm | multi.chemo | H | estrogen
+A 63-year-old woman has breast cancer that came back in spite of tablets.
+She now gets fulvestrant as an injection into the muscle.
+The drug binds a receptor in the tumor cells, and the cell destroys the receptor.
+The drug has hot flashes among its side effects.
+Find the signal that can no longer make these cells multiply.
+> Hormones can drive cells to divide and so promote cancer. Fulvestrant blocks the estrogen receptor and sends it to be degraded.
+~ W:Fulvestrant W:Hormone-sensitive_cancer
+
+@y_metastasis_topical5fu | pharm path | multi.chemo | H | ak
+A 72-year-old retired sailor has pink, scaly spots on his scalp and ears.
+They are easier to feel than to see, like sandpaper.
+Biopsy shows atypical keratinocytes in the basal layer but not all the way up.
+He rubs in fluorouracil cream, which starves the abnormal cells of thymidine.
+Left alone, a spot like this can turn into squamous cell carcinoma.
+> Fluorouracil blocks thymidylate synthase. As a cream it clears actinic keratoses, the sun-made forerunners of squamous cell carcinoma.
+~ W:Actinic_keratosis W:Fluorouracil
+
+@y_metastasis_bevacizumab | pharm | multi.chemo | H | angio
+A 59-year-old man has colon cancer that has spread.
+He gets an antibody along with his chemotherapy.
+His blood pressure rises, and he has nosebleeds.
+Cells deep in his tumor lack oxygen and send out a signal through HIF-1.
+The antibody catches that signal. Find the tumor's step that it holds back.
+> A growing tumor needs its own blood supply. Bevacizumab binds VEGF-A; hypertension, bleeding and bowel perforation are its risks.
+~ W:Bevacizumab W:Vascular_endothelial_growth_factor W:Tumor_microenvironment N:C19664
+
+@y_metastasis_denosumab | pharm path | multi.chemo | H | lytic
+A 57-year-old woman was treated for breast cancer and now has back pain.
+Her serum calcium is 12.1 mg/dL.
+Films show punched-out holes in two vertebrae.
+She gets an antibody to RANKL, which quiets her osteoclasts.
+She sees a dentist first, because the drug can harm the jaw.
+> Tumor cells in bone stir up osteoclasts, which dissolve it. Denosumab blocks RANKL; low calcium and jaw necrosis are its risks.
+~ W:Bone_metastasis W:Osteolytic_lesion W:Denosumab
+
+@y_metastasis_uv | path gen | skin.tumor | H | uv
+A 68-year-old roofer has an ulcer on his lower lip that does not heal.
+It is a squamous cell carcinoma.
+Sequencing shows many C-to-T changes, some of them CC to TT in pairs.
+Neighboring pyrimidines had been fused in his DNA.
+Find the cause that leaves this fingerprint.
+> Ultraviolet light joins neighboring pyrimidines. CC-to-TT changes are its fingerprint in skin cancers.
+~ W:Mutational_signatures W:Pyrimidine_dimer W:Melanoma W:Cutaneous_squamous-cell_carcinoma
+
+@y_metastasis_bowen | path | skin.tumor | H | bowen
+A 70-year-old man has had one red, scaly patch on his trunk for three years.
+Creams for eczema and fungus did nothing.
+As a young man he drank well water that contained arsenic.
+Atypical squamous cells fill the whole epidermis from bottom to top.
+The basement membrane under them is unbroken.
+> Atypia through the full epidermis with an intact basement membrane is squamous cell carcinoma in situ. Sun and arsenic are causes.
+~ N:C62571 M:D001913 W:Cutaneous_squamous-cell_carcinoma
+
+@y_metastasis_breslow | path | skin.tumor | H | breslow
+A 44-year-old woman has a black, uneven mole cut out whole.
+A shave had been refused, because it would spoil the result.
+The pathologist lays a ruler at a right angle to the skin surface.
+She starts at the granular layer and stops at the lowest tumor cell.
+The number, in millimeters, helps predict spread to lymph nodes.
+> In melanoma, how deep the tumor reaches is a leading guide to outcome. Measure from the granular layer to the deepest tumor cell.
+~ W:Breslow's_depth N:C25734 W:Melanoma
+
+@y_metastasis_sentinel | path anat | skin.tumor | H | sentinel
+A 50-year-old man has a melanoma on his calf, 2 mm deep.
+No lump can be felt in his groin.
+A tracer is injected around the scar and followed with a gamma probe.
+The probe finds one small, bean-shaped organ, and the surgeon takes it out.
+If it is clean, the cancer has probably not spread anywhere else.
+> Melanoma usually spreads by lymph first. The first node that drains the skin around it shows whether spread has begun.
+~ W:Sentinel_lymph_node N:C12947 W:Melanoma W:Gamma_probe
+
+@y_metastasis_bap | path biochem | pulm.tumor | H | bap
+A 64-year-old man coughs blood and has a mass near his right hilum.
+He has smoked a pack a day for forty years.
+One culprit in the smoke has five fused rings and also forms on charred meat.
+His own enzymes add an epoxide to it, and only then is it dangerous.
+It wedges into DNA and binds guanine.
+> Benzopyrene in tobacco smoke is a procarcinogen. Its epoxide binds guanine and mutates genes that guard against cancer.
+~ W:Benzopyrene W:(+)-Benzo(a)pyrene-7,8-dihydrodiol-9,10-epoxide M:D001564 W:Lung_cancer
+
+@y_metastasis_ais | path | pulm.tumor | H | ais
+A man who never smoked has a small lung spot removed that was found by chance.
+The pathologist searches the whole 2 cm growth for invasion and finds none.
+Stroma, vessels and pleura are free.
+The tumor cells carry a mutation in EGFR.
+They spread along intact alveolar walls and use them as a scaffold.
+> Growth along intact alveolar walls is called lepidic. Without any invasion and at 3 cm or less, it is adenocarcinoma in situ.
+~ W:Adenocarcinoma_in_situ_of_the_lung N:C136486 N:C136447 W:Adenocarcinoma_of_the_lung
+
+@y_metastasis_pthrp | path physio | pulm.tumor | H | pthrp
+A 66-year-old man who smokes is confused, thirsty and weak.
+Films show a hollowed-out mass near the hilum, and his bones look normal.
+Serum calcium is 13.9 mg/dL, and phosphate is low.
+The hormone that should explain this, from the glands behind his thyroid, is barely found.
+A look-alike from the tumor acts on the same receptor.
+> Squamous cell lung cancer can release PTHrP. It copies PTH on bone and kidney, so calcium rises while PTH itself falls.
+~ W:Parathyroid_hormone-related_protein W:Hypercalcaemia W:Squamous-cell_carcinoma_of_the_lung
+
+@y_metastasis_dcis | path | female.breast | H | dcis
+A 52-year-old woman has a routine mammogram.
+She has no lump, and her nipple and skin are normal.
+The film shows a cluster of tiny specks of calcium.
+Biopsy shows large, pleomorphic cells with dead cells at the center of milk channels.
+No cell has crossed the basement membrane.
+> DCIS usually shows as microcalcifications, not as a lump. Central necrosis is the comedo pattern of high-grade disease.
+~ W:Ductal_carcinoma_in_situ N:C2924 N:C7949 W:Comedocarcinoma
+
+@y_metastasis_dermal | path | female.breast | H | dermal
+A 48-year-old woman has a red, warm, swollen breast.
+The swelling came on within weeks, and no lump can be felt.
+The skin is dimpled like the peel of an orange.
+A skin biopsy shows few inflammatory cells.
+Plugs of tumor cells block the small channels that should drain fluid from the skin.
+> This is inflammatory breast cancer. Tumor in the lymph channels of the skin causes the swelling and peau d'orange, not infection.
+~ W:Inflammatory_breast_cancer N:C4001 D:6263 W:Mastitis

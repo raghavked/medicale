@@ -1,0 +1,254 @@
+%map insulin | From a meal to insulin's work | Step | What it is | Place on this map | More of it makes blood sugar
+%levels Gut digests the meal | Gut hormones come and go | Beta cell takes in sugar | ATP shuts the potassium channel | Calcium enters the beta cell | Beta cell empties its granules | Insulin meets its receptor | Signal runs inside the target cell | Carriers and pumps reach the surface | Sugar is stored | Sugar falls, other hormones answer | Stores are emptied, new fuel is made | Kidney takes sugar back or loses it
+%site aglu | Alpha-glucosidase {alpha glucosidase, maltase, brush border alpha-glucosidase} | 1 | Enzyme | Gut | Rise
+%site glp1 | GLP-1 {glucagon-like peptide-1, glucagon-like peptide 1, glp1} | 2 | Hormone or peptide | Gut | Fall
+%site gip | GIP {glucose-dependent insulinotropic polypeptide, gastric inhibitory polypeptide, gastric inhibitory peptide, glucose-dependent insulinotropic peptide} | 2 | Hormone or peptide | Gut | Fall
+%site dpp4 | Dipeptidyl peptidase-4 {dpp-4, dpp4, dipeptidyl peptidase 4, dipeptidyl peptidase iv, cd26} | 2 | Enzyme | Blood and most cells | Rise
+%site glut2 | GLUT2 {glucose transporter 2, slc2a2, glut-2} | 3 | Channel, carrier or pump | Pancreas | Fall
+%site gck | Glucokinase {hexokinase 4, hexokinase iv, gck} | 3 | Enzyme | Pancreas | Fall
+%site atp | Mitochondrial ATP production {atp production, oxidative phosphorylation, mitochondria, respiratory chain, atp synthesis} | 4 | Process | Pancreas | Fall
+%site katp | ATP-sensitive potassium channel {katp channel, katp, k-atp channel, kir6.2, sulfonylurea receptor, sur1} | 4 | Channel, carrier or pump | Pancreas | Rise
+%site cav | Voltage-gated calcium channel {calcium channel, voltage-dependent calcium channel, l-type calcium channel} | 5 | Channel, carrier or pump | Pancreas | Fall
+%site insulin | Insulin | 6 | Hormone or peptide | Pancreas | Fall
+%site cpep | C-peptide {connecting peptide, c peptide} | 6 | Hormone or peptide | Pancreas | Not its main effect
+%site amylin | Amylin {islet amyloid polypeptide, iapp} | 6 | Hormone or peptide | Pancreas | Fall
+%site insr | Insulin receptor {insr} | 7 | Receptor or adapter | Target cells | Fall
+%site irs1 | IRS-1 {insulin receptor substrate 1, irs1, insulin receptor substrate} | 8 | Receptor or adapter | Target cells | Fall
+%site pi3k | PI3K {phosphoinositide 3-kinase, pi3 kinase, pi 3-kinase, pi-3 kinase, phosphatidylinositol 3-kinase} | 8 | Enzyme | Target cells | Fall
+%site akt | Akt {protein kinase b, pkb, akt2} | 8 | Enzyme | Target cells | Fall
+%site glut4 | GLUT4 {glucose transporter 4, slc2a4, glut-4} | 9 | Channel, carrier or pump | Target cells | Fall
+%site nak | Sodium-potassium pump {na/k atpase, na+/k+-atpase, sodium potassium atpase, sodium-potassium atpase, na-k pump} | 9 | Channel, carrier or pump | Target cells | Not its main effect
+%site glysyn | Glycogen synthase {gys2, glycogen synthetase} | 10 | Enzyme | Target cells | Fall
+%site glucagon | Glucagon | 11 | Hormone or peptide | Pancreas | Rise
+%site epi | Epinephrine {adrenaline} | 11 | Hormone or peptide | Adrenal gland | Rise
+%site glyphos | Glycogen phosphorylase {liver phosphorylase} | 12 | Enzyme | Liver | Rise
+%site gng | Gluconeogenesis {new glucose production} | 12 | Process | Liver | Rise
+%site keto | Ketogenesis {ketone body synthesis, ketone production, ketone body production} | 12 | Process | Liver | Not its main effect
+%site hsl | Hormone-sensitive lipase {hsl} | 12 | Enzyme | Target cells | Not its main effect
+%site sglt2 | SGLT2 {sodium-glucose transporter 2, sodium-glucose cotransporter 2, slc5a2, sglt-2} | 13 | Channel, carrier or pump | Kidney | Rise
+%site osmo | Osmotic diuresis {glucose diuresis} | 13 | Process | Kidney | Not its main effect
+
+@y_insulin_acarbose | pharm biochem | endo.drugs | H | aglu
+A 61-year-old man with type 2 diabetes takes a tablet at the start of each meal.
+Since then he has had gas, a bloated belly and loose stools.
+If his sugar ever falls too low, he must take glucose, because table sugar will not help.
+His drug, acarbose, mimics the transition state of the sugar chains in his food.
+Its main target sits in the brush border and frees single glucose units.
+> Acarbose keeps starch and table sugar from being split. What is left feeds bacteria in the colon, so gas and diarrhea follow.
+~ W:Acarbose M:D020909 W:Maltase
+
+@y_insulin_lcell | physio | endo.normal | H | glp1
+After a meal, a peptide in a volunteer's blood rises, but half of it is gone in about two minutes.
+It raises insulin only while blood sugar is above the fasting level.
+It slows the stomach and makes him eat less.
+It also holds back glucagon, although both are cut from the same precursor.
+Alpha cells cut that precursor one way; L cells of the intestine cut it another way to make this one.
+> Proglucagon becomes glucagon in alpha cells and GLP-1 in intestinal L cells. The two then pull blood sugar in opposite directions.
+~ W:Glucagon-like_peptide-1 W:Incretin W:Glucagon
+
+@y_insulin_kcell | physio | endo.normal | H | gip
+Sugar by mouth raises insulin more than the same blood sugar level reached through a vein.
+Two gut peptides explain the gap, and one enzyme destroys both of them.
+Find the one that does not come from the glucagon precursor.
+Its effect fades in type 2 diabetes, while its partner still works.
+K cells in the duodenum and jejunum make it.
+> The incretin effect needs two gut hormones: GIP from K cells and GLP-1 from L cells. In type 2 diabetes only GLP-1 keeps its action.
+~ W:Incretin W:Gastric_inhibitory_polypeptide W:Glucagon-like_peptide-1
+
+@y_insulin_sitagliptin | pharm | endo.drugs | H | dpp4
+A 63-year-old man with type 2 diabetes adds a second tablet to his metformin.
+His insulin goes up and his glucagon goes down.
+Taken alone, the new drug causes no more low sugars than a placebo does.
+It does not act on a hormone receptor; it lets the body's own gut hormones last longer.
+Sitagliptin blocks the serine protease that clips two amino acids off the end of those hormones.
+> Gliptins block DPP-4, so GLP-1 and GIP survive longer. Insulin rises, glucagon falls, and low sugar is rare when they are used alone.
+~ W:Sitagliptin W:Dipeptidyl_peptidase-4 M:D018819 W:Incretin O:pharmacology/28-3-oral-antidiabetic-drugs
+
+@y_insulin_fanconi | gen biochem | multi.biochem | L | glut2
+A 2-year-old girl is very short, and her liver is large and full of glycogen.
+Her sugar is low when she fasts and high after she eats.
+She does not tolerate galactose either.
+She also loses glucose and phosphate through sick proximal tubules.
+The faulty carrier lets glucose out of her liver and, in the islets, lets it into beta cells.
+> Fanconi-Bickel syndrome: without GLUT2, glucose is trapped in liver and kidney tubules. Beta cells use the same carrier to sense sugar.
+~ W:Fanconi–Bickel_syndrome D:0070562 H:OMIM:227810 M:D051273 W:Beta_cell
+
+@y_insulin_midd | gen path | endo.sugar | L | atp
+A 37-year-old woman finds out that she has diabetes.
+For years she has not heard high tones well.
+Her mother and her mother's brother have the same two problems, but the uncle's children do not.
+The gene at fault codes for a transfer RNA for leucine.
+Her beta cells can take in glucose, yet they cannot turn it into enough of the signal that lets them fire.
+> Diabetes with deafness through the maternal line points to mitochondrial DNA. With too little ATP, the KATP channel does not close as it should.
+~ W:Diabetes_and_deafness N:C130996 W:Beta_cell
+
+@y_insulin_neonate | gen pharm | endo.sugar | H | katp
+A 7-week-old boy was small at birth and gains weight poorly.
+He wets many diapers, and his glucose is 480 mg/dL.
+No antibodies against his islets are found, and he is too young for type 1 diabetes.
+A sulfonylurea by mouth can take the place of his insulin shots.
+A mutation in KCNJ11 keeps something in his beta cells open that ATP should close.
+> Diabetes before 6 months of age is usually due to a single gene. When KATP channels stay open, a sulfonylurea can close them.
+~ W:Permanent_neonatal_diabetes W:Neonatal_diabetes W:Sulfonylurea W:Beta_cell
+
+@y_insulin_glipizide | pharm | endo.drugs | H | katp
+A 78-year-old woman with type 2 diabetes is found confused and sweaty.
+She took her usual tablet this morning but skipped breakfast and lunch.
+Her kidneys have been failing, so the drug has built up in her body.
+Her own beta cells are releasing insulin although her glucose is 38 mg/dL.
+The drug, glipizide, depolarizes beta cells by blocking the way out for one ion.
+> Sulfonylureas close the KATP channel whether sugar is high or low. Skipped meals and weak kidneys make low sugar likely.
+~ W:Glipizide W:Sulfonylurea O:pharmacology/28-3-oral-antidiabetic-drugs W:Hypoglycemia
+
+@y_insulin_calcium | physio | endo.normal | H | cav
+A scientist keeps living beta cells in a dish without any glucose.
+She blocks their potassium leak with a drug, and they release insulin at once.
+She repeats the test and removes one ion from the fluid around them.
+The membrane still depolarizes, but the granules stay where they are.
+Find the gate that opens on depolarization and lets the missing ion in.
+> Depolarization alone does not empty granules. It opens voltage-gated calcium channels, and the calcium that enters makes granules fuse.
+~ W:Beta_cell W:Sulfonylurea W:Voltage-gated_calcium_channel
+
+@y_insulin_insulinoma | path | endo.sugar | H | insulin
+A 44-year-old woman has had double vision and headaches before breakfast for months.
+She has gained weight, because eating makes the attacks go away.
+During a supervised fast she becomes confused at a glucose of 41 mg/dL.
+Her C-peptide is high, and no sulfonylurea is found in her blood.
+Name the hormone that a small beta cell tumor pours out and that drives her sugar down.
+> Insulinoma: symptoms of low sugar, a low measured value, relief with sugar. Insulin, proinsulin and C-peptide are all high.
+~ W:Insulinoma M:D007340 W:Hypoglycemia
+
+@y_insulin_refeed | physio path | multi.fluid | H | insulin
+A 19-year-old woman with anorexia nervosa is admitted and fed through a tube.
+On day 3 she is weak, short of breath and confused.
+Her phosphate is 1.1 mg/dL; potassium and magnesium are low too.
+She has not lost these ions; they have moved into her cells.
+Name the hormone that was low while she starved and rose again with the first feeds.
+> Refeeding brings insulin back. Cells build glycogen, fat and protein and pull in phosphate, potassium and magnesium.
+~ W:Refeeding_syndrome W:Hypophosphatemia
+
+@y_insulin_lada | path immuno | endo.sugar | H | cpep
+A lean 45-year-old woman was told two years ago that she has type 2 diabetes.
+Tablets no longer control it, and she now injects insulin.
+Her blood contains antibodies against glutamic acid decarboxylase.
+An insulin level cannot show what her own beta cells still make, because it would count the injections.
+Find the second product, which beta cells release one for one with insulin.
+> Slow autoimmune diabetes in adults can pass for type 2. A low C-peptide shows that the beta cells are failing, even in a patient who injects insulin.
+~ W:Latent_autoimmune_diabetes_in_adults W:C-peptide
+
+@y_insulin_amyloid | path histo | endo.sugar | H | amylin
+A 74-year-old man with long-standing type 2 diabetes dies of a stroke.
+Few beta cells are left in his islets.
+Pink, structureless material lies between the remaining cells.
+With Congo red it shines apple green in polarized light.
+Name the peptide in these deposits; it shares its granules with insulin.
+> Overworked beta cells also release more amylin, which clumps as amyloid in the islets in type 2 diabetes.
+~ W:Amylin W:Amyloidosis W:Amyloid W:Insulin
+
+@y_insulin_pramlintide | pharm | endo.drugs | L | amylin
+A 35-year-old woman with type 1 diabetes still has high sugars after meals.
+She adds a second injection to her mealtime insulin.
+Her stomach now empties more slowly, and she feels full sooner.
+Her glucagon after meals falls too, but the drug does not act on GLP-1 receptors.
+Pramlintide replaces a second hormone that her lost beta cells used to release.
+> Pramlintide copies amylin: slower stomach, less glucagon, earlier fullness. In type 1 diabetes both insulin and amylin are missing.
+~ W:Pramlintide W:Amylin
+
+@y_insulin_donohue | gen path | endo.sugar | L | insr
+A newborn girl is tiny, with almost no fat under her skin.
+She has low-set ears, thick lips and dark, velvety skin folds.
+Her sugar is high after feeds and low when she fasts.
+Her beta cells flood her blood with their hormone, yet it does very little.
+Both of her copies of the gene for the protein that binds this hormone are faulty.
+> Donohue syndrome: almost no working insulin receptors, so growth fails before birth. Insulin is very high and does almost nothing.
+~ W:Donohue_syndrome N:C84676 H:OMIM:246200
+
+@y_insulin_alpelisib | pharm biochem | endo.sugar | L | pi3k
+A 62-year-old woman with metastatic breast cancer starts a new targeted drug.
+She has never had diabetes, but soon her glucose is 290 mg/dL.
+Insulin still binds to its receptor on her muscle cells.
+IRS-1 is still in place, but Akt no longer switches on.
+Her drug, alpelisib, stops the enzyme that turns the membrane lipid PIP2 into PIP3.
+> Insulin and many tumors share one road: PI3K makes PIP3, and PIP3 calls Akt. Blocking it for the tumor also raises blood sugar.
+~ W:Alpelisib W:Insulin W:Phosphoinositide_3-kinase W:Protein_kinase_B
+
+@y_insulin_pump | physio | multi.fluid | H | nak
+A 17-year-old girl is admitted with diabetic ketoacidosis.
+Her K+ is 5.1 mEq/L, although she has lost a lot of it in urine.
+Four hours after an insulin drip starts, it is 2.9 mEq/L.
+Little of the drop was lost in the urine; it went into her muscle cells.
+Find what insulin made work harder; it burns ATP to trade one ion for another.
+> In ketoacidosis, blood potassium can look normal while the body is short of it. Insulin drives the pump, and potassium falls fast.
+~ W:Diabetic_ketoacidosis W:Hyperkalemia W:Insulin
+
+@y_insulin_gsd0 | gen biochem | multi.biochem | L | glysyn
+A 2-year-old boy has a seizure before breakfast after a night without a feed.
+His glucose is 35 mg/dL, and his blood ketones are high.
+After a meal he has the opposite problem: high glucose and high lactate.
+His liver is barely enlarged, and its stores are smaller than normal.
+He cannot add glucose from UDP-glucose to a growing chain in his liver.
+> Without liver glycogen synthase, sugar from a meal has nowhere to go and becomes lactate. A few hours later there is no reserve.
+~ W:Glycogen_storage_disease_type_0 H:OMIM:240600 W:Glycogen_synthase
+
+@y_insulin_pancreatectomy | physio | endo.normal | H | glucagon
+A 57-year-old man has had his whole pancreas removed.
+He replaces insulin with great care, but his glucose swings wildly.
+The loss of insulin alone does not explain swings this wide.
+When his sugar drops, the first signal that should push it back up never comes.
+Name the hormone that his missing alpha cells can no longer send to his liver.
+> Without a pancreas, glucagon is missing as well as insulin. Nothing from the islets is left to push a low sugar back up.
+~ W:Glucagon W:Hypoglycemia
+
+@y_insulin_masked | pharm physio | endo.sugar | H | epi
+A 48-year-old man has had type 1 diabetes for 30 years.
+When his sugar drops, his injected insulin does not fall and his alpha cells do not respond.
+One defense was left, and it used to warn him with a tremor and a pounding heart.
+Since he started propranolol, he only notices sweat before he passes out.
+Name the adrenal hormone whose message his drug blocks.
+> In long-standing type 1 diabetes epinephrine is the main defense left. Beta blockers hide tremor and palpitations, but not sweating.
+~ W:Diabetic_hypoglycemia W:Hypoglycemia O:pharmacology/17-3-class-ii-beta-adrenergic-blockers
+
+@y_insulin_metformin | pharm biochem | endo.drugs | H | gng
+A 54-year-old man with type 2 diabetes wakes with a high sugar although he ate nothing overnight.
+He starts a tablet that gives him loose stools and a poor appetite.
+His morning sugar falls, and lows are rare.
+If his kidneys failed, lactate could build up, because his liver would take up less of it.
+Metformin acts mostly by slowing one process in his liver.
+> Metformin slows gluconeogenesis. Lactate is one of its raw materials, so with failing kidneys the drug can lead to lactic acidosis.
+~ W:Metformin W:Gluconeogenesis
+
+@y_insulin_fbp | gen biochem | multi.biochem | L | gng
+A 10-month-old girl with a fever has refused food since yesterday.
+She breathes fast and is hard to wake; her glucose is 28 mg/dL.
+Lactate and ketones are high.
+She can store glycogen and break it down, but by now it is used up.
+She lacks fructose-1,6-bisphosphatase, so one route to sugar is closed.
+> Once glycogen is gone, only new glucose keeps the blood sugar up. If fructose-1,6-bisphosphatase is missing, lactate piles up instead.
+~ H:ORPHA:348 M:D015319 D:5204 W:Fructose_bisphosphatase_deficiency W:Gluconeogenesis
+
+@y_insulin_aka | path biochem | multi.fluid | H | keto
+A 50-year-old man with alcohol use disorder has vomited and eaten nothing for three days.
+He is alert, but he breathes fast, and his breath smells of fruit.
+His pH is 7.18 with a high anion gap; glucose is 88 mg/dL.
+No methanol, ethylene glycol or ethanol is found, and the urine strip shows only a trace of acetoacetate.
+Find the process in his liver mitochondria that makes the missing acid, beta-hydroxybutyrate.
+> Alcoholic ketoacidosis has a high gap with a normal sugar. Urine strips detect acetoacetate and miss beta-hydroxybutyrate, so they can mislead.
+~ W:Alcoholic_ketoacidosis W:Ketogenesis W:Ketone_bodies
+
+@y_insulin_dapagliflozin | pharm physio | renal.drugs | H | sglt2
+A 66-year-old man has heart failure with a weak left ventricle and does not have diabetes.
+He starts a tablet that lowers his risk of another hospital stay for heart failure.
+A urine strip is now strongly positive for glucose, while his blood glucose is normal.
+He is told to report pain or swelling around the genitals at once.
+Dapagliflozin blocks the carrier that takes back at least 90% of filtered glucose.
+> Gliflozins make the proximal tubule leave glucose in the urine. They help in heart failure and kidney disease even without diabetes.
+~ W:Dapagliflozin W:SGLT2_inhibitor M:D051297
+
+@y_insulin_hhs | path physio | multi.fluid | H | osmo
+An 80-year-old man with type 2 diabetes and pneumonia has grown drowsy over a week.
+He was very thirsty at first; now his mouth and skin are dry, and his pulse is fast.
+His glucose is 980 mg/dL, and his serum osmolality is 355 mOsm/kg.
+His pH is 7.36 with almost no ketones, since a little insulin still restrains his fat.
+Find the process that took liters of water out of him along with the sugar.
+> Hyperosmolar state: very high sugar pulls water into the urine for days. A little insulin is enough to prevent ketosis but not the water loss.
+~ W:Hyperosmolar_hyperglycemic_state W:Hyperglycemia W:Polyuria

@@ -1,0 +1,253 @@
+%map pharmpath | A drug's way through the body | Stop | Step | What it is | Example drug
+%levels Mouth or skin | Inside the gut | Gut wall | Portal vein and first pass | Blood plasma | Tissues | Receptor or other target | Phase 1 metabolism | Phase 2 metabolism | Glomerulus | Kidney tubule | Bile and back to the gut | Over time: how long it stays
+%site subling | Sublingual absorption {sublingual route, sublingual administration, sublingual, under the tongue} | 1 | Absorption | Route | Heart or blood drug
+%site chelate | Chelation in the gut {chelation, chelation by metal ions, cation chelation, drug chelation, binding to calcium} | 2 | Absorption | Binding | Anti-infective
+%site colonbact | Drug splitting by colon bacteria {activation by colon bacteria, bacterial azo reduction, azo reduction, azoreductase, colonic bacterial cleavage} | 2 | Metabolism | Enzyme at work | Gut drug
+%site pgp | Intestinal P-glycoprotein {p-glycoprotein, p-gp, pgp, mdr1, abcb1, intestinal p-gp, efflux pump, drug efflux pump} | 3 | Absorption | Barrier or pump | Anti-infective
+%site guta4 | CYP3A4 of the gut wall {intestinal cyp3a4, gut cyp3a4, gut wall cyp3a4, gut wall metabolism} | 3 | Metabolism | Enzyme at work | Heart or blood drug
+%site firstpass | First-pass effect {first pass effect, first-pass metabolism, first pass metabolism, first pass} | 4 | Metabolism | Enzyme at work | Painkiller
+%site bioavail | Bioavailability {oral bioavailability, fraction absorbed} | 4 | Absorption | Number or level | Heart or blood drug
+%site albumin | Albumin binding {plasma protein binding, protein binding, binding to albumin, albumin} | 5 | Distribution | Binding | Heart or blood drug
+%site vd | Volume of distribution {vd, distribution volume, apparent volume of distribution} | 6 | Distribution | Number or level | Anti-infective
+%site bbb | Blood-brain barrier {bbb, blood brain barrier} | 6 | Distribution | Barrier or pump | Gut drug
+%site redist | Redistribution into fat and muscle {redistribution, drug redistribution, redistribution to fat} | 6 | Distribution | Movement | Brain drug
+%site potency | Potency {drug potency, ec50, ed50} | 7 | Action | Number or level | Heart or blood drug
+%site partial | Partial agonism {partial agonist, partial agonists} | 7 | Action | Binding | Painkiller
+%site irrev | Irreversible inhibition {covalent inhibition, irreversible inhibitor, covalent binding, irreversible binding} | 7 | Action | Binding | Gut drug
+%site induct | CYP induction {enzyme induction, cytochrome p450 induction, p450 induction, cyp450 induction, cyp3a4 induction} | 8 | Metabolism | Enzyme at work | Anti-infective
+%site inhibit | CYP inhibition {enzyme inhibition, cytochrome p450 inhibition, p450 inhibition, cyp450 inhibition} | 8 | Metabolism | Enzyme at work | Gut drug
+%site twod6 | CYP2D6 {cytochrome p450 2d6, 2d6} | 8 | Metabolism | Enzyme at work | Painkiller
+%site glucur | Glucuronidation {glucuronide conjugation, glucuronyl transferase, ugt, udp-glucuronosyltransferase, udp-glucuronyl transferase} | 9 | Metabolism | Enzyme at work | Anti-infective
+%site acetyl | Acetylation {n-acetylation, nat2, n-acetyltransferase, n-acetyltransferase 2} | 9 | Metabolism | Enzyme at work | Anti-infective
+%site gfr | Glomerular filtration rate {gfr, glomerular filtration, egfr, creatinine clearance} | 10 | Excretion | Number or level | Heart or blood drug
+%site iontrap | Ion trapping in urine {ion trapping, urine alkalinization, ion trap} | 11 | Excretion | Barrier or pump | Painkiller
+%site secret | Tubular secretion {active tubular secretion, renal tubular secretion, organic anion transporter, oat, active secretion} | 11 | Excretion | Barrier or pump | Anti-infective
+%site entero | Enterohepatic circulation {enterohepatic recirculation, enterohepatic recycling, enterohepatic cycling, enterohepatic cycle} | 12 | Excretion | Movement | Painkiller
+%site halflife | Half-life {half life, elimination half-life, t1/2, biological half-life, plasma half-life} | 13 | Timing | Number or level | Heart or blood drug
+%site steady | Steady state {steady-state, steady state concentration, plateau} | 13 | Timing | Number or level | Heart or blood drug
+%site zero | Zero-order elimination {zero order elimination, zero-order kinetics, zero order kinetics, zero order, saturation kinetics, zero-order} | 13 | Timing | Enzyme at work | Brain drug
+
+@y_pharmpath_subling | pharm anat | multi.pharm | H | subling
+A 63-year-old man gets chest tightness when he climbs a hill.
+The pain fades within minutes after he takes a nitroglycerin tablet.
+If he swallowed the same tablet, his liver would inactivate it.
+Here the drug crosses a thin mucosa that is full of vessels.
+Its veins do not drain into the portal vein, so the liver does not see the drug first.
+> Nitroglycerin fails when swallowed because the liver destroys it. The mucosa under the tongue leads straight to the general circulation.
+~ W:Hepatic_portal_system O:pharmacology/2-3-drug-administration-routes-preparation-and-administration W:Nitroglycerin_(medication) W:Angina
+
+@y_pharmpath_chelate | pharm micro | multi.antimicrobial | H | chelate
+A 34-year-old woman takes ciprofloxacin for a kidney infection.
+Four days later she still has a fever, though the bacterium is sensitive to the drug.
+Her blood shows only a trace of ciprofloxacin.
+She takes each tablet together with a magnesium and aluminum antacid.
+Drug and metal form an insoluble complex that never crosses the mucosa.
+> Fluoroquinolones and tetracyclines grab metal ions (Ca, Mg, Al, Fe). The complex stays in the gut, so keep antacids, iron and milk apart from the dose.
+~ W:Ciprofloxacin W:Drug_interaction W:Tetracycline
+
+@y_pharmpath_colonbact | pharm micro | gi.drugs | H | colonbact
+A 29-year-old man with ulcerative colitis starts sulfasalazine.
+The tablet itself is not yet the active medication for his bowel.
+Around 90 percent of a dose reaches the large bowel, where it is broken down.
+Sulfapyridine is mostly absorbed; mesalazine mostly remains and acts there.
+The enzymes for this step belong not to him but to the microbes that live there.
+> Sulfasalazine carries mesalazine (5-ASA) to the large bowel. Microbes there release it exactly where the inflammation is.
+~ W:Sulfasalazine W:Mesalazine
+
+@y_pharmpath_pgp | pharm physio | gi.drugs | L | pgp
+A 47-year-old woman takes sofosbuvir for chronic hepatitis C.
+Her drug level is too low, although she has not missed a tablet.
+For her mood she also takes St. John's wort from a health shop.
+The herb made her bowel lining build more of one membrane protein.
+Drug that enters an epithelial cell is thrown straight back into the lumen.
+> This transporter in the bowel lining pumps drugs back into the lumen. Rifampin and St. John's wort induce it, and less drug gets in.
+~ W:Sofosbuvir W:Atorvastatin
+
+@y_pharmpath_guta4 | pharm biochem | multi.pharm | H | guta4
+A 58-year-old man takes atorvastatin and feels well.
+He begins to drink a large glass of grapefruit juice every morning.
+The peak level and the area under the curve of his statin rise.
+The furanocoumarins of the juice switch off an oxidizing enzyme.
+The enzyme sits in the epithelium that the swallowed statin must cross.
+> Grapefruit blocks the oxidizing enzyme in the bowel lining, so more of a swallowed statin or felodipine gets through, and toxicity becomes more likely.
+~ W:Atorvastatin W:CYP3A4 W:Bergamottin W:Felodipine
+
+@y_pharmpath_firstpass | pharm physio | multi.pharm | H | firstpass
+Volunteers get propranolol, once into a vein and once as a tablet.
+The tablet must hold much more drug to reach the same blood level.
+Yet tests show that the drug from the tablet is absorbed completely.
+In volunteers with a damaged liver, far more of each tablet survives.
+In healthy people, much of it is destroyed before it ever leaves the hepatic veins.
+> Swallowed drugs reach the liver through the portal vein before they reach anything else. High hepatic extraction means a large oral dose, and liver disease raises the level.
+~ W:Propranolol O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics W:Hepatic_portal_system
+
+@y_pharmpath_bioavail | pharm physio | renal.drugs | H | bioavail
+A 70-year-old woman with heart failure swells up in spite of furosemide tablets.
+The same drug into a vein makes her pass liters of urine.
+Between patients, one value of the tablet varies from 10 to 90 percent.
+For bumetanide tablets that value is about 80 percent and more predictable.
+For any drug that is injected into a vein, it is 100 percent by definition.
+> It is the share of a dose that reaches the circulation unchanged. Oral furosemide is erratic here; bumetanide is steadier.
+~ W:Bumetanide O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics O:pharmacology/34-2-loop-diuretics W:Furosemide
+
+@y_pharmpath_albumin | pharm physio | multi.pharm | H | albumin
+A 71-year-old man on a stable dose of warfarin starts a second drug.
+Within days his gums bleed and his INR is high.
+The second drug does not touch the enzymes that break down warfarin.
+Normally 97 percent of his warfarin is held in the blood and has no effect.
+The new drug competes for the same seats, so more warfarin floats free.
+> Only the free fraction acts, and only the free fraction is metabolized or excreted. A rival for the binding sites, or a low level of the carrier, frees more drug.
+~ W:Plasma_protein_binding W:Warfarin O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics
+
+@y_pharmpath_vd | pharm physio | multi.pharm | H | vd
+A new compound is administered into a vein: 500 mg in all.
+Its concentration in plasma is then only 0.5 mg per liter.
+The team assumes an even spread through the body and gets 1000 liters.
+No body holds that much fluid, so the value is only apparent.
+Chloroquine also has a very high value, as it diffuses into adipose tissue.
+> The value is the amount in the body divided by the plasma concentration. A huge one means that the drug has left the blood.
+~ N:C70917 W:Chloroquine
+
+@y_pharmpath_bbb | pharm anat | gi.drugs | H | bbb
+Two antiemetics block the same dopamine receptor, D2.
+Metoclopramide makes some patients restless and can worsen Parkinson disease.
+Domperidone hardly ever does this, although it circulates in the blood just as well.
+Yet it raises prolactin, because the pituitary lies outside a certain border.
+Domperidone cannot get through the capillaries that guard the neurons.
+> Drugs that stay out of the central nervous system spare it. Metoclopramide gets in and can cause movement disorders; domperidone mostly stays out.
+~ W:Domperidone W:Metoclopramide W:Dopamine_receptor_D2
+
+@y_pharmpath_potency | pharm | renal.drugs | H | potency
+Two loop diuretics act on the same cotransporter in the kidney.
+Healthy volunteers get rising doses of each, and their urine is measured.
+The team reads from each curve the dose that gives half of the maximal effect.
+The curve of bumetanide lies far to the left of the one of furosemide.
+Bumetanide does the same work with about one fortieth of the dose.
+> A left shift means that less drug is needed; it does not mean a larger maximum. The height of the curve is efficacy.
+~ W:Bumetanide W:Agonist W:EC50 W:Dose–response_relationship O:pharmacology/34-2-loop-diuretics
+
+@y_pharmpath_partial | pharm | multi.pharm | H | partial
+A 32-year-old man who uses heroin every day takes buprenorphine too early.
+Within an hour he sweats, yawns and has cramps: acute withdrawal.
+The new drug pushed heroin off the mu opioid receptor.
+It holds on to the receptor but turns it on only a little.
+Even when it sits on every receptor, its effect stays below a ceiling.
+> Such a drug activates its receptor weakly at best. Alone it helps; next to a full agonist it acts like an antagonist.
+~ W:Buprenorphine W:Agonist N:C154900 W:Opioid_withdrawal
+
+@y_pharmpath_irrev | pharm biochem | gi.drugs | H | irrev
+A 50-year-old man takes one omeprazole capsule a day for heartburn.
+The drug has a half-life of about one hour.
+By evening hardly any of it is left in his blood.
+Yet his stomach still makes little acid the next day.
+The drug has formed a covalent bond with the proton pump of the parietal cell.
+> Proton pump inhibitors bind the H+/K+-ATPase covalently, so the effect lasts far longer than the drug does. Do not judge its action by its half-life.
+~ W:Proton-pump_inhibitor W:Omeprazole
+
+@y_pharmpath_induct | pharm biochem | multi.antimicrobial | H | induct
+A 24-year-old woman takes rifampin after contact with bacterial meningitis.
+She also takes a combined birth control pill and never forgets it.
+Weeks later her pregnancy test is positive.
+A man on warfarin who gets the same antibiotic needs a higher warfarin dose.
+The antibiotic makes liver cells build more oxidizing enzyme, so other drugs vanish faster.
+> Rifampin is a very strong inducer. Drugs that the liver oxidizes (birth control pills, warfarin) lose their effect.
+~ W:Rifampicin W:Cytochrome_P450 W:Combined_oral_contraceptive_pill
+
+@y_pharmpath_twod6 | pharm gen | multi.pharm | H | twod6
+A 5-year-old boy gets a normal dose of codeine after his tonsils are removed.
+The next night he breathes only six times a minute, and his pupils are tiny.
+His blood holds far too much morphine, though nobody gave him any.
+He was born with extra copies of one liver enzyme gene.
+In his cousin the same enzyme barely works, and codeine gives her little relief.
+> Codeine is a prodrug that this enzyme turns into morphine. Ultrarapid metabolizers can stop breathing; poor metabolizers get little pain relief.
+~ W:Codeine W:Opioid_overdose
+
+@y_pharmpath_glucur | pharm biochem | multi.pharm | H | glucur
+A premature newborn gets an antibiotic for sepsis.
+On the third day she is cold and ashen, and her blood pressure falls.
+Her blood holds a very high level of chloramphenicol.
+Her liver cannot yet add a sugar acid to the drug.
+In an adult, that step makes the drug inactive and ready for the kidney.
+> In newborns the UDP-glucuronyl transferase is immature. Chloramphenicol piles up and causes gray baby syndrome.
+~ W:Gray_baby_syndrome W:Chloramphenicol
+
+@y_pharmpath_glucurold | pharm physio | dev.old | H | glucur
+An 83-year-old woman needs a benzodiazepine for a short time.
+Diazepam would stay in her body for days and pile up.
+That drug must be oxidized first, and this is slow at her age.
+Her doctor picks oxazepam, which skips the oxidation.
+A single conjugation with a sugar acid makes it ready for the urine.
+> Oxidation of drugs slows with age, but oxazepam and lorazepam need only conjugation. They are less likely to build up in older adults and in liver disease.
+~ W:Oxazepam W:Diazepam W:Benzodiazepine
+
+@y_pharmpath_acetyl | pharm gen | multi.pharm | H | acetyl
+Two hundred patients with tuberculosis get the same dose of isoniazid.
+Its half-life falls into two groups, one near one hour, the other near three.
+The slow group has more side effects, such as neuropathy.
+In another clinic, lupus from hydralazine strikes mostly people of the slow group.
+Their variant of a liver transferase works poorly at conjugating these drugs.
+> Isoniazid, hydralazine and procainamide need N-acetyltransferase. People with slow variants keep the drug longer and get more toxicity, such as drug-induced lupus.
+~ W:Isoniazid W:N-acetyltransferase W:Drug-induced_lupus_erythematosus W:Drug_metabolism W:Procainamide
+
+@y_pharmpath_gfr | physio pharm | dev.old | H | gfr
+An 84-year-old woman is thin and has little muscle left.
+Her serum creatinine is in the normal range, so nobody worries about her drugs.
+Yet a drug that leaves only in the urine builds up in her blood.
+Creatinine comes from muscle, and she makes little of it.
+Plasma water crosses her capillary tufts far more slowly than in her youth.
+> This rate falls slowly after age 40. With little muscle, serum creatinine can look normal and hide the loss.
+~ W:Glomerular_filtration_rate W:Creatinine O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics O:pharmacology/34-1-introduction-to-diuretics
+
+@y_pharmpath_iontrap | pharm physio | multi.pharm | H | iontrap
+A 19-year-old woman has swallowed a bottle of aspirin.
+Her ears ring, and she breathes fast and deep.
+Sodium bicarbonate runs into her vein, and salicylate leaves her much faster.
+In the alkaline tubule fluid the weak acid gives up its proton and becomes charged.
+A charged molecule cannot slip back through the cell membranes into the blood.
+> Weak acids (salicylate, phenobarbital) leave faster in alkaline urine. Weak bases leave faster in acid urine.
+~ W:Salicylate_poisoning W:Diuresis W:Elimination_(pharmacology) W:Aspirin
+
+@y_pharmpath_secret | pharm physio | multi.antimicrobial | H | secret
+In the 1940s penicillin was so scarce that it was won back from patients' urine.
+About 80 percent of a dose was gone within four hours.
+Kidney cells took the drug from the blood and pumped it into the forming urine.
+Doctors then added probenecid, and penicillin stayed in the body longer.
+Both drugs compete for the same carrier for organic acids.
+> Penicillin leaves through the organic acid carrier of the kidney. Probenecid occupies the carrier and keeps penicillin levels high.
+~ W:Penicillin M:D011339 W:Elimination_(pharmacology)
+
+@y_pharmpath_entero | pharm physio | multi.pharm | H | entero
+A 61-year-old man with colon cancer gets irinotecan into a vein.
+Later the blood level of its active form rises for a second time.
+No second dose was given.
+His liver had tied the active form to a sugar acid and sent it into the bile.
+Gut bacteria cut the bond, and the mucosa took the free drug up again.
+> Conjugated drug leaves in bile, bacteria free it, and it is absorbed once more. The loop prolongs the stay of a drug; with irinotecan it also harms the bowel.
+~ W:Irinotecan W:Enterohepatic_circulation M:D004764
+
+@y_pharmpath_halflife | pharm | multi.pharm | H | halflife
+A volunteer gets one dose of a drug, and blood is drawn every four hours.
+The levels are 80, 40, 20 and 10 units.
+The drop in units shrinks each time, but one interval stays the same.
+For adenosine this interval is under ten seconds, for amiodarone many weeks.
+It tells the team how often the next dose is due.
+> After about five of these intervals, 97 percent of the drug is gone. Short means frequent doses; long means a risk that the drug piles up.
+~ O:pharmacology/2-2-pharmacokinetics-and-pharmacodynamics W:Biological_half-life W:Elimination_(pharmacology)
+
+@y_pharmpath_steady | pharm | multi.pharm | H | steady
+A 60-year-old woman takes the same digoxin tablet every morning.
+Her blood level climbs from day to day at first.
+After about a week it stops climbing, though she still takes the tablet.
+Each day she now loses just as much drug as she takes in.
+It takes four to five half-lives to get here, or a loading dose to get here sooner.
+> Regular doses reach a plateau after 4 to 5 half-lives. The same wait applies after each change of dose.
+~ W:Biological_half-life W:Digoxin O:pharmacology/19-6-adjunct-medications-used-in-heart-failure
+
+@y_pharmpath_zero | pharm biochem | multi.pharm | H | zero
+A drunk driver has his blood tested every hour in the emergency room.
+The alcohol levels are 200, 185, 170 and 155 mg/dL.
+The same amount disappears each hour, whether the level is high or lower.
+On a plot against time, the points form a straight line.
+Alcohol dehydrogenase is saturated and cannot work any faster.
+> When the enzyme is full, a constant amount leaves per hour, and there is no fixed half-life. Phenytoin does the same at high levels.
+~ W:Alcohol_(drug) W:Phenytoin W:Biological_half-life

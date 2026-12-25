@@ -1,0 +1,280 @@
+%map chromosome | Which chromosome? | Chromosome | What goes wrong | How it is passed on | Main trouble
+%levels 3 | 4 | 5 | 7 | 9 | 11 | 13 | 15 | 16 | 17 | 18 | 21 | 22 | X
+%site vhl | Von Hippel-Lindau gene (VHL) {vhl, von hippel-lindau, von hippel lindau, von hippel-lindau disease, von hippel-lindau syndrome} | 1 | Fault in one gene | Dominant | Tumors
+%site htt | Huntington disease gene (HTT) {htt, huntington, huntington disease, huntington's disease, huntingtin} | 2 | Growing repeat | Dominant | Brain and nerves
+%site fgfr3 | Achondroplasia gene (FGFR3) {fgfr3, achondroplasia, fibroblast growth factor receptor 3} | 2 | Fault in one gene | Dominant | Bone, muscle, connective tissue
+%site apc | Familial adenomatous polyposis gene (APC) {apc, fap, familial adenomatous polyposis, adenomatous polyposis coli} | 3 | Fault in one gene | Dominant | Tumors
+%site cftr | Cystic fibrosis gene (CFTR) {cftr, cystic fibrosis} | 4 | Fault in one gene | Recessive | Inner organs
+%site williams | Williams syndrome {williams, williams-beuren syndrome, elastin, eln} | 4 | Missing piece | Mostly by chance | Growth and development
+%site fxn | Friedreich ataxia gene (FXN) {fxn, frataxin, friedreich ataxia, friedreich's ataxia, friedreich} | 5 | Growing repeat | Recessive | Brain and nerves
+%site hbb | Beta globin gene (HBB) {hbb, beta globin, sickle cell disease, sickle cell anemia, sickle cell, hemoglobin beta} | 6 | Fault in one gene | Recessive | Blood and lymph
+%site wagr | WAGR syndrome (WT1) {wagr, wt1, wilms tumor, wilms tumor gene} | 6 | Missing piece | Mostly by chance | Growth and development
+%site men1 | MEN 1 gene {men1, men 1, multiple endocrine neoplasia type 1, menin, wermer syndrome} | 6 | Fault in one gene | Dominant | Tumors
+%site rb1 | Retinoblastoma gene (RB1) {rb1, rb, retinoblastoma} | 7 | Fault in one gene | Dominant | Tumors
+%site patau | Patau syndrome {trisomy 13, patau} | 7 | Extra chromosome | Mostly by chance | Growth and development
+%site pws | Prader-Willi syndrome {prader-willi, prader willi, pws} | 8 | Missing piece | Mostly by chance | Growth and development
+%site angel | Angelman syndrome {angelman, ube3a} | 8 | Missing piece | Mostly by chance | Brain and nerves
+%site fbn1 | Marfan syndrome gene (FBN1) {fbn1, fibrillin, fibrillin-1, fibrillin 1, marfan, marfan syndrome} | 8 | Fault in one gene | Dominant | Bone, muscle, connective tissue
+%site pkd1 | Dominant polycystic kidney gene (PKD1) {pkd1, polycystin-1, polycystin 1, adpkd, polycystic kidney disease, autosomal dominant polycystic kidney disease} | 9 | Fault in one gene | Dominant | Inner organs
+%site nf1 | Neurofibromatosis 1 gene (NF1) {nf1, neurofibromin, neurofibromatosis type 1, neurofibromatosis 1} | 10 | Fault in one gene | Dominant | Tumors
+%site tp53 | p53 gene (TP53) {tp53, p53, li-fraumeni syndrome, li-fraumeni} | 10 | Fault in one gene | Dominant | Tumors
+%site brca1 | BRCA1 gene {brca1, brca 1} | 10 | Fault in one gene | Dominant | Tumors
+%site bcl2 | BCL2 gene {bcl2, bcl-2, follicular lymphoma} | 11 | Swapped pieces | Only in the tumor | Blood and lymph
+%site down | Down syndrome {trisomy 21, down, down's syndrome} | 12 | Extra chromosome | Mostly by chance | Growth and development
+%site nf2 | Merlin gene (NF2) {nf2, merlin, schwannomin, neurofibromatosis type 2, neurofibromatosis 2, nf2-related schwannomatosis} | 13 | Fault in one gene | Dominant | Tumors
+%site bcr | BCR gene {bcr, bcr-abl, bcr-abl1, philadelphia chromosome} | 13 | Swapped pieces | Only in the tumor | Blood and lymph
+%site fmr1 | Fragile X gene (FMR1) {fmr1, fragile x, fragile x syndrome} | 14 | Growing repeat | X-linked | Brain and nerves
+%site dmd | Dystrophin gene (DMD) {dmd, dystrophin, duchenne, duchenne muscular dystrophy} | 14 | Fault in one gene | X-linked | Bone, muscle, connective tissue
+%site ar | Androgen receptor gene (AR) {ar, androgen receptor, androgen insensitivity syndrome, androgen insensitivity, complete androgen insensitivity syndrome} | 14 | Fault in one gene | X-linked | Growth and development
+
+@y_chromosome_01 | gen path | multi.genetics | H | htt
+A 17-year-old boy is slow and stiff and has had two seizures.
+His father became depressed at 38 and now has jerky, dancing movements.
+His grandfather had the same illness, but only from the age of 55.
+In each generation the repeat was longer and the illness came earlier.
+The repeat is CAG, and it grew most when a father passed it on.
+> A repeat that lengthens over the generations brings the disease on earlier: genetic anticipation. The HTT repeat is least stable in sperm.
+~ W:Huntington's_disease M:D006816
+
+@y_chromosome_02 | gen path | multi.genetics | H | fgfr3
+A newborn has a large head with a prominent forehead.
+Both parents are of average height, and no relative has the condition.
+The father is 53; the new mutation arose in one of his sperm.
+The baby's limbs are short, above all the upper arms and thighs.
+One changed base leaves a receptor on growing cartilage switched on for good.
+> A dominant trait can appear from nowhere: about 80% of cases are new mutations, and the risk climbs with the father's age.
+~ W:Achondroplasia W:Fibroblast_growth_factor_receptor_3 M:D000130 N:C34345
+
+@y_chromosome_03 | gen stats | multi.genetics | H | cftr
+A counselor uses the Hardy-Weinberg equation for a recessive disease.
+About 1 in 2,500 babies are affected, so the allele frequency is about 1 in 50.
+Carriers must then be about 1 in 25, as surveys in Northern Europe confirm.
+Affected babies have thick mucus, greasy stools and salty skin.
+The commonest mutation removes one phenylalanine from a chloride channel.
+> If the disease frequency is q squared, carriers are close to 2q. A rare recessive disease can have many silent carriers.
+~ W:Cystic_fibrosis W:Hardy–Weinberg_principle N:C2975
+
+@y_chromosome_04 | gen physio | multi.genetics | H | hbb
+Researchers ask why a harmful allele stays common in parts of Africa.
+People with two copies have painful crises and anemia.
+People with one copy are mostly well and pass the allele on.
+Carriers survive severe malaria more often than people without the allele.
+One base is changed, so valine replaces glutamate in an oxygen carrier.
+> When one copy protects and two copies harm, selection keeps the allele in the population: heterozygote advantage.
+~ W:Sickle_cell_disease W:Heterozygote_advantage W:Point_mutation W:Human_genetic_resistance_to_malaria
+
+@y_chromosome_05 | gen path | multi.genetics | H | pws
+A newborn boy is floppy and too weak to suck well.
+At age 5 he is never full, and his parents lock the kitchen.
+He is short, with small hands and feet and underdeveloped genitals.
+No DNA is missing: he has two copies of the region, both from his mother.
+In both copies the genes that he needs are silenced by imprinting.
+> Two maternal copies act like a deletion of the father's copy, because the mother's genes in this region are switched off.
+~ W:Prader–Willi_syndrome N:C75463
+
+@y_chromosome_06 | gen path | multi.genetics | H | angel
+A 4-year-old girl has hardly any words and a small head.
+She smiles and laughs often, even when nothing is funny.
+She has seizures and walks with a jerky, wide-based gait.
+A deletion has removed a small piece of the copy that came from her mother.
+Her father's copy is there, but the brain silences its ubiquitin ligase gene.
+> In parts of the brain only the mother's UBE3A works. Lose it, and the father's silent copy cannot step in.
+~ W:Angelman_syndrome H:ORPHA:72 M:D017204
+
+@y_chromosome_07 | gen path | multi.genetics | H | nf1
+A mother and her two children carry exactly the same mutation.
+The mother has only light brown skin patches and tiny nodules on each iris.
+Her son has a glioma of the optic nerve and a curved spine.
+Her daughter has soft tumors along many nerves under the skin.
+The lost protein normally speeds up the GTPase activity of RAS.
+> Everyone with the mutation shows something, but not the same thing: full penetrance with variable expressivity.
+~ W:Neurofibromatosis_type_I W:Penetrance N:C3273
+
+@y_chromosome_08 | gen path | multi.genetics | H | brca1
+Genetic testing of a large family finds one mutation in five women.
+Two sisters had breast cancer before 45, and an aunt had ovarian cancer.
+The grandmother carries the mutation too, yet at 90 she has never had cancer.
+The altered protein should team up with BARD1.
+Without it, RAD51 cannot repair double-strand DNA breaks properly.
+> Some carriers never fall ill: that is incomplete penetrance. An unaffected carrier can still pass the mutation on.
+~ W:Penetrance W:BRCA1 W:BRCA_mutation M:D019398
+
+@y_chromosome_09 | gen path | multi.genetics | H | fmr1
+A 6-year-old boy has delayed speech, avoids eye contact and flaps his hands.
+His mother's periods stopped for good when she was 36.
+His mother's father has had a tremor and an unsteady walk since his sixties.
+Those two carry 80 to 90 copies of a CGG repeat; the boy has over 200.
+In the boy the gene is methylated, so its messenger RNA is not made.
+> A premutation harms carriers in its own way, with early menopause or tremor and ataxia. It can grow to a full mutation in a mother's egg.
+~ W:Fragile_X_syndrome W:Trinucleotide_repeat_expansion N:C84717 M:D005600
+
+@y_chromosome_10 | gen path | multi.genetics | H | dmd
+A 5-year-old girl falls often and gets up by pushing on her thighs.
+Her creatine kinase is extremely high, and her brother has the same disease.
+Doctors are puzzled, because girls almost never get it.
+Her karyotype is 45,X, so she has no second copy to protect her.
+Her muscle lacks the protein that joins actin to the cell membrane.
+> A recessive allele shows itself when there is no partner copy. A girl with one X is as exposed as a boy.
+~ W:Duchenne_muscular_dystrophy W:Dystrophin N:C75482 M:D014424
+
+@y_chromosome_11 | gen path | multi.genetic | H | down
+A newborn has low muscle tone, upslanting eyes and small ears.
+He vomits, and an X-ray suggests duodenal atresia.
+His mother is healthy, but she carries a balanced translocation.
+His cells have 46 chromosomes, yet one is two long arms joined together.
+He thus has three copies of the gene for amyloid precursor protein.
+> A Robertsonian translocation gives three doses with a normal count of 46. Most cases are plain trisomy from nondisjunction.
+~ W:Down_syndrome M:D004314
+
+@y_chromosome_12 | gen path | multi.genetic | H | williams
+A 6-year-old boy chats happily with every stranger in the clinic.
+He speaks fluently but cannot copy a simple drawing.
+As a baby he had a high blood calcium.
+His aorta is narrow just above the valve.
+FISH shows only one signal for the gene of a stretchy protein of the artery wall.
+> The missing piece takes the elastin gene with it, so large arteries narrow. Social ease and weak drawing complete the picture.
+~ W:Williams_syndrome M:D018980 N:C85232
+
+@y_chromosome_13 | gen path | multi.genetic | H | fbn1
+A 23-year-old man sees poorly with his right eye.
+He is very tall, with long arms and long, thin fingers.
+The lens of that eye has slipped upward.
+His aortic root is wide, and his mother died of an aortic dissection.
+A faulty glycoprotein of elastic fibers no longer holds TGF-beta in check.
+> Weak microfibrils loosen the lens and the aorta. Freed TGF-beta adds to the damage.
+~ W:Marfan_syndrome M:D008382 N:C34807 M:D000071837
+
+@y_chromosome_14 | gen path | multi.genetic | H | dmd
+A 4-year-old boy walks on his toes and falls more than other children.
+To stand up, he walks his hands up his own legs.
+His calves look big, but they are weak.
+A brother of his mother died of the same disease at 24.
+The gene involved is the largest known in humans.
+> The gene is a huge target for mutations: about one third of cases are new. The rest come from a mother who is a carrier.
+~ W:Duchenne_muscular_dystrophy W:Dystrophin N:C75482
+
+@y_chromosome_15 | path gen | multi.cancer | H | apc
+A 19-year-old woman has streaks of blood in her stool.
+Her father had colon cancer at 39.
+Both of her retinas show dark spots that do no harm.
+Colonoscopy shows several hundred adenomas.
+The lost protein should keep beta-catenin low.
+> With this tumor suppressor gone, beta-catenin keeps driving growth. The same gene is the one most often lost in ordinary colon cancer.
+~ W:Familial_adenomatous_polyposis W:Adenomatous_polyposis_coli N:C3339
+
+@y_chromosome_16 | path gen | multi.cancer | H | rb1
+A man lost an eye to a tumor when he was a toddler, and now his daughter is screened.
+At 5 months she has small tumors in the retinas of both eyes.
+Her blood cells have one faulty copy of a gene; the tumor cells have lost both.
+The missing protein normally holds the transcription factor E2F back.
+Cells with neither copy slip from G1 into S phase without a check.
+> Two hits are needed. A child who inherits the first hit needs only one more, so tumors come early and in both eyes.
+~ W:Retinoblastoma M:D016161 W:Tumor_suppressor_gene
+
+@y_chromosome_17 | path gen | multi.cancer | H | tp53
+A 3-year-old boy has a carcinoma of the adrenal cortex.
+His mother had breast cancer at 29, and her brother had an osteosarcoma.
+Each of them inherited the same faulty copy of one gene.
+Their damaged cells fail to make p21 and do not stop before S phase.
+In healthy cells MDM2 keeps the level of this protein low.
+> The protein halts a damaged cell at G1. A family that inherits one broken copy gets sarcomas, breast, brain and adrenal cancers.
+~ W:Li–Fraumeni_syndrome W:P53 M:D016158 N:C3476
+
+@y_chromosome_18 | path gen | multi.cancer | H | bcl2
+A 64-year-old man has enlarged lymph nodes in several regions.
+A biopsy shows B cells that grow in rounded nodules.
+In these cells a gene has moved next to the immunoglobulin heavy chain locus.
+Its product now floods the outer membrane of the mitochondria.
+Cytochrome c stays inside, and the cells do not die.
+> This oncogene does not speed up division. It blocks apoptosis, so old B cells pile up. The partner in t(14;18) is the heavy chain locus.
+~ W:Bcl-2 M:D019254 W:Follicular_lymphoma N:C3209
+
+@y_chromosome_19 | path gen | multi.cancer | H | bcr
+A 52-year-old woman has had night sweats and feels full after a few bites.
+Her spleen is enlarged.
+Her blood is full of granulocytes of all stages, and basophils are raised.
+Two chromosomes have swapped ends, and the one in question looks too short.
+It received a tyrosine kinase gene, and imatinib blocks the fusion protein.
+> In t(9;22) the ABL1 kinase gene moves from 9 to 22 and joins BCR there. The short, changed 22 is the Philadelphia chromosome.
+~ W:Chronic_myelogenous_leukemia M:D010677 N:C62035 W:BCR_(gene)
+
+@y_chromosome_20 | path gen | neuro.birth | H | fxn
+A 13-year-old boy stumbles, and his speech has become slurred.
+His spine is curved, and his feet have high arches.
+His ankle reflexes are gone, yet his big toes go up when the soles are stroked.
+An echocardiogram shows thick heart muscle.
+Both copies of a gene carry a long GAA repeat, and iron builds up in mitochondria.
+> Too little frataxin starves mitochondria of iron-sulfur clusters. Long sensory fibers and the heart suffer most.
+~ W:Friedreich's_ataxia M:D005621 H:ORPHA:95
+
+@y_chromosome_21 | path gen | neuro.birth | H | nf2
+A 24-year-old man hears less and less, first on one side, then on both.
+He has had a cataract since his teens.
+An MRI shows a meningioma and a tumor on each vestibular nerve.
+His mother had the same tumors; the disorder is dominant.
+The lost tumor suppressor normally works at the actin cytoskeleton.
+> Tumors of both eighth nerves point to merlin on chromosome 22. Brown skin patches and iris nodules belong to neurofibromin on chromosome 17.
+~ W:Neurofibromatosis_type_II M:D016518 N:C3274
+
+@y_chromosome_22 | path gen | neuro.birth | H | patau
+A baby is born with a heart defect to a 41-year-old mother.
+The eyes are very small, and there is a cleft lip and palate.
+Each hand has a sixth finger.
+On ultrasound the forebrain has not divided into two halves.
+The karyotype shows 47 chromosomes.
+> Midline trouble marks trisomy 13: undivided forebrain, clefts, small eyes, and also extra fingers. Clenched, overlapping fingers suggest trisomy 18.
+~ W:Patau_syndrome M:D000073839 W:Holoprosencephaly M:D016142 M:D000073842
+
+@y_chromosome_23 | path gen | renal.tumor | H | vhl
+A 29-year-old woman loses part of the vision in her right eye.
+The retina holds a small tumor made of blood vessels.
+Her father had such a tumor in the cerebellum and a pheochromocytoma.
+CT shows cysts in her pancreas.
+Both of her kidneys have clear cell carcinomas.
+> Hemangioblastomas of eye and cerebellum, pheochromocytoma and clear cell kidney cancer run together in one dominant syndrome.
+~ W:Von_Hippel–Lindau_disease N:C3105 M:D006623
+
+@y_chromosome_24 | path biochem | renal.tumor | H | vhl
+Cells from a kidney tumor are grown in a dish with plenty of oxygen.
+The donor, a man of 66, has no family history of tumors.
+Under the microscope the cells look clear.
+They behave as if starved of oxygen: HIF stays active and new vessels form.
+They lack the ubiquitin ligase that tags HIF after it is hydroxylated.
+> In normal cells oxygen lets HIF be hydroxylated, tagged and destroyed. Without the VHL protein, HIF never switches off.
+~ W:Von_Hippel–Lindau_tumor_suppressor M:D051794 W:Clear-cell_renal-cell_carcinoma
+
+@y_chromosome_25 | path gen | renal.tumor | H | wagr
+A newborn boy has hardly any iris in either eye.
+He also has cryptorchidism and hypospadias.
+Later, intellectual disability becomes clear.
+At age 3 a routine scan shows a tumor in one kidney.
+One deletion took PAX6 and its neighbor, a tumor suppressor gene.
+> Neighboring genes lost together give one syndrome: PAX6 explains the missing iris, WT1 the kidney tumor and genital changes.
+~ W:WAGR_syndrome M:D017624 H:OMIM:194072 H:ORPHA:893 W:Aniridia
+
+@y_chromosome_26 | path gen | renal.tumor | H | pkd1
+A 44-year-old man has high blood pressure and a dull ache in both flanks.
+His father died of bleeding from a brain aneurysm.
+Both kidneys are huge, and there are fluid-filled spaces in them and the liver.
+Of the two genes that can cause this, his is the one at fault in most families.
+Its product sits on primary cilia, next to a partner that is a calcium channel.
+> PKD1 on chromosome 16 accounts for about 85% of dominant cases, PKD2 on chromosome 4 for most of the rest.
+~ W:Autosomal_dominant_polycystic_kidney_disease W:Polycystin_1 W:Polycystic_kidney_disease M:D016891
+
+@y_chromosome_27 | path gen | endo.family | H | men1
+A 36-year-old man has his third kidney stone.
+His calcium is high because several parathyroid glands are overactive.
+His sister has a pituitary tumor that makes prolactin.
+He also has ulcers that keep coming back, and his gastrin is very high.
+The family carries a fault in a tumor suppressor gene; RET is normal.
+> Parathyroid, pituitary and pancreas: the three Ps of type 1. RET belongs to types 2A and 2B.
+~ W:Multiple_endocrine_neoplasia_type_1 M:D018761 W:Multiple_endocrine_neoplasia N:C3225
+
+@y_chromosome_28 | path gen | endo.family | H | ar
+A 5-year-old girl has a hernia in each groin, and the surgeon finds a testis in both.
+Her karyotype is 46,XY.
+An aunt on her mother's side has the same karyotype and has never had a period.
+The women who pass the trait on are healthy; some have a little less body hair.
+The faulty gene codes for the protein that testosterone and dihydrotestosterone must bind to act.
+> The testes work, but no tissue hears testosterone. The trait comes through the mother, whose second, healthy copy of the gene protects her.
+~ W:Complete_androgen_insensitivity_syndrome W:Androgen_insensitivity_syndrome H:ORPHA:99429 W:Androgen_receptor

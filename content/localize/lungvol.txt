@@ -1,0 +1,262 @@
+%map lungvol | Lung volumes, from empty to full | Volume | What it is | Where to look | Shown by
+%levels Airless | Residual volume: nothing more comes out | Reserve below a quiet breath | Resting point: end of a quiet breath out | Quiet breath | Reserve above a quiet breath | Total capacity: completely full | Beyond: burst or leaking
+%site resorb | Resorption atelectasis {absorption atelectasis, obstructive atelectasis} | 1 | Disorder | Alveoli | Chest film or CT
+%site compress | Compression atelectasis {compressive atelectasis, relaxation atelectasis, passive atelectasis} | 1 | Disorder | Pleural space | Chest film or CT
+%site rounded | Rounded atelectasis {round atelectasis, folded lung, blesovsky syndrome} | 1 | Disorder | Pleural space | Chest film or CT
+%site rds | Newborn respiratory distress syndrome {neonatal respiratory distress syndrome, infant respiratory distress syndrome, hyaline membrane disease, rds, nrds, irds, surfactant deficiency} | 1 | Disorder | Alveoli | Chest film or CT
+%site fluid | Fetal lung fluid {fetal lung liquid, retained fetal lung fluid} | 1 | Body fluid | Alveoli | Chest film or CT
+%site rv | Residual volume {rv} | 2 | Volume | Whole lung | Gas test or body box
+%site trap | Air trapping {gas trapping} | 2 | Disorder | Airways | Chest film or CT
+%site erv | Expiratory reserve volume {erv} | 3 | Volume | Whole lung | Spirometer or flow meter
+%site closing | Closing volume {closing capacity} | 3 | Volume | Airways | Gas test or body box
+%site abdo | Abdominal muscles {abdominal wall muscles, obliques} | 3 | Muscle | Chest or belly wall | Looking at the patient
+%site frc | Functional residual capacity {frc} | 4 | Volume | Whole lung | Gas test or body box
+%site peep | Positive end-expiratory pressure {peep, applied peep, extrinsic peep, cpap, continuous positive airway pressure} | 4 | Pressure | Alveoli | Ventilator readings
+%site auto | Auto-PEEP {intrinsic peep, dynamic hyperinflation} | 4 | Pressure | Alveoli | Ventilator readings
+%site box | Body plethysmography {body box, plethysmograph, whole body plethysmography, body plethysmograph} | 4 | Test | Whole lung | Gas test or body box
+%site tv | Tidal volume {vt} | 5 | Volume | Whole lung | Spirometer or flow meter
+%site dead | Anatomical dead space {anatomic dead space, dead space} | 5 | Volume | Airways | Gas test or body box
+%site flail | Flail chest {flail segment, stove-in chest} | 5 | Disorder | Chest or belly wall | Looking at the patient
+%site irv | Inspiratory reserve volume {irv} | 6 | Volume | Whole lung | Spirometer or flow meter
+%site neck | Accessory neck muscles {accessory muscles, scalenes, scalene muscles, sternocleidomastoid} | 6 | Muscle | Chest or belly wall | Looking at the patient
+%site hb | Hering-Breuer reflex {hering-breuer inflation reflex, inflation reflex, lung inflation reflex} | 6 | Reflex | Airways | Looking at the patient
+%site tlc | Total lung capacity {tlc} | 7 | Volume | Whole lung | Gas test or body box
+%site pef | Peak expiratory flow {peak flow, pef, pefr, peak expiratory flow rate} | 7 | Test | Airways | Spirometer or flow meter
+%site dlco | Diffusing capacity test {dlco, tlco, diffusing capacity for carbon monoxide, transfer factor, diffusion capacity, diffusing capacity} | 7 | Test | Alveoli | Gas test or body box
+%site psp | Spontaneous pneumothorax {primary spontaneous pneumothorax, secondary spontaneous pneumothorax} | 8 | Disorder | Pleural space | Chest film or CT
+%site tension | Tension pneumothorax | 8 | Disorder | Pleural space | Looking at the patient
+%site pie | Pulmonary interstitial emphysema {pie, interstitial emphysema} | 8 | Disorder | Tissue between alveoli | Chest film or CT
+
+@y_lungvol_frc | physio | pulm.normal | H | frc
+A healthy man of average size sits in an upright position.
+He has just ended a passive breath out, and his diaphragm and other respiratory muscles are at rest.
+About 3 liters of air are still in his lungs.
+The inward pull of his lungs now exactly equals the outward pull of his chest wall.
+It would be less if he lay flat, and a spirometer alone cannot measure it.
+> The relaxed chest settles where lung recoil and chest wall recoil balance. Lying down lowers this volume; emphysema raises it.
+~ W:Functional_residual_capacity M:D005652
+
+@y_lungvol_dead | physio | pulm.normal | H | dead
+A diver at the surface breathes through a snorkel and has to breathe deeper than usual.
+The tube has enlarged something that every healthy person has.
+It is normally about 150 mL, close to a third of each resting breath.
+A single breath of pure oxygen, followed by a nitrogen tracing, measures it.
+This air fills the passages from the nose to the terminal bronchioles and never meets blood.
+> Air in the conducting airways is moved but never exchanged. A snorkel lengthens those airways.
+~ W:Dead_space_(physiology) W:Nitrogen_washout O:anatomy-and-physiology-2e/22-3-the-process-of-breathing
+
+@y_lungvol_hb | physio | pulm.normal | L | hb
+In an anesthetized animal, the lungs are blown up and held stretched.
+Its efforts to breathe in become rare or stop for a while.
+Stretch receptors in the walls of the bronchi have fired.
+The vagus nerve carries the message to the brainstem, which shuts off inspiration.
+In adults this hardly matters at rest, only when breaths exceed about 1 liter, as in exercise.
+> Stretch receptors and the vagus end a very deep breath in. The response may help set breathing in newborns, but not in resting adults.
+~ W:Hering–Breuer_reflex W:Lung
+
+@y_lungvol_closing | physio | pulm.normal | H | closing
+A 74-year-old man has a lung test before an operation.
+He takes one breath of pure oxygen, then breathes out slowly while nitrogen is recorded.
+Near the end of the breath, flow from the lower parts of his lungs stops.
+His smallest airways have shut although he could still push out more air.
+This happens earlier in the breath with age, smoking and emphysema.
+> Small airways at the lung bases shut near the end of a full breath out. With age they shut at a higher volume, closer to that of quiet breathing.
+~ W:Closing_capacity W:Nitrogen_washout M:D003011
+
+@y_lungvol_tidal | physio | pulm.normal | H | tv
+A healthy woman who is 12 weeks pregnant feels that she breathes more than before.
+Her arterial carbon dioxide is low, and her blood is slightly alkaline.
+Progesterone has raised the air that she moves each minute by 40%.
+Her respiratory rate has not changed at all.
+So each single breath at rest must be larger, up from the usual 500 mL.
+> Air per minute is breath size times rate. Progesterone in pregnancy raises the size of each breath and leaves the rate alone.
+~ W:Maternal_physiological_changes_in_pregnancy W:Lung_volumes M:D013990 O:anatomy-and-physiology-2e/22-3-the-process-of-breathing
+
+@y_lungvol_erv | physio | pulm.normal | H | erv
+A volunteer breathes quietly into a spirometer.
+At the end of a normal breath out, he is asked to go on and push.
+His belly muscles and internal intercostals contract, and about 1.2 liters more come out.
+In late pregnancy this extra amount falls, because the uterus pushes the diaphragm up.
+Add the air that can never be blown out, and you have the functional residual capacity.
+> Beyond a quiet breath out, more air leaves only by muscle work. This extra air plus the residual volume is the functional residual capacity.
+~ M:D005105 M:D005652 O:anatomy-and-physiology-2e/22-3-the-process-of-breathing W:Lung_volumes W:Maternal_physiological_changes_in_pregnancy
+
+@y_lungvol_rv | path physio | pulm.obstruct | H | rv
+A 66-year-old man with emphysema has smoked for 45 years.
+Valves placed in the bronchi of his worst lobe make that lobe shrink.
+One of his lung measurements falls, and he can walk farther.
+No spirometer can record it directly; it needs gas dilution or a body box.
+It is the air still in his chest after he has blown out as hard and as long as he can.
+> What stays in after a maximal breath out is often raised in COPD. A spirometer sees only air that moves, so it misses this volume.
+~ W:Chronic_obstructive_pulmonary_disease W:Obstructive_lung_disease W:Lung_volumes M:D012115
+
+@y_lungvol_box | path physio | pulm.obstruct | H | box
+A 61-year-old man with COPD has large air spaces that hardly connect to his bronchi.
+Helium dilution gives a lung volume that looks too low for his film.
+He is sent for a different test and sits down in a sealed cabin.
+At the end of a normal breath out, a shutter closes his mouthpiece.
+He tries to breathe in against it, and pressure changes give the volume by Boyle's law.
+> Dilution tests see only gas spaces that the helium reaches. The sealed cabin counts trapped gas as well, so it suits obstructive disease.
+~ W:Plethysmograph M:D010993 W:Helium_dilution_technique W:Pulmonary_function_testing
+
+@y_lungvol_auto | path physio | pulm.obstruct | H | auto
+A 24-year-old woman with a severe asthma attack is on a ventilator.
+Her chest looks more and more expanded, and her blood pressure falls.
+Her narrow airways empty slowly, and each new breath starts before the last one is out.
+The machine is set to add no pressure between breaths.
+Even so, her alveoli are at 12 cm of water when each breath out ends.
+> Slow emptying plus an early next breath stacks air and leaves pressure in the alveoli. A slower rate gives more time to breathe out.
+~ W:Positive_end-expiratory_pressure W:Dynamic_hyperinflation
+
+@y_lungvol_pef | path physio | pulm.obstruct | H | pef
+A 12-year-old girl with asthma keeps a small tube with a pointer by her bed.
+She writes down one number a day in a chart.
+The number falls on days when her bronchi are tight and rises after albuterol.
+To get it, she fills her lungs completely and blows as hard and fast as she can.
+Only the greatest speed of the air counts, not how much comes out.
+> The highest speed of a blast from full lungs falls when airways narrow. It suits home checks in asthma better than a first diagnosis.
+~ W:Peak_expiratory_flow N:C41372 M:D010366 W:Asthma
+
+@y_lungvol_tlc_high | path physio | pulm.obstruct | H | tlc
+A 70-year-old man with emphysema breathes out for a long time.
+His chest is as deep as it is wide, and his diaphragm is flat on the film.
+His lungs have lost elastic tissue and stretch far too easily.
+The amount of air he can blow out is near normal, yet the volume in question is well above predicted.
+It is all the air that his chest holds at the end of the deepest breath in.
+> Emphysema weakens lung recoil, so the chest holds more when full. In restrictive disease the same volume falls.
+~ W:Obstructive_lung_disease W:Lung_compliance M:D014109 W:Chronic_obstructive_pulmonary_disease
+
+@y_lungvol_neck | anat path | pulm.obstruct | H | neck
+A 68-year-old woman with COPD is getting worse and cannot finish a sentence.
+Structures that do little while she breathes quietly now stand out with each breath in.
+They pull the first two ribs upward to make room for more air.
+Some of them arise from the transverse processes of the cervical vertebrae.
+Another one runs from the breastbone and collarbone up to the mastoid process.
+> The scalenes and the sternocleidomastoid join in when a bigger breath in is needed. Seeing them work at rest is a sign of respiratory distress.
+~ W:Scalene_muscles W:Sternocleidomastoid_muscle O:anatomy-and-physiology-2e/22-3-the-process-of-breathing W:Respiratory_examination
+
+@y_lungvol_tlc_low | path physio | pulm.restrict | H | tlc
+A 67-year-old man has been short of breath on stairs for two years.
+He has a dry cough, clubbed fingers and crackles like torn Velcro at both bases.
+His FEV1 and FVC are both low, but their ratio is 0.86.
+To prove restriction, the laboratory needs one more volume, which a spirometer cannot give.
+It is measured after the deepest breath in, and his is 60% of predicted.
+> A high ratio only suggests restriction. A low volume at full inspiration, 80% of predicted or less, is one definition of it.
+~ W:Restrictive_lung_disease W:Idiopathic_pulmonary_fibrosis M:D014109 W:Pulmonary_fibrosis W:Lung_volumes
+
+@y_lungvol_dlco | path pharm | pulm.restrict | H | dlco
+A 31-year-old man had bleomycin for testicular cancer and now has a dry cough.
+The drug can scar the walls between his alveoli and blood vessels.
+For one test, he empties his lungs and then fills them completely with a gas mixture.
+He holds his breath for 10 seconds while hemoglobin takes up a trace gas.
+Too much of that trace gas comes back out when he exhales.
+> Scarred alveolar walls slow the uptake of carbon monoxide. Bleomycin and amiodarone lower the result, and so does emphysema.
+~ W:Diffusing_capacity W:Diffusing_capacity_for_carbon_monoxide W:Bleomycin W:Spirometry
+
+@y_lungvol_rounded | path | pulm.restrict | L | rounded
+A 71-year-old man worked with asbestos insulation for 30 years.
+A chest film shows a mass at the edge of his lung, and he fears cancer.
+CT shows thick, scarred visceral pleura right next to the mass.
+The shrinking pleura has caught the outer lung and pulled it inward.
+The "tumor" is only airless lung.
+> Scarred, shrinking pleura can fold the lung beneath it into an airless ball that looks like a tumor. Asbestos is the usual cause.
+~ W:Atelectasis W:Asbestosis
+
+@y_lungvol_trap | path immuno | pulm.restrict | H | trap
+A 49-year-old woman keeps pigeons and has fever and cough hours after she cleans the loft.
+CT shows ground-glass areas and small, blurred nodules around the bronchioles.
+Her small airways are inflamed as well as her alveoli.
+A second scan is taken after she has breathed out fully.
+Most of the lung turns denser and whiter, but some patches stay as dark as before.
+> Lung that cannot empty stays dark on an expiratory CT. In hypersensitivity pneumonitis this shows that the bronchioles are involved too.
+~ W:Hypersensitivity_pneumonitis W:Air_trapping W:High-resolution_computed_tomography N:C124042
+
+@y_lungvol_lam | path gen | pulm.restrict | L | psp
+A 34-year-old woman who never smoked has been short of breath on exertion for a year.
+CT shows many thin-walled cysts throughout both lungs.
+She also has a fatty tumor in one kidney, and her abnormal cells have lost TSC2.
+Now she has sudden sharp pain on one side of the chest without any injury.
+A film shows a rim of air outside the lung; her blood pressure is normal.
+> Lymphangioleiomyomatosis fills the lungs with cysts, and nearly half of patients first come with this leak of air into the pleural space.
+~ W:Lymphangioleiomyomatosis W:Pneumothorax H:ORPHA:538
+
+@y_lungvol_psp | path | pulm.chest | H | psp
+A tall 20-year-old man who smokes was sitting at his desk.
+He felt a sudden sharp pain on the left side and became slightly breathless.
+Breath sounds are faint on the left, and the chest sounds hollow when tapped.
+His blood pressure is normal, and his trachea is in the middle.
+CT shows small air blisters under the pleura at the top of a partly shrunken lung.
+> Small blebs under the pleura are found in most young patients with this. No injury and no known lung disease are needed.
+~ W:Pneumothorax
+
+@y_lungvol_tension | path | pulm.chest | H | tension
+A 29-year-old man is brought in after a stab wound to the right chest.
+He fights for breath, and his pulse is 135.
+Breath sounds are gone on the right, and tapping gives a booming note.
+His trachea is pushed to the left, and his blood pressure is 70/40.
+Each breath lets more air into the pleural space, and none gets out.
+> A one-way valve pumps air into the pleural space until blood can no longer return to the heart. That is obstructive shock.
+~ W:Pneumothorax W:Pleural_disease W:Obstructive_shock
+
+@y_lungvol_compress | path | pulm.chest | H | compress
+A 77-year-old woman with heart failure has become more breathless over two weeks.
+The base of her right chest is dull to percussion, with faint breath sounds.
+Just above the dull area, breathing sounds harsh and bronchial.
+Her film shows a large collection of fluid around the lung.
+Her bronchi are all open, but the lower lobe is squeezed flat and holds no air.
+> Fluid, blood or air in the pleural space can press the lung flat even when every bronchus is open.
+~ W:Atelectasis W:Pleural_effusion M:D001261
+
+@y_lungvol_resorb | path | pulm.chest | H | resorb
+A 2-year-old boy choked on a peanut yesterday and now breathes fast.
+Breath sounds are missing over one lobe.
+The nut fits its bronchus so tightly that nothing gets past it.
+He has been given oxygen, and blood keeps taking up the gas behind the plug.
+On the film, that lobe is small and white, and the windpipe leans toward it.
+> Behind a complete block, blood takes up the gas and the lobe shrinks. Oxygen speeds this up, because it leaves faster than nitrogen.
+~ W:Atelectasis M:D001261 W:Foreign_body_aspiration
+
+@y_lungvol_flail | path anat | pulm.chest | H | flail
+A 58-year-old driver hit the steering wheel and has severe pain when he breathes.
+He takes small, fast breaths, and his oxygen saturation is falling.
+A film shows ribs 4 to 7 on the left, each broken in two places.
+The lung under the injury is bruised as well.
+With each breath in, the broken piece sinks while the ribs around it rise.
+> Several ribs broken in several places free a piece of the chest wall. It moves against the rest, and a bruised lung often lies beneath it.
+~ M:D005409 W:Pulmonary_contusion W:Rib_fracture
+
+@y_lungvol_rds | path biochem | pulm.birth | H | rds
+A boy is born at 28 weeks to a mother with diabetes.
+Within an hour he breathes 80 times a minute, grunts and flares his nostrils.
+His film shows small lungs like ground glass, with dark bronchi standing out.
+His type II pneumocytes make too little of a lipid mixture that lowers surface tension.
+Waxy pink layers line alveoli that fall shut each time he breathes out.
+> Without surfactant, surface tension shuts the alveoli at the end of each breath. Insulin in babies of diabetic mothers holds surfactant back.
+~ W:Infant_respiratory_distress_syndrome M:D006819 N:C13273 M:D012127
+
+@y_lungvol_pie | path | pulm.birth | L | pie
+A premature infant of 900 g has severe respiratory distress syndrome.
+She is in intensive care and needs mechanical ventilation.
+On the third day she suddenly needs more support.
+Her chest X-ray shows thin dark lines through the lungs, like salt and pepper.
+Alveoli and terminal bronchioles have ruptured, and air now lies in the sheaths around the vessels and in the septa.
+> High ventilator pressures can tear immature alveoli. The gas then tracks through the supporting tissue of the lung.
+~ W:Pulmonary_interstitial_emphysema N:C34571 D:10030
+
+@y_lungvol_fluid | physio path | pulm.birth | H | fluid
+A girl is delivered by planned cesarean at 39 weeks and looks well at first.
+Two hours later she breathes fast, and a film shows large lungs and flat diaphragms.
+All signs are gone after two days.
+The lungs make it before birth, and labor gets them ready to absorb it.
+After the first breath, sodium channels should pull it quickly out of the air spaces.
+> The lungs secrete this before birth. Catecholamines help open the sodium channels that absorb it, and birth by cesarean can delay this.
+~ W:Transient_tachypnea_of_the_newborn M:D059245 W:Lung N:C101037
+
+@y_lungvol_peep | physio | pulm.birth | H | peep
+A baby born at 29 weeks grunts, and his ribs draw in with each breath.
+He breathes on his own, with soft prongs in his nostrils.
+The device keeps pushing gently, even while he breathes out.
+His alveoli stay open between breaths, so the next one takes less effort.
+The volume left in his lungs after each quiet breath rises, but too much could cut venous return.
+> Pressure kept up while the baby breathes out stops the alveoli from shutting. It raises the functional residual capacity.
+~ W:Positive_end-expiratory_pressure W:Positive_airway_pressure W:Continuous_positive_airway_pressure W:Infant_respiratory_distress_syndrome
