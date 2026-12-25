@@ -1,0 +1,271 @@
+%map germdepth | How deep does it go? | Depth | Agent | Way in | One treatment
+%levels Hair | Epidermis | Lining of mouth or vagina | Upper dermis | Under the skin | Lymph vessels | Intestine | Lung | Red blood cells | Liver and spleen | Brain and its lining
+%site capitis | Tinea capitis {scalp ringworm, ringworm of the scalp} | 1 | Fungus | Contact | Griseofulvin
+%site headlice | Head lice {head louse, pediculosis capitis, head lice infestation, lice} | 1 | Mite or insect | Contact | Permethrin
+%site versicolor | Tinea versicolor {pityriasis versicolor, malassezia} | 2 | Fungus | Lives on us already | Azole
+%site scabies | Scabies {sarcoptes scabiei, norwegian scabies, crusted scabies} | 2 | Mite or insect | Contact | Permethrin
+%site creeping | Cutaneous larva migrans {creeping eruption, clm} | 2 | Worm | Bores through skin | Albendazole
+%site thrush | Oral thrush {thrush, oral candidiasis} | 3 | Fungus | Lives on us already | Azole
+%site trich | Trichomoniasis {trich, trichomonas vaginalis, trichomonas} | 3 | Protozoan | Contact | Antibiotic
+%site erysip | Erysipelas {st. anthony's fire} | 4 | Bacterium | Break in the skin | Antibiotic
+%site sporo | Sporotrichosis {rose gardener's disease, sporothrix, sporothrix schenckii} | 5 | Fungus | Break in the skin | Azole
+%site chromo | Chromoblastomycosis {chromomycosis} | 5 | Fungus | Break in the skin | Azole
+%site oncho | Onchocerciasis {river blindness, onchocerca volvulus} | 5 | Worm | Insect or tick bite | Ivermectin
+%site filaria | Lymphatic filariasis {elephantiasis, wuchereria bancrofti} | 6 | Worm | Insect or tick bite | Albendazole
+%site hookworm | Hookworm infection {hookworm, ancylostomiasis, necatoriasis} | 7 | Worm | Bores through skin | Albendazole
+%site strongy | Strongyloidiasis {strongyloides, strongyloides stercoralis} | 7 | Worm | Bores through skin | Ivermectin
+%site histo | Histoplasmosis {histoplasma, histoplasma capsulatum} | 8 | Fungus | Breathed in | Azole
+%site blasto | Blastomycosis {blastomyces, blastomyces dermatitidis} | 8 | Fungus | Breathed in | Azole
+%site cocci | Coccidioidomycosis {valley fever, coccidioides} | 8 | Fungus | Breathed in | Azole
+%site pcp | Pneumocystis pneumonia {pcp, pjp, pneumocystis, pneumocystis jirovecii} | 8 | Fungus | Breathed in | Antibiotic
+%site ball | Aspergilloma {fungus ball, fungal ball} | 8 | Fungus | Breathed in | Surgery
+%site abpa | Allergic bronchopulmonary aspergillosis {abpa} | 8 | Fungus | Breathed in | Steroid
+%site babesia | Babesiosis {babesia, babesia microti} | 9 | Protozoan | Insect or tick bite | Antibiotic
+%site kala | Visceral leishmaniasis {kala-azar, leishmania donovani} | 10 | Protozoan | Insect or tick bite | Amphotericin B
+%site crypto | Cryptococcal meningitis {cryptococcus, cryptococcus neoformans, cryptococcosis} | 11 | Fungus | Breathed in | Amphotericin B
+%site neurocyst | Neurocysticercosis {cysticercosis} | 11 | Worm | Swallowed | Albendazole
+%site mucor | Rhinocerebral mucormycosis {mucormycosis, zygomycosis, rhizopus} | 11 | Fungus | Breathed in | Amphotericin B
+%site naegleria | Naegleriasis {primary amebic meningoencephalitis, primary amoebic meningoencephalitis, naegleria, naegleria fowleri, pam} | 11 | Protozoan | Water up the nose | Amphotericin B
+
+@y_germdepth_capitis | micro path | multi.fungi | H | capitis
+A 6-year-old boy has an itchy, flaky patch above his ear.
+Dandruff shampoo has done nothing for him.
+Inside the patch are small black dots where shafts have snapped off.
+Potassium hydroxide shows spores packed inside a plucked shaft.
+A cream cannot reach the fungus, so he swallows griseofulvin, which blocks fungal microtubules.
+> Trichophyton and Microsporum invade the hair shaft itself. That is why the cure must come by mouth and not from a cream.
+~ W:Tinea_capitis D:4337 O:microbiology/21-4-mycoses-of-the-skin
+
+@y_germdepth_lice | micro | skin.infect | H | headlice
+A 7-year-old girl has scratched behind her ears and at the nape for weeks.
+Two of her friends at school scratch as well.
+She washes daily, and that makes no difference.
+Tiny white specks sit near the base of the shafts and do not brush off like dandruff.
+A fine comb brings out a live insect that feeds on blood and clings with its claws.
+> The insect glues its eggs (nits) to the hair and lives on the scalp's blood. It crawls from child to child; it cannot jump.
+~ W:Head_lice_infestation W:Head_louse
+
+@y_germdepth_versicolor | micro path | multi.fungi | H | versicolor
+A young adult in a hot, humid town has patches on his trunk that recur each summer.
+They cause no symptoms, but tanning makes them contrast more with the skin around them.
+Light scraping lifts a fine, ash-like scale.
+Under a Wood lamp the spots glow copper-orange.
+The scale holds clusters of round yeasts among short filaments.
+> Malassezia is a skin yeast that feeds on oil. Its azelaic acid bleaches the skin a little, so the spots stand out against a tan.
+~ W:Tinea_versicolor M:D014010 W:Malassezia
+
+@y_germdepth_scabies | micro immuno | skin.infect | L | scabies
+A 44-year-old man with untreated HIV has thick, scaly plaques on his hands and elbows.
+They itch only slightly.
+Three nurses who cared for him have now begun to itch at night.
+On their finger webs and wrists are short, thin, winding lines.
+A flake of his plaque swarms with live mites and their eggs.
+> A healthy host carries 10 to 15 mites and itches badly. With weak immunity there may be millions of mites, thick crusts, and little itch.
+~ W:Scabies N:C34855 W:Sarcoptes_scabiei
+
+@y_germdepth_creeping | micro path | skin.infect | H | creeping
+A 28-year-old woman comes home from a beach holiday with a very itchy foot.
+She walked without shoes on sand where stray dogs roam.
+A thin red line winds across her sole, and it is longer than yesterday.
+The animal parasite that makes it is lost in a human and can go no deeper.
+It lacks the collagenase needed to cross the basement membrane.
+> Dog and cat hookworm larvae cannot finish their journey in us. They wander in the epidermis, and the rash usually heals within weeks to months.
+~ W:Cutaneous_larva_migrans W:Hookworm_infection
+
+@y_germdepth_thrush | micro path | multi.fungi | H | thrush
+A 35-year-old woman with asthma complains of a sore tongue.
+She sprays a corticosteroid into her airways twice a day.
+White patches like cottage cheese lie on her tongue and cheeks.
+They wipe away easily and leave a red surface that bleeds a little.
+A smear shows gram-positive yeasts and hyphae.
+> Candida lives in about half of all healthy mouths. Steroids, antibiotics, or weak T cells let it overgrow. The rarer hyperplastic form does not wipe off.
+~ W:Oral_candidiasis D:14262 N:C28137
+
+@y_germdepth_trich | micro | multi.parasite | H | trich
+A 24-year-old woman has itching and burning when she urinates.
+Her boyfriend feels perfectly well.
+Her discharge is yellow-green, frothy, and foul-smelling.
+A wet mount shows pear-shaped cells with flagella that swim about.
+The organism never forms a cyst; metronidazole is given to her and to him.
+> With no cyst stage, this flagellate depends on sexual contact to spread. Men seldom have symptoms, so partners are treated too.
+~ W:Trichomoniasis W:Trichomonas_vaginalis O:microbiology/23-6-protozoan-infections-of-the-urogenital-system
+
+@y_germdepth_erysip | micro path | skin.infect | H | erysip
+A 70-year-old woman suddenly has fever, chills, and a sore cheek.
+She scratched an insect bite there two days ago.
+The skin is bright red, hot, and firm like orange peel.
+The patch stands up from the skin, and its edge is so sharp that you could trace it with a pen.
+Streptococcus pyogenes is the usual cause; the fat underneath is spared.
+> Erysipelas stays in the upper dermis and its lymphatics, so the edge is raised and sharp. Cellulitis reaches the fat, and its border is blurred.
+~ W:Erysipelas W:Skin_infection M:D004886
+
+@y_germdepth_sporo1 | micro path | multi.fungi | H | sporo
+A 52-year-old man has had a painless bump on his finger for three weeks.
+It has now broken down into a small ulcer.
+He remembers pricking that finger while he pruned his bushes.
+New firm bumps have come up one after another along the lymph channels of his forearm.
+Bacterial cultures stay sterile, and itraconazole heals him.
+> A thorn plants Sporothrix in the skin, and nodules then follow the lymph vessels up the arm. Itraconazole is the drug of choice.
+~ W:Sporotrichosis O:microbiology/21-4-mycoses-of-the-skin M:D013174
+
+@y_germdepth_sporo2 | micro | multi.fungi | L | sporo
+A 31-year-old veterinarian has an ulcer on the back of her hand.
+Last month she was scratched by a stray cat with draining sores on its nose.
+The laboratory grows a mold from her pus at room temperature.
+At body temperature the same organism turns into a yeast.
+Those yeast cells are long and shaped like a cigar.
+> Sporothrix is dimorphic: a mold on plants, a cigar-shaped yeast in tissue. Sick cats carry many yeasts in their sores and can pass them on.
+~ W:Sporothrix_schenckii W:Sporotrichosis
+
+@y_germdepth_chromo | micro path | multi.fungi | L | chromo
+A 45-year-old farmworker from the rural tropics has a growth on his foot.
+It is painless and has spread slowly for six years.
+He usually works barefoot and has had many splinters.
+The growth is warty and looks like cauliflower.
+A scraping shows round, thick-walled, dark cells that look like copper pennies.
+> Pigmented soil fungi such as Fonsecaea enter with a splinter. The copper-penny cells (sclerotic or Medlar bodies) prove the diagnosis.
+~ W:Chromoblastomycosis M:D002862 D:1562
+
+@y_germdepth_oncho | micro path | multi.parasite | H | oncho
+A 40-year-old farmer in West Africa has itched all over for years.
+The skin of his legs is thin and wrinkled like a lizard's, with pale patches on the shins.
+Firm lumps have formed on his body, and his corneas are turning cloudy.
+Black flies bite him daily beside a fast stream.
+A lump taken out holds adult worms; ivermectin kills only their larvae.
+> Adults sit safely in nodules. The harm comes when microfilariae die in the skin and cornea and set free their Wolbachia bacteria.
+~ W:Onchocerciasis D:11678 M:D009855 W:Onchocerca_volvulus
+
+@y_germdepth_filaria | micro path | multi.parasite | H | filaria
+A 38-year-old man from coastal India has one leg that has swollen for years.
+The skin over it is now thick and rough, and his scrotum is full of fluid.
+Mosquitoes bit him nearly every night of his childhood.
+Blood taken at noon shows nothing unusual.
+Blood taken at midnight shows tiny moving worms.
+> Adult Wuchereria worms block lymph flow. Their microfilariae enter the blood at night, so the smear must be drawn at night.
+~ W:Lymphatic_filariasis H:ORPHA:2035 N:C128360 W:Wuchereria_bancrofti
+
+@y_germdepth_hookworm | micro path | multi.parasite | H | hookworm
+A 10-year-old girl from a poor farming village is pale and tired.
+She eats enough, yet she grows slowly.
+Her red cells are small, and her ferritin is very low.
+She has never owned shoes, and her stool contains many worm eggs.
+The worms hold on to the mucosa with teeth or cutting plates and drink her blood.
+> Necator and Ancylostoma cause iron-deficiency anemia by drinking blood from the gut wall. They get in through bare feet.
+~ W:Hookworm_infection O:microbiology/24-6-helminthic-infections-of-the-gastrointestinal-tract W:Iron-deficiency_anemia
+
+@y_germdepth_strongy | micro immuno | multi.parasite | H | strongy
+A 66-year-old man left a tropical village 30 years ago and never went back.
+Now and then he has had belly pain and a fast-moving itchy streak near his buttocks.
+He receives high-dose corticosteroids and falls into septic shock from Escherichia coli.
+His stool contains many larvae.
+This worm can complete its whole life cycle inside one person, over and over.
+> Autoinfection keeps Strongyloides alive for decades. Steroids unleash it: larvae cross the bowel wall and carry gut bacteria into the blood.
+~ W:Strongyloidiasis W:Strongyloides_stercoralis W:Cutaneous_larva_migrans
+
+@y_germdepth_histo | micro path | multi.fungi | H | histo
+A 34-year-old man in Ohio has had a cough, fever, and headache for a week.
+Two weeks ago he explored a cave full of bats.
+When this heals, it can leave calcified spots that look like old tuberculosis.
+The fungus is a mold in the soil and a yeast at body temperature.
+In a biopsy, clusters of tiny budding yeasts crowd the inside of macrophages.
+> Histoplasma lives in soil with bird or bat droppings around the Ohio and Mississippi Rivers. It survives and multiplies within macrophages.
+~ W:Histoplasmosis W:Histoplasma_capsulatum O:microbiology/22-4-respiratory-mycoses
+
+@y_germdepth_blasto | micro path | multi.fungi | H | blasto
+A 50-year-old hunter who lives near the Great Lakes has coughed for two months.
+Two courses of antibacterial drugs for pneumonia have failed.
+He often cuts up rotting logs beside a lake.
+A crusted, wart-like plaque with small pustules at its margin has appeared on his face.
+Sputum shows large yeasts, each with a single bud on a wide base.
+> Blastomyces: large yeast with broad-based budding, found near the Great Lakes and rivers. It can spread from the lung to skin and bone.
+~ W:Blastomycosis O:microbiology/22-4-respiratory-mycoses
+
+@y_germdepth_cocci | micro path | multi.fungi | H | cocci
+A 29-year-old construction worker in Arizona has a fever and a cough.
+A dust storm swept over his building site two weeks ago.
+His knees ache, and tender red nodules cover his shins.
+In soil the fungus is a mold that breaks up into light, barrel-shaped spores.
+In his tissue it forms large round sacs filled with endospores.
+> Coccidioides is not a yeast in tissue; it forms spherules full of endospores. Fever, joint pain, and erythema nodosum are the classic triad.
+~ W:Coccidioidomycosis O:microbiology/22-4-respiratory-mycoses W:Erythema_nodosum
+
+@y_germdepth_pcp | micro path | multi.fungi | H | pcp
+A 36-year-old man has had a dry cough and fever for three weeks.
+He is short of breath, and his oxygen is much lower than he looks.
+His CD4 count is 90 per microliter, and he takes no medicines.
+The film shows hazy shadows through both sides; lactate dehydrogenase is high.
+Silver stain of lavage fluid shows cysts like crushed ping-pong balls.
+> The fungus that causes this pneumonia strikes people with HIV mostly below 200 CD4 cells. Trimethoprim-sulfamethoxazole both treats and prevents it.
+~ W:Pneumocystis_pneumonia W:Pneumocystis_jirovecii O:microbiology/22-4-respiratory-mycoses
+
+@y_germdepth_ball | micro path | multi.fungi | H | ball
+A 61-year-old man coughs up blood now and then but feels well otherwise.
+He was cured of tuberculosis long ago, and it left a cavity.
+He has no fever and no weight loss.
+In that old cavity a round shadow has appeared on the chest film.
+The shadow is a clump of mold, mucus, and dead tissue that flops about in its hole.
+> Aspergillus settles in an old cavity, where immune cells cannot reach it. The danger is bleeding; surgery is for severe cases.
+~ W:Aspergilloma W:Aspergillosis O:microbiology/22-4-respiratory-mycoses
+
+@y_germdepth_abpa | micro immuno | multi.fungi | H | abpa
+A 27-year-old woman has asthma that no longer responds to her inhalers.
+She coughs up brown plugs of mucus.
+Her eosinophil count and total IgE are very high.
+CT shows widened airways, and a skin prick with a mold extract raises a wheal at once.
+Prednisone calms her immune reaction to the mold.
+> In asthma or cystic fibrosis, Aspergillus in the mucus sets off type I and III reactions. Repeated attacks end in bronchiectasis.
+~ W:Allergic_bronchopulmonary_aspergillosis N:C84547 H:ORPHA:1164 W:Skin_allergy_test
+
+@y_germdepth_babesia | micro path | multi.parasite | H | babesia
+A man from the northeastern United States has fever, chills, and sweats in warm weather.
+His spleen was removed years ago, and he has never been to the tropics.
+He has hemolytic anemia, and his platelets are low.
+The tick that bit him can also carry Lyme disease.
+A Giemsa smear shows parasites joined in fours like a Maltese cross.
+> Babesia looks like malaria but comes from an Ixodes tick and has no liver stage. It can be severe in people without a spleen.
+~ W:Babesiosis M:D001404 D:9643 H:ORPHA:108
+
+@y_germdepth_kala | micro path | multi.parasite | H | kala
+A 22-year-old man from India has had fever for four months.
+He has lost a lot of weight.
+His belly bulges on the left, and red cells, white cells, and platelets are all low.
+A sand fly brought the organism, which swims with a flagellum in the fly but cannot move in him.
+Bone marrow macrophages are packed with small oval bodies.
+> Amastigotes of Leishmania donovani multiply in macrophages of spleen, liver, and marrow. Liposomal amphotericin B is the choice in India.
+~ W:Visceral_leishmaniasis O:microbiology/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems W:Leishmaniasis W:Leishmania
+
+@y_germdepth_crypto | micro path | multi.fungi | H | crypto
+A 39-year-old man with AIDS has had a headache that grew worse over three weeks.
+Light hurts his eyes, and he has become confused.
+The germ is common in soil and pigeon droppings and first settled in his lungs.
+Ink added to his spinal fluid leaves a clear halo around each round yeast.
+He receives amphotericin B together with flucytosine.
+> The halo is the thick polysaccharide capsule, which keeps the ink out. A test for the capsule antigen is more sensitive than India ink.
+~ W:Cryptococcosis W:Cryptococcus_neoformans N:C174113
+
+@y_germdepth_neurocyst | micro path | multi.parasite | H | neurocyst
+A 33-year-old man from rural Guatemala has his first seizure.
+He has no fever, and he has not eaten pork for years.
+His mother, who cooks for him, was found to carry a tapeworm.
+He swallowed eggs that she passed, not larvae in meat.
+CT shows several small fluid-filled sacs in his cortex.
+> Eating undercooked pork cysts gives an intestinal tapeworm. Swallowing Taenia solium eggs gives cysts in tissue, worst of all in the brain.
+~ W:Neurocysticercosis W:Cysticercosis W:Taenia_solium M:D020019
+
+@y_germdepth_mucor | micro path | multi.fungi | H | mucor
+A 48-year-old woman with type 1 diabetes has facial pain and a blocked nose.
+Her glucose is 540 mg/dL, and her blood is acidic with ketones.
+By evening one eye bulges, and a black patch covers her palate.
+The black tissue is dead because hyphae have grown into its blood vessels.
+These hyphae are wide ribbons with hardly any septa, and they branch at right angles.
+> Ketoacidosis opens the door to Rhizopus and Mucor. They clot vessels and kill tissue from the sinuses to the brain. Aspergillus has septa and 45-degree branches.
+~ W:Mucormycosis O:microbiology/22-4-respiratory-mycoses D:8485 W:Aspergillosis W:Diabetic_ketoacidosis
+
+@y_germdepth_naegleria | micro anat | multi.parasite | H | naegleria
+A healthy 13-year-old boy has a headache, fever, and a stiff neck.
+Food has smelled and tasted odd to him since yesterday.
+Five days ago he dived into a warm lake.
+Spinal fluid grows no bacteria, and he is in a coma two days later.
+The organism crept along the olfactory nerve through the cribriform plate.
+> Naegleria fowleri lives in warm fresh water and enters through the nose, not by swallowing. Most patients die within two weeks of the first symptom.
+~ W:Naegleriasis W:Naegleria_fowleri O:microbiology/26-4-fungal-and-parasitic-diseases-of-the-nervous-system
