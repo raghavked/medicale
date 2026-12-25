@@ -660,6 +660,29 @@
 "i":"fwo7f"
 },
 {
+"n":"Breath-holding spell",
+"al":[
+"breath-holding spells",
+"cyanotic breath-holding spell",
+"pallid breath-holding spell"
+],
+"k":"dx",
+"d":[
+"behav",
+"physio"
+],
+"y":"L",
+"u":[
+"dev.child",
+"neuro.fits"
+],
+"c":[
+"W:Breath-holding_spell",
+"N:C121558"
+],
+"i":"uhp5m"
+},
+{
 "n":"DTaP vaccine",
 "al":[
 "dtap",
@@ -6917,6 +6940,29 @@
 "i":"4qjjx"
 },
 {
+"n":"Opportunistic infection",
+"al":[
+"opportunistic infections"
+],
+"k":"idea",
+"d":[
+"micro",
+"immuno"
+],
+"y":"H",
+"u":[
+"imm.deficiency",
+"imm.hiv",
+"multi.fungi"
+],
+"c":[
+"W:Opportunistic_infection",
+"M:D009894",
+"N:C3289"
+],
+"i":"cs6uj"
+},
+{
 "n":"AIDS",
 "al":[
 "acquired immunodeficiency syndrome",
@@ -11499,6 +11545,27 @@
 "O:anatomy-and-physiology-2e/18-3-erythrocytes"
 ],
 "i":"ppx96"
+},
+{
+"n":"Hemostasis",
+"al":[
+"haemostasis"
+],
+"k":"idea",
+"d":[
+"physio"
+],
+"y":"H",
+"u":[
+"heme.normal",
+"heme.clot"
+],
+"c":[
+"W:Hemostasis",
+"M:D006487",
+"N:C50581"
+],
+"i":"09pbp"
 },
 {
 "n":"Malaria",
@@ -17905,6 +17972,49 @@
 "i":"5kf89"
 },
 {
+"n":"Hallucination",
+"al":[
+"hallucinations"
+],
+"k":"sign",
+"d":[
+"behav"
+],
+"y":"H",
+"u":[
+"psych.psychosis",
+"neuro.degen",
+"psych.substance"
+],
+"c":[
+"W:Hallucination",
+"M:D006212",
+"N:C37961"
+],
+"i":"kg3dy"
+},
+{
+"n":"Illusion",
+"al":[
+"illusions",
+"sensory illusion"
+],
+"k":"sign",
+"d":[
+"behav"
+],
+"y":"H",
+"u":[
+"psych.psychosis"
+],
+"c":[
+"W:Illusion",
+"M:D007088",
+"N:C34722"
+],
+"i":"rp1hq"
+},
+{
 "n":"Panic disorder",
 "al":[],
 "k":"dx",
@@ -18804,6 +18914,27 @@
 "W:Major_depressive_disorder"
 ],
 "i":"fbvf8"
+},
+{
+"n":"Electroconvulsive therapy",
+"al":[
+"ect",
+"electroshock therapy"
+],
+"k":"idea",
+"d":[
+"behav"
+],
+"y":"H",
+"u":[
+"psych.mood",
+"psych.psychosis"
+],
+"c":[
+"W:Electroconvulsive_therapy",
+"N:C93303"
+],
+"i":"o3n8o"
 },
 {
 "n":"Conversion disorder",
@@ -21420,6 +21551,49 @@
 ],
 "c":[],
 "i":"m100u"
+},
+{
+"n":"Transtheoretical model",
+"al":[
+"stages of change",
+"stages of change model",
+"transtheoretical model of change"
+],
+"k":"idea",
+"d":[
+"behav"
+],
+"y":"H",
+"u":[
+"psych.mind",
+"psych.substance",
+"social.talk"
+],
+"c":[
+"W:Transtheoretical_model"
+],
+"i":"mwlsw"
+},
+{
+"n":"Mental status examination",
+"al":[
+"mental status exam",
+"mse"
+],
+"k":"idea",
+"d":[
+"behav"
+],
+"y":"H",
+"u":[
+"psych.mind",
+"neuro.degen",
+"psych.psychosis"
+],
+"c":[
+"W:Mental_status_examination"
+],
+"i":"1lq7f"
 },
 {
 "n":"Gender dysphoria",
@@ -34601,6 +34775,30 @@
 ],
 "c":[],
 "i":"fqsiw"
+},
+{
+"n":"Nightmare disorder",
+"al":[
+"nightmare",
+"nightmares",
+"dream anxiety disorder"
+],
+"k":"dx",
+"d":[
+"behav",
+"physio"
+],
+"y":"H",
+"u":[
+"neuro.fits",
+"dev.child",
+"psych.anxiety"
+],
+"c":[
+"W:Nightmare_disorder",
+"N:C95076"
+],
+"i":"0lf0u"
 },
 {
 "n":"Epidural hematoma",
@@ -92807,6 +93005,29 @@
 "i":"e0lgn"
 },
 {
+"n":"Vertical transmission",
+"al":[
+"mother-to-child transmission",
+"perinatal transmission"
+],
+"k":"idea",
+"d":[
+"micro"
+],
+"y":"H",
+"u":[
+"ob.newborn",
+"multi.virus",
+"stats.epi",
+"imm.hiv"
+],
+"c":[
+"W:Vertically_transmitted_infection",
+"M:D018445"
+],
+"i":"0opzt"
+},
+{
 "n":"Meconium",
 "al":[
 "first stool"
@@ -147211,6 +147432,104 @@
 "i":"m6loh"
 },
 {
+"n":"Publication bias",
+"al":[
+"file-drawer effect",
+"file drawer problem"
+],
+"k":"idea",
+"d":[
+"stats"
+],
+"y":"H",
+"u":[
+"stats.infer",
+"stats.design"
+],
+"c":[
+"W:Publication_bias",
+"M:D017594"
+],
+"i":"x975a"
+},
+{
+"n":"Nonresponse bias",
+"al":[
+"non-response bias",
+"participation bias",
+"nonresponder bias"
+],
+"k":"idea",
+"d":[
+"stats"
+],
+"y":"H",
+"u":[
+"stats.infer",
+"stats.design"
+],
+"c":[
+"W:Participation_bias"
+],
+"i":"pbcb4"
+},
+{
+"n":"Hindsight bias",
+"al":[],
+"k":"idea",
+"d":[
+"stats",
+"behav"
+],
+"y":"L",
+"u":[
+"stats.infer",
+"social.safety"
+],
+"c":[
+"W:Hindsight_bias"
+],
+"i":"agk3u"
+},
+{
+"n":"Histogram",
+"al":[
+"histograms"
+],
+"k":"idea",
+"d":[
+"stats"
+],
+"y":"L",
+"u":[
+"stats.infer"
+],
+"c":[
+"W:Histogram",
+"N:C71615"
+],
+"i":"stz1d"
+},
+{
+"n":"Range",
+"al":[
+"statistical range",
+"sample range"
+],
+"k":"idea",
+"d":[
+"stats"
+],
+"y":"L",
+"u":[
+"stats.infer"
+],
+"c":[
+"W:Range_(statistics)"
+],
+"i":"lrl5e"
+},
+{
 "n":"Institutional review board",
 "al":[
 "irb",
@@ -149648,6 +149967,27 @@
 "i":"igwfh"
 },
 {
+"n":"Organ donation",
+"al":[
+"organ donor",
+"organ donors",
+"organ and tissue donation"
+],
+"k":"idea",
+"d":[
+"behav"
+],
+"y":"H",
+"u":[
+"social.ethics"
+],
+"c":[
+"W:Organ_donation",
+"M:D014019"
+],
+"i":"d8vg4"
+},
+{
 "n":"Root cause analysis",
 "al":[
 "rca"
@@ -150822,5 +151162,44 @@
 ],
 "c":[],
 "i":"1bq39"
+},
+{
+"n":"Pay for performance",
+"al":[
+"p4p",
+"value-based purchasing"
+],
+"k":"idea",
+"d":[
+"behav"
+],
+"y":"H",
+"u":[
+"social.safety"
+],
+"c":[
+"W:Pay_for_performance_(healthcare)",
+"M:D012052"
+],
+"i":"jcw98"
+},
+{
+"n":"Health equity",
+"al":[],
+"k":"idea",
+"d":[
+"behav"
+],
+"y":"L",
+"u":[
+"social.safety",
+"stats.epi",
+"social.ethics"
+],
+"c":[
+"W:Health_equity",
+"M:D000069576"
+],
+"i":"rtk4q"
 }
 ]
