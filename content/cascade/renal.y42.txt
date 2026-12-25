@@ -38,7 +38,7 @@ Ordinary antibiotics bring no relief
 > Think of tuberculosis when urine holds white cells but routine culture grows nothing (sterile pyuria). Sexually transmitted infections such as gonorrhea often cause the same finding.
 ~ W:Urogenital_tuberculosis W:Tuberculosis D:9733 W:Pyuria
 
-@cy42_haematobium | micro path | renal.infect | H | Schistosoma haematobium leads to bladder cancer
+@cy42_haematobium | micro path | renal.infect renal.tumor | H | Schistosoma haematobium leads to bladder cancer
 Paired worms settle in the veins around the bladder
 Eggs become stuck in the bladder wall
 Their antigens provoke granulomas
@@ -68,7 +68,7 @@ A soft yellow plaque appears on the mucosa
 > The mineral-coated leftovers are Michaelis-Gutmann bodies, round basophilic inclusions in foamy macrophages. They mark malakoplakia, a failure to finish off swallowed bacteria.
 ~ W:Malakoplakia
 
-@cy42_gonococcal | micro path | renal.infect | H | Gonococcal urethritis, from contact to diagnosis
+@cy42_gonococcal | micro path | renal.infect male.infect | H | Gonococcal urethritis, from contact to diagnosis
 Pili fix the gonococci to the urethral mucosa
 The bacteria pass through the epithelial cells
 They land in the submucosa
@@ -78,7 +78,7 @@ A Gram stain shows diplococci inside white cells
 > In a man, gram-negative diplococci inside neutrophils in urethral pus settle the diagnosis. White cells without diplococci point to nongonococcal urethritis, most often from Chlamydia trachomatis.
 ~ W:Neisseria_gonorrhoeae W:Gonorrhea O:microbiology/23-3-bacterial-infections-of-the-reproductive-system W:Urethritis
 
-@cy42_stricture | path anat | renal.infect | H | Untreated gonorrhea can end in kidney failure
+@cy42_stricture | path anat | renal.infect male.infect renal.flow | H | Untreated gonorrhea can end in kidney failure
 Gonococci inflame the lining of the urethra
 Scar tissue narrows the lumen
 The urinary stream weakens
@@ -159,7 +159,7 @@ Polarized light shows Maltese crosses
 > Cells stuffed with fat droplets are called oval fat bodies. Lipoprotein lipase activity also falls in nephrotic syndrome, so lipids are cleared more slowly.
 ~ W:Nephrotic_syndrome W:Lipiduria
 
-@cy42_lupus_classes | path immuno | renal.glom | H | Lupus nephritis on biopsy, from class I to class VI
+@cy42_lupus_classes | path immuno | renal.glom multi.immune | H | Lupus nephritis on biopsy, from class I to class VI
 Normal light microscopy, deposits only on immunofluorescence
 Extra mesangial cells and nothing more
 Glomerulonephritis in fewer than half of the glomeruli

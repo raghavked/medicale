@@ -1,4 +1,4 @@
-@cy48_ttn | path physio | ob.newborn | H | A term baby breathes fast, then gets well without a cure
+@cy48_ttn | path physio | ob.newborn pulm.birth | H | A term baby breathes fast, then gets well without a cure
 Birth is by cesarean section
 Few catecholamines circulate in the baby
 Sodium channels (ENaC) absorb too little lung fluid
@@ -161,7 +161,7 @@ A baby is born with brain damage and a small head
 > Methylmercury bound to cysteine looks like methionine to amino acid transporters, so it crosses the placenta and the blood-brain barrier. The mother may have no symptoms at all.
 ~ W:Methylmercury W:Minamata_disease
 
-@cy48_ptugoiter | pharm physio | ob.drugs | H | A mother's Graves disease drug swells her baby's neck
+@cy48_ptugoiter | pharm physio | ob.drugs endo.thyroid | H | A mother's Graves disease drug swells her baby's neck
 Propylthiouracil is taken close to term
 The drug crosses the placenta
 The fetal thyroid makes less hormone
@@ -171,7 +171,7 @@ Thyroid function recovers within days
 > Propylthiouracil is preferred in the first trimester because methimazole can cause birth defects then. Methimazole is preferred afterward because propylthiouracil can damage the mother's liver.
 ~ W:Propylthiouracil W:Thiamazole
 
-@cy48_dinoprostone | pharm physio | ob.drugs | H | An unready cervix is prepared for labor
+@cy48_dinoprostone | pharm physio | ob.drugs ob.labor | H | An unready cervix is prepared for labor
 An exam finds a low Bishop score
 Dinoprostone is placed in the vagina
 Collagenase in the cervix becomes active

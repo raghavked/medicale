@@ -1,4 +1,4 @@
-@cy36_aerd | path pharm | pulm.drugs | H | Why ibuprofen tightens the airways of some adults with asthma
+@cy36_aerd | path pharm | pulm.drugs pulm.obstruct | H | Why ibuprofen tightens the airways of some adults with asthma
 A woman with asthma and nasal polyps swallows ibuprofen
 COX-1 is inhibited
 Less prostaglandin E2 is made
@@ -60,7 +60,7 @@ Cilia sweep the secretions away more efficiently
 > Guaifenesin is an expectorant: it helps a productive cough bring mucus up. Dextromethorphan and codeine do the reverse and suppress the cough reflex.
 ~ N:C29081 O:pharmacology/24-3-expectorants-and-mucolytics O:pharmacology/24-2-antitussives N:C62022
 
-@cy36_fluticasone | pharm physio | pulm.drugs | L | An HIV drug turns a safe inhaler into a risk for the adrenal glands
+@cy36_fluticasone | pharm physio | pulm.drugs endo.adrenal | L | An HIV drug turns a safe inhaler into a risk for the adrenal glands
 A man with asthma inhales fluticasone every day
 Ritonavir is added to treat his HIV
 CYP3A4 in the liver is inhibited
@@ -71,7 +71,7 @@ The inhaler is stopped abruptly, and cortisol runs short
 > The raised steroid level can also cause Cushing syndrome. Ketoconazole inhibits the same enzyme and also raises fluticasone levels.
 ~ W:Fluticasone_propionate W:Ritonavir W:Glucocorticoid W:Cushing's_syndrome W:Adrenal_insufficiency
 
-@cy36_methacholine | pharm physio | pulm.drugs | H | A methacholine challenge in a woman with possible asthma
+@cy36_methacholine | pharm physio | pulm.drugs pulm.obstruct | H | A methacholine challenge in a woman with possible asthma
 She inhales a weak methacholine mist
 Increasing concentrations follow
 M3 receptors make her bronchi constrict
@@ -81,7 +81,7 @@ Repeat spirometry shows a higher FEV1
 > A negative test argues against asthma. A positive one is not specific, because other airway diseases such as COPD can also react. Severe airway obstruction rules the test out.
 ~ W:Bronchial_challenge_test W:Methacholine W:Post_bronchodilator_test W:Asthma W:Muscarinic_acetylcholine_receptor_M3
 
-@cy36_thrush | pharm micro | pulm.drugs | H | An asthma inhaler leads to a yeast infection of the mouth
+@cy36_thrush | pharm micro | pulm.drugs multi.fungi | H | An asthma inhaler leads to a yeast infection of the mouth
 A puff of beclomethasone is inhaled without a spacer
 Some of the drug lands on the tongue and palate
 Local immune defense is suppressed
