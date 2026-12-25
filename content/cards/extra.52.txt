@@ -1,0 +1,95 @@
+@ Argininosuccinate synthetase
+1 It is an enzyme that uses ATP ~W:Argininosuccinate_synthase
+2 It is found mostly in the liver and the kidney ~W:Argininosuccinate_synthase
+2 The liver needs it to turn excess nitrogen into urea ~W:Argininosuccinate_synthase
+2 It also helps to recycle citrulline during nitric oxide production ~W:Argininosuccinate_synthase
+4 Its deficiency causes type I citrullinemia ~W:Citrullinemia
+5 It joins citrulline and aspartate ~W:Argininosuccinate_synthase
+5 It is responsible for the third step of the urea cycle ~W:Argininosuccinate_synthase
+! Arginase, Ornithine transcarbamylase, Carbamoyl phosphate synthetase I, Argininosuccinate lyase, Glutamate dehydrogenase
+> This enzyme brings in the second nitrogen of urea, from aspartate. Without it citrulline and ammonia build up. ~W:Argininosuccinate_synthase W:Citrullinemia
+
+@ Valine
+1 Plants synthesize it, animals do not ~W:Valine
+2 It is an essential amino acid ~W:Valine
+2 It has a branched chain ~W:Valine
+2 Its breakdown is glucogenic, by way of succinyl-CoA ~W:Valine
+2 It builds up in maple syrup urine disease ~W:Maple_syrup_urine_disease
+4 Its transamination gives alpha-ketoisovalerate ~W:Valine
+5 In hemoglobin S it is substituted for glutamate ~W:Sickle_cell_disease
+5 The change of the codon GAG to GTG puts it into beta-globin ~W:Sickle_cell_disease
+! Glutamate, Leucine, Isoleucine, Lysine, Phenylalanine
+> Valine is the glucogenic one of the three branched-chain amino acids. In sickle cell disease it stands where glutamate should be. ~W:Valine W:Sickle_cell_disease
+
+@ Isoleucine
+1 It is a nonpolar, uncharged amino acid ~W:Isoleucine
+1 It is essential in the human diet ~W:Isoleucine
+2 It has a branched chain ~W:Isoleucine
+2 It builds up in maple syrup urine disease ~W:Isoleucine W:Maple_syrup_urine_disease
+2 High levels of it go with insulin resistance ~W:Isoleucine
+4 It is both glucogenic and ketogenic ~W:Isoleucine
+5 Its carbon skeleton is split into propionyl-CoA and acetyl-CoA ~W:Isoleucine
+! Leucine, Valine, Lysine, Alanine, Glutamate
+> Leucine is only ketogenic, valine only glucogenic, and isoleucine is both. All three need the enzyme missing in maple syrup urine disease. ~W:Isoleucine W:Maple_syrup_urine_disease
+
+@ Threonine
+1 It is an amino acid with a polar side chain ~W:Threonine
+2 It is essential in the human diet ~W:Threonine
+2 Its side chain has a hydroxyl group ~W:Threonine
+2 Kinases phosphorylate it in proteins ~W:Threonine
+2 Sugars attach to it by O-linked glycosylation ~W:Threonine
+4 In humans it is converted to alpha-ketobutyrate ~W:Threonine
+4 Its oxidation can give propionyl-CoA ~W:Propionyl-CoA
+5 It has a hydroxyl group like serine, but the body cannot make it ~W:Threonine W:Serine
+! Serine, Tyrosine, Cysteine, Asparagine, Alanine
+> Serine and threonine both carry a hydroxyl group for phosphate or O-linked sugars. Only threonine must come from the diet. ~W:Threonine W:Serine
+
+@ Starch
+1 Wheat, potatoes, corn and rice contain large amounts of it ~W:Starch
+2 It consists of glucose units joined by glycosidic bonds ~W:Starch
+2 Amylase from the salivary glands and the pancreas hydrolyzes it ~W:Amylase
+2 Maltose is the main product of its degradation ~W:Starch W:Amylase
+3 It is the most common carbohydrate in human diets ~W:Starch
+4 An iodine solution turns dark blue with it ~W:Starch
+5 It consists of amylose and amylopectin ~W:Starch
+5 Green plants store energy in this polysaccharide ~W:Starch
+! Glycogen, Cellulose, Lactose, Sucrose, Fructose
+> Plants store glucose as starch, animals as glycogen, which is more highly branched. Amylase breaks the bonds in both. ~W:Starch W:Amylase
+
+@ Dietary fiber
+1 It comes from plants ~W:Dietary_fiber M:D004043
+2 Legumes, whole grains, fruits and vegetables contain it ~W:Dietary_fiber
+2 It helps to prevent constipation ~W:Dietary_fiber
+3 Cellulose, pectins and lignins belong to it ~W:Dietary_fiber
+3 Its insoluble form increases fecal bulk and speeds transit in the large intestine ~W:Dietary_fiber
+4 Its soluble form lowers LDL cholesterol ~W:Dietary_fiber
+4 The colon ferments part of it into short-chain fatty acids ~W:Dietary_fiber
+5 Psyllium is a supplement of it ~W:Dietary_fiber
+5 Human digestive enzymes cannot break it down completely ~W:Dietary_fiber M:D004043
+! Glycogen, Sucrose, Casein, Triglyceride, Vitamin K
+> Insoluble fiber adds bulk to the stool. Soluble fiber binds water, lowers LDL cholesterol and feeds the bacteria of the colon. ~W:Dietary_fiber
+
+@ Antigen
+1 The immune system recognizes it ~M:D000941 W:Antigen
+1 It can come from outside or from within the body ~W:Antigen
+2 It can be a protein, a polysaccharide, a lipid or a nucleic acid ~W:Antigen
+2 Vaccines contain it in a form that induces memory ~W:Antigen
+3 If it is exogenous, a presenting cell takes it up by endocytosis ~W:Antigen
+4 T cells recognize only its fragments, presented by an MHC molecule ~W:Antigen
+4 Any surface feature that an antibody can bind on it is an epitope ~W:Antigen
+5 It binds to a specific antibody or a T cell receptor ~W:Antigen
+! Antibody, Adjuvant, Cytokine, Complement, Histamine
+> B cells bind antigen as it is. T cells need it cut into peptides and shown on an MHC molecule. ~W:Antigen
+
+@ Ulcer
+1 It can lie on the skin or on a mucous surface ~M:D014456 N:C3426
+2 Helicobacter pylori and NSAIDs are common causes in the stomach ~W:Peptic_ulcer_disease
+2 Bleeding and perforation are its complications in the gut ~W:Peptic_ulcer_disease
+3 Chronic venous disease causes it near the medial malleolus ~W:Venous_ulcer
+3 Long-term pressure causes it over the sacrum or the heel ~W:Pressure_ulcer
+4 The one of primary syphilis is painless ~W:Chancre
+4 In the stomach it goes through the muscularis mucosae, while an erosion does not ~W:Peptic_ulcer_disease
+5 It is a breach in the continuity of skin or a mucous membrane ~W:Ulcer
+5 Sloughing of inflamed necrotic tissue causes it ~W:Ulcer M:D014456
+! Abscess, Fistula, Polyp, Granuloma, Diverticulum
+> An ulcer is a full loss of the surface lining. In the stomach it reaches at least the submucosa, an erosion stays above it. ~W:Ulcer W:Peptic_ulcer_disease
