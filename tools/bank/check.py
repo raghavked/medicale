@@ -344,6 +344,10 @@ def rounds(path):
                 name, al = names_of(cell)
                 tight(w, al)
                 # {=wording} is how the source puts it. It proves the answer but is not one itself: "No pacifier {=pacifier}".
+                for a, b in zip(al, al[1:]):   # a comma inside the quoted words would turn their second half into an accepted answer
+                    x, y = norm(a).split(), norm(b).split()
+                    if a[0] == '=' != b[0] and not set(y) <= set(x) and norm(b) != ''.join(w[0] for w in x) and says([f'{a} {b}'], r['src']):
+                        bad(w, f'leave out the comma in the quoted wording "{a[1:]}, {b}"')
                 proof, al = [a[1:].strip() for a in al if a[0] == '='], [a for a in al if a[0] != '=']
                 if '{' in name or '}' in name or not name:
                     bad(w, f'bad answer: {cell[:50]}')
