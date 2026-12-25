@@ -98,10 +98,10 @@ const pref = key => Core.pref(S.state, key);
 function setPref(key, value) { S.state.prefs = { ...S.state.prefs, [key]: [Date.now(), value] }; write(); tell('prefs'); clearTimeout(soon); soon = setTimeout(push, 3000); }
 
 const career = () => Core.career(Core.totals(S.state).pts);
-/* What strangers may see of a player: a name, a rank, a face and the totals of the day, the week and all time, for the whole exam and for each unit played this week. */
+/* What strangers may see of a player: a name, a rank, a face and the totals of the day, the week and all time, for the whole exam and for each unit. */
 function card(today = Core.dayKey()) {
-  const monday = Core.weekOf(today), week = [S.state.days, S.state.units].flatMap(Object.keys).filter(set => set >= monday && set.slice(0, 10) <= Core.addDays(monday, 6));
-  const boards = Object.fromEntries(Core.scores(S.state, week, Core.addDays(monday, 6)).map(([period, s, g]) => [period, { s, g }]));
+  const monday = Core.weekOf(today), sets = [S.state.days, S.state.units].flatMap(Object.keys);
+  const boards = Object.fromEntries(Core.scores(S.state, sets, Core.addDays(monday, 6), monday).map(([period, s, g]) => [period, { s, g }]));
   return { name: (S.user && S.user.name) || 'Player', rank: career().rank, look: pref('look') || {}, boards };
 }
 /* span: day | week | all. unit: whose puzzles, if not those of the whole exam. Rows come best first: {id, me, name, rank, look, total, games, place}. */

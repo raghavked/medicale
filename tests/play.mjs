@@ -274,6 +274,12 @@ const tests = {
     await p.goto(`${base}#oncall-${unit}`); await next(oncall[0]); await next(oncall[1]); await p.waitForSelector('.pager h2'); await meddle(`s => { s.prog['${set}:oncall'].k = 'another'; }`); await p.reload(); for (const it of oncall) await next(it); await p.result('oncall', 100, set);
     await meddle(`s => { s.state.units['${set}'].oncall.k = 'another'; }`); await p.reload(); await p.waitForSelector('.score'); assert.match(await p.textContent('.stage'), /updated since you played this/); assert.equal(await p.locator('.recap').count(), 0); assert.equal(await p.textContent('.figure b'), '100');
   },
+  async 'a unit: last played before this week'() {
+    const p = await open('unit before'), unit = 'renal.infect', old = `${C.addDays(day, -14)}-${unit}`, other = `${day}-heme.anemia`; await p.goto(base); await p.waitForSelector('.rooms a');
+    await p.evaluate(sets => { const s = JSON.parse(localStorage.getItem('medicale.v2')); for (const [set, games] of sets) s.state.units[set] = games; localStorage.setItem('medicale.v2', JSON.stringify(s)); }, [[old, { oncall: { s: 70, at: 1 }, workup: { s: 55, at: 2 } }], [other, { oncall: { s: 90, at: 3 } }]]);
+    await p.reload(); await p.goto(base + '#board-' + unit); for (const span of ['day', 'week']) { await p.click('#span-' + span); await p.waitForSelector('.table .empty'); assert.equal(await p.locator('.table .me').count(), 0, span); }
+    await p.click('#span-all'); await p.waitForSelector('.table .me'); assert.match(await p.textContent('.table .me'), /125.*2 puzzles/); await p.goto(base + '#board-heme.anemia'); await p.waitForFunction(() => /90/.test((document.querySelector('.table .me') || {}).textContent)); await p.click('#span-day'); await p.waitForSelector('.table .me');
+  },
   async 'practice: choices, counts, endless questions'() {
     const p = await open('practice'); await p.goto(base + '#practice'); await p.waitForSelector('#practice-oncall'); assert.equal(await p.locator('.lobby-list li').count(), 10); await p.wide('practice'); await p.shot('practice'); await p.click('#practice-oncall'); await p.waitForSelector('#f-deck-pa');
     const fits = await p.textContent('.fits'); await p.click('#f-deck-pa'); await p.click('#units-heme'); await p.click('#f-u-heme-anemia'); await p.click('#f-y-H'); assert.notEqual(await p.textContent('.fits'), fits); assert.equal(await p.getAttribute('#f-u-heme', 'aria-pressed'), 'mixed'); await p.wide('choices'); await p.shot('practice-choices');
