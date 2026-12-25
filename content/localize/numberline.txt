@@ -1,0 +1,244 @@
+%map numberline | Which value does it take? | On the number line | Belongs to | What it says | Possible range
+%levels Below 0 | Exactly 0 | Above 0, below 0.1 | 0.1 to 0.2 | Exactly 0.5 | 0.8 to 0.99 | Exactly 1 | About 2 | 10 and more
+%site rneg | Negative correlation coefficient {negative correlation, inverse correlation, negative r, negative pearson correlation} | 1 | Drawing conclusions | Opposite direction | −1 to 1
+%site kapneg | Kappa of systematic disagreement {negative kappa, kappa below zero, kappa worse than chance} | 1 | Judging a test | Opposite direction | −1 to 1
+%site rd0 | Risk difference of no effect {null value of the risk difference, attributable risk of no effect, null value of a difference, absolute risk reduction of no effect} | 2 | Comparing groups | No link, effect or use | −1 to 1
+%site r0 | Correlation coefficient with no linear link {zero correlation, no correlation, no linear correlation} | 2 | Drawing conclusions | No link, effect or use | −1 to 1
+%site youden0 | Youden index of a useless test {youden's j of a useless test, youden's j statistic of a useless test} | 2 | Judging a test | No link, effect or use | −1 to 1
+%site alpha | Usual significance level (alpha) {alpha, significance level, alpha level, type i error rate, usual alpha} | 3 | Drawing conclusions | Cutoff by convention | 0 to 1
+%site lrneg | Negative likelihood ratio of a strong rule-out test {negative likelihood ratio of a good test, lr- of a strong test, lr− of a strong test} | 3 | Judging a test | Strong | 0 to infinity
+%site beta | Usual type II error rate (beta) {beta, type ii error rate, type 2 error rate, usual beta} | 4 | Drawing conclusions | Cutoff by convention | 0 to 1
+%site rare | Prevalence limit for the rare disease assumption {rare disease assumption, rare disease cutoff} | 4 | Comparing groups | Cutoff by convention | 0 to 1
+%site auc5 | Area under the ROC curve of a useless test {auc of a useless test, area under the curve of a useless test, auc of a coin toss} | 5 | Judging a test | No link, effect or use | 0 to 1
+%site af5 | Attributable fraction at a relative risk of 2 {attributable risk percent at a relative risk of 2, attributable fraction} | 5 | Comparing groups | Modest | 0 to 1
+%site power | Usual power of a study {power, statistical power, usual power} | 6 | Drawing conclusions | Cutoff by convention | 0 to 1
+%site ref | Reference range coverage {share of healthy people inside the reference range, coverage of the normal range, reference interval coverage} | 6 | Judging a test | Cutoff by convention | 0 to 1
+%site rr1 | Relative risk of no effect {null value of the relative risk, null relative risk, risk ratio of no effect} | 7 | Comparing groups | No link, effect or use | 0 to infinity
+%site or1 | Odds ratio of no effect {null value of the odds ratio, null odds ratio} | 7 | Comparing groups | No link, effect or use | 0 to infinity
+%site hr1 | Hazard ratio of no effect {null value of the hazard ratio, null hazard ratio} | 7 | Comparing groups | No link, effect or use | 0 to infinity
+%site nnt1 | Ideal number needed to treat {ideal nnt, best possible nnt, perfect nnt} | 7 | Comparing groups | Perfect | 1 and up
+%site auc1 | Area under the ROC curve of a perfect test {auc of a perfect test, area under the curve of a perfect test} | 7 | Judging a test | Perfect | 0 to 1
+%site lr1 | Likelihood ratio of a useless finding {likelihood ratio of a useless test, likelihood ratio of no use} | 7 | Judging a test | No link, effect or use | 0 to infinity
+%site sens1 | Sensitivity of an always-yes test {sensitivity of a test that is always positive} | 7 | Judging a test | No link, effect or use | 0 to 1
+%site z196 | Critical z value for 95% confidence {critical z, critical z value, z for 95% confidence, z of 1.96} | 8 | Drawing conclusions | Cutoff by convention | Any number
+%site rr2 | Relative risk when an exposure doubles the risk {relative risk of a doubled risk, relative risk of twice the risk} | 8 | Comparing groups | Modest | 0 to infinity
+%site lr2 | Positive likelihood ratio of bulging flanks {likelihood ratio of bulging flanks, lr+ of bulging flanks} | 8 | Judging a test | Modest | 0 to infinity
+%site lr10 | Positive likelihood ratio of a strong rule-in test {positive likelihood ratio of a good test, lr+ of a strong test} | 9 | Judging a test | Strong | 0 to infinity
+%site nnt100 | Number needed to treat when risk drops by 1 in 100 {nnt when risk drops by 1 in 100, nnt at an absolute risk reduction of 1%} | 9 | Comparing groups | Modest | 1 and up
+%site rr20 | Relative risk of lung cancer death from smoking {relative risk of smoking and lung cancer, relative risk of lung cancer in smokers} | 9 | Comparing groups | Strong | 0 to infinity
+
+@y_numberline_rr1 | stats | stats.assoc | H | rr1
+A cohort study asks whether an exposure at work is a risk factor for colon cancer.
+It follows 4,000 exposed and 8,000 unexposed people over time.
+The outcome occurs in 40 of the exposed and in 80 of the unexposed people.
+They divide the incidence in the exposed group by that in the unexposed group.
+So the exposure is neither a protective factor nor a risk factor.
+> Both groups have an incidence of 1%, and 1% divided by 1% is 1. A ratio shows "nothing happens" at 1, a difference at 0.
+~ W:Relative_risk
+
+@y_numberline_or1 | stats | stats.assoc | H | or1
+A study starts with 300 people who have pancreatic cancer and 300 controls without it.
+It looks back at their exposure to coffee; no group is followed over time.
+In each group, 180 people were exposed and 120 were not.
+Exposure is therefore 180 to 120 in the cases, and 180 to 120 in the controls.
+One is divided by the other: coffee and the disease are independent.
+> A case-control study cannot measure incidence, so it compares the odds of exposure. Equal odds give 1: no association.
+~ W:Odds_ratio M:D016017 W:Case–control_study
+
+@y_numberline_hr1 | stats | stats.assoc | H | hr1
+Patients with advanced lung cancer take a new pill or a placebo.
+They are followed until death, and some leave the trial early.
+The two Kaplan-Meier curves lie on top of each other from the first month to the last.
+The team fits a Cox proportional model to the times of death.
+At any moment, patients still alive die at the same rate in both arms.
+> A hazard ratio compares event rates from moment to moment, while a relative risk compares totals at the end. Both show "no effect" at 1.
+~ W:Hazard_ratio M:D053208
+
+@y_numberline_rd0 | stats | stats.assoc | H | rd0
+A trial gives a vitamin to 2,000 people and a placebo to 2,000 others.
+A heart attack occurs in 60 people of each group.
+The statistician does not divide one risk by the other; she subtracts.
+Her 95% confidence interval runs from about minus 1 to plus 1 percentage point.
+Which point inside this interval says that the vitamin changes nothing?
+> Subtracting equal risks leaves 0, dividing them gives 1. An interval that includes its null value is not statistically significant.
+~ W:Risk_difference W:Confidence_interval W:Null_hypothesis
+
+@y_numberline_nnt1 | stats | stats.assoc | H | nnt1
+Imagine a drug trial in an infection that kills within days.
+Every patient who gets the placebo dies.
+Every patient who gets the drug survives.
+The absolute risk reduction is therefore 100%.
+Its inverse tells how many patients must take the drug to save one life.
+> The NNT is 1 divided by the absolute risk reduction, so it can never be better than 1. A higher NNT means a weaker treatment.
+~ W:Number_needed_to_treat W:Risk_difference
+
+@y_numberline_nnt100 | stats pharm | stats.assoc | H | nnt100
+Adults with high blood pressure take a statin or a placebo for about three years.
+Headlines say that the drug cuts heart attacks by more than a third.
+Heart attacks occurred in 1.65% of the statin group and 2.67% of the placebo group.
+The absolute gain is therefore only about 1%.
+How many of these patients must take the statin for one of them to avoid a heart attack?
+> Take 1 divided by the absolute risk reduction: 1 / 0.0102 is about 98. A large relative reduction can hide a small absolute one.
+~ W:Number_needed_to_treat W:Risk_difference
+
+@y_numberline_rr20 | stats path | stats.assoc | H | rr20
+A 60-year-old man has used cigarettes since he was 18.
+He reads that men like him lose about 13 years of life on average.
+He asks about one tumor in particular, the one that starts in the airways.
+Before age 85 it kills 22.1% of men who smoke, but 1.1% of men who never did.
+His doctor divides the first percentage by the second.
+> 22.1 / 1.1 is about 20. The null value would be 1, so this is a very strong link.
+~ W:Smoking W:Relative_risk W:Lung_cancer
+
+@y_numberline_af5 | stats pharm | stats.assoc | H | af5
+Each year about 60 of 100,000 women on the combined pill get a venous clot.
+Among women who do not take it, about 30 of 100,000 do.
+Assume that the pill itself causes the whole excess.
+A researcher now looks only at pill users who had a clot.
+What proportion of their clots would not have happened without the pill?
+> Take the excess over the total in the exposed: (60 − 30) / 60 = 0.5. The formula (RR − 1) / RR gives the same result.
+~ W:Attributable_fraction_among_the_exposed W:Combined_oral_contraceptive_pill W:Risk_difference
+
+@y_numberline_rare | stats | stats.assoc | H | rare
+A case-control study links a solvent to leukemia with an odds ratio of 3.
+An editor wants to print that the solvent triples the risk.
+Strictly, this kind of study cannot measure risk at all.
+The two ratios nearly agree only while few people in the population have the disease.
+At most what proportion of the population may have it for the editor to be right?
+> The odds ratio approaches the relative risk as a disease gets rarer. A prevalence of 10% or less is the common rule of thumb.
+~ W:Rare_disease_assumption W:Odds_ratio W:Case–control_study
+
+@y_numberline_kapneg | stats | stats.test | L | kapneg
+Two raters score the same 50 cases for a diagnosis, yes or no.
+Neither of them knows the ratings of the other.
+When one rater says yes, the other mostly says no.
+They agree less often than would be expected by chance.
+Their inter-rater reliability is calculated with the statistic that corrects for chance.
+> Kappa runs from −1 to 1. Good raters come out above 0; a value below 0 means that they differ in a systematic way.
+~ W:Inter-rater_reliability
+
+@y_numberline_youden0 | stats | stats.test | L | youden0
+A new blood test is offered as a screen for colon cancer.
+It is positive in 30% of patients with the cancer.
+It is also positive in 30% of people without the cancer.
+So its sensitivity is 0.3 and its specificity is 0.7.
+A statistician adds these two numbers and subtracts 1.
+> Sensitivity plus specificity minus 1 is 0 when a test is positive equally often in the sick and the well. A perfect test reaches 1.
+~ W:Youden's_J_statistic W:Sensitivity_and_specificity
+
+@y_numberline_lrneg | stats | stats.test | H | lrneg
+A stable man has a stab wound in the abdomen, and his CT scan shows nothing.
+In a study, the scan was clean in 5 of 100 patients who did need surgery.
+It was clean in 95 of 100 patients who did not need surgery.
+The surgeon divides the first proportion by the second.
+The result tells her how far a clean scan lowers the odds that he needs surgery.
+> It is (1 − sensitivity) / specificity, here 0.05 / 0.95. The closer to 0, the better a negative result rules the condition out.
+~ W:Abdominal_trauma W:Likelihood_ratios_in_diagnostic_testing W:Pre-_and_post-test_probability
+
+@y_numberline_auc5 | stats | stats.test | H | auc5
+A company sells a saliva test for depression.
+Its makers try every possible cutoff.
+At each one, the true positive rate equals the false positive rate.
+On the plot, the results form a straight diagonal from lower left to upper right.
+A coin toss would do as well. How much of the square lies below the diagonal?
+> The diagonal cuts the square in half. An area of 0.5 means guessing, and an area of 1 means perfect separation.
+~ W:Receiver_operating_characteristic
+
+@y_numberline_ref | stats | stats.test | H | ref
+A laboratory sets normal values for a new hormone assay.
+It measures the hormone in several hundred healthy volunteers.
+It marks off the lowest 2.5% and the highest 2.5% of the results.
+From now on, 1 in 20 people without any disease will get a flagged result.
+What proportion of the volunteers did the laboratory call normal?
+> A reference range holds the middle 95% of a healthy population. One flagged value among 20 tests is therefore expected by chance.
+~ W:Reference_range
+
+@y_numberline_auc1 | stats | stats.test | H | auc1
+An enzyme is measured in patients with a disease and in healthy people.
+All of the patients have a level above 50.
+All of the healthy people have a level below 40.
+At a cutoff of 45 there are no false negatives and no false positives.
+On the ROC plot, the line runs through the upper left corner. How much of the square lies below it?
+> Without overlap, one cutoff gives 100% sensitivity and 100% specificity. The curve then encloses the whole square, an area of 1.
+~ W:Receiver_operating_characteristic W:Sensitivity_and_specificity
+
+@y_numberline_lr1 | stats | stats.test | H | lr1
+A woman with chest pain has a 30% chance of a heart attack before she is examined.
+Her doctor looks for a bedside sign and sees it.
+The sign is present in 40% of patients with a heart attack.
+It is also present in 40% of patients whose chest pain has another cause.
+He divides one percentage by the other, and her chance is still 30%.
+> Posttest odds are pretest odds times the likelihood ratio. Multiplying by 1 changes nothing, so the sign carries no information.
+~ W:Likelihood_ratios_in_diagnostic_testing W:Pre-_and_post-test_probability
+
+@y_numberline_lr2 | stats path | stats.test | L | lr2
+A 55-year-old man has a swollen abdomen.
+In 2 of 5 such patients the cause is ascites.
+When he lies on his back, the sides of his belly push outward.
+This sign lifts the chance of ascites only from 40% to about 57%.
+How many times as common is the sign with ascites as without it?
+> The odds go from 40:60 to 57:43, which means that they double. A likelihood ratio of 2 helps a little but settles nothing.
+~ W:Likelihood_ratios_in_diagnostic_testing
+
+@y_numberline_lr10 | stats path | stats.test | H | lr10
+A 78-year-old man fainted while climbing stairs.
+A harsh systolic murmur goes to his neck, and his carotid pulse rises slowly.
+Suppose that 40 of 100 patients with aortic stenosis have such a pulse.
+Suppose that only 1 of 100 similar patients without aortic stenosis has it.
+His doctor divides the two to see how much the pulse favors the disease.
+> It is sensitivity / (1 − specificity), here 0.40 / 0.01 = 40. A very specific sign rules a disease in even if many patients lack it.
+~ W:Aortic_stenosis W:Likelihood_ratios_in_diagnostic_testing W:Sensitivity_and_specificity W:Pre-_and_post-test_probability
+
+@y_numberline_rneg | stats | stats.infer | H | rneg
+A researcher records the hours of sleep of 80 nurses before a shift.
+She also counts the mistakes that each nurse makes in a memory task.
+In her scatter plot, the points lie close to a straight line.
+The line slopes down: the more sleep, the fewer mistakes.
+She calculates Pearson's r.
+> The sign of r gives the direction, and its distance from 0 gives the strength. An r of −0.9 is as strong a link as an r of +0.9.
+~ W:Pearson_correlation_coefficient O:introductory-statistics-2e/12-3-the-regression-equation
+
+@y_numberline_r0 | stats | stats.infer | H | r0
+A psychologist plots exam scores against anxiety for 200 students.
+Calm students do badly, and so do very anxious students.
+Those in the middle do best, so the points form an even arch.
+There is a clear pattern, but the best straight line through it is flat.
+She calculates Pearson's r.
+> Pearson's r sees only straight-line relationships. A curve can give an r of 0, so look at the scatter plot before you say "no link".
+~ W:Pearson_correlation_coefficient O:introductory-statistics-2e/12-3-the-regression-equation
+
+@y_numberline_alpha | stats | stats.infer | H | alpha
+A drug may do nothing, and a trial of it can still look like a success by chance.
+Researchers decide how much risk of such a false claim they accept.
+They write the number down before they see any data.
+At the end they compare the p value with it.
+If p is not above it, they reject the null hypothesis. Most teams choose 1 in 20.
+> Alpha is the accepted risk of a type I error and is fixed in advance, mostly at 0.05. The p value comes from the data.
+~ W:P-value W:Type_I_and_type_II_errors W:Statistical_significance
+
+@y_numberline_beta | stats | stats.infer | H | beta
+A trial of a new drug ends without a significant result.
+In truth the drug works, but the trial missed it.
+While planning, the team had set how likely such a miss was allowed to be.
+By convention it may be four times as likely as a false alarm.
+Trials with more patients make this risk smaller.
+> Beta is the risk of a type II error, a false negative trial. The conventional pair is 0.2 for beta and 0.05 for alpha.
+~ W:Power_of_a_test W:Type_I_and_type_II_errors O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+
+@y_numberline_power | stats | stats.infer | H | power
+A team plans a trial and asks how many patients it needs.
+With more patients, the number in question goes up.
+It is the chance that the trial will detect a benefit that really exists.
+It equals 1 minus the risk of a false negative result.
+Most researchers call 4 in 5 good enough.
+> Power is 1 − beta. By convention 0.80 is adequate, and a larger sample is the plain way to raise it.
+~ W:Power_of_a_test O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors
+
+@y_numberline_z196 | stats | stats.infer | H | z196
+A survey of 400 adults gives a mean systolic pressure and its standard error.
+The author wants an upper and a lower limit for the true mean.
+The sample mean follows a normal distribution.
+She leaves 2.5% of the area in each of the two tails.
+How many standard errors does she go to either side of the mean?
+> A 95% interval is the mean ± 1.96 standard errors. The same 1.96, rounded to 2, gives the 95% span of a normal distribution.
+~ W:Standard_error W:Z-test W:Reference_range O:introductory-statistics-2e/8-1-a-single-population-mean-using-the-normal-distribution

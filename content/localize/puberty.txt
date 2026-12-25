@@ -1,0 +1,244 @@
+%map puberty | Puberty, step by step | Order of events | Who | Hormone behind it | What it is
+%levels Before puberty | The brain switches on | First body sign | Pubic hair | Growth spurt | First period or ejaculation | Adult body
+%site mini | Mini-puberty {minipuberty, mini puberty, minipuberty of infancy} | 1 | Both | GnRH, LH or FSH | Normal step
+%site adren | Adrenarche {adrenal maturation, adrenal awakening} | 1 | Both | Androgens | Normal step
+%site gnrh | GnRH pulses {gnrh pulse generator, pulsatile gnrh, gonadotropin-releasing hormone pulses, pulsatile gnrh release} | 2 | Both | GnRH, LH or FSH | Normal step
+%site delay | Constitutional delay of puberty {constitutional delay, constitutional delay of growth and puberty, late bloomer, self-limited delayed puberty} | 2 | Both | GnRH, LH or FSH | Late or missing
+%site kall | Kallmann syndrome {kallmann, anosmic hypogonadotropic hypogonadism} | 2 | Both | GnRH, LH or FSH | Late or missing
+%site fha | Functional hypothalamic amenorrhea {hypothalamic amenorrhea, fha} | 2 | Girls | GnRH, LH or FSH | Late or missing
+%site hama | Hypothalamic hamartoma {hamartoma, tuber cinereum hamartoma} | 2 | Both | GnRH, LH or FSH | Too early
+%site cpp | Idiopathic central precocious puberty {idiopathic precocious puberty, icpp, idiopathic cpp, idiopathic true precocious puberty, idiopathic gonadotropin-dependent precocious puberty} | 2 | Both | GnRH, LH or FSH | Too early
+%site thel | Thelarche {breast budding, breast bud, breast buds, tanner stage 2 breast} | 3 | Girls | Estrogen | Normal step
+%site testis | Testicular enlargement {growth of the testes, testicular growth, enlargement of the testes, testes enlarge} | 3 | Boys | GnRH, LH or FSH | Normal step
+%site leuk | Physiologic leukorrhea {leukorrhea, normal vaginal discharge, vaginal discharge} | 3 | Girls | Estrogen | Normal step
+%site prethel | Premature thelarche {isolated premature thelarche} | 3 | Girls | Estrogen | Too early
+%site turner | Turner syndrome {monosomy x, 45,x, turner} | 3 | Girls | Estrogen | Late or missing
+%site kline | Klinefelter syndrome {klinefelter, 47,xxy, xxy syndrome} | 3 | Boys | Androgens | Late or missing
+%site mccune | McCune-Albright syndrome {mccune-albright, mas} | 3 | Both | Estrogen | Too early
+%site pubar | Pubarche {first pubic hair, pubic hair, pubic hair growth} | 4 | Both | Androgens | Normal step
+%site prepub | Premature pubarche {premature adrenarche} | 4 | Both | Androgens | Too early
+%site spurt | Growth spurt {peak height velocity, pubertal growth spurt, height spurt} | 5 | Both | Estrogen | Normal step
+%site voice | Breaking of the voice {voice change, voice break, voice deepening, deepening of the voice} | 5 | Boys | Androgens | Normal step
+%site gyne | Pubertal gynecomastia {gynecomastia, physiologic gynecomastia, adolescent gynecomastia} | 5 | Boys | Estrogen | Normal step
+%site menar | Menarche {first period, first menstruation, first menses} | 6 | Girls | Estrogen | Normal step
+%site sperm | Spermarche {semenarche, first ejaculation, first nocturnal emission, first wet dream} | 6 | Boys | Androgens | Normal step
+%site mull | Müllerian agenesis {mullerian agenesis, mayer-rokitansky-küster-hauser syndrome, mrkh, mrkh syndrome, mullerian aplasia, vaginal agenesis} | 6 | Girls | None at fault | Late or missing
+%site anov | Anovulatory first cycles {anovulation, anovulatory cycles, anovulatory cycle, immature hpo axis, anovulatory bleeding} | 6 | Girls | GnRH, LH or FSH | Normal step
+%site close | Growth plate closure {epiphyseal closure, epiphyseal fusion, growth plate fusion, closure of the epiphyses} | 7 | Both | Estrogen | Normal step
+%site beard | Beard growth {beard, full beard, facial hair} | 7 | Boys | Androgens | Normal step
+
+@y_puberty_mini | physio path | male.function | L | mini
+A 3-month-old boy was born with a very small penis, and neither testis can be felt.
+His doctor wants to know if the axis from brain to testis works.
+A plain blood test for LH and testosterone can answer this now, but not at the age of 2.
+In healthy babies of his age, the gonads are active for a short time.
+Within months the brain silences them, and they stay quiet for 8 to 10 years.
+> The gonads are active for some months after birth and then sleep until puberty. This is a window for testing a boy with signs of hypogonadism.
+~ W:Optic_nerve_hypoplasia W:Puberty W:Kallmann_syndrome
+
+@y_puberty_adren | physio | dev.teen | H | adren
+An 8-year-old boy suddenly needs a deodorant.
+His skin is oily, and he has two pimples; otherwise he feels well.
+Each testis still holds only 1 mL, and he has no pubic hair.
+LH and testosterone are at childhood levels.
+Only DHEA sulfate has risen, from a newly formed inner zone of a gland above the kidney.
+> The zona reticularis starts making weak androgens about 2 years before puberty. It does not depend on GnRH, so it does not prove that puberty has begun.
+~ W:Adrenarche W:Puberty M:D050499 W:Tanner_scale
+
+@y_puberty_gnrh | physio | endo.pituitary | H | gnrh
+A healthy 10-year-old girl without any body changes spends a night in a research ward.
+Blood is drawn every few minutes, day and night.
+LH comes in short bursts, one every hour or two, and almost only while she sleeps.
+A signal from her arcuate nucleus sets this rhythm.
+It travels to the pituitary in the portal blood.
+> Puberty starts when the arcuate nucleus is released from inhibition. LH pulses appear during sleep first and by day later.
+~ W:Puberty W:Gonadotropin-releasing_hormone O:anatomy-and-physiology-2e/27-3-development-of-the-male-and-female-reproductive-systems
+
+@y_puberty_delay | physio path | dev.teen | H | delay
+A boy of fourteen and a half is the shortest in his class and still looks like a child.
+He eats well, has no chronic illness, and has a normal sense of smell.
+His testes have not grown yet, and testosterone is low.
+A film of his hand shows the bones of a 12-year-old, and his height fits that age.
+His father was just the same and reached a normal height in the end.
+> Late bone age, height that fits it, and a parent with the same story: the clock runs late, but all steps will come. It is the most common cause of late puberty.
+~ W:Delayed_puberty W:Hypergonadotropic_hypogonadism W:Bone_age W:Kallmann_syndrome W:Growth_chart
+
+@y_puberty_fha | physio path | female.cycle | H | fha
+A 16-year-old distance runner has never had a period.
+Her breasts began to develop at 12, but the process has stalled.
+A pregnancy test is negative, her uterus is normal, and MRI of the brain shows nothing.
+LH, FSH and estradiol are all low.
+She burns far more energy than she eats, and her brain is saving on reproduction.
+> Too little energy, stress or heavy training quiets GnRH, so LH, FSH and estrogen fall. During puberty this gives primary amenorrhea, later secondary amenorrhea.
+~ W:Functional_hypothalamic_amenorrhea W:Amenorrhea W:Relative_energy_deficiency_in_sport
+
+@y_puberty_hama | path | endo.pituitary | H | hama
+A 4-year-old girl is growing breasts, and her bone age is far ahead.
+Her LH is as high as in a teenager.
+Since infancy she has had sudden short spells of laughter without any joy.
+MRI shows a small mass on the floor of the third ventricle.
+It is no cancer, just a jumble of mature nerve tissue that can release GnRH.
+> Laughing (gelastic) seizures plus very early puberty point to a hypothalamic hamartoma: normal tissue in the wrong place that sends out GnRH.
+~ N:C4385 W:Tuber_cinereum_hamartoma W:Precocious_puberty W:Hamartoma
+
+@y_puberty_cpp | path pharm | dev.teen | H | cpp
+A 6-year-old girl is the tallest child in her class.
+She has had breasts and pubic hair for six months, and her bone age is 9 years.
+LH is raised for her age, so the signal comes from the brain.
+MRI of the head is normal, and no cause is found.
+Leuprolide can stop the process and save some of her adult height.
+> Raised LH means the whole axis woke up early. The girl is tall now, but her growth plates will fuse early. A steady GnRH agonist switches the axis off.
+~ W:Precocious_puberty D:0112308 N:C120372 W:Leuprorelin W:Bone_age
+
+@y_puberty_thel | physio anat | female.normal | H | thel
+A 10-year-old girl is afraid of a tender lump behind her left nipple.
+It is a firm, movable disk, and there is nothing like it on the right.
+She has no pubic hair and has never had a period.
+Her ovaries have started to make estrogen.
+Her mother is told to expect the first period in about two years.
+> A one-sided, tender disk under the nipple is usually the first sign of puberty in a girl. It is easily mistaken for a tumor.
+~ W:Thelarche W:Puberty W:Tanner_scale
+
+@y_puberty_testis | physio anat | male.normal | H | testis
+A 12-year-old boy complains that nothing is happening to his body.
+His voice is high, and his penis is still the size of a child's.
+He has no pubic hair and is not growing any faster.
+The doctor holds a string of numbered beads next to his scrotum.
+Last year the 2 mL bead matched; today it is the 5 mL bead.
+> In boys the first sign of puberty is a testis of 4 mL or more on the orchidometer. Pubic hair, a longer penis and a deeper voice come later.
+~ W:Orchidometer W:Puberty W:Gonadarche W:Tanner_scale
+
+@y_puberty_leuk | physio micro | female.normal | L | leuk
+An 11-year-old girl finds whitish stains in her underwear.
+She has no itch, no pain and no bad smell.
+Breast buds appeared this spring, but she has not had a period yet.
+Under the microscope there are shed epithelial cells and many lactobacilli.
+Estrogen has filled her cells with glycogen, and the pH has dropped to 4.5.
+> Estrogen brings glycogen, glycogen feeds lactobacilli, and these make lactic acid. White discharge without symptoms before the first period is normal.
+~ W:Vaginal_discharge W:Leukorrhea W:Puberty
+
+@y_puberty_prethel | physio path | dev.teen | L | prethel
+A mother notices a swelling under both nipples of her 18-month-old daughter.
+The child is well, and her growth curve has not changed.
+She has no pubic hair and no vaginal bleeding.
+Her bone age matches her real age, and LH is not raised.
+Treatment is not needed, only check-ups, and the swelling will most likely shrink by itself.
+> Breast tissue alone, with normal growth and bone age, is harmless. Fast growth, pubic hair or bleeding would mean true early puberty.
+~ W:Premature_thelarche W:Thelarche N:C113342
+
+@y_puberty_mccune | path gen | female.cycle | H | mccune
+A 3-year-old girl has vaginal bleeding for the third time.
+Her breasts come and go, and each time ultrasound shows a new ovarian cyst.
+A GnRH agonist was tried and did not help.
+Her thigh bone is bowed where fibrous tissue has replaced normal bone.
+A large brown patch with a ragged border covers half of her back.
+> Precocious puberty, fibrous dysplasia and café-au-lait patches come from a GNAS mutation. Ovarian cysts make estrogen without any order from the brain.
+~ W:McCune–Albright_syndrome N:C48627 H:ORPHA:562 W:Puberty_blocker H:OMIM:174800
+
+@y_puberty_kline | path gen | male.function | H | kline
+A 15-year-old boy is tall with long legs and has always read slowly.
+His body hair is sparse, and he has some breast tissue.
+Each testis holds only 3 mL.
+LH and FSH are high, but testosterone is low.
+Cells scraped from inside his cheek contain a Barr body.
+> An extra X chromosome damages the testis, so LH and FSH rise and testosterone stays low. A Barr body in a boy means a second X.
+~ W:Klinefelter_syndrome M:D007713 W:Barr_body N:C34752
+
+@y_puberty_pubar | physio | dev.teen | H | pubar
+An 11-year-old girl has a routine check.
+Her breast buds appeared a few months ago; she has not had a period.
+Since her last visit, something new has grown along her labia.
+It is sparse, long, soft and only slightly dark.
+Androgens from adrenals and ovaries have caused it, not estrogen.
+> In most girls hair follows the breast bud within months. It needs androgens; breasts and uterus need estrogen.
+~ W:Puberty W:Tanner_scale O:anatomy-and-physiology-2e/27-3-development-of-the-male-and-female-reproductive-systems
+
+@y_puberty_prepub | physio path | dev.teen | L | prepub
+A 6-year-old girl who is overweight has a few dark curls on her labia.
+She has no breast tissue, and her clitoris is of normal size.
+LH, FSH and estradiol are as low as in any child.
+17-hydroxyprogesterone is normal, which speaks against an enzyme defect.
+Only DHEA sulfate is too high for her age, and no tumor is found.
+> The adrenals matured early. It is mostly a harmless variant, but congenital adrenal hyperplasia, a tumor and true early puberty must be ruled out.
+~ W:Adrenarche W:Congenital_adrenal_hyperplasia_due_to_21-hydroxylase_deficiency N:C113337
+
+@y_puberty_spurt | physio | dev.teen | H | spurt
+Twins, a boy and a girl, have always been the same size.
+Now, at 11, the sister is suddenly 5 cm taller than her brother.
+She needs new trousers and shoes every few months.
+Her brother will go through the same thing about two years later.
+In both of them, estradiol and IGF-1 are the driving force.
+> Girls reach peak height velocity at about 11, boys at about 13. Estradiol drives it in both sexes; in boys it is made from testosterone.
+~ W:Bone_age W:Puberty
+
+@y_puberty_voice | physio anat | male.normal | H | voice
+A 13-year-old boy has to leave the soprano section of his choir.
+He has no cold and no sore throat.
+He is in the middle of his growth spurt.
+Testosterone has made two folds in his neck longer and thicker.
+On the phone, callers now take him for his father.
+> Testosterone enlarges the larynx, and longer, thicker vocal folds vibrate more slowly. The pitch drops by about an octave, mostly around the time of peak growth.
+~ W:Puberty O:anatomy-and-physiology-2e/27-3-development-of-the-male-and-female-reproductive-systems
+
+@y_puberty_gyne | physio path | male.function | H | gyne
+A 13-year-old boy in the middle of his growth spurt refuses to go swimming.
+He takes no drugs, and his testes and penis have grown as expected.
+He has a tender, rubbery disk of tissue under one nipple.
+For now, his estrogen is high in relation to his androgen.
+He is told that it will most likely be gone within two years.
+> It peaks at 13 to 14, when boys grow fastest. Up to 70% of adolescent boys have some breast tissue, and most lose it within two years. Small testes would suggest Klinefelter syndrome instead.
+~ W:Gynecomastia M:D006177 W:Puberty W:Bone_age
+
+@y_puberty_menar | physio | female.normal | H | menar
+A 12-year-old girl calls her mother from the school bathroom.
+Her breast buds appeared about two years ago.
+Today's event shows that estrogen has built up a lining in her uterus.
+It also shows that the way from uterus to vagina is open.
+It does not show that she has ovulated.
+> The first period follows breast budding by about two years. It proves estrogen and an open outflow tract, but most of the first cycles have no ovulation.
+~ W:Menarche W:Thelarche W:Puberty M:D008572
+
+@y_puberty_sperm | physio | male.normal | H | sperm
+A 13-year-old boy secretly puts his sheets into the washing machine.
+He woke up at night from a dream, and his pajamas were wet.
+He thinks that he wet the bed, but there was only a little fluid.
+It was whitish and sticky.
+For his twin sister, the matching milestone was her first period.
+> The first ejaculation often comes during sleep. It is the counterpart of menarche and marks the start of the ability to father a child.
+~ W:Spermarche W:Puberty O:lifespan-development/9-2-puberty-sexual-behavior-and-sexual-health-in-adolescence W:Nocturnal_emission
+
+@y_puberty_mull | path anat | female.cycle | H | mull
+A 17-year-old girl has never had a period.
+Her breasts and pubic hair look like those of an adult.
+Estradiol and testosterone are normal for a woman, and her karyotype is 46,XX.
+Her vagina ends blindly after 3 cm.
+Ultrasound shows two ovaries but no uterus, and one kidney is missing.
+> Ovaries do not come from the Müllerian ducts, so hormones and body changes are normal; only uterus and upper vagina are missing. Check the kidneys.
+~ W:Müllerian_agenesis W:Amenorrhea
+
+@y_puberty_anov | physio | female.cycle | H | anov
+A 13-year-old girl had her first period eight months ago.
+Since then she has bled after 3 weeks, then after 6, and never on the day she expects.
+Her weight is normal, and she has no acne and no excess hair.
+Progesterone stays low throughout the month.
+Her brain does not yet answer rising estradiol with an LH surge.
+> In the first years the axis is immature: no LH surge, no corpus luteum, no progesterone. The lining then sheds at irregular times.
+~ W:Puberty W:Anovulatory_cycle W:Menarche W:Functional_hypothalamic_amenorrhea
+
+@y_puberty_close | physio path | dev.teen | H | close
+A 28-year-old man is 204 cm tall and still slowly gets taller.
+His genitals are those of an adult, and testosterone is normal.
+His bones are thin, and a hand film looks like that of a 15-year-old.
+His cells cannot respond to estrogen, however high its level is.
+Name the last step of puberty that he is still waiting for.
+> Estrogen ends growth in both sexes: it uses up the cartilage cells of the growth plate. Men without estrogen action keep growing and get osteoporosis early.
+~ W:Estrogen_insensitivity_syndrome W:Epiphyseal_plate W:Aromatase_deficiency W:Puberty
+
+@y_puberty_beard | physio | male.normal | L | beard
+A 17-year-old boy feels that he is behind his friends.
+He has reached his adult height, and his voice settled two years ago.
+His testes are of adult size, and he has pubic and underarm hair.
+Dihydrotestosterone still has work to do on his chin and cheeks.
+His father says that he did not need a razor until he was 20.
+> In boys androgenic hair spreads from the pubis to the armpits, the upper lip and last to the chin and cheeks. It can take years after puberty to fill in.
+~ W:Puberty W:Dihydrotestosterone

@@ -1,0 +1,244 @@
+%map bloodline | Family tree of the blood cells | Stage | What it is | Line | Linked to
+%levels Stem cell | Common progenitor | Blast | Promyelocyte or megakaryocyte | Late precursor | Band cell | Cell in blood | Cell on the vessel wall | Tissue cell
+%site hsc | Hematopoietic stem cell {hsc, blood stem cell, stem cell, bone marrow stem cell, hemocytoblast, peripheral blood stem cell} | 1 | Normal cell | Several lines | Making new cells
+%site aplastic | Aplastic anemia {bone marrow aplasia, marrow aplasia, aplastic anaemia} | 1 | Disorder or reaction | Several lines | Making new cells
+%site plerixafor | Plerixafor {mozobil, cxcr4 blocker, cxcr4 antagonist} | 1 | Drug | Several lines | Making new cells
+%site cmp | Common myeloid progenitor {cfu-gemm, cmp, myeloid stem cell, myeloid progenitor cell, myeloid progenitor} | 2 | Normal cell | Several lines | Making new cells
+%site sargramostim | Sargramostim {gm-csf, leukine, granulocyte-macrophage colony-stimulating factor, recombinant gm-csf} | 2 | Drug | Several lines | Making new cells
+%site myeloblast | Myeloblast {myeloblasts} | 3 | Normal cell | Granulocytes | Making new cells
+%site monoblast | Monoblast {monoblasts} | 3 | Normal cell | Monocytes and macrophages | Making new cells
+%site promyelo | Promyelocyte {progranulocyte, promyelocytes} | 4 | Normal cell | Granulocytes | Making new cells
+%site scn | Severe congenital neutropenia {kostmann syndrome, kostmann disease, scn, congenital neutropenia} | 4 | Disorder or reaction | Granulocytes | Fighting germs
+%site mega | Megakaryocyte {megakaryocytes} | 4 | Normal cell | Platelets | Bleeding and clots
+%site tpo | Thrombopoietin receptor agonist {romiplostim, eltrombopag, tpo receptor agonist, tpo agonist, thrombopoietin analog, nplate, promacta} | 4 | Drug | Platelets | Bleeding and clots
+%site myelocyte | Myelocyte {myelocytes} | 5 | Normal cell | Granulocytes | Making new cells
+%site meta | Metamyelocyte {metamyelocytes, juvenile neutrophil} | 5 | Normal cell | Granulocytes | Fighting germs
+%site band | Band cell {band neutrophil, band form, stab cell, band, bands} | 6 | Normal cell | Granulocytes | Fighting germs
+%site neutro | Neutrophil {polymorphonuclear leukocyte, pmn, segmented neutrophil, mature neutrophil, neutrophils} | 7 | Normal cell | Granulocytes | Fighting germs
+%site eos | Eosinophil {eosinophils} | 7 | Normal cell | Granulocytes | Allergy
+%site baso | Basophil {basophils} | 7 | Normal cell | Granulocytes | Allergy
+%site mono | Monocyte {monocytes} | 7 | Normal cell | Monocytes and macrophages | Fighting germs
+%site plt | Platelet {platelets, thrombocyte, thrombocytes} | 7 | Normal cell | Platelets | Bleeding and clots
+%site itp | Immune thrombocytopenia {itp, immune thrombocytopenic purpura, idiopathic thrombocytopenic purpura} | 7 | Disorder or reaction | Platelets | Bleeding and clots
+%site leukemoid | Leukemoid reaction {leukemoid} | 7 | Disorder or reaction | Granulocytes | Fighting germs
+%site pool | Marginated neutrophils {marginated pool, marginal pool, marginated neutrophil pool, marginating pool} | 8 | Normal cell | Granulocytes | Fighting germs
+%site ttp | Thrombotic thrombocytopenic purpura {ttp, moschcowitz syndrome} | 8 | Disorder or reaction | Platelets | Bleeding and clots
+%site hus | Hemolytic uremic syndrome {hus, hemolytic-uremic syndrome} | 8 | Disorder or reaction | Platelets | Bleeding and clots
+%site mac | Macrophage {macrophages, histiocyte, tissue macrophage} | 9 | Normal cell | Monocytes and macrophages | Fighting germs
+%site mast | Mast cell {mastocyte, mast cells} | 9 | Normal cell | Granulocytes | Allergy
+
+@y_bloodline_aplastic | path | heme.count | H | aplastic
+A 19-year-old man has been tired and pale for a month.
+He bruises without cause and has tiny red dots on his shins.
+Red cells, white cells and platelets are all low.
+His spleen is not enlarged, and the smear shows no blasts.
+Marrow biopsy shows mostly fat where the blood-forming cells should be.
+> When T cells, drugs, toxins or radiation wipe out the stem cells, every line falls together and fat fills the marrow.
+~ W:Aplastic_anemia M:D000741 N:C2870
+
+@y_bloodline_scn | path gen | heme.count | H | scn
+A 3-month-old girl has her second skin abscess and now pneumonia.
+Staphylococci grow from both sites.
+Red cells and platelets are normal, but one white cell is almost absent.
+Its count stays near zero on every test, week after week.
+She carries an ELANE mutation, and her marrow has early granulocyte precursors that stop at the promyelocyte.
+> Mutant neutrophil elastase (ELANE) kills the line at about the promyelocyte stage. The same gene causes cyclic neutropenia, where counts dip about every three weeks.
+~ W:Severe_congenital_neutropenia D:0050590 W:Cyclic_neutropenia
+
+@y_bloodline_band | path histo | heme.count | H | band
+A 24-year-old man has pain in the right lower belly and a fever.
+His white count is 17,000, most of it neutrophils.
+The laboratory adds the words "left shift" to the report.
+Cytokines such as IL-1 and TNF have hurried cells out of the marrow reserve.
+The young cell that is raised has a curved nucleus with no lobes yet.
+> A left shift usually means more bands: neutrophils let out one step early, with a curved but unlobed nucleus.
+~ W:Band_cell W:Left_shift_(medicine) W:Bandemia N:C13117
+
+@y_bloodline_leukemoid | path | heme.count | H | leukemoid
+A 66-year-old woman is in the hospital with severe C. difficile colitis.
+Her white count is 58,000, and the team worries about her marrow.
+The smear shows bands, metamyelocytes and a few myelocytes among many mature neutrophils.
+There is no Philadelphia chromosome, and the basophils are not raised.
+The leukocyte alkaline phosphatase score is high, and the count falls as the colitis heals.
+> A huge white count that is only a reaction has a high LAP score. In chronic myeloid leukemia the score is low and BCR-ABL is present.
+~ W:Leukemoid_reaction N:C3185 W:Neutrophilia
+
+@y_bloodline_itp | path immuno | heme.count | H | itp
+A 5-year-old boy wakes up covered in small bruises.
+He had a cold two weeks ago and otherwise feels well.
+His spleen is not enlarged, and his red and white cells are normal.
+His platelet count is 9,000, and the few platelets on the smear are large.
+IgG sits on their glycoprotein IIb/IIIa, and macrophages in the spleen eat them.
+> Antibody-coated platelets are eaten in the spleen, so only the platelet count is low. In children it often follows an infection and clears by itself.
+~ W:Immune_thrombocytopenic_purpura
+
+@y_bloodline_ttp | path | heme.count | H | ttp
+A 38-year-old woman has had a headache and fever for two days.
+Today she is confused, and there are purple spots on her legs.
+Her platelets are 12,000, and she is anemic.
+The smear shows torn red cells, called schistocytes.
+Antibodies block her ADAMTS13, so very long von Willebrand strands hold platelets to the walls of small vessels.
+> Without ADAMTS13, von Willebrand factor stays too long and too sticky. Platelets are used up in small clots, and red cells tear on them.
+~ W:Thrombotic_thrombocytopenic_purpura
+
+@y_bloodline_pool | physio pharm | heme.count | H | pool
+A 50-year-old man takes his first high dose of prednisone for asthma.
+Some hours later his white count has jumped from 8,000 to 12,500.
+He has no fever, and almost all the extra cells have lobed nuclei and pale small granules.
+An injection of epinephrine would raise the count in the same way.
+Most of the extra cells were in his vessels all along, held on the lining where no blood sample could catch them.
+> Steroids and epinephrine free neutrophils from the vessel wall. The count goes up without any infection.
+~ W:Neutrophilia W:Leukocytosis W:Leukocyte_extravasation O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets
+
+@y_bloodline_hus | path micro | heme.count | H | hus
+A 4-year-old girl ate an undercooked burger at a fair.
+Three days later she had cramps and bloody diarrhea.
+The diarrhea is better now, but she is pale and hardly passes urine.
+Platelets are low, creatinine is high, and the smear shows broken red cells.
+A toxin from E. coli O157:H7 has bound to Gb3 on the lining of her glomeruli.
+> Shiga toxin injures the glomerular lining, and small clots use up platelets. Kidney failure in a child after bloody diarrhea is the clue; in TTP the enzyme ADAMTS13 fails.
+~ W:Hemolytic–uremic_syndrome M:D006463 W:Thrombotic_thrombocytopenic_purpura
+
+@y_bloodline_pseudo | path physio | heme.count | L | plt
+A healthy 33-year-old woman has a routine blood count.
+One value is 40,000, flagged by the machine as dangerously low.
+She has never bruised easily, and her gums do not bleed.
+Under the microscope this blood element lies in clumps, which the machine cannot count one by one.
+A new sample in citrate instead of EDTA gives 230,000.
+> EDTA can make platelets clump in the tube. Look at the smear before you believe a low count in a person who does not bleed.
+~ W:Pseudothrombocytopenia W:Complete_blood_count
+
+@y_bloodline_cmp | physio histo | heme.normal | H | cmp
+A biologist sorts marrow cells that still carry CD34.
+One sorted cell is grown in a dish with IL-3, GM-CSF, stem cell factor and erythropoietin.
+Its colony contains red cells, megakaryocytes, granulocytes and monocytes.
+No B or T cell ever comes from it, whatever is added.
+It stands at the first fork below the stem cell, across from the lymphoid branch.
+> The first fork splits the family in two. The myeloid side (CFU-GEMM) makes granulocytes, red cells, monocytes and megakaryocytes; the lymphoid side makes B, T and NK cells.
+~ W:CFU-GEMM M:D023461 N:C12552 W:Hematopoietic_stem_cell
+
+@y_bloodline_myeloblast | histo path | heme.normal | H | myeloblast
+A pathologist looks at a marrow smear under oil.
+One cell has a large oval nucleus with very fine chromatin.
+She counts three clear nucleoli inside it.
+The cytoplasm is blue and has no granules; the next stage of this granulocyte line has many.
+When cells of this kind turn malignant, they can hold red needles called Auer rods.
+> The myeloblast is the first cell of the granulocyte series that can be recognized. Granules come at the next stage, and Auer rods point to acute myeloid leukemia.
+~ W:Myeloblast N:C25287 W:Promyelocyte W:Auer_rod
+
+@y_bloodline_promyelo | histo | heme.normal | H | promyelo
+A student follows the neutrophil series on a normal marrow smear.
+He stops at a large cell with plenty of blue cytoplasm.
+Its chromatin is coarser and its nucleoli are fainter than one step before.
+Lactoferrin is not there yet, since secondary granules are made only after this stage.
+Red-purple primary granules, which hold myeloperoxidase, fill it.
+> Primary (azurophilic) granules mark the promyelocyte. Secondary granules with lactoferrin come later, from the myelocyte on.
+~ W:Promyelocyte N:C13114 W:Neutrophil-specific_granule_deficiency W:Myeloperoxidase
+
+@y_bloodline_meta | histo | heme.normal | L | meta
+In a marrow experiment, dividing cells take up a labeled DNA base.
+One cell of the neutrophil series no longer takes it up: it has stopped dividing.
+It has granules in its cytoplasm, and no nucleoli are visible.
+Its chromatin is dense, and its nucleus is dented on one side.
+One step later the nucleus will be a curved rod, and the cell may enter the blood.
+> With the metamyelocyte the nucleus bends and division is over. What follows is only a change of shape: band, then lobes.
+~ N:C13116 W:Metamyelocyte W:Band_cell
+
+@y_bloodline_mega | histo physio | heme.normal | H | mega
+In a marrow biopsy, one normal cell dwarfs everything around it.
+It is 50 to 100 micrometers wide and has a large lobed nucleus.
+A hormone from the liver and kidney makes it grow in number.
+It stays in the marrow, but pushes long arms through the vessel wall.
+Thousands of small pieces break off those arms and drift away without a nucleus.
+> Platelets are pieces of megakaryocyte cytoplasm. Thrombopoietin from the liver and kidney drives the cell.
+~ O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets N:C12553 M:D008533 W:Thrombopoietin W:Platelet
+
+@y_bloodline_ehrlichia | micro immuno | heme.infect | H | mono
+A 62-year-old man in Missouri has fever, headache and muscle aches in June.
+He pulled a lone star tick off his leg ten days ago.
+White cells and platelets are low, and liver enzymes are high.
+PCR finds Ehrlichia chaffeensis, which can live only inside cells.
+Its host is the largest white cell in the blood, with a kidney-shaped nucleus.
+> Ehrlichia chaffeensis lives in monocytes and macrophages. Anaplasma, from the Ixodes tick, lives in neutrophils.
+~ W:Human_monocytotropic_ehrlichiosis W:Monocyte W:Human_granulocytic_anaplasmosis
+
+@y_bloodline_anaplasma | micro | heme.infect | H | neutro
+A 58-year-old hiker from Connecticut has fever, chills and a bad headache.
+An Ixodes tick bit him, but he has no rash.
+White cells and platelets are low, and transaminases are raised.
+His serum also has antibodies to the Lyme spirochete, from the same kind of tick.
+Berry-shaped clusters of bacteria, called morulae, lie inside the most common white cell of the blood.
+> Anaplasma phagocytophilum grows as morulae in neutrophils. It shares its Ixodes tick with Lyme disease and babesiosis.
+~ W:Human_granulocytic_anaplasmosis W:Anaplasma_phagocytophilum W:Neutrophil
+
+@y_bloodline_kalaazar | micro immuno | heme.infect | H | mac
+A 29-year-old man from Bihar, India, has had a fever for three months.
+He has lost weight, and his spleen is very large.
+Red cells are low, and he recalls many sandfly bites.
+Aspirate from the spleen shows small oval parasites packed inside large cells.
+The host cell came from the blood, settled in the tissue, and swallowed the parasite it now cannot kill.
+> Leishmania amastigotes live inside the phagolysosome of macrophages. That is why the spleen, liver and marrow, which are full of these cells, are hit.
+~ W:Visceral_leishmaniasis W:Macrophage W:Leishmania_donovani
+
+@y_bloodline_filaria | micro immuno | heme.infect | L | eos
+A 35-year-old man from southern India has coughed at night for months.
+He wheezes, and asthma inhalers have not helped much.
+His IgE is far above normal.
+Diethylcarbamazine, a drug against filarial worms, clears his chest.
+The blood cell that was far above normal has a two-lobed nucleus and coarse red-orange granules.
+> A strong allergic response to microfilariae gives cough, wheeze and very high eosinophils: tropical pulmonary eosinophilia.
+~ W:Tropical_pulmonary_eosinophilia W:Eosinophil W:Eosinophilia O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets
+
+@y_bloodline_plerixafor | pharm | heme.drugs | L | plerixafor
+A 57-year-old man with multiple myeloma is to be his own marrow donor.
+Several days of filgrastim yield too few cells for the freezer.
+A second medicine is added by injection under the skin.
+Soon after that, his blood holds many more CD34-positive cells.
+It blocks CXCR4, the receptor that ties these cells to SDF-1 in the marrow.
+> CXCR4 and SDF-1 (CXCL12) keep stem cells at home in the marrow. Block the receptor and they move into the blood, where they can be collected.
+~ W:Plerixafor W:Hematopoietic_stem_cell W:Hematopoietic_stem_cell_transplantation N:C88323
+
+@y_bloodline_tpo | pharm | heme.drugs | H | tpo
+A 45-year-old woman bruises easily, and her nose bleeds often.
+Autoantibodies destroy her platelets; steroids and removal of the spleen did not help.
+The new medicine does nothing to stop the antibodies.
+It makes her marrow outrun the losses by building more platelets.
+It binds the receptor that a hormone from the liver uses to drive megakaryocytes.
+> Romiplostim and eltrombopag switch on the thrombopoietin receptor. Megakaryocytes then make platelets faster than the antibodies destroy them.
+~ W:Romiplostim W:Eltrombopag W:Thrombopoietin W:Immune_thrombocytopenic_purpura
+
+@y_bloodline_sargramostim | pharm | heme.drugs | L | sargramostim
+A woman receives a marrow transplant for lymphoma.
+Her counts are close to zero, and she is at risk of fungal infection.
+A growth factor made in yeast is given to speed up recovery.
+Neutrophils rise, and unlike with filgrastim, monocytes and macrophages clearly rise too.
+It is a copy of the factor that drives the shared parent of myeloblasts and monoblasts.
+> Sargramostim is GM-CSF: it acts on the shared granulocyte and macrophage progenitor. Filgrastim is G-CSF and raises mainly neutrophils.
+~ W:Sargramostim W:CFU-GM W:Filgrastim
+
+@y_bloodline_filgrastim | pharm physio | heme.drugs | H | hsc
+A healthy 28-year-old man wants to help his brother, who has leukemia.
+He is given filgrastim every day for several days and has bone pain.
+A machine then draws his blood, keeps one fraction and returns his red cells.
+The cells that matter carry CD34 and look much like lymphocytes.
+Once in his brother, they settle in the marrow and rebuild every blood line for life.
+> G-CSF does more than raise neutrophils: it also moves hematopoietic stem cells from the marrow into the blood, where apheresis can collect them.
+~ W:Hematopoietic_stem_cell_transplantation W:Hematopoietic_stem_cell W:Filgrastim
+
+@y_bloodline_mast | immuno histo | imm.normal | H | mast
+A biopsy of normal skin shows a round nucleus amid dark granules.
+The cell sits beside a small blood vessel and close to a nerve.
+It needs stem cell factor, which binds its receptor KIT.
+Its granules hold histamine, heparin and tryptase, and IgE coats its surface.
+Its look-alike in the blood has a lobed nucleus, but this cell, once mature, does not circulate.
+> Mast cells live in tissue and have a round nucleus and KIT. Basophils circulate and have a lobed nucleus. Both hold histamine and bind IgE.
+~ W:Mast_cell M:D008407 W:Basophil
+
+@y_bloodline_baso | immuno histo | imm.normal | L | baso
+A technician counts 200 white cells on a normal smear and finds just one of this kind.
+It was already mature when it left the marrow.
+Its surface binds IgE, and allergen makes it release histamine.
+In an allergy test on fresh blood, it shows CD63 when the allergen is added.
+Large blue-black granules hide its two-lobed nucleus.
+> The basophil is the rarest white cell in blood. It shares histamine, heparin and IgE receptors with the mast cell but circulates.
+~ W:Basophil M:D001491 O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets

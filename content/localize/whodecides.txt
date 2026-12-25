@@ -1,0 +1,244 @@
+%map whodecides | Who decides for the patient? | From the patient outward | Kind | Can the patient decide? | Guided first by
+%levels Patient with capacity | Minor who may decide | Patient's written wishes | Named agent | Spouse | Adult children | Parents | Friend | Treating doctor | Ethics committee | Court | The law itself
+%site capacity | Decision-making capacity {capacity, decisional capacity, mental capacity, capacity assessment} | 1 | Ability | Yes | Patient's wishes
+%site consent | Informed consent {consent, consent to treatment} | 1 | Choice | Yes | Patient's wishes
+%site refusal | Informed refusal {treatment refusal, refusal of treatment, right to refuse treatment} | 1 | Choice | Yes | Patient's wishes
+%site share | Permission to share information {confidentiality, patient confidentiality, medical privacy, release of information} | 1 | Choice | Yes | Patient's wishes
+%site emancipated | Emancipated minor {emancipation, legally emancipated minor} | 2 | Person | Yes | Patient's wishes
+%site mature | Mature minor {mature minor doctrine, mature minor rule} | 2 | Person | Yes | Patient's wishes
+%site sti | STI care for a minor {minor consent for sti care, sti treatment for a minor, sti testing for a minor, sexually transmitted infection care for a minor} | 2 | Rule | Yes | Patient's wishes
+%site livingwill | Living will | 3 | Document | No | Patient's wishes
+%site psych | Psychiatric advance directive {ulysses contract, ulysses pact, psychiatric will} | 3 | Document | No | Patient's wishes
+%site proxy | Health care proxy {health care agent, durable power of attorney for health care, health care power of attorney, medical power of attorney, dpoa} | 4 | Person | No | Patient's wishes
+%site spouse | Spouse {wife, husband} | 5 | Person | No | Patient's wishes
+%site grown | Adult children {adult child, adult son or daughter, grown children} | 6 | Person | No | Patient's wishes
+%site parentadult | Parent of an adult patient {parents of an adult, mother of an adult patient} | 7 | Person | No | Patient's wishes
+%site parentchild | Parent of a minor {parental consent, parental permission, parents of a child} | 7 | Person | No | Patient's good
+%site friend | Close friend {friend, best friend} | 8 | Person | No | Patient's wishes
+%site emergency | Emergency exception {implied consent, presumed consent, emergency doctrine} | 9 | Rule | No | Patient's good
+%site privilege | Therapeutic privilege {therapeutic exception} | 9 | Rule | Yes | Patient's good
+%site ethics | Ethics consultation {ethics committee, hospital ethics committee, ethics consult} | 10 | Panel | Does not matter | Patient's good
+%site guardian | Court-appointed guardian {legal guardian, guardian, guardianship, conservator} | 11 | Person | No | Patient's wishes
+%site incompetent | Finding of incompetence {ruling of incompetence, legal incompetence, incompetency, competency hearing} | 11 | Court ruling | No | Patient's good
+%site childorder | Court order to treat a child {court-ordered treatment of a child, court-ordered transfusion} | 11 | Court ruling | No | Patient's good
+%site commitment | Involuntary commitment {civil commitment, involuntary hospitalization, involuntary admission} | 11 | Court ruling | Does not matter | Danger to someone
+%site childabuse | Child abuse report {report to child protective services, cps report, reporting child abuse} | 12 | Duty | Does not matter | Danger to someone
+%site elderabuse | Elder abuse report {report to adult protective services, aps report, reporting elder abuse} | 12 | Duty | Does not matter | Danger to someone
+%site notify | Notifiable disease report {disease notification, reportable disease, notifiable disease, report to the health department} | 12 | Duty | Does not matter | Danger to someone
+%site warn | Duty to warn {duty to protect, tarasoff duty, tarasoff rule, tarasoff} | 12 | Duty | Does not matter | Danger to someone
+
+@y_whodecides_capacity | behav | social.ethics | H | capacity
+A 77-year-old woman with early dementia needs a leg operation.
+Her son says that she can no longer make up her own mind.
+She has forgotten today's date.
+Yet she explains her illness, the operation and what could happen to her without it.
+Her doctor concludes that she is able to make this one choice, whatever she picks.
+> A diagnosis such as dementia does not settle the matter. What counts is whether she understands and appreciates this one decision.
+~ W:Competence_(law) W:Informed_consent M:D016743
+
+@y_whodecides_consent | behav | social.talk | H | consent
+A 50-year-old woman needs her gallbladder taken out and speaks only Vietnamese.
+Her teenage son offers to translate, but the surgeon calls a trained medical interpreter.
+He explains the risks, the benefits and the other options in plain words.
+He asks her to repeat the plan in her own words, and she gets it right.
+Nobody presses her, and she says yes to the operation.
+> A valid yes needs disclosure, capacity and free will. Relatives make poor interpreters, and teach-back shows whether she understood.
+~ W:Informed_consent W:Teach-back_method O:population-health/24-introduction O:population-health/23-5-linguistically-responsive-care
+
+@y_whodecides_refusal | behav | social.ethics | H | refusal
+A 68-year-old man has kidney failure and a clear mind.
+His doctor advises dialysis and explains it well.
+His wife begs the doctor to start it at once.
+The man can say in his own words that he will die without it.
+He still says no, and the doctor writes down the talk and does not start.
+> A patient with capacity may turn down even lifesaving treatment. The doctor explains the risks, documents the talk and respects the choice.
+~ W:Informed_refusal W:Informed_consent W:Involuntary_treatment O:lifespan-development/17-2-end-of-life-care
+
+@y_whodecides_share | behav | social.talk | H | share
+A biopsy shows that a 63-year-old man, awake and clear, has cancer.
+His daughter stops the doctor in the hallway and asks for the result.
+The doctor tells her kindly that he must speak with her father first.
+In a quiet room he asks the man how much he wants to know.
+Then he asks whom in the family he may tell.
+> The patient decides who hears the news. In the SPIKES method, the doctor waits for the patient's invitation before giving bad news.
+~ W:SPIKES O:pharmacology/3-1-legal-considerations W:Medical_privacy M:D003219
+
+@y_whodecides_emancipated | behav | dev.teen | H | emancipated
+A 17-year-old boy needs a hernia repaired.
+His parents want him to wait.
+He is married and serves in the military.
+His doctor does not have to measure how grown-up his thinking is.
+The law already gives him the status of an adult, so he signs for himself.
+> This is a legal status: the law treats the young person as an adult. Typical paths are marriage and military service.
+~ N:C111081 W:Gillick_competence W:Informed_consent W:Mature_minor_doctrine
+
+@y_whodecides_mature | behav | dev.teen | H | mature
+A 16-year-old girl lives with her parents and goes to high school.
+She disagrees with them about surgery on her spine.
+She is not married, and no court has changed her legal status.
+Her age, experience and judgment are weighed, and so is her grasp of the risks.
+In her state she may choose alone, because she understands the consequences well enough.
+> Some states let an unemancipated minor decide if she understands the consequences. What counts is judgment, not a change in legal status.
+~ W:Mature_minor_doctrine W:Informed_consent
+
+@y_whodecides_sti | behav micro | dev.teen | H | sti
+A 15-year-old boy comes alone after school and looks worried.
+He lives at home, and nobody has judged how grown-up he is.
+For a broken arm, his doctor would call his mother for permission.
+Today he has burning urination after sex without a condom.
+State law usually lets him agree to the test and the treatment without his parents.
+> State laws let minors agree to care for sexually transmitted infections, though some set a minimum age. Here the type of care counts, not the teenager's legal status.
+~ W:Mature_minor_doctrine W:Informed_consent W:Sexual_health_clinic W:Gonorrhea
+
+@y_whodecides_livingwill | behav | dev.old | H | livingwill
+An 84-year-old man with advanced Alzheimer disease can no longer swallow or speak.
+His children argue about a feeding tube.
+The nurse finds a paper that he signed years ago, when his mind was clear.
+The paper does not say who should speak for him.
+It says that he wants no feeding tube and no breathing machine if he cannot recover.
+> This document covers life-sustaining treatment. For other decisions, such as surgery for a broken arm, a health care proxy could speak for him.
+~ O:lifespan-development/17-2-end-of-life-care M:D016224 W:Power_of_attorney
+
+@y_whodecides_psych | behav | social.ethics | L | psych
+A woman with schizophrenia is in remission and thinks clearly.
+In the past she has stopped taking her medication at such times and fallen ill again.
+She is competent now, so she signs a statement about care that she may need in the future.
+She accepts some interventions and rejects others.
+Her past request is meant to override what she may say when mental illness returns.
+> The patient binds her later self, like Ulysses at the mast. She must be competent when she writes it.
+~ M:D016223 W:Ulysses_pact
+
+@y_whodecides_proxy | behav | social.ethics | H | proxy
+A 66-year-old man is unconscious after a stroke.
+His wife and his sons are at the bedside, and they disagree.
+They have found no list of treatments that he would accept or reject.
+His lawyer brings a form, signed by the man and by two witnesses.
+It gives his old army buddy the power to make medical decisions for him.
+> The person whom the patient chose comes before the family. This power starts only when the patient cannot decide.
+~ W:Surrogate_decision-maker O:lifespan-development/17-2-end-of-life-care W:Power_of_attorney
+
+@y_whodecides_spouse | behav | social.ethics | H | spouse
+A 59-year-old man is in a coma after a brain bleed.
+He never wrote down what he would want, and he never chose anyone to speak for him.
+No court has appointed anyone either.
+His two grown daughters and his brother want to decide together.
+In the usual order, the person he married 30 years ago comes before them all.
+> Without a chosen agent or a guardian, the typical order is spouse, adult children, parents, siblings, then others. States differ.
+~ W:Surrogate_decision-maker
+
+@y_whodecides_grown | behav | dev.old | H | grown
+An 86-year-old widow with advanced Alzheimer disease breaks her hip.
+She does not understand what surgery is.
+She signed no directive, and no court has named anyone to act for her.
+Her younger brother says that he will decide for her.
+Two sons and a daughter rank before him, and if they disagree, the majority counts.
+> Without an agent, a guardian or a spouse, adult sons and daughters come next in the typical order. They share the decision as equals.
+~ W:Surrogate_decision-maker O:lifespan-development/17-2-end-of-life-care W:Competence_(law)
+
+@y_whodecides_parentchild | behav | social.ethics | H | parentchild
+A 9-year-old child needs an operation, and it is not an emergency.
+The surgeon gives information that fits the child's age.
+The child agrees to the treatment, but this assent is not enough.
+An adult sister came along, but she is not able to consent either.
+The operation waits until the child's mother understands the risks and consents.
+> A child gives assent, and a parent or legal guardian gives permission. A grown brother or sister cannot take over that role.
+~ W:Informed_consent M:D033282 N:C161418
+
+@y_whodecides_friend | behav | social.ethics | L | friend
+A 61-year-old man is unconscious with severe pneumonia.
+He has no directive, and no court has named anyone to act for him.
+He never married, has no children, and has no living relatives.
+For 30 years he has gone fishing every Sunday with the same neighbor.
+In the usual order that neighbor comes near the end, yet he may speak for him.
+> When there is no family, someone who knows the patient's values well can speak for him. States differ, but a close friend is on the typical list.
+~ W:Surrogate_decision-maker
+
+@y_whodecides_emergency | behav | social.ethics | H | emergency
+A young man is brought in unconscious after a car crash.
+Nobody knows his name, and no relative can be reached.
+His belly is full of blood, and he will die without surgery.
+Nobody has heard of any wish of his against treatment.
+The surgeon operates at once, because it is assumed that the man would want it.
+> If a patient cannot speak, nobody can speak for him, and waiting could kill him, treatment may start. A known refusal would still count.
+~ W:Informed_consent W:Medical_emergency W:Good_Samaritan_law M:D019724
+
+@y_whodecides_ethics | behav | social.ethics | H | ethics
+A 72-year-old woman has been unconscious in intensive care for five weeks.
+Her daughter wants everything done, and the doctors think that it no longer helps.
+Several long talks have not brought them closer.
+Nobody has gone to a judge.
+A group in the hospital hears both sides and helps them to solve the moral problem.
+> This group helps to identify, analyze and resolve ethical problems. It is a common next step when a family and doctors cannot agree.
+~ M:D033061 M:D028741 M:D017041 W:Do_not_resuscitate
+
+@y_whodecides_guardian | behav | social.ethics | H | guardian
+A 45-year-old man with severe intellectual disability needs heart surgery.
+He has never been able to choose his own medical care.
+He could never sign a power of attorney, and he has no family.
+A woman who is not related to him comes to the hospital with papers from a judge.
+The papers give her lasting authority to act for him, so she signs.
+> Someone who never had capacity cannot name an agent. A court can then choose the person who decides for him.
+~ W:Surrogate_decision-maker W:Power_of_attorney W:Competence_(law) M:D007872
+
+@y_whodecides_incompetent | behav | social.ethics | L | incompetent
+A 74-year-old man with dementia signs contracts that he does not understand.
+His family fears for his money, his home and his health.
+A doctor's opinion at the bedside does not end his legal rights.
+At a hearing, a judge listens to witnesses and to an expert on his mental state.
+The judge declares that he may no longer manage his own affairs.
+> Competence is a legal matter that a court can take away and later give back. Capacity is judged for one medical decision at a time.
+~ W:Competence_(law) M:D007872
+
+@y_whodecides_childorder | behav | social.ethics | H | childorder
+A 6-year-old girl has acute lymphoblastic leukemia, which chemotherapy usually cures.
+Her parents love her and visit her every day.
+They refuse the drugs because of their faith.
+She is stable for now, so the hospital has a few days to act.
+A judge sets aside the refusal, and she gets the chemotherapy.
+> Parents may refuse treatment for themselves but not lifesaving care for their child. If there is time, the hospital goes to court.
+~ W:Informed_consent W:Involuntary_treatment W:Jehovah's_Witnesses_and_blood_transfusions W:1990–1991_Philadelphia_measles_outbreak W:Acute_lymphoblastic_leukemia
+
+@y_whodecides_commitment | behav | social.ethics | H | commitment
+A 29-year-old man with schizophrenia says that he is not ill.
+Voices tell him to jump from a bridge, and he has tried it once.
+He was brought to the hospital three days ago and wants to leave.
+The short emergency hold ends today, so a hearing takes place.
+The judge finds that he is a danger to himself and orders him to stay.
+> Mental illness alone is not enough. The usual standard is danger to self or others, and more than a short hold usually needs a court.
+~ W:Involuntary_commitment W:Involuntary_treatment
+
+@y_whodecides_childabuse | behav | social.ethics | H | childabuse
+A 3-year-old girl has round burns on her back.
+Her father tells the nurse one story and the doctor another.
+Her parents ask the doctor to keep it to himself.
+The doctor has a suspicion but no proof.
+Even so, he must call child protective services today.
+> Suspicion is enough, and the parents' wishes do not count here. State laws require doctors and nurses to report suspected abuse or neglect.
+~ O:population-health/28-5-family-violence W:Landeros_v._Flood M:D019221 O:psychology-2e/9-3-stages-of-development
+
+@y_whodecides_elderabuse | behav | dev.old | H | elderabuse
+An 83-year-old woman with dementia lives with her nephew.
+She has bruises on both upper arms and has lost a lot of weight.
+Her pension money is gone, and she cannot say where it went.
+Her nephew answers every question for her.
+Her doctor has no proof but calls adult protective services.
+> Mistreatment of an older person can be physical, emotional or financial, and it can be neglect. The abuser is usually someone she knows.
+~ M:D004552 O:population-health/28-5-family-violence O:population-health/26-5-older-adult-health O:lifespan-development/16-4-living-environments-and-aging-in-late-adulthood M:D019221
+
+@y_whodecides_notify | behav micro | social.ethics | H | notify
+A 24-year-old man has pus coming from his penis.
+The Gram stain shows gram-negative diplococci.
+He gets treatment and asks that nobody outside the clinic ever learn of it.
+He has not threatened anyone, and he is an adult.
+Still, his doctor must tell the public health authorities about the case.
+> Gonorrhea, syphilis, tuberculosis and HIV infection are among the diseases that must be reported, whatever the patient wants.
+~ W:Notifiable_disease W:Notifiable_diseases_in_the_United_States M:D018563 W:Gonorrhea
+
+@y_whodecides_warn | behav | social.ethics | H | warn
+A patient has seen the same mental health professional for two years.
+Until now, confidentiality has protected everything he told her.
+Today he specifically threatens a woman and gives her name.
+He has bought a gun, so the woman is in danger of being assaulted.
+The professional must breach his trust so that this third party learns of the danger.
+> A serious threat against a specific person outweighs confidentiality. The rule goes back to the Tarasoff case in California.
+~ M:D017007 W:Standard_of_care

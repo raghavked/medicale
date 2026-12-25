@@ -1,0 +1,262 @@
+%map sexresponse | The sexual response, from desire to recovery | Phase | What it is | Matters here for | Effect on the response
+%levels Desire | Arousal | Penetration | Plateau | Emission | Ejaculation and orgasm | Resolution | Not yet ready again
+%site hsdd | Hypoactive sexual desire disorder {hsdd, low sexual desire, male hypoactive sexual desire disorder, low desire} | 1 | Disorder | Both sexes | Stops or hinders it
+%site testo | Testosterone {androgen, testosterone gel} | 1 | Body's own molecule | Both sexes | Drives it
+%site flib | Flibanserin | 1 | Drug | Women | Drives it
+%site hyper | Hypersexuality {excessive libido, increased libido, compulsive sexual behavior} | 1 | Disorder | Both sexes | Overshoots
+%site no | Nitric oxide {no, endothelium-derived relaxing factor, edrf} | 2 | Body's own molecule | Both sexes | Drives it
+%site ed | Erectile dysfunction {ed, impotence, erectile disorder} | 2 | Disorder | Men | Stops or hinders it
+%site sild | Sildenafil {pde5 inhibitor, phosphodiesterase 5 inhibitor, pde-5 inhibitor} | 2 | Drug | Men | Drives it
+%site alpros | Alprostadil {prostaglandin e1, pge1} | 2 | Drug | Men | Drives it
+%site fsad | Female sexual arousal disorder {fsad, female arousal disorder} | 2 | Disorder | Women | Stops or hinders it
+%site reflex | Reflex erection {reflexogenic erection} | 2 | Normal event | Men | Drives it
+%site vag | Vaginismus {involuntary vaginal spasm, vaginal muscle spasm} | 3 | Disorder | Women | Stops or hinders it
+%site vest | Provoked vestibulodynia {vestibulodynia, vulvar vestibulitis, localized provoked vulvodynia} | 3 | Disorder | Women | Stops or hinders it
+%site pre | Pre-ejaculate {pre-ejaculatory fluid, cowper fluid, cowper's fluid, preejaculate} | 4 | Normal event | Men | Drives it
+%site platf | Orgasmic platform | 4 | Normal event | Women | Drives it
+%site hypog | Hypogastric nerves {hypogastric nerve, sympathetic nerves, hypogastric plexus, sympathetic fibers} | 5 | Nerve | Men | Drives it
+%site silo | Silodosin {alpha-1a blocker, alpha blocker, alpha-1 blocker} | 5 | Drug | Men | Stops or hinders it
+%site pe | Premature ejaculation {early ejaculation, rapid ejaculation} | 6 | Disorder | Men | Overshoots
+%site de | Delayed ejaculation {retarded ejaculation} | 6 | Disorder | Men | Stops or hinders it
+%site retro | Retrograde ejaculation {backward ejaculation} | 6 | Disorder | Men | Stops or hinders it
+%site pud | Pudendal nerve {pudendal nerves} | 6 | Nerve | Both sexes | Drives it
+%site forg | Female orgasmic disorder {anorgasmia, female anorgasmia, orgasmic disorder} | 6 | Disorder | Women | Stops or hinders it
+%site pde5 | Phosphodiesterase type 5 {pde5, phosphodiesterase 5, pde-5} | 7 | Body's own molecule | Both sexes | Stops or hinders it
+%site priap | Priapism {ischemic priapism} | 7 | Disorder | Men | Overshoots
+%site phenyl | Phenylephrine {alpha-1 agonist, alpha agonist} | 7 | Drug | Men | Stops or hinders it
+%site prl | Prolactin {prl} | 8 | Body's own molecule | Both sexes | Stops or hinders it
+%site refr | Refractory period {male refractory period, sexual refractory period} | 8 | Normal event | Men | Stops or hinders it
+
+@y_sexresponse_hsdd | behav | psych.sexual | H | hsdd
+A 41-year-old man is troubled by a change in his marriage.
+He is not depressed, takes no drugs or medicines, and his blood tests are normal.
+He still wakes up with firm erections.
+For a year he has had no fantasies and has never started sex.
+He is not in pain, and nothing fails during sex; he just never wants it.
+> Ask which phase fails. Here the body works, but the wish for sex is missing, and illness, drugs and other psychiatric disorders are ruled out.
+~ N:C94337 M:D020018 W:Female_sexual_arousal_disorder W:Nocturnal_penile_tumescence
+
+@y_sexresponse_testosterone | pharm physio | male.drugs | H | testo
+A 64-year-old man feels tired and thinks less and less about sex.
+Two blood samples, both drawn in the morning, show the same shortage.
+He starts treatment, and after some weeks his interest in sex returns.
+His skin is oily now, and his hematocrit has gone up.
+He must not have prostate cancer, and exposure of his wife or child to it could cause masculinization.
+> This androgen feeds sexual drive. Replacement raises the hematocrit, brings acne, can worsen sleep apnea and may speed up an existing prostate cancer.
+~ W:Late-onset_hypogonadism W:Testosterone_(medication) W:Libido
+
+@y_sexresponse_flibanserin | pharm behav | psych.sexual | L | flib
+A 36-year-old woman still has regular periods and is upset about a change in her sex life.
+She takes a pill every night, whether or not she plans to have sex.
+It makes her sleepy and dizzy, and after several glasses of wine her blood pressure falls.
+It acts in the brain, not on the vessels of the genitals.
+It activates 5-HT1A receptors and blocks 5-HT2A receptors, and slowly her wish for sex comes back.
+> Flibanserin is a daily pill for low desire in women, not for use on demand. It shifts the brain from serotonin (a brake) toward dopamine and norepinephrine (the gas pedal).
+~ W:Flibanserin W:Norepinephrine–dopamine_disinhibitor
+
+@y_sexresponse_hypersexuality | path behav | psych.sexual | L | hyper
+A 45-year-old woman survives an infection of the brain, but her family no longer knows her.
+She is strangely calm, forgets a great deal and eats without stopping.
+She puts every object into her mouth and cannot say what it is.
+Both medial temporal lobes are damaged.
+Her family also reports a change in her sexual behavior: find what it is.
+> Damage to both medial temporal lobes gives Kluver-Bucy syndrome: placid, everything goes to the mouth, and far too much sexual drive. Dopamine agonists such as pramipexole can raise the drive as well.
+~ M:D020232 W:Pramipexole O:pharmacology/11-2-anti-parkinsonian-drugs
+
+@y_sexresponse_no | physio biochem | psych.sexual | H | no
+A physiologist studies what happens in the first moments of sexual excitement.
+In women it makes the clitoris swell, and in men it does the same in the penis.
+Nerve endings that use neither norepinephrine nor acetylcholine let it go, and so does the lining of the vessels.
+It switches on soluble guanylyl cyclase in smooth muscle.
+Cyclic GMP rises, calcium falls, and blood rushes in: find the gas that began it.
+> Nitric oxide from nerves and endothelium starts erection through cGMP. The first rush of blood makes the vessel wall release even more of it.
+~ W:Discovery_and_development_of_phosphodiesterase_5_inhibitors W:Clitoral_erection O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@y_sexresponse_ed | path physio | psych.sexual | H | ed
+A 59-year-old man has smoked for 40 years and has diabetes.
+He wants sex as much as ever, and his testosterone is normal.
+For six months intercourse has not been possible.
+A ring that records during sleep finds no swelling on any night.
+The arteries that should fill the corpora cavernosa are narrowed, and their lining releases too little nitric oxide.
+> Diabetes, smoking and vessel disease are common physical causes. No erections at night speaks for a body cause; normal ones at night speak for a psychological cause.
+~ W:Erectile_dysfunction W:Nocturnal_penile_tumescence O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@y_sexresponse_sildenafil | pharm | male.drugs | H | sild
+A 61-year-old man takes a tablet only on days when he expects to need it.
+He gets a headache, a flushed face and a stuffy nose.
+For a while everything he sees has a blue tint.
+The same drug lowers high pressure in the pulmonary arteries.
+It keeps cGMP from being broken down, but without sexual stimulation it does nothing.
+> PDE5 inhibitors save cGMP. A weak effect on PDE6 in the retina tints vision blue. With nitrates, blood pressure can fall dangerously.
+~ W:Sildenafil M:D000068677
+
+@y_sexresponse_alprostadil | pharm | male.drugs | L | alpros
+A 66-year-old man did not respond to tablets for his sexual problem.
+He now puts a drug into the urethra or injects it into the shaft.
+It may cause local pain, and people with sickle cell disease should not use it.
+It relaxes smooth muscle by raising cAMP, not cGMP.
+In newborns with some heart defects, the same drug keeps the ductus arteriosus open.
+> Alprostadil is prostaglandin E1. It relaxes smooth muscle through cAMP, so it opens the vessels of the penis and holds the ductus arteriosus open.
+~ N:C28816 W:Prostaglandin_E1 W:Erectile_dysfunction
+
+@y_sexresponse_fsad | path behav | psych.sexual | L | fsad
+A 38-year-old woman feels distressed about sex with a partner whom she loves.
+She thinks about sex often and looks forward to it.
+Sex is not painful, and her hormones and nerves are normal.
+During foreplay her genitals do not swell.
+The vagina stays dry and does not widen, although she wants to go on.
+> Her wish is intact, but pelvic congestion, lubrication and swelling fail. DSM-5 puts low desire and low arousal in women together as female sexual interest/arousal disorder.
+~ N:C94339 W:Female_sexual_arousal_disorder W:DSM-5 W:Sexual_arousal_disorder
+
+@y_sexresponse_reflex | physio anat | male.function | H | reflex
+A 24-year-old man had a motorcycle crash a year ago.
+His spinal cord is cut completely at T6, and he feels nothing below that level.
+Erotic pictures and fantasies interest him, but his body does not answer them.
+When his clothes brush against his genitals, something happens that he cannot feel.
+It fades soon after the touch stops, and it needs only the sacral segments S2 to S4.
+> Touch works through a sacral arc that does not need the brain. Fantasies need the path that leaves the cord at T11 to L2, which a high injury cuts off.
+~ W:Sexuality_after_spinal_cord_injury W:Erectile_dysfunction
+
+@y_sexresponse_vaginismus | path behav | psych.sexual | H | vag
+A 23-year-old woman loves her husband and wants to have sex with him.
+In a year of marriage they have not managed it.
+She has never been able to use a tampon, and she fears pain.
+The skin looks healthy, and no disease of the pelvis is found.
+As soon as an exam begins, the muscles around the outer vagina clamp shut against her will.
+> Involuntary spasm of the outer vaginal muscles blocks entry. Gradual dilation with exposure treats it. DSM-5 lists it under genito-pelvic pain/penetration disorder.
+~ M:D052065 W:Vaginismus W:Dyspareunia
+
+@y_sexresponse_vestibulodynia | path | psych.sexual | L | vest
+A 29-year-old woman had sex without trouble for years.
+Now it burns and cuts at the moment of entry, and also when she rides her bicycle.
+Cultures for yeast and bacteria are negative, and the skin looks normal.
+Pressure on the labia majora does not hurt at all.
+Light pressure with a cotton swab just around the vaginal opening sets off the pain.
+> A swab test maps the pain to the vulvar vestibule. The old name ended in -itis, but there is little evidence of inflammation.
+~ W:Vulvar_vestibulitis M:D056650 W:Dyspareunia
+
+@y_sexresponse_preejaculate | physio micro | psych.sexual | L | pre
+A couple relies on withdrawal and is surprised by a pregnancy.
+He is sure that he always pulled out in time.
+A clear, slippery drop had appeared at the tip of his fully erect penis.
+Its normal job is to neutralize acid left by urine.
+It can carry HIV, and it may pick up sperm left in the urethra from an earlier time.
+> Fluid from the bulbourethral glands appears before orgasm. It can carry HIV and sometimes sperm, so withdrawal is no safe protection.
+~ W:Bulbourethral_gland W:Ejaculation O:psychology-2e/10-3-sexual-behavior-sexuality-and-gender-identity
+
+@y_sexresponse_platform | physio anat | psych.sexual | L | platf
+Masters and Johnson watch volunteers during sex in a laboratory.
+In the women, heart rate and muscle tension keep climbing.
+The labia minora fill with more and more blood.
+The swelling now narrows the entrance of the vagina instead of widening it.
+Find the swollen outer third of the vagina that will soon contract in rhythm.
+> Masters and Johnson gave this name to the swollen outer third of the vagina. It narrows the entrance before climax and contracts rhythmically at climax.
+~ W:Orgasmic_platform O:psychology-2e/10-3-sexual-behavior-sexuality-and-gender-identity W:Human_sexual_activity
+
+@y_sexresponse_hypogastric | anat physio | male.normal | H | hypog
+A 27-year-old man had lymph nodes removed from behind his peritoneum for testicular cancer.
+He has normal erections and a normal feeling of orgasm.
+Nothing comes out, and his urine afterward contains no sperm.
+The vas deferens and the seminal vesicles no longer squeeze their contents into the urethra.
+Find the autonomic fibers that were cut on their way down from the lumbar spine.
+> Sympathetic fibers move semen into the urethra; sacral parasympathetic fibers give the erection. So surgery along the aorta can spare one and end the other.
+~ W:Male_infertility W:Retroperitoneal_lymph_node_dissection W:Prostate W:Anejaculation W:Human_penis
+
+@y_sexresponse_silodosin | pharm | male.drugs | L | silo
+A 68-year-old man with benign prostatic hyperplasia has a weak urinary stream.
+A new medication relieves this, but standing up makes him dizzy.
+His eye surgeon warns that the iris may turn floppy during cataract surgery.
+Erections and orgasm are unchanged, but almost no semen appears.
+The medication is very selective for alpha-1A receptors.
+> Smooth muscle of the prostate, bladder neck and urethra carries alpha-1A receptors. Blocking them eases flow, but loss of seminal emission is the most common side effect.
+~ W:Silodosin W:Benign_prostatic_hyperplasia
+
+@y_sexresponse_premature | path behav | psych.sexual | H | pe
+A 25-year-old man avoids new relationships because he is ashamed.
+Desire and erections are normal.
+A daily SSRI, given for its side effect, helps him.
+He also learns to stop moving, or to have the tip squeezed, until the urge fades.
+Without this, everything is over within a minute after penetration, long before he wishes.
+> SSRIs slow the climax, which is a side effect for most men and the treatment for this one. Stop-start and squeeze techniques also delay it.
+~ W:Premature_ejaculation N:C94349 W:Selective_serotonin_reuptake_inhibitor
+
+@y_sexresponse_delayed | pharm behav | psych.drugs | H | de
+A 33-year-old man began a new medicine for obsessive-compulsive disorder two months ago.
+His rituals take up less time, but he is thinking of stopping the pills.
+He wants sex, and his erections are firm.
+The amount of semen is normal in the end, but it takes 45 tiring minutes to get there.
+The medicine, fluvoxamine, blocks the reuptake of serotonin.
+> More serotonin slows the climax. Sexual side effects are a common reason to stop an SSRI; bupropion causes them less often.
+~ W:Fluvoxamine W:Ejaculation W:Selective_serotonin_reuptake_inhibitor W:Bupropion
+
+@y_sexresponse_retrograde | path physio | male.function | H | retro
+A 44-year-old man and his wife have tried to have a child for two years.
+He has had type 1 diabetes since childhood, and his sugars are poorly controlled.
+He has erections and feels orgasm, but no semen comes out of the penis.
+Neuropathy has reached the muscle at the neck of his bladder.
+It stays slack at climax, so his semen takes the wrong path.
+> The bladder neck must close at climax. Diabetic neuropathy, prostate surgery and alpha blockers leave it open, and semen ends up in the bladder.
+~ W:Retrograde_ejaculation W:Male_infertility W:Internal_urethral_sphincter W:Tamsulosin
+
+@y_sexresponse_pudendal | anat physio | male.normal | H | pud
+It is paired, one on the left and one on the right, and arises from the ventral rami of S2 to S4.
+Childbirth is the most common cause of damage to it.
+It leaves the pelvis, crosses the sacrospinous ligament and comes back in.
+It brings touch from the penis or clitoris to the spinal cord.
+At climax it makes the bulbospongiosus muscle contract in rhythm and drive semen out.
+> Three nerve supplies share the work: parasympathetic for erection, sympathetic for emission, and this nerve for the rhythmic squeeze at the end.
+~ W:Pudendal_nerve W:Ejaculation W:Bulbospongiosus_muscle W:Human_penis W:Cavernous_nerves
+
+@y_sexresponse_femaleorgasm | behav path | psych.sexual | H | forg
+A 31-year-old woman comes with her partner, and both are frustrated.
+She takes no medicines and has no pain during sex.
+She wants sex and starts it herself.
+Her vagina becomes moist and swells as it should.
+However long they go on, the rhythmic contractions of climax never come.
+> Desire and arousal are normal, so the trouble sits in the phase of orgasm. SSRIs can cause the same picture, so always ask about medicines.
+~ N:C34958 W:Female_sexual_arousal_disorder W:Selective_serotonin_reuptake_inhibitor O:psychology-2e/10-3-sexual-behavior-sexuality-and-gender-identity
+
+@y_sexresponse_pde5 | biochem physio | male.normal | H | pde5
+A strip of smooth muscle from the corpus cavernosum lies in a bath.
+A drop of a nitric oxide donor makes it relax.
+Then the donor is washed out, and the strip slowly tightens again.
+An enzyme in the cells has cut cyclic GMP into plain GMP.
+In the living penis the same enzyme ends the erection, and vardenafil blocks it.
+> This enzyme ends the nitric oxide signal by breaking down cGMP. Inhibitors only make the signal last longer; they cannot start it.
+~ O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system W:CGMP-specific_phosphodiesterase_type_5 W:Discovery_and_development_of_phosphodiesterase_5_inhibitors N:C66650
+
+@y_sexresponse_trazodone | pharm path | psych.drugs | H | priap
+A 38-year-old man with depression sleeps badly.
+Three weeks ago he began trazodone.
+At four in the morning he comes to the emergency room, embarrassed and in pain.
+The drug also blocks alpha receptors that would normally help blood vessels to tighten.
+The shaft has been rigid for six hours without any desire, while the glans is soft.
+> Trazodone can cause it through alpha blockade. Blood that cannot drain loses its oxygen, and the risk of scars rises after four hours.
+~ W:Trazodone W:Priapism
+
+@y_sexresponse_phenylephrine | pharm | male.drugs | H | phenyl
+A 21-year-old man has had a painful erection for five hours.
+Doctors numb the penis and draw blood from the corpora cavernosa.
+The erection comes back, so they inject a drug into the same place.
+Given into a vein, the drug raises blood pressure.
+It binds alpha-1 receptors selectively, narrows the arteries that feed the penis, and the swelling goes down.
+> An alpha-1 agonist constricts the vessels of the penis and ends an erection. That is why drugs that block alpha receptors can cause priapism.
+~ W:Phenylephrine W:Priapism W:Trazodone
+
+@y_sexresponse_prolactin | physio | psych.sexual | H | prl
+Blood is drawn from a volunteer every few minutes before, during and after sex.
+One hormone is released when orgasm comes.
+It dampens dopamine in the brain, and interest in another round fades.
+Cabergoline, a D2 agonist, keeps it low and may shorten this pause.
+A tumor of the pituitary that makes too much of it can cause impotence and milky discharge.
+> Prolactin released at orgasm holds dopamine down and helps to explain the pause that follows. Dopamine agonists push the hormone down.
+~ W:Sex_and_drugs W:Cabergoline W:Erectile_dysfunction W:Prolactinoma
+
+@y_sexresponse_refractory | physio | psych.sexual | H | refr
+A 58-year-old man asks if something is wrong with him.
+Desire, erections and orgasm are all normal.
+At 20 he could have sex twice in one evening, and now he has to wait until the next day.
+During the wait, no kind of stimulation brings another orgasm.
+His wife hardly has this pause, and she can climax again soon.
+> After orgasm most men cannot respond for minutes to a day, and the pause grows with age. Women generally have little or none of it.
+~ O:psychology-2e/10-3-sexual-behavior-sexuality-and-gender-identity W:Ejaculation W:Human_female_sexuality

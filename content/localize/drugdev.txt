@@ -1,0 +1,244 @@
+%map drugdev | From lab bench to market: the life of a new drug | Stage | Who takes part | What it is about | What it is
+%levels Lessons and laws from the past | Laboratory bench | Animal testing | Permission to test in people | First doses in people (phase 1) | First look at benefit (phase 2) | Large randomized comparison (phase 3) | FDA review | On the market (phase 4) | Off the market, or retested for a new disease
+%site tuskegee | Tuskegee syphilis study {tuskegee, tuskegee experiment, tuskegee study} | 1 | Patients in a study | Rights of people | Study
+%site belmont | Belmont Report {belmont} | 1 | Nobody | Rights of people | Rule or law
+%site orphan | Orphan Drug Act {orphan drug law, orphan drug act of 1983} | 1 | Nobody | Access to drugs | Rule or law
+%site hts | High-throughput screening {high throughput screening, high-throughput screen, hts, high-throughput assay} | 2 | Cells or molecules | Finding a use | Study
+%site noael | No-observed-adverse-effect level {noael, no observed adverse effect level} | 3 | Animals | Dose | Number
+%site ind | Investigational new drug application {ind, ind application, investigational new drug} | 4 | Nobody | Safety | Paper or file
+%site irb | Institutional review board {irb, independent ethics committee, research ethics board, research ethics committee} | 4 | Nobody | Rights of people | Committee
+%site consent | Informed consent {consent, informed consent process} | 4 | Future participants | Rights of people | Agreement
+%site assent | Informed assent {assent, child assent, pediatric assent} | 4 | Future participants | Rights of people | Agreement
+%site phase1 | Phase I trial {phase 1 trial, phase i, phase 1, first-in-human trial} | 5 | A few volunteers | Safety | Study
+%site mtd | Maximum tolerated dose in people {maximum tolerated dose, mtd, maximal tolerated dose} | 5 | A few volunteers | Dose | Number
+%site phase2 | Phase II trial {phase 2 trial, phase ii, phase 2, phase 2 study} | 6 | Patients in a study | Safety and benefit | Study
+%site phase3 | Phase III trial {phase 3 trial, phase iii, phase 3, phase 3 study} | 7 | Patients in a study | Safety and benefit | Study
+%site equipoise | Clinical equipoise {equipoise, principle of equipoise} | 7 | Patients in a study | Rights of people | Trial rule
+%site dsmb | Data and safety monitoring board {dsmb, data monitoring committee, dmc, data safety monitoring board, safety monitoring board} | 7 | Patients in a study | Safety | Committee
+%site itt | Intention-to-treat analysis {intention to treat, intent to treat, itt, intention-to-treat} | 7 | Patients in a study | Fair comparison | Trial rule
+%site blind | Double-blind design {double blinding, double-blinding, double blind, double masking, double-masked design} | 7 | Patients in a study | Fair comparison | Trial rule
+%site nda | New drug application {nda} | 8 | Nobody | Safety and benefit | Paper or file
+%site accel | Accelerated approval {accelerated approval program, fda accelerated approval} | 8 | Nobody | Access to drugs | Decision
+%site generic | Generic drug application {abbreviated new drug application, anda, generic drug approval} | 8 | A few volunteers | Access to drugs | Paper or file
+%site phase4 | Phase IV trial {phase 4 trial, phase iv, phase 4, postmarketing trial, postmarketing study} | 9 | Everyday patients | Safety and benefit | Study
+%site medwatch | MedWatch report {medwatch, spontaneous adverse event report, voluntary adverse event report} | 9 | Everyday patients | Safety | Paper or file
+%site boxed | Boxed warning on a marketed drug {boxed warning, black box warning, black-box warning} | 9 | Everyday patients | Safety | Paper or file
+%site offlabel | Off-label use {off label use, off-label prescribing, off-label, unlabeled use} | 9 | Everyday patients | Finding a use | Decision
+%site withdrawal | Safety-based drug withdrawal {drug withdrawal due to safety, drug withdrawal from the market, withdrawal from the market} | 10 | Everyday patients | Safety | Decision
+%site repurpose | Drug repurposing {drug repositioning, repurposing, repositioning} | 10 | Patients in a study | Finding a use | Study
+
+@y_drugdev_tuskegee | stats behav | stats.ethics | H | tuskegee
+A US health agency enrolls 600 poor farm workers in one county.
+They are promised free medical care and told that they have "bad blood".
+Two of three have a chronic infection, and nobody ever tells them so.
+By 1947 penicillin is the standard treatment, but they do not get it.
+A leak to the press ends the project in 1972, after 40 years.
+> The men were deceived and left untreated to see how the disease runs. The outrage led to the Belmont Report and to laws that require review boards.
+~ W:Tuskegee_Syphilis_Study O:psychology-2e/2-4-ethics
+
+@y_drugdev_belmont | stats behav | stats.ethics | H | belmont
+A new member of a hospital ethics panel asks what its rules rest on.
+A US national commission wrote the text in the 1970s, after a scandal.
+It deals with consent, with risks and benefits, and with who is selected.
+One of its principles says that burdens must not fall on the poor alone.
+The three principles are respect for persons, beneficence and justice.
+> Respect for persons leads to consent, beneficence to weighing risk against benefit, and justice to a fair choice of subjects.
+~ W:Belmont_Report W:Institutional_review_board
+
+@y_drugdev_orphan | stats pharm | stats.ethics | L | orphan
+A firm owns a promising molecule for Huntington disease.
+Its accountants advise against it: too few buyers to earn back the cost.
+In the United States, fewer than 200,000 people have the disease.
+A law of 1983 now promises the firm a tax break if it goes on.
+The law also promises seven years of sales without a rival.
+> Rare diseases bring little profit, so the law pays firms to work on them. Safety and benefit still have to be proved.
+~ N:C48201 W:Orphan_Drug_Act_of_1983 W:Orphan_drug
+
+@y_drugdev_hts | pharm | multi.pharm | L | hts
+A team knows which enzyme drives a disease but has no drug against it.
+No patient takes part, and no animal either.
+The team buys a library of many thousands of compounds.
+Robots fill plastic plates with hundreds of tiny wells each.
+Each well holds the enzyme and one compound; those that act are called "hits".
+> The method tests huge libraries on one target quickly. Hits are then improved into lead compounds before any animal gets them.
+~ W:High-throughput_screening W:Drug_discovery W:Hit_to_lead
+
+@y_drugdev_noael | pharm stats | multi.pharm | H | noael
+A firm must choose the very first amount of a drug to give a person.
+Mice and dogs get rising amounts, and controls get none.
+At the top amounts, the treated groups grow poorly.
+One step lower, they show no more harm than the controls.
+The starting amount for people is then set well below this one.
+> It is the highest tested amount without harm in animals. The first human dose is set well below it, because species differ and people differ.
+~ W:No-observed-adverse-effect_level W:Preclinical_development M:D019055
+
+@y_drugdev_ind | pharm stats | stats.ethics | H | ind
+Tests of a compound in cells and in two animal species are finished.
+The firm wants to ship it across state lines to clinics.
+It sends the FDA its toxicity results, how it makes the compound, and its study plans.
+The agency has 30 days to object.
+If it does not, the first human volunteer may get the compound.
+> This file opens the way to human studies. The new drug application comes much later and asks for leave to sell.
+~ W:Investigational_New_Drug M:D017387 W:Drug_development W:Preclinical_development
+
+@y_drugdev_irb | stats behav | stats.ethics | H | irb
+A professor plans to test an approved drug in patients of her own hospital.
+Before she may enroll anyone, a local group has to agree.
+It has at least five members, and one of them must not be a scientist.
+They weigh the risks against the benefits and read her consent form.
+They judge her plan and can turn it down.
+> The board protects the rights and welfare of subjects before and during a study. Unblinded interim results go to a data and safety monitoring board.
+~ W:Institutional_review_board N:C16741 O:psychology-2e/2-4-ethics W:Data_monitoring_committee
+
+@y_drugdev_consent | stats behav | stats.ethics | H | consent
+A healthy 45-year-old man is asked to join a study of a new pill.
+A doctor explains the purpose, the possible benefits and the risks.
+He hears that he can stop at any time without a penalty.
+He understands what he was told, and nobody puts pressure on him.
+He signs, and only then does he get his first pill.
+> It needs information, understanding and free choice. A signature alone, given under pressure or without understanding, is not enough.
+~ O:psychology-2e/2-4-ethics W:Informed_consent M:D007258 N:C16735 W:Informed_assent
+
+@y_drugdev_assent | stats behav | stats.ethics | H | assent
+A 10-year-old girl with asthma could join a trial of a new inhaler.
+Her parents have read the papers and signed them.
+The doctor still explains the trial to her in simple words.
+She keeps quiet, but silence does not count as a yes.
+The team wants her own clear agreement as well.
+> Parents give permission; the child gives an active yes. Just not objecting does not count.
+~ W:Informed_assent N:C161418 W:Informed_consent
+
+@y_drugdev_mtd | pharm stats | multi.pharm | H | mtd
+Adults with advanced cancer get a cytotoxic drug that no person has had before.
+The first three get a small amount, and all three stay well.
+The next three get more, and so the steps go up.
+At one step, the side effects become too severe to go on.
+The limit found in this way guides the amount for the next phase of trials.
+> Small groups climb step by step until toxicity stops them. For cytotoxic drugs, this limit then sets the dose for phase II.
+~ W:Phases_of_clinical_research W:Agent_study N:C15600
+
+@y_drugdev_phase2 | stats pharm | stats.ethics | H | phase2
+A new pill for ulcerative colitis was safe in 40 healthy volunteers.
+Now 150 people who have the disease take it.
+Groups get different strengths, to find the best one.
+Above all, the team wants to know whether the pill does anything for colitis.
+More drug candidates fail at this step than at any other step in people.
+> Order of questions: phase I asks if it is safe, phase II if it works at all, phase III how it compares with standard treatment or placebo.
+~ W:Phases_of_clinical_research N:C15601 W:New_Drug_Application O:pharmacology/1-2-drug-sources-forms-and-names
+
+@y_drugdev_phase3 | stats | stats.design | H | phase3
+A new blood thinner did well in 200 patients with atrial fibrillation.
+Now 3,000 such patients at 90 hospitals take part.
+Chance decides who gets it and who gets the current standard drug.
+This is the longest and most costly study before a drug can be sold.
+Good results here let the firm ask the FDA for approval to sell it.
+> A large randomized comparison with standard care or placebo gives the main evidence for approval.
+~ W:Phases_of_clinical_research N:C15602 M:D017326 W:New_Drug_Application
+
+@y_drugdev_equipoise | stats behav | stats.ethics | H | equipoise
+A surgeon is asked to enter her patients in a trial of two treatments.
+She has a slight hunch that the newer one is better.
+Experts as a whole, however, truly do not know which one is better.
+This shared doubt makes it ethical to let chance choose the treatment.
+Once good evidence ends the doubt, all patients should get the better one.
+> What counts is real uncertainty in the expert community, not the hunch of one doctor.
+~ W:Clinical_equipoise N:C142428
+
+@y_drugdev_dsmb | stats | stats.ethics | H | dsmb
+A trial of a new heart drug is half finished.
+Its doctors and its sponsor do not know who gets the drug.
+A few outside experts, among them a statistician, see the unmasked results at set times.
+They find far more deaths with the drug than with placebo.
+They advise the sponsor to stop the trial early.
+> Three reasons to stop early: harm, overwhelming benefit, and futility. The group is independent, so the trial itself stays blinded.
+~ W:Data_monitoring_committee N:C142489 M:D026661 W:Interim_analysis
+
+@y_drugdev_itt | stats | stats.design | H | itt
+In a randomized controlled trial, patients get surgery or tablets.
+Some patients assigned to surgery cross over and take tablets instead.
+Others drop out because of adverse effects.
+The statistician excludes none of these patients.
+She compares the groups according to the original random assignment.
+> Leaving out dropouts or moving people who switched would undo the randomization, and the groups may then differ.
+~ W:Intention-to-treat_analysis M:D057194
+
+@y_drugdev_blind | stats | stats.design | H | blind
+A trial compares a new pill for back pain with an inactive one.
+Patients score their own pain, so hope could change the results.
+The two pills look exactly alike.
+The patients do not know which one they get.
+The doctors who record the scores do not know either.
+> Hiding the treatment from patients and researchers limits placebo effects and observer bias. Randomization deals with confounders.
+~ W:Blinded_experiment N:C49648 W:Placebo-controlled_study W:Randomized_controlled_trial
+
+@y_drugdev_accel | stats pharm | stats.design | L | accel
+A new drug is tested in a deadly cancer that has no good treatment.
+In the trial, the tumors shrink.
+Nobody knows yet whether the patients live longer.
+The FDA takes tumor size as a stand-in for survival and lets the firm sell the drug.
+The firm still owes a later trial that shows a real clinical benefit.
+> A surrogate endpoint is faster to measure but may mislead. If the later trial fails, the FDA can take the permission back.
+~ W:Accelerated_approval_(FDA) W:Surrogate_endpoint N:C156638
+
+@y_drugdev_generic | pharm stats | multi.pharm | H | generic
+The patent on a brand-name tablet has run out.
+A rival firm makes a tablet with the same active ingredient and strength.
+It does not have to show once more that the ingredient works.
+Healthy volunteers take one tablet and later the other, and give blood each time.
+The peak level and the area under the curve match, and the FDA is satisfied.
+> Bioequivalence means the same rate (peak level, time to peak) and extent (area under the curve) of absorption.
+~ W:Bioequivalence W:Food_and_Drug_Administration N:C71763 N:C1312
+
+@y_drugdev_phase4 | stats pharm | stats.ethics | H | phase4
+The FDA approved a drug after studies with 3,000 patients.
+The maker now runs a planned study in far more people who take it.
+Among them are pregnant women and people on several other drugs.
+After two years, about 1 in 10,000 has liver failure.
+No study before approval was large or long enough to show this.
+> Rare and late harms show up only after approval, when many more and more varied people take the drug.
+~ W:Phases_of_clinical_research N:C15603 M:D017327 W:Postmarketing_surveillance
+
+@y_drugdev_medwatch | pharm stats | stats.ethics | L | medwatch
+A family doctor prescribes a drug that was approved last year.
+Two weeks later her patient has severe hepatitis.
+The label does not mention it, and she cannot prove that the drug did it.
+She takes part in no study, and no law makes her act.
+She still fills in a short form for the FDA.
+> Such reports are voluntary and raise a signal. They cannot give an incidence: many events are never reported, and cause is not proved.
+~ W:MedWatch W:FDA_Adverse_Event_Reporting_System W:Postmarketing_surveillance
+
+@y_drugdev_boxed | pharm behav | stats.ethics | H | boxed
+A 19-year-old man with depression gets his first antidepressant.
+He reads the package insert that comes with it.
+It says that young people may have more suicidal thoughts on this drug.
+A frame is printed around this passage.
+The FDA has no stronger alert that it can put on a label.
+> It marks a serious or life-threatening risk. Other examples: tendon rupture with fluoroquinolones, bleeding with warfarin.
+~ W:Boxed_warning M:D004348
+
+@y_drugdev_offlabel | pharm behav | stats.ethics | H | offlabel
+A 50-year-old woman still has an anxiety disorder after two standard drugs.
+Her doctor suggests gabapentin.
+The FDA has approved it for seizures, but not for anxiety.
+He may legally prescribe it for her all the same.
+Its maker, however, may not advertise it for this purpose.
+> Doctors may prescribe an approved drug outside its approved uses; companies may not promote it for them.
+~ W:Prescription_drug W:Marketing_of_off-label_use W:Gabapentin M:D056687
+
+@y_drugdev_withdrawal | pharm path | multi.pharm | H | withdrawal
+A potent statin has been sold for a few years.
+Reports come in of muscle breakdown with fatal kidney failure.
+Many of these patients also took gemfibrozil.
+The risk is far higher than with any other statin.
+In 2001 the maker ends all sales, worldwide.
+> Cerivastatin caused fatal rhabdomyolysis, above all with gemfibrozil. Troglitazone (liver failure) and rofecoxib (heart attack) went the same way.
+~ W:Cerivastatin W:Phases_of_clinical_research M:D056737 W:Troglitazone W:Rofecoxib
+
+@y_drugdev_repurpose | pharm | stats.ethics | L | repurpose
+In the 1950s a sedative is also sold for morning sickness.
+Babies are born with short or missing limbs, and sales are stopped.
+Decades later, researchers take up the same old molecule again.
+They learn that it keeps new blood vessels from growing.
+Under strict birth control rules, it now treats multiple myeloma.
+> Thalidomide came back for myeloma and for leprosy. An old drug needs fewer trial steps, because much about it is known.
+~ W:Thalidomide W:Drug_repositioning W:Thalidomide_scandal W:Risk_Evaluation_and_Mitigation_Strategies
