@@ -1,0 +1,146 @@
+@ Lactate
+1 Working muscles make more of it during a sprint ~W:Lactic_acid
+1 It can be a source of energy for the heart ~W:Lactic_acid
+2 It is made all the time, during normal metabolism as well as exercise ~W:Lactic_acid
+2 The muscles send it to the liver, which makes glucose from it ~W:Cori_cycle O:biology-2e/7-5-metabolism-without-oxygen
+3 A high level in the blood suggests poor blood flow in sepsis ~W:Sepsis
+3 Red blood cells make it because they lack mitochondria ~W:Lactic_acid O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+4 Making it renews the NAD+ that glycolysis needs ~W:Lactic_acid O:biology-2e/7-5-metabolism-without-oxygen
+4 Metformin can make it build up in patients with kidney failure ~W:Cori_cycle W:Metformin
+5 In shock, cells short of oxygen turn their extra pyruvate into it ~W:Shock_(circulatory)
+5 A dehydrogenase makes it from pyruvate and NADH ~W:Lactate_dehydrogenase W:Cori_cycle
+! Pyruvate, Acetyl-CoA, Citrate, Acetoacetate, Oxaloacetate, Fumarate
+> Cells short of oxygen, and red cells without mitochondria, turn pyruvate into lactate. The liver turns it back into glucose. ~W:Lactate_dehydrogenase W:Cori_cycle O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+
+@ Phosphoenolpyruvate
+1 It is a metabolic intermediate that cells make from glucose ~M:D010728 O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+2 Both glycolysis and gluconeogenesis pass through it ~M:D010728
+2 It has a bond of very high energy ~W:Phosphoenolpyruvic_acid
+3 It forms when 2-phosphoglycerate loses water ~O:biology-2e/7-2-glycolysis
+4 Enolase makes it, a step that fluoride can block ~W:Enolase
+4 A carboxykinase makes it from oxaloacetate with GTP ~W:Phosphoenolpyruvate_carboxykinase W:Oxaloacetic_acid
+5 It gives its phosphate to ADP in the last step of glycolysis ~W:Pyruvate_kinase
+! 1,3-Bisphosphoglycerate, 2-Phosphoglycerate, 3-Phosphoglycerate, Oxaloacetate, Glyceraldehyde-3-phosphate
+> Enolase makes it, and pyruvate kinase uses it to make ATP. In gluconeogenesis it is made from oxaloacetate instead. ~W:Enolase W:Pyruvate_kinase W:Phosphoenolpyruvate_carboxykinase
+
+@ Fructose-6-phosphate
+1 It is a sugar of six carbons ~O:biology-2e/7-2-glycolysis
+2 It lies within the pathway of glycolysis ~W:Fructose_6-phosphate
+2 Most of the glucose that enters a cell is turned into it ~W:Fructose_6-phosphate
+3 The pentose pathway can feed it into glycolysis ~W:Pentose_phosphate_pathway W:Transketolase
+4 An isomerase makes it from glucose-6-P ~W:Glucose-6-phosphate_isomerase W:Fructose_6-phosphate
+4 PFK-2 uses it to make a strong activator of glycolysis ~W:Phosphofructokinase_2
+5 PFK-1 uses ATP on it in the committed step of glycolysis ~W:Phosphofructokinase_1
+! Fructose-1,6-bisphosphate, Fructose-1-phosphate, Fructose-2,6-bisphosphate, Glucose-6-phosphate, Ribose-5-phosphate
+> It comes from glucose-6-phosphate, and PFK-1 adds a second phosphate to it in the committed step of glycolysis. ~W:Fructose_6-phosphate W:Phosphofructokinase_1
+
+@ Fructose-1,6-bisphosphate
+1 It is a sugar of six carbons ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+2 It lies within the pathway of glycolysis ~W:Fructose_1,6-bisphosphate
+2 Making it uses up the second ATP of glycolysis ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+3 PFK-1 makes it in the committed step of glycolysis ~W:Phosphofructokinase_1
+4 It activates pyruvate kinase, further down the pathway ~W:Fructose_1,6-bisphosphate W:Pyruvate_kinase
+4 In gluconeogenesis it loses one phosphate and becomes F6P ~W:Fructose_1,6-bisphosphatase W:Phosphofructokinase_1
+5 Aldolase splits it into two phosphorylated molecules of three carbons ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism O:biology-2e/7-2-glycolysis
+! Fructose-6-phosphate, Fructose-1-phosphate, Fructose-2,6-bisphosphate, Glucose-6-phosphate, Ribose-5-phosphate
+> PFK-1 makes it, aldolase splits it in two, and it switches on pyruvate kinase before the last step is reached. ~W:Phosphofructokinase_1 W:Fructose_1,6-bisphosphate W:Pyruvate_kinase
+
+@ Fructose-1-phosphate
+1 It is made mainly in the liver ~W:Fructose_1-phosphate
+1 The small intestine and the kidney tubule make a little of it ~W:Fructose_1-phosphate
+2 Sucrose or sorbitol in the food leads to it ~W:Hereditary_fructose_intolerance
+2 Making it traps a sugar of the diet in the liver ~W:Fructolysis
+2 The cell turns it into intermediates of glycolysis ~W:Fructose_1-phosphate
+3 When it builds up, the liver runs out of ATP ~W:Fructose_1-phosphate W:Hereditary_fructose_intolerance
+4 Its buildup stops glycogenolysis and gluconeogenesis, so glucose falls ~W:Fructose_1-phosphate
+4 Over time, its buildup leads to the death of liver cells ~W:Hereditary_fructose_intolerance
+5 It builds up when aldolase B is deficient ~W:Hereditary_fructose_intolerance
+5 Aldolase B turns it into glyceraldehyde and DHAP ~W:Fructose_1-phosphate W:Fructolysis
+! Fructose-6-phosphate, Fructose-1,6-bisphosphate, Fructose-2,6-bisphosphate, Glyceraldehyde-3-phosphate, Ribose-5-phosphate
+> Without aldolase B it builds up in the liver, uses up phosphate and ATP, and makes glucose fall after a meal with fruit or table sugar. ~W:Fructose_1-phosphate W:Hereditary_fructose_intolerance
+
+@ Galactose-1-phosphate
+1 It is made from a sugar that is found in milk ~W:Galactosemia W:Galactose_1-phosphate
+2 Making it costs the cell one ATP ~W:Galactokinase
+2 The body can convert it to glucose ~W:Galactose-1-phosphate_uridylyltransferase W:Galactosemia
+2 Infants in whom it builds up can have jaundice and an enlarged liver ~W:Galactosemia
+3 The Leloir pathway deals with it ~W:Galactose_1-phosphate
+4 When the enzyme that makes it is deficient, the main symptom is early cataracts ~W:Galactokinase W:Galactokinase_deficiency
+4 UDP-glucose reacts with it, so that the sugar can become glucose ~W:Galactose-1-phosphate_uridylyltransferase
+5 GALT is the enzyme that uses it up ~W:Galactose-1-phosphate_uridylyltransferase W:Galactosemia
+5 It builds up when a uridylyltransferase is missing ~W:Galactosemia W:Galactose_1-phosphate
+! Fructose-1-phosphate, Galactitol, Fructose-6-phosphate, Ribose-5-phosphate, Fructose-1,6-bisphosphate
+> In classic galactosemia GALT is missing, so galactose-1-phosphate builds up and harms the liver, the kidneys and the brain. ~W:Galactosemia W:Galactose_1-phosphate
+
+@ Dihydroxyacetone phosphate
+1 It is a molecule of three carbons ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+1 It takes part in many metabolic pathways ~W:Dihydroxyacetone_phosphate
+2 It is one of two sugars that aldolase makes in glycolysis ~W:Glycolysis O:biology-2e/7-2-glycolysis
+3 In fructose breakdown, aldolase B makes it along with glyceraldehyde ~W:Fructose_1-phosphate W:Fructolysis
+4 The glycerol released from fat enters glycolysis as this compound ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+4 It builds up in red cells when triose isomerase is deficient ~W:Triosephosphate_isomerase_deficiency
+5 An isomerase turns this ketose into its aldose partner, which goes on in glycolysis ~W:Glycolysis W:Triosephosphate_isomerase
+! Glyceraldehyde-3-phosphate, 1,3-Bisphosphoglycerate, Phosphoenolpyruvate, Pyruvate, Fructose-6-phosphate
+> Glycerol from fat enters glycolysis here. Triose phosphate isomerase then turns it into glyceraldehyde-3-phosphate. ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism W:Triosephosphate_isomerase
+
+@ Glyceraldehyde-3-phosphate
+1 It is a molecule of three carbons ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+2 It is an intermediate in both glycolysis and gluconeogenesis ~W:Glyceraldehyde_3-phosphate
+2 Glycolysis continues with two molecules of it ~O:biology-2e/7-2-glycolysis
+2 It is one of two sugars that aldolase makes in glycolysis ~W:Glycolysis O:biology-2e/7-2-glycolysis
+3 The pentose pathway makes it too, through transketolase ~W:Transketolase W:Pentose_phosphate_pathway
+4 An isomerase makes it from DHAP ~W:Triosephosphate_isomerase O:biology-2e/7-2-glycolysis
+4 The cell makes the NADH of glycolysis by oxidizing it ~W:Glyceraldehyde_3-phosphate_dehydrogenase O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+5 It is oxidized to 1,3-bisphosphoglycerate ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism W:Glyceraldehyde_3-phosphate_dehydrogenase
+! Dihydroxyacetone phosphate, 1,3-Bisphosphoglycerate, 3-Phosphoglycerate, Phosphoenolpyruvate, Pyruvate
+> Each glucose gives two of them. Their oxidation to 1,3-bisphosphoglycerate makes the NADH of glycolysis. ~O:biology-2e/7-2-glycolysis O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+
+@ Glycerol
+1 It is a small alcohol with three carbons ~O:biology-2e/3-3-lipids
+2 It has three hydroxyl groups, one for each carbon ~O:biology-2e/3-3-lipids
+2 Three fatty acids are joined to it in a molecule of stored fat ~O:biology-2e/3-3-lipids W:Triglyceride
+2 Lipolysis releases it from fat ~W:Lipolysis O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+3 Humans can make glucose from it ~W:Gluconeogenesis
+4 Fat cells cannot use it, because they lack its kinase ~W:Glycerol_kinase
+4 It goes through the blood from fat cells to the liver ~W:Glycerol_kinase
+5 It enters glycolysis as DHAP ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+! Acetyl-CoA, Acetoacetate, Cholesterol, Sphingosine, Carnitine
+> Fat breaks down to fatty acids and glycerol. Fat cells lack glycerol kinase, so the liver takes the glycerol up for glycolysis or glucose. ~W:Glycerol_kinase O:anatomy-and-physiology-2e/24-3-lipid-metabolism W:Gluconeogenesis
+
+@ Succinate
+1 Cells use it to get energy ~W:Succinic_semialdehyde_dehydrogenase_deficiency W:Citric_acid_cycle
+2 It is an intermediate of the citric acid cycle ~W:Citric_acid_cycle
+2 The step of the cycle that makes it also makes GTP or ATP ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+3 Two enzymes convert the transmitter GABA to it ~W:Succinic_semialdehyde_dehydrogenase_deficiency
+3 It is used by an enzyme embedded in the inner membrane of the mitochondrion ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+4 Its oxidation makes FADH2 ~W:Citric_acid_cycle O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+4 Its electrons enter the transport chain through complex II ~W:Electron_transport_chain
+4 Malonate resembles it and blocks its dehydrogenase ~W:Succinate_dehydrogenase
+5 It is oxidized to fumarate ~W:Succinate_dehydrogenase O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+! Fumarate, Malate, Citrate, Alpha-ketoglutarate, Oxaloacetate
+> Complex II oxidizes succinate to fumarate and passes the electrons to coenzyme Q. ~W:Succinate_dehydrogenase W:Electron_transport_chain W:Citric_acid_cycle
+
+@ Fumarate
+1 It turns up in several pathways of the cell ~W:Fumarase
+2 It is an intermediate of the citric acid cycle ~W:Citric_acid_cycle
+3 It is a by-product of the urea cycle ~W:Fumarase
+3 An ester of it treats relapsing multiple sclerosis ~W:Dimethyl_fumarate
+4 The breakdown of tyrosine ends in it and acetoacetate ~W:Tyrosinemia_type_I W:Tyrosine
+4 The step that makes it also makes a molecule of FADH2 ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+4 Mutations in the enzyme that uses it lead to leiomyomas and renal cancer ~W:Fumarase
+5 Succinate is oxidized to it ~W:Succinate_dehydrogenase O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+5 Adding water to it gives malate ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle W:Fumarase
+! Malate, Succinate, Oxaloacetate, Citrate, Alpha-ketoglutarate
+> Succinate is oxidized to fumarate, and water turns fumarate into malate. The urea cycle and tyrosine breakdown make it as well. ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle W:Fumarase W:Tyrosinemia_type_I
+
+@ Malate
+1 It adds to the sour taste of fruits ~W:Malic_acid
+2 It is an intermediate of the citric acid cycle ~W:Citric_acid_cycle
+3 Adding water to fumarate gives it ~O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle W:Fumarase
+4 Its oxidation makes the last NADH of the citric acid cycle ~O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism O:biology-2e/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+4 NADH reduces oxaloacetate to it, so that it can leave the mitochondria ~W:Oxaloacetic_acid
+4 With aspartate it moves the electrons of cytosolic NADH into mitochondria ~W:GOT2 W:Aspartic_acid
+5 An enzyme linked to NADP+ turns it into pyruvate for fat synthesis ~W:Fatty_acid_synthesis
+5 A dehydrogenase oxidizes it to oxaloacetate ~W:Malate_dehydrogenase
+! Fumarate, Succinate, Citrate, Isocitrate, Alpha-ketoglutarate
+> It becomes oxaloacetate and gives NADH. The malic enzyme can turn it into pyruvate instead, which gives NADPH for fatty acid synthesis. ~W:Malate_dehydrogenase W:Fatty_acid_synthesis

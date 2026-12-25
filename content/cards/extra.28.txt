@@ -1,0 +1,210 @@
+@ Propionyl-CoA
+1 It is made when cells break down certain amino acids ~W:Propionyl-CoA
+1 It can be a precursor to glucose ~W:Propionyl-CoA_carboxylase
+2 Valine, isoleucine, methionine and threonine are oxidized to it ~W:Propionyl-CoA W:Propionic_acidemia
+2 Turning cholesterol into bile acids gives it as a side product ~W:Propionyl-CoA
+2 Newborns in whom it builds up have acidosis, vomiting and low muscle tone ~W:Propionic_acidemia
+3 It is carboxylated in the mitochondrial matrix ~W:Propionyl-CoA_carboxylase
+4 It is left when a fatty acid with an odd number of carbons is oxidized ~W:Beta_oxidation W:Propionyl-CoA
+4 It builds up when the biotin-dependent enzyme that carboxylates it is deficient ~W:Propionyl-CoA_carboxylase W:Propionic_acidemia
+5 Bicarbonate and ATP convert it to methylmalonyl-CoA ~W:Propionyl-CoA W:Beta_oxidation
+5 It needs biotin and then vitamin B12 to become succinyl-CoA ~W:Propionyl-CoA
+! Acetyl-CoA, Malonyl-CoA, Methylmalonyl-CoA, Acetoacetyl-CoA, HMG-CoA, Succinyl-CoA
+> Odd-chain fatty acids and four amino acids give propionyl-CoA. Biotin, then vitamin B12, take it to succinyl-CoA. ~W:Propionyl-CoA W:Beta_oxidation W:Propionic_acidemia
+
+@ Methylmalonyl-CoA
+1 It is an intermediate in the breakdown of some fats and amino acids ~W:Methylmalonyl-CoA
+1 It holds coenzyme A in a thioester ~W:Methylmalonyl-CoA
+2 Valine, isoleucine, methionine and threonine can lead to it ~W:Methylmalonyl-CoA
+2 Newborns who cannot convert it become acidotic and vomit ~W:Methylmalonic_acidemia
+3 One isomerization turns it into a member of the citric acid cycle ~W:Methylmalonyl-CoA
+4 A carboxylase makes it from propionyl-CoA and bicarbonate ~W:Methylmalonyl-CoA W:Propionyl-CoA_carboxylase
+4 The acid that comes from it rises in the blood in vitamin B12 deficiency ~W:Vitamin_B12_deficiency W:Vitamin_B12
+5 A mutase that depends on vitamin B12 turns it into succinyl-CoA ~W:Methylmalonyl-CoA_mutase W:Methylmalonyl-CoA
+5 Defects in the synthesis of adenosylcobalamin block its conversion ~W:Methylmalonic_acidemia W:Methylmalonyl-CoA_mutase
+! Propionyl-CoA, Succinyl-CoA, Malonyl-CoA, Acetyl-CoA, HMG-CoA
+> Vitamin B12 is needed to turn it into succinyl-CoA, so methylmalonic acid rises in vitamin B12 deficiency. ~W:Vitamin_B12_deficiency W:Methylmalonyl-CoA_mutase W:Methylmalonic_acidemia
+
+@ HMG-CoA
+1 It is an intermediate that is built from acetyl-CoA ~W:HMG-CoA O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+2 Both cholesterol synthesis and ketone body synthesis pass through it ~W:HMG-CoA W:Ketogenesis
+2 Cells keep its two uses in separate compartments ~W:Ketogenesis
+3 It is an intermediate in the metabolism of leucine ~W:HMG-CoA
+3 In starvation, excess acetyl-CoA is converted into it to make ketones ~O:anatomy-and-physiology-2e/24-3-lipid-metabolism W:Ketogenesis
+4 A synthase makes it from acetyl-CoA and acetoacetyl-CoA ~W:HMG-CoA
+4 Insulin inhibits the lyase that splits it for ketone body production ~W:Ketogenesis
+5 It is converted to mevalonate, a necessary step to cholesterol ~W:HMG-CoA W:HMG-CoA_reductase
+5 Statins block the enzyme that reduces it ~W:HMG-CoA_reductase W:Mevalonic_acid
+! Malonyl-CoA, Succinyl-CoA, Propionyl-CoA, Mevalonate, Squalene
+> A lyase turns it into ketone bodies, and a reductase, the target of statins, turns it into mevalonate for cholesterol. ~W:HMG-CoA_reductase W:Ketogenesis W:HMG-CoA
+
+@ Mevalonate
+1 It is made on the way to cholesterol ~W:HMG-CoA_reductase
+2 Cells build terpenes and steroids from it ~W:Mevalonic_acid
+2 Making it uses up NADPH ~W:HMG-CoA_reductase
+3 It builds up in the urine of people with a deficient kinase and high IgD ~W:Mevalonate_kinase_deficiency
+4 The rate-controlling enzyme of cholesterol synthesis makes it ~W:HMG-CoA_reductase
+4 It is the primary precursor of isopentenyl pyrophosphate ~W:Mevalonic_acid
+5 It is the direct product of the enzyme that statins inhibit ~W:Mevalonic_acid W:HMG-CoA_reductase
+! HMG-CoA, Squalene, Lanosterol, Farnesyl pyrophosphate, Cholesterol
+> HMG-CoA reductase makes it in the rate-limiting step of cholesterol synthesis. Statins stop this step. ~W:HMG-CoA_reductase W:Mevalonic_acid
+
+@ Squalene
+1 It is a natural oil of the human skin and its sebum ~W:Squalene
+2 It has 30 carbons ~M:D013185
+2 It was first obtained from the liver oil of sharks ~W:Squalene
+2 Cholesterol and ergosterol are both made from it ~W:Squalene
+3 An influenza vaccine uses it as part of an adjuvant ~W:Squalene
+4 Two molecules of farnesyl pyrophosphate are coupled to make it ~W:Squalene W:Lanosterol
+4 An enzyme oxidizes it to an epoxide on the way to lanosterol ~W:Squalene_monooxygenase W:Lanosterol
+5 Terbinafine blocks the enzyme that oxidizes it in fungi ~W:Terbinafine W:Squalene_monooxygenase
+! Lanosterol, Ergosterol, Mevalonate, Farnesyl pyrophosphate, 7-Dehydrocholesterol
+> Squalene epoxidase starts the turn of squalene into sterols. Terbinafine blocks it in fungi, so they run short of ergosterol. ~W:Terbinafine W:Squalene_monooxygenase W:Squalene
+
+@ Lanosterol
+1 All steroids of animals are derived from it ~W:Lanosterol
+2 It was first isolated from the wax of sheep's wool ~W:Lanosterol
+2 It is a precursor of cholesterol and the sex hormones ~W:Lanosterol
+2 Fungi as well as animals derive their steroids from it ~W:Lanosterol
+3 It is a natural constituent of the eye and helps to keep the lens healthy ~W:Lanosterol
+4 It is produced by the cyclization of oxidized squalene ~W:Squalene W:Lanosterol
+5 A cytochrome P450 removes its methyl group at carbon 14, the step that azoles block ~W:Lanosterol_14_alpha-demethylase W:Lanosterol
+! Squalene, Ergosterol, 7-Dehydrocholesterol, Mevalonate, Farnesyl pyrophosphate
+> It is the first sterol made from squalene. Azoles block the 14-demethylase that turns it into ergosterol in fungi. ~W:Lanosterol W:Lanosterol_14_alpha-demethylase W:Fluconazole
+
+@ Farnesyl pyrophosphate
+1 It is made on the way to cholesterol ~W:Squalene W:Lanosterol
+2 It is used in the synthesis of coenzyme Q ~W:Farnesyl_pyrophosphate
+2 Dolichol, which N-glycosylation needs, comes from it ~W:Farnesyl_pyrophosphate
+3 It is built from three isoprene units, which gives it 15 carbons ~W:Farnesyltransferase W:Farnesyl_pyrophosphate
+4 It gives the lipid tail that is added to Ras ~W:Farnesyltransferase W:Prenylation
+4 Two molecules of it condense to squalene ~W:Squalene W:Lanosterol
+5 Bisphosphonates such as zoledronic acid block the enzyme that makes it ~W:Bisphosphonate W:Zoledronic_acid W:Farnesyl_pyrophosphate
+! Squalene, Mevalonate, HMG-CoA, Lanosterol, Acetoacetyl-CoA
+> Bisphosphonates block its synthesis in osteoclasts, so small proteins lose the lipid tail that ties them to the cell membrane. ~W:Bisphosphonate W:Farnesyl_pyrophosphate
+
+@ 7-Dehydrocholesterol
+1 It is found in the skin ~W:7-Dehydrocholesterol
+1 It is made near the end of cholesterol synthesis ~W:7-Dehydrocholesterol
+2 It absorbs ultraviolet light best at about 295 to 300 nm ~W:7-Dehydrocholesterol
+2 The milk of several mammals contains it ~W:7-Dehydrocholesterol
+3 A single reduction, which needs NADPH, turns it into cholesterol ~W:Smith–Lemli–Opitz_syndrome
+4 It is most concentrated in the stratum basale and the stratum spinosum ~W:7-Dehydrocholesterol
+4 UVB radiation turns it into previtamin D3 ~W:7-Dehydrocholesterol
+5 Humans make cholecalciferol from it in sunlight ~W:7-Dehydrocholesterol
+5 High levels of it are specific to Smith-Lemli-Opitz syndrome ~W:Smith–Lemli–Opitz_syndrome
+! Cholecalciferol, Calcidiol, Calcitriol, Ergosterol, Lanosterol, Squalene
+> Sunlight turns it into vitamin D3 in the skin. A missing reductase leaves too much of it and too little cholesterol. ~W:7-Dehydrocholesterol W:Smith–Lemli–Opitz_syndrome
+
+@ Citrulline
+1 It is an amino acid found in the urea cycle ~W:Citrulline
+2 Cells of the small intestine make it ~W:Citrulline
+2 Its blood level is low in ornithine transcarbamylase deficiency ~W:Ornithine_transcarbamylase_deficiency
+3 It is a by-product when nitric oxide is made from arginine ~W:Citrulline W:Nitric_oxide_synthase
+4 It joins aspartate in the cytosol, which uses ATP ~W:Urea_cycle
+4 In rheumatoid arthritis, antibodies attack proteins whose arginine was changed into it ~W:Citrullination W:Rheumatoid_arthritis
+5 Ornithine and carbamoyl phosphate are joined to make it ~W:Citrulline W:Urea_cycle
+! Ornithine, Arginine, Argininosuccinate, Aspartate, Fumarate
+> Ornithine and carbamoyl phosphate make citrulline in the mitochondria. It then meets aspartate in the cytosol. ~W:Urea_cycle W:Citrulline
+
+@ Ornithine
+1 It is an amino acid that is not coded for by DNA ~W:Ornithine
+2 It plays a part in the urea cycle ~W:Ornithine
+2 It is lost in the urine in cystinuria, together with lysine and arginine ~W:Cystinuria
+3 A transporter must carry it into mitochondria to keep ammonia low ~W:Ornithine_translocase_deficiency
+4 A decarboxylase makes putrescine and other polyamines from it ~W:Ornithine_decarboxylase W:Ornithine
+4 Arginase releases it from arginine along with urea ~W:Arginase W:Ornithine
+5 Carbamoyl phosphate reacts with it to form citrulline ~W:Urea_cycle W:Ornithine_transcarbamylase_deficiency
+! Citrulline, Arginine, Argininosuccinate, Aspartate, Lysine
+> Arginase makes ornithine and urea from arginine. Ornithine then takes up carbamoyl phosphate, and the urea cycle starts again. ~W:Arginase W:Urea_cycle W:Ornithine
+
+@ Alanine
+1 It is a nonessential amino acid ~W:Alanine
+1 Its side chain is a methyl group ~W:Alanine
+2 It is the simplest amino acid after glycine ~W:Alanine
+2 Branched-chain amino acids can be used to synthesize it ~W:Alanine
+3 The liver uses it more than other amino acids to make glucose ~W:Gluconeogenesis
+3 It carries amino groups from muscle to the liver ~W:Cahill_cycle
+4 Its use by the liver gives both glucose and urea ~W:Cahill_cycle
+4 Muscle makes it when glutamate transfers an amino group to pyruvate ~W:Alanine W:Cahill_cycle
+5 ALT turns it back into pyruvate in the liver ~W:Alanine_transaminase W:Alanine
+! Glycine, Glutamate, Valine, Leucine, Serine, Aspartate
+> Muscle loads amino groups onto pyruvate to make alanine. In the liver the nitrogen goes to urea and the pyruvate to glucose. ~W:Cahill_cycle W:Alanine
+
+@ Aspartate
+1 It is a nonessential amino acid ~W:Aspartic_acid
+1 Its side chain is acidic ~W:Aspartic_acid
+2 It stimulates NMDA receptors, though less than glutamate ~W:Aspartic_acid
+2 It gives a nitrogen atom to the synthesis of purines ~W:Aspartic_acid
+2 One of the two amino groups of urea comes from it ~W:Urea_cycle
+3 It works with malate to carry reducing equivalents into mitochondria ~W:Aspartic_acid W:GOT2
+4 An enzyme of pyrimidine synthesis adds a carbamoyl group to it ~W:Pyrimidine_metabolism
+5 Citrulline joins it to form argininosuccinate ~W:Urea_cycle
+5 AST converts it to oxaloacetate ~W:Aspartate_transaminase W:Aspartic_acid
+! Glutamate, Asparagine, Glutamine, Alanine, Glycine
+> Aspartate brings the second nitrogen into the urea cycle, and AST turns it into oxaloacetate. ~W:Urea_cycle W:Aspartate_transaminase
+
+@ Hypoxanthine
+1 It is a purine that occurs naturally in the body ~W:Hypoxanthine
+1 It appears when cells break down purines ~W:Hypoxanthine W:Xanthine
+2 The malaria parasite needs a source of it ~W:Hypoxanthine
+2 It is present in the anticodon of some tRNA ~W:Hypoxanthine
+3 It is the base in the nucleoside inosine ~W:Hypoxanthine W:Purine_nucleoside_phosphorylase
+4 It arises in DNA when adenine is deaminated ~W:Hypoxanthine
+4 In DNA it can pair wrongly with cytosine ~W:Hypoxanthine
+4 Allopurinol is a structural isomer of it ~W:Allopurinol
+5 It is oxidized to xanthine, which then becomes uric acid ~W:Xanthine_oxidase W:Allopurinol
+5 HGPRT salvages it to form IMP ~W:Hypoxanthine-guanine_phosphoribosyltransferase W:Hypoxanthine
+5 It cannot be salvaged in Lesch-Nyhan syndrome ~W:Lesch–Nyhan_syndrome
+! Xanthine, Adenine, Uric acid, Uracil, Thymine
+> HGPRT saves it for new nucleotides. What is not saved is oxidized to xanthine and uric acid by xanthine oxidase. ~W:Hypoxanthine-guanine_phosphoribosyltransferase W:Xanthine_oxidase W:Lesch–Nyhan_syndrome
+
+@ Xanthine
+1 It is a purine base found in most body tissues and fluids ~W:Xanthine
+2 It is a product of purine degradation ~W:Xanthine
+3 It can form kidney stones of a very rare type ~W:Xanthinuria
+3 Caffeine and theophylline are derived from it ~W:Xanthine
+4 Guanine is turned into it by a deaminase ~W:Xanthine
+4 It builds up in people who lack the enzyme that allopurinol blocks ~W:Xanthinuria W:Allopurinol
+5 It is the last purine before uric acid ~W:Xanthine_oxidase W:Xanthine
+! Hypoxanthine, Guanine, Adenine, Uric acid, Inosine
+> Hypoxanthine and guanine both end up as xanthine, and xanthine oxidase turns it into uric acid. ~W:Xanthine W:Xanthine_oxidase
+
+@ Inosine monophosphate
+1 It is a purine nucleotide ~W:Inosinic_acid
+2 The body uses it to make other purine nucleotides ~W:Inosinic_acid W:Purine_metabolism
+3 Removing an amino group from AMP can form it ~W:Inosinic_acid
+3 Ribavirin inhibits an enzyme that acts on it ~W:Ribavirin
+4 HGPRT makes it from hypoxanthine and PRPP ~W:Hypoxanthine-guanine_phosphoribosyltransferase
+4 Mycophenolate keeps lymphocytes from turning it into GMP ~W:Mycophenolic_acid
+5 It is the first compound of purine synthesis with a complete ring ~W:Purine_metabolism W:Inosinic_acid
+5 It becomes AMP with the help of GTP, or GMP with the help of ATP ~W:Inosinic_acid
+! Adenosine monophosphate, Guanosine monophosphate, Xanthosine monophosphate, Uridine monophosphate, PRPP
+> Purine synthesis first makes IMP. From there one branch leads to AMP and the other, which mycophenolate blocks, to GMP. ~W:Purine_metabolism W:Inosinic_acid W:Mycophenolic_acid
+
+@ Delta-aminolevulinic acid
+1 It is an early compound on the way to heme ~W:Aminolevulinic_acid W:Delta-aminolevulinic_acid_dehydratase
+2 It is made in mitochondria ~W:Aminolevulinic_acid
+2 It builds up in lead poisoning ~W:Lead_poisoning
+2 It may harm neurons when too much of it builds up ~W:Lead_poisoning
+3 Given as a drug, it can make bladder cancer visible by fluorescence ~W:Aminolevulinic_acid
+4 Vitamin B6 is a cofactor of the step that makes it ~W:Sideroblastic_anemia W:Aminolevulinic_acid
+4 It is made from glycine and succinyl-CoA ~W:Aminolevulinic_acid
+5 Two molecules of it condense to form porphobilinogen ~W:Delta-aminolevulinic_acid_dehydratase
+5 Lead inhibits the dehydratase that acts on it ~W:Delta-aminolevulinic_acid_dehydratase W:Lead_poisoning
+! Porphobilinogen, Protoporphyrin IX, Uroporphyrinogen III, Coproporphyrinogen III, Hydroxymethylbilane
+> Glycine and succinyl-CoA make it, with vitamin B6. Lead blocks the next enzyme, so it builds up. ~W:Aminolevulinic_acid W:Delta-aminolevulinic_acid_dehydratase W:Sideroblastic_anemia
+
+@ NADH
+1 It carries electrons from one reaction to another ~W:Nicotinamide_adenine_dinucleotide
+1 It is the reduced form of a coenzyme ~W:Nicotinamide_adenine_dinucleotide
+2 Both glycolysis and the citric acid cycle make it ~W:Oxidative_phosphorylation W:Glycolysis
+2 Niacin is a component of it ~W:Niacin
+3 An oversupply of it from ethanol stalls the citric acid cycle ~W:Ethanol_metabolism
+3 Turning pyruvate into lactate uses it up ~W:Cori_cycle W:Lactic_acid
+4 A high level of it makes the liver of a heavy drinker synthesize fat ~W:Alcoholic_liver_disease W:Ethanol_metabolism
+4 It inhibits pyruvate dehydrogenase and citrate synthase ~W:Citric_acid_cycle
+5 It passes its electrons to complex I ~W:Electron_transport_chain W:Oxidative_phosphorylation
+5 Rotenone stops complex I from passing on its electrons ~W:Oxidative_phosphorylation
+! NADPH, FADH2, GTP, Coenzyme Q, Cytochrome c
+> It brings electrons to complex I. Alcohol makes too much of it, which slows the citric acid cycle and favors fat synthesis. ~W:Electron_transport_chain W:Ethanol_metabolism W:Alcoholic_liver_disease
