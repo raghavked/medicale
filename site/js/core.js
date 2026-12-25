@@ -538,13 +538,14 @@ const pref = (state, key) => (state.prefs[key] || [])[1];
 const dayTotal = games => Object.values(games || {}).reduce((a, r) => a + r.s, 0);
 /* What a record is worth on the leaderboards: [[period, points, puzzles], ...]. A period is a day (d-2026-12-24), a week (w- and its Monday)
    or all. With "-cardio.valve" at its end it is about the puzzles of that unit alone, which count for no other board but the points of all time.
-   sets: only the days, weeks and units these belong to. last: days after it do not count yet. */
-function scores(state, sets, last) {
+   sets: only the days, weeks and units these belong to. last: days after it do not count yet. first: older sets change no day and no week any more. */
+function scores(state, sets, last, first = '') {
   const rows = [], tail = set => set.slice(10), unique = list => [...new Set(list)];
   const sum = list => list.filter(set => set.slice(0, 10) <= last).map(set => bookOf(state, set)[set]).reduce(([s, g], games) => [s + dayTotal(games), g + Object.keys(games || {}).length], [0, 0]);
   const add = (period, list) => { const [s, g] = sum(list); if (g) rows.push([period, s, g]); };
-  for (const set of sets) add('d-' + set, [set]);
-  for (const w of unique(sets.map(set => weekOf(set.slice(0, 10)) + tail(set)))) add('w-' + w, Array.from({ length: 7 }, (_, i) => addDays(w.slice(0, 10), i) + tail(w)));
+  const open = sets.filter(set => set >= first);
+  for (const set of open) add('d-' + set, [set]);
+  for (const w of unique(open.map(set => weekOf(set.slice(0, 10)) + tail(set)))) add('w-' + w, Array.from({ length: 7 }, (_, i) => addDays(w.slice(0, 10), i) + tail(w)));
   for (const u of unique(sets.map(tail))) if (u) add('all' + u, Object.keys(state.units).filter(set => tail(set) === u));
   const pts = totals(state).pts, [, games] = sum([state.days, state.units].flatMap(Object.keys));
   if (pts || games) rows.push(['all', pts, games]);

@@ -2,7 +2,7 @@
 (() => {
 'use strict';
 const { h, mount, pic, icon, plural, longDate, say, copy, pct, calm } = UI;
-const G = Core.GAMES, GAME = Object.fromEntries(G.map(g => [g.key, g])), main = document.getElementById('main');
+const G = Core.GAMES, GAME = Object.assign(Object.create(null), Object.fromEntries(G.map(g => [g.key, g]))), main = document.getElementById('main');
 const SITE = window.claude ? '' : (location.origin + location.pathname).replace(/index\.html$/, '').replace(/\/$/, '');
 let today = Core.dayKey(), page = '', turn = 0, live = null, playing = null;
 
@@ -298,7 +298,7 @@ const ALSO = { dev: 'pediatrics peds geriatrics', imm: 'immunology', heme: 'hema
   normal: 'physiology anatomy', tumors: 'cancer oncology', drug: 'pharmacology', drugs: 'pharmacology', antimicrobials: 'pharmacology microbiology antibiotics', infection: 'microbiology', infections: 'microbiology', bacteria: 'microbiology', viruses: 'microbiology', fungi: 'microbiology', parasites: 'microbiology' };
 /* first: the page the choice leads to, '' for the day itself. */
 function unitsPage(first) {
-  const list = h('div.systems.all-units', h('p.wait', 'Fetching the list…')), find = h('input#find-unit', { type: 'search', placeholder: 'Renal, anemia, asthma…', autocomplete: 'off', oninput: () => { draw(); topics(); } }), open = new Set();
+  const list = h('div.systems.all-units', h('p.wait', 'Fetching the list…')), find = h('input#find-unit', { type: 'search', placeholder: 'Renal, anemia, asthma…', autocomplete: 'off', oninput: () => { draw(); topics(); }, onkeydown: e => { const best = e.key === 'Enter' && find.value.trim() && list.querySelector('.units a'); if (best) best.click(); } }), open = new Set();
   let searching = false;
   mount(main, top('Choose a unit', 'Each unit has puzzles of its own every day, the same for everyone who picks it, with its own scores.'), sheet(h('label.finder', 'Find a unit', find), list));
   Bank.index().then(x => { ix = x; draw(); }).catch(e => { console.error(e); mount(list, h('p.empty', 'The list did not load. Check your connection and try again.')); });
@@ -494,7 +494,7 @@ function show() {
   else if (outside) { if (first !== 'unit') page = ''; home(here); }
   else PAGES[first](mine, rest);
 }
-const PAGES = { practice, board: mine => board(mine, here), units: (mine, rest) => unitsPage(GAME[rest] || rest === 'board' ? rest : ''), progress, account() { mode = 'in'; account(); }, sources: sourcesPage };
+const PAGES = { __proto__: null, practice, board: mine => board(mine, here), units: (mine, rest) => unitsPage(GAME[rest] || rest === 'board' ? rest : ''), progress, account() { mode = 'in'; account(); }, sources: sourcesPage };
 /* "Dr. Rao" is Rao, "Ann Lee" is Ann. */
 const short = name => { const [a, b] = name.split(' '); return b && /^(dr|prof)\.?$/i.test(a) ? b : a; };
 function who() {

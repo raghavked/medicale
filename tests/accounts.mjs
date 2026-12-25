@@ -169,6 +169,7 @@ const server = {
     for (const p of ['d-' + today, week]) assert.deepEqual(await short(p), [[1, 'Ann', 50, 1]], 'and nothing of it counts among the scores of the whole exam'); assert.deepEqual(await short('all'), [[1, 'Ann', 177, 4], [2, 'Ben', 90, 1]], 'but for the points of all time');
     /* What comes in later adds up. A day long gone changes no row of that day, only the sum of all time. */
     await b.post('save', { rev: 1, record: record({ [set]: { workup: 35 }, [`2026-01-05-${unit}`]: { oncall: 11 } }, { device: 'dev2' }) }); assert.deepEqual(await short('d-' + set), [[1, 'Ben', 125, 2], [2, 'Ann', 120, 2]]); assert.deepEqual((await short('all-' + unit))[0], [1, 'Ben', 136, 3]); assert.deepEqual(await short(`d-2026-01-05-${unit}`), []);
+    await b.post('save', { rev: 2, record: record({ '2026-01-06-heme.anemia': { oncall: 22 } }, { device: 'dev2' }) }); assert.deepEqual(await short('all-heme.anemia'), [[1, 'Ben', 22, 1]], 'also if nothing newer comes with it'); assert.deepEqual(await short('d-2026-01-06-heme.anemia'), []); assert.deepEqual(await short('w-2026-01-05-heme.anemia'), []);
     for (const p of [`d-${today}-cardio.nonsuch`, `d-${today}-`, `d-${today}cardio`, `all-${unit}x`, 'all-', 'd-' + unit, 'all-' + today, `d-${today}-constructor`, `w-2026-99-99-${unit}`]) refused(await a.get('board?period=' + p), 400, 'bad-period');
   },
   async 'how often each answer was given'(w) {

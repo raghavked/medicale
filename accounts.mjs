@@ -91,8 +91,8 @@ const face = look => Object.fromEntries(['skin', 'hair', 'style', 'glasses', 'be
    the row they had: only what came in for the last week can still change one. Days to come do not count yet, and nobody earns more than
    100,000 points a day. */
 function rowsOf(record, sets) {
-  const now = new Date().toISOString().slice(0, 10), last = Core.addDays(now, 1), first = Core.addDays(now, -8), most = Math.min(1e5 * Math.max(1, Core.dayNumber(last)), 2e9);
-  return Core.scores(record, sets.filter(set => set.slice(0, 10) >= first && set.slice(0, 10) <= last), last).map(([period, points, games]) => [period, Math.min(Math.round(points), most), games]);
+  const now = new Date().toISOString().slice(0, 10), last = Core.addDays(now, 1), most = Math.min(1e5 * Math.max(1, Core.dayNumber(last)), 2e9);
+  return Core.scores(record, sets, last, Core.addDays(now, -8)).map(([period, points, games]) => [period, Math.min(Math.round(points), most), games]);
 }
 
 /* ---------- the server's side ---------- */
