@@ -1,0 +1,52 @@
+@ Tumor marker
+1 It is used in the care of patients with cancer ~W:Tumor_marker
+2 It may be a protein, a carbohydrate or a gene product ~W:Tumor_marker
+2 It can be measured in serum or urine ~W:Tumor_marker
+2 It is often found by immunoassay ~W:Tumor_marker
+4 It can be high in benign tumors as well ~W:Tumor_marker
+4 Alone it cannot make a diagnosis, and a biopsy is needed ~W:Tumor_marker
+4 Its level tells how a malignancy responds to treatment ~W:Tumor_marker M:D014408
+4 It is useful for predicting recurrence ~M:D014408
+5 Prostate-specific antigen is an example ~W:Tumor_marker
+! Oncogene, Carcinogen, Tumor suppressor gene, Growth factor, Cancer stem cell
+> Tumor markers help to follow treatment and to predict recurrence. They lack the sensitivity and specificity to make a diagnosis. ~W:Tumor_marker M:D014408
+
+@ Carcinogen
+1 It can be a chemical, a physical agent or a microbe ~W:Carcinogen
+2 Viruses and bacteria can act as one ~W:Carcinogen
+2 It may have to be activated in the body first ~W:Carcinogen
+2 Not all of them affect DNA directly ~M:D002273
+3 The damage it does slips past DNA repair and reaches daughter cells ~W:Carcinogen
+4 Ultraviolet light is an example ~W:Carcinogen
+4 Tobacco smoke and asbestos are examples ~W:Carcinogen
+4 Most of them act by creating mutations in DNA ~W:Carcinogen
+5 It increases the risk of neoplasms ~M:D002273
+5 It promotes the development of cancer ~W:Carcinogen
+! Teratogen, Oncogene, Tumor marker, Allergen, Antioxidant
+> Ultraviolet light and alkylating agents damage DNA as they are. Polycyclic aromatic hydrocarbons must first be activated in the body. ~W:Carcinogen
+
+@ Benign tumor
+1 It is a mass of cells ~W:Benign_tumor
+2 It usually grows slowly ~W:Benign_tumor
+2 Some of them make hormones ~W:Benign_tumor
+2 Surgery is the usual treatment for it ~W:Benign_tumor
+3 It harms mainly by compressing nearby tissues ~W:Benign_tumor
+4 Its cells are well differentiated ~W:Benign_tumor
+4 A connective tissue capsule usually encloses it ~W:Benign_tumor
+5 It does not metastasize ~W:Benign_tumor N:C3677
+5 Lipoma and adenoma are examples ~W:Benign_tumor
+! Carcinoma, Sarcoma, Metastasis, Lymphoma, Anaplasia
+> A benign tumor is well differentiated, grows slowly and stays in its capsule. Invasion and metastasis make a tumor malignant. ~W:Benign_tumor
+
+@ Fibrosis
+1 It can affect the lungs, the liver or the skin ~W:Fibrosis
+2 It follows chronic inflammation or repeated injury ~W:Fibrosis M:D005355
+2 It is a pathological kind of wound healing ~W:Fibrosis
+2 Platelet-derived growth factor is one of its mediators ~W:Fibrosis
+4 Macrophages release TGF-beta to start it ~W:Fibrosis
+4 Too much collagen accumulates in it ~W:Fibrosis
+4 In the liver it is known as cirrhosis ~W:Fibrosis M:D005355
+5 Connective tissue replaces the normal parenchyma ~W:Fibrosis
+5 It leaves permanent scar tissue ~W:Fibrosis
+! Regeneration, Necrosis, Amyloidosis, Edema, Abscess
+> Chronic inflammation brings in macrophages, whose TGF-beta makes fibroblasts lay down collagen. The result is fibrosis. ~W:Fibrosis
