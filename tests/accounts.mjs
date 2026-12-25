@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import pg from 'pg';
 import { accounts } from '../accounts.mjs';
 import { freePort, start } from './postgres.mjs';
-const require = createRequire(import.meta.url), Core = require('../site/js/core.js'), [, , part = '', only = ''] = process.argv;
+const require = createRequire(import.meta.url), Core = require('../site/js/core.js'), Deal = require('../site/js/deal.js'), [, , part = '', only = ''] = process.argv;
 const today = new Date().toISOString().slice(0, 10), week = 'w-' + Core.weekOf(today), PASS = 'correct horse battery', wait = ms => new Promise(ok => setTimeout(ok, ms));
 const db = await start(), closing = [];
 /* How many prompts of the bank belong to a system, whichever file they are in. */
@@ -55,11 +55,11 @@ function visitor(base) {
   return v;
 }
 const refused = (r, status, error) => assert.deepEqual([r.status, r.error], [status, error]);
-/* A record with some finished puzzles: record({ '2026-12-24': { oncall: 80 } }) */
+/* A record with some finished puzzles: record({ '2026-12-24': { oncall: 80 }, '2026-12-24-cardio.valve': { oncall: 60 } }) */
 function record(days, { device = 'dev1', pts, marks = [] } = {}) {
   const r = Core.emptyState();
   let sum = 0;
-  for (const [day, games] of Object.entries(days)) for (const [g, s] of Object.entries(games)) { (r.days[day] || (r.days[day] = {}))[g] = { s, at: 1766500000000, d: ['x'] }; sum += s; }
+  for (const [set, games] of Object.entries(days)) for (const [g, s] of Object.entries(games)) { const book = Core.bookOf(r, set); (book[set] || (book[set] = {}))[g] = { s, at: 1766500000000, d: ['x'] }; sum += s; }
   r.stat[device] = { pts: pts ?? sum, n: Math.max(1, Math.ceil((pts ?? sum) / 50)), sys: { heme: [1, 2] }, d: {} };
   Core.addMarks(r, device, marks, Date.now(), 0);
   return r;
@@ -128,18 +128,19 @@ const server = {
   async 'a record holds only what belongs there'(w) {
     const v = visitor(w.base); await v.join('Mallory');
     const bad = `{"rev":0,"record":{"v":2,"days":{"__proto__":{"oncall":{"s":1,"at":1}},"${today}":{"oncall":{"s":100,"at":5},"workup":{"s":101,"at":5},"poker":{"s":50,"at":5},"assay":{"s":-1,"at":5},"tetrads":{"s":"9","at":5},"cascade":null},"2026-99-99":{"oncall":{"s":1,"at":1}}},
+      "units":{"__proto__":{"oncall":{"s":1,"at":1}},"${today}-heme.anemia":{"oncall":{"s":60,"at":5,"k":"abc123"},"workup":{"s":61,"at":5,"k":"<b>"},"poker":{"s":1,"at":1}},"${today}-heme.nonsuch":{"oncall":{"s":1,"at":1}},"${today}-__proto__":{"oncall":{"s":1,"at":1}},"${today}":{"oncall":{"s":1,"at":1}},"2026-99-99-heme":{"oncall":{"s":1,"at":1}}},
       "seen":{"__proto__":{"polluted":5},"oncall":{"good01":7,"__proto__":3,"<script>":1,"good02":1e12,"good06":-2e9}},"topic":{"__proto__":[1,2,3],"good03":[1,0,5],"good04":[1,2],"good05":"x"},"stat":{"__proto__":{"pts":1,"n":1},"dev1":{"pts":50,"n":1,"sys":{"__proto__":[1,1],"heme":[1,1]},"d":[]},"dev2":{"pts":1e9,"n":1}},"prefs":{"at":1,"__proto__":[1,2],"look":[7,{"skin":3,"hair":"<b>","beard":true}],"noclock":[9e13,true],"f.oncall":[8,"${'x'.repeat(5000)}"]},"more":1}}`;
     const local = accounts({ url: w.url, log: { log() {}, error() {} } }), here = createServer((q, s) => local.handle(q, s, new URL(q.url, 'http://x'))).listen(0);
     v.ask2 = visitor(`http://127.0.0.1:${here.address().port}/`); v.ask2.cookie = v.cookie;
     assert.equal((await v.ask2.post('save', bad)).rev, 1); assert.equal({}.polluted, undefined); assert.equal({}.oncall, undefined); assert.deepEqual(Object.keys(Object.prototype), []);
     here.close(); await local.close();
     const { record: r } = await v.get('me'), tick = r.seen.oncall.good06; assert.ok(tick < 0 && Math.abs(Math.abs(tick) - Core.tickOf(Date.now())) < 2, 'nothing was answered in the future');
-    assert.deepEqual(r, { v: 2, days: { [today]: { oncall: { s: 100, at: 5 } } }, seen: { oncall: { good01: 7, good06: tick } }, topic: { good03: [1, 0, 5] }, stat: { dev1: { pts: 50, n: 1, sys: { heme: [1, 1] }, d: {} } }, prefs: { look: [7, { skin: 3, hair: '<b>', beard: true }], noclock: [1, true] } });
-    assert.deepEqual((await v.get('board?period=all')).rows, [{ me: true, name: 'Mallory', rank: 0, look: { skin: 3, beard: true }, total: 50, games: 1, place: 1 }]);
+    assert.deepEqual(r, { v: 2, days: { [today]: { oncall: { s: 100, at: 5 } } }, units: { [`${today}-heme.anemia`]: { oncall: { s: 60, at: 5, k: 'abc123' }, workup: { s: 61, at: 5 } } }, seen: { oncall: { good01: 7, good06: tick } }, topic: { good03: [1, 0, 5] }, stat: { dev1: { pts: 50, n: 1, sys: { heme: [1, 1] }, d: {} } }, prefs: { look: [7, { skin: 3, hair: '<b>', beard: true }], noclock: [1, true] } });
+    assert.deepEqual((await v.get('board?period=all')).rows, [{ me: true, name: 'Mallory', rank: 0, look: { skin: 3, beard: true }, total: 50, games: 3, place: 1 }]);
     for (const x of [null, {}, { v: 1 }, 'x']) refused(await v.post('save', { rev: 0, record: x }), 400, 'bad-record');
     refused(await v.post('save', { rev: 0, record: { v: 2, topic: Object.fromEntries(Array.from({ length: 60001 }, (_, i) => ['t' + (10000 + i), 1])) } }), 413, 'too-big');
-    const long = record({ '2026-01-05': { oncall: 10 }, [today]: { oncall: 100 } }); await v.post('save', { rev: 0, record: long });
-    const after = (await v.get('me')).record; assert.deepEqual([after.days['2026-01-05'].oncall.d, after.days['2026-01-05'].oncall.s], [undefined, 10], 'old answers go, scores stay');
+    const past = Core.addDays(today, -3) + '-gi', long = record({ '2026-01-05': { oncall: 10 }, [today]: { oncall: 100 }, [past]: { oncall: 20 } }); await v.post('save', { rev: 0, record: long });
+    const after = (await v.get('me')).record; for (const [x, s] of [[after.days['2026-01-05'], 10], [after.units[past], 20]]) assert.deepEqual([x.oncall.d, x.oncall.s], [undefined, s], 'old answers go, scores stay');
   },
   async 'the leaderboard'(w) {
     const people = [];
@@ -160,6 +161,16 @@ const server = {
     assert.deepEqual((await w.sql(`select period, points, games from scores s join players p on p.id = s.player where p.name = 'Eve' order by 1`)), [{ period: 'all', points: 1e5 * Core.dayNumber(Core.addDays(today, 1)), games: 1 }, { period: 'd-' + today, points: 1, games: 1 }, { period: week, points: 1, games: 1 }]);
     for (const p of ['', 'x', 'd-', 'd-2026-13-40', 'all;drop table players']) refused(await people[0].get('board?period=' + encodeURIComponent(p)), 400, 'bad-period');
   },
+  async 'every unit has leaderboards of its own'(w) {
+    const unit = 'cardio.valve', set = `${today}-${unit}`, a = visitor(w.base), b = visitor(w.base), short = async period => (await a.get('board?period=' + period)).rows.map(x => [x.place, x.name, x.total, x.games]); await a.join('Ann'); await b.join('Ben');
+    await a.post('save', { rev: 0, record: record({ [today]: { oncall: 50 }, [set]: { oncall: 80, assay: 40 }, [`${today}-cardio`]: { oncall: 7 } }) }); await b.post('save', { rev: 0, record: record({ [set]: { oncall: 90 } }) });
+    for (const p of ['d-' + set, `${week}-${unit}`, 'all-' + unit]) assert.deepEqual(await short(p), [[1, 'Ann', 120, 2], [2, 'Ben', 90, 1]], p);
+    assert.deepEqual(await short(`d-${today}-cardio`), [[1, 'Ann', 7, 1]], 'a system is not the sum of its units'); assert.deepEqual(await short(`d-${today}-heme`), []);
+    for (const p of ['d-' + today, week]) assert.deepEqual(await short(p), [[1, 'Ann', 50, 1]], 'and nothing of it counts among the scores of the whole exam'); assert.deepEqual(await short('all'), [[1, 'Ann', 177, 4], [2, 'Ben', 90, 1]], 'but for the points of all time');
+    /* What comes in later adds up. A day long gone changes no row of that day, only the sum of all time. */
+    await b.post('save', { rev: 1, record: record({ [set]: { workup: 35 }, [`2026-01-05-${unit}`]: { oncall: 11 } }, { device: 'dev2' }) }); assert.deepEqual(await short('d-' + set), [[1, 'Ben', 125, 2], [2, 'Ann', 120, 2]]); assert.deepEqual((await short('all-' + unit))[0], [1, 'Ben', 136, 3]); assert.deepEqual(await short(`d-2026-01-05-${unit}`), []);
+    for (const p of [`d-${today}-cardio.nonsuch`, `d-${today}-`, `d-${today}cardio`, `all-${unit}x`, 'all-', 'd-' + unit, 'all-' + today, `d-${today}-constructor`, `w-2026-99-99-${unit}`]) refused(await a.get('board?period=' + p), 400, 'bad-period');
+  },
   async 'how often each answer was given'(w) {
     const bank = require(`../site/daily/${Core.weekOf(today)}.json`)[today].rounds, [q] = bank, [other] = require('../site/bank/rounds-heme.json').filter(x => !bank.some(y => y.i === x.i)), code = n => Core.hash(Core.norm(n)).toString(36), [x, y] = q.a.map(a => code(a[1]));
     const a = visitor(w.base), b = visitor(w.base); await a.join('Voter One'); await b.join('Voter Two');
@@ -169,6 +180,11 @@ const server = {
     refused(await visitor(w.base).post('vote', { picks: { [q.i]: x } }), 401, 'signed-out');
     await a.post('report', { item: q.i, text: ' Should\ncount ' }); await a.post('report', { item: q.i, text: 'This should' }); refused(await a.post('report', { item: '../x', text: 'x' }), 400, 'bad-report');
     assert.deepEqual((await w.sql('select item, text from reports')), [{ item: q.i, text: 'This should' }]);
+    /* A unit has prompts of its own. Those it deals these days are open to whoever says that it was this unit. */
+    const unit = 'heme.anemia', wheels = require('../site/units/heme.json')[unit], near = [-1, 0, 1].map(n => Core.addDays(today, n)), whole = near.flatMap(d => (require(`../site/daily/${Core.weekOf(d)}.json`)[d] || { rounds: [] }).rounds.map(x => x.i));
+    const heme = require('../site/bank/rounds-heme.json').filter(x => !whole.includes(x.i)), due = near.flatMap(d => Deal.due('rounds', d, wheels)), mine = heme.find(x => due.includes(x.i)), shut = heme.find(x => x.u.includes(unit) && !due.includes(x.i)), first = x => ({ [x.i]: code(x.a[0][1]) }), n = async x => (await w.sql('select * from votes where prompt = $1', [x.i])).length;
+    for (const other of [undefined, 'cardio.valve', 'heme.nonsuch', '../heme', 7]) await a.post('vote', { unit: other, picks: first(mine) }); assert.equal(await n(mine), 0);
+    await a.post('vote', { unit, picks: { ...first(mine), ...first(shut) } }); assert.deepEqual([await n(mine), await n(shut)], [1, 0]);
   },
   async 'guessing is slowed down'(w) {
     const v = visitor(w.base); await visitor(w.base).join('Target');
@@ -233,7 +249,7 @@ const server = {
     refused(await v.post('save', '"' + 'x'.repeat(2.1e6) + '"'), 413, 'too-big'); refused(await v.post('report', { item: 'abcdef', text: 'x'.repeat(3e4) }), 413, 'too-big'); refused(await visitor(w.base).post('save', '{'), 401, 'signed-out'); assert.equal((await v.ask('', { method: 'POST', body: '{}' })).status, 405);
     assert.equal((await v.get('me')).name, 'Careful');
     const page = await v.ask(''); assert.match(page.headers['content-security-policy'], /default-src 'self'.*frame-ancestors 'self'/); assert.equal((await v.ask('config.js')).text, 'window.MEDICALE = { accounts: true };\n');
-    for (const [p, how] of [['', 'no-cache'], ['js/core.js', 'no-cache'], ['style.css', 'no-cache'], [`daily/${Core.weekOf(today)}.json`, 'no-cache'], ['bank/index.json', 'no-cache']]) { const r = await v.ask(p); assert.deepEqual([r.status, r.headers['cache-control']], [200, how], p); assert.equal((await v.ask(p, { headers: { 'if-none-match': r.headers.etag } })).status, 304); }
+    for (const [p, how] of [['', 'no-cache'], ['js/core.js', 'no-cache'], ['style.css', 'no-cache'], [`daily/${Core.weekOf(today)}.json`, 'no-cache'], ['units/cardio.json', 'no-cache'], ['bank/index.json', 'no-cache']]) { const r = await v.ask(p); assert.deepEqual([r.status, r.headers['cache-control']], [200, how], p); assert.equal((await v.ask(p, { headers: { 'if-none-match': r.headers.etag } })).status, 304); }
     for (const p of ['accounts.mjs', '../accounts.mjs', '%2e%2e/tables.sql', '..%2f.replit', '.env', 'js/', 'js/core.js/x.js', 'x'.repeat(300) + '.js', 'a%00.js', '%E0%A4%A']) assert.equal((await v.ask(p)).status, 404, p);
   },
   async 'what a player has met in every game is kept'(w) {
@@ -373,6 +389,14 @@ const pages = {
     if (process.env.SHOTS) await p.screenshot({ path: process.env.SHOTS + '/account-mine.png', fullPage: true });
     await p.go('board'); await p.waitForSelector('.table .me'); assert.match(await p.textContent('.table .me'), /Dr Rao \(you\).*88/); await p.fits('the leaderboard');
     const q = await device(w); await q.go('board'); await q.waitForSelector('.table li'); assert.match(await q.textContent('.table'), /Dr Rao.*88.*Sign in and your score goes up here too/);
+  },
+  async 'a unit of the day, on two devices and against somebody else'(w) {
+    const a = await device(w, { phone: true }), b = await device(w), ben = visitor(w.base), set = `${today}-cardio.valve`; await ben.join('Ben'); await ben.post('save', { rev: 0, record: record({ [set]: { oncall: 30 }, [today]: { oncall: 99 } }) });
+    await a.join('Ann'); await a.click('#code-done'); await a.is('synced'); await a.evaluate(set => { Store.finish(set, 'oncall', 45, [['x', 1]], [{ game: 'oncall', i: 'abc123', u: ['cardio.valve'], d: ['path'], ok: 1 }], 'k1'); }, set); await a.is('synced');
+    await a.go('unit-cardio.valve'); await a.waitForSelector('#room-oncall.done'); assert.match(await a.textContent('#room-oncall'), /45 of 100/); await a.click('#go-board'); await a.waitForSelector('.table .me'); assert.deepEqual(await a.locator('.table .who b').allTextContents(), ['Ann (you)', 'Ben']); assert.equal(await a.getAttribute('#set-cardio-valve', 'aria-current'), 'true'); await a.fits('the leaderboard of a unit'); if (process.env.SHOTS) await a.screenshot({ path: process.env.SHOTS + '/account-unit.png', fullPage: true });
+    await a.click('#set-exam'); await a.waitForFunction(() => location.hash === '#board' && document.querySelectorAll('.table .who').length === 1); assert.match(await a.textContent('.table'), /Ben.*99/, 'the whole exam is another matter');
+    /* The other device knows of it, and a unit is played only once a day. */
+    await b.signIn('Ann'); await b.is('synced'); await b.go('oncall-cardio.valve'); await b.waitForSelector('.score .figure'); assert.match(await b.textContent('.score'), /45 of 100/); await b.go('board-cardio.valve'); await b.click('#span-all'); await b.waitForSelector('.table .me'); assert.match(await b.textContent('.table .me'), /45/); assert.equal(await b.locator('.table .who').count(), 2);
   },
   async 'two devices keep each other up to date'(w) {
     const a = await device(w), b = await device(w); await a.join('Both Hands'); await a.finish('oncall', 40); await a.is('synced');

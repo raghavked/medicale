@@ -13,6 +13,8 @@ if (shots) mkdirSync(shots, { recursive: true });
 const cache = new Map(), load = n => { if (!cache.has(n)) cache.set(n, existsSync(join(root, n + '.json')) ? JSON.parse(readFileSync(join(root, n + '.json'))) : null); return cache.get(n); };
 const day = C.dayKey(), ix = load('bank/index'), traits = load('bank/traits'), maps = load('bank/maps'), names = load('bank/names'), spell = load('bank/spell'), net = Deal.network(load('bank/links'));
 const plan = (load('daily/' + C.weekOf(day)) || {})[day] || await Deal.day(day, ix, (k, s) => load(`bank/${k}-${s}`) || [], traits, net);
+/* What a unit deals today. */
+const unitPlan = async u => { const s = u.split('.')[0], w = load('units/' + s)[u], out = {}; for (const g of Deal.opens(w)) out[g] = await Deal.unitDay(g, day, u, w, k => load(`bank/${k}-${s}`) || [], { traits, net }); return out; };
 
 const port = 5200 + Math.floor(Math.random() * 700), base = `http://127.0.0.1:${port}/`;
 const server = spawn(process.execPath, [fileURLToPath(new URL('../server.mjs', import.meta.url))], { env: { ...process.env, PORT: port }, stdio: ['ignore', 'pipe', 'inherit'] });
@@ -20,7 +22,7 @@ await new Promise(ok => server.stdout.once('data', ok));
 const browser = await chromium.launch(), problems = [];
 
 async function open(name, opts = {}) {
-  const ctx = await browser.newContext({ ...(kind === 'phone' ? devices['iPhone 13'] : { viewport: { width: 1280, height: 900 } }), defaultBrowserType: undefined, colorScheme: opts.dark ? 'dark' : 'light', reducedMotion: 'reduce' });
+  const ctx = await browser.newContext({ ...(kind === 'phone' ? devices['iPhone 13'] : { viewport: { width: 1280, height: 900 } }), defaultBrowserType: undefined, colorScheme: opts.dark ? 'dark' : 'light', reducedMotion: 'reduce', permissions: ['clipboard-read', 'clipboard-write'] });
   await ctx.route(u => !u.href.startsWith(base), r => r.abort());
   const p = await ctx.newPage();
   p.on('pageerror', e => problems.push(`${name}: ${e.message}`));
@@ -30,9 +32,10 @@ async function open(name, opts = {}) {
   p.shot = async n => { if (shots) await p.screenshot({ path: join(shots, `${kind}-${n}.png`), fullPage: true }); };
   p.saved = () => p.evaluate(() => JSON.parse(localStorage.getItem('medicale.v2')));
   p.wide = async where => { const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 0) problems.push(`${name}: ${where} is ${o}px too wide`); };
-  p.result = async (game, want) => {
+  /* set: the day, or the day and a unit. */
+  p.result = async (game, want, set = day) => {
     await p.waitForSelector('.score');
-    const r = (await p.saved()).state.days[day][game];
+    const r = C.bookOf((await p.saved()).state, set)[set][game];
     assert.equal(r.s, want, `${name}: score`);
     assert.ok(JSON.stringify(r.d).length < 2000, `${name}: the server refuses details of 4000 letters`);
     assert.equal(await p.textContent('.figure b'), String(want));
@@ -224,6 +227,47 @@ const tests = {
     const r = await p.result('referral', 0); assert.equal(r.d[0], 0); assert.match(await p.textContent('.recap'), /Not reached this time/); assert.equal(await p.locator('.trail').count(), 2); await p.shot('referral-lost'); assert.ok((await p.saved()).state.seen.referral[it.i] < 0);
   },
 
+  async 'a unit: found, played, compared and practiced'() {
+    const p = await open('unit'), unit = 'cardio.valve', set = `${day}-${unit}`, { oncall } = await unitPlan(unit), here = () => p.evaluate(() => location.hash), copied = async id => { await p.click(id); return p.evaluate(() => navigator.clipboard.readText()); };
+    await p.goto(base); await p.waitForSelector('#set-other'); assert.equal(await p.getAttribute('#set-exam', 'aria-current'), 'true'); await p.click('#set-other'); await p.waitForSelector('#units-cardio'); assert.equal(await p.locator('.fold').count(), ix.systems.length); assert.equal(await p.locator('.units:visible').count(), 0); await p.wide('the list of units'); await p.shot('units');
+    await p.click('#units-cardio'); await p.waitForSelector('#pick-cardio'); assert.equal(await p.locator('.units:visible a').count(), ix.systems.find(s => s.key === 'cardio').units.length + 1); await p.fill('#find-unit', 'zzz'); assert.match(await p.textContent('.all-units'), /No unit has that/); await p.fill('#find-unit', 'VALV'); await p.waitForSelector('#pick-cardio-valve'); assert.equal(await p.locator('.fold').count(), 1); await p.shot('units-found'); await p.click('#pick-cardio-valve');
+    await p.waitForSelector('.hello.unit'); assert.equal(await here(), '#unit-' + unit); assert.equal(await p.textContent('h1'), 'Valve disease'); assert.match(await p.textContent('.hello'), /Ten short puzzles on this unit alone/); assert.equal(await p.locator('.rooms a').count(), 10); assert.equal(await p.getAttribute('#set-cardio-valve', 'aria-current'), 'true'); await p.wide('a unit'); await p.shot('unit');
+    await p.click('#start'); assert.equal(await here(), '#oncall-' + unit);
+    for (const [i, it] of oncall.entries()) { await p.waitForSelector('.pager h2'); assert.equal(await p.textContent('.pager h2'), it.q); if (i === 4) { await p.reload(); await p.waitForSelector('.pager h2'); assert.equal(await p.textContent('.pager h2'), it.q); } await p.click('#choice-' + it.k); await p.waitForSelector('.verdict'); await p.click('#oncall-next'); }
+    const r = await p.result('oncall', 100, set), { state } = await p.saved(); assert.ok(r.k); assert.deepEqual(state.days, {}, 'the whole exam is another matter'); assert.match(await p.textContent('.sign'), /Valve disease.*Heart and vessels/); await p.shot('unit-result');
+    const text = await copied('#share'); assert.match(text, new RegExp(`^Medicale On Call #${C.dayNumber(day)}, Valve disease \\(Heart and vessels\\): 100 of 100`)); assert.ok(text.endsWith(`\n${base}#unit-${unit}`), text);
+    /* The next game, the way back, the scores and practice all stay with the unit. */
+    assert.equal(await p.getAttribute('.score ~ .row a', 'href'), '#rounds-' + unit); await p.click('#go-practice-oncall'); await p.waitForSelector('#f-u-cardio-valve'); assert.equal(await p.getAttribute('#f-u-cardio-valve', 'aria-pressed'), 'true'); await p.click('#mode-daily'); await p.waitForSelector('.pager h2'); assert.equal(await p.textContent('.pager h2'), plan.oncall[0].q);
+    await p.click('#which'); await p.waitForSelector('#find-unit'); assert.equal(await here(), '#units-oncall'); await p.fill('#find-unit', 'valve'); assert.match(await p.textContent('#pick-cardio-valve'), /100 points today/); await p.click('#pick-cardio-valve'); await p.waitForSelector('.score');
+    await p.goto(base + '#board-' + unit); await p.waitForSelector('.table .me'); assert.match(await p.textContent('.table .me'), /100.*1 puzzle/); await p.click('#span-all'); await p.waitForSelector('.table .me'); await p.click('#set-exam'); await p.waitForFunction(() => location.hash === '#board'); await p.click('#span-day'); await p.waitForSelector('.table .empty'); assert.match(await p.textContent('.table'), /Nobody has finished a puzzle today/);
+    await p.goto(base); await p.waitForSelector('.room'); assert.equal(await p.locator('.room.done').count(), 0); await p.click('#set-cardio-valve'); await p.waitForSelector('.room.done'); assert.match(await p.textContent('.hello'), /100 points so far, with 9 puzzles to go/); await p.goto(base + '#progress'); await p.waitForSelector('.figures'); assert.match(await p.textContent('.figures'), /1days in a row.*100best day in one unit/);
+  },
+  async 'a unit: the other nine games, and the whole day'() {
+    const p = await open('unit games'), unit = 'heme.anemia', set = `${day}-${unit}`, x = await unitPlan(unit), at = async (g, ready) => { await p.goto(`${base}#${g}-${unit}`); await p.waitForSelector(ready); }, sites = maps[x.localize[0].m].sites, order = () => p.$$eval('.step-text', l => l.map(x => x.textContent));
+    await p.goto(`${base}#rounds-${unit}`); await p.waitForSelector('#rounds-start'); await p.click('#rounds-start'); for (const it of x.rounds) { await p.fill('#rounds-answer', it.a[0][1]); await p.press('#rounds-answer', 'Enter'); await p.waitForSelector('#rounds-next'); await p.click('#rounds-next'); } await p.result('rounds', C.average(x.rounds.map(it => C.TIERS[it.a[0][0] - 1].pts)), set); await p.shot('unit-rounds');
+    await at('workup', '#dx'); await p.fill('#dx', x.workup[0].a); await p.press('#dx', 'Enter'); await p.result('workup', 100, set);
+    await at('dictation', '#memo-topic'); for (const [i, n] of x.dictation.entries()) { await p.waitForFunction(t => document.getElementById('memo-topic').textContent === t, n.t); if (kind === 'desktop') { await p.keyboard.type(n.a.toLowerCase()); await p.keyboard.press('Enter'); } else { for (const l of n.a.toLowerCase()) await p.click('#key-' + l); await p.click('#key-send'); } if (i < x.dictation.length - 1) await p.click('#memo-next'); } await p.waitForSelector('#memo-next,.score'); if (!await p.$('.score')) await p.click('#memo-next'); await p.result('dictation', 100, set);
+    await at('tetrads', '.tile'); for (const g of [0, 1, 2]) { for (const j of [0, 1, 2, 3]) await p.click('#tile-' + (g * 4 + j)); await p.click('#tet-go'); } await p.result('tetrads', 100, set);
+    await at('crossmatch', '.cell'); assert.equal(await p.locator('.lists button').count(), x.crossmatch[0].words.length); await p.click('#grid-end'); await p.click('#grid-end'); await p.result('crossmatch', 0, set);
+    await at('referral', '.ways'); const it = x.referral[0], path = [it.from]; while (path[path.length - 1] !== it.i) { const { far, here, list } = ways(it, path), k = list.findIndex(b => far[b] < far[here]); await p.click('#way-' + (k + 1)); path.push(net.id(list[k])); if (path[path.length - 1] !== it.i) await p.waitForFunction(n => document.getElementById('here').textContent === n, net.names[list[k]]); } await p.result('referral', 100, set);
+    await at('assay', '#sample'); await p.fill('#sample', x.assay[0].n); await p.press('#sample', 'Enter'); await p.result('assay', 100, set);
+    await at('localize', '#site'); await p.fill('#site', sites.find(s => s.k === x.localize[0].p).n); await p.press('#site', 'Enter'); await p.result('localize', 100, set);
+    await at('cascade', '.steps li'); const { o } = x.cascade[0]; for (let i = 0; i < o.length; i++) for (let guard = 0; guard < 20; guard++) { const k = (await order()).indexOf(o[i]); if (k <= i) break; await p.locator('.steps li').nth(k).locator('button').first().click(); } await p.click('#steps-go'); await p.result('cascade', 100, set);
+    await at('oncall', '.pager h2'); for (const q of x.oncall) { await p.click('#choice-' + q.k); await p.waitForSelector('.verdict'); await p.click('#oncall-next'); } await p.result('oncall', 100, set); assert.match(await p.textContent('.score'), /All ten done/);
+    const { state } = await p.saved(), sum = C.dayTotal(state.units[set]); assert.equal(Object.keys(state.units[set]).length, 10); assert.deepEqual(state.days, {}); await p.click('#go-home'); await p.waitForSelector('#share-day'); assert.match(await p.textContent('.hello'), new RegExp(`All ten done: ${C.figure(sum)} of 1,000`)); assert.equal(await p.locator('.room.done').count(), 10); await p.wide('a unit that is done'); await p.shot('unit-done'); await p.click('#share-day'); const text = await p.evaluate(() => navigator.clipboard.readText()); assert.equal(text.split('\n').length, 12); assert.ok(text.startsWith(`Medicale #${C.dayNumber(day)}, ${ix.systems.find(s => s.key === 'heme').units.find(x => x[0] === 'anemia')[1]} (Blood and lymph): ${C.figure(sum)} of 1,000, `), text);
+  },
+  async 'a unit: one that lacks a game, and one that does not exist'() {
+    const p = await open('unit shut'), name = 'Study design'; await p.goto(base + '#unit-stats.design'); await p.waitForSelector('.room.shut'); assert.equal(await p.locator('.rooms a').count(), 9); assert.match(await p.textContent('.hello'), /Nine short puzzles/); assert.match(await p.textContent('#room-assay'), /Assay.*Not in this unit/);
+    await p.goto(base + '#assay-stats.design'); await p.waitForSelector('.stage .empty'); assert.match(await p.textContent('.stage'), new RegExp(`no Assay for ${name}`)); await p.shot('unit-shut'); await p.click('#go-home'); await p.waitForSelector('.room.shut');
+    for (const hash of ['unit-cardio.nonsuch', 'oncall-nonsuch', 'board-heme.', 'unit-heme.anemia.x', 'unit-constructor']) { await p.goto(base + '#' + hash); await p.waitForSelector('#find-unit'); assert.equal(await p.evaluate(() => location.hash), '#units', hash); }
+    /* Going back does not end up in the address that does not exist. */
+    await p.goto(base + '#practice'); await p.waitForSelector('.lobby-list'); await p.goBack(); await p.waitForSelector('#find-unit');
+  },
+  async 'a unit: a puzzle that is another one since an update'() {
+    const p = await open('unit update'), unit = 'renal.infect', set = `${day}-${unit}`, { oncall } = await unitPlan(unit), meddle = f => p.evaluate(`{ const s = JSON.parse(localStorage.getItem('medicale.v2')); (${f})(s); localStorage.setItem('medicale.v2', JSON.stringify(s)); }`), next = async it => { await p.waitForSelector('.pager h2'); assert.equal(await p.textContent('.pager h2'), it.q); await p.click('#choice-' + it.k); await p.waitForSelector('.verdict'); await p.click('#oncall-next'); };
+    await p.goto(`${base}#oncall-${unit}`); await next(oncall[0]); await next(oncall[1]); await p.waitForSelector('.pager h2'); await meddle(`s => { s.prog['${set}:oncall'].k = 'another'; }`); await p.reload(); for (const it of oncall) await next(it); await p.result('oncall', 100, set);
+    await meddle(`s => { s.state.units['${set}'].oncall.k = 'another'; }`); await p.reload(); await p.waitForSelector('.score'); assert.match(await p.textContent('.stage'), /updated since you played this/); assert.equal(await p.locator('.recap').count(), 0); assert.equal(await p.textContent('.figure b'), '100');
+  },
   async 'practice: choices, counts, endless questions'() {
     const p = await open('practice'); await p.goto(base + '#practice'); await p.waitForSelector('#practice-oncall'); assert.equal(await p.locator('.lobby-list li').count(), 10); await p.wide('practice'); await p.shot('practice'); await p.click('#practice-oncall'); await p.waitForSelector('#f-deck-pa');
     const fits = await p.textContent('.fits'); await p.click('#f-deck-pa'); await p.click('#units-heme'); await p.click('#f-u-heme-anemia'); await p.click('#f-y-H'); assert.notEqual(await p.textContent('.fits'), fits); assert.equal(await p.getAttribute('#f-u-heme', 'aria-pressed'), 'mixed'); await p.wide('choices'); await p.shot('practice-choices');

@@ -23,7 +23,7 @@ create table if not exists sessions (
 create index if not exists sessions_player on sessions (player);
 
 create table if not exists scores (
-  period text not null,                    -- d-2026-12-24, w-2026-12-21 (a week, named after its Monday) or all
+  period text not null,                    -- d-2026-12-24, w-2026-12-21 (a week, named after its Monday) or all; with -cardio.valve at the end, that unit's puzzles alone
   player text not null references players (id) on delete cascade,
   points integer not null,
   games integer not null,

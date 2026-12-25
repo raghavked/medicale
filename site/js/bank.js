@@ -23,6 +23,14 @@ async function daily(day) {
   return files.get('day ' + day);
 }
 
+/* The wheels of a unit or a whole organ system: what it deals on which day. Undefined if there is no such unit. */
+const wheels = unit => load('units/' + unit.split('.')[0]).then(all => all[unit]);
+/* The puzzles of one game in one unit on one day. */
+async function ofUnit(day, unit, game) {
+  const [w, traits, n] = await Promise.all([wheels(unit), game === 'assay' ? load('bank/traits') : null, game === 'referral' ? net() : null]);
+  return Deal.unitDay(game, day, unit, w, kind => part(kind, unit.split('.')[0]), { traits, net: n });
+}
+
 /* ---------- the net of links between topics ---------- */
 
 let ready = null;
@@ -55,6 +63,8 @@ async function practice(game, f) {
   /* What this week's daily puzzles use stays out of practice until it has been played. */
   const week = await load('daily/' + Core.weekOf(today)).catch(() => ({}));
   for (const [day, all] of Object.entries(week)) for (const [g, x] of Object.entries(all)) if (day >= today && !(Store.state.days[day] || {})[g]) for (const it of g === 'crossmatch' ? x.words : [].concat(x)) away.add(it.i);
+  /* So does what the chosen units deal today: a record as a whole, a topic only with the fact or case it is asked about ("7abc12:3"). */
+  for (const u of f.u.slice(0, 6)) if (!(Store.state.units[Core.setName(today, u)] || {})[game]) for (const x of await wheels(u).then(w => Deal.due(game, today, w)).catch(() => [])) away.add(x);
   const only = f.miss ? new Set(missed(game)) : null, byWord = game === 'dictation', wanted = x => Core.passes(x, f) && (!only || byWord || only.has(x.i));
   const has = kind => { const got = new Set(rowsThatFit(ix, kind, f).flatMap(r => r[0].map(u => ix.unit[u].split('.')[0]))); return s => got.has(s) && (!chosen || chosen.includes(s)) && (!only || byWord || [...only].some(i => i[0] === letters[ix.systems.findIndex(x => x.key === s)] || chosen)); };
   const order = kind => { const ok = has(kind); return ix.systems.filter(s => ok(s.key)).map(s => [Math.pow(rand(), 1 / (chosen ? 1 : s.share)), s.key]).sort((a, b) => b[0] - a[0]).map(x => x[1]); };
@@ -70,7 +80,7 @@ async function practice(game, f) {
   }
   const cards = (parts, k, first) => gather('cards', l => Core.freshIn(l, known(), parts).left, k * 3, first).then(l => l.filter(c => parts(c).length));
   /* Asked for what was missed: only the parts of a topic that went wrong. */
-  const slips = parts => only ? c => { const miss = (known()[c.i] || [0, 0])[1], own = parts(c).filter(b => miss >> b & 1); return own.length ? own : []; } : parts;
+  const slips = parts => c => { const own = parts(c).filter(b => !away.has(`${c.i}:${b}`)); return only ? own.filter(b => (known()[c.i] || [0, 0])[1] >> b & 1) : own; };
   const things = async (kind, k) => { const l = await gather(kind, l => l.filter(x => !seen(kind)[x.i]).length, k * 3); return Core.draw(l, k, seen(kind)); };
   const near = async c => part('cards', ix.systems[letters.indexOf(c.i[0])].key);
 
@@ -139,5 +149,5 @@ async function practice(game, f) {
   return { next: (k = 1, extra) => deal[game](k, extra), size: only ? only.size : fits(ix, game, f) };
 }
 
-return { load, index, part, net, line, daily, fits, missed, practice };
+return { load, index, part, net, line, daily, wheels, ofUnit, fits, missed, practice };
 })();

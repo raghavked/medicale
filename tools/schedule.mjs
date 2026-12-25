@@ -1,4 +1,5 @@
-/* Deals the shared puzzles ahead of time: site/daily/<monday>.json holds the days of one week.
+/* Deals the shared puzzles ahead of time: site/daily/<monday>.json holds the days of one week, site/units/<system>.json what the
+   units of one organ system deal (tools/units.mjs).
      node tools/schedule.mjs [weeks]          make or lengthen the calendar (52 weeks unless told otherwise)
      node tools/schedule.mjs --from 2027-02-01   deal again from that Monday on, for example after the bank has grown
    Weeks that are there already keep their questions, because people may have played them. What those quote is brought up to date
@@ -6,14 +7,13 @@
 import { createRequire } from 'node:module';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
+import { forDaily, wheels } from './units.mjs';
 const need = createRequire(import.meta.url), site = new URL('../site/', import.meta.url), read = n => JSON.parse(readFileSync(new URL(n + '.json', site), 'utf8'));
 const Core = need('../site/js/core.js'), Deal = need('../site/js/deal.js'), at = process.argv.indexOf('--from');
 const from = at > 0 ? Core.weekOf(process.argv[at + 1]) : '9999', weeks = +process.argv.slice(2).find(a => /^\d+$/.test(a)) || 52;
-/* The shared Dictation asks only for words that a reader has found worth asking for (content/read-mentions.txt). */
-const readers = new Set(readFileSync(new URL('../content/read-mentions.txt', import.meta.url), 'utf8').split('\ngaps\n')[1].split('\n').map(l => l.split(' ')[0]));
 const files = new Map(), get = (kind, s) => {
   const n = `bank/${kind}-${s}`;
-  if (!files.has(n)) files.set(n, !existsSync(new URL(n + '.json', site)) ? [] : kind === 'cards' ? read(n).map(c => readers.has(c.i) ? c : { ...c, g: [] }) : read(n));
+  if (!files.has(n)) files.set(n, !existsSync(new URL(n + '.json', site)) ? [] : kind === 'cards' ? read(n).map(forDaily) : read(n));
   return files.get(n);
 };
 const ix = read('bank/index'), traits = read('bank/traits'), net = Deal.network(read('bank/links')), used = {}, take = (kind, x) => (used[kind] = used[kind] || new Set()).add(x);
@@ -59,3 +59,13 @@ for (let k = 0, monday = Core.weekOf(Core.LAUNCH); k < weeks; k++, monday = Core
   made++;
 }
 console.log(`${made} weeks dealt, ${kept.length} kept; ${changed} of their days brought up to date with the bank`);
+
+/* The units. Where it is still yesterday, yesterday's puzzles are being played: nothing changes before the day after that. */
+mkdirSync(new URL('units/', site), { recursive: true });
+let turned = 0;
+for (const s of ix.systems) {
+  const file = new URL(`units/${s.key}.json`, site), old = existsSync(file) ? readFileSync(file, 'utf8') : '{}';
+  const all = wheels(s, JSON.parse(old), kind => get(kind, s.key), { traits, net }, Core.dayNumber(Core.dayKey()) - 1), text = '{\n' + Object.entries(all).map(([u, x]) => `${JSON.stringify(u)}: ${JSON.stringify(x)}`).join(',\n') + '\n}\n';
+  if (text !== old) { writeFileSync(file, text); turned++; }
+}
+console.log(`units: ${turned} of ${ix.systems.length} files written`);

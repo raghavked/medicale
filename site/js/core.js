@@ -348,8 +348,8 @@ function layout(list, seed, { cols = 11, rows = 11, want = 10, tries = 160 } = {
   return number(entries);
 }
 function attempt(list, rand, cols, rows, want) {
-  const pool = shuffle(list, rand).filter(w => w.w.length <= Math.max(cols, rows));
-  pool.sort((a, b) => b.w.length - a.w.length + (rand() - 0.5) * 4);
+  /* Long words first, more or less. Each word draws its luck once, before the sorting: a comparison that throws dice comes out differently in every browser. */
+  const pool = shuffle(list, rand).filter(w => w.w.length <= Math.max(cols, rows)).map(w => [w.w.length + 3 * rand(), w]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
   const W = cols * 2, H = rows * 2, g = new Map(), at = (x, y) => g.get(y * 99 + x), placed = [];
   let crossings = 0;
   const box = { x0: 99, y0: 99, x1: -1, y1: -1 };
@@ -464,12 +464,15 @@ function freshIn(topics, known = {}, parts) {
 /* ---------- a player's record ---------- */
 
 /* days[day][game] = {s: score, at: ms, d: what the recap needs}
+   units[day-unit][game] = the same for the puzzles of one unit or one organ system, units['2026-12-24-cardio.valve'].oncall, and k: which puzzle it was
    seen[game][id] = when it was last played, below zero if it was missed
    topic[id] = [met, missed, when]
    stat[device] = {pts, n, sys: {k: [right, all]}, d: {k: [right, all]}}: every device keeps its own tally, so tallies never clash
    prefs[key] = [when, value]: 'look', 'noclock' and, for the filters of each game, 'f.' and its name. Each is kept by itself, so that a
    change on one device never undoes another change on a second one */
-const emptyState = () => ({ v: 2, days: {}, seen: {}, topic: {}, stat: {}, prefs: {} });
+const emptyState = () => ({ v: 2, days: {}, units: {}, seen: {}, topic: {}, stat: {}, prefs: {} });
+/* A set is the puzzles of one day: of the whole exam, or of one unit. Its name is the day, or the day and the unit. */
+const setName = (day, unit) => unit ? `${day}-${unit}` : day, bookOf = (state, set) => set.length > 10 ? state.units : state.days;
 
 /* marks: [{game, i: id, bits?: which parts of a topic, u: units, d: subjects, ok: 0 to 1}] */
 function addMarks(state, device, marks, now, points = 0) {
@@ -497,8 +500,8 @@ function merge(a, b) {
   const out = emptyState();
   for (const s of [a, b]) {
     if (!s) continue;
-    for (const [day, games] of Object.entries(s.days || {})) for (const [g, r] of Object.entries(games)) {
-      const slot = out.days[day] || (out.days[day] = {}), had = slot[g];
+    for (const book of ['days', 'units']) for (const [set, games] of Object.entries(s[book] || {})) for (const [g, r] of Object.entries(games)) {
+      const slot = out[book][set] || (out[book][set] = {}), had = slot[g];
       if (!had || r.at < had.at || (r.at === had.at && (r.s < had.s || !had.d && r.d))) slot[g] = r;
     }
     for (const [g, ids] of Object.entries(s.seen || {})) {
@@ -518,29 +521,51 @@ function merge(a, b) {
 function newsIn(state, base) {
   const out = emptyState(), known = { ...emptyState(), ...base }, same = (a, b) => a === b || JSON.stringify(a) === JSON.stringify(b);
   let n = 0;
-  for (const k of ['days', 'seen']) for (const [a, list] of Object.entries(state[k])) for (const [b, x] of Object.entries(list)) if (!same(x, (known[k][a] || {})[b])) { (out[k][a] || (out[k][a] = {}))[b] = x; n++; }
+  for (const k of ['days', 'units', 'seen']) for (const [a, list] of Object.entries(state[k])) for (const [b, x] of Object.entries(list)) if (!same(x, (known[k][a] || {})[b])) { (out[k][a] || (out[k][a] = {}))[b] = x; n++; }
   for (const k of ['topic', 'stat', 'prefs']) for (const [id, x] of Object.entries(state[k])) if (!same(x, known[k][id])) { out[k][id] = x; n++; }
   return n ? out : null;
 }
-/* The answers of long ago are dropped, the scores stay. */
-const KEEP_DAYS = 45;
+/* The answers of long ago are dropped, the scores stay. There can be many units a day, so of those only the answers of yesterday and
+   today and the latest thousand sets are kept, or a record would grow without end. */
+const KEEP_DAYS = 45, KEEP_SETS = 1000;
 function trim(state, today) {
-  const cut = addDays(today, -KEEP_DAYS);
-  for (const [day, games] of Object.entries(state.days)) if (day < cut) for (const r of Object.values(games)) delete r.d;
+  const old = (book, cut) => { for (const [set, games] of Object.entries(book)) if (set < cut) for (const r of Object.values(games)) { delete r.d; delete r.k; } }, sets = Object.keys(state.units);
+  old(state.days, addDays(today, -KEEP_DAYS)); old(state.units, addDays(today, -2));
+  if (sets.length > KEEP_SETS) for (const set of sets.sort().slice(0, sets.length - KEEP_SETS)) delete state.units[set];
   return state;
 }
 const pref = (state, key) => (state.prefs[key] || [])[1];
 const dayTotal = games => Object.values(games || {}).reduce((a, r) => a + r.s, 0);
+/* What a record is worth on the leaderboards: [[period, points, puzzles], ...]. A period is a day (d-2026-12-24), a week (w- and its Monday)
+   or all. With "-cardio.valve" at its end it is about the puzzles of that unit alone, which count for no other board but the points of all time.
+   sets: only the days, weeks and units these belong to. last: days after it do not count yet. */
+function scores(state, sets, last) {
+  const rows = [], tail = set => set.slice(10), unique = list => [...new Set(list)];
+  const sum = list => list.filter(set => set.slice(0, 10) <= last).map(set => bookOf(state, set)[set]).reduce(([s, g], games) => [s + dayTotal(games), g + Object.keys(games || {}).length], [0, 0]);
+  const add = (period, list) => { const [s, g] = sum(list); if (g) rows.push([period, s, g]); };
+  for (const set of sets) add('d-' + set, [set]);
+  for (const w of unique(sets.map(set => weekOf(set.slice(0, 10)) + tail(set)))) add('w-' + w, Array.from({ length: 7 }, (_, i) => addDays(w.slice(0, 10), i) + tail(w)));
+  for (const u of unique(sets.map(tail))) if (u) add('all' + u, Object.keys(state.units).filter(set => tail(set) === u));
+  const pts = totals(state).pts, [, games] = sum([state.days, state.units].flatMap(Object.keys));
+  if (pts || games) rows.push(['all', pts, games]);
+  return rows;
+}
 const figure = n => n.toLocaleString('en-US');
-const played = (days, k) => days[k] && Object.keys(days[k]).length > 0;
-function streak(days, today) {
-  let k = played(days, today) ? today : addDays(today, -1), n = 0;
-  while (played(days, k)) { n++; k = addDays(k, -1); }
+/* How many daily puzzles were finished on each day, whether of the whole exam or of a unit: a Map without the days that had none. */
+function dailies(state) {
+  const n = new Map();
+  for (const book of [state.days, state.units]) for (const [set, games] of Object.entries(book)) { const day = set.slice(0, 10), k = Object.keys(games).length; if (k) n.set(day, (n.get(day) || 0) + k); }
   return n;
 }
-function bestStreak(days) {
+function streak(state, today) {
+  const on = dailies(state);
+  let k = on.has(today) ? today : addDays(today, -1), n = 0;
+  while (on.has(k)) { n++; k = addDays(k, -1); }
+  return n;
+}
+function bestStreak(state) {
   let best = 0, run = 0, prev = null;
-  for (const k of Object.keys(days).filter(k => played(days, k)).sort()) { run = prev && addDays(prev, 1) === k ? run + 1 : 1; prev = k; if (run > best) best = run; }
+  for (const k of [...dailies(state).keys()].sort()) { run = prev && addDays(prev, 1) === k ? run + 1 : 1; prev = k; if (run > best) best = run; }
   return best;
 }
 
@@ -561,19 +586,20 @@ const SQUARES = {
   referral: d => d[2].map(x => x > 0 ? GOOD : x ? BAD : SOSO).join(''),
 };
 function squares(game, r) { try { return r.d ? SQUARES[game](r.d) : ''; } catch { return ''; } }
-function shareText(day, games, { site = '', rank = '' } = {}) {
+/* unit: the name of the unit it was about, if it was one. of: how many games that unit has. */
+function shareText(day, games, { site = '', rank = '', unit = '', of = GAMES.length } = {}) {
   const done = GAMES.filter(g => games[g.key]);
-  if (done.length === 1) return shareOne(done[0].key, day, games[done[0].key], { site });
-  return [`Medicale #${dayNumber(day)}: ${figure(dayTotal(games))} of ${figure(GAMES.length * 100)}${rank ? ', ' + rank : ''}`, ...done.map(g => `${g.name} ${games[g.key].s} ${squares(g.key, games[g.key])}`.trim()), site].filter(Boolean).join('\n');
+  if (done.length === 1) return shareOne(done[0].key, day, games[done[0].key], { site, unit });
+  return [`Medicale #${dayNumber(day)}${unit && ', ' + unit}: ${figure(dayTotal(games))} of ${figure(of * 100)}${rank ? ', ' + rank : ''}`, ...done.map(g => `${g.name} ${games[g.key].s} ${squares(g.key, games[g.key])}`.trim()), site].filter(Boolean).join('\n');
 }
-function shareOne(game, day, r, { site = '' } = {}) {
+function shareOne(game, day, r, { site = '', unit = '' } = {}) {
   const g = GAMES.find(x => x.key === game);
-  return [`Medicale ${g.name} #${dayNumber(day)}: ${r.s} of 100, ${RANKS[rankOf(r.s)].name}`, squares(game, r), site].filter(Boolean).join('\n');
+  return [`Medicale ${g.name} #${dayNumber(day)}${unit && ', ' + unit}: ${r.s} of 100, ${RANKS[rankOf(r.s)].name}`, squares(game, r), site].filter(Boolean).join('\n');
 }
 
 return {
   GAMES, SUBJECTS, DECKS, RANKS, TIERS, LAUNCH, TRAIT, CASE, rankOf, career, dayKey, dayNumber, addDays, weekOf, tickOf, hash, rng, shuffle,
   norm, full, distance, matcher, lexiconOf, lexiconFrom, thesaurus, suggest, shareOf, points, average, layout, packGrid, unpackGrid,
-  passes, systemsOf, draw, drawParts, freshIn, emptyState, addMarks, totals, merge, newsIn, trim, pref, dayTotal, figure, streak, bestStreak, squares, shareText, shareOne,
+  passes, systemsOf, draw, drawParts, freshIn, emptyState, setName, bookOf, addMarks, totals, merge, newsIn, trim, pref, dayTotal, scores, figure, dailies, streak, bestStreak, squares, shareText, shareOne,
 };
 });

@@ -1,7 +1,8 @@
 /* Accounts, the leaderboard and the answer counts, kept in Postgres. server.mjs hands every request under /api/ to this file.
 
      GET  me?rev=            who is signed in, with their record if it is newer than rev
-     GET  board?period=      a leaderboard: of a day (d-2026-12-24), of a week (w- and its Monday) or of all time (all)
+     GET  board?period=      a leaderboard: of a day (d-2026-12-24), of a week (w- and its Monday) or of all time (all), and with a
+                             unit at its end (d-2026-12-24-cardio.valve) of the puzzles of that unit
      GET  counts?of=a,b      how often players gave each answer to these Grand Rounds questions
      POST join, enter, recover, leave, save, rename, password, code, remove, vote, report      JSON in, JSON out
      and the group rounds, which are in rooms.mjs
@@ -14,7 +15,9 @@ import { createRequire } from 'node:module';
 import { promisify } from 'node:util';
 import { gzip } from 'node:zlib';
 import { rooms } from './rooms.mjs';
-const Core = createRequire(import.meta.url)('./site/js/core.js');
+const need = createRequire(import.meta.url), Core = need('./site/js/core.js'), Deal = need('./site/js/deal.js');
+/* The organ systems (cardio) and their units (cardio.valve). */
+const UNITS = new Set(need('./site/bank/index.json').systems.flatMap(s => [s.key, ...s.units.map(([k]) => `${s.key}.${k}`)]));
 
 const STAY = 180, TOP = 50, LONGEST = 1.5e6, MOST = 60000, TABLES = ['players', 'sessions', 'scores', 'votes', 'reports', 'tries', 'about'], NEWER = ['rooms', 'seats'];
 const fail = (status, code) => Object.assign(new Error(code), { status, code });
@@ -63,14 +66,16 @@ const codeHash = raw => sha('code ' + String(raw || '').slice(0, 100).toUpperCas
    seems to come from the future happened now, and a setting made then gives way to every other. */
 const GAMES = new Set(Core.GAMES.map(g => g.key)), LISTS = new Set([...GAMES, 'calls']), pairs = x => x && typeof x === 'object' && !Array.isArray(x) ? Object.entries(x) : [];
 const between = (x, lo, hi) => typeof x === 'number' && x >= lo && x <= hi, whole = (x, hi) => Number.isInteger(x) && Math.abs(x) <= hi, isId = s => /^[a-z0-9]{4,12}$/.test(s);
-const isDay = s => /^20\d\d-\d\d-\d\d$/.test(s) && !isNaN(Date.parse(s));
+const isDay = s => /^20\d\d-\d\d-\d\d$/.test(s) && !isNaN(Date.parse(s)), isSet = s => isDay(s.slice(0, 10)) && s[10] === '-' && UNITS.has(s.slice(11));
+const isPeriod = s => { const [, day, unit] = /^(?:all|[dw]-([\d-]{10}))(?:-([a-z\d.]+))?$/.exec(s) || [0, 'no day']; return (!day || isDay(day)) && (!unit || UNITS.has(unit)); };
 function clean(r) {
   if (!r || r.v !== 2) throw fail(400, 'bad-record');
   if (size(r) > MOST) throw fail(413, 'too-big');
   const out = Core.emptyState(), now = Core.tickOf(Date.now()), when = t => Math.abs(t) > now + 2880 ? Math.sign(t) * now : t, sane = t => whole(t, 2 ** 31);
-  for (const [day, games] of pairs(r.days)) if (isDay(day)) for (const [g, x] of pairs(games)) if (GAMES.has(g) && x && between(x.s, 0, 100) && between(x.at, 1, 1e14)) {
-    const one = (out.days[day] || (out.days[day] = {}))[g] = { s: Math.round(x.s), at: x.at };
+  for (const [book, fits] of [['days', isDay], ['units', isSet]]) for (const [set, games] of pairs(r[book])) if (fits(set)) for (const [g, x] of pairs(games)) if (GAMES.has(g) && x && between(x.s, 0, 100) && between(x.at, 1, 1e14)) {
+    const one = (out[book][set] || (out[book][set] = {}))[g] = { s: Math.round(x.s), at: x.at };
     if (x.d !== undefined && JSON.stringify(x.d).length < 4000) one.d = x.d;
+    if (/^[a-z0-9]{1,8}$/.test(x.k)) one.k = x.k;
   }
   for (const [g, ids] of pairs(r.seen)) if (LISTS.has(g)) for (const [id, t] of pairs(ids)) if (isId(id) && sane(t)) (out.seen[g] || (out.seen[g] = {}))[id] = when(t);
   for (const [id, t] of pairs(r.topic)) if (isId(id) && Array.isArray(t) && t.length === 3 && t.every(sane)) out.topic[id] = [t[0], t[1], when(t[2])];
@@ -82,15 +87,12 @@ function clean(r) {
 /* How many questions a record remembers. */
 const size = r => pairs(r.topic).length + pairs(r.seen).reduce((a, [, x]) => a + pairs(x).length, 0);
 const face = look => Object.fromEntries(['skin', 'hair', 'style', 'glasses', 'beard'].map(k => [k, (look || {})[k]]).filter(([, v]) => typeof v === 'boolean' || (Number.isInteger(v) && v >= 0 && v < 100)));
-/* The rows a record earns. Days that are over keep the row they had: only what came in for the last week can still change one. Days to
-   come do not count yet, and nobody earns more than 100,000 points a day. */
-function rowsOf(record, days) {
-  const now = new Date().toISOString().slice(0, 10), last = Core.addDays(now, 1), open = days.filter(d => d >= Core.addDays(now, -8) && d <= last), rows = [];
-  const add = (period, list) => { const had = list.filter(d => record.days[d] && d <= last); rows.push([period, had.reduce((a, d) => a + Core.dayTotal(record.days[d]), 0), had.reduce((a, d) => a + Object.keys(record.days[d]).length, 0)]); };
-  for (const d of open) add('d-' + d, [d]);
-  for (const w of new Set(open.map(Core.weekOf))) add('w-' + w, Array.from({ length: 7 }, (_, i) => Core.addDays(w, i)));
-  add('all', Object.keys(record.days)); rows[rows.length - 1][1] = Math.min(Math.round(Core.totals(record).pts), 1e5 * Math.max(1, Core.dayNumber(last)), 2e9);
-  return rows.filter(r => r[1] || r[2]);
+/* The rows a record earns. sets: what has come in, days (2026-12-24) and units of a day (2026-12-24-cardio.valve). Days that are over keep
+   the row they had: only what came in for the last week can still change one. Days to come do not count yet, and nobody earns more than
+   100,000 points a day. */
+function rowsOf(record, sets) {
+  const now = new Date().toISOString().slice(0, 10), last = Core.addDays(now, 1), first = Core.addDays(now, -8), most = Math.min(1e5 * Math.max(1, Core.dayNumber(last)), 2e9);
+  return Core.scores(record, sets.filter(set => set.slice(0, 10) >= first && set.slice(0, 10) <= last), last).map(([period, points, games]) => [period, Math.min(Math.round(points), most), games]);
 }
 
 /* ---------- the server's side ---------- */
@@ -226,7 +228,7 @@ export function accounts({ url, published = false, preview = false, log = consol
     },
     async board(req, res, q) {
       const period = q.get('period') || '';
-      if (period !== 'all' && !(/^[dw]-/.test(period) && isDay(period.slice(2)))) throw fail(400, 'bad-period');
+      if (!isPeriod(period)) throw fail(400, 'bad-period');
       const best = await (recent('board ' + period, 20000) || keep('board ' + period, ask(`select p.id, p.name, p.rank, p.look, s.points, s.games, (rank() over (order by s.points desc))::int as place
         from scores s join players p on p.id = s.player where s.period = $1 order by s.points desc, p.joined limit ${TOP}`, [period])));
       const me = tokenOf(req) ? await player(req).catch(e => { if (e.status !== 401) throw e; }) : null;
@@ -293,7 +295,7 @@ export function accounts({ url, published = false, preview = false, log = consol
         const text = JSON.stringify(both), changed = text !== had.record;
         if (text.length > LONGEST || size(both) > MOST) throw fail(413, 'too-big');
         if (changed) {
-          const rows = rowsOf(both, Object.keys(news.days));
+          const rows = rowsOf(both, [news.days, news.units].flatMap(Object.keys));
           await q('update players set record = $2, rev = rev + 1, rank = $3, look = $4 where id = $1', [p.id, text, Core.career(Core.totals(both).pts).rank, JSON.stringify(face(Core.pref(both, 'look')))]);
           await q('insert into scores (period, player, points, games) select x.period, $1, x.points, x.games from unnest($2::text[], $3::int[], $4::int[]) as x (period, points, games) on conflict (period, player) do update set points = excluded.points, games = excluded.games', [p.id, ...[0, 1, 2].map(i => rows.map(r => r[i]))]);
           for (const [period] of rows) kept.delete('board ' + period);
@@ -330,7 +332,7 @@ export function accounts({ url, published = false, preview = false, log = consol
       return {};
     },
     async vote(req, res, b) {
-      const p = await player(req), known = prompts(), picks = pairs(b.picks).filter(([id, a]) => known.has(id) && known.get(id).has(a)).slice(0, 60);
+      const p = await player(req), known = prompts(UNITS.has(b.unit) ? b.unit : ''), picks = pairs(b.picks).filter(([id, a]) => known.has(id) && known.get(id).has(a)).slice(0, 60);
       if (picks.length) await ask('insert into votes (prompt, player, answer) select x.prompt, $1, x.answer from unnest($2::text[], $3::text[]) as x (prompt, answer) on conflict do nothing', [p.id, picks.map(x => x[0]), picks.map(x => x[1])]);
       return {};
     },
@@ -342,14 +344,16 @@ export function accounts({ url, published = false, preview = false, log = consol
     },
   };
   /* The questions that may be voted on are those of the daily puzzles of these days, wherever on earth it is, each with its answers. So
-     nobody can fill the table with nonsense or make up the numbers of a puzzle to come. */
-  let ballot = { day: '', prompts: new Map() };
-  function prompts() {
-    const now = new Date().toISOString().slice(0, 10);
-    if (ballot.day === now) return ballot.prompts;
-    const list = new Map(), json = path => JSON.parse(readFileSync(new URL('./site/' + path, import.meta.url), 'utf8'));
-    for (const day of [-1, 0, 1].map(n => Core.addDays(now, n))) try { for (const x of json(`daily/${Core.weekOf(day)}.json`)[day].rounds) list.set(x.i, new Set(x.a.map(a => Core.hash(Core.norm(a[1])).toString(36)))); } catch { /* past the end of the calendar */ }
-    ballot = { day: now, prompts: list };
+     nobody can fill the table with nonsense or make up the numbers of a puzzle to come. unit: whose puzzles, '' for the whole exam. */
+  let ballot = { day: '', of: new Map() };
+  function prompts(unit) {
+    const now = new Date().toISOString().slice(0, 10), days = [-1, 0, 1].map(n => Core.addDays(now, n)), json = path => JSON.parse(readFileSync(new URL('./site/' + path, import.meta.url), 'utf8'));
+    if (ballot.day !== now) ballot = { day: now, of: new Map() };
+    if (ballot.of.has(unit)) return ballot.of.get(unit);
+    const list = new Map(), add = x => list.set(x.i, new Set(x.a.map(a => Core.hash(Core.norm(a[1])).toString(36)))), system = unit.split('.')[0];
+    if (unit) { const wheels = json(`units/${system}.json`)[unit], due = days.flatMap(day => Deal.due('rounds', day, wheels)); json(`bank/rounds-${system}.json`).filter(x => due.includes(x.i)).forEach(add); }
+    else for (const day of days) try { json(`daily/${Core.weekOf(day)}.json`)[day].rounds.forEach(add); } catch { /* past the end of the calendar */ }
+    ballot.of.set(unit, list);
     return list;
   }
 
