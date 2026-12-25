@@ -3337,6 +3337,30 @@
 "i":"yqpdn"
 },
 {
+"n":"Goldenhar syndrome",
+"al":[
+"oculoauriculovertebral dysplasia",
+"oculo-auriculo-vertebral syndrome",
+"hemifacial microsomia"
+],
+"k":"dx",
+"d":[
+"anat",
+"path"
+],
+"y":"L",
+"u":[
+"dev.embryo",
+"neuro.ear"
+],
+"c":[
+"W:Goldenhar_syndrome",
+"M:D006053",
+"N:C84740"
+],
+"i":"h34du"
+},
+{
 "n":"Macrophage",
 "al":[
 "macrophages",
@@ -26335,6 +26359,96 @@
 "i":"25kpu"
 },
 {
+"n":"Chromatolysis",
+"al":[],
+"k":"sign",
+"d":[
+"histo",
+"path"
+],
+"y":"H",
+"u":[
+"neuro.normal",
+"neuro.nerve"
+],
+"c":[],
+"i":"irxq2"
+},
+{
+"n":"Free nerve endings",
+"al":[
+"free nerve ending",
+"bare nerve ending",
+"bare nerve endings"
+],
+"k":"body",
+"d":[
+"histo",
+"physio"
+],
+"y":"H",
+"u":[
+"neuro.normal",
+"skin.normal"
+],
+"c":[
+"W:Free_nerve_ending"
+],
+"i":"82dlb"
+},
+{
+"n":"Endoneurium",
+"al":[],
+"k":"body",
+"d":[
+"histo"
+],
+"y":"L",
+"u":[
+"neuro.normal",
+"neuro.nerve"
+],
+"c":[],
+"i":"ayamy"
+},
+{
+"n":"Epineurium",
+"al":[],
+"k":"body",
+"d":[
+"histo"
+],
+"y":"L",
+"u":[
+"neuro.normal",
+"neuro.nerve"
+],
+"c":[],
+"i":"0b2ja"
+},
+{
+"n":"Klüver-Bucy syndrome",
+"al":[
+"temporal lobectomy behavior syndrome"
+],
+"k":"dx",
+"d":[
+"anat",
+"path"
+],
+"y":"H",
+"u":[
+"neuro.normal",
+"neuro.infect",
+"neuro.degen"
+],
+"c":[
+"M:D020232",
+"W:Klüver–Bucy_syndrome"
+],
+"i":"tjri6"
+},
+{
 "n":"Bacterial meningitis",
 "al":[
 "acute bacterial meningitis",
@@ -28668,6 +28782,64 @@
 "i":"m50ss"
 },
 {
+"n":"Agnosia",
+"al":[],
+"k":"sign",
+"d":[
+"path",
+"anat"
+],
+"y":"L",
+"u":[
+"neuro.stroke",
+"neuro.degen",
+"neuro.normal"
+],
+"c":[
+"M:D000377",
+"N:C84542"
+],
+"i":"ecukp"
+},
+{
+"n":"Apraxia",
+"al":[],
+"k":"sign",
+"d":[
+"path",
+"anat"
+],
+"y":"L",
+"u":[
+"neuro.stroke",
+"neuro.degen"
+],
+"c":[
+"W:Apraxia",
+"N:C180557"
+],
+"i":"5cnnx"
+},
+{
+"n":"Dysarthria",
+"al":[],
+"k":"sign",
+"d":[
+"path"
+],
+"y":"H",
+"u":[
+"neuro.stroke",
+"neuro.nerve",
+"neuro.degen"
+],
+"c":[
+"M:D004401",
+"N:C79549"
+],
+"i":"gh1lk"
+},
+{
 "n":"Subacute combined degeneration",
 "al":[
 "subacute combined degeneration of spinal cord",
@@ -29152,6 +29324,24 @@
 ],
 "c":[],
 "i":"dn6pd"
+},
+{
+"n":"Clonus",
+"al":[],
+"k":"sign",
+"d":[
+"path",
+"physio"
+],
+"y":"H",
+"u":[
+"neuro.cord",
+"neuro.normal"
+],
+"c":[
+"N:C34484"
+],
+"i":"fn7qr"
 },
 {
 "n":"Bell palsy",
@@ -30234,6 +30424,74 @@
 "i":"p6zty"
 },
 {
+"n":"Spinal and bulbar muscular atrophy",
+"al":[
+"kennedy disease",
+"kennedy's disease",
+"bulbospinal muscular atrophy",
+"sbma",
+"x-linked spinal and bulbar muscular atrophy"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"neuro.nerve",
+"neuro.cord",
+"multi.genetic"
+],
+"c":[
+"W:Spinal_and_bulbar_muscular_atrophy"
+],
+"i":"xkjx2"
+},
+{
+"n":"Stiff person syndrome",
+"al":[
+"stiff-man syndrome",
+"moersch-woltman syndrome"
+],
+"k":"dx",
+"d":[
+"path",
+"immuno"
+],
+"y":"L",
+"u":[
+"neuro.nerve",
+"neuro.cord"
+],
+"c":[
+"M:D016750",
+"W:Stiff-person_syndrome"
+],
+"i":"6jmtl"
+},
+{
+"n":"Neurosarcoidosis",
+"al":[
+"neurosarcoid",
+"cerebral sarcoidosis"
+],
+"k":"dx",
+"d":[
+"path",
+"immuno"
+],
+"y":"L",
+"u":[
+"neuro.nerve",
+"multi.immune"
+],
+"c":[
+"D:13403"
+],
+"i":"4r3k7"
+},
+{
 "n":"Alzheimer disease",
 "al":[
 "alzheimer's disease",
@@ -31151,6 +31409,69 @@
 ],
 "c":[],
 "i":"m1z3z"
+},
+{
+"n":"Hirano bodies",
+"al":[
+"hirano body"
+],
+"k":"sign",
+"d":[
+"histo",
+"path"
+],
+"y":"L",
+"u":[
+"neuro.degen"
+],
+"c":[
+"W:Hirano_body"
+],
+"i":"azvbs"
+},
+{
+"n":"Pick bodies",
+"al":[
+"pick body",
+"pick's bodies"
+],
+"k":"sign",
+"d":[
+"histo",
+"path"
+],
+"y":"H",
+"u":[
+"neuro.degen"
+],
+"c":[
+"N:C85008",
+"M:D020774"
+],
+"i":"p9f28"
+},
+{
+"n":"Spinocerebellar ataxia",
+"al":[
+"spinocerebellar ataxias",
+"spinocerebellar degeneration",
+"sca"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"neuro.degen",
+"multi.genetic"
+],
+"c":[
+"N:C82341",
+"W:Spinocerebellar_ataxia"
+],
+"i":"jabqt"
 },
 {
 "n":"Migraine",
@@ -32510,6 +32831,26 @@
 ],
 "c":[],
 "i":"084e4"
+},
+{
+"n":"Central herniation",
+"al":[
+"central transtentorial herniation",
+"downward transtentorial herniation"
+],
+"k":"dx",
+"d":[
+"path",
+"anat"
+],
+"y":"L",
+"u":[
+"neuro.trauma"
+],
+"c":[
+"W:Brain_herniation"
+],
+"i":"78oxh"
 },
 {
 "n":"Middle meningeal artery",
@@ -34085,6 +34426,248 @@
 "i":"2j6tb"
 },
 {
+"n":"Keratoconus",
+"al":[
+"conical cornea"
+],
+"k":"dx",
+"d":[
+"path"
+],
+"y":"L",
+"u":[
+"neuro.eye"
+],
+"c":[
+"M:D007640",
+"N:C26806",
+"D:10126"
+],
+"i":"xcv8z"
+},
+{
+"n":"Episcleritis",
+"al":[],
+"k":"dx",
+"d":[
+"path"
+],
+"y":"L",
+"u":[
+"neuro.eye"
+],
+"c":[
+"W:Scleritis"
+],
+"i":"xev29"
+},
+{
+"n":"Scleritis",
+"al":[],
+"k":"dx",
+"d":[
+"path",
+"immuno"
+],
+"y":"L",
+"u":[
+"neuro.eye",
+"multi.immune"
+],
+"c":[
+"M:D015423",
+"W:Episcleritis"
+],
+"i":"b4g7b"
+},
+{
+"n":"Aniridia",
+"al":[
+"absent iris",
+"congenital aniridia",
+"irideremia"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"neuro.eye",
+"dev.embryo",
+"multi.genetic"
+],
+"c":[
+"M:D015783",
+"W:PAX6",
+"W:WAGR_syndrome"
+],
+"i":"tymqe"
+},
+{
+"n":"Preseptal cellulitis",
+"al":[
+"periorbital cellulitis"
+],
+"k":"dx",
+"d":[
+"path",
+"micro"
+],
+"y":"H",
+"u":[
+"neuro.eye",
+"skin.infect"
+],
+"c":[
+"W:Periorbital_cellulitis",
+"N:C115992",
+"W:Orbital_cellulitis"
+],
+"i":"adn0p"
+},
+{
+"n":"Vogt-Koyanagi-Harada disease",
+"al":[
+"vkh disease",
+"vkh syndrome",
+"vogt-koyanagi-harada syndrome",
+"uveomeningitis syndrome",
+"uveomeningoencephalitic syndrome"
+],
+"k":"dx",
+"d":[
+"path",
+"immuno"
+],
+"y":"L",
+"u":[
+"neuro.eye",
+"skin.inflame"
+],
+"c":[
+"W:Vogt–Koyanagi–Harada_disease",
+"D:12297",
+"H:ORPHA:3437"
+],
+"i":"pl835"
+},
+{
+"n":"Trachoma",
+"al":[
+"granular conjunctivitis",
+"egyptian ophthalmia"
+],
+"k":"dx",
+"d":[
+"micro",
+"path"
+],
+"y":"H",
+"u":[
+"neuro.eye",
+"multi.bacteria"
+],
+"c":[
+"M:D014141",
+"D:11265"
+],
+"i":"iq1vs"
+},
+{
+"n":"Miosis",
+"al":[
+"pinpoint pupils",
+"constricted pupils",
+"pupillary constriction",
+"small pupils"
+],
+"k":"sign",
+"d":[
+"anat",
+"pharm"
+],
+"y":"H",
+"u":[
+"neuro.eye",
+"neuro.nerve",
+"multi.toxin"
+],
+"c":[
+"M:D015877"
+],
+"i":"dzsud"
+},
+{
+"n":"Mydriasis",
+"al":[
+"dilated pupils",
+"pupillary dilation",
+"wide pupils"
+],
+"k":"sign",
+"d":[
+"anat",
+"pharm"
+],
+"y":"H",
+"u":[
+"neuro.eye",
+"neuro.nerve",
+"multi.toxin"
+],
+"c":[
+"M:D015878",
+"W:Adie_syndrome"
+],
+"i":"ml6ss"
+},
+{
+"n":"Scotoma",
+"al":[
+"scotomata",
+"scotomas"
+],
+"k":"sign",
+"d":[
+"path",
+"anat"
+],
+"y":"H",
+"u":[
+"neuro.eye"
+],
+"c":[
+"M:D012607",
+"N:C118737"
+],
+"i":"o9g6b"
+},
+{
+"n":"Parinaud syndrome",
+"al":[
+"dorsal midbrain syndrome",
+"vertical gaze palsy",
+"parinaud's syndrome"
+],
+"k":"dx",
+"d":[
+"anat",
+"path"
+],
+"y":"H",
+"u":[
+"neuro.eye",
+"neuro.nerve",
+"neuro.tumor"
+],
+"c":[
+"W:Parinaud's_syndrome"
+],
+"i":"xmpn2"
+},
+{
 "n":"Aqueous humor",
 "al":[
 "aqueous humour",
@@ -34368,6 +34951,89 @@
 "W:Levator_palpebrae_superioris_muscle"
 ],
 "i":"1mqib"
+},
+{
+"n":"Retina",
+"al":[],
+"k":"body",
+"d":[
+"anat",
+"histo",
+"physio"
+],
+"y":"H",
+"u":[
+"neuro.eye"
+],
+"c":[
+"M:D012160",
+"N:C12343"
+],
+"i":"2mw86"
+},
+{
+"n":"Optic nerve",
+"al":[
+"cranial nerve ii",
+"cn ii",
+"cn 2",
+"second cranial nerve"
+],
+"k":"body",
+"d":[
+"anat"
+],
+"y":"H",
+"u":[
+"neuro.eye",
+"neuro.normal",
+"neuro.nerve"
+],
+"c":[
+"M:D009900"
+],
+"i":"54chy"
+},
+{
+"n":"Optic disc",
+"al":[
+"optic nerve head",
+"optic disk",
+"optic papilla"
+],
+"k":"body",
+"d":[
+"anat"
+],
+"y":"L",
+"u":[
+"neuro.eye"
+],
+"c":[
+"N:C12760"
+],
+"i":"jx6uv"
+},
+{
+"n":"Medial rectus",
+"al":[
+"medial rectus muscle",
+"mr muscle"
+],
+"k":"body",
+"d":[
+"anat"
+],
+"y":"L",
+"u":[
+"neuro.eye",
+"neuro.nerve"
+],
+"c":[
+"W:Medial_rectus_muscle",
+"N:C33068"
+],
+"i":"bsirp"
 },
 {
 "n":"Benign paroxysmal positional vertigo",
@@ -36698,6 +37364,203 @@
 ],
 "c":[],
 "i":"1xf14"
+},
+{
+"n":"Hemicholinium",
+"al":[
+"hemicholinium-3",
+"hemicholine",
+"hemicholiniums"
+],
+"k":"mol",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"neuro.drugs",
+"multi.pharm"
+],
+"c":[
+"W:Hemicholinium-3",
+"M:D006426"
+],
+"i":"pahxk"
+},
+{
+"n":"Vesamicol",
+"al":[],
+"k":"mol",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"neuro.drugs",
+"multi.pharm"
+],
+"c":[
+"W:Vesamicol"
+],
+"i":"s30yk"
+},
+{
+"n":"Carbachol",
+"al":[
+"carbamylcholine",
+"carbamoylcholine",
+"miostat"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"neuro.drugs",
+"neuro.eye",
+"multi.pharm"
+],
+"c":[
+"W:Carbachol",
+"M:D002217",
+"N:C47430"
+],
+"i":"auikw"
+},
+{
+"n":"Echothiophate",
+"al":[
+"echothiophate iodide",
+"ecothiopate",
+"phospholine iodide"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"neuro.drugs",
+"neuro.eye"
+],
+"c":[
+"W:Echothiophate",
+"M:D004456",
+"N:C47505"
+],
+"i":"eabys"
+},
+{
+"n":"Methacholine",
+"al":[
+"methacholine chloride",
+"provocholine"
+],
+"k":"drug",
+"d":[
+"pharm",
+"physio"
+],
+"y":"H",
+"u":[
+"neuro.drugs",
+"pulm.obstruct",
+"multi.pharm"
+],
+"c":[
+"W:Methacholine",
+"M:D016210",
+"N:C47607"
+],
+"i":"fvzh0"
+},
+{
+"n":"Homatropine",
+"al":[
+"homatropine hydrobromide"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"neuro.drugs",
+"neuro.eye"
+],
+"c":[
+"W:Homatropine",
+"N:C61783"
+],
+"i":"bsef7"
+},
+{
+"n":"Hyoscyamine",
+"al":[
+"levsin",
+"levo-atropine",
+"l-hyoscyamine"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"neuro.drugs",
+"gi.drugs",
+"multi.toxin"
+],
+"c":[
+"W:Hyoscyamine",
+"M:D064692",
+"N:C29104"
+],
+"i":"xjzwk"
+},
+{
+"n":"Cevimeline",
+"al":[
+"evoxac"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"neuro.drugs",
+"msk.drugs"
+],
+"c":[
+"W:Cevimeline",
+"N:C66873"
+],
+"i":"sdbt8"
+},
+{
+"n":"Betaxolol",
+"al":[
+"betoptic",
+"kerlone"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"neuro.drugs",
+"neuro.eye",
+"cardio.drugs"
+],
+"c":[
+"W:Betaxolol",
+"M:D015784",
+"N:C61652"
+],
+"i":"lt9rx"
 },
 {
 "n":"Malignant hyperthermia",
@@ -40626,6 +41489,30 @@
 ],
 "c":[],
 "i":"vhiu3"
+},
+{
+"n":"Pseudoxanthoma elasticum",
+"al":[
+"pxe",
+"gronblad-strandberg syndrome"
+],
+"k":"dx",
+"d":[
+"path",
+"gen"
+],
+"y":"L",
+"u":[
+"skin.gland",
+"multi.genetic",
+"cardio.vessel",
+"neuro.eye"
+],
+"c":[
+"M:D011561",
+"N:C85036"
+],
+"i":"mesas"
 },
 {
 "n":"Keloid",
@@ -48381,6 +49268,75 @@
 ],
 "c":[],
 "i":"9h77d"
+},
+{
+"n":"Apert syndrome",
+"al":[
+"acrocephalosyndactyly type 1",
+"apert's syndrome"
+],
+"k":"dx",
+"d":[
+"gen",
+"anat"
+],
+"y":"L",
+"u":[
+"msk.birth",
+"dev.embryo",
+"multi.genetic"
+],
+"c":[
+"W:Apert_syndrome"
+],
+"i":"6kf18"
+},
+{
+"n":"Crouzon syndrome",
+"al":[
+"craniofacial dysostosis",
+"crouzon's syndrome"
+],
+"k":"dx",
+"d":[
+"gen",
+"anat"
+],
+"y":"L",
+"u":[
+"msk.birth",
+"dev.embryo",
+"multi.genetic"
+],
+"c":[
+"W:Crouzon_syndrome"
+],
+"i":"jzd3e"
+},
+{
+"n":"Hypophosphatasia",
+"al":[
+"alkaline phosphatase deficiency",
+"phosphoethanolaminuria",
+"rathbun syndrome"
+],
+"k":"dx",
+"d":[
+"biochem",
+"gen"
+],
+"y":"L",
+"u":[
+"msk.birth",
+"multi.genetic",
+"endo.calcium"
+],
+"c":[
+"M:D007014",
+"N:C26798",
+"W:Hypophosphatasia"
+],
+"i":"6c7gm"
 },
 {
 "n":"Acetaminophen",
@@ -59122,6 +60078,70 @@
 "i":"8ao3j"
 },
 {
+"n":"Guanethidine",
+"al":[
+"ismelin"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"cardio.drugs",
+"multi.pharm"
+],
+"c":[
+"W:Guanethidine",
+"M:D006145"
+],
+"i":"m3h7e"
+},
+{
+"n":"Ouabain",
+"al":[
+"g-strophanthin",
+"strophanthin g"
+],
+"k":"mol",
+"d":[
+"pharm",
+"physio"
+],
+"y":"L",
+"u":[
+"cardio.drugs",
+"multi.cell",
+"multi.pharm"
+],
+"c":[
+"W:Ouabain",
+"M:D010042"
+],
+"i":"9ys8e"
+},
+{
+"n":"Felodipine",
+"al":[
+"plendil"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"L",
+"u":[
+"cardio.drugs",
+"cardio.pressure"
+],
+"c":[
+"W:Felodipine",
+"M:D015736",
+"N:C29046"
+],
+"i":"2cfnk"
+},
+{
 "n":"Digoxin toxicity",
 "al":[
 "digitalis toxicity",
@@ -64161,6 +65181,26 @@
 ],
 "c":[],
 "i":"v6rvc"
+},
+{
+"n":"Asteroid bodies",
+"al":[
+"asteroid body"
+],
+"k":"sign",
+"d":[
+"histo",
+"path"
+],
+"y":"L",
+"u":[
+"pulm.restrict",
+"multi.immune"
+],
+"c":[
+"W:Asteroid_body"
+],
+"i":"jed8o"
 },
 {
 "n":"Pulmonary embolism",
@@ -71673,6 +72713,31 @@
 "i":"tib3t"
 },
 {
+"n":"Virchow node",
+"al":[
+"virchow's node",
+"left supraclavicular lymph node",
+"left supraclavicular node",
+"signal node"
+],
+"k":"sign",
+"d":[
+"path",
+"anat"
+],
+"y":"H",
+"u":[
+"gi.tumor",
+"multi.cancer"
+],
+"c":[
+"W:Supraclavicular_lymph_nodes",
+"N:C12903",
+"N:C132513"
+],
+"i":"21al5"
+},
+{
 "n":"Achalasia",
 "al":[
 "esophageal achalasia",
@@ -75231,6 +76296,30 @@
 ],
 "c":[],
 "i":"67f63"
+},
+{
+"n":"Shwachman-Diamond syndrome",
+"al":[
+"shwachman-bodian-diamond syndrome",
+"shwachman syndrome"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"gi.pancreas",
+"heme.count",
+"multi.genetic"
+],
+"c":[
+"W:Shwachman–Diamond_syndrome",
+"M:D000081003",
+"N:C61235"
+],
+"i":"952oi"
 },
 {
 "n":"Pyloric stenosis",
@@ -80134,6 +81223,30 @@
 ],
 "c":[],
 "i":"11ou6"
+},
+{
+"n":"Lowe syndrome",
+"al":[
+"oculocerebrorenal syndrome",
+"oculocerebrorenal syndrome of lowe"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"renal.tubule",
+"multi.genetic",
+"neuro.eye"
+],
+"c":[
+"W:Oculocerebrorenal_syndrome",
+"M:D009800",
+"N:C84940"
+],
+"i":"mhhcj"
 },
 {
 "n":"Renal cell carcinoma",
@@ -101214,6 +102327,31 @@
 "i":"nybdv"
 },
 {
+"n":"Ovotesticular disorder of sex development",
+"al":[
+"ovotesticular syndrome",
+"ovotesticular disorder",
+"ovotesticular dsd",
+"true hermaphroditism"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"endo.family",
+"dev.embryo",
+"female.structure",
+"male.function"
+],
+"c":[
+"W:Ovotesticular_syndrome"
+],
+"i":"2hhv7"
+},
+{
 "n":"Metformin",
 "al":[
 "glucophage"
@@ -104824,6 +105962,27 @@
 ],
 "c":[],
 "i":"hq93u"
+},
+{
+"n":"Bordet-Gengou agar",
+"al":[
+"bordet-gengou medium",
+"bordet-gengou potato agar",
+"bordet gengou"
+],
+"k":"sign",
+"d":[
+"micro"
+],
+"y":"H",
+"u":[
+"multi.bacteria",
+"pulm.upper"
+],
+"c":[
+"W:Bordet–Gengou_agar"
+],
+"i":"cme5b"
 },
 {
 "n":"Bacterial capsule",
@@ -115132,6 +116291,29 @@
 "i":"x9bmw"
 },
 {
+"n":"Alkylating agents",
+"al":[
+"alkylating agent",
+"alkylating antineoplastic agents",
+"alkylators"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"H",
+"u":[
+"multi.chemo",
+"multi.cancer"
+],
+"c":[
+"W:Alkylating_antineoplastic_agent",
+"N:C223",
+"M:D000477"
+],
+"i":"6z55r"
+},
+{
 "n":"Coagulative necrosis",
 "al":[
 "coagulation necrosis"
@@ -123047,6 +124229,146 @@
 ],
 "c":[],
 "i":"5w97t"
+},
+{
+"n":"Canavan disease",
+"al":[
+"canavan-van bogaert-bertrand disease",
+"spongy degeneration of the brain",
+"aspartoacylase deficiency"
+],
+"k":"dx",
+"d":[
+"gen",
+"biochem"
+],
+"y":"L",
+"u":[
+"multi.genetic",
+"neuro.degen"
+],
+"c":[
+"M:D017825",
+"N:C84611",
+"D:3613"
+],
+"i":"xiqbb"
+},
+{
+"n":"Stickler syndrome",
+"al":[
+"hereditary progressive arthro-ophthalmopathy",
+"stickler's syndrome"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"multi.genetic",
+"msk.birth",
+"neuro.eye",
+"neuro.ear"
+],
+"c":[
+"N:C74984",
+"W:Stickler_syndrome"
+],
+"i":"uuqcd"
+},
+{
+"n":"Bardet-Biedl syndrome",
+"al":[
+"laurence-moon-bardet-biedl syndrome"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"multi.genetic",
+"neuro.eye",
+"renal.birth"
+],
+"c":[
+"W:Bardet–Biedl_syndrome",
+"M:D020788",
+"N:C118632"
+],
+"i":"g3eci"
+},
+{
+"n":"Sotos syndrome",
+"al":[
+"cerebral gigantism"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"multi.genetic",
+"dev.child"
+],
+"c":[
+"M:D058495",
+"N:C75019",
+"W:Sotos_syndrome"
+],
+"i":"qu5ge"
+},
+{
+"n":"Silver-Russell syndrome",
+"al":[
+"russell-silver syndrome",
+"silver-russell dwarfism"
+],
+"k":"dx",
+"d":[
+"gen",
+"path"
+],
+"y":"L",
+"u":[
+"multi.genetic",
+"dev.child",
+"multi.genetics"
+],
+"c":[
+"W:Silver–Russell_syndrome",
+"M:D056730"
+],
+"i":"12cp5"
+},
+{
+"n":"Tetrahydrobiopterin deficiency",
+"al":[
+"bh4 deficiency",
+"malignant phenylketonuria",
+"atypical phenylketonuria",
+"thbd"
+],
+"k":"dx",
+"d":[
+"biochem",
+"gen"
+],
+"y":"L",
+"u":[
+"multi.genetic",
+"ob.newborn",
+"neuro.degen"
+],
+"c":[
+"W:Tetrahydrobiopterin_deficiency"
+],
+"i":"ps5fk"
 },
 {
 "n":"Glycolysis",
@@ -131151,6 +132473,62 @@
 "i":"h7lyr"
 },
 {
+"n":"Maintenance dose",
+"al":[
+"maintenance dosing"
+],
+"k":"idea",
+"d":[
+"pharm"
+],
+"y":"H",
+"u":[
+"multi.pharm"
+],
+"c":[
+"W:Maintenance_dose"
+],
+"i":"xcbfl"
+},
+{
+"n":"Full agonist",
+"al":[
+"full agonism"
+],
+"k":"idea",
+"d":[
+"pharm"
+],
+"y":"H",
+"u":[
+"multi.pharm"
+],
+"c":[
+"W:Agonist"
+],
+"i":"rlau7"
+},
+{
+"n":"Tyramine",
+"al":[],
+"k":"mol",
+"d":[
+"pharm",
+"biochem"
+],
+"y":"H",
+"u":[
+"multi.pharm",
+"psych.drugs",
+"multi.nutrition"
+],
+"c":[
+"M:D014439",
+"W:Tyramine"
+],
+"i":"6d7es"
+},
+{
 "n":"Anticholinergic toxidrome",
 "al":[
 "anticholinergic syndrome",
@@ -131218,6 +132596,48 @@
 "W:Toxidrome"
 ],
 "i":"puscj"
+},
+{
+"n":"Grapefruit juice",
+"al":[
+"grapefruit"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"H",
+"u":[
+"multi.pharm",
+"cardio.drugs"
+],
+"c":[
+"W:Grapefruit_juice"
+],
+"i":"42dvq"
+},
+{
+"n":"St. John's wort",
+"al":[
+"saint john's wort",
+"hypericum perforatum",
+"hypericum"
+],
+"k":"drug",
+"d":[
+"pharm"
+],
+"y":"H",
+"u":[
+"multi.pharm",
+"psych.drugs"
+],
+"c":[
+"N:C2589",
+"M:D020902",
+"W:Hyperforin"
+],
+"i":"227r8"
 },
 {
 "n":"Prevalence",

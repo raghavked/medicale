@@ -70,3 +70,18 @@ Adie tonic pupil {adie pupil, tonic pupil, adie syndrome, holmes-adie syndrome} 
 Coloboma | dx | anat gen | L | dev.embryo | -
 Tonometry {intraocular pressure measurement} | sign | physio | L | - | M:D014065 W:Ocular_tonometry
 Kayser-Fleischer ring {kayser-fleischer rings, kf ring} | sign | path | L | gi.liver | W:Kayser–Fleischer_ring
+Keratoconus {conical cornea} | dx | path | L | - | M:D007640 N:C26806 D:10126
+Episcleritis {} | dx | path | L | - | W:Scleritis
+Scleritis {} | dx | path immuno | L | multi.immune | M:D015423 W:Episcleritis
+Aniridia {absent iris, congenital aniridia, irideremia} | dx | gen path | L | dev.embryo multi.genetic | M:D015783 W:PAX6 W:WAGR_syndrome
+Preseptal cellulitis {periorbital cellulitis} | dx | path micro | H | skin.infect | W:Periorbital_cellulitis N:C115992 W:Orbital_cellulitis
+Vogt-Koyanagi-Harada disease {vkh disease, vkh syndrome, vogt-koyanagi-harada syndrome, uveomeningitis syndrome, uveomeningoencephalitic syndrome} | dx | path immuno | L | skin.inflame | W:Vogt–Koyanagi–Harada_disease D:12297 H:ORPHA:3437
+Trachoma {granular conjunctivitis, egyptian ophthalmia} | dx | micro path | H | multi.bacteria | M:D014141 D:11265
+Miosis {pinpoint pupils, constricted pupils, pupillary constriction, small pupils} | sign | anat pharm | H | neuro.nerve multi.toxin | M:D015877
+Mydriasis {dilated pupils, pupillary dilation, wide pupils} | sign | anat pharm | H | neuro.nerve multi.toxin | M:D015878 W:Adie_syndrome
+Scotoma {scotomata, scotomas} | sign | path anat | H | - | M:D012607 N:C118737
+Retina {} | body | anat histo physio | H | - | M:D012160 N:C12343
+Optic nerve {cranial nerve ii, cn ii, cn 2, second cranial nerve} | body | anat | H | neuro.normal neuro.nerve | M:D009900
+Optic disc {optic nerve head, optic disk, optic papilla} | body | anat | L | - | N:C12760
+Medial rectus {medial rectus muscle, mr muscle} | body | anat | L | neuro.nerve | W:Medial_rectus_muscle N:C33068
+Parinaud syndrome {dorsal midbrain syndrome, vertical gaze palsy, parinaud's syndrome} | dx | anat path | H | neuro.nerve neuro.tumor | W:Parinaud's_syndrome

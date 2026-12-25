@@ -1,0 +1,291 @@
+@ Hemicholinium
+1 A research tool for animal and test tube experiments ~M:D006426
+2 Highly toxic, because it interferes with cholinergic transmission ~W:Hemicholinium-3
+2 Depletes acetylcholine from cholinergic nerve endings ~M:D006426
+2 Works before the synapse, so it is an indirect acetylcholine antagonist ~W:Hemicholinium-3
+3 Blocks the reuptake of choline into the nerve ending ~W:Hemicholinium-3 M:D006426
+4 Its target is the high-affinity choline transporter ~W:Hemicholinium-3 W:Choline_transporter
+4 Holds back the rate-limiting step of acetylcholine synthesis ~W:Hemicholinium-3
+5 The neuron must then rely on choline transported from its cell body ~W:Hemicholinium-3
+! Vesamicol, Botulinum toxin, Atropine, Physostigmine, Reserpine
+> It keeps choline out of the nerve ending; vesamicol keeps finished acetylcholine out of the vesicles. ~W:Hemicholinium-3 W:Vesamicol
+
+@ Vesamicol
+1 Only an experimental drug so far ~W:Vesamicol
+2 Lowers the amount of acetylcholine that a nerve ending releases ~W:Vesamicol
+2 Acts inside the nerve ending and not at the receptor across the synapse ~W:Vesamicol
+3 Its block is reversible and noncompetitive ~W:Vesamicol
+4 Keeps newly made acetylcholine out of its storage vesicles ~W:Vesamicol
+4 Cholinergic vesicles still fuse with the membrane, but they are empty ~W:Vesamicol
+5 Blocks the vesicular acetylcholine transporter ~W:Vesamicol M:D050494
+! Hemicholinium, Botulinum toxin, Reserpine, Atropine, Neostigmine
+> It is to acetylcholine what reserpine is to norepinephrine: both keep a transmitter out of its vesicles. ~W:Vesamicol W:Reserpine
+
+@ Carbachol
+= Eye | Receptor | Activates | On skin or eye | Breakdown in blood or tissue | Varies
+1 Not for people with asthma, poor coronary flow or a stomach ulcer ~W:Carbachol
+2 Eye drops of it lower the pressure in open-angle glaucoma ~W:Carbachol
+2 Contracts the bladder's detrusor muscle and so helps urination ~N:C47430
+2 The body hydrolyzes it only slowly ~M:D002217
+3 Put into the eye to narrow the pupil after a lens implant in cataract surgery ~W:Carbachol
+4 A choline ester that stimulates muscarinic and nicotinic receptors alike ~M:D002217 N:C47430
+4 Activates receptors directly, yet a massive overdose has effects like those of sarin ~W:Carbachol
+! Pilocarpine, Bethanechol, Timolol, Atropine, Latanoprost
+> Bethanechol acts on muscarinic receptors only; carbachol also stimulates nicotinic ones. ~W:Bethanechol M:D002217
+
+@ Echothiophate
+= Eye | Enzyme | Blocks | On skin or eye | Varies | Muscle
+1 Muscle spasm is a possible side effect ~W:Echothiophate
+2 A miotic with a long action ~M:D004456
+2 Used as eye drops for open-angle glaucoma ~W:Echothiophate
+3 Also used in some cases of accommodative esotropia ~W:Echothiophate
+3 Its effect can last a week or more ~W:Echothiophate
+4 Its phosphate group binds covalently to a serine in the enzyme's active site ~W:Echothiophate
+4 The effect ends only once the cell has made new enzyme ~W:Echothiophate
+5 Blocks acetylcholinesterase in the eye irreversibly ~W:Echothiophate N:C47505
+! Physostigmine, Pilocarpine, Carbachol, Timolol, Latanoprost
+> Like a nerve agent, it ties up acetylcholinesterase for good. ~W:Echothiophate W:Nerve_agent
+
+@ Methacholine
+= Lungs and allergy | Receptor | Activates | Inhaled | Breakdown in blood or tissue | Lungs
+1 Can slow the heart and lower the blood pressure ~W:Methacholine
+2 Not for people with a recent heart attack or stroke or an aortic aneurysm ~W:Methacholine
+2 A choline ester that acts like acetylcholine but lasts longer ~M:D016210 W:Methacholine
+2 Does not cross the blood–brain barrier, because it carries a charge ~W:Methacholine
+2 Very active at muscarinic receptors, with little effect on nicotinic ones ~W:Methacholine
+3 Inhaled as an aerosol to make the airways constrict on purpose ~W:Methacholine
+4 Helps to diagnose asthma, not to treat it ~M:D016210 W:Methacholine
+4 Constricts the bronchi through the M3 receptor ~W:Bronchial_challenge_test
+4 In people with asthma a lower dose is enough to narrow the airways ~W:Bronchial_challenge_test
+5 The choline ester that is breathed in for a bronchial challenge test ~W:Methacholine W:Bronchial_challenge_test
+! Albuterol, Ipratropium, Montelukast, Cromolyn, Theophylline
+> It provokes bronchospasm through M3 receptors; ipratropium blocks these receptors and opens the airways. ~W:Bronchial_challenge_test W:Ipratropium_bromide
+
+@ Homatropine
+= Eye | Receptor | Blocks | On skin or eye | Varies | Eyes
+1 On the World Health Organization's list of essential medicines ~W:Homatropine
+2 Dilates the pupil ~W:Homatropine
+2 Paralyzes accommodation, so near vision blurs for a while ~W:Homatropine
+2 Given as eye drops that block muscarinic receptors ~W:Homatropine
+3 Less potent than atropine and shorter in action ~W:Homatropine
+3 A synthetic tertiary amine that competes with acetylcholine ~N:C61783
+4 Can stand in for atropine against the effects of cholinesterase inhibitors ~W:Homatropine
+5 Its methylbromide form is combined with hydrocodone against cough ~W:Hydrocodone W:Homatropine
+! Atropine, Phenylephrine, Pilocarpine, Timolol, Physostigmine
+> The same muscarinic block as atropine, but weaker and shorter. ~W:Homatropine
+
+@ Hyoscyamine
+= Gut | Receptor | Blocks | Varies | Varies | Brain and mind
+1 Can cause dry mouth and blurred vision ~W:Hyoscyamine
+2 An overdose brings disorientation and hallucinations ~W:Hyoscyamine
+2 Relieves the cramps of irritable bowel syndrome ~W:Hyoscyamine
+2 Also eases the bladder spasms of interstitial cystitis ~W:Hyoscyamine
+3 A plant toxin found in henbane, jimsonweed and deadly nightshade ~W:Hyoscyamine
+4 The levorotatory isomer of atropine ~W:Hyoscyamine N:C29104
+5 Atropine is a mixture of its two mirror images ~W:Atropine
+! Dicyclomine, Glycopyrrolate, Loperamide, Bethanechol, Metoclopramide
+> Atropine is a mix of the d and l forms, and the l form does most of the work. ~W:Atropine W:Hyoscyamine
+
+@ Cevimeline
+= Immune and joints | Receptor | Activates | Varies | Varies | Gut
+1 Can cause nausea, diarrhea and blurred vision ~W:Cevimeline
+2 Heavy sweating is a side effect ~W:Cevimeline
+2 Not for people with asthma or angle-closure glaucoma ~W:Cevimeline
+2 Makes the salivary glands secrete more ~W:Cevimeline N:C66873
+3 Relieves the dry mouth of Sjögren syndrome ~W:Cevimeline
+4 A synthetic analog of muscarine ~W:Cevimeline
+4 Acts above all on M1 and M3 receptors ~W:Cevimeline
+! Bethanechol, Hydroxychloroquine, Cyclosporine, Neostigmine, Atropine
+> Like pilocarpine, it treats a dry mouth by stimulating M3 receptors on the salivary glands. ~W:Cevimeline W:Pilocarpine
+
+@ Betaxolol
+= Eye | Receptor | Blocks | On skin or eye | Varies | Heart rhythm
+1 Dizziness, headache and lethargy can occur ~O:pharmacology/38-4-antiglaucoma-drugs
+1 Can be taken by mouth for high blood pressure ~W:Betaxolol
+2 Cuts the production of aqueous humor ~W:Betaxolol N:C61652
+2 Not for people with sinus bradycardia or more than a first-degree heart block ~W:Betaxolol
+2 Can mask the symptoms of hypoglycemia in people with diabetes ~W:Betaxolol
+4 Safer than timolol for a person with glaucoma and asthma ~O:pharmacology/38-4-antiglaucoma-drugs W:Betaxolol
+5 A cardioselective beta blocker that also comes as eye drops ~W:Betaxolol M:D015784
+! Timolol, Latanoprost, Brimonidine, Dorzolamide, Pilocarpine
+> Timolol also blocks beta-2 receptors and can cause bronchospasm; betaxolol mostly spares them. ~W:Betaxolol O:pharmacology/38-4-antiglaucoma-drugs
+
+@ Guanethidine
+= Heart and vessels | Varies | Changes release | Varies | Varies | Low blood pressure
+1 Diarrhea is a side effect ~W:Guanethidine
+2 Blood pressure can fall on standing up or during exercise ~W:Guanethidine
+2 Once given for hypertension that resisted other drugs, now gone from the US ~W:Guanethidine
+2 Has been used in a nerve block for complex regional pain syndrome ~W:Guanethidine
+2 Can cause delayed or retrograde ejaculation ~W:Guanethidine
+4 Enters the sympathetic nerve ending through the norepinephrine transporter ~W:Guanethidine
+4 Takes the place of norepinephrine inside its storage vesicles ~W:Guanethidine
+5 Stops norepinephrine release when an impulse arrives, but not spontaneous release ~W:Guanethidine
+! Reserpine, Clonidine, Methyldopa, Prazosin, Propranolol
+> It must be taken up by the norepinephrine transporter to work. Reserpine instead blocks the vesicle's own transporter. ~W:Guanethidine W:Reserpine
+
+@ Ouabain
+1 A highly toxic substance made by plants ~W:Ouabain
+2 Acts on the heart like digitalis ~M:D010042 W:Ouabain
+2 Raises the sodium level inside the cell ~W:Ouabain
+2 An overdose brings an irregular heartbeat, convulsions and cardiac arrest ~W:Ouabain
+3 Poorly absorbed from the gut, so little of an oral dose reaches the blood ~W:Ouabain
+4 Traditional arrow poison of hunters in East Africa ~W:Ouabain
+4 Cell biologists use it to stop the sodium-potassium pump ~M:D010042 W:Ouabain
+5 A cardiac glycoside from the seeds of Strophanthus gratus ~M:D010042
+! Digoxin, Tetrodotoxin, Atropine, Amiodarone, Strychnine
+> Like digoxin, it blocks the sodium-potassium pump, so sodium rises inside the cell. ~W:Ouabain W:Digoxin
+
+@ Felodipine
+= Heart and vessels | Ion channel | Blocks | Mouth | Liver | Low blood pressure
+1 Flushing and headache are common ~W:Felodipine
+1 Used for high blood pressure and stable angina ~W:Felodipine
+2 Swelling of the limbs is its most common side effect ~W:Felodipine
+2 Can make gingivitis worse ~W:Felodipine
+3 Relaxes arteriolar smooth muscle far more than it affects the heart ~M:D015736 W:Felodipine
+4 Erythromycin and ketoconazole raise its level, because CYP3A4 breaks it down ~W:Felodipine
+5 The first report of the grapefruit interaction was about nifedipine and this drug ~W:CYP3A4
+! Verapamil, Diltiazem, Losartan, Lisinopril, Hydrochlorothiazide
+> A dihydropyridine cleared by CYP3A4, so grapefruit and azole antifungals raise its level. ~W:Felodipine
+
+@ Alkylating agents
+= Cancer | DNA or RNA | Damages | Varies | Varies | Bone marrow
+1 Toxic to the gastrointestinal tract and the bone marrow ~W:Alkylating_antineoplastic_agent
+1 Can cost a person their fertility ~W:Alkylating_antineoplastic_agent
+2 Some members of this group also calm autoimmune disease ~W:Alkylating_antineoplastic_agent
+2 Can cause cancer themselves, such as a later acute myeloid leukemia ~N:C25765 W:Alkylating_antineoplastic_agent
+3 The oldest group of chemotherapy drugs ~W:Chemotherapy
+3 Cross-link the two strands of DNA so that they can't separate ~W:Alkylating_antineoplastic_agent N:C223
+4 Attach a carbon chain to nitrogen 7 of guanine ~W:Alkylating_antineoplastic_agent
+4 Grew out of the mustard gas of World War I ~W:Chemotherapy W:Alkylating_antineoplastic_agent
+4 Cyclophosphamide, melphalan and chlorambucil belong to this group ~W:Alkylating_antineoplastic_agent
+5 Formaldehyde and ethylene oxide are disinfectants that work the same way ~O:microbiology/13-3-using-chemicals-to-control-microorganisms
+! Antimetabolites, Vinca alkaloids, Taxanes, Anthracyclines, Topoisomerase inhibitors
+> They work in every phase of the cell cycle, while antimetabolites act mainly in the S phase. ~W:Chemotherapy
+
+@ Maintenance dose
+1 Keeps a drug at the right level in the body ~W:Maintenance_dose
+2 Larger by mouth than by vein, because less of the drug reaches the blood ~W:Maintenance_dose
+2 Can be given as separate doses or as a steady infusion ~W:Maintenance_dose
+3 Small for a drug that leaves the body slowly ~W:Maintenance_dose W:Loading_dose
+3 Often follows a larger first dose ~W:Loading_dose
+3 On its own it needs 4 to 5 half-lives to bring the drug to steady state ~W:Maintenance_dose
+4 Depends on clearance and not on volume of distribution ~W:Maintenance_dose W:Loading_dose
+4 Matches the rate at which the body eliminates the drug at steady state ~W:Maintenance_dose
+5 Target concentration times clearance, divided by bioavailability ~W:Maintenance_dose
+! Loading dose, Volume of distribution, Therapeutic index, Bioavailability, Half-life
+> The first, large dose depends on volume of distribution; the maintenance dose depends on clearance. ~W:Maintenance_dose W:Loading_dose
+
+@ Full agonist
+1 Turns on the receptor that it binds ~W:Agonist
+2 Can be a hormone of the body or a drug ~W:Agonist
+2 Its binding causes a conformational change in the protein ~W:Agonist
+3 Methadone is one at the mu opioid receptor ~O:pharmacology/15-2-opioid-use-disorder-drugs
+3 Epinephrine is one at adrenergic receptors ~O:introduction-behavioral-neuroscience/14-1-basic-principles-of-pharmacology
+3 May still be weakly potent: potency is about the dose, not the top effect ~W:Agonist
+4 Loses part of its effect when a partial agonist takes over some receptors ~W:4-Androstenediol W:Buprenorphine/naloxone
+4 Has the highest efficacy that a drug can show at its receptor ~O:introduction-behavioral-neuroscience/14-1-basic-principles-of-pharmacology W:Agonist
+5 Brings out the maximum response of a receptor ~W:Agonist
+! Partial agonist, Competitive antagonist, Noncompetitive antagonist, Inverse agonist, Chemical antagonist
+> Efficacy is the height of the curve, potency its place on the dose axis; a full agonist has the full height. ~W:Agonist
+
+@ Grapefruit juice
+= Varies | Enzyme | Blocks | Mouth | Varies | Varies
+1 Rich in vitamin C ~W:Grapefruit_juice
+1 A common breakfast drink in the United States ~W:Grapefruit_juice
+2 Can turn a normal dose of a medicine into an overdose ~W:Grapefruit_juice
+2 Can also block the absorption of a drug, so that too little reaches the blood ~W:Grapefruit_juice
+3 Raises blood levels of felodipine and nifedipine ~W:Felodipine W:Nifedipine
+3 Raises the level of simvastatin and with it the risk of rhabdomyolysis ~W:Simvastatin
+4 Blocks CYP3A4 in the intestine ~W:Atorvastatin W:CYP3A4
+4 Made terfenadine and astemizole deadly for some people ~W:CYP3A4
+5 Its furanocoumarins, such as bergamottin, block drug metabolism ~W:CYP3A4 W:Lovastatin W:Bergamottin
+5 A drink whose effect on medicines can last 3 to 7 days ~W:CYP3A4
+! St. John's wort, Rifampin, Phenytoin, Carbamazepine, Activated charcoal
+> It blocks CYP3A4 and raises drug levels; St. John's wort induces CYP3A4 and lowers them. ~W:CYP3A4 W:Hyperforin
+
+@ St. John's wort
+= Mental health | Transporter | Blocks | Varies | Varies | Skin
+1 A herbal remedy from a flowering plant ~M:D020902 N:C2589
+2 People take it for mild to moderate depression ~W:Warfarin M:D020902
+2 Makes hormonal contraceptives less reliable ~W:Contraceptive_patch
+2 Weakens the effect of warfarin ~W:Warfarin
+2 Speeds the breakdown of darunavir, so HIV treatment may fail ~W:Darunavir
+3 One of its active compounds is a photosensitizer ~N:C2589
+4 Must not be taken with citalopram, because serotonin syndrome can follow ~W:Citalopram W:Serotonin_syndrome
+4 Its hyperforin blocks the reuptake of serotonin, norepinephrine and dopamine ~W:Hyperforin
+5 A plant extract for low mood that induces CYP3A4 ~W:Hyperforin W:Warfarin W:CYP3A4
+! Grapefruit juice, Rifampin, Phenobarbital, Kava, Phenytoin
+> Ask about herbs: this one induces CYP3A4 and CYP2C9, so many drugs lose their effect. ~W:Hyperforin W:Warfarin
+
+@ Tyramine
+1 A small amine made from an amino acid ~W:Tyramine
+2 Does not cross the blood–brain barrier ~W:Tyramine
+2 Raises blood pressure only indirectly ~M:D014439 W:Tyramine
+3 Does not stimulate adrenergic receptors itself ~M:D014439
+3 Enters adrenergic nerve endings and makes them release norepinephrine ~M:D014439 O:pharmacology/13-1-antidepressants
+3 Made when tyrosine loses its carboxyl group during fermentation or decay ~W:Tyramine
+4 Monoamine oxidase in the gut and liver normally destroys it ~O:pharmacology/13-1-antidepressants
+4 Aged cheese and cured or pickled foods are rich in it ~W:Tyramine M:D014439
+4 People who take linezolid should not eat much of it ~W:Linezolid
+5 Brings on a hypertensive crisis in people who take an MAO inhibitor ~W:Tyramine O:pharmacology/13-1-antidepressants
+! Dopamine, Norepinephrine, Tyrosine, Serotonin, Phenylalanine
+> With monoamine oxidase blocked, it reaches the nerve endings and drives out norepinephrine all at once. ~O:pharmacology/13-1-antidepressants
+
+@ Hirano bodies
+1 Seen inside nerve cells under the microscope ~W:Hirano_body
+2 More numerous in Alzheimer disease than in people without it ~W:Hirano_body
+2 Also found in Creutzfeldt-Jakob disease ~W:Hirano_body
+2 Lie mostly in the CA1 region of the hippocampus ~W:Hirano_body
+3 Eosinophilic rods that look like crystals ~W:Hirano_body
+4 First described in people with ALS and the parkinsonism-dementia complex ~W:Hirano_body
+5 Clumps of actin and actin-associated proteins ~W:Hirano_body
+! Lewy body, Neurofibrillary tangle, Pick bodies, Negri body, Amyloid plaque
+> Actin makes these rods; tau makes tangles and Pick bodies; alpha-synuclein makes Lewy bodies. ~W:Hirano_body W:Neurodegenerative_disease
+
+@ Pick bodies
+1 Clumps of protein inside nerve cells ~W:Inclusion_bodies N:C85008
+2 Argentophilic clumps inside neurons ~M:D020774
+2 Go along with aphasia and a deteriorating personality ~M:D020774
+3 Found in the behavioral variant of frontotemporal dementia ~W:Frontotemporal_dementia W:Neurodegenerative_disease
+3 Alois Alzheimer first described them in 1911 ~W:Frontotemporal_dementia
+4 Sit in ballooned neurons of the cortex ~M:D020774
+4 Contain tau and are not the TDP-43 type of inclusion ~W:Frontotemporal_lobar_degeneration
+5 Tau inclusions that go with atrophy of the frontal and temporal poles ~M:D020774 N:C85008
+! Lewy body, Hirano bodies, Amyloid plaque, Negri body, Bunina bodies
+> Tau forms both tangles in Alzheimer disease and Pick bodies in frontotemporal dementia. ~W:Neurodegenerative_disease
+
+@ Asteroid bodies
+1 A finding seen only under the microscope ~W:Asteroid_body
+2 Lie inside giant cells ~W:Asteroid_body
+2 Often found in granulomas of sarcoidosis ~W:Granuloma W:Asteroid_body
+2 Not specific, for they also occur in foreign-body reactions ~W:Asteroid_body W:Granuloma
+3 Once thought to be made of vimentin ~W:Asteroid_body
+4 Probably built of lipid bilayers and not of calcium and protein ~W:Asteroid_body W:Schaumann_body
+5 Star-shaped structures in sarcoid granulomas ~W:Granuloma
+! Schaumann bodies, Ferruginous bodies, Psammoma bodies, Caseous necrosis, Birbeck granules
+> Star-shaped means asteroid body, layered calcium and protein means Schaumann body; neither proves sarcoidosis. ~W:Granuloma W:Schaumann_body
+
+@ Bordet-Gengou agar
+1 A culture medium that contains blood ~W:Bordet–Gengou_agar
+2 An antibiotic such as cephalexin is mixed in ~W:Bordet–Gengou_agar
+2 A swab from the nasopharynx is streaked on it ~W:Bordetella_pertussis
+3 Grows a gram-negative coccobacillus with colonies like drops of mercury ~W:Bordetella_pertussis
+3 Starch in it soaks up fatty acids that would stop growth ~W:Bordet–Gengou_agar
+4 Regan-Lowe medium with charcoal has replaced it as first choice ~W:Bordet–Gengou_agar
+4 Made with potato extract and glycerol ~W:Bordet–Gengou_agar
+5 Invented in 1906 to isolate the cause of whooping cough ~W:Bordet–Gengou_agar
+! Thayer-Martin agar, Löffler medium, Sabouraud agar, MacConkey agar, Chocolate agar
+> Potato agar for pertussis; today charcoal medium and PCR do most of this work. ~W:Bordet–Gengou_agar W:Bordetella_pertussis
+
+@ Virchow node
+1 Can be felt through the skin when it is enlarged ~W:Supraclavicular_lymph_nodes
+2 Hodgkin lymphoma can enlarge it too ~W:Supraclavicular_lymph_nodes
+2 Breast cancer or an infection of the arm can also make it swell ~W:Supraclavicular_lymph_nodes
+3 Its swelling may be the first visible sign of a silent abdominal cancer ~W:Supraclavicular_lymph_nodes
+3 Cancers of the stomach, ovary, testis or kidney can reach it ~W:Supraclavicular_lymph_nodes
+4 Receives lymph from the abdomen by way of the thoracic duct ~W:Supraclavicular_lymph_nodes
+4 Its counterpart on the right side drains lung and esophageal cancers ~W:Supraclavicular_lymph_nodes
+5 An appreciable mass here is called Troisier sign ~W:Supraclavicular_lymph_nodes
+5 Lies just above the left clavicle ~W:Supraclavicular_lymph_nodes
+! Sister Mary Joseph nodule, Krukenberg tumor, Axillary lymph node, Inguinal lymph node, Blumer shelf
+> The thoracic duct ends near this node, so stomach cancer cells collect here. ~W:Supraclavicular_lymph_nodes
