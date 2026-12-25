@@ -1,0 +1,223 @@
+@ Purine
+1 It is an organic compound built around rings that contain nitrogen ~W:Purine
+2 It consists of two fused rings ~W:Purine
+2 Caffeine and theophylline are derived from it ~W:Purine M:D011687
+2 Meat, liver, seafood, alcohol and yeast products hold much of it ~W:Purine
+3 A dietary plan low in it reduces the risk of gout ~W:Purine
+3 Glycine gives all its carbon and nitrogen when this ring is built ~W:Purine_metabolism
+4 It ends up as uric acid ~W:Purine_metabolism
+4 Inosine monophosphate is the first compound with its completely formed ring ~W:Purine_metabolism
+5 Adenine and guanine are bases of this type ~W:Purine
+! Pyrimidine, Porphyrin, Pentose sugar, Amino acid, Fatty acid
+> Two rings, adenine and guanine. They end as uric acid, so meat, seafood and alcohol can bring on gout. ~W:Purine W:Purine_metabolism
+
+@ Pyrimidine
+1 It is an organic compound built around a ring that contains nitrogen ~W:Pyrimidine
+2 It is a single six-membered ring ~W:Pyrimidine N:C789
+2 Barbiturates and zidovudine contain it ~W:Pyrimidine
+2 Thiamine contains this ring as well ~W:Pyrimidine
+3 The cell starts to build it from carbamoyl phosphate ~W:Pyrimidine_metabolism W:Carbamoyl_phosphate
+3 It is ultimately degraded to CO2, H2O and urea ~W:Pyrimidine_metabolism
+4 Leflunomide blocks its synthesis ~W:Pyrimidine_metabolism W:Leflunomide
+4 Ultraviolet light links two neighboring bases of this kind ~W:Pyrimidine_dimer
+5 Cytosine, thymine and uracil are bases of this type ~W:Pyrimidine
+! Purine, Porphyrin, Pentose sugar, Fatty acid
+> One ring: cytosine, thymine and uracil. Unlike purines, it never becomes uric acid, so it does not cause gout. ~W:Pyrimidine W:Pyrimidine_metabolism W:Purine
+
+@ Histone methylation
+1 It helps to decide which genes are active ~W:Histone_methylation
+2 S-adenosylmethionine gives the chemical group for it ~W:Histone_methylation
+2 Its misregulation is associated with cancers ~W:Histone_methylation
+2 Enzymes called writers add the mark, and erasers take it off ~W:Histone_methylation
+3 It takes place on lysine and arginine residues ~W:Histone_methylation
+4 Depending on the residue, it activates or represses transcription ~W:Histone_methylation N:C186599
+5 The mark is active at H3K4 but silencing at H3K9 and H3K27 ~W:Histone_methylation
+! Histone acetylation, DNA methylation, Ubiquitination, RNA interference, Alternative splicing
+> Acetylation mostly opens chromatin. This mark can do either: H3K4 turns genes on, H3K9 and H3K27 turn them off. ~W:Histone_methylation N:C186599
+
+@ Origin of replication
+1 It is a particular sequence in a genome ~W:Origin_of_replication N:C13335
+2 Work on DNA goes in two directions from it ~W:Origin_of_replication O:microbiology/11-2-dna-replication
+2 In E. coli it is about 245 base pairs long and rich in AT ~O:microbiology/11-2-dna-replication
+3 A bacterial chromosome has only one ~O:microbiology/11-2-dna-replication
+3 Humans can have up to 100,000 of them across the genome ~O:biology-2e/14-5-dna-replication-in-eukaryotes
+4 Initiator proteins bind here and melt the double helix ~W:Origin_of_replication
+4 The helicase is loaded onto DNA here ~W:Origin_of_replication
+5 Copying of the DNA starts here ~W:Origin_of_replication N:C13335
+! Promoter, Telomere, Centromere, Enhancer, Okazaki fragment
+> One in a bacterium, up to 100,000 across the human genome: many starting points let long chromosomes be copied in time. ~O:microbiology/11-2-dna-replication O:biology-2e/14-5-dna-replication-in-eukaryotes
+
+@ Transition mutation
+1 It changes a single nucleotide ~W:Transition_(genetics)
+2 It is a kind of substitution, not an insertion or a deletion ~W:Transition_(genetics) O:biology-2e/14-6-dna-repair
+2 Rare tautomeric forms of a base can cause it ~W:Transition_(genetics)
+3 About two out of three single nucleotide polymorphisms are of this kind ~W:Transition_(genetics)
+3 A single ring structure is swapped for another single ring ~W:Transversion
+4 Deamination of 5-methylcytosine to thymine is one cause ~W:Transition_(genetics)
+4 Adenine changes to guanine, for example ~W:Transition_(genetics) O:biology-2e/14-6-dna-repair
+5 A purine is replaced by a purine, or a pyrimidine by a pyrimidine ~W:Transition_(genetics) O:biology-2e/14-6-dna-repair
+! Transversion mutation, Frameshift mutation, Trinucleotide repeat expansion, Gene duplication, Chromosomal inversion
+> The ring number stays the same: A with G, or C with T. It is more common than a transversion. ~W:Transition_(genetics) W:Transversion
+
+@ Transversion mutation
+1 It changes a single nucleotide ~W:Transversion
+2 It is a kind of substitution, not an insertion or a deletion ~W:Transversion O:biology-2e/14-6-dna-repair
+2 Ionizing radiation or alkylating agents can cause it ~W:Transversion
+2 Only a spontaneous reversion can reverse it ~W:Transversion
+3 It is less common, although two such changes are possible at each base ~W:Transversion
+4 It swaps a two-ring base for a one-ring base, or the reverse ~W:Transversion
+4 Adenine changes to cytosine or thymine, for example ~W:Transversion O:biology-2e/14-6-dna-repair
+5 A purine is replaced by a pyrimidine, or a pyrimidine by a purine ~W:Transversion O:biology-2e/14-6-dna-repair
+! Transition mutation, Frameshift mutation, Trinucleotide repeat expansion, Gene duplication, Chromosomal inversion
+> The ring number changes: a purine for a pyrimidine or the reverse. It is more likely than a transition to change an amino acid. ~W:Transversion
+
+@ Silencer
+1 It is a DNA sequence that regulates a gene ~W:Silencer_(genetics)
+2 It is mostly found upstream of its target gene ~W:Silencer_(genetics)
+2 It can also lie within an intron or an exon ~W:Silencer_(genetics)
+2 Its distance from the gene varies from about 20 to 2000 base pairs ~W:Silencer_(genetics)
+3 It has a negative effect on the transcription of its gene ~W:Silencer_(genetics)
+4 When it is occupied, RNA polymerase is prevented from transcribing the gene ~W:Silencer_(genetics)
+5 Repressor proteins bind to it ~W:Silencer_(genetics)
+! Enhancer, Promoter, TATA box, Origin of replication, Splice site
+> Enhancers bind activators and turn a gene up. This element binds repressors and turns it down. ~W:Silencer_(genetics) N:C13296
+
+@ TATA box
+1 It is a consensus sequence of DNA ~M:D016385 N:C13293 W:TATA_box
+2 It belongs to the core promoter ~W:TATA_box
+2 Genes that RNA polymerase II reads often have it ~M:D016385 O:biology-2e/15-3-eukaryotic-transcription
+2 It is about seven base pairs long and rich in A and T ~M:D016385
+3 Its bacterial homolog is the Pribnow box ~W:TATA_box
+3 It lies about 25 to 35 bases before the start of transcription ~O:biology-2e/15-3-eukaryotic-transcription M:D016385 N:C13293
+4 Its mutations cause some forms of beta-thalassemia ~W:TATA_box
+5 Transcription factor TFIID binds to it first ~O:biology-2e/15-3-eukaryotic-transcription O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+! Enhancer, Silencer, Shine-Dalgarno sequence, Kozak sequence, Origin of replication
+> TFIID lands here and gathers RNA polymerase II. Mutations at this spot can cause beta-thalassemia or Gilbert syndrome. ~W:TATA_box O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+
+@ Transcription
+1 In human cells it takes place in the nucleus ~O:biology-2e/15-3-eukaryotic-transcription
+2 It needs no primer ~W:Transcription_(biology)
+2 Its product grows in the 5' to 3' direction ~W:Transcription_(biology)
+3 It puts in uracil in all places where thymine would be ~W:Transcription_(biology)
+3 It begins at a promoter ~W:Transcription_(biology)
+4 Rifampin inhibits it in bacteria ~W:Transcription_(biology)
+4 Dactinomycin inhibits it by binding DNA ~W:Dactinomycin
+5 RNA polymerase copies a DNA template into RNA ~W:Transcription_(biology) N:C17208
+! Translation, DNA replication, Splicing, Polyadenylation, RNA interference
+> DNA to RNA, by RNA polymerase, without a primer. Rifampin stops the bacterial enzyme at its beta-subunit. ~W:Transcription_(biology)
+
+@ Translation
+1 It takes place outside the nucleus ~W:Translation_(biology)
+2 It consumes more of a cell's energy than any other process ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+2 Hydrolysis of GTP provides energy for it ~W:Translation_(biology)
+2 In bacteria it can begin before transcription has ended ~O:microbiology/11-4-protein-synthesis-translation
+3 It moves from the N terminus to the C terminus of its product ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+4 Transfer RNA brings amino acids for it ~W:Translation_(biology) O:microbiology/11-4-protein-synthesis-translation
+4 Several antibiotics stop its bacterial form without harm to human cells ~W:Translation_(biology)
+5 A ribosome decodes messenger RNA into a chain of amino acids ~W:Translation_(biology)
+! Transcription, DNA replication, Splicing, Polyadenylation, RNA interference
+> mRNA to protein, on a ribosome. Bacterial ribosomes differ from ours, so antibiotics can stop this step in bacteria alone. ~W:Translation_(biology)
+
+@ Posttranslational modification
+1 It is enzymatic processing of a finished polypeptide chain ~N:C17019
+2 It often occurs in the endoplasmic reticulum and Golgi apparatus ~W:Post-translational_modification
+2 It can regulate the activity of enzymes ~W:Post-translational_modification
+2 It can improve the folding and stability of a protein ~W:Post-translational_modification
+3 Insulin is cut twice during it, after its disulfide bonds have formed ~W:Post-translational_modification
+4 Hydroxylation of proline in collagen, which needs vitamin C, is an example ~W:Collagen
+4 Phosphorylation is its most common kind ~W:Post-translational_modification
+5 Glycosylation, acetylation and ubiquitination are examples ~W:Post-translational_modification
+! Transcription, Translation, Splicing, Polyadenylation, RNA editing
+> The chain is finished, then trimmed or tagged: proinsulin is cut, collagen is hydroxylated, enzymes are phosphorylated. ~W:Post-translational_modification W:Collagen
+
+@ Kozak sequence
+1 It is a short stretch of messenger RNA ~W:Kozak_consensus_sequence
+2 It is found in eukaryotes, not in bacteria ~W:Kozak_consensus_sequence
+2 It helps the ribosome to choose the correct place to begin ~W:Kozak_consensus_sequence O:biology-2e/15-5-ribosomes-and-protein-synthesis
+2 A mutation in it was found in a family with thalassemia intermedia ~W:Kozak_consensus_sequence
+3 The pre-initiation complex finds it by scanning along the mRNA ~W:Kozak_consensus_sequence
+4 A purine nearly always stands three bases before the start codon in it ~W:Kozak_consensus_sequence O:biology-2e/15-5-ribosomes-and-protein-synthesis
+5 It surrounds the AUG codon of vertebrate genes ~O:biology-2e/15-5-ribosomes-and-protein-synthesis
+! Shine-Dalgarno sequence, TATA box, Stop codon, Poly(A) tail, Promoter
+> Eukaryotes scan the message until the first AUG sits in this setting. Bacteria bind their Shine-Dalgarno sequence instead. ~W:Kozak_consensus_sequence
+
+@ Release factor
+1 It is a protein that works at the ribosome ~W:Release_factor
+2 It has a shape like that of a tRNA ~O:biology-2e/15-5-ribosomes-and-protein-synthesis O:microbiology/11-4-protein-synthesis-translation
+2 One class of it is a GTPase ~W:Release_factor
+3 Bacteria have two that read codons, but in human cells one reads all three ~W:Release_factor
+4 It enters the A site when no tRNA fits ~O:microbiology/11-4-protein-synthesis-translation O:biology-2e/15-5-ribosomes-and-protein-synthesis
+4 It cuts the finished peptide loose by hydrolysis ~W:Release_factor
+5 It recognizes the stop codons UAA, UAG and UGA ~W:Release_factor
+! Transfer RNA, Elongation factor 2, Initiation factor, Aminoacyl-tRNA synthetase, RNA polymerase
+> No tRNA reads a stop codon. This protein does, and water then frees the finished chain. ~W:Release_factor O:biology-2e/15-5-ribosomes-and-protein-synthesis
+
+@ Elastin
+1 It is a protein of connective tissue ~W:Elastin
+2 The aorta, lungs and skin have much of it ~W:Elastin
+2 It is rich in glycine and proline ~W:Elastin
+2 Its half-life in humans is over 78 years ~W:Elastin
+3 It helps skin to return to its original position after a pinch ~W:Elastin
+3 It is laid down on a scaffold of fibrillin ~W:Elastic_fiber
+4 Its gene is lost in Williams syndrome with supravalvular aortic stenosis ~W:Williams_syndrome W:Elastin
+4 In alpha-1 antitrypsin deficiency its loss leads to emphysema ~W:Elastin
+5 Desmosine links its chains together ~W:Elastin
+! Collagen, Fibrillin-1, Keratin, Laminin, Fibronectin
+> It lets the aorta, lungs and skin spring back. Losing one copy of its gene narrows the aorta in Williams syndrome. ~W:Elastin W:Williams_syndrome
+
+@ Lysyl oxidase
+1 It is an enzyme that works outside the cell ~W:Lysyl_oxidase
+2 Tumors that lack oxygen often make more of it ~W:Lysyl_oxidase
+2 It makes the extracellular matrix strong ~W:Lysyl_oxidase
+3 Its inhibition causes lathyrism with weak ligaments and aortic aneurysms ~W:Lysyl_oxidase
+3 Its level is low in Menkes disease and occipital horn syndrome ~W:Lysyl_oxidase W:Menkes_disease
+4 It forms aldehydes, and these make cross-links ~W:Lysyl_oxidase
+5 It needs copper to cross-link collagen and elastin ~W:Lysyl_oxidase
+! Prolyl hydroxylase, Elastase, Matrix metalloproteinase, Transglutaminase, Procollagen peptidase
+> Vitamin C is for hydroxylation of collagen, copper is for its cross-links. Without copper, vessels and hair are weak. ~W:Lysyl_oxidase W:Menkes_disease W:Collagen
+
+@ Exocytosis
+1 It is a way for large molecules to cross the plasma membrane ~W:Exocytosis M:D005089
+2 It uses energy ~W:Exocytosis O:biology-2e/5-4-bulk-transport
+2 It also adds new proteins and lipids to the plasma membrane ~W:Exocytosis
+2 One form of it runs all the time, in all cells ~W:Exocytosis
+3 Beta cells of the pancreas give off insulin this way ~W:Beta_cell
+4 Calcium triggers it in nerve endings and in beta cells ~W:Exocytosis W:Beta_cell
+4 SNARE proteins carry out its membrane fusion ~W:Exocytosis
+5 Vesicles fuse with the plasma membrane and empty their contents outside ~W:Exocytosis M:D005089 O:biology-2e/5-4-bulk-transport
+! Phagocytosis, Receptor-mediated endocytosis, Facilitated diffusion, Osmosis, Autophagy
+> Calcium enters, SNARE proteins pull the vesicle to the membrane, and the contents leave. Botulinum toxin cuts SNARE proteins. ~W:Exocytosis W:Botulinum_toxin
+
+@ Fumarase
+1 It is an enzyme of energy metabolism ~W:Fumarase O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+2 One form works in mitochondria, the other in the cytosol ~W:Fumarase
+2 It also handles a by-product of the urea cycle ~W:Fumarase
+2 Its deficiency is autosomal recessive, with encephalopathy and seizures ~W:Fumarase_deficiency
+2 It adds water to its substrate ~W:Fumarase
+4 Its product in the citric acid cycle is malate ~W:Fumarase O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+5 Its mutations cause leiomyomas of skin and uterus together with renal cancer ~W:Fumarase
+! Succinate dehydrogenase, Malate dehydrogenase, Citrate synthase, Aconitase, Isocitrate dehydrogenase
+> It makes malate. Inherited mutations cause many skin and uterine leiomyomas and an aggressive renal cell cancer. ~W:Fumarase
+
+@ Tubulin
+1 It is a protein of the cytoskeleton ~W:Tubulin M:D014404
+2 It binds GTP ~W:Tubulin
+2 FtsZ is its relative in bacteria ~W:Tubulin
+2 Cilia and the mitotic spindle need it ~M:D014404 W:Microtubule
+3 The antifungal drug griseofulvin targets its assembly ~W:Tubulin
+4 Mebendazole and albendazole bind its form in worms ~W:Tubulin
+4 Colchicine and vincristine bind it and stop its assembly ~W:Tubulin
+5 Its dimers build microtubules ~W:Tubulin M:D014404
+! Actin, Myosin, Keratin, Kinesin, Dynein
+> Drugs hit it from both sides: colchicine and vinca drugs stop its assembly, and paclitaxel stops its disassembly. ~W:Tubulin
+
+@ Protein kinase A
+1 It is an enzyme that transfers phosphate groups ~W:Protein_kinase_A
+2 It acts on serine and threonine residues ~W:Protein_kinase_A
+2 It regulates glycogen, sugar and lipid metabolism ~W:Protein_kinase_A
+3 It activates the transcription factor CREB ~W:Protein_kinase_A W:Cyclic_adenosine_monophosphate
+3 Glucagon and epinephrine work through it in the liver ~W:Protein_kinase_A W:Cyclic_adenosine_monophosphate
+4 It has two regulatory and two catalytic subunits ~W:Protein_kinase_A M:D017868
+5 Cyclic AMP binds it and frees its catalytic subunits ~W:Protein_kinase_A M:D017868 W:Cyclic_adenosine_monophosphate
+! Protein kinase C, Protein kinase G, Phospholipase C, Adenylyl cyclase, Calmodulin
+> Gs raises cyclic AMP, and cyclic AMP switches this enzyme on. Phospholipase C and calcium switch on protein kinase C instead. ~W:Protein_kinase_A W:Cyclic_adenosine_monophosphate M:D017868

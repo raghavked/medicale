@@ -169,3 +169,24 @@ Creatine | mol | biochem | L | msk.normal | -
 Ceramide | mol | biochem | L | multi.genetic | -
 Sphingomyelin | mol | biochem | L | multi.genetic neuro.normal | M:D013109
 Uncompetitive inhibition {uncompetitive inhibitor} | idea | biochem pharm | L | multi.pharm | -
+Purine {purines, purine base} | mol | biochem gen | H | multi.cell msk.wear | W:Purine W:Purine_metabolism M:D011687 O:biology-2e/14-6-dna-repair
+Pyrimidine {pyrimidines, pyrimidine base} | mol | biochem gen | H | multi.cell | W:Pyrimidine W:Pyrimidine_metabolism N:C789 M:D011743
+Elastin {tropoelastin} | mol | biochem histo | H | cardio.normal pulm.normal | W:Elastin N:C75335 W:Elastic_fiber
+Lysyl oxidase | mol | biochem nutr | L | multi.nutrition multi.genetic | W:Lysyl_oxidase W:Menkes_disease N:C95874
+Fumarase {fumarate hydratase} | mol | biochem path | L | renal.tumor | W:Fumarase W:Fumarase_deficiency O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+Succinyl-CoA {succinyl coa, succinyl coenzyme a} | mol | biochem | L | heme.normal | W:Succinyl-CoA O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+Alpha-ketoglutarate {α-ketoglutarate, 2-oxoglutarate, alpha-ketoglutaric acid} | mol | biochem | L | - | W:Α-Ketoglutaric_acid O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+Oxaloacetate {oxaloacetic acid} | mol | biochem | L | - | W:Oxaloacetic_acid W:Citric_acid_cycle O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+Carbamoyl phosphate {carbamyl phosphate} | mol | biochem | L | gi.normal | W:Carbamoyl_phosphate W:Urea_cycle W:Carbamoyl_phosphate_synthetase_I
+Galactocerebrosidase {galactosylceramidase, galc} | mol | biochem gen | L | multi.genetic | W:Galactosylceramidase M:D005698 W:Krabbe_disease
+Tryptophan hydroxylase | mol | biochem physio | L | neuro.normal gi.normal | W:Tryptophan_hydroxylase M:D014365 W:Telotristat_ethyl
+Glutathione peroxidase | mol | biochem nutr | L | heme.normal multi.injury | W:Glutathione_peroxidase M:D005979
+FAD {flavin adenine dinucleotide, fadh2} | mol | biochem nutr | L | multi.nutrition | W:Flavin_adenine_dinucleotide M:D005182 W:Riboflavin
+GLUT1 {glucose transporter 1, glut-1} | mol | biochem physio | H | neuro.normal heme.normal | W:GLUT1 M:D051272 W:GLUT1_deficiency
+Ketone bodies {ketone body} | mol | biochem physio | H | endo.sugar | W:Ketone_bodies M:D007657 O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+Glycosaminoglycan {glycosaminoglycans, mucopolysaccharide} | mol | biochem histo | H | msk.normal multi.genetic | W:Glycosaminoglycan N:C28153 M:D006025
+Proteoglycan {proteoglycans} | mol | biochem histo | L | msk.normal | W:Proteoglycan N:C17022 M:D011509
+Heparan sulfate | mol | biochem histo | H | multi.genetic renal.normal | W:Heparan_sulfate M:D006497 N:C540 W:Hurler_syndrome W:Sanfilippo_syndrome
+Chondroitin sulfate | mol | biochem histo | L | msk.normal | W:Chondroitin_sulfate O:anatomy-and-physiology-2e/4-3-connective-tissue-supports-and-protects W:Proteoglycan
+Keratan sulfate {keratosulfate} | mol | biochem histo | L | msk.normal neuro.eye | W:Keratan_sulfate
+HMG-CoA lyase {3-hydroxy-3-methylglutaryl-coa lyase, hmgcl} | mol | biochem gen | L | gi.normal | W:3-Hydroxy-3-methylglutaryl-CoA_lyase W:3-Hydroxy-3-methylglutaryl-CoA_lyase_deficiency N:C84523
