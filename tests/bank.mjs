@@ -82,6 +82,17 @@ await test('Referral: wherever a player goes, a way leads nearer, and the doors 
   }
 });
 
+/* Whoever picks a single unit still gets something to play, and what belongs to two units turns up under both. */
+await test('every unit has five or more of each written game', () => {
+  for (const kind of ['rounds', 'tetrads', 'cascade', 'localize']) {
+    const all = new Map(ix.systems.flatMap(s => get(kind, s.key)).map(x => [x.i, x]));
+    for (const s of ix.systems) for (const [key] of s.units) {
+      const u = `${s.key}.${key}`, there = get(kind, s.key).filter(x => Core.passes(x, { u: [u] }));
+      assert.ok(there.length >= 5, `${kind}: ${there.length} in ${u}`); assert.equal(there.length, [...all.values()].filter(x => x.u.includes(u)).length, `${kind}: ${u}`);
+    }
+  }
+});
+
 /* Practice runs in a small copy of the page: a fake fetch over the same files, and a store without a browser. */
 const page = () => {
   const box = { Core, Deal, performance, console, setTimeout, fetch: async n => existsSync(new URL(n, root)) ? { ok: true, json: async () => JSON.parse(readFileSync(new URL(n, root), 'utf8')) } : { ok: false, status: 404 }, Store: { state: Core.emptyState(), get canSave() { return false; } } };

@@ -78,7 +78,7 @@ checks every line and writes the files that the site loads (`site/bank/`). A lin
 npm run daily
 ```
 
-fills the calendar of shared puzzles (`site/daily/`) for a year. Weeks that exist already stay as they are.
+fills the calendar of shared puzzles (`site/daily/`) for a year. Run it after every build. Days that are there already keep their questions; their copies of the answers are brought up to date with the bank.
 
 ## Test it
 

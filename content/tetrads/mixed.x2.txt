@@ -84,7 +84,7 @@ Drug for prostate cancer: Degarelix | Abiraterone | Enzalutamide | Cabazitaxel
 Drug for erectile dysfunction: Vardenafil | Sildenafil | Alprostadil | Papaverine
 Drug for male hypogonadism: Testosterone gel | hCG | Clomiphene | Pulses of GnRH
 > GnRH works both ways: pulses wake up the testes, while steady agonists shut them down. Tadalafil is left out, because it treats two of these.
-~ N:C29486 W:Finasteride W:Alpha-1_adrenergic_receptor W:Dutasteride W:Degarelix W:Abiraterone_acetate W:Enzalutamide W:Cabazitaxel W:Discovery_and_development_of_phosphodiesterase_5_inhibitors W:Sildenafil W:Suppository W:Papaverine W:Testosterone_(medication) W:Hypogonadotropic_hypogonadism W:Clomifene
+~ N:C29486 W:Finasteride W:Alpha-1_adrenergic_receptor W:Dutasteride W:Degarelix W:Abiraterone_acetate W:Enzalutamide W:Cabazitaxel W:Discovery_and_development_of_phosphodiesterase_5_inhibitors W:Sildenafil W:Suppository W:Papaverine W:Testosterone_(medication) W:Hypogonadotropic_hypogonadism W:Clomifene W:Kallmann_syndrome
 
 @tx_ob_fetaltests | physio path | ob.prenatal | H
 Nonstress test: At least two accelerations | Nonreactive in fetal sleep | Vibroacoustic stimulation | Needs no contractions
@@ -95,7 +95,7 @@ Fundal height: About one centimeter a week | Measured from pubic symphysis | Too
 ~ W:Nonstress_test W:Vibroacoustic_stimulation W:Contraction_stress_test N:C92908 W:Lecithin–sphingomyelin_ratio W:Infant_respiratory_distress_syndrome W:Fundal_height N:C154876
 
 @tx_ob_markers | path gen | ob.prenatal | H
-Goes up with a trisomy 21 fetus: hCG | Inhibin A | Nuchal translucency | Age of the mother
+Goes up with a trisomy 21 fetus: hCG | Inhibin A | Nuchal translucency | Size of the brain ventricles
 Goes down with a trisomy 21 fetus: Alpha-fetoprotein | Unconjugated estriol | PAPP-A | Size of the nasal bone
 Baby of a mother with diabetes: Small left colon | Low glucose after birth | Absent sacrum | Shoulder dystocia
 Baby with trisomy 18: Choroid plexus cysts | Overlapping fingers | Rocker-bottom feet | Short breastbone
@@ -113,7 +113,7 @@ Polyendocrine failure, type 2: HLA-DQ2 or HLA-DQ8 | Begins in adulthood | Celiac
 @tx_endo_blocks | path gen | endo.family | H
 17α-hydroxylase deficiency: Hypertension | Low potassium | Excess corticosterone | No breasts, no pubic hair
 3β-dehydrogenase deficiency: High DHEA and pregnenolone | Ambiguous in both XX and XY | Second isoform in the placenta | High 17-hydroxypregnenolone
-Lipoid adrenal hyperplasia: StAR protein mutation | Glands full of cholesterol | No steroid class can be made | Low estriol in the mother
+Lipoid adrenal hyperplasia: StAR protein mutation | Glands full of cholesterol | No steroid class can be made | Gradual salt-wasting crisis
 Nonclassic CYP21A2 deficiency: Acne and hirsutism | Missed by newborn screening | Misdiagnosed as PCOS | Premature pubarche
 > Follow the block: a salt crisis means that aldosterone is missing, high blood pressure means that deoxycorticosterone piles up.
 ~ W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency W:Congenital_adrenal_hyperplasia_due_to_3β-hydroxysteroid_dehydrogenase_deficiency W:Congenital_adrenal_hyperplasia N:C131088 H:ORPHA:90791 N:C131081 N:C131426 W:Lipoid_congenital_adrenal_hyperplasia W:Maria_New W:Late_onset_congenital_adrenal_hyperplasia
@@ -138,7 +138,7 @@ Relative risk reduction 90%: 10% on placebo, 1% on drug | 20% on placebo, 2% on 
 Clinical equipoise: Experts are truly uncertain | Not one doctor's hunch | No decisive evidence yet | Makes assigning an arm ethical
 Therapeutic misconception: Study taken for own treatment | Certain to get the best drug | Despite informed consent | Explain that chance decides
 Assent: Child of 7 years or older | A guardian must agree as well | Failure to object is not it | Has no legal force alone
-Conflict of interest: Paid for each patient enrolled | Gifts from drug makers | Non-voting board member | Faculty must disclose it
+Conflict of interest: Paid for each patient enrolled | Gifts from drug makers | Non-voting member of the IRB | Faculty must disclose it
 > Equipoise concerns what experts know. The misconception concerns what the volunteer believes.
 ~ W:Randomized_controlled_trial W:Clinical_equipoise O:pharmacology/1-2-drug-sources-forms-and-names W:Community-based_clinical_trial W:Therapeutic_misconception N:C62281 W:Informed_assent N:C161418 N:C62283 W:No_Free_Lunch_(organization) N:C115695 W:Continuing_medical_education
 

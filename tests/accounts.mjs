@@ -12,6 +12,9 @@ import { freePort, start } from './postgres.mjs';
 const require = createRequire(import.meta.url), Core = require('../site/js/core.js'), [, , part = '', only = ''] = process.argv;
 const today = new Date().toISOString().slice(0, 10), week = 'w-' + Core.weekOf(today), PASS = 'correct horse battery', wait = ms => new Promise(ok => setTimeout(ok, ms));
 const db = await start(), closing = [];
+/* How many prompts of the bank belong to a system, whichever file they are in. */
+const bank = readdirSync(new URL('../site/bank/', import.meta.url)).filter(f => f.startsWith('rounds-')).flatMap(f => require('../site/bank/' + f));
+const fits = system => new Set(bank.filter(x => x.u.some(u => u.startsWith(system + '.'))).map(x => x.i)).size;
 
 /* ---------- helpers ---------- */
 
@@ -445,7 +448,7 @@ const pages = {
     await cy.go('group'); await cy.waitForSelector('#group-name'); await cy.fill('#group-name', 'Ann'); await cy.fill('#group-code', code.toLowerCase()); await cy.click('#group-join'); await cy.waitForFunction(() => /has this name/.test(document.getElementById('group-note').textContent)); await cy.fill('#group-name', 'Cy'); await cy.click('#group-join'); await cy.waitForSelector('#room-code');
     await ann.waitForFunction(() => document.querySelectorAll('.seats li').length === 3); assert.equal(await cy.locator('#group-start').count(), 0); assert.match(await cy.textContent('.stage'), /Ann chooses the questions/); await shot(ann, 'lobby');
     /* The host chooses, and the choice is remembered. */
-    await ann.click('#group-choose'); await ann.click('#f-u-heme'); assert.match(await ann.textContent('.fits'), /Blood and lymph\. 109 prompts fit/); await ann.click('#group-start'); await ben.waitForSelector('#rang'); assert.match(await ben.textContent('.turnline'), /3 doctors at the table, 3 cups each\. Questions: Blood and lymph/); await meddle(w, code, s => { s.next = 0; });
+    await ann.click('#group-choose'); await ann.click('#f-u-heme'); assert.match(await ann.textContent('.fits'), new RegExp(`Blood and lymph\\. ${fits('heme')} prompts fit`)); await ann.click('#group-start'); await ben.waitForSelector('#rang'); assert.match(await ben.textContent('.turnline'), /3 doctors at the table, 3 cups each\. Questions: Blood and lymph/); await meddle(w, code, s => { s.next = 0; });
     await Promise.all(all.map(p => p.waitForSelector('#group-ask'))); let s = await inside(w, code), it = prompts.get(s.q); for (const p of all) { assert.equal(await p.textContent('#group-ask'), it.q); await p.fits('a prompt'); }
     const who = id => ({ Ann: ann, 'Dr Rao': ben, Cy: cy })[s.seats.find(p => p.id === id).name], holder = who(s.turn), others = all.filter(p => p !== holder), second = who(s.seats[(s.seats.findIndex(p => p.id === s.turn) + 1) % 3].id);
     /* What is typed while waiting is still there when the pager comes. */
