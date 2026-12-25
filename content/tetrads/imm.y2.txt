@@ -1,0 +1,135 @@
+@ty2_imm_01 | immuno | imm.deficiency | H
+Tests the antibody arm: Serum IgG level | CD19 cell count | Pneumococcal vaccine response | Isohemagglutinins
+Tests the T cell arm: CD3 cell count | Newborn screening for SCID | Response to phytohemagglutinin | CD4 to CD8 ratio
+Tests the phagocyte arm: Dihydrorhodamine flow test | Nitroblue tetrazolium | CD18 on white cells | Absolute neutrophil count
+Tests the complement arm: CH50 | AH50 | C4 level | C1 inhibitor function
+> Close numbers, different cells: CD3 marks T cells, CD18 is the integrin chain missing in leukocyte adhesion deficiency, and CD19 marks B cells. CH50 falls when any part from C1 to C9 is missing.
+~ W:Primary_immunodeficiency N:C74606 N:C128313 W:Ataxia–telangiectasia N:C74607 W:Severe_combined_immunodeficiency H:ORPHA:35078 M:D016516 W:Chronic_granulomatous_disease M:D009580 W:Leukocyte_adhesion_deficiency W:Absolute_neutrophil_count W:Total_complement_activity W:Hereditary_angioedema
+
+@ty2_imm_02 | immuno gen | imm.deficiency | H
+X-linked SCID: IL2RG mutation | IL-15 cannot signal | Few T and NK cells, B present | Males, with a carrier mother
+ADA deficiency: Deoxyadenosine builds up | dATP blocks DNA synthesis | PEG-coupled enzyme helps | First gene therapy, 1990
+Omenn syndrome: Partial loss of RAG function | Red skin soon after birth | Elevated immunoglobulin E | Similar to graft-versus-host
+MHC class II deficiency: CIITA mutation | RFX5 mutation | Low CD4 but normal CD8 cells | Bare lymphocytes
+> All four leave a baby open to every kind of germ. Ask what is missing: a cytokine receptor chain, a purine enzyme, receptor gene cutting, or the display molecule that CD4 cells need.
+~ W:X-linked_severe_combined_immunodeficiency M:D053632 W:Adenosine_deaminase_deficiency W:Omenn_syndrome H:ORPHA:39041 W:Bare_lymphocyte_syndrome W:MHC_class_II W:Bare_lymphocyte_syndrome_type_II
+
+@ty2_imm_03 | immuno path | imm.deficiency | L
+Cyclic neutropenia: Fever returns every 3 weeks | Low count lasts a few days | Mouth ulcers come and go | G-CSF shortens the interval
+Severe congenital neutropenia: Arrest at promyelocytes | HAX1 mutation | High risk of leukemia | Kostmann disease
+Myeloperoxidase deficiency: Usually no symptoms at all | Hypochlorous acid not made | Candida, if diabetes as well | Seen on a cytochemical stain
+WHIM syndrome: CXCR4 remains activated | Many warts | Retention of neutrophils | Plerixafor
+> Low counts have different stories: a clock that dips every 3 weeks, a block at the promyelocyte, or finished cells that cannot leave the marrow. In myeloperoxidase deficiency the cells are there but lack one enzyme.
+~ W:Cyclic_neutropenia H:OMIM:162800 W:Severe_congenital_neutropenia N:C166152 D:0050590 W:Myeloperoxidase_deficiency W:WHIM_syndrome
+
+@ty2_imm_04 | immuno path | imm.deficiency | H
+Lack of C1 inhibitor: Bradykinin causes swelling | Danazol prevents attacks | Icatibant treats attacks | Low C4, normal C1
+Lack of C2: Lupus at an early age | CH50 low, AH50 normal | No classical C3 convertase | Pneumococcal infections
+Lack of properdin: Gene on the X chromosome | AH50 low, CH50 normal | C3bBb not stabilized | Factor P is deficient
+Lack of C6: No membrane attack complex | CH50 and AH50 both low | Acts like eculizumab | C5b cannot bind C7
+> Two tests find the place: CH50 alone low means the classical part, AH50 alone low means the alternative part, and both low means the shared end of the cascade.
+~ W:Hereditary_angioedema W:Complement_deficiency N:C119992 W:Total_complement_activity W:Properdin_deficiency M:D011414 D:0111768 W:Eculizumab W:Complement_system N:C4691
+
+@ty2_imm_05 | path immuno | imm.hiv | H
+Acute HIV infection: Mononucleosis-like illness | p24 antigen before antibody | Virus level reaches its peak | Trunk rash 2 to 4 weeks in
+Clinical latency: Few symptoms, about 8 years | Persistent large lymph nodes | CD4 count slowly declines | CD4 of 350, no symptoms
+AIDS: CD4 count below 200 | Pneumocystis pneumonia | Wasting and long fevers | Candida in the esophagus
+Elite controller or nonprogressor: Untreated, load undetectable | HLA-B57 is common | Few: about 1 in 300 | Untreated, CD4 high for years
+> Swollen nodes can appear early or stay on for months in latency. AIDS begins when the CD4 count falls below 200 or a defining illness appears, whichever comes first.
+~ W:HIV/AIDS W:HLA-B W:Diagnosis_of_HIV/AIDS
+
+@ty2_imm_06 | micro | imm.hiv | H
+True of HIV-1 but not HIV-2: Related to chimpanzee virus | Carries the vpu gene | Group M causes the pandemic | Blocked by efavirenz
+True of HIV-2 but not HIV-1: Related to sooty mangabey SIV | Carries the vpx gene | Largely in West Africa | Counteracts SAMHD1
+True of both HIV-1 and HIV-2: Lentivirus | Enters through CD4 | Can cause AIDS | Has a nef gene
+True of HTLV-1: Adult T-cell lymphoma | Deltaretrovirus | Tropical spastic paraparesis | Clusters in southwest Japan
+> HTLV-1 makes T cells grow, while both types of HIV destroy them. HIV-2 spreads less easily and resists the non-nucleoside drugs such as efavirenz.
+~ W:Subtypes_of_HIV W:HIV W:Vpu_protein W:Vpx W:Efavirenz W:HIV/AIDS W:Nef_(protein) W:Lentivirus M:D015498 W:Human_T-lymphotropic_virus_1 D:321
+
+@ty2_imm_07 | micro biochem | imm.hiv | H
+At the cell surface, on the way in: gp120 binds CD4 | gp41 forms a hairpin | CCR5 or CXCR4 is bound | Fusion of the viral envelope
+In the cytoplasm: Viral RNA is copied into DNA | Viral RNA is degraded | Gag is translated | Transport on microtubules
+In the nucleus: Integration into host DNA | NF-κB starts transcription | Viral RNA is spliced | Rev binds unspliced RNA
+In the newly budded particle: Gag polyprotein is cleaved | Mature core takes shape | Atazanavir acts here | Matrix and capsid separate
+> HIV runs against the usual order: RNA becomes DNA in the cytoplasm, before the genome joins the host DNA. The protease works last, so its inhibitors leave particles that cannot infect.
+~ W:HIV W:Atazanavir
+
+@ty2_imm_08 | micro biochem | imm.hiv | L
+Tat: Binds the TAR hairpin | Recruits P-TEFb | Increases viral transcription | Toxic to bystander T cells
+Rev: Binds the RRE | Exports unspliced RNA | Needed to make Gag and Env | Moves back into the nucleus
+Nef: Lowers CD4 on the surface | Lowers MHC class I display | Deleted in the Sydney cohort | CTLA-4 degraded in lysosomes
+Vif: Degrades APOBEC3G | Prevents hypermutation | Hijacks a Cullin-5 ligase | Keeps a deaminase out
+> Two of these work on RNA: Tat makes more of it and Rev carries it out of the nucleus. The other two disarm the host: Nef hides the infected cell, Vif removes an enzyme that would scramble the genome.
+~ W:Tat_(HIV) W:Rev_(HIV) W:Nef_(protein) W:Viral_infectivity_factor W:HIV
+
+@ty2_imm_09 | micro path | imm.hiv | H
+Cryptosporidiosis: Spread in swimming pools | Nitazoxanide | C. parvum and C. hominis | Milwaukee outbreak of 1993
+Cystoisosporiasis: Protozoan with eosinophilia | Trimethoprim-sulfamethoxazole | Two sporocysts per oocyst | Large oocysts, string test
+Microsporidiosis: Spore with a polar tubule | Albendazole | Enterocytozoon bieneusi | Now classed with the fungi
+Mycobacterium avium infection: Clarithromycin | Found in shower heads | Can spread to bone marrow | Neck node in a child
+> All four cause chronic diarrhea when CD4 cells are few. The drug tells them apart: TMP-SMX for Cystoisospora, albendazole for microsporidia, a macrolide for M. avium, and above all HIV treatment for Cryptosporidium.
+~ W:Cryptosporidiosis W:1993_Milwaukee_cryptosporidiosis_outbreak W:Isosporiasis W:Microsporidiosis M:D016881 W:Mycobacterium_avium-intracellulare_infection
+
+@ty2_imm_10 | micro path | imm.hiv | L
+Disseminated histoplasmosis: Antigen in the urine | Starling roosts and bat caves | Enlarged adrenal glands | Dust of poultry houses
+Disseminated coccidioidomycosis: California windstorm | Barrel-shaped spores inhaled | Enlarges into a spherule | Desert soil of Arizona
+Talaromycosis: Red pigment in culture | Bamboo rats | Farmers in Southeast Asia | Binary fission, not budding
+Disseminated sporotrichosis: Sphagnum moss | Scratch from a sick cat | Bumps along lymph vessels | Rose handler
+> Any of these fungi can spread through the body when CD4 cells are few, so ask where the person has lived and worked. Talaromyces can look like Histoplasma inside cells, but it splits in two instead of budding.
+~ W:Histoplasmosis W:Coccidioidomycosis W:Talaromycosis W:Talaromyces_marneffei W:Sporotrichosis
+
+@ty2_imm_11 | path micro | imm.hiv | H
+HIV itself is the cause: Dementia, infected microglia | Collapsing glomeruli | Vacuolar myelopathy | Early throat pain, trunk rash
+Another virus is the cause: White patch, cannot be wiped | Demyelination, multiple areas | Purple nodules on the palate | Blisters in one dermatome
+A fungus is the cause: Painful swallowing, plaques | Meningitis, pigeon droppings | Pneumonia, silver-stain cysts | Microsporidial diarrhea
+A protozoan is the cause: Brain lesions, cat feces | Diarrhea, acid-fast oocysts | Enlarged spleen, sandfly bite | Eosinophils, large oocysts
+> Pneumocystis and microsporidia were once called protozoa but are fungi. A white patch that scrapes off is Candida; one that stays put on the side of the tongue is Epstein-Barr virus.
+~ W:HIV-associated_neurocognitive_disorder W:HIV-associated_nephropathy W:Subacute_combined_degeneration_of_spinal_cord W:HIV/AIDS W:Hairy_leukoplakia M:D007968 W:Kaposi's_sarcoma W:Shingles W:Esophageal_candidiasis W:Cryptococcosis W:Pneumocystosis W:Microsporidiosis W:Toxoplasmosis W:Cryptosporidiosis W:Visceral_leishmaniasis W:Leishmania_donovani W:Isosporiasis
+
+@ty2_imm_12 | micro behav | imm.hiv | H
+Can carry HIV to another person: Blood | Semen | Breast milk | Rectal fluid
+Does not spread HIV if free of blood: Saliva | Sweat | Tears | Urine
+Raises the chance of catching HIV: Genital ulcer | Shared needles | Partner with acute infection | Chlamydia
+Lowers the chance of catching HIV: Male circumcision | Daily emtricitabine-tenofovir | Condoms | Partner on treatment
+> The amount of virus decides: a partner in the first weeks of infection is far more infectious, while one whose load stays undetectable on treatment has effectively no risk of passing HIV on by sex.
+~ W:HIV/AIDS W:Hepatitis_C_and_HIV_coinfection W:Pre-exposure_prophylaxis W:Emtricitabine/tenofovir
+
+@ty2_imm_13 | micro immuno | imm.hiv | H
+HIV antibody test alone: Inaccurate before 18 months | Longest window period | Rapid oral fluid kit | Western blot
+HIV RNA test: Shortest window period | Accurate before 18 months | Undetectable on treatment | Pooled for donated blood
+CD4 count: Under 200 defines AIDS | Can fall after burns or trauma | Guides Pneumocystis pills | Shows how weak immunity is
+HIV genotype test: Used if viral load persists | Shows drug resistance | Compared with a database | Preferred over a phenotype
+> A baby carries the mother's antibodies for months, so only a test for the virus itself can answer. The CD4 count measures the damage, not the virus, and other illnesses can lower it.
+~ W:Diagnosis_of_HIV/AIDS W:HIV/AIDS W:Management_of_HIV/AIDS
+
+@ty2_imm_14 | immuno path | imm.react | H
+Acute graft-versus-host disease: Days 10 to 100 | Sloughing of the gut mucosa | New maculopapular rash | Graded by skin, liver, gut
+Chronic graft-versus-host disease: Dry, burning eyes | Lichen planus in the mouth | Tight skin | Small airways blocked
+Graft-versus-tumor effect: Lower chance of relapse | Goal of lymphocyte infusion | Residual malignant cells die | Beneficial in leukemia
+Hepatic veno-occlusive disease: Defibrotide | Weight gain, tender liver | Also from some herbal teas | Portal flow reverses
+> The donor T cells that harm skin and gut also kill leftover leukemia. Veno-occlusive disease is not immune: the chemotherapy before the transplant injures the small liver veins.
+~ W:Graft-versus-host_disease W:Graft-versus-tumor_effect W:Donor_lymphocyte_infusion W:Hepatic_veno-occlusive_disease
+
+@ty2_imm_15 | immuno | imm.react | H
+After the very first contact: Th2 cells release IL-4 | B cell switches to IgE | IgE binds to mast cells | No reaction yet
+Minutes after the next contact: IgE is cross-linked | Degranulation | Histamine, runny nose | Itching and sneezing begin
+Late phase, 4 to 12 hours on: Eosinophils arrive | Neutrophils arrive | Recruited lymphocytes | New swelling and redness
+Effect of immunotherapy shots: IgG4 increases | Regulatory T cells make IL-10 | IgE decreases | Benefit lasts for years
+> The first meeting only arms the mast cells. The second fires them within minutes, and the cells they call in cause a second wave hours later.
+~ O:microbiology/19-1-hypersensitivities W:Allergy W:Allergen_immunotherapy
+
+@ty2_imm_16 | immuno path | imm.react | H
+Alpha-gal syndrome: Tick bite comes first | Hours after eating red meat | Reacts to first cetuximab dose | Chicken and fish are safe
+Oral allergy syndrome: Cooked apple is fine | Sensitive to birch pollen | Lips itch within minutes | Raw peach or cherry
+Eosinophilic esophagitis: Eotaxin-3 draws in cells | Coarse food hard to swallow | Heartburn despite acid blocker | At least 15 cells per field
+Lactose intolerance: Hydrogen in the breath | Lack of an intestinal enzyme | Not an immune reaction | Bloating and gas after milk
+> Timing helps: raw fruit itches in minutes, red meat after a tick bite acts hours later. Lactose intolerance is a missing enzyme and milk allergy is an immune reaction, so they are not the same.
+~ D:0070659 W:Amblyomma_americanum W:Ixodes_holocyclus W:Cetuximab W:Oral_allergy_syndrome W:Eosinophilic_esophagitis W:Lactose_intolerance
+
+@ty2_imm_17 | micro path | imm.react | H
+BK virus: Polyomavirus | Ureteral stricture | Nephropathy of the new kidney | Bloody urine, cystitis
+Cytomegalovirus: Valganciclovir prevents it | Pneumonitis after marrow graft | pp65 antigen in white cells | Owl's eye inclusions
+Epstein-Barr virus: B cell proliferation | Polyclonal, then monoclonal | May become lymphoma | Rituximab treats the growth
+Human herpesvirus 8: Purple skin plaques | Shrinks on sirolimus | Slits containing red cells | Older man from Mediterranean
+> All four can cause trouble after a transplant. BK virus injures the kidney and ureter, so it can be taken for rejection of a kidney graft.
+~ M:D027601 D:0040086 W:Polyomaviridae W:Hemorrhagic_cystitis W:Human_betaherpesvirus_5 W:Ganciclovir W:Owl's_eye_appearance W:Post-transplant_lymphoproliferative_disorder W:Tabelecleucel W:Kaposi's_sarcoma W:Sirolimus
