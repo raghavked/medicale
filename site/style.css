@@ -314,7 +314,7 @@ mark{background:#ffe79a;color:#1d1b3a;padding:0 5px}
 .lright{display:grid;gap:16px}
 .ladder{display:grid;gap:7px;padding:3px}
 .ladder li{background:var(--head);color:#fff;font-weight:700;font-size:16px;line-height:1.2;--l:#25b0a4;--s:#0a4a54}
-.ladder li li{box-shadow:none;background:none;font-weight:400;padding:3px 0}
+.ladder li li{box-shadow:none;background:none;font-weight:400;color:inherit;padding:3px 0}
 .ladder summary{min-height:40px;padding:6px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:700 16px/1.2 var(--text);list-style:none}.ladder summary::-webkit-details-marker{display:none}
 .ladder ul{padding:0 12px 10px}
 .ladder .out{background:var(--sunk);color:var(--soft);--l:transparent;--s:transparent;--e:var(--line)}
