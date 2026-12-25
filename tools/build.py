@@ -228,8 +228,10 @@ for letter in 'OMNDH':
 write('words', {'terms': sorted(t for t in terms if t), 'words': sorted(loose - known), 'same': same, 'kinds': kinds})
 
 facts = sum(len(c['f']) for c in bank['cards'])
-totals = {'topics': len(bank['cards']), 'facts': facts, 'cases': sum(len(c.get('c', [])) for c in bank['cards']), 'lessons': sum(len(v) for v in bank.values()), 'calls': len(bank['calls']),
-          'prompts': len(bank['rounds']), 'answers': sum(len(r['a']) for r in bank['rounds']), 'boards': len(bank['tetrads']), 'groups': 4 * len(bank['tetrads']), 'sequences': len(bank['cascade']), 'steps': sum(len(r['o']) for r in bank['cascade']),
+# Boards that tools/bank/mix.py put together from prompts say nothing new: their groups are not counted again.
+mixed = sum(n for (_, f), n in size.items() if f.endswith('.mix'))
+totals = {'topics': len(bank['cards']), 'facts': facts, 'cases': sum(len(c.get('c', [])) for c in bank['cards']), 'lessons': sum(len(v) for v in bank.values()) - mixed // 4, 'calls': len(bank['calls']),
+          'prompts': len(bank['rounds']), 'answers': sum(len(r['a']) for r in bank['rounds']), 'boards': len(bank['tetrads']), 'groups': 4 * len(bank['tetrads']) - mixed, 'sequences': len(bank['cascade']), 'steps': sum(len(r['o']) for r in bank['cascade']),
           'lesions': len(bank['localize']), 'maps': len(MAPS), 'traits': sum(len(t['rows']) * len(t['cols']) for t in traits.values()), 'gaps': sum(map(len, gaps.values())), 'links': sum(map(len, near)), 'read': share}
 write('index', {'systems': [{'key': s['key'], 'name': s['name'], 'share': s['share'], 'units': [[u['key'], u['name']] for u in s['units']]} for s in outline['systems']], 'unit': list(unit_no), 'subjects': subj, 'count': count, 'totals': totals})
 subprocess.run(['node', f'{ROOT}/tools/words.mjs'], check=True)

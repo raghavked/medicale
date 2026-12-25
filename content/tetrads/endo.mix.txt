@@ -1,0 +1,295 @@
+@x_4284471a | path physio immuno | endo.sugar | H
+Complication of diabetes mellitus: Atherosclerosis | Cataract | Amputation | Foot ulcer
+Part of the attack on beta cells in type 1 diabetes: HLA-DR3 | HLA-DQ8 | Cytotoxic T cell | GAD antibodies
+Drug that can raise blood glucose: Protease inhibitors | Tacrolimus | Corticosteroids | Niacin
+Feature of low blood glucose: Pallor | Slurred speech | Palpitations | Seizure
+> Three ways to get there: insulin resistance (steroids, protease inhibitors), less insulin release (diazoxide, thiazides, calcineurin inhibitors) or dead beta cells (pentamidine, streptozocin). Pentamidine first drops glucose, then raises it.
+~ W:Complications_of_diabetes N:C195284 W:Type_1_diabetes W:Latent_autoimmune_diabetes_in_adults W:Cytotoxic_T_cell W:Hyperglycemia H:ORPHA:324575 W:Neuroglycopenia
+
+@x_398ecf40 | path physio micro | endo.sugar | H
+Infection typical of people with diabetes: Cellulitis | Osteomyelitis | Bacteriuria without symptoms | Malignant otitis externa
+Raises the risk of type 2 diabetes: Physical inactivity | Obesity | Dyslipidemia | Older age
+Hormone that a pancreatic tumor can make: Gastrin | Somatostatin | Vasoactive intestinal peptide | ACTH
+Feature of diabetic ketoacidosis: Vomiting | Kussmaul breathing | Abdominal pain | Polyuria
+> Match hormone to picture: insulin, fasting hypoglycemia with high C-peptide; glucagon, rash and diabetes; gastrin, many ulcers; VIP, watery diarrhea with low potassium; somatostatin, gallstones, fatty stool and diabetes.
+~ W:Otitis_externa W:Bacteriuria W:Prediabetes W:Enteroendocrine_cell N:C27466 W:Diabetic_ketoacidosis
+
+@x_06e5a610 | path physio | endo.sugar | H
+Cause of low blood sugar: Glimepiride | Glyburide | Glipizide | Sulfonylureas
+Raises the risk of type 2 diabetes: High triglycerides | Polycystic ovary syndrome | Low HDL | Acanthosis nigricans
+Feature of a glucagonoma or somatostatinoma: Anemia | Glossitis | Stomatitis | Abdominal pain
+Hormone that a pancreatic tumor can make: Serotonin | Chromogranin A | Proinsulin | Gastrin
+> Glucagonoma: a migrating rash, mild diabetes, weight loss, clots and low mood. Somatostatinoma: it shuts off insulin, gastrin and cholecystokinin, hence diabetes, low acid, gallstones and fatty stool.
+~ W:List_of_causes_of_hypoglycemia W:Metformin W:Prediabetes W:Type_2_diabetes H:ORPHA:97280 W:Pancreatic_neuroendocrine_tumor N:C4446
+
+@x_8f30eb64 | path immuno physio | endo.sugar | H
+Feature of a glucagonoma or somatostatinoma: Stomatitis | Glossitis | Gallstones | Weight loss
+Part of the attack on beta cells in type 1 diabetes: T cells | HLA-DR4 | Macrophage | HLA-DQ2
+Can set off a diabetic crisis: Steroids | Surgery | Missed insulin | SGLT2 inhibitors
+Complication of diabetes mellitus: Gangrene | Peripheral artery disease | Coronary artery disease | Angina
+> Glucagonoma: a migrating rash, mild diabetes, weight loss, clots and low mood. Somatostatinoma: it shuts off insulin, gastrin and cholecystokinin, hence diabetes, low acid, gallstones and fatty stool.
+~ M:D005935 W:Somatostatinoma W:Type_1_diabetes W:HLA-DQ2 W:Diabetic_ketoacidosis W:Complications_of_diabetes W:Necrotizing_fasciitis
+
+@x_c33c7540 | path physio | endo.sugar | H
+Hormone that a pancreatic tumor can make: Somatostatin | Vasoactive intestinal peptide | Serotonin | Chromogranin A
+Feature of diabetic ketoacidosis: Ketonemia | Hyperkalemia | Glycosuria | Low bicarbonate
+Cause of low blood sugar: Adrenal insufficiency | Meglitinides | Alcohol | Gastric bypass
+Complication of diabetes mellitus: Gastroparesis | Macular edema | Birth defects | Neuropathic pain
+> Match hormone to picture: insulin, fasting hypoglycemia with high C-peptide; glucagon, rash and diabetes; gastrin, many ulcers; VIP, watery diarrhea with low potassium; somatostatin, gallstones, fatty stool and diabetes.
+~ W:Neuroendocrine_tumor W:Pancreatic_neuroendocrine_tumor W:Diabetic_ketoacidosis W:Hyperkalemia W:Kussmaul_breathing W:Hyperglycemia W:Hypoglycemia W:List_of_causes_of_hypoglycemia W:Metformin W:Diabetic_neuropathy W:Complications_of_diabetes W:Caudal_regression_syndrome
+
+@x_cb5cc731 | path physio micro | endo.sugar | H
+Infection typical of people with diabetes: Yeast infection | Urinary tract infection | Necrotizing fasciitis | Gum disease
+Hormone that a pancreatic tumor can make: ACTH | Proinsulin | Gastrin | Serotonin
+Drug that can raise blood glucose: Thiazides | Atypical antipsychotics | Cyclosporine | Loop diuretics
+Feature of low blood glucose: Anxiety | Hunger | Tremor | Headache
+> Shaking, a racing heart and anxiety come from adrenaline; sweating and hunger from acetylcholine; confusion and seizures from a starved brain. Beta blockers hide the first set, but sweating stays.
+~ W:Necrotizing_fasciitis W:Candidiasis W:Complications_of_diabetes W:Pancreatic_neuroendocrine_tumor W:Neuroendocrine_tumor W:Type_2_diabetes W:Type_1_diabetes O:pharmacology/34-2-loop-diuretics W:Reactive_hypoglycemia
+
+@x_3fcbaf8a | path physio anat | endo.sugar | H
+Feature of diabetic ketoacidosis: Polydipsia | Cerebral edema | Death | Low carbon dioxide
+Cause of low blood sugar: Insulinoma | Starvation | Hypopituitarism | Reactive hypoglycemia
+Raises the risk of type 2 diabetes: Atypical antipsychotics | Sleep apnea | Statins | Dyslipidemia
+Structure around the thyroid gland: Parathyroid glands | Trachea | Internal jugular vein | Common carotid artery
+> High insulin with low C-peptide means the insulin was injected. If C-peptide is high too, test for a sulfonylurea before you call it an insulinoma.
+~ W:Diabetic_ketoacidosis W:List_of_causes_of_hypoglycemia W:Type_2_diabetes W:Prediabetes W:Obstructive_sleep_apnea W:Thyroid W:Common_carotid_artery
+
+@x_714fd7ae | path histo anat | endo.thyroid | H
+Seen under the microscope in a diseased thyroid: Germinal centers | Papillae | Amyloid | Hurthle cells
+Makes cancer more likely in a thyroid nodule: MEN 2 | Cowden syndrome | Familial adenomatous polyposis | Trouble swallowing
+Cause of thyrotoxicosis: Amiodarone | Molar pregnancy | Interferon | Iodinated contrast
+Complication of thyroid surgery: Hypoparathyroidism | Low blood calcium | Tetany | Chyle leak
+> Pair the clue with its disease: Hurthle cells and germinal centers, Hashimoto; giant cells around spilled colloid, subacute thyroiditis; empty nuclei with psammoma bodies, papillary cancer; amyloid from calcitonin, medullary cancer.
+~ W:Hashimoto's_thyroiditis W:Papillary_thyroid_cancer W:Medullary_thyroid_cancer W:Thyroid_nodule W:Jod-Basedow_phenomenon W:Molar_pregnancy O:pharmacology/11-4-drugs-used-in-the-treatment-of-multiple-sclerosis W:Hypoparathyroidism W:Thyroidectomy
+
+@x_6694b965 | path pharm physio | endo.thyroid | H
+Lowers thyroid hormone or blocks levothyroxine: Amiodarone | Lithium | Nivolumab | Carbamazepine
+Feature of subacute granulomatous thyroiditis: Viral infection | Fever | Giant cells | Muscle aches
+Makes cancer more likely in a thyroid nodule: Microcalcifications | MEN 2 | Cowden syndrome | Familial adenomatous polyposis
+Raises or lowers thyroxine-binding globulin: Estrogen | Nephrotic syndrome | Hepatitis | Methadone
+> Both thionamides block thyroid peroxidase. Propylthiouracil, propranolol, glucocorticoids and amiodarone also slow the change of T4 to T3. Lithium mainly stops hormone release.
+~ W:Goitrogen W:Nivolumab W:Subacute_thyroiditis W:De_Quervain's_thyroiditis W:Papillary_thyroid_cancer W:Incidental_imaging_finding W:Hashimoto's_thyroiditis W:Thyroid_hormone_binding_ratio H:ORPHA:79318
+
+@x_ff13c2f5 | path physio histo | endo.thyroid | H
+Seen under the microscope in a diseased thyroid: Lymphocytes | Psammoma bodies | Vascular invasion | Capsular invasion
+Raises or lowers thyroxine-binding globulin: Anabolic steroids | Tamoxifen | Acute intermittent porphyria | Nephrotic syndrome
+Feature of hyperthyroidism: Tremor | Anxiety | Sweating | Heat intolerance
+Cause of hypothyroidism: Iodine deficiency | Antithyroid drugs | Amiodarone | Thyroidectomy
+> Worldwide the usual cause is iodine deficiency; where iodine is plentiful it is Hashimoto thyroiditis. TSH is high when the gland itself fails and low or normal when the pituitary does.
+~ W:Noninvasive_follicular_thyroid_neoplasm_with_papillary-like_nuclear_features W:Hashimoto's_thyroiditis H:ORPHA:79318 W:Acute_intermittent_porphyria W:Hyperthyroidism W:Hypothyroidism W:Wolff–Chaikoff_effect
+
+@x_9cbe85da | path physio pharm | endo.thyroid | H
+Cause of goiter: Hashimoto thyroiditis | Antithyroid drugs | Riedel thyroiditis | Goitrogenic foods
+Raises or lowers thyroxine-binding globulin: Estrogen | Anabolic steroids | Hepatitis | Methadone
+Feature of hypothyroidism: Depression | Cold intolerance | Bradycardia | Weight gain
+Treated with octreotide: VIPoma | Carcinoid syndrome | Glucagonoma | Zollinger-Ellison syndrome
+> Estrogen raises TBG: total T4 goes up, free T4 and TSH stay normal, and the person is euthyroid. Androgens, steroids and urine protein loss do the reverse.
+~ W:Goitrogen W:Carbimazole H:ORPHA:97285 W:Thyroiditis W:Hashimoto's_thyroiditis W:Thyroid_hormone_binding_ratio W:Hypothyroidism W:Myxedema_coma W:Octreotide W:Hormonal_therapy_(oncology)
+
+@x_8da12deb | path nutr anat | endo.thyroid | H
+Feature of subacute granulomatous thyroiditis: Sore throat | Giant cells | Fever | Malaise
+Makes cancer more likely in a thyroid nodule: Hoarseness | Cowden syndrome | MEN 2 | Familial adenomatous polyposis
+Cause of hypothyroidism: Lithium | Excess iodine | Sheehan syndrome | Goitrogens
+Structure around the pituitary gland: Oculomotor nerve | Sella turcica | Cavernous sinus | Optic nerve
+> Up is the optic chiasm (bitemporal hemianopsia), sideways is the cavernous sinus (double vision), down is the sphenoid sinus, the surgeon's way in.
+~ M:D013968 W:Subacute_thyroiditis W:Thyroid_nodule W:Papillary_thyroid_cancer W:Goitrogen W:Wolff–Chaikoff_effect W:Sheehan's_syndrome W:Cavernous_sinus
+
+@x_4968fa0c | path physio pharm | endo.calcium | H
+Lowers blood magnesium: Malabsorption | Proton pump inhibitors | Aminoglycosides | Burns
+Part of vitamin D's route from skin to DNA: Liver | 7-Dehydrocholesterol | Ergocalciferol | Cholesterol
+Cause of hypercalcemia: Bone metastases | Milk-alkali syndrome | Multiple myeloma | Lithium
+Feature of pseudohypoparathyroidism: Short stature | Round face | Tetany | Carpopedal spasm
+> Skin makes D3, liver adds the 25-OH that labs measure, kidney adds the 1-OH that makes it active. PTH pushes that last step and FGF23 restrains it. Macrophages in granulomas can do it with no brake.
+~ W:Magnesium_deficiency W:Burn W:Cholecalciferol W:Hypercalcaemia W:Teriparatide H:ORPHA:79443 M:D006996
+
+@x_367272a1 | path physio biochem | endo.calcium | H
+Cause of hypocalcemia: Thyroidectomy | Bisphosphonates | Blood transfusion | DiGeorge syndrome
+Feature of hypercalcemia or primary hyperparathyroidism: Short QT interval | Polyuria | Polydipsia | Peptic ulcer
+Part of vitamin D's route from skin to DNA: Cholecalciferol | 24-hydroxylase | FGF23 | 25-hydroxylase
+Feature of pseudohypoparathyroidism: GNAS mutation | Short metatarsals | Short neck | Hypogonadism
+> Skin makes D3, liver adds the 25-OH that labs measure, kidney adds the 1-OH that makes it active. PTH pushes that last step and FGF23 restrains it. Macrophages in granulomas can do it with no brake.
+~ W:Hypoparathyroidism W:Hypocalcemia W:DiGeorge_syndrome W:Hypercalcaemia W:Primary_hyperparathyroidism W:Calcitriol W:Cholecalciferol H:ORPHA:79443 W:Pseudohypoparathyroidism
+
+@x_201b0a79 | path physio | endo.calcium | H
+Lowers blood phosphate: Refeeding syndrome | Fanconi syndrome | Oncogenic osteomalacia | Hungry bone syndrome
+Feature of hypocalcemia: Prolonged QT interval | Chvostek sign | Trousseau sign | Laryngospasm
+Cause of hypercalcemia: Sarcoidosis | Breast cancer | Vitamin A toxicity | Kidney cancer
+Feature of a prolactinoma: Gynecomastia | Erectile dysfunction | Infertility | Bitemporal hemianopsia
+> Calcium normally steadies the sodium channel. With too little of it, nerves fire on their own: tingling lips, cramps, tetany, seizures. The QT interval lengthens.
+~ W:Hypophosphatemia W:Oncogenic_osteomalacia W:Fanconi_syndrome H:ORPHA:36913 W:Hypercalcaemia O:nutrition/3-1-vitamins W:Prolactinoma W:Pituitary_adenoma
+
+@x_346caa97 | physio path biochem | endo.calcium | H
+Part of vitamin D's route from skin to DNA: Calcifediol | Chylomicron | Retinoid X receptor | Cell nucleus
+Feature of hypocalcemia: Muscle cramps | Tetany | Hyperreflexia | Cataract
+Lowers blood phosphate: Alcohol use disorder | X-linked hypophosphatemia | Malnutrition | Diuretics
+Feature of subacute granulomatous thyroiditis: Neck pain | Giant cells | Viral infection | Sore throat
+> Calcium normally steadies the sodium channel. With too little of it, nerves fire on their own: tingling lips, cramps, tetany, seizures. The QT interval lengthens.
+~ W:Calcitriol W:Vitamin_D_receptor O:nutrition/3-1-vitamins W:Hypoparathyroidism H:ORPHA:36913 W:Trousseau_sign_of_latent_tetany W:Hypophosphatemia W:Hypercalcaemia M:D013968 W:De_Quervain's_thyroiditis
+
+@x_f352ef3f | path gen pharm | endo.calcium | H
+Feature of pseudohypoparathyroidism: Obesity | Hypothyroidism | Prolonged QT interval | Knuckle dimples
+Lowers blood magnesium: Loop diuretics | Refeeding syndrome | Amphotericin B | Celiac disease
+Feature of hypercalcemia or primary hyperparathyroidism: Bone pain | Dehydration | Nephrocalcinosis | Fractures
+Seen under the microscope in a diseased thyroid: Amyloid | Hurthle cells | Germinal centers | Papillae
+> Pair the clue with its disease: Hurthle cells and germinal centers, Hashimoto; giant cells around spilled colloid, subacute thyroiditis; empty nuclei with psammoma bodies, papillary cancer; amyloid from calcitonin, medullary cancer.
+~ W:Pseudohypoparathyroidism H:ORPHA:79443 H:OMIM:103580 W:Hypokalemia W:Parenteral_nutrition W:Ulcerative_colitis W:Primary_hyperparathyroidism W:Hypercalcaemia N:C129734 W:Hashimoto's_thyroiditis W:Papillary_thyroid_cancer W:Medullary_thyroid_cancer
+
+@x_34aaa521 | path physio pharm | endo.calcium | H
+Cause of hypocalcemia: Loop diuretics | Hypoparathyroidism | Parathyroidectomy | Pseudohypoparathyroidism
+Feature of hypocalcemia: Arrhythmia | Irritability | Basal ganglia calcification | Trousseau sign
+Cause of hypercalcemia: Thiazides | Parathyroid adenoma | Primary hyperparathyroidism | Lung cancer
+Treated with growth hormone: Prader-Willi syndrome | Turner syndrome | Idiopathic short stature | Noonan syndrome
+> Check the parathyroid hormone first. High or normal points to primary hyperparathyroidism, the usual cause in outpatients; low points to cancer, the usual cause in hospital patients.
+~ W:Hypoparathyroidism W:Furosemide H:ORPHA:36913 W:Hypercalcaemia W:Growth_hormone_therapy W:Noonan_syndrome
+
+@x_1979e7f8 | physio path pharm | endo.calcium | H
+Feature of hypercalcemia or primary hyperparathyroidism: Weakness | Fatigue | Abdominal pain | Confusion
+Lowers blood magnesium: Thiazide diuretics | Gitelman syndrome | Cisplatin | Digoxin
+Part of vitamin D's route from skin to DNA: Macrophage | 24,25-Dihydroxyvitamin D | Cytochrome P450 enzymes | 7-Dehydrocholesterol
+Inherited hormone resistance: Laron syndrome | Pseudohypoparathyroidism | Donohue syndrome | Leptin receptor deficiency
+> Stones, bones, groans and mood changes cover most of it. High calcium steadies the sodium channel, so nerve and muscle fire less: weak muscles, slow reflexes, slow gut. The QT interval shortens.
+~ W:Hypercalcaemia W:Hypokalemia W:Cholecalciferol W:Calcitriol W:CYP2R1 N:C126931 W:Pseudohypoparathyroidism W:Laron_syndrome D:0050470 N:C120386
+
+@x_78592d0f | path physio gen | endo.adrenal | H
+Endocrine cause of high blood pressure: Hyperthyroidism | Acromegaly | Hyperparathyroidism | Hypothyroidism
+Feature of congenital adrenal hyperplasia: Ambiguous genitalia | Enlarged clitoris | Acne | Dehydration
+Steroid that the adrenal gland makes: Pregnenolone | Estradiol | Cortisone | Androstenediol
+Feature of primary aldosteronism: Muscle cramps | High sodium | U waves | Tetany
+> A blocked enzyme piles up what sits before it. No 21-hydroxylase: 17-hydroxyprogesterone rises and spills into androgens. No 11β-hydroxylase: 11-deoxycorticosterone rises too, holds salt and raises blood pressure.
+~ W:Secondary_hypertension W:Congenital_adrenal_hyperplasia W:Adrenal_steroid W:Hypokalemia W:Hyperaldosteronism W:Tetany
+
+@x_b7e29362 | path physio pharm | endo.adrenal | H
+Steroid that the adrenal gland makes: Progesterone | Testosterone | Corticosterone | Androstenedione
+Feature of pheochromocytoma: Sweating | Anxiety | Palpitations | Tachycardia
+Cause of adrenal insufficiency: Sheehan syndrome | Hypopituitarism | Histoplasmosis | Adrenoleukodystrophy
+Cause of Cushing syndrome: Ectopic ACTH | CRH-secreting tumor | Carney complex | McCune-Albright syndrome
+> Primary disease darkens the skin and raises potassium. Central disease does neither: ACTH is low, and aldosterone is mostly spared.
+~ W:Steroid_11β-hydroxylase W:Pheochromocytoma W:Adrenal_insufficiency W:Sheehan's_syndrome W:Cushing's_syndrome W:McCune–Albright_syndrome
+
+@x_77199242 | path physio biochem | endo.adrenal | H
+Feature of Addison disease: Weight loss | Muscle weakness | Hyponatremia | Salt craving
+Steroid that the adrenal gland makes: 17-Hydroxypregnenolone | 18-Hydroxycorticosterone | Androstenedione | Estradiol
+Cause of adrenal insufficiency: Metastasis | Pituitary adenoma | Cytomegalovirus | Pituitary apoplexy
+Endocrine cause of high blood pressure: Renal artery stenosis | Pheochromocytoma | Oral contraceptives | Insulin resistance
+> Dark skin, salt craving and high potassium belong to the primary form only. In pituitary disease ACTH is low, so the skin does not darken, and renin still drives aldosterone, so potassium stays normal.
+~ H:ORPHA:85138 W:Aldosterone_synthase W:Adrenarche M:D006907 W:Adrenal_insufficiency W:Waterhouse–Friderichsen_syndrome W:Secondary_hypertension W:Hypertension
+
+@x_c8ca7e79 | path pharm physio | endo.adrenal | H
+Cause of Cushing syndrome: Small cell lung cancer | Glucocorticoid drugs | Medullary thyroid cancer | CRH-secreting tumor
+Feature of primary aldosteronism: Muscle cramps | High sodium | Tetany | U waves
+Feature of congenital adrenal hyperplasia: Salt wasting | Infertility | Hirsutism | Delayed puberty
+Part of the attack on beta cells in type 1 diabetes: HLA-DQ8 | Cytotoxic T cell | HLA-DR3 | GAD antibodies
+> Sort by ACTH. Low ACTH: steroid drugs or an adrenal tumor. High ACTH: pituitary adenoma, which bends to high-dose dexamethasone, or an ectopic tumor such as small cell lung cancer, which does not.
+~ W:Cushing's_syndrome N:C2969 W:Multiple_endocrine_neoplasia_type_2 W:Hypokalemia W:Hyperaldosteronism W:Tetany W:Congenital_adrenal_hyperplasia W:Type_1_diabetes W:Latent_autoimmune_diabetes_in_adults W:Cytotoxic_T_cell
+
+@x_c420adce | path pharm physio | endo.adrenal | H
+Cause of Cushing syndrome: Medullary thyroid cancer | McCune-Albright syndrome | CRH-secreting tumor | Pituitary adenoma
+Feature of Cushing syndrome: Hirsutism | Easy bruising | Thin skin | Osteoporosis
+Cause of adrenal insufficiency: Autoimmune adrenalitis | Adrenalectomy | Neisseria meningitidis | Etomidate
+Effect of insulin: Glucose uptake | Glycogen synthesis | Protein synthesis | Fat synthesis
+> Sort by ACTH. Low ACTH: steroid drugs or an adrenal tumor. High ACTH: pituitary adenoma, which bends to high-dose dexamethasone, or an ectopic tumor such as small cell lung cancer, which does not.
+~ W:Cushing's_syndrome W:McCune–Albright_syndrome W:Multiple_endocrine_neoplasia_type_2 W:Cushing's_disease W:Adrenal_insufficiency W:Waterhouse–Friderichsen_syndrome W:Insulin
+
+@x_dd00cee9 | path physio pharm | endo.adrenal | H
+Endocrine cause of high blood pressure: Licorice | Reninoma | Hyperparathyroidism | Primary aldosteronism
+Cause of adrenal insufficiency: Tuberculosis | HIV | Rifampin | Amyloidosis
+Feature of Cushing syndrome: Weight gain | Muscle weakness | Acne | Increased appetite
+Drug that blocks cortisol or androgens: Leuprolide | Finasteride | Flutamide | GnRH agonists
+> High blood pressure with low potassium: check renin and aldosterone. Low renin with high aldosterone is primary aldosteronism. Low renin with low aldosterone suggests licorice, Liddle syndrome or extra deoxycorticosterone.
+~ W:Secondary_hypertension W:Hyperaldosteronism W:Adrenal_insufficiency W:Megestrol_acetate W:Abiraterone_acetate W:Prednisone W:Antiandrogen
+
+@x_a56124a5 | physio path biochem | endo.adrenal | H
+Steroid that the adrenal gland makes: 17-Hydroxyprogesterone | 11-Deoxycortisol | 11-Deoxycorticosterone | Pregnenolone
+Feature of Addison disease: Low blood pressure | Hyperpigmentation | Hypoglycemia | Hyperkalemia
+Cause of Cushing syndrome: Pheochromocytoma | Pituitary adenoma | Ectopic ACTH | Carney complex
+Inherited hormone resistance: Laron syndrome | Pseudohypoparathyroidism | Nephrogenic diabetes insipidus | Donohue syndrome
+> A blocked enzyme piles up what sits before it. No 21-hydroxylase: 17-hydroxyprogesterone rises and spills into androgens. No 11β-hydroxylase: 11-deoxycorticosterone rises too, holds salt and raises blood pressure.
+~ W:Corticosterone W:17β-Hydroxysteroid_dehydrogenase_III_deficiency W:Addison's_disease W:Cushing's_syndrome H:ORPHA:99889 W:Pseudohypoparathyroidism N:C84919 W:Laron_syndrome D:0050470
+
+@x_03ce52f0 | physio path pharm | endo.pituitary | H
+Cause of a high prolactin level: Breastfeeding | Dopamine antagonists | Antipsychotics | Metoclopramide
+Feature of Kallmann syndrome: Low testosterone | Cleft lip | Cleft palate | Fractures
+Feature of a craniopharyngioma: Calcification | Bitemporal hemianopsia | Visual field defect | Diabetes insipidus
+Cause of hypopituitarism: Pituitary apoplexy | Metastasis | Hemochromatosis | Langerhans cell histiocytosis
+> Dopamine from the hypothalamus holds prolactin down, so blocking D2 receptors or squeezing the stalk lets it rise. Primary hypothyroidism raises it through TRH.
+~ W:Hyperprolactinaemia W:Kallmann_syndrome W:Hypogonadism W:Craniopharyngioma H:ORPHA:54595 W:Adrenal_insufficiency W:Langerhans_cell_histiocytosis
+
+@x_34b7c13b | physio path pharm | endo.pituitary | H
+Feature of Kallmann syndrome: Delayed puberty | Color blindness | Gynecomastia | Missing teeth
+Cause of diabetes insipidus: Hypokalemia | Lithium | Demeclocycline | Tolvaptan
+Feature of acromegaly: Carpal tunnel syndrome | Macroglossia | Frontal bossing | Deep voice
+Cause of a high prolactin level: Risperidone | Haloperidol | SSRIs | Methyldopa
+> Give desmopressin after water deprivation. Urine that then concentrates means central disease. Urine that stays dilute means the kidney cannot respond. Lithium enters the collecting duct through ENaC, which amiloride blocks.
+~ W:Kallmann_syndrome W:Hypogonadism W:Vasopressin_receptor_2 W:Diabetes_insipidus W:Acromegaly W:Hyperprolactinaemia W:Mammoplasia
+
+@x_491835d5 | gen path physio | endo.family | H
+Feature of medullary thyroid cancer: Pheochromocytoma | Calcitonin | Amyloid | MEN 2B
+Inherited hormone resistance: Laron syndrome | Pseudohypoparathyroidism | Donohue syndrome | Leptin receptor deficiency
+Feature of complete androgen insensitivity: Infertility | Breast development | Primary amenorrhea | Inguinal hernia
+Can cause ambiguous genitalia in a newborn: 11-beta-hydroxylase deficiency | Congenital adrenal hyperplasia | Smith-Lemli-Opitz syndrome | 5-alpha-reductase deficiency
+> The amyloid in the tumor is made of calcitonin. RET is found by a blood gene test, so a child who carries it can lose the thyroid before cancer starts. Check metanephrines before any neck surgery.
+~ W:Medullary_thyroid_cancer M:D018814 W:Pseudohypoparathyroidism W:Laron_syndrome D:0050470 N:C120386 W:Complete_androgen_insensitivity_syndrome H:ORPHA:99429 H:ORPHA:90795 W:Virilization H:ORPHA:818
+
+@x_4c408381 | path gen | endo.family | H
+Feature of untreated congenital hypothyroidism: Large tongue | High TSH | Large fontanelles | Low T4
+Can cause ambiguous genitalia in a newborn: Leydig cell hypoplasia | Congenital adrenal hyperplasia | 11-beta-hydroxylase deficiency | Smith-Lemli-Opitz syndrome
+Feature of complete androgen insensitivity: Sparse pubic hair | No facial hair | Breast development | Infertility
+Tumor or other finding in MEN 1, 2A or 2B: Mucosal neuromas | Insulinoma | Prolactinoma | Pituitary adenoma
+> MEN 1 is loss of menin, a tumor suppressor, on the MEN1 gene. MEN 2A and 2B are gain-of-function mutations of RET, a receptor tyrosine kinase.
+~ W:Congenital_hypothyroidism W:Thyroid_disease_in_pregnancy W:Hypothyroidism H:ORPHA:95713 H:ORPHA:90795 H:ORPHA:818 H:ORPHA:755 W:Disorders_of_sex_development H:ORPHA:99429 W:Multiple_endocrine_neoplasia W:Multiple_endocrine_neoplasia_type_1
+
+@x_4b4defa4 | path gen physio | endo.family | H
+Feature of medullary thyroid cancer: RET mutation | Hyperparathyroidism | Flushing | Mucosal neuromas
+Feature of untreated congenital hypothyroidism: Umbilical hernia | Slow heart rate | Dry skin | Developmental delay
+Inherited hormone resistance: Nephrogenic diabetes insipidus | Pseudohypoaldosteronism | Rabson-Mendenhall syndrome | Pseudohypoparathyroidism
+Cell type that makes and releases a hormone: Juxtaglomerular cell | Chromaffin cell | Parathyroid chief cell | Delta cell
+> The amyloid in the tumor is made of calcitonin. RET is found by a blood gene test, so a child who carries it can lose the thyroid before cancer starts. Check metanephrines before any neck surgery.
+~ W:Medullary_thyroid_cancer W:Multiple_endocrine_neoplasia_type_2 M:D018814 W:Hypothyroidism W:Pseudohypoparathyroidism N:C84919 N:C85034 N:C131000 W:Enteroendocrine_cell W:Parathyroid_chief_cell W:Juxtaglomerular_cell
+
+@x_8740346c | path gen physio | endo.family | H
+Inherited hormone resistance: Leydig cell hypoplasia | Nephrogenic diabetes insipidus | Donohue syndrome | Leptin receptor deficiency
+Tumor or other finding in MEN 1, 2A or 2B: Parathyroid adenoma | Hyperparathyroidism | Pheochromocytoma | Gastrinoma
+Feature of untreated congenital hypothyroidism: Jaundice | Intellectual disability | Hoarse cry | Deafness
+Cause of hypopituitarism: Empty sella syndrome | Pituitary apoplexy | Radiation therapy | Sheehan syndrome
+> MEN 1 is loss of menin, a tumor suppressor, on the MEN1 gene. MEN 2A and 2B are gain-of-function mutations of RET, a receptor tyrosine kinase.
+~ N:C84919 D:0050470 N:C120386 W:Leydig_cell_hypoplasia W:Multiple_endocrine_neoplasia W:Congenital_hypothyroidism O:anatomy-and-physiology-2e/17-4-the-thyroid-gland W:Hypopituitarism M:D007018 W:Empty_sella_syndrome
+
+@x_efd8d0da | path gen physio | endo.family | H
+Tumor or other finding in MEN 1, 2A or 2B: Marfanoid habitus | Pancreatic endocrine tumor | Medullary thyroid carcinoma | Zollinger-Ellison syndrome
+Inherited hormone resistance: Laron syndrome | Pseudohypoaldosteronism | Rabson-Mendenhall syndrome | Pseudohypoparathyroidism
+Can cause ambiguous genitalia in a newborn: 21-hydroxylase deficiency | Ovotesticular disorder | Aromatase deficiency | Mixed gonadal dysgenesis
+Feature of hyperthyroidism: Low TSH | Atrial fibrillation | Bulging eyes | Pretibial myxedema
+> Thyroid hormone adds beta-1 receptors, so many signs look like extra epinephrine and ease with a beta blocker. Bulging eyes, thick shins and acropachy come from Graves antibodies, not from the hormone.
+~ W:Multiple_endocrine_neoplasia H:ORPHA:652 W:Pseudohypoparathyroidism W:Laron_syndrome N:C85034 N:C131000 W:Disorders_of_sex_development W:Congenital_adrenal_hyperplasia W:Graves'_disease
+
+@x_0cc72c2b | path gen physio | endo.family | H
+Feature of medullary thyroid cancer: MEN 2A | Carcinoembryonic antigen | Cushing syndrome | Gain-of-function mutation
+Can cause ambiguous genitalia in a newborn: Denys-Drash syndrome | Partial gonadal dysgenesis | 21-hydroxylase deficiency | 5-alpha-reductase deficiency
+Feature of untreated congenital hypothyroidism: Low body temperature | Goiter | High TSH | Large tongue
+Hormone that a pancreatic tumor can make: Glucagon | Somatostatin | Insulin | Gastrin
+> Match hormone to picture: insulin, fasting hypoglycemia with high C-peptide; glucagon, rash and diabetes; gastrin, many ulcers; VIP, watery diarrhea with low potassium; somatostatin, gallstones, fatty stool and diabetes.
+~ W:RET_proto-oncogene W:Medullary_thyroid_cancer H:ORPHA:99889 W:Virilization H:OMIM:194080 H:ORPHA:251510 W:Congenital_hypothyroidism W:Thyroid_disease_in_pregnancy W:Hypothyroidism W:Enteroendocrine_cell
+
+@x_4caa373d | pharm | endo.drugs | H
+Side effect of a diabetes drug: Hypoglycemia | Diarrhea | Lactic acidosis | Pancreatitis
+Drug that blocks cortisol or androgens: Abiraterone | Metyrapone | Spironolactone | Flutamide
+Drug that is a peptide hormone or acts like one: Desmopressin | Oxytocin | Erythropoietin | Octreotide
+Glucocorticoid by its generic name: Methylprednisolone | Fluticasone | Budesonide | Beclomethasone
+> Ketoconazole blocks several steroid-making enzymes at once. Metyrapone and etomidate stop 11-beta-hydroxylase, so 11-deoxycortisol piles up. Abiraterone stops CYP17, and finasteride stops testosterone from becoming DHT.
+~ O:pharmacology/28-3-oral-antidiabetic-drugs W:Antiandrogen W:Metyrapone W:Oxytocin_(medication) W:Vasopressin_(medication) W:Octreotide W:Epoetin_alfa W:Corticosteroid
+
+@x_34af5a3e | pharm path | endo.drugs | H
+Treated with vasopressin or a copy of it: Bedwetting | Hemophilia A | Von Willebrand disease | Central diabetes insipidus
+Treated with growth hormone: Chronic kidney disease | Prader-Willi syndrome | Turner syndrome | Idiopathic short stature
+Treated with octreotide: Carcinoid syndrome | Glucagonoma | VIPoma | Zollinger-Ellison syndrome
+Side effect of methimazole or propylthiouracil: Sore throat | Aplasia cutis | Itching | Fever
+> A sore throat and fever on either drug means a white cell count today. Methimazole is the one tied to scalp and choanal defects, so propylthiouracil is used in the first trimester. Propylthiouracil is the one tied to liver failure.
+~ W:Desmopressin W:Growth_hormone W:Octreotide W:Hormonal_therapy_(oncology) W:Thiamazole
+
+@x_946bc005 | pharm path | endo.drugs | H
+Side effect of a diabetes drug: Flatulence | Weight gain | Urinary tract infection | Lipodystrophy
+Drug that is a peptide hormone or acts like one: GnRH agonists | Vasopressin | Calcitonin | Cosyntropin
+Treated with growth hormone: Noonan syndrome | Small for gestational age | Turner syndrome | Prader-Willi syndrome
+Treated with octreotide: Bleeding esophageal varices | Neuroendocrine tumor | Hepatorenal syndrome | Pancreatic fistula
+> Most of these children are not short of growth hormone. A dose above the normal level still speeds growth, but only while the growth plates are open. In Prader-Willi syndrome it also builds muscle and trims fat.
+~ O:pharmacology/28-2-insulin-and-non-insulin-injectable-diabetes-drugs O:pharmacology/28-3-oral-antidiabetic-drugs W:SGLT2_inhibitor W:Oxytocin_(medication) W:Leuprorelin W:Liraglutide M:D003366 W:Growth_hormone_therapy W:Noonan_syndrome W:Octreotide W:Carcinoid W:Pancreatic_fistula

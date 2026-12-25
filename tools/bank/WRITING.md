@@ -106,6 +106,10 @@ look for one that says it (grep) before you leave it out; if several fair answer
 Tiles at most 30 letters, better 22. No colon inside a group name. Plan red herrings: tiles that look as if they belong to another group, yet exactly one division
 into four groups works. Test every tile against all four groups before you keep it. All four groups come from the unit's field.
 
+A unit short of boards can also be filled from its Grand Rounds prompts: `python3 tools/bank/mix.py 16` puts four prompts and four answers of
+each together and writes `content/tetrads/<system>.mix.txt`. It leaves out what the bank knows to fit two groups, but only a reader notices the
+rest, so read every new board. `tools/bank/names.txt` holds short names for prompts that are too long to head a group.
+
 ### cascade: `content/cascade/<system>.txt`, steps to put in order
     @c_glycolysis | biochem | multi.biochem | H | Glucose to pyruvate
     ...5 to 8 steps, one per line, in the right order, at most 60 letters each

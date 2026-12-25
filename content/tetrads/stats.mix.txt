@@ -1,0 +1,207 @@
+@x_15e3d504 | path behav stats | stats.epi | H
+Cause of maternal death: Postpartum hemorrhage | Hypertension | Eclampsia | Pulmonary embolism
+Kind of accident that kills people: Drowning | Electrocution | Fall | Suffocation
+Measure of deaths in a population: Life expectancy | Standardized mortality ratio | Survival rate | Excess mortality
+Caught from contaminated water: Hepatitis A | Cholera | Typhoid fever | Shigellosis
+> Accidents are the top cause of death in Americans from age 1 to 44. In that group drug overdose leads, then car crashes; falls lead in people over 65, and drowning in toddlers. Early deaths like these cost the most years of potential life lost.
+~ W:Maternal_death W:Drowning W:Infant_mortality W:Medical_statistics M:D009026 O:population-health/13-2-types-of-infectious-disease-outbreaks O:microbiology/24-3-bacterial-infections-of-the-gastrointestinal-tract
+
+@x_7ec71a6b | behav micro stats | stats.epi | H
+Social determinant of health: Poverty | Education | Homelessness | Neighborhood
+Way that a germ spreads: Vector | Respiratory droplets | Fecal-oral route | Mother to child
+Leading cause of death of US adults: COVID-19 | Accidents | Heart disease | Cancer
+Number used to follow an outbreak: Incidence | Prevalence | Mortality rate | Case fatality rate
+> Heart disease and cancer lead overall. COVID-19 came third in 2021 and fell to fourth in 2022, behind accidents. Age changes the order: from 1 to 44 years, unintentional injuries come first.
+~ O:population-health/8-1-economic-stability W:Pathogen_transmission O:population-health/26-4-adult-health O:population-health/12-5-epidemiologic-measures
+
+@x_a939e89e | behav stats micro | stats.epi | H
+Social determinant of health: Housing | Employment | Socioeconomic status | Food insecurity
+Caught from contaminated water: Cryptosporidiosis | Giardiasis | Legionnaires' disease | Schistosomiasis
+Leading cause of death of US adults: Stroke | Diabetes | Kidney disease | Influenza and pneumonia
+Measure of deaths in a population: Infant mortality rate | Case fatality rate | Maternal mortality rate | Neonatal mortality rate
+> US Healthy People goals sort these into five groups: economic stability, education, health care, neighborhood and built environment, and social and community context.
+~ W:Social_determinants_of_health O:population-health/13-2-types-of-infectious-disease-outbreaks W:Helminthiasis W:Giardiasis O:population-health/26-4-adult-health O:population-health/12-5-epidemiologic-measures W:Infant_mortality
+
+@x_07596bcb | path micro behav | stats.epi | H
+Kind of accident that kills people: Poisoning | Fire | Choking | Plane crash
+Way that a germ spreads: Sexual contact | Ingestion | Contaminated surfaces | Kissing
+Number used to follow an outbreak: Attack rate | Herd immunity threshold | Infectious period | Doubling time
+Cause of maternal death: Cardiomyopathy | Preeclampsia | Amniotic fluid embolism | Placental abruption
+> R0 counts the new cases one patient causes when everyone is susceptible. Once enough people are immune, each case infects fewer than one other person and the outbreak fades.
+~ O:lifespan-development/7-1-physical-development-and-health-in-middle-childhood W:Choking N:C135833 O:microbiology/24-4-viral-infections-of-the-gastrointestinal-tract W:Basic_reproduction_number O:population-health/12-5-epidemiologic-measures W:Race_and_maternal_health_in_the_United_States W:Maternal_death
+
+@x_6e3fb628 | behav micro path | stats.epi | H
+Kind of accident that kills people: Drug overdose | Heat stroke | Alcohol poisoning | Hypothermia
+Social determinant of health: Transportation | Crime | Working conditions | Literacy
+Way that a germ spreads: Blood | Unwashed hands | During birth | Breast milk
+Caught from contaminated water: E. coli | Swimmer's ear | Hot tub folliculitis | Rotavirus
+> Accidents are the top cause of death in Americans from age 1 to 44. In that group drug overdose leads, then car crashes; falls lead in people over 65, and drowning in toddlers. Early deaths like these cost the most years of potential life lost.
+~ W:Catastrophic_injury O:population-health/4-3-health-in-america W:Alcohol_intoxication W:Social_determinants_of_health W:Pathogen_transmission O:microbiology/16-3-modes-of-disease-transmission O:population-health/13-2-types-of-infectious-disease-outbreaks W:Pseudomonas_aeruginosa
+
+@x_34ead62a | stats behav micro | stats.epi | H
+Social determinant of health: Neighborhood safety | Race | Gender | Discrimination
+Number used to follow an outbreak: Incubation period | Hospitalization rate | Secondary attack rate | Latent period
+Cause of maternal death: Suicide | Ruptured ectopic pregnancy | Heart disease | Uterine rupture
+Number that describes the center or the spread of a data set: Interquartile range | Median | Mode | Mean
+> One extreme value drags the mean and stretches the standard deviation and range; the median and interquartile range hardly move, so they suit skewed data. The standard error tells how precisely the mean is known, not how spread out the data are.
+~ O:population-health/8-1-economic-stability O:population-health/8-2-neighborhood-and-built-environment W:Latent_period_(epidemiology) O:population-health/12-5-epidemiologic-measures W:Pandemic_Severity_Assessment_Framework W:Maternal_mortality_in_the_United_States W:Ectopic_pregnancy W:Average_absolute_deviation
+
+@x_c0c7c0ed | stats gen pharm | stats.design | L
+Found in a meta-analysis: Odds ratio | Confidence interval | Publication bias | Forest plot
+Animal that scientists use in the lab: Mouse | Guinea pig | African clawed frog | Fruit fly
+Surrogate endpoint: Bone mineral density | Tumor size | Viral load | Blood pressure
+Method of qualitative research: Interviews | Grounded theory | Observation | Case study
+> In a forest plot each square is one study, sized by its weight, and the diamond is the pooled result; a diamond that touches the line of no effect is not significant. A lopsided funnel plot hints at publication bias.
+~ W:Forest_plot W:Funnel_plot W:Animal_testing W:Clinical_endpoint W:Stavudine W:Qualitative_research
+
+@x_1931cca7 | stats behav pharm | stats.design | H
+Bias that can distort a study: Hawthorne effect | Lead-time bias | Length-time bias | Publication bias
+Method of qualitative research: Thematic analysis | Field notes | Diary study | Coding
+Surrogate endpoint: CD4 count | LDL cholesterol | Proteinuria | Ejection fraction
+Study design: Crossover study | Case series | Case report | Twin study
+> Randomization, matching, restriction and stratified analysis deal with confounding. Lead time only looks like longer survival, so compare death rates instead.
+~ W:Lead_time_bias W:Demand_characteristics W:Grounded_theory W:Diary_studies W:Surrogate_endpoint W:Rosiglitazone W:Cardiac_Arrhythmia_Suppression_Trial W:IgA_nephropathy W:Clinical_study_design W:Adoption_study
+
+@x_193987b1 | stats gen | stats.design | H
+Found in a meta-analysis: Literature search | Heterogeneity | Funnel plot | Pooled estimate
+Bias that can distort a study: Confounding | Observer bias | Healthy worker effect | Sampling bias
+Animal that scientists use in the lab: Rat | Rhesus macaque | Rabbit | Zebrafish
+Way to find out whether genes play a part: Exome sequencing | Twin study | Family study | DNA sequencing
+> Randomization, matching, restriction and stratified analysis deal with confounding. Lead time only looks like longer survival, so compare death rates instead.
+~ W:Forest_plot W:Evidence-based_medicine W:Effect_size M:D015983 M:D015986 M:D015989 W:Demand_characteristics W:Animal_testing W:Twin_study W:Whole_genome_sequencing
+
+@x_c77cbc73 | stats behav gen | stats.design | H
+Method of qualitative research: Focus groups | Ethnography | Narrative inquiry | Content analysis
+Way to find out whether genes play a part: Adoption study | Linkage analysis | Knockout mouse | Genome-wide association study
+Bias that can distort a study: Recall bias | Measurement bias | Selection bias | Placebo effect
+Number used to follow an outbreak: Incubation period | Case fatality rate | Attack rate | Herd immunity threshold
+> Randomization, matching, restriction and stratified analysis deal with confounding. Lead time only looks like longer survival, so compare death rates instead.
+~ W:Qualitative_research W:Genome-wide_association_study W:Adoption_study W:International_Knockout_Mouse_Consortium W:Hawthorne_effect W:Clinical_study_design W:Verification_bias O:population-health/12-5-epidemiologic-measures W:Basic_reproduction_number W:Medical_statistics
+
+@x_d8651c23 | stats gen physio | stats.design | H
+Study design: Observational study | Retrospective cohort study | Superiority trial | Experimental study
+Found in a meta-analysis: Effect size | PubMed | Weighting | Line of no effect
+Animal that scientists use in the lab: Hamster | Monkey | Pig | Dog
+Blood test whose usual range differs by sex: Testosterone | Red blood cell count | Hemoglobin | Creatinine
+> Mixing the sexes makes one wide or two-humped curve, so labs print two ranges. Testosterone drives red cell production, and periods drain iron. A creatinine of 1.2 mg/dL may be normal in a muscular man and mean lost kidney function in a small woman.
+~ O:population-health/12-4-types-of-study-design W:Clinical_study_design N:C93228 W:Forest_plot W:Cochrane_Library W:Diagnostic_odds_ratio W:Animal_testing W:Hematocrit W:Creatinine
+
+@x_2d99ec56 | stats path behav | stats.assoc | H
+More likely in people who breathe polluted air: Preterm birth | Stroke | COPD | Low birth weight
+Bradford Hill criterion for causation: Consistency | Temporality | Biological plausibility | Specificity
+Measure that compares two groups: Number needed to treat | Odds ratio | Number needed to harm | Attributable risk
+Sets or enforces rules for research on people: Common Rule | HIPAA | Institutional review board | Food and Drug Administration
+> The worst particles are the smallest (PM2.5): they pass the nose and airways, reach the alveoli and set off inflammation that also harms vessels. Most deaths tied to dirty air come from heart disease and stroke, not from asthma.
+~ W:COVID-19 W:Motor_vehicle_emissions_and_pregnancy W:Bradford_Hill_criteria O:population-health/12-5-epidemiologic-measures W:Medical_statistics W:Office_for_Human_Research_Protections M:D020408
+
+@x_ba0ac95a | stats path | stats.assoc | H
+Number from a 2 × 2 table: Sensitivity | Attributable risk | Absolute risk reduction | Relative risk reduction
+Bradford Hill criterion for causation: Reversibility | Coherence | Consistency | Temporality
+More likely in people who breathe polluted air: Heart disease | Heart attack | Pneumonia | Bronchitis
+Study design: Ecological study | Systematic review | Clinical trial | Case report
+> Temporality is the one criterion a true cause cannot fail: exposure has to come first. A cross-sectional study, a single snapshot, cannot show that. Reversibility and ruling out other explanations are not among the original nine but appear in later lists.
+~ W:Risk_difference W:Sensitivity_and_specificity W:Bradford_Hill_criteria W:Myocardial_infarction O:nutrition/14-2-nutrition-and-chronic-pulmonary-illnesses W:Clinical_study_design W:N_of_1_trial
+
+@x_2b012518 | stats behav physio | stats.test | H
+Questionnaire or short test in psychiatry: GAD-7 | AUDIT | PHQ-9 | CAGE
+Can make a pulse oximeter misread: Dark skin | Shock | Methemoglobinemia | Movement
+Statistical test or model: Regression | ANOVA | Chi-square test | Paired t-test
+Can raise PSA without prostate cancer: Recent ejaculation | Prostatitis | Digital rectal exam | Urinary retention
+> Match the test to the data: two means call for a t-test, three or more means for ANOVA, and counts in categories for chi-square, or Fisher's exact test when the counts are small.
+~ W:List_of_diagnostic_classification_and_rating_scales_used_in_psychiatry W:Alcohol_Use_Disorders_Identification_Test N:C103501 W:Pulse_oximetry W:Photoplethysmogram W:Student's_t-test N:C53235 W:Prostate-specific_antigen W:Acute_prostatitis W:Prostate_biopsy
+
+@x_c01f6d32 | path stats micro | stats.test | H
+Bedside score or scale: CURB-65 | Ranson criteria | HAS-BLED | NYHA class
+Can turn a tuberculin skin test falsely negative: Recent TB infection | Immunosuppression | Anergy | Hodgkin lymphoma
+Questionnaire or short test in psychiatry: M-CHAT | PHQ-2 | Montreal Cognitive Assessment | Mini-Mental State Examination
+Can make hemoglobin A1c misstate the true average glucose: Blood loss | Anemia | Blood transfusion | G6PD deficiency
+> A screen should be quick and sensitive, so few people with the problem are missed. A positive result is not a diagnosis: it calls for a proper interview, just as a positive blood screen calls for a more specific test.
+~ W:CHA2DS2–VASc_score W:CURB-65 W:Ranson_criteria N:C66904 W:Mantoux_test W:Sarcoidosis W:List_of_diagnostic_classification_and_rating_scales_used_in_psychiatry N:C123386 W:Modified_Checklist_for_Autism_in_Toddlers W:Glycated_hemoglobin W:Dapsone
+
+@x_c71f3785 | path physio stats | stats.test | H
+Can make hemoglobin A1c misstate the true average glucose: Iron deficiency anemia | Hemolytic anemia | Folate deficiency | Ribavirin
+Statistical test or model: Pearson correlation | Linear regression | t-test | Kaplan-Meier analysis
+Cause of a falsely positive VDRL or RPR: Viral infection | Antiphospholipid syndrome | Rheumatic fever | Connective tissue disease
+Can make a pulse oximeter misread: Hypothermia | Nail polish | Carbon monoxide poisoning | Low blood pressure
+> Match the test to the data: two means call for a t-test, three or more means for ANOVA, and counts in categories for chi-square, or Fisher's exact test when the counts are small.
+~ W:Prediabetes W:Ribavirin W:Student's_t-test M:D053208 W:Venereal_Disease_Research_Laboratory_test W:Syphilis W:Pulse_oximetry W:Photoplethysmogram
+
+@x_cf0bb69f | stats physio | stats.infer | H
+Blood test whose usual range differs by sex: Hematocrit | Hemoglobin | Red blood cell count | Estradiol
+Type of graph or chart: ROC curve | Scatter plot | Box plot | Histogram
+Cuts bias or confounding in a study: Blinding | Crossover design | Randomization | Matching
+Greek letter that has a set job in statistics: Alpha | Chi | Delta | Kappa
+> Randomization tends to balance even the confounders nobody thought to measure. Matching, stratifying and regression handle only those you recorded. Blinding guards against placebo and observer effects once the groups are set.
+~ W:Complete_blood_count W:Testosterone W:Bar_chart M:D012372 W:Cohort_study W:Crossover_study W:Effect_size W:Inter-rater_reliability
+
+@x_3ee02708 | stats path immuno | stats.infer | H
+Type of graph or chart: Funnel plot | Forest plot | Nomogram | Dot plot
+Number that describes the center or the spread of a data set: Range | Mode | Standard deviation | Median
+Cancer more common in men: Esophageal cancer | Lung cancer | Oral cancer | Kidney cancer
+Autoimmune disease more common in women: Hashimoto thyroiditis | Myasthenia gravis | Sjögren syndrome | Multiple sclerosis
+> One extreme value drags the mean and stretches the standard deviation and range; the median and interquartile range hardly move, so they suit skewed data. The standard error tells how precisely the mean is known, not how spread out the data are.
+~ W:Forest_plot W:Scatter_plot M:D049451 W:Univariate_(statistics) W:Head_and_neck_cancer W:Bladder_cancer W:Esophageal_cancer W:Sjögren_syndrome W:Lupus W:Autoimmune_polyendocrine_syndrome_type_2
+
+@x_6629aa4e | path stats physio | stats.infer | H
+Greek letter that has a set job in statistics: Rho | Beta | Tau | Lambda
+Blood test whose usual range differs by sex: Testosterone | Creatinine | Uric acid | HDL cholesterol
+Cancer more common in men: Liver cancer | Skin cancer | Urothelial carcinoma | Stomach cancer
+Autoimmune disease more common in women: Systemic sclerosis | Graves disease | Rheumatoid arthritis | Systemic lupus erythematosus
+> Mixing the sexes makes one wide or two-humped curve, so labs print two ranges. Testosterone drives red cell production, and periods drain iron. A creatinine of 1.2 mg/dL may be normal in a muscular man and mean lost kidney function in a small woman.
+~ W:Spearman's_rank_correlation_coefficient O:introductory-statistics-2e/9-2-outcomes-and-the-type-i-and-type-ii-errors O:introductory-statistics-2e/4-6-poisson-distribution W:Hematocrit W:High-density_lipoprotein W:Hyperuricemia W:Creatinine W:Liver_cancer W:Bladder_cancer W:Melanoma W:Lupus W:Hashimoto's_thyroiditis
+
+@x_8a4b35a2 | behav stats pharm | stats.ethics | H
+Drug or drug class in US Schedule IV: Chlordiazepoxide | Diazepam | Tramadol | Alprazolam
+Research misconduct: Plagiarism | P-hacking | Ghostwriting | HARKing
+Sets or enforces rules for research on people: Belmont Report | Common Rule | Declaration of Helsinki | Food and Drug Administration
+Must be told in a research consent form: Alternatives | Procedures | Benefits | Whom to contact
+> The big three are fabrication (inventing data), falsification (altering or leaving out data) and plagiarism (using another person's work without credit). An honest mistake or a difference of opinion is not misconduct.
+~ W:Benzodiazepine O:pharmacology/1-3-drug-classifications-and-prototypes W:Medical_ghostwriter W:Data_dredging W:Replication_crisis W:Office_for_Human_Research_Protections W:Clinical_research_coordinator
+
+@x_b0bed060 | pharm behav | stats.ethics | H
+US Schedule I drug: DMT | Heroin | Mescaline | Psilocybin
+Drug pulled from the market over safety: Cerivastatin | Troglitazone | Valdecoxib | Thalidomide
+US Schedule II drug: Methadone | Amphetamine | Oxycodone | Methylphenidate
+Step on a new drug's path to the pharmacy: Fast track | Phase 2 trial | Orphan drug status | New drug application
+> Phase 3 trials enroll thousands, so harm that strikes one person in 10,000 shows up only in phase 4, after approval. Repeat offenders: long QT (terfenadine, cisapride), liver failure (troglitazone), valve disease (fenfluramine) and clots (rofecoxib).
+~ W:Controlled_Substances_Act W:Rofecoxib W:Thalidomide W:Troglitazone W:Cerivastatin W:Morphine W:Priority_review W:Orphan_drug
+
+@x_adf3e569 | pharm behav stats | stats.ethics | H
+US Schedule I drug: Peyote | LSD | Methaqualone | Flakka
+Must be told in a research consent form: Confidentiality | Participation is voluntary | Benefits | Procedures
+Drug or drug class in US Schedule IV: Oxazepam | Modafinil | Zaleplon | Phenobarbital
+US Schedule II drug: Hydrocodone | Hydromorphone | Meperidine | Tapentadol
+> Schedule I means no accepted medical use: heroin, LSD, MDMA. Formula matters as well: codeine with acetaminophen is Schedule III, diphenoxylate with atropine is Schedule V, and dronabinol is Schedule III as a capsule but Schedule II as a liquid.
+~ W:Controlled_Substances_Act W:Alpha-Pyrrolidinopentiophenone W:Clinical_research_coordinator W:Benzodiazepine W:Diazepam W:Modafinil W:Fentanyl
+
+@x_d2413ed0 | pharm behav stats | stats.ethics | H
+Drug pulled from the market over safety: Rofecoxib | Cisapride | Fenfluramine | Ranitidine
+Step on a new drug's path to the pharmacy: Accelerated approval | Animal testing | Postmarketing surveillance | Emergency use authorization
+Research misconduct: Gift authorship | Plagiarism | P-hacking | Ghostwriting
+Sets or enforces rules for research on people: HIPAA | Nuremberg Code | Good Clinical Practice | World Medical Association
+> Phase 3 trials enroll thousands, so harm that strikes one person in 10,000 shows up only in phase 4, after approval. Repeat offenders: long QT (terfenadine, cisapride), liver failure (troglitazone), valve disease (fenfluramine) and clots (rofecoxib).
+~ W:Rofecoxib W:Fenfluramine W:Cisapride W:Ranitidine W:Phases_of_clinical_research W:Accelerated_approval_(FDA) W:Expanded_access W:Medical_ghostwriter W:Data_dredging W:John_Ioannidis W:Council_for_International_Organizations_of_Medical_Sciences N:C142617 M:D020408
+
+@x_12482810 | pharm behav stats | stats.ethics | H
+US Schedule II drug: Cocaine | Fentanyl | Codeine | Methamphetamine
+Must be told in a research consent form: Alternatives | Participation is voluntary | Whom to contact | Procedures
+Research misconduct: HARKing | Gift authorship | Plagiarism | P-hacking
+Drug pulled from the market over safety: Phenylpropanolamine | Diethylstilbestrol | Terfenadine | Phenylbutazone
+> The big three are fabrication (inventing data), falsification (altering or leaving out data) and plagiarism (using another person's work without credit). An honest mistake or a difference of opinion is not misconduct.
+~ W:Oxycodone W:Clinical_research_coordinator W:Stimulus-triggered_acquisition_of_pluripotency W:Data_dredging W:Replication_crisis W:John_Ioannidis W:Terfenadine W:Phenylpropanolamine W:Diethylstilbestrol W:Hepatotoxicity
+
+@x_b994e4f3 | pharm behav stats | stats.ethics | H
+Drug or drug class in US Schedule IV: Lorazepam | Temazepam | Midazolam | Zolpidem
+US Schedule I drug: Heroin | MDMA | GHB | Bath salts
+Step on a new drug's path to the pharmacy: Randomized controlled trial | Priority review | Boxed warning | Phase 0 trial
+Research misconduct: Ghostwriting | Gift authorship | HARKing | Plagiarism
+> The big three are fabrication (inventing data), falsification (altering or leaving out data) and plagiarism (using another person's work without credit). An honest mistake or a difference of opinion is not misconduct.
+~ W:Benzodiazepine W:Mephedrone W:Phases_of_clinical_research W:Priority_review W:Boxed_warning W:Medical_ghostwriter W:Replication_crisis W:John_Ioannidis
+
+@x_e291aea2 | pharm behav | stats.ethics | H
+Step on a new drug's path to the pharmacy: FDA approval | Compassionate use | Toxicology testing | Drug discovery
+Sets or enforces rules for research on people: CIOMS guidelines | European Medicines Agency | Kefauver-Harris Amendment | Belmont Report
+US Schedule II drug: Morphine | Phencyclidine | Oxymorphone | Lisdexamfetamine
+Social determinant of health: Housing | Neighborhood | Transportation | Income
+> US Healthy People goals sort these into five groups: economic stability, education, health care, neighborhood and built environment, and social and community context.
+~ W:Orphan_drug W:Expanded_access W:Preclinical_development W:Belmont_Report W:Good_clinical_practice W:Thalidomide_scandal W:Ethics_committee W:Controlled_Substances_Act W:Social_determinants_of_health
