@@ -1,0 +1,203 @@
+@cx_endo_doc | path gen | endo.family | H | A missing adrenal enzyme gives a teenager high blood pressure
+Both gene copies for 17α-hydroxylase are faulty
+The adrenal cortex makes too little cortisol
+The pituitary releases more ACTH
+Deoxycorticosterone builds up in the adrenal cortex
+The kidneys hold on to sodium and water
+High blood pressure shuts off renin
+> Corticosterone, also in excess, stands in for cortisol, so there is no adrenal crisis. Sex steroids are missing as well, so puberty does not come.
+~ W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency W:Congenital_adrenal_hyperplasia W:Adrenocorticotropic_hormone W:11-Deoxycorticosterone
+
+@cx_endo_aps1 | immuno gen | endo.family | H | A thymus that fails to teach leads to cramping hands
+Both copies of the AIRE gene carry a mutation
+Thymic medullary cells stop showing tissue proteins
+Self-reactive T cells escape into the blood
+Immune attack destroys the parathyroid glands
+Parathyroid hormone runs low
+Blood calcium falls
+Nerves fire too easily and the hands go into spasm
+> Yeast infections and Addison disease complete the picture. The type 2 syndrome starts in adults and comes without the yeast infections.
+~ N:C129727 W:Autoimmune_polyendocrine_syndrome_type_1 W:Central_tolerance W:Autoimmune_regulator W:Hypoparathyroidism
+
+@cx_endo_pendred | gen path | endo.family endo.thyroid | H | A deaf child grows a goiter
+Both copies of the SLC26A4 gene are faulty
+Iodide cannot leave the thyroid cell for the colloid
+Less iodine is bound to thyroglobulin
+Thyroid hormone output drops
+The pituitary puts out more TSH
+The thyroid gland enlarges
+> The same transporter, pendrin, works in the inner ear, so the hearing loss comes from the ear and not from the thyroid.
+~ D:0060744 N:C121745 W:Pendrin O:anatomy-and-physiology-2e/17-4-the-thyroid-gland W:Thyroid_follicular_cell W:Thyroid_peroxidase W:Thyroid_hormones W:Thyroid-stimulating_hormone M:D013972 D:12176
+
+@cx_endo_men2family | path gen | endo.family | H | A gene test spares a child from thyroid cancer
+A parent is found to have medullary thyroid cancer
+The parent's DNA shows a germline RET mutation
+Testing shows that the healthy child carries it too
+Plasma metanephrines rule out a pheochromocytoma
+A surgeon removes the child's thyroid
+Levothyroxine replaces the missing hormone
+> The adrenal check comes before any operation, because surgery on a patient with a hidden pheochromocytoma can set off a hypertensive crisis.
+~ W:Medullary_thyroid_cancer W:Pheochromocytoma W:Levothyroxine
+
+@cx_endo_men1ulcer | path gen | endo.family | H | One lost protein ends in an ulcer far down the gut
+A child inherits one faulty copy of the MEN1 gene
+One cell of the pancreas loses the healthy copy too
+Cells without menin multiply into a tumor
+The tumor pours out gastrin
+Parietal cells flood the stomach with acid
+Ulcers open as far down as the jejunum
+> Menin is a tumor suppressor, so it takes two hits. An ulcer beyond the first part of the duodenum should bring a gastrinoma to mind.
+~ W:Multiple_endocrine_neoplasia_type_1 W:Loss_of_heterozygosity N:C3225 M:D015408 W:Gastrin W:Zollinger–Ellison_syndrome
+
+@cx_stats_oddsratio | stats | stats.assoc | H | Counting your way to an odds ratio
+Enroll people who have the disease
+Find similar people who do not have the disease
+Ask both groups about past exposure
+Fill the four cells of a two-by-two table
+Multiply the cells along each diagonal
+Divide one product by the other
+> The design starts from disease and looks back, so the investigator sets the number of cases. That is why it gives an odds ratio and no incidence.
+~ O:population-health/12-4-types-of-study-design O:population-health/12-5-epidemiologic-measures W:Odds_ratio W:Fisher's_exact_test
+
+@cx_stats_arpercent | stats | stats.assoc | H | How much lung cancer in smokers is due to smoking?
+Form one group that smokes and one that does not smoke
+Follow both groups and count the new cases
+Work out the incidence in each group
+Subtract the nonsmokers' incidence from the smokers'
+Divide that difference by the smokers' incidence
+Read off the share of cases due to smoking
+> The difference alone is the attributable risk. Divided by the risk in the exposed, it becomes a percent of their cases.
+~ W:Cohort_study O:population-health/12-5-epidemiologic-measures W:Attributable_fraction_among_the_exposed N:C15208
+
+@cx_stats_pearson | stats | stats.assoc | H | From paired measurements to a share of the variation
+Measure height and lung capacity in each person
+Draw one dot per person on a scatter plot
+See that the dots follow a straight line
+Calculate a correlation coefficient of 0.8
+Square it to get 0.64
+Say that height explains 64% of the variation
+> Look at the plot before the number: a clear curve can give a coefficient of zero. And even 0.8 does not prove that one thing causes the other.
+~ W:Scatter_plot O:introductory-statistics-2e/12-2-scatter-plots O:introductory-statistics-2e/12-3-the-regression-equation W:Pearson_correlation_coefficient W:Coefficient_of_determination
+
+@cx_pulm_chylo | path anat | pulm.chest | H | A torn lymph duct fills the chest with milky fluid
+A surgeon dissects in the mediastinum
+The thoracic duct is torn
+Lymph rich in fat leaks into the pleural space
+The growing effusion makes breathing hard
+A needle draws off milky fluid
+Triglycerides above 110 mg/dL settle the diagnosis
+A diet low in long-chain fatty acids lets the leak heal
+> Long-chain fatty acids are packed into chylomicrons and travel through the thoracic duct, so eating less of them slows the leak.
+~ W:Chylothorax O:anatomy-and-physiology-2e/21-1-anatomy-of-the-lymphatic-and-immune-systems W:Pleural_effusion N:C79546 W:Thoracentesis O:anatomy-and-physiology-2e/23-7-chemical-digestion-and-absorption-a-closer-look
+
+@cx_pulm_flail | path physio | pulm.chest | H | A car crash loosens part of the chest wall
+Several neighboring ribs each break in two places
+A segment of the rib cage comes loose
+The segment sinks in as the person breathes in
+The bruised lung beneath it expands poorly
+Blood flows past alveoli that hold too little air
+Oxygen in the arterial blood drops
+A ventilator pushes air in and steadies the wall
+> The bruise on the lung does more harm than the loose ribs. Positive pressure moves the segment together with the rest of the chest.
+~ M:D005409 W:Pulmonary_contusion W:Rib_fracture W:Pendelluft
+
+@cx_pulm_scoliosis | path physio | pulm.chest | H | A crooked spine strains the heart decades later
+The spine curves sideways as a child grows
+The rib cage becomes stiff and misshapen
+The lungs cannot expand, so breaths stay shallow
+Carbon dioxide rises and oxygen falls
+Low oxygen makes the pulmonary arterioles constrict
+Pressure in the pulmonary artery climbs
+The right ventricle enlarges and fails
+> The lungs themselves are healthy, so the alveolar-arterial gradient is near normal: this is hypoventilation from a stiff chest wall.
+~ W:Scoliosis W:Respiratory_failure W:Pulmonary_heart_disease W:Hypoxic_pulmonary_vasoconstriction D:8515
+
+@cx_gi_celiac | immuno path | gi.inflame gi.bowel | H | From a slice of bread to flat villi
+Digestion leaves a piece of gliadin intact
+Gliadin crosses the lining of the small bowel
+Tissue transglutaminase deamidates it
+HLA-DQ2 on a presenting cell binds it tightly
+CD4 T cells respond and release interferon gamma
+The villi flatten while the crypts deepen
+Iron is absorbed poorly and anemia sets in
+> Most people with HLA-DQ2 or DQ8 never get the disease. Without either molecule it is very unlikely.
+~ W:Gliadin W:Coeliac_disease W:Tissue_transglutaminase W:HLA-DQ W:Interferon_gamma N:C26714 W:Iron-deficiency_anemia
+
+@cx_gi_crohnfistula | path | gi.inflame | H | Crohn disease puts air in the urine
+Inflammation settles in the terminal ileum
+It spreads through all layers of the wall
+An abscess forms beside the inflamed bowel
+A tract opens between the bowel and the bladder
+Gas and stool show up in the urine
+> Ulcerative colitis stays in the mucosa and rarely makes tracts. Inflammation of the whole wall is what lets Crohn disease reach its neighbors.
+~ W:Crohn's_disease N:C2965 W:Vesicointestinal_fistula W:Pneumaturia
+
+@cx_gi_ucdysplasia | path | gi.inflame gi.tumor | H | Ulcerative colitis is stopped one step short of cancer
+Inflammation begins in the rectum
+It extends through the whole colon to the cecum
+Eight years of flares go by
+A colonoscopy takes random biopsies of the mucosa
+The pathologist finds dysplasia
+A surgeon removes the colon and rectum
+> The risk of cancer grows with the length of the disease and with how much of the colon is sick, so screening begins after eight years.
+~ W:Ulcerative_colitis N:C2952 D:8577
+
+@cx_ren_varicocele | path anat | renal.tumor | H | A kidney cancer shows itself in the scrotum
+A tumor grows in the cortex of the left kidney
+Tumor tissue pushes into the left renal vein
+The outlet of the left testicular vein is blocked
+Blood backs up in the pampiniform plexus
+The scrotum fills with veins like a bag of worms
+> On the right the testicular vein drains straight into the vena cava. The left one has to pass through the renal vein, so kidney cancer shows itself mostly on the left.
+~ W:Renal_cell_carcinoma W:Pampiniform_plexus W:Varicocele W:Testicular_vein
+
+@cx_ren_naphthyl | path biochem | renal.tumor | H | Work with dyes ends in bladder cancer
+A dye worker takes 2-naphthylamine into the body
+A liver enzyme gives it an N-hydroxy group
+The liver joins the product to glucuronic acid
+The kidneys pass it into the urine
+Acidic urine sets the reactive compound free
+It binds the DNA of the lining cells
+A tumor of the urothelium appears years later
+> The liver makes it both dangerous and soluble. The bladder pays the price, because acidic urine lets the carcinogen go again.
+~ W:Bladder_cancer W:Chlornaphazine
+
+@cx_ren_puv | path | renal.birth | H | Folds in a boy's urethra ruin his kidneys
+Mucosal folds fuse into a membrane in the urethra
+The bladder has to push against a blockage
+Muscle thickens the bladder wall
+Urine is forced back up both ureters
+The renal pelves widen under the pressure
+The damaged kidneys fail
+> Before birth the same blockage lowers the amniotic fluid, so the lungs stay small. Only boys have these valves.
+~ W:Posterior_urethral_valve M:D001748 N:C84467 W:Vesicoureteral_reflux W:Hydronephrosis
+
+@cx_ren_ascent | anat | renal.birth renal.normal | H | How a kidney finds its place in the embryo
+The mesonephric duct reaches the cloaca
+The ureteric bud sprouts from the duct
+The bud grows into the metanephric mesenchyme
+The mesenchyme gathers around the branching tips
+The trunk grows longer and the kidney leaves the pelvis
+It comes to rest beneath the adrenal gland
+> A kidney that does not climb stays in the pelvis. Two that have fused get caught under the inferior mesenteric artery.
+~ W:Kidney_development W:Horseshoe_kidney W:Pelvic_kidney W:Metanephrogenic_blastema W:Intermediate_mesoderm
+
+@cx_fem_obfistula | path | female.structure ob.labor | H | Days of labor without help leave a woman leaking urine
+The baby's head does not fit through the pelvis
+Labor stalls with the head pressed on the bladder
+Days of pressure cut off the blood flow to the tissue
+The tissue dies and leaves a hole
+Urine leaks from the vagina all day long
+Blue dye in the bladder stains a tampon
+> A cesarean in time prevents the injury. Where that is out of reach, days of labor remain the main cause.
+~ W:Obstetric_fistula W:Vesicovaginal_fistula W:Double_dye_test M:D052178
+
+@cx_fem_ureter | anat path | female.structure renal.normal | H | A clamp during hysterectomy makes a kidney swell
+The uterine artery bleeds during a hysterectomy
+The surgeon places a clamp without a clear view
+The clamp catches the ureter under the artery
+Urine can no longer reach the bladder
+The renal pelvis above the blockage swells
+The patient feels pain in her flank
+> Water under the bridge: the ureter runs below the uterine artery, about where the surgeon has to tie it.
+~ W:Hysterectomy W:Ureter M:D014517 W:Hydronephrosis
