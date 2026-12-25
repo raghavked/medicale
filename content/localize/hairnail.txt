@@ -1,0 +1,244 @@
+%map hairnail | Hair, nail and gland, from the root to the open | Starts at | Belongs to | What it is | Tissue
+%levels Sweat gland coil | Papilla of the hair | Bulb and matrix | Sheath around the root | Bulge and hair muscle | Oil gland | Sweat duct | Pore or nail fold | Nail bed | Hair shaft or nail plate | Skin between the hairs
+%site eccoil | Secretory coil {sweat gland coil, eccrine coil, secretory tubule, eccrine secretory coil} | 1 | Sweat gland | Normal part | Gland cells
+%site papil | Hair papilla {dermal papilla of the hair, papilla of the hair, follicular papilla} | 2 | Hair | Normal part | Connective tissue
+%site pattern | Pattern hair loss {androgenetic alopecia, androgenic alopecia, male pattern baldness, male pattern hair loss, female pattern hair loss} | 2 | Hair | Hair loss | Connective tissue
+%site matrix | Hair matrix {matrix of the hair bulb, matrix cells} | 3 | Hair | Normal part | Keratin cells
+%site areata | Alopecia areata {spot baldness} | 3 | Hair | Hair loss | Keratin cells
+%site anagen | Anagen effluvium {chemotherapy hair loss, chemotherapy-induced alopecia} | 3 | Hair | Hair loss | Keratin cells
+%site telogen | Telogen effluvium {stress hair shedding, postpartum hair loss} | 3 | Hair | Hair loss | Keratin cells
+%site pits | Nail pitting {nail pits, pitting, pitted nails, pitting of the nails} | 3 | Nail | Shape change | Keratin cells
+%site beau | Beau's lines {beau lines, beau line} | 3 | Nail | Shape change | Keratin cells
+%site pilomat | Pilomatricoma {pilomatrixoma, calcifying epithelioma of malherbe} | 3 | Hair | Tumor | Keratin cells
+%site irs | Inner root sheath {internal root sheath, irs} | 4 | Hair | Normal part | Keratin cells
+%site bulge | Bulge {hair follicle bulge, follicle bulge, bulge stem cells, hair follicle stem cells} | 5 | Hair | Normal part | Keratin cells
+%site arrect | Arrector pili muscle {arrector pili, hair erector muscle, arrector muscle} | 5 | Hair | Normal part | Contracting cells
+%site sebac | Sebaceous gland {sebaceous glands, oil gland} | 6 | Oil gland | Normal part | Gland cells
+%site sebca | Sebaceous carcinoma {sebaceous gland carcinoma, meibomian gland carcinoma, sebaceous cell carcinoma} | 6 | Oil gland | Tumor | Gland cells
+%site duct | Sweat duct {sweat gland duct, eccrine duct, duct of the sweat gland} | 7 | Sweat gland | Normal part | Gland cells
+%site miliaria | Miliaria {heat rash, prickly heat, sweat rash, miliaria rubra} | 7 | Sweat gland | Plug | Gland cells
+%site comedo | Comedo {comedone, blackhead, whitehead, comedones, acne plug} | 8 | Hair | Plug | Keratin cells
+%site hs | Hidradenitis suppurativa {acne inversa, hidradenitis} | 8 | Hair | Plug | Keratin cells
+%site hutch | Hutchinson nail sign {hutchinson sign, hutchinson's sign, hutchinson's nail sign} | 8 | Nail | Color change | Pigment cells
+%site club | Clubbing {digital clubbing, nail clubbing, clubbed fingers} | 9 | Nail | Shape change | Connective tissue
+%site glomus | Glomus tumor {glomangioma, glomus tumour} | 9 | Nail | Tumor | Contracting cells
+%site trich | Trichotillomania {hair-pulling disorder, hair pulling disorder, compulsive hair pulling} | 10 | Hair | Hair loss | Keratin cells
+%site koilo | Koilonychia {spoon nails, spoon nail, spoon-shaped nails} | 10 | Nail | Shape change | Keratin cells
+%site melasma | Melasma {chloasma, mask of pregnancy} | 11 | Skin | Color change | Pigment cells
+%site vitiligo | Vitiligo | 11 | Skin | Color change | Pigment cells
+
+@y_hairnail_eccoil | physio histo | skin.normal | H | eccoil
+A volunteer sits in a hot room, and his core temperature starts to rise.
+Sympathetic fibers fire, yet they release acetylcholine, not norepinephrine.
+Muscarinic receptors answer the signal, so an anticholinergic drug would leave his skin dry.
+A fluid as salty as plasma pours into the lumen.
+The tubule that makes it lies wound up deep in the dermis; salt is taken back only later on.
+> Sweat starts out isotonic in the coil. The nerves are sympathetic but cholinergic, which is why atropine gives hot, dry skin.
+~ W:Sweat_gland W:Eccrine_sweat_gland W:Perspiration W:Atropine
+
+@y_hairnail_papil | histo physio | skin.normal | H | papil
+A student follows a hair root down to its lowest end.
+One part there is not epithelium at all: it is connective tissue.
+It holds a loop of capillaries and nerve endings, and its cells hardly ever divide.
+The bulb of the hair wraps around it.
+At puberty, androgens act on receptors here, and fine body hair turns long and coarse.
+> The papilla feeds the root and passes on the hormone signal; the matrix around it does the dividing.
+~ W:Hair_follicle O:anatomy-and-physiology-2e/5-2-accessory-structures-of-the-skin W:Body_hair W:Vellus_hair
+
+@y_hairnail_pattern | path pharm | skin.gland | H | pattern
+A 34-year-old man feels well but dislikes his latest photographs.
+His hair is thinner above both temples and on the crown.
+Hair at the sides and back is as thick as ever, and the scalp has no scars.
+Dihydrotestosterone is making his scalp follicles smaller and smaller.
+A drug that inhibits 5-alpha-reductase slows the process.
+> 5-alpha-reductase in the papilla makes DHT. It shrinks follicles on the scalp but feeds growth on the face. Finasteride blocks the enzyme.
+~ W:Pattern_hair_loss W:Finasteride W:Hair_follicle
+
+@y_hairnail_matrix | histo | skin.normal | H | matrix
+A stain for dividing cells is put on a slice of healthy scalp.
+In growing hairs, the deepest part of the root lights up.
+These basal cells wrap around a small core of capillaries and connective tissue.
+Their daughters are pushed upward, fill with keratin and die.
+They give rise to the shaft and also to the inner lining around it.
+> Hair grows from the bottom: matrix cells divide in the bulb, and all that shows above the skin is dead keratin.
+~ O:anatomy-and-physiology-2e/5-2-accessory-structures-of-the-skin W:Hair_follicle
+
+@y_hairnail_anagen | path pharm | skin.gland | H | anagen
+A 47-year-old woman is being treated for breast cancer.
+Soon after the first round, nearly all of her scalp hair comes out within days.
+Her infusions contain doxorubicin and cyclophosphamide.
+The hairs are narrow at the base and snap off there; the scalp is not scarred.
+A biopsy shows that few follicles are resting; the growing hairs are the ones that fell.
+> Cytotoxic drugs stop mitosis in the matrix, so growing hairs soon break. Shedding after stress comes months later and shows club hairs.
+~ W:Anagen_effluvium W:Hair_loss W:Telogen_effluvium
+
+@y_hairnail_telogen | physio path | skin.gland | H | telogen
+A 29-year-old woman finds handfuls of hair in the shower drain.
+Her hair is thinner all over, with no bald patch, redness or scar.
+Under a lens, each shed hair ends in a small white ball.
+She had a healthy baby three months ago.
+Pregnancy kept her follicles growing; then a great many went to rest at the same time.
+> Childbirth, surgery or severe stress can send many follicles into the resting phase together. They shed club hairs two to three months later.
+~ W:Telogen_effluvium W:Hair_follicle W:Hair_loss N:C112200
+
+@y_hairnail_pits | path | skin.gland | H | pits
+A 44-year-old man says that his fingernails have looked rough for a year.
+He also has thick plaques with silvery scale on his elbows and knees.
+Lately, some of his finger joints swell and ache.
+His nails have many tiny dents, as if pricked with a pin.
+The root of the nail laid down faulty top layers, and bits of them were lost.
+> Small scattered dents point to psoriasis, above all with arthritis; alopecia areata can cause them too. The fault lies in the proximal matrix.
+~ W:Systemic_disease W:Psoriatic_onychodystrophy W:Psoriasis N:C78496
+
+@y_hairnail_beau | path | skin.gland | H | beau
+A 4-year-old boy is well now, but his mother is worried about his fingers.
+Six weeks ago he had days of high fever, a strawberry tongue and swollen hands.
+He was treated for Kawasaki disease.
+Now a deep groove runs from side to side across his nails.
+It marks a pause in cell division at the nail root, and it moves outward as the nail grows.
+> A severe illness halts the nail matrix for a while. The groove it leaves grows out with the nail, so its position dates the illness.
+~ W:Beau's_lines W:Kawasaki_disease
+
+@y_hairnail_pilomat | path | skin.tumor | L | pilomat
+A 9-year-old girl has a single lump on her cheek.
+It has grown slowly, and the skin over it looks normal.
+It is cut out, and the sections show islands of small, dark basaloid cells.
+These fade into pale ghost cells with only traces of a nucleus, with calcium and giant cells nearby.
+The cells carry a mutation in beta-catenin and copy those that build hair.
+> Ghost cells plus calcium in a child's skin lump: a benign tumor of hair matrix cells, driven by beta-catenin.
+~ W:Pilomatricoma N:C7368 N:C190279
+
+@y_hairnail_irs | histo | skin.normal | L | irs
+The fair hair of a 4-year-old girl has never grown long.
+It slides out without pain when someone gives it a light tug.
+The plucked hairs are in the growth phase, but they come out bare.
+They lack a thin coat with three parts: Henle's layer, Huxley's layer and a cuticle.
+That coat, stiffened by trichohyalin, should mold the growing hair and hold it in place.
+> Loose anagen syndrome: without a sound inner root sheath, growing hairs are not anchored. A healthy one shows as a clear gel on a plucked hair.
+~ W:Loose_anagen_syndrome W:Inner_root_sheath W:Trichohyalin W:Root_sheath_(hair) M:D058247 W:Hair_follicle
+
+@y_hairnail_bulge | histo physio | skin.normal | H | bulge
+A graze takes the top off the skin of a hairy forearm, and it heals well.
+The first new keratinocytes come up from the hair follicles, not from the epidermis.
+Their source is a small store of cells in the outer wall of the follicle.
+The same store can also supply new pigment cells.
+It sits at the point where the hair's smooth muscle is attached.
+> Stem cells in the bulge renew the hair and help to close wounds. When scarring disease destroys them, the hair loss is permanent.
+~ W:Hair_follicle W:Keratinocyte W:Melanocyte W:LGR5 W:Scarring_hair_loss
+
+@y_hairnail_arrect | anat physio | skin.normal | H | arrect
+A 40-year-old man has a pale, numb patch of skin, and its biopsy shows leprosy.
+When he is cold, the hairs in the patch stay flat, but those around it stand up.
+The part that fails is a tiny bundle of smooth muscle.
+Healthy ones are run by sympathetic nerves and cannot be moved at will.
+Each one ties the bulge of a follicle to the tissue just below the epidermis.
+> Shortening lifts the hair (goose bumps) and presses oil up to the surface. Leprosy can damage these muscles.
+~ W:Arrector_pili_muscle W:Goose_bumps W:Leprosy W:Hair_follicle
+
+@y_hairnail_sebac | histo physio | skin.normal | H | sebac
+A slide of facial skin shows a cluster of lobes, shaped like a berry.
+The cells are huge and pale, packed with vesicles of fat.
+Androgens raise the output, and estrogens lower it.
+Nothing leaves by exocytosis: whole cells burst and become the product.
+The product, rich in triglycerides, wax esters and squalene, runs into a hair follicle.
+> This is holocrine secretion: the cell dies to release sebum, and mitosis replaces it. Sweat glands keep their cells whole.
+~ W:Sebaceous_gland O:anatomy-and-physiology-2e/4-2-epithelial-tissue W:Sweat_gland
+
+@y_hairnail_sebca | path | skin.tumor | L | sebca
+A 68-year-old woman has a firm, yellow, painless lump in her upper eyelid.
+It has twice been treated as a chalazion, and it keeps growing.
+Seven years ago she had colon cancer, and her family carries an MSH2 mutation.
+A biopsy shows malignant cells with foamy cytoplasm.
+Their vacuoles hold fat that stains with oil red O.
+> A chalazion that keeps coming back needs a biopsy. With colon cancer and a mismatch repair defect, think of Muir-Torre syndrome.
+~ W:Sebaceous_carcinoma N:C40310 W:Muir–Torre_syndrome W:Chalazion
+
+@y_hairnail_duct | physio pharm | skin.normal | H | duct
+A volunteer rubs an aluminum salt into one armpit and then exercises.
+That side stays dry, although nerves and gland cells work as before.
+The salt has formed a solid plug inside a narrow tube.
+Normally the walls of this tube take back sodium through ENaC and chloride through CFTR.
+So fluid enters it as salty as plasma and leaves it dilute.
+> The duct reclaims salt, so sweat reaches the skin hypotonic. Antiperspirants simply block it.
+~ W:Sweat_gland W:Eccrine_sweat_gland O:anatomy-and-physiology-2e/5-2-accessory-structures-of-the-skin W:Epithelial_sodium_channel W:Sweat_test
+
+@y_hairnail_miliaria | path | skin.gland | H | miliaria
+A 5-month-old girl is fussy in the third week of a humid summer.
+She has tiny red bumps on her neck, chest and skin folds.
+They itch, but she has no fever, and the bumps are not centered on hairs.
+The skin there no longer gets wet in the heat.
+Fluid is dammed up behind blocked eccrine ducts and leaks into the epidermis.
+> A blocked eccrine duct leaks into the skin. The higher the block, the milder the rash: clear drops first, red itchy bumps when it is deeper.
+~ W:Miliaria D:1382
+
+@y_hairnail_comedo | path pharm | skin.gland | H | comedo
+A 13-year-old girl has many small bumps on her forehead and nose.
+They are neither red nor sore, and she has no pustules.
+Some have a black center, but scrubbing does not remove it.
+Each is a mass of keratin and oil stuck in the mouth of a hair follicle.
+Tretinoin helps because it makes the cells that line the follicle stick together less.
+> This plug is the first step of acne. Its black color is oxidation, not dirt. Retinoids keep new plugs from forming.
+~ W:Comedo W:Acne W:Tretinoin
+
+@y_hairnail_hs | path | skin.gland | H | hs
+A 31-year-old woman has had painful lumps in both armpits for six years.
+She smokes, and her body mass index is 36.
+New lumps also come up in her groin and under her breasts.
+They break open, drain pus and leave scars and sinus tracts.
+It was once blamed on apocrine glands; a blocked hair follicle is now held to start it.
+> Recurrent abscesses, sinus tracts and scars where skin rubs on skin: the follicle is blocked first, and the apocrine glands suffer with it.
+~ W:Hidradenitis_suppurativa W:Acne N:C128429 M:D017497
+
+@y_hairnail_hutch | path | skin.tumor | H | hutch
+A 62-year-old man noticed a dark stripe along his thumbnail a year ago.
+He recalls no injury, and the stripe does not grow out.
+It has become wider and darker.
+His doctor fears a melanoma under the nail because of one more finding.
+The brown color has now spread from the nail onto the skin at its base.
+> A dark band alone has many harmless causes. Pigment on the proximal nail fold is a warning of subungual melanoma, though not proof.
+~ W:Hutchinson's_sign W:Melanonychia W:Nail_disease N:C204887
+
+@y_hairnail_club | path | skin.gland | H | club
+A 63-year-old man has smoked for 45 years and is losing weight.
+He has coughed up blood twice this month.
+His fingertips have become wide and round.
+Soft tissue has built up beneath the nails, and the angle at their base is gone.
+When he puts two matching nails back to back, no diamond-shaped gap is left.
+> Chronic obstructive lung disease alone does not explain it: in a smoker, look for lung cancer. Cyanotic heart disease and cystic fibrosis cause it too.
+~ W:Nail_clubbing N:C85489 W:Lung_cancer
+
+@y_hairnail_glomus | path | skin.tumor | H | glomus
+A 38-year-old woman has had stabbing pain in one fingertip for two years.
+It is much worse when she puts her hand in cold water.
+A small bluish spot shows through the nail.
+The lump taken from under it is benign and made of altered smooth muscle cells.
+It arose from a small arteriovenous shunt that helps to control skin temperature.
+> Pain, cold and a blue spot under the nail point to this benign tumor. It is not a paraganglioma, which was once given the same name.
+~ W:Glomus_tumor M:D005918 W:Glomus_body D:2431
+
+@y_hairnail_trich | behav path | skin.gland | H | trich
+A 13-year-old girl has a thin area of odd shape on the crown of her head.
+The scalp is not red, scaly or scarred.
+Hairs in the area have many different lengths, and many are broken off with blunt ends.
+A gentle tug does not bring any out.
+She feels tension that eases for a moment each time she does it herself.
+> Broken hairs of unequal length mean outside force. If she also swallows them, a hair ball can block the gut.
+~ W:Trichotillomania N:C94336 M:D014256
+
+@y_hairnail_koilo | path nutr | skin.gland | H | koilo
+A 41-year-old woman is tired and short of breath on the stairs.
+Dry food sticks in her throat, and her tongue is smooth and red.
+A barium swallow shows a thin web in the upper esophagus.
+Her red cells are small and pale, and her iron stores are empty.
+Her fingernails are thin and have sunk in the middle, the opposite of clubbing.
+> Thin nails that curve inward suggest iron deficiency. With trouble swallowing and an esophageal web, it is Plummer-Vinson syndrome.
+~ W:Koilonychia W:Plummer–Vinson_syndrome W:Iron-deficiency_anemia
+
+@y_hairnail_melasma | path physio | skin.gland | H | melasma
+A 30-year-old woman wants to know why her face has changed over the summer.
+She has flat brown patches on both cheeks, her forehead and her upper lip.
+They do not itch, and they get darker after days at the beach.
+She is six months pregnant.
+She had the same patches years ago on birth control pills, and they faded when she stopped.
+> Hormones and sunlight together stimulate melanocytes in facial skin. It often fades after the birth or once the pill is stopped.
+~ W:Melasma N:C112824

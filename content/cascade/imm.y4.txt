@@ -1,0 +1,177 @@
+@cy4_mastsignal | immuno biochem | imm.react | L | Inside a mast cell, from allergen to histamine release
+Allergen pulls neighboring IgE receptors together
+Lyn adds phosphate to the receptors' ITAMs
+Syk docks and is activated
+The adaptor LAT becomes a platform for signaling enzymes
+Phospholipase C gamma splits PIP2
+The calcium level inside the cell rises
+Granules fuse with the plasma membrane
+> The path resembles a lymphocyte's response to antigen: a kinase, ITAMs, a second kinase, then phospholipase C. IP3 raises calcium and DAG turns on protein kinase C.
+~ W:Mast_cell W:Allergic_inflammation
+
+@cy4_alphagal | immuno | imm.react | H | A tick bite makes a hamburger dangerous
+A lone star tick bites a hiker
+Alpha-gal from the tick's saliva gets into the hiker's body
+B cells make IgE against this sugar
+The hiker eats red meat
+Several hours go by without symptoms
+Airways tighten and blood pressure drops
+> Alpha-gal is a sugar found in the meat of mammals other than primates. Most food allergies strike soon after the meal; this one takes 2 to 6 hours, so the link to the meal is easy to miss.
+~ W:Amblyomma_americanum D:0070659 O:microbiology/19-1-hypersensitivities W:Galactose
+
+@cy4_acutecellular | immuno path | imm.react | H | T cells turn on a new heart within the first months
+The donor heart is implanted into the recipient
+Donor dendritic cells migrate out of the graft
+Donor cells settle in the recipient's lymph nodes
+Recipient T cells recognize MHC molecules as foreign
+The activated T cells multiply
+Lymphocytes infiltrate the heart muscle
+Graft cells die by apoptosis
+> This is direct recognition: the recipient's T cells see intact donor MHC on donor cells. A biopsy shows how many lymphocytes have moved in.
+~ W:Transplant_rejection W:Alloimmunity O:microbiology/19-3-organ-transplantation-and-rejection W:Passenger_leukocyte W:Heart_transplantation
+
+@cy4_chronicheart | path immuno | imm.react | H | A transplanted heart fails years after surgery
+Alloantibodies and cytokines damage the coronary endothelium
+Smooth muscle cells migrate into the intima
+The intima thickens evenly all the way around
+The lumen narrows along the whole length of the artery
+Heart muscle receives too little blood
+Breathlessness appears, but no chest pain
+> The donor heart has lost its nerves, so ischemia is usually painless. Ordinary atherosclerosis is patchy; this disease thickens the wall evenly and reaches the small arteries too.
+~ W:Cardiac_allograft_vasculopathy W:Alloimmunity W:Transplant_rejection
+
+@cy4_dli | immuno | imm.react | H | The same brother donates twice to a patient with leukemia
+Chemotherapy wipes out the patient's own marrow
+The brother's blood stem cells are infused
+The leukemia relapses
+The brother's lymphocytes are infused
+Donor T cells recognize antigens on the malignant cells
+Cytotoxic T cells kill the malignant cells
+The leukemia goes into remission
+> This is the graft-versus-leukemia effect. The same T cells can also attack skin, gut and liver, which is graft-versus-host disease.
+~ W:Donor_lymphocyte_infusion W:Graft-versus-tumor_effect W:Hematopoietic_stem_cell_transplantation W:Graft-versus-host_disease
+
+@cy4_vancoflush | pharm immuno | imm.react | H | Vancomycin turns a patient's face and neck red
+Vancomycin is infused too fast
+The drug binds MRGPRX2 on mast cells in the skin
+The mast cells degranulate without any help from IgE
+Histamine dilates the vessels of the skin
+The face, neck and upper trunk become red
+An antihistamine calms the symptoms
+The drug is infused again, now over at least an hour
+> No earlier exposure is needed because no antibody takes part. A slow infusion makes the flush less likely.
+~ W:Vancomycin W:MRGPRX2 N:C112202 W:Histamine
+
+@cy4_abacavir | immuno pharm | imm.react | H | An HIV drug makes the body's own peptides look foreign
+A person who carries HLA-B*57:01 takes abacavir
+The drug lodges in the peptide groove of the HLA molecule
+Self peptides that never fit before now bind
+The new complexes are displayed on the cell surface
+T cells react as if to a foreign antigen
+Fever, rash and vomiting begin
+> This is a type IV reaction. A test for HLA-B*57:01 comes before the first dose, and carriers should not get the drug.
+~ W:Abacavir W:HLA-B57 W:P-i_mechanism W:Drug_rash_with_eosinophilia_and_systemic_symptoms
+
+@cy4_penicillinrbc | immuno path pharm | imm.react | H | High-dose penicillin causes anemia
+Penicillin attaches to proteins on the red cell membrane
+B cells make IgG against the drug-protein combination
+The IgG binds to the red cells
+Macrophages in the spleen grab the exposed Fc regions
+Portions of the red cell membrane are picked off
+The red cells become spherocytes
+Rigid cells are trapped and destroyed in the red pulp
+> Penicillin is a hapten here: too small to provoke antibodies until it sits on a protein. This is type II hypersensitivity, and the direct Coombs test is positive.
+~ W:Drug-induced_autoimmune_hemolytic_anemia W:Warm_antibody_autoimmune_hemolytic_anemia W:Hapten O:microbiology/19-1-hypersensitivities
+
+@cy4_birchapple | immuno | imm.react | L | Hay fever makes a raw apple itch
+Birch pollen enters the airways
+B cells make IgE against a pollen protein
+Mast cells pick up the IgE
+The patient bites into a raw apple
+The IgE cross-reacts with a protein in the fruit
+Lips and mouth itch within minutes
+The reaction stops once stomach acid breaks down the protein
+> This is oral allergy syndrome, a cross-reaction. Cooking changes the fruit's heat-sensitive protein, so apple pie is often tolerated.
+~ W:Oral_allergy_syndrome W:Allergic_inflammation O:microbiology/19-1-hypersensitivities
+
+@cy4_crossmatch | immuno | imm.react | H | A lab test rules out a kidney donor
+Patient and donor are typed for HLA
+The patient's serum is mixed with the donor's lymphocytes
+Antibodies bind HLA on the lymphocytes
+Rabbit complement is added
+Membrane attack complexes punch holes in the cells
+Dye leaks into the dead cells and marks them
+The donor is judged not suitable for this patient
+> The crossmatch looks for antibodies that already exist against the donor. They would cause hyperacute rejection.
+~ W:Complement-dependent_cytotoxicity W:Donor-specific_antibody W:Transplant_rejection
+
+@cy4_clock | immuno | imm.react | H | Immune reactions, from quickest to slowest to appear
+Hives from histamine that mast cells had stored
+Late-phase wheezing from recruited eosinophils
+Firm swelling where tuberculin was injected
+Serum sickness after a horse antiserum
+Chronic graft-versus-host disease after a marrow transplant
+> Typical times: minutes, 4 to 12 hours, 48 to 72 hours, 5 to 10 days, and 90 to 600 days.
+~ W:Allergic_inflammation O:microbiology/19-1-hypersensitivities W:Mantoux_test W:Serum_sickness W:Graft-versus-host_disease
+
+@cy4_sirolimus | pharm immuno | imm.drugs | H | Sirolimus keeps T cells from multiplying
+Sirolimus binds FKBP12 inside the T cell
+The drug-protein pair blocks mTOR
+S6 kinase 1 and 4E-BP1 lose their phosphate groups
+Cyclin D1 falls
+The cell is held at the border of G1 and S phase
+Few T cells are available to attack the graft
+> Tacrolimus also binds FKBP12, but that pair blocks calcineurin and stops the making of IL-2. Sirolimus lets IL-2 be made and blocks the T cell's response to it.
+~ N:C1212 W:Sirolimus W:MTOR_inhibitors W:Immunosuppressive_drug W:Tacrolimus
+
+@cy4_eculizumab | pharm immuno micro | imm.drugs | H | Eculizumab protects red cells but leaves a gap in defense
+A person with PNH receives eculizumab
+The antibody binds C5
+C5 convertase can no longer make C5b
+Meningococci invade the bloodstream
+No membrane attack complex forms on the bacteria
+The surviving bacteria multiply and cause sepsis
+> Lack of C5 to C9, inherited or caused by this drug, invites Neisseria. That is why the meningococcal vaccine is given at least two weeks before the first dose.
+~ W:Eculizumab N:C48386 W:Complement_system W:Complement_deficiency W:Paroxysmal_nocturnal_hemoglobinuria W:Meningococcal_disease
+
+@cy4_tetanusshot | immuno micro | imm.drugs | H | How a deadly nerve poison becomes a vaccine
+Toxin is isolated from Clostridium tetani
+Formaldehyde takes away its power to harm
+The toxoid is adsorbed onto an aluminum salt
+The vaccine is injected into an infant
+Plasma cells make antitoxin antibodies
+Years later, a dirty nail carries spores into a wound
+The spores germinate and release toxin
+Antibodies neutralize the toxin
+> The vaccine teaches the body to neutralize the toxin, not to kill the bacterium. Having had tetanus usually does not protect, because so little toxin causes it.
+~ N:C2660 W:Toxoid W:Artificial_induction_of_immunity W:Tetanus_vaccine W:Tetanus O:microbiology/18-5-vaccines W:Tetanospasmin
+
+@cy4_ptld | path immuno micro | imm.drugs | H | Tacrolimus lets an old virus cause a tumor
+Epstein-Barr virus becomes latent in B cells
+The patient receives a kidney transplant and tacrolimus
+T cells stop policing the infected cells
+Many clones of infected B cells multiply
+Mutations make one clone malignant
+The malignant clone outgrows the rest as a lymphoma
+> Post-transplant lymphoproliferative disorder runs from a mononucleosis-like illness to lymphoma. Antibodies that wipe out T cells raise the risk further.
+~ W:Post-transplant_lymphoproliferative_disorder N:C4727 N:C27696 W:Tacrolimus W:Anti-thymocyte_globulin
+
+@cy4_belatacept | pharm immuno | imm.drugs | L | Belatacept leaves T cells with half a message
+Belatacept covers CD80 and CD86 on a dendritic cell
+The dendritic cell shows graft antigen to a T cell
+CD28 on the T cell finds no partner
+The T cell becomes anergic
+The kidney graft escapes a T-cell attack
+> A T cell needs two signals: antigen on MHC, and B7 binding to CD28. Belatacept is CTLA-4 joined to an antibody's Fc part, so it occupies B7 (CD80 and CD86).
+~ W:Belatacept W:Abatacept W:Co-stimulation
+
+@cy4_flueggs | immuno micro | imm.drugs | L | Making a flu shot for the coming winter
+Experts choose the strains for next winter
+Each strain is injected into its own batch of hens' eggs
+The eggs are kept warm for 48 hours
+Fluid rich in virus is drawn from the eggs
+The virus is killed
+Viral antigen is purified and put into vials
+The shot is injected into a muscle
+> The strains are chosen again each year because influenza keeps changing. The flu shot holds killed virus or its parts; the nasal spray holds live attenuated virus.
+~ W:Influenza_vaccine W:Live_attenuated_influenza_vaccine N:C178427

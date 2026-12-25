@@ -1,0 +1,402 @@
+@ HLA-A3
+1 It is a class I antigen of the major histocompatibility complex ~W:MHC_class_I M:D015791
+2 All nucleated cells can carry it ~W:MHC_class_I
+2 Its second chain is beta-2 microglobulin ~W:MHC_class_I W:HLA-A3
+2 It shows peptides to CD8 T cells ~W:MHC_class_I
+2 It is more common in Europe ~W:HLA-A3
+4 The HFE gene lies close to its locus ~W:HLA-A3 W:Hereditary_haemochromatosis
+5 It is linked to hereditary hemochromatosis ~W:Hereditary_haemochromatosis W:HLA-A3
+! HLA-B27, HLA-B57, HLA-DR3, HLA-DR4, HLA-DQ2
+> The gene for hemochromatosis sits next door on chromosome 6, so the two are inherited together. ~W:HLA-A3 W:Hereditary_haemochromatosis
+
+@ HLA-B8
+1 It is a class I antigen of the major histocompatibility complex ~W:HLA_A1-B8_haplotype W:MHC_class_I
+2 All nucleated cells can carry it ~W:MHC_class_I
+2 Its second chain is beta-2 microglobulin ~W:MHC_class_I
+2 It is common in people from Northern and Western Europe ~W:HLA_A1-B8_haplotype
+3 It is mostly inherited together with DR3 and DQ2 ~W:HLA_A1-B8-DR3-DQ2 W:HLA_A1-B8_haplotype
+4 It was found associated with autoimmune hepatitis and celiac disease ~W:HLA_A1-B8_haplotype
+5 It is associated with myasthenia gravis ~W:HLA_A1-B8_haplotype W:HLA_A1-B8-DR3-DQ2
+! HLA-B27, HLA-B57, HLA-A3, HLA-C, HLA-DR4
+> It travels with DR3 and DQ2 on one long haplotype, so many autoimmune diseases are linked to all of them. ~W:HLA_A1-B8_haplotype W:HLA_A1-B8-DR3-DQ2
+
+@ HLA-B57
+1 It is a class I molecule of the major histocompatibility complex ~W:MHC_class_I
+2 All nucleated cells can carry it ~W:MHC_class_I
+2 It presents peptides to T cells ~W:HLA-B57 W:MHC_class_I
+2 Its second chain is beta-2 microglobulin ~W:MHC_class_I
+3 It is involved in drug-induced inflammation of the skin ~W:HLA-B57
+4 People at risk are screened for it before an antiretroviral drug is given ~W:HLA-B57
+4 The drug reaction it allows is a type IV hypersensitivity ~W:HLA-B57
+5 Abacavir binds in its antigen-binding cleft ~W:HLA-B57
+! HLA-B27, HLA-A3, HLA-DR3, HLA-DR4, HLA-DQ2
+> Screen for it before abacavir therapy. The drug binds in its cleft and lets new, non-self antigens be presented to T cells. ~W:HLA-B57
+
+@ HLA-C
+1 It is a class I molecule of the major histocompatibility complex ~W:HLA-C
+2 It is expressed in nearly all cells ~W:HLA-C
+2 It presents small peptides to the immune system ~W:HLA-C
+2 Its second chain is beta-2 microglobulin ~W:HLA-C
+2 Its gene lies on chromosome 6 ~W:HLA-C
+4 Its serotype Cw1 goes with multinodular goiter ~W:HLA-C N:C126118
+5 Its serotype Cw6 goes with psoriasis ~N:C126118 W:Psoriasis
+! HLA-B27, HLA-A3, HLA-B57, HLA-DR4, HLA-DQ2
+> Of the genes in the main psoriasis locus, PSORS1, this one has the strongest known link through its variant Cw6. ~W:Psoriasis N:C126118
+
+@ HLA-DR2
+1 It is a class II molecule of the major histocompatibility complex ~W:HLA-DR
+2 Antigen-presenting cells carry it ~W:MHC_class_II
+2 It presents peptides to helper T cells ~W:HLA-DR
+2 It is associated with systemic lupus erythematosus ~W:HLA-DR2
+3 It covers two serotypes, 15 and 16 ~W:HLA-DR2
+4 It is associated with Goodpasture syndrome ~W:HLA-DR2
+5 It is associated with multiple sclerosis ~W:HLA-DR2
+5 It is associated with narcolepsy ~W:HLA-DR2
+! HLA-B27, HLA-DR3, HLA-DQ2, HLA-DR5, HLA-A3
+> Multiple sclerosis, Goodpasture syndrome, narcolepsy and lupus share this marker. ~W:HLA-DR2
+
+@ HLA-DR5
+1 It is a class II molecule of the major histocompatibility complex ~W:HLA-DR
+2 Antigen-presenting cells carry it ~W:MHC_class_II
+2 It presents peptides to helper T cells ~W:HLA-DR
+2 Its genes lie on chromosome 6 ~W:HLA-DR
+3 It covers two serotypes, 11 and 12 ~W:HLA-DR5
+3 It is associated with Kaposi sarcoma in AIDS ~W:HLA-DR5
+4 It is associated with pernicious anemia ~W:HLA-DR5
+5 It is associated with Hashimoto thyroiditis ~W:HLA-DR5 W:Hashimoto's_thyroiditis
+! HLA-B27, HLA-DR2, HLA-DQ2, HLA-B57, HLA-A3
+> Two autoimmune diseases that often occur together, Hashimoto thyroiditis and pernicious anemia, share this marker. ~W:HLA-DR5
+
+@ T-dependent antigen
+1 It makes B cells produce antibodies ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+2 It is a protein ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+2 B cells take it in, process it and present it ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+2 MHC II molecules present its epitopes ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+3 The response to it is the stronger of the two kinds ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+4 It leads to memory B cells ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+4 It allows class switching from IgM to IgG, IgA or IgE ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+5 B cells respond to it only with the help of TH2 cells ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+5 A conjugate vaccine makes one out of a weak polysaccharide ~W:Conjugate_vaccine O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+! T-independent antigen, Hapten, Adjuvant, Endotoxin, Lipid A
+> Protein, helper T cell, memory: this is why toxoid and conjugate vaccines protect for so long. ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity W:Conjugate_vaccine
+
+@ T-independent antigen
+1 It makes B cells produce antibodies ~W:T_independent_antigen_(TI) M:D000955
+2 It is usually not a protein ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity W:T_independent_antigen_(TI)
+2 The antibody released against it is commonly IgM of low affinity ~W:T_independent_antigen_(TI)
+2 The response to it is short-lived ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+3 Children under 5 respond poorly to it ~W:T_independent_antigen_(TI)
+4 It leaves no memory B cells behind ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+4 Its repeated epitopes cross-link the receptors of a B cell ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+5 The polysaccharide capsule of a bacterium is one ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+5 It activates B cells without helper T cells ~W:T_independent_antigen_(TI) O:microbiology/18-4-b-lymphocytes-and-humoral-immunity
+! T-dependent antigen, Superantigen, Hapten, Adjuvant, Exotoxin
+> A capsule alone gives a short IgM response without memory. Joined to a protein, it gives a lasting one. ~O:microbiology/18-4-b-lymphocytes-and-humoral-immunity W:Conjugate_vaccine
+
+@ M cell
+1 It is an epithelial cell of the gut ~W:Microfold_cell
+2 It takes up antigen from the lumen ~W:Microfold_cell
+2 It is far less abundant than the enterocyte ~W:Microfold_cell
+2 Polio and reovirus use it to spread ~W:Microfold_cell
+2 RANKL is the critical signal for its differentiation ~W:Microfold_cell
+3 Its microvilli are short and irregular or missing ~W:Microfold_cell
+4 It hands antigens to dendritic cells and lymphocytes below it ~W:Microfold_cell
+4 Shigella and Salmonella use it to get through the epithelium ~W:Microfold_cell
+5 It covers the Peyer patches of the small intestine ~W:Microfold_cell
+! Goblet cell, Paneth cell, Enterocyte, Enterochromaffin cell, G cell
+> It samples the gut contents for the lymphoid tissue beneath it, and Shigella takes the same way in. ~W:Microfold_cell
+
+@ CD40
+1 It is a receptor on the surface of immune cells ~W:CD40 M:D019013
+2 B cells, macrophages and dendritic cells carry it ~W:CD40
+2 It activates antigen-presenting cells ~W:CD40
+2 Its gene lies on chromosome 20 ~W:CD40
+3 It belongs to the tumor necrosis factor receptor superfamily ~M:D019013
+3 It helps to generate memory B cells in germinal centers ~M:D019013
+4 CD154 on activated helper T cells binds to it ~W:CD40
+4 Its gene defect is inherited in an autosomal recessive way ~W:CD40
+5 Mutations of its gene cause type 3 hyper-IgM syndrome ~M:D019013 W:CD40
+! CD28, CD4, CD8, CD3, CD25
+> The common hyper-IgM syndrome is X-linked and lacks the ligand on T cells; the rare recessive form lacks this receptor on B cells. ~W:CD40 M:D019013
+
+@ Properdin
+1 It is a plasma protein of the complement system ~W:Properdin
+2 It binds to bacterial cell walls ~W:Properdin
+2 White blood cells make it, not the liver ~W:Properdin
+2 It promotes the formation of the membrane attack complex ~M:D011414
+3 Factor H is its opponent ~W:Properdin
+3 Its deficiency is inherited in an X-linked recessive way ~H:OMIM:312060
+4 Without it, people are highly susceptible to infections ~M:D011414
+5 It stabilizes the C3 convertase of the alternative pathway ~M:D011414 W:Properdin N:C118199
+! C5a, C1 inhibitor, CD55, Mannose-binding lectin, C-reactive protein
+> Two regulators of the alternative pathway pull in opposite directions: this one holds C3bBb together, factor H breaks it up. ~W:Properdin
+
+@ JAK3
+1 It passes on the signal of cytokines inside the cell ~W:Janus_kinase_3 M:D053616
+2 It is an enzyme of the cytosol that phosphorylates tyrosine ~W:Janus_kinase_3
+2 Tofacitinib inhibits it ~W:Janus_kinase_3
+2 Mutations that activate it lead to blood cancers ~W:Janus_kinase_3
+3 It is expressed mostly in hematopoietic cells ~M:D053616
+4 It serves the receptors that use the common gamma chain ~W:Janus_kinase_3 M:D053616
+5 Its loss causes an autosomal form of severe combined immunodeficiency ~W:Janus_kinase_3
+! JAK2, BCR-ABL, CD40 ligand, Calcineurin, mTOR
+> Severe combined immunodeficiency without X-linkage: the gamma chain is there, but the enzyme behind it is missing. ~W:Janus_kinase_3
+
+@ BCL6
+1 It is a transcription factor ~W:BCL6
+2 It represses the genes it binds ~W:BCL6 W:Diffuse_large_B-cell_lymphoma
+2 It has zinc fingers ~W:BCL6 M:D051560
+2 It is a marker stained for in lymphoma ~W:Diffuse_large_B-cell_lymphoma
+3 It drives the proliferation of T follicular helper cells ~W:BCL6
+4 Without it no germinal centers form ~W:BCL6
+5 Its mutation can lead to diffuse large B-cell lymphoma ~W:BCL6 W:Diffuse_large_B-cell_lymphoma M:D051560
+! BCL-2, c-Myc, Cyclin D1, p53, JAK2
+> Germinal center B cells need it, and lymphomas that come from them often still make it. ~W:BCL6 W:Diffuse_large_B-cell_lymphoma
+
+@ Russell bodies
+1 They are inclusions inside a cell ~W:Russell_bodies
+2 They are eosinophilic, homogeneous globules ~W:Russell_bodies
+2 The PAS stain is positive ~W:Russell_bodies
+2 They vary in size ~W:Russell_bodies
+3 They push the nucleus to the edge of the cell ~W:Russell_bodies
+4 They fill plasma cells ~W:Russell_bodies
+5 They consist of immunoglobulin that was not secreted ~W:Russell_bodies
+! Auer rod, Mallory bodies, Howell-Jolly body, Councilman bodies, Negri bodies
+> Excess immunoglobulin that the plasma cell has not secreted builds up in its distended endoplasmic reticulum. ~W:Russell_bodies
+
+@ Donovan bodies
+1 They are found inside the cells of a tissue sample ~W:Granuloma_inguinale M:D006100
+2 Wright stain colors them deep purple ~W:Granuloma_inguinale
+2 They are seen in the cytoplasm of mononuclear phagocytes ~W:Granuloma_inguinale
+2 They are oval or shaped like rods ~W:Granuloma_inguinale
+3 The ulcer they come from is painless and bleeds on contact ~W:Granuloma_inguinale
+4 They are encapsulated gram-negative bacteria ~W:Granuloma_inguinale
+5 They prove granuloma inguinale ~M:D006100 W:Granuloma_inguinale
+! Negri bodies, Councilman bodies, Russell bodies, Koilocyte, Multinucleated giant cell
+> A painless, beefy genital ulcer and rods inside macrophages: granuloma inguinale. ~W:Granuloma_inguinale M:D006100
+
+@ Warthin-Finkeldey cells
+1 They are giant cells with many nuclei ~W:Warthin–Finkeldey_cell
+2 They are found in hyperplastic lymph nodes ~W:Warthin–Finkeldey_cell
+2 Their origin is uncertain ~W:Warthin–Finkeldey_cell
+2 They also occur in people infected with HIV ~W:Warthin–Finkeldey_cell
+3 They also occur in Kimura disease ~W:Warthin–Finkeldey_cell
+3 Their nuclei form a cluster like grapes ~W:Warthin–Finkeldey_cell
+4 They stain for CD21, like follicular dendritic cells ~W:Warthin–Finkeldey_cell
+5 They appear early in the course of measles ~W:Warthin–Finkeldey_cell
+! Reed-Sternberg cell, Multinucleated giant cell, Foam cell, Smudge cell, Osteoclast
+> A lymph node in early measles holds giant cells whose nuclei look like a bunch of grapes. ~W:Warthin–Finkeldey_cell
+
+@ Fever of unknown origin
+1 Its cause is not apparent or not yet determined ~N:C34608 M:D005335
+2 Infection is its leading cause worldwide ~W:Fever_of_unknown_origin
+2 A medication can cause it, and the patient recovers after discontinuing it ~W:Fever_of_unknown_origin
+2 Lymphoma is the most common of the tumors behind it ~W:Fever_of_unknown_origin
+3 Extrapulmonary tuberculosis is its most frequent cause ~W:Fever_of_unknown_origin
+4 It has gone on without a diagnosis for at least 3 weeks ~W:Fever_of_unknown_origin
+5 The temperature exceeds 38.3 °C on several occasions ~W:Fever_of_unknown_origin
+! Heat stroke, Malignant hyperthermia, Serotonin syndrome, Sepsis, Neuroleptic malignant syndrome
+> Three groups lie behind most cases: infection, cancer such as lymphoma, and connective tissue disease. ~W:Fever_of_unknown_origin
+
+@ Pappenheimer bodies
+1 They are found inside red blood cells ~W:Pappenheimer_bodies
+2 They lie at the periphery of the cell ~W:Pappenheimer_bodies
+2 They are dense, blue-purple granules on a routine blood stain ~W:Pappenheimer_bodies
+2 They are seen in lead poisoning and hemolytic anemia ~W:Pappenheimer_bodies
+2 They were first described after splenectomy ~W:Pappenheimer_bodies
+3 They can falsify an automated platelet count ~W:Pappenheimer_bodies
+4 Prussian blue stain confirms them ~W:Pappenheimer_bodies
+5 They contain iron, unlike basophilic stippling ~W:Pappenheimer_bodies
+! Howell-Jolly body, Heinz body, Basophilic stippling, Auer rod, Schistocyte
+> Blue granules in a red cell: Prussian blue confirms the iron in these, but basophilic stippling contains none. ~W:Pappenheimer_bodies
+
+@ Elliptocyte
+1 It is a red blood cell of abnormal shape ~W:Elliptocyte
+2 Up to 1 percent of them on a smear is normal ~W:Elliptocyte
+2 Thalassemia and myelofibrosis raise its number ~W:Elliptocyte
+2 Iron deficiency raises its number ~W:Elliptocyte
+2 Its central pallor is normal ~W:Elliptocyte
+3 Its ends are blunt, not sharp ~W:Elliptocyte
+4 It is long, like a cigar, or oval ~W:Elliptocyte
+5 It can result from a mutation of spectrin ~W:Hereditary_elliptocytosis
+! Schistocyte, Dacrocyte, Acanthocyte, Target cell, Echinocyte
+> Sickle cells have sharp ends; these long cells have blunt ones. ~W:Elliptocyte
+
+@ Macro-ovalocyte
+1 It is an enlarged red blood cell ~W:Macroovalocyte
+2 Healthy blood does not contain it ~W:Macroovalocyte
+2 It is characteristic but does not prove the disease ~W:Macroovalocyte
+2 Other misshapen red cells are often present ~W:Macroovalocyte
+3 It is shaped like an egg ~W:Macroovalocyte
+4 Together with hypersegmented granulocytes it is essentially diagnostic ~W:Macroovalocyte
+5 It is mostly due to vitamin B-12 or folate deficiency ~W:Macroovalocyte
+! Spherocyte, Schistocyte, Target cell, Dacrocyte, Acanthocyte
+> Big egg-shaped red cells and neutrophils with many lobes: megaloblastic anemia. ~W:Macroovalocyte W:Megaloblastic_anemia
+
+@ Stomatocyte
+1 It is a red blood cell of abnormal shape ~W:Hereditary_stomatocytosis
+2 Its membrane may leak sodium or potassium ~W:Hereditary_stomatocytosis
+2 It can be an artifact of the blood smear ~W:Hereditary_stomatocytosis
+2 Alcoholism is one of its acquired causes ~W:Hereditary_stomatocytosis
+3 A mutation of the ion channel PIEZO1 can cause it ~W:Hereditary_stomatocytosis
+4 It has the shape of a cup ~W:Hereditary_stomatocytosis
+5 Its central pallor is a slit, like a mouth ~W:Hereditary_stomatocytosis W:Poikilocytosis
+! Spherocyte, Target cell, Echinocyte, Schistocyte, Dacrocyte
+> A mouth on the red cell: think of alcohol, of the smear itself, and only then of an inherited leaky membrane. ~W:Hereditary_stomatocytosis
+
+@ Allergic transfusion reaction
+= Toxic or drug | Any age | Either | Sudden | Not single-gene
+1 It is one of the most common complications of receiving blood ~W:Allergic_transfusion_reaction
+2 It appears within 4 hours ~W:Allergic_transfusion_reaction
+2 It is more common in people who have hay fever ~W:Blood_transfusion
+2 Its incidence rises with the amount of plasma in the product ~W:Allergic_transfusion_reaction
+2 The infusion is stopped immediately ~W:Allergic_transfusion_reaction
+3 Itching and hives are its mild signs ~W:Allergic_transfusion_reaction
+4 IgE antibodies from the donor or the recipient can cause it ~W:Blood_transfusion
+4 An antihistamine treats the mild form ~W:Allergic_transfusion_reaction W:Blood_transfusion
+5 If only hives appear and vanish, the same blood may be restarted ~W:Allergic_transfusion_reaction
+! Acute hemolytic transfusion reaction, Febrile nonhemolytic transfusion reaction, Transfusion-related acute lung injury, Transfusion-associated circulatory overload
+> Hives alone are mild, and the blood may be restarted after an antihistamine. Wheeze or low blood pressure means anaphylaxis. ~W:Allergic_transfusion_reaction
++ A 45-year-old man is given plasma from a donor.
++ During the first hour he complains of itching.
++ Hives and flushing appear on his trunk; blood pressure and temperature are normal.
++ He has no wheeze, no stridor and no respiratory distress.
++ The infusion is stopped, and after an antihistamine the symptoms completely disappear.
++ A 62-year-old woman with leukemia is given platelets.
++ She has hay fever every spring.
++ Half an hour later her arms itch, and raised red wheals appear on them.
++ She breathes easily; blood pressure and temperature have not changed.
++ An antihistamine clears the hives, and the rest of the same bag is given without trouble.
+
+@ Macroangiopathic hemolytic anemia
+= Injury | Older adult | Either | Months to years | Not single-gene
+1 Red blood cells are destroyed inside the circulation ~W:Hemolysis W:Artificial_heart_valve
+2 The blood smear shows schistocytes ~W:Schistocyte
+2 It may lead to jaundice ~W:Hemolysis
+2 Haptoglobin is depleted ~W:Hemolysis
+2 It is mostly mild; about 3 percent have a severe form ~W:Hemolysis
+3 Blood under a high pressure gradient tears the red cells apart ~W:Schistocyte
+4 A low-grade form occurs in 70 percent of those with a prosthetic heart valve ~W:Hemolysis
+5 Red cells are damaged as they pass through a mechanical heart valve ~W:Artificial_heart_valve
+! Microangiopathic hemolytic anemia, Hereditary spherocytosis, Warm autoimmune hemolytic anemia, Paroxysmal nocturnal hemoglobinuria, G6PD deficiency
+> Schistocytes with a new heart valve: look for a leak around it. In small vessels, clots tear the cells instead. ~W:Schistocyte W:Artificial_heart_valve
++ A 68-year-old man has fatigue and jaundice.
++ Three years ago he was given a mechanical heart valve and warfarin.
++ No drug, infection or autoantibody explains the destruction of his red cells.
++ Haptoglobin is depleted, bilirubin is raised, and the smear shows schistocytes.
++ Imaging shows a leaky prosthetic valve with a high pressure gradient.
+
+@ Plasminogen
+1 It circulates in the blood as an inactive zymogen ~W:Plasmin M:D010958
+2 The liver releases it ~W:Plasmin
+2 Its five kringle domains bind lysine ~W:Plasmin
+2 Kinases of some bacteria activate it ~O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+3 Tranexamic acid occupies its lysine binding sites ~W:Tranexamic_acid
+4 Alteplase and urokinase activate it ~W:Plasminogen_activator O:pharmacology/20-4-thrombolytics
+5 Once activated, it breaks down fibrin clots ~O:pharmacology/20-4-thrombolytics W:Plasmin
+! Fibrinogen, Prothrombin, Antithrombin, Protein C, Factor XIII
+> Thrombolytic drugs such as alteplase work by converting it to plasmin, which breaks down the fibrin of a clot. ~O:pharmacology/20-4-thrombolytics W:Plasminogen_activator
+
+@ Thrombomodulin
+1 It is a protein of the cell membrane ~W:Thrombomodulin
+2 Endothelial cells carry it on their surface ~W:Thrombomodulin M:D018180
+2 It reduces blood coagulation ~W:Thrombomodulin
+2 It has six repeats that resemble epidermal growth factor ~W:Thrombomodulin
+2 It also helps to inactivate C3b ~W:Thrombomodulin
+4 It turns thrombin from a procoagulant into an anticoagulant enzyme ~W:Thrombomodulin
+5 Together with thrombin it activates protein C a thousand times faster ~W:Thrombomodulin M:D018180
+! Protein C, Tissue factor, Von Willebrand factor, Tissue plasminogen activator, Prostacyclin
+> Free thrombin makes clots. Thrombin held on healthy endothelium activates protein C and stops them. ~W:Thrombomodulin M:D018180
+
+@ Factor XI
+1 It takes part in blood coagulation ~W:Factor_XI
+2 The liver produces it ~W:Factor_XI
+2 It is a serine protease ~W:Factor_XI
+2 It belongs to the intrinsic pathway ~M:D005172 O:pharmacology/20-1-introduction-to-clotting-and-coagulation
+3 It circulates as a pair of two equal chains ~W:Factor_XI
+4 Factor XIIa activates it ~W:Factor_XI O:pharmacology/20-1-introduction-to-clotting-and-coagulation
+4 It activates factor IX ~W:Factor_XI M:D005172
+5 Its deficiency is called hemophilia C ~M:D005172 W:Factor_XI
+5 Its deficiency mainly occurs in Ashkenazi Jews ~W:Factor_XI
+! Factor VIII, Factor X, Factor V, Factor XIII, Von Willebrand factor
+> Hemophilia A lacks factor VIII and B lacks factor IX, both X-linked. Hemophilia C lacks this one and is autosomal recessive. ~W:Factor_XI M:D005172
+
+@ VCAM-1
+1 It lets white blood cells adhere to a vessel wall ~W:VCAM-1
+2 It contains immunoglobulin domains ~W:VCAM-1
+2 Tumor necrosis factor and interleukin-1 increase it ~W:VCAM-1
+2 Certain melanoma cells use it to stick to endothelium ~W:VCAM-1
+2 It may play a role in atherosclerosis ~W:VCAM-1
+4 Endothelium expresses it only after cytokines stimulate it ~W:VCAM-1
+5 The integrin VLA-4 on lymphocytes and eosinophils binds it ~W:VCAM-1
+! ICAM-1, E-selectin, P-selectin, PECAM-1, E-cadherin
+> Cytokines call it to the endothelium; lymphocytes, monocytes and eosinophils hold on to it with VLA-4. ~W:VCAM-1
+
+@ Serum amyloid A
+1 The liver produces it ~W:Serum_amyloid_A
+2 Its level rises in acute inflammation ~W:Serum_amyloid_A O:microbiology/17-2-chemical-defenses
+2 It recruits immune cells to the site of inflammation ~W:Serum_amyloid_A
+3 It helps to transport cholesterol to the liver ~W:Serum_amyloid_A N:C105940
+4 It is an apolipoprotein ~W:Serum_amyloid_A N:C105940
+4 It travels with high-density lipoprotein ~W:Serum_amyloid_A N:C105940
+5 In chronic inflammation it is deposited in the kidneys ~W:Amyloidosis
+! C-reactive protein, Fibrinogen, Ferritin, Hepcidin, Haptoglobin
+> Years of inflammation keep its level high, and it ends up as deposits in organs such as the kidney. ~W:Amyloidosis W:Serum_amyloid_A
+
+@ Ferroportin
+1 It is a transport protein of the cell membrane ~W:Ferroportin
+2 Enterocytes carry it on their basolateral side ~W:Ferroportin
+2 Macrophages of the spleen and liver need it as well ~W:Ferroportin
+2 The gene SLC40A1 encodes it ~W:Ferroportin
+2 It can also carry cobalt and zinc ~W:Ferroportin
+3 Its mutation causes an autosomal dominant form of hemochromatosis ~W:Ferroportin
+4 It releases absorbed iron into the bloodstream ~W:Ferroportin O:anatomy-and-physiology-2e/18-3-erythrocytes
+5 It is the only known protein that exports iron from cells ~W:Ferroportin
+5 Hepcidin binds it and limits its activity ~W:Ferroportin
+! Transferrin, Ferritin, Hepcidin, Lactoferrin, Ceruloplasmin
+> Hepcidin from the liver shuts it down. Iron is then retained in enterocytes, hepatocytes and macrophages, and serum iron falls. ~W:Ferroportin
+
+@ Stercobilin
+1 It is a pigment of bile origin ~W:Stercobilin
+2 It is an end product of heme breakdown ~W:Stercobilin
+2 Bacteria of the large intestine are needed to make it ~O:anatomy-and-physiology-2e/18-3-erythrocytes W:Stercobilin
+2 Broad-spectrum antibiotics can lower it ~O:anatomy-and-physiology-2e/18-3-erythrocytes
+2 It serves as a marker of fecal pollution in rivers ~W:Stercobilin
+4 Urobilinogen is its precursor ~W:Stercobilin O:anatomy-and-physiology-2e/18-3-erythrocytes
+5 It gives stool its brown color ~W:Stercobilin O:anatomy-and-physiology-2e/18-3-erythrocytes
+! Urobilinogen, Biliverdin, Hemosiderin, Bilirubin, Melanin
+> If bile cannot reach the gut, this pigment is not made and the stool turns pale. ~W:Stercobilin O:anatomy-and-physiology-2e/18-3-erythrocytes
+
+@ Urokinase
+= Blood | Enzyme | Activates | Injection | Liver | Bleeding
+1 The human body makes this enzyme itself ~W:Urokinase
+2 It can be raised in malignant tumors ~W:Urokinase
+2 Other drugs of its class compete with it ~W:Urokinase
+2 It reopens blocked intravenous catheters ~W:Urokinase
+3 It is used for pulmonary embolism ~W:Urokinase
+4 It converts plasminogen to plasmin ~W:Urokinase M:D014568
+5 It was first isolated from human urine ~W:Urokinase M:D014568
+! Heparin, Warfarin, Aspirin, Clopidogrel, Tranexamic acid
+> It is a plasminogen activator like alteplase, but it was found in urine, not in vessel walls. ~W:Urokinase
+
+@ Hemoglobin S
+1 It is an abnormal form of the protein that carries oxygen ~W:Sickle_cell_disease M:D006451
+2 A single nucleotide mutation produces it ~W:Sickle_cell_disease
+2 Its carriers have milder malaria ~W:Sickle_cell_disease W:Sickle_cell_trait
+2 Electrophoresis can detect it ~W:Sickle_cell_disease
+3 It makes red cells fragile ~W:Sickle_cell_disease
+4 It polymerizes when oxygen is low ~W:Sickle_cell_disease
+5 Valine replaces glutamic acid at position 6 of its beta chain ~M:D006451 W:Sickle_cell_disease
+! Hemoglobin A2, Hemoglobin E, Hemoglobin Barts, Methemoglobin, Myoglobin
+> Glutamic acid is charged and valine is not. The bare patch makes molecules without oxygen stick together in long chains. ~W:Sickle_cell_disease M:D006451
+
+@ High-molecular-weight kininogen
+1 It is a protein of the blood plasma ~M:D019679
+2 The liver makes most of it ~W:Kininogen W:Kinin–kallikrein_system
+2 It is a cofactor, not an enzyme ~W:Kininogen
+2 It takes part in coagulation and in the control of blood pressure ~W:Kininogen
+3 In plasma it exists in a 1:1 complex with prekallikrein ~M:D019679
+4 With factor XII it starts the intrinsic pathway ~W:Kininogen
+5 Kallikrein splits it and sets bradykinin free ~W:Kininogen M:D019679
+! Fibrinogen, Angiotensinogen, Plasminogen, C3b, Prothrombin
+> One protein links two systems: it helps factor XII to start clotting, and it carries the bradykinin that kallikrein cuts out. ~W:Kininogen M:D019679

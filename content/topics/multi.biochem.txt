@@ -169,3 +169,68 @@ Creatine | mol | biochem | L | msk.normal | -
 Ceramide | mol | biochem | L | multi.genetic | -
 Sphingomyelin | mol | biochem | L | multi.genetic neuro.normal | M:D013109
 Uncompetitive inhibition {uncompetitive inhibitor} | idea | biochem pharm | L | multi.pharm | -
+Purine {purines, purine base} | mol | biochem gen | H | multi.cell msk.wear | W:Purine W:Purine_metabolism M:D011687 O:biology-2e/14-6-dna-repair
+Pyrimidine {pyrimidines, pyrimidine base} | mol | biochem gen | H | multi.cell | W:Pyrimidine W:Pyrimidine_metabolism N:C789 M:D011743
+Elastin {tropoelastin} | mol | biochem histo | H | cardio.normal pulm.normal | W:Elastin N:C75335 W:Elastic_fiber
+Lysyl oxidase | mol | biochem nutr | L | multi.nutrition multi.genetic | W:Lysyl_oxidase W:Menkes_disease N:C95874
+Fumarase {fumarate hydratase} | mol | biochem path | L | renal.tumor | W:Fumarase W:Fumarase_deficiency O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+Succinyl-CoA {succinyl coa, succinyl coenzyme a} | mol | biochem | L | heme.normal | W:Succinyl-CoA O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+Alpha-ketoglutarate {α-ketoglutarate, 2-oxoglutarate, alpha-ketoglutaric acid} | mol | biochem | L | - | W:Α-Ketoglutaric_acid O:anatomy-and-physiology-2e/24-2-carbohydrate-metabolism
+Oxaloacetate {oxaloacetic acid} | mol | biochem | L | - | W:Oxaloacetic_acid W:Citric_acid_cycle O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+Carbamoyl phosphate {carbamyl phosphate} | mol | biochem | L | gi.normal | W:Carbamoyl_phosphate W:Urea_cycle W:Carbamoyl_phosphate_synthetase_I
+Galactocerebrosidase {galactosylceramidase, galc} | mol | biochem gen | L | multi.genetic | W:Galactosylceramidase M:D005698 W:Krabbe_disease
+Tryptophan hydroxylase | mol | biochem physio | L | neuro.normal gi.normal | W:Tryptophan_hydroxylase M:D014365 W:Telotristat_ethyl
+Glutathione peroxidase | mol | biochem nutr | L | heme.normal multi.injury | W:Glutathione_peroxidase M:D005979
+FAD {flavin adenine dinucleotide, fadh2} | mol | biochem nutr | L | multi.nutrition | W:Flavin_adenine_dinucleotide M:D005182 W:Riboflavin
+GLUT1 {glucose transporter 1, glut-1} | mol | biochem physio | H | neuro.normal heme.normal | W:GLUT1 M:D051272 W:GLUT1_deficiency
+Ketone bodies {ketone body} | mol | biochem physio | H | endo.sugar | W:Ketone_bodies M:D007657 O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+Glycosaminoglycan {glycosaminoglycans, mucopolysaccharide} | mol | biochem histo | H | msk.normal multi.genetic | W:Glycosaminoglycan N:C28153 M:D006025
+Proteoglycan {proteoglycans} | mol | biochem histo | L | msk.normal | W:Proteoglycan N:C17022 M:D011509
+Heparan sulfate | mol | biochem histo | H | multi.genetic renal.normal | W:Heparan_sulfate M:D006497 N:C540 W:Hurler_syndrome W:Sanfilippo_syndrome
+Chondroitin sulfate | mol | biochem histo | L | msk.normal | W:Chondroitin_sulfate O:anatomy-and-physiology-2e/4-3-connective-tissue-supports-and-protects W:Proteoglycan
+Keratan sulfate {keratosulfate} | mol | biochem histo | L | msk.normal neuro.eye | W:Keratan_sulfate
+HMG-CoA lyase {3-hydroxy-3-methylglutaryl-coa lyase, hmgcl} | mol | biochem gen | L | gi.normal | W:3-Hydroxy-3-methylglutaryl-CoA_lyase W:3-Hydroxy-3-methylglutaryl-CoA_lyase_deficiency N:C84523
+Lactate {lactic acid} | mol | biochem physio | H | multi.shock | W:Lactic_acid W:Cori_cycle W:Lactate_dehydrogenase
+Phosphoenolpyruvate {pep} | mol | biochem | L | - | W:Phosphoenolpyruvic_acid M:D010728 W:Pyruvate_kinase
+Fructose-6-phosphate | mol | biochem | L | - | W:Fructose_6-phosphate
+Fructose-1,6-bisphosphate | mol | biochem | L | - | W:Fructose_1,6-bisphosphate
+Fructose-1-phosphate | mol | biochem | H | multi.genetic gi.liver | W:Fructose_1-phosphate W:Hereditary_fructose_intolerance
+Galactose-1-phosphate | mol | biochem | H | multi.genetic | W:Galactose_1-phosphate W:Galactosemia
+Dihydroxyacetone phosphate {dhap} | mol | biochem | L | - | W:Dihydroxyacetone_phosphate W:Triosephosphate_isomerase
+Glyceraldehyde-3-phosphate | mol | biochem | L | - | W:Glyceraldehyde_3-phosphate
+Glycerol | mol | biochem | L | - | W:Glycerol W:Triglyceride
+Succinate {succinic acid} | mol | biochem | L | - | W:Succinic_acid W:Citric_acid_cycle W:Succinate_dehydrogenase
+Fumarate {fumaric acid} | mol | biochem | L | - | W:Fumaric_acid W:Citric_acid_cycle W:Fumarase
+Malate {malic acid} | mol | biochem | L | - | W:Malic_acid W:Citric_acid_cycle W:Malate_dehydrogenase
+Propionyl-CoA | mol | biochem | H | multi.genetic | W:Propionyl-CoA W:Propionic_acidemia
+Methylmalonyl-CoA | mol | biochem | H | multi.genetic multi.nutrition | W:Methylmalonyl-CoA W:Methylmalonic_acidemia
+HMG-CoA | mol | biochem | H | - | W:HMG-CoA W:Ketogenesis
+Mevalonate {mevalonic acid} | mol | biochem | L | - | W:Mevalonic_acid W:Mevalonate_pathway
+Squalene | mol | biochem | L | multi.fungi | W:Squalene W:Squalene_monooxygenase
+Lanosterol | mol | biochem | L | multi.fungi | W:Lanosterol M:D007810
+Farnesyl pyrophosphate {farnesyl diphosphate} | mol | biochem | L | msk.drugs | W:Farnesyl_pyrophosphate W:Bisphosphonate
+Citrulline | mol | biochem | L | multi.genetic msk.inflame | W:Citrulline W:Urea_cycle
+Ornithine | mol | biochem | L | multi.genetic | W:Ornithine W:Urea_cycle
+Alanine | mol | biochem | H | - | W:Alanine W:Cahill_cycle
+Aspartate {aspartic acid} | mol | biochem | L | - | W:Aspartic_acid
+Hypoxanthine | mol | biochem | H | multi.genetic msk.inflame | W:Hypoxanthine W:Lesch–Nyhan_syndrome
+Xanthine | mol | biochem | L | msk.inflame | W:Xanthine W:Xanthinuria
+Inosine monophosphate {imp, inosinic acid} | mol | biochem | L | - | W:Inosinic_acid W:Purine_metabolism
+Delta-aminolevulinic acid {aminolevulinic acid} | mol | biochem | H | multi.toxin heme.anemia | W:Aminolevulinic_acid W:Delta-aminolevulinic_acid_dehydratase W:Lead_poisoning
+NADH | mol | biochem | H | - | W:Nicotinamide_adenine_dinucleotide W:Oxidative_phosphorylation
+Intermediate-density lipoprotein {idl} | mol | biochem physio | L | multi.genetic cardio.vessel | W:Intermediate-density_lipoprotein
+Dermatan sulfate | mol | biochem | L | multi.genetic cardio.valve | W:Dermatan_sulfate
+Lysine | mol | biochem | L | multi.genetics | W:Lysine
+Serine | mol | biochem | L | multi.cell | W:Serine
+Asparagine | mol | biochem pharm | L | multi.chemo multi.cell | W:Asparagine W:Asparaginase
+Uroporphyrinogen III | mol | biochem | L | heme.normal skin.inflame | W:Uroporphyrinogen_III W:Uroporphyrinogen_III_decarboxylase
+Coproporphyrinogen III | mol | biochem | L | heme.normal | W:Coproporphyrinogen_III W:Coproporphyrinogen_III_oxidase
+Enolase | mol | biochem | L | - | W:Enolase
+Palmitate {palmitic acid} | mol | biochem | L | - | W:Palmitic_acid W:Fatty_acid_synthase
+Ganglioside {gangliosides} | mol | biochem micro | H | multi.genetic neuro.normal | N:C518 M:D005732
+Triose phosphate isomerase | mol | biochem | L | heme.anemia | W:Triosephosphate_isomerase W:Triosephosphate_isomerase_deficiency
+Argininosuccinate synthetase {argininosuccinate synthase} | mol | biochem | L | multi.genetic | W:Argininosuccinate_synthase W:Citrullinemia
+Valine | mol | biochem | L | multi.genetic | W:Valine
+Isoleucine | mol | biochem | L | multi.genetic | W:Isoleucine
+Threonine | mol | biochem | L | - | W:Threonine
+Starch | mol | biochem nutr | L | multi.nutrition gi.normal | W:Starch W:Amylase

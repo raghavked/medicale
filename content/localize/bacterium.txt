@@ -1,0 +1,244 @@
+%map bacterium | Parts of a bacterium and its weapons | Outside to inside | Found in | Made of | Main job
+%levels Outside the cell | Capsule | Pili and flagella | Outer membrane | Cell wall | Space between the membranes | Inner membrane | Cytoplasm | Ribosome | DNA and plasmids | Spore
+%site diph | Diphtheria toxin {diphtheria exotoxin, dt toxin} | 1 | Gram-positives | Protein | Harms the host
+%site tet | Tetanus toxin {tetanospasmin, tetanus neurotoxin, tent} | 1 | Gram-positives | Protein | Harms the host
+%site tsst | Toxic shock syndrome toxin-1 {tsst-1, tsst, toxic shock toxin, toxic shock syndrome toxin, superantigen} | 1 | Gram-positives | Protein | Harms the host
+%site chol | Cholera toxin {choleragen, ctx, cholera enterotoxin} | 1 | Gram-negatives | Protein | Harms the host
+%site shiga | Shiga toxin {shiga-like toxin, verotoxin, stx, verocytotoxin} | 1 | Gram-negatives | Protein | Harms the host
+%site igap | IgA protease {iga1 protease, immunoglobulin a protease} | 1 | Both | Protein | Blocks immune attack
+%site biofilm | Biofilm {biofilm matrix, extracellular polymeric substance, slime} | 1 | Both | Mixed | Shields the cell
+%site caps | Polysaccharide capsule {capsule, capsular polysaccharide, sugar capsule, pneumococcal capsule} | 2 | Both | Sugars | Blocks immune attack
+%site glut | Poly-D-glutamate capsule {polyglutamate capsule, protein capsule, polyglutamic acid capsule, anthrax capsule, poly-d-glutamic acid capsule, polypeptide capsule} | 2 | Gram-positives | Protein | Blocks immune attack
+%site pfim | P fimbriae {p pili, p pilus, p fimbria, pap pili, pyelonephritis-associated pili} | 3 | Gram-negatives | Protein | Clings to host cells
+%site type1 | Type 1 fimbriae {type 1 pili, type i fimbriae, type i pili, type 1 pilus, type 1 fimbria} | 3 | Gram-negatives | Protein | Clings to host cells
+%site fpilus | F pilus {sex pilus, conjugation pilus, conjugative pilus, f pili, sex pili} | 3 | Gram-negatives | Protein | Spreads genes
+%site flag | Flagellum {flagella, h antigen, flagellin} | 3 | Both | Protein | Moves the cell
+%site lipida | Lipid A {endotoxin, lipopolysaccharide, lps} | 4 | Gram-negatives | Lipid | Harms the host
+%site pg | Peptidoglycan {murein, peptidoglycan layer, peptidoglycan cell wall} | 5 | Both | Mixed | Shields the cell
+%site spa | Protein A {staphylococcal protein a, spa protein} | 5 | Gram-positives | Protein | Blocks immune attack
+%site mprot | M protein {streptococcal m protein, protein m} | 5 | Gram-positives | Protein | Blocks immune attack
+%site axial | Axial filament {axial filaments, endoflagella, endoflagellum, periplasmic flagella, periplasmic flagellum} | 6 | Gram-negatives | Protein | Moves the cell
+%site blase | Beta-lactamase of gram-negatives {beta-lactamase, beta lactamase, cephalosporinase, carbapenemase, esbl} | 6 | Gram-negatives | Protein | Resists drugs
+%site efflux | Efflux pump {drug efflux pump, multidrug efflux pump} | 7 | Both | Protein | Resists drugs
+%site urease | Urease of Proteus {urease, proteus urease} | 8 | Gram-negatives | Protein | Harms the host
+%site r23 | 23S rRNA {23s ribosomal rna, 23s, 50s subunit rrna, methylated 23s rrna} | 9 | Both | DNA or RNA | Makes protein
+%site rplas | R plasmid {resistance plasmid, plasmid, r factor, resistance factor} | 10 | Both | DNA or RNA | Spreads genes
+%site tnp | Transposon {jumping gene, transposable element, jumping genes} | 10 | Both | DNA or RNA | Spreads genes
+%site proph | Prophage {integrated phage, phage genome, lysogenic phage, lysogenized phage} | 10 | Both | DNA or RNA | Spreads genes
+%site spore | Endospore {spore, spores, bacterial spore, endospores} | 11 | Gram-positives | Mixed | Shields the cell
+
+@y_bacterium_diphtheria | micro path | multi.bacteria | H | diph
+A 6-year-old who has had no vaccines has a sore throat, fever and a swollen neck.
+A thick gray coat covers the tonsils and narrows the airway.
+The germ never leaves the throat, yet a week later the heart rhythm becomes abnormal.
+What the germ secretes has a part that binds the cell and a part that goes in.
+The part inside puts ADP-ribose on elongation factor 2, and protein synthesis stops.
+> The bacteria stay in the throat, but their toxin travels. It switches off EF-2 and harms the heart and nerves.
+~ N:C444 W:Diphtheria W:Diphtheria_toxin O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract
+
+@y_bacterium_tetanus | micro physio | multi.bacteria | H | tet
+A newborn sucked well at first but cannot suck or cry on day 7.
+He was born at home, and his mother has never had any vaccines.
+The umbilical cord was cut with a blade that was not clean.
+His whole body is rigid, and spasms come and go.
+A bacterial product traveled up his nerves and stopped the release of GABA and glycine.
+> The toxin cuts synaptobrevin in inhibitory nerve cells. Vaccinating the mother protects the newborn through her antibodies.
+~ W:Neonatal_tetanus W:Tetanospasmin W:Tetanus M:D013744
+
+@y_bacterium_tss | micro immuno | multi.bacteria | H | tsst
+A 34-year-old man has had his nose packed with gauze to stop a nosebleed.
+On the second day he has a high fever, vomiting and a rash like a sunburn.
+His blood pressure is 74/40, and blood cultures grow nothing.
+Gram-positive cocci in clusters grow from the gauze.
+Their product ties MHC class II to the T-cell receptor, whatever peptide lies between them.
+> A superantigen skips the peptide check and turns on huge numbers of T cells. The flood of cytokines causes shock.
+~ W:Toxic_shock_syndrome W:Toxic_shock_syndrome_toxin-1 M:D018089 O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens W:Staphylococcus_aureus
+
+@y_bacterium_cholera | micro physio | gi.infect | H | chol
+After a flood, a man has sudden watery diarrhea and vomits clear fluid.
+His stool looks like rice water, and he passes liters of it every day.
+A comma-shaped gram-negative rod grows from the stool.
+Gut cells take up a bacterial product with one active part and five binding parts.
+It locks Gs in the active state, cAMP soars, and chloride pours out through CFTR.
+> ADP-ribosylation keeps Gs switched on. The high cAMP opens CFTR, and water follows the chloride into the gut.
+~ W:Cholera W:Cholera_toxin W:Vibrio_cholerae
+
+@y_bacterium_hus | micro path | gi.infect | H | shiga
+A 4-year-old has belly cramps and bloody diarrhea three days after a barbecue.
+She ate a burger that was pink inside, and she has almost no fever.
+A week later she is pale, passes little urine and has few platelets.
+A bacterial product has damaged the lining of her small blood vessels.
+It works like ricin: it removes one adenine from the 28S RNA of human ribosomes.
+> E. coli O157:H7 makes Shiga toxin, which stops the 60S subunit. Bloody diarrhea is followed by hemolytic uremic syndrome.
+~ W:Escherichia_coli_O157:H7 W:Shiga_toxin W:Hemolytic–uremic_syndrome
+
+@y_bacterium_igap | micro immuno | multi.bacteria | H | igap
+A 23-year-old man has burning urination and discharge from the penis, for the third time.
+Gram-negative diplococci lie inside his neutrophils.
+The same trick helps the pneumococcus, the meningococcus and Haemophilus influenzae.
+Each of them uses it to settle on a mucous membrane.
+In the discharge, the main antibody of mucosal surfaces is cut at its hinge.
+> Neisseria, Haemophilus influenzae and the pneumococcus release an enzyme that cuts IgA1 at the hinge.
+~ W:IgA_specific_serine_endopeptidase W:Neisseria_gonorrhoeae W:Gonorrhea W:Isotype_(immunology)
+
+@y_bacterium_biofilm | micro pharm | multi.antimicrobial | H | biofilm
+A woman's artificial hip has ached for months.
+Staphylococcus epidermidis grows from the joint fluid. In the test tube, vancomycin stops it.
+Weeks of vancomycin help her, but the pain returns, and the new culture is just as sensitive.
+The bacteria on the metal hardly grow, and the drug reaches them poorly.
+Many layers of them share one gel of polysaccharides that they have secreted.
+> Sensitive bacteria can survive a drug in the slime on a device, because they are nearly dormant and the drug diffuses poorly.
+~ W:Staphylococcus_epidermidis W:Prosthetic_joint_infection O:microbiology/9-1-how-microbes-grow W:Persister_cells M:D018441 W:Vancomycin
+
+@y_bacterium_pneumo | micro immuno | pulm.lower | H | caps
+A 27-year-old man has a sudden shaking chill, chest pain and rusty sputum.
+An X-ray shows consolidation of one lobe.
+His spleen was taken out after a car crash, and he has had no vaccines since.
+Gram-positive, lancet-shaped diplococci fill the sputum.
+When specific antibodies are added, an outer coat seems to swell under the microscope.
+> Without a spleen, bacteria with a polysaccharide coat are poorly cleared. The coat keeps phagocytes away and is the target of the vaccine.
+~ W:Pneumococcal_pneumonia W:Streptococcus_pneumoniae W:Quellung_reaction W:Asplenia W:Pneumococcal_conjugate_vaccine
+
+@y_bacterium_anthrax | micro path | multi.bacteria | H | glut
+A man who works with imported animal hides has an itchy blister on his forearm.
+Within days it is an ulcer with a black center, and it does not hurt.
+Long chains of large gram-positive rods grow from it.
+One plasmid gives them their toxin, and another one gives them a protective coat.
+Phagocytes cannot take them up, although this coat holds an amino acid instead of sugars.
+> Most bacteria build the coat from polysaccharides. Bacillus anthracis links D-glutamate instead, and it needs both plasmids for full virulence.
+~ W:Anthrax W:Bacillus_anthracis W:Anthrax_toxin
+
+@y_bacterium_pyelo | micro | renal.infect | H | pfim
+A 25-year-old woman has had burning urination for days. Now she has a fever and chills.
+Tapping over her right flank hurts.
+A gram-negative rod that ferments lactose grows from her urine.
+In the lab, the strain sticks to cells that line the urinary tract and also to red cells.
+It holds on to two linked galactose sugars, which some rare people lack on their cells.
+> E. coli climbs to the kidney by gripping the galactose pair of the P blood group antigen on the lining of the urinary tract.
+~ W:Pyelonephritis W:Pathogenic_Escherichia_coli W:Chaperone-usher_fimbriae W:Escherichia_coli
+
+@y_bacterium_cystitis | micro | renal.infect | L | type1
+A 22-year-old woman has burning, frequent urination and no fever.
+E. coli grows from her urine, and her kidneys are not involved.
+Under the electron microscope, thin protein hairs cover the bacteria.
+The tips of these hairs hold on to mannose.
+If the germ later climbs to the kidney, it switches to another kind of hair.
+> Uropathogenic E. coli makes type 1 fimbriae in the bladder, then P fimbriae on the way to the kidney.
+~ W:Chaperone-usher_fimbriae O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens M:D010861 W:Urinary_tract_infection
+
+@y_bacterium_fpilus | micro gen | multi.bacteria | H | fpilus
+Two strains of E. coli grow together overnight, and only one of them resists ampicillin.
+In the morning, many cells of the other strain resist it too.
+Nothing happens when a filter that holds back cells keeps the strains apart.
+No virus is found, so the cells must have touched each other.
+A thin tube grows from the donor, catches a neighbor and then pulls it close.
+> In conjugation, the pilus draws two cells together. A single DNA strand of the plasmid then crosses a bridge.
+~ O:microbiology/11-6-how-asexual-prokaryotes-achieve-genetic-diversity W:Pilus W:Bacterial_conjugation
+
+@y_bacterium_listeria | micro | multi.bacteria | H | flag
+Several people fall ill after they ate the same soft cheese.
+A gram-positive rod that grows even in the refrigerator is found in it.
+In a drop of broth at room temperature, the rods tumble end over end.
+At body temperature they no longer do so, since one part is no longer made.
+That part is a whiplike thread with a rotary motor at its base, driven by protons.
+> Listeria tumbles at 25 °C but not at 37 °C. Inside the body it pushes itself through cells with host actin instead.
+~ W:Listeria_monocytogenes W:Listeriosis W:Flagellum M:D005407
+
+@y_bacterium_lipida | micro immuno | multi.bacteria | H | lipida
+A 17-year-old has fever and a headache in the morning, and purple spots by evening.
+By night his blood pressure is 60/30, and he bleeds from every needle site.
+Gram-negative diplococci grow from his blood.
+The dying germs shed what does the harm. It is not a protein, and it withstands heat well.
+The fatty anchor of a larger molecule, it activates toll-like receptor 4.
+> Endotoxin is part of the bacterium itself. Its fatty part sets off TLR4 on macrophages, so any gram-negative rod or coccus can cause shock.
+~ W:Meningococcal_disease O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens W:Bacterial_outer_membrane W:Lipid_A W:Waterhouse–Friderichsen_syndrome
+
+@y_bacterium_mycoplasma | micro pharm | pulm.lower | H | pg
+A 20-year-old student has had a dry cough and a mild fever for two weeks.
+He lives in a crowded dormitory and still goes to class.
+A Gram stain of his sputum shows no bacteria, and amoxicillin does not help.
+His serum clumps red cells in the cold.
+His germ lacks the mesh of sugars and amino acids that gives other bacteria their shape.
+> Mycoplasma has no peptidoglycan, so it takes up no Gram stain, and beta-lactams have nothing to attack.
+~ W:Mycoplasma_pneumoniae W:Mycoplasma_pneumonia M:D010457 O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract W:Bacterial_cell_structure
+
+@y_bacterium_spa | micro immuno | multi.bacteria | H | spa
+A boil on a man's neck keeps growing, although his blood holds plenty of IgG against the germ.
+Pus from it grows gram-positive cocci in clusters.
+Neutrophils find few antibodies that they can grip on the bacteria.
+The IgG is there, but it is attached the wrong way around.
+A protein in the bacterial wall holds each IgG by its Fc end.
+> Staphylococcus aureus grabs IgG by the Fc part, so phagocytes find no handle, and opsonization fails.
+~ N:C17166 M:D013205 W:Protein_A W:Staphylococcus_aureus
+
+@y_bacterium_mprot | micro immuno | multi.bacteria | H | mprot
+An 11-year-old girl has a fever, and pain that moves from her knees to her ankles.
+She had a sore throat three weeks ago and took nothing for it.
+There is a new heart murmur, and she has a rash that does not itch.
+Antibodies that she made against a surface molecule of the germ also bind heart muscle.
+That molecule also holds factor H, so complement cannot mark the germ for phagocytes.
+> Antibodies against the M protein of group A streptococci cross-react with the heart: molecular mimicry in rheumatic fever.
+~ W:Rheumatic_fever W:M_protein_(Streptococcus) W:Streptococcus_pyogenes
+
+@y_bacterium_axial | micro | multi.bacteria | H | axial
+A hiker has a red patch on the thigh that has grown wider for a week.
+It neither itches nor hurts. Now one side of his face droops.
+A tick had bitten him at that spot.
+The cause is a thin, coiled bacterium that bores through tissue like a corkscrew.
+Threads that never leave the cell turn beneath its outer membrane and twist the whole body.
+> Spirochetes such as Borrelia and Treponema keep their flagella inside, between the two membranes.
+~ W:Lyme_disease N:C119037 W:Borrelia W:Spirochaete W:Flagellum
+
+@y_bacterium_struvite | micro path | renal.infect | H | urease
+A 58-year-old woman has her fourth urinary infection this year.
+Her urine has a pH of 8.5.
+A large stone fills the renal pelvis, and bacteria live within it.
+The gram-negative rod does not stay in colonies but swarms over the agar.
+One of its enzymes splits a waste product in urine into ammonia and carbon dioxide.
+> Ammonia makes the urine alkaline, so struvite stones form. Proteus hides in the stone, and the infection returns.
+~ W:Proteus_mirabilis W:Proteus_(bacterium) W:Urease W:Kidney_stone_disease
+
+@y_bacterium_erm | micro pharm | multi.antimicrobial | H | r23
+Staphylococci from an abscess are tested against several drugs.
+Erythromycin fails. Clindamycin works, except on the side that faces the erythromycin disk.
+The bacteria neither destroy the two drugs nor pump them out.
+Erythromycin has switched on the erm gene, which makes a methyltransferase.
+Its methyl group lands on one adenine, right where both drugs should bind.
+> Erm methylates 23S rRNA and shuts out macrolides and clindamycin together. The D-test shows that erythromycin turns this on.
+~ W:Clindamycin W:23S_rRNA_(adenine2085-N6)-dimethyltransferase O:microbiology/14-3-mechanisms-of-antibacterial-drugs
+
+@y_bacterium_rplas | micro gen | multi.antimicrobial | H | rplas
+In one ward, Klebsiella suddenly withstands cephalosporins, gentamicin and ciprofloxacin.
+A week later, E. coli from the next bed withstands the same three drugs.
+The two species have quite different chromosomes, and neither one has a new mutation.
+All the new genes sit together on one small ring of DNA.
+The ring copies itself without the chromosome and passes from cell to cell by conjugation.
+> One transferable ring can carry genes against several drug classes at once, even into another species.
+~ W:Plasmid-mediated_resistance W:Plasmid M:D011815 O:microbiology/14-5-drug-resistance
+
+@y_bacterium_transposon | micro gen | multi.antimicrobial | H | tnp
+A leg ulcer holds both Enterococcus and Staphylococcus aureus.
+At first only Enterococcus resists vancomycin. Later S. aureus resists it too.
+Both species now carry the same vanA gene cluster.
+The cluster lies within a stretch of DNA that has inverted repeats at its ends.
+That stretch brings its own enzyme, which cuts it out and inserts it somewhere else.
+> Transposons hop between chromosome and plasmid and take genes with them. Tn1546 carries vanA.
+~ W:Vancomycin-resistant_Staphylococcus_aureus W:Staphylococcus_aureus O:microbiology/11-6-how-asexual-prokaryotes-achieve-genetic-diversity N:C95942 W:Transposable_element
+
+@y_bacterium_prophage | micro gen | multi.bacteria | H | proph
+A strain of Corynebacterium diphtheriae is harmless. It makes no toxin.
+It is mixed with a cell-free filtrate from a harmful strain.
+Some of the survivors now make the toxin, and so do all of their daughter cells.
+The new gene sits in the chromosome, among other genes that are not bacterial.
+Ultraviolet light makes these cells burst and release viruses.
+> A temperate virus hides in the bacterial chromosome and can bring a toxin gene. This is lysogenic conversion.
+~ W:Prophage W:Corynebacterium_diphtheriae W:Diphtheria O:microbiology/6-2-the-viral-life-cycle O:microbiology/11-6-how-asexual-prokaryotes-achieve-genetic-diversity
+
+@y_bacterium_cdiff | micro | gi.infect | H | spore
+Four patients on one ward have watery diarrhea within two weeks.
+All of them had taken antibiotics before.
+The nurses clean their hands with alcohol gel at every bed, yet a fifth patient falls ill.
+Stomach acid does not harm the infecting form, and bile acids wake it up.
+It is dormant, and a cortex with dipicolinic acid and a protein coat wrap its DNA.
+> Alcohol does not kill the spores of Clostridioides difficile. Wash hands with soap and water.
+~ W:Clostridioides_difficile_infection W:Clostridioides_difficile O:microbiology/3-3-unique-characteristics-of-prokaryotic-cells

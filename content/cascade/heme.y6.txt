@@ -1,0 +1,191 @@
+@cy6_pk | biochem path | heme.anemia | H | Why a PKLR mutation kills red cells
+Both copies of the PKLR gene are faulty
+Glycolysis stalls at phosphoenolpyruvate
+ATP runs low in the red cell
+Sodium-potassium pumps stop
+Potassium leaks out through the membrane
+Water follows and the cell shrinks
+The dehydrated red cell dies early
+> Red cells have no mitochondria, so glycolysis is their only source of ATP. 2,3-Bisphosphoglycerate builds up above the block and helps hemoglobin release oxygen, so many people tolerate the anemia well.
+~ W:Pyruvate_kinase_deficiency
+
+@cy6_switch | physio gen | heme.anemia | H | The hemoglobins a person makes, from embryo to child
+Zeta and epsilon chains form Hb Gower-1
+Two alpha and two gamma chains become the usual set
+Hemoglobin F makes up about 80% of the total
+Hemoglobin A becomes the main type
+Hemoglobin F declines to less than 1%
+> Hemoglobin F takes over near week 8 of gestation and is still 80% at term. Hemoglobin A leads by six months. Hemoglobin F needs alpha chains but no beta chains, so a lack of beta chains spares the fetus.
+~ W:Hemoglobinopathy W:Fetal_hemoglobin
+
+@cy6_alpha | gen path | heme.anemia | H | Alpha thalassemia, from no lost gene to four
+Healthy person with normal alpha chain production
+Silent carrier, found only by DNA analysis
+Thalassemia trait with mild microcytic anemia
+Disease with hemoglobin H, made of four beta chains
+Hydrops fetalis with hemoglobin Barts, four gamma chains
+> The more alpha genes are lost, the worse the disease. Leftover beta chains join as hemoglobin H after birth; leftover gamma chains join as hemoglobin Barts in the fetus.
+~ W:Alpha-thalassemia W:Hemoglobin_H_disease W:Hydrops_fetalis M:D017085 N:C103920 N:C95535 N:C95536
+
+@cy6_lead | biochem pharm | heme.anemia | H | Lead at work, from the air to a chelator
+A smelter worker is exposed to lead in the air
+The blood lead level rises
+Ferrochelatase is inhibited
+Protoporphyrin is left without its iron
+Zinc binds the empty protoporphyrin ring
+Succimer is given by mouth
+The bound metal leaves in the urine
+> Lead also blocks aminolevulinic acid dehydratase. Heme falls short, so anemia follows, and zinc protoporphyrin in red cells rises, as it also does in iron deficiency.
+~ W:Lead_poisoning W:Zinc_protoporphyrin W:Ferrochelatase W:Succimer
+
+@cy6_fishworm | micro biochem | heme.anemia | H | A raw fish dinner changes the bone marrow
+Larvae are swallowed with raw freshwater fish
+A long tapeworm lodges in the jejunum
+The parasite absorbs most of the dietary vitamin B12
+Methionine synthase lacks its cofactor
+Folate gets stuck in its methyl form
+Building blocks for DNA run short
+Megaloblasts appear in the bone marrow
+> Diphyllobothrium latum competes with its host for vitamin B12. Folate is present but trapped, so a lack of B12 looks just like a lack of folate in the blood and marrow.
+~ W:Diphyllobothriasis W:Pernicious_anemia W:Folate_deficiency W:Megaloblastic_anemia
+
+@cy6_pct | biochem path | heme.anemia | H | How hepatitis C can harm the skin of the hands
+Hepatitis C virus damages liver cells
+Free iron is released from the injured cells
+Uroporphyrinogen decarboxylase is inhibited
+Porphyrins build up in the body
+Sunlight strikes the exposed skin
+The absorbed light sets off reactive oxygen species
+Blisters form and later leave scars
+> This is porphyria cutanea tarda, the most common porphyria. Alcohol, estrogen and excess iron make it worse. Removing blood lowers the iron.
+~ W:Porphyria_cutanea_tarda N:C27725
+
+@cy6_gel | biochem gen | heme.anemia | H | Hemoglobins on an alkaline gel, slowest to fastest
+Hemoglobin C, with lysine in place of glutamate
+Hemoglobin S, with valine in place of glutamate
+Hemoglobin F, two alpha and two gamma chains
+Hemoglobin A, two alpha and two beta chains
+Hemoglobin Barts, four gamma chains
+Hemoglobin H, four beta chains
+> Hemoglobins separate because their charges differ. On an acid gel the order changes: hemoglobin F is slowest, then A, S and C.
+~ W:Hemoglobinopathy W:Hemoglobin_electrophoresis M:D006444 M:D006451 W:Alpha-thalassemia
+
+@cy6_fanconi | gen path | heme.count | H | Fanconi anemia, from birth to treatment
+A baby with abnormal thumbs has a normal blood count
+Red cells grow larger than normal
+Petechiae appear as platelets run low
+Neutrophils drop and infections keep coming back
+The bone marrow fails completely
+Stem cells from a donor are transplanted
+> Faulty repair of DNA crosslinks wears out the marrow. Large red cells are usually the earliest blood change, at a median age of 7 years. The risk of acute myeloid leukemia is high.
+~ W:Fanconi_anemia
+
+@cy6_nadir | path pharm | heme.count | H | Infection after chemotherapy, from the drug to added treatment
+Chemotherapy stops new blood cells in the marrow
+Neutrophils reach their lowest level after 7 to 14 days
+Bacteria slip past weak barriers into the blood
+The patient develops a fever
+Antibiotics that cover Pseudomonas are started
+An antifungal is added because the fever persists
+> Counts do not fall at once, because the drugs spare cells already in the blood. Fever with neutropenia is treated before any culture result is known.
+~ W:Bone_marrow_suppression W:Neutropenia W:Febrile_neutropenia
+
+@cy6_ahus | immuno path | heme.count | H | Lost complement control harms the kidney until a drug steps in
+A mutation cripples factor H
+C3 convertase stays active for too long
+C5b-9 complexes injure the vessel lining
+Platelets are used up in clots in small vessels
+Creatinine rises
+Eculizumab blocks the cleavage of C5
+> Atypical hemolytic uremic syndrome comes from uncontrolled complement, not from Shiga toxin, so bloody diarrhea is unusual. Schistocytes, low platelets and kidney injury are shared by both.
+~ W:Atypical_hemolytic_uremic_syndrome W:C3-convertase W:Eculizumab W:Thrombotic_microangiopathy
+
+@cy6_nait | immuno path | heme.count | H | A mother's immune system and her baby's platelets
+A fetus inherits HPA-1a, which its mother lacks
+Fetal platelets enter the mother's blood
+The mother makes IgG against the foreign antigen
+The antibodies cross the placenta
+Platelets in the fetus are destroyed
+The newborn has petechiae and bruises
+> Unlike Rh disease, this can strike in a first pregnancy. The mother's own platelet count is normal, because her platelets lack the antigen. The feared complication is bleeding in the brain.
+~ W:Neonatal_alloimmune_thrombocytopenia W:Human_platelet_antigen
+
+@cy6_bigspleen | path physio | heme.count | H | How cirrhosis changes the blood count
+Activated stellate cells lay down scar tissue
+Resistance to blood flow through the liver increases
+Pressure rises in the portal vein
+Blood backs up into the spleen
+The congested organ enlarges and holds more platelets
+A blood test shows thrombocytopenia
+> The marrow keeps working, but the swollen spleen keeps too many platelets. The sick liver also makes less thrombopoietin.
+~ W:Cirrhosis W:Portal_hypertension W:Splenomegaly W:Thrombocytopenia
+
+@cy6_phleb | path physio | heme.count | H | Polycythemia vera is treated with a needle
+A JAK2 mutation arises in a marrow cell
+Red cells multiply without needing erythropoietin
+The hematocrit climbs and the blood thickens
+Blood is drawn from a vein again and again
+Iron deficiency develops
+Hemoglobin falls and the risk of clots drops
+> Here iron deficiency is a wanted effect, because it holds the hematocrit down. Serum erythropoietin is very low, unlike in secondary polycythemia. Aspirin eases the burning pain of erythromelalgia.
+~ W:Polycythemia_vera W:Phlebotomy
+
+@cy6_diff | histo | heme.count | H | White cells in normal blood, rarest to most common
+Basophils, with large dark blue granules
+Eosinophils, with red to orange granules
+Monocytes, with a horseshoe-shaped nucleus
+Lymphocytes, which arise from lymphoid stem cells
+Neutrophils, with two to five nuclear lobes
+> Usual shares: basophils under 1%, eosinophils 2 to 4%, monocytes 2 to 8%, lymphocytes 20 to 30%, neutrophils 50 to 70%.
+~ O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets
+
+@cy6_platelets | path | heme.count | H | Platelet counts from high to low, by what to expect
+Thrombocytosis, with a risk of unwanted clots
+Normal count in a healthy person
+Thrombocytopenia that causes bruises after minor trauma
+Bruises on the arms and legs without any injury
+High risk of serious spontaneous bleeding
+> Normal is 150,000 to 450,000 per microliter. Minor bumps bruise at 30,000 to 50,000, bruises come on their own at 15,000 to 30,000, and serious spontaneous bleeding threatens below 10,000.
+~ W:Thrombocytopenia O:anatomy-and-physiology-2e/18-4-leukocytes-and-platelets
+
+@cy6_hlh | immuno path | heme.count | L | A perforin defect turns an infection into a crisis
+An infant is born with a faulty PRF1 gene
+Epstein-Barr virus infects some of the child's cells
+Cytotoxic T cells and NK cells cannot kill the targets
+Lymphocytes keep multiplying and release cytokines
+Macrophages are activated in great numbers
+Blood cells are engulfed by phagocytosis
+A blood count shows pancytopenia
+> This is hemophagocytic lymphohistiocytosis: an immune response with no off switch. Fever, a big spleen and very high ferritin go with the low counts.
+~ W:Hemophagocytic_lymphohistiocytosis N:C34792 N:C61276 W:Cytokine_storm
+
+@cy6_antithyroid | pharm path | heme.count | H | A drug for Graves disease leads to a sore throat
+A pregnant woman with Graves disease takes propylthiouracil
+Agranulocytosis sets in within three months
+She develops a sore throat and a fever
+A complete blood count explains her illness
+Propylthiouracil is discontinued
+Her white blood cells recover
+> A sore throat or fever on methimazole or propylthiouracil calls for a blood count right away. The absolute neutrophil count is below 500 in agranulocytosis.
+~ W:Propylthiouracil W:Antithyroid_agent W:Agranulocytosis W:Graves'_disease
+
+@cy6_zinc | nutr path | heme.count | L | How too much denture cream lowers the neutrophils
+A man swallows zinc from denture cream for years
+Enterocytes make more metallothionein
+Copper from food is bound and held inside these cells
+The bound metal is lost into the gut lumen
+Serum ceruloplasmin falls
+Myelocytes stop maturing in the marrow
+A blood count shows neutropenia and anemia
+> Metallothionein binds copper more tightly than zinc. The same trick treats Wilson disease on purpose. Copper deficiency can also damage the dorsal columns, much like a lack of vitamin B12.
+~ W:Copper_deficiency
+
+@cy6_tpo | physio | heme.count | H | A drop in platelets corrects itself
+The platelet count drops
+Fewer platelets bind and destroy thrombopoietin
+More of the hormone reaches the bone marrow
+Megakaryocytes develop and mature
+New platelets bud off into the blood
+Thrombopoietin levels fall again
+> Thrombopoietin comes mainly from the liver and kidneys, and platelets themselves mop it up. The fewer platelets there are, the more hormone is left for the marrow.
+~ W:Thrombopoietin W:Platelet

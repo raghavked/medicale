@@ -1,4 +1,4 @@
-@cw33_benzopyrene | biochem path | multi.cancer | H | Tobacco smoke rewrites a gene in a lung cell
+@cw33_benzopyrene | biochem path | multi.cancer pulm.tumor | H | Tobacco smoke rewrites a gene in a lung cell
 Benzo[a]pyrene from tobacco smoke enters a lung cell
 CYP1A1 adds oxygen, making a 7,8-epoxide
 Epoxide hydrolase opens the ring with water, leaving a diol
@@ -9,7 +9,7 @@ The cell loses p53 as a tumor suppressor
 > Benzo[a]pyrene is a procarcinogen: it becomes a carcinogen only after the body's own enzymes activate it. Aflatoxin is also turned into an epoxide that binds guanine.
 ~ W:(+)-Benzo(a)pyrene-7,8-dihydrodiol-9,10-epoxide
 
-@cw33_radon | path | multi.cancer | H | From bedrock to lung cancer in a person who never smoked
+@cw33_radon | path | multi.cancer pulm.tumor | H | From bedrock to lung cancer in a person who never smoked
 Uranium in the rock decays to radium
 Radium decays to radon gas
 Radon seeps into a house through cracks in the basement
@@ -32,7 +32,7 @@ Tumor invades a neighboring organ
 > Depth sets the T stage: submucosa T1, muscularis propria T2, beyond the muscle T3, peritoneum or other organs T4. Until the muscularis mucosae is crossed, it is still in situ (Tis).
 ~ W:Colon_cancer_staging N:C134271 N:C134273 N:C134274
 
-@cw33_ectopic_acth | path physio | multi.cancer | H | A small cell lung cancer drains the body of potassium
+@cw33_ectopic_acth | path physio | multi.cancer pulm.tumor endo.adrenal | H | A small cell lung cancer drains the body of potassium
 The tumor secretes ACTH
 The adrenal cortex makes far too much cortisol
 Cortisol overwhelms the kidney enzyme that inactivates it
@@ -107,7 +107,7 @@ Blood leaks into the lung and is coughed up
 > c-ANCA targets proteinase 3 (granulomatosis with polyangiitis); p-ANCA usually targets myeloperoxidase. In the kidney the stain shows few immunoglobulins, so the lesion is called pauci-immune.
 ~ W:Anti-neutrophil_cytoplasmic_antibody W:Granulomatosis_with_polyangiitis N:C123111 N:C123108
 
-@cw33_renal_crisis | path pharm | multi.immune | H | Scleroderma renal crisis, and the drug that halts it
+@cw33_renal_crisis | path pharm | multi.immune renal.failure | H | Scleroderma renal crisis, and the drug that halts it
 The kidney's small arteries are damaged and narrow
 Kidney tissue becomes ischemic
 The kidney releases renin

@@ -1,0 +1,130 @@
+@ Neural plate
+1 It is found in the early embryo ~W:Neural_plate
+2 It is seen in the trilaminar stage ~N:C34225
+3 Some of its cells migrate away and become crest cells ~W:Neural_plate
+4 It forms where the effect of BMP4 is blocked ~W:Neural_plate
+4 The notochord beneath it helps to shape it ~W:Neural_plate
+4 It is a thickened area of ectoderm ~N:C34225
+5 The central nervous system comes from it ~M:D054258
+5 Its folds rise and join to form a tube ~W:Neural_plate
+! Primitive streak, Surface ectoderm, Somite, Allantois, Yolk sac
+> The notochord turns the ectoderm above it into the neural plate, which folds into the neural tube. ~W:Neural_plate M:D054258
+
+@ Inner cell mass
+1 It is a small group of cells ~N:C13740
+2 It lies inside the blastocyst ~M:D053624
+2 It expresses Oct4 and Nanog ~W:Inner_cell_mass
+3 It is attached to the trophectoderm at one end ~W:Inner_cell_mass
+3 A single layer of trophoblast surrounds it ~W:Inner_cell_mass
+4 Its cells are pluripotent ~W:Inner_cell_mass M:D053624
+5 It gives rise to the epiblast and the hypoblast ~W:Inner_cell_mass
+5 Embryonic stem cells are obtained from it ~W:Blastocyst M:D053624
+5 It will form the embryo proper ~W:Blastocyst N:C13740
+! Trophoblast, Cytotrophoblast, Syncytiotrophoblast, Zona pellucida, Yolk sac
+> In the blastocyst the inner cell mass becomes the embryo, and the trophoblast around it becomes placenta. ~W:Blastocyst W:Inner_cell_mass M:D053624
+
+@ Paraxial mesoderm
+1 It is found in the embryo ~W:Paraxial_mesoderm
+2 It forms at the same time as the neural tube ~W:Paraxial_mesoderm
+2 Part of it lies in the head ~W:Paraxial_mesoderm
+4 Skeletal muscle comes from it ~W:Paraxial_mesoderm
+4 The dermis of the back comes from it ~W:Paraxial_mesoderm
+4 It forms thick bands beside the notochord ~W:Paraxial_mesoderm N:C34244
+5 The vertebrae and the ribs come from it ~W:Somite
+5 It breaks up into somites ~W:Paraxial_mesoderm N:C34244
+! Intermediate mesoderm, Lateral plate mesoderm, Neural crest, Endoderm, Surface ectoderm
+> From the midline outward: paraxial mesoderm makes somites, intermediate mesoderm makes kidneys and gonads, and lateral plate makes the body wall. ~W:Paraxial_mesoderm W:Intermediate_mesoderm W:Lateral_plate_mesoderm
+
+@ Hematopoiesis
+1 It continues throughout adulthood ~O:anatomy-and-physiology-2e/18-2-production-of-the-formed-elements
+2 Growth factors such as interleukin-3 regulate it ~W:Haematopoiesis
+3 It produces billions of cells every day ~W:Haematopoiesis
+4 The liver is its main organ in the fetus ~W:Haematopoiesis
+4 In children it occurs in the marrow of the femur and tibia ~W:Haematopoiesis
+4 When it fails in the marrow, the liver and spleen may take it up again ~O:anatomy-and-physiology-2e/18-2-production-of-the-formed-elements W:Haematopoiesis
+5 It begins in the yolk sac ~W:Haematopoiesis O:anatomy-and-physiology-2e/18-2-production-of-the-formed-elements
+5 In adults it occurs mainly in the pelvis, skull, vertebrae and sternum ~W:Haematopoiesis O:anatomy-and-physiology-2e/18-2-production-of-the-formed-elements
+5 It forms the red cells, white cells and platelets from one stem cell ~W:Haematopoiesis M:D006410
+! Hemolysis, Hemostasis, Coagulation, Bone remodeling, Phagocytosis
+> Blood is first made in the yolk sac, then in the liver and spleen, and from late pregnancy in the marrow. ~O:anatomy-and-physiology-2e/18-2-production-of-the-formed-elements W:Haematopoiesis M:D004920
+
+@ Erythropoiesis
+1 It takes place in the bone marrow of adults ~M:D004920
+2 It occurs in the liver in the second trimester ~M:D004920
+2 JAK2 signaling takes part in it ~W:Erythropoietin
+4 High altitude increases it ~O:anatomy-and-physiology-2e/18-3-erythrocytes
+4 It needs iron, folate and vitamin B12 ~O:anatomy-and-physiology-2e/18-3-erythrocytes
+4 The reticulocyte count gives an estimate of its rate ~O:anatomy-and-physiology-2e/18-3-erythrocytes
+5 A hormone the kidney secretes in low oxygen increases it ~O:anatomy-and-physiology-2e/18-2-production-of-the-formed-elements W:Erythropoietin
+5 The normoblast expels its nucleus late in it ~W:Reticulocyte
+5 It turns proerythroblasts into red blood cells ~W:Erythropoietin M:D004920
+! Granulopoiesis, Thrombopoiesis, Lymphopoiesis, Hemolysis, Hemostasis
+> Low oxygen makes the kidney release erythropoietin. The marrow then makes more red cells, and the reticulocyte count rises. ~W:Erythropoietin O:anatomy-and-physiology-2e/18-3-erythrocytes
+
+@ Axon hillock
+1 It is part of a neuron ~W:Axon_hillock
+1 It can be seen with a light microscope ~W:Axon_hillock
+2 It has little Nissl substance ~W:Axon_hillock
+4 It has far more voltage-gated sodium channels than the rest of the cell body ~W:Axon_hillock
+4 An action potential starts once a threshold is exceeded there ~W:Axon_hillock
+5 Excitatory and inhibitory postsynaptic potentials are summed in it ~W:Axon_hillock
+5 It connects the cell body to the axon ~W:Axon_hillock
+! Dendrite, Node of Ranvier, Synaptic bouton, Myelin, Dendritic spine
+> Inputs from dendrites add up at the axon hillock. If they pass threshold, an action potential runs down the axon. ~W:Axon_hillock
+
+@ Perilymph
+1 It is a body fluid ~N:C33297
+2 It is found in the inner ear ~W:Perilymph
+2 It contains immunoglobulins and enzymes ~W:Perilymph
+3 The cochlear aqueduct links it with the cerebrospinal fluid ~W:Perilymph
+4 It is high in sodium, while the fluid it surrounds is high in potassium ~W:Perilymph
+5 It fills the scala vestibuli and the scala tympani ~W:Perilymph
+5 It lies between the bony and the membranous labyrinth ~N:C33297 M:D010498
+! Endolymph, Aqueous humor, Synovial fluid, Cerumen, Saliva
+> Perilymph is like extracellular fluid, rich in sodium. Endolymph in the scala media is rich in potassium. ~W:Perilymph
+
+@ Stria vascularis
+1 It is part of the cochlea ~M:D013316 W:Stria_vascularis_of_cochlear_duct
+2 It is a stratified epithelium ~M:D013316
+3 It contains melanocytes ~W:Stria_vascularis_of_cochlear_duct
+4 It forms the outer wall of the cochlear duct ~W:Stria_vascularis_of_cochlear_duct
+4 Its marginal cells help to create the endocochlear potential ~M:D013316
+4 It secretes much potassium ~W:Stria_vascularis_of_cochlear_duct
+5 It is an epithelium with capillaries inside it ~W:Stria_vascularis_of_cochlear_duct
+5 It produces the endolymph of the scala media ~W:Stria_vascularis_of_cochlear_duct
+! Organ of Corti, Basilar membrane, Tectorial membrane, Spiral ganglion, Semicircular canal
+> The stria vascularis pumps potassium into the scala media and so makes endolymph. It is an epithelium with its own capillaries. ~W:Stria_vascularis_of_cochlear_duct
+
+@ Oval window
+1 It is a small opening ~W:Oval_window
+1 It takes part in the passage of sound ~W:Oval_window
+2 A membrane covers it ~W:Oval_window
+2 It lies between the middle ear and the inner ear ~W:Oval_window
+2 It leads into the vestibule ~W:Oval_window M:D010046
+4 Vibrations reach it with less amplitude and more force ~W:Oval_window
+5 In otosclerosis the stapes becomes fixed to it ~W:Otosclerosis
+5 The base of the stapes occupies it ~W:Oval_window M:D010046
+! Round window, Tympanic membrane, Semicircular canal, Basilar membrane, Eustachian tube
+> The stapes pushes on the oval window, and the round window gives way so that fluid in the cochlea can move. ~W:Oval_window W:Round_window
+
+@ Round window
+1 It takes part in hearing ~W:Round_window
+2 A membrane closes it ~M:D012405
+2 It is an opening between the middle ear and the inner ear ~W:Round_window
+2 It lets the fluid of the cochlea move so that hair cells are stimulated ~W:Round_window
+3 The opening covered by the stapes is located above it ~M:D010046
+5 The secondary tympanic membrane seals it ~W:Round_window M:D012405
+5 It vibrates in opposite phase to the vibrations coming from the stapes ~W:Round_window
+! Oval window, Tympanic membrane, Semicircular canal, Basilar membrane, Eustachian tube
+> When the stapes pushes in at the oval window, the round window bulges out. Fluid cannot be compressed, so it needs this second opening. ~W:Round_window
+
+@ Tectorial membrane
+1 It is found in the cochlea ~W:Tectorial_membrane
+2 It contains no cells ~W:Tectorial_membrane
+2 It is 97% water ~W:Tectorial_membrane
+2 It is attached to the bony spiral lamina ~M:D013680
+3 Collagen makes up half of its dry weight ~W:Tectorial_membrane
+4 It overlies the hair cells of the organ of Corti ~W:Tectorial_membrane M:D013680
+5 It is a gel that touches the tallest stereocilia of the outer hair cells ~W:Tectorial_membrane
+! Basilar membrane, Reissner membrane, Tympanic membrane, Round window, Stria vascularis
+> Hair cells stand on the basilar membrane, and their stereocilia bend against the tectorial membrane above. ~W:Tectorial_membrane W:Basilar_membrane

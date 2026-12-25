@@ -1,0 +1,151 @@
+@tx_breast_more | path | female.breast | H
+Invasive ductal carcinoma: Dense desmoplastic stroma | Dimpled skin | Nipple retraction | Diagnosis of exclusion
+Lobular carcinoma in situ: Uniform cells fill the acini | An incidental finding | Later cancer is often ductal | Multifocal and bilateral
+Triple-negative breast cancer: Trastuzumab has no target | Basal cytokeratins | Common in BRCA1 carriers | Relapse peaks at three years
+Gynecomastia: Cirrhosis | Klinefelter syndrome | Normal in a newborn | Spironolactone
+> Lobular carcinoma in situ is a warning for both breasts. Most cancers that follow it are ductal, not lobular.
+~ W:Desmoplasia W:Invasive_carcinoma_of_no_special_type W:Lobular_carcinoma_in_situ N:C4018 W:Breast_cancer_classification W:Triple-negative_breast_cancer W:Gynecomastia M:D006177
+
+@tx_breast_risk | path gen | female.breast | H
+Raises the risk of breast cancer: First period at a young age | Late menopause | Never had children | Obesity after menopause
+Lowers the risk of breast cancer: Breastfeeding | Giving birth at a young age | Regular exercise | Removal of both ovaries
+More typical of a BRCA1 carrier: Medullary carcinoma | Lack of all three receptors | Gene on chromosome 17 | Higher risk to the ovaries
+More typical of a BRCA2 carrier: Breast cancer in a man | Pancreatic cancer | Prostate cancer | Gene on chromosome 13
+> Every extra year of cycles adds estrogen exposure. BRCA1 brings more ovarian cancer, BRCA2 more cancer in men.
+~ W:Risk_factors_for_breast_cancer W:BRCA_mutation W:Triple-negative_breast_cancer W:Breast_cancer N:C9119 M:D019398 M:D024522
+
+@tx_breast_drugs | pharm | female.breast | H
+Tamoxifen: Protects bone after menopause | Risk of deep vein thrombosis | Activated by CYP2D6 | Causes endometrial polyps
+Letrozole: Ineffective before menopause | Joint pain and osteoporosis | Binds the heme of its enzyme | Induces ovulation in PCOS
+Fulvestrant: Makes the cell break ER down | Injected into a muscle | Estradiol with a side chain | Half-life of 40 to 50 days
+Palbociclib: Neutropenia in most patients | Blocks CDK4 and CDK6 | Taken 21 days, then 7 off | Keeps Rb from phosphorylation
+> Tamoxifen acts like estrogen on bone and uterus. Letrozole takes estrogen away everywhere, so bones thin.
+~ N:C62078 W:Tamoxifen N:C40159 W:Letrozole W:Aromatase_inhibitor O:pharmacology/8-3-hormonal-therapy W:Non_steroidal_aromatase_inhibitors N:C1379 W:Fulvestrant M:D000077267 W:Palbociclib N:C49176
+
+@tx_pelvic_prolapse | path anat | female.structure | H
+Cystocele: Bulge in the anterior wall | Urine left after voiding | Anterior colporrhaphy | Tear in pubocervical fascia
+Rectocele: Bulge in the posterior wall | Finger aids a bowel movement | Posterior colporrhaphy | Difficulty passing stool
+Uterine prolapse: Cervix sinks to the opening | Stretched uterosacral ligament | Drags the upper vagina along | Strip of mesh can lift it
+Vesicovaginal fistula: Tampon turns blue in dye test | Continuous discharge of urine | Prolonged labor | Hole left by pelvic radiation
+> A bulge that grows with straining is a prolapse. Urine that runs day and night, with no bulge, points to a fistula.
+~ D:14131 W:Pelvic_Organ_Prolapse_Quantification_System W:Cystocele W:Rectocele M:D014596 W:Uterine_prolapse W:Sacrohysteropexy W:Double_dye_test W:Vesicovaginal_fistula W:Obstetric_fistula
+
+@tx_uterus_shapes | path anat | female.structure | H
+T-shaped uterus: Mother took diethylstilbestrol | Lateral narrowing of cavity | Goes with vaginal adenosis | Lateral incision of the walls
+Bicornuate uterus: Deep indentation of fundus | Upper ducts do not fuse | Angle greater than 105 degrees | HNF1B mutation
+Unicornuate uterus: Banana shape on imaging | Linked to a single tube | Pregnancy in rudimentary horn | Only one duct forms it
+Transverse vaginal septum: Monthly cramps, no bleeding | Normal hymen opening | Z-plasty | No fusion to urogenital sinus
+> The paramesonephric ducts explain them all: one duct missing, two ducts not fused, or fused ducts that never join the sinus. The T shape comes from a drug.
+~ W:Diethylstilbestrol W:T-shaped_uterus W:Bicornuate_uterus W:Renal_cysts_and_diabetes_syndrome W:Uterine_malformation W:Unicornuate_uterus W:Mullerian_anomalies W:Hematocolpos W:Cryptomenorrhea W:Vaginal_septum
+
+@tx_male_prostatitis | path micro | male.infect | H
+Chronic bacterial prostatitis: Recurrent urinary infections | Stones act as a reservoir | Weeks of a fluoroquinolone | Biofilm in the gland
+Chronic pelvic pain syndrome: Painful ejaculation | Lasts longer than 3 months | No urinary infection found | Most prostatitis diagnoses
+Granulomatous prostatitis: BCG for bladder cancer | Giant cells surround the acini | Secretions escape into stroma | Blastomyces
+Balanitis: Candida under the foreskin | Poorly controlled diabetes | Can lead to phimosis | Raises penile cancer risk
+> A culture that keeps growing the same germ means a bacterial prostatitis. Months of pain with clean cultures is the pain syndrome, and it is far more common.
+~ N:C92956 W:Chronic_bacterial_prostatitis W:Prostate W:Chronic_prostatitis/chronic_pelvic_pain_syndrome W:Bladder_cancer W:Granulomatous_prostatitis W:Blastomycosis W:Candidiasis W:Balanitis W:Penile_cancer
+
+@tx_male_sti | micro path | male.infect | H
+Primary syphilis: Chancre | Dark-field microscopy | Appears within 10 to 90 days | Antibody test may be negative
+Lymphogranuloma venereum: Groin nodes fill with pus | Serovars L1 to L3 | Genital elephantiasis | First sore heals in a few days
+Genital herpes: Small blisters break open | Multinucleated giant cells | Latent in the sacral ganglia | Treated with famciclovir
+Gonococcal arthritis: Tenosynovitis | A few skin pustules | Migrating joint pain | Lack of late complement
+> Two of these begin with a painless sore. The chancre stays for weeks; the sore of lymphogranuloma is gone before the nodes swell.
+~ O:microbiology/23-3-bacterial-infections-of-the-reproductive-system W:Syphilis W:Genital_herpes W:Lymphogranuloma_venereum W:Chlamydia_trachomatis W:Tzanck_test O:microbiology/23-4-viral-infections-of-the-reproductive-system W:Septic_arthritis W:Gonorrhea W:Complement_membrane_attack_complex W:Eculizumab W:Complement_system
+
+@tx_male_raretumors | path | male.tumor | H
+Gonadoblastoma: Turner mosaic with Y material | Frasier syndrome | Contains a dysgerminoma | Can virilize a girl
+Sertoli cell tumor: Carney complex | Peutz-Jeghers syndrome | Forms tubules | Gynecomastia in 25%
+Germ cell neoplasia in situ: Testicular microlithiasis | Stalled fetal gonocytes | Nearly always turns invasive | Tumor markers still normal
+Prostatic intraepithelial neoplasia: Overexpressed AMACR | Cancer on a repeat biopsy | Cribriform or micropapillary | Does not invade the stroma
+> Two of these are not yet cancer. Neoplasia in the testis nearly always progresses; in the prostate only the high grade raises concern.
+~ W:Gonadoblastoma W:Frasier_syndrome W:Turner_syndrome N:C39985 M:D012707 W:Carney_complex N:C39976 D:3577 N:C40345 W:Scrotal_ultrasound W:Sertoli_cell_tumour W:Testicular_cancer W:Testicular_microlithiasis W:Gonocyte N:C4523 W:Prostate_cancer N:C5541 N:C4064
+
+@tx_male_penis | path | male.tumor | H
+Bowenoid papulosis: Pigmented verrucous lesions | Spontaneous regression | Seen in younger patients | Rarely turns into carcinoma
+Erythroplasia of Queyrat: Red, velvety plaque | On the glans or foreskin | Uncircumcised man over 40 | Is Bowen disease by location
+Genital wart: HPV types 6 and 11 | Cauliflower-shaped mass | Imiquimod | Large nuclei with a clear halo
+Invasive squamous cell carcinoma: Spreads to the inguinal nodes | Ulcer with a foul discharge | HPV type 16 in many | Lichen sclerosus as a risk
+> Papules on the shaft of a young person fade; a red velvety plaque on the glans of an older one is carcinoma in situ and can invade.
+~ N:C39963 W:Bowenoid_papulosis N:C62571 W:Erythroplakia N:C7729 W:Cutaneous_squamous-cell_carcinoma W:Squamous-cell_carcinoma W:Genital_wart O:microbiology/23-4-viral-infections-of-the-reproductive-system N:C27790 W:Penile_cancer
+
+@tx_male_drugclues | pharm | male.drugs | H
+Flutamide: Life-threatening liver failure | Three doses a day | Methemoglobinemia | Blocks a GnRH agonist surge
+Degarelix: No testosterone surge | Immediate onset of action | Peptide | Lowers LH
+Dutasteride: Half-life of 4 to 5 weeks | No blood donation for 6 months | Birth defects in male fetuses | Masked increase in PSA
+Papaverine: Opium alkaloid | Elevates cyclic AMP and GMP | Filling of corpus cavernosum | Relieves spasm of the ureter
+> Starting a GnRH agonist raises testosterone first, so an androgen receptor blocker covers it. A GnRH blocker needs no cover.
+~ O:pharmacology/8-3-hormonal-therapy W:Flutamide W:Degarelix N:C48385 W:Dutasteride M:D010208 W:Papaverine
+
+@tx_male_drugaims | pharm | male.drugs | H
+Drug for an enlarged prostate: Tamsulosin | Finasteride | Alfuzosin | Dutasteride
+Drug for prostate cancer: Degarelix | Abiraterone | Enzalutamide | Cabazitaxel
+Drug for erectile dysfunction: Vardenafil | Sildenafil | Alprostadil | Papaverine
+Drug for male hypogonadism: Testosterone gel | hCG | Clomiphene | Pulses of GnRH
+> GnRH works both ways: pulses wake up the testes, while steady agonists shut them down. Tadalafil is left out, because it treats two of these.
+~ N:C29486 W:Finasteride W:Alpha-1_adrenergic_receptor W:Dutasteride W:Degarelix W:Abiraterone_acetate W:Enzalutamide W:Cabazitaxel W:Discovery_and_development_of_phosphodiesterase_5_inhibitors W:Sildenafil W:Suppository W:Papaverine W:Testosterone_(medication) W:Hypogonadotropic_hypogonadism W:Clomifene W:Kallmann_syndrome
+
+@tx_ob_fetaltests | physio path | ob.prenatal | H
+Nonstress test: At least two accelerations | Nonreactive in fetal sleep | Vibroacoustic stimulation | Needs no contractions
+Contraction stress test: Late decelerations | Oxytocin or nipple stimulation | Not with placenta previa | Worsens fetal oxygenation
+Lecithin-sphingomyelin ratio: Needs amniotic fluid | Above 2 means mature lungs | Low value, give betamethasone | Thin-layer chromatography
+Fundal height: About one centimeter a week | Measured from pubic symphysis | Too large with twins | Small after fetal descent
+> Accelerations are good news and come without contractions. Late decelerations are bad news and show only when the uterus tightens.
+~ W:Nonstress_test W:Vibroacoustic_stimulation W:Contraction_stress_test N:C92908 W:Lecithin–sphingomyelin_ratio W:Infant_respiratory_distress_syndrome W:Fundal_height N:C154876
+
+@tx_ob_markers | path gen | ob.prenatal | H
+Goes up with a trisomy 21 fetus: hCG | Inhibin A | Nuchal translucency | Size of the brain ventricles
+Goes down with a trisomy 21 fetus: Alpha-fetoprotein | Unconjugated estriol | PAPP-A | Size of the nasal bone
+Baby of a mother with diabetes: Small left colon | Low glucose after birth | Absent sacrum | Shoulder dystocia
+Baby with trisomy 18: Choroid plexus cysts | Overlapping fingers | Rocker-bottom feet | Short breastbone
+> In Down syndrome the two markers with an H or an I in front, hCG and inhibin A, are high. The rest are low.
+~ W:Trisomy_18 W:Triple_test W:Prenatal_testing N:C16278 N:C92900 H:OMIM:190685 W:Nuchal_scan W:Down_syndrome W:Constipation_in_children W:Diabetes_and_pregnancy W:Caudal_regression_syndrome W:Gestational_diabetes M:D000073842
+
+@tx_endo_manyglands | path gen | endo.family | H
+Multiple neoplasia, MEN 2A: Medullary thyroid cancer | Parathyroid hyperplasia | Lichen amyloidosis of the skin | Activating RET mutation
+Carney complex: Recurrent cardiac myxomas | Spotty pigment on the lips | Loss of PRKAR1A | Blue nevi
+Polyendocrine failure, type 1: Candidiasis | Recessive AIRE defect | Hypocalcemic tetany | Enamel hypoplasia
+Polyendocrine failure, type 2: HLA-DQ2 or HLA-DQ8 | Begins in adulthood | Celiac disease | Hashimoto thyroiditis
+> In the first two, glands grow tumors. In the last two, the immune system destroys glands: yeast infection and low calcium mark the childhood form.
+~ W:Medullary_thyroid_cancer M:D018813 D:0050430 H:OMIM:171400 N:C3226 W:Multiple_endocrine_neoplasia_type_2 W:Carney_complex W:Primary_pigmented_nodular_adrenocortical_disease H:ORPHA:3453 W:Autoimmune_polyendocrine_syndrome_type_1 H:OMIM:240300 W:Autoimmune_polyendocrine_syndrome_type_2 M:D016884 H:ORPHA:3143
+
+@tx_endo_blocks | path gen | endo.family | H
+17α-hydroxylase deficiency: Hypertension | Low potassium | Excess corticosterone | No breasts, no pubic hair
+3β-dehydrogenase deficiency: High DHEA and pregnenolone | Ambiguous in both XX and XY | Second isoform in the placenta | High 17-hydroxypregnenolone
+Lipoid adrenal hyperplasia: StAR protein mutation | Glands full of cholesterol | No steroid class can be made | Gradual salt-wasting crisis
+Nonclassic CYP21A2 deficiency: Acne and hirsutism | Missed by newborn screening | Misdiagnosed as PCOS | Premature pubarche
+> Follow the block: a salt crisis means that aldosterone is missing, high blood pressure means that deoxycorticosterone piles up.
+~ W:Congenital_adrenal_hyperplasia_due_to_17α-hydroxylase_deficiency W:Congenital_adrenal_hyperplasia_due_to_3β-hydroxysteroid_dehydrogenase_deficiency W:Congenital_adrenal_hyperplasia N:C131088 H:ORPHA:90791 N:C131081 N:C131426 W:Lipoid_congenital_adrenal_hyperplasia W:Maria_New W:Late_onset_congenital_adrenal_hyperplasia
+
+@tx_stats_rr | stats | stats.assoc | H
+Relative risk of 2: 20% exposed, 10% not | 8% exposed, 4% not | 12% exposed, 6% not | 16% exposed, 8% not
+Relative risk of 3: 15% exposed, 5% not | 60% exposed, 20% not | 24% exposed, 8% not | 27% exposed, 9% not
+Relative risk of 5: 50% exposed, 10% not | 20% exposed, 4% not | 10% exposed, 2% not | 60% exposed, 12% not
+Relative risk of 0.5: 10% exposed, 20% not | 4% exposed, 8% not | 9% exposed, 18% not | 6% exposed, 12% not
+> Divide the risk in the exposed by the risk in the unexposed. A result below 1 means that the exposure goes with less disease.
+~ W:Relative_risk W:Risk_difference W:Odds_ratio O:population-health/12-5-epidemiologic-measures
+
+@tx_stats_rrr | stats | stats.assoc | H
+Relative risk reduction 25%: 20% on placebo, 15% on drug | 8% on placebo, 6% on drug | 12% on placebo, 9% on drug | 4% on placebo, 3% on drug
+Relative risk reduction 50%: 10% on placebo, 5% on drug | 6% on placebo, 3% on drug | 20% on placebo, 10% on drug | 2% on placebo, 1% on drug
+Relative risk reduction 75%: 20% on placebo, 5% on drug | 8% on placebo, 2% on drug | 12% on placebo, 3% on drug | 4% on placebo, 1% on drug
+Relative risk reduction 90%: 10% on placebo, 1% on drug | 20% on placebo, 2% on drug | 50% on placebo, 5% on drug | 60% on placebo, 6% on drug
+> Take the fall in risk and divide it by the risk on placebo. A drug that takes 2 percent down to 1 percent halves the risk, yet it spares only one person in a hundred.
+~ W:Relative_risk_reduction W:Relative_risk W:Risk_difference W:Number_needed_to_treat O:population-health/12-5-epidemiologic-measures
+
+@tx_ethics_terms | stats behav | stats.ethics | H
+Clinical equipoise: Experts are truly uncertain | Not one doctor's hunch | No decisive evidence yet | Makes assigning an arm ethical
+Therapeutic misconception: Study taken for own treatment | Certain to get the best drug | Despite informed consent | Explain that chance decides
+Assent: Child of 7 years or older | A guardian must agree as well | Failure to object is not it | Has no legal force alone
+Conflict of interest: Paid for each patient enrolled | Gifts from drug makers | Non-voting member of the IRB | Faculty must disclose it
+> Equipoise concerns what experts know. The misconception concerns what the volunteer believes.
+~ W:Randomized_controlled_trial W:Clinical_equipoise O:pharmacology/1-2-drug-sources-forms-and-names W:Community-based_clinical_trial W:Therapeutic_misconception N:C62281 W:Informed_assent N:C161418 N:C62283 W:No_Free_Lunch_(organization) N:C115695 W:Continuing_medical_education
+
+@tx_ethics_bodies | stats behav | stats.ethics | H
+Institutional review board: Approval before enrollment | One nonscientist member | Advertisements for subjects | At least five members
+Data and safety monitoring board: Reviews unblinded results | Can advise a stop for futility | Must have a statistician | Meets while a trial runs
+Investigational new drug filing: Clinical hold | Needs animal toxicology | In effect after 30 days | Ship across state lines
+Postmarketing surveillance: MedWatch reports | Rofecoxib withdrawn | Detects rare adverse events | Yellow Card Scheme
+> The review board protects subjects before a trial starts and oversees it. The monitoring board alone looks at unblinded results on the way.
+~ W:Institutional_review_board W:Data_monitoring_committee W:Investigational_New_Drug W:Postmarketing_surveillance W:Rofecoxib N:C142640 W:Vaccine_trial

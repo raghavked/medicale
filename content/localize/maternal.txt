@@ -1,0 +1,253 @@
+%map maternal | Pregnancy week by week, the mother's side | Earliest usual time, in weeks from the last period | Kind | Mostly about | Concerns
+%levels Before conception | Weeks 3 to 6 | Weeks 7 to 10 | Weeks 11 to 14 | Weeks 15 to 20 | Weeks 21 to 28 | Weeks 29 to 34 | Weeks 35 to 37 | Weeks 38 to 41 | Week 42 and later | After the birth
+%site folic | Start of folic acid {folic acid, folate, folic acid supplement, folate supplement, folic acid supplementation, prenatal vitamin} | 1 | Prevention or treatment | Health of the child | Any pregnancy
+%site terat | Stopping a teratogenic drug {stopping isotretinoin, stopping a teratogen, stopping valproate, changing a teratogenic drug, stop teratogens, medication review} | 1 | Prevention or treatment | Health of the child | Only some women
+%site rescue | Rescue of the corpus luteum {corpus luteum rescue, corpus luteum of pregnancy, corpus luteum maintenance, corpus luteum} | 2 | Body change | Hormones | Any pregnancy
+%site test | Positive urine pregnancy test {pregnancy test, positive pregnancy test, home pregnancy test, urine pregnancy test, urine hcg} | 2 | Test | Hormones | Any pregnancy
+%site hcg | Peak of hCG {hcg peak, peak hcg, highest hcg, peak of human chorionic gonadotropin, hcg maximum} | 3 | Body change | Hormones | Any pregnancy
+%site ectopic | Ectopic pregnancy {tubal pregnancy, extrauterine pregnancy, ectopic} | 3 | Disorder | Uterus, tube or placenta | Only some women
+%site nipt | Cell-free DNA test {nipt, cell-free fetal dna, noninvasive prenatal testing, cffdna, cell-free dna screening, cell free dna, noninvasive prenatal test} | 3 | Test | Health of the child | Any pregnancy
+%site shift | Placenta has replaced the corpus luteum {luteal-placental shift, luteoplacental shift, placenta takes over progesterone, placental progesterone, placenta takes over} | 4 | Body change | Hormones | Any pregnancy
+%site stitch | Planned cervical cerclage {cerclage, cervical cerclage, cervical stitch, cervical suture} | 4 | Prevention or treatment | Uterus, tube or placenta | Only some women
+%site quad | Quad screen {quadruple screen, quadruple test, quad test, triple test, triple screen, maternal serum screen, second-trimester serum screen} | 5 | Test | Health of the child | Any pregnancy
+%site colos | Start of colostrum production {colostrum, colostrum production, lactogenesis i, lactogenesis 1, first milk} | 5 | Body change | Breast or nursing | Any pregnancy
+%site fundus | Top of the uterus reaches the navel {fundus at the umbilicus, uterus at the umbilicus, fundus reaches the umbilicus, uterine fundus at the navel, fundal height at the umbilicus} | 5 | Body change | Uterus, tube or placenta | Any pregnancy
+%site ogtt | Glucose challenge test {glucose screening, gestational diabetes screening, glucose tolerance test, oral glucose tolerance test, ogtt, screening for gestational diabetes} | 6 | Test | Mother's blood or metabolism | Any pregnancy
+%site rhig | Rh immune globulin {rhogam, anti-d, anti-d immune globulin, rho(d) immune globulin, rhig, anti-d injection} | 6 | Prevention or treatment | Health of the child | Only some women
+%site dilute | Lowest point of dilutional anemia {dilutional anemia, physiologic anemia of pregnancy, physiologic anemia, hemodilution, physiological anemia, lowest hematocrit, lowest hemoglobin} | 6 | Body change | Mother's blood or metabolism | Any pregnancy
+%site supine | Supine hypotensive syndrome {supine hypotension, aortocaval compression, aortocaval compression syndrome, vena cava compression, inferior vena cava compression} | 6 | Disorder | Mother's blood or metabolism | Only some women
+%site preec | Earliest onset of preeclampsia {preeclampsia, pre-eclampsia, toxemia of pregnancy, early-onset preeclampsia} | 6 | Disorder | Uterus, tube or placenta | Only some women
+%site previa | Typical first bleed of placenta previa {placenta previa, placenta praevia, previa, low-lying placenta} | 7 | Disorder | Uterus, tube or placenta | Only some women
+%site icp | Cholestasis of pregnancy {intrahepatic cholestasis of pregnancy, obstetric cholestasis, icp} | 7 | Disorder | Mother's blood or metabolism | Only some women
+%site gbs | Group B streptococcus swab {gbs swab, gbs screening, group b strep test, group b strep screening, gbs culture, group b strep swab} | 8 | Test | Health of the child | Any pregnancy
+%site aflp | Acute fatty liver of pregnancy {acute fatty liver, aflp, fatty liver of pregnancy} | 8 | Disorder | Mother's blood or metabolism | Only some women
+%site hpl | Peak of placental lactogen {human placental lactogen, placental lactogen, hpl, hpl peak, human chorionic somatomammotropin, chorionic somatomammotropin} | 9 | Body change | Hormones | Any pregnancy
+%site oxyr | Rise in uterine oxytocin receptors {oxytocin receptors, oxytocin receptor upregulation, more oxytocin receptors, rise of oxytocin receptors} | 9 | Body change | Uterus, tube or placenta | Any pregnancy
+%site post | Postterm pregnancy {post-term pregnancy, prolonged pregnancy, postdates pregnancy, postdates, post-dates pregnancy, overdue pregnancy} | 10 | Disorder | Uterus, tube or placenta | Only some women
+%site letdown | Let-down reflex {letdown, milk ejection, milk ejection reflex, milk let-down, let-down} | 11 | Body change | Breast or nursing | Only some women
+%site lam | Lactational amenorrhea {breastfeeding amenorrhea, absent periods while nursing, amenorrhea of breastfeeding} | 11 | Body change | Breast or nursing | Only some women
+
+@y_maternal_folic | nutr path | ob.prenatal | H | folic
+A 29-year-old woman and her partner hope for a second child.
+Her first child has a flaccid bladder and cannot walk.
+He was born with an opening in his lower spine.
+The part that failed to seal does so before many women know that they are pregnant.
+A vitamin that carries one-carbon units lowers the chance that it happens again.
+> The neural tube closes within four weeks of conception, so folic acid has to be on board before a woman conceives.
+~ W:Folate W:Spina_bifida W:Folate_deficiency W:Prenatal_vitamin
+
+@y_maternal_isotretinoin | pharm | ob.drugs | H | terat
+A 22-year-old woman would like to have a baby soon.
+Her only problem was deep, scarring acne, and it has cleared.
+She must have negative pregnancy tests and use birth control for now.
+Her pills activate nuclear retinoic acid receptors.
+In a fetus the same signal causes severe birth defects, so one step has to come well before her plan.
+> Isotretinoin is highly teratogenic. US rules demand a negative pregnancy test and birth control for as long as a woman takes it.
+~ W:Acne W:Birth_control N:C603 M:D015474 W:Food_and_Drug_Administration W:Drugs_in_pregnancy
+
+@y_maternal_rescue | physio | ob.normal | H | rescue
+A woman's next period is due in a few days, and she feels nothing new.
+Her LH level is low, as it always is late in her cycle.
+A yellow gland in her ovary should shrink about now and let progesterone fall.
+This month a signal similar to LH arrives and binds the same receptor.
+The signal comes from an embryo that has just settled in, and the gland lives on.
+> hCG from the new embryo stands in for LH. It keeps progesterone up, so the lining of the uterus is not shed.
+~ W:Luteal_phase W:Corpus_luteum O:biology-2e/43-5-human-pregnancy-and-birth W:Human_chorionic_gonadotropin
+
+@y_maternal_urinetest | physio immuno | ob.normal | H | test
+A 24-year-old woman is worried because her period is a week late.
+She buys a kit at a pharmacy and uses it at home.
+Antibodies in the kit find a glycoprotein that her kidneys have let through.
+They must not react with LH, FSH or TSH, which share one of its two chains.
+A second line appears in the window.
+> The alpha chain of hCG is the same in LH, FSH and TSH. The beta chain is unique, which makes the test specific.
+~ W:Pregnancy_test W:Human_chorionic_gonadotropin O:biology-2e/43-5-human-pregnancy-and-birth
+
+@y_maternal_hcgpeak | physio | ob.normal | H | hcg
+A healthy pregnant woman has blood drawn every week for a study.
+One hormone in her samples climbs fast and later falls again.
+On the day of its highest value her TSH is a little low and her free T4 is up.
+That is also the time when she vomits the most.
+The syncytiotrophoblast makes this hormone, and its alpha chain is the same as that of TSH.
+> At its highest level, at 8 to 10 weeks, hCG weakly drives the TSH receptor. Severe vomiting is most common around then too.
+~ W:Pregnancy_test W:Thyroid_disease_in_pregnancy W:Hyperemesis_gravidarum W:Human_chorionic_gonadotropin
+
+@y_maternal_methotrexate | pharm path | ob.drugs | H | ectopic
+A 27-year-old woman has light bleeding and an ache on one side of her pelvis.
+Her hCG is low but still rising, and ultrasound shows an empty uterus.
+Her pulse and blood pressure are normal.
+She gets one drug that blocks dihydrofolate reductase, and she needs no surgery.
+It would not have been chosen if her fallopian tube had burst.
+> Methotrexate stops DNA synthesis in fast-dividing trophoblast. Rupture, unstable vital signs or a fetal heartbeat call for surgery.
+~ W:Ectopic_pregnancy W:Methotrexate
+
+@y_maternal_nipt | gen | ob.prenatal | H | nipt
+A 38-year-old pregnant woman wants to know about the chromosomes of her child.
+She does not want a needle anywhere near her uterus.
+A tube of blood from her arm is enough.
+The laboratory counts short fragments that dying placental cells have shed.
+A surplus from chromosome 21 raises the suspicion, but an invasive test must confirm it.
+> The fragments come from the placenta, not from the fetus itself. That is one reason why this remains a screening test.
+~ W:Noninvasive_prenatal_testing W:Cell-free_fetal_DNA W:Prenatal_testing
+
+@y_maternal_shift | physio | ob.normal | H | shift
+A pregnant woman loses her right ovary because it is twisted and dead.
+The surgeon sees that it held the yellow gland that supported her pregnancy.
+A few weeks earlier, this loss could have ended the pregnancy.
+Now her progesterone hardly changes, and she needs no hormone pills.
+Another organ has grown large enough to make this hormone without help.
+> The corpus luteum is needed for about the first nine weeks. By the second trimester the placenta makes enough progesterone alone.
+~ W:Mifepristone W:Miscarriage O:biology-2e/43-5-human-pregnancy-and-birth O:nutrition/8-1-the-impact-of-nutrition-on-endocrine-wellness-across-the-lifespan O:anatomy-and-physiology-2e/28-4-changes-during-pregnancy-labor-and-birth W:Luteal_phase
+
+@y_maternal_insufficiency | path anat | ob.complicate | H | stitch
+A 33-year-old woman is pregnant for the third time and feels well.
+She lost both earlier pregnancies in the second trimester.
+Each time she felt no contractions and no pain before the membranes bulged out.
+Years ago she had a cone biopsy because of a bad Pap test.
+This time a doctor ties a strong thread around the weak spot before it can open.
+> A cervix that opens without pain or contractions is insufficient. Conization and DES exposure raise the risk.
+~ W:Cervical_weakness W:Cervical_cerclage N:C102763
+
+@y_maternal_quad | gen physio | ob.prenatal | H | quad
+A 36-year-old pregnant woman has blood drawn, and the laboratory measures proteins and a steroid.
+Alpha-fetoprotein is low, and so is estriol.
+Beta-hCG and inhibin A are both high.
+The pattern suggests a child with an extra chromosome 21.
+Had alpha-fetoprotein been high, the doctor would first check whether her dates were right.
+> In Down syndrome, hCG and inhibin A are high, while AFP and estriol are low. Wrong dates are the top cause of an abnormal AFP.
+~ W:Activin_and_inhibin W:Triple_test W:Prenatal_testing
+
+@y_maternal_colostrum | physio histo | ob.normal | H | colos
+A woman in her second trimester finds a small yellowish stain in her bra.
+There is no blood in the fluid and no lump in her breast.
+Her alveoli can now secrete, but placental progesterone holds them back.
+The drops hold much protein but less fat than the milk that will come later.
+They are also very rich in antibodies.
+> The breast can secrete from about week 16. Large volumes come only when the placenta is out and progesterone falls.
+~ W:Maternal_physiological_changes_in_pregnancy W:Breastfeeding O:anatomy-and-physiology-2e/28-6-lactation
+
+@y_maternal_fundus | anat physio | ob.normal | H | fundus
+A pregnant woman has a cardiac arrest, and her gestational age is not known.
+A doctor uses a palpable landmark on her abdomen to estimate it.
+She is carrying a single child.
+From this size on, the organ can compress the aorta and the inferior vena cava.
+Its upper edge is level with the scar left by her own umbilical cord.
+> In a pregnancy with one child, the fundus reaches the umbilicus at about 20 weeks. After that, centimeters roughly equal weeks.
+~ W:Resuscitative_hysterotomy W:Fundal_height W:Maternal_physiological_changes_in_pregnancy N:C154876
+
+@y_maternal_glucose | physio path | ob.prenatal | H | ogtt
+A pregnant woman feels well and has not fasted this morning.
+She is given a very sweet drink at the clinic.
+Blood is taken from her arm exactly one hour later.
+Every woman at normal risk is asked to do this at the same stage.
+Placental hormones have by now made her tissues resist insulin.
+> Insulin resistance grows with the placenta, so screening waits until 24 to 28 weeks. Women at high risk are tested sooner.
+~ W:Gestational_diabetes O:pharmacology/28-1-introduction-to-diabetes O:nutrition/8-1-the-impact-of-nutrition-on-endocrine-wellness-across-the-lifespan
+
+@y_maternal_rhig | immuno pharm | ob.prenatal | H | rhig
+A woman is pregnant for the first time, and her blood group is A negative.
+The child's father is A positive.
+Her screen for red cell antibodies is negative, so she can still be protected.
+She gets ready-made IgG in a muscle, although nothing is wrong today.
+It stops her B cells from reacting to fetal cells that slip into her blood.
+> The shot is given at about 28 weeks and again after the birth of an Rh-positive child. It is useless once she makes her own anti-D.
+~ W:Rho(D)_immune_globulin W:Rh_disease M:D018029 W:Rh_blood_group_system
+
+@y_maternal_dilution | physio | ob.normal | H | dilute
+A healthy pregnant woman has a hemoglobin of 10.8 g/dL.
+Before she was pregnant it was 13 g/dL.
+Her ferritin and the size of her red cells are normal.
+Her body has in fact made more red cells than before.
+Her plasma has grown by an even larger share.
+> Plasma rises by 40 to 50 percent, red cells by only 20 to 30 percent. The gap is widest at the end of the second trimester.
+~ W:Maternal_physiological_changes_in_pregnancy W:Anemia_in_pregnancy
+
+@y_maternal_supine | physio anat | ob.normal | H | supine
+A pregnant woman lies flat on her back for an ultrasound scan.
+After some minutes she turns pale, sweats and feels sick.
+Her pulse races, and her blood pressure drops.
+She has no bleeding, no pain and no fever.
+She feels well again soon after a nurse rolls her onto her left side.
+> The heavy uterus squeezes the inferior vena cava, so less blood returns to the heart. Turning her to the left lifts it off.
+~ W:Aortocaval_compression_syndrome W:Maternal_physiological_changes_in_pregnancy
+
+@y_maternal_magnesium | pharm path | ob.drugs | H | preec
+A pregnant woman is getting an infusion to keep her from having a seizure.
+Her knee reflexes have vanished, and she now breathes only eight times a minute.
+The infusion is stopped, and she gets calcium gluconate.
+She was admitted with a pressure of 172/112, a severe headache and protein in her urine.
+Find the disease that the infusion was meant to keep in check.
+> Magnesium sulfate prevents eclampsia. Lost reflexes come before slow breathing, and calcium gluconate is the antidote.
+~ W:Pre-eclampsia W:Calcium_gluconate W:Hypermagnesemia O:pharmacology/36-3-uterine-motility-drugs-and-lactation-considerations W:Magnesium_sulfate_(medical_use)
+
+@y_maternal_previa | path anat | ob.complicate | H | previa
+A 36-year-old pregnant woman wakes up in a pool of bright red blood.
+She has no pain, and her uterus is soft.
+The child's heartbeat is normal.
+She smokes and has had two cesarean sections.
+No finger may enter her vagina until ultrasound shows what lies over the cervix.
+> Painless bright red bleeding late in pregnancy suggests previa. Abruption usually hurts, and the uterus is tense.
+~ W:Placenta_praevia W:Placental_abruption
+
+@y_maternal_gbs | micro | ob.prenatal | H | gbs
+A pregnant woman without symptoms is seen a few weeks before her due date.
+A sample is taken from her lower vagina and her rectum.
+The laboratory looks for chains of gram-positive, catalase-negative cocci.
+She carries them without harm, as many healthy women do.
+If they grow, she will get penicillin during labor to spare her child sepsis and meningitis.
+> Streptococcus agalactiae lives in the gut and vagina. Antibiotics during labor keep it from infecting the newborn.
+~ W:Streptococcus_agalactiae W:Group_B_streptococcal_infection W:Streptococcus W:Neonatal_infection
+
+@y_maternal_fattyliver | path biochem | ob.complicate | H | aflp
+An expectant mother has had nausea, vomiting and great thirst for four days.
+She is now yellow and confused, and her glucose is 41 mg/dL.
+Her INR is high, and her fibrinogen is low.
+Her liver cells are packed with tiny droplets.
+The child may lack LCHAD, an enzyme of beta-oxidation in the mitochondria.
+> The fetus and placenta cannot burn long-chain fatty acids, and these poison the mother's liver. Delivery is urgent.
+~ W:Acute_fatty_liver_of_pregnancy
+
+@y_maternal_lactogen | physio biochem | ob.normal | H | hpl
+A laboratory follows one hormone in the blood of pregnant women.
+It rises step by step with the growth of the child and the organ that feeds it.
+Women with twins have more of it.
+It is a single chain that looks much like growth hormone.
+It makes the mother resist insulin and burn fat, which leaves glucose for the child.
+> hPL tracks the mass of the placenta and is highest near term. hCG does the opposite: it peaks early and then drops.
+~ W:Human_placental_lactogen W:Maternal_physiological_changes_in_pregnancy W:Pregnancy_test
+
+@y_maternal_oxytocin | physio | ob.normal | H | oxyr
+Strips of myometrium from pregnant women are kept in a warm bath.
+The same small dose of a pituitary hormone is added to each strip.
+Most strips barely respond, but those from one stage contract hard.
+The dose has not changed, so the muscle itself must have.
+High estrogen and falling progesterone have made it build more proteins that bind the hormone.
+> Shortly before labor, estrogen raises the number of oxytocin receptors, so the uterus answers to a hormone it had ignored.
+~ O:anatomy-and-physiology-2e/28-4-changes-during-pregnancy-labor-and-birth O:biology-2e/43-5-human-pregnancy-and-birth W:Oxytocin_receptor W:Carbetocin
+
+@y_maternal_postterm | physio path | ob.normal | H | post
+A newborn has dry, peeling skin and long fingernails.
+His palms are deeply creased, and he has much hair but little fat.
+His skin and nails are stained green.
+Calcium had settled in the vessels of the placenta, and there was little amniotic fluid.
+His mother had an early scan, so there is no doubt that he should have come sooner.
+> An aging placenta fails to feed the child. Little fluid, a squeezed cord and inhaled meconium are the main dangers.
+~ W:Postterm_pregnancy W:Post-maturity_syndrome N:C114947
+
+@y_maternal_letdown | physio histo | ob.normal | H | letdown
+A woman sits down in a quiet room, and within a minute her blouse is wet.
+A sensory signal from her skin has reached the hypothalamus.
+Her posterior pituitary sends out a hormone in answer.
+The hormone does not make her glands produce more; it only empties them.
+Myoepithelial cells around the alveoli squeeze, and her infant swallows.
+> Prolactin makes milk, and oxytocin moves it out. Suckling sets off both.
+~ O:anatomy-and-physiology-2e/28-6-lactation W:Oxytocin_receptor W:Breastfeeding
+
+@y_maternal_lam | physio | ob.normal | H | lam
+A 30-year-old woman has not had a period for months.
+Her pregnancy test is negative, and she takes no drugs.
+Her prolactin is high, and her LH and estrogen are low.
+MRI would show no tumor of her pituitary.
+Her four-month-old son takes nothing but the breast, day and night.
+> Frequent suckling keeps prolactin high and LH low, so the ovary rests. Periods return as feedings become fewer.
+~ W:Amenorrhea W:Breast_development W:Arcuate_nucleus

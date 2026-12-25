@@ -1,0 +1,262 @@
+%map infectclock | The clock of an infection: what turns up when | Stage | Germ | What it is | Caught by
+%levels Contact | Silent incubation | First vague days | Full illness | Early antibodies | Recovery | Latency | Coming back | Late damage
+%site ground | Ground itch {dew itch} | 1 | Parasite | Skin or mouth lesion | Bare skin
+%site cercar | Swimmer's itch {cercarial dermatitis, schistosome dermatitis} | 1 | Parasite | Skin or mouth lesion | Bare skin
+%site liver | Liver stage of malaria {liver stage, liver schizont, hepatic schizont, exoerythrocytic stage, exo-erythrocytic schizogony} | 2 | Parasite | Hidden germ | Insect bite
+%site hbsag | First HBsAg {hbsag, hepatitis b surface antigen, australia antigen} | 2 | Virus | Blood marker | Blood or sex
+%site hivrna | First HIV RNA {hiv rna, hiv viral load, hiv nucleic acid test, positive hiv nat} | 2 | Virus | Blood marker | Blood or sex
+%site koplik | Koplik spots {koplik's spots, koplik spot} | 3 | Virus | Skin or mouth lesion | Air
+%site catarrh | Catarrhal stage of pertussis {catarrhal stage, catarrhal phase, catarrhal stage of whooping cough} | 3 | Bacterium | Fever or cough | Air
+%site chancre | Chancre {hard chancre, syphilitic chancre, primary syphilis} | 4 | Bacterium | Skin or mouth lesion | Blood or sex
+%site bubo | Plague bubo {bubo, buboes, bubonic plague} | 4 | Bacterium | Swollen organ | Insect bite
+%site orchitis | Mumps orchitis {orchitis} | 4 | Virus | Swollen organ | Air
+%site ars | Acute retroviral syndrome {acute hiv, primary hiv, acute hiv infection, acute hiv syndrome} | 4 | Virus | Fever or cough | Blood or sex
+%site hbc | Anti-HBc IgM alone {anti-hbc igm, igm anti-hbc, hepatitis b window period} | 5 | Virus | Blood marker | Blood or sex
+%site sero | HIV seroconversion {anti-hiv antibodies, hiv antibodies, hiv antibody} | 5 | Virus | Blood marker | Blood or sex
+%site hbs | Anti-HBs {hepatitis b surface antibody, hbsab, antibody to hbsag} | 6 | Virus | Blood marker | Blood or sex
+%site ebna | Anti-EBNA IgG {anti-ebna, ebna antibody, ebna igg, antibody to ebna} | 6 | Virus | Blood marker | Mouth
+%site ltb | Latent tuberculosis {latent tb, ltbi, latent tuberculosis infection} | 7 | Bacterium | Hidden germ | Air
+%site hivlat | HIV clinical latency {clinical latency, asymptomatic hiv, chronic hiv} | 7 | Virus | Hidden germ | Blood or sex
+%site cyst | Toxoplasma tissue cysts {toxoplasma cyst, tissue cyst, tissue cysts, latent toxoplasmosis, toxoplasma bradyzoites} | 7 | Parasite | Hidden germ | Mouth
+%site zoster | Shingles {zoster, herpes zoster} | 8 | Virus | Skin or mouth lesion | Air
+%site relapse | Vivax malaria relapse {malaria relapse, relapse of malaria, vivax relapse} | 8 | Parasite | Fever or cough | Insect bite
+%site retb | Reactivation tuberculosis {secondary tuberculosis, reactivated tuberculosis, reactivation tb, secondary tb} | 8 | Bacterium | Fever or cough | Air
+%site toxenc | Cerebral toxoplasmosis {toxoplasma encephalitis, toxoplasmic encephalitis, toxo encephalitis, neurotoxoplasmosis} | 8 | Parasite | Damaged nerves or brain | Mouth
+%site postpolio | Post-polio syndrome {postpolio syndrome, postpolio, post-polio} | 9 | Virus | Damaged nerves or brain | Mouth
+%site tabes | Tabes dorsalis {locomotor ataxia, tabetic neurosyphilis} | 9 | Bacterium | Damaged nerves or brain | Blood or sex
+%site chagas | Chagas cardiomyopathy {chagas heart disease, chagas heart, chagasic cardiomyopathy} | 9 | Parasite | Damaged organ | Insect bite
+%site stricture | Urethral stricture {urethral scar, urethral stenosis, gonococcal stricture} | 9 | Bacterium | Damaged organ | Blood or sex
+
+@y_infectclock_ground | micro path | multi.parasite | H | ground
+A 9-year-old boy lives in a warm, rainy village where sanitation is poor.
+He plays without shoes on sandy soil.
+Between his toes he now has a red, bumpy rash that he scratches all night.
+Larvae from the soil have just bored through the skin there.
+They will ride to the lungs, be swallowed, and suck blood in the small intestine.
+> Hookworm larvae pass through bare skin. The rash marks the entry; iron-deficiency anemia comes much later, from worms in the gut.
+~ W:Ground_itch W:Hookworm_infection
+
+@y_infectclock_cercar | micro immuno | multi.parasite | L | cercar
+A 12-year-old girl comes home from a day at a lake.
+Within two days her legs are covered with red bumps that she cannot stop scratching.
+Each bump marks the place where one larva with a forked tail went in.
+The larvae came from snails and were looking for a bird.
+In human skin they die at once, and an allergic reaction does the rest.
+> Bird schistosomes cannot live in humans. Their cercariae die in the skin, and the papules fade in one to two weeks.
+~ W:Swimmer's_itch W:Schistosomiasis
+
+@y_infectclock_liver | micro physio | heme.infect | H | liver
+A traveler was bitten by an Anopheles mosquito five days ago.
+She feels well, and nobody could tell that she is infected.
+Her blood film shows no parasites in the red cells.
+Sporozoites have left her blood and are growing inside another kind of cell.
+Each of those cells will burst and release thousands of merozoites.
+> Sporozoites multiply in hepatocytes first, and that causes no symptoms. Illness starts only when merozoites attack red cells.
+~ W:Malaria W:Plasmodium_falciparum
+
+@y_infectclock_hbsag | micro immuno | multi.virus | H | hbsag
+A man shared needles about four weeks ago.
+He feels well, and his eyes are white.
+His blood holds no antibody of any kind against the virus yet.
+One viral protein, made in great excess, can already be measured.
+It is also the protein on the outer envelope of the Dane particle.
+> On the usual antigen and antibody panel, the surface antigen turns positive first, about four weeks after infection. Symptoms take 30 to 180 days.
+~ W:Seroconversion W:Hepatitis_B M:D006514 W:HBsAg
+
+@y_infectclock_hivrna | micro | imm.hiv | H | hivrna
+A man gives blood 13 days after sex with a new partner.
+He feels healthy and has no fever and no rash.
+Tests for antibodies and for the p24 antigen are both negative.
+His blood would still infect the person who receives it.
+Only a test that amplifies viral nucleic acid gives him away.
+> The order in HIV is RNA (about day 12), then p24 antigen (about day 16), then antibody (about day 25). Donor blood is therefore tested for RNA.
+~ W:Diagnosis_of_HIV/AIDS W:Seroconversion
+
+@y_infectclock_koplik | micro path | multi.virus | H | koplik
+A 4-year-old child who had no vaccines has had a fever for three days.
+She has a cough, a runny nose, and red, watery eyes.
+Her skin is still clear, but a rash is on its way, starting at the face.
+The telling finding is already there, and it will soon be gone.
+It looks like grains of salt on red mucosa, opposite the molars.
+> These spots are diagnostic for measles and show up before the rash, which starts on the face three to five days into the illness.
+~ W:Measles O:microbiology/22-3-viral-infections-of-the-respiratory-tract
+
+@y_infectclock_catarrh | micro path | multi.bacteria | H | catarrh
+A mother brings her toddler with a runny nose, sneezing, and a mild cough.
+It looks like any cold, and the fever is low.
+He has had no vaccines, and an older cousin has coughed in fits for weeks.
+In a week or two he will have such fits too, each ending in a loud gasp.
+Yet he spreads the gram-negative coccobacillus most easily right now.
+> Whooping cough is most contagious when it still looks like a cold. The paroxysmal stage with the whoop follows after one or two weeks.
+~ W:Whooping_cough W:Bordetella_pertussis O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract
+
+@y_infectclock_chancre | micro path | multi.bacteria | H | chancre
+A 25-year-old man finds a sore on his penis three weeks after sex with a new partner.
+It does not hurt or itch.
+It is firm, with a clean base and sharp borders, and the groin nodes on both sides are enlarged.
+Even without treatment it would heal in a few weeks.
+Its fluid, seen on a dark field, holds thin coiled bacteria.
+> A painless hard ulcer is the first lesion of syphilis. The ulcer of Haemophilus ducreyi (chancroid) hurts.
+~ W:Chancre W:Syphilis M:D002601 W:Treponema_pallidum
+
+@y_infectclock_bubo | micro path | heme.infect | H | bubo
+A 40-year-old man who traps wild rodents suddenly falls ill.
+He has a fever of 104 °F, chills, headache, and low blood pressure.
+There is a flea bite on his ankle.
+A lump in the groin on that side is swollen, purple, and very painful.
+Fluid from it holds gram-negative rods that stain at both ends, like a safety pin.
+> Yersinia pestis travels from the flea bite to the nearest lymph node and multiplies there. Bites are mostly on the legs, so the groin swells first.
+~ O:microbiology/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems W:Bubo W:Yersinia_pestis W:Bubonic_plague
+
+@y_infectclock_orchitis | micro path | male.infect | H | orchitis
+A 17-year-old boy, never vaccinated, has a high fever again and vomits.
+Ten days ago his cheeks were swollen on both sides, and chewing hurt.
+His urine is normal, and a urethral culture grows nothing.
+One side of his scrotum is red, warm, swollen, and tender.
+An RNA paramyxovirus is at work, and the tough tunica albuginea lets pressure build up.
+> Inflammation of the testis comes one to two weeks after the swollen parotids, mostly on one side. Some affected testes shrink; sterility is rare.
+~ W:Mumps W:Orchitis
+
+@y_infectclock_stricture | path micro | male.infect | L | stricture
+A 58-year-old man needs several minutes to empty his bladder.
+The stream is thin and sprays in two directions.
+His prostate is small, and he has never had a catheter or an operation.
+In his twenties he had burning and thick yellow discharge and never got treatment.
+The gram-negative diplococci are long gone, but their scar narrows a tube.
+> Untreated gonorrhea can scar the urethra. The weak stream mimics an enlarged prostate.
+~ W:Urethral_stricture M:D014525 W:Urethritis O:microbiology/23-3-bacterial-infections-of-the-reproductive-system
+
+@y_infectclock_ars | micro immuno | imm.hiv | H | ars
+A 24-year-old man has a fever, a sore throat, and swollen, tender nodes.
+It looks like mono, but his heterophile antibody test is negative.
+He has flat and raised red spots on his trunk and small sores in his mouth.
+He had unprotected sex with a new partner three weeks ago.
+Millions of virus particles fill each milliliter of blood, and his CD4 count has dropped sharply.
+> HIV can start with an illness like mono, two to four weeks after contact. It passes in a week or two, and the CD4 count partly recovers.
+~ W:HIV/AIDS W:Infectious_mononucleosis
+
+@y_infectclock_hbc | micro immuno | multi.virus | H | hbc
+A woman is getting over an illness with jaundice that began two months ago.
+Her test for the viral surface antigen was positive and is now negative.
+The antibody that will protect her has not appeared yet.
+A quick look at these two results would miss her infection.
+One IgM still proves it, and it binds the protein shell around the viral DNA.
+> In the window period, surface antigen is gone and its antibody is not there yet. IgM against the core may be the only sign.
+~ W:Hepatitis_B W:Seroconversion
+
+@y_infectclock_sero | micro immuno | imm.hiv | H | sero
+A nurse was stuck by a used needle, took no medicine, and had blood stored every week.
+The samples from the first three weeks are negative on an older screening test.
+Yet two of them hold viral RNA, and one holds the p24 antigen.
+In the next sample the older test turns positive, and p24 begins to fade.
+Her own B cells have now made enough of a product for the test to find.
+> Most people make measurable HIV antibodies about 25 to 30 days after infection. As antibodies to p24 rise, the antigen gets harder to detect.
+~ W:Diagnosis_of_HIV/AIDS W:Seroconversion
+
+@y_infectclock_hbs | micro immuno | multi.virus | H | hbs
+A nurse has blood drawn before she starts a new job.
+Ten months ago she had jaundice, and she has never been vaccinated against its cause.
+IgG to the core protein is positive, but IgM to it is negative.
+The surface antigen is gone, so she cannot infect her patients.
+The last marker to arrive is there, the same one that a vaccine would have given her.
+> This antibody means immunity. With antibody to the core as well, it came from infection; without it, from the vaccine.
+~ W:Seroconversion W:Hepatitis_B W:HBsAg
+
+@y_infectclock_ebna | micro immuno | multi.virus | H | ebna
+A 20-year-old student is back at sports and feels well.
+Four months ago she had a sore throat, a large spleen, and atypical lymphocytes.
+Her blood was tested during the illness and is tested again today.
+One antibody was missing then and is present now, and it will stay for life.
+Its target is a viral protein in the nucleus of infected B cells.
+> Antibody to the EBV nuclear antigen appears two to four months after symptoms start. If it is there while someone is newly ill, that illness is not a first EBV infection.
+~ W:Infectious_mononucleosis W:Epstein–Barr_virus
+
+@y_infectclock_ltb | micro immuno | multi.bacteria | H | ltb
+A 31-year-old nurse feels well and has no cough.
+As a child she shared a room with a grandfather who coughed blood.
+A skin test on her forearm makes a firm, raised bump.
+Her sputum grows nothing, and she cannot infect anyone.
+Her T cells release interferon-gamma when they meet antigens of the acid-fast rod.
+> A positive skin test or interferon-gamma test without illness points to dormant bacteria. About one in ten such people falls ill in a lifetime.
+~ W:Latent_tuberculosis M:D055985 N:C128377 W:Tuberculosis W:Mantoux_test
+
+@y_infectclock_hivlat | micro immuno | imm.hiv | H | hivlat
+A 35-year-old man feels well and works full time.
+Six years ago he had a fever and a rash for ten days after unprotected sex.
+For five months he has had painless, enlarged nodes in his neck and armpits.
+He takes no drugs, and his CD4 count, now 420, falls a little every year.
+Without treatment this quiet stretch lasts about eight years on average.
+> Between the first illness and AIDS lies a stretch with few symptoms. The CD4 count keeps falling slowly, and lasting painless node swelling is common.
+~ W:HIV/AIDS W:HIV
+
+@y_infectclock_cyst | micro | multi.parasite | H | cyst
+A healthy 45-year-old man has liked nearly raw pork all his life.
+He has IgG, but no IgM, against a protozoan, and he remembers no illness.
+Small clusters of slowly dividing parasites sit in his heart, muscles, and brain.
+Drugs do not reach them, but his immune system keeps them in check for life.
+If his heart went to a patient who never met the parasite, it could infect him.
+> Under immune pressure, fast tachyzoites turn into slow bradyzoites inside cysts in muscle and brain. They stay as long as the host lives.
+~ W:Toxoplasmosis W:Toxoplasma_gondii
+
+@y_infectclock_zoster | micro path | multi.virus | H | zoster
+A 71-year-old woman has had burning pain on the left side of her chest for two days.
+Then a belt of blisters breaks out in the same place.
+It stops sharply at the midline.
+She had chickenpox when she was six.
+The virus slept in a dorsal root ganglion and has now traveled down its nerve.
+> Varicella-zoster virus returns in one dermatome. Age and weak immunity raise the risk, and nerve pain may stay after the rash.
+~ W:Shingles
+
+@y_infectclock_relapse | micro pharm | heme.infect | H | relapse
+A 28-year-old woman has a fever and shaking chills.
+She came back from India five months ago and has not left Ohio since.
+Soon after the trip she had the same fever, and chloroquine cleared her blood of parasites.
+No mosquito has bitten her with new ones: these had slept in her liver.
+Primaquine would have prevented this, once her G6PD was found to be normal.
+> Hypnozoites of Plasmodium vivax survive drugs that act only in the blood. Primaquine kills them, but it breaks down red cells in G6PD deficiency.
+~ W:Malaria W:Plasmodium_vivax W:Primaquine N:C62071
+
+@y_infectclock_retb | micro path | multi.bacteria | H | retb
+A 66-year-old man with rheumatoid arthritis has lost weight and sweats at night.
+He has coughed for six weeks, and there is blood in the sputum.
+Twenty years ago a skin test was positive, but he felt well and took no pills.
+Three months ago he started infliximab.
+A cavity has formed in an upper lobe, and he can now infect his family.
+> TNF holds the granuloma together. Test for dormant infection before a TNF blocker, or the bacteria may wake up in the upper lobes.
+~ W:Tuberculosis W:Rheumatoid_arthritis W:TNF_inhibitor W:Sarcoidosis
+
+@y_infectclock_toxenc | micro path | imm.hiv | H | toxenc
+A 38-year-old man with untreated HIV has had headaches for two weeks.
+Today he has a seizure, and his right arm is weak.
+His CD4 count is 40, and he takes no sulfa drug to prevent infections.
+MRI shows several lesions in the brain, each with a bright ring.
+A parasite that he carried for years in tissue cysts is growing again.
+> Several ring-enhancing lesions in AIDS suggest this parasite; a lymphoma of the brain is the main look-alike and usually makes fewer lesions.
+~ M:D016781 W:Toxoplasmosis W:Primary_central_nervous_system_lymphoma W:Ring-enhancing_lesion
+
+@y_infectclock_postpolio | micro path | multi.virus | H | postpolio
+A 62-year-old man tires quickly, and climbing stairs has become hard.
+His left leg has slowly grown weaker over three years, and feeling is normal.
+At the age of six he had a fever, and that leg was limp for months.
+An enterovirus had killed many of his anterior horn cells.
+The surviving motor neurons took over the orphaned muscle fibers and are now wearing out.
+> Weakness can return 15 to 30 years or more after paralysis from poliovirus. The likely cause is overworked motor units.
+~ W:Post-polio_syndrome W:Polio W:Poliovirus
+
+@y_infectclock_tabes | micro path | multi.bacteria | H | tabes
+A 59-year-old man has sudden stabs of pain in his legs, like lightning.
+He walks with his feet wide apart and falls when he shuts his eyes.
+His pupils narrow for a near object but not for light.
+Position and vibration sense are lost, and one knee joint is destroyed.
+A painless genital ulcer 20 years ago was where it all began.
+> Late syphilis destroys the posterior columns and dorsal roots: lightning pains, sensory ataxia, Argyll Robertson pupils, and Charcot joints.
+~ M:D013606 W:Tabes_dorsalis W:Syphilis W:Argyll_Robertson_pupil
+
+@y_infectclock_chagas | micro path | multi.parasite | H | chagas
+A 55-year-old man is short of breath and faints now and then.
+He grew up in a village in rural Bolivia.
+As a boy he once had a swollen eyelid after an insect bite in the night.
+He also has trouble swallowing, because his esophagus is wide.
+His ECG shows heart block, his ventricles are wide, and he has antibodies to a trypanosome.
+> Trypanosoma cruzi, spread by kissing bugs, does its worst damage decades later: dilated heart, heart block, megaesophagus, and megacolon.
+~ W:Chagas_disease M:D002598 N:C34462

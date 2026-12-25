@@ -9,16 +9,18 @@ gaps[a] = [(which fact, where the word starts, its length)], one gap at most for
 
 Word lists: content/mentions.txt (names that mean something else as often as not) and content/gaps.txt (words worth asking for).
 What readers took out: content/not-links.txt (mentions that mean something else) and content/not-gaps.txt (words not worth asking for
-in that fact). content/read-mentions.txt names the topics whose links and gaps have been read. Elsewhere the rules are stricter: only the
-main name of a topic makes a link, and a word that readers often took out is not asked for."""
+in that fact). content/read-mentions.txt names the topics whose links and gaps have been read; the words asked for there are the ones it
+gives. Elsewhere the rules are stricter: only the main name of a topic makes a link, and a word that readers often took out is not
+asked for."""
 import collections, functools, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check import norm, ROOT
 
 SHORT, LONG = 5, 9          # letters a word in Dictation may have
 POOR = 0.12                 # a word that readers took out more often than this is left alone in topics nobody has read
-HUB = 60                    # a topic that is linked to more than this many others would make every way short: Referral leaves it out
+HUB = 66                    # a topic that is linked to more than this many others would make every way short: Referral leaves it out. Raise it as the bank grows
 TOKEN = re.compile(r"[^\W_]+(?:['’][^\W_]+)*")
+STOP = re.compile('[,;:] ')
 one = lambda w: w[:-1] if w.endswith('s') and not w.endswith(('ss', 'us', 'is')) else w
 
 
@@ -39,14 +41,30 @@ def taken_out(file):
 
 
 def read():
-    """The ids of the topics that readers have gone through: {'links': …, 'gaps': …}."""
-    done, kind = {}, None
+    """What readers have gone through: the ids of the topics whose links were read, and {id: [(number of a fact, its word)]} for the gaps."""
+    links, gaps, kind = set(), {}, None
     for line in open(f'{ROOT}/content/read-mentions.txt', encoding='utf8'):
         if line.strip() in ('links', 'gaps'):
-            kind = done[line.strip()] = set()
-        elif line[0] != '#':
-            kind.update(line.split())
-    return done
+            kind = line.strip()
+        elif line.strip() and line[0] != '#':
+            i, *more = line.split()
+            if kind == 'links':
+                links.update((i, *more))
+            else:
+                gaps[i] = [(int(n), w) for n, w in (x.split(':') for x in more)]
+    return links, gaps
+
+
+def settled(facts, words):
+    """The gaps a reader has settled on. If the facts have been moved about since, a word is looked for in the others."""
+    out = {}
+    for n, w in words:
+        for bit in [n, *range(len(facts))]:
+            found = [m.start() for m in TOKEN.finditer(facts[bit][1]) if m[0].lower() == w] if bit < len(facts) and bit not in out else ()
+            if len(found) == 1:
+                out[bit] = (bit, found[0], len(w))
+                break
+    return [out[bit] for bit in sorted(out)]
 
 
 def owners(cards, never):
@@ -64,13 +82,15 @@ def owners(cards, never):
 def scan(cards):
     never, good = lists()
     owner, main = owners(cards, never)
-    named, no_link, no_gap, done = {c['i']: c['n'] for c in cards}, taken_out('not-links'), taken_out('not-gaps'), read()
+    named, no_link, no_gap = {c['i']: c['n'] for c in cards}, taken_out('not-links'), taken_out('not-gaps')
+    links_read, words_read = read()
     reach = collections.defaultdict(lambda: 1)      # how many words the longest name has that starts with this one
     for k in owner:
         first, *rest = k.split()
         reach[one(first)] = max(reach[one(first)], 1 + len(rest))
     plain = functools.lru_cache(None)(norm)
-    links, gaps, asked = collections.defaultdict(dict), {}, collections.Counter()
+    links, gaps = collections.defaultdict(dict), {}
+    asked = collections.Counter(one(w) for words in words_read.values() for _, w in words)
     for c in cards:
         own = {w[:5] for n in [c['n'], *c['a']] for w in norm(n).split()}
         fits = lambda w: any(one(w) in good[u] for u in ['', *c['u']] if u in good)
@@ -80,8 +100,10 @@ def scan(cards):
             at, open_ = 0, []
             while at < len(spans):
                 word, start, raw = spans[at]
-                step, topic = 1, None
-                for n in range(min(reach.get(one(word), 1), len(spans) - at), 0, -1):
+                step, topic, most = 1, None, min(reach.get(one(word), 1), len(spans) - at)
+                # a name does not run on past a comma: "a protein, a sugar or a fat" does not speak of protein A
+                most = next((n for n in range(1, most) if STOP.search(text[spans[at + n - 1][1] + len(spans[at + n - 1][2]):spans[at + n][1]])), most)
+                for n in range(most, 0, -1):
                     k = ' '.join(s[0] for s in spans[at:at + n])
                     k = None if k in never or one(k) in never else next((x for x in (k, one(k), k + 's') if x in owner), None)
                     if k and at and spans[at - 1][0] == 'non':      # non-Hodgkin lymphoma is not Hodgkin lymphoma
@@ -90,7 +112,7 @@ def scan(cards):
                     if k and (n > 1 or len(k) > 4 or k in main or sum(x.isupper() or x.isdigit() for x in raw) > 1):
                         step, topic = n, owner[k]
                         break
-                if topic and topic != c['i'] and named[topic] not in no_link.get(c['n'], ()) and (c['i'] in done['links'] or one(k) == one(plain(named[topic]))):
+                if topic and topic != c['i'] and named[topic] not in no_link.get(c['n'], ()) and (c['i'] in links_read or one(k) == one(plain(named[topic]))):
                     # of several facts that join two topics, the most telling one is shown
                     end = spans[at + step - 1]
                     for a, b in ((c['i'], topic), (topic, c['i'])):
@@ -103,22 +125,23 @@ def scan(cards):
                     if sum(s[0][:5] == w[:5] for s in spans) == 1 and '-' not in before[-1:] + after[:1] and not (listed and level < 4):
                         open_.append((w, start, len(raw)))
                 at += step
-            if open_:
+            if open_ and c['i'] not in words_read:
                 # the word that was asked least so far, so that common ones do not crowd out the rest
                 w, start, n = min(open_, key=lambda g: (asked[one(g[0])], -len(g[0]), g[1]))
                 asked[one(w)] += 1
                 if w not in no_gap.get(c['n'], ()):
                     mine.append((bit, start, n))
+        mine = settled(c['f'], words_read[c['i']]) if c['i'] in words_read else mine
         if mine:
             gaps[c['i']] = mine
     # how often readers saw a word asked for, and how often they took it out
     text = {c['i']: c for c in cards}
     word = lambda i, gap: one(text[i]['f'][gap[0]][1][gap[1]:gap[1] + gap[2]].lower())
-    kept = collections.Counter(word(i, g) for i in gaps if i in done['gaps'] for g in gaps[i])
+    kept = collections.Counter(word(i, g) for i in gaps if i in words_read for g in gaps[i])
     out = collections.Counter(one(w) for words in no_gap.values() for w in words)
     usual = sum(out.values()) / (sum(out.values()) + sum(kept.values()))
     poor = {w for w, n in out.items() if (n + 3 * usual) / (n + kept[w] + 3) > POOR}
-    for i in [i for i in gaps if i not in done['gaps']]:
+    for i in [i for i in gaps if i not in words_read]:
         gaps[i] = [g for g in gaps[i] if word(i, g) not in poor]
         if not gaps[i]:
             del gaps[i]

@@ -1,6 +1,6 @@
 # Medicale
 
-Ten short USMLE Step 1 puzzles a day in a pixel-art hospital. Everyone gets the same ten, and every game also has free, endless practice by deck, organ system, unit, subject and yield. Grand Rounds can also be played live with friends.
+Ten short USMLE Step 1 puzzles a day in a pixel-art hospital, the same ten for everyone. Every organ system and every unit has a daily set of its own as well, and each game has free, endless practice by deck, organ system, unit, subject and yield. Grand Rounds can also be played live with friends.
 
 | Game | What you do |
 | --- | --- |
@@ -14,6 +14,14 @@ Ten short USMLE Step 1 puzzles a day in a pixel-art hospital. Everyone gets the 
 | Assay | Find the hidden drug, microbe or disease by comparing its traits |
 | Localize | Put the lesion where the findings point |
 | Cascade | Put the steps in order |
+
+## A daily set for every unit
+
+**Choose a unit** above the hospital switches from the whole exam to one of 18 organ systems or 149 units. Everyone who picks that unit that day gets the same puzzles. Results, share texts and leaderboards are kept for each unit, and a link such as `#unit-cardio.valve` opens one directly.
+
+A game goes through everything the bank has for a unit before a question comes back. In a unit of middle size that takes about 10 days in Grand Rounds, two weeks in Tetrads, Localize and Cascade, and two months in Workup. The smallest units come round in about half that time or less. The words of the crossword return after a few days, with other clues.
+
+Assay needs topics whose traits can be compared, so 17 units and the statistics system play nine games instead of ten.
 
 ## Put it online with Replit
 
@@ -39,7 +47,7 @@ A player signs in with a name and a password. The site sends no mail and asks fo
 | --- | --- |
 | `players` | name, password hash, rank, the look of the doctor and the whole record |
 | `sessions` | who is signed in, for up to half a year |
-| `scores` | one row per player for every day and week, and one for all time |
+| `scores` | one row per player for every day and week, and one for all time, for the whole exam and for each unit they played |
 | `votes` | which answers players gave in Grand Rounds |
 | `reports` | answers that players think should count. Read them in Replit's Database tool |
 | `rooms`, `seats` | the open group rounds, and who is at the table |
@@ -78,7 +86,7 @@ checks every line and writes the files that the site loads (`site/bank/`). A lin
 npm run daily
 ```
 
-fills the calendar of shared puzzles (`site/daily/`) for a year. Weeks that exist already stay as they are.
+fills the calendar of shared puzzles (`site/daily/`) for a year and brings the lists that units deal from (`site/units/`) up to date. Run it after every build. Days that are there already keep their questions; their copies of the answers are brought up to date with the bank. New questions join a unit's lists at the end, so what it deals today does not change.
 
 ## Test it
 
@@ -86,7 +94,7 @@ fills the calendar of shared puzzles (`site/daily/`) for a year. Weeks that exis
 npm test
 ```
 
-checks that no question comes back within the calendar, tries every part of the accounts and the group rounds against a throwaway Postgres, and plays every game in a browser at desktop and phone size. It needs Playwright and the Postgres programs.
+checks that no question comes back within the calendar and that every unit deals sound puzzles, tries every part of the accounts and the group rounds against a throwaway Postgres, and plays every game in a browser at desktop and phone size. It needs Playwright and the Postgres programs.
 
 ## Sources
 

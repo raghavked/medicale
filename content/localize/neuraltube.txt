@@ -1,0 +1,244 @@
+%map neuraltube | Brain and cord as they form, front to back | Vesicle | What it is | Main step | Cause or signal to know
+%levels Front opening | Telencephalon | Diencephalon | Optic cup | Mesencephalon | Metencephalon | Myelencephalon | Spinal cord | Rear opening and tail end | Neural crest (cells that left)
+%site anen | Anencephaly {anencephalus, anencephalia, absence of brain} | 1 | Birth defect | A gap closes | Low folate
+%site enceph | Encephalocele {cranium bifidum, occipital encephalocele, cephalocele, meningoencephalocele, encephalomeningocele} | 1 | Birth defect | A gap closes | Low folate
+%site holo | Holoprosencephaly {hpe, alobar holoprosencephaly, semilobar holoprosencephaly} | 2 | Birth defect | Wall folds or splits | Sonic hedgehog
+%site lissen | Lissencephaly {smooth brain, agyria, pachygyria, classical lissencephaly, miller-dieker syndrome} | 2 | Birth defect | Cells travel | Another gene
+%site schiz | Schizencephaly {schizencephalic cleft} | 2 | Birth defect | Cells travel | Harm from outside
+%site callosum | Agenesis of the corpus callosum {callosal agenesis, absent corpus callosum, corpus callosum agenesis, acc, dysgenesis of the corpus callosum} | 2 | Birth defect | Fibers grow out | Harm from outside
+%site gangem | Ganglionic eminence {ganglionic eminences, medial ganglionic eminence} | 2 | Normal part | Cells travel | None to learn here
+%site postpit | Posterior pituitary {neurohypophysis, posterior lobe of the pituitary, neural lobe, pars nervosa} | 3 | Normal part | Fibers grow out | None to learn here
+%site third | Third ventricle {3rd ventricle} | 3 | Normal part | Fluid space | None to learn here
+%site retina | Retina {neural retina, neurosensory retina} | 4 | Normal part | Wall folds or splits | Another gene
+%site coloboma | Coloboma {iris coloboma, coloboma of the iris, ocular coloboma} | 4 | Birth defect | A gap closes | Another gene
+%site aqueduct | Aqueductal stenosis {aqueduct stenosis, stenosis of the aqueduct of sylvius, cerebral aqueduct stenosis, sylvian aqueduct stenosis} | 5 | Birth defect | Fluid space | Another gene
+%site rhombic | Rhombic lip {rhombic lips} | 6 | Normal part | Cells travel | Growth factor
+%site dandy | Dandy-Walker malformation {dandy-walker, dandy-walker syndrome, dandy walker} | 6 | Birth defect | A part grows | Another gene
+%site joubert | Joubert syndrome {joubert} | 6 | Birth defect | A part grows | Another gene
+%site chiari1 | Chiari I malformation {chiari 1, chiari type 1, chiari i, type i chiari malformation, chiari 1 malformation} | 6 | Birth defect | A part grows | None to learn here
+%site medulla | Medulla oblongata {medulla} | 7 | Normal part | A part grows | None to learn here
+%site alar | Alar plate of the cord {alar plate, alar lamina} | 8 | Normal part | Cells take a job | Growth factor
+%site basal | Basal plate of the cord {basal plate} | 8 | Normal part | Cells take a job | Sonic hedgehog
+%site floor | Floor plate of the cord {floor plate, floorplate} | 8 | Normal part | Cells take a job | Sonic hedgehog
+%site mmc | Myelomeningocele {meningomyelocele, open spina bifida, spina bifida aperta, mmc} | 9 | Birth defect | A gap closes | Low folate
+%site meningo | Spinal meningocele {meningocele, posterior meningocele} | 9 | Birth defect | A gap closes | Low folate
+%site occulta | Spina bifida occulta {closed spina bifida, occult spina bifida} | 9 | Birth defect | A gap closes | Low folate
+%site tether | Tethered cord syndrome {tethered cord, tethered spinal cord, tethered spinal cord syndrome} | 9 | Birth defect | A part grows | None to learn here
+%site caudal | Caudal regression syndrome {sacral agenesis, caudal regression, caudal agenesis, caudal dysplasia} | 9 | Birth defect | A part grows | Harm from outside
+%site hirsch | Hirschsprung disease {congenital megacolon, hirschsprung, aganglionic megacolon, hirschsprung's disease} | 10 | Birth defect | Cells travel | Another gene
+
+@y_neuraltube_anen | path physio | ob.prenatal | H | anen
+A woman in mid-pregnancy has a womb that is large for her dates.
+There is too much amniotic fluid, because the fetus cannot swallow it.
+Alpha-fetoprotein in her blood is high.
+Ultrasound shows normal eyes with no vault of skull above them.
+Brainstem and cerebellum are there, but the cerebral hemispheres are not.
+> When the front neuropore stays open, brain and skull fail to form. No control of swallowing means too much amniotic fluid.
+~ W:Polyhydramnios M:D000757 W:Anencephaly W:Rostral_neuropore
+
+@y_neuraltube_enceph | path anat | neuro.birth | H | enceph
+A newborn boy has a soft lump in the midline.
+The lump sits at the back of his head and pulses.
+His spine is straight and whole, and the skin over it is normal.
+MRI shows a hole in the occipital bone.
+Part of the brain, wrapped in its membranes, has pushed out through the hole.
+> A partial failure at the front end lets brain bulge through a gap in the skull, most often at the back of the head.
+~ M:D004677 N:C84687 W:Encephalocele W:Rostral_neuropore
+
+@y_neuraltube_holo | path gen | neuro.birth | H | holo
+A fetus of a mother with poorly controlled diabetes is scanned.
+The upper lip and the palate are cleft.
+The eyes sit far too close together, and there is one nostril-like tube for a nose.
+The olfactory bulbs are missing, and the deep gray nuclei are joined in the middle.
+The brain has one forebrain ventricle in place of a left and a right one.
+> The forebrain should split into two hemispheres by about week 5. Mutations of sonic hedgehog can stop this, and the midface suffers with it.
+~ W:Holoprosencephaly M:D016142 W:Diabetes_and_pregnancy N:C74988
+
+@y_neuraltube_lissen | path gen | neuro.birth | H | lissen
+A 5-month-old girl has seizures and feeds poorly.
+She is floppy and has a small head and a short, upturned nose.
+A small piece is missing from the short arm of chromosome 17.
+The lost gene helps dynein pull the nuclei of young neurons along.
+MRI shows a thick cortex with hardly any gyri or sulci.
+> Neurons that stop short of their place leave a thick cortex with four layers in place of six, and no folds.
+~ W:Lissencephaly M:D054082 W:Miller–Dieker_syndrome D:0060469
+
+@y_neuraltube_schiz | path | neuro.birth | L | schiz
+A 3-year-old boy has seizures that are hard to control.
+His right arm and leg have always been weak.
+His mother had a cytomegalovirus infection while she was pregnant.
+MRI shows a channel of fluid from the left lateral ventricle to the surface of the brain.
+Gray matter, not white matter, lines the channel from end to end.
+> A cleft lined with gray matter dates from the time when neurons travel. A porencephalic cyst is lined mostly by white matter.
+~ W:Schizencephaly M:D065707
+
+@y_neuraltube_callosum | path anat | neuro.birth | H | callosum
+A 7-year-old girl of normal intelligence finds hard puzzles and social cues difficult.
+She was late to sit and to walk.
+With her eyes closed, what one hand learns helps the other very little.
+MRI shows wide occipital horns of the lateral ventricles.
+Thick bundles of axons run front to back in each hemisphere, and none cross to the other side.
+> Axons that cannot cross turn and run along the ventricle on their own side. These are the Probst bundles.
+~ W:Agenesis_of_the_corpus_callosum W:Longitudinal_callosal_fascicle W:Colpocephaly M:D061085
+
+@y_neuraltube_aqueduct | path physio | neuro.birth | H | aqueduct
+The head of a newborn boy grows much too fast.
+He is tired and vomits, and he cannot look up.
+His thumbs lie folded across his palms, and his legs are spastic.
+An uncle on his mother's side had the same illness, traced to a gene on the X chromosome.
+Both lateral ventricles and the third ventricle are huge, but the fourth is small.
+> A block in the midbrain swells everything upstream of it. The X-linked form is due to L1CAM and comes with adducted thumbs.
+~ W:Aqueductal_stenosis D:0070686 N:C112137 H:OMIM:307000
+
+@y_neuraltube_dandy | path anat | neuro.birth | H | dandy
+A 4-month-old boy vomits and is hard to wake.
+His head is growing too fast, and the back of it bulges.
+His eyes drift downward.
+MRI shows a large pool of fluid behind a small cerebellum, and the tentorium is pushed up.
+The pool is the fourth ventricle, and the vermis is all but missing.
+> No vermis, a huge fourth ventricle and a large posterior fossa belong together. In Chiari malformations the posterior fossa is crowded instead.
+~ M:D003616 W:Dandy–Walker_malformation W:Chiari_malformation
+
+@y_neuraltube_joubert | path gen | neuro.birth | L | joubert
+A baby girl with hypotonia has an abnormal breathing pattern: hyperpnea, then apnea in her sleep.
+She has nystagmus and ataxia, and her motor milestones are late.
+Both parents are well; the disorder is autosomal recessive.
+The faulty gene serves the primary cilium.
+MRI shows an underdeveloped vermis and a brainstem shaped like a molar tooth.
+> The molar tooth sign means a small or absent vermis with a malformed brainstem. It is a recessive ciliopathy, so look at kidneys and retina too.
+~ W:Joubert_syndrome D:0050777
+
+@y_neuraltube_chiari1 | path anat | neuro.birth | H | chiari1
+A 34-year-old woman chokes on thin drinks, and her gag reflex is weak.
+Her headache shoots up when she sneezes or strains.
+When she looks ahead, her eyes beat downward.
+Her back is normal, and she was born with no defect of the spine.
+MRI shows a small posterior fossa with cerebellar tonsils that hang into the spinal canal.
+> Type I is the milder form and comes without a defect of the spine. Type II comes with a myelomeningocele.
+~ W:Chiari_malformation M:D001139
+
+@y_neuraltube_mmc | path anat | neuro.birth | H | mmc
+A newborn girl has club feet, and her legs do not move.
+Urine dribbles without a stop.
+The team uses gloves and catheters free of latex.
+Her head begins to swell, for the cerebellum and medulla have slipped into her neck.
+A sac on her lower back holds fluid, membranes, nerve roots and part of the cord.
+> This defect travels with a Chiari II malformation, and hydrocephalus follows in about 90% of children. Latex allergy is common.
+~ W:Spina_bifida M:D001139 N:C101201 H:OMIM:207950
+
+@y_neuraltube_meningo | path anat | neuro.birth | H | meningo
+A newborn boy has a bulge on his lower back.
+He kicks both legs with force.
+His bladder and bowel work as they should.
+MRI shows a gap in the arches of two lumbar vertebrae.
+Only fluid and membranes fill the sac, and the cord lies in its normal place.
+> If only the membranes come out, the nerves are spared. If the cord comes with them, legs, bladder and bowel suffer.
+~ W:Spina_bifida W:Neural_tube_defect M:D016137
+
+@y_neuraltube_occulta | path anat | neuro.birth | H | occulta
+A 24-year-old man has an x-ray of his spine after a fall.
+He is asymptomatic and has always been well.
+Alpha-fetoprotein, the screening test for such defects, was not increased in his mother.
+A patch of hair grows on his lower back over flat, whole skin.
+The arch of vertebra L5 has not fused, and neither cord nor meninges protrude.
+> Skin and dura cover this defect, so alpha-fetoprotein does not leak out and stays normal. Most people never know that they have it.
+~ W:Spina_bifida M:D016136
+
+@y_neuraltube_tether | path anat | neuro.birth | H | tether
+A 10-year-old girl has low back pain that gets worse as she grows.
+Her gait has become awkward, and she has scoliosis.
+Urinary incontinence is new.
+The weakness in her legs is progressive.
+On MRI a thickened, tight filum terminale holds the conus down at L4.
+> The tip of the cord normally ends near L1 to L2. If something ties it down, growth stretches it, and legs and bladder fail slowly.
+~ W:Tethered_spinal_cord_syndrome N:C99080
+
+@y_neuraltube_valproate | pharm path | ob.drugs | H | mmc
+A 31-year-old woman with epilepsy did not plan her pregnancy.
+Her drug raises GABA in the brain and works against folate.
+Alpha-fetoprotein is high in her blood and in the amniotic fluid.
+The amniotic fluid also holds acetylcholinesterase.
+The head of the fetus is whole, but cord and membranes stick out through a gap in the lumbar spine.
+> Valproate in pregnancy can cause spina bifida. The harm is done in the first four weeks, before many women know they are pregnant.
+~ W:Valproate W:Birth_defect W:Spina_bifida N:C98930 W:Folate_deficiency
+
+@y_neuraltube_alcohol | path | ob.drugs | H | callosum
+A 6-year-old boy cannot sit still at school and learns slowly.
+He is short, and his head is small.
+His upper lip is thin, and the groove above it is flat.
+His mother drank heavily all through her pregnancy.
+On MRI he lacks the great band of white matter that should join his two hemispheres.
+> Alcohol in pregnancy can leave a small brain, neurons in the wrong place and a missing or small corpus callosum.
+~ W:Fetal_alcohol_spectrum_disorder W:Agenesis_of_the_corpus_callosum M:D063647
+
+@y_neuraltube_caudal | path | dev.embryo | H | caudal
+A 1-year-old girl cannot stand.
+Her arms, face and mind are normal for her age.
+Her legs are thin and short, and she does not control bladder or bowel.
+Her mother has had diabetes since childhood, and her sugar was high in early pregnancy.
+An x-ray shows that the lumbar spine ends with no sacrum below it.
+> High sugar in the first weeks can leave a child without a sacrum. The defect is rare, but strongly tied to diabetes in the mother.
+~ W:Caudal_regression_syndrome W:Diabetes_and_pregnancy D:0080700
+
+@y_neuraltube_coloboma | path anat | dev.embryo | H | coloboma
+A 2-year-old boy has a heart defect, abnormal ears and poor hearing.
+As a newborn he could not breathe through his nose, because its back passages were shut.
+His eyes have their normal color, but one pupil has had an odd shape since birth.
+A slit in the wall of the early eye did not seal in time.
+A piece is missing from his iris, so the pupil looks like a keyhole.
+> The choroid fissure has to close before birth. If it stays open, iris, retina, choroid or optic disc keeps a gap.
+~ W:Coloboma M:D003103 W:CHARGE_syndrome
+
+@y_neuraltube_hirsch | path gen | dev.embryo | H | hirsch
+A 3-day-old boy with Down syndrome refuses to feed.
+He has passed no stool since birth, and his belly is swollen.
+Cells that should have come down from the back of the neural tube never arrived.
+A gene for the tyrosine kinase RET often lies behind this.
+A biopsy of the rectum shows no ganglion cells.
+> Neural crest cells walk down the gut to form both plexuses. Where they never arrive, the bowel stays tight and swells above.
+~ W:Hirschsprung's_disease M:D006627 W:Neural_crest W:Down_syndrome
+
+@y_neuraltube_floor | physio biochem | dev.embryo | L | floor
+In a chick embryo, a researcher takes out the notochord very early.
+A strip of glial cells at the ventral midline of the neural tube then fails to form.
+In a normal embryo, this strip answers the notochord by making the same protein as the notochord.
+It also releases netrin.
+Netrin draws axons from the dorsal side, and they cross to the other half here.
+> The notochord sends sonic hedgehog and wakes up a second source in the tube itself. High levels there tell nearby cells to become motor neurons.
+~ W:Floor_plate W:Neurulation W:Sonic_hedgehog_protein W:Spinal_cord
+
+@y_neuraltube_basal | anat path | neuro.normal | H | basal
+A 5-month-old boy is floppy and has never lifted his head.
+Both copies of his SMN1 gene are lost.
+He feels touch well, so the cells that receive sensation are sound.
+The cells that die are large and send their axons to skeletal muscle.
+In the embryo they arose ventral to the sulcus limitans.
+> Ventral cells become motor under sonic hedgehog; dorsal cells become sensory under bone morphogenetic proteins. The sulcus limitans divides them.
+~ W:Basal_plate_(neural_tube) W:Spinal_cord W:Spinal_muscular_atrophy O:anatomy-and-physiology-2e/13-2-the-central-nervous-system
+
+@y_neuraltube_postpit | anat physio | neuro.normal | H | postpit
+A pathologist looks at a small piece of tissue from the base of the brain.
+She sees unmyelinated axons and glial cells, but no gland cells.
+The hormones stored here were made elsewhere.
+The part in front of it grew up from the roof of the mouth, but this part came from the brain.
+It lets oxytocin and vasopressin into the blood.
+> The front lobe comes from the mouth (Rathke pouch), the back lobe from the diencephalon. The back lobe is mostly axons of the hypothalamus.
+~ W:Posterior_pituitary W:Pituicyte W:Rathke's_pouch W:Diencephalon
+
+@y_neuraltube_rhombic | anat histo | neuro.normal | L | rhombic
+A researcher marks a strip of dividing cells next to the roof of the fourth ventricle.
+Weeks later the marked cells sit in the cerebellum and in some brainstem nuclei.
+No Purkinje cell carries the mark, for those come from the ventricular zone.
+The marked cells of the cerebellum are tiny, very numerous and release glutamate.
+Their axons split in the molecular layer to form parallel fibers.
+> The cerebellum has two nurseries: the ventricular zone makes Purkinje cells, and the rhombic lip makes granule cells.
+~ W:Rhombic_lip W:Granule_cell W:Purkinje_cell
+
+@y_neuraltube_gangem | anat physio | neuro.normal | L | gangem
+A swelling bulges into the ventricle of the early forebrain.
+It exists only for a time and is gone by the first birthday.
+It adds cells to the basal ganglia.
+Other cells leave it for the cortex, but they do not climb along radial glia; they travel sideways.
+Most of these travelers become interneurons that release GABA.
+> Excitatory cells of the cortex climb straight up along radial glia. Most inhibitory ones come in sideways from this swelling.
+~ W:Ganglionic_eminence W:Development_of_the_nervous_system

@@ -1,0 +1,226 @@
+%map bicarb | Acid and base: from acidosis to alkalosis | Blood pH pattern | Set off by | Blood carbon dioxide | Potassium, if disturbed
+%levels Acidosis, high anion gap | Acidosis, high chloride | Acidosis, CO2 has just risen | Near normal, CO2 high for long | Normal | Near normal, CO2 low for long | Alkalosis, CO2 has just fallen | Alkalosis, high bicarbonate
+%site dka | Diabetic ketoacidosis {dka, ketoacidosis} | 1 | Metabolism | Low | High
+%site lactate | Lactic acidosis {lactate acidosis, lactic acidosis from shock, lactic acidosis in shock} | 1 | Metabolism | Low | No typical change
+%site uremia | Uremia {uraemia, kidney failure, renal failure, chronic kidney disease, end-stage kidney disease} | 1 | Kidneys | Low | High
+%site meoh | Methanol poisoning {methanol, wood alcohol, methanol toxicity} | 1 | Drug, drink or drip | Low | No typical change
+%site glycol | Ethylene glycol poisoning {ethylene glycol, antifreeze, antifreeze poisoning} | 1 | Drug, drink or drip | Low | No typical change
+%site asalate | Late aspirin poisoning {late salicylate poisoning, late aspirin overdose, late salicylate toxicity} | 1 | Drug, drink or drip | Low | Low
+%site diarrhea | Diarrhea {diarrhoea, cholera, severe diarrhea} | 2 | Gut | Low | Low
+%site saline | Large saline infusion {normal saline, saline, isotonic saline, saline infusion, dilutional acidosis} | 2 | Drug, drink or drip | Low | No typical change
+%site rta1 | Distal renal tubular acidosis {type 1 renal tubular acidosis, rta type 1, type 1 rta, distal rta} | 2 | Kidneys | Low | Low
+%site rta2 | Proximal renal tubular acidosis {type 2 renal tubular acidosis, rta type 2, type 2 rta, proximal rta} | 2 | Kidneys | Low | Low
+%site rta4 | Type 4 renal tubular acidosis {rta type 4, type 4 rta, hyperkalemic renal tubular acidosis, hyperkalemic rta, hypoaldosteronism} | 2 | Kidneys | Low | High
+%site cai | Carbonic anhydrase inhibitor {acetazolamide, topiramate, carbonic anhydrase inhibitors} | 2 | Drug, drink or drip | Low | Low
+%site opioid | Opioid overdose {opioids, heroin overdose, fentanyl overdose, morphine overdose, opiate overdose} | 3 | Drug, drink or drip | High | No typical change
+%site paral | Sudden breathing muscle weakness {respiratory muscle weakness, respiratory muscle paralysis, guillain-barre syndrome, myasthenic crisis} | 3 | Lungs or breathing | High | No typical change
+%site copd | Stable severe COPD {copd, chronic obstructive pulmonary disease, emphysema} | 4 | Lungs or breathing | High | No typical change
+%site ohs | Obesity hypoventilation syndrome {ohs, pickwickian syndrome, obesity hypoventilation} | 4 | Lungs or breathing | High | No typical change
+%site healthy | Healthy blood {healthy person, normal blood gas, normal, healthy} | 5 | Nothing | Normal | No typical change
+%site preg | Pregnancy {pregnant, normal pregnancy} | 6 | Hormones | Low | No typical change
+%site altweeks | Weeks at high altitude {altitude acclimatization, acclimatization, acclimatized to high altitude, chronic high altitude} | 6 | Lungs or breathing | Low | No typical change
+%site altday | First hours at high altitude {acute high altitude, rapid ascent, first day at high altitude, acute mountain sickness} | 7 | Lungs or breathing | Low | No typical change
+%site panic | Panic attack {hyperventilation, hyperventilation syndrome, anxiety attack, anxiety} | 7 | Lungs or breathing | Low | No typical change
+%site asaearly | Early aspirin poisoning {early salicylate poisoning, early aspirin overdose, early salicylate toxicity} | 7 | Drug, drink or drip | Low | No typical change
+%site vomit | Repeated vomiting {vomiting, pyloric stenosis, loss of stomach acid, gastric outlet obstruction} | 8 | Gut | High | Low
+%site loop | Loop or thiazide diuretic {loop diuretic, thiazide, thiazide diuretic, furosemide, hydrochlorothiazide, loop diuretics, thiazide diuretics} | 8 | Drug, drink or drip | High | Low
+%site conn | Primary aldosteronism {conn syndrome, primary hyperaldosteronism, hyperaldosteronism, mineralocorticoid excess} | 8 | Hormones | High | Low
+%site milk | Milk-alkali syndrome {calcium-alkali syndrome, milk alkali syndrome, antacid excess, calcium carbonate excess} | 8 | Drug, drink or drip | High | Low
+
+@y_bicarb_dka | biochem path | multi.fluid | H | dka
+A 17-year-old girl has belly pain and has thrown up twice.
+She has been very thirsty and has passed a lot of urine for days.
+Her breathing is deep and fast, and her breath smells like pear drops.
+Blood glucose is 480 mg/dL.
+With no insulin, her liver turns free fatty acids into acetoacetate and beta-hydroxybutyrate.
+> Ketone bodies are acids, so they widen the anion gap. Without insulin, potassium stays outside the cells, although the body as a whole has lost potassium in the urine.
+~ W:Diabetic_ketoacidosis W:High_anion_gap_metabolic_acidosis W:Hyperkalemia
+
+@y_bicarb_lactate | path biochem | multi.fluid | H | lactate
+A 70-year-old woman with a kidney infection is confused and breathes fast.
+Her blood pressure is 74/40 mm Hg and stays low after fluids.
+Bicarbonate is 11 mEq/L, and the anion gap is 26.
+Glucose, creatinine and ketones are normal, and she has taken no drugs.
+Her tissues get too little oxygen, so they rely on anaerobic metabolism.
+> Shock starves tissue of oxygen, and glucose ends as lactate. This is the most common metabolic acidosis in hospital patients.
+~ W:High_anion_gap_metabolic_acidosis M:D012772 W:Sepsis
+
+@y_bicarb_diarrhea | physio micro | multi.fluid | H | diarrhea
+A 30-year-old aid worker has sunken eyes, wrinkled hands and a thready pulse.
+His breathing is deep and labored.
+Bicarbonate is low, chloride is high, and the anion gap is normal.
+His kidneys work well: urine ammonium is high, so the urine anion gap is negative.
+He is losing bicarbonate in liters of fluid that looks like rice water.
+> Stool carries bicarbonate away, and chloride takes its place. A negative urine anion gap shows that the kidneys excrete acid well, unlike in renal tubular acidosis.
+~ W:Cholera W:Urine_anion_gap W:Anion_gap O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+
+@y_bicarb_saline | physio path | multi.fluid | H | saline
+A 26-year-old man lost a lot of blood in a car crash.
+Six hours later his blood pressure is normal, and lactate is back to normal.
+Yet his bicarbonate has fallen, with a normal anion gap.
+His chloride is now 116 mEq/L.
+The liters of fluid from the trauma team held more chloride than plasma does.
+> Isotonic saline has far more chloride than plasma. Large volumes cause a hyperchloremic acidosis with a normal gap. Lactated Ringer's has less chloride, and its lactate becomes bicarbonate.
+~ W:Hypovolemic_shock W:Anion_gap
+
+@y_bicarb_healthy | physio | multi.fluid | H | healthy
+A 24-year-old student volunteers for a physiology class and gives arterial blood.
+He takes no drugs and feels well.
+His blood pH is 7.40.
+The carbon dioxide pressure is 40 mm Hg, and bicarbonate is 24 mEq/L.
+Bicarbonate and carbonic acid stand at 20 to 1, and nothing has had to compensate.
+> pH depends on the ratio of bicarbonate to carbonic acid, 20 to 1 at pH 7.40. A normal pH alone does not prove health: check that CO2 and bicarbonate are normal too.
+~ O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance O:nutrition/13-1-assess-and-analyze-the-impact-of-nutrition-on-the-pulmonary-system W:Arterial_blood_gas_test
+
+@y_bicarb_copd | path physio | multi.fluid | H | copd
+A 68-year-old man comes for a planned check and feels no worse than last year.
+His pH is 7.36, though his carbon dioxide pressure is 58 mm Hg.
+Bicarbonate is 32 mEq/L, because his kidneys have held on to it.
+He is thin, has smoked for 45 years, and his chest is overinflated.
+A lot of extra oxygen could make his carbon dioxide climb further.
+> When CO2 stays high, the kidneys save bicarbonate and pH moves back toward normal. In a sudden rise of CO2, bicarbonate has had no time to follow.
+~ W:Hypercapnia W:Effect_of_oxygen_on_chronic_obstructive_pulmonary_disease W:Chronic_obstructive_pulmonary_disease O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+
+@y_bicarb_preg | physio | multi.fluid | H | preg
+A 29-year-old woman feels short of breath at times, but her lungs are clear.
+Her pH is 7.44.
+Her carbon dioxide is a little low, and so is her bicarbonate.
+Her tidal volume is up, but her respiratory rate is not.
+Progesterone, now made by an organ that she did not have last year, drives her breathing.
+> Progesterone raises tidal volume and washes out CO2. The kidneys answer by excreting bicarbonate, so a slightly low bicarbonate is expected in pregnancy.
+~ W:Maternal_physiological_changes_in_pregnancy W:Control_of_ventilation
+
+@y_bicarb_panic | physio behav | multi.fluid | H | panic
+A 23-year-old woman suddenly feels that she is about to die.
+Her heart races, and her chest feels tight.
+Her lips and fingertips tingle.
+Blood pH is 7.55 with a low carbon dioxide and a nearly normal bicarbonate.
+Oxygen, ECG and drug screen are normal, and all of it passes within half an hour.
+> Breathing too fast washes out CO2. The rise in pH lowers ionized calcium, and that causes the tingling. The kidneys have had no time to change bicarbonate.
+~ W:Panic_attack W:Hyperventilation_syndrome W:Hypocapnia O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+
+@y_bicarb_loop | pharm physio | multi.fluid | H | loop
+A 74-year-old man with heart failure is dizzy when he stands up.
+Potassium is 2.9 mEq/L, and bicarbonate is 35 mEq/L.
+Chloride and magnesium are low as well.
+He has not thrown up, and his ankles are far less swollen than last week.
+He also reports ringing in his ears since the dose was raised.
+> Loop diuretics waste sodium, chloride and potassium. The losses of chloride and potassium drive a metabolic alkalosis. Loop drugs can harm hearing.
+~ W:Furosemide O:pharmacology/34-2-loop-diuretics
+
+@y_bicarb_conn | path physio | multi.fluid | H | conn
+A 45-year-old woman has high blood pressure that three drugs do not control.
+Her muscles are weak, and she gets up at night to urinate.
+Potassium is low, and bicarbonate is high.
+Plasma renin is very low.
+CT shows a small tumor in one adrenal gland, and spironolactone helps.
+> Aldosterone saves sodium and pushes potassium and hydrogen into the urine: hypertension, low potassium and alkalosis. The extra volume shuts renin off.
+~ W:Primary_aldosteronism W:Hyperaldosteronism W:Spironolactone N:C48451
+
+@y_bicarb_meoh | biochem path | multi.toxin | H | meoh
+A 40-year-old man had dizziness, nausea and confusion after a night of drinking.
+The symptoms passed, but 20 hours later he has tachypnea and severe acidosis.
+Both the anion gap and the osmolal gap are high.
+His vision is blurred, as if he looked through a snowstorm.
+Alcohol dehydrogenase has started to turn his drink into a toxin of the optic nerve.
+> Methanol becomes formic acid, which blocks cytochrome c oxidase and destroys the optic nerve. Fomepizole blocks alcohol dehydrogenase.
+~ W:Methanol_toxicity W:High_anion_gap_metabolic_acidosis
+
+@y_bicarb_asalate | pharm biochem | multi.toxin | H | asalate
+A 19-year-old man is confused, sweaty and hot a day after he took pills.
+At first he had nausea and ringing in his ears.
+Twelve hours ago his pH was 7.52, but now it is 7.21.
+The anion gap is high, and potassium and glucose are low.
+The drug, an old painkiller, uncouples oxidative phosphorylation.
+> Salicylate first drives the breathing center, a respiratory alkalosis. Later, lactate and ketoacids pile up, and a high-gap metabolic acidosis takes over.
+~ W:Salicylate_poisoning
+
+@y_bicarb_altweeks | physio | multi.toxin | H | altweeks
+A 33-year-old engineer feels well after a headache early in her stay abroad.
+Her carbon dioxide is low, but her pH is close to normal.
+Her bicarbonate is low, because her kidneys have excreted it.
+Her hematocrit has risen, and her red cells hold more 2,3-BPG.
+She works at an observatory 14,000 feet above sea level.
+> Thin air makes people breathe more, which causes a respiratory alkalosis. Within days the kidneys excrete bicarbonate and pH returns toward normal. Acetazolamide speeds this up.
+~ W:Effects_of_high_altitude_on_humans W:Altitude_sickness W:Aerospace_physiology
+
+@y_bicarb_rta4 | path physio | renal.tubule | H | rta4
+A 61-year-old woman with long-standing diabetes has routine blood tests.
+Bicarbonate is 19 mEq/L, and the anion gap is normal.
+Creatinine is only slightly raised.
+Potassium is 6.1 mEq/L, far more than her creatinine would explain.
+Renin and aldosterone are both low, and her urine can still become acid.
+> Too little aldosterone means that potassium stays in the blood. That cuts ammonium excretion and leaves a mild acidosis. The distal and proximal types have low potassium.
+~ W:Renal_tubular_acidosis W:Hypoaldosteronism N:C123220 N:C123218
+
+@y_bicarb_rta2 | path physio | renal.tubule | H | rta2
+A 9-year-old boy had ifosfamide for a bone tumor last year.
+Bicarbonate is low, chloride is high, and potassium is low.
+His urine contains glucose, although his blood glucose is normal.
+On some days his urine pH is 5.1, so his collecting ducts can still secrete acid.
+The first part of his nephron fails to take filtered bicarbonate back.
+> When the proximal tubule fails, bicarbonate is lost, often with glucose, phosphate and amino acids (Fanconi syndrome). Unlike in the distal type, urine pH can fall below 5.3.
+~ W:Renal_tubular_acidosis W:Ifosfamide N:C123218
+
+@y_bicarb_cai | pharm physio | renal.tubule | H | cai
+A 32-year-old woman takes a daily pill that has halved her migraine attacks.
+Her fingers tingle, and she has lost some weight.
+Bicarbonate is 17 mEq/L with a normal anion gap.
+She has just passed a stone made of calcium phosphate.
+Her pill blocks a zinc enzyme that joins CO2 with water.
+> Topiramate, like acetazolamide, blocks carbonic anhydrase. Bicarbonate is lost in the urine, so the blood turns acid and calcium phosphate stones can form.
+~ W:Topiramate W:Acetazolamide W:Anion_gap W:Carbonic_anhydrase
+
+@y_bicarb_vomit | path physio | gi.upper | H | vomit
+A 5-week-old boy is hungry all the time but loses weight.
+Bicarbonate is high, and chloride and potassium are low.
+His blood carbon dioxide has gone up, because he breathes less.
+An olive-shaped lump can be felt in his upper belly.
+His stomach acid ends up on his parents' clothes after every feed.
+> Pyloric stenosis: hydrochloric acid is lost, and low chloride keeps the kidney from excreting bicarbonate. Aldosterone rises with the volume loss, so potassium falls.
+~ W:Pyloric_stenosis W:Alkaline_tide
+
+@y_bicarb_milk | path pharm | gi.upper | H | milk
+A 58-year-old woman has nausea, constant thirst and muscle aches.
+Bicarbonate is 36 mEq/L, and creatinine has doubled.
+Blood pressure is normal, and she takes no prescription drugs.
+Calcium is 13.4 mg/dL, yet parathyroid hormone is low.
+For months she has chewed handfuls of tablets for her heartburn.
+> Too much calcium carbonate gives a triad: high calcium, metabolic alkalosis and kidney injury. Alkalosis makes the kidney keep calcium, which feeds the cycle.
+~ W:Milk-alkali_syndrome W:Calcium_supplement
+
+@y_bicarb_paral | path physio | pulm.vascular | H | paral
+A 38-year-old man grows drowsy on his second day in the hospital.
+His lungs are clear, and he has taken no sedatives.
+Carbon dioxide has climbed to 70 mm Hg since the morning, and bicarbonate is still normal.
+His forced vital capacity has dropped by half.
+His legs went limp two days ago, and his tendon reflexes are gone.
+> Guillain-Barré syndrome can weaken the muscles of breathing. CO2 rises within hours, long before the kidneys can save bicarbonate. Vital capacity warns of it early.
+~ W:Guillain–Barré_syndrome W:Hypercapnia W:Respiratory_failure O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+
+@y_bicarb_ohs | path physio | pulm.vascular | H | ohs
+A 52-year-old man wakes with headaches and falls asleep at his desk.
+His bed partner hears loud snoring with long pauses.
+His lung sounds are clear, and he has never smoked.
+Even at noon, wide awake, his carbon dioxide is 54 mm Hg, with a bicarbonate of 31.
+His body mass index is 47, and his brain responds weakly to carbon dioxide.
+> High CO2 by day in a person with obesity and no other cause makes the diagnosis. Sleep apnea alone raises CO2 only at night. A high bicarbonate is a simple first clue.
+~ W:Obesity_hypoventilation_syndrome
+
+@y_bicarb_glycol | path biochem | renal.failure | H | glycol
+A 35-year-old man is found confused, with slurred speech, in his garage.
+The next day the anion gap is very high, and his breathing is fast.
+His vision is fine, but his calcium is low and his muscles twitch.
+On day three he hardly makes urine, and creatinine has soared.
+His urine holds envelope-shaped crystals of calcium oxalate.
+> Ethylene glycol becomes glycolic acid, which causes the acidosis, and then oxalic acid. Oxalate binds calcium, and the crystals damage the kidney.
+~ W:Ethylene_glycol_poisoning H:ORPHA:31826
+
+@y_bicarb_uremia | path physio | renal.failure | H | uremia
+A 63-year-old man has felt sick, weak and foggy for weeks.
+His breath smells of ammonia.
+Bicarbonate is 14 mEq/L, the anion gap is high, and potassium is 6.4 mEq/L.
+Chest pain eases when he leans forward, and a rub is heard.
+Both of his kidneys are small, and his skin has a fine white powder of crystals.
+> Failing kidneys make too little ammonia and hold back acids and potassium. Pericarditis with a very high urea nitrogen improves with dialysis.
+~ W:Uremia W:Chronic_kidney_disease W:Uremic_pericarditis W:Uremic_frost W:Pericarditis W:High_anion_gap_metabolic_acidosis

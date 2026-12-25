@@ -70,14 +70,14 @@ function receive(copy) {
 
 /* ---------- what the rest of the page calls ---------- */
 
-/* A daily puzzle is finished. The first result of a day counts. */
-function finish(day, game, score, detail, marks) {
-  const slot = S.state.days[day] || (S.state.days[day] = {});
+/* A daily puzzle is finished, of the whole exam or of a unit (set: Core.setName). The first result counts. k: which puzzle it was, if that could change. */
+function finish(set, game, score, detail, marks, k) {
+  const book = Core.bookOf(S.state, set), slot = book[set] || (book[set] = {});
   if (slot[game]) return slot[game];
-  slot[game] = { s: score, at: Date.now(), d: detail };
+  slot[game] = { s: score, at: Date.now(), d: detail, ...(k && { k }) };
   Core.addMarks(S.state, S.device, marks, Date.now(), score);
-  delete S.prog[`${day}:${game}`];
-  trim(day);
+  delete S.prog[`${set}:${game}`];
+  trim(set.slice(0, 10));
   write(); tell('state'); push();
   return slot[game];
 }
@@ -91,22 +91,22 @@ function trim(today) {
   Core.trim(S.state, today);
   for (const k of Object.keys(S.prog)) if (k.slice(0, 10) < Core.addDays(today, -1)) delete S.prog[k];
 }
-const progress = (day, game) => S.prog[`${day}:${game}`] || null;
-function setProgress(day, game, data) { S.prog[`${day}:${game}`] = data; write(); }
+const results = set => Core.bookOf(S.state, set)[set] || {};
+const progress = (set, game) => S.prog[`${set}:${game}`] || null;
+function setProgress(set, game, data) { S.prog[`${set}:${game}`] = data; write(); }
 const pref = key => Core.pref(S.state, key);
 function setPref(key, value) { S.state.prefs = { ...S.state.prefs, [key]: [Date.now(), value] }; write(); tell('prefs'); clearTimeout(soon); soon = setTimeout(push, 3000); }
 
 const career = () => Core.career(Core.totals(S.state).pts);
-/* What strangers may see of a player: a name, a rank, a face and three totals. */
+/* What strangers may see of a player: a name, a rank, a face and the totals of the day, the week and all time, for the whole exam and for each unit. */
 function card(today = Core.dayKey()) {
-  const days = S.state.days, week = Core.weekOf(today), sum = keys => ({ s: keys.reduce((a, d) => a + Core.dayTotal(days[d]), 0), g: keys.reduce((a, d) => a + Object.keys(days[d] || {}).length, 0) });
-  const boards = { ['d-' + today]: sum([today]), ['w-' + week]: sum(Array.from({ length: 7 }, (_, i) => Core.addDays(week, i))), all: { s: Core.totals(S.state).pts, g: sum(Object.keys(days)).g } };
-  for (const k of Object.keys(boards)) if (!boards[k].g && !boards[k].s) delete boards[k];
+  const monday = Core.weekOf(today), sets = [S.state.days, S.state.units].flatMap(Object.keys);
+  const boards = Object.fromEntries(Core.scores(S.state, sets, Core.addDays(monday, 6), monday).map(([period, s, g]) => [period, { s, g }]));
   return { name: (S.user && S.user.name) || 'Player', rank: career().rank, look: pref('look') || {}, boards };
 }
-/* span: day | week | all. Rows come best first: {id, me, name, rank, look, total, games, place}. */
-async function board(span) {
-  const today = Core.dayKey(), period = span === 'day' ? 'd-' + today : span === 'week' ? 'w-' + Core.weekOf(today) : 'all';
+/* span: day | week | all. unit: whose puzzles, if not those of the whole exam. Rows come best first: {id, me, name, rank, look, total, games, place}. */
+async function board(span, unit) {
+  const today = Core.dayKey(), period = Core.setName(span === 'day' ? 'd-' + today : span === 'week' ? 'w-' + Core.weekOf(today) : 'all', unit);
   const ask = (remote && remote.board) || (auth && auth.board);
   if (ask) return ask(period);
   const c = card(today), mine = c.boards[period];
@@ -118,7 +118,8 @@ async function counts(prompts) {
   if (!ask) return {};
   try { return await ask(prompts); } catch (e) { console.warn('Medicale: no answer counts', e && (e.code || e.message)); return {}; }
 }
-function vote(picks) { if (remote && remote.vote && S.canSave && Object.keys(picks).length) remote.vote(picks).catch(e => console.warn('Medicale: answers not counted', e && (e.code || e.message))); }
+/* unit: whose Grand Rounds it was, if not that of the whole exam. */
+function vote(picks, unit) { if (remote && remote.vote && S.canSave && Object.keys(picks).length) remote.vote(picks, unit).catch(e => console.warn('Medicale: answers not counted', e && (e.code || e.message))); }
 async function report(item, text) {
   if (!remote || !remote.report || !S.canSave) return false;
   try { await remote.report(item, text.slice(0, 200)); return true; } catch { return false; }
@@ -249,7 +250,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) catc
 
 Object.defineProperty(S, 'auth', { get: () => auth });   // null where the site has no accounts
 return Object.assign(S, {
-  init, finish, practiced, progress, setProgress, pref, setPref, career, card, board, counts, vote, report,
+  init, finish, practiced, results, progress, setProgress, pref, setPref, career, card, board, counts, vote, report,
   on: f => { heard.add(f); return () => heard.delete(f); },
 });
 })();

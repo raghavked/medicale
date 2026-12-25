@@ -1,0 +1,105 @@
+@ Messenger RNA
+1 It is a single strand of nucleic acid ~W:Messenger_RNA
+1 It is made during transcription ~W:Messenger_RNA
+2 It is exported from the nucleus to the cytoplasm ~W:Messenger_RNA
+2 RNA polymerase II makes its precursor ~W:RNA_polymerase_II
+2 Introns are removed from it, leaving only exons ~W:Messenger_RNA
+3 Small interfering RNA brings about its breakdown ~W:Small_interfering_RNA
+4 It carries the codons that spell out a protein ~W:Messenger_RNA
+4 Given as a vaccine, it makes the recipient's own cells produce a protein ~W:Messenger_RNA
+4 The ribosome reads it to build a protein ~W:Messenger_RNA
+5 The ribosome recognizes it by the modified guanine cap at its 5′ end ~W:Messenger_RNA
+5 A poly(A) tail protects it and helps its export and translation ~W:Messenger_RNA
+! Transfer RNA, Ribosomal RNA, Small interfering RNA, Small nuclear RNA, MicroRNA
+> A finished mRNA has a 5′ cap, exons only and a poly(A) tail. RNA polymerase II makes the precursor in the nucleus. ~W:Messenger_RNA W:RNA_polymerase_II
+
+@ Ribosomal RNA
+1 It is transcribed from DNA ~W:Ribosomal_RNA
+1 It is never translated into protein itself ~W:Ribosomal_RNA
+2 It works together with proteins in two subunits ~W:Ribosomal_RNA
+3 In bacteria its 16S form is used to compare related species ~W:Ribosomal_RNA
+3 Clindamycin binds to it in the 50S subunit ~W:Clindamycin
+4 It is made mostly in the nucleolus ~W:Ribosomal_RNA
+4 RNA polymerase I transcribes most of it, and RNA polymerase III its 5S form ~W:Ribosomal_RNA
+5 Its human cytoplasmic forms are 28S, 18S, 5.8S and 5S ~W:Ribosomal_RNA
+5 It makes up about 80% of the RNA of a cell ~W:Ribosomal_RNA
+5 It performs the peptidyl transferase step that links amino acids ~W:Ribosome
+! Messenger RNA, Transfer RNA, Small nuclear RNA, MicroRNA, DNA
+> RNA polymerase I makes most rRNA in the nucleolus, polymerase II makes mRNA, and polymerase III makes tRNA and 5S rRNA. ~W:Ribosomal_RNA W:RNA_polymerase_II W:Transfer_RNA
+
+@ Codon
+1 It is read during translation ~W:Genetic_code
+1 It is part of the genetic code ~M:D003062
+2 It consists of three nucleotides ~W:Messenger_RNA W:Genetic_code
+2 It is found on messenger RNA ~W:Messenger_RNA
+4 Its third base is called the wobble position ~O:microbiology/11-4-protein-synthesis-translation
+4 Three kinds of it stop translation ~W:Genetic_code
+4 It pairs with the matching triplet of a transfer RNA ~W:Transfer_RNA
+5 The code table has 64 of them ~W:Genetic_code
+5 Several of them can stand for the same amino acid, which is called degeneracy ~O:microbiology/11-4-protein-synthesis-translation
+5 The one spelled AUG usually starts a protein with methionine ~W:Genetic_code
+! Anticodon, Exon, Intron, Reading frame, Base pair, Nucleosome
+> Each codon stands for one amino acid, but most amino acids have several codons: the code is degenerate, not ambiguous. ~W:Genetic_code O:microbiology/11-4-protein-synthesis-translation
+
+@ Anticodon
+1 It takes part in translation ~M:D000926
+1 Some of its bases are modified after it is made ~W:Transfer_RNA
+2 It is a set of three nucleotides ~M:D000926
+4 Its first nucleotide is often inosine ~W:Transfer_RNA
+4 It sits at the opposite end from the CCA end that binds the amino acid ~O:microbiology/11-4-protein-synthesis-translation
+5 It is the part of transfer RNA that matches the genetic code ~W:Transfer_RNA
+5 It pairs with a codon of messenger RNA ~W:Transfer_RNA M:D000926
+! Codon, CCA tail, Shine-Dalgarno sequence, Kozak sequence, Poly-A tail, D-loop
+> The anticodon of a tRNA pairs with the codon of the mRNA. Wobble at its first base lets one tRNA read more than one codon. ~W:Transfer_RNA
+
+@ Ribozyme
+1 It catalyzes chemical reactions ~W:Ribozyme
+1 It can cut or join nucleic acid ~W:Ribozyme
+2 It supports the idea that early life was an RNA world ~W:Ribozyme
+3 It takes part in RNA splicing ~W:Ribozyme
+4 One kind lies in an intron that removes itself from the transcript ~W:Ribozyme
+4 The RNA part of RNase P, which helps transfer RNA mature, is one ~W:Ribozyme
+5 It works like an enzyme although it is made of RNA ~W:Ribozyme
+5 The peptidyl transferase of the ribosome is one ~O:microbiology/11-4-protein-synthesis-translation W:Ribosome
+! RNA polymerase, DNA ligase, Topoisomerase, Aminoacyl-tRNA synthetase, Proteasome, Primase
+> A ribozyme is an RNA with enzyme activity. The ribosome is the best known: its RNA, not its protein, forms the peptide bonds. ~W:Ribozyme W:Ribosome
+
+@ Signal peptide
+1 It is a short chain of amino acids ~W:Signal_peptide
+2 Many newly made proteins begin with it ~W:Signal_peptide
+3 Its core is a stretch of hydrophobic amino acids ~W:Signal_peptide
+3 Its core tends to form an alpha-helix ~W:Signal_peptide
+4 It is usually found at the N-terminus ~W:Signal_peptide
+4 Preproinsulin loses it to become proinsulin ~W:Insulin
+5 It is cleaved off while or after the protein crosses the membrane ~W:Signal_peptide
+5 It sends proteins into the secretory pathway ~W:Signal_peptide
+! KDEL sequence, Mannose-6-phosphate, Ubiquitin, C-peptide, Kozak sequence, TATA box
+> Proteins that will be secreted start with a signal peptide. It leads them into the endoplasmic reticulum and is then cut off. ~W:Signal_peptide W:Insulin
+
+@ Chromatin
+1 It is found in eukaryotic cells ~W:Chromatin
+1 It lies inside the nucleus ~O:anatomy-and-physiology-2e/3-3-the-nucleus-and-dna-replication
+2 Changes in its structure alter gene expression ~W:Chromatin
+2 Its main job is to package long DNA molecules ~W:Chromatin
+3 Sperm pack it more tightly than most other cells do ~W:Chromatin
+4 Acetylation loosens it and makes it accessible for transcription ~W:Chromatin
+4 Its less compact form is transcribed, and its compact form holds inactive genes ~W:Chromatin
+4 In prophase it coils and condenses into visible chromosomes ~O:anatomy-and-physiology-2e/3-5-cell-growth-and-division
+5 It is the complex of DNA and histones ~W:Chromatin
+5 Its nucleosomes look like beads on a string ~W:Chromatin
+! Nucleolus, Nuclear lamina, Centrosome, Ribosome, Spliceosome, Nuclear envelope
+> Euchromatin is open and transcribed; heterochromatin is dense and silent. Acetyl groups on histones open it. ~W:Chromatin
+
+@ Cell nucleus
+1 It is found in eukaryotic cells ~W:Cell_nucleus
+2 A double membrane encloses it ~W:Cell_nucleus
+2 Mature red blood cells of mammals have none ~W:Cell_nucleus
+2 Osteoclasts have many of it, while most cells have a single one ~W:Cell_nucleus
+3 Steroid hormone receptors serve as transcription factors in it ~W:Cell_nucleus
+4 Lamins support it from the inside ~W:Cell_nucleus
+4 Large molecules must be actively transported through its pores ~W:Cell_nucleus
+4 In plasma cells it is eccentric, with a clock-face pattern ~W:Plasma_cell
+5 It is the largest organelle in animal cells ~W:Cell_nucleus
+5 It contains nearly all of the cell's DNA ~W:Cell_nucleus
+! Mitochondrion, Rough endoplasmic reticulum, Golgi apparatus, Lysosome, Peroxisome, Ribosome
+> DNA stays in the nucleus. RNA is made and spliced there and leaves through the pores to reach the ribosomes. ~W:Cell_nucleus O:anatomy-and-physiology-2e/3-4-protein-synthesis

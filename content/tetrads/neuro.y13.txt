@@ -1,0 +1,39 @@
+@ty13_deaf_syndromes | path gen | neuro.ear | H
+Usher syndrome: Night blindness | MYO7A gene | Tunnel vision | Abnormal electroretinogram
+Alport syndrome: Type IV collagen defect | Blood in the urine | Cone-shaped lens | Basketweave membrane
+Pendred syndrome: Goiter | Wide vestibular aqueducts | Iodide transport defect | SLC26A4 gene
+Waardenburg syndrome: White forelock | Eyes of two colors | PAX3 gene | Neural crest cell defect
+> All four damage the inner ear, so the second organ gives the answer. Three involve the eye: the retina in Usher syndrome, the lens in Alport syndrome and the iris color in Waardenburg syndrome.
+~ W:Usher_syndrome N:C85217 H:ORPHA:886 W:Alport_syndrome H:ORPHA:63 W:Pendred_syndrome H:OMIM:274600 N:C121745 W:Waardenburg_syndrome H:ORPHA:3440 M:D014849
+
+@ty13_ototoxic_drugs | pharm | neuro.ear | H
+Gentamicin: Binds the 30S subunit | Misread messenger RNA | Kills gram-negative bacteria | Worsens myasthenia gravis
+Cisplatin: Cross-links DNA | Thiosulfate protects hearing | Treats testicular cancer | Numbness from nerve damage
+Furosemide: Stria vascularis ion block | Acts on thick ascending limb | Metabolic alkalosis | Treats heart failure edema
+Aspirin: Respiratory alkalosis | Irreversible COX block | Reye syndrome risk | Can worsen asthma
+> All four can harm hearing. Aspirin overdose first raises pH by fast breathing, while furosemide raises it by salt and potassium loss. The cotransporter that furosemide blocks in the kidney also works in the stria vascularis.
+~ W:Gentamicin W:Ototoxic_medication W:Cisplatin W:Furosemide W:Aspirin W:Salicylate_poisoning
+
+@ty13_bedside_tests | physio anat | neuro.ear | H
+Weber test: Fork on the forehead | Louder in a wax-blocked ear | Normal if equal in both ears | Nerve loss favors the good ear
+Rinne test: Fork on the mastoid | Air against bone conduction | Normal result is "positive" | Fork moved beside the canal
+Dix–Hallpike test: Lowered fast onto the back | Posterior semicircular canal | Nystagmus after a delay | Vertigo decreases on repeats
+Caloric reflex test: Water into the ear canal | Horizontal canal | Nystagmus is a normal result | No response in brain death
+> Nystagmus is the abnormal finding when a patient is laid back quickly, but the expected one when water cools or warms a healthy ear. A Weber sound goes toward a conductive loss and away from a sensorineural one.
+~ W:Weber_test N:C191333 W:Rinne_test N:C191334 W:Dix–Hallpike_test W:Benign_paroxysmal_positional_vertigo W:Caloric_reflex_test W:Brain_death W:Earwax
+
+@ty13_ear_nerves | anat | neuro.ear | L
+Trigeminal (V): Tensor tympani | Main sense of outer eardrum | Tensor veli palatini | Dental pain felt in the ear
+Facial (VII): Stapedius | Chorda tympani | Hyperacusis in Bell's palsy | Bony canal over oval window
+Glossopharyngeal (IX): Sense of the inner eardrum | Eustachian tube sensation | Plexus on the promontory | Jacobson nerve
+Vagus (X): Cough on cleaning the ear | Pain from larynx cancer | Arnold nerve | Syncope from an ear speculum
+> The eardrum has two faces: trigeminal fibers sense most of the outer one, glossopharyngeal fibers the inner one. The chorda tympani crosses the middle ear but only passes through, on its way to the tongue.
+~ W:Tensor_tympani_muscle W:Tensor_veli_palatini_muscle W:Eustachian_tube W:Eardrum W:Ear_pain W:Stapedius_muscle W:Hyperacusis W:Chorda_tympani W:Facial_canal W:Tympanic_nerve W:Tympanic_plexus W:Auricular_branch_of_vagus_nerve
+
+@ty13_dizzy_or_deaf | path | neuro.ear | L
+Superior canal dehiscence: Sound-induced vertigo | Sound of eyeballs moving | Temporal bone thinning | "Third window" in inner ear
+Vestibular schwannoma: Loss of merlin | Cerebellopontine angle | Gradual one-sided deafness | Late facial numbness
+Perforated eardrum: Shockwave from an explosion | Sharp instrument in the ear | Flying with a severe cold | Often heals naturally
+Motion sickness: Scopolamine prevents it | Eyes contradict the inner ear | Reading in a moving car | Focusing on the horizon helps
+> A hole in the bone over a canal and a hole in the eardrum can both cause conductive loss. Vertigo set off by sound, or hearing one's own eyes move, points to the canal.
+~ W:Superior_canal_dehiscence_syndrome D:0080193 W:Vestibular_schwannoma N:C3276 W:Perforated_eardrum W:Motion_sickness

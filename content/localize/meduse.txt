@@ -1,0 +1,244 @@
+%map meduse | Where the error slipped in | Step in care | What it is | Mainly about | Mostly in the hands of
+%levels The system behind it | Choosing the treatment | Writing the order | Copying the order | Dispensing | Giving it or operating | Watching the patient | Handing over | After the event: report and review
+%site latent | Latent error {latent condition, latent failure, system error, latent errors} | 1 | Failure | Any care | Management
+%site swiss | Swiss cheese model {swiss cheese, reason's model, swiss-cheese model} | 1 | Analysis | Any care | Management
+%site fmea | Failure mode and effects analysis {fmea, failure mode and effect analysis, hfmea, failure mode analysis} | 1 | Analysis | Any care | Whole team
+%site cascade | Prescribing cascade {prescription cascade} | 2 | Failure | Medicines | Doctor
+%site interact | Missed drug interaction {drug interaction, drug-drug interaction, drug interactions} | 2 | Failure | Medicines | Doctor
+%site renal | Dose not adapted to weak kidneys {renal dosing error, missed renal dose adjustment, no renal dose adjustment, dose not adjusted for kidney function} | 2 | Failure | Medicines | Doctor
+%site trailing | Trailing zero {trailing zeros, trailing zero error} | 3 | Failure | Medicines | Doctor
+%site abbrev | Error-prone abbreviation {do not use abbreviation, dangerous abbreviation, unsafe abbreviation, abbreviation, abbreviations, ambiguous abbreviation} | 3 | Failure | Medicines | Doctor
+%site cpoe | Computerized order entry {cpoe, computerized physician order entry, computerized provider order entry, e-prescribing, electronic prescribing} | 3 | Safeguard | Medicines | Doctor
+%site transcr | Transcription error {copying error, transcribing error} | 4 | Failure | Medicines | Nurse
+%site readback | Order read-back {read-back, read back, readback, repeat-back, telephone order read-back} | 4 | Safeguard | Medicines | Nurse
+%site lasa | Look-alike drug dispensed {look-alike sound-alike error, lasa error, look-alike names, sound-alike names, confused drug names, look-alike drug names} | 5 | Failure | Medicines | Pharmacist
+%site pharm | Pharmacist check {pharmacist review, pharmacist verification, pharmacy check} | 5 | Safeguard | Medicines | Pharmacist
+%site barcode | Bar-code scanning {barcode scanning, bar code, barcode, bar codes, barcode medication administration} | 6 | Safeguard | Medicines | Nurse
+%site route | Wrong-route injection {wrong route, wrong route of administration, wrong-route error} | 6 | Failure | Medicines | Whole team
+%site timeout | Surgical time-out {time-out, time out, timeout, surgical timeout} | 6 | Safeguard | Surgery | Whole team
+%site retained | Retained surgical item {retained sponge, retained instrument, gossypiboma, textiloma, retained foreign body, retained surgical instrument} | 6 | Failure | Surgery | Whole team
+%site alarm | Alarm fatigue {alarm desensitization} | 7 | Failure | Any care | Nurse
+%site rescue | Failure to rescue {failure-to-rescue} | 7 | Failure | Any care | Whole team
+%site handoff | Handoff failure {handoff, handoff error, handover, handover error, sign-out error, patient handoff, poor handoff} | 8 | Failure | Any care | Whole team
+%site recon | Medication reconciliation {med rec, med reconciliation} | 8 | Safeguard | Medicines | Nurse
+%site teach | Teach-back at discharge {teach-back, teach back, teach-back method, show-me method} | 8 | Talk with the patient | Any care | Whole team
+%site near | Near miss {close call, near-miss} | 9 | Type of event | Any care | Whole team
+%site sentinel | Sentinel event {sentinel events} | 9 | Type of event | Any care | Whole team
+%site rca | Root cause analysis {rca} | 9 | Analysis | Any care | Whole team
+%site disclose | Telling the patient about an error {error disclosure, disclosure, disclosure of the error, apology, disclosing the error} | 9 | Talk with the patient | Any care | Doctor
+
+@y_meduse_latent | behav | social.safety | H | latent
+A careful nurse hangs the wrong infusion bag on a crowded evening.
+Her colleagues say that it could have happened to any of them.
+The two bags look the same, and the hospital stores them in one drawer.
+It never taught the staff to tell them apart, and the ward is short of nurses.
+Her slip was the active part; this flaw in the design had waited for years.
+> Active errors are made by the person at the bedside. Latent errors sit in the design of the system and stay until someone fixes the system.
+~ O:pharmacology/3-3-documentation-and-informatics O:pharmacology/3-2-drug-errors-and-prevention W:Medical_error
+
+@y_meduse_swiss | behav | social.safety | H | swiss
+A speaker explains to new residents how a wrong drug can reach a patient.
+Doctor, pharmacist and nurse all look at it on the way.
+Every one of these barriers is useful, and none is perfect.
+On most days the next barrier catches what the one before let through.
+She draws the barriers as slices with holes; harm comes when the holes line up.
+> James Reason's picture blames the system rather than one person: harm needs a gap in every layer at the same time.
+~ O:pharmacology/3-2-drug-errors-and-prevention W:Healthcare_error_proliferation_model W:Medical_error
+
+@y_meduse_fmea | behav | social.safety | H | fmea
+A hospital will open a new unit for infusions in three months.
+No patient has been treated there, so there is no event to look into.
+A team examines the planned process for ways in which it could break down.
+They identify the potential risks and the impact that each would have.
+This prospective safety tool helps them choose remedies before anyone is hurt.
+> This tool looks ahead: it lists what could fail and what would follow. Root cause analysis looks back at an event that has happened.
+~ M:D000067495 W:Futures_techniques W:Problem_solving M:D060891
+
+@y_meduse_cascade | pharm | multi.pharm | H | cascade
+A 76-year-old woman takes more medicines every year.
+She gets metoclopramide because she often feels sick.
+Weeks later she is stiff and slow, and her hands shake at rest.
+Her doctor sees a new disease in this and adds levodopa.
+Levodopa makes her nausea worse, so a third drug is ordered for that.
+> A side effect is mistaken for a new illness and treated with one more drug. Before you add a drug, ask whether an old one causes the symptom.
+~ W:Prescription_cascade W:Metoclopramide W:Parkinsonism W:Domperidone
+
+@y_meduse_interact | pharm | multi.pharm | H | interact
+A 66-year-old man has severe pain in both thighs, and his urine is brown.
+His creatine kinase is far above normal.
+He has taken simvastatin for years without any trouble.
+A week ago another doctor treated his cough and did not ask what he takes.
+He got clarithromycin, which blocks the liver enzyme CYP3A4.
+> Clarithromycin inhibits CYP3A4, so simvastatin builds up and can destroy muscle. A full drug list at the time of choosing prevents it.
+~ W:Clarithromycin W:Simvastatin W:Erythromycin W:Rhabdomyolysis W:Drug_interaction
+
+@y_meduse_renal | pharm | multi.pharm | H | renal
+An 82-year-old woman with atrial fibrillation starts digoxin.
+She gets the usual adult amount, and the pharmacy fills the order correctly.
+Two weeks later she has no appetite, sees poorly and has an irregular pulse.
+She takes no other drug and has never swallowed a tablet too many.
+Her creatinine was already 2.6 mg/dL on the day when digoxin was chosen.
+> Digoxin leaves mainly through the kidneys. When they are weak, its half-life gets longer, and a normal dose piles up to a toxic level.
+~ W:Digoxin O:pharmacology/2-1-drug-administration-and-the-nursing-process W:Medical_error
+
+@y_meduse_trailing | pharm behav | social.safety | H | trailing
+A 58-year-old woman with arthritis cannot sleep after a week of prednisone.
+Her blood glucose is high; she took ten times what her doctor had in mind.
+He chose the right drug and a sensible number of milligrams.
+On his handwritten order, the decimal point is hard to see.
+He wrote "5.0 mg", and it was read as 50.
+> Write 5 mg, not 5.0 mg: if the point is missed, the dose is ten times too high. For amounts below one, write 0.5 mg, never .5 mg.
+~ O:pharmacology/3-3-documentation-and-informatics W:Medical_error W:Prednisone
+
+@y_meduse_abbrev | pharm behav | social.safety | H | abbrev
+A resident orders magnesium sulfate for a woman with preeclampsia.
+An hour later she is drowsy, and her breathing is slow.
+Her blood holds morphine.
+The resident picked the right drug, and the order had no spelling mistake.
+To save time, he had written only the two letters "MS" for its name.
+> MS, MSO4, MgSO4, U, IU, QD and QOD are on the "Do Not Use" list of the Joint Commission. Write the whole word instead.
+~ O:pharmacology/3-3-documentation-and-informatics W:Morphine W:Magnesium_sulfate_(medical_use) W:Medical_prescription
+
+@y_meduse_cpoe | behav pharm | social.safety | H | cpoe
+A hospital wants to cut the number of wrong doses on its wards.
+Until now, nurses had to call every day about handwriting nobody could read.
+The new tool acts at the moment when a doctor asks for a drug.
+It shows the patient's allergies and warns if a dose is too high.
+The doctor types on a screen, and the request goes straight to the pharmacy.
+> Typed orders are legible, need no copying, and can be checked for allergies and drug pairs at once. Too many warnings, though, get ignored.
+~ W:Computerized_physician_order_entry O:pharmacology/3-3-documentation-and-informatics O:pharmacology/3-2-drug-errors-and-prevention
+
+@y_meduse_readback | behav | social.talk | H | readback
+At 2 a.m. a patient on the ward is in pain, and the doctor is at home.
+The nurse calls him, and he names a drug and a dose.
+On a poor line, fifteen and fifty sound much the same.
+She writes down what she thinks she heard.
+Before she hangs up, she says every word of it to him and waits for his yes.
+> A spoken order is written down first, then said aloud to the doctor, who confirms it. This catches words that were heard wrong.
+~ O:pharmacology/3-2-drug-errors-and-prevention
+
+@y_meduse_lasa | pharm behav | social.safety | H | lasa
+A 44-year-old woman gets a medicine for her painful, worn knees.
+After two weeks her knees hurt as before, and she often feels sick.
+Her doctor's typed order was correct, and she took the tablets as told.
+The label on the bottle has the right name, but the tablets inside are wrong.
+Celebrex was ordered; the bottle holds Celexa.
+> Celebrex (celecoxib) and Celexa (citalopram) are easy to confuse, and so are dopamine and dobutamine. Printing the part that differs in capital letters helps.
+~ O:pharmacology/3-2-drug-errors-and-prevention W:Drug_labelling W:Celecoxib W:Citalopram M:D008508 W:Dexlansoprazole
+
+@y_meduse_pharm | behav pharm | social.safety | H | pharm
+A hospital looks at how its wrong doses were stopped last year.
+Most of them were caught by one and the same routine step.
+It comes after the order is written and before the drug gets to the ward.
+A specialist in medicines reads the order and calls the doctor about doubts.
+Nothing leaves the shelves until this person has agreed.
+> Many errors arise when the order is written. The pharmacist is the barrier between the order and the ward.
+~ O:pharmacology/3-2-drug-errors-and-prevention W:Medical_error M:D010595
+
+@y_meduse_barcode | behav | social.safety | H | barcode
+Two men named Robert Hill lie in the same hospital room.
+Their nurse comes to the bed with the evening tablets.
+She asks for his name and birth date, but she does not stop there.
+She points a small reader at his wristband and then at the packet.
+A screen shows whether patient, drug and dose fit together.
+> Scanning the wristband and the package at the bedside is the last check for the right patient, the right drug and the right dose.
+~ O:pharmacology/3-3-documentation-and-informatics O:pharmacology/2-1-drug-administration-and-the-nursing-process O:pharmacology/2-3-drug-administration-routes-preparation-and-administration
+
+@y_meduse_route | pharm | social.safety | H | route
+A 9-year-old boy with leukemia gets two drugs on the same morning.
+Both are the right drugs for him, and both doses are correct.
+In the next days he has severe pain, and paralysis climbs from his legs.
+Methotrexate was meant for the spinal canal, vincristine for a vein.
+The vincristine went into the spinal canal.
+> Vincristine in the spinal canal is nearly always fatal. Preparing it in an infusion bag instead of a syringe helps to prevent the mix-up.
+~ W:Vincristine W:Intrathecal_administration O:pharmacology/8-2-chemotherapeutic-drugs
+
+@y_meduse_timeout | behav | social.safety | H | timeout
+A 60-year-old woman lies asleep on the table for a new left knee.
+The drapes are on, and the surgeon stands ready.
+Nobody touches the knife yet; everyone in the room stops work.
+Together they say her name, the operation and the side aloud.
+This minute guards against surgery on the wrong person or the wrong side.
+> Just before the skin is cut, the whole team pauses to confirm the right person, the right procedure and the right site.
+~ W:WHO_Surgical_Safety_Checklist M:D000067494 W:Proceduralist
+
+@y_meduse_retained | path behav | social.safety | H | retained
+A 37-year-old woman has had a dull ache in her belly for four months.
+It began after a long emergency operation with heavy bleeding.
+A firm mass can be felt, and the doctors think of an abscess or a tumor.
+The operation report says that the final count was correct.
+An X-ray shows a bright marker strip inside the mass.
+> A forgotten sponge is the most common item left behind. A count recorded as correct does not rule it out; the marker shows on a plain film.
+~ W:Retained_surgical_instruments W:Never_event
+
+@y_meduse_alarm | behav | social.safety | H | alarm
+A patient on a ward stops breathing, although his treatment was right.
+His monitor had given a warning sound as soon as his values fell.
+The nurses heard the sound, but nobody took it seriously.
+Staff on this ward are exposed to such sounds all day, and many are false.
+Over the months they have grown numb to them.
+> People who hear many false signals stop responding, even to the real one. Fewer needless signals make the important one stand out.
+~ W:Nurse_call_button W:Judy_Edworthy M:D056902
+
+@y_meduse_handoff | behav | social.safety | H | handoff
+A 70-year-old man dies at night of a potassium level of 7.5 mmol/L.
+The doctor who drew the blood in the afternoon had been worried about him.
+The laboratory entered the result at 9 p.m., two hours after she went home.
+The night doctor knew his job, but he had not heard of any open test.
+What the first doctor knew was lost between the two shifts.
+> Every change of shift can lose information. A fixed form such as SBAR (situation, background, assessment, recommendation) helps to keep it complete.
+~ W:Medical_resident_work_hours M:D062209 W:SBAR W:Medical_error O:pharmacology/3-3-documentation-and-informatics
+
+@y_meduse_recon | pharm behav | social.safety | H | recon
+A 71-year-old woman goes home today after a week in the hospital.
+She has four new prescriptions and a bag of older tablets from her kitchen.
+A nurse writes down every tablet, with its dose and how often it is taken.
+She lays this list beside the new orders and compares them line by line.
+One drug is on both, once by its brand name and once by its generic name.
+> Compare the home list with the new orders at admission, transfer and discharge. It finds doubles, gaps and wrong doses.
+~ M:D059065 O:pharmacology/3-3-documentation-and-informatics O:population-health/30-3-role-of-the-community-health-nurse
+
+@y_meduse_teach | behav | social.talk | H | teach
+A 63-year-old man with heart failure will leave the hospital today.
+His nurse explains in plain words about salt, water pills and the scale.
+He nods and says that he has no questions.
+She does not ask, "Did you understand?"
+She asks him to tell her in his own words what he will do if he gains weight.
+> Patients often nod without having understood. Ask them to explain the plan themselves, and explain it again in other words if a part is missing.
+~ W:Teach-back_method M:D064871 O:population-health/30-2-care-transition-models
+
+@y_meduse_near | behav | social.safety | H | near
+A tired nurse carries an infusion bag to a 55-year-old man.
+It is meant for the patient in the next room.
+As she lifts it to the pole, she reads the label once more.
+She takes it away before a single drop has run in.
+The man is unharmed, but she reports it so that others can learn from it.
+> An error that could have done harm but did not still shows a weak spot. Staff report such events when they need not fear blame.
+~ M:D000067491 O:pharmacology/3-3-documentation-and-informatics W:Medical_error
+
+@y_meduse_sentinel | behav | social.safety | H | sentinel
+A 52-year-old man has a kidney taken out because of a tumor.
+The pathologist finds no tumor in the organ.
+A scan shows that the tumor is still there; the healthy kidney is gone.
+Once the other one is out as well, he will need dialysis to stay alive.
+Death, permanent harm or severe harm earns a case this name.
+> Such an event calls for an immediate investigation. Surgery on the wrong side is a common example, and it is on the list of never events too.
+~ O:pharmacology/3-2-drug-errors-and-prevention W:Never_event
+
+@y_meduse_rca | behav | social.safety | H | rca
+Eight days ago a patient died after a heparin overdose.
+People from several departments now meet around one table.
+They agree that they are not there to find a guilty person.
+They work out what happened, step by step, and ask why at every step.
+They end at a poor pump design and thin staffing, and they propose changes.
+> It looks back at an event: what happened, why, and how to stop it from happening again. The focus is the system, not one person.
+~ M:D060891 O:pharmacology/3-2-drug-errors-and-prevention W:Never_event
+
+@y_meduse_disclose | behav | social.talk | H | disclose
+A 49-year-old woman was harmed by the wrong drug in the hospital.
+She has recovered, and nobody has explained to her what happened.
+A resident fears a malpractice lawsuit and would rather cover it up.
+The hospital's rules and the doctors' code of ethics are against that.
+The senior physician sits down with her, explains what went wrong and says that he is sorry.
+> Patients want to know what happened, why, and how it will be prevented next time. Doctors owe them the truth even if they fear a lawsuit.
+~ W:Medical_error M:D014342 W:Never_event

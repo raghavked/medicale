@@ -33,7 +33,7 @@ function open(page) {
           return usable(r.record);
         } catch (e) { check(e); throw e; }
       },
-      vote: picks => call('vote', { picks }),
+      vote: (picks, unit) => call('vote', { picks, unit }),
       report: (item, text) => call('report', { item, text }),
     };
     rev = x.rev; base = usable(x.record); shown = x.id;

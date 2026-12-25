@@ -72,7 +72,7 @@ The kidneys retain sodium and water, which adds edema
 > Nephrotic edema also has an overfill route: proteases in the urine switch on ENaC, so sodium is retained directly.
 ~ W:Nephrotic_syndrome W:Oncotic_pressure
 
-@c17_crescent | path immuno | renal.glom | H | Anti-GBM antibody to kidney failure
+@c17_crescent | path immuno | renal.glom renal.failure | H | Anti-GBM antibody to kidney failure
 Autoantibody binds type IV collagen in the glomerulus
 Complement is activated along the basement membrane
 The injured basement membrane becomes more permeable
@@ -95,7 +95,7 @@ Aldosterone secretion falls
 > Aldosterone is low, so spironolactone does not help. Amiloride and triamterene block ENaC itself.
 ~ W:Liddle's_syndrome W:Amiloride W:Renin–angiotensin_system
 
-@c17_rhabdo | path biochem | renal.tubule | H | Crushed muscle to acute kidney injury
+@c17_rhabdo | path biochem | renal.tubule renal.failure | H | Crushed muscle to acute kidney injury
 Damaged muscle fibers release myoglobin
 Myoglobin exceeds what plasma proteins can bind
 Glomeruli filter free myoglobin
@@ -115,7 +115,7 @@ New blood vessels grow and feed the tumor
 > Without VHL protein, a well-oxygenated cell behaves as if it were hypoxic. HIF also raises erythropoietin, so these tumors can raise the red cell count.
 ~ W:Von_Hippel–Lindau_tumor_suppressor W:Von_Hippel–Lindau_disease W:Renal_cell_carcinoma
 
-@c17_ckd_bone | path physio | renal.failure | H | Chronic kidney disease wears down bone
+@c17_ckd_bone | path physio | renal.failure endo.calcium | H | Chronic kidney disease wears down bone
 Damaged kidneys excrete less phosphate
 Fibroblast growth factor 23 climbs in the blood
 FGF23 cuts calcitriol production in the kidney
@@ -171,7 +171,7 @@ Blood calcium falls
 > Loop diuretics make the kidney waste calcium and magnesium, because the tubule lumen is no longer positive. Bartter syndrome acts like a loop diuretic for the same reason.
 ~ W:Furosemide W:Ascending_limb_of_loop_of_Henle W:Bartter_syndrome O:pharmacology/34-2-loop-diuretics
 
-@c17_aminoglycoside | pharm path | renal.drugs | H | Amikacin injures the proximal tubule
+@c17_aminoglycoside | pharm path | renal.drugs renal.tubule | H | Amikacin injures the proximal tubule
 Glomeruli filter the drug into the tubule
 The charged drug binds the surface of proximal tubule cells
 Cells take it up by pinocytosis

@@ -1,0 +1,185 @@
+# neuro.stroke, neuro.cord
+
+@cy16_basilar_climb | anat | neuro.stroke | H | Along the front of the brainstem, from medulla to midbrain
+Vertebral artery gives off the PICA
+Left and right vertebral arteries unite
+Anterior inferior cerebellar artery branches off
+Superior cerebellar artery branches off
+Oculomotor nerve crosses forward
+Vessel ends as the two posterior cerebral arteries
+> The third nerve passes between the superior cerebellar and posterior cerebral arteries. PICA supplies the lateral medulla, AICA the lateral pons.
+~ W:Posterior_inferior_cerebellar_artery W:Basilar_artery W:Anterior_inferior_cerebellar_artery W:Superior_cerebellar_artery W:Oculomotor_nerve
+
+@cy16_xantho_workup | path physio | neuro.stroke | H | Thunderclap headache with a normal CT: the hunt for a bleed
+Blood escapes into the subarachnoid space
+An early head CT without contrast looks normal
+By 12 hours, hemoglobin has been turned into bilirubin
+A lumbar puncture is done
+The bloody sample is spun in a centrifuge
+The fluid above the pellet is yellow
+Angiography shows the aneurysm
+> Yellow fluid after spinning is xanthochromia. The pigment takes hours to form, so blood from a needle stick that was just made leaves the spun fluid clear.
+~ W:Subarachnoid_hemorrhage W:Xanthochromia W:Lumbar_puncture
+
+@cy16_moyamoya | path anat | neuro.stroke | L | Moyamoya disease, from a vessel wall to a brain bleed
+Smooth muscle multiplies in the wall of the distal carotid
+The lumen of the artery narrows
+The brain beyond it is short of blood
+Tiny collateral vessels sprout at the base of the brain
+A fragile collateral ruptures
+Blood spills into the brain
+> On angiography the collaterals look like a puff of smoke. Children tend to have strokes or seizures, adults strokes or bleeds. Sickle cell disease, Down syndrome and neurofibromatosis type 1 are linked to it.
+~ W:Moyamoya_disease M:D009072 N:C84895
+
+@cy16_vert_dissection | path anat | neuro.stroke | H | A sudden neck twist ends in a brainstem stroke
+The inner lining of the vertebral artery tears
+Blood tracks into the arterial wall
+A clot forms where the wall is uneven
+A fragment travels up and lodges in the PICA
+The lateral medulla infarcts
+Hoarseness and trouble swallowing set in
+> Hoarseness and trouble swallowing point to the nucleus ambiguus and so to the lateral medulla. Dissection of a neck artery is a common cause of stroke in young adults.
+~ W:Vertebral_artery_dissection W:Lateral_medullary_syndrome W:Nucleus_ambiguus W:Cervical_artery_dissection
+
+@cy16_hypervent | physio | neuro.stroke | H | A faster ventilator rate buys time for a swollen brain
+More carbon dioxide is blown off
+Arterial PCO2 falls
+The blood becomes alkaline
+Cerebral arterioles constrict
+Less blood flows into the skull
+Intracranial pressure drops
+> The effect is brief, and it has a price: too much constriction starves the brain. A high PCO2 or a very low oxygen level does the opposite and widens the vessels.
+~ W:Hypocapnia W:Intracranial_pressure W:Cerebral_circulation
+
+@cy16_acom_detour | anat physio | neuro.stroke | H | Right internal carotid blocked in the neck: a detour via the front
+Left common carotid artery
+Left internal carotid artery
+Left anterior cerebral artery
+Anterior communicating artery
+Right anterior cerebral artery, flowing backward
+Right middle cerebral artery
+> The circle of Willis can keep a person free of symptoms after a slow carotid occlusion. Only about one third of people have a circle with the classic layout, so the detour is not always there.
+~ W:Circle_of_Willis W:Anterior_communicating_artery W:Internal_carotid_artery W:Middle_cerebral_artery
+
+@cy16_sinus_clot | path physio | neuro.stroke | H | How a blocked vein, not an artery, causes a stroke
+A clot fills the superior sagittal sinus
+Cortical veins can no longer empty
+Venous pressure exceeds the pressure from the arteries
+Brain tissue infarcts
+Blood leaks into the dead tissue
+> Venous infarcts turn hemorrhagic more often than other ischemic strokes. Suspect a sinus clot when headache and seizures come with a clotting tendency.
+~ W:Stroke M:D020225 M:D012851 W:Intracranial_hemorrhage
+
+@cy16_sah_hydro | path physio | neuro.stroke | H | Drowsy again, weeks after a ruptured aneurysm was clipped
+Blood spreads through the subarachnoid space
+Scarring blocks the arachnoid granulations
+Less spinal fluid returns to the venous blood
+All the ventricles widen together
+Consciousness fades
+A shunt drains the excess and the patient wakes up
+> This is communicating hydrocephalus: fluid still leaves the ventricles but is not reabsorbed. A blocked aqueduct would widen only the lateral and third ventricles.
+~ W:Hydrocephalus W:Subarachnoid_hemorrhage
+
+@cy16_syrinx | path anat | neuro.cord | H | The long course of an untreated Chiari I malformation
+Cerebellar tonsils extend down into the spinal canal
+The flow of spinal fluid is obstructed
+A cavity forms inside the cervical cord
+Fibers that cross the center of the cord are destroyed
+Pain and temperature are lost over the upper chest and arms
+An insensitive shoulder joint degenerates over time
+> A syrinx takes pain and temperature in a cape pattern but spares touch and position sense, whose fibers run in the dorsal columns.
+~ W:Syringomyelia W:Chiari_malformation W:Dissociated_sensory_loss
+
+@cy16_spinal_shock | physio path | neuro.cord | H | Reflexes after the cord is cut through at T4
+Neurons below the cut lose their input and hyperpolarize
+All reflexes below the injury are absent
+The bulbocavernosus reflex can be elicited again
+Monosynaptic tendon reflexes are restored
+A full bladder can set off autonomic dysreflexia
+> Reflexes with several synapses come back within days, tendon jerks later, and then they become too brisk. Spinal shock is about lost reflexes; neurogenic shock is about lost blood pressure.
+~ W:Spinal_shock W:Autonomic_dysreflexia
+
+@cy16_dermatomes | anat | neuro.cord | H | Skin spots, from the lowest cord segment to the highest
+Perianal skin
+Popliteal fossa
+Lateral side of the calcaneus
+Medial malleolus
+Umbilicus
+Nipple
+Thumb
+Acromioclavicular joint
+> The order is S4-S5, S2, S1, L4, T10, T4, C6, C4. The map ends at the anus, not at the toes, because S2 to S5 supply the back of the knee and the saddle area.
+~ W:Dermatome_(anatomy)
+
+@cy16_myotomes | anat physio | neuro.cord | H | Muscle tests, from the highest nerve root to the lowest
+Shoulder abduction
+Wrist extension
+Elbow extension
+Finger abduction
+Hip flexion
+Knee extension
+Ankle dorsiflexion
+Ankle plantar flexion
+> The roots are C5, C6, C7, T1, L2, L3, L4 and S1. Testing them in turn shows at which level a root or the cord is damaged.
+~ W:Myotome
+
+@cy16_pdph | path physio | neuro.cord | H | A headache after an epidural for labor, and its cure
+The needle goes too deep and pierces the dura
+Spinal fluid leaks out
+Pressure around the brain falls
+The head hurts on sitting up and eases on lying flat
+The patient's own blood is injected into the epidural space
+A clot plugs the hole
+> A headache that comes with standing and leaves with lying down means low pressure. High intracranial pressure does the reverse and hurts most when the patient lies flat.
+~ M:D051299 W:Cerebrospinal_fluid_leak W:Epidural_blood_patch W:Epidural_administration W:Lumbar_puncture
+
+@cy16_baclofen | pharm physio | neuro.cord | H | A baclofen pump loosens stiff legs after cord injury
+The drug enters the spinal fluid through a catheter
+It activates GABA-B receptors
+G proteins open potassium channels
+The neuron hyperpolarizes
+Fewer action potentials reach the axon terminal
+Less excitatory transmitter is released
+Stretch reflexes weaken and the muscles relax
+> GABA-B receptors work through G proteins and potassium channels. GABA-A receptors, the target of benzodiazepines, are chloride channels themselves.
+~ W:Baclofen W:GABAB_receptor M:D001418 W:Intrathecal_administration
+
+@cy16_nmo_cord | immuno path | neuro.cord | H | Neuromyelitis optica attacks the spinal cord
+IgG against aquaporin-4 crosses the blood-brain barrier
+The antibody binds the foot processes of astrocytes
+Complement is activated
+Astrocytes are destroyed
+Oligodendrocytes die too and myelin is lost
+The legs weaken and bladder control fails
+> The target is a water channel on astrocytes, not myelin itself, which sets this disease apart from multiple sclerosis. The optic nerves are the other main site.
+~ W:Neuromyelitis_optica_spectrum_disorder M:D009471
+
+@cy16_spinocerebellar | anat physio | neuro.cord | H | The position of the leg is reported to the cerebellum
+Proprioceptor in a leg muscle
+Dorsal root ganglion
+Clarke's nucleus
+Dorsal spinocerebellar tract
+Inferior cerebellar peduncle
+> This path stays on its own side all the way, unlike touch and pain. Clarke's nucleus serves input that enters the cord from T1 to L2.
+~ W:Spinal_cord M:D009470
+
+@cy16_nail_reflex | physio anat | neuro.cord | H | A bare foot lands on a nail
+Pain receptors in the sole fire
+A-delta fibers carry the signal into the cord
+Interneurons in the gray matter are excited
+Motor neurons to the flexor muscles fire
+The hurt leg is withdrawn from the floor
+The brain becomes aware of what happened
+> While the hurt leg bends, the other leg stiffens to carry the weight: the crossed extensor reflex. The arc needs only the spinal cord, so the leg moves before pain is felt.
+~ W:Escape_reflex W:Group_A_nerve_fiber W:Reciprocal_innervation O:anatomy-and-physiology-2e/14-introduction
+
+@cy16_spastic_bladder | path physio | neuro.cord renal.flow | H | A thoracic cord injury slowly harms the kidneys
+The cord is cut above T10
+The brain no longer coordinates detrusor and sphincter
+The bladder squeezes against a tightly closed outlet
+Pressure inside the bladder climbs
+Urine is forced back up the ureters
+The renal pelvis swells
+Kidney function declines
+> An injury to the cord above T10 gives a small, spastic bladder with high pressure. Damage to the peripheral nerves gives a large, flaccid one that cannot contract.
+~ W:Neurogenic_bladder_dysfunction W:Bladder_sphincter_dyssynergia W:Hydronephrosis W:Spinal_cord_injury

@@ -1,0 +1,243 @@
+%map heartwall | Layers of the heart, from outside to inside | Layer | What it is | Usual cause | Main trouble
+%levels Outer fibrous sac | Pericardial space | Epicardium | Full muscle wall | Inner rim of the muscle | Endocardium | Valve leaflets | Inside the chambers
+%site fib | Fibrous pericardium {outer pericardium, fibrous sac} | 1 | Normal tissue | None | None
+%site constr | Constrictive pericarditis {pericardial constriction, calcified pericardium, pericardial scar} | 1 | Scar | Infection | Poor filling
+%site eff | Pericardial effusion {pericardial fluid} | 2 | Fluid | Varies | Poor filling
+%site tamp | Cardiac tamponade {tamponade, pericardial tamponade, hemopericardium} | 2 | Fluid | Varies | Poor filling
+%site peri | Acute pericarditis {pericarditis, fibrinous pericarditis, uremic pericarditis, viral pericarditis} | 2 | Inflammation | Infection | Pain
+%site epi | Visceral pericardium {epicardial mesothelium, visceral serous pericardium} | 3 | Normal tissue | None | None
+%site cor | Coronary arteries {coronary artery, epicardial coronary artery, epicardial coronary arteries} | 3 | Normal tissue | None | None
+%site myo | Myocarditis {viral myocarditis, toxic myocarditis, inflammatory cardiomyopathy} | 4 | Inflammation | Infection | Weak pumping
+%site chagas | Chagas cardiomyopathy {chagas disease, chagas heart disease, chagas myocarditis, american trypanosomiasis} | 4 | Inflammation | Infection | Weak pumping
+%site aschoff | Aschoff body {aschoff bodies, aschoff nodule, rheumatic myocarditis} | 4 | Inflammation | Immune attack | Valve trouble
+%site trans | Transmural infarction {transmural infarct, full-thickness infarct, transmural myocardial infarction} | 4 | Dead muscle | Too little blood flow | Weak pumping
+%site conc | Concentric hypertrophy {concentric left ventricular hypertrophy, hypertensive heart disease} | 4 | Remodeled muscle | High pressure | Poor filling
+%site dcm | Dilated cardiomyopathy {dcm, eccentric hypertrophy} | 4 | Remodeled muscle | Varies | Weak pumping
+%site amy | Cardiac amyloidosis {amyloid, amyloidosis, amyloid deposits, amyloid cardiomyopathy} | 4 | Deposit | Misfolded protein | Poor filling
+%site rhabdo | Rhabdomyoma {cardiac rhabdomyoma} | 4 | Tumor | Genes | Often none
+%site subinf | Subendocardial infarction {subendocardial infarct, subendocardial myocardial infarction} | 5 | Dead muscle | Too little blood flow | Rhythm trouble
+%site purk | Purkinje fibers {purkinje fibres, purkinje cells} | 5 | Normal tissue | None | None
+%site emf | Endomyocardial fibrosis {tropical endomyocardial fibrosis, emf} | 6 | Scar | Unclear | Poor filling
+%site veg | Infective endocarditis {infective vegetation, bacterial endocarditis, subacute bacterial endocarditis, infected vegetation} | 7 | Clot | Infection | Valve trouble
+%site ls | Libman-Sacks endocarditis {libman-sacks vegetations, lupus endocarditis} | 7 | Clot | Immune attack | Emboli
+%site mar | Marantic endocarditis {nonbacterial thrombotic endocarditis, nbte, non-bacterial thrombotic endocarditis} | 7 | Clot | Cancer | Emboli
+%site calc | Calcific aortic stenosis {calcified aortic valve, senile calcific aortic stenosis, aortic stenosis} | 7 | Degeneration | Aging | Valve trouble
+%site myx | Mitral valve prolapse {mvp, myxomatous degeneration, myxomatous mitral valve} | 7 | Degeneration | Genes | Valve trouble
+%site mural | Mural thrombus {left ventricular thrombus, ventricular thrombus, lv thrombus} | 8 | Clot | Too little blood flow | Emboli
+%site myxoma | Cardiac myxoma {atrial myxoma, left atrial myxoma, myxoma} | 8 | Tumor | Unclear | Emboli
+%site chord | Chordae tendineae {heart strings, tendinous cords, chordae, ruptured chordae tendineae} | 8 | Normal tissue | None | None
+
+@y_heartwall_viridans | micro path | cardio.infect | H | veg
+A 58-year-old man has had low fevers, sweats and weakness for six weeks.
+One heart valve has been narrow since birth.
+His fingertips are clubbed, and two of them have sore nodules.
+An eye exam shows Roth spots.
+Three blood cultures grow a streptococcus that normally lives in the mouth.
+> Viridans streptococci settle on valves that are already damaged and cause a slow illness. S. aureus can attack a healthy valve.
+~ W:Subacute_bacterial_endocarditis N:C34583 W:Infective_endocarditis
+
+@y_heartwall_bovis | micro path | cardio.infect | H | veg
+A 67-year-old man has had fever and tiredness for a month.
+He now has a heart murmur that nobody heard before.
+There are painless red spots on his palms and thin dark lines under his nails.
+Clumps of platelets, fibrin and germs sit on his mitral leaflets.
+Blood cultures grow Streptococcus gallolyticus, so he also needs a colonoscopy.
+> Streptococcus gallolyticus (S. bovis biotype I) in the blood points to colon cancer as well as to the heart.
+~ W:Streptococcus_bovis W:Infective_endocarditis
+
+@y_heartwall_libman | path immuno | cardio.infect | H | ls
+A 32-year-old woman has a sudden stroke.
+She has had sore joints and a rash over both cheeks for years.
+Her blood contains anticardiolipin antibodies, and repeated blood cultures are sterile.
+Small clumps on her mitral valve hold fibrin, platelets, mononuclear cells and immune complexes.
+> In lupus, sterile vegetations form on the valves. Most patients notice nothing until a piece breaks off.
+~ W:Libman–Sacks_endocarditis D:0080740 W:Lupus
+
+@y_heartwall_marantic | path | cardio.infect | H | mar
+A 71-year-old man has lost 40 pounds in three months.
+CT shows a mucin-producing adenocarcinoma of the pancreas.
+He suddenly cannot speak, and brain imaging shows an embolic stroke.
+He has no fever, and his blood cultures stay sterile.
+Small, smooth clots of fibrin and platelets line the closing edges of his mitral valve.
+> Cancer makes blood clot easily. The deposits on the valve hold no germs and hardly any inflammatory cells, but they do shed emboli.
+~ W:Nonbacterial_thrombotic_endocarditis D:0060068
+
+@y_heartwall_coxsackie | micro path | cardio.infect | H | myo
+A 23-year-old man is short of breath and very tired.
+Ten days ago he had a fever, loose stools and sore muscles.
+Troponin is high, and an ultrasound shows a weak left ventricle with normal valves.
+Biopsy shows edema and many lymphocytes between damaged muscle cells.
+PCR of the tissue finds coxsackievirus B3.
+> Viruses are the most common cause in developed countries. A late result can be dilated cardiomyopathy.
+~ W:Myocarditis M:D009205 W:Dilated_cardiomyopathy W:Coxsackie_B_virus
+
+@y_heartwall_diphtheria | micro path | cardio.infect | H | myo
+A 6-year-old boy who never had any vaccines has a sore throat and a swollen neck.
+A thick gray coat covers the back of his throat.
+Two weeks later his heartbeat turns irregular, and heart failure sets in.
+The bacteria stay in the throat, but their toxin travels in the blood.
+It turns off elongation factor 2 in heart cells, so they die and inflammation follows.
+> Diphtheria toxin blocks protein synthesis. Its feared targets far from the throat are the heart and the nerves.
+~ W:Diphtheria M:D004165 O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract W:Diphtheria_toxin
+
+@y_heartwall_chagas | micro path | cardio.infect | H | chagas
+A 52-year-old man has palpitations, fainting spells and swollen legs.
+He grew up in a mud-walled house in rural Bolivia.
+Barium studies show a very wide esophagus and colon.
+All his ventricles are enlarged and pump weakly.
+An insect that bites faces at night gave him a protozoan that multiplies inside cells as amastigotes.
+> Trypanosoma cruzi damages the heart 10 to 30 years after infection. It can also widen the esophagus and colon.
+~ W:Chagas_disease O:microbiology/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems W:Trypanosoma_cruzi
+
+@y_heartwall_rheumatic | path immuno | cardio.infect | H | aschoff
+A 9-year-old girl has fever and pain that moves from joint to joint.
+Her hands and face jerk without her wanting it.
+Three weeks ago she had a sore throat that was not treated.
+Heart tissue shows small granulomas around swollen pink collagen.
+They hold big macrophages whose chromatin forms a wavy line like a caterpillar.
+> These granulomas in the heart muscle belong to acute rheumatic fever. Their caterpillar cells are called Anitschkow cells.
+~ W:Rheumatic_fever M:D012213 W:Anitschkow_cell N:C34984
+
+@y_heartwall_tbfluid | micro path | cardio.infect | H | eff
+A 34-year-old man has had night sweats, weight loss and fever for two months.
+His blood pressure is 118/76 mmHg, and his neck veins are flat.
+Heart sounds are distant, and the QRS complexes are small.
+The heart shadow on his chest film has the shape of a water bottle.
+A needle draws off a liter of liquid that later grows Mycobacterium tuberculosis.
+> Tuberculosis is the leading cause in the developing world. Fluid that builds up slowly gives the sac time to stretch.
+~ W:Pericardial_effusion W:Tuberculous_pericarditis N:C3319 D:115
+
+@y_heartwall_viralsac | path micro | cardio.infect | H | peri
+A 26-year-old man has had sharp chest pain since last night.
+He had a cold the week before.
+The pain is worse when he breathes in or lies flat, and better when he leans forward.
+ST segments are raised in nearly all leads, and PR segments are depressed.
+A scratchy sound like leather on leather is heard at the left sternal border.
+> Most cases are thought to be viral. The rub comes from two inflamed surfaces that slide over each other.
+~ W:Acute_pericarditis W:Pericarditis W:Pericardium
+
+@y_heartwall_tbscar | path physio | cardio.infect | H | constr
+A 47-year-old man from South Africa has a swollen belly and swollen legs.
+He was treated for tuberculosis three years ago.
+His neck veins swell further when he breathes in, and BNP is not raised.
+An extra knocking sound follows S2 early in diastole.
+CT shows a thick, chalky shell around a heart with normal muscle.
+> Kussmaul sign and a knock mean that the heart fills against a rigid shell. In restrictive cardiomyopathy BNP is raised.
+~ W:Constrictive_pericarditis N:C78246 N:C168024 W:Kussmaul's_sign
+
+@y_heartwall_hodgkin | path physio | cardio.muscle | H | tamp
+A 29-year-old woman with Hodgkin lymphoma has become short of breath over a few days.
+Her blood pressure is 82/60 mmHg, and her neck veins bulge.
+Her heart sounds are hard to hear, but her lungs are clear.
+The QRS complexes switch between tall and short from beat to beat.
+Systolic pressure drops 18 mmHg when she breathes in, and drainage with a needle brings instant relief.
+> Low pressure, full neck veins and quiet heart sounds form Beck's triad. The heart swings in fluid, so the QRS height alternates.
+~ W:Cardiac_tamponade M:D002305 W:Electrical_alternans W:Pulsus_paradoxus
+
+@y_heartwall_uremia | path | cardio.muscle | H | peri
+A 61-year-old man with kidney failure has skipped dialysis for two weeks.
+BUN is 118 mg/dL, and he has a new pain in his chest.
+A scraping sound is heard in time with his heartbeat, yet the ST segments are normal.
+At autopsy, two surfaces that should glide are coated with shaggy strands of fibrin.
+Pathologists compare the look to bread and butter.
+> Uremia lays down fibrin without inflaming the muscle below, so the ECG does not show the usual ST elevation. Dialysis treats it.
+~ W:Uremic_pericarditis W:Acute_pericarditis W:Pericarditis
+
+@y_heartwall_tuberous | path gen | cardio.muscle | H | rhabdo
+A scan in week 28 of pregnancy shows several solid lumps in the baby's ventricles.
+After birth the boy has pale patches on his skin, and later he has seizures.
+His father has a mutation in the gene for hamartin.
+The lumps shrink by themselves over the next two years.
+Under the microscope, glycogen-filled muscle cells look like spiders.
+> This is the most common primary heart tumor of infants. Several of them in one child almost always mean tuberous sclerosis.
+~ W:Rhabdomyoma W:Tuberous_sclerosis N:C3358
+
+@y_heartwall_tropics | path | cardio.muscle | L | emf
+A 12-year-old child in Uganda has fatigue, dyspnea and ascites.
+Both atria are enlarged, and jugular veins are distended.
+The ventricles have normal systolic function but restricted diastolic filling.
+The sac around the heart is thin and soft, and blood tests show no light chains.
+Scar thickens the lining of both ventricles from the apex up toward the heart valves.
+> A restrictive cardiomyopathy seen mostly in children near the equator. Scar on the inner lining keeps the ventricles from stretching.
+~ M:D004719 N:C34585 W:Restrictive_cardiomyopathy H:ORPHA:75565
+
+@y_heartwall_lightchain | path | cardio.failure | H | amy
+A 66-year-old man gets breathless on stairs, and his ankles swell.
+His ejection fraction is normal, but the ventricles fill poorly.
+The walls look thick on ultrasound, yet the QRS complexes are small.
+His urine contains lambda light chains from abnormal plasma cells.
+Pink material between the muscle cells turns apple green with Congo red under polarized light.
+> Thick walls with low voltage suggest that something other than muscle fills the wall. This is the top cause of restrictive cardiomyopathy.
+~ W:Cardiac_amyloidosis W:Restrictive_cardiomyopathy
+
+@y_heartwall_afterload | physio path | cardio.failure | H | conc
+A 69-year-old woman wakes at night short of breath.
+Her blood pressure has been near 180/100 mmHg for 20 years.
+A soft low sound comes just before S1, when the atria push blood into a stiff ventricle.
+Her ejection fraction is 62 percent, but diastolic pressure in the ventricle is high.
+Her muscle cells have grown wider with sarcomeres added side by side, and the cavity is not enlarged.
+> Pressure overload adds sarcomeres in parallel. A thicker wall lowers wall stress but relaxes badly: heart failure with preserved ejection fraction.
+~ W:Concentric_hypertrophy W:Heart_failure_with_preserved_ejection_fraction W:Ventricular_hypertrophy W:Fourth_heart_sound
+
+@y_heartwall_anthracycline | pharm path | cardio.failure | H | dcm
+A 44-year-old woman has swollen legs and must sleep on three pillows.
+Last year she had chemotherapy that turned her urine red.
+The risk of this side effect rises with the total dose she has received.
+All four chambers are enlarged, and her ejection fraction is 25 percent.
+Dexrazoxane, given with the drug, might have lowered the risk.
+> Doxorubicin harms the heart partly through oxidative stress. The heart muscle weakens and all four chambers stretch.
+~ W:Doxorubicin W:Dilated_cardiomyopathy D:12930
+
+@y_heartwall_click | path physio | cardio.valve | H | myx
+A slim 27-year-old woman with very flexible joints comes for a checkup.
+At the apex there is a sharp extra sound in the middle of systole.
+A late systolic murmur follows it.
+When she stands up, the sound comes earlier and the murmur gets longer.
+Extra dermatan sulfate has made a leaflet thick and floppy, so it billows into the left atrium.
+> Less blood in the ventricle means more slack, so the click comes sooner. Squatting does the opposite.
+~ W:Mitral_valve_prolapse
+
+@y_heartwall_senile | path physio | cardio.valve | H | calc
+A 78-year-old man fainted while he climbed a hill.
+He has had chest pain on exertion for months, too.
+His carotid pulse is weak and rises slowly.
+A harsh systolic murmur peaks late, and the second heart sound is soft.
+Decades of wear have made three stiff cusps chalky, so they barely open.
+> With three normal cusps this usually shows after 65. A valve born with two cusps hardens one or two decades sooner.
+~ W:Aortic_stenosis W:Heart_murmur
+
+@y_heartwall_flail | path anat | cardio.valve | H | chord
+A 55-year-old man suddenly cannot breathe, and his lungs fill with fluid.
+He was told years ago that he has a floppy mitral valve.
+His coronary arteries are clear, and the papillary muscles are whole.
+On ultrasound, the edge of the posterior leaflet flips freely into the left atrium.
+Find the thin fibrous part that has snapped.
+> These cords tie the leaflet edges to the papillary muscles. A stretched one can snap and cause sudden, severe mitral regurgitation.
+~ W:Chordae_tendineae W:Mitral_valve_prolapse W:Mitral_regurgitation
+
+@y_heartwall_demand | path physio | cardio.ischemia | H | subinf
+A 74-year-old man with a tight aortic valve has chest pain during a severe bleed.
+Troponin rises over the next hours.
+The ECG shows ST depression in many leads, and no lead shows ST elevation.
+At autopsy, the outer half of the muscle is healthy.
+Only the zone farthest from the arteries on the heart's surface has died.
+> The innermost muscle has the worst blood supply and dies first. Damage through the full wall usually raises the ST segment.
+~ W:Myocardial_infarction W:ST_depression W:Aortic_stenosis W:Endocardium
+
+@y_heartwall_lvclot | path | cardio.ischemia | H | mural
+A 63-year-old man had a large anterior heart attack ten days ago.
+He is in sinus rhythm and has no fever.
+His left leg suddenly turns cold, pale and painful, and no pulse is felt in it.
+Part of his left ventricle hardly moves, so blood stands still beside the damaged wall.
+Ultrasound shows a mass of fibrin, platelets and red cells stuck to that wall.
+> Still blood, a damaged lining and sticky blood come together after a large infarct. The risk peaks in the first two weeks.
+~ W:Left_ventricular_thrombus W:Thrombus W:Myocardial_infarction_complications
+
+@y_heartwall_spasm | path pharm | cardio.ischemia | H | cor
+A 41-year-old woman who smokes wakes at 4 a.m. with pressure in her chest.
+She can run on a treadmill without any pain.
+The ST segments rise during an attack and return to normal within minutes.
+Nitroglycerin under the tongue stops the pain.
+A test dose of ergonovine brings the pain back. Find the place where smooth muscle clamps down.
+> Vasospastic (Prinzmetal) angina strikes at rest. The large vessels that go into spasm run on the surface of the heart.
+~ W:Variant_angina W:Coronary_arteries W:Coronary_artery_anomaly

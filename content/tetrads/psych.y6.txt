@@ -1,0 +1,127 @@
+@ty6_psych_01 | path physio | psych.mood | H
+Low mood from hypothyroidism: Ankle jerk relaxes slowly | Slow heartbeat | Cold intolerance | Coarse, thick skin
+Low mood from Cushing syndrome: Fragile, thin skin | Purple striae | Fat pads by the collarbone | Easy bruising
+Low mood from adrenal insufficiency: Craving for salty foods | Darkened palmar creases | Lightheaded upon standing | Eosinophilia
+Low mood from hyperparathyroidism: Kidney stones | Peptic ulcers | Osteitis fibrosa cystica | Acute pancreatitis
+> Depressed mood can be the first word of an endocrine disease. The skin sorts these: thick and dry, thin and bruised, or dark in the creases.
+~ W:Hypothyroidism W:Cushing's_syndrome W:Addison's_disease W:Adrenal_insufficiency W:Primary_hyperparathyroidism
+
+@ty6_psych_02 | path | psych.mood | H
+Depression with multiple sclerosis: Electric feeling down the back | Worse in high temperatures | Oligoclonal bands | Optic neuritis
+Depression with Parkinson disease: Mask-like face | Handwriting gets smaller | REM sleep behavior disorder | Cogwheel rigidity
+Depression with pancreatic cancer: Light-colored stools | Recent onset of diabetes | Clots in superficial veins | Tumor blocks the bile duct
+Depression with vitamin B12 deficiency: Vegan diet | Soreness of the tongue | High methylmalonic acid | Red cells larger than normal
+> In each of these, depression can come from the disease itself. In pancreatic cancer it sometimes appears before the tumor is found.
+~ W:Multiple_sclerosis W:Parkinson's_disease W:Pancreatic_cancer W:Vitamin_B12_deficiency
+
+@ty6_psych_03 | path behav | psych.mood | H
+Memory trouble from depression: Answers “I don't know” | Very distressed by it | Attention often intact | Clears with an antidepressant
+Memory trouble from Alzheimer disease: Wrong answers, unconcerned | Medial temporal lobe atrophy | Shrinking vocabulary | Amyloid plaques
+Memory trouble from delirium: Fluctuates through the day | Develops over hours to days | Very common in the ICU | Set off by an infection
+Memory trouble from normal pressure hydrocephalus: Broad-based, magnetic gait | Urge incontinence | Walking difficulty comes first | A shunt can drain it
+> A depressed older person complains about memory and says “I don't know”; a person with Alzheimer disease tends to give a wrong answer and shrug it off. Depression here is reversible.
+~ W:Pseudodementia W:Alzheimer's_disease W:Delirium W:Normal_pressure_hydrocephalus
+
+@ty6_psych_04 | behav physio | psych.mood | H
+Electroconvulsive therapy: Induces a generalized seizure | Needs a muscle relaxant | Memory loss afterward | Also relieves catatonia
+Transcranial magnetic stimulation: Coil held next to the scalp | Left prefrontal cortex target | Can disturb a pacemaker | Field strength like an MRI
+Vagus nerve stimulation: Hoarseness | Generator below the collarbone | Also for intractable epilepsy | Lead at the carotid sheath
+Bright light therapy: Best in the early morning | Resets the body's clock | Suppresses melatonin | Tested for jet lag
+> All four can treat depression. Only electroconvulsive therapy sets out to cause a seizure, and only the vagus nerve stimulator is implanted.
+~ W:Electroconvulsive_therapy W:Transcranial_magnetic_stimulation W:Vagus_nerve_stimulation W:Light_therapy W:Seasonal_affective_disorder
+
+@ty6_psych_05 | pharm path | psych.mood | H
+Medicine that can trigger mania: Venlafaxine | Fluoxetine | Methylphenidate | Thyroid hormone
+Medicine that can bring on depression: Alpha interferon | Tetrabenazine | Isotretinoin | Finasteride
+Medicine used to calm mania: Valproate | Haloperidol | Quetiapine | Carbamazepine
+Illness that can cause mania: Neurosyphilis | Hyperthyroidism | HIV infection | Right-hemisphere stroke
+> An antidepressant given alone can tip a person with bipolar disorder into mania. A first manic episode in middle age or later should prompt a search for a drug or an illness.
+~ W:Fluoxetine W:Venlafaxine W:Methylphenidate W:Bipolar_disorder W:Depression_(mood) W:Tetrabenazine W:Haloperidol W:Quetiapine W:Mania W:Secondary_mania W:Neurosyphilis
+
+@ty6_psych_06 | behav | psych.mood | H
+Anhedonia: Food brings no enjoyment | Disinterest in social contact | No interest in activities | No pleasure from music
+Guilt or worthlessness: Inappropriate regret | Delusion of being punished | Sense of personal inadequacy | Low self-esteem
+Psychomotor retardation: Slowing of speech | Slowing of reactions | Dressing takes great effort | Stairs seem impossible
+Psychomotor agitation: Pacing around | Wrings the hands | Unable to sit still | Tapping fingers and feet
+> Slowing and agitation are both signs of a depressive episode, and others should be able to see them. Anhedonia and guilt are what the person feels.
+~ W:Anhedonia W:Musical_anhedonia W:Major_depressive_disorder W:Psychotic_depression W:Psychomotor_retardation W:Psychomotor_agitation
+
+@ty6_psych_07 | behav | psych.mood | H
+Grandiosity in mania: Thinks they are famous | Believes they are God | Exaggerates own talents | Feels invulnerable
+Pressured speech in mania: Rapid, loud, without pauses | Hard to interrupt | Speaks on when no one listens | Speaks with great urgency
+Flight of ideas in mania: Abrupt switches of topic | No control over thoughts | Rapid but connected thoughts | Mind too fast to fall asleep
+Reckless acts in mania: Spending sprees | Excessive gambling | Extreme speeding | Foolish business investments
+> Pressured speech is how the words come out; flight of ideas is how the thoughts jump. The links between them can still be followed.
+~ W:Grandiosity W:Grandiose_delusions W:Pressure_of_speech N:C118173 N:C117266 W:Racing_thoughts O:psychology-2e/15-7-depressive-bipolar-and-related-disorders W:Mania W:Hypomania W:Bipolar_disorder
+
+@ty6_psych_08 | behav path | psych.mood | H
+Bipolar I disorder: One manic episode is enough | Depressive episode optional | No psychosis in normal mood | Once called manic-depressive
+Bipolar II disorder: Hypomania and major depression | Mistaken for unipolar illness | More depressions than highs | Depressed when seeking help
+Cyclothymia: Two years of mild swings | One year is enough in a child | No mania, no major depression | Taken for part of personality
+Schizoaffective disorder: Two weeks of psychosis alone | Criterion A for schizophrenia | Voices while mood is normal | Lasting negative symptoms
+> Ask how high, how low, and whether psychosis ever stands alone. Psychosis for two weeks without mood symptoms points to schizoaffective disorder.
+~ W:Bipolar_I_disorder W:Bipolar_II_disorder W:Cyclothymia W:Schizoaffective_disorder W:Bipolar_disorder
+
+@ty6_psych_09 | behav path | psych.soma | H
+Functional visual loss: Avoids obstacles in the room | Vision changes with a mirror | Optokinetic nystagmus present | Closes eyes at a waved hand
+Optic neuritis: Pain on eye movement | Red appears washed out | Associated multiple sclerosis | Slowly improves over months
+Retinal detachment: Curtain across the field | Flashes of light | Sudden floaters | Severe myopia raises risk
+Central retinal artery occlusion: Cherry-red spot | Embolus from a carotid plaque | Giant cell arteritis | Swollen, opaque pole
+> In functional visual loss the exam proves sight that the person does not feel. Always rule out an eye or nerve lesion before you settle on it.
+~ W:Functional_visual_loss W:Optic_neuritis W:Retinal_detachment W:Central_retinal_artery_occlusion
+
+@ty6_psych_10 | path physio | psych.soma | H
+Functional weakness: Resists, suddenly gives way | La belle indifférence | Heel fails to push down | Follows an emotional shock
+Upper motor neuron weakness: Babinski sign | Clonus | Clasp-knife response | Raised palm turns downward
+Lower motor neuron weakness: Fasciculations | Muscle wasting | Flaccid tone | Deep reflexes decreased
+Weakness from myasthenia gravis: Drooping eyelids | Thymoma | Chewing gets more tiring | Ice raises the eyelid
+> Functional weakness is diagnosed by signs that do not fit a lesion, not by a normal scan alone. The person is not faking.
+~ W:Functional_symptom W:Hoover's_sign_(leg_paresis) W:Mental_status_examination W:Conversion_disorder W:Upper_motor_neuron_lesion W:Upper_motor_neuron_syndrome W:Pronator_drift W:Lower_motor_neuron_lesion W:Myasthenia_gravis
+
+@ty6_psych_11 | path behav | psych.soma | H
+Functional tremor: Moves to another body part | Sudden onset, sudden remission | Cannot copy a simple rhythm | Rest, postural, and kinetic
+Parkinson tremor: Pill-rolling | Disappears as the hand moves | Slow, 4 to 6 per second | Cogwheel rigidity
+Essential tremor: Autosomal dominant | Primidone may be effective | Most common type | Arms held out bring it on
+Cerebellar tremor: Overshoots the target | Peaks at the end of a movement | Same side as the lesion | Nystagmus comes with it
+> Watch what the tremor does when the task changes. Organic tremors keep their pattern; a functional tremor changes, stops, or takes on a new rhythm.
+~ W:Tremor W:Functional_neurologic_disorder W:Parkinson's_disease W:Essential_tremor W:Intention_tremor
+
+@ty6_psych_12 | path behav | psych.soma | H
+False pregnancy (pseudocyesis): No hCG in blood or urine | Navel stays inverted | Anesthesia ends the distention | Strong desire for a baby
+Molar pregnancy: Snow-storm on ultrasound | Grapelike vesicles | Uterus larger than expected | hCG extremely high
+Ectopic pregnancy: Adnexal mass | Pain spreads to the shoulder | Past chlamydia infection | Hypovolemic shock
+Healthy intrauterine pregnancy: Linea nigra | Light bleeding on implantation | Quickening | Softened uterine isthmus
+> In pseudocyesis the belly grows, periods stop, and milk may flow, but there is no fetus and no hCG. The person is not pretending.
+~ W:False_pregnancy W:Molar_pregnancy W:Ectopic_pregnancy W:Signs_and_symptoms_of_pregnancy W:Linea_nigra W:Pregnancy
+
+@ty6_psych_13 | path behav | psych.soma | H
+Globus sensation: Swallowing is normal | Painless lump in the throat | Reassurance if no cause found | Can come with anxiety disorder
+Plummer-Vinson syndrome: Iron-deficiency anemia | Spoon nails | Smooth, shiny red tongue | Upper esophageal webs
+Eosinophilic esophagitis: Food impaction | Asthma | Rings and furrows on endoscopy | Triggered by certain foods
+Esophageal cancer: Solids first, liquids later | Weight loss | Hoarse voice | Smoking and heavy drinking
+> Globus is a lump without dysphagia. Trouble swallowing, pain, weight loss, or a voice change means something organic until proven otherwise.
+~ W:Globus_pharyngis W:Plummer–Vinson_syndrome N:C85016 W:Eosinophilic_esophagitis W:Esophageal_cancer
+
+@ty6_psych_14 | behav path | psych.soma | H
+Factitious disorder imposed on another: Well in the parent's absence | Blood put in the urine sample | Caregiver seems comfortable | Attention is the motive
+Shaken baby syndrome: Retinal hemorrhages | Subdural hematoma | Caregiver frustrated by crying | Metaphyseal fragments torn off
+Osteogenesis imperfecta: Blue sclerae | Hearing loss | Loose joints | Type I collagen defect
+Hemophilia A: Bleeding into the joints | X-linked recessive | Lack of factor VIII | Mother is a carrier
+> A caregiver who makes a child ill for attention commits child abuse, and it must be reported. Brittle bones and a clotting defect can look like abuse, so rule them out.
+~ W:Factitious_disorder_imposed_on_another W:Shaken_baby_syndrome W:Osteogenesis_imperfecta W:Haemophilia_A N:C27146
+
+@ty6_psych_15 | behav path | psych.soma | H
+Memory gap in dissociative identity disorder: Two or more personality states | Voices from inside the head | Trauma before the age of ten | Switches between alters
+Memory gap in temporal lobe epilepsy: Déjà vu | Automatic mouth movements | Hippocampal sclerosis | Febrile seizures in childhood
+Memory gap in transient global amnesia: Follows vigorous exercise | History of migraine | Attack lasts 2 to 8 hours | Punctate hippocampal lesions
+Memory gap in an alcoholic blackout: Drank very quickly | Only fragments are recalled | Can carry on conversations | Drank on an empty stomach
+> In dissociative identity disorder the gap follows a switch between identities and goes back to early trauma. Substances and seizures must be ruled out first.
+~ W:Dissociative_identity_disorder W:Temporal_lobe_epilepsy W:Transient_global_amnesia W:Blackout_(drug-related_amnesia)
+
+@ty6_psych_16 | behav path | psych.soma | H
+Somatic symptom disorder: Worry far out of proportion | Replaced somatization disorder | Complaints in many systems | One complaint can be enough
+Irritable bowel syndrome: Pain related to defecation | Abdominal bloating | Incomplete evacuation | Diarrhea or constipation
+Chronic fatigue syndrome: Crash after minor exertion | Orthostatic intolerance | Six-month drop in activity | May follow mononucleosis
+Complex regional pain syndrome: Swollen, sweaty limb | Allodynia | Skin alternates warm and cold | Thinning of the limb's bones
+> Somatic symptom disorder is defined by the excessive worry about a symptom, not by the lack of a cause. It can sit next to a proven disease.
+~ W:Somatic_symptom_disorder W:Irritable_bowel_syndrome W:Chronic_fatigue_syndrome W:Complex_regional_pain_syndrome

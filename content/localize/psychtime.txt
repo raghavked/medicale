@@ -1,0 +1,270 @@
+%map psychtime | How long the symptoms must last | Time | Kind | The time is | Set off by
+%levels Hours | Days | One week | Two weeks | One month | Six months | One year | Two years
+%site tga | Transient global amnesia {tga} | 1 | Neurologic | An upper limit | Nothing needed
+%site brief | Brief psychotic disorder {brief psychosis, brief reactive psychosis} | 2 | Psychotic | The lower of two limits | Nothing needed
+%site asd | Acute stress disorder {asd} | 2 | Trauma or loss | The lower of two limits | Stressful event
+%site hypo | Hypomanic episode {hypomania} | 2 | Mood | A minimum | Nothing needed
+%site mania | Manic episode {mania} | 3 | Mood | A minimum | Nothing needed
+%site mdd | Major depressive episode {major depression, major depressive disorder, mdd, depression, clinical depression} | 4 | Mood | A minimum | Nothing needed
+%site blues | Postpartum blues {baby blues, maternity blues} | 4 | Mood | An upper limit | Childbirth
+%site schizaff | Schizoaffective disorder {schizoaffective} | 4 | Psychotic | A minimum | Nothing needed
+%site panic | Panic disorder {panic} | 5 | Anxiety | A minimum | Nothing needed
+%site ptsd | Post-traumatic stress disorder {ptsd, posttraumatic stress disorder} | 5 | Trauma or loss | A minimum | Stressful event
+%site delus | Delusional disorder {delusional} | 5 | Psychotic | A minimum | Nothing needed
+%site sform | Schizophreniform disorder {schizophreniform} | 5 | Psychotic | The lower of two limits | Nothing needed
+%site sepanx | Separation anxiety disorder in a child {separation anxiety disorder, separation anxiety} | 5 | Anxiety | A minimum | Feared situation
+%site schizo | Schizophrenia | 6 | Psychotic | A minimum | Nothing needed
+%site gad | Generalized anxiety disorder {gad, generalised anxiety disorder, generalized anxiety} | 6 | Anxiety | A minimum | Nothing needed
+%site social | Social anxiety disorder {social phobia, social anxiety} | 6 | Anxiety | A minimum | Feared situation
+%site phobia | Specific phobia {simple phobia} | 6 | Anxiety | A minimum | Feared situation
+%site ssd | Somatic symptom disorder {somatization disorder, ssd} | 6 | Body concerns | A minimum | Nothing needed
+%site iad | Illness anxiety disorder {hypochondriasis, hypochondria, illness anxiety} | 6 | Body concerns | A minimum | Nothing needed
+%site adhd | Attention deficit hyperactivity disorder {adhd, attention-deficit/hyperactivity disorder, add} | 6 | Childhood onset | A minimum | Nothing needed
+%site adjust | Adjustment disorder {stress response syndrome, situational depression} | 6 | Trauma or loss | An upper limit | Stressful event
+%site tourette | Tourette syndrome {tourette, tourette disorder, tourettes} | 7 | Childhood onset | A minimum | Nothing needed
+%site grief | Prolonged grief disorder in an adult {prolonged grief disorder, complicated grief, prolonged grief, persistent complex bereavement disorder} | 7 | Trauma or loss | A minimum | Stressful event
+%site pdd | Persistent depressive disorder in an adult {persistent depressive disorder, dysthymia, dysthymic disorder, pdd} | 8 | Mood | A minimum | Nothing needed
+%site cyclo | Cyclothymic disorder in an adult {cyclothymic disorder, cyclothymia} | 8 | Mood | A minimum | Nothing needed
+
+@y_psychtime_voices | path behav | psych.psychosis | H | schizo
+A 22-year-old man has dropped out of college.
+He no longer washes, sees friends or shows feeling in his face.
+For seven weeks he has heard two voices that comment on what he does.
+Neither low nor high mood has been part of it.
+His decline began eight months ago and has not let up.
+> Schizophrenia needs signs of the illness for at least six months, with at least one month of active symptoms. The slow decline before the voices counts.
+~ W:Diagnosis_of_schizophrenia O:psychology-2e/15-8-schizophrenia N:C94376 W:Schizoaffective_disorder
+
+@y_psychtime_relabel | behav path | psych.psychosis | H | schizo
+A 26-year-old woman was told a diagnosis when she had been ill for ten weeks.
+Delusions and jumbled speech had cost her her job.
+Five months after that visit she still believes that the radio gives her orders.
+Her mood is steady, and she takes no drugs.
+The picture is the same, but the calendar now forces a new name on it.
+> Under six months it was schizophreniform disorder. Once the illness passes six months, the same symptoms are called schizophrenia.
+~ N:C94376 W:Diagnosis_of_schizophrenia O:psychology-2e/15-8-schizophrenia
+
+@y_psychtime_tenweeks | path behav | psych.psychosis | H | sform
+A 24-year-old man is brought in because he talks to people who are not there.
+His sentences jump from topic to topic.
+He uses no drugs, and his mood has been even throughout.
+All signs are gone ten weeks after they began, and he goes back to his studies.
+It lasted too long to be called brief but was over well within half a year.
+> Schizophreniform disorder looks like schizophrenia but lasts at least one month and less than six months.
+~ N:C94376 W:Diagnosis_of_schizophrenia O:psychology-2e/15-8-schizophrenia
+
+@y_psychtime_ninedays | path behav | psych.psychosis | H | brief
+A 31-year-old woman is suddenly terrified of her neighbors.
+She hears them plot against her, and her speech makes no sense.
+Drug tests are negative, and she has neither depression nor mania.
+On the tenth day the voices and false beliefs are gone.
+She is fully back to her usual self and returns to work.
+> Brief psychotic disorder lasts at least one day and less than one month, and the person recovers fully.
+~ N:C94390 W:Postpartum_psychosis W:Diagnosis_of_schizophrenia
+
+@y_psychtime_star | path behav | psych.psychosis | H | delus
+A 45-year-old woman functions well at work and with her friends.
+She has no hallucinations, thought disorder or mood disorder.
+For five months she has sent letters and gifts to a famous person whom she has never met.
+She holds the unshakable belief that he is secretly in love with her.
+He says that he is not, but this one false belief persists.
+> Delusional disorder needs at least one month of false beliefs. Apart from the delusion and its effects, daily life goes on. This is the erotomanic type.
+~ N:C94379 N:C94382 D:778 W:Erotomania
+
+@y_psychtime_matchbox | path behav | psych.psychosis | H | delus
+A 58-year-old man has sores and bruises on his skin from constant cleansing.
+He feels insects crawling under the skin.
+Skin examination, a biopsy and tests for drugs do not show a cause.
+He presents small particles in a matchbox as evidence of an infestation.
+For three months he has stayed convinced, and his behavior is otherwise not odd.
+> A fixed belief of being infested is a delusional disorder if it lasts a month or more and stands alone. The box is the matchbox sign.
+~ W:Delusional_parasitosis N:C94379 N:C94387
+
+@y_psychtime_twolines | path behav | psych.psychosis | H | schizaff
+A 29-year-old woman has been ill for three years, mostly with severe low mood.
+In two of her low spells she also heard voices.
+The doctor wants to know what happens when her mood is normal.
+Her diary shows 19 days of voices and delusions while her mood was fine.
+This stretch rules out a mood disorder with psychotic features.
+> Schizoaffective disorder: mood episodes fill most of the illness, yet psychosis also stands alone for at least two weeks.
+~ W:Schizoaffective_disorder W:Psychotic_depression W:Diagnosis_of_schizophrenia
+
+@y_psychtime_spree | path behav | psych.mood | H | mania
+A 27-year-old man has slept three hours a night and is not tired.
+He talks so fast that nobody can get a word in.
+He has spent his savings on 14 guitars and lost his job over a shouting match.
+He says that he was chosen to save the world's music.
+This has gone on for nine days, and he has to be admitted.
+> Mania lasts at least one week, or any length of time if a hospital stay is needed. It disrupts life and can bring psychosis.
+~ W:Mania O:psychology-2e/15-7-depressive-bipolar-and-related-disorders W:Bipolar_disorder
+
+@y_psychtime_fivedays | path behav | psych.mood | H | hypo
+A 33-year-old designer feels great and needs only four hours of sleep.
+For five days she has been more talkative and confident than her friends know her.
+She finishes two projects early, and her work does not suffer.
+She has no delusions or hallucinations and needs no hospital.
+Two years ago she had a major depression, so she now has bipolar II disorder.
+> Hypomania needs four days. Unlike mania, it does not wreck work or social life and never has psychosis.
+~ W:Hypomania W:Bipolar_II_disorder W:Bipolar_disorder
+
+@y_psychtime_earlywake | path behav | psych.mood | H | mdd
+A 52-year-old teacher says that she is tired all the time.
+She has lost 5 kg without trying and has given up her choir.
+She wakes at four every morning and cannot fall asleep again.
+She feels worthless and has thought about death.
+It began 19 days ago without any trigger, and no day has been free of it.
+> Two weeks of low mood or lost interest with at least five symptoms in all make a major depressive episode. Always ask about suicide.
+~ D:1470 W:Major_depressive_disorder W:Major_depressive_episode O:psychology-2e/15-7-depressive-bipolar-and-related-disorders
+
+@y_psychtime_gloom | path behav | psych.mood | H | pdd
+A 38-year-old man says that he has been gloomy since he was 34.
+He is tired, thinks little of himself and sees no hope for change.
+He still goes to work every day.
+He has never had a spell of high energy or a month free of low mood.
+He has never had enough symptoms at one time for a major episode.
+> Persistent depressive disorder (dysthymia): low mood on most days for two years or more, with no break longer than two months. One year is enough in children.
+~ W:Dysthymia D:12139 O:psychology-2e/15-7-depressive-bipolar-and-related-disorders
+
+@y_psychtime_upsdowns | path behav | psych.mood | H | cyclo
+A 25-year-old woman has a family history of bipolar disorder.
+At times she is talkative and sociable, and her thoughts are fast.
+At other times she is depressed and seeks isolation.
+Periods of stable mood never last longer than two months.
+This has gone on for three years, but no state has met the criteria for a full episode.
+> Cyclothymia needs two years of mild highs and lows in adults and one year in children and teenagers. The symptoms stay below the threshold for full episodes.
+~ W:Cyclothymia W:Hypomania W:Bipolar_disorder
+
+@y_psychtime_dayfour | path behav | psych.mood | H | blues
+A 28-year-old woman cries for no reason and snaps at her husband.
+Minutes later she is happy again.
+She has no thoughts of harming herself or anyone else, and no false beliefs.
+It started two days after her son was born and was worst on day four.
+On day 11 she feels well without any treatment.
+> Postpartum blues is common and fades by itself within two weeks. If it lasts longer, look for postpartum depression.
+~ W:Postpartum_blues W:Postpartum_depression
+
+@y_psychtime_twoplates | path behav | psych.mood | H | grief
+A 61-year-old woman still sets the table for two.
+She says that a part of herself is gone.
+Every day she aches with longing and cannot believe what happened.
+Her sadness is only about him, not about life in general.
+Her husband died 16 months ago, and the pain is as strong as in the first weeks.
+> Prolonged grief disorder needs at least one year since the death in adults and six months in children. Longing for the dead person sets it apart from depression.
+~ W:Prolonged_grief_disorder O:psychology-2e/15-6-trauma-and-stressor-related-disorders
+
+@y_psychtime_nextone | path behav | psych.anxiety | H | panic
+A 26-year-old man thinks that something is wrong with his heart.
+Three times his heart raced out of the blue, and he choked, shook and feared death.
+Each spell was over in 15 minutes, and his ECG and thyroid tests are normal.
+He now avoids the gym in case his pulse sets off the next one.
+For two months he has worried every day about when it will come back.
+> A single attack is not the disorder. It takes repeated unexpected attacks plus at least one month of worry or changed behavior.
+~ O:psychology-2e/15-4-anxiety-disorders M:D016584 W:Panic_disorder
+
+@y_psychtime_everything | path behav | psych.anxiety | H | gad
+A 41-year-old woman has tight neck muscles and sleeps badly.
+She is irritable, restless and worn out by the evening.
+She worries about money, her health, her children and being late.
+She knows that it is too much, but she cannot stop.
+It has been so on most days for nine months, without sudden attacks.
+> Generalized anxiety disorder: hard-to-control worry about many everyday things, on more days than not, for at least six months.
+~ O:psychology-2e/15-4-anxiety-disorders W:Generalized_anxiety_disorder
+
+@y_psychtime_firefighter | path behav | psych.anxiety | H | ptsd
+A 35-year-old firefighter jumps at every loud noise.
+He takes a long detour so that he does not pass a certain street.
+He feels numb and guilty, and nightmares wake him.
+At times he acts as if he were back in the house where a child died.
+The fire was five months ago, and the symptoms have never left.
+> PTSD: reliving, avoidance, low mood and high alert for more than one month after the trauma. Before that, think of acute stress disorder.
+~ W:Post-traumatic_stress_disorder O:psychology-2e/15-6-trauma-and-stressor-related-disorders
+
+@y_psychtime_crash | path behav | psych.anxiety | H | asd
+A 30-year-old woman feels detached, and her surroundings seem unreal or dreamlike.
+She has distressing dreams and flashbacks and cannot recall parts of the event.
+She avoids everything that brings back memories of it.
+Two weeks ago she was exposed to threatened death in a car crash.
+If the symptoms persist past one month, the diagnosis will have to change.
+> Acute stress disorder lasts from three days to one month after a trauma. If the symptoms go on for longer, think of PTSD.
+~ W:Acute_stress_disorder N:C92621 M:D040701 W:Traumatic_stress
+
+@y_psychtime_blush | path behav | psych.anxiety | H | social
+A 20-year-old student eats her lunch alone in her car.
+At home with her sister she is relaxed and funny.
+She blushes, sweats and trembles when she has to talk in class.
+She fears that others will watch her and find her ridiculous.
+She has avoided parties and talks for more than a year.
+> Social anxiety disorder is fear of being judged by others. It typically lasts for six months or more.
+~ W:Social_anxiety_disorder W:Phobia
+
+@y_psychtime_newtown | path behav | psych.anxiety | H | adjust
+A 34-year-old man has been tearful and tense for five weeks.
+It began soon after his girlfriend left him.
+He eats and sleeps normally and has too few symptoms for major depression.
+Nothing threatened his life, and he has no flashbacks.
+Once the stress is over, his symptoms should be gone within half a year.
+> Adjustment disorder follows a stressor that need not be life-threatening. Symptoms end within six months after the stressor and its consequences are over.
+~ W:Adjustment_disorder W:Mental_disorder W:Major_depressive_disorder
+
+@y_psychtime_manytests | path behav | psych.soma | H | ssd
+A 29-year-old woman has had many consultations and hospital stays in four years.
+She has pain in many places, numbness and gastrointestinal complaints.
+Medical test results and physical examination do not explain them.
+She does not feign, produce or exaggerate anything on purpose.
+Her complaints trouble her daily, and her worry about them is far out of proportion.
+> Somatic symptom disorder: distressing body symptoms for at least six months with worry out of proportion. Nothing is made up, unlike in factitious disorder.
+~ W:Somatic_symptom_disorder N:C92198
+
+@y_psychtime_checks | path behav | psych.soma | H | iad
+A 23-year-old man feels his neck for lumps many times a day.
+His exam and blood tests are normal.
+He has no pain, only a slight cough now and then.
+Each cough convinces him that he has lung cancer.
+A doctor's word calms him for a day, and this has gone on for ten months.
+> Illness anxiety disorder is fear of having a serious disease with few or no symptoms, for at least six months. In somatic symptom disorder the symptoms themselves distress.
+~ W:Hypochondriasis W:Somatic_symptom_disorder
+
+@y_psychtime_avoids | path behav | psych.soma | L | iad
+A 47-year-old woman avoids doctors and any reminder of disease.
+Her only symptom is minor muscle fatigue after work.
+For a year she has been convinced that it means a serious muscle disease.
+Her family's reassurance is unconvincing or short-lasting.
+She is so afraid of the diagnosis that she neglects her health and has no checkups.
+> Some people with illness anxiety go from doctor to doctor. Others avoid all care because they dread the diagnosis.
+~ W:Hypochondriasis W:Somatic_symptom_disorder
+
+@y_psychtime_swim | path physio | psych.soma | L | tga
+A 62-year-old man comes out of a cold lake and seems puzzled.
+He asks his wife "How did we get here?" again and again, in the same words.
+He knows his own name and hers, which argues against a dissociative loss of memory.
+He drives and speaks normally and has had no seizure or blow to the head.
+By evening he can store new memories again.
+> Transient global amnesia blocks new memories for some hours, and by definition for less than 24. Knowledge of who one is stays intact.
+~ W:Transient_global_amnesia W:Dissociative_amnesia W:Fugue_state
+
+@y_psychtime_blink | path behav | psych.child | H | tourette
+A 9-year-old boy blinks hard and jerks his head many times a day.
+He feels an urge before each jerk and relief after it.
+He can hold it back during class, but then it breaks out at home.
+He also sniffs and clears his throat, although he has no allergy.
+The first movements began at age 7 and have come and gone ever since.
+> Tourette syndrome needs several motor tics and at least one vocal tic for more than one year. Swearing (coprolalia) occurs only in a minority.
+~ W:Tourette_syndrome W:Tic_disorder
+
+@y_psychtime_daydream | path behav | psych.child | H | adhd
+A 10-year-old girl gets poor grades although she is bright.
+Her teacher says that she daydreams and never finishes a task.
+At home she forgets her chores and cannot find her things.
+She plays one computer game for hours, because it interests her.
+Both parents and school have seen this since she was 6.
+> ADHD: symptoms for at least six months, in at least two settings, with some before age 12. Girls are more often inattentive than hyperactive.
+~ W:Attention_deficit_hyperactivity_disorder
+
+@y_psychtime_schoolbus | path behav | psych.child | H | sepanx
+An 8-year-old boy has a stomachache on every school morning.
+On weekends he is fine, and his exam is normal.
+He sleeps only if his mother sits next to his bed.
+He is afraid that she will have an accident while he is away from her.
+For two months he has cried and clung to her at the school gate.
+> Four weeks are enough for this diagnosis in children. In adults the symptoms typically last six months.
+~ W:Separation_anxiety_disorder

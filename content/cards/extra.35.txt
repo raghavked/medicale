@@ -1,0 +1,90 @@
+@ Peptide YY
+1 Its level in the blood rises after a meal and falls with fasting ~W:Peptide_YY
+2 It resembles pancreatic polypeptide in structure ~W:Peptide_YY
+2 It slows gastric emptying ~W:Peptide_YY
+2 It is a chain of 36 amino acids ~W:Peptide_YY
+4 It increases the absorption of water and electrolytes in the colon ~W:Peptide_YY
+4 It reduces appetite through the Y2 receptor ~W:Peptide_YY
+5 L cells in the ileum and colon release it ~W:Peptide_YY
+! Ghrelin, Motilin, Gastrin, Neuropeptide Y, Cholecystokinin
+> L cells of the ileum and colon release peptide YY after a meal. It slows the gut and lowers appetite. ~W:Peptide_YY
+
+@ Neuropeptide Y
+1 It is a peptide of 36 amino acids ~M:D009478
+2 It is found in the brain ~W:Neuropeptide_Y
+2 It reduces anxiety and stress ~W:Neuropeptide_Y
+2 A defective leptin signal increases its release ~W:Neuropeptide_Y
+4 Sympathetic neurons release it as a strong vasoconstrictor ~W:Neuropeptide_Y
+5 It increases food intake and the storage of energy as fat ~W:Neuropeptide_Y
+5 The arcuate nucleus of the hypothalamus has some of its highest levels ~W:Neuropeptide_Y
+! Leptin, Peptide YY, Substance P, Vasoactive intestinal peptide, Cholecystokinin, Serotonin
+> Neuropeptide Y increases food intake and fat storage. Released by sympathetic neurons, it is a strong vasoconstrictor. ~W:Neuropeptide_Y
+
+@ Activin
+1 It is a protein made in the gonads and the pituitary ~W:Activin_and_inhibin
+2 It belongs to the TGF-beta superfamily ~W:Activin_and_inhibin
+2 It signals through SMAD proteins ~W:Activin_and_inhibin
+3 It takes part in wound repair ~W:Activin_and_inhibin
+4 Fibrodysplasia ossificans progressiva comes from a mutation in one of its receptors ~W:Activin_and_inhibin
+5 It is a dimer of two beta subunits ~W:Activin_and_inhibin M:D028341
+5 It increases the synthesis and secretion of FSH ~W:Activin_and_inhibin
+! Inhibin, Follistatin, Prolactin, Estradiol, Progesterone, Human chorionic gonadotropin
+> Activin raises FSH and inhibin lowers it. Both are built from the same beta subunits. ~W:Activin_and_inhibin
+
+@ 11-Deoxycortisol
+1 It is a steroid ~W:11-Deoxycortisol
+2 The adrenal cortex makes it ~W:11-Deoxycortisol M:D003350
+2 It acts as a glucocorticoid but is less potent than cortisol ~W:11-Deoxycortisol
+4 It rises after a dose of metyrapone ~W:Metyrapone
+4 21-Hydroxylase makes it from 17-hydroxyprogesterone ~W:11-Deoxycortisol
+5 It builds up when 11β-hydroxylase is deficient ~W:Congenital_adrenal_hyperplasia_due_to_11β-hydroxylase_deficiency
+5 11β-Hydroxylase turns it into cortisol ~W:11-Deoxycortisol
+! Corticosterone, Cortisone, Aldosterone, Pregnenolone, Estradiol
+> One step short of cortisol: it builds up in 11β-hydroxylase deficiency and rises when metyrapone blocks that enzyme. ~W:11-Deoxycortisol W:Metyrapone
+
+@ Hamartin
+1 It is made from a tumor suppressor gene ~W:Tuberous_sclerosis
+2 It works in a complex with another protein ~W:TSC1
+2 It is a co-chaperone of Hsp90 ~W:TSC1
+3 It prevents its partner from being degraded in the proteasome ~W:TSC1
+4 Its complex negatively regulates mTORC1 through the GTPase Rheb ~W:TSC1
+4 A mutation in it can cause tuberous sclerosis ~W:TSC1 W:Tuberous_sclerosis
+5 Its gene lies on 9q34 ~W:Tuberous_sclerosis
+! Neurofibromin, Merlin, Menin, PTEN, RB1, Smoothened
+> Tuberous sclerosis comes from TSC1 on chromosome 9 (hamartin) or TSC2 on chromosome 16 (tuberin). Together the two proteins hold back mTOR. ~W:Tuberous_sclerosis W:TSC1
+
+@ Vitamin D receptor
+1 It is usually found in the cytoplasm and moves to the nucleus ~M:D018167
+2 It belongs to a family of transcription factors ~W:Vitamin_D_receptor
+2 It pairs with the retinoid X receptor ~W:Vitamin_D_receptor
+3 Its gene lies on chromosome 12 ~W:Vitamin_D_receptor
+4 Intestinal genes for calcium transport are among its targets ~W:Vitamin_D_receptor
+5 Mutations in it cause a form of rickets with resistance to treatment ~W:Vitamin_D_receptor
+5 Calcitriol binds and activates it ~W:Vitamin_D_receptor
+! Estrogen receptor, Parathyroid hormone receptor, Calcium-sensing receptor, Glucocorticoid receptor, FGF23 receptor
+> Calcitriol binds a nuclear receptor that pairs with the retinoid X receptor and turns on genes for calcium uptake. ~W:Vitamin_D_receptor
+
+@ Progesterone receptor
+1 It is found inside cells ~W:Progesterone_receptor
+2 It belongs to the nuclear receptors ~W:Progesterone_receptor
+2 It has two isoforms, A and B, that come from a single gene ~W:Progesterone_receptor
+2 Triple-negative breast cancer lacks it ~W:Triple-negative_breast_cancer
+2 Estrogen induces it ~M:D011980
+4 Ulipristal is a selective modulator of it ~W:Ulipristal_acetate
+5 Mifepristone blocks it ~W:Mifepristone
+5 The main hormone of the corpus luteum activates it ~W:Progesterone_receptor W:Progesterone
+! Estrogen receptor, HER2, Androgen receptor, FSH receptor, Prolactin receptor
+> Breast cancers are tested for estrogen receptor, progesterone receptor and HER2. Mifepristone ends a pregnancy by blocking the progesterone receptor. ~W:Triple-negative_breast_cancer W:Mifepristone
+
+@ TSH receptor
+1 It lies on the surface of thyroid cells ~W:Thyrotropin_receptor
+2 It raises the level of cAMP in the cell ~W:Thyrotropin_receptor
+2 It is coupled to a G protein ~W:Thyrotropin_receptor
+3 hCG shows some cross-reactivity with it ~W:Thyroid-stimulating_hormone
+4 It is also found in the fat and connective tissue of the orbit ~W:Graves'_ophthalmopathy
+4 A mutation that keeps it active can make a multinodular goiter toxic ~W:Toxic_multinodular_goitre
+4 When activated it increases iodine pumping and thyroglobulin synthesis ~W:Thyrotropin_receptor
+5 Autoantibodies in Graves disease stimulate it ~W:Graves'_disease
+5 A hormone of the anterior pituitary binds it to drive T3 and T4 production ~W:Thyrotropin_receptor W:Thyroid-stimulating_hormone
+! Thyroid peroxidase, Thyroglobulin, ACTH receptor, TRH receptor, Sodium-iodide symporter, Thyroid hormone receptor
+> In Graves disease antibodies switch on the TSH receptor in the thyroid and in the orbit. ~W:Graves'_disease W:Graves'_ophthalmopathy

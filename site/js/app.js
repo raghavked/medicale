@@ -2,40 +2,75 @@
 (() => {
 'use strict';
 const { h, mount, pic, icon, plural, longDate, say, copy, pct, calm } = UI;
-const G = Core.GAMES, GAME = Object.fromEntries(G.map(g => [g.key, g])), main = document.getElementById('main');
-const MOST = Core.figure(G.length * 100);
+const G = Core.GAMES, GAME = Object.assign(Object.create(null), Object.fromEntries(G.map(g => [g.key, g]))), main = document.getElementById('main');
 const SITE = window.claude ? '' : (location.origin + location.pathname).replace(/index\.html$/, '').replace(/\/$/, '');
 let today = Core.dayKey(), page = '', turn = 0, live = null, playing = null;
 
+/* ---------- the whole exam, or one unit ---------- */
+
+/* Every day has puzzles for the whole exam, and others for each organ system and each unit. What the pages need to know of either:
+   {unit: '' or 'cardio' or 'cardio.valve', name, of: the system of a unit, games: those it has something for}. */
+const EXAM = { unit: '', name: 'Whole exam', of: '', games: G }, known = new Map([['', EXAM]]);
+let ix = null, here = EXAM;   /* the index of the bank, as soon as it is here, and what the page is about */
+const nameOf = u => { const [k, own] = u.split('.'), s = ix && ix.systems.find(x => x.key === k), x = s && own && s.units.find(x => x[0] === own); return !s || own && !x ? null : { name: x ? x[1] : s.name, of: x ? s.name : '' }; };
+/* Null if there is no such unit. */
+async function about(unit) {
+  ix = await Bank.index();
+  const n = nameOf(unit), wheels = n && await Bank.wheels(unit);
+  if (!wheels) return null;
+  const open = Deal.opens(wheels), set = { unit, ...n, games: G.filter(g => open.includes(g.key)) };
+  known.set(unit, set);
+  return set;
+}
+const day = set => Core.setName(today, set.unit), results = set => Store.results(day(set)), points = set => Core.dayTotal(results(set)), most = set => Core.figure(set.games.length * 100);
+const nextUp = set => set.games.find(g => !results(set)[g.key]), underWay = (set, key) => Store.progress(day(set), key);
+const to = (set, first) => set.unit ? `${first || 'unit'}-${set.unit}` : first || '';
+const link = set => SITE && (set.unit ? `${SITE}/#unit-${set.unit}` : SITE), whole = set => set.of ? `${set.name} (${set.of})` : set.unit && set.name;
+const count = n => ['None', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'][n];
+/* The units played lately. One that is there already keeps its place, so that nothing jumps about under the finger. */
+const lately = () => [].concat(Store.pref('units') || []).filter(u => typeof u === 'string');
+function remember(set) { const had = lately(); if (set.unit && !had.includes(set.unit)) Store.setPref('units', [set.unit, ...had].slice(0, 4)); }
+/* The row that chooses between them. first: the page a choice leads to, '' for the day itself. On a phone it is one line that slides. */
+function filter(set, first = '') {
+  const chip = (x, n) => h('a.chip', { href: '#' + to(x, first), id: 'set-' + (x.unit.replace('.', '-') || 'exam'), 'aria-current': x.unit === set.unit ? 'true' : null }, n ? n.name : '…', n && n.of ? h('small', n.of) : null);
+  const row = h('nav.chips.filter', { 'aria-label': 'The whole exam or one unit' });
+  function draw() {
+    mount(row, chip(EXAM, EXAM), h('a.chip#set-other', { href: '#units' + (first && '-' + first) }, 'Choose a unit'), lately().filter(u => !ix || nameOf(u)).map(u => chip({ unit: u }, nameOf(u))));
+    requestAnimationFrame(() => { const at = row.querySelector('[aria-current]'); if (at) row.scrollLeft = at.offsetLeft + at.offsetWidth - row.clientWidth + 24; });
+  }
+  draw();
+  if (!ix && lately().length) Bank.index().then(x => { ix = x; draw(); }).catch(() => {});
+  return row;
+}
+
 /* ---------- pieces used on several pages ---------- */
 
-const results = day => Store.state.days[day] || {};
-const nextUp = () => G.find(g => !results(today)[g.key]);
-const underWay = key => Store.progress(today, key);
 const go = (to, label, cls = 'big', id) => h('a.' + cls, { href: '#' + to, id: id || 'go-' + to }, label);
 const me = (pose = 'idle') => ({ rank: Store.career().rank, look: Store.pref('look') || {}, pose });
 const top = (title, sub, extra) => h('section.top', h('div.wide', h('h1', title), sub ? h('p', sub) : null, extra));
 const sheet = (...kids) => h('section.sheet', h('div.wide', kids));
 const share = text => [h('button.quiet#share', { onclick: e => copy(text, e.currentTarget) }, 'Copy my result'),
   navigator.share && !window.claude ? h('button.quiet#send', { onclick: () => navigator.share({ text }).catch(() => {}) }, 'Send it') : null];
-const dayText = () => Core.shareText(today, results(today), { site: SITE, rank: Core.RANKS[Core.rankOf(Core.dayTotal(results(today)) / G.length)].name });
+const dayText = set => Core.shareText(today, results(set), { site: link(set), rank: Core.RANKS[Core.rankOf(points(set) / set.games.length)].name, unit: whole(set), of: set.games.length });
 
 /* ---------- today ---------- */
 
-function home() {
-  const got = results(today), left = nextUp(), n = Object.keys(got).length, run = Core.streak(Store.state.days, today), c = Store.career();
-  const lead = !n ? 'Ten short Step 1 puzzles. Everyone gets the same ten today.'
-    : left ? `${Core.dayTotal(got)} points so far, with ${plural(G.length - n, 'puzzle')} to go.` : `All ten done: ${Core.figure(Core.dayTotal(got))} of ${MOST}. New ones come at midnight.`;
-  const act = left ? go(left.key, underWay(left.key) ? `Carry on with ${left.name}` : n ? `Next: ${left.name}` : `Start with ${left.name}`, 'big', 'start') : h('button.big#share-day', { onclick: e => copy(dayText(), e.currentTarget) }, 'Copy my result');
+function home(set) {
+  const got = results(set), left = nextUp(set), n = Object.keys(got).length, run = Core.streak(Store.state, today), c = Store.career(), all = count(set.games.length);
+  remember(set);
+  const lead = !n ? set.unit ? `${longDate(today)}. ${all} short puzzles on this ${set.of ? 'unit' : 'organ system'} alone, the same ${all.toLowerCase()} for everyone who picks it today.` : 'Ten short Step 1 puzzles. Everyone gets the same ten today.'
+    : left ? `${points(set)} points so far, with ${plural(set.games.length - n, 'puzzle')} to go.` : `All ${all.toLowerCase()} done: ${Core.figure(points(set))} of ${most(set)}. New ones come at midnight.`;
+  const act = left ? go(to(set, left.key), underWay(set, left.key) ? `Carry on with ${left.name}` : n ? `Next: ${left.name}` : `Start with ${left.name}`, 'big', 'start') : h('button.big#share-day', { onclick: e => copy(dayText(set), e.currentTarget) }, 'Copy my result');
   const room = g => {
-    const r = got[g.key], here = left && g.key === left.key;
-    return h('li', h('a.room', { href: '#' + g.key, id: 'room-' + g.key, class: r ? 'done' : here ? 'here' : '' },
-      pic('room-' + g.key, here ? { who: me(underWay(g.key) ? 'think' : 'idle') } : {}),
-      h('span.door', h('b', g.name), h('span', r ? [h('strong', String(r.s)), ' of 100'] : underWay(g.key) ? 'Carry on' : 'Play'))));
+    const r = got[g.key], next = left && g.key === left.key;
+    if (!set.games.includes(g)) return h('li', h('div.room.shut', { id: 'room-' + g.key }, pic('room-' + g.key), h('span.door', h('b', g.name), h('span', 'Not in this unit'))));
+    return h('li', h('a.room', { href: '#' + to(set, g.key), id: 'room-' + g.key, class: r ? 'done' : next ? 'here' : '' },
+      pic('room-' + g.key, next ? { who: me(underWay(set, g.key) ? 'think' : 'idle') } : {}),
+      h('span.door', h('b', g.name), h('span', r ? [h('strong', String(r.s)), ' of 100'] : underWay(set, g.key) ? 'Carry on' : 'Play'))));
   };
   mount(main,
     h('section.outside', pic('sky-tall', {}, 'sky slim'), pic('sky-wide', {}, 'sky broad'),
-      h('div.hello', h('h1', longDate(today)), h('p', lead), h('div.row', act, run > 1 ? h('p.streak', icon('flame'), `${run} days in a row`) : null)),
+      h('div.hello', { class: set.unit ? 'unit' : '' }, h('h1', set.unit ? set.name : longDate(today)), h('p', lead), h('div.row', act, run > 1 ? h('p.streak', icon('flame'), `${run} days in a row`) : null), filter(set)),
       h('div.tower', pic('roof', {}, 'roof slim'), pic('roof-wide', {}, 'roof broad'), h('ol.rooms', G.map(room)),
         h('a.room.lobby', { href: '#progress', id: 'lobby' }, pic('lobby', { who: left ? null : me('cheer') }, 'slim'), pic('lobby-wide', { who: left ? null : me('cheer') }, 'broad'),
           h('span.door', h('b', Core.RANKS[c.rank].name), h('span', c.to ? `${Core.figure(c.to - c.points)} points to ${Core.RANKS[c.rank + 1].name}` : `${Core.figure(c.points)} points`)))),
@@ -43,16 +78,16 @@ function home() {
     sheet(Store.auth ? h('div.together', pic('night-shift', {}, 'shift'), h('div', h('h2', 'Grand Rounds in a group'),
       h('p', 'One prompt, one pager, two to twelve doctors. Name something nobody has said yet and pass the pager on, before it goes off in your hands. The last one awake wins.'), go('group', 'Open or join a room'))) : null,
     h('div.pitch', h('div', h('h2', 'Practice without end'), h('p', 'Every game also runs endlessly, for free. In each one you choose the deck, the organ system or a single unit, and nothing comes back until you have met everything in it.'), go('practice', 'Choose a game to practice')),
-      h('div', h('h2', 'Compare with friends'), h('p', 'Your result copies as a few lines with no answers in it, ready for any chat. Whoever opens the site today gets the same ten puzzles.'), n ? h('div.row', share(dayText())) : null),
+      h('div', h('h2', 'Compare with friends'), h('p', `Your result copies as a few lines with no answers in it, ready for any chat. Whoever ${set.unit ? 'picks this unit' : 'opens the site'} today gets the same ${all.toLowerCase()} puzzles.`), n || set.unit ? h('div.row', n ? share(dayText(set)) : null, set.unit ? go(to(set, 'board'), 'Scores for this unit', 'quiet', 'go-board') : null) : null),
       h('div#bank-note', h('h2', 'Where the questions come from')))));
-  Bank.index().then(ix => { const el = document.getElementById('bank-note'); if (el) mount(el, h('h2', 'Where the questions come from'), h('p', bankLine(ix)), go('sources', 'See the sources', 'quiet')); }).catch(() => {});
+  Bank.index().then(x => { ix = x; const el = document.getElementById('bank-note'); if (el) mount(el, h('h2', 'Where the questions come from'), h('p', bankLine(ix)), go('sources', 'See the sources', 'quiet')); }).catch(() => {});
 }
 const bankLine = ix => `${Core.figure(ix.totals.facts + ix.totals.calls + ix.totals.answers + ix.totals.groups + ix.totals.steps + ix.totals.lesions + ix.totals.cases)} facts, questions and answers on ${Core.figure(ix.totals.topics)} topics, filed under the official Step 1 content outline. Each one names the open source it was checked against.`;
 
 /* ---------- a game page ---------- */
 
-/* The room of a game beside its stage. Returns {stage, side, react}. */
-function frame(key, mode, extra) {
+/* The room of a game beside its stage. set: whose daily puzzle it is. Returns {stage, side, react}. */
+function frame(key, mode, set) {
   const g = GAME[key], room = pic('room-' + key, { who: me() }, 'big-room'), stage = h('div.stage', { id: 'stage', class: key });
   let back = 0;
   const now = {};   /* what the room shows besides the doctor: the picture on the screen, the groups solved on the board. as: how the doctor looks, if not as usual */
@@ -60,9 +95,10 @@ function frame(key, mode, extra) {
   const how = h('details.howto', h('summary#howto', 'How to play'), h('ul.how', (mode === 'group' ? Group : Games[key]).how.map(t => h('li', t))));
   const tab = (name, to, label) => h('a', { href: '#' + to, id: 'mode-' + name, 'aria-current': mode === name ? 'page' : null }, label);
   const side = h('div.side-more');
-  mount(main, h('div.play.wide', h('aside', h('div.sign', room, h('div', h('h1', g.name), h('p', mode === 'group' ? Group.line : g.line))),
-    h('nav.modes', { 'aria-label': 'Mode', class: key === 'rounds' && Store.auth ? 'three' : null }, tab('daily', key, 'Daily'), tab('practice', 'practice-' + key, 'Practice'), key === 'rounds' && Store.auth ? tab('group', 'group', 'Group') : null),
-    how, side, extra), stage));
+  const which = set && h('p.which', set.unit ? h('span', h('b', set.name), set.of ? h('small', set.of) : null) : null, h('a#which', { href: '#units-' + key }, set.unit ? 'Change' : 'Choose a unit'));
+  mount(main, h('div.play.wide', h('aside', h('div.sign', { class: set && set.unit ? 'unit' : '' }, room, h('div', h('h1', g.name), h('p', mode === 'group' ? Group.line : g.line), which)),
+    h('nav.modes', { 'aria-label': 'Mode', class: key === 'rounds' && Store.auth ? 'three' : null }, tab('daily', set ? to(set, key) : key, 'Daily'), tab('practice', 'practice-' + key, 'Practice'), key === 'rounds' && Store.auth ? tab('group', 'group', 'Group') : null),
+    how, side), stage));
   return { stage, side, react, how };
 }
 let lexicon = null, names = null, spell = null;
@@ -76,11 +112,7 @@ async function equip(r) {
     if (r.items.length) r.counts = await Promise.race([Store.counts(r.items.map(x => x.i)), new Promise(ok => setTimeout(ok, 2500, {}))]);
   }
   if (r.game === 'workup' || r.game === 'assay') {
-    if (!names) {
-      const [rows, ix] = await Promise.all([Bank.load('bank/names'), Bank.index()]);
-      names = rows.map(([id, n, al, k, u, see]) => ({ id, k, names: [n, ...al], see, u: u.map(i => ix.unit[i]) }));
-      names.by = new Map(names.map(x => [x.id, x]));
-    }
+    await allNames();
     r.options = (kind, rows) => names.filter(x => rows ? rows.has(x.id) : x.k === kind);
     r.nameOf = id => names.by.has(id) ? names.by.get(id).names[0] : id;
   }
@@ -90,41 +122,54 @@ async function equip(r) {
   if (r.game === 'referral') { r.net = await Bank.net(); r.line = Bank.line; }
   return r;
 }
+async function allNames() {
+  if (names) return;
+  const [rows, ix] = await Promise.all([Bank.load('bank/names'), Bank.index()]);
+  names = rows.map(([id, n, al, k, u, see]) => ({ id, k, names: [n, ...al], see, u: u.map(i => ix.unit[i]) }));
+  names.by = new Map(names.map(x => [x.id, x]));
+}
 const wait = stage => mount(stage, h('p.wait', 'Fetching the chart…'));
 const broken = (stage, e) => { console.error(e); mount(stage, h('div.empty', h('p', 'The puzzle did not load. Check your connection, then try again.'), h('button.big#again', { onclick: show }, 'Try again'))); };
 
 /* ---------- the daily puzzle ---------- */
 
-async function playDaily(key, mine) {
-  const day = today, had = results(day)[key], f = frame(key, 'daily'), { stage } = f;
-  f.how.open = !had && key !== 'rounds' && !Store.progress(day, key) && !Object.values(Store.state.days).some(d => d[key]);
+/* A bank that changes can change what a unit deals that same day. stamp: what the puzzle was, so that nobody's answers are shown beside another one. */
+const stamp = items => Core.hash(JSON.stringify(items)).toString(36);
+async function playDaily(key, mine, set) {
+  const name = day(set), had = results(set)[key], f = frame(key, 'daily', set), { stage } = f;
+  remember(set);
+  if (!set.games.includes(GAME[key])) return mount(stage, h('div.empty', h('p', `There is no ${GAME[key].name} for ${set.name}, because the bank has too little for it.`), go(to(set), 'The other puzzles of this unit', 'big', 'go-home')));
+  f.how.open = !had && key !== 'rounds' && !Store.progress(name, key) && ![Store.state.days, Store.state.units].some(book => Object.values(book).some(d => d[key]));
   wait(stage);
   try {
-    const all = await Bank.daily(day);
-    if (!all[key]) throw new Error('no puzzle for ' + day);
-    const r = await equip({ game: key, day, items: [].concat(all[key]), react: f.react });
+    const items = [].concat(set.unit ? await Bank.ofUnit(today, set.unit, key) : (await Bank.daily(today))[key] || []);
+    if (!items.length) throw new Error('no puzzle for ' + name);
+    const r = await equip({ game: key, day: today, set, items, react: f.react }), k = stamp(items);
     if (mine !== turn) return;
-    const done = results(day)[key];
-    if (done) return score(r, done.s, done.d, stage, f);
-    live = { key, day }; playing = r;
-    r.saved = Store.progress(day, key);
-    r.save = x => Store.setProgress(day, key, x);
+    const done = Store.results(name)[key], was = Store.progress(name, key);
+    if (done) return score(r, done, stage, f, !done.k || done.k === k);
+    live = { key, name }; playing = r;
+    r.saved = was && (!was.k || was.k === k) ? was : null;
+    r.save = x => Store.setProgress(name, key, { ...x, k });
     r.done = (s, d, marks) => {
       live = null; playing = null;
-      const x = Store.finish(day, key, s, d, marks);
-      if (key === 'rounds') Store.vote(Object.fromEntries(d.filter(p => p[1]).map(p => [p[0], code(p[1])])));
-      score(r, x.s, x.d, stage, f, true);
+      const x = Store.finish(name, key, s, d, marks, set.unit ? k : '');
+      if (key === 'rounds') Store.vote(Object.fromEntries(d.filter(p => p[1]).map(p => [p[0], code(p[1])])), set.unit);
+      score(r, x, stage, f, true, true);
     };
     Games[key].play(stage, r);
   } catch (e) { if (mine === turn) broken(stage, e); }
 }
-function score(r, s, d, stage, f, just) {
-  const left = nextUp(), day = r.day, games = results(day), n = Object.keys(games).length, rank = Core.rankOf(s);
+/* x: the result. same: the puzzle is still the one that was played. */
+function score(r, { s, d }, stage, f, same, just) {
+  const { set } = r, left = nextUp(set), games = Store.results(Core.setName(r.day, set.unit)), n = Object.keys(games).length, rank = Core.rankOf(s), sum = Core.figure(Core.dayTotal(games)), text = Core.shareOne(r.game, r.day, games[r.game], { site: link(set), unit: whole(set) });
+  const train = () => { keep(r.game, { ...saved(''), u: [set.unit] }); location.hash = 'practice-' + r.game; };
   f.how.remove();
-  mount(stage, h('div.score', pic('badge-' + rank, {}, 'badge large'), h('div', h('p.figure', h('b', String(s)), ' of 100'), h('p.earned', Core.RANKS[rank].name), h('p', left ? `${Core.figure(Core.dayTotal(games))} of ${MOST} today, ${plural(G.length - n, 'puzzle')} to go.` : `All ten done, ${Core.figure(Core.dayTotal(games))} of ${MOST} today.`)),
+  mount(stage, h('div.score', pic('badge-' + rank, {}, 'badge large'), h('div', h('p.figure', h('b', String(s)), ' of 100'), h('p.earned', Core.RANKS[rank].name), h('p', left ? `${sum} of ${most(set)} today, ${plural(set.games.length - n, 'puzzle')} to go.` : `All ${count(set.games.length).toLowerCase()} done, ${sum} of ${most(set)} today.`)),
     just && s >= 59 && !calm() ? UI.confetti() : null),
-  h('div.row', left ? go(left.key, `Next: ${left.name}`) : go('', 'Back to the hospital', 'big', 'go-home'), share(n > 1 ? dayText() : Core.shareOne(r.game, day, games[r.game], { site: SITE })), go('practice-' + r.game, 'Practice this game', 'quiet')),
-  Games[r.game].recap(r, d));
+  h('div.row', left ? go(to(set, left.key), `Next: ${left.name}`) : go(to(set), 'Back to the hospital', 'big', 'go-home'), share(n > 1 ? dayText(set) : text),
+    set.unit ? h('button.quiet', { id: 'go-practice-' + r.game, onclick: train }, 'Practice this unit') : go('practice-' + r.game, 'Practice this game', 'quiet')),
+  same ? Games[r.game].recap(r, d) : h('p.fine', 'The question bank has been updated since you played this, so your answers cannot be shown any more.'));
   f.react(s >= 59 ? 'cheer' : 'idle');
   if (just) { scrollTo({ top: 0 }); say(`Score ${s} of 100, ${Core.RANKS[rank].name}`); }
 }
@@ -136,18 +181,17 @@ const keep = (key, f) => Store.setPref('f.' + key, f || null);
 function practice() {
   mount(main, top('Practice', 'Free and endless. Each game remembers its own choice of deck, system and unit.'),
     sheet(h('ol.lobby-list', G.map(g => { const f = saved(g.key); return h('li', h('a', { href: '#practice-' + g.key, id: 'practice-' + g.key }, pic('room-' + g.key), h('span', h('b', g.name), h('span', g.line), h('span.chosen', h('span', { 'data-chosen': g.key }, chosen(f)))))); }))));
-  Bank.index().then(ix => { for (const el of main.querySelectorAll('[data-chosen]')) el.textContent = chosen(saved(el.dataset.chosen), ix); }).catch(() => {});
+  Bank.index().then(x => { ix = x; for (const el of main.querySelectorAll('[data-chosen]')) el.textContent = chosen(saved(el.dataset.chosen)); }).catch(() => {});
 }
 /* What a filter says, in words. */
-function chosen(f, ix) {
-  const unit = u => { if (!ix) return ''; const [s, k] = u.split('.'), sys = ix.systems.find(x => x.key === s); return sys ? k ? (sys.units.find(x => x[0] === k) || ['', ''])[1] : sys.name : ''; };
+function chosen(f) {
+  const unit = u => (nameOf(u) || { name: '' }).name;
   const parts = [f.miss ? 'only what you missed' : '', ...f.deck.map(k => Core.DECKS[k].name), ...(f.u.length > 3 ? [`${f.u.length} systems and units`] : f.u.map(unit)), ...f.d.map(k => Core.SUBJECTS[k]), ...f.y.map(y => y === 'H' ? 'high yield' : 'low yield')].filter(Boolean);
   return parts.length ? parts.join(', ') : 'Everything';
 }
 async function practiceGame(key, mine) {
   const g = GAME[key], fr = frame(key, 'practice'), { stage } = fr;
   wait(stage);
-  let ix;
   try { ix = await Bank.index(); } catch (e) { if (mine === turn) broken(stage, e); return; }
   if (mine === turn) setup();
 
@@ -207,7 +251,7 @@ async function practiceGame(key, mine) {
       if (stream && ok < 1) log.missed.push(it);
       hud();
     }
-    function hud() { tally.textContent = log.n ? `${log.n} answered, ${pct(log.ok / log.n)} right, ${plural(log.pts, 'point')} for your career.` : `Playing: ${chosen(f, ix)}`; }
+    function hud() { tally.textContent = log.n ? `${log.n} answered, ${pct(log.ok / log.n)} right, ${plural(log.pts, 'point')} for your career.` : `Playing: ${chosen(f)}`; }
     function stop() { if (playing && playing.leave) playing.leave(); playing = null; turn++; mount(fr.side); }
     function back() { stop(); setup(); scrollTo({ top: 0 }); }
     function finish() {
@@ -246,51 +290,87 @@ function system(s, f, set, flip) {
   return box;
 }
 
+/* ---------- choosing a unit for the day ---------- */
+
+/* What students call the organ systems, and what they call some things in the names of units. */
+const ALSO = { dev: 'pediatrics peds geriatrics', imm: 'immunology', heme: 'hematology oncology', psych: 'psychiatry', neuro: 'neurology brain', skin: 'dermatology', msk: 'musculoskeletal rheumatology orthopedics', cardio: 'cardiology cardiovascular',
+  pulm: 'pulmonology respiratory', gi: 'gastroenterology gastrointestinal', renal: 'nephrology urology', ob: 'obstetrics', female: 'gynecology', male: 'urology', endo: 'endocrinology', stats: 'biostats',
+  normal: 'physiology anatomy', tumors: 'cancer oncology', drug: 'pharmacology', drugs: 'pharmacology', antimicrobials: 'pharmacology microbiology antibiotics', infection: 'microbiology', infections: 'microbiology', bacteria: 'microbiology', viruses: 'microbiology', fungi: 'microbiology', parasites: 'microbiology' };
+/* first: the page the choice leads to, '' for the day itself. */
+function unitsPage(first) {
+  const list = h('div.systems.all-units', h('p.wait', 'Fetching the list…')), find = h('input#find-unit', { type: 'search', placeholder: 'Renal, anemia, asthma…', autocomplete: 'off', oninput: () => { draw(); topics(); }, onkeydown: e => { const best = e.key === 'Enter' && find.value.trim() && list.querySelector('.units a'); if (best) best.click(); } }), open = new Set();
+  let searching = false;
+  mount(main, top('Choose a unit', 'Each unit has puzzles of its own every day, the same for everyone who picks it, with its own scores.'), sheet(h('label.finder', 'Find a unit', find), list));
+  Bank.index().then(x => { ix = x; draw(); }).catch(e => { console.error(e); mount(list, h('p.empty', 'The list did not load. Check your connection and try again.')); });
+  const chip = (unit, name, small) => h('a.chip', { href: '#' + to({ unit }, first), id: 'pick-' + unit.replace('.', '-') }, name, small || Object.keys(results({ unit })).length ? h('small', small || `${plural(points({ unit }), 'point')} today`) : null);
+  /* The names of all topics are fetched when somebody starts to type. */
+  function topics() { if (names || searching) return; searching = true; allNames().catch(() => {}).then(() => { searching = false; if (list.isConnected) draw(); }); }
+  function draw() {
+    if (!ix) return;
+    /* Two letters mean something short, like MI: they have to start a name of the outline or be the whole name of a topic. */
+    const typed = Core.norm(find.value), words = typed.split(' ').filter(Boolean), short = typed.length < 3, there = new Set(), by = new Map();
+    const fits = (...all) => { const text = ' ' + Core.norm(all.join(' ')).split(' ').map(w => !short && ALSO[w] ? `${w} ${ALSO[w]}` : w).join(' '); return words.every(w => text.includes(' ' + w)); };
+    const rows = ix.systems.map(s => ({ s, all: fits(s.key, s.name), units: s.units.filter(([, n]) => fits(s.key, s.name, n)) })).filter(x => x.units.length);
+    for (const { s, units } of rows) for (const [k] of units) there.add(`${s.key}.${k}`);
+    if (names && typed.length > 1 && !rows.some(x => x.all)) {
+      const said = (x, like) => [...x.names, ...x.see || []].some(n => like(Core.norm(n))), got = Core.suggest(names, typed, 12), close = got.filter(x => said(x, n => short ? n === typed : ` ${n}`.includes(' ' + typed)));
+      for (const x of short || close.length ? close : got) for (const u of x.u.slice(0, 2)) if (!there.has(u) && !by.has(u) && by.size < 8) by.set(u, x.names[0]);
+    }
+    mount(list, rows.map(({ s, all, units }) => {
+      const shown = words.length > 0 || open.has(s.key), more = h('div.units', { hidden: !shown }, all ? chip(s.key, 'All of it') : null, units.map(([k, n]) => chip(`${s.key}.${k}`, n)));
+      const fold = h('button.chip.fold', { id: 'units-' + s.key, type: 'button', 'aria-expanded': String(shown), onclick: () => { more.hidden = !more.hidden; open[more.hidden ? 'delete' : 'add'](s.key); fold.setAttribute('aria-expanded', String(!more.hidden)); } }, h('span', s.name, h('small', plural(s.units.length, 'unit'))), icon('down'));
+      return h('div.system', fold, more);
+    }), by.size ? h('div.by-topic', h('h2', rows.length ? 'Also by topic' : 'By topic'), h('div.units', [...by].map(([u, topic]) => chip(u, nameOf(u).name, `${nameOf(u).of}: ${topic}`)))) : null,
+      rows.length || by.size ? null : h('p.empty', searching ? 'Looking through the topics…' : 'No unit and no topic has that name.'));
+  }
+}
+
 /* ---------- Grand Rounds in a group ---------- */
 
 async function groupPage(code, mine) {
   const { stage, react } = frame('rounds', 'group');
   if (!Store.auth) return mount(stage, h('div.empty', h('p', 'Group rounds need the server of the site, and there is none here.'), go('rounds', 'Play today’s Grand Rounds')));
   wait(stage);
-  let ix;
   try { ix = await Bank.index(); } catch (e) { if (mine === turn) broken(stage, e); return; }
   if (mine !== turn) return;
   playing = Group.enter({ stage, react, code, site: SITE, leave: show, card: () => ({ ...me(), name: Store.user ? Store.user.name : '' }),
-    fits: f => Bank.fits(ix, 'rounds', f), chosen: f => chosen({ miss: false, ...f }, ix), choices: (f, set) => choices(ix, f, set), saved: () => ({ ...saved('group'), miss: false }), keep: f => keep('group', f) });
+    fits: f => Bank.fits(ix, 'rounds', f), chosen: f => chosen({ miss: false, ...f }), choices: (f, set) => choices(ix, f, set), saved: () => ({ ...saved('group'), miss: false }), keep: f => keep('group', f) });
 }
 
 /* ---------- leaderboard ---------- */
 
 let span = 'day';
 const SPANS = { day: 'Today', week: 'This week', all: 'All time' };
-async function board(mine) {
-  const list = h('ol.table');
-  mount(main, top('Leaderboard', Store.user ? 'Everyone plays the same ten puzzles, so scores compare fairly. All time counts practice too.' : `Daily scores are out of ${MOST}.`),
-    sheet(h('div.chips', Object.entries(SPANS).map(([k, label]) => h('button.chip', { id: 'span-' + k, 'aria-pressed': String(span === k), onclick: () => { span = k; show(); } }, label))), list, Store.user && !Store.canSave && Store.status === 'viewonly' ? h('p.fine', 'You can play here, but this copy does not let you post a score.') : null));
+async function board(mine, set) {
+  const list = h('ol.table'), all = count(set.games.length).toLowerCase();
+  remember(set);
+  mount(main, top('Leaderboard', !Store.user ? `Daily scores are out of ${most(set)}.` : set.unit ? `Everyone who picks ${whole(set)} plays the same ${all} puzzles, so scores compare fairly.` : 'Everyone plays the same ten puzzles, so scores compare fairly. All time counts units and practice too.'),
+    sheet(filter(set, 'board'), h('div.chips.spans', Object.entries(SPANS).map(([k, label]) => h('button.chip', { id: 'span-' + k, 'aria-pressed': String(span === k), onclick: () => { span = k; show(); } }, label))), list, Store.user && !Store.canSave && Store.status === 'viewonly' ? h('p.fine', 'You can play here, but this copy does not let you post a score.') : null));
   mount(list, h('li.wait', 'Adding up the scores…'));
-  let all;
-  try { all = await Store.board(span); } catch (e) { console.warn(e); if (mine === turn) mount(list, h('li.empty', 'The scores did not load. Try again in a moment.')); return; }
+  let rows;
+  try { rows = await Store.board(span, set.unit); } catch (e) { console.warn(e); if (mine === turn) mount(list, h('li.empty', 'The scores did not load. Try again in a moment.')); return; }
   if (mine !== turn) return;
-  if (!all.length) mount(list, h('li.empty', h('p', span === 'day' ? 'Nobody has finished a puzzle today. Yours could be first.' : 'No scores here yet.'), go((nextUp() || G[0]).key, 'Play now')));
-  else mount(list, all.map(r => h('li', { class: r.me ? 'me' : '' }, h('span.rank', String(r.place)), pic('face', { rank: r.rank, look: r.look }, 'face'),
-    h('span.who', h('b', r.me && Store.user ? `${r.name} (you)` : r.name), h('span', Core.RANKS[r.rank] ? Core.RANKS[r.rank].name : ''), h('span.barline', h('i', { style: { '--w': r.total / (all[0].total || 1) } }))), h('span.mark', h('b', Core.figure(r.total)), h('span', plural(r.games, 'puzzle'))))));
+  if (!rows.length) mount(list, h('li.empty', h('p', span === 'day' ? `Nobody has finished a puzzle ${set.unit ? 'of this unit ' : ''}today. Yours could be first.` : 'No scores here yet.'), go(to(set, (nextUp(set) || G[0]).key), 'Play now')));
+  else mount(list, rows.map(r => h('li', { class: r.me ? 'me' : '' }, h('span.rank', String(r.place)), pic('face', { rank: r.rank, look: r.look }, 'face'),
+    h('span.who', h('b', r.me && Store.user ? `${r.name} (you)` : r.name), h('span', Core.RANKS[r.rank] ? Core.RANKS[r.rank].name : ''), h('span.barline', h('i', { style: { '--w': r.total / (rows[0].total || 1) } }))), h('span.mark', h('b', Core.figure(r.total)), h('span', plural(r.games, 'puzzle'))))));
   if (!Store.user) list.append(h('li.empty', h('p', Store.auth ? 'Sign in and your score goes up here too.' : 'Only your own scores show here until accounts are switched on.'), Store.auth ? go('account', 'Sign in or join') : null));
 }
 
 /* ---------- progress ---------- */
 
 function progress() {
-  const days = Store.state.days, t = Core.totals(Store.state), c = Store.career(), played = Object.keys(days).filter(d => Object.keys(days[d]).length);
-  const best = played.length ? Math.max(...played.map(d => Core.dayTotal(days[d]))) : 0, two = h('div.two', h('p.wait', 'Reading your record…'));
+  const { days, units } = Store.state, t = Core.totals(Store.state), c = Store.career(), played = Core.dailies(Store.state);
+  const best = book => Math.max(0, ...Object.values(book).map(Core.dayTotal)), two = h('div.two', h('p.wait', 'Reading your record…'));
   const last = Core.addDays(Core.weekOf(today), 6), cal = Array.from({ length: 35 }, (_, i) => Core.addDays(last, i - 34));
   mount(main, top('Career', c.to ? `${Core.figure(c.points)} points. ${Core.figure(c.to - c.points)} more and you are ${/^[AEIOU]|^M\d/.test(Core.RANKS[c.rank + 1].name) ? 'an' : c.rank === 9 ? '' : 'a'} ${Core.RANKS[c.rank + 1].name}.`.replace('are  ', 'are ') : `${Core.figure(c.points)} points. The department is yours.`),
     sheet(h('ol.career', Core.RANKS.map((x, i) => h('li', { class: i < c.rank ? 'past' : i === c.rank ? 'now' : 'later', 'aria-current': i === c.rank ? 'step' : null }, pic('doctor', { ...me(i === c.rank ? 'cheer' : 'idle'), rank: i, flat: i > c.rank }), h('b', x.name), h('span', Core.figure(x.at))))),
       h('p.fine', 'A daily puzzle earns its score. Practice earns half.'),
-      h('dl.figures', [[String(Core.streak(days, today)), 'days in a row'], [String(Core.bestStreak(days)), 'longest run'], [String(played.length), 'days played'], [String(best), `best day, of ${MOST}`]].map(([v, k]) => h('div', h('dd', v), h('dt', k)))), two,
-      h('h2', 'Last five weeks'), h('ol.cal', cal.map(d => { const n = Object.keys(days[d] || {}).length; return h('li', { class: d > today ? 'later' : d === today ? 'today' : '', style: { '--n': n / G.length }, 'aria-label': `${longDate(d)}: ${plural(n, 'puzzle')}` }, String(+d.slice(8))); }))));
+      h('dl.figures', [[String(Core.streak(Store.state, today)), 'days in a row'], [String(Core.bestStreak(Store.state)), 'longest run'], [String(played.size), 'days played'], [Core.figure(best(days)), `best day, of ${most(EXAM)}`], ...best(units) ? [[Core.figure(best(units)), 'best day in one unit']] : []].map(([v, k]) => h('div', h('dd', v), h('dt', k)))), two,
+      h('h2', 'Last five weeks'), h('ol.cal', cal.map(d => { const n = played.get(d) || 0; return h('li', { class: d > today ? 'later' : d === today ? 'today' : '', style: { '--n': Math.min(1, n / G.length) }, 'aria-label': `${longDate(d)}: ${plural(n, 'puzzle')}` }, String(+d.slice(8))); }))));
   const now = main.querySelector('.career .now');
   if (now) now.parentNode.scrollLeft = now.offsetLeft - now.parentNode.clientWidth / 2 + now.offsetWidth / 2;
-  Bank.index().then(ix => {
+  Bank.index().then(x => {
+    ix = x;
     if (!two.isConnected) return;
     const bars = (all, got) => all.filter(([k]) => got[k]).map(([k, n]) => [k, n, got[k][0] / got[k][1], got[k][1]]).sort((a, b) => a[2] - b[2]);
     const sys = bars(ix.systems.map(s => [s.key, s.name]), t.sys), sub = bars(Object.entries(Core.SUBJECTS), t.d), weak = sys.find(x => x[3] >= 5);
@@ -382,7 +462,8 @@ function sourcesPage() {
     sheet(h('div.narrow.wider', count, h('p', 'Every question was written for this site by AI, from the open sources below. A program checks that each fact names a source and that the source mentions it. ', read, ' No doctor has reviewed the bank and errors are still possible, so treat this as practice, not as medical advice.'),
       h('ul.licences', LICENCE.map(([n, u, t]) => h('li', h('a', { href: u, target: '_blank', rel: 'noopener' }, n), h('span', t)))),
       h('p.fine', 'Medicale is independent. It is not affiliated with or endorsed by the USMLE program, the NBME, the FSMB, First Aid, Boards & Beyond, Pathoma, Sketchy or AnKing, and uses no text, questions or pictures of theirs.'))));
-  Bank.index().then(ix => {
+  Bank.index().then(x => {
+    ix = x;
     const done = ix.totals.read;
     count.textContent = bankLine(ix);
     read.textContent = `A second AI reader then compares every line with its source and corrects mistakes${done >= 100 ? '.' : `. So far it has gone through ${done}% of the bank.`}`;
@@ -396,37 +477,42 @@ function show() {
   live = playing = null;
   today = Core.dayKey();
   page = location.hash.slice(1);
-  const mine = ++turn, [first, rest] = page.split('-');
-  document.body.dataset.page = GAME[page] || first === 'group' || (first === 'practice' && GAME[rest]) ? 'game' : page || 'home';
-  document.body.dataset.game = GAME[page] ? page : first === 'group' ? 'rounds' : GAME[rest] ? rest : '';
-  if (GAME[page]) playDaily(page, mine);
-  else if (first === 'practice' && GAME[rest]) practiceGame(rest, mine);
+  const mine = ++turn, [first, rest = ''] = page.split('-'), game = GAME[first] ? first : first === 'group' ? 'rounds' : first === 'practice' && GAME[rest] ? rest : '';
+  const unit = GAME[first] || first === 'unit' || first === 'board' ? rest : '', outside = !game && !PAGES[first];
+  document.body.dataset.page = game ? 'game' : outside ? 'home' : first;
+  document.body.dataset.game = game;
+  for (const a of document.querySelectorAll('header nav a')) { const to = a.hash.slice(1); if (to === first || (!to && GAME[first])) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+  here = known.get(unit) || EXAM;
+  /* What a unit is called and which games it has comes with the bank. */
+  if (!known.has(unit)) {
+    mount(main, outside ? h('section.outside', h('div.hello', h('h1', longDate(today)), h('p', 'Fetching the unit…'))) : sheet(h('p.wait', 'Fetching the unit…')));
+    return about(unit).then(set => { if (mine === turn) { if (set) show(); else location.replace('#units'); } }, e => { if (mine === turn) broken(main, e); });
+  }
+  if (GAME[first]) playDaily(first, mine, here);
+  else if (game && first === 'practice') practiceGame(rest, mine);
   else if (first === 'group') groupPage(rest, mine);
-  else if (page === 'practice') practice();
-  else if (page === 'board') board(mine);
-  else if (page === 'progress') progress();
-  else if (page === 'account') { mode = 'in'; account(); }
-  else if (page === 'sources') sourcesPage();
-  else { page = ''; document.body.dataset.page = 'home'; home(); }
-  for (const a of document.querySelectorAll('header nav a')) { const to = a.hash.slice(1); if (to === first || (!to && GAME[page])) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+  else if (outside) { if (first !== 'unit') page = ''; home(here); }
+  else PAGES[first](mine, rest);
 }
+const PAGES = { __proto__: null, practice, board: mine => board(mine, here), units: (mine, rest) => unitsPage(GAME[rest] || rest === 'board' ? rest : ''), progress, account() { mode = 'in'; account(); }, sources: sourcesPage };
 /* "Dr. Rao" is Rao, "Ann Lee" is Ann. */
 const short = name => { const [a, b] = name.split(' '); return b && /^(dr|prof)\.?$/i.test(a) ? b : a; };
 function who() {
   mount(document.getElementById('who'), pic('face', me(), 'face'), h('span', Store.user ? short(Store.user.name) : Store.auth && Store.status !== 'connecting' ? 'Sign in' : 'Doctor'));
 }
+const at = name => document.body.dataset.page === name;
 Store.on(what => {
   if (what !== 'status' && what !== 'players') who();
-  if (live) { if (what === 'state' && results(live.day)[live.key]) show(); return; }
+  if (live) { if (what === 'state' && Store.results(live.name)[live.key]) show(); return; }
   if (playing) { if (what === 'user' && playing.known) playing.known(); return; }
-  if (what === 'status') { const s = document.getElementById('status'); if (s) s.textContent = STATUS[Store.status]; const r = document.getElementById('reach'); if (r) r.textContent = reach(); if (page === 'board' && Store.status === 'synced') board(++turn); return; }
+  if (what === 'status') { const s = document.getElementById('status'); if (s) s.textContent = STATUS[Store.status]; const r = document.getElementById('reach'); if (r) r.textContent = reach(); if (at('board') && Store.status === 'synced') board(++turn, here); return; }
   if (what === 'user' && page === 'account') { mode = 'in'; return account(); }
-  if (what === 'user' && (page === 'board' || page === '')) return show();
-  if (what === 'state' && page === '') home();
+  if (what === 'user' && (at('board') || at('home'))) return show();
+  if (what === 'state' && at('home') && known.has(page.slice(5))) home(here);
   if (what === 'state' && page === 'progress') progress();
-  if (what === 'players' && page === 'board') board(++turn);
+  if (what === 'players' && at('board')) board(++turn, here);
 });
-function newDay() { if (Core.dayKey() !== today && !live && page === '') show(); }
+function newDay() { if (Core.dayKey() !== today && !live && at('home')) show(); }
 addEventListener('hashchange', () => { show(); scrollTo({ top: 0 }); const t = main.querySelector('h1'); if (t) { t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); } });
 /* A link to the page that is already open starts it afresh: the Practice tab leads out of a session, the name of the site back to today. */
 document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a && a.hash === location.hash && !e.defaultPrevented) { e.preventDefault(); show(); scrollTo({ top: 0 }); } });

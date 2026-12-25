@@ -1,0 +1,262 @@
+%map vitamind | The road of vitamin D and calcium | Stop | What it is | Blood calcium
+%levels Skin and food | Liver | Kidney: making calcitriol | Parathyroid gland | Thyroid C cells | Bone: building | Bone: breaking down | Gut | Kidney: keeping or wasting | Blood | Tumor or granuloma
+%site dhc | 7-dehydrocholesterol {7-dhc, provitamin d3, 7 dehydrocholesterol} | 1 | Body's own molecule | Up
+%site mas | Milk-alkali syndrome {milk alkali syndrome, calcium-alkali syndrome, milk-alkali} | 1 | Disorder | Up
+%site cyp2r1 | 25-hydroxylase {cyp2r1, vitamin d 25-hydroxylase, 25 hydroxylase} | 2 | Body's own molecule | Up
+%site cyp27b1 | 1-alpha-hydroxylase {cyp27b1, 1α-hydroxylase, 1 alpha hydroxylase, 25-hydroxyvitamin d 1-alpha-hydroxylase} | 3 | Body's own molecule | Up
+%site adenoma | Parathyroid adenoma {primary hyperparathyroidism} | 4 | Disorder | Up
+%site hypopara | Hypoparathyroidism {low pth} | 4 | Disorder | Down
+%site second | Secondary hyperparathyroidism {shpt} | 4 | Disorder | Down
+%site tertiary | Tertiary hyperparathyroidism | 4 | Disorder | Up
+%site cinacalcet | Cinacalcet {calcimimetic} | 4 | Drug | Down
+%site calcitonin | Calcitonin {thyrocalcitonin, salmon calcitonin} | 5 | Body's own molecule | Down
+%site osteoblast | Osteoblast {osteoblasts} | 6 | Cell | Down
+%site teri | Teriparatide {pth 1-34, recombinant pth} | 6 | Drug | Up
+%site hungry | Hungry bone syndrome {hungry bone} | 6 | Disorder | Down
+%site osteoclast | Osteoclast {osteoclasts} | 7 | Cell | Up
+%site rankl | RANKL {rank ligand} | 7 | Body's own molecule | Up
+%site bisph | Bisphosphonates {bisphosphonate, alendronate, zoledronic acid, zoledronate, risedronate, pamidronate, ibandronate} | 7 | Drug | Down
+%site denosumab | Denosumab {anti-rankl antibody, rankl antibody} | 7 | Drug | Down
+%site ralox | Raloxifene {serm, selective estrogen receptor modulator} | 7 | Drug | Little change
+%site calbindin | Intestinal calbindin {calbindin, calbindin-d9k, calbindin d9k} | 8 | Body's own molecule | Up
+%site sevelamer | Sevelamer {phosphate binder, phosphate binders} | 8 | Drug | Little change
+%site thiazide | Thiazides {thiazide, thiazide diuretic, thiazide diuretics, hydrochlorothiazide, chlorthalidone} | 9 | Drug | Up
+%site php | Pseudohypoparathyroidism {php, pth resistance, albright hereditary osteodystrophy} | 9 | Disorder | Down
+%site xlh | X-linked hypophosphatemia {xlh, x-linked hypophosphatemic rickets, hypophosphatemic rickets, vitamin d-resistant rickets} | 9 | Disorder | Little change
+%site citrate | Citrate in transfused blood {citrate, sodium citrate, citrate toxicity} | 10 | Drug | Down
+%site pthrp | PTHrP {pth-related protein, parathyroid hormone-related protein, pth-related peptide, parathyroid hormone-related peptide} | 11 | Body's own molecule | Up
+%site sarcoid | Sarcoidosis {sarcoid} | 11 | Disorder | Up
+
+@y_vitamind_dhc | biochem physio | endo.calcium | H | dhc
+A dark-skinned woman moves to a northern city and works night shifts.
+By spring her thigh bones ache, and her calcidiol is low.
+Her diet gives little vitamin D, so she relies on her epidermis.
+A sterol waits there as raw material for the vitamin.
+UVB light must strike it to start the chain, and her melanin takes up much of that light.
+> UVB turns 7-dehydrocholesterol in the skin into previtamin D3, which becomes vitamin D3 (cholecalciferol). Melanin slows this step.
+~ W:7-Dehydrocholesterol W:Vitamin_D_deficiency W:Cholecalciferol W:Osteomalacia
+
+@y_vitamind_mas | path physio | endo.calcium | H | mas
+A 66-year-old woman is nauseated, confused and thirsty.
+Her calcium is 13.6 mg/dL, and her PTH is suppressed.
+Her calcitriol is low too, and no tumor is found.
+Her bicarbonate is 36 mEq/L, and her creatinine has doubled.
+For her brittle bones and heartburn she chews calcium carbonate tablets all day.
+> Too much calcium with absorbable alkali gives a triad: high calcium, metabolic alkalosis and kidney injury. PTH and calcitriol are both low.
+~ W:Milk-alkali_syndrome W:Calcium_supplement
+
+@y_vitamind_cyp2r1 | biochem gen | endo.calcium | H | cyp2r1
+A 2-year-old boy has bowed legs, thick wrists and a low calcium.
+He plays in the sun, and extra vitamin D3 barely helps.
+His cholecalciferol gets into the blood but goes no further.
+The storage form that laboratories measure, calcidiol, is almost absent.
+The gene for a P450 enzyme in the endoplasmic reticulum of his liver cells is broken.
+> The liver adds the first OH group to vitamin D and makes calcidiol, the form measured to judge vitamin D stores.
+~ W:CYP2R1 D:0080887 W:Rickets W:Calcifediol
+
+@y_vitamind_cyp27b1 | biochem gen | endo.calcium | H | cyp27b1
+A 14-month-old girl has rickets and a seizure from low calcium.
+Her parents are healthy, and her diet and sunlight are fine.
+Her PTH is high, and her calcidiol is normal.
+Her calcitriol is very low.
+PTH normally switches the missing enzyme on in the proximal tubule, and FGF23 holds it back.
+> Normal calcidiol with low calcitriol points to the last activation step. Failing kidneys lose the same step.
+~ D:0080886 H:OMIM:264700 W:25-Hydroxyvitamin_D_1-alpha-hydroxylase W:Parathyroid_hormone W:Chronic_kidney_disease
+
+@y_vitamind_adenoma | path physio | endo.calcium | H | adenoma
+A 56-year-old woman passes her second kidney stone.
+She is tired, constipated and low in mood.
+Her calcium is 11.6 mg/dL, and her kidneys have always worked well.
+Her PTH is high when it should be low.
+A sestamibi scan lights up one small spot behind her thyroid.
+> Primary hyperparathyroidism: high calcium with a PTH that is not suppressed. The usual cause is one benign tumor of a single gland.
+~ W:Parathyroid_adenoma W:Primary_hyperparathyroidism W:Hyperparathyroidism
+
+@y_vitamind_hypopara | path physio | endo.calcium | H | hypopara
+A 45-year-old woman has tingling around her mouth and cramps in her hands.
+Tapping in front of her ear makes the side of her face twitch.
+Her calcium is low, and her phosphate is high.
+Her PTH is far too low for that calcium.
+Two days ago a surgeon removed her thyroid.
+> Neck surgery is the most common cause. Without PTH the kidney holds on to phosphate, and blood calcium falls.
+~ W:Hypoparathyroidism W:Chvostek_sign W:Hyperphosphatemia
+
+@y_vitamind_calcitonin_mtc | path physio | endo.calcium | H | calcitonin
+A 29-year-old man has a hard thyroid nodule, flushing and diarrhea.
+His father had the same tumor and also a pheochromocytoma.
+Both men carry a mutation of the RET gene.
+The tumor grows from the parafollicular cells of the gland.
+Its cells pour out a hormone that normally opposes PTH when calcium is high.
+> C cells release calcitonin when blood calcium rises. It quiets osteoclasts and serves as the marker of medullary thyroid cancer.
+~ W:Medullary_thyroid_cancer W:Calcitonin W:Calcium_metabolism
+
+@y_vitamind_php | path gen | endo.calcium | H | php
+A 12-year-old girl has muscle spasms and a low calcium.
+Her phosphate is high, as if she had no PTH at all.
+Yet her measured PTH is well above normal.
+She is short and round-faced, and her fourth and fifth metacarpals are short.
+After an injection of PTH, cyclic AMP in her urine does not rise.
+> The hormone is there, but the kidney cannot hear it: the Gs protein behind the PTH receptor is faulty (GNAS).
+~ W:Pseudohypoparathyroidism W:Parathyroid_hormone_1_receptor W:Pseudopseudohypoparathyroidism
+
+@y_vitamind_xlh | path gen | endo.calcium | H | xlh
+A 3-year-old boy walks with a waddle on bowed legs.
+Standard doses of vitamin D have not helped him.
+His calcium is normal, but his alkaline phosphatase is high.
+His mother is short and has had many dental abscesses.
+His PHEX gene is faulty, so FGF23 stays high and his urine is full of phosphate.
+> Rickets with normal calcium and low phosphate means that the kidney is wasting phosphate. FGF23 drives the loss.
+~ W:X-linked_hypophosphatemia H:ORPHA:89936 H:OMIM:307800
+
+@y_vitamind_pthrp | path physio | endo.calcium | H | pthrp
+A 67-year-old smoker is confused, thirsty and constipated.
+His calcium is 14 mg/dL.
+His PTH is almost undetectable, yet his phosphate is low.
+A chest film shows a large central mass, a squamous cell carcinoma.
+The tumor releases a peptide whose first part fits the receptor for PTH.
+> Many squamous cancers raise calcium with PTHrP. It acts on the PTH receptor, while the patient's own PTH is shut down.
+~ W:Parathyroid_hormone-related_protein W:Hypercalcaemia W:Squamous-cell_carcinoma W:Adenocarcinoma_of_the_lung
+
+@y_vitamind_sarcoid | path immuno | endo.calcium | H | sarcoid
+A 35-year-old woman has a dry cough and sore, red eyes.
+Her calcium is 11.8 mg/dL, and her urine holds too much calcium too.
+Her PTH is low, but her calcitriol is high.
+Macrophages, not her kidneys, are making the extra calcitriol.
+Both hila are enlarged, and a node shows tight granulomas without necrosis.
+> Granuloma macrophages carry their own 1-alpha-hydroxylase, and PTH does not control it. Calcitriol and calcium rise.
+~ W:Sarcoidosis W:Calcitriol W:Hypercalcaemia
+
+@y_vitamind_hungry | path physio | endo.calcium | H | hungry
+A 50-year-old man on long-term dialysis has had neck surgery.
+Weeks later his calcium is still low, and he needs large supplements.
+His phosphate and magnesium are low as well.
+His PTH has recovered and is even above normal.
+Minerals keep pouring from his blood into his skeleton.
+> After parathyroidectomy the skeleton can soak up calcium, phosphate and magnesium. In hypoparathyroidism phosphate is high instead.
+~ W:Parathyroidectomy W:Hypophosphatemia W:Hyperphosphatemia
+
+@y_vitamind_bisph_pill | pharm | msk.drugs | H | bisph
+A 70-year-old woman takes a pill to lower her risk of a hip fracture.
+A month later swallowing burns behind her breastbone.
+Endoscopy shows erosions of the esophagus.
+She had been taking the pill in bed and lying down again.
+She should have stayed upright for at least 30 minutes after each dose.
+> Oral bisphosphonates injure the esophagus, so patients sit or stand after the dose. People who cannot stay upright should not take the pills.
+~ W:Bisphosphonate O:pharmacology/36-4-bisphosphonates-calcium-preparations-vitamin-d-and-estrogen-receptor-modulators O:pharmacology/27-3-calcium-preparations-vitamin-d-bisphosphonates-calcimimetics-and-peptide-hormones
+
+@y_vitamind_bisph_iv | pharm biochem | msk.drugs | H | bisph
+A man with cancer has a calcium of 14 mg/dL.
+He is given a drug into a vein, and his calcium falls over the next days.
+The night after this first dose he has fever and aches as if he had the flu.
+The drug sticks to hydroxyapatite and resembles pyrophosphate.
+Inside osteoclasts it blocks farnesyl pyrophosphate synthase in the mevalonate pathway.
+> Bisphosphonates with nitrogen stop protein prenylation, and osteoclasts die. A flu-like reaction is common after the first infusion.
+~ W:Bisphosphonate W:Zoledronic_acid N:C80120 W:Hypercalcaemia
+
+@y_vitamind_denosumab | pharm | msk.drugs | H | denosumab
+A 74-year-old woman with osteoporosis gets an injection for her bones.
+Her calcium must be normal first, because the drug can lower it.
+It is a human antibody, and it does not bind to bone mineral.
+Its target sits on the surface of osteoblasts.
+With the target covered, the precursors of osteoclasts never mature.
+> Denosumab catches RANKL before it can reach RANK, much as the body's own decoy, osteoprotegerin, does.
+~ W:Denosumab N:C61313 M:D053244 M:D000069448
+
+@y_vitamind_denosumab_stop | pharm | msk.drugs | H | denosumab
+A 71-year-old woman did well for four years on a drug for osteoporosis.
+Her dentist had warned her about bone death in the jaw.
+She missed her last injections, and now several vertebrae have collapsed.
+Her bone turnover has jumped far above normal.
+Unlike a drug that stays bound to bone, this antibody works for only about six months.
+> Stopping denosumab lets osteoclasts rebound. Bone turnover jumps, and vertebrae can break.
+~ W:Denosumab W:Bisphosphonate
+
+@y_vitamind_teri | pharm physio | msk.drugs | H | teri
+A 69-year-old woman still breaks bones on her first osteoporosis drug.
+Her new drug is a small daily injection.
+A constant high level of the natural hormone would thin her skeleton.
+A short daily pulse wakes osteoblasts more than osteoclasts.
+It is not given while growth plates are open, and in rats it caused osteosarcoma.
+> Teriparatide is the first 34 amino acids of PTH. Pulses build bone; steady excess, as in hyperparathyroidism, breaks it down.
+~ W:Teriparatide M:D019379 W:Parathyroid_hormone
+
+@y_vitamind_ralox | pharm | msk.drugs | H | ralox
+A 58-year-old woman takes a pill against osteoporosis after menopause.
+She now has hot flashes and leg cramps.
+She must watch for a swollen calf, since the drug favors clots.
+Her sister had breast cancer, and the pill lowers that risk as well.
+In bone it acts like estrogen, and in breast and uterus it blocks estrogen.
+> Raloxifene protects bone and lowers breast cancer risk without stimulating the endometrium. The price is hot flashes and venous clots.
+~ W:Raloxifene M:D020849 N:C1518 O:pharmacology/36-4-bisphosphonates-calcium-preparations-vitamin-d-and-estrogen-receptor-modulators
+
+@y_vitamind_calcitonin_drug | pharm | msk.drugs | H | calcitonin
+A 72-year-old man has Paget disease of bone with pain in his shin.
+He cannot take the usual drugs, so he is offered a peptide.
+It can be injected or sprayed into the nose, and it is usually the salmon form.
+It acts directly on osteoclasts through a receptor that raises cyclic AMP.
+The human version comes from cells that lie beside the thyroid follicles.
+> Calcitonin quiets osteoclasts. As a drug it is used for Paget disease, high calcium and, less often, osteoporosis.
+~ W:Calcitonin W:Paget's_disease_of_bone O:pharmacology/27-3-calcium-preparations-vitamin-d-bisphosphonates-calcimimetics-and-peptide-hormones W:Salcatonin
+
+@y_vitamind_second | path physio | renal.failure | H | second
+A 61-year-old man on dialysis has aching bones.
+His phosphate is high, because his kidneys cannot excrete it.
+His calcium is low, because his kidneys make too little calcitriol.
+His PTH is far above normal.
+His glands respond as healthy glands should, and constant demand has enlarged all of them.
+> In kidney failure high phosphate and low calcitriol pull calcium down, and PTH rises in answer. Low or normal calcium sets it apart from the tertiary form.
+~ W:Secondary_hyperparathyroidism W:Renal_osteodystrophy W:Hyperparathyroidism
+
+@y_vitamind_tertiary | path physio | renal.failure | H | tertiary
+A 48-year-old woman spent nine years on dialysis.
+During those years her calcium was low and her PTH was high.
+A year ago she received a kidney, and it works well.
+Her PTH is still high, and now her calcium is 11.5 mg/dL.
+After years of being driven, her glands no longer obey calcium.
+> Long secondary hyperparathyroidism can turn autonomous. High PTH then comes with high calcium, even after the cause is gone.
+~ W:Tertiary_hyperparathyroidism N:C114821 W:Secondary_hyperparathyroidism W:Hyperparathyroidism
+
+@y_vitamind_sevelamer | pharm | renal.failure | H | sevelamer
+A 63-year-old man on dialysis has a high phosphate despite his diet.
+He gets a new drug by mouth to take with food.
+The drug is a large polymer, and none of it enters his blood.
+Unlike calcium acetate, it adds no calcium to his body.
+Its charged amine groups trap what he eats before it can be absorbed.
+> Sevelamer holds phosphate from food in the gut. Lower phosphate eases the drive for PTH in kidney failure.
+~ N:C84172 M:D000069603 W:Hyperphosphatemia W:Renal_osteodystrophy W:Secondary_hyperparathyroidism
+
+@y_vitamind_thiazide | pharm physio | renal.failure | H | thiazide
+A 44-year-old man has passed three calcium oxalate stones.
+His blood calcium is normal, but his urine holds too much calcium.
+He starts a daily pill, and no more stones form.
+On follow-up his blood calcium and uric acid have edged up, and his potassium is low.
+The drug blocks salt uptake in the distal convoluted tubule, so more calcium is reclaimed.
+> Thiazides lower urinary calcium and prevent calcium stones. Loop diuretics do the opposite and waste calcium.
+~ W:Hydrochlorothiazide O:pharmacology/34-5-thiazide-and-thiazide-like-diuretics W:Idiopathic_hypercalcinuria W:Chlortalidone O:nutrition/20-3-treatments-and-nutrition
+
+@y_vitamind_osteoblast | histo physio | msk.normal | H | osteoblast
+A researcher grows cells from mesenchymal stem cells of the marrow.
+Under other conditions the same stem cells turn into fat cells.
+Her cells carry the receptor for PTH and stain for alkaline phosphatase.
+They form a sheet of cuboidal cells, each with one nucleus.
+They lay down type I collagen and osteocalcin and then harden this matrix with mineral.
+> Osteoblasts build bone, and their alkaline phosphatase marks bone formation in the blood. PTH speaks to them, not to osteoclasts.
+~ W:Osteoblast N:C113515 W:Parathyroid_hormone_1_receptor W:Parathyroid_hormone
+
+@y_vitamind_osteoclast | histo physio | msk.normal | H | osteoclast
+A pathologist studies a large cell with five nuclei in a bone biopsy.
+It arose when cells of the monocyte line fused.
+It has no receptor for PTH, although PTH makes it work harder.
+Calcitonin, in contrast, quiets it directly.
+Its ruffled border releases acid and cathepsin K.
+> Osteoclasts dissolve mineral with acid and matrix with enzymes. PTH reaches them only through signals from osteoblasts.
+~ W:Osteoclast W:Parathyroid_hormone W:Calcitonin
+
+@y_vitamind_rankl | physio immuno | msk.normal | H | rankl
+A group breeds mice that lack one membrane protein of the TNF family.
+Their bones become dense, because no cells mature to resorb them.
+In normal bone, PTH makes osteoblasts display more of this protein.
+Its receptor sits on cells of the monocyte line and tells them to fuse.
+Osteoprotegerin, a soluble decoy, keeps it from reaching that receptor.
+> RANKL on osteoblasts plus RANK on precursors gives osteoclasts. PTH raises RANKL and lowers osteoprotegerin.
+~ M:D053245 M:D053244 W:Parathyroid_hormone W:Osteoclast W:Denosumab

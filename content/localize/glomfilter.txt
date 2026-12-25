@@ -1,0 +1,243 @@
+%map glomfilter | Through the glomerular filter | From blood to tubule | What it is | Main trouble | Best seen with
+%levels Arteriole | Capillary space | Endothelium | Under the endothelium | Basement membrane | Under the podocyte | Podocyte | Bowman space | Mesangium
+%site aff | Afferent arteriole tone {afferent arteriole, afferent arteriolar tone} | 1 | Normal feature | Low GFR | No microscope needed
+%site eff | Efferent arteriole tone {efferent arteriole, efferent arteriolar tone} | 1 | Normal feature | Low GFR | No microscope needed
+%site hya | Hyaline arteriolosclerosis {hyaline arteriolar sclerosis, arteriolar hyalinosis} | 1 | Other change | Low GFR | Light microscope
+%site onion | Hyperplastic arteriolosclerosis {onion-skin arteriole, onion skinning, onion-skinning} | 1 | Other change | Low GFR | Light microscope
+%site onc | Plasma oncotic pressure {oncotic pressure, colloid osmotic pressure, glomerular oncotic pressure, glomerular capillary oncotic pressure} | 2 | Normal feature | Low GFR | No microscope needed
+%site thrombi | Glomerular capillary thrombi {microthrombi, platelet thrombi, thrombotic microangiopathy, tma} | 2 | Other change | Low GFR | Light microscope
+%site fen | Fenestrae {fenestrations, endothelial fenestrae, endothelial pores} | 3 | Normal feature | Blood in urine | Electron microscope
+%site gb3 | Shiga toxin receptor {gb3, globotriaosylceramide, gb3 receptor, ceramide trihexoside} | 3 | Normal feature | Low GFR | No microscope needed
+%site mpgn | Type I membranoproliferative GN {mpgn, type i mpgn, mpgn type 1, membranoproliferative glomerulonephritis, mesangiocapillary glomerulonephritis} | 4 | Immune deposit | Blood and protein in urine | Electron microscope
+%site wire | Class IV lupus nephritis {wire loops, wire loop lesion, diffuse proliferative lupus nephritis, diffuse proliferative glomerulonephritis} | 4 | Immune deposit | Blood and protein in urine | Light microscope
+%site gbm | Anti-GBM disease {goodpasture syndrome, goodpasture disease, anti-glomerular basement membrane disease} | 5 | Immune deposit | Blood in urine | Fluorescent antibodies
+%site ddd | Dense deposit disease {mpgn type 2, type ii mpgn, membranoproliferative glomerulonephritis type 2} | 5 | Immune deposit | Blood and protein in urine | Electron microscope
+%site alport | Alport syndrome {alport, hereditary nephritis} | 5 | Other change | Blood in urine | Electron microscope
+%site thin | Thin basement membrane disease {benign familial hematuria, thin membrane disease} | 5 | Other change | Blood in urine | Electron microscope
+%site hs | Heparan sulfate {heparan sulfate proteoglycan, heparan sulphate, heparin sulfate} | 5 | Normal feature | Protein in urine | No microscope needed
+%site memb | Primary membranous nephropathy {membranous nephropathy, membranous glomerulonephritis, idiopathic membranous nephropathy, membranous} | 6 | Immune deposit | Protein in urine | Electron microscope
+%site cl5 | Class V lupus nephritis {membranous lupus nephritis, lupus membranous nephropathy} | 6 | Immune deposit | Protein in urine | Electron microscope
+%site mcd | Minimal change disease {minimal change, foot process effacement, podocyte effacement, mcd, nil disease} | 7 | Other change | Protein in urine | Electron microscope
+%site neph | Nephrin {nphs1} | 7 | Normal feature | Protein in urine | No microscope needed
+%site podo | Podocin {nphs2} | 7 | Normal feature | Protein in urine | No microscope needed
+%site fsgs | Focal segmental glomerulosclerosis {fsgs, focal segmental sclerosis} | 7 | Other change | Protein in urine | Light microscope
+%site cres | Glomerular crescents {crescent, crescents, crescentic glomerulonephritis, rapidly progressive glomerulonephritis, rpgn} | 8 | Other change | Blood in urine | Light microscope
+%site pbs | Bowman capsule hydrostatic pressure {bowman pressure, capsular hydrostatic pressure, bowman space pressure, hydrostatic pressure in bowman space} | 8 | Normal feature | Low GFR | No microscope needed
+%site iga | IgA nephropathy {berger disease, iga deposits} | 9 | Immune deposit | Blood in urine | Fluorescent antibodies
+%site kw | Kimmelstiel-Wilson nodules {nodular glomerulosclerosis, diabetic nodules, kimmelstiel wilson, diabetic glomerulosclerosis} | 9 | Other change | Protein in urine | Light microscope
+
+@y_glomfilter_nsaid | pharm physio | renal.failure | H | aff
+A 72-year-old woman with heart failure takes ibuprofen for her knees.
+A week later her creatinine has doubled.
+Her kidneys leaned on high angiotensin II and on prostaglandins to keep filtering.
+The drug stops the prostaglandins, and nothing holds a certain vessel open any more.
+Less plasma now reaches the tuft, so renal plasma flow and GFR fall together.
+> NSAIDs take away the prostaglandins that dilate the afferent arteriole. The way in narrows, so both plasma flow and GFR drop.
+~ W:Nonsteroidal_anti-inflammatory_drug W:Acute_kidney_injury W:Afferent_arterioles
+
+@y_glomfilter_ace | pharm physio | renal.failure | H | eff
+A 66-year-old smoker starts lisinopril for high blood pressure.
+Four days later his creatinine is up by 60 percent, though he feels well.
+Imaging shows renal artery stenosis on both sides.
+Filtration had depended on angiotensin II squeezing one vessel.
+That vessel, on the way out of the tuft, has now relaxed, and the filtering pressure is gone.
+> Angiotensin II narrows the efferent arteriole and holds GFR up when flow is poor. An ACE inhibitor lets it relax; with two narrowed renal arteries GFR collapses.
+~ W:ACE_inhibitor W:Renal_artery_stenosis W:Efferent_arteriole W:Renin–angiotensin_system W:Diabetic_nephropathy
+
+@y_glomfilter_hyaline | path | renal.failure | H | hya
+A 68-year-old man has had moderate high blood pressure for 25 years.
+His GFR has slipped slowly, and his urine holds only a trace of protein.
+Both kidneys are small, with a fine, grainy surface like leather.
+Plasma proteins have leaked into some vessel walls, and the muscle cells there have made extra matrix.
+Those walls look thick, pink and glassy, and the channel inside is narrow.
+> Long benign hypertension leaves pink, glassy afferent arterioles. In diabetes the efferent arteriole is affected too.
+~ W:Arteriolosclerosis W:Benign_nephrosclerosis W:Hypertensive_kidney_disease N:C96186
+
+@y_glomfilter_onion | path | multi.immune | H | onion
+A 49-year-old woman has a pounding headache and blurred vision.
+Her blood pressure is 230/130 mmHg, and her creatinine has tripled.
+The skin of her arms, chest and face has grown tight within a year, and her fingers turn white in the cold.
+She has antibodies against RNA polymerase, and her renin is very high.
+In her small kidney vessels, muscle cells lie in rings around a tiny lumen.
+> Scleroderma renal crisis is malignant hypertension from narrowed kidney vessels. ACE inhibitors turned a nearly always fatal crisis into a treatable one.
+~ W:Systemic_scleroderma W:Arteriolosclerosis N:C119999 W:Hypertensive_emergency
+
+@y_glomfilter_oncotic | physio | renal.normal | H | onc
+This force is measured in mm Hg and averages about 30.
+It works against filtration.
+Its partner on the tubule side of the filter is close to zero.
+It grows as water is filtered off and the albumin stays behind.
+Very strong constriction of the efferent arteriole raises it so much that GFR drops.
+> Proteins that cannot cross pull water back. The more water leaves the loop, the stronger that pull becomes.
+~ O:anatomy-and-physiology-2e/25-5-physiology-of-urine-formation O:pharmacology/33-1-introduction-to-the-renal-system W:Efferent_arteriole W:Glomerular_filtration_rate
+
+@y_glomfilter_tma | path | renal.glom | H | thrombi
+A 9-year-old girl is pale, tired and passes little urine.
+She has had no bloody stool, and no toxin-making bacteria are found.
+Platelets are 40,000/µL, and the blood film shows broken red cells.
+Clotting times are normal, and the Coombs test is negative.
+She lacks working factor H, so complement keeps injuring the vessel lining, and small plugs block the flow.
+> Atypical hemolytic uremic syndrome: uncontrolled complement hurts the endothelium and platelets plug the lumen. PT and PTT stay normal, unlike in DIC.
+~ W:Atypical_hemolytic_uremic_syndrome W:Thrombotic_microangiopathy W:Hemolytic–uremic_syndrome D:12554
+
+@y_glomfilter_fenestrae | anat physio | renal.normal | H | fen
+They are part of the normal filter, and blood meets them before any other part of it.
+Red cells, white cells and platelets are held back here.
+Water, salts, glucose and many plasma proteins still slip through.
+Each one is 50 to 100 nm wide.
+Where other capillaries have such openings, a thin diaphragm spans them; here there is none.
+> The glomerular endothelium is a coarse sieve that stops cells. Proteins are held back further on, by the basement membrane and the podocytes.
+~ W:Glomerulus_(kidney) O:pharmacology/33-1-introduction-to-the-renal-system W:Renal_corpuscle O:anatomy-and-physiology-2e/25-4-microscopic-anatomy-of-the-kidney
+
+@y_glomfilter_gb3 | micro path | renal.glom | H | gb3
+A 4-year-old boy has had bloody diarrhea for several days.
+Now he is pale, bruises easily and hardly passes urine.
+Stool culture grows E. coli O157:H7.
+Before any clot forms, a bacterial product docks on a glycolipid of the vessel lining.
+In Fabry disease this same glycolipid piles up.
+> Shiga toxin binds Gb3, which the kidney carries in plenty. The injured glomerular endothelium turns clot-forming: hemolysis, low platelets, kidney failure.
+~ W:Hemolytic–uremic_syndrome D:12554 M:D006463
+
+@y_glomfilter_mpgn | path immuno | renal.glom | H | mpgn
+A 52-year-old man has swollen legs and blood and protein in his urine.
+Complement C3 in his blood is low, and he has no sign of lupus.
+He has had hepatitis C for 20 years.
+Immune complexes have set off the classical pathway, and the tuft has too many cells.
+New membrane has grown over the deposits, so the capillary wall looks doubled, like a tram track.
+> Deposits between endothelium and membrane make the wall rebuild itself in two layers. Hepatitis C is the classic cause.
+~ W:Membranoproliferative_glomerulonephritis H:ORPHA:54370 W:Glomerulonephritis N:C35216
+
+@y_glomfilter_wire | path immuno | multi.immune | H | wire
+A 25-year-old woman has painful joints, mouth ulcers and a rash after sun.
+Her blood pressure is 160/100 mmHg, and her urine holds red cells and protein.
+More than half of her glomeruli are crowded with extra cells.
+Fluorescent stains for antibodies and complement light up in grains.
+The capillary walls look thick and rigid, from complexes packed between the lining cells and the membrane.
+> The diffuse proliferative form is the most common and most serious lupus nephritis. Its subendothelial complexes stiffen the loops like wire.
+~ W:Diffuse_proliferative_nephritis N:C123118 W:Lupus_nephritis M:D008181
+
+@y_glomfilter_antigbm | immuno path | multi.immune | H | gbm
+A 24-year-old man coughs up blood and is short of breath.
+His nose and sinuses are fine, but his urine is dark and holds red cell casts.
+He carries HLA-DR15.
+His plasma cells make a protein that attacks the alpha-3 chain of type IV collagen.
+On fluorescence, a smooth unbroken line follows every capillary loop.
+> One collagen chain is shared by glomeruli and alveoli. An even linear stain means antibody against the membrane itself; grains mean immune complexes.
+~ W:Goodpasture_syndrome W:Pauci-immune H:OMIM:233450 D:9808
+
+@y_glomfilter_ddd | path immuno | renal.glom | L | ddd
+A 16-year-old boy has blood and protein in his urine.
+An eye exam shows drusen under the retina.
+C3 in his blood is very low, while C4 is normal.
+An autoantibody keeps the C3 convertase of the alternative pathway switched on.
+Electron microscopy shows dark bands lying within the membrane, not on either side of it.
+> C3 nephritic factor guards the alternative convertase, so C3 is used up while C4 is spared. The dark material sits inside the basement membrane.
+~ M:D015432 N:C123039 H:ORPHA:329918 W:Membranoproliferative_glomerulonephritis
+
+@y_glomfilter_thin | path gen | renal.glom | H | thin
+A 31-year-old woman has a urine test for a new job.
+It shows red cells, and an older test from her school days showed them too.
+Blood pressure, creatinine and urine protein are normal, and so is her hearing.
+Nobody in her family has had kidney failure.
+On electron microscopy, one layer of the filter measures 200 nm; normal is 300 to 400 nm.
+> Lifelong microscopic hematuria with normal kidney function. Faults in type IV collagen are found in some families, as in Alport syndrome, but the outlook is excellent.
+~ W:Thin_basement_membrane_disease W:Glomerulonephritis
+
+@y_glomfilter_charge | biochem physio | renal.normal | H | hs
+Its job in the filter depends on charge, not on size.
+It is no protein but a long sugar chain, one of the glycosaminoglycans.
+It hangs from core proteins, and it also occurs in many other tissues.
+It lies in a layer of matrix with type IV collagen and laminin, not on a cell.
+Its many negative charges help to turn albumin back.
+> The filter sorts by size and by charge. Negative heparan sulfate in the basement membrane repels negative albumin.
+~ W:Renal_corpuscle W:Agrin W:Perlecan N:C17300 W:Glomerular_basement_membrane W:Glomerulus_(kidney) W:Bowman's_capsule
+
+@y_glomfilter_pla2r | path immuno | renal.glom | H | memb
+A 47-year-old man has foamy urine and swelling that worsened over months.
+His albumin is low and his cholesterol high; lupus, hepatitis B and cancer have been ruled out.
+Light microscopy shows thick capillary walls but no extra cells.
+Fluorescence shows grains of IgG along every loop.
+His blood holds antibodies against the phospholipase A2 receptor.
+> Antibodies to the phospholipase A2 receptor explain most primary cases. Membrane grows up between the subepithelial deposits: spike and dome.
+~ W:Membranous_glomerulonephritis W:Glomerulonephritis N:C34645 N:C123064 H:ORPHA:97560
+
+@y_glomfilter_class5 | path immuno | multi.immune | H | cl5
+A 28-year-old woman has a butterfly rash, sore joints and antinuclear antibodies.
+Her ankles have swollen, and her urine is foamy with a lot of protein.
+Her glomeruli do not hold too many cells.
+The capillary walls are evenly thick.
+Electron microscopy shows immune deposits on the outer side of the membrane, facing the epithelium.
+> In lupus the place of the deposits sets the picture: under the endothelium class IV, under the podocyte class V with heavy protein loss.
+~ N:C123121 M:D008181 W:Membranous_glomerulonephritis W:Glomerulonephritis W:Nephrotic_syndrome W:Diffuse_proliferative_nephritis W:Lupus
+
+@y_glomfilter_mcd | path | renal.glom | H | mcd
+A 4-year-old boy wakes with puffy eyelids, and his belly has swollen.
+His urine is full of albumin, and his blood lipids are high.
+The biopsy looks normal under the light microscope.
+Fluorescence finds no antibodies and no complement.
+Electron microscopy shows that the epithelial cells have lost their foot processes; prednisone will help.
+> The most common nephrotic syndrome of childhood. Only the electron microscope shows the damage, and steroids are the first treatment.
+~ W:Minimal_change_disease W:Nephrotic_syndrome W:Glomerulonephritis W:Podocyte
+
+@y_glomfilter_nephrin | gen path | renal.glom | L | neph
+A newborn is small and early, and the placenta was very large.
+Alpha-fetoprotein in the amniotic fluid had been high.
+Within two weeks the whole body swells, and huge amounts of protein leave in the urine.
+Both parents, who are healthy, come from Finland.
+The missing molecule is a cell adhesion protein that forms a mesh across the filtration slits.
+> Nephrin (gene NPHS1) builds the slit diaphragm. Without it, protein pours out from birth: congenital nephrotic syndrome of the Finnish type.
+~ W:Nephrin W:Congenital_nephrotic_syndrome H:ORPHA:839 N:C189788 N:C189787 W:Podocyte
+
+@y_glomfilter_podocin | gen path | renal.glom | L | podo
+A 5-year-old girl has nephrotic syndrome, and so did her brother.
+Eight weeks of steroids have not helped.
+Both parents are healthy, and both carry a mutation on chromosome 1q25.
+The gene makes a small protein bent like a hairpin, with both ends inside the cell.
+It holds on to the tail of nephrin at the filtration slit.
+> Podocin (gene NPHS2) anchors nephrin in the foot process. When it is faulty, a child's nephrotic syndrome is familial and resists steroids.
+~ W:Podocin D:0080379 N:C190147 N:C190148 W:Congenital_nephrotic_syndrome
+
+@y_glomfilter_fsgs | path | renal.glom | H | fsgs
+A 44-year-old man with severe obesity notices foamy urine.
+He lost one kidney in an accident at the age of 20.
+Protein loss reaches 5 g a day, and steroids barely change it.
+The nephrons he has left filter too much, and this strain harms the cells on the outside of the loops.
+Some of his glomeruli are normal; others are scarred, but only in one part.
+> Too much filtration per nephron injures podocytes, and scars follow. Obesity, a lost kidney, HIV, heroin and gene faults are known causes.
+~ W:Focal_segmental_glomerulosclerosis W:Glomerulonephritis W:Sickle_cell_nephropathy
+
+@y_glomfilter_gpa | path immuno | multi.immune | H | cres
+A 56-year-old man has had a crusted, bleeding nose for months.
+Now his urine is red, with red cell casts.
+In three weeks his creatinine has risen from 1.0 to 4.6 mg/dL.
+He has antibodies against proteinase 3, and fluorescence of the biopsy is almost negative.
+Fibrin has leaked out of the loops, and cells of the outer capsule have multiplied and squeeze the tuft.
+> Granulomatosis with polyangiitis is pauci-immune: ANCA, but hardly any deposits. Crescents fill Bowman space, and GFR falls within weeks.
+~ W:Granulomatosis_with_polyangiitis W:Rapidly_progressive_glomerulonephritis W:Pauci-immune W:Glomerulonephritis N:C123111 W:Bowman's_capsule
+
+@y_glomfilter_postrenal | physio path | renal.failure | H | pbs
+A 76-year-old man has a weak stream and a full, painful lower belly.
+He has passed almost no urine since yesterday, and his creatinine is rising.
+Ultrasound shows both renal pelves wide and a very large prostate.
+He is not dehydrated, and his glomeruli are not inflamed.
+Urine has backed up through the tubules, and the force that opposes filtration from the far side has gone up.
+> Postrenal injury: blocked urine raises the pressure in tubules and Bowman space. It pushes against filtration, so GFR falls.
+~ O:pharmacology/33-2-renal-associated-fluid-volume-excess O:pharmacology/33-1-introduction-to-the-renal-system W:Hydronephrosis W:Acute_kidney_injury O:anatomy-and-physiology-2e/25-5-physiology-of-urine-formation
+
+@y_glomfilter_iga | path immuno | renal.glom | H | iga
+A 21-year-old man has cola-colored urine.
+His sore throat began only yesterday.
+The same thing happened with a cold last winter, and the urine cleared by itself.
+No streptococcal infection came before it, weeks ago or otherwise.
+Fluorescence lights up the stalk between the capillaries, with C3 beside the main antibody.
+> Blood within a day or two of a cold points to IgA nephropathy; poststreptococcal disease takes weeks. IgA vasculitis gives the same kidney picture.
+~ W:IgA_nephropathy N:C34643 M:D005922 W:Nephritic_syndrome W:Glomerulonephritis
+
+@y_glomfilter_kw | path | renal.glom | H | kw
+A 61-year-old woman has high blood pressure and trouble with her eyes.
+Her GFR was too high ten years ago; now it is falling.
+Albumin in her urine has grown from traces to grams.
+Her blood glucose has been poorly controlled for 22 years.
+Round masses of extra matrix, made by the cells between the capillaries, push into the loops.
+> Early diabetes makes the kidney filter too much; later the mesangial matrix grows into nodules and the filter closes down.
+~ W:Diabetic_nephropathy M:D003928 N:C84417 W:Mesangial_cell W:Diabetic_retinopathy

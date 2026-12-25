@@ -1,0 +1,119 @@
+@ty12_herniations | path anat | neuro.trauma | H
+Subfalcine herniation: Cingulate gyrus displaced | Anterior cerebral artery | Most common type | One hemisphere swells
+Central herniation: Diencephalon pushed down | Diabetes insipidus | Small, fixed pupils | No suprasellar cistern on CT
+Upward herniation: Mass in the posterior fossa | Cerebellum moves up | No quadrigeminal cistern on CT | Also called ascending
+Transcalvarial herniation: Squeezes through a fracture | Seen during craniectomy | Also called external | Brain protrudes at skull flap
+> Two of these cross the tentorium in opposite directions. The brain moving down blots out the suprasellar cistern; the cerebellum moving up blots out the quadrigeminal cistern.
+~ W:Brain_herniation W:Intracranial_pressure
+
+@ty12_pressure_relief | physio pharm | neuro.trauma | H
+Cuts CSF production: Acetazolamide | Furosemide | Choroid plexus cauterization | Choroid plexus tumor surgery
+Leaves less blood in the skull: Hyperventilation | Raising the head of the bed | Pentobarbital coma | Propofol
+Gives CSF a new way out: Ventriculoperitoneal shunt | External ventricular drain | Third ventriculostomy | Lumbar puncture
+Makes the pressure climb: Low blood oxygen | High carbon dioxide | Hard neck collar | Coughing
+> Carbon dioxide sets the width of brain vessels. Blowing it off narrows them and lowers the pressure for a while; letting it build up widens them and raises the pressure.
+~ W:Intracranial_pressure W:Idiopathic_intracranial_hypertension W:Papilledema W:Hydrocephalus W:Induced_coma W:Propofol N:C182342 N:C182204
+
+@ty12_pressure_causes | path physio | neuro.trauma | H
+Takes up space in one spot: Brain abscess | Glioblastoma | Cerebral contusion | Epidural hematoma
+Swells the whole brain: Reye syndrome | Acute liver failure | Hypertensive encephalopathy | Anoxia
+Keeps blood from draining: Dural sinus thrombosis | Heart failure | Blocked jugular vein | Superior vena cava syndrome
+Leaves CSF pressure too low: Lumbar puncture | Dural leak in Marfan syndrome | Dehydration | Shunt with overdrainage
+> A mass shifts the brain to one side. Swelling of the whole brain cuts its blood flow with little shift, and a blocked vein raises the pressure from behind.
+~ W:Intracranial_pressure W:Cerebrospinal_fluid_leak W:Hydrocephalus W:Cerebral_shunt M:D019585 W:Reye_syndrome W:Brain_tumor W:Superior_vena_cava_syndrome
+
+@ty12_bleeds | path anat | neuro.trauma | H
+Germinal matrix hemorrhage: Birth before 35 weeks | Rupture into the ventricle | Thin vessels near the caudate | Antenatal corticosteroids help
+Subgaleal hemorrhage: Vacuum delivery | Ruptured emissary veins | Newborn in shock | Fluid wave under the scalp
+Chronic subdural hematoma: Symptoms after three weeks | Leaky vessels, new membrane | Brittle veins of old age | Low density on CT
+Duret hemorrhage: Basilar branches tear | Midbrain and upper pons | Caused by downward herniation | Linear or flame shape
+> Two of these strike newborns. A preterm baby bleeds deep in the brain beside the ventricle; a baby pulled out by vacuum can lose a dangerous share of its blood under the scalp.
+~ W:Germinal_matrix_hemorrhage W:Subgaleal_hemorrhage W:Subdural_hematoma W:Intracranial_hemorrhage W:Duret_haemorrhages W:Brain_herniation M:D020200
+
+@ty12_postures | path physio | neuro.trauma | H
+Decorticate posturing: Arms flexed on the chest | Clenched fists | Glasgow motor score of 3 | Lesion above the red nucleus
+Decerebrate posturing: Extended elbows | Arms rotated inward | Glasgow motor score of 2 | Lesion below the red nucleus
+Opisthotonus: Strychnine poisoning | Tetanus | Severe kernicterus | Rare effect of haloperidol
+Brain death: Fixed pupils | Flat EEG | Corneal reflex lost | No caloric reflex
+> The red nucleus drives arm flexion. With a lesion above it the arms still bend; once it is lost the arms straighten, which means deeper damage and a worse outlook.
+~ W:Abnormal_posturing W:Coma W:Opisthotonus W:Brain_death W:Brainstem_death
+
+@ty12_encephalopathies | path biochem | neuro.trauma | H
+Hepatic encephalopathy: High ammonia | Rifaximin | Follows a TIPS | Set off by a gut bleed
+Wernicke encephalopathy: Lateral rectus palsy | Glucose alone makes it worse | Bariatric surgery in the past | Damaged mammillary bodies
+Osmotic demyelination: Rapid rise in low sodium | Spastic quadriparesis | Pons is the classic site | Emotional lability
+Hypoxic-ischemic injury: Cardiac arrest | Band-like cortical cell death | Third layer most vulnerable | Drowning
+> Two of these are made worse by treatment given in the wrong way: glucose without thiamine in Wernicke encephalopathy, and sodium corrected too fast in osmotic demyelination.
+~ W:Hepatic_encephalopathy W:Wernicke_encephalopathy W:Central_pontine_myelinolysis W:Cerebral_hypoxia W:Cortical_pseudolaminar_necrosis
+
+@ty12_pressure_pictures | path physio | neuro.trauma | H
+Cushing response: Slow heart rate | Irregular breathing | Widened pulse pressure | May mean imminent herniation
+Hydrocephalus in a baby: Bulging fontanelle | Head grows too fast | Eyes fixed downward | Separated sutures
+Idiopathic intracranial hypertension: Whooshing in the ears | Transient loss of vision | Weight loss helps | Optic nerve sheath surgery
+Spinal CSF leak: Headache on standing | Sagging brain | Ehlers-Danlos syndrome | Epidural blood patch
+> A baby's open sutures let the skull grow, which buffers the pressure. A closed skull cannot, so late pressure on the brainstem shows as hypertension, a slow pulse and irregular breathing.
+~ W:Cushing_reflex W:Hydrocephalus W:Idiopathic_intracranial_hypertension W:Cerebrospinal_fluid_leak D:4723
+
+@ty12_blunt_trauma | path | neuro.trauma | H
+Cerebral contusion: Coup or contrecoup | Tips of the frontal lobes | Golden-yellow when old | Wedge-shaped bruise
+Postconcussion syndrome: Symptoms after three months | Sensitivity to noise | Difficulty concentrating | Irritable and anxious
+Depressed skull fracture: Bone displaced inward | Blow from a hammer | Comminuted | Surgery to lift the bone
+Linear skull fracture: Fairly straight break | No bone displacement | Usually needs no repair | Force over a wide area
+> The shape of the blow matters. A small hard object drives pieces of bone inward, while the same energy spread over a wide area leaves a straight crack without a shift.
+~ W:Cerebral_contusion W:Post-concussion_syndrome W:Skull_fracture
+
+@ty12_inheritance | gen path | neuro.birth | H
+Autosomal dominant: Tuberous sclerosis | Von Hippel-Lindau disease | Neurofibromatosis type 1 | NF2-related schwannomatosis
+Autosomal recessive: Friedreich ataxia | Ataxia-telangiectasia | Joubert syndrome | Meckel syndrome
+X-linked: Rett syndrome | L1 syndrome | Pelizaeus-Merzbacher disease | Doublecortin lissencephaly
+No faulty gene is inherited: Sturge-Weber syndrome | McCune-Albright syndrome | Fetal alcohol syndrome | Congenital Zika syndrome
+> Most neurocutaneous diseases are dominant, with two exceptions here: ataxia-telangiectasia is recessive, and Sturge-Weber comes from a mutation in body cells after conception.
+~ W:Tuberous_sclerosis W:Von_Hippel–Lindau_disease W:Neurofibromatosis_type_I W:Neurofibromatosis_type_II W:Friedreich's_ataxia W:Ataxia–telangiectasia W:Joubert_syndrome D:0070121 M:D015518 W:Aqueductal_stenosis H:ORPHA:275543 D:3210 D:0112239 W:Sturge–Weber_syndrome D:0111563 W:McCune–Albright_syndrome W:Fetal_alcohol_spectrum_disorder W:Zika_virus
+
+@ty12_brain_made_wrong | path anat | neuro.birth | L
+Lower back defect, skin intact: Spina bifida occulta | Lipomyelomeningocele | Diastematomyelia | Tight filum terminale
+Neurons fail to migrate: Lissencephaly | Periventricular heterotopia | Kallmann syndrome | Double cortex syndrome
+Cerebellum is malformed: Dandy-Walker malformation | Chiari malformation | Joubert syndrome | Rhombencephalosynapsis
+Brain tissue destroyed later: Hydranencephaly | Porencephaly | Periventricular leukomalacia | Multicystic encephalomalacia
+> Names mislead. Lissencephaly and hydranencephaly sound alike, but in the first the neurons never reached the cortex, while in the second an insult such as a stroke most likely wiped out the hemispheres.
+~ M:D016136 W:Lipomeningomyelocele W:Tethered_spinal_cord_syndrome W:Diastematomyelia N:C98913 W:Lissencephaly D:0050454 M:D054221 W:Kallmann_syndrome W:Pachygyria M:D003616 W:Chiari_malformation W:Joubert_syndrome W:Rhombencephalosynapsis W:Hydranencephaly W:Porencephaly N:C99013 M:D004678
+
+@ty12_named_malformations | path anat | neuro.birth | L
+Joubert syndrome: Molar tooth sign on MRI | Hyperpnea | Defective primary cilia | Retinal and kidney disease
+Agenesis of the corpus callosum: Probst bundles | Aicardi syndrome | Colpocephaly | Poor transfer to other side
+Lissencephaly: Four cortical layers, not six | Absent or broad gyri | Doublecortin mutation | Reelin mutation
+Tethered cord syndrome: Thick filum terminale | Stretches as the child grows | Leg weakness and scoliosis | New urinary incontinence
+> Each has one picture to remember: a molar tooth in the brainstem, axons that run front to back instead of across, a smooth brain, and a cord held down at its lower end.
+~ W:Joubert_syndrome W:Agenesis_of_the_corpus_callosum N:C35256 W:Colpocephaly W:Longitudinal_callosal_fascicle W:Lissencephaly M:D054082 W:Doublecortin D:0060902 W:Tethered_spinal_cord_syndrome N:C99080
+
+@ty12_ataxias | gen path biochem | neuro.birth | H
+Friedreich ataxia: Too little frataxin | Iron overload in mitochondria | Small dorsal root ganglia | Heart disease shortens life
+Ataxia-telangiectasia: Repeated sinus infections | High risk of lymphoma | Eyes slow to shift gaze | Broken DNA without repair
+Abetalipoproteinemia: Fatty stools in infancy | Vitamin E is not absorbed | Chylomicrons cannot form | Low blood cholesterol
+Spinocerebellar ataxia type 3: CAG repeat expansion | Long glutamine tract | One mutant copy is enough | Also called Machado-Joseph
+> Three of these are recessive and start in childhood. The spinocerebellar ataxias with CAG repeats are dominant, and their repeats may grow so that children fall ill earlier than the parent.
+~ W:Friedreich's_ataxia W:Frataxin W:Ataxia–telangiectasia H:OMIM:208900 W:Abetalipoproteinemia D:1440 M:D017827 W:Spinocerebellar_ataxia
+
+@ty12_vesicles | anat | neuro.birth | H
+Grows from the telencephalon: Lateral ventricle | Caudate nucleus | Hippocampus | Amygdala
+Grows from the diencephalon: Third ventricle | Pineal gland | Hypothalamus | Retina
+Grows from the mesencephalon: Cerebral aqueduct | Tectum | Red nucleus | Cerebral peduncle
+Grows from the metencephalon: Upper fourth ventricle | Dentate nucleus | Pontine nuclei | Cerebellar vermis
+> Each vesicle keeps its own cavity. The retina is the surprise: it buds from the diencephalon, so the optic nerve is a tract of the brain.
+~ O:introduction-behavioral-neuroscience/1-3-the-central-nervous-system-cns O:introduction-behavioral-neuroscience/4-2-how-do-we-compare-brains M:D001479 M:D066328 W:Diencephalon W:Midbrain M:D002535 M:D012012 M:D020540 W:Metencephalon N:C12970 M:D002529 M:D065814 W:Human_brain_development_timeline
+
+@ty12_neck_to_sacrum | path anat | neuro.birth | L
+Chiari type I malformation: Headache set off by a cough | Syrinx in the cervical cord | Downbeat nystagmus | Small posterior fossa
+Klippel-Feil syndrome: Fused cervical vertebrae | Low hairline | High shoulder blade (Sprengel) | GDF6 mutation
+Aqueductal stenosis: Small fourth ventricle | Adducted thumbs | Upward gaze palsy | Pineal tumor can cause it
+Caudal regression syndrome: Mother with diabetes | Missing sacrum | Webbed, small legs | Normal intellect as a rule
+> Ventricle size shows where the fluid is stuck: with a blocked aqueduct everything above it swells and the fourth ventricle stays small.
+~ W:Chiari_malformation W:Klippel–Feil_syndrome W:Sprengel's_deformity W:Aqueductal_stenosis W:Caudal_regression_syndrome
+
+@ty12_lost_brakes | gen pharm biochem | neuro.birth | H
+Loss of TSC1 or TSC2: Hamartin or tuberin missing | Overactive mTOR | RHEB signals to mTOR | Everolimus shrinks the tumors
+Loss of NF1: Neurofibromin missing | Overactive RAS signaling | Selumetinib for children | Gene on chromosome 17
+Loss of VHL: No degradation of HIF | High VEGF | Belzutifan | Failed ubiquitin ligase
+Loss of PTCH1: Smoothened not inhibited | Vismodegib | Medulloblastoma in a child | Many basal cell cancers
+> All four genes are brakes on growth, and each drug blocks the step the brake used to hold: mTOR, MEK below RAS, HIF-2α or Smoothened.
+~ W:Tuberous_sclerosis W:Tuberous_sclerosis_protein W:RHEB W:Everolimus W:Neurofibromin_1 M:D025542 W:Neurofibromatosis_type_I W:Selumetinib W:Von_Hippel–Lindau_tumor_suppressor W:Hypoxia-inducible_factor W:Ubiquitin N:C135627 W:Belzutifan W:Patched W:Smoothened W:Hedgehog_signaling_pathway W:Vismodegib N:C2892

@@ -1,0 +1,95 @@
+@ty10_worms | micro path | neuro.infect | L
+Toxoplasmosis of the brain: AIDS with several abscesses | Trimethoprim-sulfa prevents it | Cat family is the full host | Brain calcium in a newborn
+African sleeping sickness: Day and night are reversed | Melarsoprol in the late stage | Western and eastern subspecies | Flagellate free in the blood
+Cerebral malaria: Sequestered red blood cells | Retinal whitening | Plasmodium falciparum | Parenteral artesunate
+Angiostrongylus meningitis: Raw snails or prawns | Eosinophils in spinal fluid | Lives in arteries of rat lungs | Caused by a roundworm
+> Three protozoa and one worm. Eosinophils in spinal fluid belong to the worm: protozoa as a rule do not raise them.
+~ W:Toxoplasmosis M:D016781 W:African_trypanosomiasis W:Trypanosoma_brucei W:Malaria M:D016779 N:C128373 W:Plasmodium_falciparum W:Angiostrongylus_cantonensis
+
+@ty10_nerveskin | micro path | neuro.infect | H
+Shingles: Blisters stop at the midline | Chickenpox years earlier | Can threaten the eye | Half the patients are past 50
+Neurosyphilis: General paresis | Delusions of great wealth | Gumma pressing on the brain | Stroke from endarteritis
+Lyme disease of the nerves: Bannwarth syndrome | White-footed mouse reservoir | Babesiosis can come with it | Deer tick carries it
+Leprosy: Thickened peripheral nerves | Armadillos can carry it | Pale patches without feeling | Acid-fast bacilli in the skin
+> Two spirochetes sit on this board. Treponema passes between people and can surface decades later; Borrelia needs a tick and an animal host.
+~ W:Shingles N:C71079 W:Neurosyphilis M:D009494 W:General_paresis_of_the_insane W:Lyme_disease M:D020852 W:Leprosy W:Mycobacterium_leprae
+
+@ty10_aseptic | micro pharm | neuro.infect | H
+Enterovirus meningitis: Most common viral cause | Peak in the summer and fall | Hand, foot and mouth disease | Coxsackie or echovirus
+Lymphocytic choriomeningitis: House mouse urine | Pet hamster | Arenavirus | Received from an organ donor
+Mollaret meningitis: Herpes simplex virus 2 | Attacks return for years | Large "endothelial" cells | Acyclovir
+Meningitis caused by a drug: Ibuprofen and other NSAIDs | Trimethoprim-sulfa | Intravenous immunoglobulin | Recovery once the drug ceases
+> All four give a stiff neck with sterile bacterial cultures. Acyclovir is a treatment here, not a culprit: Mollaret meningitis is mostly herpes simplex virus 2.
+~ W:Viral_meningitis W:Enterovirus W:Lymphocytic_choriomeningitis W:Mollaret's_meningitis W:Drug-induced_aseptic_meningitis W:Aseptic_meningitis W:Ibuprofen
+
+@ty10_nervelumps | path | neuro.tumor | H
+Schwannoma: Palisaded appearance of cells | Merlin is lost in its cells | Often vestibulocochlear | S100 found in 100%
+Neurofibroma: Can resemble a bag of worms | Has fibroblasts and mast cells | Has axons embedded in it | Many on the skin at puberty
+Malignant nerve sheath tumor: Counts as a sarcoma | Can arise in a plexiform type | Deep in the thigh or buttock | Uncommon and highly aggressive
+Morton neuroma: Not a true tumor | Like a pebble in the shoe | Relieved without tight shoes | Between the metatarsal heads
+> The plexiform neurofibroma of neurofibromatosis type 1 is benign itself, but it is the soil for the malignant nerve sheath tumor.
+~ M:D009442 N:C3269 W:Neurofibromatosis W:Neurofibromatosis_type_II W:Merlin_(protein) W:S100_protein W:Vestibular_schwannoma N:C3797 N:C3272 W:Neurofibromatosis_type_I N:C3798 W:Morton's_neuroma
+
+@ty10_tumordrugs | pharm | neuro.tumor | H
+Fits temozolomide: Turns into MTIC in the body | Relative of dacarbazine | Methylates DNA | Given along with radiation
+Fits carmustine: Wafer implanted at surgery | Nitrosourea | Nitrosourea, cross-links DNA | Upper lung fibrosis
+Fits vincristine: Periwinkle alkaloid | Binds tubulin | Arrests cells in metaphase | Numbness in hands and feet
+Fits dexamethasone: Reduces tumor swelling | Binds a nuclear receptor | Raises the appetite | Thrush and bone loss
+> Temozolomide and carmustine both alkylate DNA and both reach the brain. One adds single methyl groups, the other ties two strands together.
+~ N:C1244 W:Temozolomide W:Glioblastoma M:D000077204 N:C349 N:C2487 W:Carmustine W:Interstitial_lung_disease N:C933 W:Vincristine W:Dexamethasone N:C422
+
+@ty10_tumorsite | path anat | neuro.tumor | H
+Tumor of the olfactory groove: Foster Kennedy syndrome | Smell lost on one side | Contralateral disc edema | Memory loss, labile emotions
+Tumor of the pineal gland: Convergence nystagmus | Blocked cerebral aqueduct | Pupils react to near only | Melatonin is produced there
+Tumor of the cerebellopontine angle: Bruns nystagmus | Hearing loss in one ear | Corneal reflex lost, one side | Ringing in one ear
+Tumor just above the sella: Thirst with much dilute urine | Growth failure in a child | Bitemporal hemianopsia | Low cortisol from lost ACTH
+> Two nystagmus tiles, two sites. Eyes that jerk inward when they try to look up point to the dorsal midbrain; Bruns nystagmus means the flocculus is pressed.
+~ W:Foster_Kennedy_syndrome W:Pinealoma W:Pineal_gland W:Parinaud's_syndrome W:Cerebellopontine_angle_syndrome W:Vestibular_schwannoma W:Craniopharyngioma W:Diabetes_insipidus
+
+@ty10_remote | path immuno | neuro.tumor | H
+Small cell lung cancer: Calcium channel antibodies | Heavy smoker | Neuroendocrine airway cells | RB1 gene
+Thymoma: Pure red cell aplasia | Drooping eyelids, tired jaw | Hypogammaglobulinemia | Mass in the front of the chest
+Neuroblastoma: Bruising around a child's eyes | High urine homovanillic acid | MIBG scan lights up | Often begins in the adrenal
+Teratoma of the ovary: Young woman, sudden psychosis | Can hold teeth and bone | Arises from a germ cell | Torsion with pelvic pain
+> A tumor far from the brain can still harm the nervous system through antibodies. Find the tumor: chest for the weak patient, pelvis for the psychotic one.
+~ W:Lambert–Eaton_myasthenic_syndrome W:Small-cell_carcinoma H:OMIM:182280 N:C4917 W:Thymoma W:Myasthenia_gravis W:Neuroblastoma W:Teratoma W:Anti-NMDA_receptor_encephalitis N:C8110
+
+@ty10_metaprimary | path | neuro.tumor | H
+Brain metastasis from lung adenocarcinoma: Stains for TTF-1 | EML4-ALK fusion | EGFR mutation, never smoked | Mucin in glandular cells
+Brain metastasis from melanoma: Mole that changed color | Treated with vemurafenib | Tanning bed use | Xeroderma pigmentosum
+Brain metastasis from breast cancer: Dimpled skin | Estrogen receptors | Inherited BRCA1 mutation | Trastuzumab for HER2
+Brain metastasis from kidney cancer: Blood in the urine | New varicocele | Red cell count too high | Flank pain
+> A metastasis keeps the look and the markers of its first home, so stains and gene tests on the brain lesion can name the primary.
+~ W:Brain_metastasis W:Adenocarcinoma_of_the_lung M:D000077192 W:Melanoma W:Breast_cancer W:Renal_cell_carcinoma
+
+@ty10_childglioma | path gen | neuro.tumor | L
+Diffuse pontine glioma: Histone H3 K27M mutation | Child between 5 and 7 | Facial palsy and spastic gait | Too spread out for surgery
+Atypical teratoid/rhabdoid tumor: SMARCB1 is lost | Embryonal neoplasm | Same growth may hit the kidney | Large off-center nuclei
+Subependymal giant cell astrocytoma: Tuberous sclerosis | Everolimus can shrink it | Wall of the lateral ventricle | Near the foramen of Monro
+Optic nerve glioma: Neurofibromatosis type 1 | Bulging eye | Along the chiasm | Child starts to squint
+> Two of these come with a skin and brain syndrome: tuberous sclerosis gives the tumor at the ventricle, neurofibromatosis type 1 the one behind the eye.
+~ N:C129309 N:C94764 W:Glioma N:C6906 W:Atypical_teratoid_rhabdoid_tumor N:C3696 W:Subependymal_giant_cell_astrocytoma W:Tuberous_sclerosis N:C4537 M:D020339 W:Neurofibromatosis_type_I
+
+@ty10_tumorhome | path anat | neuro.tumor | L
+Usual home is the cerebellum: Medulloblastoma | Hemangioblastoma | Pilocytic astrocytoma | Lhermitte-Duclos disease
+Grows inside or on the wall of a ventricle: Colloid cyst | Central neurocytoma | Subependymoma | Choroid plexus papilloma
+Sits in or just above the sella: Craniopharyngioma | Rathke cleft cyst | Prolactinoma | Null cell adenoma
+Usual home is a cerebral hemisphere: Glioblastoma | Oligodendroglioma | Ganglioglioma | Dysembryoplastic tumor (DNET)
+> Three names end in -blastoma, yet they live apart: two in the cerebellum, while glioblastoma favors the hemispheres.
+~ W:Medulloblastoma W:Hemangioblastoma W:Pilocytic_astrocytoma W:Lhermitte–Duclos_disease N:C8419 W:Colloid_cyst N:C3791 N:C3795 W:Subependymoma W:Choroid_plexus_papilloma W:Craniopharyngioma W:Rathke's_cleft_cyst W:Prolactinoma N:C45924 W:Pituitary_adenoma M:D005909 N:C3058 W:Oligodendroglioma W:Ganglioglioma N:C9505
+
+@ty10_rarevessels | path | neuro.stroke | L
+Reversible vasoconstriction syndrome: Thunderclap pain for weeks | Set off by decongestants | Resolves within 12 weeks | Soon after childbirth
+Fibromuscular dysplasia: Bruit over the flank | Renal artery is a usual site | Balloon angioplasty can help | Pulsatile tinnitus
+CNS vasculitis: Brain biopsy may prove it | Extra cells in spinal fluid | Can come with Behçet disease | Steroids are given first
+Vein of Galen malformation: Heart failure in a neonate | Cranial bruit | Infant with hydrocephalus | Steals cardiac output
+> Spasm, scar, inflammation and shunt can all bring on a stroke. Steroids suit only the inflamed vessel, so spasm and vasculitis must be told apart.
+~ W:Reversible_cerebral_vasoconstriction_syndrome H:ORPHA:284388 W:Fibromuscular_dysplasia W:Cerebral_vasculitis H:ORPHA:140989 W:Vein_of_Galen_aneurysmal_malformations M:D054080 N:C98642
+
+@ty10_strokedrugs | pharm | neuro.stroke | H
+Fits alteplase: Turns plasminogen to plasmin | Best within 4.5 hours | Can swell the airway | Made by recombinant DNA
+Fits nimodipine: After a ruptured aneurysm | L-type calcium channel | Dihydropyridine | Mostly widens brain arteries
+Fits mannitol: Pulling fluid from the brain | Sugar alcohol | Not for a patient with anuria | Can worsen heart failure
+Fits atorvastatin: Blocks HMG-CoA reductase | Muscle pain | Slightly more diabetes | Raises liver LDL receptors
+> Match the drug to the problem: a clot is dissolved, late vasospasm is held off, a swollen brain is dried out, and plaque is kept in check for years.
+~ N:C39607 W:Alteplase W:Tissue_plasminogen_activator W:Nimodipine N:C692 M:D009553 W:Mannitol W:Atorvastatin W:Statin

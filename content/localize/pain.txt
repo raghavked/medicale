@@ -1,0 +1,244 @@
+%map pain | The road of pain and what blocks it | Station | What it is | What its best-known drug does
+%levels Injured tissue | Nerve ending | Nerve fiber | Dorsal root ganglion | Dorsal horn | Ascending tract | Brainstem relay | Thalamus and hypothalamus | Cortex and mind | Descending control
+%site pge | Prostaglandins {prostaglandin, prostaglandin e2, pge2} | 1 | Chemical | Blocks an enzyme
+%site hist | Histamine {mast cell histamine} | 1 | Chemical | Blocks the messenger
+%site trpv1 | TRPV1 {capsaicin receptor, vanilloid receptor, trpv1 channel, trpv1 receptor} | 2 | Channel, receptor or pump | Turns on a receptor
+%site cgrp | Calcitonin gene-related peptide {cgrp} | 2 | Chemical | Blocks the messenger
+%site adelta | A-delta fiber {a delta fiber, a-delta fibers, type iii fiber} | 3 | Nerve cell or pathway | Quiets a channel
+%site cfib | C fiber {c fibers, group c nerve fiber, type iv fiber} | 3 | Nerve cell or pathway | Quiets a channel
+%site nav | Voltage-gated sodium channel {sodium channel, sodium channels, na channel, nav channel} | 3 | Channel, receptor or pump | Quiets a channel
+%site tn | Trigeminal neuralgia {tic douloureux} | 3 | Clinical picture | Quiets a channel
+%site pseudo | Pseudounipolar cell body {pseudounipolar neuron, pseudounipolar cell, first-order neuron, dorsal root ganglion cell, primary sensory neuron} | 4 | Nerve cell or pathway | None to learn
+%site zoster | Shingles {herpes zoster, zoster} | 4 | Clinical picture | Blocks an enzyme
+%site nmda | NMDA receptor {nmda channel, nmda glutamate receptor} | 5 | Channel, receptor or pump | Quiets a channel
+%site cav | N-type calcium channel {voltage-gated calcium channel, alpha-2-delta subunit, alpha2delta, cav2.2, calcium channel} | 5 | Channel, receptor or pump | Quiets a channel
+%site refer | Referred pain {convergence, convergent projection} | 5 | Clinical picture | None to learn
+%site gate | Inhibitory interneuron {pain gate, gate control, gabaergic interneuron, gate} | 5 | Nerve cell or pathway | None to learn
+%site stt | Spinothalamic tract {anterolateral tract, lateral spinothalamic tract, anterolateral system} | 6 | Nerve cell or pathway | None to learn
+%site sptn | Spinal trigeminal nucleus {spinal nucleus of the trigeminal nerve, sp5} | 7 | Nerve cell or pathway | None to learn
+%site thal | Thalamic pain syndrome {dejerine-roussy syndrome, central post-stroke pain, thalamic pain} | 8 | Clinical picture | Blocks reuptake
+%site cluster | Cluster headache {cluster headaches, horton headache} | 8 | Clinical picture | Turns on a receptor
+%site s1 | Primary somatosensory cortex {somatosensory cortex, postcentral gyrus, sensory homunculus, s1} | 9 | Nerve cell or pathway | None to learn
+%site aura | Migraine aura {cortical spreading depression, spreading depression, aura} | 9 | Clinical picture | None to learn
+%site conv | Conversion disorder {functional neurologic symptom disorder, functional neurologic disorder, functional weakness} | 9 | Clinical picture | None to learn
+%site fact | Factitious disorder {factitious disorder imposed on self, munchausen syndrome, munchausen} | 9 | Clinical picture | None to learn
+%site mal | Malingering {malingerer} | 9 | Clinical picture | None to learn
+%site pag | Periaqueductal gray {pag, periaqueductal gray matter, central gray} | 10 | Nerve cell or pathway | Turns on a receptor
+%site reup | Serotonin and norepinephrine reuptake {serotonin and norepinephrine transporters, snri target, monoamine reuptake} | 10 | Channel, receptor or pump | Blocks reuptake
+%site placebo | Placebo analgesia {placebo effect, placebo, placebo response} | 10 | Clinical picture | None to learn
+
+@y_pain_nsaid | pharm physio | msk.drugs | H | pge
+A 20-year-old runner sprains her ankle, and it swells within the hour.
+By evening even a light touch on the skin hurts.
+Her nociceptors now fire at a much lower threshold than before.
+Acetaminophen eases the pain a little but does nothing for the swelling.
+Ibuprofen relieves both: it blocks cyclooxygenase, so less of this lipid is made.
+> These lipids sensitize nociceptors. NSAIDs stop their production in the injured tissue; acetaminophen acts mainly in the central nervous system.
+~ O:pharmacology/14-2-nonopioid-analgesics W:Hyperalgesia W:Nonsteroidal_anti-inflammatory_drug W:Clinical_neurochemistry
+
+@y_pain_ulcer | pharm path | msk.drugs | H | pge
+A 68-year-old woman takes naproxen every day for painful knees.
+Her knees feel better, but she now has burning pain in the upper belly.
+Endoscopy shows a gastric ulcer.
+Her stomach is making less mucus and less bicarbonate than it should.
+Misoprostol, a synthetic copy of what her pain pill took away, protects the lining.
+> The same lipids that sensitize nerves also guard the stomach. NSAIDs that block COX-1 cost it mucus and bicarbonate.
+~ W:Misoprostol W:Nonsteroidal_anti-inflammatory_drug O:pharmacology/31-3-pepsin-inhibitors-and-prostaglandin-analogues W:Peptic_ulcer_disease
+
+@y_pain_loratadine | pharm immuno | pulm.drugs | H | hist
+A 25-year-old man has red, raised bumps that move around his skin.
+They itch and burn a little, and each patch leaves no mark.
+Small vessels in the skin are leaking fluid.
+Mast cells have released an amine that acts on nerve endings.
+Loratadine, which causes little sleepiness, blocks its H1 receptor and stops the itch.
+> Released in the skin, this amine makes vessels leak and nerve endings itch. Second-generation H1 blockers enter the brain poorly.
+~ W:Hives O:pharmacology/24-1-antihistamines-and-decongestants W:Loratadine W:Allergic_conjunctivitis W:Cetirizine
+
+@y_pain_chili | pharm physio | msk.drugs | H | trpv1
+A 70-year-old man rubs a cream on his arthritic hands several times a day.
+On the first days the skin burns where he puts it.
+After repeated use the nociceptors there stop answering, and his joints hurt less.
+The drug opens a cation channel that noxious heat and acid open as well.
+The active substance comes from hot chili peppers.
+> Capsaicin turns this heat channel on. Calcium pours in, the ending burns at first, and then it goes silent.
+~ O:introduction-behavioral-neuroscience/9-4-pain-relief W:Antiarthritics W:Arthralgia W:Iodoresiniferatoxin W:Zucapsaicin W:Capsinoids
+
+@y_pain_erenumab | pharm | neuro.drugs | H | cgrp
+A 34-year-old woman has throbbing headaches on one side ten days a month.
+Light and noise make them worse, and she often vomits.
+She injects a monoclonal antibody under her skin once a month to prevent them.
+The antibody, erenumab, does not cross the blood-brain barrier.
+It covers the receptor of a vasodilator that nerve endings release in the meninges.
+> Trigeminal endings in the meninges release this vasodilator peptide. Antibodies against it or its receptor prevent migraine.
+~ W:Calcitonin_gene-related_peptide W:Erenumab W:Migraine W:Calcitonin_gene-related_peptide_receptor_antagonist
+
+@y_pain_triptan | pharm | neuro.drugs | H | cgrp
+A 29-year-old man takes sumatriptan as soon as a migraine starts.
+His doctor made sure first that he has no coronary artery disease.
+The drug turns on 5-HT1B receptors, and swollen vessels narrow.
+It also turns on 5-HT1D receptors on trigeminal endings in the dura.
+Those endings then release less of a messenger that widens the vessels of the dura.
+> Triptans are 5-HT1B and 5-HT1D agonists. They narrow vessels and stop the endings from releasing vasoactive peptides.
+~ W:Triptan W:Calcitonin_gene-related_peptide W:Migraine
+
+@y_pain_lidocaine | pharm physio | neuro.drugs | H | nav
+A 40-year-old woman is to have a lower molar pulled.
+The dentist makes an injection near the mandibular foramen.
+Within minutes half of her lower lip and chin is numb.
+The nociceptors in her jaw are still stimulated, but no action potential gets past the drug.
+Lidocaine has kept a membrane protein in its inactivated state.
+> Without this channel no action potential runs along the axon. Lidocaine and bupivacaine block it from inside the cell.
+~ W:Lidocaine W:Bupivacaine W:Inferior_alveolar_nerve N:C28876
+
+@y_pain_tic | path pharm | neuro.fits | H | tn
+A 63-year-old woman has stopped brushing her teeth because of pain.
+Electric shocks shoot through her right cheek and jaw for seconds at a time.
+A cold wind or a bite of toast can set one off.
+MRI shows an artery that presses on a cranial nerve where it joins the pons.
+Carbamazepine stops most of the attacks.
+> An artery, often the superior cerebellar, wears the myelin off the nerve root. Carbamazepine, a sodium channel blocker, comes first.
+~ W:Trigeminal_neuralgia M:D014277 M:D002220
+
+@y_pain_onebranch | anat physio | neuro.cord | H | pseudo
+A student stains the neuron that starts the pain pathway of the leg.
+It arose from the neural crest and has no dendrites.
+A single process leaves the soma and splits in two.
+One branch runs out to the skin, the other into the spinal cord.
+Find the part that lies in the swelling on the dorsal root.
+> The first neuron of the pathway has its soma beside the cord, in the dorsal root ganglion. The second lies in the dorsal horn.
+~ W:Pseudounipolar_neuron W:Dorsal_root_ganglion M:D005727 W:Nociceptor
+
+@y_pain_band | path micro | neuro.fits | H | zoster
+A 74-year-old man has had burning pain on the left side of his chest for three days.
+His ECG and chest film are normal.
+Now small blisters appear in a stripe that stops at the midline.
+He had chickenpox when he was six.
+The virus had rested in one sensory ganglion ever since, and acyclovir shortens the attack.
+> Varicella-zoster virus sleeps in dorsal root ganglia. When it wakes, pain comes before the rash and can last for months after it.
+~ W:Shingles W:Postherpetic_neuralgia W:Neuritis N:C205
+
+@y_pain_ketamine | pharm | neuro.drugs | H | nmda
+A 19-year-old man with asthma needs a dislocated shoulder put back in place.
+One injection leaves him detached from the scene and free of pain.
+He goes on breathing by himself, and his airway reflexes stay.
+In low doses the same drug stops dorsal horn neurons from becoming oversensitive.
+Ketamine has plugged the pore of an ion channel that glutamate opens.
+> Constant firing of C fibers makes the dorsal horn oversensitive through this glutamate channel. Ketamine blocks its pore.
+~ W:Ketamine W:Group_C_nerve_fiber M:D007649
+
+@y_pain_gabapentin | pharm | neuro.drugs | H | cav
+A 58-year-old man with diabetes has burning feet that keep him awake.
+He gets a pill that is also used for focal seizures.
+It makes him dizzy and sleepy, and his ankles swell.
+The drug looks like GABA, yet its target is a protein where nerve fibers release glutamate.
+Gabapentin sits on the alpha-2-delta part of it, so less transmitter leaves the ending.
+> Gabapentin and pregabalin bind the alpha-2-delta subunit. Less calcium enters the ending, so less glutamate and substance P come out.
+~ W:Gabapentin N:C64625 W:N-type_calcium_channel W:Depressant N:C1108
+
+@y_pain_arm | anat physio | neuro.cord | H | refer
+A 60-year-old man has an aching left arm when he climbs stairs.
+The arm looks normal and moves well, and pressing on it does not hurt.
+Rest takes the ache away within minutes.
+His heart muscle is short of blood.
+Fibers from the heart and from the skin of the arm end on the same neurons at T1 to T5.
+> Organ and skin share second neurons in the same cord segments. The brain cannot tell them apart and blames the skin.
+~ W:Referred_pain W:Angina M:D053591 W:Dermatome_(anatomy)
+
+@y_pain_rub | physio | neuro.cord | H | gate
+A boy bangs his shin on a table and rubs it hard.
+The rubbing helps at once, although the injury is the same.
+Touch signals reach the cord along large myelinated fibers.
+There they excite a small cell in the gray matter.
+It releases GABA onto the projection neuron, and less pain is passed on.
+> Large touch fibers excite a small GABA cell in the dorsal horn, and it quiets the neuron that sends pain upward. C fibers do the opposite.
+~ O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system
+
+@y_pain_breeze | path | neuro.fits | H | thal
+A 66-year-old man lost feeling in his right arm and leg after a stroke.
+Two months later the numbness has turned into constant burning.
+A breeze on that side is agony, and a shirt sleeve hurts.
+Ordinary pain pills do nothing; amitriptyline helps a little.
+MRI shows an old infarct in the deep relay station on the way to the sensory cortex.
+> A stroke in the sensory relay first takes feeling away. Weeks later burning pain and allodynia take its place.
+~ W:Dejerine–Roussy_syndrome W:Posterior_cerebral_artery_syndrome W:Allodynia
+
+@y_pain_clock | path pharm | neuro.fits | H | cluster
+A 35-year-old man who smokes wakes at 2 a.m. with drilling pain behind his left eye.
+He cannot lie still and paces the room.
+The left eye is red and tearing, and its lid droops.
+The pain is gone after 45 minutes, but it returns every night for weeks.
+Pure oxygen or sumatriptan can end an attack.
+> Attacks run by the clock, and scans show a change in the hypothalamus. Eye signs sit on the side of the pain.
+~ W:Cluster_headache M:D003027
+
+@y_pain_mirror | physio anat | neuro.fits | H | s1
+A 45-year-old man still feels a painful, clenched hand months after losing it.
+A mirror that shows his good hand in its place gives him some relief.
+When his cheek is stroked, he feels fingers of the missing hand being touched.
+The body map in his brain has changed since the operation.
+On a scan, the area for the face has spread into the area that once served the hand.
+> When input from a limb stops, neighbors on the body map move in. Signals from the cut nerves may add to phantom pain.
+~ W:Phantom_limb W:Cortical_remapping W:V._S._Ramachandran
+
+@y_pain_zigzag | path physio | neuro.fits | H | aura
+A 27-year-old woman sees a shimmering zigzag line near the center of her view.
+Over 20 minutes it grows toward the edge and leaves a blind spot behind.
+She sees it with either eye closed, so the problem is not in one eye.
+Half an hour later she has a throbbing headache and nausea.
+A wave of firing, followed by silence, had crept over her brain at a few millimeters a minute.
+> A slow wave of excitation and then silence crosses the cortex. The picture moves across the visual field at the same slow pace.
+~ W:Cortical_spreading_depression W:Migraine W:Retinal_migraine W:Scintillating_scotoma W:Aura_(symptom)
+
+@y_pain_hoover | behav path | psych.soma | H | conv
+A 24-year-old woman cannot move her right leg the day after her brother's death.
+She wants to walk and gains nothing from being ill.
+MRI of the brain and spine is normal.
+She cannot press her right heel down when she is asked to.
+When she lifts the left leg against resistance, the right heel pushes down with normal strength.
+> The heel pushes when she does not think of it (Hoover's sign). The weakness is real to her and expresses distress; she does not fake it.
+~ W:Conversion_disorder W:Hoover's_sign_(leg_paresis) W:Functional_neurologic_disorder M:D003291 W:Primary_and_secondary_gain
+
+@y_pain_nurse | behav | psych.soma | H | fact
+A 38-year-old nurse is admitted with pain and shaking for the fifth time this year.
+She tells dramatic stories of past illnesses and welcomes surgery.
+No one visits her, and she never asks for money or a sick note.
+Her glucose is 38 mg/dL, with high insulin and low C-peptide.
+She has injected herself in secret, only to be cared for as a patient.
+> The symptoms are made on purpose, but the only prize is the sick role. If the prize is money or time off, it is malingering.
+~ N:C92198 W:Factitious_disorder_imposed_on_self W:Hypoglycemia
+
+@y_pain_claim | behav | psych.soma | H | mal
+A 41-year-old man reports symptoms of an injury and says he cannot work.
+The doctor finds no illness that explains his pain.
+He asks for a letter about it for his insurance.
+He wants to obtain financial compensation and invents the pain on purpose.
+As soon as the money, his external goal, is paid, the behavior ends.
+> Symptoms are faked for an outside reward, such as money or drugs. It is not a medical diagnosis. In factitious disorder no outside reward is sought.
+~ W:Malingering M:D008306 W:Primary_and_secondary_gain
+
+@y_pain_sugar | behav physio | psych.soma | L | placebo
+Volunteers rate their pain after a wisdom tooth is removed.
+All are told that they will get a strong painkiller.
+Half of them get plain salt water, and many of these report clear relief.
+Scans show less activity in the thalamus and in the cingulate cortex.
+Naloxone takes the relief away again, although no opioid was ever given.
+> Expecting relief releases the body's own opioids, which switch on the descending pathways. Naloxone can cancel the effect.
+~ W:Howard_Fields_(neuroscientist) O:introduction-behavioral-neuroscience/9-4-pain-relief W:Placebo
+
+@y_pain_morphine | pharm anat | neuro.drugs | H | pag
+A 70-year-old woman with bone metastases gets morphine by vein.
+Her pain fades, but she becomes constipated and her pupils are small.
+Part of the relief comes from cells far above the spinal cord.
+In an animal, a tiny dose put straight into these cells dulls pain in the whole body.
+They surround the narrow channel that carries cerebrospinal fluid through the midbrain.
+> Opioids act on mu receptors here and in the medulla. That switches on the pathways that quiet the dorsal horn.
+~ O:introduction-behavioral-neuroscience/9-4-pain-relief O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system M:D010487 W:Morphine W:Μ-opioid_receptor
+
+@y_pain_duloxetine | pharm | msk.drugs | H | reup
+A 61-year-old woman has had pain from knee osteoarthritis for years.
+Naproxen upset her stomach, so she tries a drug that is also used for depression.
+She is a little nauseated and has a dry mouth, and after weeks the pain is milder.
+The drug does not touch opioid receptors or cyclooxygenase.
+Duloxetine leaves more of two amines in the synapse, and both quiet the dorsal horn.
+> Fibers from the raphe and the locus coeruleus quiet the dorsal horn with serotonin and norepinephrine. An SNRI makes both last longer.
+~ W:Duloxetine O:pharmacology/13-1-antidepressants O:introduction-behavioral-neuroscience/9-2-somatosensation-in-the-central-nervous-system M:D000068736

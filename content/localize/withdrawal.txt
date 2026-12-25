@@ -1,0 +1,252 @@
+%map withdrawal | The clock of intoxication and withdrawal | Time | Substance | What it is | Clock starts at
+%levels Within an hour | 1 to 12 hours | 12 to 48 hours | 2 to 4 days | About a week | Weeks | Months to years
+%site nalox | Naloxone reversal {naloxone, narcan, opioid reversal, opioid overdose reversal} | 1 | Opioid | Treatment | A single dose
+%site precip | Precipitated opioid withdrawal {precipitated withdrawal, buprenorphine-precipitated withdrawal} | 1 | Opioid | Withdrawal | A single dose
+%site flumaz | Flumazenil reversal {flumazenil, benzodiazepine reversal, romazicon} | 1 | Sedative | Treatment | A single dose
+%site disulf | Disulfiram reaction {disulfiram-alcohol reaction, antabuse reaction, acetaldehyde reaction} | 1 | Alcohol | Drug effect | A single dose
+%site tremor | Start of alcohol withdrawal tremor {alcohol withdrawal tremor, alcohol tremor, alcoholic tremor, the shakes, alcohol shakes} | 2 | Alcohol | Withdrawal | The last dose
+%site heroin | Onset of heroin withdrawal {heroin withdrawal, start of heroin withdrawal, first signs of heroin withdrawal} | 2 | Opioid | Withdrawal | The last dose
+%site lsd | Length of an LSD trip {lsd trip, lsd, acid trip, lsd intoxication} | 2 | Cannabis or hallucinogen | Drug effect | A single dose
+%site high | Length of a cannabis high {cannabis high, cannabis intoxication, marijuana intoxication, cannabis, marijuana high} | 2 | Cannabis or hallucinogen | Drug effect | A single dose
+%site mdma | Length of MDMA effects {mdma effects, mdma, ecstasy, mdma intoxication, ecstasy intoxication} | 2 | Stimulant | Drug effect | A single dose
+%site halluc | Alcoholic hallucinosis {alcohol hallucinosis, alcohol withdrawal hallucinosis} | 3 | Alcohol | Withdrawal | The last dose
+%site caffeine | Onset of caffeine withdrawal {caffeine withdrawal, caffeine withdrawal headache} | 3 | Stimulant | Withdrawal | The last dose
+%site meth | Length of a methamphetamine crash {methamphetamine crash, meth crash, amphetamine crash} | 5 | Stimulant | Withdrawal | The last dose
+%site seizure | Alcohol withdrawal seizure {alcohol withdrawal seizures, rum fits, alcohol seizure} | 3 | Alcohol | Withdrawal | The last dose
+%site taste | Return of smell and taste {smell and taste, return of taste, return of smell, recovery of smell and taste} | 3 | Nicotine | Recovery | The last dose
+%site dts | Delirium tremens {dts, dt, alcohol withdrawal delirium} | 4 | Alcohol | Withdrawal | The last dose
+%site nicpeak | Peak of nicotine withdrawal {nicotine withdrawal, nicotine withdrawal peak, tobacco withdrawal} | 4 | Nicotine | Withdrawal | The last dose
+%site nas | Neonatal abstinence syndrome {nas, neonatal opioid withdrawal syndrome, neonatal withdrawal, nows} | 4 | Opioid | Withdrawal | The last dose
+%site naltrex | Safe start of naltrexone {naltrexone, starting naltrexone, naltrexone start} | 5 | Opioid | Treatment | The last dose
+%site quitday | Quit day on varenicline {varenicline, quit day, quit date, varenicline quit date} | 5 | Nicotine | Treatment | Start of daily use
+%site diaz | Onset of diazepam withdrawal {diazepam withdrawal, long-acting benzodiazepine withdrawal, valium withdrawal} | 5 | Sedative | Withdrawal | The last dose
+%site ssri | SSRI benefit {ssri effect, ssri onset, ssri response, antidepressant effect} | 6 | Psychiatric drug | Treatment | Start of daily use
+%site maoi | MAO inhibitor washout {maoi washout, phenelzine washout, washout of an mao inhibitor} | 6 | Psychiatric drug | Recovery | The last dose
+%site korsakoff | Korsakoff syndrome {korsakoff, korsakoff psychosis, alcoholic korsakoff syndrome, wernicke-korsakoff syndrome} | 7 | Alcohol | Lasting damage | Start of daily use
+%site td | Tardive dyskinesia {td} | 7 | Psychiatric drug | Lasting damage | Start of daily use
+%site heartrisk | Halved coronary risk {halved coronary heart disease risk, coronary risk cut in half, lower coronary risk} | 7 | Nicotine | Recovery | The last dose
+
+@y_withdrawal_nalox | pharm | multi.toxin | H | nalox
+Paramedics find a 31-year-old man on a bathroom floor.
+He does not wake, and he takes four shallow breaths a minute.
+Both pupils are pinpoint, and a syringe lies beside him.
+A spray goes into his nose, and he soon breathes and opens his eyes.
+The crew still watches him, because the antidote may wear off before the poison does.
+> A competitive antagonist at opioid receptors works within minutes but lasts only 30 to 90 minutes, less than many opioids.
+~ W:Naloxone W:Opioid_overdose W:Heroin
+
+@y_withdrawal_precip | pharm | psych.substance | H | precip
+A 29-year-old woman wants help and is given her first tablet under the tongue.
+She felt well when she walked in, for she had injected fentanyl an hour before.
+Soon she vomits, sweats, and has gooseflesh and cramps.
+The new drug is only a partial agonist, but its affinity for the mu receptor is very high.
+It has pushed the full agonist off her receptors.
+> Buprenorphine displaces full agonists and activates the receptor less. So it is started only once withdrawal has already begun by itself.
+~ W:Buprenorphine O:pharmacology/15-2-opioid-use-disorder-drugs
+
+@y_withdrawal_flumaz | pharm | multi.toxin | H | flumaz
+A 58-year-old man will not wake up after a short procedure.
+He was given midazolam for it and too much of it, but no other drug.
+An antidote goes into his vein, and he opens his eyes within two minutes.
+It competes for a site on the GABA-A receptor complex.
+In a daily user of such sedatives, the same injection could bring on a seizure.
+> The antagonist at the benzodiazepine site acts in 1 to 2 minutes. In people who depend on benzodiazepines it can set off withdrawal with seizures.
+~ W:Flumazenil W:Benzodiazepine_overdose W:Midazolam
+
+@y_withdrawal_disulf | pharm biochem | multi.toxin | H | disulf
+A 45-year-old man has nausea and a throbbing headache.
+His skin is flushed, his heart rate is up, and his blood pressure is low.
+The symptoms came 5 to 10 minutes after a glass of wine.
+He takes a daily tablet that is meant to put him off drinking.
+The drug blocks the enzyme that would break down acetaldehyde in his liver.
+> With aldehyde dehydrogenase blocked, acetaldehyde piles up: flushing, fast pulse, nausea and vomiting 5 to 10 minutes after a drink.
+~ W:Disulfiram O:pharmacology/15-3-alcohol-use-disorder-drugs
+
+@y_withdrawal_tremor | path behav | psych.substance | H | tremor
+A 50-year-old man slept badly and has a headache.
+He has anxiety, sweating, nausea and one episode of vomiting.
+His last drink, after years of excessive use, was eight hours ago.
+He has had no hallucinations and no seizures, and he is not confused.
+When he holds out his hands, they are shaking.
+> Shaking, sweating, anxiety and nausea open the sequence, 6 to 12 hours after the last drink. Hallucinations, seizures and delirium come later.
+~ W:Alcohol_withdrawal_syndrome
+
+@y_withdrawal_heroin | path pharm | psych.substance | H | heroin
+A 27-year-old man in a police cell says that he has the flu.
+He yawns again and again, his nose runs, and his eyes water.
+His body aches, he has cramps and diarrhea, and his skin has goosebumps.
+He is miserable, but he is clear in his mind.
+He last injected his usual street drug early this morning, and it is now noon.
+> A short-acting opioid is missed within hours: tears, yawning, runny nose, aches and diarrhea. After methadone it can take two days to start.
+~ W:Heroin W:Morphine W:Opioid_use_disorder O:pharmacology/15-2-opioid-use-disorder-drugs
+
+@y_withdrawal_lsd | behav pharm | dev.teen | H | lsd
+A 17-year-old boy is brought in by friends from a music festival.
+He is sweating, his pupils are wide, and he is wide awake.
+He says that the walls are breathing and that time has stopped.
+He had put a tiny square of paper under his tongue in the afternoon.
+The drug, measured in micrograms, acts on the 5-HT2A receptor.
+> A classic psychedelic excites 5-HT2A receptors. Its effects peak 3 to 4 hours after a dose and on average are over after 8 to 12 hours.
+~ W:LSD
+
+@y_withdrawal_high | behav pharm | dev.teen | H | high
+A 16-year-old girl rear-ends a parked car on the way home from a friend's house.
+She feels relaxed and thinks that the drive took an hour; it took ten minutes.
+Her mouth is dry, and the whites of her eyes are red.
+She cannot recall three words after a short delay, and she is very hungry.
+She had shared a joint shortly before she drove.
+> THC gives red eyes, dry mouth, hunger, slowed time and poor short-term memory for two to six hours. It also impairs driving.
+~ W:Cannabis_(drug) W:Effects_of_cannabis
+
+@y_withdrawal_mdma | pharm behav | multi.toxin | H | mdma
+A 20-year-old woman collapses at an all-night dance party.
+A friend says that she had loved everyone in the room and had been grinding her teeth.
+Her skin is hot, and her heart rate is 140 a minute.
+She drank liters of plain water, and her sodium is now 118 mEq/L.
+The tablet she took releases serotonin, dopamine and norepinephrine in the brain.
+> MDMA effects last three to six hours. The dangers are overheating, and low sodium when people drink a lot of water without salt.
+~ W:MDMA
+
+@y_withdrawal_halluc | path behav | psych.substance | H | halluc
+A 47-year-old man has auditory hallucinations for the first time in his life.
+The threatening voices accuse him of a crime.
+He is otherwise clear, and he is aware that the voices are not real.
+He has no fever, and his blood pressure is close to normal.
+After many years of heavy drinking he stopped suddenly 18 hours ago.
+> Hallucinations with a clear mind come 12 to 24 hours after the last drink. In delirium tremens, two days or later, the mind is clouded and vital signs are up.
+~ W:Alcoholic_hallucinosis W:Alcohol_withdrawal_syndrome
+
+@y_withdrawal_caffeine | pharm behav | psych.substance | H | caffeine
+A 38-year-old man has had nothing but water since yesterday evening.
+He has a headache, muscle stiffness, nausea and fatigue.
+His mood is depressed, he is irritable, and he has lost his focus.
+He has not had his usual six cups of coffee today.
+His adenosine receptors, blocked every day until now, are open again.
+> Daily coffee drinkers who stop get headache, fatigue and irritability within 12 to 24 hours, because adenosine is no longer blocked.
+~ W:Caffeine_dependence
+
+@y_withdrawal_meth | path behav | psych.substance | H | meth
+A 25-year-old man is brought in by his brother because he will not get out of bed.
+He is worn out and joyless and sleeps most of the day.
+When he does wake, he eats everything in the house.
+He had smoked crystal for four days without sleep, until he ran out three days ago.
+His stimulant had flooded his synapses with dopamine; now that is over.
+> The opposite of the high: low mood, fatigue, long sleep, vivid dreams and hunger. The crash marks the first week; withdrawal can last three to four.
+~ W:Methamphetamine W:Comedown_(drugs) W:Cocaine_dependence
+
+@y_withdrawal_seizure | path | psych.substance | H | seizure
+A 52-year-old man has been trembling and agitated since yesterday.
+He has never had epilepsy, and no other cause is found.
+He drank ethanol heavily for years; his last intake was 36 hours ago.
+He has a single generalized tonic-clonic attack.
+Afterward his mind is clear, with no hallucinations and no fever.
+> Generalized tonic-clonic seizures come within 48 hours of the last drink, after the first tremor and before delirium tremens.
+~ W:Alcohol_withdrawal_syndrome M:D020270
+
+@y_withdrawal_taste | physio behav | dev.adult | H | taste
+A 44-year-old man changed one habit the day before yesterday.
+His lungs and his cancer risk will need far longer to profit.
+His blood pressure and pulse went down on the first day.
+Now nerve endings in his nose and mouth have begun to recover.
+He notices that his orange has a flavor, for the first time in 20 years of a pack a day.
+> After the last cigarette, pulse and blood pressure fall within 20 minutes, and smell and taste begin to recover within 48 hours.
+~ W:Smoking_cessation
+
+@y_withdrawal_dts | path | psych.substance | H | dts
+A 56-year-old man is agitated and shaking on his third night in hospital.
+He is disoriented and does not know where he is.
+He has visions of insects and snakes on his blanket.
+He has a fever, heavy sweating, a fast heart rate and high blood pressure.
+His wife reports heavy drinking for years; benzodiazepines are the drugs of choice.
+> Confusion, visions and an overexcited autonomic system two to three days or more after the last drink. It can kill, and benzodiazepines are the treatment.
+~ W:Delirium_tremens W:Alcoholic_hallucinosis W:Alcohol_withdrawal_syndrome M:D000430
+
+@y_withdrawal_nicpeak | path behav | psych.substance | H | nicpeak
+A 41-year-old teacher feels anger and impatience, which is not like her.
+She has restlessness, trouble sleeping and difficulty concentrating.
+Her hunger has grown, and so has her weight.
+There are few physical signs, and her life is not in danger.
+She smoked her last cigarette three days ago, and today the cravings are at their worst.
+> Craving, irritability, poor focus and hunger start 2 to 3 hours after the last cigarette, peak at 2 to 3 days, and fade over 2 to 4 weeks.
+~ W:Nicotine_withdrawal O:pharmacology/15-4-nicotine-use-disorder-drugs
+
+@y_withdrawal_nas | path pharm | ob.newborn | H | nas
+A boy born at term was well on his first day of life.
+Now, on his third day, he trembles, vomits and feeds poorly.
+His cry is loud and high-pitched, and he yawns and sweats.
+His glucose, calcium and cultures are normal.
+His mother took methadone every day throughout her pregnancy.
+> The baby loses its supply at birth. Tremor, high-pitched crying, sweating and gut upset typically show 48 to 72 hours later.
+~ W:Neonatal_withdrawal M:D009357 N:C87101
+
+@y_withdrawal_finnegan | path behav | ob.newborn | L | nas
+Nurses in a maternity ward add up a score every few hours.
+Tremor, irritability, vomiting and fever each bring points.
+The Finnegan sheet lists 21 such signs.
+The first steps are swaddling, a calm room and breastfeeding; drugs are for high scores.
+The patients had been exposed before birth, most often to an opioid.
+> The Finnegan score follows newborns who were exposed to opioids in the womb. Swaddling and breastfeeding come before drug treatment.
+~ W:Neonatal_withdrawal W:Finnegan_scoring_system N:C89343
+
+@y_withdrawal_quitday | pharm | psych.substance | H | quitday
+A 53-year-old woman has a plan and a new tablet.
+She has been taking it every day, and it gives her nausea and vivid dreams.
+In these first days she was still allowed to smoke.
+The drug is a partial agonist at the alpha-4 beta-2 nicotinic receptor.
+Tomorrow, with the drug on board, she is to smoke no more.
+> Varenicline is started one week before the last cigarette. As a partial agonist it eases craving and blunts the reward of smoking.
+~ O:pharmacology/15-4-nicotine-use-disorder-drugs W:Varenicline
+
+@y_withdrawal_diaz | pharm path | psych.drugs | H | diaz
+A 60-year-old woman threw away the pills that she had taken for anxiety for years.
+For the first days she felt fine and was proud of herself.
+Seven days on, she cannot sleep, shakes, sweats and has panic attacks.
+Her pill had an active metabolite, and both have half-lives of days.
+It had raised the effect of GABA at the GABA-A receptor.
+> Short-acting benzodiazepines are missed within 24 hours, long-acting ones after 3 to 10 days. Slow tapering lowers the risk of seizures.
+~ W:Benzodiazepine_dependence W:Diazepam W:Benzodiazepine_withdrawal_syndrome
+
+@y_withdrawal_ssri | pharm behav | psych.drugs | H | ssri
+A 34-year-old man has felt low, slept badly and lost interest in his work.
+He started a daily tablet four days ago and has only nausea to show for it.
+He wants to stop, because his mood is no better.
+His doctor explains that the drug has already blocked its transporter.
+The lift in mood lags behind and follows slow changes in serotonin signaling.
+> Serotonin reuptake is blocked early, but mood usually improves only after several weeks. Patients need to know this, or they give up.
+~ W:Selective_serotonin_reuptake_inhibitor W:Biological_psychiatry O:pharmacology/13-1-antidepressants
+
+@y_withdrawal_maoi | pharm | psych.drugs | H | maoi
+A 49-year-old woman has stopped her old antidepressant and wants to start sertraline.
+Her doctor makes her wait and hands her no prescription today.
+The old drug has a half-life of only 12 hours, yet its effect goes on.
+She must still avoid aged cheese and cured meat for now.
+Her cells first have to make new enzyme, because the old one was disabled for good.
+> Phenelzine disables its enzyme irreversibly. New enzyme takes 2 to 3 weeks, and a serotonin drug given too early can cause serotonin syndrome.
+~ W:Phenelzine O:pharmacology/13-1-antidepressants W:Selective_serotonin_reuptake_inhibitor
+
+@y_withdrawal_korsakoff | path nutr | psych.substance | H | korsakoff
+A 61-year-old man chats happily with his doctor.
+Ten minutes later he greets her as if they had never met.
+Asked about breakfast, he describes a hotel that he has not been to.
+He has drunk heavily and eaten little for most of his adult life.
+His mammillary bodies are damaged, and vitamin B1 no longer helps much.
+> Years of heavy drinking with too little thiamine: no new memories, and gaps filled with invented ones. It often stays for good.
+~ W:Korsakoff_syndrome M:D020915 W:Wernicke–Korsakoff_syndrome M:D000076042
+
+@y_withdrawal_td | pharm path | psych.drugs | H | td
+A 63-year-old woman is teased because she seems to chew gum all day.
+She has no gum; she smacks her lips, grimaces and sticks out her tongue.
+The movements are involuntary, and they come again and again.
+She has been taking haloperidol since her forties.
+The D2 receptors in her nigrostriatal pathway are thought to have become too sensitive.
+> Long blockade of D2 receptors makes them supersensitive. The movements appear after months to years and may stay when the drug is stopped.
+~ W:Tardive_dyskinesia O:pharmacology/13-2-antipsychotics W:Haloperidol
+
+@y_withdrawal_heartrisk | path behav | dev.adult | H | heartrisk
+A 50-year-old woman comes for her yearly checkup and is proud of herself.
+She has not smoked a cigarette for four years.
+Her cough went away within the first year.
+Her risk of dying from lung cancer has not yet fallen by half.
+Her risk of a heart attack, though, has already dropped by about 50 percent.
+> After quitting, the risk of coronary heart disease is cut in half within a few years. Death from lung cancer takes about 10 years to halve.
+~ W:Smoking_cessation W:Coronary_ischemia

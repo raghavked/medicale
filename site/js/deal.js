@@ -202,6 +202,50 @@ async function day(key, ix, get, traits, net, used = {}) {
   return out;
 }
 
+/* ---------- the day of a unit ---------- */
+
+/* Every organ system and every unit has puzzles of its own each day, the same for everyone who picks it. What they are stands on wheels
+   (site/units, made by tools/units.mjs): lists that turn a few places a day, so that nothing comes back before the whole wheel has gone round.
+   A wheel is [the day it began, how many places a day, its entries]. An entry is an id, or a topic and those of its facts, clues or cases
+   that will do, one letter each ("7abc12:0358"): every round takes the next one. On the wheel of Dictation it is a word and the topics it stands in. */
+const WHEELS = { oncall: ['calls', 'facts'], rounds: ['rounds'], workup: ['cases'], dictation: ['notes'], tetrads: ['tetrads'], crossmatch: ['words'], referral: ['goals'], assay: ['assay'], localize: ['localize'], cascade: ['cascade'] };
+function turned([from, per, list], n) {
+  const l = list.split(' '), k = l.length, step = Math.min(k, per), at = (n - from) * step;
+  return Array.from({ length: step }, (_, j) => { const round = Math.floor((at + j) / k), [i, parts = ''] = l[at + j - round * k].split(':'); return { i, round, parts }; });
+}
+const nth = (l, round) => l[(round % l.length + l.length) % l.length], bitOf = e => e.parts ? parseInt(nth(e.parts, e.round), 36) : null, topicOf = e => nth(e.parts.match(/.{6}/g), e.round);
+/* The games a unit has something for. */
+const opens = wheels => Core.GAMES.map(g => g.key).filter(g => WHEELS[g].every(w => wheels[w]));
+/* What a game deals on a day, by id, or by topic and part ("7abc12:3"). */
+const due = (game, day, wheels) => WHEELS[game].flatMap(w => wheels[w] ? turned(wheels[w], Core.dayNumber(day)) : []).map(e => e.parts && game !== 'dictation' ? `${e.i}:${bitOf(e)}` : e.i);
+/* The items of one game. get(kind) gives (or promises) the file of the unit's organ system. */
+async function unitDay(game, day, unit, wheels, get, { traits, net } = {}) {
+  const [on, more] = WHEELS[game].map(w => turned(wheels[w], Core.dayNumber(day))), name = Core.setName(day, unit), rand = tag => Core.rng(`medicale ${name} ${tag}`);
+  const from = async kind => new Map((await get(kind)).map(x => [x.i, x])), found = (map, list) => list.map(e => map.get(e.i)).filter(Boolean);
+  if (['rounds', 'tetrads', 'localize', 'cascade'].includes(game)) return found(await from(game), on);
+  const cards = await from('cards'), all = [...cards.values()], [e] = on, c = cards.get(e.i);
+  if (game === 'oncall') {
+    const out = found(await from('calls'), on).map(x => fromCall(x, rand(x.i)));
+    for (const e of more) {
+      const c = cards.get(e.i);
+      for (let q = null, k = 0; c && !q && k < 4 * e.parts.length; k++) if ((q = fromFact(c, parseInt(nth(e.parts, e.round + (k >> 2)), 36), all, rand(e.i + k)))) out.push(q);
+    }
+    return shuffle(out, rand('order'));
+  }
+  if (game === 'crossmatch') {
+    const own = on.map(e => [cards.get(e.i), bitOf(e)]).filter(([c]) => c && c.z);
+    let best = null;
+    for (let k = 0; k < 8 && !(best && best.words.length > 9); k++) { const x = crossword(own, `${name} ${k}`); if (x && !(best && best.words.length >= x.words.length)) best = x; }
+    return best ? [best] : [];
+  }
+  if (game === 'dictation') return on.map(e => { const c = cards.get(topicOf(e)), g = c && shuffle(gapsOf(c).filter(g => g.i === e.i && c.f[g.bit][0] > 2), rand(e.i))[0]; return g && toNote(c, g); }).filter(Boolean).sort((a, b) => a.a.length - b.a.length);
+  if (!c) return [];
+  if (game === 'workup') { const x = e.parts ? fromCase(c, bitOf(e)) : ladder(c, 0, rand('workup')); return x ? [x] : []; }
+  if (game === 'assay') return [sample(c, Object.keys(traits).find(d => traits[d].rows.some(r => r[0] === c.i)), rand('assay'))];
+  const x = route(net, c, all.filter(c => net.at.has(c.i) && Core.passes(c, { u: [unit] })).map(c => net.at.get(c.i)), name, rand('referral'));
+  return x ? [x] : [];
+}
+
 /* ---------- Assay: guess by traits, with a clue after every miss ---------- */
 
 /* What can be the sample: at most one of its traits varies. */
@@ -212,5 +256,5 @@ function sample(c, deck, rand) {
   return { i: c.i, bits: [Core.TRAIT], deck, n: c.n, c: out.sort((a, b) => a[0] - b[0]).map(f => f[1]), w: c.w, ...tags(c) };
 }
 
-return { day, sample, settled, fromCall, fromFact, factBits, caseBits, fromCase, ladder, crossword, wordBits, madeBoard, gapsOf, toNote, network, stepsTo, doors, route, SPARE, WHICH };
+return { day, unitDay, turned, opens, due, sample, settled, fromCall, fromFact, factBits, caseBits, fromCase, ladder, crossword, wordBits, madeBoard, gapsOf, toNote, network, stepsTo, doors, route, SPARE, WHICH };
 });

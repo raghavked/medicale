@@ -1,0 +1,263 @@
+@ Succinyl-CoA
+1 It is an intermediate of the citric acid cycle ~W:Succinyl-CoA W:Citric_acid_cycle
+2 Some branched-chain amino acids are broken down to it ~W:Succinyl-CoA
+2 Odd-chain fatty acids end up as this compound ~W:Succinyl-CoA
+2 It arises from sugar, fat and protein breakdown in the mitochondria ~W:Succinyl-CoA W:Citric_acid_cycle
+3 Alpha-ketoglutarate is converted to it ~W:Succinyl-CoA W:Α-Ketoglutaric_acid
+4 Vitamin B12 is needed to make it from methylmalonyl-CoA ~W:Succinyl-CoA
+5 It combines with glycine in the first step of porphyrin synthesis ~W:Succinyl-CoA
+! Acetyl-CoA, Citrate, Malonyl-CoA, Oxaloacetate, Alpha-ketoglutarate
+> With glycine it starts heme. Without vitamin B12, methylmalonyl-CoA cannot become this compound and methylmalonic acid rises. ~W:Succinyl-CoA W:Vitamin_B12
+
+@ Alpha-ketoglutarate
+1 It is an intermediate of the citric acid cycle ~W:Α-Ketoglutaric_acid W:Citric_acid_cycle
+2 It follows isocitrate and comes before succinyl-CoA ~W:Α-Ketoglutaric_acid
+2 Transamination can give it an amino group ~W:Α-Ketoglutaric_acid
+2 It helps to keep ammonia from accumulating in tissues ~W:Α-Ketoglutaric_acid
+3 The dehydrogenase that uses it needs thiamine ~W:Thiamine
+4 Tumors with mutant isocitrate dehydrogenase turn it into 2-hydroxyglutarate ~W:Isocitrate_dehydrogenase W:Citric_acid_cycle
+4 Glutamate dehydrogenase makes it and sets ammonia free ~W:Α-Ketoglutaric_acid
+5 It is what remains of glutamate when the amino group is removed ~W:Α-Ketoglutaric_acid
+! Oxaloacetate, Citrate, Succinyl-CoA, Malate, Acetyl-CoA
+> It sits between isocitrate and succinyl-CoA, and it is glutamate without its amino group. Its dehydrogenase needs thiamine. ~W:Α-Ketoglutaric_acid W:Thiamine
+
+@ Oxaloacetate
+1 It is an intermediate of the citric acid cycle ~W:Oxaloacetic_acid W:Citric_acid_cycle
+2 It is a compound of four carbons ~W:Citric_acid_cycle
+2 Malate dehydrogenase makes it in the cycle ~W:Oxaloacetic_acid
+2 Deamination of aspartic acid can give it ~W:Oxaloacetic_acid
+3 It is reduced to malate to get out of the mitochondria ~W:Oxaloacetic_acid
+3 Phosphoenolpyruvate carboxykinase uses it with GTP ~W:Oxaloacetic_acid
+4 When the liver lacks it, acetyl-CoA goes into ketone bodies ~W:Ketone_bodies
+4 Pyruvate carboxylase makes it from pyruvate ~W:Oxaloacetic_acid O:anatomy-and-physiology-2e/24-3-lipid-metabolism
+5 It reacts with acetyl-CoA to form citrate ~W:Oxaloacetic_acid W:Citric_acid_cycle
+! Alpha-ketoglutarate, Succinyl-CoA, Citrate, Pyruvate, Fumarate
+> It starts two paths: with acetyl-CoA it makes citrate, and through phosphoenolpyruvate it makes glucose. ~W:Oxaloacetic_acid W:Citric_acid_cycle
+
+@ Carbamoyl phosphate
+1 It is a small molecule of nitrogen metabolism ~W:Carbamoyl_phosphate
+2 It is made in liver mitochondria ~W:Urea_cycle W:Carbamoyl_phosphate_synthetase_I
+2 Two ATP are used for each molecule of it ~W:Urea_cycle
+2 In the cytosol it leads to cytosine, thymine and uracil ~W:Pyrimidine_metabolism W:Pyrimidine
+3 Ammonia and bicarbonate are joined in it ~W:Carbamoyl_phosphate_synthetase_I W:Urea_cycle
+4 Its buildup raises orotic acid ~W:Ornithine_transcarbamylase_deficiency
+5 It reacts with ornithine to form citrulline ~W:Carbamoyl_phosphate W:Urea_cycle
+! Argininosuccinate, Arginine, Orotic acid, Glutamate, Fumarate
+> In mitochondria it feeds the urea cycle, in the cytosol it feeds pyrimidines. If the first path is blocked, orotic acid rises. ~W:Carbamoyl_phosphate W:Ornithine_transcarbamylase_deficiency W:Pyrimidine_metabolism
+
+@ HMG-CoA lyase
+1 It is an enzyme of liver mitochondria ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase
+2 It also helps to break down leucine ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase
+2 Its deficiency is autosomal recessive ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase
+2 Its deficiency can be mistaken for Reye syndrome ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase
+3 It is needed to make ketones during fasting ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase_deficiency
+4 Its deficiency causes low sugar with few ketones and an acidosis ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase
+5 It produces acetoacetate and acetyl-CoA ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase
+! HMG-CoA reductase, Pyruvate carboxylase, Branched-chain ketoacid dehydrogenase, Glucose-6-phosphatase, Citrate synthase
+> The reductase turns HMG-CoA toward cholesterol. This enzyme splits it, and that gives the first ketone body, acetoacetate. ~W:3-Hydroxy-3-methylglutaryl-CoA_lyase W:HMG-CoA_reductase
+
+@ Galactocerebrosidase
+1 It is a lysosomal enzyme ~M:D005698 W:Krabbe_disease
+2 It removes a sugar from a lipid ~W:Galactosylceramidase
+2 Its gene is on chromosome 14 ~W:Krabbe_disease
+2 Its deficiency is autosomal recessive ~W:Krabbe_disease
+3 Without it, the myelin sheath of nerves is lost ~W:Krabbe_disease
+4 Its deficiency leads to a buildup of psychosine, toxic to oligodendrocytes ~W:Krabbe_disease
+5 Its deficiency causes Krabbe disease ~W:Galactosylceramidase W:Krabbe_disease
+! Arylsulfatase A, Glucocerebrosidase, Hexosaminidase A, Sphingomyelinase, Alpha-galactosidase A
+> Krabbe disease lacks this enzyme, and psychosine kills the cells that make myelin. Arylsulfatase A belongs to metachromatic leukodystrophy. ~W:Krabbe_disease W:Metachromatic_leukodystrophy
+
+@ Tryptophan hydroxylase
+1 It is an enzyme that acts on an aromatic amino acid ~W:Tryptophan_hydroxylase
+2 It needs tetrahydrobiopterin and iron ~W:Tryptophan_hydroxylase
+2 One form is found in neurons only, the other in gut, skin and pineal gland ~W:Tryptophan_hydroxylase
+2 Phosphorylation can increase its activity ~W:Tryptophan_hydroxylase
+3 Its product lies one step before serotonin ~W:Tryptophan_hydroxylase
+4 Telotristat inhibits it to treat diarrhea of carcinoid syndrome ~W:Telotristat_ethyl
+5 It is the rate-limiting enzyme of serotonin synthesis ~W:Tryptophan_hydroxylase
+! Tyrosine hydroxylase, Phenylalanine hydroxylase, Dopamine beta-hydroxylase, Monoamine oxidase, DOPA decarboxylase
+> Three sister enzymes need tetrahydrobiopterin. This one leads to serotonin, tyrosine hydroxylase leads to dopamine. ~W:Tryptophan_hydroxylase
+
+@ Glutathione peroxidase
+1 It is an enzyme that protects cells from oxidative damage ~W:Glutathione_peroxidase
+2 It reduces H2O2 to water ~W:Glutathione_peroxidase M:D005979
+2 It is found in the cytoplasm of nearly all mammalian tissues ~W:Glutathione_peroxidase
+2 Eight isoforms of it have been identified in humans ~W:Glutathione_peroxidase
+3 It reduces oxidized lipids to their alcohols ~W:Glutathione_peroxidase
+4 A reductase that uses NADPH renews its helper molecule ~W:Glutathione_reductase
+5 It carries selenocysteine in its active site ~W:Glutathione_peroxidase M:D005979
+! Catalase, Superoxide dismutase, Glucose-6-phosphate dehydrogenase, NADPH oxidase, Myeloperoxidase
+> Selenium is in the enzyme and NADPH renews its glutathione. Red cells without NADPH from G6PD break down under oxidants. ~W:Glutathione_peroxidase W:Glutathione_reductase W:Glucose-6-phosphate_dehydrogenase_deficiency
+
+@ Tetrahydrofolate
+1 It is a key cofactor of metabolism ~W:Tetrahydrofolic_acid
+2 It is a one-carbon carrier ~W:Tetrahydrofolic_acid
+2 It gives carbon atoms to the purine ring ~W:Purine_metabolism
+2 Bacteria have to build it from dihydropteroate ~W:Tetrahydrofolic_acid
+3 A shortage of it can cause megaloblastic anemia ~W:Tetrahydrofolic_acid
+4 Methotrexate, trimethoprim and pyrimethamine block its making ~W:Tetrahydrofolic_acid
+4 In vitamin B12 deficiency it cannot be recovered from its methyl form ~W:Vitamin_B12
+4 Dihydrofolate reductase produces it ~W:Tetrahydrofolic_acid
+5 It is the active form of folic acid ~W:Tetrahydrofolic_acid W:Vitamin_B12
+! S-Adenosylmethionine, Pyridoxal phosphate, Biotin, Tetrahydrobiopterin, Thiamine pyrophosphate
+> Dihydrofolate reductase makes it, so methotrexate starves dividing cells. Vitamin B12 deficiency traps it as methylfolate. ~W:Tetrahydrofolic_acid W:Vitamin_B12
+
+@ FAD
+1 It is a coenzyme of redox reactions ~W:Flavin_adenine_dinucleotide
+2 It accepts two electrons and two protons ~W:Flavin_adenine_dinucleotide
+2 Acyl-CoA dehydrogenases use it in beta-oxidation ~W:Flavin_adenine_dinucleotide
+2 Monoamine oxidase uses it ~W:Flavin_adenine_dinucleotide
+2 Glutathione reductase requires it as well ~W:Riboflavin W:Glutathione_reductase
+4 It is covalently bound to succinate dehydrogenase ~W:Flavin_adenine_dinucleotide
+5 It is made from riboflavin ~W:Riboflavin
+! NAD, NADPH, Coenzyme A, Biotin, Thiamine pyrophosphate
+> It comes from vitamin B2 and passes its electrons on at complex II. NAD comes from niacin and starts at complex I. ~W:Flavin_adenine_dinucleotide W:Riboflavin
+
+@ GLUT1
+1 It is a protein of the cell membrane ~W:GLUT1
+2 It also takes up vitamin C ~W:GLUT1
+2 HTLV-1 uses it as a receptor ~W:GLUT1
+2 It gives cells the low basal supply of sugar that they need for respiration ~W:GLUT1
+2 Its gene lies on chromosome 1 ~W:GLUT1
+3 Its deficiency causes seizures in the first months of life ~W:GLUT1_deficiency
+4 A ketogenic diet is recommended when it is deficient ~W:GLUT1_deficiency
+4 It is highly expressed in red blood cells ~W:GLUT1
+5 It carries sugar across the blood-brain barrier ~W:GLUT1 W:GLUT1_deficiency
+! GLUT2, GLUT4, GLUT5, SGLT1, SGLT2
+> Red cells and the brain depend on this carrier. If it fails, ketones can feed the brain in place of glucose. ~W:GLUT1 W:GLUT1_deficiency W:Ketone_bodies
+
+@ Ketone bodies
+1 They are water-soluble molecules that serve as fuel ~W:Ketone_bodies
+2 They are made from fatty acids ~W:Ketone_bodies
+2 Fasting, low-carbohydrate diets and alcoholism raise them ~W:Ketone_bodies
+2 Heart and muscle can use them ~W:Ketone_bodies
+2 Red blood cells cannot use them, because they have no mitochondria ~W:Ketone_bodies
+3 The liver makes them but cannot use them as fuel ~W:Ketone_bodies
+4 Their smell can be noticed on the breath ~W:Ketone_bodies
+4 In untreated type 1 diabetes they rise and make the blood acidic ~W:Ketone_bodies O:anatomy-and-physiology-2e/26-5-disorders-of-acid-base-balance
+5 Acetoacetate and beta-hydroxybutyrate are two of them ~W:Ketone_bodies
+! Free fatty acids, Triglycerides, Chylomicrons, Lactate, Bile acids
+> The liver makes them from fat when sugar and insulin are low. Brain, heart and muscle burn them; the liver and red cells cannot. ~W:Ketone_bodies
+
+@ Glycosaminoglycan
+1 It is a long, unbranched sugar chain ~W:Glycosaminoglycan N:C28153
+2 It has a strong negative charge ~W:Glycosaminoglycan
+2 It gives lubrication or cushioning in cartilage and mucous membranes ~W:Glycosaminoglycan
+3 It is built of repeating disaccharide units ~W:Glycosaminoglycan M:D006025
+4 It is joined to a core protein to form a proteoglycan ~W:Proteoglycan
+4 It builds up in lysosomes in Hurler syndrome and Hunter syndrome ~W:Hurler_syndrome W:Hunter_syndrome
+5 Heparin, keratan sulfate and hyaluronic acid are of this type ~W:Glycosaminoglycan W:Hyaluronic_acid W:Heparin
+! Glycogen, Ganglioside, Glycoprotein, Collagen, Starch
+> Its negative charges draw in water, so it cushions joints. If lysosomes cannot break it down, Hurler or Hunter syndrome follows. ~W:Glycosaminoglycan W:Hurler_syndrome W:Hunter_syndrome
+
+@ Proteoglycan
+1 It is a molecule of the extracellular matrix ~W:Proteoglycan M:D011509
+2 It is a filler substance between cells ~W:Proteoglycan
+2 It binds water and cations ~W:Proteoglycan
+2 It is a heavily glycosylated protein ~W:Proteoglycan N:C17022
+3 Its sugar chains are attached to a serine residue ~W:Proteoglycan
+4 Aggrecan in cartilage is one ~W:Proteoglycan
+5 It is a core protein with chains of glycosaminoglycan ~W:Proteoglycan
+! Collagen, Elastin, Glycogen, Fibronectin, Laminin
+> A core protein with sugar chains like the bristles of a brush. They hold water, so cartilage resists high pressure. ~W:Proteoglycan
+
+@ Heparan sulfate
+1 It is a linear polysaccharide found in all animal tissues ~W:Heparan_sulfate
+2 It is attached to proteins at the cell surface or in basement membranes ~W:Heparan_sulfate
+2 It builds up in Hurler syndrome and Hunter syndrome ~W:Hurler_syndrome W:Hunter_syndrome
+2 Syndecans and perlecan carry it ~W:Heparan_sulfate
+3 It is linked to agrin in the glomerular basement membrane ~W:Glomerular_basement_membrane W:Heparan_sulfate
+4 Herpes simplex virus attaches to it on mucosal surfaces ~O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+5 Its high level in urine points to Sanfilippo syndrome ~W:Sanfilippo_syndrome
+! Keratan sulfate, Chondroitin sulfate, Dermatan sulfate, Hyaluronic acid, Glycogen
+> It is stored in Hurler and Hunter syndromes together with dermatan sulfate, but alone in Sanfilippo syndrome. ~W:Hurler_syndrome W:Hunter_syndrome W:Sanfilippo_syndrome
+
+@ Chondroitin sulfate
+1 It is a sugar chain of connective tissue ~W:Chondroitin_sulfate
+2 It is usually attached to a protein as part of a proteoglycan ~W:Chondroitin_sulfate W:Proteoglycan
+2 It is a glycosaminoglycan ~W:Chondroitin_sulfate
+3 It is a chain of N-acetylgalactosamine and glucuronic acid ~W:Chondroitin_sulfate
+4 Large trials found no benefit from it in osteoarthritis ~W:Chondroitin_sulfate
+4 It is sold together with glucosamine ~W:Chondroitin_sulfate
+5 It gives cartilage much of its resistance to compression ~W:Chondroitin_sulfate
+! Heparan sulfate, Keratan sulfate, Hyaluronic acid, Collagen, Elastin
+> It lets cartilage resist compression. As a supplement with glucosamine it has not helped osteoarthritis in large trials. ~W:Chondroitin_sulfate
+
+@ Keratan sulfate
+1 It is a sugar chain of connective tissue ~W:Keratan_sulfate
+2 It is a large and highly hydrated molecule ~W:Keratan_sulfate
+2 It is a glycosaminoglycan ~W:Keratan_sulfate
+2 It is found in cartilage and bone ~W:Keratan_sulfate
+3 It can act as a cushion in joints and absorb mechanical shock ~W:Keratan_sulfate
+4 It is found especially in the cornea ~W:Keratan_sulfate
+5 It is the one that builds up in Morquio syndrome ~W:Morquio_syndrome
+! Heparan sulfate, Dermatan sulfate, Heparin, Collagen, Glycogen
+> Think of the cornea and of cartilage. In Morquio syndrome it cannot be broken down and builds up. ~W:Keratan_sulfate W:Morquio_syndrome
+
+@ Phospholipid
+1 It is a fat-like molecule found in every cell ~W:Phospholipid
+2 It has two fatty acid tails ~W:Phospholipid
+2 It is amphiphilic ~W:Phospholipid
+3 Its hydrophilic head holds a phosphate group ~W:Phospholipid
+3 Arachidonic acid is released from it for eicosanoids ~W:Phospholipase_A2
+4 Lecithin was the first one to be identified ~W:Phospholipid
+4 With proteins it makes up the surfactant of the lung ~W:Pulmonary_surfactant
+5 It forms the bilayer of cell membranes ~W:Phospholipid
+! Triglyceride, Cholesterol, Glycogen, Ganglioside, Free fatty acid
+> A head that likes water and two tails that avoid it: such molecules line up into a bilayer by themselves. ~W:Phospholipid
+
+@ Cardiolipin
+1 It is a lipid of biological membranes ~W:Cardiolipin
+2 Most bacteria have it in their membranes ~W:Cardiolipin
+2 It was first isolated from beef heart ~W:Cardiolipin
+3 It is abnormal in Barth syndrome ~W:Barth_syndrome
+4 Antibodies to it occur in antiphospholipid syndrome ~W:Antiphospholipid_syndrome
+4 It makes up about 20% of the lipids of the inner mitochondrial membrane ~W:Cardiolipin
+5 It is the antigen in the VDRL test for syphilis ~O:microbiology/20-2-detecting-antigen-antibody-complexes W:Venereal_Disease_Research_Laboratory_test
+! Triglyceride, Sphingomyelin, Cholesterol, Lecithin, Ceramide
+> Damaged cells release it in syphilis, so VDRL and RPR turn positive. In lupus, antibodies to it make these tests falsely positive. ~W:Rapid_plasma_reagin W:Venereal_Disease_Research_Laboratory_test W:Antiphospholipid_syndrome
+
+@ Nuclear envelope
+1 It is a boundary inside eukaryotic cells ~W:Nuclear_envelope
+2 It consists of two lipid bilayers ~W:Nuclear_envelope O:anatomy-and-physiology-2e/3-3-the-nucleus-and-dna-replication
+2 Its outer layer is continuous with the endoplasmic reticulum ~W:Nuclear_envelope
+3 Proteins, RNA and solutes pass through its pores ~O:anatomy-and-physiology-2e/3-3-the-nucleus-and-dna-replication
+4 It breaks down in the early stages of mitosis ~W:Nuclear_envelope O:anatomy-and-physiology-2e/3-5-cell-growth-and-division
+4 Lamins support it from within ~W:Nuclear_envelope
+5 It encloses the genetic material ~W:Nuclear_envelope
+! Sarcoplasmic reticulum, Phospholipid bilayer, Inner mitochondrial membrane, Lysosome, Peroxisome
+> Two bilayers with pores, held up by lamins. Mutations of lamin A deform it in progeria. ~W:Nuclear_envelope W:Progeria
+
+@ Microfilament
+1 It is a protein fiber inside cells ~W:Microfilament O:biology-2e/4-5-the-cytoskeleton
+2 It helps cells to move ~W:Microfilament O:biology-2e/4-5-the-cytoskeleton
+2 It pushes out lamellipodia ~W:Microfilament
+3 It forms the cleavage furrow in cytokinesis ~O:anatomy-and-physiology-2e/3-5-cell-growth-and-division
+3 It drives Listeria and Shigella through the cell ~W:Microfilament
+4 Myosin pulls on it when a muscle contracts ~W:Microfilament O:anatomy-and-physiology-2e/3-2-the-cytoplasm-and-cellular-organelles
+5 It is the thinnest fiber of the cytoskeleton, about 7 nm in diameter ~W:Microfilament
+! Microtubule, Intermediate filament, Mitotic spindle, Centriole, Cilium
+> Thinnest fiber: actin, about 7 nm. It pinches a dividing cell in two and slides past myosin in muscle. ~W:Microfilament O:anatomy-and-physiology-2e/3-5-cell-growth-and-division
+
+@ Second messenger
+1 It is an intracellular signaling molecule ~W:Second_messenger_system
+2 It appears after a hormone binds a receptor on the cell surface ~W:Second_messenger_system
+2 It amplifies the strength of a signal ~W:Second_messenger_system
+2 Earl Sutherland won a Nobel Prize for its discovery ~W:Second_messenger_system
+2 Some of its kind are hydrophobic, some are hydrophilic, and some are gases ~W:Second_messenger_system
+4 Hormones that cannot cross the plasma membrane depend on it ~O:anatomy-and-physiology-2e/17-2-hormones W:Second_messenger_system
+5 Cyclic AMP, diacylglycerol and calcium are examples ~W:Second_messenger_system
+! G protein, Neurotransmitter, Transcription factor, Tyrosine kinase, Steroid hormone
+> A water-soluble hormone stays outside. Cyclic AMP, inositol trisphosphate or calcium carries its signal on inside the cell. ~W:Second_messenger_system O:anatomy-and-physiology-2e/17-2-hormones
+
+@ Ligand-gated ion channel
+1 It is a transmembrane protein ~W:Ligand-gated_ion_channel
+2 It turns a chemical signal into an electrical one ~W:Ligand-gated_ion_channel
+2 It sits at synapses ~W:Ligand-gated_ion_channel
+2 Ethanol and anesthetic agents are likely to act on it ~W:Ligand-gated_ion_channel
+3 It is usually pentameric, with five subunits ~W:Ligand-gated_ion_channel
+4 It answers directly and very quickly, without a G protein ~W:Ligand-gated_ion_channel W:Metabotropic_receptor
+4 GABA, glycine and glutamate can open one ~W:Ligand-gated_ion_channel
+5 The nicotinic acetylcholine receptor is its prototype ~W:Ligand-gated_ion_channel
+! G protein-coupled receptor, Voltage-gated ion channel, Receptor tyrosine kinase, Nuclear receptor, Sodium-potassium pump
+> The receptor itself is the pore, so it acts at once. Muscarinic receptors need a G protein and are slower. ~W:Ligand-gated_ion_channel W:Metabotropic_receptor

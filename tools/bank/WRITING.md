@@ -80,6 +80,8 @@ like a ward note that opens up step by step: age, sex and complaint first, the m
     + Biopsy of a node shows tight granulomas without necrosis.
 Two cases of one topic show different patients and different clues. For concepts that no patient has, write a study or a scene.
 
+Prompts, boards, sequences and places can belong to more than one unit: name them all in the unit field, the main one first (`cardio.infect gi.tumor`).
+
 ### rounds: `content/rounds/<system>.txt`, "name one" prompts with every acceptable answer
     @ascites_causes | path | gi.pancreas | H | Name a cause of ascites
     1: Cirrhosis {liver cirrhosis} | Heart failure {chf}
@@ -91,7 +93,7 @@ The digit is how many students would say it: 1 the answer everyone gives, 5 the 
 in three or more tiers, at least one in tier 1. **Completeness matters most**: list every answer a knowledgeable player could fairly
 give, because a right answer that is missing gets marked wrong. Aliases are lower case. Each answer must be named in a cited entry.
 Where the entry words it differently, quote its words behind a `=`: `No pacifier {=pacifier}`. They prove the answer to the checker and are never accepted
-as one. A bare word that could mean the opposite ("calcium" for "Low calcium intake") is no alias.
+as one. Put them last and leave out their commas: what follows a comma is read as the next alias. A bare word that could mean the opposite ("calcium" for "Low calcium intake") is no alias.
 Pick prompts with 10 to 40 fair answers. Avoid vague ones ("a symptom of flu"). When a fair answer that you know is not in your entries,
 look for one that says it (grep) before you leave it out; if several fair answers cannot be sourced, choose another prompt.
 
@@ -103,6 +105,10 @@ look for one that says it (grep) before you leave it out; if several fair answer
     ~ codes that name every tile
 Tiles at most 30 letters, better 22. No colon inside a group name. Plan red herrings: tiles that look as if they belong to another group, yet exactly one division
 into four groups works. Test every tile against all four groups before you keep it. All four groups come from the unit's field.
+
+A unit short of boards can also be filled from its Grand Rounds prompts: `python3 tools/bank/mix.py 16` puts four prompts and four answers of
+each together and writes `content/tetrads/<system>.mix.txt`. It leaves out what the bank knows to fit two groups, but only a reader notices the
+rest, so read every new board. `tools/bank/names.txt` holds short names for prompts that are too long to head a group.
 
 ### cascade: `content/cascade/<system>.txt`, steps to put in order
     @c_glycolysis | biochem | multi.biochem | H | Glucose to pyruvate

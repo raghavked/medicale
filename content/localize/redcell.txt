@@ -1,0 +1,262 @@
+%map redcell | Life of a red cell | Stage | What it is | Red cells are | Best caught by
+%levels Marrow stem cell | Earliest red cell precursors | Maturing erythroblasts | Reticulocyte | Healthy red cell in the blood | Damaged red cell in the blood | Spleen, or its absence | Liver and gut | Salvage of hemoglobin and iron
+%site aplastic | Aplastic anemia {aplasia, marrow aplasia, bone marrow aplasia, hypoplastic anemia} | 1 | Disease | Too few made | Marrow or tissue sample
+%site pv | Polycythemia vera {pv, primary polycythemia, polycythemia rubra vera} | 1 | Disease | More made | Blood test
+%site epo | Erythropoietin {epo, epoetin alfa, erythropoietin signal} | 2 | Normal part | More made | Blood test
+%site parvo | Parvovirus B19 {parvovirus, b19 virus, parvovirus b19 infection, parvo b19, erythrovirus b19} | 2 | Infection | Too few made | Blood test
+%site megalo | Megaloblast {megaloblasts, megaloblastic change, megaloblastic erythroblast} | 3 | Abnormal cell | Too few made | Marrow or tissue sample
+%site ring | Ring sideroblast {ringed sideroblast, ring sideroblasts, ringed sideroblasts} | 3 | Abnormal cell | Too few made | Marrow or tissue sample
+%site eject | Nucleus ejection {enucleation, nuclear extrusion, extrusion of the nucleus, loss of the nucleus, expulsion of the nucleus, nuclear expulsion} | 3 | Normal part | Unchanged in number | Marrow or tissue sample
+%site retic | Reticulocyte count {reticulocyte, reticulocytes, reticulocytosis, retic count} | 4 | Normal part | More made | Blood smear
+%site vivax | Plasmodium vivax {p. vivax, p vivax, vivax malaria, vivax} | 4 | Infection | Lost early | Blood smear
+%site rhd | RhD antigen {rhd, rh antigen, d antigen, rh factor, rhesus d, rhesus factor, rh d antigen} | 5 | Normal part | Unchanged in number | Blood test
+%site a1c | Hemoglobin A1c {hba1c, a1c, glycated hemoglobin, glycosylated hemoglobin, hb a1c} | 5 | Normal part | Unchanged in number | Blood test
+%site bpg | 2,3-BPG {2,3-dpg, bpg, dpg, 2,3-bisphosphoglycerate, 2,3-diphosphoglycerate, bisphosphoglycerate, 2,3 bpg, 2,3 dpg} | 5 | Normal part | Unchanged in number | Blood test
+%site babesia | Babesia {babesiosis, babesia microti, b. microti} | 6 | Infection | Lost early | Blood smear
+%site falc | Plasmodium falciparum {p. falciparum, p falciparum, falciparum malaria, falciparum} | 6 | Infection | Lost early | Blood smear
+%site schisto | Schistocyte {schistocytes, helmet cell, helmet cells, schizocyte, fragmented red cell, red cell fragments} | 6 | Abnormal cell | Lost early | Blood smear
+%site heinz | Heinz bodies {heinz body, heinz-ehrlich bodies} | 6 | Abnormal cell | Lost early | Blood smear
+%site ahtr | Acute hemolytic transfusion reaction {ahtr, abo incompatibility, immediate hemolytic transfusion reaction, abo mismatch, hemolytic transfusion reaction} | 6 | Disease | Lost early | Blood test
+%site waiha | Warm autoimmune hemolytic anemia {warm antibody autoimmune hemolytic anemia, waiha, aiha, warm aiha, autoimmune hemolytic anemia} | 7 | Disease | Lost early | Blood test
+%site hs | Hereditary spherocytosis {spherocytosis, congenital spherocytosis} | 7 | Disease | Lost early | Blood smear
+%site jolly | Howell-Jolly bodies {howell-jolly body, howell jolly body, howell jolly bodies} | 7 | Abnormal cell | Unchanged in number | Blood smear
+%site opsi | Post-splenectomy sepsis {overwhelming post-splenectomy infection, opsi, asplenic sepsis, postsplenectomy sepsis, overwhelming postsplenectomy infection} | 7 | Infection | Unchanged in number | Blood test
+%site rupture | Splenic rupture {ruptured spleen, spleen rupture, splenic laceration, splenic injury, rupture of the spleen} | 7 | Disease | Lost early | Scan
+%site hypno | Hypnozoite {hypnozoites, dormant liver stage} | 8 | Infection | Unchanged in number | Marrow or tissue sample
+%site hepc | Hepcidin {hamp} | 8 | Normal part | Too few made | Blood test
+%site hapto | Haptoglobin {hp} | 9 | Normal part | Unchanged in number | Blood test
+%site iron | Transfusional iron overload {transfusional hemosiderosis, transfusion hemosiderosis, iron overload, secondary hemochromatosis, hemosiderosis} | 9 | Disease | Unchanged in number | Blood test
+
+@y_redcell_aplastic | path | heme.count | H | aplastic
+A 29-year-old man is pale and tired, and has a chest infection.
+Tiny red spots cover his shins, and his gums bleed.
+Red cells, white cells and platelets are all low.
+For years he has worked with benzene.
+A core of his hip bone shows almost no blood-forming cells, just fat.
+> T cells wipe out the stem cells, so all three blood lines fall and fat fills the marrow. Benzene and some drugs can be linked to it.
+~ W:Aplastic_anemia M:D000741
+
+@y_redcell_pv | path | heme.count | H | pv
+A 67-year-old woman has headaches and a painful, swollen big toe.
+She itches all over whenever she steps out of a hot bath.
+Her hands burn and turn red, and aspirin helps fast.
+Hematocrit is 61%, and platelets are high too.
+Her erythropoietin is very low, and her JAK2 gene carries the V617F mutation.
+> JAK2 V617F switches on the signal of the erythropoietin receptor without the hormone, so red cells rise while the hormone falls.
+~ W:Polycythemia_vera M:D011087 W:Primary_myelofibrosis
+
+@y_redcell_epo_ckd | physio path | heme.normal | H | epo
+A 58-year-old man on dialysis is short of breath on the stairs.
+His hemoglobin is 8 g/dL, and his cells are of normal size.
+He is not bleeding, and his iron is normal.
+His marrow is healthy, but it lacks an order to work.
+Cells around his kidney tubules no longer make the hormone that keeps young red cells from dying.
+> Fibroblasts beside the tubules of the renal cortex make erythropoietin. It blocks apoptosis in red cell precursors, so kidney failure causes anemia.
+~ W:Erythropoietin W:Chronic_kidney_disease
+
+@y_redcell_epo_rcc | path physio | heme.count | H | epo
+A 63-year-old man is seen for a ruddy face and high blood pressure.
+He has never smoked and lives at sea level.
+Hematocrit is 60%, but his white cells and platelets are normal.
+His urine contains blood, and there is a mass in his flank.
+The tumor pours out a hormone that drives his marrow. Name it.
+> Renal cell carcinoma can secrete erythropoietin. A high level points to secondary polycythemia, a low one to polycythemia vera.
+~ W:Renal_cell_carcinoma W:Polycythemia W:Erythropoietin W:Polycythemia_vera N:C27178
+
+@y_redcell_parvo_crisis | micro path | heme.infect | H | parvo
+A 7-year-old boy with sickle cell disease is suddenly pale and weak.
+His hemoglobin has dropped from 8 to 4 g/dL, and his spleen is not enlarged.
+Hardly any reticulocytes are left in his blood.
+Two weeks ago his sister had a fever and then bright red cheeks.
+The cause gets into the first red cell precursors by way of the P antigen and bursts them.
+> Parvovirus B19 kills early red cell precursors. If red cells live only briefly, as in sickle cell disease, the count crashes: aplastic crisis.
+~ W:Parvovirus_B19 W:Fifth_disease W:Transient_erythroblastopenia_of_childhood
+
+@y_redcell_parvo_fetus | micro path | heme.infect | H | parvo
+A teacher is 18 weeks pregnant.
+Ultrasound shows fluid under the skin and in the belly of her fetus.
+The fetus is severely anemic, yet the mother has no antibody against red cells.
+A rash that starts on the cheeks is going around her school.
+A tiny virus with one strand of DNA and no envelope has crossed the placenta.
+> Parvovirus B19 stops red cell production in the fetus. Severe anemia leads to heart failure and hydrops fetalis.
+~ W:Parvovirus_B19 W:Fifth_disease W:Hydrops_fetalis
+
+@y_redcell_megalo | histo path | heme.anemia | H | megalo
+A 54-year-old man with alcohol use disorder is tired and eats poorly.
+His red cells are too large, and his folate is low.
+Some neutrophils on his smear have six lobes.
+In his marrow, DNA is made too slowly while RNA and protein carry on.
+Name the huge erythroblast there, whose nucleus lags behind its cytoplasm.
+> Without folate or vitamin B12, DNA synthesis stalls and the cell grows without dividing. Most of these cells die inside the marrow.
+~ W:Megaloblastic_anemia W:Nucleated_red_blood_cell W:Folate
+
+@y_redcell_eject | histo physio | heme.normal | H | eject
+A scientist films a human blood cell as it ripens in a dish.
+Its cytoplasm is almost the color of a finished red cell.
+It still holds a small, dense, dark ball.
+The next event will turn it into a reticulocyte.
+The ball, with all of the cell's DNA, moves to the edge and leaves.
+> The orthochromatic erythroblast throws out its nucleus and becomes a reticulocyte. This makes room for hemoglobin.
+~ N:C13132 M:D012156 W:Red_blood_cell O:anatomy-and-physiology-2e/18-3-erythrocytes W:Reticulocyte
+
+@y_redcell_retic | histo path | heme.normal | H | retic
+A 40-year-old woman has a hemoglobin of 8 g/dL.
+Her doctor wants to know if her marrow is responding.
+The laboratory stains her blood with new methylene blue.
+It looks for cells without a nucleus that still hold a mesh of ribosomal RNA.
+These cells are about a day old in the blood, and only 1% of her red cells look like this.
+> Reticulocytes tell you how fast the marrow works. In anemia they should rise; a normal 1% means that the marrow is not keeping up.
+~ W:Reticulocyte M:D017701 O:anatomy-and-physiology-2e/18-3-erythrocytes M:D012156
+
+@y_redcell_vivax | micro | heme.infect | H | vivax
+A 31-year-old engineer comes home from India with fever and shaking chills.
+The fever returns every other day.
+On his smear the infected red cells are swollen and full of fine pink dots.
+Only the youngest red cells hold parasites.
+A colleague whose red cells lack the Duffy antigen was exposed as well but stayed healthy.
+> Plasmodium vivax needs the Duffy antigen and enters reticulocytes. Infected cells swell and show Schüffner dots.
+~ W:Plasmodium_vivax M:D016780
+
+@y_redcell_rhd | immuno path | heme.transfuse | H | rhd
+A woman's first child was healthy; her second is born pale and jaundiced.
+The direct Coombs test of the baby is positive.
+Mother and baby both have blood group O.
+IgG from the mother crossed the placenta and attacked the baby's red cells.
+An injection during and after her first pregnancy would have kept her from reacting to this protein, which she lacks.
+> An RhD-negative mother makes anti-D IgG after contact with RhD-positive fetal blood. Anti-D immune globulin prevents this.
+~ W:Rh_disease W:Hemolytic_disease_of_the_newborn W:Rho(D)_immune_globulin W:Rh_blood_group_system
+
+@y_redcell_a1c | biochem path | heme.normal | H | a1c
+A 52-year-old man with type 2 diabetes comes for a check.
+At home his glucose is above 250 mg/dL nearly every morning.
+Yet one blood test suggests that his sugar has been fine for three months.
+His red cells live only a few weeks because of a hemolytic anemia.
+The test measures how much glucose has stuck to his red pigment by itself, without an enzyme.
+> Hemoglobin A1c builds up over the life of a red cell, about 120 days. If red cells die young, the value is falsely low.
+~ W:Glycated_hemoglobin M:D006442 M:D004905
+
+@y_redcell_bpg | biochem physio | heme.transfuse | H | bpg
+A blood bank checks bags of packed red cells that are six weeks old.
+The cells load oxygen well but hold on to it too tightly.
+The staff soak them in a solution to bring back a small molecule that has run low.
+Red cells make it on a detour of glycolysis.
+It sits between the beta chains of hemoglobin without oxygen, but binds fetal hemoglobin poorly.
+> 2,3-BPG steadies deoxygenated hemoglobin and so helps to release oxygen. Stored red cells need it restored to give up oxygen well.
+~ W:2,3-Bisphosphoglyceric_acid W:Packed_red_blood_cells M:D019794 W:Blood_bank W:Autotransfusion
+
+@y_redcell_babesia | micro | heme.infect | H | babesia
+A 66-year-old man has had fever, chills and aching muscles for a week.
+He has not left the country, but he spent July on Nantucket Island.
+He is anemic, and there are ring forms inside his red cells.
+He is being treated for Lyme disease, which the same tick can carry.
+Some red cells hold four parasites joined in the shape of a cross.
+> Ixodes ticks carry both Lyme disease and Babesia. The Maltese cross inside red cells sets Babesia apart from malaria.
+~ W:Babesiosis O:microbiology/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems W:Babesia
+
+@y_redcell_falc | micro path | heme.infect | H | falc
+A 24-year-old volunteer returns from West Africa with fever and headache.
+Two days later she is confused, then has a seizure and falls into a coma.
+Many red cells on her smear hold fine rings, but no mature forms are seen.
+Some parasites in her blood have the shape of a crescent.
+Infected cells grow knobs, stick to vessel walls and block small vessels in her brain.
+> Plasmodium falciparum makes red cells sticky. They cling to small vessels, which leads to cerebral malaria and hides mature forms from the smear.
+~ W:Plasmodium_falciparum M:D016778 W:Malaria
+
+@y_redcell_schisto | path histo | heme.count | H | schisto
+A 38-year-old woman is confused and has a fever.
+She has purple spots on her legs, and her platelets are 11,000/uL.
+She is anemic, but the direct Coombs test is negative.
+Her ADAMTS13 enzyme hardly works, so tiny clots litter her small vessels.
+Name the jagged, pointed piece on her smear that is left when a red cell is torn on such a clot.
+> In TTP, HUS and DIC, and on artificial heart valves, red cells are cut into fragments called schistocytes.
+~ W:Schistocyte W:Thrombotic_thrombocytopenic_purpura W:Autoimmune_hemolytic_anemia W:Thrombotic_microangiopathy
+
+@y_redcell_heinz | path biochem | heme.anemia | H | heinz
+A 5-year-old boy has dark urine and yellow eyes since yesterday.
+His mother's brother once had the same after a meal.
+The boy had eaten fava beans at a family party.
+His red cells make too little NADPH, so they cannot renew glutathione.
+Name the round clumps of damaged hemoglobin in his red cells that show only with a supravital stain.
+> Without G6PD, oxidants denature hemoglobin into Heinz bodies. Macrophages of the spleen pluck them out and leave bite cells.
+~ W:Heinz_body W:Glucose-6-phosphate_dehydrogenase_deficiency
+
+@y_redcell_ahtr | immuno path | heme.transfuse | H | ahtr
+A 45-year-old man lies in a two-bed room after surgery.
+Minutes after an infusion starts, he shivers and feels pain in his chest and flank.
+His temperature jumps, his blood pressure falls, and his urine turns red.
+His antibodies are destroying donor red blood cells, and small clots form all over his body.
+The bag at his bedside is labeled A, and his own blood group is O.
+> Ready-made anti-A and anti-B destroy mismatched donor cells and set off complement and clotting. The usual cause is a mix-up of patients.
+~ W:Acute_hemolytic_transfusion_reaction W:ABO_blood_group_system W:Hemoglobinuria
+
+@y_redcell_waiha | immuno path | heme.anemia | H | waiha
+A 33-year-old woman with lupus has been tired and yellowish for a week.
+Her spleen is enlarged.
+Her smear shows small round red cells without a pale center.
+No one in her family has had this, and she never received blood.
+The direct Coombs test finds IgG on her red cells, which binds best at 37 °C.
+> IgG marks red cells; splenic macrophages grip its Fc part and nibble the membrane away. What is left rounds up into spherocytes.
+~ W:Warm_antibody_autoimmune_hemolytic_anemia W:Autoimmune_hemolytic_anemia W:Coombs_test
+
+@y_redcell_jolly | histo path | heme.transfuse | H | jolly
+A 27-year-old man has a routine blood count for a new job.
+He feels well, and his hemoglobin is normal.
+He had an operation as a child for an inherited anemia.
+A few of his red cells hold one small, round purple dot.
+The dot is DNA left over from the marrow, and an organ that he lacks would have removed it.
+> The spleen plucks leftover bits of nucleus out of red cells. When it is gone or no longer works, Howell-Jolly bodies stay on the smear.
+~ W:Howell–Jolly_body W:Asplenia W:Hereditary_spherocytosis
+
+@y_redcell_opsi | micro immuno | heme.infect | H | opsi
+A 6-year-old girl with sickle cell disease has a cough and a mild fever in the morning.
+Her family has just moved, and her vaccines are not up to date.
+By the evening she is limp, cold and in shock.
+Gram-positive diplococci with a capsule grow from her blood.
+Nothing under her left ribs is left to clear bacteria that are coated with antibody.
+> Without a working spleen, encapsulated bacteria, above all Streptococcus pneumoniae, can kill within hours. Vaccines guard against them.
+~ W:Overwhelming_post-splenectomy_infection W:Asplenia W:Autosplenectomy W:Splenectomy
+
+@y_redcell_rupture | path anat | heme.transfuse | H | rupture
+A 22-year-old cyclist is hit by a car on his left side.
+In the ambulance he is pale, and his pulse is 128.
+His belly is tender below the ribs on the left.
+His left shoulder hurts as well, though it was not injured.
+Ultrasound shows blood around a torn organ that normally filters old red cells.
+> Blood under the diaphragm causes pain in the left shoulder: Kehr sign. A spleen swollen by mononucleosis can tear after a light blow.
+~ W:Splenic_injury W:Spleen_pain O:anatomy-and-physiology-2e/15-2-autonomic-reflexes-and-homeostasis W:Infectious_mononucleosis M:D013161 W:Spleen
+
+@y_redcell_hypno | micro pharm | heme.infect | H | hypno
+A 28-year-old woman had malaria after a trip to Southeast Asia.
+A blood drug cleared every parasite from her smear, and she felt well.
+She has not traveled since, but four months later the fever is back.
+Her infection was caused by Plasmodium vivax, and she had skipped the primaquine.
+Name the resting stage that lay hidden in her liver cells.
+> Plasmodium vivax and ovale leave hypnozoites in the liver. Primaquine kills them, but it can burst red cells in G6PD deficiency.
+~ W:Primaquine W:Plasmodium_vivax W:Malaria W:Recrudescence
+
+@y_redcell_hepc | physio path | heme.normal | H | hepc
+A 48-year-old woman has had active rheumatoid arthritis for ten years.
+She is mildly anemic, and her serum iron is low.
+Yet her macrophages are full of iron that they do not release.
+Interleukin-6 from her joints has told her liver to make more of a small protein.
+It binds ferroportin, the iron exporter, which is then broken down.
+> Inflammation raises hepcidin. Iron stays locked in macrophages and gut cells, so red cell precursors starve: anemia of chronic disease.
+~ W:Hepcidin W:Rheumatoid_arthritis W:Ferroportin W:Iron_deficiency
+
+@y_redcell_hapto | biochem path | heme.normal | H | hapto
+A 60-year-old man with a leaking artificial heart valve is tired.
+Red cells break open as the blood jets past the valve.
+His plasma contains free hemoglobin, and so does his urine.
+A protein from his liver usually catches free hemoglobin before the kidneys lose it.
+Macrophages have cleared so many of these pairs that the protein can no longer be measured.
+> Haptoglobin binds free hemoglobin, and macrophages take up the pair through CD163. A very low level points to hemolysis.
+~ W:Haptoglobin W:Schistocyte W:Hemoglobinuria W:Hemopexin
+
+@y_redcell_iron | path | heme.transfuse | H | iron
+A 19-year-old man has beta-thalassemia major and has needed treatment since infancy.
+He is small for his age and has just developed diabetes.
+His heartbeat is irregular, and his liver is scarred.
+His ferritin is extremely high.
+Every bag of red cells he received left behind a metal that his body cannot get rid of.
+> Macrophages break down donor red cells and are flooded with iron, which harms the liver, heart and endocrine glands. Chelators such as deferoxamine bind it.
+~ W:Transfusion_hemosiderosis W:Beta_thalassemia W:Iron_overload W:Thalassemia

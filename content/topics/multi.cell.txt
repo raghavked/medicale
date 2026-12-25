@@ -152,3 +152,47 @@ Molecular cloning {dna cloning, recombinant dna technology, gene cloning} | idea
 Knockout mouse {gene knockout, knockout} | idea | gen biochem | L | - | -
 Cre-lox recombination {cre-lox, cre/lox} | idea | gen biochem | L | - | -
 Electron microscopy {electron microscope, transmission electron microscopy, em} | sign | histo path | L | renal.glom | -
+Histone methylation {methylation of histones} | idea | gen biochem | L | multi.genetics | W:Histone_methylation N:C186599
+Origin of replication {replication origin, ori site} | body | gen biochem | L | multi.bacteria | W:Origin_of_replication N:C13335 O:microbiology/11-2-dna-replication O:biology-2e/14-5-dna-replication-in-eukaryotes
+Transition mutation {transition} | idea | gen biochem | L | multi.genetics | W:Transition_(genetics) W:Transversion O:biology-2e/14-6-dna-repair
+Transversion mutation {transversion} | idea | gen biochem | L | multi.genetics | W:Transversion W:Transition_(genetics) O:biology-2e/14-6-dna-repair
+Silencer {gene silencer, silencer element} | body | biochem gen | L | - | W:Silencer_(genetics)
+TATA box {hogness box} | body | biochem gen | H | - | W:TATA_box N:C13293 M:D016385 O:biology-2e/16-4-eukaryotic-transcription-gene-regulation
+Transcription {gene transcription} | idea | biochem gen | H | - | W:Transcription_(biology) O:biology-2e/15-3-eukaryotic-transcription N:C17208
+Translation {protein translation, protein synthesis} | idea | biochem gen | H | - | W:Translation_(biology) O:biology-2e/15-5-ribosomes-and-protein-synthesis O:microbiology/11-4-protein-synthesis-translation
+Posttranslational modification {post-translational modification, ptm} | idea | biochem | H | - | W:Post-translational_modification N:C17019
+Kozak sequence {kozak consensus sequence} | body | biochem gen | L | - | W:Kozak_consensus_sequence O:biology-2e/15-5-ribosomes-and-protein-synthesis
+Release factor {release factors, translation release factor} | mol | biochem | L | - | W:Release_factor O:microbiology/11-4-protein-synthesis-translation O:biology-2e/15-5-ribosomes-and-protein-synthesis
+Exocytosis | idea | biochem physio | L | neuro.normal | W:Exocytosis M:D005089 O:biology-2e/5-4-bulk-transport
+Tubulin {alpha-tubulin, beta-tubulin} | mol | biochem pharm | L | multi.chemo | W:Tubulin M:D014404 W:Microtubule
+Protein kinase A {pka, camp-dependent protein kinase} | mol | biochem physio | H | multi.pharm endo.normal | W:Protein_kinase_A M:D017868 W:Cyclic_adenosine_monophosphate
+Phospholipid {phospholipids} | mol | biochem | H | multi.biochem | W:Phospholipid M:D010743 N:C70561 O:anatomy-and-physiology-2e/3-1-the-cell-membrane
+Cardiolipin | mol | biochem immuno | L | multi.bacteria multi.immune | W:Cardiolipin M:D002308 N:C198263 O:microbiology/20-2-detecting-antigen-antibody-complexes
+Nuclear envelope {nuclear membrane} | body | biochem histo | L | - | W:Nuclear_envelope M:D009685 O:anatomy-and-physiology-2e/3-3-the-nucleus-and-dna-replication
+Microfilament {microfilaments, actin filament} | body | biochem histo | L | - | W:Microfilament M:D008841 O:biology-2e/4-5-the-cytoskeleton O:anatomy-and-physiology-2e/3-2-the-cytoplasm-and-cellular-organelles
+Second messenger {second messengers} | idea | biochem physio | H | multi.pharm endo.normal | W:Second_messenger_system M:D015290 O:biology-2e/9-2-propagation-of-the-signal
+Messenger RNA {mrna} | mol | biochem | H | multi.genetics | W:Messenger_RNA
+Ribosomal RNA {rrna} | mol | biochem | H | - | W:Ribosomal_RNA
+Codon {codons} | mol | biochem gen | H | multi.genetics | W:Genetic_code M:D003062
+Anticodon | mol | biochem | L | - | W:Transfer_RNA M:D000926
+Ribozyme {ribozymes, catalytic rna} | mol | biochem | L | - | W:Ribozyme
+Signal peptide {signal sequence} | mol | biochem | L | - | W:Signal_peptide
+Chromatin | body | biochem histo gen | H | multi.genetics | W:Chromatin M:D002843
+Cell nucleus {nucleus} | body | histo biochem | H | - | W:Cell_nucleus
+Nuclear pore {nuclear pore complex} | body | histo biochem | L | - | W:Nuclear_pore_complex M:D022022
+Kinetochore {kinetochores} | body | histo gen | L | - | W:Kinetochore M:D018386
+Centriole {centrioles} | body | histo | L | - | W:Centriole
+Cytoskeleton | body | histo biochem | H | - | W:Cytoskeleton O:anatomy-and-physiology-2e/3-2-the-cytoplasm-and-cellular-organelles
+Endosome {endosomes} | body | histo biochem | L | - | W:Endosome
+Prophase | idea | gen biochem | L | - | W:Prophase
+Telophase | idea | gen biochem | L | - | W:Telophase
+Interphase | idea | gen biochem | L | - | W:Interphase
+G1 phase {gap 1 phase, g1} | idea | biochem path | H | multi.chemo | W:G1_phase M:D016193
+G2 phase {gap 2 phase, g2} | idea | biochem path | H | multi.chemo | W:G2_phase M:D016195
+Cytokinesis | idea | histo biochem | L | - | W:Cytokinesis
+Cadherin {cadherins} | mol | histo path | H | multi.cancer dev.embryo | W:Cadherin
+Claudin {claudins} | mol | histo physio | L | gi.normal | W:Claudin W:Tight_junction
+Protein kinase G {pkg, cgmp-dependent protein kinase} | mol | biochem physio | L | cardio.vessel | W:CGMP-dependent_protein_kinase
+Cyclin D | mol | biochem gen | H | multi.cancer heme.tumor | W:Cyclin_D
+Cyclin B | mol | biochem | L | - | W:Cyclin_B
+CDK1 | mol | biochem | L | - | W:Cyclin-dependent_kinase_1 W:Cyclin_B

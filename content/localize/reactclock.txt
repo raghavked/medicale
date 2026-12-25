@@ -1,0 +1,289 @@
+%map reactclock | How soon after contact? | Time | What attacks | It follows | It shows in
+%levels Within minutes | Hours, same day | 1 to 3 days | 4 days to 2 weeks | Weeks to months | Years
+%site anaph | Anaphylaxis {anaphylactic shock, anaphylactic reaction} | 1 | IgE | Allergen | Several sites or whole body
+%site prick | Skin prick test {prick test, wheal and flare, skin prick wheal, skin allergy test, scratch test} | 1 | IgE | Skin test | Skin
+%site hyper | Hyperacute rejection {hyperacute graft rejection, hyperacute allograft rejection} | 1 | Antibody on cells | Transplant | One organ
+%site late | Late-phase reaction {late phase reaction, late phase, late-phase allergic reaction} | 2 | IgE | Allergen | Several sites or whole body
+%site alphagal | Alpha-gal syndrome {alpha-gal allergy, alpha gal, red meat allergy, mammalian meat allergy, delayed anaphylaxis to red meat} | 2 | IgE | Allergen | Several sites or whole body
+%site arthus | Arthus reaction {arthus phenomenon, arthus} | 2 | Immune complexes | Drug or vaccine | Skin
+%site ahtr | Acute hemolytic transfusion reaction {ahtr, acute hemolytic reaction, abo incompatibility reaction, immediate hemolytic transfusion reaction} | 2 | Antibody on cells | Transfusion | Blood
+%site febrile | Febrile nonhemolytic transfusion reaction {febrile non-hemolytic transfusion reaction, febrile transfusion reaction, fnhtr, febrile reaction} | 2 | No immune attack | Transfusion | Several sites or whole body
+%site trali | Transfusion-related acute lung injury {trali} | 2 | Antibody on cells | Transfusion | Lungs
+%site taco | Transfusion-associated circulatory overload {taco, circulatory overload, volume overload, transfusion overload} | 2 | No immune attack | Transfusion | Lungs
+%site tst | Tuberculin skin test {mantoux test, mantoux, tst, ppd, ppd test, tuberculin reaction, tuberculin test} | 3 | T cells | Skin test | Skin
+%site contact | Allergic contact dermatitis {contact dermatitis, poison ivy rash, nickel allergy, contact allergy} | 3 | T cells | Allergen | Skin
+%site igan | IgA nephropathy hematuria {iga nephropathy, berger disease, synpharyngitic hematuria, blood in urine of iga nephropathy} | 3 | Immune complexes | Infection | One organ
+%site serum | Serum sickness {serum sickness reaction} | 4 | Immune complexes | Drug or vaccine | Several sites or whole body
+%site dhtr | Delayed hemolytic transfusion reaction {dhtr, delayed hemolysis, delayed hemolytic reaction} | 4 | Antibody on cells | Transfusion | Blood
+%site ptp | Post-transfusion purpura {ptp, posttransfusion purpura} | 4 | Antibody on cells | Transfusion | Blood
+%site acute | Acute cellular rejection {acute rejection, acute graft rejection, acute t cell rejection, acute allograft rejection} | 5 | T cells | Transplant | One organ
+%site gvhd | Acute graft-versus-host disease {graft-versus-host disease, gvhd, acute gvhd, graft versus host disease} | 5 | T cells | Transplant | Several sites or whole body
+%site dress | DRESS syndrome {dress, drug reaction with eosinophilia and systemic symptoms, drug rash with eosinophilia and systemic symptoms, drug-induced hypersensitivity syndrome} | 5 | T cells | Drug or vaccine | Several sites or whole body
+%site hscar | Hypertrophic scar {hypertrophic scars, hypertrophic scarring} | 5 | No immune attack | Injury or surgery | Skin
+%site rf | Rheumatic fever {acute rheumatic fever, arf} | 5 | Antibody on cells | Infection | Several sites or whole body
+%site chronic | Chronic rejection {chronic graft rejection, chronic allograft rejection} | 6 | Antibody and T cells | Transplant | One organ
+%site opsi | Overwhelming postsplenectomy infection {opsi, overwhelming post-splenectomy infection, postsplenectomy sepsis, post-splenectomy sepsis} | 6 | No immune attack | Injury or surgery | Several sites or whole body
+%site marjolin | Marjolin ulcer {marjolin's ulcer, marjolins ulcer, burn scar carcinoma} | 6 | No immune attack | Injury or surgery | Skin
+%site hcq | Hydroxychloroquine retinopathy {hydroxychloroquine toxicity, bull's eye maculopathy, chloroquine retinopathy, hydroxychloroquine maculopathy} | 6 | No immune attack | Drug or vaccine | One organ
+%site pml | PML on natalizumab {pml, progressive multifocal leukoencephalopathy, natalizumab pml} | 6 | No immune attack | Drug or vaccine | One organ
+
+@y_reactclock_anaph | immuno path | imm.react | H | anaph
+A 34-year-old gardener with no illness is stung by a wasp.
+He starts to itch all over, and hives spread across his chest.
+His tongue swells, and he begins to wheeze.
+His blood pressure falls to 70/40 mm Hg, and he collapses.
+He needs epinephrine into the outer thigh at once.
+> Venom links IgE on mast cells that are already armed, so histamine pours out within minutes. This is type I at full force.
+~ W:Anaphylaxis W:Drug_eruption O:microbiology/19-1-hypersensitivities
+
+@y_reactclock_prick | immuno | imm.react | H | prick
+A 9-year-old boy sneezes every time he visits a home with a cat.
+A nurse puts drops of dander, dust mite and pollen extracts on his forearm.
+She presses a needle lightly through each drop.
+He may stay in the waiting room, because the answer comes before he goes home.
+The dander spot has become a raised, itchy wheal.
+> Mast cells in the skin already carry IgE against the allergen, so the wheal rises within minutes. A T-cell test would need days.
+~ W:Skin_allergy_test W:Allergic_inflammation O:microbiology/19-1-hypersensitivities
+
+@y_reactclock_hyper | immuno path | imm.react | H | hyper
+A 41-year-old woman with kidney failure gets a kidney from a deceased donor.
+She has been pregnant four times and has had several transfusions.
+Antibodies against donor antigens were in her blood before the operation.
+They bind to the endothelium of the new vessels and switch on complement.
+The vessels clot while she is still on the table, and the kidney has to come out.
+> Preformed antibody needs no time to develop, so the graft clots within minutes. Screening for ABO and anti-HLA antibodies has made it rare.
+~ W:Transplant_rejection N:C114848 W:Alloimmunity
+
+@y_reactclock_late | immuno path | imm.react | H | late
+A volunteer with asthma inhales pollen extract at 8 a.m. in a study.
+He wheezes at once, and an hour later his lungs sound clear.
+In the afternoon the wheeze and cough come back, with no new pollen.
+His airways are now full of eosinophils and lymphocytes.
+Factors released by mast cells in the morning had called them in.
+> IgE starts it, recruited cells finish it. The second wave of a type I response comes hours after the first and brings eosinophils.
+~ O:microbiology/19-1-hypersensitivities W:Allergic_inflammation
+
+@y_reactclock_alphagal | immuno | imm.react | L | alphagal
+A forest ranger has an allergic reaction at midnight, with low blood pressure.
+He had beef four hours earlier; other foods never cause symptoms.
+The delayed response made the cause difficult to identify.
+Before this began, he was bitten by a lone star tick.
+His IgE antibody binds an oligosaccharide of mammals, not a protein.
+> The rare food allergy to a sugar. Tick bites bring the sensitization, and symptoms start 2 to 6 hours after beef, lamb or pork.
+~ D:0070659 W:Amblyomma_americanum W:Ixodes_holocyclus
+
+@y_reactclock_arthus | immuno path | imm.react | H | arthus
+In 1903 a scientist injects horse serum under the skin of rabbits, again and again.
+The first injections do little harm.
+A later one makes the injected spot swell and bleed within 3 to 10 hours.
+The rest of the animal stays well: no fever, no sore joints.
+IgG has met the antigen in the walls of small skin vessels.
+> Plenty of IgG plus antigen in one spot gives local immune complexes and vasculitis. In the whole body, the same process is serum sickness.
+~ O:microbiology/19-1-hypersensitivities W:Arthus_reaction M:D001183
+
+@y_reactclock_arthus2 | immuno | imm.drugs | L | arthus
+A builder gets a tetanus toxoid vaccine as part of wound care.
+He had another dose of it only two years ago.
+Eight hours later there is severe pain, swelling and induration at the site.
+The skin shows hemorrhage; he has no hives and no wheeze.
+His circulating IgG antibody against the toxoid was already very high.
+> Too much circulating antibody meets a deposit of toxoid: local immune complexes, 4 to 12 hours later. That is why tetanus boosters are spaced.
+~ W:Arthus_reaction O:microbiology/19-1-hypersensitivities
+
+@y_reactclock_ahtr | immuno path | heme.transfuse | H | ahtr
+A 58-year-old man gets red cells after a road accident.
+Soon he shivers, has a fever and complains of pain in his back and flank.
+His blood pressure drops, and his urine turns red-brown.
+He oozes from every needle site.
+Two wristbands were swapped: he is type O and the bag was type A.
+> Ready-made IgM against A or B fixes complement and bursts the donor cells inside the vessels. Shock, kidney damage and DIC can follow.
+~ W:Acute_hemolytic_transfusion_reaction W:Blood_transfusion O:microbiology/19-1-hypersensitivities
+
+@y_reactclock_febrile | immuno path | heme.transfuse | H | febrile
+A 62-year-old woman receives an older bag of platelets.
+Two hours after it ends, she has chills and a temperature of 38.6 C.
+Her blood pressure, breathing and urine are normal.
+The direct antiglobulin test is negative, and her red cells are intact.
+White cells in the bag had released cytokines during storage.
+> The most common reaction to donated blood, and a benign one. Removing the white cells beforehand makes it less frequent.
+~ W:Febrile_non-hemolytic_transfusion_reaction W:Blood_transfusion W:Acute_hemolytic_transfusion_reaction
+
+@y_reactclock_trali | immuno path | heme.transfuse | H | trali
+A 45-year-old man receives fresh frozen plasma during an operation.
+Three hours later he is short of breath and needs oxygen.
+He has a fever, and his blood pressure is low.
+Both lungs are white on the film, but BNP and neck veins are normal.
+The donor, a mother of five, has antibodies against his HLA antigens.
+> Donor antibodies wake up neutrophils in the lung, and the capillaries leak. Low pressure and normal BNP speak against circulatory overload.
+~ W:Transfusion-related_acute_lung_injury W:Blood_transfusion W:Transfusion-associated_circulatory_overload
+
+@y_reactclock_taco | path physio | heme.transfuse | H | taco
+An 81-year-old woman with heart failure gets three units of red cells quickly.
+By the evening she cannot lie flat and has crackles over both lungs.
+Her blood pressure is 185/100 mm Hg, and her neck veins are full.
+BNP is far above her value of the day before; she has no fever.
+A diuretic clears her lungs.
+> Too much volume, too fast, for a weak heart. High pressure, high BNP and a good response to a diuretic separate it from TRALI.
+~ W:Transfusion-associated_circulatory_overload W:Blood_transfusion
+
+@y_reactclock_tst | immuno micro | imm.react | H | tst
+A nurse starts work in a prison clinic and has to be screened.
+A drop of purified protein is injected between the layers of her forearm skin.
+Half an hour later nothing is to be seen, and she is told to come back.
+At the second visit, a ruler is laid across a firm, raised area.
+Memory T cells have met proteins of a mycobacterium again.
+> T cells need time to gather and to call macrophages, so this type IV response is read after 48 to 72 hours.
+~ W:Mantoux_test O:microbiology/19-1-hypersensitivities W:Tuberculin
+
+@y_reactclock_contact | immuno path | imm.react | H | contact
+A 26-year-old woman wears new earrings to a party on Friday.
+On Saturday morning her earlobes look normal.
+By Sunday they are red, itchy and weeping, and small blisters appear.
+She has no hives, no fever and no trouble breathing.
+Patches taped to her back later show that nickel is to blame.
+> Small molecules such as nickel or poison ivy oil sensitize T cells. The next contact brings an itchy, blistered rash 2 to 3 days later.
+~ W:Patch_test N:C26998 D:3042 W:Allergic_inflammation O:microbiology/19-1-hypersensitivities
+
+@y_reactclock_serum | immuno path | imm.react | H | serum
+A 7-year-old girl with diphtheria is given antitoxin made in horses.
+Her throat heals, and she goes home.
+On day 8 she has a fever, an itchy rash and swollen lymph nodes.
+Her finger and toe joints hurt.
+C3 and C4 are low, because complexes with horse protein use them up.
+> The body needs about a week to make antibody against the foreign protein. Then complexes settle in skin and joints: type III, whole body.
+~ W:Serum_sickness M:D012713 N:C79718 O:microbiology/19-1-hypersensitivities
+
+@y_reactclock_serum2 | immuno pharm | imm.drugs | H | serum
+A man with a new kidney is given rabbit antibodies that destroy human T cells.
+The first infusion causes a few hours of fever and chills.
+Ten days later he has a new fever, joint pain and hives.
+The new kidney works well, and a biopsy shows no T cells in it.
+He has made antibodies of his own against the rabbit protein.
+> Antithymocyte globulin is animal protein. The early fever is cytokine release; the illness after 7 to 14 days is immune complex disease.
+~ W:Immunosuppressive_drug W:Anti-thymocyte_globulin W:Serum_sickness
+
+@y_reactclock_dhtr | immuno path | heme.transfuse | H | dhtr
+A 50-year-old woman gets two units of red cells after hip surgery.
+The crossmatch was clean, and she goes home on day 3 feeling well.
+On day 7 her hemoglobin has dropped again, without any bleeding.
+Her bilirubin is up, and the direct antiglobulin test is now positive.
+Red cells given to her years ago had primed her against a Kidd antigen.
+> The old antibody had faded below detection. Memory cells bring it back within days, and macrophages in spleen and liver remove the cells.
+~ W:Delayed_hemolytic_transfusion_reaction W:Blood_transfusion W:Kidd_antigen_system
+
+@y_reactclock_ptp | immuno path | heme.transfuse | L | ptp
+A 55-year-old mother of four got two units of red cells at an operation.
+On day 9 she has crops of tiny red spots on her legs.
+Her hemoglobin is stable, but platelets are 8,000 per microliter.
+She has never been given heparin.
+Her serum contains antibodies against the platelet antigen HPA-1a.
+> Women who lack HPA-1a can be primed by pregnancy. 5 to 12 days after donor blood, the antibody destroys even their own platelets.
+~ W:Post-transfusion_purpura W:Blood_transfusion
+
+@y_reactclock_acute | immuno path | imm.react | H | acute
+A 38-year-old man leaves the hospital with a well-working new kidney.
+For seven weeks his creatinine stays normal.
+At week 8 it doubles, although he drinks enough and has no infection.
+Biopsy shows lymphocytes that crowd the graft, and no scarring.
+Cytotoxic T cells have recognized the foreign MHC of the donor.
+> The recipient's T cells need time to be primed against donor MHC, so this comes weeks to months after the operation. It can be reversed.
+~ W:Transplant_rejection O:microbiology/19-3-organ-transplantation-and-rejection
+
+@y_reactclock_acute2 | pharm immuno | imm.drugs | L | acute
+Two months after a liver transplant, a woman's enzymes climb.
+Biopsy shows lymphocytes that attack the new liver.
+High doses of glucocorticoids bring no improvement.
+Her doctors in 1990 chose a mouse antibody against CD3.
+It took the attacking T cells out of action, and the liver recovered.
+> Muromonab blocked the T-cell receptor complex. That a drug against T cells works tells you who does the damage: type IV, not antibody.
+~ W:Muromonab-CD3 W:Transplant_rejection
+
+@y_reactclock_gvhd | immuno path | imm.react | H | gvhd
+A 24-year-old man with leukemia is given bone marrow from his sister.
+On day 30 a diffuse red rash spreads over his body.
+He passes liters of watery diarrhea, and his bilirubin rises.
+Blood counts show that the new marrow is working well.
+T cells that came with his sister's marrow treat his tissues as foreign.
+> Here the graft attacks the patient. Skin, gut and liver are the targets, and the acute form starts within about 100 days.
+~ W:Graft-versus-host_disease N:C4980 D:0081267 O:microbiology/19-3-organ-transplantation-and-rejection
+
+@y_reactclock_dress | path pharm | skin.injury | L | dress
+A 60-year-old man started allopurinol for gout 5 weeks ago.
+Now he has a fever, a swollen face and large lymph nodes.
+An itchy rash covers most of his body, without blisters.
+His liver enzymes are ten times normal.
+The blood film shows many eosinophils and atypical lymphocytes.
+> A long gap of 2 to 6 weeks, a puffy face, eosinophils and a sick liver. Allopurinol, sulfasalazine and some seizure drugs are known causes.
+~ W:Drug_rash_with_eosinophilia_and_systemic_symptoms W:Drug_eruption
+
+@y_reactclock_hscar | path | skin.injury | H | hscar
+A man has a skin injury on his shoulder, and the wound is closed under tension.
+Six weeks later a red lump is raised above the surrounding skin.
+His body has overproduced collagen there.
+The lump is itchy, but it is not a tumor.
+It shows no growth outside the original wound area.
+> Too much collagen, but within the borders of the wound, 4 to 8 weeks after it. A keloid grows beyond them.
+~ W:Scar
+
+@y_reactclock_marjolin | path | skin.injury | H | marjolin
+A man has had a chronic wound on his lower limb since osteomyelitis in his youth.
+The scarred skin around it has been inflamed for about 25 years.
+Lately it has shown slow growth, and its edge has become everted.
+It is painless, and no lymph node is enlarged.
+Biopsy shows a well-differentiated squamous cell carcinoma.
+> Any scar or wound that stays inflamed can turn into squamous cell carcinoma, usually 10 to 25 years after the injury.
+~ W:Marjolin's_ulcer
+
+@y_reactclock_rf | immuno path | multi.immune | H | rf
+A 10-year-old girl had a sore throat that nobody treated.
+Three weeks later her knee is hot and swollen, then the other knee, then a wrist.
+Her temperature is 38.9 C, and she has a new heart murmur.
+Pink rings that do not itch come and go on her trunk.
+Her antistreptolysin O titer is high.
+> Antibodies made against group A streptococcus hit heart, joints, skin and brain 2 to 4 weeks after the sore throat.
+~ W:Rheumatic_fever M:D012213
+
+@y_reactclock_rf2 | immuno micro | multi.immune | H | rf
+A laboratory studies serum from children who had an untreated sore throat.
+The antibodies were made against M protein in a bacterial cell wall.
+They also stick to myosin from human heart muscle.
+In the children, the harm began two to four weeks after the throat infection.
+Some had jerky movements of the face and arms; some had damaged heart valves.
+> Molecular mimicry: an antibody against the germ also fits a self protein. It is a type II mechanism, not an infection of the heart.
+~ W:Rheumatic_fever M:D012213
+
+@y_reactclock_chronic | immuno path | imm.react | H | chronic
+A 52-year-old woman got a new lung six years ago.
+She had two episodes of graft trouble in the first year, both treated.
+Over many months she has become short of breath, without fever.
+Her FEV1 has fallen by a third and does not recover with treatment.
+Biopsy shows small airways closed off by scar tissue.
+> The slow end of a graft is fibrosis: closed bronchioles in the lung, thick arteries and scarred tubules in the kidney. It does not reverse.
+~ W:Transplant_rejection W:Bronchiolitis_obliterans N:C38145
+
+@y_reactclock_opsi | immuno micro | heme.transfuse | H | opsi
+A 23-year-old man has flu-like symptoms at breakfast.
+By the evening he is in septic shock.
+Blood cultures grow Streptococcus pneumoniae.
+Two years ago he was in a car crash and had emergency surgery for bleeding.
+Without the macrophages of one organ, coated bacteria stay in his blood.
+> The spleen filters out opsonized, encapsulated bacteria. Most cases come in the first few years after its removal, but the risk is lifelong.
+~ W:Overwhelming_post-splenectomy_infection W:Asplenia
+
+@y_reactclock_hcq | pharm path | multi.immune | H | hcq
+A 44-year-old woman takes a medication for systemic lupus erythematosus.
+The same drug can prevent and treat malaria.
+It has a narrow therapeutic index, and she has taken it for over ten years.
+She has reading difficulties and reduced visual acuity.
+The macula shows a "bull's eye" lesion.
+> The risk climbs after about 5 years of use and follows the total dose. Regular eye checks look for it before vision is lost.
+~ W:Hydroxychloroquine
+
+@y_reactclock_pml | pharm micro | imm.drugs | H | pml
+A 39-year-old woman with multiple sclerosis has had no relapse for three years.
+Every 28 days she gets an infusion of an antibody against alpha-4 integrin.
+Now she grows clumsy and weak over weeks, and her speech changes.
+MRI shows spreading damage to the white matter.
+Her spinal fluid contains DNA of the JC virus.
+> The drug keeps white cells out of the brain, so a sleeping virus can wake up there. The risk rises after two years of treatment.
+~ W:Natalizumab W:Progressive_multifocal_leukoencephalopathy

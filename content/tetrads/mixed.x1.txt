@@ -1,0 +1,143 @@
+@tx_celiac | path immuno | gi.inflame | H
+Raises the risk of celiac disease: HLA-DQ8 | An affected parent or sibling | Turner syndrome | Down syndrome
+Blood test for celiac disease: Tissue transglutaminase IgA | Endomysial antibody | Deamidated gliadin antibody | Total IgA level
+Seen in the celiac duodenum: Scalloped folds | Crypt hyperplasia | Intraepithelial lymphocytes | Mucosa like cracked mud
+Can follow untreated celiac disease: Small bowel lymphoma | Osteoporosis | Iron deficiency anemia | Hyposplenism
+> People with celiac disease more often lack IgA altogether, and then the IgA antibody test comes back falsely negative. That is why the total IgA level is measured too.
+~ W:HLA-DQ W:Coeliac_disease N:C26714 W:Dermatitis_herpetiformis O:microbiology/19-2-autoimmune-disorders W:Non-celiac_gluten_sensitivity W:Duodenal_lymphocytosis H:ORPHA:398063
+
+@tx_gutpatterns | path | gi.inflame | H
+Flat villi, yet not celiac disease: Olmesartan | Tropical sprue | Giardiasis | Radiation enteritis
+Granulomas in the bowel wall: Crohn disease | Tuberculosis | Sarcoidosis | Schistosoma eggs
+Can end in toxic megacolon: Ulcerative colitis | Clostridioides difficile | Shigella | Cytomegalovirus
+Eosinophilic esophagitis: Food impaction | Rings and furrows | Asthma in the same patient | Six-food elimination diet
+> Flat villi are not proof of celiac disease. Olmesartan, a blood pressure drug, can cause the same picture, and the gut heals when the drug is stopped.
+~ W:Olmesartan W:Tropical_sprue W:Coeliac_disease W:Granuloma N:C113731 W:Schistosomiasis W:Ulcerative_colitis W:Toxic_megacolon W:Megacolon W:Eosinophilic_esophagitis
+
+@tx_ren_syndromes | path gen | renal.birth | H
+Potter sequence: Clubbed feet | Small, underdeveloped lungs | Low ears pressed to the head | Parrot beak nose
+Alport syndrome: Hearing loss | Cone-shaped lens | Basketweave basement membrane | Type IV collagen
+Nephronophthisis: Corticomedullary cysts | Salt loss, normal pressure | NPHP1 mutation | Both kidneys small, scarred
+Bardet-Biedl syndrome: Polydactyly | Truncal obesity | Hypogonadism | Night blindness
+> Nephronophthisis and Bardet-Biedl syndrome are both diseases of the primary cilium. Polycystic kidneys are large, but the kidneys of nephronophthisis are small.
+~ W:Potter_sequence D:10983 W:Alport_syndrome H:OMIM:604387 W:Juvenile_nephronophthisis N:C123200 W:Nephronophthisis M:D020788 H:ORPHA:110 W:Bardet–Biedl_syndrome
+
+@tx_ren_place | path anat | renal.birth | H
+Unilateral renal agenesis: Other kidney hypertrophied | Blind hemivagina | Contact sports with caution | FSGS from overload later
+Epispadias: Urethra opens dorsally | Least severe exstrophy form | Defect of genital tubercle | Bifurcated clitoris
+Renal hypoplasia: Small, normal morphology | PAX2 mutation | Five or fewer calyces | Too few nephrons
+Renal dysplasia: Islands of cartilage | Primitive ducts | Cysts of many sizes | Undifferentiated mesenchyme
+> Hypoplasia is about size: a small kidney with normal structure. Dysplasia is about structure: tissue that never matured and can even hold cartilage.
+~ W:Renal_agenesis N:C98923 M:D004842 W:Epispadias D:0080204 N:C123230 W:Renal_hypoplasia H:ORPHA:93101 N:C3847
+
+@tx_ren_cysts | path | renal.tumor renal.birth | H
+Simple renal cyst: Thin, smooth wall | Density close to water | Common after age 50 | Bosniak category I
+Acquired cystic disease: Years on dialysis | Renal cancer 30 times likelier | Small end-stage kidneys | Not inherited
+Medullary sponge kidney: Dilated collecting ducts | Papillae like a paintbrush | Many calcium stones | Low urine citrate
+Nephronophthisis: Child with polyuria | Mutated primary cilia protein | Corticomedullary cysts | Autosomal recessive
+> Kidney size helps: large in polycystic disease, small in nephronophthisis and after years of dialysis.
+~ W:Renal_cyst W:Renal_ultrasonography W:Cystic_kidney_disease W:Renal_cell_carcinoma W:Acquired_cystic_kidney_disease-associated_renal_cell_carcinoma M:D007691 W:Medullary_sponge_kidney O:nutrition/16-2-nutrition-and-chronic-renal-illness H:OMIM:604387 W:Juvenile_nephronophthisis W:Nephronophthisis D:12712
+
+@tx_ren_bladder | path | renal.tumor | H
+Bladder adenocarcinoma: Urachal remnant at the dome | Lining turns to glands | Signet ring cells | Mucin thickens the urine
+Squamous cell carcinoma of the bladder: Fluke eggs in the wall | Years with a catheter | Forms keratin | Common in the Nile Valley
+Urothelial carcinoma: Work with aniline dyes | Phenacetin | Papillary lesions | BCG instilled as treatment
+Renal medullary carcinoma: Hemoglobin S gene | SMARCB1 is inactivated | Young African Americans | Survival counted in months
+> Bladder cancer follows its cause: carcinogens carried in urine give urothelial cancer, long irritation by worms or a catheter gives squamous cancer, and a urachal remnant gives adenocarcinoma.
+~ W:Urachal_cancer D:3711 N:C39835 N:C6163 W:Bladder_cancer W:Schistosoma_haematobium N:C4031 W:Transitional_cell_carcinoma W:Phenacetin W:Renal_medullary_carcinoma N:C189247 N:C7572
+
+@tx_ren_rcc | path gen | renal.tumor | H
+Papillary renal cell carcinoma: MET mutation | Trisomy 7 and 17 | Foamy macrophages | Psammoma bodies
+Chromophobe renal cell carcinoma: Perinuclear clearing | Loss of many chromosomes | Large pale cells | Thick cell membranes
+Renal oncocytoma: Central scar | Mahogany-brown cut surface | Numerous mitochondria | Benign
+Hereditary leiomyomatosis: Fumarate hydratase | Painful skin nodules | Large uterine fibroids | Smooth muscle tumors of skin
+> Pink granular cells raise a question the surgeon needs answered: oncocytoma is benign and has a central scar, while its mimic, chromophobe carcinoma, has clear halos around the nuclei.
+~ N:C9222 N:C6975 W:Papillary_renal_cell_carcinoma W:Renal_oncocytoma N:C4146 N:C27888 W:Oncocytoma H:OMIM:150800 W:Hereditary_leiomyomatosis_and_renal_cell_cancer_syndrome
+
+@tx_ren_pus | path | renal.infect | H
+Renal abscess: Pus within the parenchyma | Spread from a skin boil | Septic emboli | Amoebiasis of the liver
+Perinephric abscess: Inside Gerota fascia | Does not move on inspiration | Outside the renal capsule | Can reach the colon
+Pyonephrosis: Pus distends the renal pelvis | Blocked collecting system | Needs a nephrostomy tube | Stones behind the infection
+Malakoplakia: Soft yellowish plaques | Von Hansemann cells | Layered basophilic inclusions | Insufficient bacterial killing
+> Ask where the pus sits: in the kidney tissue, between capsule and Gerota fascia, or in a blocked renal pelvis. Malakoplakia has no pus at all, only macrophages stuffed with half-digested bacteria.
+~ M:D053018 W:Boil W:Lemierre's_syndrome W:Genitourinary_amoebiasis N:C123016 N:C162125 W:Mathe's_sign W:Perinephritis W:Abscess W:Pyonephrosis N:C123032 W:Renal_ultrasonography W:Hydronephrosis W:Malakoplakia N:C84833 W:Michaelis–Gutmann_bodies
+
+@tx_ren_hosts | micro path | renal.infect | H
+Asymptomatic bacteriuria: Treated in pregnancy | Positive culture, no symptoms | Most need no antibiotics | Treated before urinary surgery
+Catheter-associated infection: Coated with a biofilm | Closed drainage prevents it | Proteus swarms over it | Bladder is colonized quickly
+BK virus nephropathy: Kidney transplant recipient | Shed cells with inclusions | Circular double-stranded DNA | Relative of the JC virus
+Schistosoma haematobium: Bulinus snails | Calcified bladder wall | Terminal spine on the egg | Praziquantel
+> Bacteria in urine are not always a disease. Pregnancy and planned urinary surgery are the two classic reasons to treat someone who feels fine.
+~ W:Bacteriuria W:Urinary_tract_infection W:Foley_catheter W:Proteus_mirabilis M:D027601 W:Mycophenolic_acid W:Polyomaviridae W:Schistosoma_haematobium W:Schistosomiasis
+
+@tx_gi_bileducts | path | gi.birth | H
+Choledochal cyst: Todani types | Extrahepatic duct dilation | Right upper abdominal mass | Roux-en-Y after excision
+Caroli disease: Central dot sign | Saccular ducts in the liver | Often only in the left lobe | Intrahepatic stones
+Alagille syndrome: JAG1 mutation | Butterfly vertebrae | Too few bile ducts in liver | Narrow pulmonary arteries
+Congenital hepatic fibrosis: Portal areas are scarred | Esophageal varices | Normal lobule architecture | Microcysts in broad bands
+> Two of these travel with recessive polycystic kidneys: Caroli disease and congenital hepatic fibrosis. Both start from a malformed ductal plate.
+~ W:Choledochal_cysts D:899 W:Caroli_disease H:ORPHA:53035 N:C84619 M:D016767 N:C35139 H:OMIM:118450 W:Alagille_syndrome H:ORPHA:52 W:Congenital_hepatic_fibrosis
+
+@tx_gi_newborn | path | gi.birth | H
+Can give a double bubble on X-ray: Duodenal atresia | Midgut volvulus | Annular pancreas | Ladd bands
+No stool in the first days of life: Hirschsprung disease | Meconium ileus | Imperforate anus | Meconium plug
+Blood in the stool of an infant: Necrotizing enterocolitis | Intussusception | Meckel diverticulum | Cow's milk allergy
+Bulge or gap in the belly wall: Omphalocele | Gastroschisis | Umbilical hernia | Bladder exstrophy
+> The two bubbles are gas in the stomach and in the first part of the duodenum. Green vomit adds that the blockage lies beyond the opening of the bile duct.
+~ W:Double_bubble_(radiology) W:Annular_pancreas N:C98830 W:Hirschsprung's_disease N:C103233 W:Imperforate_anus W:Neonatal_bowel_obstruction W:Gastroschisis W:Intussusception_(medical_disorder) W:Meckel's_diverticulum W:Food_allergy W:Omphalocele N:C118375 N:C123207
+
+@tx_msk_dysplasia | path gen | msk.birth | H
+Cleidocranial dysplasia: RUNX2 | Shoulders touch in front | Extra permanent teeth | Wide pubic symphysis
+Hereditary multiple exostoses: EXT1 | Outgrowths capped by cartilage | Heparan sulfate | Chondrosarcoma
+Thanatophoric dysplasia: Cloverleaf skull | FGFR3 | Neonatal death | Curved thigh bones
+Stickler syndrome: COL2A1 | Retinal detachment | Cleft palate | Myopia
+> FGFR3 is also the gene of achondroplasia: a different mutation in the same receptor makes the difference between a normal life span and death soon after birth.
+~ H:OMIM:119600 W:Cleidocranial_dysostosis M:D002973 D:206 N:C5183 W:Hereditary_multiple_exostoses H:OMIM:187600 W:Thanatophoric_dysplasia N:C74984 H:ORPHA:828
+
+@tx_msk_limbs | path anat | msk.birth | H
+Extra fingers or toes: Trisomy 13 | Bardet-Biedl syndrome | GLI3 mutation | Postaxial or preaxial
+Fused fingers or toes: Apert syndrome | No selective cell death | Middle and ring digits | Repair often needs skin graft
+Limb buds hardly grow (phocomelia): Thalidomide | Exposure on days 20 to 36 | Hands close to the body | Artificial limb
+Clubfoot: Weekly casts | Achilles tendon is cut | Boots joined by a bar | Heel in varus
+> Fingers are carved out of a paddle: cells between them die by apoptosis. If they survive, the fingers stay joined.
+~ M:D000073839 W:Webbed_toes D:0060985 W:Polydactyly O:anatomy-and-physiology-2e/8-5-development-of-the-appendicular-skeleton W:Thalidomide W:Phocomelia W:Clubfoot
+
+@tx_pulm_birthmass | path anat | pulm.birth | H
+Bronchogenic cyst: Lined by ciliated epithelium | Density near the carina | Abnormal tracheal budding | Middle mediastinum
+Congenital pulmonary airway malformation: Hydrops fetalis | Overgrown bronchioles | Bright mass before birth | Air spaces larger than 2 cm
+Vascular ring: Double aortic arch | Indentations of the esophagus | Improves with neck extension | 22q11 deletion in some
+Tracheomalacia: Soft cartilage | Collapse on breathing out | Can follow long intubation | Goes with esophageal atresia
+> The timing of the noise helps: a soft trachea gives stridor on breathing out, while a vascular ring squeezes a fixed segment and can be heard in both directions.
+~ W:Bronchogenic_cyst W:Congenital_pulmonary_airway_malformation N:C98892 M:D000073872 W:Double_aortic_arch W:Vascular_ring W:Right-sided_aortic_arch W:Tracheomalacia
+
+@tx_pulm_newborn | path physio | pulm.birth | H
+Persistent pulmonary hypertension: Right-to-left ductus flow | Inhaled nitric oxide | Preductal saturation higher | SSRI use by the mother
+Apnea of prematurity: Caffeine citrate | Immature brainstem | Breathing pauses, 20 seconds | Bradycardia
+Pulmonary hypoplasia: Alveoli too few and too small | Low amniotic fluid | Abdominal organs in the chest | Why Potter babies die
+Dextrocardia: Apex points to the right | R wave progression reversed | Primary ciliary dyskinesia | Seen if arm leads are reversed
+> In persistent pulmonary hypertension the lungs are formed but their vessels stay closed, so nitric oxide helps. In hypoplasia there is too little lung to open.
+~ N:C85006 W:Persistent_fetal_circulation N:C155219 W:Fluoxetine W:Caffeine_citrate W:Infantile_apnea N:C98823 H:ORPHA:99981 W:Pulmonary_hypoplasia W:Potter_sequence W:Congenital_diaphragmatic_hernia W:Dextrocardia N:C102623 D:0050144
+
+@tx_pulm_surfactant | physio path | pulm.birth | H
+Sign of labored breathing in a newborn: Expiratory grunting | Nasal flaring | Chest wall retractions | Tachypnea
+Part of the film that lines alveoli: Lecithin | Phosphatidylglycerol | Surfactant protein B | Cholesterol
+Result when that film is missing: High surface tension | Collapse of the alveoli | Low lung compliance | Hyaline membranes
+Helps the preterm lung: Betamethasone | Dexamethasone | Exogenous surfactant | Continuous positive pressure
+> Betamethasone and dexamethasone go to the mother before the birth, so that the fetus makes its own surfactant. Surfactant and pressure through the nose are for the baby.
+~ M:D012127 W:Infant_respiratory_distress_syndrome O:pharmacology/26-4-glucocorticoids-and-mineralocorticoids N:C202874 W:Pulmonary_surfactant O:anatomy-and-physiology-2e/22-7-embryonic-development-of-the-respiratory-system W:Antenatal_steroid M:D006819 W:Betamethasone W:Surfactant_therapy
+
+@tx_pulm_asthma | path immuno | pulm.obstruct | H
+Asthma, first minutes: Mast cell degranulation | Histamine | Leukotriene D4 | Prostaglandin D2
+Asthma, hours later: Eosinophils | Major basic protein | Recruited Th2 cells | Recruited neutrophils
+Asthma, after many years: Thick lamina reticularis | Enlarged smooth muscle | More mucous glands | Irreversible obstruction
+Asthma, trigger without allergy: Aspirin | Cold air | Exercise | Respiratory virus
+> The second wave comes 4 to 12 hours after the first and is driven by eosinophils. Albuterol opens the airway in the first minutes; inhaled steroids prevent what follows.
+~ O:microbiology/19-1-hypersensitivities W:Acute_severe_asthma W:Mast_cell W:Eosinophil W:Allergy W:Aspirin-exacerbated_respiratory_disease W:Asthma M:D001249 M:D001250 W:Exercise-induced_bronchoconstriction
+
+@tx_pulm_copdnumbers | physio path | pulm.obstruct | H
+Goes up in emphysema: Residual volume | Total lung capacity | Lung compliance | Functional residual capacity
+Goes down in emphysema: FEV1 | Elastic recoil | FEV1/FVC ratio | Peak expiratory flow
+Lowers the diffusing capacity: Pulmonary fibrosis | Anemia | Pulmonary hypertension | Sarcoidosis
+Raises the diffusing capacity: Polycythemia | Alveolar hemorrhage | Asthma | Exercise
+> Emphysema lowers the diffusing capacity because walls between air and blood are lost; in asthma it is normal or raised. That single number helps to tell the two apart.
+~ W:Emphysema W:Obstructive_lung_disease W:Lung_compliance O:biology-2e/39-2-gas-exchange-across-respiratory-surfaces W:Spirometry W:Peak_expiratory_flow W:Diffusing_capacity W:Diffusing_capacity_for_carbon_monoxide

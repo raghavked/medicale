@@ -1,0 +1,280 @@
+%map cycle | Days of the menstrual cycle | Point in the cycle | Leading hormone | Where it happens | Kind
+%levels Bleeding, first days | Mid-follicular, about days 5 to 9 | Late follicular, before the LH surge | LH surge | Ovulation, about day 14 | Early luteal, first days after ovulation | Midluteal, about day 21 | Late luteal, last days before bleeding | No period when it is due
+%site shed | Shedding of the functional layer {menstruation, menstrual bleeding, menses, period, menstrual period, shedding of the endometrium, endometrial shedding} | 1 | Falling or low sex hormones | Uterus or cervix | Body event
+%site retro | Retrograde menstruation {retrograde menstrual flow, retrograde flow, backward menstrual flow} | 1 | Falling or low sex hormones | Tube or belly cavity | Body event
+%site fshtest | Day 3 FSH test {ovarian reserve test, day 3 fsh, fsh test, basal fsh level, basal fsh, early follicular fsh level} | 1 | FSH | Blood or urine | Test
+%site domin | Selection of the dominant follicle {dominant follicle, dominant follicle selection, follicle selection, follicular selection, emergence of the dominant follicle} | 2 | FSH | Ovary | Body event
+%site regrow | Regrowth of the endometrium {proliferative endometrium, endometrial proliferation, endometrial regrowth, proliferative phase, regrowth of the functional layer, proliferation of the endometrium} | 2 | Estrogen | Uterus or cervix | Body event
+%site clomi | Clomiphene course {clomiphene, clomifene, clomiphene citrate, clomid} | 2 | FSH | Hypothalamus or pituitary | Drug
+%site epeak | Estrogen peak {estradiol peak, estrogen surge, peak estradiol, peak estrogen, preovulatory estrogen peak} | 3 | Estrogen | Ovary | Body event
+%site mucus | Stretchy egg-white mucus {fertile cervical mucus, egg white mucus, fertile mucus, thin cervical mucus, spinnbarkeit, egg-white cervical mucus} | 3 | Estrogen | Uterus or cervix | Body event
+%site surge | LH surge {luteinizing hormone surge, midcycle lh surge, lh peak, lh spike, preovulatory lh surge} | 4 | LH | Hypothalamus or pituitary | Body event
+%site kit | Ovulation predictor kit {ovulation test, urine lh test, lh test, opk, lh kit, urine ovulation test, ovulation kit} | 4 | LH | Blood or urine | Test
+%site trig | hCG trigger shot {hcg trigger, trigger shot, hcg injection, hcg shot, final maturation induction, ovulation trigger} | 4 | hCG | Ovary | Drug
+%site rupt | Follicle rupture {ovulation, rupture of the follicle, follicular rupture, egg release, release of the egg, release of the oocyte} | 5 | LH | Ovary | Body event
+%site mitt | Mittelschmerz {ovulation pain, midcycle pain, mid-cycle pain, ovulatory pain, middle pain} | 5 | LH | Ovary | Symptom or disorder
+%site temp | Rise in basal body temperature {basal body temperature rise, basal temperature rise, bbt rise, temperature rise, basal body temperature, basal temperature} | 6 | Progesterone | Whole body | Body event
+%site thick | Thickening of the cervical mucus {thick cervical mucus, cervical mucus thickening, thick mucus, thickened cervical mucus, mucus thickening} | 6 | Progesterone | Uterus or cervix | Body event
+%site implant | Window of implantation {implantation window, uterine receptivity, endometrial receptivity, receptive endometrium} | 7 | Progesterone | Uterus or cervix | Body event
+%site ptest | Midluteal progesterone test {day 21 progesterone, midluteal progesterone, mid-luteal progesterone, day 21 progesterone test, serum progesterone, progesterone test, progesterone level} | 7 | Progesterone | Blood or urine | Test
+%site regress | Corpus luteum regression {luteolysis, luteal regression, corpus luteum breakdown, regression of the corpus luteum, corpus albicans formation, degeneration of the corpus luteum} | 8 | Falling or low sex hormones | Ovary | Body event
+%site spasm | Spiral artery spasm {spiral artery constriction, constriction of the spiral arteries, spiral artery vasoconstriction, ischemic phase, endometrial ischemia} | 8 | Falling or low sex hormones | Uterus or cervix | Body event
+%site pmdd | Premenstrual dysphoric disorder {pmdd, premenstrual dysphoric syndrome} | 8 | Progesterone | Whole body | Symptom or disorder
+%site rescue | Corpus luteum of pregnancy {corpus luteum rescue, corpus luteum kept alive by hcg, hcg rescue of the corpus luteum, rescue of the corpus luteum, hcg rescue, corpus luteum maintenance, corpus luteum graviditatis} | 9 | hCG | Ovary | Body event
+%site hcgtest | Urine pregnancy test {pregnancy test, home pregnancy test, urine hcg test, hcg test, urine hcg} | 9 | hCG | Blood or urine | Test
+%site pcos | Polycystic ovary syndrome {pcos, polycystic ovarian syndrome, polycystic ovaries, stein-leventhal syndrome} | 9 | LH | Ovary | Symptom or disorder
+%site poi | Primary ovarian insufficiency {poi, premature ovarian insufficiency, premature ovarian failure, premature menopause} | 9 | FSH | Ovary | Symptom or disorder
+%site prl | Hyperprolactinemia {high prolactin, prolactin excess, elevated prolactin, hyperprolactinaemia} | 9 | Falling or low sex hormones | Hypothalamus or pituitary | Symptom or disorder
+%site clcyst | Corpus luteum cyst {corpus luteal cyst, luteal cyst, persistent corpus luteum} | 9 | Progesterone | Ovary | Symptom or disorder
+
+@y_cycle_proliferation | physio histo | female.normal | H | regrow
+A biopsy of the uterus is read in a healthy 26-year-old woman.
+Her last bleeding stopped a day or two ago.
+Stem cells in the basal layer are the source of what is happening.
+The glands are simple tubes, with no coiling and no glycogen-rich secretion.
+Estrogen from the growing follicles makes the lining thicker each day.
+> After a period, estrogen makes the functional layer grow again from the basal layer. Glands coil and secrete only after ovulation, under progesterone.
+~ W:Endometrium W:Uterine_gland W:Menstrual_cycle M:D005498
+
+@y_cycle_switch | physio | female.normal | H | epeak
+A volunteer gives a blood sample every day for a month.
+Early on, a hormone from her ovaries holds FSH and LH down.
+Then a single large follicle makes more of it than all the follicles did before.
+For once the pituitary answers with more gonadotropin, not less.
+Find the high point of the ovarian hormone that flips the feedback.
+> Moderate estrogen holds LH down. The very high level from the dominant follicle turns negative feedback into positive feedback and sets off the LH surge.
+~ O:anatomy-and-physiology-2e/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system W:Follicular_phase W:Ovulation
+
+@y_cycle_stigma | physio anat | female.normal | H | rupt
+A camera at laparoscopy films a small blister on the ovary.
+A thin, weak spot called the stigma forms on its surface.
+Proteases have loosened the wall under the influence of LH.
+Fluid pushes from the large antrum within.
+A secondary oocyte with its granulosa cells spills out, and the fimbriae catch it.
+> LH turns on proteases that weaken the ovary wall. The follicle bursts at the stigma, and the oocyte enters the peritoneal cavity before the tube takes it up.
+~ W:Stigma_(anatomy) W:Ovulation O:anatomy-and-physiology-2e/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system
+
+@y_cycle_midpain | physio path | female.normal | H | mitt
+A 22-year-old woman has a sudden ache low on the right side of her belly.
+She has no fever and no vomiting, and her pelvic exam is normal.
+Appendicitis is considered, but the ache is gone by the evening.
+She felt the same on the left side some months ago.
+Her last period began two weeks ago, and her cycle is 28 days long.
+> Pain at midcycle that may change sides and ends within hours fits ovulation. Fluid or blood from the burst follicle may irritate the peritoneum.
+~ W:Mittelschmerz W:Menstrual_cycle
+
+@y_cycle_biphasic | physio | female.normal | H | temp
+A 30-year-old woman fills in a chart before she gets out of bed.
+For two weeks her readings stay at one low level.
+Then they step up by about half a degree Celsius and stay there.
+The step tells her that ovulation is over, but it could not predict it.
+Progesterone from the new corpus luteum causes this sign.
+> Progesterone lifts resting temperature by a quarter to half a degree Celsius. The change confirms ovulation after the fact, so it is of no use to predict it.
+~ W:Basal_body_temperature W:Ovulation
+
+@y_cycle_albicans | physio histo | female.normal | H | regress
+A 34-year-old woman did not conceive this month.
+A yellow body in her ovary has made hormones for about ten days.
+LH is low, and no signal from an embryo arrives.
+Macrophages clear its cells, and fibroblasts lay down type I collagen.
+Progesterone falls, and a white scar is left in the ovary.
+> Without hCG the corpus luteum lasts only 10 to 12 days. It then turns into the corpus albicans, and the fall in progesterone brings on the next period.
+~ W:Corpus_albicans W:Corpus_luteum W:Luteal_phase M:D003341
+
+@y_cycle_ischemia | physio histo | female.normal | H | spasm
+A researcher watches the lining of the uterus at the end of a cycle without pregnancy.
+The tissue is still in place, but it turns pale.
+Progesterone has just dropped, and prostaglandins are set free.
+The functional layer runs short of oxygen, while the basal layer is spared.
+The coiled vessels that feed the upper layer have clamped down.
+> When progesterone falls, prostaglandins constrict the spiral arteries. The functional layer becomes ischemic, dies and is then shed.
+~ W:Menstrual_cycle W:Endometrium W:Luteal_phase N:C33592
+
+@y_cycle_vwd | path physio | female.cycle | H | shed
+A 14-year-old girl is pale and tired, and her ferritin is low.
+She has frequent nosebleeds and bruises easily, as does her father.
+Her ultrasound is normal.
+Her blood lacks enough of the factor that ties platelets to injured vessels.
+Each month she soaks a pad every hour while the lining of her uterus comes away.
+> Heavy periods since menarche suggest a bleeding disorder, most often von Willebrand disease. Normal clotting is needed to stop the flow when the lining is shed.
+~ W:Vaginal_bleeding W:Von_Willebrand_disease W:Heavy_menstrual_bleeding W:Menstrual_cycle
+
+@y_cycle_endometriosis | path | female.cycle | H | retro
+A 31-year-old woman has tried to conceive for two years.
+Sex is painful, and her pelvis hurts most during her periods.
+Laparoscopy shows dark spots on the peritoneum and a chocolate cyst of the ovary.
+The spots contain endometrial glands and stroma.
+The leading theory says that this tissue got there by going the wrong way through the tubes.
+> In the most accepted theory of endometriosis, menstrual debris flows back through the fallopian tubes and implants on the peritoneum and ovaries.
+~ W:Endometriosis W:Thoracic_endometriosis
+
+@y_cycle_dysphoria | behav physio | female.cycle | H | pmdd
+A 29-year-old woman has bouts of depression, anger and anxiety.
+During them she also feels bloated, and her breasts are tender.
+She has no such symptoms in the week after her period.
+A daily record of symptoms shows that they end soon after bleeding starts.
+An SSRI is the first choice, and taking it in just two weeks of each month can be enough.
+> Severe mood symptoms that come only in the luteal phase and lift soon after bleeding begins point to this disorder. SSRIs are the first-line drugs.
+~ W:Premenstrual_dysphoric_disorder M:D065446 N:C197949
+
+@y_cycle_unopposed | path physio | female.cycle | H | pcos
+A 27-year-old woman bleeds only every three or four months.
+Her insulin level is high, and she has severe acne.
+Without ovulation her uterus gets estrogen but almost no progesterone.
+This raises her risk of endometrial hyperplasia and cancer.
+Many small follicles line the edge of both ovaries.
+> With polycystic ovaries and no ovulation, estrogen acts on the uterus without progesterone. The lining can become hyperplastic and later malignant.
+~ W:Polycystic_ovary_syndrome W:Endometrial_hyperplasia W:Anovulatory_cycle
+
+@y_cycle_premutation | path gen | female.cycle | H | poi
+A 33-year-old woman has had no period for eight months.
+She has hot flashes and vaginal dryness.
+Her nephew has intellectual disability, large ears and large testes.
+She carries a medium-length CGG repeat in the FMR1 gene.
+Her FSH is as high as after menopause, and her estradiol is low.
+> The fragile X premutation can cause ovarian failure before age 40. FSH is high because the ovary no longer answers with estrogen.
+~ W:Fragile_X-associated_primary_ovarian_insufficiency W:Primary_ovarian_insufficiency W:Fragile_X_syndrome D:0080857
+
+@y_cycle_risperidone | pharm physio | female.cycle | H | prl
+A 25-year-old woman has had no period for five months.
+A pregnancy test is negative.
+She started to take risperidone for schizophrenia last year.
+FSH, LH and estradiol are low.
+Milk leaks from both breasts, although she has never been pregnant.
+> Risperidone and many other antipsychotics block dopamine and so raise prolactin. Prolactin holds back GnRH, so FSH, LH and estrogen fall, and periods stop.
+~ W:Hyperprolactinaemia W:Anovulation W:Amenorrhea
+
+@y_cycle_persistent | path physio | female.cycle | L | clcyst
+A 28-year-old woman is ten days late for her period.
+A blood test for hCG is negative.
+Her morning temperature has stayed high since she ovulated.
+Ultrasound shows a fluid-filled sac in one ovary, with blood inside.
+The gland left by her last ovulation has swelled up and has not broken down.
+> If the corpus luteum fails to regress, it can fill with fluid or blood. Its progesterone keeps the temperature up and delays the period until it resolves.
+~ W:Corpus_luteum_cyst N:C34516 W:Basal_body_temperature
+
+@y_cycle_ferning | physio | female.fertile | H | mucus
+A couple wants to know on which days sex is most likely to lead to pregnancy.
+The woman looks for a sign that estrogen is high and ovulation is near.
+A sample is dried on a slide, and the salt in it forms a fern pattern.
+Sperm can swim through it with ease.
+Between two fingers it can be drawn out into a long clear thread.
+> High estrogen before ovulation makes cervical mucus clear, copious and stretchy, so sperm can pass. Under progesterone the fern pattern disappears.
+~ W:Spinnbarkeit W:Fern_test W:Fertility_testing W:Menstrual_cycle
+
+@y_cycle_opk | physio | female.fertile | H | kit
+A 32-year-old woman is trying to conceive and wants to plan ahead.
+She buys test sticks without a prescription.
+She dips one in her urine every day near the middle of her cycle.
+The stick finds a pituitary hormone, not one from the placenta.
+When it turns positive, she expects to release an egg within about a day and a half.
+> These sticks detect the LH surge, which comes about 24 to 36 hours before ovulation. A temperature chart shows the event only afterward.
+~ W:Fertility_testing W:Luteinizing_hormone W:Pregnancy_rate W:Conception_device
+
+@y_cycle_receptive | physio histo | female.fertile | H | implant
+A 36-year-old woman comes for transfer of a thawed embryo.
+Placed too early or too late, the embryo would be lost.
+Her endometrium has had estrogen and then several days of progesterone.
+Its surface cells now carry smooth bulges called pinopodes.
+For only a short time can a blastocyst attach.
+> The endometrium accepts a blastocyst for only a short time, about a week after ovulation. Progesterone prepares it, and pinopodes mark it.
+~ W:Implantation_(embryology) W:Pinopode W:Menstrual_cycle
+
+@y_cycle_day21 | physio | female.fertile | H | ptest
+A 29-year-old woman has not conceived after a year.
+Her cycles last 28 days.
+Her doctor wants proof that she ovulates.
+Blood is drawn seven days after the expected ovulation.
+A high value would show that a corpus luteum has formed and is at work.
+> The corpus luteum makes progesterone, so a high level about a week after ovulation shows that ovulation took place.
+~ W:Infertility_in_polycystic_ovary_syndrome W:Clomifene W:Corpus_luteum
+
+@y_cycle_betasubunit | physio immuno | female.fertile | H | hcgtest
+A 23-year-old woman missed several birth control pills last month.
+Now her bleeding has not come on the expected day.
+She buys a kit at the pharmacy and tests a sample from early in the morning.
+Its antibody binds the beta subunit, so LH and FSH do not disturb the result.
+The hormone that it finds comes from the trophoblast.
+> Tests use antibodies to the beta subunit of hCG so that LH and FSH are not mistaken for it. The syncytiotrophoblast makes hCG after implantation.
+~ W:Pregnancy_test W:Human_chorionic_gonadotropin
+
+@y_cycle_reserve | physio | female.fertile | H | fshtest
+A 38-year-old woman wants to know how many eggs she may have left.
+Blood is drawn while her estradiol is expected to be low.
+The clinic asks her to come during her period.
+Few follicles would mean little inhibin and estrogen to hold the pituitary back.
+A high value of the hormone that makes follicles grow would be bad news.
+> With few follicles left, less estrogen and inhibin B hold FSH back, so it is high early in the cycle. This suggests a low ovarian reserve.
+~ W:Ovarian_reserve W:Fertility_testing W:Follicle-stimulating_hormone
+
+@y_cycle_rescue | physio | female.fertile | H | rescue
+A 31-year-old woman charts her morning temperature.
+It has now been high for 20 days and has not dropped.
+Her period is six days late.
+A placental hormone that resembles LH acts on LH receptors in one ovary.
+There a yellow gland goes on making progesterone and does not become a scar.
+> hCG acts on the LH receptor and keeps the corpus luteum going. Its progesterone maintains the lining and keeps the temperature high.
+~ W:Basal_body_temperature W:Human_chorionic_gonadotropin W:Luteal_phase W:Corpus_luteum
+
+@y_cycle_clomiphene | pharm physio | female.drugs | H | clomi
+A 28-year-old woman does not ovulate and wishes to become pregnant.
+She takes a tablet for five days, starting on about day five.
+Hot flashes trouble her, and her chance of twins goes up.
+She is told to report any change in her vision.
+The drug blocks estrogen receptors in the hypothalamus, so FSH and LH rise.
+> Clomiphene is a SERM. It hides estrogen from the hypothalamus, which answers with more GnRH, and FSH and LH then drive a follicle to ovulate.
+~ W:Clomifene N:C379 W:Ovulation_induction N:C61745
+
+@y_cycle_pillfollicle | pharm physio | female.drugs | H | domin
+A 24-year-old woman starts a combined birth control pill.
+Its progestin mainly holds back LH.
+Its ethinyl estradiol mainly holds back FSH.
+Ultrasound a week after her bleeding shows only small fluid-filled sacs in both ovaries.
+Without enough FSH, no single one of them outgrows the rest and lives on.
+> The estrogen of the combined pill lowers FSH, so no follicle becomes dominant. The progestin lowers LH and prevents the surge.
+~ W:Combined_oral_contraceptive_pill W:Hormonal_contraception W:Menstrual_cycle W:Follicular_phase
+
+@y_cycle_minipill | pharm physio | female.drugs | H | thick
+A 27-year-old woman wants birth control without estrogen.
+She gets a traditional low-dose tablet that contains only a progestin.
+In about half of her cycles she will still ovulate.
+It protects her mostly by copying one natural effect of progesterone.
+Sperm can no longer swim up into the uterus.
+> Low-dose progestin-only pills often do not stop ovulation. They work mainly because they make cervical mucus thick and hard for sperm to cross.
+~ W:Progestogen-only_pill W:Spinnbarkeit W:Hormonal_contraception
+
+@y_cycle_ganirelix | pharm physio | female.drugs | H | surge
+A 35-year-old woman injects FSH every day before in vitro fertilization.
+Several follicles are growing, and her estradiol is climbing.
+She now adds ganirelix, which blocks GnRH receptors at once.
+Without it, her eggs could be lost before they are collected.
+The drug holds off a sudden burst from the gonadotrophs.
+> GnRH antagonists such as ganirelix and cetrorelix prevent an early LH surge, so that the follicles do not ovulate before the eggs are collected.
+~ N:C61774 W:Cetrorelix W:Controlled_ovarian_hyperstimulation W:Gonadotropin-releasing_hormone_antagonist
+
+@y_cycle_ulipristal | pharm physio | female.drugs | H | rupt
+A 20-year-old woman had sex without protection two days ago.
+She is in the middle of her cycle and not pregnant.
+She takes one tablet of ulipristal.
+It binds to the progesterone receptor and alters its action.
+The drug puts off one event in the ovary, so no egg reaches the tube in time.
+> Ulipristal is a selective progesterone receptor modulator. As emergency contraception it works by blocking or delaying ovulation.
+~ W:Ulipristal_acetate N:C91057 W:Emergency_contraception
+
+@y_cycle_ohss | pharm path | female.drugs | H | trig
+A 30-year-old woman is in treatment for in vitro fertilization.
+Days after one injection her belly swells, and she is short of breath.
+Both ovaries are large, and there is ascites.
+VEGF from the ovaries has made her capillaries leaky.
+The injection stood in for LH to ripen her eggs about 36 hours before collection.
+> hCG acts like LH and brings about the final ripening of eggs. In an overstimulated ovary it releases VEGF, and fluid leaks into the belly and chest.
+~ W:Ovarian_hyperstimulation_syndrome W:Final_maturation_induction M:D016471 W:Luteinizing_hormone
+
+@y_cycle_estrogenonly | pharm path | female.drugs | H | regrow
+A 54-year-old woman takes estrogen tablets for hot flashes.
+She still has her uterus, but nobody gave her a progestin.
+A year later she has vaginal bleeding.
+Biopsy shows crowded glands and hyperplasia.
+Her drug keeps one early event of the cycle going, and nothing calls a halt to it.
+> Estrogen alone makes the endometrium proliferate without a stop, which leads to hyperplasia and cancer. A progestin protects women who have a uterus.
+~ W:Hormone_replacement_therapy W:Endometrial_hyperplasia W:Endometrium

@@ -1,0 +1,211 @@
+# neuro.fits, neuro.trauma
+
+@cy18_fits_by_age | path physio | neuro.fits | H | Types of epilepsy, by the usual age at the start, young to old
+Tonic spasms with burst suppression on the EEG
+Jackknife spasms with hypsarrhythmia
+Brief staring spells, many in one day
+Muscle jerks soon after waking up
+Seizures that arise from an old stroke
+> The usual starts: Ohtahara syndrome in the first 3 months, infantile spasms at 3 to 12 months, childhood absence epilepsy at 4 to 10 years, juvenile myoclonic epilepsy at 12 to 18. Strokes cause epilepsy mainly in older people.
+~ W:Ohtahara_syndrome W:Epileptic_spasms D:1825 D:4890 W:Juvenile_myoclonic_epilepsy W:Epilepsy
+
+@cy18_caffeine | physio pharm | neuro.fits | H | How coffee keeps a tired nurse awake on the night shift
+Adenosine collects around neurons, hour after hour
+Caffeine occupies A2A receptors in the hypothalamus
+Less GABA is released onto the tuberomammillary nucleus
+Histamine neurons are freed from inhibition
+Arousal goes up
+> Adenosine is the chemical side of sleep pressure: it rises while a person is awake and falls during sleep. Caffeine does not remove it, but only blocks its receptors, so the relief is temporary.
+~ W:Caffeine W:Adenosine
+
+@cy18_mossy | path histo | neuro.fits | L | The mossy fiber hypothesis of temporal lobe epilepsy
+Injury kills neurons in the hippocampus
+Axons of surviving granule cells sprout for weeks
+The new branches contact dendrites of other granule cells
+A circuit forms that excites itself
+Seizures begin to arise in the temporal lobe
+> MRI may show hippocampal sclerosis: neuron loss with gliosis. It predicts seizures that resist drugs. Loss of inhibitory interneurons in the hippocampus may add to the excitability.
+~ W:Temporal_lobe_epilepsy W:Hippocampal_sclerosis
+
+@cy18_inh_seizure | pharm biochem | neuro.fits | H | An isoniazid overdose, from the pills to the antidote
+Far too much isoniazid is swallowed
+Pyridoxal phosphate runs short
+Glutamate decarboxylase slows down
+The brain makes less GABA
+Neurons fire together and the patient convulses
+High-dose vitamin B6 is injected
+> Glutamate decarboxylase needs vitamin B6 to turn glutamate into GABA. Benzodiazepines only strengthen the GABA that is there, so the vitamin is the specific treatment.
+~ W:Isoniazid W:Pyridoxal_phosphate W:Glutamate_decarboxylase W:Megavitamin-B6_syndrome W:Epilepsy
+
+@cy18_phenytoin | pharm physio | neuro.fits | H | How phenytoin holds back a neuron that fires too fast
+Rapid firing depolarizes the membrane again and again
+More sodium channels sit in the inactivated state
+Phenytoin binds them
+The drug lets go only slowly
+Fewer channels can open for the next action potential
+High-frequency firing stops
+> The block depends on use: the faster a neuron fires, the more it is blocked, while normal activity is spared. Carbamazepine also prefers inactivated sodium channels.
+~ W:Phenytoin W:Carbamazepine W:Sodium_channel
+
+@cy18_vigabatrin | pharm | neuro.fits | H | Vigabatrin treats infantile spasms, at a price
+The drug disables GABA transaminase for good
+The breakdown of GABA is held back
+Levels of the transmitter rise in the brain
+The spasms become fewer
+The retinal nerve fiber layer atrophies
+The peripheral visual field is lost
+> Vigabatrin looks like GABA but does not bind GABA receptors. The damage to the outer retina does not heal, so the drug is kept for cases where the benefit outweighs the risk of vision loss.
+~ W:Vigabatrin W:Epileptic_spasms
+
+@cy18_topiramate | pharm physio | neuro.fits | H | Topiramate for epilepsy ends in sudden pain
+Carbonic anhydrase in the proximal tubule is inhibited
+Less filtered bicarbonate is reabsorbed
+The urine turns alkaline
+Calcium phosphate comes out of solution
+A stone causes flank pain
+> The bicarbonate that is lost in the urine is missing from the blood, so topiramate can also cause a metabolic acidosis with a normal anion gap. Acetazolamide taken at the same time raises the risk.
+~ W:Topiramate W:Acetazolamide O:pharmacology/12-3-intracranial-emergencies-and-intracranial-emergency-drugs W:Renal_tubular_acidosis W:Kidney_stone_disease
+
+@cy18_rbd | path physio | neuro.fits | H | REM sleep behavior disorder, from first damage to late course
+Alpha-synuclein harms circuits in the lower brainstem
+Muscles no longer go limp in REM sleep
+He acts out his dreams
+Movements become slow and rigid
+Dementia develops
+> REM sleep behavior disorder can come years or decades before Parkinson disease or dementia with Lewy bodies. Sleepwalking is different: it arises from deep N3 sleep, mostly in children.
+~ W:Rapid_eye_movement_sleep_behavior_disorder W:Synucleinopathy W:Parkinson's_disease W:Parasomnia
+
+@cy18_dravet | gen path | neuro.fits | L | Dravet syndrome, from gene to toddler
+A nonsense mutation strikes SCN1A
+A sodium channel is cut short and does not work
+Inhibitory interneurons are hard to excite
+Fever sets off long seizures at about 6 months of age
+Speech and motor skills fall behind
+> A sodium channel that fails should calm a neuron. Here it fails mostly in GABA interneurons, so the brakes are lost and seizures follow. Cannabidiol is one of the approved treatments.
+~ W:Dravet_syndrome W:Cannabidiol
+
+@cy18_status | pharm path | neuro.fits | H | A convulsion that will not end, by the steps of treatment
+Five minutes pass and the limbs still jerk
+Lorazepam is injected
+Fosphenytoin is infused
+The seizure is declared refractory
+Propofol is started and a tube secures the airway
+> Status epilepticus starts at five minutes, not thirty. A benzodiazepine comes first because it acts fast; the second drug is given for lasting control. If both fail, the seizure is refractory.
+~ W:Status_epilepticus W:Propofol
+
+@cy18_cushing_ulcer | physio path | neuro.trauma | H | A severe head injury ends in a bleeding stomach
+Intracranial pressure rises
+Vagal nuclei in the brainstem are stimulated
+Acetylcholine is released in the stomach wall
+M3 receptors on parietal cells are activated
+Hydrogen potassium ATPase enters the cell membrane
+Acid secretion climbs
+The mucosa ulcerates
+> A Cushing ulcer comes from too much vagal drive. A Curling ulcer follows severe burns, where lost plasma volume leaves the mucosa short of blood.
+~ W:Cushing_ulcer W:Curling's_ulcer
+
+@cy18_iih_loop | path physio | neuro.trauma | H | Idiopathic intracranial hypertension: a proposed loop is broken
+Raised intracranial pressure squeezes the transverse sinuses
+Venous pressure rises behind the narrowing
+Arachnoid granulations absorb less spinal fluid
+Extra fluid makes intracranial pressure rise again
+A stent is placed in the narrowed sinus
+Papilledema clears
+> Nobody knows how the disease starts, but this loop may keep it going. Treatment usually starts with diet, exercise and acetazolamide, which slows the making of spinal fluid.
+~ W:Idiopathic_intracranial_hypertension
+
+@cy18_mannitol | pharm physio | neuro.trauma | H | Mannitol rescues a swollen brain after a car crash
+Injured brain tissue takes on water
+Intracranial pressure climbs
+Mannitol is given into a vein
+Plasma osmolality increases
+Water crosses the blood-brain barrier into the vessels
+The brain shrinks
+> Mannitol works because it stays in the blood. It is filtered by the kidney and not reabsorbed, so large amounts of water follow it into the urine. If it leaks into the brain, the swelling can rebound.
+~ W:Osmotherapy W:Mannitol O:pharmacology/34-3-osmotic-diuretics W:Traumatic_brain_injury
+
+@cy18_kernohan | anat path | neuro.trauma | H | A left subdural hematoma gives a misleading sign
+Blood collects over the left hemisphere
+The midbrain is shoved to the right
+The right cerebral peduncle hits the edge of the tentorium
+Descending motor fibers fail above their crossing
+Motor function is impaired on the left side of the body
+> This is Kernohan's notch, a false localizing sign: the weakness is on the same side as the hematoma. A wide pupil is usually on the side of the hematoma, because the uncus presses on the third nerve of its own side.
+~ W:Kernohan's_notch W:Brain_herniation
+
+@cy18_vasodilation | physio path | neuro.trauma | H | Why low blood pressure is dangerous for a swollen brain
+Mean arterial pressure drops
+Cerebral perfusion pressure falls
+Cerebral vessels dilate
+More blood fills the skull
+Intracranial pressure climbs
+Flow to the brain is cut further and tissue infarcts
+> Cerebral perfusion pressure is mean arterial pressure minus intracranial pressure. Widening the vessels helps a healthy brain, but in a tight skull the extra blood raises the pressure and starts a vicious cycle.
+~ W:Intracranial_pressure W:Cerebral_perfusion_pressure W:Cerebral_circulation
+
+@cy18_csf_leak | anat micro | neuro.trauma | H | From a hard fall on the nose to a dangerous infection
+The ethmoid bone cracks at the base of the skull
+The dura above the crack tears
+Spinal fluid drips from the nose
+Bacteria enter the subarachnoid space
+The meninges become inflamed
+> Clear fluid from the nose after a head injury may be spinal fluid. Bruises around both eyes point to the same fracture. If the olfactory nerve fibers are cut too, the sense of smell is lost.
+~ W:Basilar_skull_fracture W:Ethmoid_bone W:Cerebrospinal_fluid_leak W:Meningitis W:Raccoon_eyes
+
+@cy18_aqueduct | path anat | neuro.trauma | H | A baby with a narrow cerebral aqueduct, before and after surgery
+Fluid cannot reach the fourth ventricle
+The lateral and third ventricles swell
+The soft spot bulges and the head grows fast
+The eyes are forced to look down
+A hole is made in the floor of the third ventricle
+Fluid drains straight into the basal cisterns
+> Aqueductal stenosis is the most common cause of hydrocephalus at birth. The sunset eyes come from pressure on the midbrain. The head can enlarge only while the skull bones have not yet fused.
+~ W:Aqueductal_stenosis W:Hydrocephalus W:Endoscopic_third_ventriculostomy
+
+@cy18_posturing | anat physio | neuro.trauma | H | Posture changes as a brain herniates downward
+A hematoma swells above the tentorium
+The diencephalon is squeezed into the tentorial notch
+A painful pinch makes the arms flex and the legs extend
+Damage reaches below the red nucleus
+A painful pinch makes all four limbs extend
+The respiratory center fails
+> Flexed arms (decorticate) score 3 on the motor part of the Glasgow Coma Scale and extended arms (decerebrate) score 2. A change from flexion to extension means that the damage is moving down the brainstem.
+~ W:Brain_herniation W:Abnormal_posturing
+
+@cy18_arrest_clock | path physio | neuro.trauma | H | A heart stops: what happens to the brain, by the clock
+Consciousness is lost
+Electrical activity of the cortex stops
+ATP is almost gone
+CA1 neurons of the hippocampus are fatally injured
+Doomed cells die, hours after the pulse is back
+> Without blood flow, consciousness goes within about 10 seconds, electrical activity in 20 and ATP in 4 minutes. After about 10 minutes the CA1 neurons are beyond saving, though they die much later.
+~ W:Brain_ischemia W:Clinical_death
+
+@cy18_waking | physio path | neuro.trauma | H | From coma to a clear mind after a severe head injury
+The eyes stay shut, with no cycle of sleep and waking
+The eyes open at times, but nothing shows awareness
+A simple command is followed, but not every time
+Conversation is possible, though new events are forgotten
+Memory of each day is continuous again
+> The stages are coma, vegetative state, minimally conscious state, post-traumatic amnesia and recovery. Some people stay at one stage. In a vegetative state the brainstem works but the hemispheres are badly damaged.
+~ W:Coma W:Disorders_of_consciousness W:Persistent_vegetative_state W:Minimally_conscious_state W:Post-traumatic_amnesia
+
+@cy18_ccf | anat path | neuro.trauma | H | How a head injury can harm one eye through its veins
+The base of the skull breaks
+The internal carotid tears within the cavernous sinus
+Arterial blood pours into a venous space
+Blood backs up and engorges the ophthalmic veins
+Redness and pulsatile bulging of the eye appear
+A coil or balloon closes the leak
+> A carotid-cavernous fistula also makes a humming bruit. Nerves III, IV, V1, V2 and VI pass through the cavernous sinus with the carotid, so eye movements can fail as well.
+~ W:Carotid-cavernous_fistula W:Cavernous_sinus W:Superior_ophthalmic_vein M:D020216
+
+@cy18_concussion | physio path | neuro.trauma | L | What a concussion does to neurons, according to animal studies
+A blow stretches the membranes of nerve cells
+Potassium leaks out
+Glutamate is released in excess
+Sodium-potassium pumps speed up
+Glucose stores are used up
+Metabolism stays low for weeks
+> The brain needs more energy just when its blood flow is reduced. A second blow before the symptoms of the first have cleared can cause sudden, massive swelling: second-impact syndrome.
+~ W:Concussion W:Second-impact_syndrome

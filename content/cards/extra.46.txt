@@ -1,0 +1,62 @@
+@ Allele
+1 It is a term from molecular genetics ~W:Allele
+2 A human usually carries two, one per chromosome copy ~W:Genotype
+2 It can be dominant or recessive ~W:Allele
+2 Its frequency varies from population to population ~W:Allele
+3 The null type gives an inactive protein or none ~W:Allele
+4 The simplest type is a single nucleotide polymorphism ~W:Allele
+4 The wild type is one kind of it ~W:Allele
+4 A, B and O of the ABO blood group are examples ~W:Allele
+5 It is one of several variant forms of a gene ~M:D000483 N:C16277
+! Codon, Locus, Exon, Promoter, Karyotype
+> Alleles are different forms of one gene at the same locus. Two alike make a person homozygous, two unlike make them heterozygous. ~W:Allele M:D000483
+
+@ Phenotype
+1 It is a term from genetics ~W:Phenotype
+2 Behavior can be part of it ~W:Phenotype
+2 The environment influences it ~W:Phenotype M:D010641
+2 It includes form, physiology and development ~W:Phenotype
+2 Blood groups are an example of it ~W:Phenotype
+4 Penetrance is the proportion of people with a variant who express it ~W:Penetrance
+4 It is what a dominant variant determines and a recessive one leaves hidden ~W:Dominance_(genetics)
+5 It is the set of observable traits ~W:Phenotype
+5 It is the outward appearance of an individual ~M:D010641 N:C16977
+! Genotype, Karyotype, Haplotype, Allele, Genome
+> The genotype is the set of alleles. The phenotype is what can be observed, and it depends on genes and the environment. ~W:Phenotype M:D005838
+
+@ Genotype
+1 It is a term from genetics ~M:D005838
+2 PCR and DNA sequencing help to determine it ~W:Genotype
+2 It can be homozygous or heterozygous ~W:Genotype
+2 It influences the traits of an organism ~W:Genotype
+4 A Punnett square shows it for the parents and the offspring ~W:Genotype
+4 Letters such as PP, Pp and pp stand for it ~W:Genotype
+4 Together with the environment it results in the phenotype ~W:Phenotype
+5 It is the set of alleles present in an individual ~M:D005838 W:Genotype
+5 It is the genetic constitution, as distinct from the expressed features ~N:C16631
+! Phenotype, Karyotype, Penetrance, Gene expression, Transcriptome
+> Two people with one genotype can differ in phenotype, because the environment and penetrance also matter. ~W:Phenotype W:Penetrance
+
+@ Locus
+1 It is a term from genetics ~W:Locus_(genetics)
+2 It can hold a gene or a genetic marker ~W:Locus_(genetics)
+2 The variants of one gene occupy the same one ~M:D000483
+4 Its name uses p for the short arm and q for the long arm ~W:Locus_(genetics)
+4 An example is 6p21, found on chromosome 6 ~M:D056426
+4 The bands in its name are counted from the centromere outward ~W:Locus_(genetics)
+5 It is a fixed position on a chromosome ~W:Locus_(genetics)
+! Allele, Centromere, Telomere, Codon, Haplotype
+> Read 11q13 as chromosome 11, long arm, region 1, band 3. ~W:Locus_(genetics)
+
+@ Heterozygote
+1 It is a term from genetics ~M:D006579
+2 This person is usually healthy when only one copy of an essential gene is mutated ~W:Zygosity
+2 If this person looks like a homozygote, the visible trait is dominant ~W:Allele
+2 In codominance this person shows both traits ~W:Dominance_(genetics)
+4 Letters such as Rr or Ss stand for this state ~W:Zygosity
+4 For the sickle cell gene this person resists malaria ~W:Heterozygote_advantage
+4 For cystic fibrosis about one in 25 people of European descent is one ~W:Heterozygote_advantage
+5 The two alleles at a locus are different ~M:D006579 W:Zygosity
+5 One wild-type and one mutant allele are present ~W:Zygosity
+! Homozygote, Hemizygote, Proband, Phenocopy, Mosaicism
+> Heterozygotes for a recessive disease are carriers. In sickle cell trait the single copy protects against malaria. ~W:Zygosity W:Heterozygote_advantage

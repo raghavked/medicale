@@ -75,3 +75,17 @@ Smudge cell {smudge cells, gumprecht shadow} | sign | path histo | L | heme.tumo
 Dohle body {dohle bodies, doehle body} | sign | path histo | L | heme.count | W:Döhle_bodies
 Pelger-Huet anomaly {pelger-huet cell, pelger huet} | sign | path histo | L | heme.tumor | -
 Extramedullary hematopoiesis {emh, myeloid metaplasia} | idea | path | L | heme.anemia heme.tumor | -
+Pappenheimer bodies {pappenheimer body, siderocyte} | sign | histo path | L | heme.anemia | W:Pappenheimer_bodies
+Elliptocyte {elliptocytes, ovalocyte, cigar cell} | sign | histo path | L | heme.anemia | W:Elliptocyte W:Hereditary_elliptocytosis
+Macro-ovalocyte {macroovalocyte, macro-ovalocytes, oval macrocyte} | sign | histo path | L | heme.anemia | W:Macroovalocyte W:Megaloblastic_anemia
+Stomatocyte {stomatocytes, mouth cell} | sign | histo path | L | heme.anemia | W:Hereditary_stomatocytosis W:Poikilocytosis
+Plasminogen | mol | physio | L | heme.drugs | W:Plasmin M:D010958 N:C16994 O:pharmacology/20-4-thrombolytics W:Plasminogen_activator W:Tranexamic_acid O:microbiology/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+Thrombomodulin {cd141} | mol | physio | L | cardio.normal | W:Thrombomodulin M:D018180 N:C101380
+Factor XI {factor 11, coagulation factor xi} | mol | physio path | L | heme.clot | W:Factor_XI M:D005172 O:pharmacology/20-1-introduction-to-clotting-and-coagulation
+Ferroportin {ferroportin 1} | mol | physio biochem | H | gi.normal heme.anemia | W:Ferroportin O:anatomy-and-physiology-2e/18-3-erythrocytes
+High-molecular-weight kininogen {hmwk, high molecular weight kininogen} | mol | physio | L | - | W:Kininogen M:D019679 W:Kinin–kallikrein_system
+Hemopexin | mol | biochem physio | L | heme.anemia | W:Hemopexin
+Hemoglobin A {hba} | mol | physio biochem | H | heme.anemia | W:Hemoglobin_A M:D006441
+Hematopoiesis {blood cell formation, hemopoiesis, haematopoiesis} | idea | physio histo | H | - | W:Haematopoiesis M:D006410
+Erythropoiesis {red blood cell production, red cell production} | idea | physio | H | - | M:D004920 O:anatomy-and-physiology-2e/18-3-erythrocytes
+Hemostasis {haemostasis} | idea | physio | H | heme.clot | W:Hemostasis M:D006487 N:C50581

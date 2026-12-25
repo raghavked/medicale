@@ -1,0 +1,111 @@
+@ty4_factors | biochem path | heme.clot | H
+Factor V: Cofactor for factor Xa | Labile in stored plasma | Inhibited by protein C | Its lack is Owren disease
+Factor IX: Gene on the X chromosome | Its lack is Christmas disease | Activated by factor XIa | Factor VIII is its cofactor
+Factor X: Cleaves prothrombin | Starts the common pathway | Sticks to amyloid fibrils | Direct target of rivaroxaban
+Fibrinogen: Acute-phase protein | Raises the sed rate | Bridges platelets | Three different chains
+> The gene on the X chromosome belongs to factor IX, not to factor X. Factor X does the cutting of prothrombin, and factor V only helps it.
+~ M:D005165 M:D015943 W:Factor_V_Leiden W:Factor_IX W:Haemophilia_B W:Factor_X W:Rivaroxaban W:Fibrinogen W:Erythrocyte_sedimentation_rate
+
+@ty4_clottests | path physio | heme.clot | H
+Prothrombin time: Its ratio gives the INR | Tissue factor starts it | Tracks the warfarin dose | Long if only factor VII is low
+Partial thromboplastin time: Kaolin or silica starts it | Tracks heparin treatment | Long in hemophilia B | Screens the intrinsic pathway
+D-dimer: Negative result excludes a PE | Fragment of linked fibrin | Released by plasmin | Measured with an antibody
+Bleeding time: Small cut on the forearm | Long after aspirin | Long in uremia | Assesses the platelet plug
+> Match the starter to the test: tissue factor for the PT, a surface such as kaolin for the PTT. Aspirin and uremia hurt platelets, so neither clotting test shows it.
+~ W:Prothrombin_time W:Partial_thromboplastin_time W:D-dimer W:Bleeding_time W:Uremia W:Haemophilia_B H:OMIM:306900
+
+@ty4_clotsites | path anat | heme.clot | H
+Budd-Chiari syndrome: Large caudate lobe | Centrilobular necrosis | Spider web of collaterals | Nutmeg liver
+Portal vein thrombosis: Follows diverticulitis | Slowed flow in cirrhosis | Turns into a cavernoma | Less blood enters the liver
+Renal vein thrombosis: Membranous nephropathy | Sudden flank pain | Bloody urine | Dehydrated infant
+Pulmonary embolism: Pleuritic chest pain | Loud P2 | S1Q3T3 on the ECG | Hemoptysis
+> Both liver clots cause ascites and a big spleen. A blocked hepatic vein also injures the center of each lobule; a blocked portal vein lies before the liver.
+~ W:Budd–Chiari_syndrome W:Portal_vein_thrombosis W:Pylephlebitis W:Renal_vein_thrombosis W:Pulmonary_embolism W:Heart_sounds
+
+@ty4_bleeders | path gen | heme.clot | H
+Hereditary hemorrhagic telangiectasia: Red lesions on the lips | Shunts in the lungs | Risk of brain abscess | Autosomal dominant
+Hermansky-Pudlak syndrome: Albinism | Nystagmus | Pulmonary fibrosis | Few platelet dense bodies
+Wiskott-Aldrich syndrome: Eczema | Abnormally small platelets | High IgE, low IgM | X-linked recessive
+Scurvy: Loose teeth | Poor wound healing | Faulty collagen | Diet without fresh produce
+> All four can bleed from the nose or gums. Look for the companion sign: lip spots, pale skin and hair, eczema or loose teeth.
+~ W:Hereditary_hemorrhagic_telangiectasia W:Hermansky–Pudlak_syndrome H:ORPHA:79430 W:Wiskott–Aldrich_syndrome W:Scurvy
+
+@ty4_plateletmol | physio pharm | heme.clot | H
+Glycoprotein Ib: Works under high shear | Lacking in Bernard-Soulier | Needed for ristocetin clumping | Starts platelet adhesion
+Glycoprotein IIb/IIIa: Integrin on platelets | Lacking in Glanzmann disease | Blocked by abciximab | Main fibrinogen receptor
+P2Y12: Receptor for ADP | Couples to Gi protein | Blocked by prasugrel | Blocked by cangrelor
+Thromboxane A2: Constricts blood vessels | Aspirin blocks its formation | Made from arachidonic acid | Short-lived, becomes B2
+> Aspirin lowers the supply of a messenger, prasugrel blocks a receptor for another one, and abciximab blocks the last step, in which fibrinogen links platelets.
+~ W:Glanzmann's_thrombasthenia W:Glycoprotein_Ib-IX-V_complex M:D019038 W:Ristocetin W:Bernard–Soulier_syndrome M:D019039 M:D040201 W:Abciximab W:Fibrinogen W:P2Y12 W:Prasugrel M:D013928 N:C122988 W:Aspirin N:C17015
+
+@ty4_products | path | heme.transfuse | H
+Packed red cells: One unit raises Hb by 1 g/dL | Kept in the refrigerator | Crossmatched beforehand | Repeated use builds up iron
+Platelet unit: Kept at room temperature | Lasts only 5 to 7 days | HLA antibodies make it fail | Most prone to bacteria
+Fresh frozen plasma: Treats lack of factor V | Exchange fluid in TTP | Has most clotting factors | Used to reverse warfarin
+Cryoprecipitate: For very low fibrinogen | Spun from thawed plasma | Factor VIII in small volume | Helps reverse alteplase
+> Plasma holds all the clotting factors in a large volume. Cryoprecipitate packs only a few of them, chiefly fibrinogen and factor VIII, into a small one.
+~ W:Packed_red_blood_cells W:Transfusion_hemosiderosis W:Platelet_transfusion W:Platelet_transfusion_refractoriness W:Blood_transfusion W:Fresh_frozen_plasma W:Cryoprecipitate N:C180873 W:Alteplase
+
+@ty4_bloodtests | immuno path | heme.transfuse | H
+Direct Coombs test: Antibody stuck to red cells | Detects bound complement | Positive in warm hemolysis | For a newborn with hemolysis
+Indirect Coombs test: Antibody free in the serum | Red cells of known antigens | Screens a pregnant woman | Second step of type and screen
+Crossmatch: Patient plasma, donor cells | Blood may go out before it | Also used before transplant | Clears one particular unit
+Kleihauer-Betke test: Acid removes adult hemoglobin | Counts fetal red cells | Sets the anti-D dose | False positive in sickle trait
+> For the newborn, test the red cells directly, since the mother's IgG already coats them. For the mother, test the serum, where the antibody floats free.
+~ W:Coombs_test W:Cross-matching W:Kleihauer–Betke_test W:Blood_transfusion
+
+@ty4_hydrops | path immuno | heme.transfuse | H
+Can expose a mother to fetal red cells: Amniocentesis | Miscarriage | Turning a breech baby | Trauma in pregnancy
+Fluid finding of hydrops fetalis: Ascites | Pleural effusion | Pericardial effusion | Scalp edema
+Lasting sign of kernicterus: Hearing loss | Poor upward gaze | Dental enamel defects | Dyskinetic cerebral palsy
+Hydrops without a maternal antibody: Parvovirus B19 | Hemoglobin Barts | Turner syndrome | Twin-twin transfusion
+> Anti-D harms twice: anemia causes hydrops before birth, and bilirubin causes kernicterus after it. Hydrops with a negative antibody screen needs another cause.
+~ W:Rho(D)_immune_globulin W:External_cephalic_version W:Hydrops_fetalis W:Kernicterus W:Alpha-thalassemia N:C111905
+
+@ty4_manyunits | path physio | heme.transfuse | H
+Effect of a massive transfusion: Low serum calcium | Cold patient | Metabolic alkalosis | Low fibrinogen
+Change in red cells stored for weeks: Less 2,3-DPG | Less ATP | More potassium in the bag | Less deformable cells
+Iron overload from years of transfusions: Diabetes | Cirrhosis | Cardiomyopathy | Hypogonadism
+Sign of red cells bursting in vessels: Low haptoglobin | High lactate dehydrogenase | Hemoglobin in the urine | Hemosiderin in the urine
+> Citrate in the bag binds calcium at once and is later turned into bicarbonate. Hemosiderin in urine comes from free hemoglobin, not from transfusion iron.
+~ W:Blood_transfusion W:Cryoprecipitate W:Packed_red_blood_cells W:Autotransfusion W:Erythrocyte_deformability W:Blood_bank W:Iron_overload W:Transfusion_hemosiderosis W:Haptoglobin W:Paroxysmal_nocturnal_hemoglobinuria W:Hemosiderinuria W:Intravascular_hemolysis
+
+@ty4_spleenparts | histo immuno | heme.transfuse | H
+White pulp: T cells around arterioles | Follicles of B cells | Germinal centers | About a quarter of the organ
+Marginal zone: Between the two pulps | Trap for blood antigens | B cells with rapid responses | Not fully formed at birth
+Red pulp: Cords of Billroth | Sinusoids with gaps | Clears worn-out red cells | Reserve of monocytes
+Splenic hilum: Insertion of its artery | Attaches a gastric ligament | Common accessory spleen site | Long fissure
+> The marginal zone answers blood-borne bacteria quickly with IgM. It is still immature in small children, and losing the spleen removes it.
+~ W:White_pulp W:Periarteriolar_lymphoid_sheaths W:Marginal_zone W:Marginal_zone_B-cell W:Red_pulp W:Spleen W:Gastrosplenic_ligament W:Accessory_spleen
+
+@ty4_bigspleen | path | heme.transfuse | H
+Spleen swells with stored material: Gaucher disease | Niemann-Pick disease | Hurler syndrome | Tangier disease
+Spleen swells with a blood cancer: Hairy cell leukemia | Primary myelofibrosis | Chronic myeloid leukemia | Chronic lymphocytic leukemia
+Spleen swells from inherited red cell defect: Hereditary spherocytosis | Pyruvate kinase deficiency | Beta-thalassemia major | Hereditary elliptocytosis
+Spleen swells with an infection: Malaria | Visceral leishmaniasis | Endocarditis | Typhoid fever
+> A big spleen with low counts and bone pain is not always leukemia: in Gaucher disease, macrophages in the spleen and marrow fill with glucocerebroside.
+~ W:Splenomegaly W:Spleen H:ORPHA:77259 W:Gaucher's_disease W:Niemann–Pick_disease W:Hurler_syndrome W:Tangier_disease W:Hairy_cell_leukemia W:Primary_myelofibrosis W:Chronic_myelogenous_leukemia W:Chronic_lymphocytic_leukemia W:Hereditary_spherocytosis H:ORPHA:766 H:ORPHA:231214 W:Hereditary_elliptocytosis W:Malaria W:Visceral_leishmaniasis D:13258
+
+@ty4_spleentrouble | path anat | heme.transfuse | H
+Splenic infarct: Wedge on ultrasound | Clot from atrial fibrillation | Torsion of a wandering spleen | Leads to autosplenectomy
+Splenic rupture: Free blood in the peritoneum | Fast pulse, low pressure | Diaphragm irritated by blood | Stab wound to the flank
+Hypersplenism: Low counts, active marrow | Excess blood cell destruction | Splenectomy can reverse it | Overactive organ
+Accessory spleen: Near the tail of the pancreas | Resembles a lymph node | Seen in 10 percent of people | Left over from development
+> After splenectomy, low counts that return suggest a missed accessory spleen. Left shoulder pain fits both rupture and infarct, so look for shock.
+~ W:Splenic_infarction W:Spleen_pain W:Asplenia W:Splenic_injury W:Kehr's_sign M:D006971 N:C34714 W:Accessory_spleen
+
+@ty4_bloodgroups | immuno gen | heme.transfuse | L
+ABO system: One gene, three main alleles | Encoded on chromosome 9 | Affects von Willebrand level | Usual acute reaction cause
+Rh system: Antigens D, C, c, E and e | Two linked genes | Its loss gives stomatocytes | Target of anti-D injections
+Kell system: Cleaves endothelin-3 | Weakened in McLeod syndrome | Impairs fetal erythropoiesis | Includes the Cellano antigen
+Bombay phenotype: Lacks the H antigen | Usual tests show type O | Only its own type is safe | Plasma attacks type O cells
+> Type O cells carry plenty of H antigen, so they are not safe for a person with the Bombay phenotype, whose plasma holds anti-H.
+~ W:ABO_blood_group_system W:Acute_hemolytic_transfusion_reaction W:Rh_blood_group_system W:Rho(D)_immune_globulin W:Kell_antigen_system W:McLeod_syndrome W:Hemolytic_disease_of_the_newborn_(anti-Kell) W:Hh_blood_group
+
+@ty4_bleedingdrugs | pharm | heme.drugs | H
+Fits protamine: Highly cationic peptide | Given after cardiac bypass | Reactions with fish allergy | Binds to heparin
+Fits tranexamic acid: Lysine analog | Reduces heavy periods | Keeps plasminogen inactive | Treats hereditary angioedema
+Fits phytonadione: Routine newborn injection | Absorption requires bile salts | Treats warfarin overdose | Found in green vegetables
+Fits desmopressin: Can cause low sodium | Binds V2 receptors | Releases factor VIII | For mild hemophilia A
+> Desmopressin only releases what the vessel wall has already made, so it cannot help severe hemophilia A. Tranexamic acid saves the clot instead of building it.
+~ W:Protamine_sulfate N:C84123 W:Tranexamic_acid N:C47765 W:Phytomenadione N:C29365 N:C943 W:Desmopressin N:C61701

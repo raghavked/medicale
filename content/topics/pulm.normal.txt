@@ -89,3 +89,11 @@ Whispered pectoriloquy | sign | path | L | pulm.lower | -
 Pleural friction rub {pleural rub, friction rub of the pleura} | sign | path | L | pulm.chest | -
 Rhonchi {rhonchus, sonorous wheeze} | sign | path | L | pulm.obstruct | -
 Acute mountain sickness {altitude sickness, mountain sickness, ams} | dx | path physio | L | multi.injury | -
+Larynx {voice box} | body | anat histo | L | pulm.upper | W:Larynx
+Trachea {windpipe} | body | anat histo | H | pulm.upper | W:Trachea
+Bronchus {bronchi, main bronchus} | body | anat histo | H | - | W:Bronchus
+Pleura | body | anat histo | L | pulm.chest | W:Pleura W:Pleural_cavity
+Lung {lungs} | body | anat histo | H | - | W:Lung
+Hypoxia {tissue hypoxia} | idea | physio path | H | multi.injury | W:Hypoxia_(medical)
+Dyspnea {shortness of breath, breathlessness} | sign | path physio | H | cardio.failure | W:Shortness_of_breath M:D004417 N:C2998
+Hyperventilation | sign | physio | H | multi.fluid psych.anxiety | M:D006985 N:C50590 W:Hyperventilation_syndrome W:Hypocapnia

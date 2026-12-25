@@ -121,3 +121,21 @@ Hassall corpuscle {hassall corpuscles, hassall's corpuscle, hassall's corpuscles
 High endothelial venule {high endothelial venules, hev} | body | immuno histo | L | - | -
 Mucosa-associated lymphoid tissue {malt} | body | immuno histo | L | gi.normal | -
 Thoracic duct {left lymphatic duct} | body | anat | H | heme.normal | -
+Defensin {defensins} | mol | immuno | L | skin.normal | W:Defensin N:C1063 M:D023082
+HLA-A3 {hla a3} | mol | immuno gen | L | gi.liver | W:HLA-A3 M:D015791 W:MHC_class_I W:Hereditary_haemochromatosis
+HLA-B8 {hla b8} | mol | immuno gen | L | multi.immune | W:HLA_A1-B8_haplotype W:HLA_A1-B8-DR3-DQ2 M:D015795 W:MHC_class_I
+HLA-B57 {hla b57, hla-b*57:01, hla-b*5701} | mol | immuno pharm | L | imm.hiv imm.react | W:HLA-B57 W:MHC_class_I
+HLA-C {hla c, hla-cw6} | mol | immuno | L | skin.inflame | W:HLA-C N:C126118 W:Psoriasis W:MHC_class_I
+HLA-DR2 {hla dr2, dr2, hla-dr15} | mol | immuno | L | multi.immune neuro.degen | W:HLA-DR2 M:D015802 W:HLA-DR W:MHC_class_II
+HLA-DR5 {hla dr5, dr5} | mol | immuno | L | multi.immune endo.thyroid | W:HLA-DR5 M:D015805 W:HLA-DR W:MHC_class_II
+T-dependent antigen {thymus-dependent antigen, t cell-dependent antigen} | mol | immuno | H | - | O:microbiology/18-4-b-lymphocytes-and-humoral-immunity W:Conjugate_vaccine
+T-independent antigen {thymus-independent antigen, t cell-independent antigen} | mol | immuno | H | - | W:T_independent_antigen_(TI) O:microbiology/18-4-b-lymphocytes-and-humoral-immunity M:D000955
+M cell {m cells, microfold cell, microfold cells} | body | immuno histo | H | gi.normal gi.infect | W:Microfold_cell
+CD40 {cd40 receptor} | mol | immuno | H | imm.deficiency | W:CD40 M:D019013 N:C21121
+Properdin {factor p, complement factor p} | mol | immuno | L | - | W:Properdin M:D011414 N:C118199 H:OMIM:312060
+JAK3 {janus kinase 3} | mol | immuno | L | imm.deficiency | W:Janus_kinase_3 M:D053616 N:C24530
+Complement C3 {c3} | mol | immuno | H | renal.glom imm.deficiency | M:D003176 W:Complement_system
+Phagosome {phagosomes} | body | immuno histo | L | multi.cell | W:Phagosome
+Phagolysosome {phagolysosomes} | body | immuno micro | L | multi.cell | W:Phagolysosome
+Lymphocyte {lymphocytes} | body | immuno histo | H | heme.normal | W:Lymphocyte
+Antigen | idea | immuno | H | multi.immune | W:Antigen M:D000941
