@@ -1,0 +1,62 @@
+@ GLUT3
+1 It is a protein of the plasma membrane ~W:GLUT3
+1 It facilitates the transport of a sugar ~W:GLUT3
+2 It maintains a basal rate of glucose uptake ~W:Glucose_uptake
+2 It has a high affinity for glucose ~W:Glucose_uptake
+2 Sperm and early embryos also have it ~W:GLUT3
+5 It is the major glucose transporter of neurons ~M:D051274
+5 Its low Km lets neurons take up glucose at a steady rate ~W:Glucose_uptake W:GLUT3
+! GLUT2, GLUT4, GLUT5, SGLT1, SGLT2
+> GLUT3 feeds neurons and works well even when glucose is low, because its affinity is high. ~W:GLUT3 W:Glucose_uptake M:D051274
+
+@ Protein kinase G
+1 It adds phosphate to other proteins ~W:CGMP-dependent_protein_kinase
+2 It acts on serine and threonine ~W:CGMP-dependent_protein_kinase
+2 Platelets and smooth muscle hold much of it ~W:CGMP-dependent_protein_kinase
+2 It helps smooth muscle to relax ~W:CGMP-dependent_protein_kinase
+4 Atrial natriuretic peptide acts through it ~W:Atrial_natriuretic_peptide
+5 cGMP switches it on ~W:CGMP-dependent_protein_kinase
+5 The effect of sildenafil on smooth muscle runs through it ~W:Sildenafil
+! Protein kinase A, Protein kinase C, Janus kinase, Tyrosine kinase, Myosin light-chain kinase
+> Nitric oxide and atrial natriuretic peptide raise cGMP. cGMP turns on protein kinase G, and smooth muscle relaxes. ~W:CGMP-dependent_protein_kinase W:Atrial_natriuretic_peptide W:Sildenafil W:Nitric_oxide
+
+@ Ganglioside
+1 It is a lipid with sugars attached ~N:C518
+2 It is built on ceramide ~W:Guillain–Barré_syndrome
+2 Most of it is found in nerve tissue ~N:C518
+4 Low beta-galactosidase in lysosomes makes the GM1 kind pile up ~W:GM1_gangliosidoses
+4 Antibodies may bind to it in the axonal form of Guillain-Barré syndrome ~W:Guillain–Barré_syndrome
+4 Tetanus toxin binds to it on the neuronal membrane ~W:Tetanospasmin
+4 Dinutuximab binds the GD2 kind of it on neuroblastoma cells ~N:C1110 W:Dinutuximab
+5 The B subunits of cholera toxin bind to its GM1 kind ~W:Cholera_toxin
+5 The GM2 kind of it distends neurons in Tay-Sachs disease ~W:Tay–Sachs_disease
+5 It carries one or more sialic acid residues ~M:D005732 N:C518
+! Cerebroside, Sphingomyelin, Globoside, Sulfatide, Cholesterol, Phosphatidylserine
+> Gangliosides are ceramide with sugars that include sialic acid. Tay-Sachs disease stores GM2, and cholera toxin docks on GM1. ~M:D005732 W:Sphingolipid W:Tay–Sachs_disease W:Cholera_toxin
+
+@ Hypoxia
+1 It occurs in healthy people who climb to high altitude ~W:Hypoxia_(medical)
+2 When severe it can turn the skin blue ~W:Hypoxia_(medical)
+2 Lactic acid builds up in tissue because of it ~W:Hypoxia_(medical)
+2 It is the signal that makes the kidney secrete erythropoietin ~W:Erythropoietin
+2 Lung vessels constrict in response to it ~W:Hypoxia_(medical)
+4 Anemia can cause it even when arterial oxygen saturation is high ~W:Hypoxia_(medical)
+4 Cyanide causes it by keeping cells from using oxygen ~W:Hypoxia_(medical)
+4 Prolyl hydroxylase stops marking a transcription factor for VHL during it ~W:Hypoxia-inducible_factor
+5 Tissue does not receive or cannot use enough oxygen ~W:Hypoxia_(medical)
+! Hypercapnia, Hypoxemia, Hyperoxia, Hypovolemia, Hyperventilation
+> Hypoxemia is low oxygen in arterial blood; hypoxia is low oxygen in tissue. Anemia, carbon monoxide, ischemia and cyanide cause hypoxia without a low PaO2. ~W:Hypoxia_(medical)
+
+@ Androgen receptor
+1 It is found inside cells ~W:Androgen_receptor
+2 It is a nuclear receptor that acts as a transcription factor ~W:Androgen_receptor
+2 It gives up its heat shock proteins when a hormone binds ~W:Androgen_receptor
+2 Spironolactone blocks it, which explains gynecomastia ~W:Androgen_receptor W:Spironolactone
+4 Its gene lies on the X chromosome ~W:Androgen_receptor
+4 Many advanced prostate cancers carry changes in its signaling ~W:Prostate_cancer
+4 Without a working one, a person with 46,XY can have typical female external genitalia ~W:Androgen_insensitivity_syndrome
+5 Dihydrotestosterone is its most potent natural agonist ~W:Androgen_receptor
+5 Flutamide, bicalutamide and enzalutamide block it ~W:Androgen_receptor
+5 A CAG repeat expansion in it causes Kennedy disease ~W:Androgen_receptor W:Spinal_and_bulbar_muscular_atrophy
+! Estrogen receptor, Progesterone receptor, Glucocorticoid receptor, Mineralocorticoid receptor, Vitamin D receptor, Thyroid hormone receptor
+> Testosterone and the stronger dihydrotestosterone act on one receptor. Its gene is on the X chromosome, so a single faulty copy makes a 46,XY person insensitive. ~W:Androgen_receptor W:Androgen_insensitivity_syndrome

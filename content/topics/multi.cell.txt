@@ -171,3 +171,25 @@ Cardiolipin | mol | biochem immuno | L | multi.bacteria multi.immune | W:Cardiol
 Nuclear envelope {nuclear membrane} | body | biochem histo | L | - | W:Nuclear_envelope M:D009685 O:anatomy-and-physiology-2e/3-3-the-nucleus-and-dna-replication
 Microfilament {microfilaments, actin filament} | body | biochem histo | L | - | W:Microfilament M:D008841 O:biology-2e/4-5-the-cytoskeleton O:anatomy-and-physiology-2e/3-2-the-cytoplasm-and-cellular-organelles
 Second messenger {second messengers} | idea | biochem physio | H | multi.pharm endo.normal | W:Second_messenger_system M:D015290 O:biology-2e/9-2-propagation-of-the-signal
+Messenger RNA {mrna} | mol | biochem | H | multi.genetics | W:Messenger_RNA
+Ribosomal RNA {rrna} | mol | biochem | H | - | W:Ribosomal_RNA
+Codon {codons} | mol | biochem gen | H | multi.genetics | W:Genetic_code M:D003062
+Anticodon | mol | biochem | L | - | W:Transfer_RNA M:D000926
+Ribozyme {ribozymes, catalytic rna} | mol | biochem | L | - | W:Ribozyme
+Signal peptide {signal sequence} | mol | biochem | L | - | W:Signal_peptide
+Chromatin | body | biochem histo gen | H | multi.genetics | W:Chromatin M:D002843
+Cell nucleus {nucleus} | body | histo biochem | H | - | W:Cell_nucleus
+Nuclear pore {nuclear pore complex} | body | histo biochem | L | - | W:Nuclear_pore_complex M:D022022
+Kinetochore {kinetochores} | body | histo gen | L | - | W:Kinetochore M:D018386
+Centriole {centrioles} | body | histo | L | - | W:Centriole
+Cytoskeleton | body | histo biochem | H | - | W:Cytoskeleton O:anatomy-and-physiology-2e/3-2-the-cytoplasm-and-cellular-organelles
+Endosome {endosomes} | body | histo biochem | L | - | W:Endosome
+Prophase | idea | gen biochem | L | - | W:Prophase
+Telophase | idea | gen biochem | L | - | W:Telophase
+Interphase | idea | gen biochem | L | - | W:Interphase
+G1 phase {gap 1 phase, g1} | idea | biochem path | H | multi.chemo | W:G1_phase M:D016193
+G2 phase {gap 2 phase, g2} | idea | biochem path | H | multi.chemo | W:G2_phase M:D016195
+Cytokinesis | idea | histo biochem | L | - | W:Cytokinesis
+Cadherin {cadherins} | mol | histo path | H | multi.cancer dev.embryo | W:Cadherin
+Claudin {claudins} | mol | histo physio | L | gi.normal | W:Claudin W:Tight_junction
+Protein kinase G {pkg, cgmp-dependent protein kinase} | mol | biochem physio | L | cardio.vessel | W:CGMP-dependent_protein_kinase
