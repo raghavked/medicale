@@ -1,0 +1,200 @@
+@cy15_naegleria | micro path | neuro.infect | H | A summer dive into a warm lake turns deadly
+Fresh water is forced up into the nose
+Amebas attach to the olfactory epithelium
+They follow axons through the cribriform plate
+They feed on neurons and astrocytes
+Days after the swim, headache and fever begin
+Neck stiffness and seizures join in
+Death comes within two weeks of the first symptoms
+> Naegleria fowleri needs the nose as its door: swallowing the same water does no harm. The picture looks like bacterial meningitis, so ask about swimming.
+~ W:Naegleria_fowleri
+
+@cy15_abscess | micro path | neuro.infect | H | A child's untreated earache leads to pus in the brain
+Bacteria inflame the middle ear
+The infection moves into the mastoid air cells
+Bacteria invade the nearby temporal lobe
+Brain tissue is inflamed, with no border around it yet
+A capsule closes around the dead tissue within days
+CT with contrast shows a ring around the lesion
+> Before the capsule forms, the stage is called cerebritis. Do not do a lumbar puncture in a person with a brain abscess: taking fluid from below can make the brain herniate.
+~ W:Brain_abscess W:Mastoiditis W:Anaerobic_infection M:D001922
+
+@cy15_sspe | micro path | neuro.infect | H | An unvaccinated baby's measles returns to ruin the brain
+Measles infection comes with fever and a rash
+Defective virus hides in neurons for years, unnoticed
+Mood swings and memory loss appear
+Jerking spasms and seizures follow
+Slow writhing and rigid muscles take over
+A persistent vegetative state sets in
+> In subacute sclerosing panencephalitis the virus lacks a working matrix (M) protein. Spinal fluid holds high levels of measles antibody. The wild virus causes the disease, vaccine strains do not.
+~ W:Subacute_sclerosing_panencephalitis M:D013344
+
+@cy15_hsve | micro path | neuro.infect | H | HSV-1 leaves its hiding place and destroys memory
+The virus lies dormant in the trigeminal ganglion
+A change in the immune system reactivates it
+It travels along an axon into the brain
+Electrical activity turns abnormal in one temporal lobe
+The abnormality spreads to the other side in 7-10 days
+The survivor is left with amnesia
+> Herpes encephalitis causes bleeding and necrosis of the temporal lobes. Start acyclovir at once and do not wait for the spinal fluid result. The exact route into the brain is still debated.
+~ W:Herpesviral_encephalitis M:D020803
+
+@cy15_neurosyph | micro path | neuro.infect | H | Syphilis in the nervous system, from infection to late damage
+Spirochetes enter the body during sex
+Blood and lymph carry them to the central nervous system
+Meningitis comes with a facial nerve palsy
+An inflamed middle cerebral artery causes a stroke
+Posterior columns degenerate and the gait turns ataxic
+> Typical times after infection: meningitis within a year, stroke at about 6 to 7 years, tabes dorsalis at 15 to 20 years. A positive VDRL test of the spinal fluid confirms neurosyphilis.
+~ W:Neurosyphilis M:D013606 W:Syphilis
+
+@cy15_mg_complement | immuno path | neuro.infect | H | A misguided thymus ends in tired, sagging eyelids
+Developing T cells are given the wrong instructions
+Helper T cells stimulate B cells
+IgG against acetylcholine receptors enters the blood
+The antibody binds at the motor end plate
+Complement damages the postsynaptic membrane
+Nerve impulses often fail to make the muscle contract
+The eyelids droop, worst at the end of the day
+> This is myasthenia gravis. The antibodies block receptors, destroy them and call in complement. About one patient in ten has a thymoma, so the chest is scanned.
+~ W:Myasthenia_gravis O:microbiology/19-2-autoimmune-disorders O:pharmacology/10-1-introduction-to-myasthenia-gravis
+
+@cy15_mg_newborn | immuno physio | neuro.infect | H | A mother's myasthenia gravis weakens her newborn for a while
+Her B cells make IgG against acetylcholine receptors
+The IgG crosses the placenta
+It binds to receptors in the baby's muscles
+In the first days of life, sucking and swallowing are weak
+An acetylcholinesterase inhibitor restores strength
+The mother's antibodies fade and the drug is not needed
+> The baby only borrows the antibodies and does not make them, so the weakness usually ends within weeks to a few months.
+~ M:D020941 W:Myasthenia_gravis W:Neuromuscular_junction W:Neonatal_Fc_receptor
+
+@cy15_tbmening | micro path | neuro.infect | H | From a stranger's cough to tuberculous meningitis
+Inhaled bacteria multiply in macrophages of the alveoli
+Capillaries are invaded and carry them out of the lung
+A granuloma forms in the cortex or meninges
+The immune system controls the lesion for a while
+It ruptures into the subarachnoid space
+A headache builds up over days
+Cranial nerves fail and the patient becomes comatose
+> The focus that bursts is called a Rich focus. Spinal fluid glucose is low, as it can be in fungal and other bacterial meningitis.
+~ W:Rich_focus M:D014390 O:microbiology/22-2-bacterial-infections-of-the-respiratory-tract W:Lumbar_puncture
+
+@cy15_nf1 | gen path | neuro.tumor msk.tumor | H | From an inherited NF1 mutation to a sarcoma
+A child is born with one faulty NF1 copy
+A nerve sheath cell loses its other, normal copy
+Ras holds on to its GTP and stays switched on
+Extra growth signals run through MEK and ERK
+A plexiform neurofibroma grows along the nerve
+Part of the benign mass turns malignant
+> Neurofibromin helps Ras split its GTP, so it works as a brake. The late cancer is a malignant peripheral nerve sheath tumor. Selumetinib blocks MEK and is used for plexiform neurofibromas.
+~ W:Neurofibromin_1 W:Neurofibromatosis_type_I N:C3272 W:Selumetinib
+
+@cy15_idh | biochem path | neuro.tumor | H | A changed enzyme of metabolism starts a glioma
+One amino acid is swapped in the active site of IDH1
+The enzyme begins to make 2-hydroxyglutarate
+This product blocks DNA and histone demethylases
+Methyl groups pile up on gene promoters
+Tumor suppressor genes fall silent
+The glial cell multiplies into a tumor
+> The normal enzyme makes alpha-ketoglutarate; the mutant uses it up. A tumor with an IDH mutation is by definition not a glioblastoma, and the outlook is better. Vorasidenib blocks the mutant enzyme.
+~ W:IDH1 W:Glioma W:Isocitrate_dehydrogenase N:C152914 W:Glioblastoma
+
+@cy15_craniopharyngioma | path anat | neuro.tumor | H | Embryonic leftovers steal a child's side vision
+Remnants of Rathke's pouch persist by the pituitary stalk
+They give rise to a cystic tumor with calcium deposits
+The mass pushes down on the optic chiasm
+Inferior temporal quadrants of both visual fields are lost
+Bitemporal hemianopia is complete
+> A craniopharyngioma presses on the chiasm from above, so the lower fields go first. A pituitary adenoma presses from below, so the upper fields go first.
+~ W:Craniopharyngioma W:Pituitary_adenoma W:Chiasmal_syndrome M:D003397
+
+@cy15_pineal | path anat | neuro.tumor | H | A teenage boy cannot look up, and then he can again
+Primordial germ cells go astray in the embryo
+A germinoma grows in the pineal gland
+The mass compresses the dorsal midbrain
+Upward gaze is lost and the pupils ignore light
+Radiation destroys the tumor
+Eye movements slowly recover over months
+> This is Parinaud syndrome: the pupils still constrict for near objects. The same tumor can squeeze the cerebral aqueduct and cause hydrocephalus.
+~ W:Germinoma W:Pineal_gland W:Pinealoma W:Parinaud's_syndrome
+
+@cy15_pcnsl | micro path | neuro.tumor | H | A common virus of youth ends as a brain tumor in AIDS
+Epstein-Barr virus from saliva infects B cells
+The virus turns latent and stays in memory B cells
+HIV drives the CD4+ count down to about 50
+Large B cells with EBV genes form a tumor in the brain
+MRI shows ring-enhancing lesions in the white matter
+A biopsy tells the tumor from toxoplasmosis
+> Nearly all primary brain lymphomas in AIDS carry Epstein-Barr virus. Scans alone cannot separate them from toxoplasmosis, though toxoplasmosis tends to show more lesions.
+~ W:Primary_central_nervous_system_lymphoma W:Epstein–Barr_virus–associated_lymphoproliferative_diseases
+
+@cy15_bevacizumab | pharm path | neuro.tumor | H | Bevacizumab cuts back the blood supply of a glioblastoma
+The tumor releases VEGF
+An infused antibody captures the growth factor
+VEGF receptors on nearby vessels stay empty
+Growth of new blood vessels is held back
+The tumor grows more slowly
+> Bevacizumab binds VEGF itself, not the receptor. In glioblastoma it slows growth but does not lengthen life. Watch for bleeding, clots, high blood pressure and bowel perforation.
+~ W:Bevacizumab N:C2039 W:Neuroangiogenesis
+
+@cy15_antiyo | immuno path | neuro.tumor | H | A hidden ovarian cancer makes a woman stagger
+Tumor cells make a protein normally found in the cerebellum
+CD8+ T cells are primed against the protein
+The T cells attack Purkinje cells
+Over weeks, gait ataxia and dysarthria get worse
+The ovarian cancer is diagnosed
+> Paraneoplastic cerebellar degeneration usually shows before the cancer is known. Anti-Yo antibodies mark it, but their target lies inside the cell, so T cells are thought to do much of the damage.
+~ W:Paraneoplastic_cerebellar_degeneration M:D020362 N:C201397
+
+@cy15_meningioma | path anat | neuro.tumor | H | A slow tumor on the brain's surface stiffens the legs
+An arachnoid cap cell loses its merlin
+Tumor cells multiply and encircle one another in whorls
+A dome-shaped mass sits on the dura near the midline
+The mass presses on the top of the motor cortex
+The legs become weak and spastic
+The surgeon removes the whole tumor
+> A meningioma pushes on the brain from outside instead of invading it. After complete removal, fewer than one in five come back. Whorls and psammoma bodies are the clue under the microscope.
+~ W:Meningioma N:C3230
+
+@cy15_drop | anat path | neuro.tumor | H | A medulloblastoma cell drifts to the end of the spinal canal
+Vermis of the cerebellum
+Fourth ventricle
+Median aperture
+Subarachnoid space beside the cervical cord
+Subarachnoid space beside the thoracic cord
+Nerve roots of the cauda equina
+> Tumor that settles at the base of the spinal canal is called a drop metastasis. Radiation for medulloblastoma therefore often covers the whole brain and spine.
+~ W:Medulloblastoma M:D008527 W:Cerebrospinal_fluid O:anatomy-and-physiology-2e/13-3-circulation-and-the-central-nervous-system W:Spinal_cord
+
+@cy15_ala_surgery | biochem pharm | neuro.tumor | L | How a glioma is made to glow for the surgeon
+The patient is given 5-aminolevulinic acid
+Glioma cells convert it to protoporphyrin IX
+With little ferrochelatase, the porphyrin accumulates
+Blue light is shone on the exposed brain
+The tumor shines red
+The surgeon resects the marked tissue
+> 5-Aminolevulinic acid is a normal step on the way to heme. Ferrochelatase would add iron to protoporphyrin IX and end the glow.
+~ W:Aminolevulinic_acid W:Hexaminolevulinate W:Fluorescence_image-guided_surgery
+
+@cy15_fdgpet | biochem | neuro.tumor | H | A PET scan hunts for the cancer behind a brain metastasis
+A cyclotron makes radioactive fluorine
+The isotope is attached to a glucose analog
+The tracer is injected into a vein
+Cancer cells take up a large share of it
+Hexokinase adds a phosphate, which traps it in the cell
+The trapped tracer decays and emits a positron
+Positron and electron annihilate into two photons
+Detectors around the body pick up the photon pair
+> Fluorodeoxyglucose lacks the hydroxyl group that glycolysis needs next, so it stays put after the first step. Normal brain and kidney also take up much of the tracer.
+~ W:Fluorodeoxyglucose_(18F) W:Positron_emission_tomography
+
+@cy15_lpmistake | path anat | neuro.tumor | H | A lumbar puncture is done although a tumor was missed
+A cerebellar metastasis raises the pressure in the skull
+A needle drains fluid from the lower back
+The cerebellar tonsils slip through the foramen magnum
+Respiratory centers in the medulla are squeezed
+Respiratory arrest follows
+Cardiac arrest comes as a secondary event
+> When a mass in the skull is suspected, a head CT comes before the lumbar puncture. Look for papilledema first.
+~ W:Lumbar_puncture W:Brain_herniation W:Brain_metastasis

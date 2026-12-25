@@ -113,7 +113,7 @@ for c in cards:
         twice.append(c['n'])
     seen[c['i']] = c
 bank['cards'] = list(seen.values())
-base = lambda r: {'d': r['d'], 'y': r['y'], 'u': [r['u']], 'w': r['why'], 's': r['src']}
+base = lambda r: {'d': r['d'], 'y': r['y'], 'u': r['u'].split(), 'w': r['why'], 's': r['src']}
 bank['calls'] = [{'i': tag([r['u']], r['q']), 'q': r['q'], 'o': r['o'], **base(r)} for r in clean('calls')]
 bank['rounds'] = [{'i': tag([r['u']], r['q']), 'q': r['q'], 'a': sorted(r['a'], key=lambda a: a[0]), **base(r)} for r in clean('rounds')]
 bank['tetrads'] = [{'i': tag([r['u']], ' '.join(sorted(x for _, ts in r['g'] for x in ts))), 'g': r['g'], **base(r)} for r in clean('tetrads')]

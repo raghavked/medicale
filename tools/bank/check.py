@@ -155,8 +155,9 @@ def tags(where, subj, unit, y):
     ds = subj.split()
     if not ds or not set(ds) <= SUBJECTS:
         bad(where, f'subjects must come from {sorted(SUBJECTS)}: "{subj}"')
-    if unit not in UNITS:
-        bad(where, f'"{unit}" is not a unit in content/outline.json')
+    for u in unit.split() or ['']:
+        if u not in UNITS:
+            bad(where, f'"{u}" is not a unit in content/outline.json')
     if y not in ('H', 'L'):
         bad(where, f'yield must be H or L, not "{y}"')
     return ds

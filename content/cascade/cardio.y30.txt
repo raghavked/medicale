@@ -1,0 +1,198 @@
+@cy30_licorice | path biochem | cardio.pressure | H | A daily licorice habit raises blood pressure
+Glycyrrhizic acid is hydrolyzed to glycyrrhetic acid
+11-beta-hydroxysteroid dehydrogenase is inhibited
+Less cortisol is converted to inactive cortisone
+Cortisol activates the mineralocorticoid receptor
+The kidney holds on to sodium and loses potassium
+Blood pressure climbs
+> Cortisol fits the mineralocorticoid receptor as well as aldosterone does; the enzyme normally keeps it away. Expect hypertension and hypokalemia with low renin and low aldosterone.
+~ N:C61436 W:11β-Hydroxysteroid_dehydrogenase W:Apparent_mineralocorticoid_excess_syndrome W:Aldosterone
+
+@cy30_abeta | biochem nutr | cardio.pressure | H | From a faulty MTTP gene to an unsteady child
+The transfer protein cannot load fat onto apolipoprotein B
+The intestine cannot make chylomicrons
+In the first months stools are greasy and growth is poor
+Poor fat absorption leads to vitamin E deficiency
+Spinocerebellar tracts and dorsal columns degenerate
+The child loses balance and coordination (ataxia)
+> Abetalipoproteinemia: no apo B-48 or B-100 particles, so cholesterol is very low. Spiny red cells (acanthocytes) and retinal degeneration complete the picture.
+~ W:Abetalipoproteinemia W:Microsomal_triglyceride_transfer_protein W:Vitamin_E_deficiency M:D000012
+
+@cy30_nephroscl | path physio | cardio.pressure | H | What lasting hypertension does by way of small kidney vessels
+Plasma components leak into the walls of arterioles
+The walls turn thick, pink and glassy
+The lumen narrows
+Renal blood flow and glomerular filtration fall
+Renin secretion goes up
+Blood pressure rises even higher
+> This is hyaline arteriolosclerosis. Hypertension affects the afferent arteriole only; diabetes affects both the afferent and the efferent one.
+~ W:Arteriolosclerosis W:Benign_nephrosclerosis W:Hypertensive_kidney_disease N:C96186
+
+@cy30_escape | physio | cardio.pressure | H | Why too much aldosterone does not cause edema
+Principal cells put more ENaC into their apical membrane
+Extra sodium and water are reabsorbed for a few days
+Arterial pressure rises and reaches the kidney's vessels
+Hydrostatic pressure climbs in the peritubular capillaries
+Sodium and water leak back into the tubule
+Urinary sodium returns to normal
+> This is aldosterone escape. The price is a lasting high blood pressure and often a low potassium, but no swollen ankles.
+~ W:Aldosterone_escape W:Primary_aldosteronism W:Epithelial_sodium_channel
+
+@cy30_clonidine | pharm | cardio.pressure | H | Clonidine, from its receptor to a dangerous mistake
+The drug stimulates alpha-2 receptors in the brain
+Sympathetic outflow is suppressed
+Arteries relax and blood pressure comes down
+Clonidine is suddenly discontinued
+Sympathetic outflow rebounds
+Blood pressure shoots up, at worst to a hypertensive crisis
+> Taper clonidine. A beta blocker alone is the wrong answer to this rebound: alpha-driven vasoconstriction would go on unopposed.
+~ W:Clonidine
+
+@cy30_korotkoff | physio | cardio.pressure | L | What the stethoscope picks up as the arm cuff deflates
+Silence, because the brachial artery is squeezed shut
+Faint, clear tapping at the systolic pressure
+Softer sounds with a swishing quality
+Crisp sounds, sharper again
+Abrupt muffling to a soft, blowing sound
+No more sound, at the diastolic pressure
+> Korotkoff phases I to V. In some people the sounds vanish for a while between phases II and III (auscultatory gap), which can make the systolic pressure read falsely low.
+~ W:Korotkoff_sounds W:Blood_pressure_measurement W:Auscultatory_gap
+
+@cy30_retina | path | cardio.pressure | H | Untreated hypertension damages the retina, grade by grade
+Blood pressure stays high
+Arterioles are narrowed throughout the retina
+Veins look pinched where arterioles cross them
+Cotton wool spots and flame hemorrhages appear
+The optic disc swells and a macular star forms
+> Keith-Wagener-Barker grades 1 to 4. Cotton wool spots mark ischemia of the retina; a swollen disc points to a hypertensive emergency.
+~ W:Hypertensive_retinopathy W:Hypertension W:Arteriovenous_nicking W:Cotton_wool_spots W:Papilledema W:Hypertensive_emergency
+
+@cy30_evolocumab | pharm biochem | cardio.pressure | H | Evolocumab lowers LDL cholesterol
+A monoclonal antibody is injected under the skin
+It binds PCSK9
+LDL receptors are no longer marked for degradation
+Fewer of them are lost in the lysosome
+The surface of liver cells carries more receptors
+The liver removes more LDL from the blood
+> PCSK9 marks the LDL receptor for destruction. Statins make cells build more receptors; evolocumab and alirocumab make each receptor last longer.
+~ W:Evolocumab O:pharmacology/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors W:Low-density_lipoprotein W:Inclisiran
+
+@cy30_fenofibrate | pharm biochem | cardio.pressure | H | Fenofibrate brings down very high triglycerides
+The prodrug is hydrolyzed to fenofibric acid
+PPAR-alpha is activated
+Production of apolipoprotein C-III falls
+Lipoprotein lipase loses its inhibitor and works faster
+Triglycerides in VLDL are broken down
+Plasma triglyceride levels drop
+> Fibrates are the drugs for high triglycerides; they also raise HDL. Combined with a statin they add to the risk of muscle damage.
+~ N:C29047 N:C29071 W:Fenofibrate W:Gemfibrozil W:Lipoprotein_lipase
+
+@cy30_dysbeta | biochem path | cardio.pressure | H | Apolipoprotein E2 leads to an early heart attack
+A mutation turns apolipoprotein E into its E2 form
+The liver receptor no longer recognizes remnant particles
+Chylomicron and VLDL remnants build up in the blood
+Macrophages take up the cholesterol
+Atherosclerosis develops in the coronary arteries
+A myocardial infarction strikes at a young age
+> Type III hyperlipoproteinemia raises cholesterol and triglycerides together. Yellow-orange palm creases (palmar xanthomas) point to it; tendon xanthomas point to an LDL receptor defect.
+~ W:Familial_dysbetalipoproteinemia W:Apolipoprotein_E W:Xanthoma
+
+@cy30_prazosin | pharm physio | cardio.pressure | H | What can follow a man's first capsule of prazosin
+Alpha-1 receptors on his blood vessels are blocked
+He gets up, and his leg vessels fail to constrict
+Blood pools in the legs
+Less blood returns to the heart
+Cardiac output drops
+Blood flow to the brain becomes inadequate
+He loses consciousness
+> First-dose orthostatic hypotension is typical of alpha-1 blockers. Taking a low first dose at bedtime helps to avoid it.
+~ W:Prazosin W:Orthostatic_hypotension W:First-dose_phenomenon W:Syncope_(medicine)
+
+@cy30_pad | path | cardio.vessel | H | Leg arteries slowly close in a man who keeps smoking
+Plaque builds up without any symptoms
+Calf pain comes only after a walk of several blocks
+Calf pain stops him before he has walked 200 meters
+The foot hurts even at rest
+Toes turn black with gangrene
+> Fontaine stages I to IV of peripheral artery disease. Rest pain, ulcers and gangrene mean that the limb is in danger. An ankle-brachial index below 0.90 supports the diagnosis.
+~ W:Peripheral_artery_disease W:Intermittent_claudication W:Ankle–brachial_pressure_index
+
+@cy30_takayasu | path | cardio.vessel | H | Takayasu arteritis in a young woman, from start to late harm
+Fever, night sweats and joint pain come on
+The intima of the aortic branches grows thick and fibrous
+Blood flow to the arms becomes too low
+Her arms tire with use and the wrist pulses are lost
+A weakened arterial wall bulges into an aneurysm
+The bulge ruptures
+> Granulomatous inflammation of the aorta and its branches, mostly in young women. Narrowed renal arteries add hypertension. Giant cell arteritis also hits large vessels, but it starts after age 50.
+~ W:Takayasu's_arteritis M:D013625 W:Giant_cell_arteritis W:Systemic_vasculitis
+
+@cy30_pan | path immuno | cardio.vessel | H | From a viral infection to polyarteritis nodosa
+Hepatitis B virus infects the liver
+Surface antigen (HBsAg) circulates in the blood
+Antibodies bind the antigen
+Immune complexes deposit in medium-sized arteries
+Necrotizing inflammation damages the vessel wall
+Small aneurysms form like beads on a string
+> Polyarteritis nodosa hits kidney, gut, skin and nerve arteries but spares the lungs. ANCA is negative, and there are no granulomas.
+~ W:Polyarteritis_nodosa M:D010488 W:Hepatitis_B W:HBsAg
+
+@cy30_maythurner | anat path | cardio.vessel | L | Why the left leg clots more often than the right
+The right common iliac artery crosses over a vein
+Each pulse presses the vein against the lumbar spine
+Fibrous spurs grow inside the vein
+The narrowed channel causes stasis of the blood
+An iliofemoral thrombosis forms
+The whole left leg swells
+> May-Thurner syndrome squeezes the left common iliac vein. Suspect it when a young person has a left-sided iliofemoral thrombosis and no clotting disorder.
+~ W:May–Thurner_syndrome M:D062108 W:Deep_vein_thrombosis
+
+@cy30_seldinger | anat | cardio.vessel | L | Getting a catheter into the femoral artery for an angiogram
+A hollow needle punctures the artery
+A blunt guidewire is advanced through the needle
+The needle comes out and leaves the wire behind
+A sheath is passed over the wire
+The wire is withdrawn
+A catheter goes up through the sheath
+Contrast is injected
+> This is the Seldinger technique. Only the needle is sharp; everything after it glides over the blunt wire or through the sheath. Central venous catheters go in the same way.
+~ W:Seldinger_technique W:Angiography W:Femoral_artery
+
+@cy30_aaa | path | cardio.vessel | H | A long-time smoker's abdominal aorta gives way
+Inflammation sets in within the aortic wall
+Proteinases break down the extracellular matrix
+The weakened wall stretches past 3 cm in diameter
+The diameter exceeds 5.5 cm and repair is advised
+The aorta ruptures, with sudden back or flank pain
+Blood loss leads to hypovolemic shock
+> Most abdominal aortic aneurysms lie below the renal arteries and stay silent until they rupture. Not smoking is the best way to prevent them.
+~ W:Aortic_aneurysm W:Abdominal_aortic_aneurysm W:Endovascular_aneurysm_repair W:Aortic_rupture
+
+@cy30_buergertest | physio | cardio.vessel | L | Foot color during a bedside test of a leg with poor arteries
+The patient lies flat and the sole looks pink
+The raised leg turns pale within a minute
+The patient sits, and the pink returns only slowly
+The foot goes past pink to red
+The foot returns to its normal color
+> Buerger's test. The red phase (dependent rubor) comes from arterioles that open wide to clear built-up waste. A healthy foot stays pink even at 90 degrees.
+~ W:Buerger's_test W:Peripheral_vascular_examination
+
+@cy30_cilostazol | pharm | cardio.vessel | H | Cilostazol lets a man with calf pain walk farther
+Phosphodiesterase 3 is inhibited
+Cyclic AMP rises in vascular smooth muscle
+Protein kinase A becomes more active
+Myosin light-chain kinase is held back
+Smooth muscle relaxes and the artery dilates
+More blood flows to the calf
+> The same rise in cAMP blocks platelet aggregation. Cilostazol is dangerous in heart failure.
+~ W:Cilostazol N:C1051 M:D000077407 W:Intermittent_claudication
+
+@cy30_hht | path | cardio.vessel | H | How a disease known for nosebleeds can endanger the brain
+A child inherits hereditary hemorrhagic telangiectasia
+An artery in the lung opens straight into a vein
+Years later, bacteria enter the bloodstream
+They bypass the lung capillaries that would trap them
+Arterial blood carries them to the brain
+An abscess forms
+> Pulmonary arteriovenous malformations let bacteria and clots skip the lung filter, so abscess and stroke threaten. Look for telangiectasias on the lips, nose and fingers.
+~ W:Hereditary_hemorrhagic_telangiectasia W:Brain_abscess W:Arteriovenous_malformation

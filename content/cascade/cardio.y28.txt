@@ -1,0 +1,228 @@
+@cy28_pnd | physio path | cardio.failure | H | A man with left heart failure lies down for the night
+He stretches out flat and falls asleep
+Blood shifts from the legs and gut into the chest
+The lung vessels become overfilled
+The lungs grow stiff and vital capacity drops
+Severe shortness of breath and coughing awaken him
+He moves to the side of the bed, upright, legs dangling
+The shortness of breath is relieved
+> Paroxysmal nocturnal dyspnea and orthopnea share a cause: lying flat moves blood to lungs that a weak left ventricle cannot keep clear. Sitting up moves it back.
+~ W:Paroxysmal_nocturnal_dyspnoea W:Heart_failure
+
+@cy28_nutmeg | path | cardio.failure | H | A failing right ventricle ends in a scarred liver
+The right ventricle no longer pumps out all it receives
+Blood dams back into the inferior vena cava
+Small hepatic veins swell and turn dark red
+Hepatocytes around the central veins run short of oxygen
+Centrilobular necrosis sets in
+Fibrosis spreads through the organ
+> Dark congested centers against paler tissue give the cut surface its nutmeg look. When right heart failure ends in liver fibrosis, the name is cardiac cirrhosis.
+~ W:Congestive_hepatopathy W:Heart_failure
+
+@cy28_brownlung | path histo | cardio.failure | H | Long-standing left heart failure turns the lungs brown
+The left ventricle fails to clear blood from the lungs
+Pulmonary capillaries become congested
+Overfilled capillaries rupture
+Escaped red blood cells break down and release hemosiderin
+Alveolar macrophages engulf the pigment
+The loaded macrophages die and spill their iron
+Fibrosis hardens the lung
+> Macrophages full of hemosiderin in the alveoli are called heart failure cells. Mitral stenosis can cause the same picture, because it also backs blood up into the lungs.
+~ W:Brown_induration W:Hemosiderin W:Heart_failure
+
+@cy28_hfpef | path physio | cardio.failure | H | Hypertension leads to failure with a normal ejection fraction
+High arterial pressure loads the left ventricle for years
+New sarcomeres are added in parallel
+The wall thickens while the cavity does not grow
+The stiff ventricle resists filling
+Pressure rises in the left atrium
+Pressure rises in the pulmonary veins
+Fluid leaks into the lungs
+> Here the trouble is diastolic: a stiff chamber needs a high pressure to fill, although it still ejects a normal share of its blood. Volume overload does the opposite and adds sarcomeres in series.
+~ W:Heart_failure_with_preserved_ejection_fraction W:Ventricular_hypertrophy
+
+@cy28_slowmr | path physio | cardio.failure | H | A slow mitral leak, silent for years, ends in heart failure
+A mitral valve starts to leak a little more every year
+Volume overload makes the ventricle add sarcomeres in series
+The larger chamber raises stroke volume and hides the leak
+The myocardium can no longer contract adequately
+More blood is left behind at the end of systole
+Filling pressure rises and the lungs become congested
+> Ejection fraction can stay above 50 percent until late in the disease, so a falling value is a warning that the ventricle no longer keeps up.
+~ W:Mitral_regurgitation W:Ventricular_hypertrophy W:Hypertrophy
+
+@cy28_tachy | path physio | cardio.failure | L | Animal study: a healthy heart is paced too fast, then released
+The pacemaker is set to a very fast rate
+After one day, blood flow measurements become abnormal
+Over 3 to 5 weeks, ejection fraction falls lower and lower
+Heart function levels off at a stable low
+The rate is set back to normal
+Within 1 to 2 days, heart function begins to improve
+At one month, ejection fraction has fully recovered
+> Tachycardia-induced cardiomyopathy is a treatable cause of heart failure. In people, atrial fibrillation is the most common trigger, and recovery can take months to years.
+~ W:Tachycardia-induced_cardiomyopathy
+
+@cy28_stages | path | cardio.failure | H | Heart failure gets worse, from risk alone to the sickest patient
+High risk, but no structural or functional heart disorder
+Structural heart disease, but no symptoms
+Slight limits in everyday activity; mild exertion is fine
+Marked limits with any activity; comfortable only at rest
+Symptoms without any activity at all
+> ACC/AHA stage A is risk alone and stage B is silent structural disease. NYHA classes II to IV then grade symptoms. Class IV overlaps with stage D, advanced disease.
+~ W:Heart_failure N:C7922
+
+@cy28_milrinone | pharm physio | cardio.failure | H | Milrinone lightens the load on a failing left ventricle
+Phosphodiesterase 3 in arterial smooth muscle is blocked
+Cyclic AMP is no longer broken down and builds up
+The sarcoplasmic reticulum takes up more calcium
+Less calcium is left for the contractile proteins
+The arteries widen
+Afterload falls
+The left ventricle ejects more blood with each beat
+> In heart muscle the same rise in cyclic AMP has the opposite effect on force: more calcium comes in and the beat gets stronger. It is given by vein for a short time only.
+~ W:Milrinone W:Amrinone W:Phosphodiesterase_3 W:Afterload
+
+@cy28_bnp | physio biochem | cardio.failure | L | How a stretched ventricle turns into a high NT-proBNP result
+Extra blood volume stretches the ventricle
+Heart muscle cells make a 134-amino-acid preprohormone
+The signal peptide is cut off
+A convertase splits the prohormone into two unequal parts
+Active hormone and inactive fragment enter the blood
+The hormone is cleared while the fragment still circulates
+> The ventricle releases BNP and the inactive NT-proBNP in equal numbers, but the fragment lasts longer in the blood. Both rise when the ventricle is stretched, so both help to detect heart failure.
+~ W:Brain_natriuretic_peptide_32
+
+@cy28_alternans | physio | cardio.failure | L | In severe left heart failure, a weak pulse beat, then a strong one
+The failing left ventricle ejects very little blood
+Much of the blood stays behind in the chamber
+The next filling adds to it, so end-diastolic volume is high
+The muscle fibers are stretched more than usual
+The ventricle contracts with more force
+A strong pulse reaches the radial artery
+> This is pulsus alternans: a regular rhythm whose beats alternate between strong and weak. The Frank-Starling mechanism is one explanation. It points to severe left ventricular failure.
+~ W:Pulsus_alternans W:Frank–Starling_law
+
+@cy28_cardiorenal | path physio | cardio.failure | L | A failing right heart congests the kidneys
+The right ventricle fails
+Pressure backs up into the systemic veins
+Ascites collects in the abdomen
+Pressure inside the abdomen climbs
+High abdominal pressure congests the renal veins
+Kidney function gets worse
+> In heart failure the kidneys can suffer from too much pressure on the venous side, not only from too little flow on the arterial side. This is one form of cardiorenal syndrome.
+~ W:Cardiorenal_syndrome W:Heart_failure W:Ascites
+
+@cy28_gallops | physio path | cardio.failure | H | Four sounds of a failing heart, starting as systole begins
+The atrioventricular valves close
+Blood is ejected into the great arteries
+The semilunar valves close
+Blood rushes from the atria into an overfilled ventricle
+The atria contract hard against a stiff ventricle
+> Rapid early filling makes S3, a sign of volume overload; atrial contraction against a stiff wall makes S4. S4 needs atria that contract, so atrial fibrillation silences it.
+~ W:Third_heart_sound W:Fourth_heart_sound W:Heart_sounds W:Systole
+
+@cy28_dressler | path immuno | cardio.ischemia | H | Chest pain comes back weeks after a heart attack
+A coronary artery closes and heart muscle dies
+The infarct leads to the formation of new antigens
+An autoimmune reaction inflames the pericardium
+Fever and chest pain that is worse lying down appear
+High-dose aspirin is given
+The inflammation subsides within days
+> Dressler syndrome usually starts 2 to 3 weeks after the infarct. The pericarditis of the first days is different: it comes from inflammation right over a transmural infarct.
+~ W:Dressler_syndrome W:Myocardial_infarction_complications
+
+@cy28_aneurysm | path | cardio.ischemia | H | A large anterior infarct leads to a cold, painful leg
+The front wall of the left ventricle dies
+Collagen replaces the dead muscle
+The weakened wall balloons outward
+Blood stagnates in the aneurysm
+A mural thrombus forms on its wall
+The clot escapes into the circulation
+An artery of the leg is suddenly blocked
+> A true ventricular aneurysm rarely ruptures, because scar lines it. Its dangers are clots, heart failure and arrhythmia. A clot that travels to the brain causes a stroke instead.
+~ W:Ventricular_aneurysm W:Myocardial_infarction_complications W:Left_ventricular_thrombus W:Acute_limb_ischaemia
+
+@cy28_stunned | path physio | cardio.ischemia | L | A coronary artery shuts for ten minutes, then opens again
+Blood flow to the heart muscle stops
+The muscle switches to anaerobic glycolysis
+ATP runs low and lactate builds up
+Contraction ceases
+Blood flow returns before any cell has died
+Contractile function is still depressed, without necrosis
+Function recovers over days to weeks
+> This is myocardial stunning: flow is back and no cell is dead, but function lags behind. Total ischemia for about 30 minutes makes the damage irreversible. Hibernating muscle differs, since its flow stays low.
+~ W:Myocardial_stunning W:Hibernating_myocardium
+
+@cy28_ergonovine | pharm physio | cardio.ischemia | H | A drug test explains a young smoker's chest pain at rest
+Coronary angiography shows no significant plaque
+Ergonovine is injected
+Smooth muscle in one coronary artery goes into spasm
+The heart muscle beyond it becomes ischemic
+Chest pain starts and the ST segments rise
+Nitroglycerin is given
+The artery opens and the ECG returns to normal
+> Variant angina comes at rest, often at night or in the early morning, and does not need exertion. Calcium channel blockers and nitrates help; cocaine can set off spasm, and propranolol may make it worse.
+~ W:Variant_angina W:Coronary_vasospasm W:Ergometrine
+
+@cy28_veingraft | path | cardio.ischemia | L | A leg vein sewn in as a coronary bypass slowly fails
+The vein is exposed to arterial pressure
+Its endothelium is damaged
+Less nitric oxide and prostacyclin is available
+Platelets are activated and fibrin is deposited
+Growth factors draw smooth muscle cells into the intima
+The thickened intima narrows the lumen
+Atherosclerotic plaque builds up inside the graft
+> About half of saphenous vein grafts are open at 10 years. The internal thoracic artery resists plaque better, because its endothelium makes plenty of nitric oxide and prostacyclin.
+~ W:Vein_graft_failure W:Coronary_artery_bypass_surgery
+
+@cy28_alcapa | path physio | cardio.ischemia | L | A baby's left coronary artery arises from the pulmonary artery
+High fetal pulmonary pressure fills the coronary artery
+Birth brings pulmonary artery pressure down
+Forward flow into the left coronary artery fades
+The left ventricle depends on right coronary collaterals
+Few collaterals develop, so the myocardium becomes ischemic
+The infant sweats and cries during feeding
+> Once collaterals grow, blood can even run backward through the left coronary artery into the pulmonary artery: a left-to-right shunt. Surgeons move the artery to the aorta.
+~ W:Anomalous_left_coronary_artery_from_the_pulmonary_artery
+
+@cy28_nitrate_pde5 | pharm physio | cardio.ischemia | H | A pill for erections turns an angina drug dangerous
+Sildenafil blocks phosphodiesterase 5 in smooth muscle
+The man gets chest pain and takes nitroglycerin
+Nitric oxide is formed from the nitrate
+Guanylyl cyclase makes more cyclic GMP
+Cyclic GMP cannot be broken down and reaches high levels
+Veins widen and blood pools in them
+Blood pressure drops to a dangerous low
+> One drug speeds the making of cyclic GMP and the other stops its breakdown. Ask about sildenafil, tadalafil and similar drugs before giving any nitrate.
+~ W:Nitrovasodilator W:Nitroglycerin_(medication) W:Sildenafil W:Discovery_and_development_of_phosphodiesterase_5_inhibitors
+
+@cy28_stentclot | pharm path | cardio.ischemia | H | A drug-coated stent, then pills stopped too soon
+Expanding the stent tears the endothelium
+Sirolimus seeps out of the coating into the artery wall
+New endothelium fails to cover the metal struts
+The patient stops taking aspirin and clopidogrel
+Platelets clump on the bare metal
+A clot shuts off the stent
+A new heart attack begins
+> Sirolimus and paclitaxel stop smooth muscle growth and so prevent restenosis, but they also slow healing of the lining. Two antiplatelet drugs guard the stent in the meantime.
+~ W:Drug-eluting_stent W:Sirolimus W:Clopidogrel W:Coronary_stent
+
+@cy28_metoprolol | pharm physio | cardio.ischemia | H | Metoprolol lets a person with stable angina climb the stairs
+The drug occupies beta-1 receptors in the heart
+The cyclic AMP signal in the heart muscle cells is blocked
+Calcium channels and ryanodine receptors are less active
+Calcium levels in the cells fall
+Heart rate and force of contraction fall
+The heart muscle needs less oxygen
+Effort no longer brings on chest pain
+> Stable angina is a mismatch between oxygen demand and a fixed supply. Beta blockers cut demand. They are avoided in variant angina, where the problem is spasm.
+~ W:Angina O:pharmacology/19-3-beta-adrenergic-blockers W:Metoprolol W:Propranolol
+
+@cy28_ranolazine | pharm physio | cardio.ischemia | L | Ranolazine treats chronic angina
+The drug inhibits the late inward sodium current
+Calcium inside the heart muscle cell falls
+Tension in the heart wall goes down
+The muscle requires less oxygen
+Chest pain from angina is relieved
+> Ranolazine is usually added when other angina drugs are not enough. It also blocks a potassium current (IKr), so it can lengthen the QT interval. CYP3A breaks it down.
+~ W:Ranolazine M:D000069458

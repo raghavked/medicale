@@ -80,6 +80,8 @@ like a ward note that opens up step by step: age, sex and complaint first, the m
     + Biopsy of a node shows tight granulomas without necrosis.
 Two cases of one topic show different patients and different clues. For concepts that no patient has, write a study or a scene.
 
+Prompts, boards, sequences and places can belong to more than one unit: name them all in the unit field, the main one first (`cardio.infect gi.tumor`).
+
 ### rounds: `content/rounds/<system>.txt`, "name one" prompts with every acceptable answer
     @ascites_causes | path | gi.pancreas | H | Name a cause of ascites
     1: Cirrhosis {liver cirrhosis} | Heart failure {chf}
