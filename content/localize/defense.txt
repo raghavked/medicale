@@ -25,6 +25,11 @@
 %site humor | Humor {humour, joking} | 6 | Put to good use | Talk
 %site sublim | Sublimation | 6 | Put to good use | Behavior
 %site suppress | Suppression {conscious suppression} | 6 | Shut out | Something missing
+%site conversion | Conversion {conversion reaction, conversion symptom} | 1 | Turned into a body complaint | Something missing
+%site somatize | Somatization {somatisation, somatizing} | 3 | Turned into a body complaint | Behavior
+%site hypochon | Hypochondriasis {hypochondria, illness anxiety, health anxiety} | 3 | Turned into a body complaint | Belief
+%site devalue | Devaluation {devaluing, devaluing others} | 3 | Repainted | Belief
+%site withdraw | Withdrawal {avoidance, social withdrawal} | 4 | Shut out | Behavior
 
 @l_def_denial | behav | psych.mind | H | denial
 A 58-year-old man is told that he has lung cancer.
@@ -268,3 +273,182 @@ He says that they were careless and would have lost the money to somebody else.
 The reason that he gives sounds logical, and he believes it.
 > People with antisocial personality disorder tend to blame others and to find a good reason after the deed. They seldom learn from punishment.
 ~ W:Antisocial_personality_disorder W:Defence_mechanism W:Conduct_disorder
+@y_defense_envy | behav path | psych.person | H | projection
+A 44-year-old surgeon has a grandiose sense of his own importance and expects special treatment.
+He lacks empathy, and he responds to mild criticism with rage.
+A younger colleague has had great success, and he thinks about it for hours.
+He is envious, but he is not aware of this feeling.
+He suspects that she is envious of him, although nothing in her behavior points to it.
+> In narcissistic personality disorder, envy of others and the belief that others are envious are both common. Here the man's own envy is seen in her.
+~ W:Narcissistic_personality_disorder W:Psychological_projection M:D011385 W:Defence_mechanism
+
+@y_defense_schizoid | behav path | psych.person | H | fantasy
+A 36-year-old man leads a solitary life and has no desire for social relationships.
+He is indifferent to praise and to criticism.
+He has no odd beliefs, and his speech is normal.
+When he has a conflict with his sister, he shows no emotion and does not answer.
+He resolves it later in the rich, elaborate world inside his head, which he knows is not real.
+> People with schizoid personality disorder look empty from outside but often have a rich inner world. People with avoidant personality disorder want company and fear rejection.
+~ D:10936 M:D012557 W:Defence_mechanism W:Avoidant_personality_disorder
+
+@y_defense_borderline | behav path | psych.person | H | actout
+A 24-year-old woman has unstable relationships and a chronic feeling of emptiness.
+Her therapist will be away for two weeks, and she fears abandonment.
+Asked about it, she says that she has no feelings about this at all.
+That night comes a burst of reckless driving, drinking and spending.
+She cannot say why; the impulse went straight into deeds, and she never noticed a feeling.
+> In borderline personality disorder a threat of being left can set off reckless behavior. The deed takes the place of the feeling.
+~ W:Borderline_personality_disorder W:Defence_mechanism W:Acting_out N:C92633
+
+@y_defense_narcissist | behav path | psych.person | H | devalue
+A 44-year-old lawyer expects special treatment and lacks empathy.
+He wants his new surgeon to admire him, but she asks only about his symptoms.
+For a moment he feels humiliated.
+From then on he tells everyone that she is stupid and that her work is worthless.
+He never saw a good side in her, before or after, and her faults grow each time he speaks of her.
+> A narcissistic person may protect self-esteem by running others down. A swing from all good to all bad would be splitting.
+~ W:Idealization_and_devaluation W:Narcissistic_personality_disorder W:Splitting_(psychology) W:Defence_mechanism N:C92635
+
+@y_defense_vip | behav path | psych.person | L | ideal
+A 39-year-old man believes that only very important people can understand him.
+He craves admiration and pays little attention to how others feel.
+He has found a famous heart specialist and talks about her at every dinner.
+He says that she has never made a mistake and never could.
+He runs nobody down and does not copy her; he only gives her more fine qualities than she has.
+> In narcissistic personality disorder a perfect doctor makes the patient feel special too. The same person may be devalued after one disappointment.
+~ W:Narcissistic_personality_disorder W:Idealization_and_devaluation W:Defence_mechanism
+
+@y_defense_avoidant | behav path | psych.person | H | withdraw
+A 29-year-old woman has chosen a job in which she meets nobody.
+She badly wants friends and a partner, but she feels inferior to others.
+She stays away from every social event, because she might be ridiculed.
+She does not spend her time in daydreams, and she knows what she fears.
+She keeps the pain away by leaving every place where she could be rejected.
+> Avoidant personality disorder: the wish for closeness is there, but fear of rejection is stronger. In schizoid personality disorder the wish is missing.
+~ W:Avoidant_personality_disorder W:Avoidance_coping W:Defence_mechanism N:C92636 M:D012557
+
+@y_defense_dependent | behav path | psych.person | L | identif
+A 52-year-old woman depends on her husband for all decisions.
+She cannot stand being alone and has a deep fear of separation.
+He is not a threat to her, and he does not demand that she agree.
+Over the years she has adopted his thoughts, his opinions and even his way of speaking.
+She does not notice that these were ever his; they have become part of her.
+> Taking in a loved person's traits keeps that person close. In dependent personality disorder the price is a self of one's own.
+~ W:Dependent_personality_disorder W:Introjection M:D007062 W:Defence_mechanism M:D003859
+
+@y_defense_ocpd | behav path | psych.person | H | isolate
+A 50-year-old accountant lives by lists, rules and schedules.
+He wants each task to be perfect, so most of them are finished late.
+His wife has just left him, and he tells his doctor so in the right order, with dates and times.
+He offers no theory about it, blames nobody and makes no excuses.
+Every fact is there, but the grief has been cut off from the facts, and he feels nothing.
+> In obsessive-compulsive personality disorder memories can become a library of facts. The idea stays, and the emotion is split off from it.
+~ W:Obsessive–compulsive_personality_disorder W:Defence_mechanism N:C92638
+
+@y_defense_theory | behav path | psych.person | H | intellect
+A 43-year-old woman needs order in all things and cannot leave work to others.
+Her 16-year-old son was arrested last night.
+Her doctor asks her how she feels about it.
+She talks for half an hour about studies of crime and the teenage brain.
+She does not excuse her son; the abstract analysis simply takes the place of her feelings.
+> A theory is offered where a feeling was asked for. If she had told only the bare facts without emotion, it would be isolation of affect.
+~ W:Obsessive–compulsive_personality_disorder W:Defence_mechanism W:Intellect
+
+@y_defense_histrionic | behav path | psych.person | L | regress
+A 33-year-old woman dresses to be noticed and likes to be the center of attention.
+Her emotions are strong and shallow, and they change quickly.
+At a party her husband talks to an old friend for an hour.
+She does nothing risky or destructive, but she begins to speak in a baby voice.
+She sucks her thumb and wants to be carried to the car.
+> Under stress an adult falls back on the ways of a small child. In histrionic personality disorder it can also win back lost attention.
+~ W:Histrionic_personality_disorder W:Regression_(psychology) W:Defence_mechanism M:D012043 N:C92634
+
+@y_defense_lists | behav | psych.person | L | humor
+A 57-year-old man is obsessed with rules, lists and order.
+He kept rewriting an essay that fell short of perfection and missed the deadline.
+In therapy he has seen that others become frustrated with his need for control.
+At a family party he reads aloud "A list of all my lists."
+An uncomfortable truth about himself is said openly, and everybody at the table enjoys it.
+> A person with obsessive-compulsive personality disorder can come to use mature defenses. This one tells the truth and gives pleasure to others.
+~ W:Obsessive–compulsive_personality_disorder W:Defence_mechanism W:Self-deprecation
+
+@y_defense_alone | behav | psych.person | L | anticip
+A 45-year-old woman has always depended on her husband for every decision.
+He will be away for a month, and she says openly that she has a fear of being alone.
+She is not clinging to him, and she does not put the thought aside.
+She learns to pay the bills while he is still at home.
+She asks friends to call on the evenings that she expects to be the hardest.
+> Fear of separation is typical of dependent personality disorder. Facing it early with realistic plans is a mature way to handle it.
+~ W:Dependent_personality_disorder W:Defence_mechanism M:D003859
+
+@y_defense_arm | behav path | psych.soma | H | conversion
+A 22-year-old woman wakes up and cannot move her right arm.
+Her reflexes are equal on both sides, and an MRI of the brain is normal.
+She is not pretending, and she has no pain and no fear of a disease.
+The evening before, she had wanted to hit her father and was shocked by the wish.
+A conflict in her mind now shows itself as the loss of a physical function.
+> A mental conflict appears as paralysis, blindness or numbness. The list used here files this one with the least mature defenses.
+~ W:Defence_mechanism W:Conversion_disorder M:D003291
+
+@y_defense_pains | behav path | psych.soma | H | somatize
+A 40-year-old woman has headaches, back pain and stomach cramps.
+Four doctors have found no cause, and her strength and senses are normal.
+She fears no particular disease; she only wants the pain to stop.
+It is worst on days when her sister visits, though she says that they get on well.
+Anger at her sister, which she does not notice, has become discomfort in her own body.
+> Feelings toward others turn into pain in oneself. In conversion a function such as movement or sight is lost.
+~ W:Defence_mechanism W:Somatization W:Conversion_disorder
+
+@y_defense_rumble | behav path | psych.soma | H | hypochon
+A 52-year-old woman sees her third specialist this year and brings a folder full of test results.
+She has no pain, her weight is steady, and every exam has been normal.
+When her bowels rumble, she takes the sound as a sign of cancer.
+Each good result calms her for a few days, and then she doubts the doctor.
+For two years her mind has been fixed on the thought that she is seriously ill.
+> The worry is about being ill, not about a symptom. DSM-5 dropped the old diagnosis; a woman like this now has illness anxiety disorder.
+~ W:Defence_mechanism W:Hypochondriasis W:Somatic_symptom_disorder
+
+@y_defense_fugue | behav path | psych.soma | H | dissoc
+A 41-year-old man is found at a bus station 400 miles from his home.
+He is sober, and there is no sign of a head injury or a seizure.
+His brother later reports years of severe strain and a recent trauma.
+The man cannot give his name or address, and he has begun to use a new name.
+He has lost not one bad memory but, for a time, his whole identity.
+> Sudden travel with amnesia for one's own identity is dissociative fugue. Repression hides a memory or a wish, but the person still knows who he is.
+~ N:C94329 W:Fugue_state W:Defence_mechanism W:Dissociative_amnesia
+
+@y_defense_ruler | behav path | psych.mind | L | distortion
+A 37-year-old man with low self-esteem has a manic episode.
+He does not feel persecuted, and he argues with nobody about facts.
+He is not lost in a daydream; he believes every word that he says.
+He says that he is a ruling monarch and that the hospital is his palace.
+The outer world has been grossly reshaped until it gives him the importance that he needs.
+> Reality is rebuilt to fit an inner need, as in grandiose delusions. In fantasy the person still knows what is real.
+~ W:Defence_mechanism W:Grandiose_delusions
+
+@y_defense_transfer | behav | psych.mind | H | displace
+A 30-year-old man has been in treatment with the same therapist for a year.
+She is calm, and he does not provoke any anger in her.
+When she looks down at her notes, he feels intense anger toward her.
+He knows that this emotion is his own, and he does not attribute it to her.
+His father ignored him in early life, and the anger that belonged to him is now redirected to her.
+> Old feelings toward a parent moved onto the therapist are transference. The therapist's own emotional reaction to the patient is countertransference.
+~ M:D014167 M:D003379 W:Displacement_(psychology) W:Defence_mechanism
+
+@y_defense_smoker | behav | psych.mind | H | rational
+A 60-year-old man smokes three packs a day.
+He agrees that smoking may shorten his life.
+Asked to justify his behavior, he has an answer at once.
+He says that it keeps his weight down and that an uncle who smoked lived to 94.
+The reasons sound logical and he believes them, but they only excuse what he does.
+> Excuses that sound sensible protect him from guilt. In denial he would refuse to accept that smoking is a danger.
+~ W:Defence_mechanism M:D011908 W:Self-justification O:psychology-2e/11-2-freud-and-the-psychodynamic-perspective
+
+@y_defense_scale | behav path | psych.eating | H | denial
+A 17-year-old girl has not had a period for five months and is always cold.
+She eats very little, runs each day and is terrified of gaining weight.
+She faints at school, and her BMI is 14.
+She gives no excuse and does not say that she will think about it later.
+She insists that her weight is no problem and that the scale and the blood tests are wrong.
+> People with anorexia nervosa often refuse to see that their low weight is a problem. The unwelcome fact itself is refused; nothing is explained away.
+~ W:Anorexia_nervosa W:Defence_mechanism N:C99675 M:D000856

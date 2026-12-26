@@ -26,6 +26,15 @@
 %site serosa | Serosa {visceral peritoneum, serous membrane} | 10 | Stomach and bowel | Connective tissue | Support
 %site adventitia | Adventitia {tunica adventitia} | 10 | Esophagus | Connective tissue | Support
 %site mesentery | Mesentery {mesenteries, small bowel mesentery} | 11 | Bowel | Connective tissue | Support
+%site squam | Esophageal squamous epithelium {squamous epithelium, stratified squamous epithelium, squamous cell, squamous cells, esophageal epithelium} | 2 | Esophagus | Epithelium | Defense
+%site tj | Tight junction {tight junctions, zonula occludens, occluding junction} | 2 | Whole tract | Epithelium | Defense
+%site iel | Intraepithelial lymphocyte {intraepithelial lymphocytes, iel, iels, intraepithelial t cell, intraepithelial t cells} | 2 | Whole tract | Lymphoid tissue | Defense
+%site gcc | Guanylate cyclase C {guanylate cyclase 2c, guanylate cyclase-c, guanylyl cyclase c, gc-c, heat-stable enterotoxin receptor} | 2 | Bowel | Epithelium | Secretion
+%site crypt | Intestinal crypt {crypt, crypts, crypt of lieberkuhn, crypts of lieberkuhn, intestinal gland, intestinal glands, colonic crypt} | 3 | Bowel | Epithelium | Renewal
+%site dcell | D cell {d cells, delta cell, delta cells, somatostatin cell} | 3 | Stomach and bowel | Epithelium | Secretion
+%site mesvein | Mesenteric vein {mesenteric veins, superior mesenteric vein, inferior mesenteric vein, mesenteric venule, mesenteric venules} | 11 | Bowel | Vessel | Absorption
+%site mesnode | Mesenteric lymph node {mesenteric lymph nodes, mesenteric node, mesenteric nodes, lymph node, lymph nodes} | 11 | Bowel | Lymphoid tissue | Defense
+%site omentum | Greater omentum {omentum, great omentum, gastrocolic omentum} | 11 | Stomach and bowel | Connective tissue | Defense
 
 @l_gw_hpylori | micro path | gi.upper | H | mucus
 A 48-year-old man has burning pain in the upper belly that wakes him at night.
@@ -233,3 +242,201 @@ The whole small bowel has twisted and is turning dark from lack of blood.
 It could twist because the double fold of peritoneum that anchors it was too narrow.
 > Malrotation leaves a narrow mesentery. The midgut can twist around it and cut off its own blood supply.
 ~ W:Intestinal_malrotation W:Mesentery W:Volvulus
+
+@y_gutwall_famotidine | pharm physio | gi.drugs | H | parietal
+A 33-year-old woman takes famotidine for heartburn.
+An hour later, her stomach juice is much less acidic.
+Gastrin still reaches her stomach, and histamine is still released there.
+But histamine can no longer switch on the cell next door.
+Find the cell whose H2 receptors are now blocked.
+> H2 blockers stop histamine from stimulating the parietal cell. Proton pump inhibitors act on the same cell, but at the last step, the pump itself.
+~ W:Famotidine W:Enterochromaffin-like_cell W:Stomach
+
+@y_gutwall_loperamide | pharm physio | gi.drugs | H | auerbach
+A 45-year-old man takes an over-the-counter pill for watery diarrhea.
+The pill acts on opioid receptors, yet at normal doses his brain is not affected.
+Little of it gets into his blood, and the blood-brain barrier keeps it out of his brain.
+Stool now stays longer in the colon, so more water is absorbed from it.
+The drug quiets a nerve network that lies between two coats of muscle.
+> Loperamide acts on mu opioid receptors of the myenteric plexus. Very slow bowel can be dangerous: the drug may raise the risk of toxic megacolon.
+~ W:Loperamide W:Myenteric_plexus
+
+@y_gutwall_ondansetron | pharm physio | gi.drugs | H | ec
+A 58-year-old man gets ondansetron just before chemotherapy.
+Without it, he vomited within hours of his first cycle.
+The drug blocks 5-HT3 receptors on endings of the vagus nerve in his gut.
+Chemotherapy still releases the transmitter there, but the nerve no longer reacts.
+Find the cell in the bowel lining that sends out the transmitter.
+> Chemotherapy makes enterochromaffin cells release serotonin, which excites vagal 5-HT3 receptors. Ondansetron blocks the receptor, not the release.
+~ W:Ondansetron W:5-HT3_antagonist
+
+@y_gutwall_senna | pharm path | gi.drugs | H | lp
+A 39-year-old woman has taken senna for constipation for years.
+Colonoscopy shows a dark brown lining, but no growths and no ulcers.
+The pigment is lipofuscin, not melanin, and the change is benign.
+It comes from epithelial cells that died and were eaten by macrophages.
+Find the loose, cell-rich connective tissue where these macrophages lie, just under the epithelium.
+> Anthraquinone laxatives such as senna cause melanosis coli: macrophages of the lamina propria fill with lipofuscin from dead epithelial cells.
+~ W:Melanosis_coli W:Lamina_propria W:Factitious_diarrhea W:Senna_glycoside
+
+@y_gutwall_linaclotide | pharm biochem | gi.drugs | L | gcc
+A 36-year-old woman takes a new capsule for chronic constipation.
+The drug is a small peptide that is barely absorbed.
+In her bowel lining, cGMP rises.
+Chloride leaves through CFTR, water follows, and her stool becomes softer.
+Some E. coli make a toxin that survives heat and causes diarrhea through this same target.
+> Linaclotide switches on guanylate cyclase C on the luminal face of the epithelium. The heat-stable toxin of E. coli does the same; cholera toxin does not use it.
+~ W:Linaclotide W:Guanylate_cyclase_2C
+
+@y_gutwall_octreotide | pharm physio | gi.drugs | H | dcell
+A 52-year-old man passes liters of watery stool a day, even when he fasts.
+His potassium is low, and his stomach makes no acid.
+A pancreatic tumor pours out vasoactive intestinal peptide.
+Octreotide injections slow the diarrhea, because they copy a natural peptide hormone.
+Find the cell in the stomach and bowel lining that makes the natural one, a brake on gastrin and acid.
+> D cells make somatostatin, which holds back gastrin, histamine and acid. Octreotide mimics it and helps in VIPoma and carcinoid syndrome.
+~ W:VIPoma W:Octreotide W:Delta_cell
+
+@y_gutwall_pepsinogen | pharm physio | gi.drugs | H | chief
+Stomach juice is taken from a volunteer before and after a week on omeprazole.
+The first sample breaks down egg white; the second, at pH 7, does not.
+The drug did not block the enzyme directly.
+The enzyme works best near pH 2, and without acid its precursor is not activated.
+Find the cell that makes the precursor, deep in glands of the gastric body and full of rough ER.
+> Chief cells release pepsinogen, and acid from parietal cells turns it into pepsin. Above pH 6.5 pepsin is inactive, so acid blockers also cut its action.
+~ W:Pepsin W:Gastric_chief_cell W:Omeprazole
+
+@y_gutwall_amebacarrier | micro | gi.infect | H | mucus
+A healthy 30-year-old man is tested after his roommate had dysentery.
+He has no symptoms, but Entamoeba histolytica is found in his stool.
+In his colon the trophozoites live on bacteria and scraps of food.
+They have not yet touched his epithelium, so he has no ulcers.
+Find the coat that they sit on and that keeps them away from the cells.
+> Most carriers of E. histolytica stay well as long as the mucus keeps it off the epithelium. Once through, it binds the cells and digs flask-shaped ulcers.
+~ W:Amoebiasis W:Entamoeba_histolytica
+
+@y_gutwall_cdiff | micro path | gi.infect | H | tj
+An 80-year-old woman in the hospital has fever and watery diarrhea.
+She finished a course of clindamycin last week.
+Colonoscopy shows patches of fibrin, dead cells and neutrophils on the lining.
+Two bacterial toxins inactivate Rho proteins, so the actin skeleton of her cells collapses.
+Fluid now leaks between neighboring cells, because the seal that joins them has come apart.
+> C. difficile toxins A and B inactivate Rho GTPases. The cytoskeleton and tight junctions fail, cells die, and pseudomembranes form.
+~ W:Clostridioides_difficile_infection W:Denudation_(medicine) W:Tight_junction W:Clostridium_difficile_toxin_A
+
+@y_gutwall_hsv | micro path | gi.infect | H | squam
+A 44-year-old man with a kidney transplant has severe pain when he swallows.
+He also has small, painful blisters on his lips.
+Endoscopy shows several ulcers with normal-looking lining between them.
+Biopsies from the ulcer base show nothing useful, so the edge is sampled.
+There, viral inclusions fill living cells of the many-layered lining that resists scraping by food.
+> Herpes simplex infects esophageal squamous cells. Take the biopsy at the ulcer edge, where infected cells are still alive.
+~ W:Herpes_esophagitis W:Esophagus N:C13180
+
+@y_gutwall_schisto | micro anat | gi.infect | H | mesvein
+A 27-year-old man from a farm in Brazil has blood in his stool.
+As a boy he swam in a pond full of snails.
+Rectal biopsy shows granulomas around trapped parasite eggs.
+The adult worms are not in the bowel lumen or in its wall.
+Pairs of them live in vessels that carry blood from the colon toward the liver.
+> Adult Schistosoma mansoni live in the mesenteric veins. Their eggs cause the disease, in the bowel wall and, carried by portal blood, in the liver.
+~ W:Schistosoma_mansoni W:Schistosomiasis W:Inferior_mesenteric_vein
+
+@y_gutwall_yersinia | micro anat | gi.infect | H | mesnode
+A 9-year-old child has fever and abdominal pain in the right lower quadrant.
+Watery diarrhea began some days after a meal of insufficiently cooked pork.
+This can be mistaken for appendicitis, but the appendix is normal.
+Stool culture grows Yersinia enterocolitica.
+Bean-shaped lumps in the fold that anchors the ileum are swollen: the bacteria spread there from the bowel wall.
+> Yersinia passes from Peyer patches to the mesenteric lymph nodes. The swollen nodes imitate appendicitis (pseudoappendicitis).
+~ W:Yersinia_enterocolitica W:Adenitis N:C12745
+
+@y_gutwall_celiac | path immuno | gi.inflame | H | iel
+A 28-year-old woman has iron deficiency that tablets do not correct.
+She carries HLA-DQ2, and her tissue transglutaminase antibodies are high.
+Duodenal biopsy is taken early; the villi still have their normal height.
+The only change is that one type of immune cell has become too numerous.
+These cells sit squeezed between the enterocytes, not below them.
+> More than about 20 intraepithelial lymphocytes per 100 enterocytes is the first biopsy change of celiac disease. Flat villi come later.
+~ W:Coeliac_disease W:Intraepithelial_lymphocyte M:D002446
+
+@y_gutwall_uccrypt | path histo | gi.inflame | H | crypt
+A 31-year-old man has had bloody diarrhea and urgency for two months.
+Stool cultures are negative.
+Inflammation runs from the rectum upward without gaps and stays in the mucosa.
+Biopsy shows neutrophils packed together inside small hollow tubes of the lining.
+In a healthy colon, these pits renew the surface: new cells climb up from their base.
+> Neutrophils that collect in the crypts form crypt abscesses, typical of active ulcerative colitis but not specific to it.
+~ W:Ulcerative_colitis N:C82902 W:Intestinal_gland W:Ischemic_colitis
+
+@y_gutwall_eoe | path immuno | gi.inflame | H | squam
+A 10-year-old boy leaves meat and dry bread on his plate, because they get stuck when he swallows.
+He has asthma, and medicine against stomach acid has not helped.
+Endoscopy shows rings and white spots, but no ulcer.
+He gets better when he eats no milk and no wheat for six weeks.
+IL-13 made the cells of a lining release eotaxin-3, which called eosinophils in. Find that many-layered lining.
+> Eosinophilic esophagitis: at least 15 eosinophils per high-power field in the squamous epithelium of the esophagus, often triggered by food.
+~ W:Eosinophilic_esophagitis N:C27105 W:Esophagus
+
+@y_gutwall_creepingfat | path anat | gi.inflame | H | mesentery
+A 34-year-old woman has cramps and weight loss, and her ileum is narrowed.
+Biopsies show granulomas without necrosis.
+The surgeon sees diseased loops with healthy bowel in between.
+Yellow fat has crept around the diseased loops and almost covers them.
+It grew out of the double fold of peritoneum that ties the small bowel to the back wall.
+> In Crohn disease, fat from the thickened mesentery wraps around the bowel. Surgeons call it creeping fat.
+~ W:Mesentery W:Crohn's_disease W:Serositis
+
+@y_gutwall_fmf | gen path | gi.pancreas | L | serosa
+A 17-year-old boy of Armenian descent has his sixth attack of severe belly pain.
+Each attack brings fever and a rigid belly and is gone within three days.
+His appendix was removed during the first attack, and it was normal.
+His pyrin gene is mutated, and daily colchicine makes attacks rarer.
+Find the thin, mesothelium-covered coat of the bowel that becomes inflamed each time.
+> Familial Mediterranean fever causes short bouts of peritonitis without an infection. Colchicine prevents attacks and delays amyloidosis.
+~ W:Familial_Mediterranean_fever W:Peritonitis W:Peritoneum W:Serositis
+
+@y_gutwall_smvclot | path anat | gi.pancreas | L | mesvein
+A 49-year-old man is in the hospital with severe acute pancreatitis.
+On day six his belly pain suddenly gets worse, and his stool is bloody.
+CT shows that loops of jejunum and ileum are swollen.
+The arteries to these loops are open, so blood gets in but cannot get out.
+A clot blocks the vessel that joins the splenic vein behind the neck of the pancreas.
+> Acute pancreatitis can clot the veins around it: the splenic vein most often, then the superior mesenteric vein, which drains the small bowel.
+~ W:Acute_pancreatitis W:Superior_mesenteric_vein W:Bowel_infarction
+
+@y_gutwall_policeman | anat path | gi.pancreas | H | omentum
+A 12-year-old boy has had right lower belly pain for five days, untreated.
+A tender lump can now be felt there, but the rest of his belly is soft.
+CT shows a burst appendix with a small pocket of pus.
+The infection has not spread through the peritoneal cavity.
+A fatty apron that hangs from the stomach has wrapped itself around the spot.
+> The greater omentum moves to inflamed areas and walls them off. That can turn a general peritonitis into a local abscess.
+~ W:Greater_omentum W:Appendicitis W:Peritonitis
+
+@y_gutwall_tis | path histo | gi.tumor | H | mm
+Two colon polyps are removed, and both contain cancer cells.
+In the first patient, spread to lymph nodes is not expected.
+In the second, the cancer has reached the submucosa and can spread to nodes.
+The first cancer lies in the lamina propria and goes no deeper.
+Find the thin sheet that only the second cancer has crossed.
+> Colorectal cancer counts as invasive once it crosses the muscularis mucosae. Above that line it is stage Tis.
+~ W:Colorectal_polyp N:C134159 N:C89944 W:Muscularis_mucosae
+
+@y_gutwall_esocat3 | path anat | gi.tumor | H | adventitia
+A 63-year-old smoker can swallow only soft food and has lost 10 kg.
+Endoscopy shows a cancer 28 cm from his teeth, in the chest.
+Ultrasound from inside shows that it has grown through both muscle coats.
+The tumor is now in the outermost layer, so it is staged T3.
+At this level that layer is plain connective tissue, with no mesothelium on it.
+> Most of the esophagus is wrapped in adventitia, not serosa. Tumor in that layer is T3; growth into pleura or pericardium is T4.
+~ N:C133381 N:C115119 W:Esophagus W:Esophageal_cancer
+
+@y_gutwall_gastrinoma | path physio | gi.tumor | H | gcell
+A 40-year-old man has his third duodenal ulcer in two years.
+He takes no NSAIDs, has no H. pylori, and also has greasy diarrhea.
+His brother has a parathyroid tumor, and both carry a MEN1 mutation.
+A small tumor in his duodenal wall makes a hormone that drives acid secretion.
+Find the normal cell of the antrum that makes this hormone when the vagus fires.
+> A gastrinoma makes the hormone of G cells without a brake. Parietal cells multiply, and the acid causes ulcers and inactivates lipase.
+~ W:Gastrinoma W:Zollinger–Ellison_syndrome W:G_cell W:Multiple_endocrine_neoplasia_type_1
