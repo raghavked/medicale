@@ -1,0 +1,202 @@
+%map femaledisorders | Disorders and devices of the female tract | Stop on the way out | Kind | Cause or purpose | Main effect
+%levels Fallopian tube | Body of the uterus | Cervix | Inside the vagina | Wall and muscles of the vagina | Vulva
+%site salping | Salpingitis {infected fallopian tube, tubal infection, inflamed fallopian tube, acute salpingitis} | 1 | Infection | Bacteria | Pain
+%site hydro | Hydrosalpinx {hydrosalpinges, fluid-filled fallopian tube, blocked fallopian tube} | 1 | Change in shape | Old infection | Infertility
+%site endomet | Endometritis {chronic endometritis, infected endometrium, infection of the endometrium} | 2 | Infection | Bacteria | Bleeding
+%site septate | Septate uterus {uterine septum, uterus septus, septated uterus} | 2 | Change in shape | Development before birth | Trouble in pregnancy
+%site bicorn | Bicornuate uterus {bicornate uterus, heart-shaped uterus, uterus bicornis} | 2 | Change in shape | Development before birth | Trouble in pregnancy
+%site polyp | Endometrial polyp {uterine polyp, endometrial polyps, polyp} | 2 | Growth | Estrogen | Bleeding
+%site copper | Copper IUD {copper intrauterine device, copper coil, copper-bearing iud, non-hormonal iud} | 2 | Device | Birth control | Prevents pregnancy
+%site lngiud | Hormonal IUD {levonorgestrel iud, hormonal intrauterine device, progestin iud, levonorgestrel intrauterine device, mirena} | 2 | Device | Birth control | Prevents pregnancy
+%site cervicitis | Cervicitis {inflamed cervix, infected cervix, mucopurulent cervicitis, infectious cervicitis} | 3 | Infection | Bacteria | Discharge
+%site bv | Bacterial vaginosis {bv, gardnerella, gardnerella vaginalis} | 4 | Infection | Bacteria | Discharge
+%site trich | Trichomoniasis {trich, trichomonas, trichomonas vaginalis, trichomonas vaginitis} | 4 | Infection | Protozoan | Discharge
+%site yeast | Vaginal yeast infection {vaginal candidiasis, yeast infection, vulvovaginal candidiasis, candida vaginitis, candida, vaginal thrush} | 4 | Infection | Yeast | Itching
+%site tss | Toxic shock from a tampon {toxic shock syndrome, toxic shock, tss, tampon, menstrual toxic shock syndrome, staphylococcal toxic shock syndrome} | 4 | Infection | Bacteria | Shock
+%site ring | Contraceptive vaginal ring {vaginal ring, birth control ring, hormonal ring} | 4 | Device | Birth control | Prevents pregnancy
+%site cystocele | Cystocele {prolapsed bladder, bladder prolapse, anterior vaginal wall prolapse} | 5 | Change in shape | Childbirth or strain | Trouble with urine
+%site vvf | Vesicovaginal fistula {vvf, bladder fistula, obstetric fistula, vesico-vaginal fistula} | 5 | Change in shape | Childbirth or strain | Trouble with urine
+%site vaginismus | Vaginismus {vaginal muscle spasm, pelvic floor spasm} | 5 | Muscle spasm | Fear of pain | Pain
+%site herpes | Herpes of the vulva {genital herpes, herpes, vulvar herpes, herpes simplex, hsv, hsv-2} | 6 | Infection | Virus | Sores
+%site warts | Warts of the vulva {genital warts, genital wart, vulvar warts, condyloma acuminatum, condylomata acuminata, anogenital warts, warts} | 6 | Infection | Virus | Bumps
+%site chancroid | Chancroid of the labia {chancroid, soft chancre, haemophilus ducreyi} | 6 | Infection | Bacteria | Sores
+
+@y_femaledisorders_bv | micro path | female.infect | H | bv
+A 28-year-old woman notices more discharge than usual for a week.
+She has hardly any itching, and nothing looks red or swollen.
+The discharge is thin and gray, and its pH is 5.
+A drop of potassium hydroxide on the slide brings out a smell of fish.
+On a wet mount, small rods coat the epithelial cells.
+> Lactobacilli fall and other bacteria, above all Gardnerella, take over. Look for a pH above 4.5, a positive whiff test and clue cells.
+~ W:Bacterial_vaginosis W:Nugent_score W:Gardnerella_vaginalis
+
+@y_femaledisorders_trich | micro path | female.infect | H | trich
+A 31-year-old woman has had a musty, greenish discharge for a week.
+The doctor sees pinpoint bleeding on her cervix, like the dots of a strawberry.
+The wet mount shows no hyphae and no clue cells.
+Microbes a little larger than white blood cells swim across the slide with a corkscrew motion.
+They have hydrogenosomes instead of mitochondria, and a bundle of four flagella at one end.
+> The strawberry cervix is typical but rare: about one infected woman in 50 shows it. The parasite forms no cysts and spreads by sex, so partners are treated too.
+~ W:Trichomoniasis W:Trichomonas_vaginalis O:microbiology/23-6-protozoan-infections-of-the-urogenital-system
+
+@y_femaledisorders_yeast | micro path | female.infect | H | yeast
+A 35-year-old woman has severe itching and soreness.
+She has poorly controlled diabetes.
+Last week she finished a broad-spectrum antibiotic for bronchitis.
+Her discharge is thick, white and lumpy, without a bad smell.
+A potassium hydroxide mount shows budding cells and pseudohyphae.
+> Antibiotics kill the lactobacilli that hold Candida back. Diabetes, pregnancy and HIV also let it overgrow.
+~ W:Vaginal_yeast_infection O:microbiology/23-5-fungal-infections-of-the-reproductive-system W:Candidiasis
+
+@y_femaledisorders_tss | micro immuno | female.infect | H | tss
+Two weeks ago, a 27-year-old woman collapsed on the fourth day of her period.
+She was confused and had a high fever, a low blood pressure and a rash like a sunburn.
+Today the skin of her palms and soles is peeling.
+An absorbent item had stayed in her vagina for more than a day, and Staphylococcus aureus grew from it.
+Its toxin tied MHC class II to T cell receptors, and cytokines flooded her blood.
+> TSST-1 is a superantigen: it activates T cells in masses without normal antigen processing, and the cytokines cause shock.
+~ W:Toxic_shock_syndrome O:microbiology/18-3-t-lymphocytes-and-cellular-immunity
+
+@y_femaledisorders_cervicitis | micro path | female.infect | H | cervicitis
+A 26-year-old woman feels well and asks for birth control. She has had four partners this year.
+With the speculum in place, the doctor sees yellow pus at the os.
+The spot bleeds when a swab touches it lightly, but moving it does not hurt.
+Nothing is placed into her uterus today, because the infection could climb.
+A nucleic acid test finds Chlamydia trachomatis, which causes about 40% of such cases.
+> Chlamydia and gonorrhea are the leading causes, often without symptoms. Left alone, they can climb to the uterus and tubes.
+~ W:Cervicitis N:C78360 N:C27056 O:microbiology/23-3-bacterial-infections-of-the-reproductive-system
+
+@y_femaledisorders_salping | path micro | female.infect | H | salping
+A 23-year-old woman has fever and pain on both sides of her lower abdomen.
+The pain began just after her period, and her pregnancy test is negative.
+Moving her cervix hurts, and both adnexa are tender.
+Laparoscopy shows a normal appendix and two red, swollen ducts that leak pus.
+If this infection leaves scars, an embryo may later implant in one of them.
+> Gonorrhea and chlamydia climb from below in pelvic inflammatory disease. Scarred tubes bring infertility and ectopic pregnancy.
+~ W:Salpingitis W:Pelvic_inflammatory_disease W:Cervical_motion_tenderness
+
+@y_femaledisorders_endomet | path histo | female.infect | H | endomet
+A 34-year-old woman has bled at odd times for five months.
+She was never told about an infection, and she has no mass.
+Ultrasound shows no retained tissue from her last pregnancy.
+Doxycycline is chosen after a biopsy of the bleeding tissue.
+Plasma cells in the stroma of the uterine lining prove a chronic inflammation.
+> Neutrophils mean the acute form, plasma cells the chronic form. Chlamydia and gonorrhea are common causes.
+~ W:Endometritis
+
+@y_femaledisorders_herpes | micro path | female.infect | H | herpes
+A 22-year-old woman has fever, muscle aches and pain on urination.
+Six days ago she had sex with a new partner.
+The nodes in both groins are swollen and tender.
+On her outer genitals, small blisters have broken into shallow, painful ulcers.
+The virus will stay latent in her sacral ganglia and can return.
+> Grouped blisters that turn into painful ulcers suggest herpes simplex. It hides in sensory ganglia, so antivirals shorten attacks but do not cure.
+~ W:Genital_herpes W:Herpes_simplex_virus O:microbiology/23-4-viral-infections-of-the-reproductive-system
+
+@y_femaledisorders_warts | micro path | female.infect | H | warts
+A 25-year-old woman has felt small bumps on her labia for two months.
+They itch a little but do not hurt.
+They are soft and pink, and some have merged like a cauliflower.
+Her doctor treats them with imiquimod cream.
+A vaccine against virus types 6 and 11 could have prevented them.
+> HPV types 6 and 11 cause most genital warts. Types 16 and 18 cause most cervical cancers instead.
+~ W:Genital_wart O:microbiology/23-4-viral-infections-of-the-reproductive-system
+
+@y_femaledisorders_chancroid | micro path | female.infect | H | chancroid
+A 30-year-old woman has sores on her vulva after a trip abroad.
+There are four deep ulcers, and all of them hurt.
+Their edges are ragged, and the gray base bleeds when it is scraped.
+A swollen node in her groin has burst and drains pus.
+A Gram stain shows gram-negative rods lined up like a school of fish.
+> Haemophilus ducreyi makes painful, ragged ulcers and nodes that drain pus. The chancre of syphilis is painless and hard.
+~ W:Chancroid W:Haemophilus_ducreyi W:Syphilis
+
+@y_femaledisorders_septate | anat path | female.structure | H | septate
+A 31-year-old woman has lost three pregnancies.
+Her chromosomes and hormone tests are normal.
+Two ducts joined in the embryo, but part of their shared wall was never resorbed.
+On MRI the outline is normal, with a smooth, rounded top.
+A wedge of tissue divides the cavity, and a surgeon can cut it out through a hysteroscope.
+> Failed resorption leaves a wall inside a uterus with a normal outline. Failed fusion gives two horns with a cleft on top.
+~ W:Uterine_septum W:Uterine_malformation W:Bicornuate_uterus
+
+@y_femaledisorders_bicorn | anat path | female.structure | H | bicorn
+A 29-year-old woman is in labor at 34 weeks.
+The fetus lies sideways, as it did in her last pregnancy.
+At cesarean the surgeon finds its head on one side and its feet on the other.
+The top of the organ has a deep cleft, so its outline is like a heart.
+The upper parts of the two paramesonephric ducts never fused.
+> The lower parts of the Müllerian ducts fused, but the upper parts did not. Two horns bring preterm birth and odd fetal positions.
+~ W:Bicornuate_uterus W:Uterine_malformation
+
+@y_femaledisorders_cystocele | anat path | female.structure | H | cystocele
+A 64-year-old woman feels heaviness low in her pelvis by evening.
+She has three children and a chronic cough.
+She has had four urinary tract infections this year.
+She has trouble starting her stream, and much urine is left afterward.
+When she strains, the front wall of her vagina bulges down to the opening.
+> Weak tissue between bladder and vagina lets the bladder sag into the front wall. A rectocele bulges from the back wall instead.
+~ W:Cystocele W:Rectocele
+
+@y_femaledisorders_vvf | path anat | female.structure | H | vvf
+A 20-year-old woman is ashamed because her clothes are always wet.
+She feels no urge and no strain; the leak goes on day and night.
+It began after a labor of three days without medical help.
+The head of the fetus had cut off the blood supply of the tissue in front of it.
+Methylene blue put into her bladder stains the vagina.
+> Long, obstructed labor presses the tissue until it dies, and a hole is left. Hysterectomy and radiation can cause one as well.
+~ W:Vesicovaginal_fistula W:Obstetric_fistula W:Double_dye_test
+
+@y_femaledisorders_polyp | pharm path | female.drugs | H | polyp
+A 61-year-old woman bleeds eight years after menopause.
+She had breast cancer that carried estrogen receptors.
+She has taken a selective estrogen receptor modulator for four years.
+The drug blocks estrogen in the breast but acts like estrogen in the uterus.
+Hysteroscopy shows one smooth, benign mass that hangs from the lining on a stalk.
+> Tamoxifen blocks the receptor in the breast and partly activates it in the uterus. Polyps, hyperplasia and cancer of the lining can follow.
+~ W:Tamoxifen W:Endometrial_polyp N:C40159
+
+@y_femaledisorders_lngiud | pharm physio | female.drugs | H | lngiud
+A 36-year-old woman is iron deficient because of heavy periods.
+She wants no children for some years and would forget a daily pill.
+Her doctor places something that will work for years.
+A year later her periods are light, and her hemoglobin is normal.
+It releases a progestin that thins the lining around it and thickens cervical mucus.
+> Levonorgestrel acts on the spot: thick mucus stops sperm, and a thin lining bleeds little. The copper device makes periods heavier.
+~ W:Hormonal_intrauterine_device W:Copper_IUD
+
+@y_femaledisorders_ring | pharm physio | female.drugs | H | ring
+A 23-year-old woman asks for birth control that needs no daily pill.
+She does not smoke and has never had a blood clot.
+She puts it in herself and takes it out after three weeks.
+In the week without it she bleeds.
+It slowly releases estrogen and a progestin, which stop ovulation.
+> It delivers the same two kinds of hormone as the combined pill, so it carries the same worry about blood clots.
+~ W:Vaginal_ring W:Ethinylestradiol/etonogestrel O:pharmacology/36-2-hormonal-contraception-and-infertility-drugs
+
+@y_femaledisorders_copper | pharm physio | female.fertile | H | copper
+A 32-year-old woman had unprotected sex three days ago.
+She does not want any method that contains hormones.
+A clinician places something that prevents pregnancy now and for years to come.
+She is warned that her periods may become heavier.
+It gives off metal ions that kill sperm.
+> Copper ions are toxic to sperm. Placed within five days after sex, the device also works as emergency contraception. It contains no hormone.
+~ W:Copper_IUD W:Hormonal_contraception
+
+@y_femaledisorders_hydro | path | female.fertile | H | hydro
+A 36-year-old woman has tried to conceive for two years. She has no pain and no fever.
+She ovulates every month. At age 15 she had a ruptured appendix and was ill for weeks.
+Contrast fills her uterus but does not spill into the peritoneal cavity on either side.
+Ultrasound shows a sausage-shaped sac beside each ovary, full of clear fluid, not pus or blood.
+Removal is advised before IVF, because the fluid may harm an embryo.
+> Old infection or scarring seals the fimbriated end, and clear fluid fills the tube. The fluid can run back into the uterus and lower the success of IVF.
+~ W:Hydrosalpinx
+
+@y_femaledisorders_vaginismus | behav anat | female.fertile | H | vaginismus
+A 33-year-old woman had sex without any trouble for ten years.
+After a birth with an episiotomy, the first attempts hurt badly.
+The cut has healed well, and there is no infection and no dryness.
+She still wants sex, but she is afraid of pain, and not even a speculum can enter.
+At each attempt the muscles around the opening clench against her will.
+> Fear of pain sets off an involuntary spasm of the pelvic floor, sometimes after years without trouble. Step-by-step exposure and dilators help.
+~ W:Vaginismus M:D052065

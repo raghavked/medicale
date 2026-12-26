@@ -23,6 +23,18 @@
 %site tunalb | Tunica albuginea of the penis {tunica albuginea} | 7 | Covering | Genital tubercle | Perineum and penis
 %site glans | Glans penis {glans, head of the penis} | 8 | Blood space | Genital tubercle | Perineum and penis
 %site fore | Foreskin {prepuce} | 8 | Covering | Genital tubercle | Perineum and penis
+%site semtub | Seminiferous tubule {seminiferous tubules, seminiferous tubes, convoluted seminiferous tubule} | 1 | Tube | Gonadal ridge | Scrotum
+%site dartos | Dartos {dartos fascia, dartos muscle, tunica dartos} | 3 | Covering | Elsewhere | Scrotum
+%site lymph | Lymph vessels of the spermatic cord {testicular lymph vessels, testicular lymphatics, lymphatic vessels of the testis, lymphatics of the spermatic cord, spermatic cord lymphatics, lymph vessels} | 3 | Tube | Elsewhere | Scrotum
+%site isph | Internal urethral sphincter {internal sphincter, bladder neck, bladder neck sphincter} | 5 | Muscle or nerve | Elsewhere | Pelvis
+%site cz | Central zone of the prostate {central zone} | 5 | Gland | Urogenital sinus | Pelvis
+%site pduct | Prostatic ducts {prostatic duct, ducts of the prostate, prostate ducts} | 5 | Tube | Urogenital sinus | Pelvis
+%site utri | Prostatic utricle {utricle, utriculus, utricle of the prostate} | 5 | Tube | Müllerian duct | Pelvis
+%site pvp | Prostatic venous plexus {santorini plexus, prostatic plexus of veins, periprostatic veins, prostatic veins} | 5 | Blood space | Elsewhere | Pelvis
+%site spongi | Corpus spongiosum {spongy body, corpus spongiosum penis} | 7 | Blood space | Genital tubercle | Perineum and penis
+%site ugland | Urethral glands {urethral gland, periurethral glands, littre glands, glands of littre} | 7 | Gland | Urogenital sinus | Perineum and penis
+%site shaft | Skin of the penile shaft {penile shaft skin, shaft skin, shaft of the penis, penile shaft, penile skin} | 7 | Covering | Elsewhere | Perineum and penis
+%site sulcus | Coronal sulcus {retroglandular sulcus, coronal groove, corona sulcus} | 8 | Covering | Genital tubercle | Perineum and penis
 
 @l_male_seminoma | path histo | male.tumor | H | germ
 A 34-year-old man finds a lump that does not hurt.
@@ -239,3 +251,237 @@ A tight ring of swollen tissue sits behind the glans.
 It was pulled back for the catheter, and no one returned it to its place.
 > In paraphimosis the foreskin is stuck behind the glans and cuts off blood flow. In phimosis it cannot be pulled back past the glans.
 ~ W:Paraphimosis W:Phimosis
+
+@y_maletract_fournier | micro path | male.infect | H | dartos
+A 66-year-old man with type 2 diabetes has fever and sudden pain in his scrotum.
+The pain reaches well beyond the red area.
+He takes empagliflozin, which puts glucose into his urine.
+The swollen tissue crackles under the fingers, and a mixed growth of aerobes and anaerobes is found.
+The infection begins just under the skin, in the wrinkling layer that continues into the Colles and Scarpa fascia.
+> Fournier gangrene is necrotizing fasciitis of the perineum and genitals. The dartos runs on into the Colles and Scarpa fascia. SGLT2 inhibitors are a rare cause.
+~ W:Fournier_gangrene W:Dartos
+
+@y_maletract_hivtrial | immuno micro | male.infect | H | fore
+A trial in Africa enrolls heterosexual men who do not have HIV.
+Half of them have a small operation at once, and the others wait.
+After about two years, fewer men in the operated group have HIV.
+The tissue that was cut away is rich in Langerhans cells, which HIV targets.
+It normally covers the end of the penis.
+> Circumcision lowers the risk that a man gets HIV from a woman. It removes a surface rich in Langerhans cells.
+~ W:Circumcision W:Foreskin
+
+@y_maletract_acuteprost | micro path | male.infect | H | pduct
+A 33-year-old man whose foreskin is too tight to pull back has a high fever and chills.
+His lower back aches, urination burns, and his urine is full of white cells.
+The doctor does not massage the tender gland, because that could set off sepsis.
+His PSA is high now, but it will fall again once the infection is over.
+Infected urine had flowed back into the small canals that empty the gland. Find them.
+> Reflux of urine into the prostatic ducts is a risk factor for acute bacterial prostatitis, and so is a tight foreskin. E. coli is a common cause.
+~ N:C92957 W:Acute_prostatitis N:C13102
+
+@y_maletract_chronicprost | micro path | male.infect | H | pz
+A 58-year-old man has his fourth bladder infection in a year.
+Each time the same strain of Escherichia coli grows, and each time antibiotics help for a while.
+Between the attacks he feels quite well.
+Fluid pressed out during a rectal examination grows the same strain.
+Many antibiotics enter this gland poorly. Find the region of it that lies closest to the rectum.
+> Relapsing urinary infections with one germ point to chronic bacterial prostatitis. The examining finger presses on the peripheral zone.
+~ W:Chronic_bacterial_prostatitis N:C92956 N:C128570
+
+@y_maletract_reactive | immuno micro | male.infect | H | spong
+A 27-year-old man limps in with a hot, swollen right knee and a painful heel.
+His eyes are red, and the fluid from his knee grows nothing.
+He carries HLA-B27, and his rheumatoid factor is negative.
+A few weeks ago he had a new sexual partner, and then it burned when he urinated.
+Chlamydia trachomatis set this off. Find the long tube inside the penis where it caused a discharge.
+> Reactive arthritis joins arthritis, conjunctivitis and urethritis. Chlamydia is the usual trigger after sex. The joint itself is sterile.
+~ W:Reactive_arthritis W:Non-gonococcal_urethritis
+
+@y_maletract_littre | micro histo | male.infect | L | ugland
+A 33-year-old man with chlamydia has had burning urination and discharge for months, untreated.
+The infection has now spread deeper, and a stricture could be the result.
+It has reached the source of the mucus that protects the lining from urine.
+That mucus comes from many small glands in the wall of the inflamed tube.
+Most of them sit in the part of the tube inside the penis.
+> Untreated urethritis can spread to the urethral (Littré) glands, and that can end in a stricture.
+~ W:Urethral_gland W:Urethra W:Non-gonococcal_urethritis W:Urethritis
+
+@y_maletract_chancroid | micro | male.infect | H | sulcus
+A 30-year-old man came home from a trip two weeks ago. He now has several genital sores.
+They hurt a lot and bleed when they are touched.
+They have ragged, undermined edges and a soft base with gray exudate. One groin is swollen and tender.
+A gram-negative rod that is hard to culture is the cause.
+The sores sit in the groove just behind the rim of the glans.
+> Haemophilus ducreyi makes painful, soft ulcers. The chancre of syphilis is hard and painless.
+~ W:Chancroid W:Chancre W:Corona_of_glans_penis O:microbiology/23-3-bacterial-infections-of-the-reproductive-system
+
+@y_maletract_chancre | micro path | male.infect | H | shaft
+A 38-year-old man finds an ulcer while he showers. He does not know how long it has been there.
+It has a hard base and sloping edges, and it weeps clear serum.
+It does not hurt, and the nodes in both groins are swollen.
+Dark field microscopy of the serum shows corkscrew bacteria.
+They got in through a tiny break halfway along the penis, far from the glans. Find that surface.
+> Primary syphilis makes one hard, painless chancre where the bacteria got in, most often on or around the penis, vulva, anus or mouth.
+~ W:Chancre W:Syphilis W:Treponema_pallidum O:microbiology/23-3-bacterial-infections-of-the-reproductive-system
+
+@y_maletract_schisto | micro path | male.infect | L | semves
+A 24-year-old man sees blood in his semen, and ejaculation hurts.
+As a boy in Africa he fished in a river, and he often had red urine.
+His blood shows many eosinophils.
+Freshwater snails released the parasite, and its eggs are in his urine. He gets praziquantel.
+The inflamed pair of glands behind the bladder adds more than half of the volume of semen.
+> Schistosomiasis can involve the seminal vesicles as well as the bladder. Blood in the semen is one sign of an inflamed seminal vesicle.
+~ W:Seminal_vesicles W:Hematospermia W:Schistosomiasis W:Schistosoma_haematobium
+
+@y_maletract_filaria | micro path | male.infect | H | lymph
+The scrotum of a 51-year-old fisherman from a Pacific island has grown for ten years.
+It does not hurt, and a light held behind it shines through.
+His arms and legs look normal.
+Blood drawn at night holds microfilariae of Wuchereria bancrofti, which a mosquito gave him.
+Adult worms have plugged the channels that should carry clear fluid away from the testis. Find them.
+> Adult Wuchereria live in lymph vessels. Repeated infection blocks the drainage of the groin, so a hydrocele forms and the legs swell.
+~ W:Hydrocele W:Wuchereria_bancrofti W:Lymphatic_filariasis W:Spermatic_cord
+
+@y_maletract_gcnis | path histo | male.tumor | H | semtub
+A 32-year-old man has a testicular biopsy because of infertility.
+One testis was undescended at birth, and surgery brought it down.
+There is no mass, and the other testis is normal.
+The biopsy shows large, malignant germ cells rich in cytoplasm. They have not invaded anything yet.
+Most such lesions become invasive tumors. Find the structure that still holds all of these cells inside it.
+> Germ cell neoplasia in situ sits inside the seminiferous tubules. In most cases it goes on to an invasive germ cell tumor.
+~ N:C40345 N:C13047 M:D012671 W:Cryptorchidism
+
+@y_maletract_vhl | path gen | male.tumor | L | epid
+A 29-year-old man has a firm, painless lump on each side of his scrotum. Both testes are normal.
+His father had tumors in both kidneys.
+Last year a hemangioblastoma was removed from his cerebellum.
+He has a mutation on the short arm of chromosome 3.
+The lumps are benign papillary cystadenomas in the coiled tube where sperm mature.
+> Papillary cystadenomas of the epididymis on both sides point to von Hippel-Lindau disease, along with hemangioblastomas and renal cell carcinoma.
+~ W:Von_Hippel–Lindau_disease N:C155953 O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@y_maletract_mesothelioma | path | male.tumor | L | tunvag
+A 71-year-old man has a scrotum that keeps getting bigger on one side.
+Clear fluid was drawn off twice, and it came back fast both times.
+He put asbestos insulation into ships for thirty years.
+His lungs and pleura look normal on a scan.
+A cancer has grown from the flat cells of a sac that was once part of the peritoneum.
+> The tunica vaginalis is lined by mesothelium, so asbestos can cause mesothelioma there. Fluid that quickly returns after drainage is a warning.
+~ N:C162477 W:Tunica_vaginalis W:Scrotal_ultrasound W:Mesothelioma
+
+@y_maletract_seeding | path anat | male.tumor | H | scro
+A 26-year-old man has a hard, painless lump in one testis.
+A surgeon abroad took a biopsy with a cut from the front.
+Specialists at home are alarmed, because they would have gone in through the groin.
+The cut has opened a second way out for the cancer cells, besides the one to the retroperitoneum.
+Lymph from the outermost layer that was cut drains toward the groin, not to the back of the abdomen.
+> The testis drains to nodes in the retroperitoneum, the scrotum to nodes in the groin. That is why a testicular tumor is removed through the groin.
+~ W:Testicular_cancer W:Orchiectomy W:Scrotum
+
+@y_maletract_paraaortic | path anat | male.tumor | H | lymph
+A 28-year-old man has had a dull ache in his lower back for a month.
+His spine is normal, and the nodes in his groin are not enlarged.
+CT shows a mass of nodes beside the aorta, below the diaphragm.
+One testis holds a hard lump that he had not mentioned.
+The cells went up through the inguinal canal, but not in blood. Find the channels that they used.
+> Lymph from the testis runs up the spermatic cord to the para-aortic nodes. Back pain can be the first sign of testicular cancer.
+~ W:Testicular_cancer W:Spermatic_cord W:Orchiectomy
+
+@y_maletract_batson | path anat | male.tumor | H | pvp
+A 74-year-old man has back pain that wakes him at night.
+A bone scan shows several bright spots in his lumbar spine.
+His lungs and liver are clear, and his PSA is very high.
+The cells reached the spine through veins that have no valves.
+Find the net around the organ where the cancer began. It drains to the internal iliac vein and links up with the spine.
+> The prostatic venous plexus connects with the valveless vertebral (Batson) plexus. This is the likely road from prostate cancer to the spine.
+~ W:Prostatic_venous_plexus W:Batson_venous_plexus W:Prostate_cancer
+
+@y_maletract_centralzone | path anat | male.tumor | L | cz
+A 69-year-old man has a PSA that has risen for two years.
+A finger in the rectum feels nothing abnormal.
+MRI shows a tumor that has already grown into a seminal vesicle.
+Only a small share of these cancers begin in this region, but they tend to be aggressive.
+It is the part of the gland that surrounds the ejaculatory ducts.
+> Few prostate cancers start in the central zone, but those often invade the seminal vesicles. Most start in the peripheral zone.
+~ N:C128572 N:C128570 W:Prostate_cancer
+
+@y_maletract_perineural | path anat | male.tumor | L | cavn
+A 63-year-old man has an adenocarcinoma, and the whole gland is taken out.
+The pathologist finds tumor cells just outside its capsule.
+They wrap around thin strands and follow them away from the gland.
+Schwann cells help them to move along.
+The strands carry parasympathetic fibers from S2 to S4 toward the erectile tissue.
+> Prostate cancer often invades the space around nerves. The cavernous nerves run close to the gland, so prostate surgery can injure them and cause erectile dysfunction.
+~ W:Perineural_invasion W:Cavernous_nerves W:Prostatectomy
+
+@y_maletract_penilescc | path micro | male.tumor | H | glans
+A 67-year-old man has a foul-smelling discharge and a new lump in his groin.
+He smokes, and he has had genital warts.
+For years he has not been able to pull his foreskin back.
+When the foreskin is cut open, a bleeding ulcer appears. Biopsy shows squamous cell carcinoma.
+The ulcer surrounds the urinary meatus. Find the part that carries it.
+> Penile cancer is nearly always squamous. Phimosis, HPV and smoking raise the risk. It spreads to the inguinal nodes.
+~ N:C7729 W:Penile_cancer W:Urinary_meatus
+
+@y_maletract_rete | anat histo | male.normal | L | rete
+Sperm that have just been released cannot swim yet.
+Fluid carries them out of their coiled tubes and through short, straight ones.
+They then enter a fine meshwork of channels.
+The meshwork lies in a part of the organ called its mediastinum.
+From there 15 to 20 small ducts lead them through the capsule to the epididymis.
+> The way out is seminiferous tubule, straight tubule, rete testis, efferent ductules, epididymis.
+~ M:D012152 N:C33467 W:Testicle O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@y_maletract_heat | physio anat | male.normal | H | pamp
+A probe measures the temperature of blood on its way to the testis.
+It leaves the aorta at body temperature but arrives cooler.
+Cooler blood flowing the other way has taken up some of the heat.
+This keeps sperm production going, because it fails at body temperature.
+The heat exchanger is a net of vessels that forms most of the bulk of the spermatic cord.
+> The pampiniform plexus wraps the testicular artery and cools its blood by countercurrent exchange.
+~ W:Pampiniform_plexus W:Spermatic_cord W:Testicular_artery W:Cryptorchidism
+
+@y_maletract_spongiosum | anat physio | male.normal | H | spongi
+A student compares the tissues that fill with blood during an erection.
+One of them stays pliable while its two neighbors become hard.
+Its softness keeps a channel open for semen.
+Its counterpart in women is the pair of vestibular bulbs.
+It surrounds the urethra, and its front end widens into the glans.
+> The corpus spongiosum stays soft, so the urethra is not pinched shut during erection. The corpora cavernosa give the stiffness.
+~ W:Corpus_spongiosum_(penis) W:Bulb_of_vestibule W:Human_penis
+
+@y_maletract_utricle | anat | male.normal | L | utri
+A small rise of urothelium marks the urethra where it runs through a gland.
+On each side of the rise lies a slit-like opening of an ejaculatory duct.
+Between these two slits is a third opening.
+It leads backward into a small pouch with a blind end.
+It is the male remnant that corresponds to the vagina.
+> The prostatic utricle opens on the seminal colliculus (verumontanum), between the two ejaculatory ducts. It is the male counterpart of the vagina.
+~ N:C63862 W:Seminal_colliculus W:Development_of_the_reproductive_system
+
+@y_maletract_steroids | pharm physio | male.drugs | H | semtub
+A 26-year-old weightlifter wants to know why his wife is not pregnant.
+He is very muscular, and he has acne and some breast tissue.
+His LH and FSH are almost zero, and his testes have shrunk.
+He injects an androgen that he buys at his gym, and his semen holds no sperm.
+Find the coiled structures that fill most of the testis and have fallen idle.
+> An androgen from outside shuts off LH and FSH. Testosterone inside the testis falls, sperm production stops, and the testis shrinks. It is usually reversible.
+~ W:Anabolic_steroid W:Testosterone_(medication) W:Male_infertility O:anatomy-and-physiology-2e/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+@y_maletract_decongestant | pharm physio | male.drugs | H | isph
+A 70-year-old man has not been able to urinate since last night.
+For years his stream has been weak, and he gets up three times a night.
+He has a cold, and yesterday he bought a remedy for his blocked nose.
+Its pseudoephedrine stimulates alpha-1 receptors.
+Find the ring of smooth muscle at the outlet of the bladder, which has now tightened.
+> Alpha agonists tighten the bladder outlet, so a decongestant can cause retention in a man with an enlarged prostate. Alpha-1 blockers do the opposite.
+~ W:Benign_prostatic_hyperplasia W:Internal_urethral_sphincter W:Alpha-1_adrenergic_receptor O:pharmacology/39-3-otic-antihistamines-decongestants-and-cerumenolytics
+
+@y_maletract_collagenase | pharm path | male.drugs | L | tunalb
+A 56-year-old man gets an injection of a bacterial enzyme.
+The same drug straightens fingers that Dupuytren contracture has bent.
+It comes from a Clostridium and cuts collagen.
+In this man it should soften a hard plaque and lessen a curve that shows during erection.
+Find the fibrous sheath around the corpora cavernosa that holds the plaque.
+> Collagenase from Clostridium histolyticum breaks down the collagen plaque of Peyronie disease.
+~ W:Collagenase_clostridium_histolyticum W:Peyronie's_disease

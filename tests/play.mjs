@@ -32,6 +32,8 @@ async function open(name, opts = {}) {
   p.shot = async n => { if (shots) await p.screenshot({ path: join(shots, `${kind}-${n}.png`), fullPage: true }); };
   p.saved = () => p.evaluate(() => JSON.parse(localStorage.getItem('medicale.v2')));
   p.wide = async where => { const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 0) problems.push(`${name}: ${where} is ${o}px too wide`); };
+  /* What a wrong guess has just brought is on the screen, and the answer box does not lie over it. */
+  p.seen = async (...list) => { for (const sel of list) assert.equal(await p.locator(sel).last().evaluate(e => { const b = e.getBoundingClientRect(), d = document.querySelector('.dock').getBoundingClientRect(); return b.top >= 0 && b.bottom <= Math.min(innerHeight, d.top) ? '' : `from ${b.top} to ${b.bottom}, with the answer box at ${d.top} of ${innerHeight}`; }), '', `${name}: ${sel} in view`); };
   /* set: the day, or the day and a unit. */
   p.result = async (game, want, set = day) => {
     await p.waitForSelector('.score');
@@ -123,9 +125,9 @@ const tests = {
   async 'workup, wrong guesses then right'() {
     const p = await open('workup late'), it = plan.workup, sys = it.u.map(u => u.split('.')[0]), of = n => n[4].map(i => ix.unit[i]), same = names.filter(n => n[3] === it.k && n[0] !== it.i);
     const kin = same.find(n => of(n).some(u => sys.includes(u.split('.')[0]))), far = same.find(n => !of(n).some(u => sys.includes(u.split('.')[0])));
-    await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', kin[1]); await p.press('#dx', 'Enter'); await p.waitForSelector('.tried .near'); await p.reload(); await p.waitForSelector('.tried .near');
+    await p.goto(base + '#workup'); await p.waitForSelector('#dx'); await p.fill('#dx', kin[1]); await p.press('#dx', 'Enter'); await p.waitForSelector('.tried .near'); await p.seen('.clues li.fresh', '.tried li'); await p.reload(); await p.waitForSelector('.tried .near');
     await p.fill('#dx', kin[1]); await p.press('#dx', 'Enter'); assert.match(await p.textContent('#dx-note'), /already tried/); await p.fill('#dx', 'zzzz'); await p.press('#dx', 'Enter'); assert.match(await p.textContent('#dx-note'), /not one of the choices/);
-    await p.fill('#dx', far[1]); await p.press('#dx', 'Enter'); await p.click('#dx-skip'); assert.equal(await p.locator('.clues li:not(.dark)').count(), 4); await p.shot('workup-clues');
+    await p.fill('#dx', far[1]); await p.press('#dx', 'Enter'); await p.click('#dx-skip'); await p.seen('.clues li.fresh'); assert.equal(await p.locator('.clues li:not(.dark)').count(), 4); await p.shot('workup-clues');
     await p.fill('#dx', it.a); await p.press('#dx', 'Enter'); await p.result('workup', 50);
   },
   async 'workup, given up'() { const p = await open('workup lose'); await p.goto(base + '#workup'); await p.waitForSelector('#dx-skip'); for (let i = 0; i < 5; i++) await p.click('#dx-skip'); await p.result('workup', 0); },
@@ -165,14 +167,14 @@ const tests = {
   },
   async 'assay, fourth guess'() {
     const p = await open('assay win'), it = plan.assay, t = traits[it.deck], name = new Map(names.map(n => [n[0], n[1]])), goal = t.rows.find(r => r[0] === it.i), others = t.rows.filter(r => r[0] !== it.i).slice(0, 3); await p.goto(base + '#assay'); await p.waitForSelector('#sample');
-    for (const [i, o] of others.entries()) { await p.fill('#sample', name.get(o[0])); await p.press('#sample', 'Enter'); await p.waitForFunction(n => document.querySelectorAll('.wset:not(.blank)').length === n, i + 1); }
+    for (const [i, o] of others.entries()) { await p.fill('#sample', name.get(o[0])); await p.press('#sample', 'Enter'); await p.waitForFunction(n => document.querySelectorAll('.wset:not(.blank)').length === n, i + 1); await p.seen(...i ? ['.hints li'] : ['.wset.fresh', '.hints li']); }
     assert.equal(await p.locator('.hints li').count(), 3); assert.equal(await p.locator('.wset:not(.blank)').nth(0).locator('.well.on').count(), others[0].slice(1).filter((v, c) => v === goal[c + 1]).length); await p.wide('wells'); await p.shot('assay-clues'); await p.reload(); await p.waitForSelector('.hints li');
     await p.fill('#sample', it.n); await p.press('#sample', 'Enter'); await p.result('assay', 60); await p.shot('assay-result');
   },
   async 'assay, given up'() { const p = await open('assay lose'); await p.goto(base + '#assay'); await p.waitForSelector('#sample-quit'); await p.click('#sample-quit'); await p.result('assay', 0); },
   async 'localize, second guess and miss'() {
     const p = await open('localize win'), it = plan.localize, sites = maps[it.m].sites, goal = sites.find(s => s.k === it.p), off = sites.find(s => s.l > goal.l) || sites.find(s => s.l < goal.l);
-    await p.goto(base + '#localize'); await p.waitForSelector('#site'); await p.fill('#site', off.n); await p.press('#site', 'Enter'); await p.waitForSelector('.guesses li'); assert.match(await p.textContent('.guesses'), off.l > goal.l ? /Go higher/ : /Go lower/); assert.ok(await p.locator('.ladder .out').count() > 0); await p.wide('ladder'); await p.shot('localize-miss'); await p.reload(); await p.waitForSelector('.guesses li');
+    await p.goto(base + '#localize'); await p.waitForSelector('#site'); await p.fill('#site', off.n); await p.press('#site', 'Enter'); await p.waitForSelector('.guesses li'); assert.match(await p.textContent('.guesses'), off.l > goal.l ? /Go higher/ : /Go lower/); assert.ok(await p.locator('.ladder .out').count() > 0); await p.seen('.signs li', '.guesses>li'); await p.wide('ladder'); await p.shot('localize-miss'); await p.reload(); await p.waitForSelector('.guesses li');
     await p.fill('#site', goal.n); await p.press('#site', 'Enter'); await p.result('localize', 80); await p.shot('localize-result');
     const q = await open('localize lose'); await q.goto(base + '#localize'); await q.waitForSelector('#site'); for (const s of sites.filter(s => s !== goal).slice(0, 5)) { await q.fill('#site', s.n); await q.press('#site', 'Enter'); await q.waitForTimeout(60); } await q.result('localize', 0);
   },

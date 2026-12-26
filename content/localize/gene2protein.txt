@@ -26,6 +26,18 @@
 %site m6p | Mannose-6-phosphate tagging {mannose 6-phosphate, mannose-6-phosphate, n-acetylglucosamine-1-phosphotransferase, m6p, phosphotransferase} | 12 | Enzyme | ER or Golgi | Protein
 %site e3 | Ubiquitin ligase {e3 ligase, e3 ubiquitin ligase, ubiquitination, ube3a} | 13 | Enzyme | Cytosol | Protein
 %site prot | Proteasome {26s proteasome, proteasomes, 20s proteasome} | 13 | Protein team | Cytosol | Protein
+%site slip | Replication slippage {slipped strand mispairing, strand slippage, slippage, polymerase slippage, dna polymerase slippage, trinucleotide repeat expansion, triplet expansion, repeat expansion} | 1 | Event or rule | Nucleus | DNA
+%site ber | Base excision repair {ber, base-excision repair, uracil-dna glycosylase, dna glycosylase, uracil dna glycosylase} | 2 | Protein team | Nucleus | DNA
+%site mgmt | MGMT {o6-methylguanine-dna methyltransferase, methylguanine methyltransferase, o6-alkylguanine dna alkyltransferase, agt} | 2 | Enzyme | Nucleus | DNA
+%site imprint | Genomic imprinting {imprinting, genetic imprinting, parental imprinting} | 3 | Event or rule | Nucleus | DNA
+%site xinact | X-inactivation {lyonization, x inactivation, x chromosome inactivation, barr body, skewed x-inactivation, xist} | 3 | Event or rule | Nucleus | DNA
+%site chip | Chromatin immunoprecipitation {chip, chip-seq, chromatin ip} | 3 | Lab method | Test tube | DNA
+%site bisulf | Bisulfite sequencing {bisulphite sequencing, bisulfite treatment, methylation sequencing} | 3 | Lab method | Test tube | DNA
+%site enh | Enhancer {enhancer sequence, enhancer element, gene enhancer, enhancers} | 4 | Stretch of DNA or RNA | Nucleus | DNA
+%site srebp | SREBP {sterol regulatory element-binding protein, sterol regulatory element binding protein, srebp-2, srebp2} | 4 | Protein factor | Nucleus | DNA
+%site wobble | Third base of the codon {wobble, wobble position, wobble base, third codon position, third position, codon degeneracy, degenerate code, degeneracy of the genetic code} | 9 | Event or rule | Cytosol | RNA
+%site frame | Reading frame {frameshift, frameshift mutation, open reading frame, frame shift, frame} | 9 | Event or rule | Cytosol | RNA
+%site helix | Collagen triple helix {triple helix, triple helix formation, triple helix assembly, procollagen triple helix, procollagen assembly} | 12 | Event or rule | ER or Golgi | Protein
 
 @l_g2p_foscarnet | pharm micro | multi.antimicrobial | H | pol
 A man with AIDS has blurred vision and floaters in one eye.
@@ -242,3 +254,156 @@ HIF piles up because nothing marks it for the proteasome.
 Find the kind of enzyme that has lost its von Hippel-Lindau part.
 > The VHL protein lets a ubiquitin ligase recognize HIF when oxygen is present. Without it, HIF persists and drives VEGF.
 ~ W:Von_Hippel–Lindau_tumor_suppressor W:Hemangioblastoma W:Hypoxia-inducible_factor W:Von_Hippel–Lindau_disease
+
+@y_gene2protein_ber | biochem gen | multi.cell | H | ber
+A tube of human DNA stands in warm water overnight.
+Here and there a cytosine has lost its amino group.
+Each of these bases is now a uracil, which does not belong in DNA.
+Living cells undo this small damage every day, without cutting out a long piece of strand.
+Find the path in which a glycosylase plucks out the single wrong base first.
+> A glycosylase removes the damaged base, AP endonuclease cuts the empty site, and polymerase and ligase finish the job.
+~ W:Base_excision_repair W:Uracil-DNA_glycosylase W:Deamination
+
+@y_gene2protein_enhancer | biochem gen | multi.cell | H | enh
+A test gene, active only if a cell makes its RNA, is joined to several DNA sequences.
+One sequence codes for no protein, yet it greatly increases transcription in liver cells.
+It does so upstream or downstream of the gene, and at various distances.
+In the reverse orientation it works just as well.
+It is not where RNA polymerase binds to begin. Find what such a sequence is called.
+> An enhancer binds transcription factors and works at varying distances and in either direction. A promoter must sit at the start of the gene.
+~ M:D004742 N:C13296 M:D011401
+
+@y_gene2protein_cgrp | biochem | multi.cell | H | spl
+Two tissues from one person carry the same gene on chromosome 11.
+C cells of the thyroid use it to make a hormone that acts on calcium.
+Neurons use it to make a peptide that widens blood vessels.
+Both tissues copy the gene into the same first transcript, but the finished mRNAs hold different exons.
+Find the machine that picks which exons stay.
+> Alternative splicing lets one gene make several proteins, here calcitonin or CGRP.
+~ W:Calcitonin_gene-related_peptide W:Calcitonin W:Post-transcriptional_modification
+
+@y_gene2protein_oligodt | biochem histo | multi.cell | H | polya
+A researcher grinds up liver cells and collects all of their RNA.
+Most of it is ribosomal RNA, which she does not want.
+She pours it over beads that carry short strings of thymine.
+Ribosomal and transfer RNA wash through, but nearly all mature mRNA sticks.
+Find the part of the mRNA that holds on to the beads.
+> Nearly every mature mRNA ends in about 200 adenines. They protect it, help it leave the nucleus and pair with oligo-dT; histone mRNA lacks them.
+~ W:CDNA_library W:Mature_messenger_RNA M:D026723 W:Messenger_RNA
+
+@y_gene2protein_chip | biochem | multi.cell | L | chip
+A laboratory wants to know which genes a transcription factor sits on in living cells.
+Formaldehyde fixes proteins to the DNA that they touch.
+The DNA is then broken into short pieces.
+An antibody to the transcription factor pulls out the pieces that it holds.
+The pieces are freed and sequenced. Find the name of this method.
+> Chromatin immunoprecipitation shows where a protein or a histone mark lies on the genome. A Western blot would only show that the protein is there.
+~ M:D047369 W:Chromatin_immunoprecipitation W:Western_blot
+
+@y_gene2protein_wobble | biochem gen | multi.cell | H | wobble
+A healthy woman has her genes sequenced before pregnancy.
+One base in an exon differs from the reference, far from any splice site.
+In the mRNA, a triplet reads GAG in place of GAA.
+Both triplets stand for glutamic acid, so her protein is the same.
+Find the spot in a triplet where such harmless swaps are most common.
+> Many amino acids have codons that differ only in the last base, where pairing with tRNA is loose. Such a change is a silent mutation.
+~ W:Codon_degeneracy W:Silent_mutation W:Wobble_base_pair
+
+@y_gene2protein_beckwith | gen path | multi.genetics | H | imprint
+A newborn weighs 4.9 kg, and his tongue is too big for his mouth.
+His blood glucose is low, and loops of bowel bulge through his navel.
+He is watched with repeated scans for Wilms tumor and hepatoblastoma.
+Both copies of his 11p15 region came from his father, and the sequence of each is normal.
+Find the rule by which this harms him, although no gene is missing or misspelled.
+> Beckwith-Wiedemann syndrome: IGF2 is read from the father's copy and CDKN1C mostly from the mother's. Two paternal copies mean too much growth.
+~ W:Beckwith–Wiedemann_syndrome W:Genomic_imprinting M:D018392
+
+@y_gene2protein_carrier | gen path | multi.genetics | H | xinact
+A 24-year-old woman has bled for two days after a tooth was pulled.
+Her brother has hemophilia A and gets joint bleeds.
+She has two X chromosomes, and only one carries the faulty factor VIII gene.
+Her factor VIII is 22% of normal, but her sister with the same variant has 60%.
+Find the random event early in the embryo that explains the difference.
+> Each cell of a female embryo silences one X at random. If the healthy X is shut in most cells, a carrier can have symptoms.
+~ W:X-inactivation W:X-linked_recessive_inheritance M:D049951 W:Haemophilia
+
+@y_gene2protein_myotonic | gen path | multi.genetics | H | slip
+A newborn girl is limp, cannot suck and needs help to breathe.
+Her mother, aged 29, cannot quickly let go after a handshake.
+Her grandfather's only sign was early cataracts.
+A CTG stretch at the end of the DMPK gene is longer in each generation.
+Find the copying fault that lets such a stretch grow.
+> Repeats can loop out as DNA is copied, so extra units are added. Earlier and worse disease in each generation is called anticipation.
+~ W:Myotonic_dystrophy W:Trinucleotide_repeat_expansion W:Trinucleotide_repeat_disorder
+
+@y_gene2protein_becker | gen path | multi.genetics | H | frame
+Two unrelated boys have large calves and trouble with stairs.
+Each lacks a piece of the same gene on the X chromosome.
+One needed a wheelchair at 11; the other still walks at 30.
+The first lost a number of coding bases that three does not divide; the second lost far more, but in whole triplets.
+Find what broke in the first boy's mRNA and stayed intact in the second's.
+> Duchenne: the frame shifts, and dystrophin is cut short. Becker: the frame holds, and a shorter dystrophin still works in part.
+~ W:Duchenne_muscular_dystrophy W:Exon_skipping M:D016368 N:C17354 W:Becker_muscular_dystrophy
+
+@y_gene2protein_cfnull | gen biochem | multi.genetics | H | nmd
+A 3-year-old boy has greasy stools, poor growth and repeated lung infections.
+His sweat chloride is 98 mmol/L.
+In both copies of his CFTR gene, codon 542 for glycine now reads UGA.
+His cells transcribe the gene at a normal rate, yet very little CFTR mRNA is found.
+Find the system that destroyed it.
+> Cells spot an early stop codon and destroy the mRNA. So a nonsense mutation often leaves almost no protein, not just a short one.
+~ W:Nonsense_mutation W:Cystic_fibrosis N:C29648 M:D059365 W:Batsheva_Kerem
+
+@y_gene2protein_temozolomide | pharm path | multi.chemo | H | mgmt
+A 61-year-old man has headaches in the morning and a new seizure.
+MRI shows a mass that crosses the corpus callosum, with a dead center.
+After surgery and radiation he takes an oral drug that puts methyl groups on guanine.
+A test shows that a promoter in the tumor is methylated, so his doctors expect a better response.
+Find the silenced enzyme that would have undone the work of the drug.
+> MGMT takes methyl groups off guanine and is used up as it does so. Glioblastomas that have silenced it respond better to temozolomide.
+~ W:Glioblastoma W:Temozolomide M:D019853 N:C1244
+
+@y_gene2protein_dactinomycin | pharm | multi.chemo | H | pol2
+A 26-year-old woman had a molar pregnancy removed two months ago.
+Her hCG is rising again, and she is not pregnant.
+She gets an antibiotic made by Streptomyces that is used only against tumors.
+It slides between G-C base pairs, and the tumor cells stop making new mRNA.
+Find the enzyme that can no longer move along the DNA of her protein-coding genes.
+> Dactinomycin intercalates in DNA and stops the RNA chain from growing. It treats trophoblastic tumors, Wilms tumor and rhabdomyosarcoma.
+~ W:Dactinomycin N:C412 M:D003609 W:Gestational_trophoblastic_disease W:RNA_polymerase_II
+
+@y_gene2protein_asparaginase | pharm biochem | multi.chemo | H | ars
+A 6-year-old girl with acute lymphoblastic leukemia gets an enzyme as an injection.
+Pancreatitis, allergic reactions and blood clots are its feared effects.
+The drug splits one amino acid in her blood into aspartate and ammonia.
+Normal cells make this amino acid themselves, but her leukemic cells cannot.
+Find the enzyme family in those cells that now lacks an amino acid to put on its tRNA.
+> Asparaginase starves leukemic cells of asparagine. No asparagine on tRNA means no new protein.
+~ W:Asparaginase N:C286 N:C1200 W:Aminoacyl_tRNA_synthetase
+
+@y_gene2protein_pembrolizumab | pharm immuno | multi.chemo | H | mmr
+Two people have cancer that has spread, one of the colon, one of the endometrium.
+Chemotherapy has failed in both.
+Both now get the same antibody against PD-1, although their tumors arose in different organs.
+A test showed microsatellite instability in each tumor, and this result alone made them eligible.
+Find what both tumors have lost: the team that corrects slips made by DNA polymerase.
+> Pembrolizumab may be used in any advanced solid tumor with mismatch repair deficiency or high microsatellite instability, whatever its organ.
+~ W:Pembrolizumab W:Microsatellite_instability W:Hereditary_nonpolyposis_colorectal_cancer
+
+@y_gene2protein_glycine | biochem gen | multi.biochem | H | helix
+A baby is born with many broken bones, and the whites of the eyes are blue.
+The mother ate well in pregnancy and lacked no vitamin.
+One base change in COL1A1 puts a bulky amino acid where a glycine should be.
+The altered chains are made at a normal rate, and their prolines are hydroxylated.
+Find the structure in the rough ER that now winds badly, for it needs glycine at every third place.
+> Only glycine is small enough for the center of the collagen triple helix. A bulkier residue there causes osteogenesis imperfecta.
+~ W:Osteogenesis_imperfecta W:Collagen W:Glycine
+
+@y_gene2protein_statin | biochem pharm | multi.biochem | H | srebp
+A 58-year-old man starts a pill to prevent a second heart attack.
+It blocks the enzyme that makes mevalonate, so his liver cells run low on a lipid.
+In response, a protein in the ER membrane moves to the Golgi apparatus and is cut there.
+The freed piece enters the nucleus, and the genes for the LDL receptor and HMG-CoA reductase are read more.
+Find this protein.
+> Low cholesterol in the cell sets SREBP free. More LDL receptors then clear LDL from the blood, so statins lower LDL.
+~ W:Cholesterol W:HMG-CoA_reductase M:D051779 W:Mevalonate_pathway

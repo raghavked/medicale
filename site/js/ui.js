@@ -54,6 +54,12 @@ const glide = () => calm() ? 'auto' : 'smooth';
 const toStage = el => scrollTo({ top: innerWidth < 900 ? Math.max(0, el.getBoundingClientRect().top + scrollY - 10) : 0, behavior: glide() });
 /* The least scrolling that shows all of it. */
 const intoView = el => el && el.scrollIntoView({ block: 'nearest', behavior: glide() });
+/* After a guess: the least scrolling that shows what is new, from first to last, above the answer box. On a phone that box lies over the page. */
+function showNew(first, last = first) {
+  const under = last.getBoundingClientRect().bottom + 10 + document.querySelector('.dock').offsetHeight - innerHeight;
+  const by = Math.max(under, Math.min(0, first.getBoundingClientRect().top - 16));
+  if (by) scrollBy({ top: by, behavior: glide() });
+}
 
 /* ---------- where a fact comes from ---------- */
 
@@ -148,5 +154,5 @@ async function copy(text, button) {
   setTimeout(() => { button.textContent = was; }, 1800);
 }
 
-return { h, mount, pic, icon, confetti, say, sources, plural, pct, longDate, calm, glide, toStage, intoView, picker, countdown, copy };
+return { h, mount, pic, icon, confetti, say, sources, plural, pct, longDate, calm, glide, toStage, intoView, showNew, picker, countdown, copy };
 })();
