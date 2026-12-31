@@ -20,6 +20,9 @@
 %site canal | Canaliculi {canaliculus, bone canaliculi} | 9 | Bone | No | Stays
 %site endo | Endosteum {endosteal lining, endosteal membrane} | 10 | Soft tissue | Yes | Stays
 %site marrow | Medullary cavity {marrow cavity, bone marrow, marrow, marrow canal} | 10 | Soft tissue | Yes | Stays
+%site invol | Involucrum {involucra, sheath of new bone} | 8 | Bone | Yes | Stays
+%site nutcan | Nutrient canal {nutrient foramen, nutrient artery canal, canal of the nutrient artery} | 9 | Bone | Yes | Stays
+%site poc | Primary ossification center {primary center of ossification, primary ossification centre, primary center} | 10 | Bone | Yes | Disappears
 
 @l_gp_cppd | path | msk.inflame | H | artic
 A 74-year-old man wakes with a hot, swollen knee.
@@ -236,3 +239,165 @@ Droplets that stain for lipid are found in his lung capillaries.
 The droplets escaped from the yellow tissue in the hollow center of the broken bone.
 > Fat embolism syndrome: breathlessness, confusion, and petechiae 12 hours to 3 days after a long bone fracture releases marrow fat.
 ~ W:Fat_embolism_syndrome O:anatomy-and-physiology-2e/6-3-bone-structure
+
+@y_growthplate_chondroblastoma | path | msk.tumor | L | epi
+A 15-year-old boy has had an ache deep in his knee for some months.
+The film shows a small, sharply bordered lytic lesion in the upper tibia.
+Biopsy shows young cartilage cells, scattered giant cells, and calcification.
+The lesion is benign and has not spread to the lungs.
+It sits between the growth plate and the joint, in the part that ossifies from its own center.
+> Chondroblastoma is a benign cartilage tumor that picks the epiphysis of a teenager. Giant cell tumor picks the same place after growth has ended.
+~ M:D002804 N:C2945 W:Epiphysis
+
+@y_growthplate_pvns | path | msk.tumor | L | synov
+A 34-year-old man has had a stiff knee that keeps swelling for two years.
+It was put down to an old sports injury.
+MRI shows a mass inside the joint, and it has begun to erode nearby bone.
+Biopsy shows giant cells, foam cells, and macrophages loaded with hemosiderin.
+The tumor cells make too much CSF1, and the thin tissue that lines the joint has overgrown.
+> Diffuse tenosynovial giant cell tumor (pigmented villonodular synovitis) grows from the synovium. Extra CSF1 draws in macrophages, and hemosiderin colors it.
+~ M:D013586 W:Tenosynovial_giant_cell_tumor N:C3402
+
+@y_growthplate_enchondroma | path | msk.tumor | H | marrow
+A 32-year-old woman bumps her hand, and one finger bone breaks.
+The film shows that a lesion had already weakened the bone there.
+Biopsy shows a benign nodule of hyaline cartilage with hardly any mitoses.
+People with IDH1 or IDH2 mutations can have many such tumors, more on one side of the body.
+Unlike an osteochondroma, it grows in the hollow core of the bone, not on the surface.
+> Enchondroma: benign cartilage inside the medullary cavity, most often in the hands and feet. Many of them suggest Ollier disease or Maffucci syndrome.
+~ N:C3007 W:Ollier_disease W:Maffucci_syndrome W:Medullary_cavity N:C3295
+
+@y_growthplate_codman | path | msk.tumor | H | perio
+A 16-year-old girl has pain and swelling just below the knee, worse at night.
+Biopsy shows a malignant tumor that produces osteoid.
+The X-ray shows a triangle of new bone at the edge of the tumor.
+The tumor grew faster than one tissue layer could expand to cover it.
+The triangle was made by a membrane that the tumor had raised away from the bone.
+> A Codman triangle is new bone made under lifted periosteum. Osteosarcoma, Ewing sarcoma, and a subperiosteal abscess can all do it.
+~ W:Codman_triangle W:Osteosarcoma W:Periosteal_reaction
+
+@y_growthplate_tio | path physio | msk.tumor | L | lac
+A 48-year-old man has had bone pain, weak muscles, and several fractures since age 44.
+Phosphate is low, urine phosphate is high, calcium is normal, and calcitriol is low.
+Nobody in his family has had rickets or low phosphate.
+Removal of a small soft tissue tumor from his foot cures him.
+The tumor made FGF23, a hormone that normally comes from cells walled up one by one in bone matrix.
+> Tumor-induced osteomalacia: a mesenchymal tumor secretes FGF23, the phosphate-wasting hormone that osteocytes make in their lacunae.
+~ N:C67235 N:C67237 W:Oncogenic_osteomalacia W:Osteocyte N:C119744
+
+@y_growthplate_ofd | path | msk.tumor | L | cortex
+A 7-year-old boy has a firm swelling on the front of his shin.
+It does not hurt, but the tibia has slowly bowed.
+Biopsy shows a benign mix of fibrous tissue and bone.
+In a few cases such a lesion has progressed to adamantinoma.
+It arises in the dense wall of the middle of the shaft, not in the hollow core.
+> Osteofibrous dysplasia arises in the cortex of the tibial shaft in children. Fibrous dysplasia, its look-alike with GNAS mutations, is a medullary lesion.
+~ N:C53970 W:Osteofibrous_dysplasia W:Adamantinoma N:C34609 W:Diaphysis
+
+@y_growthplate_prostate | path | msk.tumor | H | trab
+A 73-year-old man has a dull ache in his back that is worse at night.
+His prostate feels hard, and his PSA is very high.
+Films show dense white spots in several vertebral bodies.
+The cancer cells may have come through valveless veins that link the pelvis to the spine.
+They settled in a lattice of thin struts with red marrow in its gaps and quick turnover.
+> Metastases settle where red marrow is plentiful and bone is renewed often, as in trabecular bone. Prostate cancer there makes dense, osteoblastic lesions.
+~ W:Bone_metastasis W:Prostate_cancer W:Batson_venous_plexus O:anatomy-and-physiology-2e/6-3-bone-structure
+
+@y_growthplate_lytic | path physio | msk.tumor | H | howship
+A 66-year-old man has blood in his urine and new pain in his hip.
+Imaging shows a kidney mass and a dark hole in the pelvis.
+Yet the cancer cells themselves do not dissolve the bone.
+Their signals drive large cells with many nuclei, which release acid and cathepsin K.
+Each of these cells clamps onto the bone and eats out the small hollow beneath it.
+> Lytic metastases destroy bone through osteoclasts, which dig Howship lacunae. That is why RANKL blockade with denosumab prevents skeletal events.
+~ W:Bone_metastasis W:Osteoclast W:Denosumab W:Renal_cell_carcinoma
+
+@y_growthplate_volkmann | histo anat | msk.normal | H | volk
+A student traces the blood supply in a slice of the femoral shaft.
+She follows a small vessel inward from the outer membrane of the bone.
+It leaves that membrane and dives into dense bone.
+The channel runs across the length of the bone, not along it.
+It joins the central vessels of one osteon to those of the next.
+> Volkmann canals cross the cortex and link the periosteum with the Haversian canals, which run along the bone.
+~ N:C33293 W:Volkmann's_canals W:Osteon O:anatomy-and-physiology-2e/6-3-bone-structure
+
+@y_growthplate_canaliculi | histo physio | msk.normal | H | canal
+A dye is put into the blood, and thin slices of compact bone are studied.
+The dye soon reaches cells that lie far from any capillary.
+Diffusion through the mineral itself could not have carried it there.
+It moved along countless hair-thin tunnels that spread out from each cell like spider legs.
+Inside them, long cell processes touch and are joined by gap junctions.
+> Osteocytes feed and signal each other through canaliculi, because mineralized matrix blocks diffusion.
+~ W:Bone_canaliculus O:anatomy-and-physiology-2e/6-3-bone-structure O:anatomy-and-physiology-2e/6-4-bone-formation-and-development W:Osteocyte
+
+@y_growthplate_endosteum | histo physio | msk.normal | H | endo
+A 24-year-old man breaks his tibia, and the bone is put in a cast.
+Two days later, repair tissue forms on both sides of the shaft wall.
+The outer collar comes from the fibrous membrane that wraps the bone.
+A second plug of fibrocartilage joins the broken ends from within.
+Its cells came from a thin, delicate layer that lines the hollow of the shaft.
+> The periosteum builds the external callus, and the endosteum builds the internal callus.
+~ O:anatomy-and-physiology-2e/6-5-fractures-bone-repair N:C13183 O:anatomy-and-physiology-2e/6-3-bone-structure
+
+@y_growthplate_nutrient | anat | msk.normal | H | nutcan
+An anatomist holds a dry adult femur and finds a hole near the middle of the shaft.
+A wire pushed into it passes at a slant through the dense wall.
+The tip points away from the knee, the end where this bone grew most.
+In life an artery ran in and a vein ran out here.
+That artery fed the marrow, and not just a few osteons.
+> The nutrient artery enters through the shaft to reach the medullary cavity. Its canal points away from the faster-growing end of the bone.
+~ W:Nutrient_canal W:Ossification O:anatomy-and-physiology-2e/6-3-bone-structure N:C33189
+
+@y_growthplate_primary | anat histo | msk.normal | H | poc
+A pathologist examines the thigh bone of a fetus in the third month.
+Both ends of the bone are still pure cartilage.
+A thin collar of compact bone has formed around the middle.
+Inside the collar, cartilage cells have swollen and died, and capillaries have grown in.
+This spot is where cartilage first gives way to bone; the bone ends follow around birth or later.
+> Long bones start to ossify in the middle of the shaft before birth. Secondary centers appear later, in the epiphyses.
+~ O:anatomy-and-physiology-2e/6-4-bone-formation-and-development W:Ossification_center W:Endochondral_ossification N:C34263
+
+@y_growthplate_trochanter | anat | msk.normal | L | apo
+A radiologist compares two growing knobs at the upper end of a child's femur.
+Each one ossifies from a center of its own.
+The first, the head, forms a joint and carries body weight.
+The second does neither, and it ossifies later than the first.
+It grows where a tendon pulls on it: the gluteus medius inserts there.
+> A pressure epiphysis bears weight in a joint. An apophysis, such as the greater trochanter, is a traction epiphysis for tendons.
+~ W:Epiphysis W:Greater_trochanter
+
+@y_growthplate_involucrum | path micro | msk.inflame | H | invol
+A 41-year-old man had an open tibia fracture last year, and the skin over it still drains pus.
+Antibiotics help only for a while.
+The film shows a loose, dead piece of bone with no blood supply.
+Living bone has formed a new shell around the dead piece.
+Pus from the dead piece escapes through openings in this outer shell.
+> In chronic osteomyelitis the sequestrum is the dead bone inside, and the involucrum is the new living bone around it.
+~ W:Involucrum W:Sequestrum W:Osteomyelitis
+
+@y_growthplate_abscess | path anat | msk.inflame | H | perio
+An 8-year-old boy has had fever and pain near the knee for ten days.
+MRI shows an infected tibia with a large pocket of pus along its outer surface.
+The knee joint itself is clean.
+Pus spreads this way in a child because one layer is only loosely attached to the bone.
+The pus has stripped off that layer, and with it vessels that feed the compact bone.
+> In children the periosteum is loosely attached, so osteomyelitis can lift it and form a subperiosteal abscess. Bone cut off from its blood dies and becomes a sequestrum.
+~ W:Osteomyelitis W:Sequestrum O:anatomy-and-physiology-2e/6-3-bone-structure
+
+@y_growthplate_hypophosphatasia | path gen | msk.birth | L | calc
+A 3-year-old girl has lost several baby teeth with the roots still on them.
+Her films look like rickets, yet calcium, phosphate, and vitamin D are not low.
+Alkaline phosphatase is very low, and pyridoxal phosphate is high.
+Pyrophosphate piles up outside her cells and keeps hydroxyapatite from forming.
+Growth suffers in the last cartilage layer before the shaft, where mineral should settle around dying cells.
+> Hypophosphatasia looks like rickets, but alkaline phosphatase is low. Pyrophosphate then blocks mineral in the calcification zone.
+~ W:Hypophosphatasia M:D007014 N:C26798 O:anatomy-and-physiology-2e/6-4-bone-formation-and-development
+
+@y_growthplate_schmid | path gen | msk.birth | L | hyper
+A 4-year-old boy is short, has bowed legs, and waddles when he walks.
+His films look like rickets at first glance.
+Calcium and phosphate are normal, however, and so are the amino acids in his urine.
+He has a mutation in COL10A1, the gene for type X collagen.
+That collagen comes from cartilage cells that have stopped dividing and swollen.
+> Type X collagen marks hypertrophic chondrocytes. Its loss causes Schmid metaphyseal chondrodysplasia, which looks like rickets with normal blood tests.
+~ W:Metaphyseal_chondrodysplasia_Schmid_type M:D024121 H:OMIM:156500 W:Bone

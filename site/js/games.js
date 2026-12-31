@@ -11,7 +11,7 @@
    recap() rebuilds the answers from the saved detail, so a finished day can be opened again. */
 const Games = (() => {
 'use strict';
-const { h, mount, pic, icon, say, sources, plural, picker, countdown, calm, glide, toStage, intoView } = UI;
+const { h, mount, pic, icon, say, sources, plural, picker, countdown, calm, glide, toStage, intoView, showNew } = UI;
 const one = r => r.items[0];
 const mark = (it, ok, game) => ({ game, i: it.i, bits: it.bits, u: it.u, d: it.d, ok });
 const why = it => h('div.why', it.w ? h('p', it.w) : null, sources(it.s));
@@ -199,7 +199,7 @@ const workup = {
     function draw(moved) {
       skip.textContent = st.n < 5 ? 'Show the next clue' : 'Give up';
       mount(el, it.k && it.k !== 'dx' ? h('p.asked', `Which ${label.toLowerCase()} is this?`) : null, chart(it, st.n), tried(st.tries), h('div.dock', box.el, h('div.under', h('span', `Right now: ${WORTH[st.n - 1]} points`), skip)));
-      if (moved) { const c = el.querySelector('.clues li:nth-child(' + st.n + ')'); c.classList.add('fresh'); intoView(c); say(it.c[st.n - 1]); }
+      if (moved) { const c = el.querySelector('.clues li:nth-child(' + st.n + ')'); c.classList.add('fresh'); showNew(c, st.tries[st.tries.length - 1] ? el.querySelector('.tried li:last-child') : c); say(it.c[st.n - 1]); }
     }
     function guess(o) {
       if (o.id === it.i) { r.react('cheer'); return r.done(WORTH[st.n - 1], [st.n, st.tries], [mark(it, WORTH[st.n - 1] / 100)]); }
@@ -451,7 +451,7 @@ const assay = {
       if (o.id === it.i) return finish(st.tries.length + 1);
       st.tries.push(o.id); used.add(o.id);
       if (st.tries.length === 6) return finish(0);
-      r.save(st); r.react(share(o.id) >= 0.5 ? 'think' : 'oops'); draw(true); box.focus();
+      r.save(st); r.react(share(o.id) >= 0.5 ? 'think' : 'oops'); draw(true); box.focus(); showNew(el.querySelector('.wset.fresh'), el.querySelector('.hints li:last-child') || undefined);
       const same = t.cols.filter((_, c) => rows.get(o.id)[c] === goal[c]);
       say(same.length ? `${o.names[0]}: matches on ${same.join(', ')}` : `${o.names[0]}: nothing matches`);
     }
@@ -497,7 +497,7 @@ const localize = {
       if (o.id === it.p) return finish(st.tries.length + 1);
       st.tries.push(o.id); used.add(o.id);
       if (st.tries.length === 5) return finish(0);
-      r.save(st); r.react('oops'); draw(true); box.focus();
+      r.save(st); r.react('oops'); draw(true); box.focus(); showNew(el.querySelector('.signs li:last-child'), el.querySelector('.guesses>li:last-child'));
       say(way(map.sites.find(s => s.k === o.id), goal));
     }
   },

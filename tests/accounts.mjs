@@ -515,8 +515,9 @@ for (const [kind, tests] of [['server', server], ['pages', pages]]) {
       await f(w); if (problems.length) throw new Error(problems.splice(0).join('\n'));
       console.log(`ok   ${kind}: ${name}`);
     } catch (e) { bad++; problems.length = 0; console.log(`FAIL ${kind}: ${name}\n     ${(e.stack || e.message).split('\n').slice(0, 14).join('\n     ')}\n     ${w.said ? w.said().slice(-600) : ''}`); }
-    if (w.stop) await w.stop().catch(() => {}); await pool.end();
+    /* The pages first: one that is still loading would blame the next test for a server that is gone. */
     if (browser) for (const c of browser.contexts()) await c.close();
+    if (w.stop) await w.stop().catch(() => {}); await pool.end();
   }
 }
 if (browser) await browser.close();
